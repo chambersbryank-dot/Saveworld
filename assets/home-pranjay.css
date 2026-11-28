@@ -176,21 +176,31 @@ body.toc-home .home-find button{
   font-size:1.1rem !important;font-weight:500 !important;line-height:1.2 !important;
   padding:.7em !important;width:auto !important;max-width:calc(100vw - 1.5rem)
 }
-/* Floating Donate / Help hugs its words. Same 17.6px type, weight 500, and 12px padding as Ways to help. */
-body.toc-home .sticky-help{
+/* Donate / Help matches Ways to help: 1.1rem, weight 500, .7em padding, hugged to the words.
+   The nav rule in styles.css is more specific, so this one names the bar button. */
+html body.toc-home #topnav .spn-cta.nav-help a,
+html body.toc-home a.sticky-help,
+body.toc-home .hero-ctas a[href="Ways_to_Help.html"]{
   font-size:1.1rem !important;font-weight:500 !important;line-height:1.2 !important;
-  padding:.7em !important;min-width:0 !important;width:max-content !important;
-  max-width:calc(100vw - 2rem);white-space:nowrap !important;box-sizing:border-box;
+  letter-spacing:0 !important;text-transform:none !important;
+  padding:.7em !important;min-height:0 !important;min-width:0 !important;
+  width:max-content !important;max-width:calc(100vw - 2rem);
+  white-space:nowrap !important;box-sizing:border-box;
   display:inline-flex !important;align-items:center;justify-content:center
 }
+html body.toc-home #topnav .spn-cta.nav-help a,
+html body.toc-home a.sticky-help{
+  font-family:Inter,"Segoe UI",sans-serif !important
+}
+html[lang=ar] body.toc-home #topnav .spn-cta.nav-help a,
+html[lang=he] body.toc-home #topnav .spn-cta.nav-help a,
+html[lang=ar] body.toc-home a.sticky-help,
+html[lang=he] body.toc-home a.sticky-help{font-family:inherit !important}
+body.toc-home .hero-ctas{justify-content:center}
+html body.toc-home #topnav .spn-cta.nav-help{margin-inline-start:.6rem;width:auto}
 html.sp-has-lb body.toc-home .sticky-help{bottom:calc(var(--sp-lb-h, 0px) + 28px) !important}
 @media (max-width:430px){
-  body.toc-home .hero.space-hero{grid-template-rows:auto auto var(--hero-gap,1.25rem) auto var(--hero-gap,1.25rem) auto !important}
-  body.toc-home .hero-content{grid-row:2 !important}
-  body.toc-home .hero .home-vision{grid-row:4 !important}
-  body.toc-home .hero .hero-video-credit{grid-row:6 !important}
-  body.toc-home .hero-example{margin:.65rem auto .35rem !important}
-  html.sp-has-lb body.toc-home .hero-kicker{font-size:.95rem !important;margin-bottom:.3rem !important;letter-spacing:.06em !important}
+  html.sp-has-lb body.toc-home .hero-kicker{font-size:.95rem !important;letter-spacing:.06em !important}
   html.sp-has-lb body.toc-home .hero-welcome{font-size:1.55rem !important;line-height:1.12 !important;margin-bottom:.3rem !important}
   html.sp-has-lb body.toc-home .hero-example{font-size:.98rem !important;margin-bottom:0 !important}
   html.sp-has-lb body.toc-home .hero-ctas{margin:.1rem 0 !important;gap:.15em !important}
@@ -223,58 +233,85 @@ body.toc-home .card-band .photo-credit{color:#171717 !important}
 body.toc-home .card-band .card h3 a,
 body.toc-home .card-band .solution-list a{color:#0a4f78 !important}
 
-/* Beach waves fill the hero. A flexible row above the title drops Vision onto the sand. */
+/* Ocean and beach fill the hero. Equal flexible rows space the title, the tagline and Vision.
+   The video is not cropped to sand: object-position keeps the beach under Vision. */
 body.toc-home .hero.space-hero{
+  --stack:minmax(2.75rem,1fr);
   background:#ebebeb !important;
   display:grid !important;
-  grid-template-rows:minmax(0,1.45fr) auto minmax(1.15rem,1fr) auto minmax(1.15rem,1fr) auto;
+  grid-template-rows:var(--spn-h, 92px) var(--stack) auto var(--stack) auto var(--stack) auto var(--stack) auto var(--stack) auto auto;
   align-items:center;justify-items:center;
   height:auto !important;min-height:100vh;min-height:100svh
 }
 body.toc-home .hero-content{
-  grid-row:2;width:min(46rem,calc(100% - 2rem));padding-bottom:0 !important;
-  padding-top:calc(var(--spn-h, 92px) + 1.25rem) !important
+  display:contents;
+  width:min(46rem,calc(100% - 2rem));padding:0 !important;background:none !important;border-radius:0
 }
-body.toc-home .hero-video{object-fit:cover;object-position:68% 82% !important}
-body.toc-home .hero-media{background-position:68% 82% !important}
-body.toc-home .hero-ctas{margin-bottom:0 !important}
+body.toc-home .hero-kicker{grid-row:3}
+body.toc-home .hero-welcome{grid-row:5}
+body.toc-home .hero-example{grid-row:7}
+body.toc-home .hero-ctas{grid-row:9}
+body.toc-home .hero-kicker,
+body.toc-home .hero-welcome,
+body.toc-home .hero-example,
+body.toc-home .hero-ctas{
+  width:min(46rem,calc(100% - 2rem));margin:0 !important
+}
+body.toc-home .hero-video{object-fit:cover;object-position:62% 70% !important}
+body.toc-home .hero-media{background-position:62% 70% !important}
 body.toc-home .hero-ctas .hero-cta{margin:0 !important}
 body.toc-home .hero-example{line-height:1.45 !important;max-width:40rem}
 body.toc-home .hero-example a{
-  color:#171717 !important;font-weight:500;text-decoration:underline;text-underline-offset:.16em;
+  color:#111 !important;font-weight:600;text-decoration:underline;text-underline-offset:.16em;
   background:none !important;border:0 !important;box-shadow:none !important;padding:0 !important;
   border-radius:0 !important
 }
 body.toc-home .hero .home-vision{
-  grid-row:4;margin:0 auto !important;padding:.8rem 1.1rem !important;
+  grid-row:11;margin:0 auto !important;padding:0 !important;
   width:min(46rem,calc(100% - 2rem));box-sizing:border-box;
-  background:rgba(235,235,235,.62) !important;border-radius:22px;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.75);
-  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
-  color:#171717 !important
+  background:none !important;background-color:transparent !important;
+  border:0 !important;border-radius:0 !important;box-shadow:none !important;
+  -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  color:#111 !important
+}
+body.toc-home .hero .home-vision h2{
+  margin:0 0 .4em !important;
+  font-size:clamp(1.85rem, 4.4vw, 2.45rem) !important;
+  font-weight:700 !important;line-height:1.15 !important;letter-spacing:0
+}
+body.toc-home .hero .home-vision .hv-p{
+  margin:0 auto !important;max-width:42rem;
+  font-size:clamp(1.12rem, 2.2vw, 1.22rem) !important;
+  font-weight:600 !important;line-height:1.45 !important
 }
 body.toc-home .hero .home-vision h2,
-body.toc-home .hero .home-vision .hv-p{color:#171717 !important}
+body.toc-home .hero .home-vision .hv-p{
+  color:#111 !important;
+  text-shadow:
+    0 0 1px #fff,
+    0 0 6px rgba(255,255,255,.96),
+    0 0 14px rgba(255,255,255,.9),
+    0 1px 2px rgba(255,255,255,.85) !important
+}
 body.toc-home .hero + .impact-strip{margin-top:2.6rem !important}
 body.toc-home .hero-video{opacity:0}
 body.toc-home .hero-video.is-coast{opacity:1;transition:opacity .4s ease}
 body.toc-home .hero-media,
 body.toc-home .hero[data-hero=space] .hero-space{
-  -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 90%,transparent 100%);
-  mask-image:linear-gradient(to bottom,#000 0%,#000 90%,transparent 100%)
+  -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 94%,transparent 100%);
+  mask-image:linear-gradient(to bottom,#000 0%,#000 94%,transparent 100%)
 }
 body.toc-home .hero-overlay{
-  background:linear-gradient(180deg,rgba(235,235,235,0) 0%,rgba(235,235,235,0) 86%,rgba(235,235,235,.9) 100%) !important
+  background:linear-gradient(180deg,rgba(235,235,235,0) 0%,rgba(235,235,235,0) 92%,rgba(235,235,235,.9) 100%) !important
 }
 body.toc-home .hero[data-hero=space] .hero-space::after{
-  background:linear-gradient(180deg,rgba(235,235,235,.25),transparent 26%,transparent 68%,rgba(235,235,235,.82)) !important
+  background:linear-gradient(180deg,rgba(235,235,235,.25),transparent 26%,transparent 78%,rgba(235,235,235,.82)) !important
 }
 body.toc-home .hero[data-hero=space] .hero-space::before{opacity:1 !important;transition:none !important}
 body.toc-home .hero[data-hero=space] .hero-space.hs-ready::before{opacity:1 !important}
 body.toc-home .hero .hero-content,
 body.toc-home .hero[data-hero=space] .hero-content{
-  background:radial-gradient(closest-side,rgba(235,235,235,.55),rgba(235,235,235,.26) 72%,rgba(235,235,235,0)) !important;
-  border-radius:28px
+  background:none !important;border-radius:0
 }
 body.toc-home .hero-kicker,
 body.toc-home .hero-welcome,
@@ -283,18 +320,21 @@ body.toc-home .hero-example,
 body.toc-home .hero[data-hero=space] .hero-kicker,
 body.toc-home .hero[data-hero=space] .hero-welcome,
 body.toc-home .hero[data-hero=space] .hero-example{
-  color:#171717 !important;
-  text-shadow:0 1px 0 rgba(255,255,255,.8) !important
+  color:#111 !important;
+  text-shadow:
+    0 0 1px #fff,
+    0 0 6px rgba(255,255,255,.95),
+    0 0 14px rgba(255,255,255,.85) !important
 }
 body.toc-home .welcome-brand,
-body.toc-home .hero[data-hero=space] .welcome-brand{color:#0a4f78 !important;text-shadow:none !important}
+body.toc-home .hero[data-hero=space] .welcome-brand{color:#0a4f78 !important;text-shadow:0 0 8px rgba(255,255,255,.9) !important}
 body.toc-home .hero-kicker{letter-spacing:.08em}
 html[lang=ar] body.toc-home .hero-kicker,
 html[lang=he] body.toc-home .hero-kicker{letter-spacing:0}
 
-/* Credits and captions stay plain small text. A light plate keeps them readable over the moon poster and the beach. */
+/* Credits and captions stay plain small text. A light plate keeps them readable over the beach. */
 body.toc-home .hero .hero-video-credit{
-  position:relative !important;inset:auto !important;grid-row:6;justify-self:start;
+  position:relative !important;inset:auto !important;grid-row:12;justify-self:start;
   margin:0 0 .85rem .8rem !important;max-width:min(34rem,calc(100% - 12rem)) !important
 }
 body.toc-home .hero .hero-video-credit,

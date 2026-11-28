@@ -1,6 +1,6 @@
-/* Homepage beach loop. The file is the ocean-and-beach portion of the
-   original hero only. A short crossfade joins two matching moments, and
-   the last frame is the first frame. Reduced motion holds one beach frame. */
+/* Homepage loop. Ocean and beach from the original hero, with the Earth,
+   forest and rocket frames left out. A short crossfade makes the join the
+   first frame. Reduced motion holds one beach frame. */
 (function () {
   if (!document.body || !document.body.classList.contains('toc-home')) return;
   var v = document.querySelector('video.hero-video');
@@ -25,34 +25,9 @@
   var p = v.play && v.play();
   if (p && p.catch) p.catch(function () {});
 })();
-/* On a phone the two hero gaps stay equal, and the first one is tall enough
-   that Vision starts below the screen. The Donate button then sits on the
-   waves, clear of the title, the buttons, and the credit. */
-(function () {
-  if (!document.body || !document.body.classList.contains('toc-home')) return;
-  var hero = document.querySelector('.hero.space-hero');
-  var narrow = window.matchMedia('(max-width:430px)');
-  function place() {
-    if (!hero) return;
-    if (!narrow.matches) { hero.style.removeProperty('--hero-gap'); return; }
-    var last = hero.querySelector('.hero-ctas .hero-cta:last-of-type');
-    if (!last) return;
-    var gap = Math.max(20, Math.ceil(window.innerHeight - last.getBoundingClientRect().bottom + 16));
-    if (hero.style.getPropertyValue('--hero-gap') !== gap + 'px') hero.style.setProperty('--hero-gap', gap + 'px');
-  }
-  place();
-  window.addEventListener('resize', place);
-  window.addEventListener('load', place);
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(place);
-  if (window.ResizeObserver) {
-    var box = hero.querySelector('.hero-content');
-    if (box) new ResizeObserver(place).observe(box);
-  }
-  setTimeout(place, 500);
-})();
 /* Keep the hero title below the nav. --spn-h is the bar, and on a wide
-   screen it also includes an open dropdown. The title padding is that
-   height plus a gap. The phone menu is an overlay, so it does not move
+   screen it also includes an open dropdown. That height is the first
+   row of the hero. The phone menu is an overlay, so it does not move
    the title. */
 (function () {
   if (!document.body || !document.body.classList.contains('toc-home')) return;
