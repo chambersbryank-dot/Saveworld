@@ -51,9 +51,9 @@ html[lang="it"] body.toc-home nav#topnav{
 html body.toc-home nav#topnav::before{
   content:"" !important;opacity:1 !important;pointer-events:none;
   position:absolute;inset:0;z-index:0;
-  background:linear-gradient(180deg,rgba(235,235,235,.55) 0%,rgba(235,235,235,.24) 62%,rgba(235,235,235,0) 100%) !important;
-  -webkit-backdrop-filter:blur(18px) saturate(170%);
-  backdrop-filter:blur(18px) saturate(170%);
+  background:linear-gradient(180deg,rgba(235,235,235,.28) 0%,rgba(235,235,235,.1) 68%,rgba(235,235,235,0) 100%) !important;
+  -webkit-backdrop-filter:blur(4px) saturate(130%);
+  backdrop-filter:blur(4px) saturate(130%);
   -webkit-mask-image:linear-gradient(to bottom,#000 0,#000 calc(100% - 26px),transparent 100%);
   mask-image:linear-gradient(to bottom,#000 0,#000 calc(100% - 26px),transparent 100%)
 }
@@ -172,16 +172,24 @@ body.toc-home .wm-cta .btn:focus-visible{outline:3px solid #0a4f78 !important;ou
 @keyframes sp-donate-green{0%,100%{color:#0a5c28}50%{color:#0e6b32}}
 body.toc-home .nav-help a,
 body.toc-home .sticky-help{color:#0a5c28 !important;animation:sp-donate-green 2.8s ease-in-out infinite}
-/* The floating Donate / Help control matches the hero glass buttons in type size and padding. */
-body.toc-home .sticky-help,
 body.toc-home .home-find button{
   font-size:1.1rem !important;font-weight:500 !important;line-height:1.2 !important;
   padding:.7em !important;width:auto !important;max-width:calc(100vw - 1.5rem)
 }
+/* Floating Donate / Help. Measured hero buttons are 17.6px / weight 500 / 12.32px padding / 48px tall.
+   Widths run 142–234px. 13.15rem is 210px: the Explore All Solutions width, and about 90% of the widest. */
+body.toc-home .sticky-help{
+  font-size:1.1rem !important;font-weight:500 !important;line-height:1.2 !important;
+  padding:.7em !important;min-width:13.15rem !important;width:auto !important;
+  max-width:calc(100vw - 2rem);white-space:nowrap !important;box-sizing:border-box;
+  display:inline-flex !important;align-items:center;justify-content:center
+}
 html.sp-has-lb body.toc-home .sticky-help{bottom:calc(var(--sp-lb-h, 0px) + 28px) !important}
 @media (max-width:430px){
-  body.toc-home .hero-content{padding-top:calc(12vh + 2.2rem) !important}
-  html.sp-has-lb body.toc-home .hero-content{padding-top:0 !important}
+  body.toc-home .hero.space-hero{grid-template-rows:auto var(--hero-gap,1.25rem) auto var(--hero-gap,1.25rem) auto !important}
+  body.toc-home .hero-content{padding-top:4.75rem !important}
+  html.sp-has-lb body.toc-home .hero-content{padding-top:4.75rem !important}
+  body.toc-home .hero-example{margin:.65rem auto .35rem !important}
   html.sp-has-lb body.toc-home .hero-kicker{font-size:.95rem !important;margin-bottom:.3rem !important;letter-spacing:.06em !important}
   html.sp-has-lb body.toc-home .hero-welcome{font-size:1.55rem !important;line-height:1.12 !important;margin-bottom:.3rem !important}
   html.sp-has-lb body.toc-home .hero-example{font-size:.98rem !important;margin-bottom:0 !important}
@@ -215,8 +223,34 @@ body.toc-home .card-band .photo-credit{color:#171717 !important}
 body.toc-home .card-band .card h3 a,
 body.toc-home .card-band .solution-list a{color:#0a4f78 !important}
 
-/* Ocean and forest fill the title and continue up through the nav. The bottom feathers into the page. */
-body.toc-home .hero.space-hero{background:#ebebeb !important}
+/* Shoreline waves fill the title and continue up through the nav. The bottom feathers into the page. */
+body.toc-home .hero.space-hero{
+  background:#ebebeb !important;
+  display:grid !important;
+  grid-template-rows:auto minmax(1.15rem,1fr) auto minmax(1.15rem,1fr) auto;
+  align-items:center;justify-items:center;
+  height:auto !important;min-height:100vh;min-height:100svh
+}
+body.toc-home .hero-content{grid-row:1;width:min(46rem,calc(100% - 2rem));padding-bottom:0 !important}
+body.toc-home .hero-ctas{margin-bottom:0 !important}
+body.toc-home .hero-ctas .hero-cta{margin:0 !important}
+body.toc-home .hero-example{line-height:1.45 !important;max-width:40rem}
+body.toc-home .hero-example a{
+  color:#171717 !important;font-weight:500;text-decoration:underline;text-underline-offset:.16em;
+  background:none !important;border:0 !important;box-shadow:none !important;padding:0 !important;
+  border-radius:0 !important
+}
+body.toc-home .hero .home-vision{
+  grid-row:3;margin:0 auto !important;padding:.8rem 1.1rem !important;
+  width:min(46rem,calc(100% - 2rem));box-sizing:border-box;
+  background:rgba(235,235,235,.62) !important;border-radius:22px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.75);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  color:#171717 !important
+}
+body.toc-home .hero .home-vision h2,
+body.toc-home .hero .home-vision .hv-p{color:#171717 !important}
+body.toc-home .hero + .impact-strip{margin-top:2.6rem !important}
 body.toc-home .hero-video{opacity:0}
 body.toc-home .hero-video.is-coast{opacity:1;transition:opacity .4s ease}
 body.toc-home .hero-media,
@@ -234,7 +268,7 @@ body.toc-home .hero[data-hero=space] .hero-space::before{opacity:1 !important;tr
 body.toc-home .hero[data-hero=space] .hero-space.hs-ready::before{opacity:1 !important}
 body.toc-home .hero .hero-content,
 body.toc-home .hero[data-hero=space] .hero-content{
-  background:radial-gradient(closest-side,rgba(235,235,235,.9),rgba(235,235,235,.66) 68%,rgba(235,235,235,0)) !important;
+  background:radial-gradient(closest-side,rgba(235,235,235,.55),rgba(235,235,235,.26) 72%,rgba(235,235,235,0)) !important;
   border-radius:28px
 }
 body.toc-home .hero-kicker,
@@ -254,7 +288,10 @@ html[lang=ar] body.toc-home .hero-kicker,
 html[lang=he] body.toc-home .hero-kicker{letter-spacing:0}
 
 /* Credits and captions stay plain small text. A light plate keeps them readable over the moon poster and the beach. */
-body.toc-home .hero .hero-video-credit{max-width:min(34rem,calc(100% - 15rem)) !important}
+body.toc-home .hero .hero-video-credit{
+  position:relative !important;inset:auto !important;grid-row:5;justify-self:start;
+  margin:0 0 .85rem .8rem !important;max-width:min(34rem,calc(100% - 16.5rem)) !important
+}
 body.toc-home .hero .hero-video-credit,
 body.toc-home .hs-cap,
 body.toc-home .hs-cap.on{
