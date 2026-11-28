@@ -1,6 +1,6 @@
-/* Homepage shoreline loop. The file is waves at Wangerooge only. A 2.5s
-   crossfade joins two matching moments, and the last frame is the first
-   frame. Reduced motion holds one beach frame. */
+/* Homepage beach loop. The file is the ocean-and-beach portion of the
+   original hero only. A short crossfade joins two matching moments, and
+   the last frame is the first frame. Reduced motion holds one beach frame. */
 (function () {
   if (!document.body || !document.body.classList.contains('toc-home')) return;
   var v = document.querySelector('video.hero-video');
@@ -49,4 +49,30 @@
     if (box) new ResizeObserver(place).observe(box);
   }
   setTimeout(place, 500);
+})();
+/* Keep the hero title below the nav. --spn-h is the bar, and on a wide
+   screen it also includes an open dropdown. The title padding is that
+   height plus a gap. The phone menu is an overlay, so it does not move
+   the title. */
+(function () {
+  if (!document.body || !document.body.classList.contains('toc-home')) return;
+  var nav = document.getElementById('topnav');
+  if (!nav) return;
+  function fit() {
+    var box = nav.getBoundingClientRect();
+    var bottom = box.bottom;
+    var open = nav.querySelectorAll('.spn-dd.is-open .spn-sub');
+    for (var i = 0; i < open.length; i++) {
+      if (getComputedStyle(open[i]).position !== 'absolute') continue;
+      var r = open[i].getBoundingClientRect();
+      if (r.height > 1 && r.bottom > bottom) bottom = r.bottom;
+    }
+    document.documentElement.style.setProperty('--spn-h', Math.ceil(bottom - box.top) + 'px');
+  }
+  fit();
+  window.addEventListener('resize', fit);
+  window.addEventListener('load', fit);
+  if (window.ResizeObserver) new ResizeObserver(fit).observe(nav);
+  if (window.MutationObserver) new MutationObserver(fit).observe(nav, {attributes: true, subtree: true, attributeFilter: ['class']});
+  nav.addEventListener('click', function () { setTimeout(fit, 240); });
 })();
