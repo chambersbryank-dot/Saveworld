@@ -36,6 +36,23 @@ html.dark body.toc-home .mission-block h2{color:#171717 !important}
 html.dark body.toc-home .brand-blue,
 html.dark body.toc-home .solution-list a,
 html.dark body.toc-home .card-band h3 a{color:#0a4f78 !important}
+/* The whole "Real Solutions in Action" heading uses the same water blue as the word Real. */
+html body.toc-home #solutions > h2,
+html body.toc-home #solutions > h2 .brand-blue{color:#0a4f78 !important}
+/* The "view the additional" link is a tight glass pill, not a dashed row of dots. */
+html body.toc-home .solution-list a.sol-more{
+  display:inline-flex !important;align-items:center;justify-content:center;
+  width:max-content;max-width:100%;box-sizing:border-box;
+  margin-top:.35rem;padding:.7em !important;min-height:0 !important;
+  border-radius:999px !important;border:1.5px solid rgba(10,79,120,.45) !important;
+  color:#0a4f78 !important;font-weight:500 !important;font-size:1rem !important;
+  line-height:1.2 !important;text-decoration:none !important;text-align:center;
+  background:rgba(255,255,255,.28) !important;background-image:none !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)
+}
+html body.toc-home .solution-list a.sol-more:hover{background:rgba(255,255,255,.42) !important;color:#0a4f78 !important}
+html body.toc-home .solution-list a.sol-more:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
 
 /* Nav: light translucent bar. Beats the shared dark #topnav rules, including the Italian solid fill. */
 html body.toc-home nav#topnav,
