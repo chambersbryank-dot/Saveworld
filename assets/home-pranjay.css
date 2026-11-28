@@ -9,6 +9,24 @@ body.toc-home .home-find{width:100%;min-width:0;box-sizing:border-box}
 body.toc-home .home-find .hf-row,
 body.toc-home .home-find form,
 body.toc-home .home-find .wm-cta{min-width:0;max-width:100%}
+body.toc-home .home-find form{gap:.7em}
+body.toc-home .home-find input{
+  background:#ebebeb !important;color:#171717 !important;caret-color:#171717;
+  font-family:inherit !important;font-size:1rem !important;font-weight:500 !important;line-height:1.2 !important;
+  padding:.7em !important;border:1px solid rgba(23,23,23,.38) !important;border-radius:999px !important;
+  -webkit-appearance:none;appearance:none;box-shadow:none !important
+}
+body.toc-home .home-find input::placeholder,
+body.toc-home .home-find input::-webkit-input-placeholder{
+  color:#3a3a3a !important;opacity:1 !important;font-family:inherit !important;font-weight:500
+}
+body.toc-home .home-find input:focus,
+body.toc-home .home-find input:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
+body.toc-home .home-find input:-webkit-autofill,
+body.toc-home .home-find input:-webkit-autofill:focus{
+  -webkit-text-fill-color:#171717 !important;caret-color:#171717;
+  box-shadow:0 0 0 1000px #ebebeb inset !important
+}
 html.dark body.toc-home :is(h1,h2,h3,p,li,td,th,label,summary){color:#171717}
 html.dark body.toc-home .aud-card{background:#f7f7f7 !important;color:#171717 !important}
 html.dark body.toc-home .card-band .card{color:#171717 !important}
@@ -123,6 +141,7 @@ body.toc-home .edu-bubble,
 body.toc-home .dt-btn,
 body.toc-home a.hv-chip,
 body.toc-home .nav-help a,
+body.toc-home .home-find button,
 body.toc-home .sticky-help{
   width:auto !important;max-width:100%;box-sizing:border-box;min-height:0 !important;
   padding:.7em !important;white-space:normal !important;text-align:center;line-height:1.2 !important;
@@ -139,11 +158,13 @@ body.toc-home .edu-bubble:hover,
 body.toc-home .dt-btn:hover,
 body.toc-home a.hv-chip:hover,
 body.toc-home .nav-help a:hover,
+body.toc-home .home-find button:hover,
 body.toc-home .sticky-help:hover{background:rgba(255,255,255,.42) !important;color:#171717 !important}
 body.toc-home .hero-ctas .hero-cta:focus-visible,
 body.toc-home .edu-bubble:focus-visible,
 body.toc-home a.hv-chip:focus-visible,
 body.toc-home .nav-help a:focus-visible,
+body.toc-home .home-find button:focus-visible,
 body.toc-home .sticky-help:focus-visible,
 body.toc-home .dt-btn:focus-visible,
 body.toc-home .wm-cta .btn:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
@@ -151,6 +172,23 @@ body.toc-home .wm-cta .btn:focus-visible{outline:3px solid #0a4f78 !important;ou
 @keyframes sp-donate-green{0%,100%{color:#0a5c28}50%{color:#0e6b32}}
 body.toc-home .nav-help a,
 body.toc-home .sticky-help{color:#0a5c28 !important;animation:sp-donate-green 2.8s ease-in-out infinite}
+/* The floating Donate / Help control matches the hero glass buttons in type size and padding. */
+body.toc-home .sticky-help,
+body.toc-home .home-find button{
+  font-size:1.1rem !important;font-weight:500 !important;line-height:1.2 !important;
+  padding:.7em !important;width:auto !important;max-width:calc(100vw - 1.5rem)
+}
+html.sp-has-lb body.toc-home .sticky-help{bottom:calc(var(--sp-lb-h, 0px) + 28px) !important}
+@media (max-width:430px){
+  body.toc-home .hero-content{padding-top:calc(12vh + 2.2rem) !important}
+  html.sp-has-lb body.toc-home .hero-content{padding-top:0 !important}
+  html.sp-has-lb body.toc-home .hero-kicker{font-size:.95rem !important;margin-bottom:.3rem !important;letter-spacing:.06em !important}
+  html.sp-has-lb body.toc-home .hero-welcome{font-size:1.55rem !important;line-height:1.12 !important;margin-bottom:.3rem !important}
+  html.sp-has-lb body.toc-home .hero-example{font-size:.98rem !important;margin-bottom:0 !important}
+  html.sp-has-lb body.toc-home .hero-ctas{margin:.1rem 0 !important;gap:.15em !important}
+  body.toc-home .sp-lb{padding:.35rem .55rem !important}
+  body.toc-home .sp-lb-in{padding:.3rem .5rem !important;gap:.3rem .45rem !important;font-size:.86rem !important}
+}
 body.toc-home .nav-help a:hover,
 body.toc-home .sticky-help:hover{color:#0a5c28 !important;background:rgba(255,255,255,.42) !important}
 @media (prefers-reduced-motion:reduce){
@@ -216,6 +254,7 @@ html[lang=ar] body.toc-home .hero-kicker,
 html[lang=he] body.toc-home .hero-kicker{letter-spacing:0}
 
 /* Credits and captions stay plain small text. A light plate keeps them readable over the moon poster and the beach. */
+body.toc-home .hero .hero-video-credit{max-width:min(34rem,calc(100% - 15rem)) !important}
 body.toc-home .hero .hero-video-credit,
 body.toc-home .hs-cap,
 body.toc-home .hs-cap.on{
@@ -246,28 +285,25 @@ body.toc-home footer,
 body.toc-home footer .fv2-credit,
 body.toc-home footer summary,
 body.toc-home footer .footer-tagline{color:#171717 !important}
+body.toc-home footer a,
 body.toc-home footer .fv2-cols a,
 body.toc-home footer .fv2-lang a,
 body.toc-home footer .fv2-soc a,
-body.toc-home footer .footer-links a{
-  color:#171717 !important;background:#f4f4f4 !important;
-  border:1px solid rgba(255,255,255,.95) !important;border-radius:16px !important;
-  box-shadow:inset 0 1px 0 #fff,0 6px 14px rgba(16,24,40,.05) !important;
-  padding:.35rem .7rem !important;min-height:36px;text-decoration:none !important;opacity:1 !important
-}
-body.toc-home footer .fv2-cols a:hover,
-body.toc-home footer .fv2-lang a:hover,
-body.toc-home footer .fv2-soc a:hover,
-body.toc-home footer .footer-links a:hover{background:#fff !important;color:#171717 !important}
-body.toc-home footer .fv2-lang a[aria-current]{color:#0a4f78 !important;font-weight:500}
+body.toc-home footer .footer-links a,
 body.toc-home footer .fv2-old a,
 body.toc-home footer .lic-foot a,
 body.toc-home footer .footer-tagline a,
 body.toc-home footer .dept-foot a{
-  background:none !important;border:0 !important;box-shadow:none !important;
-  color:#0a4f78 !important;padding:0 !important;min-height:0 !important;border-radius:0 !important;
-  text-decoration:underline !important
+  color:#0a4f78 !important;background:none !important;background-image:none !important;
+  border:0 !important;border-radius:0 !important;box-shadow:none !important;
+  padding:0 !important;min-height:0 !important;width:auto !important;
+  text-decoration:underline !important;text-underline-offset:.12em;opacity:1 !important
 }
+body.toc-home footer a:hover,
+body.toc-home footer a:focus-visible{color:#083f60 !important;background:none !important}
+body.toc-home footer a:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
+body.toc-home footer .fv2-lang a[aria-current]{color:#083f60 !important;font-weight:700}
+body.toc-home footer{padding-bottom:5rem !important}
 
 /* Homepage share row. Share and Help spread the word are light-glass pills.
    X, Facebook, LinkedIn and Email show the mark; the name stays in aria-label. */
@@ -299,6 +335,7 @@ html body.toc-home .share-bar .share-sr{
   body.toc-home .hero-ctas .hero-cta,
   body.toc-home .edu-bubble,
   body.toc-home .nav-help a,
+  body.toc-home .home-find button,
   body.toc-home .sticky-help,
   body.toc-home a.hv-chip,
   body.toc-home .card-band .card,
@@ -308,6 +345,8 @@ html body.toc-home .share-bar .share-sr{
 }
 @media (forced-colors:active){
   body.toc-home .hero-ctas .hero-cta,
+  body.toc-home .home-find button,
+  body.toc-home .home-find input,
   body.toc-home .nav-help a,
   body.toc-home #topnav .spn-sub{border:1px solid ButtonText !important;forced-color-adjust:auto}
 }
