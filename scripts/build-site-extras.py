@@ -106,6 +106,7 @@ def set_glass(f, s):
 EMPTY_FOOTER_MAP = '<!-- FOOTER-MAP:START --><!-- FOOTER-MAP:END -->'
 FOOT_LANGS = ('en', 'fr', 'es', 'ar', 'it', 'he')
 FV2_VER = '20261103a'
+FV2_JS = '20261128s'
 _MAP_RX = re.compile(r'<!-- FOOTER-MAP:START -->[\s\S]*?<!-- FOOTER-MAP:END -->')
 _P_RX = re.compile(r'<p\b[^>]*>.*?</p>\s*', re.S)
 # Short copyright line (no Pexels / site-map links). The homepage line is this sentence plus the Pexels clause.
@@ -149,7 +150,7 @@ def _strip_pitch(foot):
 def _fv2_block(path):
     pre = '' if foot_lang(path) == 'en' else '../'
     return (f'<!-- FV2:START --><link rel="stylesheet" href="{pre}footer-v2.css?v={FV2_VER}">'
-            f'<script src="{pre}footer-v2.js?v={FV2_VER}" defer></script><!-- FV2:END -->')
+            f'<script src="{pre}footer-v2.js?v={FV2_JS}" defer></script><!-- FV2:END -->')
 
 def _ensure_fv2(s, path):
     """Load the same footer-v2 assets as the homepage. Leave a page that already loads them (including the critical-CSS preload form) alone."""

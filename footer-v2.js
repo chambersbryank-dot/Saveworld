@@ -5,12 +5,12 @@
 (function(){
 var f=document.querySelector('footer');if(!f||f.classList.contains('fv2'))return;
 var H=document.documentElement,lang=(H.lang||'en').slice(0,2);
-var S={en:['Contact','About','Policy','Media Relations','Partnerships','Credits & licence','Language','Created by the Founder and SI','Site map'],
-fr:['Contact','À propos','Politiques','Relations médias','Partenariats','Crédits et licence','Langue','Créé par le fondateur et SI','Plan du site'],
-es:['Contacto','Acerca de','Políticas','Relaciones con medios','Alianzas','Créditos y licencia','Idioma','Creado por el fundador y SI','Mapa del sitio'],
-it:['Contatti','Chi siamo','Policy','Relazioni con i media','Partnership','Crediti e licenza','Lingua','Creato dal fondatore e da SI','Mappa del sito'],
-ar:['اتصل بنا','من نحن','السياسات','العلاقات الإعلامية','الشراكات','الاعتمادات والترخيص','اللغة','من إنشاء المؤسس وSI','خريطة الموقع'],
-he:['צור קשר','אודות','מדיניות','קשרי מדיה','שותפויות','קרדיטים ורישיון','שפה','נוצר על ידי המייסד ו-SI','מפת האתר']}[lang];
+var S={en:['Contact','About','Policy','Media Relations','Partnerships','Credits & licence','Language','Created by the Founder, Co-Founder and SI','Site map'],
+fr:['Contact','À propos','Politiques','Relations médias','Partenariats','Crédits et licence','Langue','Créé par le fondateur, la cofondatrice et SI','Plan du site'],
+es:['Contacto','Acerca de','Políticas','Relaciones con medios','Alianzas','Créditos y licencia','Idioma','Creado por el fundador, la cofundadora y SI','Mapa del sitio'],
+it:['Contatti','Chi siamo','Policy','Relazioni con i media','Partnership','Crediti e licenza','Lingua','Creato dal fondatore, dalla cofondatrice e da SI','Mappa del sito'],
+ar:['اتصل بنا','من نحن','السياسات','العلاقات الإعلامية','الشراكات','الاعتمادات والترخيص','اللغة','من إعداد المؤسس والمؤسِّسة المشاركة وSI','خريطة الموقع'],
+he:['צור קשר','אודות','מדיניות','קשרי מדיה','שותפויות','קרדיטים ורישיון','שפה','נוצר על ידי המייסד, המייסדת השותפה ו-SI','מפת האתר']}[lang];
 if(!S)return;
 var G=[['contact',/^Contact\.html|^mailto:(hello|ideas|info)/],
 ['partner',/About\.html#partner|^Ways_to_Help\.html|^mailto:partner/],

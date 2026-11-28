@@ -306,7 +306,7 @@ def patch(path, l):
         if not re.search(pat, s) and old not in s:
             raise SystemExit('script tag missing ' + path)
         s = re.sub(pat, new, s, count=1) if re.search(pat, s) else s.replace(old, new, 1)
-    for href in (f'{pre}assets/share-bar.css?v=20261113d', f'{pre}footer-v2.css?v=20261103a'):
+    for href in (f'{pre}assets/share-bar.css?v=20261128t', f'{pre}footer-v2.css?v=20261103a'):
         raw = f'<link rel="stylesheet" href="{href}">'
         if raw in s:
             s = s.replace(raw, async_css(href))

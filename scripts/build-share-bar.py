@@ -5,7 +5,7 @@ Removes the older share rows (SHARE blocks and the Learn/Teachers Classroom row)
 Redirect stubs and the Google verification file are left alone. Idempotent."""
 import html, os, re, urllib.parse
 SITE = 'https://www.savingplanets.com/'
-V = '20261113d'
+V = '20261128t'
 LANGS = ('en', 'fr', 'es', 'ar', 'it', 'he')
 T = {
  'en': dict(h='Share this page', share='Share', shareA='Share this page',

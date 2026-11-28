@@ -1,5 +1,17 @@
 # Notes
 
+## Created credit
+
+Anything this site creates is credited “Created by the Founder, Co-Founder and SI”. SI is never written as AI. The Co-Founder is the person the About page calls the Co-founder. Use this line on a new film, a new created picture, and any new credit. Older cards keep the credit they already show until that card is replaced.
+
+- French: Créé par le fondateur, la cofondatrice et SI
+- Spanish: Creado por el fundador, la cofundadora y SI
+- Italian: Creato dal fondatore, dalla cofondatrice e da SI
+- Arabic: من إعداد المؤسس والمؤسِّسة المشاركة وSI
+- Hebrew: נוצר על ידי המייסד, המייסדת השותפה ו-SI
+
+The homepage hero video uses this credit. The shared footer line is the year, Saving Planets, and the same credit.
+
 ## OER Commons
 
 Only a complete individual course goes to OER Commons. Never list the undergraduate studies hub there.
@@ -44,6 +56,6 @@ Homepage buttons, including Explore All Solutions, are one liquid-glass pill: tr
 
 The homepage TES count is the live author listing, not a guess: TES search for author 33962329 reported numFound 183 on Nov 28, 2026 (https://www.tes.com/resources/search/?authorId=33962329). The Nov 16 milestone on About stays 32, the count recorded that day. Real numbers from the field, re-read on each organization’s own page on Nov 28, 2026: The Ocean Cleanup, 70M+ kilograms of trash removed (https://theoceancleanup.com/); Seabin, 33.8M items captured, labeled Live, Sydney Harbour, since 2020 (https://seabin.io/); Globe at Night, 332197 total observations (https://globeatnight.org/). Each figure keeps its source link and the date it was checked.
 
-On the homepage only, Share and Help spread the word are light-glass buttons. X, Facebook, LinkedIn and Email use a simple SVG mark, with the existing aria-label kept. Other pages keep the shared share bar.
+Share and Help spread the word stay light-glass text buttons on the homepage. X, Facebook, LinkedIn and Email are larger marks in each platform’s color (X black, Facebook #0866FF, LinkedIn #0A66C2, email the water blue #0a4f78) on light liquid-glass circles, with a small lift and glow on hover. The name stays in the aria-label. The same circles apply on every page. WhatsApp and Reddit are not on the bar. Copy link stays a text button.
 
 Project Rawane is archived. The page stays up, with a short note and noindex, and it is out of the sitemaps. Its solutions stay on Space, Space Disposal, Planetary Defense, or Space Weather, including the ones that used to appear only in that collection. Project-R.html still redirects to the archived page.
