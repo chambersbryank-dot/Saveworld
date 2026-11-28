@@ -299,26 +299,6 @@ body.toc-home .hero .home-vision #vision-h{
   font-size:clamp(1.85rem, 4.4vw, 2.45rem) !important;
   font-weight:700 !important;line-height:1.15 !important;letter-spacing:0
 }
-body.toc-home .hero .home-vision .hv-find{
-  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;
-  gap:.55rem .75rem;width:min(46rem,100%);margin:2.75rem auto 0
-}
-body.toc-home .hero .home-vision .hv-find h2{
-  margin:0 !important;font-size:clamp(1.2rem, 2.4vw, 1.45rem) !important;
-  font-weight:700 !important;line-height:1.2 !important;letter-spacing:0;color:#000 !important
-}
-body.toc-home .hero .home-vision .hv-find form{
-  display:flex;flex:1 1 16rem;gap:.45rem;margin:0;max-width:28rem;min-width:0
-}
-body.toc-home .hero .home-vision .hv-find input{
-  flex:1;min-width:0;background:#fff !important;color:#171717 !important;caret-color:#171717;
-  font:inherit;font-size:1rem !important;font-weight:500 !important;
-  padding:.55em .9em !important;border:1px solid rgba(23,23,23,.38) !important;border-radius:999px !important
-}
-body.toc-home .hero .home-vision .hv-find button{
-  padding:.55em .9em !important;border-radius:999px !important;border:0 !important;
-  background:#0a4f78 !important;color:#fff !important;font:inherit;font-weight:700;cursor:pointer
-}
 body.toc-home .hero .home-vision .hv-p{
   margin:0 auto !important;max-width:42rem;
   font-size:clamp(1.29rem, 2.55vw, 1.40rem) !important;
@@ -326,7 +306,6 @@ body.toc-home .hero .home-vision .hv-p{
   color:#111 !important
 }
 body.toc-home .hero .home-vision #vision-h,
-body.toc-home .hero .home-vision .hv-find h2,
 body.toc-home .hero .home-vision .hv-p{
   color:#111 !important;
   text-shadow:
@@ -382,7 +361,7 @@ html[lang=he] body.toc-home .hero-kicker{letter-spacing:0}
 /* The hero credit is small text on the beach, with no plate. */
 body.toc-home .hero .hero-video-credit{
   position:absolute !important;z-index:2 !important;grid-row:auto !important;
-  inset:auto auto max(1rem, 7%) auto !important;inset-inline-start:.8rem !important;
+  inset:auto auto .6rem auto !important;inset-inline-start:.8rem !important;
   margin:0 !important;max-width:min(22rem, calc(100% - 1.6rem)) !important;
   padding:0 !important;border:0 !important;border-radius:0 !important;
   background:none !important;box-shadow:none !important;
