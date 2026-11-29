@@ -2459,14 +2459,18 @@ html body.pranjay #match-list.grid > .sol-card{
     flex-basis:100%;width:100%;max-width:100%
   }
 }
-/* The last card of a group grows into the space left on its row.
-   A full row stays even. On a phone every card is already the full row. */
+/* The last card of a group is the closer. It takes its own row, stays
+   centered in the content width, and stops at 44rem so it does not
+   run edge to edge. On a phone the row is already narrower than 44rem. */
 html body.pranjay .hub-cards > .grid > .sol-card:last-child,
 html body.pranjay .dom-grid > .sol-card:last-child,
 html body.pranjay .rel-grid > .rel-card:last-child,
 html body.pranjay #match-list.grid > .sol-card:last-child,
 html body.pranjay.sol-page .sol-hub .grid > .sol-card:last-child{
-  flex-grow:1;max-width:100%
+  flex:0 0 100%;
+  width:min(100%, 44rem);
+  max-width:min(100%, 44rem);
+  margin-inline:auto !important
 }
 html body.pranjay .rel-card{background:transparent !important;border:0 !important;padding:0 !important;box-shadow:none !important}
 html body.pranjay .rel-card .photo-link{display:block !important}
@@ -2654,3 +2658,174 @@ html body.pranjay.topics-page .az-kind{color:#171717;background:rgba(255,255,255
   html body.pranjay.hub-page .sat-layout.has-card > .sat-card{grid-column:1 !important}
 }
 /* HUB-TEMPLATE:END */
+
+/* DEGREE-PATH: Undergraduate Studies matches the homepage rhythm.
+   One step under the nav, then 1.5rem horizontally and vertically. */
+html body.pranjay.crs-page.learn-page .page-hero.hero-learn:has(.crs-program){
+  padding:calc(var(--spn-h, 105px) + 1.5rem) 0 0 !important
+}
+html body.pranjay.crs-page.learn-page .page-hero.hero-learn .page-hero-content,
+html body.pranjay.crs-page.learn-page .crs:has(#bs-aero){
+  width:min(1150px, calc(100% - 3rem));
+  max-width:none !important;
+  margin-inline:auto !important;
+  padding:0 !important;
+  box-sizing:border-box
+}
+html body.pranjay.crs-page.learn-page #bs-aero{margin:0 !important;padding:0 !important}
+html body.pranjay.crs-page.learn-page #bs-aero > *{
+  margin-top:1.5rem !important;margin-bottom:0 !important
+}
+html body.pranjay.crs-page.learn-page #bs-aero .crs-grid{
+  gap:1.5rem !important;margin-top:1.5rem !important
+}
+html body.pranjay.crs-page.learn-page #trackbar.crs-sticky{
+  position:sticky;top:var(--spn-h, 105px);
+  display:flex;flex-direction:column;align-items:stretch;
+  gap:1.5rem !important;margin:1.5rem 0 0 !important;padding:0 !important;
+  background:transparent !important;border:0 !important;box-shadow:none !important
+}
+html body.pranjay.crs-page.learn-page .crs-tracks{
+  gap:1.5rem !important
+}
+html body.pranjay.crs-page.learn-page #track-prompt{
+  margin:1.5rem auto 0 !important;max-width:46rem;
+  color:#171717 !important;font-weight:400 !important;
+  font-size:1.05rem;line-height:1.55;text-align:center
+}
+html body.pranjay.crs-page.learn-page .crs .crs-track{
+  width:100% !important;max-width:100%;margin:0 !important;
+  min-height:0 !important;justify-self:stretch !important;
+  display:flex !important;flex-direction:column;align-items:flex-start;justify-content:center;
+  text-align:start !important;text-shadow:none !important;
+  padding:.85rem 1rem !important;border-radius:20px !important;
+  color:#171717 !important;font-weight:500 !important;font-size:1.05rem !important;
+  font-family:inherit !important;line-height:1.35 !important;
+  background:rgba(255,255,255,.28) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)
+}
+html body.pranjay.crs-page.learn-page .crs-track-n{color:#111 !important;font-weight:800 !important}
+html body.pranjay.crs-page.learn-page .crs-track-d{
+  color:#171717 !important;font-weight:400 !important;font-size:.95rem !important
+}
+html body.pranjay.crs-page.learn-page .crs-track[aria-pressed="true"]{
+  background:#0a4f78 !important;color:#fff !important;border-color:#0a4f78 !important
+}
+html body.pranjay.crs-page.learn-page .crs-track[aria-pressed="true"] .crs-track-n,
+html body.pranjay.crs-page.learn-page .crs-track[aria-pressed="true"] .crs-track-d{color:#fff !important}
+html body.pranjay.crs-page.learn-page .crs-track:focus-visible,
+html body.pranjay.crs-page.learn-page .crs-jumps a:focus-visible{
+  outline:3px solid #0a4f78 !important;outline-offset:3px
+}
+html body.pranjay.crs-page.learn-page .crs-jumps{
+  display:flex;flex-wrap:wrap;gap:1.5rem !important;
+  background:transparent !important;border:0 !important;box-shadow:none !important;padding:0 !important
+}
+html body.pranjay.crs-page.learn-page .crs-jumps a{
+  min-height:0 !important;padding:.7em 1rem !important;
+  color:#171717 !important;font-weight:500 !important;font-size:1.1rem !important;
+  text-decoration:none !important;text-shadow:none !important;
+  background:rgba(255,255,255,.28) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;border-radius:999px !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)
+}
+html body.pranjay.crs-page.learn-page #bs-aero .crs-c{
+  border-radius:20px !important;
+  border:1px solid rgba(23,23,23,.14) !important;
+  background:#f1f1f1 !important;color:#171717 !important;
+  box-shadow:none !important;padding:1rem 1.1rem !important
+}
+html body.pranjay.crs-page.learn-page #bs-aero .crs-c h3{
+  margin:.15rem 0 .35rem !important;font-size:1.15rem !important;line-height:1.35 !important
+}
+html body.pranjay.crs-page.learn-page #bs-aero .crs-c h3,
+html body.pranjay.crs-page.learn-page #bs-aero .crs-c h3 a{
+  font-weight:800 !important;color:#0a4f78 !important
+}
+html body.pranjay.crs-page.learn-page #bs-aero .crs-c p,
+html body.pranjay.crs-page.learn-page #bs-aero .crs-c .crs-kicker,
+html body.pranjay.crs-page.learn-page #bs-aero .crs-c .crs-soon{
+  font-weight:400 !important;color:#171717 !important
+}
+html body.pranjay.crs-page.learn-page #compare > h2{font-weight:800 !important;color:#111 !important}
+html body.pranjay.crs-page.learn-page #compare :is(p, h3, li, span, a, div){
+  font-weight:400 !important
+}
+html body.pranjay.crs-page.learn-page #compare h3{color:#171717 !important}
+
+/* The coming-soon aerodynamics lab spans the row. Formulas sit in the
+   end lane, out of the text column. The pseudo-element has no text. */
+html body.pranjay.crs-page.learn-page #bs-aero .crs-aero-lab{
+  grid-column:1 / -1;
+  position:relative;
+  overflow:hidden;
+  padding:1rem 1.1rem !important;
+  padding-inline-end:20rem !important
+}
+html body.pranjay.crs-page.learn-page .crs-aero-lab > *{position:relative;z-index:1}
+html body.pranjay.crs-page.learn-page .crs-aero-lab::before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-repeat:no-repeat;
+  background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22250%22%20height%3D%2296%22%20viewBox%3D%220%200%20250%2096%22%3E%3Cg%20transform%3D%22rotate%28-16%20125.0%2048.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%22125.0%22%20y%3D%2248.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2218%22%3EL%20%3D%20%C2%BD%CF%81v%C2%B2%20S%20C_L%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22250%22%20height%3D%2296%22%20viewBox%3D%220%200%20250%2096%22%3E%3Cg%20transform%3D%22rotate%2814%20125.0%2048.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%22125.0%22%20y%3D%2248.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2218%22%3ED%20%3D%20%C2%BD%CF%81v%C2%B2%20S%20C_D%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22280%22%20height%3D%22110%22%20viewBox%3D%220%200%20280%20110%22%3E%3Cg%20transform%3D%22rotate%28-9%20140.0%2055.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%22140.0%22%20y%3D%2255.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2216%22%3Ep%20%2B%20%C2%BD%CF%81v%C2%B2%20%2B%20%CF%81gh%20%3D%20const%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22210%22%20height%3D%22120%22%20viewBox%3D%220%200%20210%20120%22%3E%3Cg%20transform%3D%22rotate%2824%20105.0%2060.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%22105.0%22%20y%3D%2260.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2218%22%3ERe%20%3D%20%CF%81vL%20%2F%20%CE%BC%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22170%22%20height%3D%2290%22%20viewBox%3D%220%200%20170%2090%22%3E%3Cg%20transform%3D%22rotate%28-22%2085.0%2045.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%2285.0%22%20y%3D%2245.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2218%22%3Eq%20%3D%20%C2%BD%CF%81v%C2%B2%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+  background-position:right .75rem top 2%, right 4.5rem top 26%, right .5rem top 50%, right 5rem top 70%, right 2rem top 86%;
+  background-size:190px auto, 180px auto, 210px auto, 140px auto, 120px auto
+}
+html[dir=rtl] body.pranjay.crs-page.learn-page .crs-aero-lab::before{
+  background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22250%22%20height%3D%2296%22%20viewBox%3D%220%200%20250%2096%22%3E%3Cg%20transform%3D%22rotate%2816%20125.0%2048.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%22125.0%22%20y%3D%2248.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2218%22%3EL%20%3D%20%C2%BD%CF%81v%C2%B2%20S%20C_L%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22250%22%20height%3D%2296%22%20viewBox%3D%220%200%20250%2096%22%3E%3Cg%20transform%3D%22rotate%28-14%20125.0%2048.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%22125.0%22%20y%3D%2248.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2218%22%3ED%20%3D%20%C2%BD%CF%81v%C2%B2%20S%20C_D%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22280%22%20height%3D%22110%22%20viewBox%3D%220%200%20280%20110%22%3E%3Cg%20transform%3D%22rotate%289%20140.0%2055.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%22140.0%22%20y%3D%2255.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2216%22%3Ep%20%2B%20%C2%BD%CF%81v%C2%B2%20%2B%20%CF%81gh%20%3D%20const%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22210%22%20height%3D%22120%22%20viewBox%3D%220%200%20210%20120%22%3E%3Cg%20transform%3D%22rotate%28-24%20105.0%2060.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%22105.0%22%20y%3D%2260.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2218%22%3ERe%20%3D%20%CF%81vL%20%2F%20%CE%BC%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22170%22%20height%3D%2290%22%20viewBox%3D%220%200%20170%2090%22%3E%3Cg%20transform%3D%22rotate%2822%2085.0%2045.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%2285.0%22%20y%3D%2245.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2218%22%3Eq%20%3D%20%C2%BD%CF%81v%C2%B2%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+  background-position:left .75rem top 2%, left 4.5rem top 26%, left .5rem top 50%, left 5rem top 70%, left 2rem top 86%
+}
+@media (max-width:800px){
+  html body.pranjay.crs-page.learn-page #bs-aero .crs-aero-lab{padding-inline-end:1.1rem !important}
+  html body.pranjay.crs-page.learn-page .crs-aero-lab::before{content:none}
+}
+
+/* Topics letter sections: formulas and DNA/RNA in the gutters and on the heading. */
+html body.pranjay.topics-page .az-nav{z-index:6}
+html body.pranjay.topics-page .az-group{position:relative;overflow:visible}
+html body.pranjay.topics-page .az-group h2{position:relative}
+html body.pranjay.topics-page .az-group h2::after{
+  content:"";position:absolute;left:50%;top:50%;z-index:0;pointer-events:none;
+  width:7.2rem;height:1.7rem;transform:translate(-50%,-50%);
+  background:center / contain no-repeat
+}
+html body.pranjay.topics-page .az-group::before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-repeat:no-repeat
+}
+html body.pranjay.topics-page section.az-group:nth-of-type(4n+1)::before{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22150%22%20height%3D%2290%22%20viewBox%3D%220%200%20150%2090%22%3E%3Cg%20transform%3D%22rotate%28-18%2075.0%2045.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%2275.0%22%20y%3D%2245.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2222%22%3EE%20%3D%20mc%C2%B2%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22120%22%20height%3D%22210%22%20viewBox%3D%220%200%20120%20210%22%3E%3Cg%20transform%3D%22translate%288%208%29%20rotate%2820%2052.0%2097.0%29%22%20fill%3D%22none%22%20stroke%3D%22%2366717c%22%20stroke-opacity%3D%22.42%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M22%208%20C62%2028%2062%2046%2022%2064%20S22%20100%2062%20118%20S22%20154%2062%20172%22%2F%3E%3Cpath%20d%3D%22M62%208%20C22%2028%2022%2046%2062%2064%20S62%20100%2022%20118%20S62%20154%2022%20172%22%2F%3E%3Cpath%20d%3D%22M30%2036%20H54%20M28%2064%20H56%20M30%2092%20H54%20M28%20120%20H56%20M32%20148%20H52%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");background-position:left 12px top 18%, right 12px top 52%;background-size:140px auto, 150px auto}
+html body.pranjay.topics-page section.az-group:nth-of-type(4n+1) h2::after{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22110%22%20height%3D%2270%22%20viewBox%3D%220%200%20110%2070%22%3E%3Cg%20transform%3D%22rotate%2812%2055.0%2035.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%2255.0%22%20y%3D%2235.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2222%22%3EA%E2%80%93T%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
+html body.pranjay.topics-page section.az-group:nth-of-type(4n+2)::before{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22230%22%20height%3D%22100%22%20viewBox%3D%220%200%20230%20100%22%3E%3Cg%20transform%3D%22rotate%2816%20115.0%2050.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%22115.0%22%20y%3D%2250.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2218%22%3Ee%5E%28i%CF%80%29%20%2B%201%20%3D%200%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22110%22%20height%3D%2270%22%20viewBox%3D%220%200%20110%2070%22%3E%3Cg%20transform%3D%22rotate%28-18%2055.0%2035.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%2255.0%22%20y%3D%2235.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2222%22%3EG%E2%80%93C%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E");background-position:left 16px top 60%, right 10px top 16%;background-size:140px auto, 150px auto}
+html body.pranjay.topics-page section.az-group:nth-of-type(4n+2) h2::after{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22120%22%20height%3D%22210%22%20viewBox%3D%220%200%20120%20210%22%3E%3Cg%20transform%3D%22translate%288%208%29%20rotate%28-12%2052.0%2097.0%29%22%20fill%3D%22none%22%20stroke%3D%22%2366717c%22%20stroke-opacity%3D%22.42%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M22%208%20C62%2028%2062%2046%2022%2064%20S22%20100%2062%20118%20S22%20154%2062%20172%22%2F%3E%3Cpath%20d%3D%22M62%208%20C22%2028%2022%2046%2062%2064%20S62%20100%2022%20118%20S62%20154%2022%20172%22%2F%3E%3Cpath%20d%3D%22M30%2036%20H54%20M28%2064%20H56%20M30%2092%20H54%20M28%20120%20H56%20M32%20148%20H52%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
+html body.pranjay.topics-page section.az-group:nth-of-type(4n+3)::before{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22140%22%20height%3D%2280%22%20viewBox%3D%220%200%20140%2080%22%3E%3Cg%20transform%3D%22rotate%28-28%2070.0%2040.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%2270.0%22%20y%3D%2240.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2222%22%3EF%20%3D%20ma%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22110%22%20height%3D%2270%22%20viewBox%3D%220%200%20110%2070%22%3E%3Cg%20transform%3D%22rotate%2822%2055.0%2035.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%2255.0%22%20y%3D%2235.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2222%22%3EA%E2%80%93U%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E");background-position:left 10px top 28%, right 18px top 66%;background-size:140px auto, 150px auto}
+html body.pranjay.topics-page section.az-group:nth-of-type(4n+3) h2::after{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22150%22%20height%3D%2290%22%20viewBox%3D%220%200%20150%2090%22%3E%3Cg%20transform%3D%22rotate%28-18%2075.0%2045.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%2275.0%22%20y%3D%2245.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2222%22%3EE%20%3D%20mc%C2%B2%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
+html body.pranjay.topics-page section.az-group:nth-of-type(4n)::before{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22120%22%20height%3D%22210%22%20viewBox%3D%220%200%20120%20210%22%3E%3Cg%20transform%3D%22translate%288%208%29%20rotate%28-16%2052.0%2097.0%29%22%20fill%3D%22none%22%20stroke%3D%22%2366717c%22%20stroke-opacity%3D%22.42%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M22%208%20C62%2028%2062%2046%2022%2064%20S22%20100%2062%20118%20S22%20154%2062%20172%22%2F%3E%3Cpath%20d%3D%22M62%208%20C22%2028%2022%2046%2062%2064%20S62%20100%2022%20118%20S62%20154%2022%20172%22%2F%3E%3Cpath%20d%3D%22M30%2036%20H54%20M28%2064%20H56%20M30%2092%20H54%20M28%20120%20H56%20M32%20148%20H52%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22230%22%20height%3D%22100%22%20viewBox%3D%220%200%20230%20100%22%3E%3Cg%20transform%3D%22rotate%2816%20115.0%2050.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%22115.0%22%20y%3D%2250.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2218%22%3Ee%5E%28i%CF%80%29%20%2B%201%20%3D%200%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E");background-position:left 14px top 46%, right 12px top 22%;background-size:140px auto, 150px auto}
+html body.pranjay.topics-page section.az-group:nth-of-type(4n) h2::after{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22110%22%20height%3D%2270%22%20viewBox%3D%220%200%20110%2070%22%3E%3Cg%20transform%3D%22rotate%288%2055.0%2035.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%2255.0%22%20y%3D%2235.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2222%22%3EG%E2%80%93C%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
+html[dir=rtl] body.pranjay.topics-page section.az-group:nth-of-type(4n+1)::before{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22150%22%20height%3D%2290%22%20viewBox%3D%220%200%20150%2090%22%3E%3Cg%20transform%3D%22rotate%2818%2075.0%2045.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%2275.0%22%20y%3D%2245.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2222%22%3EE%20%3D%20mc%C2%B2%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22120%22%20height%3D%22210%22%20viewBox%3D%220%200%20120%20210%22%3E%3Cg%20transform%3D%22translate%288%208%29%20rotate%28-20%2052.0%2097.0%29%22%20fill%3D%22none%22%20stroke%3D%22%2366717c%22%20stroke-opacity%3D%22.42%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M22%208%20C62%2028%2062%2046%2022%2064%20S22%20100%2062%20118%20S22%20154%2062%20172%22%2F%3E%3Cpath%20d%3D%22M62%208%20C22%2028%2022%2046%2062%2064%20S62%20100%2022%20118%20S62%20154%2022%20172%22%2F%3E%3Cpath%20d%3D%22M30%2036%20H54%20M28%2064%20H56%20M30%2092%20H54%20M28%20120%20H56%20M32%20148%20H52%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");background-position:right 12px top 18%, left 12px top 52%}
+html[dir=rtl] body.pranjay.topics-page section.az-group:nth-of-type(4n+1) h2::after{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22110%22%20height%3D%2270%22%20viewBox%3D%220%200%20110%2070%22%3E%3Cg%20transform%3D%22rotate%2812%2055.0%2035.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%2255.0%22%20y%3D%2235.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2222%22%3EA%E2%80%93T%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
+html[dir=rtl] body.pranjay.topics-page section.az-group:nth-of-type(4n+2)::before{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22230%22%20height%3D%22100%22%20viewBox%3D%220%200%20230%20100%22%3E%3Cg%20transform%3D%22rotate%28-16%20115.0%2050.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%22115.0%22%20y%3D%2250.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2218%22%3Ee%5E%28i%CF%80%29%20%2B%201%20%3D%200%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22110%22%20height%3D%2270%22%20viewBox%3D%220%200%20110%2070%22%3E%3Cg%20transform%3D%22rotate%2818%2055.0%2035.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%2255.0%22%20y%3D%2235.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2222%22%3EG%E2%80%93C%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E");background-position:right 16px top 60%, left 10px top 16%}
+html[dir=rtl] body.pranjay.topics-page section.az-group:nth-of-type(4n+2) h2::after{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22120%22%20height%3D%22210%22%20viewBox%3D%220%200%20120%20210%22%3E%3Cg%20transform%3D%22translate%288%208%29%20rotate%2812%2052.0%2097.0%29%22%20fill%3D%22none%22%20stroke%3D%22%2366717c%22%20stroke-opacity%3D%22.42%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M22%208%20C62%2028%2062%2046%2022%2064%20S22%20100%2062%20118%20S22%20154%2062%20172%22%2F%3E%3Cpath%20d%3D%22M62%208%20C22%2028%2022%2046%2062%2064%20S62%20100%2022%20118%20S62%20154%2022%20172%22%2F%3E%3Cpath%20d%3D%22M30%2036%20H54%20M28%2064%20H56%20M30%2092%20H54%20M28%20120%20H56%20M32%20148%20H52%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
+html[dir=rtl] body.pranjay.topics-page section.az-group:nth-of-type(4n+3)::before{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22140%22%20height%3D%2280%22%20viewBox%3D%220%200%20140%2080%22%3E%3Cg%20transform%3D%22rotate%2828%2070.0%2040.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%2270.0%22%20y%3D%2240.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2222%22%3EF%20%3D%20ma%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22110%22%20height%3D%2270%22%20viewBox%3D%220%200%20110%2070%22%3E%3Cg%20transform%3D%22rotate%28-22%2055.0%2035.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%2255.0%22%20y%3D%2235.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2222%22%3EA%E2%80%93U%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E");background-position:right 10px top 28%, left 18px top 66%}
+html[dir=rtl] body.pranjay.topics-page section.az-group:nth-of-type(4n+3) h2::after{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22150%22%20height%3D%2290%22%20viewBox%3D%220%200%20150%2090%22%3E%3Cg%20transform%3D%22rotate%28-18%2075.0%2045.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%2275.0%22%20y%3D%2245.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2222%22%3EE%20%3D%20mc%C2%B2%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
+html[dir=rtl] body.pranjay.topics-page section.az-group:nth-of-type(4n)::before{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22120%22%20height%3D%22210%22%20viewBox%3D%220%200%20120%20210%22%3E%3Cg%20transform%3D%22translate%288%208%29%20rotate%2816%2052.0%2097.0%29%22%20fill%3D%22none%22%20stroke%3D%22%2366717c%22%20stroke-opacity%3D%22.42%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M22%208%20C62%2028%2062%2046%2022%2064%20S22%20100%2062%20118%20S22%20154%2062%20172%22%2F%3E%3Cpath%20d%3D%22M62%208%20C22%2028%2022%2046%2062%2064%20S62%20100%2022%20118%20S62%20154%2022%20172%22%2F%3E%3Cpath%20d%3D%22M30%2036%20H54%20M28%2064%20H56%20M30%2092%20H54%20M28%20120%20H56%20M32%20148%20H52%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22230%22%20height%3D%22100%22%20viewBox%3D%220%200%20230%20100%22%3E%3Cg%20transform%3D%22rotate%28-16%20115.0%2050.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%22115.0%22%20y%3D%2250.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2218%22%3Ee%5E%28i%CF%80%29%20%2B%201%20%3D%200%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E");background-position:right 14px top 46%, left 12px top 22%}
+html[dir=rtl] body.pranjay.topics-page section.az-group:nth-of-type(4n) h2::after{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22110%22%20height%3D%2270%22%20viewBox%3D%220%200%20110%2070%22%3E%3Cg%20transform%3D%22rotate%28-8%2055.0%2035.0%29%22%20fill%3D%22%2366717c%22%20fill-opacity%3D%22.46%22%3E%3Ctext%20x%3D%2255.0%22%20y%3D%2235.0%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2222%22%3EG%E2%80%93C%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
+@media (min-width:1200px){
+  html body.pranjay.topics-page .az-group{
+    width:min(1320px, 100%) !important;
+    max-width:none !important;
+    padding-inline:0 !important
+  }
+  html body.pranjay.topics-page .az-group h2,
+  html body.pranjay.topics-page .az-group .az-list{
+    width:min(900px, 100%);
+    max-width:900px;
+    margin-inline:auto;
+    padding-inline:1.25rem;
+    box-sizing:border-box
+  }
+}
+@media (max-width:1199px){
+  html body.pranjay.topics-page .az-group::before{content:none}
+}

@@ -26,7 +26,7 @@ html:not([dir="rtl"]) body.toc-sub.learn-page:has(#bs-aero){font-family:Montserr
 .page-hero.hero-learn:has(.crs-program) h1{line-height:1.23}
 .page-hero.hero-learn:has(.crs-program) .page-hero-content p{line-height:1.2}
 .page-hero .crs-program{margin:0 0 .35rem;font-weight:800;font-size:.95rem}
-body.toc-sub.learn-page .page-hero.hero-learn:has(.crs-program){min-height:0!important;padding:calc(var(--nav-height,88px) + .5rem) 1.1rem .75rem!important}
+body.toc-sub.learn-page .page-hero.hero-learn:has(.crs-program){min-height:0!important;padding:calc(var(--spn-h, 105px) + 1.5rem) 0 0!important}
 .cite-foot{overflow-wrap:anywhere}
 #track-sentinel{height:1px}
 #track-prompt{margin:.7rem auto .55rem;max-width:46rem;padding:0 .25rem;text-align:center;line-height:1.45;font-size:1.05rem}
