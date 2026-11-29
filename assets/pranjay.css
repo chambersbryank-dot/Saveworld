@@ -1815,3 +1815,113 @@ html body.pranjay.myth-page a.help-btn{
   html body.pranjay.myth-page .page-hero .spx-slide{flex-basis:46%;height:120px}
 }
 html body.pranjay.myth-page .sp-hub > h2{text-shadow:0 0 1px #fff,0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff}
+
+html body.pranjay.crs-page main{position:relative;z-index:0;color:#171717 !important}
+html body.pranjay.crs-page main::before{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
+  right:-9%;top:22rem;opacity:.4;mix-blend-mode:multiply;
+  border:0 solid transparent;
+  border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
+}
+@media (max-width:700px){
+  html body.pranjay.crs-page main::before{width:min(88vh,720px);right:-22%;top:16rem;opacity:.32}
+}
+html body.pranjay.crs-page .page-hero.hero-learn{
+  background:transparent !important;background-image:none !important;color:#111 !important;
+  height:auto !important;min-height:0 !important
+}
+html body.pranjay.crs-page .page-hero h1,
+html body.pranjay.crs-page .page-hero .page-hero-content p,
+html body.pranjay.crs-page main h2,
+html body.pranjay.crs-page main h3{color:#111 !important;text-transform:none !important;font-family:inherit !important}
+html body.pranjay.crs-page .sp-hub{
+  display:grid !important;grid-template-columns:minmax(0,1fr) max-content;column-gap:.75rem;align-items:center;
+  scroll-margin-top:calc(var(--spn-h, 96px) + .6rem);
+  font-size:inherit !important;letter-spacing:normal !important;text-transform:none !important;color:#171717 !important
+}
+html body.pranjay.crs-page .sp-hub > h2{grid-column:1;grid-row:1;min-width:0;margin-top:0 !important;color:#111 !important}
+html body.pranjay.crs-page .sp-hub > .sol-top{grid-column:2;grid-row:1;margin:0;justify-self:end}
+html body.pranjay.crs-page .sp-hub > :not(h2):not(.sol-top){grid-column:1 / -1}
+html body.pranjay.crs-page .crs-card,
+html body.pranjay.crs-page .crs-c,
+html body.pranjay.crs-page .crs-planet,
+html body.pranjay.crs-page .crs-hook,
+html body.pranjay.crs-page .crs-fc-one,
+html body.pranjay.crs-page .crs-eq,
+html body.pranjay.crs-page .crs-fs .crs-math,
+html body.pranjay.crs-page .crs-disc,
+html body.pranjay.crs-page .crs-safe,
+html body.pranjay.crs-page .crs-unit,
+html body.pranjay.crs-page .crs-lab{
+  background:#f1f1f1 !important;color:#171717 !important;border-color:rgba(23,23,23,.14) !important
+}
+html body.pranjay.crs-page .crs-tbl th,
+html body.pranjay.crs-page .crs-tbl td{border-color:rgba(23,23,23,.18) !important;color:#171717 !important}
+html body.pranjay.crs-page .crs-tbl th{background:#e7e7e7 !important}
+html body.pranjay.crs-page .crs-sticky,
+html body.pranjay.crs-page .crs-ocw{
+  background:rgba(255,255,255,.78) !important;color:#171717 !important;
+  border:1px solid rgba(23,23,23,.12) !important;box-shadow:none !important
+}
+html body.pranjay.crs-page .crs-ocw a,
+html body.pranjay.crs-page .crs-toc a,
+html body.pranjay.crs-page .crs-frow button,
+html body.pranjay.crs-page .crs-btn{
+  color:#0a4f78 !important;background:#fff !important;border-color:rgba(10,79,120,.45) !important
+}
+html body.pranjay.crs-page .crs-ocw a[aria-current="page"],
+html body.pranjay.crs-page .crs-btn[aria-pressed=true],
+html body.pranjay.crs-page .crs-frow button[aria-pressed="true"]{
+  background:#0a4f78 !important;color:#fff !important;border-color:#0a4f78 !important
+}
+html body.pranjay.crs-page .crs-checks,
+html body.pranjay.crs-page .crs-checks li{color:#171717 !important}
+html body.pranjay.crs-page main a:not(.sol-top-a):not(.share-btn):not(.crs-btn):not(.sp-stick-link){color:#0a4f78}
+html body.pranjay.crs-page .crs-watch-play,
+html body.pranjay.crs-page .crs-watch-frame{color:#fff !important}
+html body.pranjay.crs-page a.sticky-help{display:none !important}
+html body.pranjay.crs-page .sp-art-credit{color:#171717 !important;font-size:.78rem;text-align:center}
+
+html body.pranjay.crs-page a.sol-top-a,
+html body.pranjay.crs-page .sol-top a{
+  color:#171717 !important;text-shadow:none !important;font-weight:500 !important;
+  background:rgba(255,255,255,.55) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;border-radius:999px !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 8px 18px rgba(16,24,40,.08) !important;
+  display:inline-flex;align-items:center;width:max-content;max-width:100%;
+  padding:.12rem .65rem !important;font-size:.85rem !important;line-height:1.3 !important;
+  text-decoration:none !important
+}
+html body.pranjay.crs-page .crs-track{
+  color:#171717 !important;
+  background:rgba(255,255,255,.78) !important;
+  border:1px solid rgba(23,23,23,.16) !important;
+  box-shadow:none !important
+}
+html body.pranjay.crs-page .crs-track[aria-pressed="true"]{
+  background:#0a4f78 !important;color:#fff !important;border-color:#0a4f78 !important
+}
+html body.pranjay.crs-page .crs-quiz fieldset,
+html body.pranjay.crs-page .crs-fc-list li{
+  background:#f1f1f1 !important;color:#171717 !important;border-color:rgba(23,23,23,.14) !important
+}
+
+html body.pranjay.crs-page .sp-fold{align-items:start !important}
+html body.pranjay.crs-page .sp-fold > details{grid-column:1 !important;grid-row:1 !important;min-width:0}
+html body.pranjay.crs-page .sp-fold > .sol-top{align-self:start;margin-top:.45rem !important}
+html body.pranjay.crs-page summary.btn{
+  background:transparent !important;color:#111 !important;border:0 !important;
+  box-shadow:none !important;border-radius:0 !important;width:100% !important;
+  justify-content:flex-start !important;text-align:start !important;
+  padding:.15rem 0 !important;margin:0 !important
+}
+html body.pranjay.crs-page summary.btn h2{margin:0 !important;color:#111 !important}
+html body.pranjay.crs-page .crs-fold{border-bottom:1px solid rgba(23,23,23,.12) !important}
+html body.pranjay.crs-page .crs-track{border-radius:14px !important;text-align:start !important}
+html body.pranjay.crs-page .crs-jumps{background:rgba(255,255,255,.78) !important;color:#171717 !important}
+html body.pranjay.crs-page .crs-totop{
+  color:#171717 !important;background:rgba(255,255,255,.9) !important;
+  border:1.5px solid rgba(23,23,23,.18) !important;
+  box-shadow:0 8px 18px rgba(16,24,40,.12) !important
+}
