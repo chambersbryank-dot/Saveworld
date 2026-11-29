@@ -477,20 +477,30 @@ body.toc-home footer a:focus-visible{color:#083f60 !important;background:none !i
 body.toc-home footer a:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
 body.toc-home footer .fv2-lang a[aria-current]{color:#083f60 !important;font-weight:700}
 body.toc-home footer{padding-bottom:5rem !important}
-/* Homepage pilot: faint Earth on the left, and equations beside the rocket, both behind the text. */
+/* Homepage footer: a large faint Earth from the start edge, angled equations, and the rocket, all behind the text. */
 body.toc-home footer.fv2{position:relative;isolation:isolate;overflow:visible}
 body.toc-home footer.fv2::before{
-  content:"";position:absolute;z-index:0;left:-4.5rem;top:-1.65rem;
-  width:min(250px,48vw);aspect-ratio:1;height:auto;
+  content:"";position:absolute;z-index:0;left:-16%;top:-13.5rem;
+  width:min(1000px,192vw);aspect-ratio:1;height:auto;
   background:url("hero/earth-watermark.webp?v=20261129a") center/cover no-repeat;
-  opacity:.32;mix-blend-mode:multiply;pointer-events:none;
-  -webkit-mask-image:radial-gradient(circle at 58% 64%, #000 0%, #000 36%, transparent 70%);
-  mask-image:radial-gradient(circle at 58% 64%, #000 0%, #000 36%, transparent 70%)
+  opacity:.2;mix-blend-mode:multiply;pointer-events:none;
+  -webkit-mask-image:radial-gradient(circle at 58% 62%, #000 0%, #000 46%, transparent 76%);
+  mask-image:radial-gradient(circle at 58% 62%, #000 0%, #000 46%, transparent 76%)
 }
 html[dir=rtl] body.toc-home footer.fv2::before{
-  left:auto;right:-4.5rem;
-  -webkit-mask-image:radial-gradient(circle at 42% 64%, #000 0%, #000 36%, transparent 70%);
-  mask-image:radial-gradient(circle at 42% 64%, #000 0%, #000 36%, transparent 70%)
+  left:auto;right:-16%;
+  -webkit-mask-image:radial-gradient(circle at 42% 62%, #000 0%, #000 46%, transparent 76%);
+  mask-image:radial-gradient(circle at 42% 62%, #000 0%, #000 46%, transparent 76%)
+}
+@media (max-width:700px){
+  body.toc-home footer.fv2::before{top:-19rem;left:-22%;opacity:.18}
+  html[dir=rtl] body.toc-home footer.fv2::before{left:auto;right:-22%}
+}
+body.toc-home footer.fv2{
+  background-image:url("hero/footer-angles.svg?v=20261129b") !important;
+  background-repeat:no-repeat !important;
+  background-position:center 46% !important;
+  background-size:min(1080px,94%) auto !important
 }
 body.toc-home footer.fv2::after{
   content:"";position:absolute;z-index:0;left:50%;bottom:.35rem;
