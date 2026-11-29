@@ -275,7 +275,8 @@ body.toc-home .hero.space-hero{
   grid-template-columns:minmax(0,1fr) max-content minmax(0,1fr);
   grid-template-rows:var(--spn-h, 92px) var(--stack) auto var(--stack) auto var(--stack) auto var(--stack) auto var(--stack) auto auto;
   align-items:center;justify-items:center;
-  height:auto !important;min-height:100vh;min-height:100svh
+  height:auto !important;min-height:100vh;min-height:100svh;
+  box-sizing:border-box;padding-bottom:3rem !important
 }
 body.toc-home .hero-content{
   display:contents;
@@ -476,13 +477,26 @@ body.toc-home footer a:focus-visible{color:#083f60 !important;background:none !i
 body.toc-home footer a:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
 body.toc-home footer .fv2-lang a[aria-current]{color:#083f60 !important;font-weight:700}
 body.toc-home footer{padding-bottom:5rem !important}
-/* Homepage pilot: the Tsiolkovsky equation sits faint in the lower footer. Text stays above it. */
-body.toc-home footer.fv2{position:relative;isolation:isolate}
+/* Homepage pilot: faint Earth on the left, and equations beside the rocket, both behind the text. */
+body.toc-home footer.fv2{position:relative;isolation:isolate;overflow:visible}
+body.toc-home footer.fv2::before{
+  content:"";position:absolute;z-index:0;left:-4.5rem;top:-1.65rem;
+  width:min(250px,48vw);aspect-ratio:1;height:auto;
+  background:url("hero/earth-watermark.webp?v=20261129a") center/cover no-repeat;
+  opacity:.32;mix-blend-mode:multiply;pointer-events:none;
+  -webkit-mask-image:radial-gradient(circle at 58% 64%, #000 0%, #000 36%, transparent 70%);
+  mask-image:radial-gradient(circle at 58% 64%, #000 0%, #000 36%, transparent 70%)
+}
+html[dir=rtl] body.toc-home footer.fv2::before{
+  left:auto;right:-4.5rem;
+  -webkit-mask-image:radial-gradient(circle at 42% 64%, #000 0%, #000 36%, transparent 70%);
+  mask-image:radial-gradient(circle at 42% 64%, #000 0%, #000 36%, transparent 70%)
+}
 body.toc-home footer.fv2::after{
   content:"";position:absolute;z-index:0;left:50%;bottom:.35rem;
-  width:min(680px,92%);height:86px;transform:translateX(-50%);
-  background:url("hero/delta-v.svg") center/contain no-repeat;
-  opacity:.2;pointer-events:none
+  width:min(1040px,96%);height:86px;transform:translateX(-50%);
+  background:url("hero/delta-v.svg?v=20261129b") center/contain no-repeat;
+  opacity:.22;pointer-events:none
 }
 body.toc-home footer.fv2 > *{position:relative;z-index:1}
 
