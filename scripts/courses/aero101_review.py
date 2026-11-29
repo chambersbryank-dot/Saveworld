@@ -32,6 +32,7 @@ T = {
   'facts_named': 'Facts checked against the named sources on this page',
   'pair': 'Founder & Co-founder',
   'reviewed_w': 'reviewed',
+  'cao': 'Current as Of (CAO)',
   'foot_f': 'Founder: sets direction and approves every page.',
   'foot_c': 'Co-founder: 20+ years of teaching experience.',
   'check_h': 'Quality check.',
@@ -66,6 +67,7 @@ T = {
   'facts_named': 'Faits vérifiés auprès des sources nommées sur cette page',
   'pair': 'Le Fondateur et la Cofondatrice',
   'reviewed_w': 'ont relu',
+  'cao': 'À jour au (CAO)',
   'foot_f': 'Fondateur : fixe la direction et approuve chaque page.',
   'foot_c': 'Cofondatrice : plus de 20 ans d’expérience dans l’enseignement.',
   'check_h': 'Contrôle de qualité.',
@@ -100,6 +102,7 @@ T = {
   'facts_named': 'Datos comprobados con las fuentes nombradas en esta página',
   'pair': 'El Fundador y la Cofundadora',
   'reviewed_w': 'revisaron',
+  'cao': 'Vigente al (CAO)',
   'foot_f': 'Fundador: marca la dirección y aprueba cada página.',
   'foot_c': 'Cofundadora: más de 20 años de experiencia docente.',
   'check_h': 'Control de calidad.',
@@ -134,6 +137,7 @@ T = {
   'facts_named': 'حقائق فُحصت مقابل المصادر المسمّاة في هذه الصفحة',
   'pair': 'المؤسس والمؤسِّسة المشاركة',
   'reviewed_w': 'راجعا',
+  'cao': 'سارٍ حتى (CAO)',
   'foot_f': 'المؤسس: يحدد الاتجاه ويعتمد كل صفحة.',
   'foot_c': 'المؤسِّسة المشاركة: أكثر من 20 عاماً من الخبرة في التدريس.',
   'check_h': 'فحص الجودة.',
@@ -168,6 +172,7 @@ T = {
   'facts_named': 'Fatti controllati sulle fonti indicate in questa pagina',
   'pair': 'Il Fondatore e la Cofondatrice',
   'reviewed_w': 'hanno rivisto',
+  'cao': 'Aggiornato al (CAO)',
   'foot_f': 'Fondatore: indica la direzione e approva ogni pagina.',
   'foot_c': 'Cofondatrice: più di 20 anni di esperienza nell’insegnamento.',
   'check_h': 'Controllo di qualità.',
@@ -202,6 +207,7 @@ T = {
   'facts_named': 'עובדות שנבדקו מול המקורות הנקובים בעמוד זה',
   'pair': 'המייסד והמייסדת השותפה',
   'reviewed_w': 'בדקו',
+  'cao': 'נכון ל־(CAO)',
   'foot_f': 'המייסד: קובע את הכיוון ומאשר כל דף.',
   'foot_c': 'המייסדת השותפה: יותר מ־20 שנות ניסיון בהוראה.',
   'check_h': 'בקרת איכות.',
@@ -274,16 +280,17 @@ def _latins(s):
 def _li(inner):
     return '<li>' + CHECK + '<span>' + inner + '</span></li>'
 
-def box(lang, quality=False, disclosure=False, when_iso=None, when_label=None):
-    """One horizontal row. quality=True uses the AERO 101 source list."""
+def box(lang, quality=False, disclosure=False, when_iso=None, when_label=None, linked=True):
+    """Two centered lines under the intro: the course's sources, then the review date."""
     t = T[lang]
     iso = when_iso or REVIEWED
     label = when_label or t['when']
     facts = t['facts'] if quality else (t['hub_facts'] if disclosure else t['facts_named'])
-    who = f'<a href="#founders">{e(t["pair"])}</a> {e(t["reviewed_w"])}'
-    when = f'{e(t["reviewed"])}: <time datetime="{e(iso)}">{_latins(e(label))}</time>'
+    pair = f'<a href="#founders">{e(t["pair"])}</a>' if linked else e(t['pair'])
+    who = f'{pair} {e(t["reviewed_w"])} · {e(t["cao"])}: <time datetime="{e(iso)}">{_latins(e(label))}</time>'
     return (f'<section class="crs-review" id="authorship" aria-label="{e(t["h"])}">'
-            f'<ul class="crs-checks">{_li(_latins(e(facts)))}{_li(who)}{_li(when)}</ul></section>')
+            f'<p class="crs-meta">{_latins(e(facts))}</p>'
+            f'<p class="crs-meta">{who}</p></section>')
 
 def founders(lang, disclosure=False):
     t = T[lang]

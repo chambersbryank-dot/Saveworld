@@ -476,15 +476,15 @@ def course_page(C):
     if getattr(C, 'FURTHER', None): toc.append(('further', FURTHER_T[LANG]['h']))
     names0 = {u['id'] for u in C.UNITS}
     quiet = getattr(C, 'ID', '') == 'aero101'
-    o = [hero(C.TITLE, C.TAGLINE, AR.box(LANG, quality=True) if quiet else ''), f'<div class="crs" data-course="{C.ID}"{ui_attr()}{dir_attr()}>']
+    updated, version, when = stamp_of(C)
+    extra = AR.box(LANG, quality=True) if quiet else AR.box(LANG, when_iso=updated, when_label=when, linked=False)
+    o = [hero(C.TITLE, C.TAGLINE, extra), f'<div class="crs" data-course="{C.ID}"{ui_attr()}{dir_attr()}>']
     if not quiet:
-        updated, version, when = stamp_of(C)
         note_key = 'recheck21' if updated == '2026-11-21' else 'recheck' if updated == '2026-11-18' else 'map'
         o += [f'<p class="crs-crumb"><a href="{HUB}">{esc("Undergraduate Studies")}</a> › {esc(C.CODE)}</p>',
               f'<p class="crs-updated">{html.escape(UPD_T[LANG])}: <time datetime="{updated}">{html.escape(when)}</time> · {html.escape(VER_T[LANG])} {html.escape(version)}</p>',
               f'<p class="crs-check">{html.escape(FACT_NOTE[note_key][LANG])}</p>']
         if getattr(C, 'CREDIT', None): o.append(credit_p(C.CREDIT))
-        o.append(AR.box(LANG, when_iso=updated, when_label=when))
     else:
         o.append(glance_block(C))
     if not quiet:
