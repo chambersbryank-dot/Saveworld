@@ -579,11 +579,31 @@ html body.pranjay .share-bar .share-sr{
 /* All Solutions uses the same field, nav, glass, type, and footer.
    These rules only match body.pranjay.sol-page, so the homepage is unchanged. */
 html body.pranjay.sol-page{
-  background:#ebebeb !important;color:#111 !important
+  background-color:#ebebeb !important;color:#111 !important;
+  background-image:url("hero/page-marks.svg?v=20261129a") !important;
+  background-repeat:repeat-y !important;
+  background-position:center top !important;
+  background-size:100% auto !important
 }
 html body.pranjay.sol-page .sp-anim-banner.sol-banner{
+  position:relative;
   background:#ebebeb !important;color:#111 !important;
-  overflow:hidden;isolation:isolate
+  overflow:hidden;isolation:isolate;
+  min-height:0 !important;height:auto !important;
+  align-items:center !important;
+  padding-bottom:.35rem !important;
+  contain:none !important
+}
+@media (max-width:760px){
+  html body.pranjay.sol-page .sp-anim-banner.sol-banner{padding-bottom:2.1rem !important}
+  html body.pranjay.sol-page .sol-banner .spb-credit{
+    left:auto !important;right:.55rem !important;
+    width:max-content !important;max-width:48% !important;
+    text-align:end !important
+  }
+  html[dir=rtl] body.pranjay.sol-page .sol-banner .spb-credit{
+    right:auto !important;left:.55rem !important;text-align:start !important
+  }
 }
 html body.pranjay.sol-page .sol-banner::after,
 html body.pranjay.sol-page .sol-banner.sol-flow::after{
@@ -591,19 +611,51 @@ html body.pranjay.sol-page .sol-banner.sol-flow::after{
 }
 html body.pranjay.sol-page .sol-flow .sf-cv,
 html body.pranjay.sol-page .sol-flow .spb-pause{display:none !important}
-html body.pranjay.sol-page .sol-marks{
-  position:absolute;z-index:0;left:0;top:50%;width:100%;height:auto;
-  transform:translateY(-50%);pointer-events:none;opacity:.46
+/* The title uses the homepage Earth and the homepage engraving sheet.
+   Those rules live above, on .hero-earth and .hero-marks. A light wash
+   keeps the title on the field where the Earth crosses it. */
+html body.pranjay.sol-page .sol-banner .hero-mark{z-index:0}
+html body.pranjay.sol-page .hero-mark::before{
+  content:"";position:absolute;z-index:0;pointer-events:none;
+  width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
+  right:-9%;top:-28vh;opacity:.4;
+  border:0 solid transparent;
+  border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
+}
+html body.pranjay.sol-page .hero-mark::after{
+  content:"";position:absolute;top:-4vh;left:0;width:100%;height:100vh;z-index:1;
+  border:0 solid transparent;
+  border-image:url("hero/watermark.svg?v=20261129h") 0 fill / 1 / 0 stretch;
+  opacity:.5;pointer-events:none
+}
+@media (max-width:700px){
+  html body.pranjay.sol-page .hero-mark::before{width:min(118vw,640px);right:-34%;top:-22vh;opacity:.32}
+  html body.pranjay.sol-page .hero-mark::after{opacity:.42}
 }
 html body.pranjay.sol-page .sol-banner .spb-text{position:relative;z-index:1}
+html body.pranjay.sol-page .sol-banner .spb-text::before{
+  content:"";position:absolute;z-index:-1;left:50%;top:55%;
+  width:min(56rem,96vw);height:220%;transform:translate(-50%,-50%);
+  background:radial-gradient(closest-side,rgba(235,235,235,.92),rgba(235,235,235,0) 72%);
+  pointer-events:none
+}
 html body.pranjay.sol-page .sol-banner h1,
 html body.pranjay.sol-page .sol-banner .spb-text p{
-  color:#111 !important;text-shadow:none !important
+  color:#111 !important;
+  margin-bottom:0 !important;
+  text-shadow:0 0 1px #fff, 0 1px 0 #fff, 0 -1px 0 #fff, 1px 0 0 #fff, -1px 0 0 #fff !important
 }
-html body.pranjay.sol-page .sol-banner .sol-n{color:#0a4f78 !important}
+html body.pranjay.sol-page .sol-banner .sol-n{
+  color:#0a4f78 !important;
+  text-shadow:0 0 1px #fff, 0 1px 0 #fff, 0 -1px 0 #fff, 1px 0 0 #fff, -1px 0 0 #fff !important
+}
+html body.pranjay.sol-page .sol-banner .spb-credit{
+  position:absolute !important;z-index:2 !important
+}
 html body.pranjay.sol-page .sol-banner .spb-credit,
 html body.pranjay.sol-page .sol-banner .spb-credit span{
-  color:#111 !important;opacity:1 !important;text-shadow:none !important;
+  color:#111 !important;opacity:1 !important;
+  text-shadow:0 0 1px #fff, 0 1px 0 #fff, 0 -1px 0 #fff, 1px 0 0 #fff, -1px 0 0 #fff !important;
   background:none !important;font-size:.68rem !important;font-weight:600
 }
 html body.pranjay.sol-page .sol-bluf,
@@ -623,11 +675,102 @@ html body.pranjay.sol-page .sol-card .sol-credit a{
   text-shadow:none !important
 }
 html body.pranjay.sol-page .sol-card .image-container img{height:180px}
+/* Solid field color, the same mix the glass card makes on #ebebeb.
+   No backdrop blur: three hundred blurs stall the page. */
 html body.pranjay.sol-page .card-band .card{
-  -webkit-backdrop-filter:none !important;backdrop-filter:none !important
+  position:relative;
+  background:#f1f1f1 !important;
+  -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  height:auto !important;min-height:0 !important;
+  overflow:visible !important;
+  display:flex;flex-direction:column
+}
+html body.pranjay.sol-page .sol-hub{
+  content-visibility:auto;
+  contain-intrinsic-size:auto 520px
+}
+html body.pranjay.sol-page .sol-hub .grid{
+  display:flex !important;flex-wrap:wrap;align-items:flex-start;
+  justify-content:flex-start;
+  gap:1.25rem !important;column-gap:1.25rem !important;row-gap:1.25rem !important
+}
+html body.pranjay.sol-page .sol-hub .grid > .sol-card{
+  flex:0 0 calc((100% - 3.75rem) / 4);
+  width:calc((100% - 3.75rem) / 4);
+  max-width:calc((100% - 3.75rem) / 4);
+  height:auto !important;min-height:0 !important;margin:0 !important
+}
+@media (max-width:1100px){
+  html body.pranjay.sol-page .sol-hub .grid > .sol-card{
+    flex-basis:calc((100% - 2.5rem) / 3);
+    width:calc((100% - 2.5rem) / 3);
+    max-width:calc((100% - 2.5rem) / 3)
+  }
+}
+@media (max-width:800px){
+  html body.pranjay.sol-page .sol-hub .grid > .sol-card{
+    flex-basis:calc((100% - 1.25rem) / 2);
+    width:calc((100% - 1.25rem) / 2);
+    max-width:calc((100% - 1.25rem) / 2)
+  }
+}
+@media (max-width:560px){
+  html body.pranjay.sol-page .sol-hub .grid > .sol-card{
+    flex-basis:100%;width:100%;max-width:100%
+  }
+}
+html body.pranjay.sol-page .sol-card .image-container{
+  overflow:hidden;border-radius:20px 20px 0 0
+}
+html body.pranjay.sol-page .sol-card > h3{
+  margin:.45rem .85rem .1rem !important;padding:0 !important
+}
+html body.pranjay.sol-page .sol-card .sol-desc{
+  flex:none !important;margin:.2rem 0 0 !important;padding:0 .85rem !important
+}
+html body.pranjay.sol-page .sol-hub .sol-card > :last-child{
+  margin-bottom:0 !important;padding-bottom:.7rem !important
+}
+html body.pranjay.sol-page .sol-card .photo-credit.sol-credit{
+  margin:.35rem 0 0 !important
+}
+html body.pranjay.sol-page{--sol-gap:1.05rem}
+html body.pranjay.sol-page .sol-intro{padding-top:var(--sol-gap) !important}
+html body.pranjay.sol-page .sol-bluf,
+html body.pranjay.sol-page .sol-intro .wm-cta,
+html body.pranjay.sol-page .sol-filters,
+html body.pranjay.sol-page .sol-facets,
+html body.pranjay.sol-page .sol-dir,
+html body.pranjay.sol-page .sol-jump{
+  margin-top:0 !important;margin-bottom:var(--sol-gap) !important
 }
 html body.pranjay.sol-page .sol-filters,
+html body.pranjay.sol-page .sol-facets,
+html body.pranjay.sol-page .sol-dir{
+  justify-content:center !important
+}
+html body.pranjay.sol-page .sol-dir{row-gap:var(--sol-gap) !important}
+html body.pranjay.sol-page .sd-meta{
+  flex-basis:100% !important;
+  display:flex !important;flex-direction:column !important;
+  align-items:center !important;justify-content:center !important;
+  gap:var(--sol-gap) !important;margin:0 0 var(--sol-gap) !important;
+  text-align:center !important
+}
+html body.pranjay.sol-page .sol-dir .sd-meta{margin:0 !important}
+html body.pranjay.sol-page .sd-count,
+html body.pranjay.sol-page .sd-lang{
+  display:block;width:100%;line-height:1.55
+}
+html body.pranjay.sol-page .sd-lang a{margin-inline:.4rem}
+html body.pranjay.sol-page .sol-new{margin-top:calc(var(--sol-gap) + 2.2rem) !important}
+html body.pranjay.sol-page .sol-filters,
 html body.pranjay.sol-page .sol-jump ul{gap:.7em}
+html body.pranjay.sol-page .sol-filters button{
+  font-size:1.2rem !important;line-height:1.15 !important;
+  padding:.4rem .9rem !important;min-height:0 !important;
+  white-space:nowrap
+}
 html body.pranjay.sol-page .sol-filters button,
 html body.pranjay.sol-page .sol-jump a,
 html body.pranjay.sol-page .sol-top a,
@@ -667,12 +810,22 @@ html body.pranjay.sol-page .sol-facets label,
 html body.pranjay.sol-page .sd-meta,
 html body.pranjay.sol-page .sd-count{color:#111 !important}
 html body.pranjay.sol-page .new-badge{
-  color:#0a4f78 !important;background:none !important;border:0 !important;
-  box-shadow:none !important;text-shadow:none !important;
-  font-size:.75rem !important;font-weight:600 !important;padding:0 .15rem !important
+  position:absolute !important;z-index:3 !important;
+  top:.55rem !important;inset-inline-start:-.7rem !important;
+  margin:0 !important;display:inline-block !important;width:max-content !important;
+  padding:.28rem .72rem !important;border-radius:999px !important;
+  color:#0a4f78 !important;background:rgba(255,255,255,.94) !important;
+  border:1.5px solid rgba(255,255,255,.98) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 8px 16px rgba(16,24,40,.14) !important;
+  text-shadow:none !important;
+  font-size:.75rem !important;font-weight:600 !important;line-height:1.3 !important;
+  transform:rotate(22.5deg);transform-origin:center center;
+  overflow:visible !important;
+  -webkit-backdrop-filter:none !important;backdrop-filter:none !important
 }
+html[dir=rtl] body.pranjay.sol-page .new-badge{transform:rotate(-22.5deg)}
 html body.pranjay.sol-page .new-badge::before,
-html body.pranjay.sol-page .new-badge::after{display:none !important}
+html body.pranjay.sol-page .new-badge::after{display:none !important;content:none !important}
 html body.pranjay.sol-page .sp-new-pill{
   color:#0a4f78 !important;background:rgba(255,255,255,.62) !important;
   border:1.5px solid rgba(255,255,255,.95) !important;text-shadow:none !important
