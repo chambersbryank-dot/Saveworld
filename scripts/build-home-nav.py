@@ -38,7 +38,8 @@ MENUS = [
   ('Earth_Observation.html', 'observe'), ('Space.html', 'space'), ('Topics.html', 'topics'),
  ]),
  ('courses', [
-  ('Undergraduate_Studies.html', 'aeros'), ('Learn.html', 'learn'), ('Orbits_Guide.html', 'orbits'), ('Orbit_Lab.html', 'olab'),
+  ('Undergraduate_Studies.html', 'aeros'), (None, 'envsci'),
+  ('Orbits_Guide.html', 'orbits'), ('Orbit_Lab.html', 'olab'),
  ]),
  ('map', [
   ('World_Map.html', 'map'), ('Space.html#satmap', 'sats'), ('Voyages.html', 'voyages'),
@@ -55,31 +56,37 @@ MENUS = [
 SUB = {
  'en': dict(all='All Solutions', oceans='Oceans', rivers='Rivers', observe='Earth Observation', space='Space', topics='Topics A to Z',
             aeros='B.S. Aerospace Engineering (Self-Study)',
+            envsci='B.S. Environmental Science (Coming Soon)',
             learn='Learn', orbits='Orbits guide', olab='Orbit Lab', sats='Satellite map', voyages='Voyages Beyond Earth',
             launches='Satellite Launch Tracker', lessons='Lesson Plan Builder', globe='GLOBE',
             editorial='Editorial Policy', privacy='Privacy', contact='Contact', corrections='Corrections'),
  'fr': dict(all='Toutes les solutions', oceans='Océan', rivers='Rivières', observe='Observation de la Terre', space='Espace', topics='Sujets de A à Z',
             aeros='Génie aérospatial, B. Sc. (autoformation)',
+            envsci='Sciences de l’environnement, B. Sc. (bientôt disponible)',
             learn='Apprendre', orbits='Guide des orbites', olab='Laboratoire d’orbites', sats='Carte des satellites', voyages='Voyages au-delà de la Terre',
             launches='Suivi des lancements de satellites', lessons='Générateur de plans de cours', globe='GLOBE',
             editorial='Politique éditoriale', privacy='Confidentialité', contact='Contact', corrections='Corrections'),
  'es': dict(all='Todas las soluciones', oceans='Océano', rivers='Ríos', observe='Observación de la Tierra', space='Espacio', topics='Temas de la A a la Z',
             aeros='Ingeniería aeroespacial, B.S. (autoestudio)',
+            envsci='Ciencias ambientales, B.S. (próximamente)',
             learn='Aprender', orbits='Guía de órbitas', olab='Laboratorio de órbitas', sats='Mapa de satélites', voyages='Viajes más allá de la Tierra',
             launches='Rastreador de lanzamientos de satélites', lessons='Creador de planes de clase', globe='GLOBE',
             editorial='Política editorial', privacy='Privacidad', contact='Contacto', corrections='Correcciones'),
  'ar': dict(all='كل الحلول', oceans='المحيط', rivers='الأنهار', observe='رصد الأرض', space='الفضاء', topics='المواضيع من الألف إلى الياء',
             aeros='بكالوريوس هندسة الطيران والفضاء (تعلّم ذاتي)',
+            envsci='بكالوريوس علوم البيئة (قريبًا)',
             learn='تعلّم', orbits='دليل المدارات', olab='مختبر المدارات', sats='خريطة الأقمار الصناعية', voyages='رحلات ما وراء الأرض',
             launches='متتبع إطلاق الأقمار الصناعية', lessons='منشئ خطط الدروس', globe='GLOBE',
             editorial='السياسة التحريرية', privacy='الخصوصية', contact='اتصل بنا', corrections='التصحيحات'),
  'it': dict(all='Tutte le soluzioni', oceans='Oceano', rivers='Fiumi', observe='Osservazione della Terra', space='Spazio', topics='Argomenti dalla A alla Z',
             aeros='Ingegneria aerospaziale, B.S. (autoapprendimento)',
+            envsci='Scienze ambientali, B.S. (prossimamente)',
             learn='Impara', orbits='Guida alle orbite', olab='Laboratorio di orbite', sats='Mappa dei satelliti', voyages='Viaggi oltre la Terra',
             launches='Tracker dei lanci satellitari', lessons='Generatore di piani di lezione', globe='GLOBE',
             editorial='Politica editoriale', privacy='Privacy', contact='Contatti', corrections='Correzioni'),
  'he': dict(all='כל הפתרונות', oceans='אוקיינוס', rivers='נהרות', observe='תצפית על כדור הארץ', space='חלל', topics='נושאים מא׳ עד ת׳',
             aeros='תואר ראשון בהנדסת אווירונאוטיקה וחלל (לימוד עצמי)',
+            envsci='תואר ראשון במדעי הסביבה (בקרוב)',
             learn='למידה', orbits='מדריך מסלולים', olab='מעבדת מסלולים', sats='מפת הלוויינים', voyages='מסעות מעבר לכדור הארץ',
             launches='מעקב שיגורי לוויינים', lessons='בונה מערכי שיעור', globe='GLOBE',
             editorial='מדיניות המערכת', privacy='פרטיות', contact='יצירת קשר', corrections='תיקונים'),
@@ -140,15 +147,20 @@ def simplify(lang, s, page):
     items = []
     for key, links in MENUS:
         for href, _ in links:
+            if not href: continue
             path = href.split('#')[0]
             folder = '' if lang == 'en' else lang + '/'
             if not os.path.exists(folder + path) and not os.path.exists(path):
                 raise SystemExit(f'missing nav page {path}')
         head = links[0][0]
         top = {'ab': 'about'}.get(key, key)
-        cur_top = any(href.split('#')[0] == page for href, _ in links)
+        cur_top = any(href and href.split('#')[0] == page for href, _ in links)
         lis = []
         for href, lab in links:
+            if not href:
+                # Coming soon is a label, not a page. Saving Planets does not grant the degree.
+                lis.append(f'<li><span class="spn-soon">{E(sub_label(lang, lab))}</span></li>')
+                continue
             cur = ' aria-current="page"' if href.split('#')[0] == page else ''
             lis.append(f'<li><a href="{nav_href(lang, href)}"{cur}>{E(sub_label(lang, lab))}</a></li>')
         items.append(
