@@ -1999,3 +1999,75 @@ html body.pranjay.hub-page a.sticky-help{display:none !important}
   html body.pranjay.hub-page main::before{width:min(88vh,720px);right:-22%;top:16rem;opacity:.32}
   html body.pranjay.hub-page .page-hero .spx-slide{flex-basis:46%;height:120px}
 }
+
+html body.pranjay.pol-page main{position:relative;z-index:0;color:#171717 !important}
+html body.pranjay.pol-page main::before{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
+  right:-9%;top:22rem;opacity:.4;mix-blend-mode:multiply;
+  border:0 solid transparent;
+  border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
+}
+html body.pranjay.pol-page.toc-sub .page-hero.pg-anim[class]{
+  display:flex !important;flex-wrap:wrap !important;align-items:flex-start !important;
+  justify-content:center !important;height:auto !important;min-height:0 !important;
+  background:#ebebeb !important;background-image:none !important;color:#111 !important;
+  overflow:visible !important;contain:none !important;isolation:auto !important;
+  padding:calc(var(--spn-h, var(--nav-height, 88px)) + .85rem) 1.25rem 1.15rem !important
+}
+html body.pranjay.pol-page .page-hero:not(.pg-anim){
+  background:transparent !important;background-image:none !important;color:#111 !important;
+  height:auto !important;min-height:0 !important;
+  padding:calc(var(--spn-h, var(--nav-height, 88px)) + .85rem) 1.25rem 1.15rem !important
+}
+html body.pranjay.pol-page .page-hero.pg-anim::after{content:none !important;background:none !important}
+html body.pranjay.pol-page .page-hero .page-hero-content{position:relative;z-index:1;order:1;flex:1 0 100%;max-width:1100px;margin:0 auto;text-align:center}
+html body.pranjay.pol-page .page-hero h1,
+html body.pranjay.pol-page .page-hero .page-hero-content p,
+html body.pranjay.pol-page main h2,
+html body.pranjay.pol-page main h3{
+  color:#111 !important;text-transform:none !important;font-family:inherit !important;
+  text-shadow:0 0 1px #fff,0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff !important
+}
+html body.pranjay.pol-page .page-hero .spx-slide{
+  position:relative !important;order:2;flex:1 1 22%;height:148px;min-height:148px;max-height:148px;min-width:0;margin:.85rem .3rem 0;
+  opacity:1 !important;animation:none !important;display:block !important;overflow:hidden;border-radius:12px;inset:auto !important
+}
+html body.pranjay.pol-page .page-hero .spb-media,
+html body.pranjay.pol-page .page-hero .spb-media img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:none !important;transform:none !important;opacity:1 !important
+}
+html body.pranjay.pol-page .page-hero .spx-cred{
+  position:relative !important;order:3;flex:1 0 100%;opacity:1 !important;animation:none !important;
+  display:block !important;max-width:1100px;margin:.35rem auto 0;inset:auto !important;
+  color:#171717 !important;font-size:.78rem;line-height:1.35;text-align:center;text-shadow:none !important;background:none !important
+}
+html body.pranjay.pol-page .page-hero .spb-pause,
+html body.pranjay.pol-page .page-hero .spb-sweep{display:none !important}
+html body.pranjay.pol-page .sp-hub{
+  display:grid !important;grid-template-columns:minmax(0,1fr) max-content;column-gap:.75rem;align-items:center;
+  scroll-margin-top:calc(var(--spn-h, 96px) + .6rem);
+  font-size:inherit !important;letter-spacing:normal !important;text-transform:none !important;color:#171717 !important
+}
+html body.pranjay.pol-page .sp-hub > h2{grid-column:1;grid-row:1;min-width:0;margin-top:0 !important;color:#111 !important}
+html body.pranjay.pol-page .sp-hub > .sol-top{grid-column:2;grid-row:1;margin:0;justify-self:end}
+html body.pranjay.pol-page .sp-hub > :not(h2):not(.sol-top){grid-column:1 / -1}
+html body.pranjay.pol-page a.sol-top-a{
+  color:#171717 !important;text-shadow:none !important;font-weight:500 !important;
+  background:rgba(255,255,255,.55) !important;border:1.5px solid rgba(255,255,255,.95) !important;border-radius:999px !important;
+  display:inline-flex;align-items:center;width:max-content;padding:.12rem .65rem !important;font-size:.85rem !important;text-decoration:none !important
+}
+html body.pranjay.pol-page .impact,
+html body.pranjay.pol-page .impact-box,
+html body.pranjay.pol-page article.card,
+html body.pranjay.pol-page .card,
+html body.pranjay.pol-page .sp-paa details{
+  background:#f1f1f1 !important;color:#171717 !important;border-color:rgba(23,23,23,.14) !important
+}
+html body.pranjay.pol-page main a:not(.sol-top-a):not(.share-btn){color:#0a4f78}
+html body.pranjay.pol-page .sp-art-credit{color:#171717 !important;font-size:.78rem;text-align:center}
+html body.pranjay.pol-page a.sticky-help{display:none !important}
+@media (max-width:700px){
+  html body.pranjay.pol-page main::before{width:min(88vh,720px);right:-22%;top:16rem;opacity:.32}
+  html body.pranjay.pol-page .page-hero .spx-slide{flex-basis:46%;height:120px;min-height:120px;max-height:120px}
+}
