@@ -22,9 +22,10 @@
 
   function resize() {
     dpr = Math.min(window.devicePixelRatio || 1, 2);
-    var r = root.getBoundingClientRect();
+    var box = (canvas.parentElement && canvas.parentElement.classList.contains('ul-canvas-band')) ? canvas : root;
+    var r = box.getBoundingClientRect();
     W = Math.max(320, Math.floor(r.width));
-    H = Math.max(220, Math.floor(r.height));
+    H = Math.max(160, Math.floor(r.height));
     canvas.width = Math.floor(W * dpr);
     canvas.height = Math.floor(H * dpr);
     canvas.style.width = W + 'px';

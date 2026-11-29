@@ -581,17 +581,22 @@ var rel=document.getElementById('crs-rel-h');var anchor=rel?rel.closest('section
 if(anchor&&anchor.parentNode)anchor.parentNode.insertBefore(s,anchor);else main.appendChild(s);
 }catch(e){}})();
 /* CRSSOURCES:END */
-/* NEWBADGE:START — one New solution tag, from assets/data/solution-added.json (added within 7 days). The look lives in pranjay.css (top-left of the card, top-right in ar/he). Static status-new tags stay only while that same date says the solution is still new. */
+/* NEWBADGE:START — one New solution tag. assets/data/solution-added.json is the only source: "cao" is the Solutions CAO date, "newSince" is the first day of that batch, and each filename maps to the day it was added. A solution stays New while its day is on or after newSince. Advancing cao and newSince with the next batch is what retires the tag. There is no 7-day expiry. The look lives in pranjay.css (top-left of the card, top-right in ar/he). */
 (function(){try{
-var td=new Date(Date.now()-36e6).toISOString().slice(0,10);[].forEach.call(document.querySelectorAll('[data-new-until]'),function(e){if(td>e.getAttribute('data-new-until'))e.hidden=true});
-var cards=document.querySelectorAll('article.sol-card, article.card');if(!cards.length||!window.fetch)return;
+var cards=document.querySelectorAll('article.sol-card, article.card');
 var L=(document.documentElement.lang||'en').slice(0,2);
 var T={en:'New solution',fr:'Nouvelle solution',es:'Nueva solución',ar:'حل جديد',it:'Nuova soluzione',he:'פתרון חדש'};
+if(!window.fetch)return;
 fetch('/assets/data/solution-added.json').then(function(r){return r.json()}).then(function(d){
- var today=new Date(Date.now()-36e6).toISOString().slice(0,10);
+ var cao=d.cao||'2026-11-23', since=d.newSince||cao;
+ [].forEach.call(document.querySelectorAll('[data-cao]'),function(el){
+  el.setAttribute('datetime', cao);
+  try{el.textContent=new Intl.DateTimeFormat(L,{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}).format(new Date(cao+'T12:00:00Z'));}catch(e){}
+ });
+ if(!cards.length)return;
  [].forEach.call(cards,function(c){var a=c.querySelector('a[href$=".html"]');if(!a)return;
   var p=(c.dataset.url||a.getAttribute('href')).split(/[?#]/)[0].split('/').pop();
-  var dt=d[p],age=dt?(Date.parse(today)-Date.parse(dt))/864e5:99,fresh=!!(dt&&age>=0&&age<=7);
+  var dt=d[p], fresh=!!(dt&&dt>=since);
   var badge=c.querySelector('.new-badge, .status-new');
   if(!fresh){if(badge)badge.hidden=true;return}
   if(badge){badge.hidden=false;return}

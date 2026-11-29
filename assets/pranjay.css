@@ -1628,9 +1628,23 @@ html body.pranjay.ul-page main::before{top:28rem}
 @media (max-width:700px){
   html body.pranjay.ul-page main::before{top:22rem;opacity:.32}
 }
+html body.pranjay.ul-page .ul-hero{
+  background:#ebebeb !important;color:#111 !important;
+  display:flex !important;flex-direction:column !important;align-items:center !important;
+  height:auto !important;min-height:0 !important;overflow:visible !important;
+  padding:calc(var(--spn-h, 88px) + 1.25rem) 1.25rem 1.5rem !important
+}
 html body.pranjay.ul-page .ul-hero h1,
-html body.pranjay.ul-page .ul-hero .ul-hero-tag,
-html body.pranjay.ul-page .ul-hero .hero-credit{color:#fff !important}
+html body.pranjay.ul-page .ul-hero .ul-hero-tag{
+  color:#111 !important;
+  text-shadow:0 0 1px #fff,0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff !important
+}
+html body.pranjay.ul-page .ul-canvas-band{
+  position:relative;width:min(1100px,100%);height:240px;margin:1rem auto 0;
+  border-radius:12px;overflow:hidden;background:#050b18
+}
+html body.pranjay.ul-page .ul-hero-canvas{position:absolute;inset:0;width:100%;height:100%}
+html body.pranjay.ul-page .ul-hero .hero-credit{color:rgba(255,255,255,.85) !important}
 html body.pranjay.ul-page .sp-hub{scroll-margin-top:calc(var(--spn-h, 96px) + .6rem)}
 html body.pranjay.ul-page .lw-head{justify-content:flex-start !important;gap:.75rem}
 html body.pranjay.ul-page .lw-head h2{flex:0 1 auto}
@@ -2163,16 +2177,23 @@ html body.pranjay.info-page a.sticky-help{display:none !important}
 
 @media (max-width:700px){
   html body.pranjay.ul-page .ul-hero{
-    display:flex !important;flex-direction:column !important;align-items:center !important;
-    justify-content:center !important;height:auto !important;min-height:0 !important;
     padding:calc(var(--spn-h, 88px) + .6rem) .9rem .85rem !important
   }
   html body.pranjay.ul-page .ul-hero .ul-hero-copy{position:relative !important;width:100%;z-index:1}
+  html body.pranjay.ul-page .ul-canvas-band{
+    height:auto;overflow:visible;display:flex;flex-direction:column;align-items:center;background:transparent
+  }
+  html body.pranjay.ul-page .ul-hero-canvas{
+    position:relative !important;height:180px;border-radius:12px;background:#050b18
+  }
   html body.pranjay.ul-page .ul-hero .hero-credit,
   html body.pranjay.ul-page .ul-hero-pause{
     position:relative !important;left:auto !important;right:auto !important;
     top:auto !important;bottom:auto !important;transform:none !important;
     width:auto;max-width:100%;margin:.85rem auto 0 !important;z-index:2
+  }
+  html body.pranjay.ul-page .ul-hero .hero-credit{
+    color:#171717 !important;background:transparent !important;text-shadow:none !important
   }
 }
 html body.pranjay.info-page .w-card,

@@ -2,8 +2,9 @@
 
 Homepage domain cards, hub cards, related cards, Match and Top Ten all use
 this markup. The skin is the SOL-CARD block in assets/pranjay.css. The New
-tag is not baked in here: site.js stamps it from assets/data/solution-added.json
-so a solution is new on every page, or on none.
+tag is not baked in here: site.js stamps it from assets/data/solution-added.json.
+That file's cao date and newSince date decide the tag. A solution stays new
+while its added day is on or after newSince, on every page or on none.
 """
 
 
