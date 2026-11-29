@@ -1,0 +1,24 @@
+"""Canonical solution card. Solutions.html is the reference.
+
+Homepage domain cards, hub cards, related cards, Match and Top Ten all use
+this markup. The skin is the SOL-CARD block in assets/pranjay.css. The New
+tag is not baked in here: site.js stamps it from assets/data/solution-added.json
+so a solution is new on every page, or on none.
+"""
+
+
+def sol_card(url, img_html, title, blurb="", credit="", extra=""):
+    """Return one article.card.sol-card. Pass trusted, already-escaped HTML."""
+    credit_html = (
+        f'<p class="photo-credit sol-credit"><bdi>{credit}</bdi></p>' if credit else ""
+    )
+    blurb_html = f'<p class="sol-desc"><span>{blurb}</span></p>' if blurb else ""
+    return (
+        f'<article class="card sol-card" data-url="{url}">'
+        f'<div class="image-container"><a class="photo-link" href="{url}">{img_html}</a></div>'
+        f"{credit_html}"
+        f"<h3><a href=\"{url}\">{title}</a></h3>"
+        f"{blurb_html}"
+        f"{extra}"
+        f"</article>"
+    )

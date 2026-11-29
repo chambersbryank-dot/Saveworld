@@ -10,12 +10,9 @@
 .page-reviewed a{color:#8fd3ff}
 .related-solutions{max-width:1100px;margin:2rem auto 1rem;padding:0 1.5rem;text-align:center}
 .rel-intro{opacity:.85;margin-top:-.3rem}
-.rel-grid{list-style:none;padding:0;margin:1rem 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
-.rel-card a{display:flex;flex-direction:column;height:100%;border-radius:14px;overflow:hidden;background:rgba(255,255,255,.05);border:1px solid rgba(143,211,255,.25);color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
-.rel-card a:hover,.rel-card a:focus-visible{transform:translateY(-3px);border-color:#8fd3ff}
-.rel-card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
-.rel-hub{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:#00b894;padding:.7rem .9rem 0;font-weight:700}
-.rel-name{font-weight:700;padding:.2rem .9rem .9rem}
+/* Related solutions use the shared sol-card. The skin is in assets/pranjay.css. */
+.rel-grid{list-style:none;padding:0;margin:1rem 0 0;display:flex;flex-wrap:wrap;gap:1.25rem;align-items:flex-start}
+.rel-card{list-style:none;background:transparent;border:0;padding:0;margin:0}
 .diff-strip{max-width:980px;margin:1.6rem auto;padding:1.2rem 1.5rem;text-align:center;border-top:1px solid rgba(143,211,255,.25);border-bottom:1px solid rgba(143,211,255,.25)}
 .diff-lead{font-size:clamp(1.15rem,2.4vw,1.5rem);font-weight:800;margin:0 0 .4rem;color:#8fd3ff}
 .diff-body{margin:0;line-height:1.6}

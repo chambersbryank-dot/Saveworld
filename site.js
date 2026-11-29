@@ -296,16 +296,23 @@
             if (+x.getAttribute('data-i') === ans) x.classList.add('is-right');
           });
           b.classList.add(ok ? 'is-right' : 'is-wrong'); b.setAttribute('aria-pressed', 'true');
-          fb.querySelector('.quiz-ok').hidden = !ok; fb.querySelector('.quiz-no').hidden = ok; fb.hidden = false;
+          if (fb) {
+            var okEl = fb.querySelector('.quiz-ok'), noEl = fb.querySelector('.quiz-no');
+            if (okEl) okEl.hidden = !ok;
+            if (noEl) noEl.hidden = ok;
+            fb.hidden = false;
+          }
           if (ok) score++; done++;
-          if (done === qs.length) {
-            res.querySelector('.quiz-score').textContent = txt('.quiz-tpl-score', score);
+          if (done === qs.length && res) {
+            var scoreEl = res.querySelector('.quiz-score');
+            if (scoreEl) scoreEl.textContent = txt('.quiz-tpl-score', score);
             res.hidden = false;
           }
         });
       });
     });
-    qz.querySelector('.quiz-share').addEventListener('click', function () {
+    var share = qz.querySelector('.quiz-share');
+    if (share) share.addEventListener('click', function () {
       var url = 'https://www.savingplanets.com' + location.pathname.replace(/\/$/, '/index.html') + '#quiz';
       var t = txt('.quiz-tpl', score), copied = qz.querySelector('.quiz-copied');
       if (navigator.share) { navigator.share({ title: document.title, text: t, url: url }).catch(function () {}); return; }
@@ -314,10 +321,12 @@
       if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(full).then(show, fallback); else fallback();
       function fallback() { var ta = document.createElement('textarea'); ta.value = full; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); show(); } catch (e) {} document.body.removeChild(ta); }
     });
-    qz.querySelector('.quiz-reset').addEventListener('click', function () {
+    var reset = qz.querySelector('.quiz-reset');
+    if (reset) reset.addEventListener('click', function () {
       score = 0; done = 0; res.hidden = true;
       qs.forEach(function (f) {
-        f.classList.remove('answered'); f.querySelector('.quiz-fb').hidden = true;
+        f.classList.remove('answered');
+        var fbEl = f.querySelector('.quiz-fb'); if (fbEl) fbEl.hidden = true;
         f.querySelectorAll('.quiz-opt').forEach(function (x) { x.classList.remove('is-right', 'is-wrong'); x.removeAttribute('aria-disabled'); x.removeAttribute('aria-pressed'); });
       });
       var first = qz.querySelector('.quiz-opt'); if (first) first.focus();
@@ -572,20 +581,21 @@ var rel=document.getElementById('crs-rel-h');var anchor=rel?rel.closest('section
 if(anchor&&anchor.parentNode)anchor.parentNode.insertBefore(s,anchor);else main.appendChild(s);
 }catch(e){}})();
 /* CRSSOURCES:END */
-/* NEWBADGE:START — "New solution" badge on solution cards added in the last 7 days (2026-11-16: label was "New this week"; static [data-new-until] tags hide after their date) (real git add dates; auto-expires) (2026-11-04) */
+/* NEWBADGE:START — one New solution tag, from assets/data/solution-added.json (added within 7 days). The look lives in pranjay.css (top-left of the card, top-right in ar/he). Static status-new tags stay only while that same date says the solution is still new. */
 (function(){try{
 var td=new Date(Date.now()-36e6).toISOString().slice(0,10);[].forEach.call(document.querySelectorAll('[data-new-until]'),function(e){if(td>e.getAttribute('data-new-until'))e.hidden=true});
-var cards=document.querySelectorAll('article.card');if(!cards.length||!window.fetch)return;
+var cards=document.querySelectorAll('article.sol-card, article.card');if(!cards.length||!window.fetch)return;
 var L=(document.documentElement.lang||'en').slice(0,2);
 var T={en:'New solution',fr:'Nouvelle solution',es:'Nueva solución',ar:'حل جديد',it:'Nuova soluzione',he:'פתרון חדש'};
 fetch('/assets/data/solution-added.json').then(function(r){return r.json()}).then(function(d){
- var st=document.createElement('style');st.textContent='.new-badge{position:relative;overflow:hidden;display:inline-block;margin:.45rem .6rem 0;padding:.18rem .65rem;border-radius:999px;font-weight:800;font-size:.78rem;line-height:1.4;color:#fff;text-shadow:0 1px 1px rgba(0,40,70,.55);background:linear-gradient(135deg,rgba(0,119,176,.88),rgba(0,95,143,.92));-webkit-backdrop-filter:blur(8px) saturate(160%);backdrop-filter:blur(8px) saturate(160%);border:1px solid rgba(160,225,255,.55);box-shadow:0 0 10px rgba(0,156,222,.45),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -6px 10px rgba(0,60,100,.35)}.new-badge::before{content:"";position:absolute;inset:0 0 50% 0;border-radius:999px 999px 40% 40%;background:linear-gradient(180deg,rgba(255,255,255,.38),rgba(255,255,255,0));pointer-events:none}.new-badge::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);pointer-events:none;animation:nbShim 4.5s ease-in-out infinite}@keyframes nbShim{0%,60%{left:-60%}100%{left:130%}}@media (prefers-reduced-motion:reduce){.new-badge::after{animation:none;display:none}}';document.head.appendChild(st);
- var now=Date.now();
- [].forEach.call(cards,function(c){var a=c.querySelector('a[href$=".html"]');if(!a||c.querySelector('.new-badge,.status-new'))return;
-  var p=(c.dataset.url||a.getAttribute('href')).split(/[?#]/)[0].split('/').pop();var dt=d[p];if(!dt)return;
-  var today=new Date(now-36e6).toISOString().slice(0,10);var age=(Date.parse(today)-Date.parse(dt))/864e5;if(age<0||age>7)return;
-  var b=document.createElement('span');b.className='new-badge';b.textContent='✨ '+(T[L]||T.en);b.title=dt;
-  
+ var today=new Date(Date.now()-36e6).toISOString().slice(0,10);
+ [].forEach.call(cards,function(c){var a=c.querySelector('a[href$=".html"]');if(!a)return;
+  var p=(c.dataset.url||a.getAttribute('href')).split(/[?#]/)[0].split('/').pop();
+  var dt=d[p],age=dt?(Date.parse(today)-Date.parse(dt))/864e5:99,fresh=!!(dt&&age>=0&&age<=7);
+  var badge=c.querySelector('.new-badge, .status-new');
+  if(!fresh){if(badge)badge.hidden=true;return}
+  if(badge){badge.hidden=false;return}
+  var b=document.createElement('span');b.className='new-badge';b.textContent='\u2728 '+(T[L]||T.en);b.title=dt;
   c.insertBefore(b,c.firstChild)});
 });
 }catch(e){}})();
