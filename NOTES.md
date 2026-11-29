@@ -59,3 +59,31 @@ The homepage TES count is the live author listing, not a guess: TES search for a
 Share and Help spread the word stay light-glass text buttons on the homepage. X, Facebook, LinkedIn and Email are larger marks in each platform’s color (X black, Facebook #0866FF, LinkedIn #0A66C2, email the water blue #0a4f78) on light liquid-glass circles, with a small lift and glow on hover. The name stays in the aria-label. The same circles apply on every page. WhatsApp and Reddit are not on the bar. Copy link stays a text button.
 
 Project Rawane is archived. The page stays up, with a short note and noindex, and it is out of the sitemaps. Its solutions stay on Space, Space Disposal, Planetary Defense, or Space Weather, including the ones that used to appear only in that collection. Project-R.html still redirects to the archived page.
+
+## Science stickers
+
+The shared template in `assets/pranjay.css` (`body.pranjay`) paints faint formula and strand stickers behind the content. They are absolutely positioned, `pointer-events: none`, and empty CSS generated content, so assistive technology does not hear them. Positions and angles are a fixed hand-picked list, not script randomness, so the page does not shift. No two stickers that sit next to each other share an angle. Arabic and Hebrew keep the same formulas readable and mirror the layout: the horizontal position flips and the angle is negated. Phones keep fewer of them. On Solutions the box is reserved in `#sol-pranjay-crit` so the late stylesheet does not move anything when the art arrives.
+
+Choose a set with `data-stick` on the `body.pranjay` element, or on a section that has `class="sp-stick"`:
+
+- `general` is the default mix: E = mc² and Euler’s identity, e^(iπ) + 1 = 0.
+- `space` is orbital mechanics only: Kepler’s third law T² ∝ a³, the vis-viva equation v² = GM(2/r − 1/a), escape velocity v = √(2GM/r), and Δv = vₑ ln(m₀/m_f).
+- `water` is fluids: the incompressible Navier–Stokes equation, Bernoulli’s equation p + ½ρv² + ρgh = constant, the Knudsen salinity relation S‰ = 1.80655 Cl‰, and H₂O.
+- `land` is the biological carbon cycle: photosynthesis 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ and respiration C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O.
+- `life` is DNA and RNA strands, the base pairs A–T and G–C, A–U, and ATP + H₂O → ADP + Pᵢ.
+- `aero` is lift L = ½ C_L ρ v² S, drag D = ½ C_D ρ v² S, and thrust T = ṁ vₑ + (pₑ − p₀) Aₑ.
+- `chem` is PV = nRT and CH₄ + 2O₂ → CO₂ + 2H₂O.
+
+Only real formulas go in a set. The homepage already themes each section between the hero and the footer (water, land, and space domains, the solution cards, and a general mix everywhere else). Solutions themes each hub from its subject: water hubs, the forest hub, and the space hubs. Do not add `data-stick` to those pages. The section rules are already the theme.
+
+A later page that is not one of those inherits the stickers by adding `class="pranjay"` and either `data-stick` on the body or `class="sp-stick"` plus `data-stick` on the section. If `pranjay.css` is deferred, copy the absolute `::before` shell into that page’s critical CSS so the box exists before the pictures arrive.
+
+Standing rule for education and course pages, when each page is restyled onto this template: the stickers on that page use formulas from that page’s topic only. An orbital-mechanics page shows orbital mechanics and nothing else. Where a free lesson teaches the working of that equation, the sticker may be a link instead of a plain watermark. Use NASA Glenn, MIT OpenCourseWare, Khan Academy, or OpenStax, and only a page that really teaches that equation. A plain sticker stays in the CSS pseudo-element. A linked sticker is a real anchor, out of flow, so it does not shift the page:
+
+```html
+<a class="sp-stick-link" href="https://www.grc.nasa.gov/www/k-12/airplane/lifteq.html" aria-label="Lift equation, free lesson at NASA Glenn" style="--x:12%;--y:40%;--a:-18deg">
+  <span aria-hidden="true">L = ½ C_L ρ v² S</span>
+</a>
+```
+
+The visible formula is hidden from assistive technology. The `aria-label` is the accessible name. The link is in tab order, and focus draws a water-blue outline. Put the anchor in the HTML from the start. If the stylesheet is deferred, repeat the absolute `a.sp-stick-link` rule in the critical CSS so the link never takes a line of its own. Course pages are not filled yet. Add the links when that page is restyled.
