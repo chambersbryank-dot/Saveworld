@@ -76,6 +76,8 @@ About (`body.pranjay.about-page`) uses the same stylesheet, footer, formula titl
 
 Big Questions (`body.pranjay.bq-page`) uses the same stylesheet, footer, formula title engraving, body Earth, and gutter tile. The beach photograph stays under the title. Topic chips, the search field, and the two jump buttons are glass. Each question stays in the list, on a light card. Back to top sits on the three visible section headings. The hidden “Questions” heading stays hidden, with no pill. The floating Help/Donate button stays off.
 
+Upcoming Launches (`body.pranjay.ul-page`) uses the same stylesheet, footer, body Earth, and gutter tile. The canvas launch illustration stays, with its pause control and its own illustration credit, and the title stays light on that art. The schedule card and the “how each launch saves the world” card use the light field. Back to top sits on each of the three headings. Section stickers use the space set. The floating Help/Donate button stays off. Launch data and links are unchanged.
+
 ## Science stickers
 
 The shared template in `assets/pranjay.css` (`body.pranjay`) paints faint formula and strand stickers behind the content. They are absolutely positioned, `pointer-events: none`, and empty CSS generated content, so assistive technology does not hear them. Positions and angles are a fixed hand-picked list, not script randomness, so the page does not shift. No two stickers that sit next to each other share an angle. Arabic and Hebrew keep the same formulas readable and mirror the layout: the horizontal position flips and the angle is negated. Phones keep fewer of them. On Solutions the box is reserved in `#sol-pranjay-crit` so the late stylesheet does not move anything when the art arrives.
