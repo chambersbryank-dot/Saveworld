@@ -1,30 +1,3 @@
-/* Homepage loop. Earth from orbit, the opening of the original hero, with the
-   beach, forest and rocket frames left out. A short crossfade joins the end
-   back to the sunrise. Reduced motion holds one Earth frame. */
-(function () {
-  if (!document.body || !document.body.classList.contains('toc-home')) return;
-  var v = document.querySelector('video.hero-video');
-  if (!v || v.classList.contains('hero-video-off')) return;
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function arm() { v.classList.add('is-coast'); }
-  v.addEventListener('loadeddata', arm);
-  if (reduce) {
-    v.loop = false;
-    v.removeAttribute('loop');
-    v.pause();
-    function hold() {
-      try { v.currentTime = 0.4; } catch (e) {}
-      arm();
-    }
-    if (v.readyState >= 1) hold();
-    else v.addEventListener('loadedmetadata', hold, { once: true });
-    return;
-  }
-  v.loop = true;
-  v.setAttribute('loop', '');
-  var p = v.play && v.play();
-  if (p && p.catch) p.catch(function () {});
-})();
 /* The tagline and Vision share the title column. --hero-copy is the
    widest title line, so a wrapped phone title does not leave them wider. */
 (function () {
