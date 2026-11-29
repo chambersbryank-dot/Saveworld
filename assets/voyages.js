@@ -72,6 +72,25 @@
       (function frame() { lon += 0.006; draw(); if (!reduce) requestAnimationFrame(frame); })();
     }
   }
+  /* Intrinsic sizes of the cut stills, so the figure box exists before the file arrives. */
+  var CUT = {
+    'europa-craft.webp': [336, 194],
+    'europa.webp': [900, 900],
+    'ganymede.webp': [860, 860],
+    'hera.webp': [800, 450],
+    'juno.webp': [1000, 833],
+    'jupiter-cassini-map.jpg': [1280, 640],
+    'jupiter.webp': [900, 900],
+    'lucy.webp': [600, 900],
+    'mercury.webp': [640, 640],
+    'psyche.webp': [1000, 666],
+    'solar-orbiter.webp': [900, 675],
+    'sun.webp': [900, 900]
+  };
+  function dims(src) {
+    var d = CUT[String(src || '').split('/').pop()];
+    return d ? ' width="' + d[0] + '" height="' + d[1] + '"' : '';
+  }
   function km(n) {
     if (n == null) return '';
     var m = n / 1e6;
@@ -101,9 +120,9 @@
     } else nums = '<p>' + esc(m.noRange || I.noRange) + '</p>';
     var far = '';
     if (m.globe) far = '<canvas id="voy-dest" width="420" height="420" aria-label="' + esc(m.destLabel) + '"></canvas>';
-    else if (m.dest) far = '<img class="voy-cut" src="' + esc(pre + m.dest) + '" alt="' + esc(m.destAlt || m.destLabel) + '">';
-    if (m.companion) far += '<img class="voy-moon" src="' + esc(pre + m.companion) + '" alt="' + esc(m.companionAlt || '') + '">';
-    var craft = m.craft ? '<img src="' + esc(pre + m.craft) + '" alt="' + esc(m.craftAlt || m.name) + '">' : '';
+    else if (m.dest) far = '<img class="voy-cut" src="' + esc(pre + m.dest) + '" alt="' + esc(m.destAlt || m.destLabel) + '"' + dims(m.dest) + '>';
+    if (m.companion) far += '<img class="voy-moon" src="' + esc(pre + m.companion) + '" alt="' + esc(m.companionAlt || '') + '"' + dims(m.companion) + '>';
+    var craft = m.craft ? '<img src="' + esc(pre + m.craft) + '" alt="' + esc(m.craftAlt || m.name) + '"' + dims(m.craft) + '>' : '';
     scene.innerHTML =
       '<h2 id="voy-h">' + esc(m.name) + '</h2>' +
       '<p class="voy-status">' + esc(m.status) + '</p>' +
@@ -119,6 +138,9 @@
       '<p class="sat-more-row"><a class="sat-more" href="' + esc(m.official) + '" target="_blank" rel="noopener">' + esc(I.more) + '</a></p>';
     globe(document.getElementById('voy-earth'), pre + 'assets/earth/blue-marble-1920.jpg');
     if (m.globe) globe(document.getElementById('voy-dest'), pre + m.globe);
+    /* The empty card reserves the tallest mission. Once this mission is in, fit the card to it. */
+    scene.style.minHeight = '0px';
+    if (switcher) switcher.style.minHeight = '0px';
   }
   live.forEach(function (item) {
     var b = document.createElement('button');
@@ -130,12 +152,13 @@
     b.addEventListener('click', function () { show(item.id); });
     switcher.appendChild(b);
   });
+  var opened = (location.hash || '').replace(/^#/, '');
+  show(opened || (live[0] && live[0].id));
   fetch(root.getAttribute('data-src'), { credentials: 'omit' }).then(function (r) {
     return r.ok ? r.json() : { missions: {} };
   }).catch(function () { return { missions: {} }; }).then(function (j) {
     data = j || { missions: {} };
-    var h = (location.hash || '').replace(/^#/, '');
-    show(h || (live[0] && live[0].id));
+    show(opened || (live[0] && live[0].id));
   });
   window.addEventListener('hashchange', function () { show((location.hash || '').replace(/^#/, '')); });
 })();
