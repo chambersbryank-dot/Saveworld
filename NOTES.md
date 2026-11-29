@@ -76,7 +76,7 @@ About (`body.pranjay.about-page`) uses the same stylesheet, footer, formula titl
 
 Big Questions (`body.pranjay.bq-page`) uses the same stylesheet, footer, formula title engraving, body Earth, and gutter tile. The beach photograph stays under the title. Topic chips, the search field, and the two jump buttons are glass. Each question stays in the list, on a light card. Back to top sits on the three visible section headings. The hidden “Questions” heading stays hidden, with no pill. The floating Help/Donate button stays off.
 
-Upcoming Launches (`body.pranjay.ul-page`) uses the same stylesheet, footer, body Earth, and gutter tile. The canvas launch illustration stays, with its pause control and its own illustration credit, and the title stays light on that art. The schedule card and the “how each launch saves the world” card use the light field. Back to top sits on each of the three headings. Section stickers use the space set. The floating Help/Donate button stays off. Launch data and links are unchanged.
+Upcoming Launches (`body.pranjay.ul-page`) uses the same stylesheet, footer, body Earth, and gutter tile. The canvas launch illustration stays, with its pause control and its own illustration credit, and the title stays light on that art. The schedule card and the “how each launch saves the world” card use the light field. Back to top sits on each of the three headings. Section stickers use the space set. The floating Help/Donate button stays off. Launch data and links are unchanged. The next-launch card keeps a reserved height so the schedule does not jump when the feed arrives, and the inlined Montserrat face on these pages uses optional so a late font does not move the page.
 
 ## Science stickers
 
