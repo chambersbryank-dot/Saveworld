@@ -260,6 +260,10 @@ html[lang=ar] body.pranjay a.sticky-help,
 html[lang=he] body.pranjay a.sticky-help{font-family:inherit !important}
 body.pranjay .hero-ctas{justify-content:center}
 html body.pranjay #topnav .spn-cta.nav-help{margin-inline-start:.6rem;width:auto}
+/* Education pages do not carry Donate / Help in the bar. Other pages keep it. */
+html body.pranjay.edu-page #topnav .spn-cta.nav-help,
+html body.pranjay.myth-page #topnav .spn-cta.nav-help,
+html body.pranjay.crs-page #topnav .spn-cta.nav-help{display:none !important}
 html.sp-has-lb body.pranjay .sticky-help{bottom:calc(var(--sp-lb-h, 0px) + 28px) !important}
 @media (max-width:430px){
   html.sp-has-lb body.pranjay .hero-kicker{font-size:.95rem !important;letter-spacing:.06em !important}
