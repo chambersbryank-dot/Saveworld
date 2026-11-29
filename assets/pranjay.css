@@ -980,17 +980,33 @@ html body.pranjay.checks-page,
 html body.pranjay.about-page,
 html body.pranjay.bq-page,
 html body.pranjay.ul-page,
-html body.pranjay.edu-page{color-scheme:light}html body.pranjay.help-page main,
+html body.pranjay.edu-page,
+html body.pranjay.help-page,
+html body.pranjay.checks-page,
+html body.pranjay.about-page,
+html body.pranjay.bq-page,
+html body.pranjay.ul-page,
+html body.pranjay.myth-page{color-scheme:light}html body.pranjay.help-page main,
 html body.pranjay.checks-page main,
 html body.pranjay.about-page main,
 html body.pranjay.bq-page main,
 html body.pranjay.ul-page main,
-html body.pranjay.edu-page main{position:relative;z-index:0;overflow-x:clip;color:#171717}html body.pranjay.help-page main::before,
+html body.pranjay.edu-page main,html body.pranjay.help-page main,
+html body.pranjay.checks-page main,
+html body.pranjay.about-page main,
+html body.pranjay.bq-page main,
+html body.pranjay.ul-page main,
+html body.pranjay.myth-page main{position:relative;z-index:0;overflow-x:clip;color:#171717}html body.pranjay.help-page main::before,
 html body.pranjay.checks-page main::before,
 html body.pranjay.about-page main::before,
 html body.pranjay.bq-page main::before,
 html body.pranjay.ul-page main::before,
-html body.pranjay.edu-page main::before{
+html body.pranjay.edu-page main::before,html body.pranjay.help-page main::before,
+html body.pranjay.checks-page main::before,
+html body.pranjay.about-page main::before,
+html body.pranjay.bq-page main::before,
+html body.pranjay.ul-page main::before,
+html body.pranjay.myth-page main::before{
   content:"";position:absolute;z-index:-1;pointer-events:none;
   width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
   right:-9%;top:4.25rem;opacity:.4;mix-blend-mode:multiply;
@@ -1002,7 +1018,12 @@ html body.pranjay.checks-page main::after,
 html body.pranjay.about-page main::after,
 html body.pranjay.bq-page main::after,
 html body.pranjay.ul-page main::after,
-html body.pranjay.edu-page main::after{
+html body.pranjay.edu-page main::after,html body.pranjay.help-page main::after,
+html body.pranjay.checks-page main::after,
+html body.pranjay.about-page main::after,
+html body.pranjay.bq-page main::after,
+html body.pranjay.ul-page main::after,
+html body.pranjay.myth-page main::after{
   content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
   background-repeat:repeat-y,repeat-y;
   background-position:left top,right top;
@@ -1013,7 +1034,12 @@ html[dir=rtl] body.pranjay.checks-page main::after,
 html[dir=rtl] body.pranjay.about-page main::after,
 html[dir=rtl] body.pranjay.bq-page main::after,
 html[dir=rtl] body.pranjay.ul-page main::after,
-html[dir=rtl] body.pranjay.edu-page main::after{
+html[dir=rtl] body.pranjay.edu-page main::after,html[dir=rtl] body.pranjay.help-page main::after,
+html[dir=rtl] body.pranjay.checks-page main::after,
+html[dir=rtl] body.pranjay.about-page main::after,
+html[dir=rtl] body.pranjay.bq-page main::after,
+html[dir=rtl] body.pranjay.ul-page main::after,
+html[dir=rtl] body.pranjay.myth-page main::after{
   background-position:right top,left top;
   background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2218%22%20height%3D%22680%22%20viewBox%3D%220%200%2018%20680%22%3E%3Ctext%20x%3D%229.0%22%20y%3D%2270%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2211%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2884%209.0%2070%29%22%3EE%20%3D%20mc%C2%B2%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22210%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2211%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-86%209.0%20210%29%22%3EH%E2%82%82O%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22350%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2210%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2880%209.0%20350%29%22%3ET%C2%B2%20%E2%88%9D%20a%C2%B3%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22480%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2211%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-84%209.0%20480%29%22%3EA%E2%80%93T%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22600%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2210%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2882%209.0%20600%29%22%3E%E2%88%87%C2%B7v%20%3D%200%3C%2Ftext%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2218%22%20height%3D%22680%22%20viewBox%3D%220%200%2018%20680%22%3E%3Ctext%20x%3D%229.0%22%20y%3D%2270%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2211%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-84%209.0%2070%29%22%3EE%20%3D%20mc%C2%B2%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22210%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2211%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2886%209.0%20210%29%22%3EH%E2%82%82O%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22350%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2210%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-80%209.0%20350%29%22%3ET%C2%B2%20%E2%88%9D%20a%C2%B3%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22480%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2211%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2884%209.0%20480%29%22%3EA%E2%80%93T%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22600%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2210%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-82%209.0%20600%29%22%3E%E2%88%87%C2%B7v%20%3D%200%3C%2Ftext%3E%3C%2Fsvg%3E")
 }
@@ -1051,29 +1077,54 @@ html body.pranjay.checks-page main :where(h1,h2,h3,p,li,summary,td,th),
 html body.pranjay.about-page main :where(h1,h2,h3,p,li,summary,td,th),
 html body.pranjay.bq-page main :where(h1,h2,h3,p,li,summary,td,th),
 html body.pranjay.ul-page main :where(h1,h2,h3,p,li,summary,td,th),
-html body.pranjay.edu-page main :where(h1,h2,h3,p,li,summary,td,th){color:#171717}html body.pranjay.help-page main :where(h1,h2),
+html body.pranjay.edu-page main :where(h1,h2,h3,p,li,summary,td,th),html body.pranjay.help-page main :where(h1,h2,h3,p,li,summary,td,th,blockquote),
+html body.pranjay.checks-page main :where(h1,h2,h3,p,li,summary,td,th),
+html body.pranjay.about-page main :where(h1,h2,h3,p,li,summary,td,th),
+html body.pranjay.bq-page main :where(h1,h2,h3,p,li,summary,td,th),
+html body.pranjay.ul-page main :where(h1,h2,h3,p,li,summary,td,th),
+html body.pranjay.myth-page main :where(h1,h2,h3,p,li,summary,td,th){color:#171717}html body.pranjay.help-page main :where(h1,h2),
 html body.pranjay.checks-page main :where(h1,h2),
 html body.pranjay.about-page main :where(h1,h2),
 html body.pranjay.bq-page main :where(h1,h2),
 html body.pranjay.ul-page main :where(h1,h2),
-html body.pranjay.edu-page main :where(h1,h2){color:#111}html body.pranjay.help-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn),
+html body.pranjay.edu-page main :where(h1,h2),html body.pranjay.help-page main :where(h1,h2),
+html body.pranjay.checks-page main :where(h1,h2),
+html body.pranjay.about-page main :where(h1,h2),
+html body.pranjay.bq-page main :where(h1,h2),
+html body.pranjay.ul-page main :where(h1,h2),
+html body.pranjay.myth-page main :where(h1,h2){color:#111}html body.pranjay.help-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn),
 html body.pranjay.checks-page main a:not(.sol-top-a):not(.share-btn),
 html body.pranjay.about-page main a:not(.sol-top-a):not(.share-btn),
 html body.pranjay.bq-page main a:not(.sol-top-a):not(.share-btn),
 html body.pranjay.ul-page main a:not(.sol-top-a):not(.share-btn),
-html body.pranjay.edu-page main a:not(.sol-top-a):not(.share-btn){color:#0a4f78}html body.pranjay.help-page .hero-mark,
+html body.pranjay.edu-page main a:not(.sol-top-a):not(.share-btn),html body.pranjay.help-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn),
+html body.pranjay.checks-page main a:not(.sol-top-a):not(.share-btn),
+html body.pranjay.about-page main a:not(.sol-top-a):not(.share-btn),
+html body.pranjay.bq-page main a:not(.sol-top-a):not(.share-btn),
+html body.pranjay.ul-page main a:not(.sol-top-a):not(.share-btn),
+html body.pranjay.myth-page main a:not(.sol-top-a):not(.share-btn){color:#0a4f78}html body.pranjay.help-page .hero-mark,
 html body.pranjay.checks-page .hero-mark,
 html body.pranjay.about-page .hero-mark,
 html body.pranjay.bq-page .hero-mark,
 html body.pranjay.ul-page .hero-mark,
-html body.pranjay.edu-page .hero-mark{
+html body.pranjay.edu-page .hero-mark,html body.pranjay.help-page .hero-mark,
+html body.pranjay.checks-page .hero-mark,
+html body.pranjay.about-page .hero-mark,
+html body.pranjay.bq-page .hero-mark,
+html body.pranjay.ul-page .hero-mark,
+html body.pranjay.myth-page .hero-mark{
   position:absolute;left:0;right:0;top:0;height:15rem;z-index:0;overflow:hidden;pointer-events:none
 }html body.pranjay.help-page .hero-mark::after,
 html body.pranjay.checks-page .hero-mark::after,
 html body.pranjay.about-page .hero-mark::after,
 html body.pranjay.bq-page .hero-mark::after,
 html body.pranjay.ul-page .hero-mark::after,
-html body.pranjay.edu-page .hero-mark::after{
+html body.pranjay.edu-page .hero-mark::after,html body.pranjay.help-page .hero-mark::after,
+html body.pranjay.checks-page .hero-mark::after,
+html body.pranjay.about-page .hero-mark::after,
+html body.pranjay.bq-page .hero-mark::after,
+html body.pranjay.ul-page .hero-mark::after,
+html body.pranjay.myth-page .hero-mark::after{
   content:"";position:absolute;inset:0;border:0 solid transparent;
   border-image:url("hero/watermark.svg?v=20261129h") 0 fill / 1 / 0 stretch;
   opacity:.5;pointer-events:none
@@ -1139,7 +1190,12 @@ html body.pranjay.checks-page .sp-art-credit,
 html body.pranjay.about-page .sp-art-credit,
 html body.pranjay.bq-page .sp-art-credit,
 html body.pranjay.ul-page .sp-art-credit,
-html body.pranjay.edu-page .sp-art-credit{
+html body.pranjay.edu-page .sp-art-credit,html body.pranjay.help-page .sp-art-credit,
+html body.pranjay.checks-page .sp-art-credit,
+html body.pranjay.about-page .sp-art-credit,
+html body.pranjay.bq-page .sp-art-credit,
+html body.pranjay.ul-page .sp-art-credit,
+html body.pranjay.myth-page .sp-art-credit{
   position:relative;z-index:1;color:#171717 !important;font-size:.78rem;line-height:1.35;
   margin:.4rem auto 0;max-width:1100px
 }
@@ -1149,7 +1205,12 @@ html body.pranjay.checks-page .sp-hub,
 html body.pranjay.about-page .sp-hub,
 html body.pranjay.bq-page .sp-hub,
 html body.pranjay.ul-page .sp-hub,
-html body.pranjay.edu-page .sp-hub{
+html body.pranjay.edu-page .sp-hub,html body.pranjay.help-page .sp-hub,
+html body.pranjay.checks-page .sp-hub,
+html body.pranjay.about-page .sp-hub,
+html body.pranjay.bq-page .sp-hub,
+html body.pranjay.ul-page .sp-hub,
+html body.pranjay.myth-page .sp-hub{
   display:grid;grid-template-columns:minmax(0,1fr) max-content;column-gap:.75rem;align-items:center;
   scroll-margin-top:calc(var(--spn-h, 96px) + .35rem)
 }
@@ -1158,17 +1219,32 @@ html body.pranjay.checks-page .sp-hub > h2,
 html body.pranjay.about-page .sp-hub > h2,
 html body.pranjay.bq-page .sp-hub > h2,
 html body.pranjay.ul-page .sp-hub > h2,
-html body.pranjay.edu-page .sp-hub > h2{grid-column:1;grid-row:1;min-width:0;margin-top:0 !important;margin-bottom:0}html body.pranjay.help-page .sp-hub > .sol-top,
+html body.pranjay.edu-page .sp-hub > h2,html body.pranjay.help-page .sp-hub > h2,
+html body.pranjay.checks-page .sp-hub > h2,
+html body.pranjay.about-page .sp-hub > h2,
+html body.pranjay.bq-page .sp-hub > h2,
+html body.pranjay.ul-page .sp-hub > h2,
+html body.pranjay.myth-page .sp-hub > h2{grid-column:1;grid-row:1;min-width:0;margin-top:0 !important;margin-bottom:0}html body.pranjay.help-page .sp-hub > .sol-top,
 html body.pranjay.checks-page .sp-hub > .sol-top,
 html body.pranjay.about-page .sp-hub > .sol-top,
 html body.pranjay.bq-page .sp-hub > .sol-top,
 html body.pranjay.ul-page .sp-hub > .sol-top,
-html body.pranjay.edu-page .sp-hub > .sol-top{grid-column:2;grid-row:1;margin:0 !important;justify-self:end;align-self:center}html body.pranjay.help-page .sp-hub > :not(h2):not(.sol-top),
+html body.pranjay.edu-page .sp-hub > .sol-top,html body.pranjay.help-page .sp-hub > .sol-top,
+html body.pranjay.checks-page .sp-hub > .sol-top,
+html body.pranjay.about-page .sp-hub > .sol-top,
+html body.pranjay.bq-page .sp-hub > .sol-top,
+html body.pranjay.ul-page .sp-hub > .sol-top,
+html body.pranjay.myth-page .sp-hub > .sol-top{grid-column:2;grid-row:1;margin:0 !important;justify-self:end;align-self:center}html body.pranjay.help-page .sp-hub > :not(h2):not(.sol-top),
 html body.pranjay.checks-page .sp-hub > :not(h2):not(.sol-top),
 html body.pranjay.about-page .sp-hub > :not(h2):not(.sol-top),
 html body.pranjay.bq-page .sp-hub > :not(h2):not(.sol-top),
 html body.pranjay.ul-page .sp-hub > :not(h2):not(.sol-top),
-html body.pranjay.edu-page .sp-hub > :not(h2):not(.sol-top){grid-column:1 / -1}
+html body.pranjay.edu-page .sp-hub > :not(h2):not(.sol-top),html body.pranjay.help-page .sp-hub > :not(h2):not(.sol-top),
+html body.pranjay.checks-page .sp-hub > :not(h2):not(.sol-top),
+html body.pranjay.about-page .sp-hub > :not(h2):not(.sol-top),
+html body.pranjay.bq-page .sp-hub > :not(h2):not(.sol-top),
+html body.pranjay.ul-page .sp-hub > :not(h2):not(.sol-top),
+html body.pranjay.myth-page .sp-hub > :not(h2):not(.sol-top){grid-column:1 / -1}
 html body.pranjay.help-page details.wh-hub{scroll-margin-top:calc(var(--spn-h, 96px) + 7.5rem) !important}
 html body.pranjay.help-page details.sp9-gifts,
 html body.pranjay.help-page details.wh-how{scroll-margin-top:calc(var(--spn-h, 96px) + .35rem)}
@@ -1186,7 +1262,18 @@ html body.pranjay.bq-page .sol-top a,
 html body.pranjay.ul-page a.sol-top-a,
 html body.pranjay.ul-page .sol-top a,
 html body.pranjay.edu-page a.sol-top-a,
-html body.pranjay.edu-page .sol-top a{
+html body.pranjay.edu-page .sol-top a,html body.pranjay.help-page a.sol-top-a,
+html body.pranjay.checks-page a.sol-top-a,
+html body.pranjay.help-page .sol-top a,
+html body.pranjay.checks-page .sol-top a,
+html body.pranjay.about-page a.sol-top-a,
+html body.pranjay.about-page .sol-top a,
+html body.pranjay.bq-page a.sol-top-a,
+html body.pranjay.bq-page .sol-top a,
+html body.pranjay.ul-page a.sol-top-a,
+html body.pranjay.ul-page .sol-top a,
+html body.pranjay.myth-page a.sol-top-a,
+html body.pranjay.myth-page .sol-top a{
   color:#171717 !important;text-shadow:none !important;font-weight:500 !important;
   background:rgba(255,255,255,.28) !important;background-image:none !important;
   border:1.5px solid rgba(255,255,255,.95) !important;border-radius:999px !important;
@@ -1200,12 +1287,22 @@ html body.pranjay.checks-page a.sol-top-a:hover,
 html body.pranjay.about-page a.sol-top-a:hover,
 html body.pranjay.bq-page a.sol-top-a:hover,
 html body.pranjay.ul-page a.sol-top-a:hover,
-html body.pranjay.edu-page a.sol-top-a:hover{background:rgba(255,255,255,.42) !important;color:#171717 !important}html body.pranjay.help-page a.sol-top-a:focus-visible,
+html body.pranjay.edu-page a.sol-top-a:hover,html body.pranjay.help-page a.sol-top-a:hover,
+html body.pranjay.checks-page a.sol-top-a:hover,
+html body.pranjay.about-page a.sol-top-a:hover,
+html body.pranjay.bq-page a.sol-top-a:hover,
+html body.pranjay.ul-page a.sol-top-a:hover,
+html body.pranjay.myth-page a.sol-top-a:hover{background:rgba(255,255,255,.42) !important;color:#171717 !important}html body.pranjay.help-page a.sol-top-a:focus-visible,
 html body.pranjay.checks-page a.sol-top-a:focus-visible,
 html body.pranjay.about-page a.sol-top-a:focus-visible,
 html body.pranjay.bq-page a.sol-top-a:focus-visible,
 html body.pranjay.ul-page a.sol-top-a:focus-visible,
-html body.pranjay.edu-page a.sol-top-a:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
+html body.pranjay.edu-page a.sol-top-a:focus-visible,html body.pranjay.help-page a.sol-top-a:focus-visible,
+html body.pranjay.checks-page a.sol-top-a:focus-visible,
+html body.pranjay.about-page a.sol-top-a:focus-visible,
+html body.pranjay.bq-page a.sol-top-a:focus-visible,
+html body.pranjay.ul-page a.sol-top-a:focus-visible,
+html body.pranjay.myth-page a.sol-top-a:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
 html body.pranjay.help-page .wh-bar{
   background:rgba(235,235,235,.94) !important;color:#171717 !important;
   border-bottom:1px solid rgba(23,23,23,.08)
@@ -1260,22 +1357,42 @@ html body.pranjay.checks-page .sp-stick,
 html body.pranjay.about-page .sp-stick,
 html body.pranjay.bq-page .sp-stick,
 html body.pranjay.ul-page .sp-stick,
-html body.pranjay.edu-page .sp-stick{position:relative}html body.pranjay.help-page .sp-stick::before,
+html body.pranjay.edu-page .sp-stick,html body.pranjay.help-page .sp-stick,
+html body.pranjay.checks-page .sp-stick,
+html body.pranjay.about-page .sp-stick,
+html body.pranjay.bq-page .sp-stick,
+html body.pranjay.ul-page .sp-stick,
+html body.pranjay.myth-page .sp-stick{position:relative}html body.pranjay.help-page .sp-stick::before,
 html body.pranjay.checks-page .sp-stick::before,
 html body.pranjay.about-page .sp-stick::before,
 html body.pranjay.bq-page .sp-stick::before,
 html body.pranjay.ul-page .sp-stick::before,
-html body.pranjay.edu-page .sp-stick::before{z-index:0}html body.pranjay.help-page .sp-stick > *,
+html body.pranjay.edu-page .sp-stick::before,html body.pranjay.help-page .sp-stick::before,
+html body.pranjay.checks-page .sp-stick::before,
+html body.pranjay.about-page .sp-stick::before,
+html body.pranjay.bq-page .sp-stick::before,
+html body.pranjay.ul-page .sp-stick::before,
+html body.pranjay.myth-page .sp-stick::before{z-index:0}html body.pranjay.help-page .sp-stick > *,
 html body.pranjay.checks-page .sp-stick > *,
 html body.pranjay.about-page .sp-stick > *,
 html body.pranjay.bq-page .sp-stick > *,
 html body.pranjay.ul-page .sp-stick > *,
-html body.pranjay.edu-page .sp-stick > *{position:relative;z-index:1}html body.pranjay.help-page a.sticky-help,
+html body.pranjay.edu-page .sp-stick > *,html body.pranjay.help-page .sp-stick > *,
+html body.pranjay.checks-page .sp-stick > *,
+html body.pranjay.about-page .sp-stick > *,
+html body.pranjay.bq-page .sp-stick > *,
+html body.pranjay.ul-page .sp-stick > *,
+html body.pranjay.myth-page .sp-stick > *{position:relative;z-index:1}html body.pranjay.help-page a.sticky-help,
 html body.pranjay.checks-page a.sticky-help,
 html body.pranjay.about-page a.sticky-help,
 html body.pranjay.bq-page a.sticky-help,
 html body.pranjay.ul-page a.sticky-help,
-html body.pranjay.edu-page a.sticky-help{display:none !important}html body.pranjay.edu-page .hero-teach{position:relative;overflow:hidden;min-height:max(34vh,260px)}html body.pranjay.edu-page .t-hero-media,html body.pranjay.edu-page .t-hero-still,html body.pranjay.edu-page .t-hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}html body.pranjay.edu-page .hero-teach .page-hero-content{position:relative;z-index:1}html body.pranjay.edu-page #t-topic-grid{display:flex;flex-wrap:wrap;gap:.75rem;align-items:stretch;min-height:12rem}html body.pranjay.edu-page .t-topic{flex:1 1 220px;min-width:0;background:#f1f1f1 !important;color:#171717 !important;border:1px solid rgba(23,23,23,.12) !important}html body.pranjay.edu-page .t-topic > summary{display:flex;align-items:baseline;justify-content:space-between;gap:.6rem;padding:.85rem 1rem;min-height:48px;font-weight:800;color:#171717 !important}
+html body.pranjay.edu-page a.sticky-help,html body.pranjay.help-page a.sticky-help,
+html body.pranjay.checks-page a.sticky-help,
+html body.pranjay.about-page a.sticky-help,
+html body.pranjay.bq-page a.sticky-help,
+html body.pranjay.ul-page a.sticky-help,
+html body.pranjay.myth-page a.sticky-help{display:none !important}html body.pranjay.edu-page .hero-teach,html body.pranjay.myth-page .hero-teach{position:relative;overflow:hidden;min-height:max(34vh,260px)}html body.pranjay.edu-page .t-hero-media,html body.pranjay.edu-page .t-hero-still,html body.pranjay.edu-page .t-hero-video,html body.pranjay.myth-page .t-hero-media,html body.pranjay.myth-page .t-hero-still,html body.pranjay.myth-page .t-hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}html body.pranjay.edu-page .hero-teach .page-hero-content,html body.pranjay.myth-page .hero-teach .page-hero-content{position:relative;z-index:1}html body.pranjay.edu-page #t-topic-grid,html body.pranjay.myth-page #t-topic-grid{display:flex;flex-wrap:wrap;gap:.75rem;align-items:stretch;min-height:12rem}html body.pranjay.edu-page .t-topic,html body.pranjay.myth-page .t-topic{flex:1 1 220px;min-width:0;background:#f1f1f1 !important;color:#171717 !important;border:1px solid rgba(23,23,23,.12) !important}html body.pranjay.edu-page .t-topic > summary,html body.pranjay.myth-page .t-topic > summary{display:flex;align-items:baseline;justify-content:space-between;gap:.6rem;padding:.85rem 1rem;min-height:48px;font-weight:800;color:#171717 !important}
 html body.pranjay.checks-page .shield-table,
 html body.pranjay.checks-page .shield-table th,
 html body.pranjay.checks-page .shield-table td{color:#171717 !important}
@@ -1284,7 +1401,12 @@ html body.pranjay.checks-page .sp-hub,
 html body.pranjay.about-page .sp-hub,
 html body.pranjay.bq-page .sp-hub,
 html body.pranjay.ul-page .sp-hub,
-html body.pranjay.edu-page .sp-hub{
+html body.pranjay.edu-page .sp-hub,html body.pranjay.help-page .sp-hub,
+html body.pranjay.checks-page .sp-hub,
+html body.pranjay.about-page .sp-hub,
+html body.pranjay.bq-page .sp-hub,
+html body.pranjay.ul-page .sp-hub,
+html body.pranjay.myth-page .sp-hub{
   font-size:inherit !important;font-weight:inherit !important;letter-spacing:normal !important;
   text-transform:none !important;color:#171717 !important;margin-bottom:0 !important
 }html body.pranjay.help-page main h1,
@@ -1298,7 +1420,18 @@ html body.pranjay.bq-page main h2,
 html body.pranjay.ul-page main h1,
 html body.pranjay.ul-page main h2,
 html body.pranjay.edu-page main h1,
-html body.pranjay.edu-page main h2{
+html body.pranjay.edu-page main h2,html body.pranjay.help-page main h1,
+html body.pranjay.help-page main h2,
+html body.pranjay.checks-page main h1,
+html body.pranjay.checks-page main h2,
+html body.pranjay.about-page main h1,
+html body.pranjay.about-page main h2,
+html body.pranjay.bq-page main h1,
+html body.pranjay.bq-page main h2,
+html body.pranjay.ul-page main h1,
+html body.pranjay.ul-page main h2,
+html body.pranjay.myth-page main h1,
+html body.pranjay.myth-page main h2{
   color:#111 !important;font-family:inherit !important;text-transform:none !important;letter-spacing:normal !important
 }html body.pranjay.help-page main h3,
 html body.pranjay.help-page main p,
@@ -1324,20 +1457,55 @@ html body.pranjay.ul-page main th,
 html body.pranjay.edu-page main p,
 html body.pranjay.edu-page main li,
 html body.pranjay.edu-page main td,
-html body.pranjay.edu-page main th{
+html body.pranjay.edu-page main th,html body.pranjay.help-page main h3,
+html body.pranjay.help-page main p,
+html body.pranjay.help-page main li,
+html body.pranjay.help-page main summary,
+html body.pranjay.help-page main blockquote,
+html body.pranjay.checks-page main p,
+html body.pranjay.checks-page main li,
+html body.pranjay.checks-page main td,
+html body.pranjay.checks-page main th,
+html body.pranjay.about-page main p,
+html body.pranjay.about-page main li,
+html body.pranjay.about-page main td,
+html body.pranjay.about-page main th,
+html body.pranjay.bq-page main p,
+html body.pranjay.bq-page main li,
+html body.pranjay.bq-page main td,
+html body.pranjay.bq-page main th,
+html body.pranjay.ul-page main p,
+html body.pranjay.ul-page main li,
+html body.pranjay.ul-page main td,
+html body.pranjay.ul-page main th,
+html body.pranjay.myth-page main p,
+html body.pranjay.myth-page main li,
+html body.pranjay.myth-page main td,
+html body.pranjay.myth-page main th{
   color:#171717 !important;font-family:inherit !important;text-transform:none !important;letter-spacing:normal !important
 }html body.pranjay.help-page a.sol-top-a,
 html body.pranjay.checks-page a.sol-top-a,
 html body.pranjay.about-page a.sol-top-a,
 html body.pranjay.bq-page a.sol-top-a,
 html body.pranjay.ul-page a.sol-top-a,
-html body.pranjay.edu-page a.sol-top-a{text-transform:none !important;letter-spacing:normal !important;font-family:inherit !important}/* link halo over the Earth */
+html body.pranjay.edu-page a.sol-top-a,html body.pranjay.help-page a.sol-top-a,
+html body.pranjay.checks-page a.sol-top-a,
+html body.pranjay.about-page a.sol-top-a,
+html body.pranjay.bq-page a.sol-top-a,
+html body.pranjay.ul-page a.sol-top-a,
+html body.pranjay.myth-page a.sol-top-a{text-transform:none !important;letter-spacing:normal !important;font-family:inherit !important}/* link halo over the Earth */
 html body.pranjay.help-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn),
 html body.pranjay.checks-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn),
 html body.pranjay.about-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn),
 html body.pranjay.bq-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn),
 html body.pranjay.ul-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn),
-html body.pranjay.edu-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn){
+html body.pranjay.edu-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn),
+html body.pranjay.help-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn),
+html body.pranjay.checks-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn),
+html body.pranjay.about-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn),
+html body.pranjay.bq-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn),
+html body.pranjay.ul-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn),
+html body.pranjay.myth-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn){
   text-shadow:0 0 2px #ebebeb, 0 0 6px #ebebeb
 }
 
@@ -1484,60 +1652,83 @@ html body.pranjay.ul-page .next-solutions a{
 html body.pranjay.ul-page .next-solutions a:hover{background:rgba(255,255,255,.78) !important;color:#171717 !important}
 html body.pranjay.ul-page .sp-art-credit{text-align:center}
 
-html body.pranjay.edu-page main::before{top:22rem}
+html body.pranjay.edu-page main::before,
+
+html body.pranjay.myth-page main::before{top:22rem}
 @media (max-width:700px){
   html body.pranjay.edu-page main::before{top:16rem;opacity:.32}
 }
 html body.pranjay.edu-page.toc-sub .page-hero.hero-learn.pg-anim,
-html body.pranjay.edu-page.toc-sub .page-hero.hero-kids.pg-anim{
+html body.pranjay.edu-page.toc-sub .page-hero.hero-kids.pg-anim,
+html body.pranjay.myth-page.toc-sub .page-hero.hero-learn.pg-anim,
+html body.pranjay.myth-page.toc-sub .page-hero.hero-kids.pg-anim{
   display:flex !important;flex-wrap:wrap !important;align-items:flex-start !important;
   justify-content:center !important;height:auto !important;min-height:0 !important;
   background:transparent !important;background-image:none !important;color:#111 !important;
   overflow:visible !important;contain:none !important;isolation:auto !important;
   padding:calc(var(--spn-h, var(--nav-height, 88px)) + .85rem) 1.25rem 1.15rem !important
 }
-html body.pranjay.edu-page .page-hero.pg-anim::after{content:none !important;background:none !important}
-html body.pranjay.edu-page .page-hero.hero-learn:not(.pg-anim){
+html body.pranjay.edu-page .page-hero.pg-anim::after,
+html body.pranjay.myth-page .page-hero.pg-anim::after{content:none !important;background:none !important}
+html body.pranjay.edu-page .page-hero.hero-learn:not(.pg-anim),
+html body.pranjay.myth-page .page-hero.hero-learn:not(.pg-anim){
   background:transparent !important;background-image:none !important;color:#111 !important;
   height:auto !important;min-height:0 !important
 }
-html body.pranjay.edu-page .page-hero .page-hero-content{position:relative;z-index:1;order:1;flex:1 0 100%;max-width:1100px;margin:0 auto;text-align:center}
+html body.pranjay.edu-page .page-hero .page-hero-content,
+html body.pranjay.myth-page .page-hero .page-hero-content{position:relative;z-index:1;order:1;flex:1 0 100%;max-width:1100px;margin:0 auto;text-align:center}
 html body.pranjay.edu-page .page-hero.pg-anim h1,
 html body.pranjay.edu-page .page-hero.pg-anim .page-hero-content p,
 html body.pranjay.edu-page .page-hero.hero-learn:not(.pg-anim) h1,
-html body.pranjay.edu-page .page-hero.hero-learn:not(.pg-anim) .page-hero-content p{
+html body.pranjay.edu-page .page-hero.hero-learn:not(.pg-anim) .page-hero-content p,
+html body.pranjay.myth-page .page-hero.pg-anim h1,
+html body.pranjay.myth-page .page-hero.pg-anim .page-hero-content p,
+html body.pranjay.myth-page .page-hero.hero-learn:not(.pg-anim) h1,
+html body.pranjay.myth-page .page-hero.hero-learn:not(.pg-anim) .page-hero-content p{
   color:#111 !important;
   text-shadow:0 0 1px #fff,0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff !important
 }
 html body.pranjay.edu-page .hero-teach h1,
 html body.pranjay.edu-page .hero-teach .page-hero-content p,
-html body.pranjay.edu-page .hero-teach .hero-credit{
+html body.pranjay.edu-page .hero-teach .hero-credit,
+html body.pranjay.myth-page .hero-teach h1,
+html body.pranjay.myth-page .hero-teach .page-hero-content p,
+html body.pranjay.myth-page .hero-teach .hero-credit{
   color:#fff !important;text-shadow:0 2px 12px rgba(0,0,0,.55) !important
 }
-html body.pranjay.edu-page .page-hero .spx-slide{
+html body.pranjay.edu-page .page-hero .spx-slide,
+html body.pranjay.myth-page .page-hero .spx-slide{
   position:relative !important;order:2;flex:1 1 22%;height:148px;min-width:0;margin:.85rem .3rem 0;
   opacity:1 !important;animation:none !important;display:block !important;overflow:hidden;
   border-radius:12px;inset:auto !important
 }
 html body.pranjay.edu-page .page-hero .spb-media,
-html body.pranjay.edu-page .page-hero .spb-media img{
+html body.pranjay.edu-page .page-hero .spb-media img,
+html body.pranjay.myth-page .page-hero .spb-media,
+html body.pranjay.myth-page .page-hero .spb-media img{
   position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
   animation:none !important;transform:none !important;opacity:1 !important
 }
-html body.pranjay.edu-page .page-hero .spx-cred{
+html body.pranjay.edu-page .page-hero .spx-cred,
+html body.pranjay.myth-page .page-hero .spx-cred{
   position:relative !important;order:3;flex:1 0 100%;opacity:1 !important;animation:none !important;
   display:block !important;max-width:1100px;margin:.35rem auto 0;inset:auto !important;
   color:#171717 !important;font-size:.78rem;line-height:1.35;text-align:center;
   text-shadow:none !important;background:none !important
 }
 html body.pranjay.edu-page .page-hero .spb-pause,
-html body.pranjay.edu-page .page-hero .spb-sweep{display:none !important}
+html body.pranjay.edu-page .page-hero .spb-sweep,
+html body.pranjay.myth-page .page-hero .spb-pause,
+html body.pranjay.myth-page .page-hero .spb-sweep{display:none !important}
 @media (max-width:700px){
   html body.pranjay.edu-page .page-hero .spx-slide{flex-basis:46%;height:120px}
 }
-html body.pranjay.edu-page .sp-hub{scroll-margin-top:calc(var(--spn-h, 96px) + .6rem)}
+html body.pranjay.edu-page .sp-hub,
+html body.pranjay.myth-page .sp-hub{scroll-margin-top:calc(var(--spn-h, 96px) + .6rem)}
 
-html body.pranjay.edu-page main h3{color:#171717 !important}
+html body.pranjay.edu-page main h3,
+
+html body.pranjay.myth-page main h3{color:#171717 !important}
 
 html body.pranjay.edu-page .t-topic-name,
 html body.pranjay.edu-page .t-std-label,
@@ -1554,13 +1745,73 @@ html body.pranjay.edu-page .t-lead,
 html body.pranjay.edu-page .t-hook,
 html body.pranjay.edu-page .t-time,
 html body.pranjay.edu-page .t-credit,
-html body.pranjay.edu-page .t-kit-note{color:#171717 !important}
+html body.pranjay.edu-page .t-kit-note,
+
+html body.pranjay.myth-page .t-topic-name,
+html body.pranjay.myth-page .t-std-label,
+html body.pranjay.myth-page .t-live,
+html body.pranjay.myth-page .t-courses,
+html body.pranjay.myth-page .t-courses-body,
+html body.pranjay.myth-page .t-year,
+html body.pranjay.myth-page .t-path,
+html body.pranjay.myth-page .t-path strong,
+html body.pranjay.myth-page .t-kit h3,
+html body.pranjay.myth-page .t-kit h4,
+html body.pranjay.myth-page .t-subh,
+html body.pranjay.myth-page .t-lead,
+html body.pranjay.myth-page .t-hook,
+html body.pranjay.myth-page .t-time,
+html body.pranjay.myth-page .t-credit,
+html body.pranjay.myth-page .t-kit-note{color:#171717 !important}
 html body.pranjay.edu-page .t-topic-meta,
 html body.pranjay.edu-page .t-card-title,
-html body.pranjay.edu-page .t-card-main{color:#0a4f78 !important}
+html body.pranjay.edu-page .t-card-main,
+html body.pranjay.myth-page .t-topic-meta,
+html body.pranjay.myth-page .t-card-title,
+html body.pranjay.myth-page .t-card-main{color:#0a4f78 !important}
 html body.pranjay.edu-page .t-card,
 html body.pranjay.edu-page .t-path,
 html body.pranjay.edu-page .t-courses,
-html body.pranjay.edu-page .t-year{background:#f1f1f1 !important;border:1px solid rgba(23,23,23,.12) !important}
-html body.pranjay.edu-page .t-std{color:#fff !important;background:#0a4f78 !important;border:1px solid rgba(255,255,255,.55) !important}
-html body.pranjay.edu-page .t-std option{background:#fff;color:#171717}
+html body.pranjay.edu-page .t-year,
+html body.pranjay.myth-page .t-card,
+html body.pranjay.myth-page .t-path,
+html body.pranjay.myth-page .t-courses,
+html body.pranjay.myth-page .t-year{background:#f1f1f1 !important;border:1px solid rgba(23,23,23,.12) !important}
+html body.pranjay.edu-page .t-std,
+html body.pranjay.myth-page .t-std{color:#fff !important;background:#0a4f78 !important;border:1px solid rgba(255,255,255,.55) !important}
+html body.pranjay.edu-page .t-std option,
+html body.pranjay.myth-page .t-std option{background:#fff;color:#171717}
+
+html body.pranjay.myth-page .myth-card,
+html body.pranjay.myth-page .impact-box,
+html body.pranjay.myth-page .sp-paa details{
+  background:#f1f1f1 !important;color:#171717 !important;
+  border:1px solid rgba(23,23,23,.12) !important
+}
+html body.pranjay.myth-page .myth-card h2,
+html body.pranjay.myth-page .sp-paa h2,
+html body.pranjay.myth-page .sp-paa summary{color:#111 !important}
+html body.pranjay.myth-page .myth-card a,
+html body.pranjay.myth-page .sp-paa a{color:#0a4f78 !important;text-shadow:0 0 2px #ebebeb,0 0 6px #ebebeb}
+html body.pranjay.myth-page .myth-card p,
+html body.pranjay.myth-page .myth-honest,
+html body.pranjay.myth-page .myth-source{color:#171717 !important}
+
+html body.pranjay.myth-page .impact,
+html body.pranjay.myth-page .impact-bar,
+html body.pranjay.myth-page #actions{background:transparent !important;color:#171717 !important}
+html body.pranjay.myth-page .impact h2{color:#111 !important}
+html body.pranjay.myth-page a.btn,
+html body.pranjay.myth-page a.help-btn{
+  color:#fff !important;background-color:#0a4f78 !important;
+  background-image:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,.06)) !important;
+  border:1px solid rgba(255,255,255,.55) !important;border-radius:999px !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.55) !important
+}
+
+@media (max-width:700px){
+  html body.pranjay.myth-page main::before{width:min(88vh,720px);right:-22%;top:16rem;opacity:.32}
+  html body.pranjay.myth-page .hero-mark::after{opacity:.42}
+  html body.pranjay.myth-page .page-hero .spx-slide{flex-basis:46%;height:120px}
+}
+html body.pranjay.myth-page .sp-hub > h2{text-shadow:0 0 1px #fff,0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff}
