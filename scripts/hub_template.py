@@ -3,7 +3,7 @@
 
 The four-sentence BLUF is built only from that page's impact paragraphs.
 The photo strip and its credit lines come out of the title. The impact
-section moves below the Five W's so every figure and source stays on the page.
+statement itself comes off the page: the BLUF under the title replaces it.
 Topics pages gain the shared light field.
 """
 from __future__ import annotations
@@ -35,6 +35,16 @@ CONJ = {
     "he": ["; ", " ו"],
 }
 END = ".!?؟۔"
+# The impact statement heading in each language. Other sections reuse the
+# impact class (Space Weather's shields, for example) and stay.
+STATEMENT = {
+    "Impact Statement",
+    "Déclaration d'impact",
+    "Declaración de impacto",
+    "Dichiarazione d'impatto",
+    "بيان الأثر",
+    "הצהרת השפעה",
+}
 
 
 def sentences(text: str) -> list[str]:
@@ -271,32 +281,38 @@ def hub_file(lang: str, name: str) -> Path:
     return ROOT / lang / name if lang else ROOT / name
 
 
+def statement_section(text: str):
+    match = re.search(r'<section\b[^>]*\bimpact\b[^>]*>[\s\S]*?</section>', text)
+    if not match:
+        return None
+    heading = re.search(r'<h2[^>]*>([^<]+)', match.group(0))
+    if not heading or heading.group(1).strip() not in STATEMENT:
+        return None
+    return match
+
+
 def apply_hub(path: Path, lang: str) -> str:
     text = path.read_text(encoding="utf-8")
-    imp = re.search(r'<section class="sp-hub[^"]*\bimpact\b[^>]*>[\s\S]*?</section>', text)
+    imp = statement_section(text)
     bluf = ""
-    if imp:
+    if imp and "hub-bluf" not in text:
         sents = four(impact_paragraphs(imp.group(0)), lang, path.name)
-        if len(sents) == 4:
-            bluf = " ".join(html.escape(s, quote=False) for s in sents)
-        else:
+        if len(sents) != 4:
             return f"short:{len(sents)}"
+        bluf = " ".join(html.escape(s, quote=False) for s in sents)
     hero = re.search(r'<section class="page-hero[\s\S]*?</section>', text)
     if not hero:
         return "no-hero"
     text = text[:hero.start()] + strip_hero(hero.group(0), bluf) + text[hero.end():]
-    imp = re.search(r'<section class="sp-hub[^"]*\bimpact\b[^>]*>[\s\S]*?</section>', text)
-    five = re.search(r'<section class="sp-hub[^"]*\bfive-ws\b[^>]*id="solution"[\s\S]*?</section>', text)
-    if imp and five and "hub-sourced" not in imp.group(0):
-        block = imp.group(0).replace("sp-hub sp-stick impact", "sp-hub sp-stick impact hub-sourced", 1)
-        if block == imp.group(0):
-            block = imp.group(0).replace("class=\"sp-hub", "class=\"sp-hub hub-sourced", 1)
+    imp = statement_section(text)
+    removed = False
+    if imp:
         text = text[:imp.start()] + text[imp.end():]
-        five = re.search(r'<section class="sp-hub[^"]*\bfive-ws\b[^>]*id="solution"[\s\S]*?</section>', text)
-        if five:
-            text = text[:five.end()] + block + text[five.end():]
+        removed = True
     path.write_text(text, encoding="utf-8")
-    return "ok" if bluf else "no-impact"
+    if removed:
+        return "removed"
+    return "ok" if "hub-bluf" in text else "no-impact"
 
 
 def apply_topics(path: Path) -> None:
