@@ -279,8 +279,10 @@ def live_card(lang, cid, title, desc, esc, mod, href, english):
         tag = _track_tag(S, ' · '.join(S['tname'][t] for t in role))
     note = ' <span lang="en">(English)</span>' if english else ''
     blurb = esc(desc)
+    # AERO 101's visible name includes the code, matching the course H1.
+    label = esc(title) + (' (AERO 101)' if cid == 'aero101' else '')
     return (f'<li class="crs-c live{extra}" data-tracks="{tracks}">{tag}'
-            f'<h3><a href="{href}">{esc(title)}</a>{note}</h3><p>{blurb}</p>'
+            f'<h3><a href="{href}">{label}</a>{note}</h3><p>{blurb}</p>'
             f'<p class="crs-kicker">{esc(mod.CODE)}</p></li>')
 
 def _upsert(s, start, end, block, anchor):

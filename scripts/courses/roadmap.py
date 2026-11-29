@@ -7,7 +7,7 @@ YEARS = [
   ('phys110', 'Physics I + Lab', 'Motion, forces, energy and momentum, with labs.'),
   ('calc1', 'Calculus I', 'Limits, derivatives and an introduction to integrals.'),
   ('calc2', 'Calculus II', 'Integration methods, sequences and series.'),
-  ('aero101', 'Intro to Aerospace Engineering', 'How aircraft and spacecraft are designed, built and flown.'),
+  ('aero101', 'Introduction to Aerospace Engineering', 'How aircraft and spacecraft are designed, built and flown.'),
   ('cad101', 'Engineering Graphics / CAD', 'Technical drawing and 3D computer-aided design.'),
   ('prog101', 'Intro Programming', 'Writing programs to solve engineering problems.')]),
  ('Year 2 · Sophomore', [

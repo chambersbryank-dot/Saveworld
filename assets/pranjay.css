@@ -107,12 +107,37 @@ body.pranjay #topnav a:focus-visible,
 body.pranjay #topnav button:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:2px}
 body.pranjay #topnav .spn-toggle{border-color:rgba(23,23,23,.35) !important;background:rgba(255,255,255,.55) !important}
 body.pranjay #topnav .spn-toggle span{background:#171717 !important}
-/* Desktop: the menu that starts at Solutions sits one step below the logo
-   row, with even space between the items. The phone panel is unchanged. */
+/* Desktop: the logo and the language row stay on line 1. Solutions and
+   everything after it sit on their own row, one full menu line (44px)
+   below that logo row. The phone panel is unchanged. --spn-h and
+   --nav-height match this taller bar so heroes, sticky bars, and
+   jump links clear it. The inline script may replace either value
+   with the measured height. */
 @media (min-width:768px){
-  html body.pranjay #topnav .spn{row-gap:.65rem}
+  html:has(body.pranjay){--spn-h:172px;--nav-height:172px}
+  html body.pranjay #topnav .spn{
+    display:grid;grid-template-columns:auto minmax(0,1fr);
+    row-gap:44px;align-items:center
+  }
+  html body.pranjay #topnav .spn-panel{display:contents}
+  html body.pranjay #topnav .spn-brand{grid-column:1;grid-row:1}
+  html body.pranjay #topnav .spn-util{grid-column:2;grid-row:1;justify-self:end}
+  html body.pranjay #topnav .spn-main{grid-column:1 / -1;grid-row:2;justify-self:end}
+  html body.pranjay #topnav.spn-solid .spn{padding-top:8px;padding-bottom:8px}
+  html body.pranjay #topnav .spn-brand{min-height:64px;align-self:center}
+  html body.pranjay #topnav .spn-util{align-self:center}
+  html body.pranjay #topnav .spn-logo,
+  html body.pranjay #topnav.spn-solid .spn-logo,
+  html[lang=fr] body.pranjay #topnav .spn-logo,
+  html[lang=es] body.pranjay #topnav .spn-logo{
+    width:64px;height:64px;margin:0
+  }
   html body.pranjay #topnav .spn-main{
-    gap:.7rem;align-items:center;padding-bottom:.15rem
+    gap:.7rem;align-items:center;padding-bottom:0
+  }
+  html body.pranjay #topnav #spn-sol{
+    max-height:calc(100vh - var(--spn-h, 168px) - 12px);
+    max-height:calc(100dvh - var(--spn-h, 168px) - 12px)
   }
 }
 

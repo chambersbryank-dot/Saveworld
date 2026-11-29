@@ -103,7 +103,10 @@ def katex(texs):
 def ext(label, url): return f'<a href="{esc(url)}" rel="noopener">{esc(label)}</a>'
 def top(): return f'<p class="crs-top"><a href="#top"><span aria-hidden="true">&#8593;</span> {esc("Back to top")}</a></p>'
 def ul(items, cls=''): return f'<ul{" class=" + chr(34) + cls + chr(34) if cls else ""}>' + ''.join(f'<li>{esc(x)}</li>' for x in items) + '</ul>'
-def hero(t, k, extra=''): return f'<section class="page-hero hero-learn" id="top"><div class="page-hero-content"><h1>{esc(t)}</h1><p>{esc(k)}</p>{extra}</div></section>\n'
+def hero(t, k, extra='', code=''):
+    # code is the catalog label, kept in Latin, as on the OER Commons title.
+    name = esc(t) + (f' ({html.escape(code)})' if code else '')
+    return f'<section class="page-hero hero-learn" id="top"><div class="page-hero-content"><h1>{name}</h1><p>{esc(k)}</p>{extra}</div></section>\n'
 def head(): return BL.katex_head(LANG) + f'<link rel="stylesheet" href="{pre()}assets/courses.css?v={V}">\n'
 def tail(): return f'<script src="{pre()}assets/courses.js?v={V}" defer></script>\n'
 def table(headr, rows, cap=''):
@@ -478,7 +481,7 @@ def course_page(C):
     quiet = getattr(C, 'ID', '') == 'aero101'
     updated, version, when = stamp_of(C)
     extra = AR.box(LANG, quality=True) if quiet else AR.box(LANG, when_iso=updated, when_label=when, linked=False)
-    o = [hero(C.TITLE, C.TAGLINE, extra), f'<div class="crs" data-course="{C.ID}"{ui_attr()}{dir_attr()}>']
+    o = [hero(C.TITLE, C.TAGLINE, extra, C.CODE if quiet else ''), f'<div class="crs" data-course="{C.ID}"{ui_attr()}{dir_attr()}>']
     if not quiet:
         note_key = 'recheck21' if updated == '2026-11-21' else 'recheck' if updated == '2026-11-18' else 'map'
         o += [f'<p class="crs-crumb"><a href="{HUB}">{esc("Undergraduate Studies")}</a> › {esc(C.CODE)}</p>',
@@ -572,7 +575,9 @@ def related(C):  # Oct 25 2026 (founder, upgrade 4): 'Related' block, 3-4 links 
     pick += [c for y, c in live if y == yr and c != C.ID and c not in pick]
     def a(c):
         m = LIVE[c]
-        if LANG == 'en' or LANG in DONE.get(c, ()): return f'<a href="{m.PAGE}">{esc(title[c])}</a> <span class="crs-kicker">{esc(m.CODE)}</span>'
+        if LANG == 'en' or LANG in DONE.get(c, ()):
+            label = esc(title[c]) + (' (AERO 101)' if c == 'aero101' else '')
+            return f'<a href="{m.PAGE}">{label}</a> <span class="crs-kicker">{esc(m.CODE)}</span>'
         return f'<a href="../{m.PAGE}" hreflang="en">{esc(title[c])}</a> <span lang="en">(English)</span>'
     lis = [a(c) for c in pick[:3]] + [f'<a href="{HUB}">{esc("All courses")}</a>']
     return ('<!-- CRSREL:START --><aside class="crs-related" aria-labelledby="crs-rel-h" data-pagefind-ignore><h2 id="crs-rel-h">' + esc('Related courses') + '</h2><ul>'
