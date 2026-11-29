@@ -113,9 +113,24 @@ html body.pranjay #topnav .spn-dd:nth-last-child(-n+3) .spn-sub{
   position:absolute !important;
 }
 @media (max-width:767px){
+  /* The closed panel is only hidden, so a shrink-wrapped language grid
+     used to make the bar wider than the phone. Pin the bar to the screen
+     and clip anything decorative that still paints past the edge. */
+  html, body{overflow-x:clip}
+  html body.pranjay nav#topnav{
+    left:0 !important;right:0 !important;width:100% !important;max-width:100% !important
+  }
+  html body.pranjay #topnav .spn{
+    width:100% !important;max-width:100% !important;min-width:0 !important
+  }
   html body.pranjay #topnav .spn-panel{
     position:absolute !important;top:100% !important;left:0 !important;right:0 !important;
-    width:auto !important;height:auto !important
+    width:100% !important;max-width:100% !important;min-width:0 !important;
+    height:auto !important;box-sizing:border-box !important;overflow-x:clip !important
+  }
+  html body.pranjay #topnav .spn-util,
+  html body.pranjay #topnav .spn-lt{
+    min-width:0 !important;max-width:100% !important;width:100% !important
   }
   html body.pranjay #topnav .spn-sub,
   html body.pranjay #topnav .spn-dd:nth-last-child(-n+3) .spn-sub{
@@ -2189,6 +2204,31 @@ html body.pranjay.soln-page .page-hero:not(.pg-anim){
   height:auto !important;min-height:0 !important;
   padding:calc(var(--spn-h, var(--nav-height, 88px)) + .85rem) 1.25rem 1.15rem !important
 }
+html body.pranjay.soln-page.hp-project-rawane .archive-note{
+  margin:calc(var(--spn-h, var(--nav-height, 88px)) + .45rem) auto .15rem;
+  max-width:1100px;padding:0 1.25rem;text-align:center;color:#171717
+}
+html body.pranjay.soln-page.hp-project-rawane .page-hero.pr-hero{
+  display:flex !important;flex-wrap:wrap !important;align-items:flex-start !important;
+  justify-content:center !important;overflow:hidden !important;background:#ebebeb !important;
+  padding-top:.35rem !important
+}
+html body.pranjay.soln-page.hp-project-rawane .page-hero.pr-hero::before,
+html body.pranjay.soln-page.hp-project-rawane .page-hero.pr-hero::after{
+  content:none !important;animation:none !important;background:none !important
+}
+html body.pranjay.soln-page.hp-project-rawane .page-hero .page-hero-content{
+  flex:1 0 100% !important;width:100% !important;min-width:0 !important;
+  margin-left:auto !important;margin-right:auto !important
+}
+html body.pranjay.soln-page.hp-project-rawane .page-hero .hero-credit{
+  left:auto !important;right:auto !important;width:100% !important;text-align:center !important
+}
+html body.pranjay.soln-page.hp-project-rawane .pr-motion-toggle{display:none !important}
+html body.pranjay.soln-page.hp-project-rawane .pr-bluf .bluf-cta a,
+html body.pranjay.soln-page.hp-project-rawane .pr-launch-link a,
+html body.pranjay.soln-page.hp-project-rawane .pr-bluf .bluf-arrow,
+html body.pranjay.soln-page.hp-project-rawane .pr-launch-link .bluf-arrow{color:#0a4f78 !important}
 html body.pranjay.soln-page .page-hero.pg-anim::after{content:none !important;background:none !important}
 html body.pranjay.soln-page .page-hero .page-hero-content{position:relative;z-index:1;order:1;flex:1 0 100%;max-width:1100px;margin:0 auto;text-align:center}
 html body.pranjay.soln-page .page-hero h1,

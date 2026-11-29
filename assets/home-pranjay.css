@@ -109,9 +109,21 @@ html body.toc-home #topnav .spn-dd:nth-last-child(-n+3) .spn-sub{
   position:absolute !important;
 }
 @media (max-width:767px){
+  html, body{overflow-x:clip}
+  html body.toc-home nav#topnav{
+    left:0 !important;right:0 !important;width:100% !important;max-width:100% !important
+  }
+  html body.toc-home #topnav .spn{
+    width:100% !important;max-width:100% !important;min-width:0 !important
+  }
   html body.toc-home #topnav .spn-panel{
     position:absolute !important;top:100% !important;left:0 !important;right:0 !important;
-    width:auto !important;height:auto !important
+    width:100% !important;max-width:100% !important;min-width:0 !important;
+    height:auto !important;box-sizing:border-box !important;overflow-x:clip !important
+  }
+  html body.toc-home #topnav .spn-util,
+  html body.toc-home #topnav .spn-lt{
+    min-width:0 !important;max-width:100% !important;width:100% !important
   }
   html body.toc-home #topnav .spn-sub,
   html body.toc-home #topnav .spn-dd:nth-last-child(-n+3) .spn-sub{
