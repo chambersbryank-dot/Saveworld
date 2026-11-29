@@ -70,6 +70,8 @@ Footer links and column titles have no field plates. They sit in the same size a
 
 The New solution tag on a Solutions card is one shared rule, `.new-badge` and `.status-badge.status-new` together. It sits on the top-left of the card image, tipped 22.5 degrees, in the same glass, and it bleeds past the corner. Arabic and Hebrew mirror it to the top-right. The homepage and Solutions are the master template for the rest of the site.
 
+Ways to Help (`body.pranjay.help-page`) and the Donate verification list (`body.pranjay.checks-page`) use this same stylesheet, the shared footer, the formula title engraving, and the body Earth at the same strength. Hub sections carry `data-stick` for their subject, and a repeating gutter tile runs the full length of the page. Back to top sits on the heading row. On Ways to Help the NASA photographs stay, in a strip under the title, with their own credits. The floating Help/Donate button stays off both pages. Donate links are unchanged.
+
 ## Science stickers
 
 The shared template in `assets/pranjay.css` (`body.pranjay`) paints faint formula and strand stickers behind the content. They are absolutely positioned, `pointer-events: none`, and empty CSS generated content, so assistive technology does not hear them. Positions and angles are a fixed hand-picked list, not script randomness, so the page does not shift. No two stickers that sit next to each other share an angle. Arabic and Hebrew keep the same formulas readable and mirror the layout: the horizontal position flips and the angle is negated. Phones keep fewer of them. On Solutions the box is reserved in `#sol-pranjay-crit` so the late stylesheet does not move anything when the art arrives.

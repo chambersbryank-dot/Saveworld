@@ -973,3 +973,247 @@ html[dir=rtl] body.pranjay.sol-page main#directory::after{
     background-position:100% 0,0 0
   }
 }
+
+/* Ways to Help and the Donate verification list. Scoped so the homepage
+   and All Solutions stay as they are. Space-reserving rules are copied
+   into each page's critical CSS. */
+html body.pranjay.help-page,
+html body.pranjay.checks-page{color-scheme:light}
+html body.pranjay.help-page main,
+html body.pranjay.checks-page main{position:relative;z-index:0;overflow-x:clip;color:#171717}
+html body.pranjay.help-page main::before,
+html body.pranjay.checks-page main::before{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
+  right:-9%;top:4.25rem;opacity:.4;mix-blend-mode:multiply;
+  border:0 solid transparent;
+  border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
+}
+html body.pranjay.help-page main::before{top:22rem}
+html body.pranjay.help-page main::after,
+html body.pranjay.checks-page main::after{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background-repeat:repeat-y,repeat-y;
+  background-position:left top,right top;
+  background-size:18px 680px,18px 680px;
+  background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2218%22%20height%3D%22680%22%20viewBox%3D%220%200%2018%20680%22%3E%3Ctext%20x%3D%229.0%22%20y%3D%2270%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2211%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-84%209.0%2070%29%22%3EE%20%3D%20mc%C2%B2%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22210%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2211%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2886%209.0%20210%29%22%3EH%E2%82%82O%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22350%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2210%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-80%209.0%20350%29%22%3ET%C2%B2%20%E2%88%9D%20a%C2%B3%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22480%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2211%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2884%209.0%20480%29%22%3EA%E2%80%93T%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22600%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2210%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-82%209.0%20600%29%22%3E%E2%88%87%C2%B7v%20%3D%200%3C%2Ftext%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2218%22%20height%3D%22680%22%20viewBox%3D%220%200%2018%20680%22%3E%3Ctext%20x%3D%229.0%22%20y%3D%2270%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2211%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2884%209.0%2070%29%22%3EE%20%3D%20mc%C2%B2%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22210%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2211%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-86%209.0%20210%29%22%3EH%E2%82%82O%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22350%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2210%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2880%209.0%20350%29%22%3ET%C2%B2%20%E2%88%9D%20a%C2%B3%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22480%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2211%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-84%209.0%20480%29%22%3EA%E2%80%93T%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22600%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2210%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2882%209.0%20600%29%22%3E%E2%88%87%C2%B7v%20%3D%200%3C%2Ftext%3E%3C%2Fsvg%3E")
+}
+html[dir=rtl] body.pranjay.help-page main::after,
+html[dir=rtl] body.pranjay.checks-page main::after{
+  background-position:right top,left top;
+  background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2218%22%20height%3D%22680%22%20viewBox%3D%220%200%2018%20680%22%3E%3Ctext%20x%3D%229.0%22%20y%3D%2270%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2211%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2884%209.0%2070%29%22%3EE%20%3D%20mc%C2%B2%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22210%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2211%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-86%209.0%20210%29%22%3EH%E2%82%82O%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22350%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2210%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2880%209.0%20350%29%22%3ET%C2%B2%20%E2%88%9D%20a%C2%B3%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22480%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2211%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-84%209.0%20480%29%22%3EA%E2%80%93T%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22600%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2210%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2882%209.0%20600%29%22%3E%E2%88%87%C2%B7v%20%3D%200%3C%2Ftext%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2218%22%20height%3D%22680%22%20viewBox%3D%220%200%2018%20680%22%3E%3Ctext%20x%3D%229.0%22%20y%3D%2270%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2211%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-84%209.0%2070%29%22%3EE%20%3D%20mc%C2%B2%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22210%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2211%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2886%209.0%20210%29%22%3EH%E2%82%82O%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22350%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2210%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-80%209.0%20350%29%22%3ET%C2%B2%20%E2%88%9D%20a%C2%B3%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22480%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2211%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2884%209.0%20480%29%22%3EA%E2%80%93T%3C%2Ftext%3E%3Ctext%20x%3D%229.0%22%20y%3D%22600%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2210%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-82%209.0%20600%29%22%3E%E2%88%87%C2%B7v%20%3D%200%3C%2Ftext%3E%3C%2Fsvg%3E")
+}
+@media (min-width:1280px){
+  html body.pranjay.help-page main::after,
+  html body.pranjay.checks-page main::after{
+    background-size:48px 920px,48px 920px;
+    background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2248%22%20height%3D%22920%22%20viewBox%3D%220%200%2048%20920%22%3E%3Ctext%20x%3D%2224.0%22%20y%3D%2280%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2215%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-68%2024.0%2080%29%22%3EE%20%3D%20mc%C2%B2%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22230%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2216%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2876%2024.0%20230%29%22%3EH%E2%82%82O%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22390%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2214%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-58%2024.0%20390%29%22%3ET%C2%B2%20%E2%88%9D%20a%C2%B3%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22540%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2216%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2882%2024.0%20540%29%22%3EA%E2%80%93T%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22700%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2213%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-74%2024.0%20700%29%22%3E%E2%88%87%C2%B7v%20%3D%200%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22840%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2213%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2864%2024.0%20840%29%22%3EPV%20%3D%20nRT%3C%2Ftext%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2248%22%20height%3D%22920%22%20viewBox%3D%220%200%2048%20920%22%3E%3Ctext%20x%3D%2224.0%22%20y%3D%2280%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2215%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2868%2024.0%2080%29%22%3EE%20%3D%20mc%C2%B2%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22230%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2216%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-76%2024.0%20230%29%22%3EH%E2%82%82O%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22390%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2214%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2858%2024.0%20390%29%22%3ET%C2%B2%20%E2%88%9D%20a%C2%B3%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22540%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2216%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-82%2024.0%20540%29%22%3EA%E2%80%93T%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22700%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2213%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2874%2024.0%20700%29%22%3E%E2%88%87%C2%B7v%20%3D%200%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22840%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2213%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-64%2024.0%20840%29%22%3EPV%20%3D%20nRT%3C%2Ftext%3E%3C%2Fsvg%3E")
+  }
+  html[dir=rtl] body.pranjay.help-page main::after,
+  html[dir=rtl] body.pranjay.checks-page main::after{
+    background-position:right top,left top;
+    background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2248%22%20height%3D%22920%22%20viewBox%3D%220%200%2048%20920%22%3E%3Ctext%20x%3D%2224.0%22%20y%3D%2280%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2215%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2868%2024.0%2080%29%22%3EE%20%3D%20mc%C2%B2%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22230%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2216%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-76%2024.0%20230%29%22%3EH%E2%82%82O%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22390%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2214%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2858%2024.0%20390%29%22%3ET%C2%B2%20%E2%88%9D%20a%C2%B3%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22540%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2216%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-82%2024.0%20540%29%22%3EA%E2%80%93T%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22700%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2213%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2874%2024.0%20700%29%22%3E%E2%88%87%C2%B7v%20%3D%200%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22840%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2213%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-64%2024.0%20840%29%22%3EPV%20%3D%20nRT%3C%2Ftext%3E%3C%2Fsvg%3E"),url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2248%22%20height%3D%22920%22%20viewBox%3D%220%200%2048%20920%22%3E%3Ctext%20x%3D%2224.0%22%20y%3D%2280%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2215%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-68%2024.0%2080%29%22%3EE%20%3D%20mc%C2%B2%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22230%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2216%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2876%2024.0%20230%29%22%3EH%E2%82%82O%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22390%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2214%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-58%2024.0%20390%29%22%3ET%C2%B2%20%E2%88%9D%20a%C2%B3%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22540%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2216%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2882%2024.0%20540%29%22%3EA%E2%80%93T%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22700%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2213%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%28-74%2024.0%20700%29%22%3E%E2%88%87%C2%B7v%20%3D%200%3C%2Ftext%3E%3Ctext%20x%3D%2224.0%22%20y%3D%22840%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Georgia%2CTimes%20New%20Roman%2Cserif%22%20font-size%3D%2213%22%20fill%3D%22%234d5964%22%20fill-opacity%3D%22.92%22%20transform%3D%22rotate%2864%2024.0%20840%29%22%3EPV%20%3D%20nRT%3C%2Ftext%3E%3C%2Fsvg%3E")
+  }
+}
+@media (max-width:700px){
+  html body.pranjay.help-page main::before,
+  html body.pranjay.checks-page main::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.32}
+  html body.pranjay.help-page main::before{top:16rem}
+}
+html body.pranjay.checks-page main{
+  max-width:1200px;margin:0 auto;
+  padding:calc(var(--spn-h, var(--nav-height, 96px)) + 1.25rem) 1.25rem 3rem
+}
+html body.pranjay.help-page main :where(h1,h2,h3,p,li,summary,td,th,blockquote),
+html body.pranjay.checks-page main :where(h1,h2,h3,p,li,summary,td,th){color:#171717}
+html body.pranjay.help-page main :where(h1,h2),
+html body.pranjay.checks-page main :where(h1,h2){color:#111}
+html body.pranjay.help-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn),
+html body.pranjay.checks-page main a:not(.sol-top-a):not(.share-btn){color:#0a4f78}
+html body.pranjay.help-page .hero-mark,
+html body.pranjay.checks-page .hero-mark{
+  position:absolute;left:0;right:0;top:0;height:15rem;z-index:0;overflow:hidden;pointer-events:none
+}
+html body.pranjay.help-page .hero-mark::after,
+html body.pranjay.checks-page .hero-mark::after{
+  content:"";position:absolute;inset:0;border:0 solid transparent;
+  border-image:url("hero/watermark.svg?v=20261129h") 0 fill / 1 / 0 stretch;
+  opacity:.5;pointer-events:none
+}
+@media (max-width:700px){
+  html body.pranjay.help-page .hero-mark::after,
+  html body.pranjay.checks-page .hero-mark::after{opacity:.42}
+}
+html body.pranjay.help-page.toc-sub .page-hero.hero-help.pg-anim{
+  display:flex !important;flex-wrap:wrap !important;align-items:flex-start !important;
+  justify-content:center !important;height:auto !important;min-height:0 !important;
+  background:transparent !important;background-image:none !important;color:#111 !important;
+  overflow:visible !important;contain:none !important;isolation:auto !important;
+  padding:calc(var(--spn-h, var(--nav-height, 88px)) + .85rem) 1.25rem 1.15rem !important;
+  text-align:start !important
+}
+html body.pranjay.help-page .page-hero.pg-anim::after{content:none !important;background:none !important}
+html body.pranjay.help-page .page-hero .page-hero-content{
+  position:relative;z-index:1;order:1;flex:1 0 100%;max-width:1100px;margin:0 auto;text-align:center
+}
+html body.pranjay.help-page .page-hero h1,
+html body.pranjay.help-page .page-hero .page-hero-content p{
+  color:#111 !important;
+  text-shadow:0 0 1px #fff,0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff !important
+}
+html body.pranjay.help-page .page-hero .spx-slide{
+  position:relative !important;order:2;flex:1 1 22%;height:148px;min-width:0;margin:.85rem .3rem 0;
+  opacity:1 !important;animation:none !important;display:block !important;overflow:hidden;
+  border-radius:12px;inset:auto !important
+}
+html body.pranjay.help-page .page-hero .spb-media,
+html body.pranjay.help-page .page-hero .spb-media img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  animation:none !important;transform:none !important;opacity:1 !important
+}
+html body.pranjay.help-page .page-hero .spx-cred{
+  position:relative !important;order:3;flex:1 0 100%;opacity:1 !important;animation:none !important;
+  display:block !important;max-width:1100px;margin:.35rem auto 0;inset:auto !important;
+  color:#171717 !important;font-size:.78rem;line-height:1.35;text-align:center;
+  text-shadow:none !important;background:none !important
+}
+html body.pranjay.help-page .page-hero .spb-pause,
+html body.pranjay.help-page .page-hero .spb-sweep{display:none !important}
+@media (max-width:700px){
+  html body.pranjay.help-page .page-hero .spx-slide{flex-basis:46%;height:120px}
+}
+html body.pranjay.help-page .sp-art-credit,
+html body.pranjay.checks-page .sp-art-credit{
+  position:relative;z-index:1;color:#171717 !important;font-size:.78rem;line-height:1.35;
+  margin:.4rem auto 0;max-width:1100px
+}
+html body.pranjay.help-page .page-hero .sp-art-credit{text-align:center}
+html body.pranjay.help-page .sp-hub,
+html body.pranjay.checks-page .sp-hub{
+  display:grid;grid-template-columns:minmax(0,1fr) max-content;column-gap:.75rem;align-items:center;
+  scroll-margin-top:calc(var(--spn-h, 96px) + .35rem)
+}
+html body.pranjay.help-page .sp-hub{scroll-margin-top:calc(var(--spn-h, 96px) + 7.5rem)}
+html body.pranjay.help-page .sp-hub > h2,
+html body.pranjay.checks-page .sp-hub > h2{grid-column:1;grid-row:1;min-width:0;margin-top:0 !important;margin-bottom:0}
+html body.pranjay.help-page .sp-hub > .sol-top,
+html body.pranjay.checks-page .sp-hub > .sol-top{grid-column:2;grid-row:1;margin:0 !important;justify-self:end;align-self:center}
+html body.pranjay.help-page .sp-hub > :not(h2):not(.sol-top),
+html body.pranjay.checks-page .sp-hub > :not(h2):not(.sol-top){grid-column:1 / -1}
+html body.pranjay.help-page details.wh-hub{scroll-margin-top:calc(var(--spn-h, 96px) + 7.5rem) !important}
+html body.pranjay.help-page details.sp9-gifts,
+html body.pranjay.help-page details.wh-how{scroll-margin-top:calc(var(--spn-h, 96px) + .35rem)}
+html body.pranjay.help-page details.wh-hub > summary .sol-top-a,
+html body.pranjay.help-page details.sp9-gifts > summary .sol-top-a,
+html body.pranjay.help-page details.wh-how > summary .sol-top-a{margin-inline-start:auto;flex:none}
+html body.pranjay.help-page details.wh-hub > summary::after{margin-inline-start:.45rem}
+html body.pranjay.help-page a.sol-top-a,
+html body.pranjay.checks-page a.sol-top-a,
+html body.pranjay.help-page .sol-top a,
+html body.pranjay.checks-page .sol-top a{
+  color:#171717 !important;text-shadow:none !important;font-weight:500 !important;
+  background:rgba(255,255,255,.28) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;border-radius:999px !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);
+  display:inline-flex;align-items:center;width:max-content;max-width:100%;
+  padding:.12rem .65rem !important;font-size:.85rem !important;line-height:1.3 !important;
+  white-space:nowrap;text-decoration:none !important;min-height:0 !important
+}
+html body.pranjay.help-page a.sol-top-a:hover,
+html body.pranjay.checks-page a.sol-top-a:hover{background:rgba(255,255,255,.42) !important;color:#171717 !important}
+html body.pranjay.help-page a.sol-top-a:focus-visible,
+html body.pranjay.checks-page a.sol-top-a:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
+html body.pranjay.help-page .wh-bar{
+  background:rgba(235,235,235,.94) !important;color:#171717 !important;
+  border-bottom:1px solid rgba(23,23,23,.08)
+}
+html body.pranjay.help-page .wh-q{
+  background:#ebebeb !important;color:#171717 !important;caret-color:#171717;
+  border:1px solid rgba(23,23,23,.38) !important;border-radius:999px !important;
+  font-family:inherit !important
+}
+html body.pranjay.help-page .wh-chip,
+html body.pranjay.help-page main a.help-btn,
+html body.pranjay.help-page main a.btn{
+  color:#171717 !important;text-shadow:none !important;font-weight:500 !important;
+  background:rgba(255,255,255,.55) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;border-radius:999px !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.35),0 8px 18px rgba(16,24,40,.08) !important;
+  width:max-content;max-width:100%;text-decoration:none !important;filter:none !important
+}
+html body.pranjay.help-page .wh-chip{
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)
+}
+html body.pranjay.help-page .wh-chip[aria-pressed="true"]{
+  background:#0a4f78 !important;color:#fff !important;border-color:#0a4f78 !important
+}
+html body.pranjay.help-page .wh-chip:hover,
+html body.pranjay.help-page main a.help-btn:hover,
+html body.pranjay.help-page main a.btn:hover{background:rgba(255,255,255,.78) !important;color:#171717 !important}
+html body.pranjay.help-page .wh-chip[aria-pressed="true"]:hover{background:#0a4f78 !important;color:#fff !important}
+html body.pranjay.help-page .wh-chip:focus-visible,
+html body.pranjay.help-page main a.help-btn:focus-visible,
+html body.pranjay.help-page main a.btn:focus-visible,
+html body.pranjay.help-page .wh-q:focus-visible,
+html body.pranjay.help-page summary:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:2px}
+html body.pranjay.help-page .wh-card{
+  position:relative;z-index:1;background:#f1f1f1 !important;color:#171717 !important;
+  border:1px solid rgba(23,23,23,.1) !important
+}
+html body.pranjay.help-page .wh-card:hover{background:#e7e7e7 !important}
+html body.pranjay.help-page .wh-n,
+html body.pranjay.help-page .wh-sub,
+html body.pranjay.help-page .wh-s,
+html body.pranjay.help-page .help-note{opacity:1 !important;color:#171717 !important}
+html body.pranjay.help-page .wh-find{
+  background:rgba(255,255,255,.45) !important;color:#171717 !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 8px 18px rgba(16,24,40,.08) !important
+}
+html body.pranjay.help-page .sp-paa details{
+  background:#f1f1f1 !important;color:#171717 !important;border:1px solid rgba(23,23,23,.14) !important
+}
+html body.pranjay.help-page .sp-stick,
+html body.pranjay.checks-page .sp-stick{position:relative}
+html body.pranjay.help-page .sp-stick::before,
+html body.pranjay.checks-page .sp-stick::before{z-index:0}
+html body.pranjay.help-page .sp-stick > *,
+html body.pranjay.checks-page .sp-stick > *{position:relative;z-index:1}
+html body.pranjay.help-page a.sticky-help,
+html body.pranjay.checks-page a.sticky-help{display:none !important}
+html body.pranjay.checks-page .shield-table,
+html body.pranjay.checks-page .shield-table th,
+html body.pranjay.checks-page .shield-table td{color:#171717 !important}
+html body.pranjay.checks-page main > p:last-child{font-size:.82rem}
+
+html body.pranjay.help-page .sp-hub,
+html body.pranjay.checks-page .sp-hub{
+  font-size:inherit !important;font-weight:inherit !important;letter-spacing:normal !important;
+  text-transform:none !important;color:#171717 !important;margin-bottom:0 !important
+}
+html body.pranjay.help-page main h1,
+html body.pranjay.help-page main h2,
+html body.pranjay.checks-page main h1,
+html body.pranjay.checks-page main h2{
+  color:#111 !important;font-family:inherit !important;text-transform:none !important;letter-spacing:normal !important
+}
+html body.pranjay.help-page main h3,
+html body.pranjay.help-page main p,
+html body.pranjay.help-page main li,
+html body.pranjay.help-page main summary,
+html body.pranjay.help-page main blockquote,
+html body.pranjay.checks-page main p,
+html body.pranjay.checks-page main li,
+html body.pranjay.checks-page main td,
+html body.pranjay.checks-page main th{
+  color:#171717 !important;font-family:inherit !important;text-transform:none !important;letter-spacing:normal !important
+}
+html body.pranjay.help-page a.sol-top-a,
+html body.pranjay.checks-page a.sol-top-a{text-transform:none !important;letter-spacing:normal !important;font-family:inherit !important}
+
+/* link halo over the Earth */
+html body.pranjay.help-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn),
+html body.pranjay.checks-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(.share-btn){
+  text-shadow:0 0 2px #ebebeb, 0 0 6px #ebebeb
+}
