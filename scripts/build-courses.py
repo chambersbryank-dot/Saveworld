@@ -6,6 +6,7 @@ Also: anim-banners.json entries (multi-photo banner from each module's BANNER/CR
   python3 scripts/build-courses.py --check   arithmetic checks (module CHECKS) + every external link must load
 Course module fields: see scripts/courses/chem110.py (the template). Optional: LAB_NAME (lab heading) or LAB_TITLE (whole heading), REF_TITLE/REF_INTRO (the reference-links section; default Periodic table). Oct 24: phys110.py = course 2. Idempotent."""
 import os, sys, re, json, glob, html, importlib, subprocess, urllib.request
+from urllib.parse import quote
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT); sys.path.insert(0, 'scripts')
 import importlib.util
 spec = importlib.util.spec_from_file_location('bl', 'scripts/build-learn.py'); BL = importlib.util.module_from_spec(spec); spec.loader.exec_module(BL)
@@ -127,10 +128,31 @@ def tex_plain(tex):
     s = s.replace('{', '').replace('}', '')
     s = re.sub(r'\\[a-zA-Z]+', '', s)
     return re.sub(r'\s+', ' ', s).strip()
-def eqblock(K, tex, cap):
+# English equation captions on AERO 101. A future course rebuild keeps the Formula Help link.
+AERO_HELP = {
+    'Steady, level, unaccelerated flight': 'level', 'Weight': 'weight', 'Weighted trade-study score': 'trade',
+    'NASA troposphere temperature fit': 'tropo-t', 'NASA troposphere pressure fit': 'tropo-p',
+    'Density (p in kPa, ρ in kg/m³)': 'density', 'Speed of sound and Mach number': 'mach',
+    'Lift equation': 'lift', 'Drag equation': 'drag', 'Bernoulli’s equation (along a streamline)': 'bernoulli',
+    'Reynolds number': 'reynolds', 'Thin-airfoil lift slope': 'thin', 'Finite-wing lift slope': 'finite',
+    'Drag polar': 'polar', 'Best lift-to-drag ratio': 'ldmax', 'Glide angle': 'glide', 'Power required': 'power',
+    'Rate of climb': 'climb', 'Breguet range equation (jet)': 'breguet', 'Static margin': 'sm',
+    'Center of gravity': 'cg', 'Condition for pitch stability': 'pitch', 'Thrust of an air-breathing engine': 'jet',
+    'Propulsive efficiency': 'etap', 'Specific impulse': 'isp', 'Ideal rocket (Tsiolkovsky) equation': 'rocket',
+    'Rocket thrust': 'rthrust', 'Required mass ratio': 'massratio', 'Circular orbit speed': 'vorbit',
+    'Orbital period': 'period', 'Vis-viva equation': 'visviva', 'First Hohmann burn': 'hohmann',
+    'CO₂ from burning jet fuel': 'co2', 'Fuel scales inversely with L/D (same trip, modest changes)': 'fuel',
+    'Thin-airfoil theory (α in radians)': 'thin', 'Ideal rocket equation': 'rocket',
+    'Glide ratio from a steady glide': 'glide', 'Stall speed (true airspeed)': 'stall',
+}
+def eqblock(K, tex, cap, help_id=None, ret=None):
     plain = html.escape(tex_plain(tex))
+    shown = esc(cap)
+    if help_id and ret:
+        href = html.escape(f'{pre()}Formula_Help.html?return={quote(ret + "#top", safe="")}#{help_id}')
+        shown = f'<a href="{href}">{shown}</a>'
     return (f'<figure class="crs-eq"><div class="crs-math">{K[tex]}</div>'
-            f'<p class="crs-eqtext" dir="ltr">{plain}</p><figcaption>{esc(cap)}</figcaption></figure>')
+            f'<p class="crs-eqtext" dir="ltr">{plain}</p><figcaption>{shown}</figcaption></figure>')
 
 def _code(src, out=None):
     """Optional code listing (+ verified output) for programming courses; code is never translated. Inline style so courses.css/V need no change."""
@@ -153,7 +175,7 @@ def unit(C, K, i, u):
     o.append(f'<h3>{esc("Key concepts")}</h3>' + ul(u['concepts'], 'crs-key'))
     if C.ID == 'aero101' and uid == 'u1':
         o.append(AF.figure(LANG))
-    o.append(f'<h3>{esc("Key equations")}</h3>' + ''.join(eqblock(K, t, c) for t, c in u['eqs']))
+    o.append(f'<h3>{esc("Key equations")}</h3>' + ''.join(eqblock(K, t, c, AERO_HELP.get(c) if getattr(C, 'ID', '') == 'aero101' else None, C.PAGE) for t, c in u['eqs']))
     o.append(f'<h3>{esc("Worked examples, step by step")}</h3>')
     for j, w in enumerate(u['worked'], 1):
         o.append(f'<div class="crs-card crs-worked"><p class="crs-q"><strong>{esc("Example {n}").replace("{n}", f"{i}.{j}")}</strong> {esc(w["q"])}</p>' + _code(w.get('code')) +
@@ -216,7 +238,7 @@ def unit(C, K, i, u):
 def lab(C, K, L):
     hd, rows = L['table']
     o = [f'<div class="crs-card crs-lab" id="{L["id"]}"><h3>{esc(L["title"])}</h3><p class="crs-kicker">{esc(L["week"])}</p><p><strong>{esc("Goal:")}</strong> {esc(L["goal"])}</p>',
-         eqblock(K, *L['eq']), f'<h4>{esc("Procedure")}</h4><ol>' + ''.join(f'<li>{esc(s)}</li>' for s in L['steps']) + '</ol>' + _code(L.get('code'), L.get('out')),
+         eqblock(K, L['eq'][0], L['eq'][1], AERO_HELP.get(L['eq'][1]) if getattr(C, 'ID', '') == 'aero101' else None, C.PAGE), f'<h4>{esc("Procedure")}</h4><ol>' + ''.join(f'<li>{esc(s)}</li>' for s in L['steps']) + '</ol>' + _code(L.get('code'), L.get('out')),
          f'<h4>{esc("Data table")}</h4>' + table(hd, rows) + f'<p class="crs-note">{esc(L["note"])}</p>',
          f'<h4>{esc("Sample calculation")}</h4><ol>' + ''.join(f'<li>{esc(s)}</li>' for s in L['calc']) + '</ol>',
          f'<div class="crs-safe"><h4>{esc("Safety")}</h4>' + ul(L['safety']) + '</div>',
