@@ -1,0 +1,693 @@
+/* Shared Pranjay light glass. Scoped to body.pranjay. The homepage and All Solutions both use this file.
+   Field #ebebeb. Panels rgba(238,238,238,.74), 1.5px white rim, inner highlight, soft shadow.
+   Inter is for Latin nav labels. Arabic and Hebrew keep Noto. */
+@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url("fonts/style/inter-500.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+body.pranjay{background:#ebebeb !important;color:#171717 !important}
+html.dark body.pranjay{background:#ebebeb !important;color:#171717 !important}
+body.pranjay .home-find{width:100%;min-width:0;box-sizing:border-box}
+body.pranjay .home-find .hf-row,
+body.pranjay .home-find form,
+body.pranjay .home-find .wm-cta{min-width:0;max-width:100%}
+body.pranjay .home-find form{gap:.7em}
+body.pranjay .home-find input{
+  background:#ebebeb !important;color:#171717 !important;caret-color:#171717;
+  font-family:inherit !important;font-size:1rem !important;font-weight:500 !important;line-height:1.2 !important;
+  padding:.7em !important;border:1px solid rgba(23,23,23,.38) !important;border-radius:999px !important;
+  -webkit-appearance:none;appearance:none;box-shadow:none !important
+}
+body.pranjay .home-find input::placeholder,
+body.pranjay .home-find input::-webkit-input-placeholder{
+  color:#3a3a3a !important;opacity:1 !important;font-family:inherit !important;font-weight:500
+}
+body.pranjay .home-find input:focus,
+body.pranjay .home-find input:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
+body.pranjay .home-find input:-webkit-autofill,
+body.pranjay .home-find input:-webkit-autofill:focus{
+  -webkit-text-fill-color:#171717 !important;caret-color:#171717;
+  box-shadow:0 0 0 1000px #ebebeb inset !important
+}
+html.dark body.pranjay :is(h1,h2,h3,p,li,td,th,label,summary){color:#171717}
+html.dark body.pranjay .aud-card{background:#f7f7f7 !important;color:#171717 !important}
+html.dark body.pranjay .card-band .card{color:#171717 !important}
+html.dark body.pranjay .card-band h2,
+html.dark body.pranjay .card-band h3,
+html.dark body.pranjay .mission-block h2{color:#171717 !important}
+html.dark body.pranjay .brand-blue,
+html.dark body.pranjay .solution-list a,
+html.dark body.pranjay .card-band h3 a{color:#0a4f78 !important}
+/* The whole "Real Solutions in Action" heading uses the same water blue as the word Real. */
+html body.pranjay #solutions > h2,
+html body.pranjay #solutions > h2 .brand-blue{color:#0a4f78 !important}
+/* The "view the additional" link is a tight glass pill, not a dashed row of dots. */
+html body.pranjay .solution-list a.sol-more{
+  display:inline-flex !important;align-items:center;justify-content:center;
+  width:max-content;max-width:100%;box-sizing:border-box;
+  margin-top:.35rem;padding:.7em !important;min-height:0 !important;
+  border-radius:999px !important;border:1.5px solid rgba(10,79,120,.45) !important;
+  color:#0a4f78 !important;font-weight:500 !important;font-size:1rem !important;
+  line-height:1.2 !important;text-decoration:none !important;text-align:center;
+  background:rgba(255,255,255,.28) !important;background-image:none !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)
+}
+html body.pranjay .solution-list a.sol-more:hover{background:rgba(255,255,255,.42) !important;color:#0a4f78 !important}
+html body.pranjay .solution-list a.sol-more:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
+
+/* Nav: light translucent bar. Beats the shared dark #topnav rules, including the Italian solid fill. */
+html body.pranjay nav#topnav,
+html[lang="it"] body.pranjay nav#topnav{
+  background:transparent !important;
+  border:0 !important;
+  border-bottom:0 !important;
+  box-shadow:none !important;
+  -webkit-backdrop-filter:none !important;
+  backdrop-filter:none !important;
+  color:#171717 !important
+}
+html body.pranjay nav#topnav::before{
+  content:"" !important;opacity:1 !important;pointer-events:none;
+  position:absolute;inset:0;z-index:0;
+  background:linear-gradient(180deg,rgba(235,235,235,.28) 0%,rgba(235,235,235,.1) 68%,rgba(235,235,235,0) 100%) !important;
+  -webkit-backdrop-filter:blur(4px) saturate(130%);
+  backdrop-filter:blur(4px) saturate(130%);
+  -webkit-mask-image:linear-gradient(to bottom,#000 0,#000 calc(100% - 26px),transparent 100%);
+  mask-image:linear-gradient(to bottom,#000 0,#000 calc(100% - 26px),transparent 100%)
+}
+body.pranjay #topnav .spn{position:relative;z-index:1}
+html body.pranjay nav#topnav.spn-solid,
+html body.pranjay nav#topnav.spn-open,
+html[lang="it"] body.pranjay nav#topnav.spn-solid,
+html[lang="it"] body.pranjay nav#topnav.spn-open{
+  background:transparent !important;
+  box-shadow:none !important
+}
+body.pranjay #topnav .spn{font-family:Inter,"Segoe UI",sans-serif}
+html[lang=ar] body.pranjay #topnav .spn{font-family:"Noto Sans Arabic",Inter,"Segoe UI",sans-serif;letter-spacing:0}
+html[lang=he] body.pranjay #topnav .spn{font-family:"Noto Sans Hebrew",Inter,"Segoe UI",sans-serif;letter-spacing:0}
+body.pranjay #topnav .spn-brand,
+body.pranjay #topnav .spn-util a,
+body.pranjay #topnav .spn-trig,
+body.pranjay #topnav .spn-ls{color:#171717 !important}
+body.pranjay #topnav .spn-brand:hover,
+body.pranjay #topnav .spn-util a:hover,
+body.pranjay #topnav .spn-trig:hover,
+body.pranjay #topnav .spn-ls:hover{color:#0a4f78 !important}
+body.pranjay #topnav .spn-dd.is-open>.spn-trig{
+  background:#f4f4f4 !important;color:#171717 !important;border-radius:16px;box-shadow:inset 0 1px 0 #fff
+}
+body.pranjay #topnav .spn-dd.is-current>.spn-trig{box-shadow:inset 0 -2px 0 #0a4f78}
+body.pranjay #topnav a:focus-visible,
+body.pranjay #topnav button:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:2px}
+body.pranjay #topnav .spn-toggle{border-color:rgba(23,23,23,.35) !important;background:rgba(255,255,255,.55) !important}
+body.pranjay #topnav .spn-toggle span{background:#171717 !important}
+
+/* Dropdowns overlay. Desktop menus are absolute; the phone panel is absolute
+   and its submenus stay inside that overlay, so neither grows the page. */
+html body.pranjay #topnav .spn-sub,
+html body.pranjay #topnav .spn-dd:nth-last-child(-n+3) .spn-sub{
+  position:absolute !important;
+}
+@media (max-width:767px){
+  html body.pranjay #topnav .spn-panel{
+    position:absolute !important;top:100% !important;left:0 !important;right:0 !important;
+    width:auto !important;height:auto !important
+  }
+  html body.pranjay #topnav .spn-sub,
+  html body.pranjay #topnav .spn-dd:nth-last-child(-n+3) .spn-sub{
+    position:static !important;
+  }
+}
+/* Dropdown: edge-defined light panel, near-black labels, right-aligned line icon, hover pill, hairline. */
+html body.pranjay #topnav .spn-sub{
+  background:#eee !important;
+  background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.9) !important;
+  border-radius:22px !important;
+  padding:.4rem !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 18px rgba(255,255,255,.45),0 8px 24px rgba(16,24,40,.05),0 22px 48px rgba(16,24,40,.07) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(160%);
+  backdrop-filter:blur(18px) saturate(160%);
+  color:#171717 !important
+}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  html body.pranjay #topnav .spn-sub{background:rgba(238,238,238,.78) !important}
+}
+body.pranjay #topnav .spn-sub li+li{border-top:1px solid rgba(23,23,23,.1) !important}
+body.pranjay #topnav .spn-sub a{
+  justify-content:space-between;gap:.75rem;margin:.12rem .1rem;padding:.35rem .85rem !important;
+  border:1px solid transparent;border-radius:16px;color:#171717 !important;
+  font-family:inherit;font-weight:500 !important;font-size:1rem !important;letter-spacing:-.01em;min-height:44px
+}
+body.pranjay #topnav .spn-sub a::after{
+  content:"";width:18px;height:18px;flex:none;margin-inline-start:auto;background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat
+}
+html[dir=rtl] body.pranjay #topnav .spn-sub a::after{transform:scaleX(-1)}
+body.pranjay #topnav .spn-sub a:hover,
+body.pranjay #topnav .spn-sub a:focus-visible{
+  background:#f4f4f4 !important;color:#171717 !important;border-color:rgba(255,255,255,.95) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 8px 20px rgba(16,24,40,.06)
+}
+body.pranjay #topnav .spn-sub a[aria-current]{color:#0a4f78 !important;font-weight:500 !important}
+@media (max-width:767px){
+  body.pranjay #topnav .spn-panel{
+    background:rgba(238,238,238,.96) !important;color:#171717 !important;
+    box-shadow:0 16px 36px rgba(16,24,40,.1) !important
+  }
+  body.pranjay #topnav .spn-util{border-bottom-color:rgba(23,23,23,.12) !important}
+  body.pranjay #topnav .spn-main>li+li{border-top-color:rgba(23,23,23,.1) !important}
+  body.pranjay #topnav .spn-sub,
+  body.pranjay #topnav .spn-dd:nth-last-child(-n+3) .spn-sub{
+    background:rgba(255,255,255,.45) !important;box-shadow:none !important;border-radius:16px !important
+  }
+}
+
+/* One liquid-glass button. Padding is the same on every side, and the gap matches it. */
+body.pranjay .hero-ctas,
+body.pranjay .hv-chips,
+body.pranjay .wm-cta{gap:.7em}
+body.pranjay .hero-ctas .hero-cta,
+body.pranjay .wm-cta .btn,
+body.pranjay .edu-bubble,
+body.pranjay .dt-btn,
+body.pranjay a.hv-chip,
+body.pranjay .nav-help a,
+body.pranjay .home-find button,
+body.pranjay .sticky-help{
+  width:auto !important;max-width:100%;box-sizing:border-box;min-height:0 !important;
+  padding:.7em !important;white-space:normal !important;text-align:center;line-height:1.2 !important;
+  border-radius:999px !important;color:#171717 !important;text-shadow:none !important;text-decoration:none !important;
+  background:rgba(255,255,255,.28) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);
+  font-weight:500 !important
+}
+body.pranjay .hero-ctas .hero-cta:hover,
+body.pranjay .wm-cta .btn:hover,
+body.pranjay .edu-bubble:hover,
+body.pranjay .dt-btn:hover,
+body.pranjay a.hv-chip:hover,
+body.pranjay .nav-help a:hover,
+body.pranjay .home-find button:hover,
+body.pranjay .sticky-help:hover{background:rgba(255,255,255,.42) !important;color:#171717 !important}
+body.pranjay .hero-ctas .hero-cta:focus-visible,
+body.pranjay .edu-bubble:focus-visible,
+body.pranjay a.hv-chip:focus-visible,
+body.pranjay .nav-help a:focus-visible,
+body.pranjay .home-find button:focus-visible,
+body.pranjay .sticky-help:focus-visible,
+body.pranjay .dt-btn:focus-visible,
+body.pranjay .wm-cta .btn:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
+/* Donate keeps the same glass. The words pulse between two greens that each clear 4.5:1 on white. */
+@keyframes sp-donate-green{0%,100%{color:#0a5c28}50%{color:#0e6b32}}
+body.pranjay .nav-help a,
+body.pranjay .sticky-help{color:#0a5c28 !important;animation:sp-donate-green 2.8s ease-in-out infinite}
+body.pranjay .home-find button{
+  font-size:1.1rem !important;font-weight:500 !important;line-height:1.2 !important;
+  padding:.7em !important;width:auto !important;max-width:calc(100vw - 1.5rem)
+}
+/* Donate / Help matches Ways to help: 1.1rem, weight 500, .7em padding, hugged to the words.
+   The nav rule in styles.css is more specific, so this one names the bar button. */
+html body.pranjay #topnav .spn-cta.nav-help a,
+html body.pranjay a.sticky-help,
+body.pranjay .hero-ctas a[href="Ways_to_Help.html"]{
+  font-size:1.1rem !important;font-weight:500 !important;line-height:1.2 !important;
+  letter-spacing:0 !important;text-transform:none !important;
+  padding:.7em !important;min-height:0 !important;min-width:0 !important;
+  width:max-content !important;max-width:calc(100vw - 2rem);
+  white-space:nowrap !important;box-sizing:border-box;
+  display:inline-flex !important;align-items:center;justify-content:center
+}
+html body.pranjay #topnav .spn-cta.nav-help a,
+html body.pranjay a.sticky-help{
+  font-family:Inter,"Segoe UI",sans-serif !important
+}
+html[lang=ar] body.pranjay #topnav .spn-cta.nav-help a,
+html[lang=he] body.pranjay #topnav .spn-cta.nav-help a,
+html[lang=ar] body.pranjay a.sticky-help,
+html[lang=he] body.pranjay a.sticky-help{font-family:inherit !important}
+body.pranjay .hero-ctas{justify-content:center}
+html body.pranjay #topnav .spn-cta.nav-help{margin-inline-start:.6rem;width:auto}
+html.sp-has-lb body.pranjay .sticky-help{bottom:calc(var(--sp-lb-h, 0px) + 28px) !important}
+@media (max-width:430px){
+  html.sp-has-lb body.pranjay .hero-kicker{font-size:.95rem !important;letter-spacing:.06em !important}
+  html.sp-has-lb body.pranjay .hero-welcome{font-size:1.55rem !important;line-height:1.12 !important;margin-bottom:.3rem !important}
+  html.sp-has-lb body.pranjay .hero-example,
+  html.sp-has-lb body.pranjay .hero .home-vision .hv-p{font-size:1.375rem !important;margin-bottom:0 !important}
+  html.sp-has-lb body.pranjay .hero-ctas{margin:.1rem 0 !important;gap:.15em !important}
+  body.pranjay .sp-lb{padding:.35rem .55rem !important}
+  body.pranjay .sp-lb-in{padding:.3rem .5rem !important;gap:.3rem .45rem !important;font-size:.86rem !important}
+}
+body.pranjay .nav-help a:hover,
+body.pranjay .sticky-help:hover{color:#0a5c28 !important;background:rgba(255,255,255,.42) !important}
+@media (prefers-reduced-motion:reduce){
+  body.pranjay .nav-help a,
+  body.pranjay .sticky-help{animation:none !important;color:#0a5c28 !important}
+}
+body.pranjay .aud-title{color:#0a4f78 !important}
+body.pranjay .edu-bubble .lb-small,
+body.pranjay .edu-bubble.glass .lb-small{color:#171717 !important}
+body.pranjay .aud-card{
+  background:rgba(247,247,247,.9) !important;color:#171717 !important;
+  border:1.5px solid rgba(255,255,255,.95);border-radius:22px;
+  box-shadow:inset 0 1px 0 #fff,0 10px 24px rgba(16,24,40,.06)
+}
+body.pranjay .card-band .card{
+  background:rgba(255,255,255,.3) !important;color:#171717 !important;
+  border:1.5px solid rgba(255,255,255,.95);border-radius:22px;overflow:hidden;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 16px rgba(255,255,255,.35),0 10px 28px rgba(16,24,40,.08);
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)
+}
+body.pranjay .card-band .card h3,
+body.pranjay .card-band .solution-list,
+body.pranjay .card-band .photo-credit{color:#171717 !important}
+body.pranjay .card-band .card h3 a,
+body.pranjay .card-band .solution-list a{color:#0a4f78 !important}
+
+/* A faint glass watermark fills the hero. Equal flexible rows space the title, the tagline and Vision. */
+body.pranjay .hero.space-hero{
+  --stack:minmax(2.75rem,1fr);
+  background:#ebebeb !important;
+  display:grid !important;
+  grid-template-columns:minmax(0,1fr) max-content minmax(0,1fr);
+  grid-template-rows:var(--spn-h, 92px) var(--stack) auto var(--stack) auto var(--stack) auto var(--stack) auto var(--stack) auto auto;
+  align-items:center;justify-items:center;
+  height:auto !important;min-height:100vh;min-height:100svh;
+  box-sizing:border-box;padding-bottom:3rem !important
+}
+body.pranjay .hero-content{
+  display:contents;
+  width:min(46rem,calc(100% - 2rem));padding:0 !important;background:none !important;border-radius:0
+}
+body.pranjay .hero-kicker{grid-column:1 / -1;grid-row:3}
+body.pranjay .hero-welcome{grid-column:2;grid-row:5}
+body.pranjay .hero-example{grid-column:2;grid-row:7}
+body.pranjay .hero-ctas{grid-column:1 / -1;grid-row:9}
+body.pranjay .hero-kicker,
+body.pranjay .hero-ctas{
+  width:min(46rem,calc(100% - 2rem));margin:0 !important
+}
+/* The middle column is the title's longest line. Tagline and Vision fill that
+   column and do not stretch past it. width:0 keeps their own text from widening it. */
+body.pranjay .hero-welcome{
+  width:max-content !important;
+  max-width:min(var(--hero-copy, 100vw), calc(100vw - 1.5rem)) !important;
+  justify-self:center;margin:0 !important
+}
+body.pranjay .hero-example{
+  width:0 !important;min-width:100% !important;max-width:100% !important;
+  justify-self:stretch !important;margin:0 !important;box-sizing:border-box
+}
+body.pranjay .hero-br{display:unset}
+@media (max-width:700px){
+  body.pranjay .hero-br{display:none}
+}
+body.pranjay .hero.space-hero{overflow:hidden;isolation:isolate}
+body.pranjay .hero-mark{
+  position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden
+}
+body.pranjay .hero-earth{
+  position:absolute;width:min(88vh,980px);height:auto;max-width:none;
+  right:-9%;top:12vh;bottom:auto;opacity:.4;
+  mix-blend-mode:multiply;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 34%,#000 78%,transparent 100%);
+  mask-image:linear-gradient(90deg,transparent 0%,#000 34%,#000 78%,transparent 100%);
+  pointer-events:none
+}
+body.pranjay .hero-marks{
+  position:absolute;top:-4vh;left:0;right:0;bottom:auto;width:100%;height:100vh;max-width:none;
+  object-fit:fill;opacity:.5;pointer-events:none;
+  -webkit-mask-image:radial-gradient(ellipse 46% 58% at 50% 54%, transparent 48%, #000 76%);
+  mask-image:radial-gradient(ellipse 46% 58% at 50% 54%, transparent 48%, #000 76%)
+}
+body.pranjay .hero.space-hero::before{
+  content:"";position:absolute;z-index:0;left:50%;top:48%;
+  width:min(54rem,94vw);height:72%;transform:translate(-50%,-50%);
+  background:radial-gradient(closest-side,rgba(235,235,235,.88),rgba(235,235,235,0) 74%);
+  pointer-events:none
+}
+@media (max-width:700px){
+  body.pranjay .hero-earth{width:min(118vw,640px);right:-34%;top:36vh;opacity:.32}
+  body.pranjay .hero-marks{opacity:.42}
+}
+body.pranjay .hero-ctas .hero-cta{margin:0 !important}
+body.pranjay .hero-example{
+  font-size:1.375rem !important;
+  font-weight:500 !important;line-height:1.45 !important
+}
+body.pranjay .hero-example a{
+  color:#111 !important;font-weight:600;text-decoration:underline;text-underline-offset:.16em;
+  background:none !important;border:0 !important;box-shadow:none !important;padding:0 !important;
+  border-radius:0 !important
+}
+body.pranjay .hero .home-vision{
+  grid-column:2;grid-row:11;margin:0 !important;padding:0 !important;
+  width:0 !important;min-width:100% !important;max-width:100% !important;
+  justify-self:stretch !important;box-sizing:border-box;
+  background:none !important;background-color:transparent !important;
+  border:0 !important;border-radius:0 !important;box-shadow:none !important;
+  -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  color:#111 !important
+}
+body.pranjay .hero .home-vision #vision-h{
+  margin:0 0 .4em !important;
+  font-size:clamp(1.85rem, 4.4vw, 2.45rem) !important;
+  font-weight:700 !important;line-height:1.15 !important;letter-spacing:0
+}
+body.pranjay .hero .home-vision .hv-p{
+  margin:0 auto !important;max-width:none !important;width:auto !important;
+  font-size:1.375rem !important;
+  font-weight:500 !important;line-height:1.45 !important;
+  color:#111 !important
+}
+body.pranjay .hero .home-vision #vision-h,
+body.pranjay .hero .home-vision .hv-p{
+  color:#111 !important;
+  text-shadow:
+    0 0 1px #fff,
+    0 0 6px rgba(255,255,255,.96),
+    0 0 14px rgba(255,255,255,.9),
+    0 1px 2px rgba(255,255,255,.85) !important
+}
+body.pranjay .hero + .impact-strip{margin-top:2.6rem !important}
+body.pranjay .hero-overlay{display:none !important}
+body.pranjay .hero[data-hero=space] .hero-space::after{
+  background:linear-gradient(180deg,rgba(235,235,235,.25),transparent 26%,transparent 78%,rgba(235,235,235,.82)) !important
+}
+body.pranjay .hero[data-hero=space] .hero-space::before{opacity:1 !important;transition:none !important}
+body.pranjay .hero[data-hero=space] .hero-space.hs-ready::before{opacity:1 !important}
+body.pranjay .hero .hero-content,
+body.pranjay .hero[data-hero=space] .hero-content{
+  background:none !important;border-radius:0
+}
+body.pranjay .hero-kicker,
+body.pranjay .hero-welcome,
+body.pranjay .welcome-minus,
+body.pranjay .hero-example,
+body.pranjay .hero .home-vision,
+body.pranjay .hero-ctas{
+  position:relative;z-index:1
+}
+body.pranjay .hero-kicker,
+body.pranjay .hero-welcome,
+body.pranjay .welcome-minus,
+body.pranjay .hero-example,
+body.pranjay .hero[data-hero=space] .hero-kicker,
+body.pranjay .hero[data-hero=space] .hero-welcome,
+body.pranjay .hero[data-hero=space] .hero-example{
+  color:#111 !important;
+  text-shadow:
+    0 0 1px #fff,
+    0 0 6px rgba(255,255,255,.95),
+    0 0 14px rgba(255,255,255,.85) !important
+}
+body.pranjay .hero-example,
+body.pranjay .hero[data-hero=space] .hero-example,
+body.pranjay .hero .home-vision .hv-p{
+  color:#111 !important;font-weight:500 !important
+}
+body.pranjay .welcome-brand,
+body.pranjay .hero[data-hero=space] .welcome-brand,
+body.pranjay .hero-space-word{
+  color:#0a4f78 !important;
+  text-shadow:0 0 8px rgba(255,255,255,.9) !important
+}
+body.pranjay .hero-kicker{letter-spacing:.08em}
+html[lang=ar] body.pranjay .hero-kicker,
+html[lang=he] body.pranjay .hero-kicker{letter-spacing:0}
+
+/* The hero credit is small plain text, with no plate. */
+body.pranjay .hero .hero-video-credit{
+  position:absolute !important;z-index:2 !important;grid-row:auto !important;
+  inset:auto auto .6rem auto !important;inset-inline-start:.8rem !important;
+  margin:0 !important;max-width:min(28rem, calc(100% - 1.6rem)) !important;
+  padding:0 !important;border:0 !important;border-radius:0 !important;
+  background:none !important;box-shadow:none !important;
+  color:#111 !important;font-size:.68rem !important;font-weight:600 !important;line-height:1.3 !important;
+  text-shadow:0 0 1px #fff, 0 0 4px rgba(255,255,255,.96), 0 0 10px rgba(255,255,255,.9) !important
+}
+body.pranjay .hs-cap,
+body.pranjay .hs-cap.on{
+  background:rgba(235,235,235,.92) !important;border:0 !important;border-radius:6px !important;box-shadow:none !important;
+  color:#171717 !important;min-height:0 !important;padding:.15rem .4rem !important;font-weight:500 !important;font-size:.78rem !important;
+  text-shadow:none !important
+}
+body.pranjay .hero .hero-video-credit a,
+body.pranjay .hs-cap,
+body.pranjay .hs-cap span{color:#171717 !important;text-shadow:none !important}
+body.pranjay .hs-cap span{background:transparent !important;padding:0 !important}
+body.pranjay .hs-cap .hs-arr{color:#0a4f78 !important}
+body.pranjay .fact-source,
+body.pranjay .photo-credit,
+body.pranjay .si-credit{background:none !important;border:0 !important;box-shadow:none !important}
+
+/* Moon and Earth stills do not drift. The space-card Ken Burns is the Earth/space photo. */
+body.pranjay .card-band #space-card .image-container img{animation:none !important;transform:none !important}
+body.pranjay footer,
+body.pranjay footer.fv2{
+  box-sizing:border-box;width:auto;margin:1rem !important;
+  background:rgba(238,238,238,.74) !important;color:#171717 !important;
+  border:1.5px solid rgba(255,255,255,.9);border-radius:28px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 10px 28px rgba(16,24,40,.06) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%)
+}
+body.pranjay footer,
+body.pranjay footer .fv2-credit,
+body.pranjay footer summary,
+body.pranjay footer .footer-tagline{color:#171717 !important}
+body.pranjay footer a,
+body.pranjay footer .fv2-cols a,
+body.pranjay footer .fv2-lang a,
+body.pranjay footer .fv2-soc a,
+body.pranjay footer .footer-links a,
+body.pranjay footer .fv2-old a,
+body.pranjay footer .lic-foot a,
+body.pranjay footer .footer-tagline a,
+body.pranjay footer .dept-foot a{
+  color:#0a4f78 !important;background:none !important;background-image:none !important;
+  border:0 !important;border-radius:0 !important;box-shadow:none !important;
+  padding:0 !important;min-height:0 !important;width:auto !important;
+  text-decoration:underline !important;text-underline-offset:.12em;opacity:1 !important
+}
+body.pranjay footer a:hover,
+body.pranjay footer a:focus-visible{color:#083f60 !important;background:none !important}
+body.pranjay footer a:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
+body.pranjay footer .fv2-lang a[aria-current]{color:#083f60 !important;font-weight:700}
+body.pranjay footer{padding-bottom:5rem !important}
+/* Homepage footer: a large faint Earth from the start edge, angled equations, and the rocket, all behind the text. */
+body.pranjay footer.fv2{position:relative;isolation:isolate;overflow:visible}
+body.pranjay footer.fv2::before{
+  content:"";position:absolute;z-index:0;left:-16%;top:-13.5rem;
+  width:min(1000px,192vw);aspect-ratio:1;height:auto;
+  background:url("hero/earth-watermark.webp?v=20261129a") center/cover no-repeat;
+  opacity:.12;mix-blend-mode:multiply;pointer-events:none;
+  -webkit-mask-image:radial-gradient(circle at 58% 30%, #000 0%, #000 18%, transparent 36%);
+  mask-image:radial-gradient(circle at 58% 30%, #000 0%, #000 18%, transparent 36%)
+}
+html[dir=rtl] body.pranjay footer.fv2::before{
+  left:auto;right:-16%;
+  -webkit-mask-image:radial-gradient(circle at 42% 30%, #000 0%, #000 18%, transparent 36%);
+  mask-image:radial-gradient(circle at 42% 30%, #000 0%, #000 18%, transparent 36%)
+}
+@media (max-width:700px){
+  body.pranjay footer.fv2::before{top:-19rem;left:-22%;opacity:.13}
+  html[dir=rtl] body.pranjay footer.fv2::before{left:auto;right:-22%}
+}
+body.pranjay footer.fv2{
+  background-image:url("hero/footer-angles.svg?v=20261129b") !important;
+  background-repeat:no-repeat !important;
+  background-position:center 46% !important;
+  background-size:min(1080px,94%) auto !important
+}
+body.pranjay footer.fv2::after{
+  content:"";position:absolute;z-index:0;left:50%;bottom:.35rem;
+  width:min(1040px,96%);height:86px;transform:translateX(-50%);
+  background:url("hero/delta-v.svg?v=20261129b") center/contain no-repeat;
+  opacity:.22;pointer-events:none
+}
+body.pranjay footer.fv2 > *{position:relative;z-index:1}
+
+/* Homepage share row. Copy and Help spread the word stay light-glass pills.
+   X, Facebook, LinkedIn and Email are brand-colored marks on glass circles. */
+html body.pranjay .share-bar .share-btns,
+html body.pranjay .share-bar .share-more{gap:.7em}
+html body.pranjay .share-bar .share-btn:not(.share-x):not(.share-fb):not(.share-li):not(.share-mail){
+  color:#171717 !important;text-shadow:none !important;font-weight:500 !important;
+  background:rgba(255,255,255,.28) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);
+  padding:.7em !important;min-height:44px;min-width:44px;gap:.7em
+}
+html body.pranjay .share-bar .share-btn:not(.share-x):not(.share-fb):not(.share-li):not(.share-mail):hover{
+  background:rgba(255,255,255,.42) !important;color:#171717 !important
+}
+html body.pranjay .share-bar .share-btn:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
+html body.pranjay .share-bar :is(a.share-x,a.share-fb,a.share-li,a.share-mail){
+  width:56px !important;height:56px !important;min-width:56px !important;min-height:56px !important;
+  padding:0 !important;border-radius:50% !important;gap:0 !important;
+  background:rgba(255,255,255,.78) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 12px rgba(255,255,255,.5),0 8px 18px rgba(16,24,40,.10) !important;
+  -webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%);
+  text-shadow:none !important;
+  transition:transform .18s ease, box-shadow .18s ease
+}
+html body.pranjay .share-bar a.share-x{color:#000 !important}
+html body.pranjay .share-bar a.share-fb{color:#0866FF !important}
+html body.pranjay .share-bar a.share-li{color:#0A66C2 !important}
+html body.pranjay .share-bar a.share-mail{color:#0a4f78 !important}
+html body.pranjay .share-bar :is(a.share-x,a.share-fb,a.share-li,a.share-mail):hover{
+  transform:translateY(-3px);
+  box-shadow:inset 0 1px 0 #fff,0 14px 26px rgba(16,24,40,.16),0 0 0 6px color-mix(in srgb,currentColor 22%,transparent) !important
+}
+html body.pranjay .share-bar :is(a.share-x,a.share-fb,a.share-li,a.share-mail) svg{width:28px !important;height:28px !important;display:block;flex:none}
+@media (prefers-reduced-motion:reduce){
+  html body.pranjay .share-bar :is(a.share-x,a.share-fb,a.share-li,a.share-mail),
+  html body.pranjay .share-bar :is(a.share-x,a.share-fb,a.share-li,a.share-mail):hover{transition:none;transform:none}
+}
+html body.pranjay .share-bar .share-sr{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0,0,0,0);white-space:nowrap;border:0
+}
+
+@media (prefers-reduced-transparency:reduce){
+  html body.pranjay nav#topnav,
+  html body.pranjay #topnav .spn-sub,
+  body.pranjay .hero-ctas .hero-cta,
+  body.pranjay .edu-bubble,
+  body.pranjay .nav-help a,
+  body.pranjay .home-find button,
+  body.pranjay .sticky-help,
+  body.pranjay a.hv-chip,
+  body.pranjay .card-band .card,
+  body.pranjay footer{background:#eee !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+  body.pranjay .nav-help a,
+  body.pranjay .sticky-help{color:#0a5c28 !important}
+}
+@media (forced-colors:active){
+  body.pranjay .hero-ctas .hero-cta,
+  body.pranjay .home-find button,
+  body.pranjay .home-find input,
+  body.pranjay .nav-help a,
+  body.pranjay #topnav .spn-sub{border:1px solid ButtonText !important;forced-color-adjust:auto}
+}
+
+/* All Solutions uses the same field, nav, glass, type, and footer.
+   These rules only match body.pranjay.sol-page, so the homepage is unchanged. */
+html body.pranjay.sol-page{
+  background:#ebebeb !important;color:#111 !important
+}
+html body.pranjay.sol-page .sp-anim-banner.sol-banner{
+  background:#ebebeb !important;color:#111 !important;
+  overflow:hidden;isolation:isolate
+}
+html body.pranjay.sol-page .sol-banner::after,
+html body.pranjay.sol-page .sol-banner.sol-flow::after{
+  background:none !important;opacity:0 !important
+}
+html body.pranjay.sol-page .sol-flow .sf-cv,
+html body.pranjay.sol-page .sol-flow .spb-pause{display:none !important}
+html body.pranjay.sol-page .sol-marks{
+  position:absolute;z-index:0;left:0;top:50%;width:100%;height:auto;
+  transform:translateY(-50%);pointer-events:none;opacity:.46
+}
+html body.pranjay.sol-page .sol-banner .spb-text{position:relative;z-index:1}
+html body.pranjay.sol-page .sol-banner h1,
+html body.pranjay.sol-page .sol-banner .spb-text p{
+  color:#111 !important;text-shadow:none !important
+}
+html body.pranjay.sol-page .sol-banner .sol-n{color:#0a4f78 !important}
+html body.pranjay.sol-page .sol-banner .spb-credit,
+html body.pranjay.sol-page .sol-banner .spb-credit span{
+  color:#111 !important;opacity:1 !important;text-shadow:none !important;
+  background:none !important;font-size:.68rem !important;font-weight:600
+}
+html body.pranjay.sol-page .sol-bluf,
+html body.pranjay.sol-page .sol-desc,
+html body.pranjay.sol-page .sol-hub h2,
+html body.pranjay.sol-page .sol-hub-summary,
+html body.pranjay.sol-page .sol-hub-summary p,
+html body.pranjay.sol-page .sol-dir label,
+html body.pranjay.sol-page .share-title{color:#111 !important}
+html body.pranjay.sol-page .sol-hub h2 a,
+html body.pranjay.sol-page .sol-card h3 a,
+html body.pranjay.sol-page .sol-more a{color:#0a4f78 !important}
+html body.pranjay.sol-page .sol-card .photo-credit.sol-credit,
+html body.pranjay.sol-page .sol-card .sol-credit,
+html body.pranjay.sol-page .sol-card .sol-credit a{
+  color:#171717 !important;opacity:1 !important;background:none !important;
+  text-shadow:none !important
+}
+html body.pranjay.sol-page .sol-card .image-container img{height:180px}
+html body.pranjay.sol-page .card-band .card{
+  -webkit-backdrop-filter:none !important;backdrop-filter:none !important
+}
+html body.pranjay.sol-page .sol-filters,
+html body.pranjay.sol-page .sol-jump ul{gap:.7em}
+html body.pranjay.sol-page .sol-filters button,
+html body.pranjay.sol-page .sol-jump a,
+html body.pranjay.sol-page .sol-top a,
+html body.pranjay.sol-page .sd-reset{
+  color:#0a4f78 !important;text-shadow:none !important;font-weight:500 !important;
+  background:rgba(255,255,255,.28) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;border-radius:999px !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)
+}
+html body.pranjay.sol-page .sol-filters button:hover,
+html body.pranjay.sol-page .sol-jump a:hover,
+html body.pranjay.sol-page .sol-top a:hover,
+html body.pranjay.sol-page .sd-reset:hover{
+  background:rgba(255,255,255,.42) !important;color:#0a4f78 !important
+}
+html body.pranjay.sol-page .sol-filters button[aria-pressed="true"]{
+  background:#0a4f78 !important;color:#fff !important
+}
+html body.pranjay.sol-page .sol-filters button:focus-visible,
+html body.pranjay.sol-page .sol-jump a:focus-visible,
+html body.pranjay.sol-page .sol-dir select:focus-visible,
+html body.pranjay.sol-page .sol-dir input:focus-visible,
+html body.pranjay.sol-page .sd-reset:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
+html body.pranjay.sol-page .sol-jump .sol-c{
+  background:rgba(10,79,120,.12) !important;color:#0a4f78 !important
+}
+html body.pranjay.sol-page .sol-jump a:hover .sol-c{background:rgba(10,79,120,.18) !important;color:#0a4f78 !important}
+html body.pranjay.sol-page .sol-dir select,
+html body.pranjay.sol-page .sol-dir input,
+html body.pranjay.sol-page .sol-facets select{
+  color:#111 !important;background:#fff !important;
+  border:1.5px solid rgba(23,23,23,.28) !important
+}
+html body.pranjay.sol-page .sol-facets,
+html body.pranjay.sol-page .sol-facets label,
+html body.pranjay.sol-page .sd-meta,
+html body.pranjay.sol-page .sd-count{color:#111 !important}
+html body.pranjay.sol-page .new-badge{
+  color:#0a4f78 !important;background:none !important;border:0 !important;
+  box-shadow:none !important;text-shadow:none !important;
+  font-size:.75rem !important;font-weight:600 !important;padding:0 .15rem !important
+}
+html body.pranjay.sol-page .new-badge::before,
+html body.pranjay.sol-page .new-badge::after{display:none !important}
+html body.pranjay.sol-page .sp-new-pill{
+  color:#0a4f78 !important;background:rgba(255,255,255,.62) !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;text-shadow:none !important
+}
+html body.pranjay.sol-page .sp-paa,
+html body.pranjay.sol-page .sp-paa h2,
+html body.pranjay.sol-page .sp-paa summary,
+html body.pranjay.sol-page .sp-paa .paa-a{color:#111 !important}
+html body.pranjay.sol-page .sp-paa details{
+  background:rgba(255,255,255,.45) !important;
+  border:1.5px solid rgba(23,23,23,.12) !important;color:#111 !important
+}
+html body.pranjay.sol-page .sol-hub-summary{
+  background:rgba(255,255,255,.3) !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;border-radius:22px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 10px 24px rgba(16,24,40,.06)
+}
+html body.pranjay.sol-page .sol-hub-summary h3{color:#0a4f78 !important}
