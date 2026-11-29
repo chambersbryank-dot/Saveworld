@@ -66,7 +66,9 @@ To adopt the template, a page adds `class="pranjay"` on the body and the shared 
 
 A hub section (`.sp-hub`, or `.sol-hub` on Solutions) is a two-column grid: the heading in column one, `p.sol-top` (Back to top) in column two on the same row, and the cards across both columns. Arabic and Hebrew put the pill on the start side because the grid follows direction. `scroll-margin-top` uses the live nav height `--spn-h`. On Solutions the margin subtracts the card-band padding so the heading, not the padding, sits just under the nav. A jump click forces the hubs visible, reads their height, then scrolls, because `content-visibility: auto` would otherwise land on the 520px estimate.
 
-Footer links and column titles have no field plates. They sit in the same size and weight, in even columns, with a halo of `#ebebeb` at `0 0 2px` and `0 0 6px`, and darker ink (`#06283a` on links, `#171717` on titles). Underline appears on hover and focus. Focus keeps the 3px water-blue outline. The footer Earth stays at opacity .4 on desktop and .32 on a phone.
+Footer links and column titles have no field plates. They sit in the same size and weight, in even columns, with a halo of `#ebebeb` at `0 0 2px` and `0 0 6px`, and darker ink (`#031820` on links, `#171717` on titles). Underline appears on hover and focus. Focus keeps the 3px water-blue outline. The footer Earth stays at opacity .4 on desktop and .32 on a phone.
+
+The New solution tag on a Solutions card is one shared rule, `.new-badge` and `.status-badge.status-new` together. It sits on the top-left of the card image, tipped 22.5 degrees, in the same glass, and it bleeds past the corner. Arabic and Hebrew mirror it to the top-right. The homepage and Solutions are the master template for the rest of the site.
 
 ## Science stickers
 

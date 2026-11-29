@@ -878,7 +878,16 @@ html body.pranjay.sol-page .sol-facets,
 html body.pranjay.sol-page .sol-facets label,
 html body.pranjay.sol-page .sd-meta,
 html body.pranjay.sol-page .sd-count{color:#111 !important}
-html body.pranjay.sol-page .new-badge{
+/* One New solution tag. The Hawaiʻi Wildlife Fund card is the reference:
+   top-left of the image, tipped, glass, bleeding past the corner.
+   Arabic and Hebrew mirror it to the top-right. The in-flow .sol-badges
+   row is collapsed so the tag does not push the title down. */
+html body.pranjay.sol-page .sol-card > .sol-badges{
+  margin:0 !important;padding:0 !important;height:0 !important;min-height:0 !important;
+  border:0 !important;overflow:visible
+}
+html body.pranjay.sol-page .new-badge,
+html body.pranjay.sol-page .sol-card .status-badge.status-new{
   position:absolute !important;z-index:3 !important;
   top:.55rem !important;inset-inline-start:-.7rem !important;
   margin:0 !important;display:inline-block !important;width:max-content !important;
@@ -886,15 +895,19 @@ html body.pranjay.sol-page .new-badge{
   color:#0a4f78 !important;background:rgba(255,255,255,.94) !important;
   border:1.5px solid rgba(255,255,255,.98) !important;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 8px 16px rgba(16,24,40,.14) !important;
-  text-shadow:none !important;
+  text-shadow:none !important;letter-spacing:0 !important;text-transform:none !important;
   font-size:.75rem !important;font-weight:600 !important;line-height:1.3 !important;
+  white-space:nowrap !important;
   transform:rotate(22.5deg);transform-origin:center center;
   overflow:visible !important;
   -webkit-backdrop-filter:none !important;backdrop-filter:none !important
 }
-html[dir=rtl] body.pranjay.sol-page .new-badge{transform:rotate(-22.5deg)}
+html[dir=rtl] body.pranjay.sol-page .new-badge,
+html[dir=rtl] body.pranjay.sol-page .sol-card .status-badge.status-new{transform:rotate(-22.5deg)}
 html body.pranjay.sol-page .new-badge::before,
-html body.pranjay.sol-page .new-badge::after{display:none !important;content:none !important}
+html body.pranjay.sol-page .new-badge::after,
+html body.pranjay.sol-page .sol-card .status-badge.status-new::before,
+html body.pranjay.sol-page .sol-card .status-badge.status-new::after{display:none !important;content:none !important}
 html body.pranjay.sol-page .sp-new-pill{
   color:#0a4f78 !important;background:rgba(255,255,255,.62) !important;
   border:1.5px solid rgba(255,255,255,.95) !important;text-shadow:none !important
