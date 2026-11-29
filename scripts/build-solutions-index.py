@@ -101,6 +101,16 @@ _AB = (json.load(open('assets/data/anim-banners.json', encoding='utf8')).get('im
 CARD_SIZES = '(max-width:600px) 90vw, 260px'
 CREDIT_TM = {'fr': 'Image :', 'es': 'Imagen:', 'ar': 'الصورة:', 'it': 'Immagine:', 'he': 'תמונה:'}  # the only translated word in a card credit
 SI_CREDIT = 'Created by the Founder and SI'
+# The 21 SI-drawn solution stills, plus the Solutions banner, name the co-founder.
+# Other SI images keep SI_CREDIT. Do not point SI_T or a global replace at this string.
+CO_CREDIT = 'Created by the Founder, Co-Founder and SI.'
+CO_IMGS = {
+    'adopt-beach.webp', 'bubble-barrier.webp', 'chesapeake-oysters.webp', 'cimr.webp',
+    'clearspace.webp', 'globe.webp', 'hayabusa2.webp', 'heal-the-bay.webp', 'lake-plastic.webp',
+    'leolabs.webp', 'living-lakes.webp', 'oyster-cages.webp', 'plastic-bank.webp',
+    'predator-trap.webp', 'prelude.webp', 'seacleaners.webp', 'soho.webp', 'sungai-watch.webp',
+    'vigil.webp', 'waterkeeper.webp', 'zero-debris.webp',
+}
 _MON = r'(?:Jan|Feb|Mar|March|Apr|April|May|June?|July?|Aug|Sept?|Oct|Nov|Dec)[a-z]*\.?'
 _ID = re.compile(r'^(?:PIA\d{5}|(?:iss|ISS|sts|STS|s|SL)\d[\w-]*|STS-\d+|(?:KSC|NHQ|GSFC|jsc|JSC|GRC|AFRC)[\w-]+|\d{4}-\d{3,5}|\d{6,})$')
 
@@ -116,6 +126,7 @@ def tidy_credit(raw, img):
     """One credit style for every card: 'Image:' + who made it + the source ID in brackets, no dates or captions. Keeps licence links
     and data notices (e.g. 'contains Copernicus Sentinel-1 data'). SI-made media keep the standard SI credit line."""
     if not raw and not img: return ''
+    if os.path.basename((img or '').split('?')[0]) in CO_IMGS: return CO_CREDIT
     t = un(re.sub(r'<(?!/?a\b)[^>]+>', '', raw or '')).strip()
     if 'Created by SI' in t or 'Made from SI' in t: return SI_CREDIT
     ab = _AB.get(img or '') or {}
@@ -149,7 +160,7 @@ def link_pia(text):
 
 def credit_html(c):
     if not c: return ''
-    if c == SI_CREDIT: return f'<p class="photo-credit sol-credit">{SI_CREDIT}</p>'
+    if c in (SI_CREDIT, CO_CREDIT): return f'<p class="photo-credit sol-credit">{c}</p>'
     inner = c if '<a ' in c else link_pia(esc(c))
     return f'<p class="photo-credit sol-credit"><span>Image:</span> <bdi>{inner}</bdi></p>'
 
@@ -224,7 +235,7 @@ def banner(total):
     """Title banner. Oct 24 (owner): the Earth video loop is replaced by the SF flowing animation (space -> ocean -> land -> forest),
     title centred like the hub pages. (Oct 18 video/poster constants above are kept for build-top-ten.py history only.)"""
     return SF.banner(f'<span class="sol-n">{total}</span> <span class="sol-t">Real Solutions Making a Difference Daily</span>',
-                     "Proof it's not too late", 'Created by the Founder and SI')
+                     "Proof it's not too late", CO_CREDIT)
 
 def build():
     tpl = rd('Contact.html')

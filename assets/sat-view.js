@@ -625,8 +625,18 @@
       [].forEach.call(canvas.querySelectorAll('.orb-btn'), function (el) { el.setAttribute('aria-pressed', 'false'); });
       if (lastBtn && lastBtn.focus) lastBtn.focus();
     }
+    function needsFar() {
+      if (cat === 'lagrange' || cat === 'beyond' || cat === 'science') return true;
+      for (var i = 0; i < sats.length; i++) {
+        var s = sats[i];
+        if (!show(s)) continue;
+        var r = s.regime;
+        if (r === 'l1' || r === 'l2' || r === 'l5' || r === 'cruise') return true;
+      }
+      return false;
+    }
     function draw() {
-      var next = (cat === 'lagrange' || cat === 'beyond' || cat === 'science') ? 'far' : 'near';
+      var next = needsFar() ? 'far' : 'near';
       if (next !== mode) zoomT = 0;
       mode = next;
       layout(mode);
