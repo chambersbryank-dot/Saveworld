@@ -557,31 +557,27 @@ fetch('/standards-index.json').then(function(r){return r.json()}).then(function(
 });
 }catch(e){}})();
 /* STDFILTER:END */
-/* SOLFACETS:START — Subject / Type / Grade / Language filters on Solutions (2026-11-04) */
+/* SOLFACETS:START — Subject / Type filters on Solutions. Grade and Language dropdowns were removed (2026-11-29). */
 (function(){try{
 var f=document.querySelector('.sol-filters');var cards=[].slice.call(document.querySelectorAll('article.sol-card[data-url]'));
 if(!f||!cards.length||!window.fetch)return;
 var L=(document.documentElement.lang||'en').slice(0,2);
-var W={en:['Subject','Type','Grade','Language','All','results'],fr:['Sujet','Type','Niveau','Langue','Tous','résultats'],es:['Tema','Tipo','Grado','Idioma','Todos','resultados'],ar:['الموضوع','النوع','الصف','اللغة','الكل','نتيجة'],it:['Tema','Tipo','Classe','Lingua','Tutti','risultati'],he:['נושא','סוג','כיתה','שפה','הכל','תוצאות']}[L]||null;W=W||['Subject','Type','Grade','Language','All','results'];
+var W={en:['Subject','Type','All','results'],fr:['Sujet','Type','Tous','résultats'],es:['Tema','Tipo','Todos','resultados'],ar:['الموضوع','النوع','الكل','نتيجة'],it:['Tema','Tipo','Tutti','risultati'],he:['נושא','סוג','הכל','תוצאות']}[L]||null;W=W||['Subject','Type','All','results'];
 var TY={agency:'Space/science agency',nonprofit:'Nonprofit',government:'Government',natural:'Natural wonder',corporate:'Company'};
-var LG={en:'English',fr:'Français',es:'Español',ar:'العربية',it:'Italiano',he:'עברית'};
 fetch('/assets/data/solutions.json').then(function(r){return r.json()}).then(function(d){
  var meta={};(d.pages||[]).forEach(function(p){meta[p.url]=p});
  var hubName={};[].forEach.call(document.querySelectorAll('.sol-hub'),function(h){var t=h.querySelector('h2');hubName[h.id]=t?t.textContent.trim():h.id});
- var S={},T={},G={};
- cards.forEach(function(c){var m=meta[c.dataset.url]||{};var h=c.closest('.sol-hub');c.dataset.sub=h?h.id:'';c.dataset.type=m.classification||'';if(h)S[h.id]=1;if(m.classification)T[m.classification]=1;(c.dataset.grades||'').split(' ').forEach(function(g){if(g)G[g]=1})});
- function mk(id,lab,opts){var s='<label for="'+id+'" style="font-weight:700">'+lab+'</label><select id="'+id+'" style="min-height:44px;padding:.3rem .5rem;border-radius:10px;font:inherit"><option value="">'+W[4]+'</option>';opts.forEach(function(o){s+='<option value="'+o[0]+'">'+o[1]+'</option>'});return '<span style="display:inline-flex;gap:.35rem;align-items:center">'+s+'</select></span>'}
+ var S={},T={};
+ cards.forEach(function(c){var m=meta[c.dataset.url]||{};var h=c.closest('.sol-hub');c.dataset.sub=h?h.id:'';c.dataset.type=m.classification||'';if(h)S[h.id]=1;if(m.classification)T[m.classification]=1});
+ function mk(id,lab,opts){var s='<label for="'+id+'" style="font-weight:700">'+lab+'</label><select id="'+id+'" style="min-height:44px;padding:.3rem .5rem;border-radius:10px;font:inherit"><option value="">'+W[2]+'</option>';opts.forEach(function(o){s+='<option value="'+o[0]+'">'+o[1]+'</option>'});return '<span style="display:inline-flex;gap:.35rem;align-items:center">'+s+'</select></span>'}
  var bar=document.createElement('div');bar.className='sol-facets';bar.style.cssText='display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;justify-content:center;margin:.7rem 0';
- var here=location.pathname.replace(/^\/(fr|es|ar|it|he)\//,'/');
- bar.innerHTML=mk('sf-sub',W[0],Object.keys(S).map(function(k){return[k,hubName[k]]}))+mk('sf-type',W[1],Object.keys(T).sort().map(function(k){return[k,TY[k]||k]}))+mk('sf-grade',W[2],Object.keys(G).sort().map(function(k){return[k,k]}))
-  +'<span style="display:inline-flex;gap:.35rem;align-items:center"><label for="sf-lang" style="font-weight:700">'+W[3]+'</label><select id="sf-lang" style="min-height:44px;padding:.3rem .5rem;border-radius:10px;font:inherit">'+Object.keys(LG).map(function(k){return '<option value="'+k+'"'+(k===L?' selected':'')+'>'+LG[k]+'</option>'}).join('')+'</select></span><span class="sf-n" aria-live="polite" style="font-size:.9rem"></span>';
+ bar.innerHTML=mk('sf-sub',W[0],Object.keys(S).map(function(k){return[k,hubName[k]]}))+mk('sf-type',W[1],Object.keys(T).sort().map(function(k){return[k,TY[k]||k]}))+'<span class="sf-n" aria-live="polite" style="font-size:.9rem"></span>';
  f.parentNode.insertBefore(bar,f.nextSibling);
  var g=function(i){return bar.querySelector('#'+i).value};
- function apply(){var s=g('sf-sub'),t=g('sf-type'),gr=g('sf-grade'),n=0;cards.forEach(function(c){var ok=(!s||c.dataset.sub===s)&&(!t||c.dataset.type===t)&&(!gr||(' '+c.dataset.grades+' ').indexOf(' '+gr+' ')>-1);c.hidden=!ok;if(ok)n++});
-  [].forEach.call(document.querySelectorAll('.sol-hub'),function(h){var any=h.querySelector('article.sol-card:not([hidden])');if(s||t||gr)h.style.display=any?'':'none';else h.style.display=''});
-  bar.querySelector('.sf-n').textContent=(s||t||gr)?n+' '+W[5]:''}
- ['sf-sub','sf-type','sf-grade'].forEach(function(i){bar.querySelector('#'+i).onchange=apply});
- bar.querySelector('#sf-lang').onchange=function(){var i=this.selectedIndex,dest;if(i===0)dest='';else if(i===1)dest='/fr';else if(i===2)dest='/es';else if(i===3)dest='/ar';else if(i===4)dest='/it';else if(i===5)dest='/he';else return;location.href=dest+here};
+ function apply(){var s=g('sf-sub'),t=g('sf-type'),n=0;cards.forEach(function(c){var ok=(!s||c.dataset.sub===s)&&(!t||c.dataset.type===t);c.hidden=!ok;if(ok)n++});
+  [].forEach.call(document.querySelectorAll('.sol-hub'),function(h){var any=h.querySelector('article.sol-card:not([hidden])');if(s||t)h.style.display=any?'':'none';else h.style.display=''});
+  bar.querySelector('.sf-n').textContent=(s||t)?n+' '+W[3]:''}
+ ['sf-sub','sf-type'].forEach(function(i){bar.querySelector('#'+i).onchange=apply});
 });
 }catch(e){}})();
 /* SOLFACETS:END */
