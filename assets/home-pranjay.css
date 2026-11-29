@@ -270,17 +270,25 @@ body.toc-home .hero-welcome{grid-row:5}
 body.toc-home .hero-example{grid-row:7}
 body.toc-home .hero-ctas{grid-row:9}
 body.toc-home .hero-kicker,
-body.toc-home .hero-welcome,
-body.toc-home .hero-example,
 body.toc-home .hero-ctas{
   width:min(46rem,calc(100% - 2rem));margin:0 !important
+}
+body.toc-home .hero-example{
+  width:calc(100% - 2rem) !important;max-width:none !important;margin:0 !important
+}
+body.toc-home .hero-welcome{
+  width:calc(100% - 1.5rem) !important;max-width:none !important;margin:0 !important
+}
+body.toc-home .hero-br{display:unset}
+@media (max-width:700px){
+  body.toc-home .hero-br{display:none}
 }
 body.toc-home .hero-video{object-fit:cover;object-position:62% 70% !important}
 body.toc-home .hero-media{background-position:62% 70% !important}
 body.toc-home .hero-ctas .hero-cta{margin:0 !important}
 body.toc-home .hero-example{
   font-size:1.375rem !important;
-  font-weight:500 !important;line-height:1.45 !important;max-width:40rem
+  font-weight:500 !important;line-height:1.45 !important
 }
 body.toc-home .hero-example a{
   color:#111 !important;font-weight:600;text-decoration:underline;text-underline-offset:.16em;
@@ -289,7 +297,7 @@ body.toc-home .hero-example a{
 }
 body.toc-home .hero .home-vision{
   grid-row:11;margin:0 auto !important;padding:0 !important;
-  width:min(46rem,calc(100% - 2rem));box-sizing:border-box;
+  width:calc(100% - 2rem) !important;max-width:none !important;box-sizing:border-box;
   background:none !important;background-color:transparent !important;
   border:0 !important;border-radius:0 !important;box-shadow:none !important;
   -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
@@ -301,7 +309,7 @@ body.toc-home .hero .home-vision #vision-h{
   font-weight:700 !important;line-height:1.15 !important;letter-spacing:0
 }
 body.toc-home .hero .home-vision .hv-p{
-  margin:0 auto !important;max-width:42rem;
+  margin:0 auto !important;max-width:none;
   font-size:1.375rem !important;
   font-weight:500 !important;line-height:1.45 !important;
   color:#111 !important
