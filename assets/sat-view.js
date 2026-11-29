@@ -509,7 +509,7 @@
         function go(ev) {
           if (ev.type === 'keydown' && ev.key !== 'Enter' && ev.key !== ' ') return;
           ev.preventDefault();
-          location.href = pre + 'Orbits_Explained.html#' + id;
+          location.href = 'Orbits_Explained.html#' + id;
         }
         el.addEventListener('click', go);
         el.addEventListener('keydown', go);
@@ -524,7 +524,7 @@
         badge.setAttribute('aria-pressed', selectedBand === 'sso' ? 'true' : 'false');
         var ssoInfo = bandCopy('sso') || {};
         badge.setAttribute('aria-label', (ui.ssoMark || 'SSO') + (ssoInfo.t ? '. ' + ssoInfo.t : ''));
-        badge.addEventListener('click', function () { location.href = pre + 'Orbits_Explained.html#sso'; });
+        badge.addEventListener('click', function () { location.href = 'Orbits_Explained.html#sso'; });
         canvas.appendChild(badge);
       }
       pts.forEach(function (p) {
@@ -729,7 +729,7 @@
     ['leo', 'meo', 'geo', 'heo', 'sso'].forEach(function (id, i, all) {
       var b = document.createElement('a');
       b.className = 'band-btn is-' + id;
-      b.href = pre + 'Orbits_Explained.html#' + id;
+      b.href = 'Orbits_Explained.html#' + id;
       b.textContent = id.toUpperCase();
       if (id === 'sso') b.setAttribute('aria-label', (ui.ssoMark || 'SSO') + '. SSO');
       b.setAttribute('data-band', id);
