@@ -483,17 +483,17 @@ body.toc-home footer.fv2::before{
   content:"";position:absolute;z-index:0;left:-16%;top:-13.5rem;
   width:min(1000px,192vw);aspect-ratio:1;height:auto;
   background:url("hero/earth-watermark.webp?v=20261129a") center/cover no-repeat;
-  opacity:.2;mix-blend-mode:multiply;pointer-events:none;
-  -webkit-mask-image:radial-gradient(circle at 58% 62%, #000 0%, #000 46%, transparent 76%);
-  mask-image:radial-gradient(circle at 58% 62%, #000 0%, #000 46%, transparent 76%)
+  opacity:.12;mix-blend-mode:multiply;pointer-events:none;
+  -webkit-mask-image:radial-gradient(circle at 58% 30%, #000 0%, #000 18%, transparent 36%);
+  mask-image:radial-gradient(circle at 58% 30%, #000 0%, #000 18%, transparent 36%)
 }
 html[dir=rtl] body.toc-home footer.fv2::before{
   left:auto;right:-16%;
-  -webkit-mask-image:radial-gradient(circle at 42% 62%, #000 0%, #000 46%, transparent 76%);
-  mask-image:radial-gradient(circle at 42% 62%, #000 0%, #000 46%, transparent 76%)
+  -webkit-mask-image:radial-gradient(circle at 42% 30%, #000 0%, #000 18%, transparent 36%);
+  mask-image:radial-gradient(circle at 42% 30%, #000 0%, #000 18%, transparent 36%)
 }
 @media (max-width:700px){
-  body.toc-home footer.fv2::before{top:-19rem;left:-22%;opacity:.18}
+  body.toc-home footer.fv2::before{top:-19rem;left:-22%;opacity:.13}
   html[dir=rtl] body.toc-home footer.fv2::before{left:auto;right:-22%}
 }
 body.toc-home footer.fv2{
