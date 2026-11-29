@@ -587,7 +587,7 @@ html body.pranjay.sol-page{
 }
 html body.pranjay.sol-page .sp-anim-banner.sol-banner{
   position:relative;
-  background:#ebebeb !important;color:#111 !important;
+  background:transparent !important;color:#111 !important;
   overflow:hidden;isolation:isolate;
   min-height:0 !important;height:auto !important;
   align-items:center !important;
@@ -611,14 +611,15 @@ html body.pranjay.sol-page .sol-banner.sol-flow::after{
 }
 html body.pranjay.sol-page .sol-flow .sf-cv,
 html body.pranjay.sol-page .sol-flow .spb-pause{display:none !important}
-/* The title uses the homepage Earth and the homepage engraving sheet.
-   Those rules live above, on .hero-earth and .hero-marks. A light wash
-   keeps the title on the field where the Earth crosses it. */
+/* The engraving stays clipped inside the banner. The Earth itself is
+   painted on the page, below, so only its top arc enters the nav. */
 html body.pranjay.sol-page .sol-banner .hero-mark{z-index:0}
-html body.pranjay.sol-page .hero-mark::before{
-  content:"";position:absolute;z-index:0;pointer-events:none;
+html body.pranjay.sol-page .hero-mark::before{content:none;display:none;border-image:none}
+html body.pranjay.sol-page main#directory{position:relative;z-index:0;overflow-x:clip}
+html body.pranjay.sol-page main#directory::before{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
   width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
-  right:-9%;top:-28vh;opacity:.4;
+  right:-9%;top:4.25rem;opacity:.36;
   border:0 solid transparent;
   border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
@@ -629,7 +630,7 @@ html body.pranjay.sol-page .hero-mark::after{
   opacity:.5;pointer-events:none
 }
 @media (max-width:700px){
-  html body.pranjay.sol-page .hero-mark::before{width:min(118vw,640px);right:-34%;top:-22vh;opacity:.32}
+  html body.pranjay.sol-page main#directory::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.3}
   html body.pranjay.sol-page .hero-mark::after{opacity:.42}
 }
 html body.pranjay.sol-page .sol-banner .spb-text{position:relative;z-index:1}
@@ -762,7 +763,12 @@ html body.pranjay.sol-page .sd-count,
 html body.pranjay.sol-page .sd-lang{
   display:block;width:100%;line-height:1.55
 }
-html body.pranjay.sol-page .sd-lang a{margin-inline:.4rem}
+html body.pranjay.sol-page .sd-lang a{
+  margin-inline:.4rem;
+  background:rgba(235,235,235,.9);
+  border-radius:.2rem;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone
+}
 html body.pranjay.sol-page .sol-new{margin-top:calc(var(--sol-gap) + 2.2rem) !important}
 html body.pranjay.sol-page .sol-filters,
 html body.pranjay.sol-page .sol-jump ul{gap:.7em}
@@ -776,7 +782,7 @@ html body.pranjay.sol-page .sol-jump a,
 html body.pranjay.sol-page .sol-top a,
 html body.pranjay.sol-page .sd-reset{
   color:#0a4f78 !important;text-shadow:none !important;font-weight:500 !important;
-  background:rgba(255,255,255,.28) !important;background-image:none !important;
+  background:rgba(255,255,255,.55) !important;background-image:none !important;
   border:1.5px solid rgba(255,255,255,.95) !important;border-radius:999px !important;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08) !important;
   -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)
@@ -785,7 +791,7 @@ html body.pranjay.sol-page .sol-filters button:hover,
 html body.pranjay.sol-page .sol-jump a:hover,
 html body.pranjay.sol-page .sol-top a:hover,
 html body.pranjay.sol-page .sd-reset:hover{
-  background:rgba(255,255,255,.42) !important;color:#0a4f78 !important
+  background:rgba(255,255,255,.68) !important;color:#0a4f78 !important
 }
 html body.pranjay.sol-page .sol-filters button[aria-pressed="true"]{
   background:#0a4f78 !important;color:#fff !important
