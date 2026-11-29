@@ -107,6 +107,14 @@ body.pranjay #topnav a:focus-visible,
 body.pranjay #topnav button:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:2px}
 body.pranjay #topnav .spn-toggle{border-color:rgba(23,23,23,.35) !important;background:rgba(255,255,255,.55) !important}
 body.pranjay #topnav .spn-toggle span{background:#171717 !important}
+/* Desktop: the menu that starts at Solutions sits one step below the logo
+   row, with even space between the items. The phone panel is unchanged. */
+@media (min-width:768px){
+  html body.pranjay #topnav .spn{row-gap:.65rem}
+  html body.pranjay #topnav .spn-main{
+    gap:.7rem;align-items:center;padding-bottom:.15rem
+  }
+}
 
 /* Dropdowns overlay. Desktop menus are absolute; the phone panel is absolute
    and its submenus stay inside that overlay, so neither grows the page. */
@@ -2358,16 +2366,18 @@ html body.pranjay .sol-card .image-container img{
   width:100%;height:180px !important;object-fit:cover;display:block
 }
 html body.pranjay .sol-card > h3,
-html body.pranjay .sol-card > h3 a{color:#0a4f78 !important}
+html body.pranjay .sol-card > h3 a{color:#0a4f78 !important;font-weight:800 !important}
 html body.pranjay .sol-card > h3{
   margin:.45rem .85rem .1rem !important;padding:0 !important
 }
 html body.pranjay .sol-card .sol-desc,
 html body.pranjay .sol-card .card-blurb{
-  color:#111 !important;flex:none !important;
+  color:#111 !important;font-weight:400 !important;flex:none !important;
   margin:.2rem 0 0 !important;padding:0 .85rem .7rem !important;
   background:transparent !important
 }
+html body.pranjay .sol-card .sol-desc :is(span, a, b, strong),
+html body.pranjay .sol-card .card-blurb :is(span, a, b, strong){font-weight:400 !important}
 html body.pranjay .sol-card .photo-credit,
 html body.pranjay .sol-card .sol-credit,
 html body.pranjay .sol-card .sol-credit a{
@@ -2448,6 +2458,15 @@ html body.pranjay #match-list.grid > .sol-card{
   html body.pranjay #match-list.grid > .sol-card{
     flex-basis:100%;width:100%;max-width:100%
   }
+}
+/* The last card of a group grows into the space left on its row.
+   A full row stays even. On a phone every card is already the full row. */
+html body.pranjay .hub-cards > .grid > .sol-card:last-child,
+html body.pranjay .dom-grid > .sol-card:last-child,
+html body.pranjay .rel-grid > .rel-card:last-child,
+html body.pranjay #match-list.grid > .sol-card:last-child,
+html body.pranjay.sol-page .sol-hub .grid > .sol-card:last-child{
+  flex-grow:1;max-width:100%
 }
 html body.pranjay .rel-card{background:transparent !important;border:0 !important;padding:0 !important;box-shadow:none !important}
 html body.pranjay .rel-card .photo-link{display:block !important}
@@ -2543,6 +2562,15 @@ html body.pranjay.hub-page .quiz-opt.is-right{
 html body.pranjay.hub-page .quiz-opt.is-wrong{
   background:#f1f1f1 !important;color:#171717 !important;border-color:#8a3a3a !important
 }
+/* Showcase line: plain small meta text, flush under the quiz and aligned
+   to the quiz edges. Polar has no quiz, so the same line sits under missions. */
+html body.pranjay.hub-page .feat-policy-link{
+  width:min(1150px, calc(100% - 3rem));
+  margin:.2rem auto 0;padding:0;box-sizing:border-box;
+  font-size:.82rem;font-weight:400 !important;line-height:1.35;
+  color:#171717;text-align:start
+}
+html body.pranjay.hub-page .feat-policy-link strong{font-weight:400 !important}
 html body.pranjay.hub-page .quiz-opt:focus-visible,
 html body.pranjay.hub-page .quiz-share:focus-visible,
 html body.pranjay.hub-page .quiz-reset:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}

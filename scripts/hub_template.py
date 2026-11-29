@@ -4,6 +4,8 @@
 The four-sentence BLUF is built only from that page's impact paragraphs.
 The photo strip and its credit lines come out of the title. The impact
 statement itself comes off the page: the BLUF under the title replaces it.
+The showcase line stays, and sits flush under the Quick Quiz. A hub with
+no quiz (Polar) keeps that same line under the missions group.
 Topics pages gain the shared light field.
 """
 from __future__ import annotations
@@ -291,6 +293,33 @@ def statement_section(text: str):
     return match
 
 
+def place_showcase(text: str) -> str:
+    """Keep the feature-policy line, and sit it flush under the quiz.
+
+    The words stay. On a hub with no quiz the same line sits in the
+    equivalent spot: immediately after the missions group, before the
+    next-hub link.
+    """
+    match = re.search(r'<!-- FEATPOL:START -->.*?<!-- FEATPOL:END -->', text, re.S)
+    if not match:
+        return text
+    block = match.group(0).strip()
+    quiz = re.search(r'<!-- QUIZ:END -->', text)
+    if quiz and quiz.end() <= match.start() and text[quiz.end():match.start()].strip() == '':
+        return text
+    nxt = re.search(r'<section class="donate-banner|<section class="next-solutions"', text)
+    if not quiz and nxt and match.end() <= nxt.start() and text[match.end():nxt.start()].strip() == '':
+        return text
+    text = text[:match.start()] + text[match.end():]
+    if quiz and quiz.start() < match.start():
+        at = quiz.end()
+    else:
+        nxt = re.search(r'<section class="donate-banner|<section class="next-solutions"', text)
+        at = nxt.start() if nxt else match.start()
+    piece = '\n' + block + '\n'
+    return text[:at] + piece + text[at:]
+
+
 def apply_hub(path: Path, lang: str) -> str:
     text = path.read_text(encoding="utf-8")
     imp = statement_section(text)
@@ -309,6 +338,7 @@ def apply_hub(path: Path, lang: str) -> str:
     if imp:
         text = text[:imp.start()] + text[imp.end():]
         removed = True
+    text = place_showcase(text)
     path.write_text(text, encoding="utf-8")
     if removed:
         return "removed"

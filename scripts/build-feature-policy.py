@@ -35,6 +35,12 @@ def main():
         if not os.path.exists(f): continue
         t = open(f, encoding='utf8').read()
         t = re.sub(r'<!-- FEATPOL:START -->.*?<!-- FEATPOL:END -->\n?', '', t, flags=re.S)
+        q = t.find('<!-- QUIZ:END -->')
+        if q >= 0:
+            i = q + len('<!-- QUIZ:END -->')
+            t = t[:i] + f'\n<!-- FEATPOL:START -->{line}<!-- FEATPOL:END -->\n' + t[i:]
+            open(f, 'w', encoding='utf8').write(t); n += 1
+            continue
         i = t.find('<section class="donate-banner')
         if i < 0: i = t.find('<section class="next-solutions"')
         if i < 0: i = t.find('</main>')
