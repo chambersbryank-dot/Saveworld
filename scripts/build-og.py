@@ -94,9 +94,18 @@ def setmeta(s, url):
     s = re.sub(r'\s*<meta property="og:image:(?:width|height|type)" content="[^"]*">', '', s)
     s = s.replace(f'<meta property="og:image" content="{url}">', f'<meta property="og:image" content="{url}">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:type" content="image/jpeg">', 1)
     return s
+def share_map():
+    """Pages whose preview is a credited agency photo, not a titled card. A later build must not put the beach back."""
+    p = 'assets/og/share/credits.json'
+    if not os.path.exists(p): return {}
+    data = json.load(open(p, encoding='utf8'))
+    out = {}
+    for page, spec in data.get('pages', {}).items():
+        out[page] = spec['file']
+    return out
 def main():
     mf = 'assets/og/manifest.json'; man = json.load(open(mf)) if os.path.exists(mf) else {}
-    nimg = npg = 0; srcs = {}
+    nimg = npg = 0; srcs = {}; share = share_map()
     for k, v in man.items():  # remembered photo per page (og:image now points at our card)
         if k.startswith('src:'): srcs[k[4:]] = v
     srcs = {k: v for k, v in srcs.items() if os.path.exists(v)}
@@ -106,6 +115,12 @@ def main():
             if SKIP.match(b): continue
             s = open(p, encoding='utf8').read()
             if 'http-equiv="refresh"' in s or '<meta property="og:image"' not in s: continue
+            if b in share and os.path.exists(share[b]):
+                srcs[b] = share[b]
+                url = SITE + share[b]
+                n = setmeta(s, url)
+                if n != s: open(p, 'w', encoding='utf8').write(n); npg += 1
+                continue
             en = open(b, encoding='utf8').read() if l != 'en' and os.path.exists(b) else s
             src = srcs.get(b) or source(en); srcs[b] = src; t = title(s); si = sic.is_si(src)
             out = f'assets/og/{l}/{b[:-5]}.jpg'; vis = visible_key(src, t, l, si)
@@ -118,6 +133,12 @@ def main():
     # Oct 24: he/ has no cards of its own; i18n-built he pages could carry another page's card (he/Kids_Map showed en/Contact.jpg). Use the page's English card.
     for p in sorted(glob.glob('he/*.html')):
         b = os.path.basename(p); k = f'assets/og/en/{b[:-5]}.jpg'
+        if b in share and os.path.exists(share[b]):
+            s = open(p, encoding='utf8').read()
+            if '<meta property="og:image"' not in s: continue
+            n = setmeta(s, SITE + share[b])
+            if n != s: open(p, 'w', encoding='utf8').write(n); npg += 1
+            continue
         if SKIP.match(b) or k not in man: continue
         s = open(p, encoding='utf8').read()
         if '<meta property="og:image"' not in s: continue
