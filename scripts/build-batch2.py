@@ -35,8 +35,8 @@ data = json.load(open('assets/data/solutions.json', encoding='utf8'))
 info = {p['url']: p for p in data['pages'] if not p.get('section') and p['type'] == 'solution'}
 def badge(p):
   st = p['status']; ic, hub = HUB[p['category']]
-  lab = 'On the horizon' if st == 'horizon' else 'Active'
-  return (f'<p class="sol-badges"><span class="status-badge status-{st}">{lab}</span>'
+  status = '' if st == 'horizon' else f'<span class="status-badge status-{st}">Active</span>'
+  return (f'<p class="sol-badges">{status}'
           f'<span class="hub-tag"><span aria-hidden="true">{ic}</span> {hub}</span></p>')
 nb = 0
 for f in sorted(glob.glob('*.html')):

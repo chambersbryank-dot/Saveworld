@@ -457,17 +457,15 @@
         onEllipse(groups.leo, cx, cy, 118, 50);
         onEllipse(groups.meo, cx, cy, 178, 74);
         onEllipse(groups.geo, cx, cy, 246, 102);
-        onEllipse(groups.heo, cx + 40, cy, 196, 118);
+        onEllipse(groups.heo, cx, cy, 210, 88);
         svg = '<svg class="orb-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(ui.diagram || '') + '">' +
           '<defs></defs>' +
           '<ellipse class="ring-hit" data-band="leo" cx="400" cy="268" rx="118" ry="50" fill="none" stroke="transparent" stroke-width="18"/>' +
           '<ellipse class="ring-hit" data-band="meo" cx="400" cy="268" rx="178" ry="74" fill="none" stroke="transparent" stroke-width="18"/>' +
           '<ellipse class="ring-hit" data-band="geo" cx="400" cy="268" rx="246" ry="102" fill="none" stroke="transparent" stroke-width="18"/>' +
-          '<ellipse class="ring-hit" data-band="heo" cx="440" cy="268" rx="196" ry="118" fill="none" stroke="transparent" stroke-width="18"/>' +
           '<ellipse class="ring ring-leo" cx="400" cy="268" rx="118" ry="50" fill="none" stroke="#7ad7ff" stroke-width="3"/>' +
           '<ellipse class="ring ring-meo" cx="400" cy="268" rx="178" ry="74" fill="none" stroke="#ffb703" stroke-width="3"/>' +
           '<ellipse class="ring ring-geo" cx="400" cy="268" rx="246" ry="102" fill="none" stroke="#e2b6ff" stroke-width="3"/>' +
-          '<ellipse class="ring ring-heo" cx="440" cy="268" rx="196" ry="118" fill="none" stroke="#ffd166" stroke-width="2" stroke-dasharray="5 4"/>' +
           '<image href="' + esc(earth) + '" x="328" y="196" width="144" height="144"/>' +
           '</svg>';
         /* band names are the buttons added after the svg */
@@ -511,7 +509,7 @@
         function go(ev) {
           if (ev.type === 'keydown' && ev.key !== 'Enter' && ev.key !== ' ') return;
           ev.preventDefault();
-          pickBand(id);
+          location.href = pre + 'Orbits_Explained.html#' + id;
         }
         el.addEventListener('click', go);
         el.addEventListener('keydown', go);
@@ -526,7 +524,7 @@
         badge.setAttribute('aria-pressed', selectedBand === 'sso' ? 'true' : 'false');
         var ssoInfo = bandCopy('sso') || {};
         badge.setAttribute('aria-label', (ui.ssoMark || 'SSO') + (ssoInfo.t ? '. ' + ssoInfo.t : ''));
-        badge.addEventListener('click', function () { pickBand('sso'); });
+        badge.addEventListener('click', function () { location.href = pre + 'Orbits_Explained.html#sso'; });
         canvas.appendChild(badge);
       }
       pts.forEach(function (p) {
@@ -729,19 +727,17 @@
       stage.parentNode.insertBefore(orbits, stage);
     }
     ['leo', 'meo', 'geo', 'heo', 'sso'].forEach(function (id, i, all) {
-      var b = document.createElement('button');
-      b.type = 'button';
+      var b = document.createElement('a');
       b.className = 'band-btn is-' + id;
+      b.href = pre + 'Orbits_Explained.html#' + id;
       b.textContent = id.toUpperCase();
       if (id === 'sso') b.setAttribute('aria-label', (ui.ssoMark || 'SSO') + '. SSO');
       b.setAttribute('data-band', id);
-      b.setAttribute('aria-pressed', 'false');
-      b.addEventListener('click', function () { pickBand(id); });
       b.addEventListener('keydown', function (e) {
         var dir = e.key === 'ArrowRight' ? (rtl ? -1 : 1) : e.key === 'ArrowLeft' ? (rtl ? 1 : -1) : 0;
         if (!dir) return;
         e.preventDefault();
-        all[(i + dir + all.length) % all.length] && orbits.querySelectorAll('button')[(i + dir + all.length) % all.length].focus();
+        all[(i + dir + all.length) % all.length] && orbits.querySelectorAll('a.band-btn')[(i + dir + all.length) % all.length].focus();
       });
       orbits.appendChild(b);
     });

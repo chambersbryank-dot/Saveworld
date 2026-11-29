@@ -168,8 +168,8 @@ def simplify(lang, s, page):
             f'<a class="spn-trig spn-trig-link" href="{nav_href(lang, head)}" aria-expanded="false" aria-controls="spn-{key}">{E(t[top])}<span class="spn-chev" aria-hidden="true"></span></a>'
             f'<ul class="spn-sub" id="spn-{key}">{"".join(lis)}</ul></li>')
     donate_cur = ' aria-current="page"' if page == 'Ways_to_Help.html' else ''
-    main = (f'<ul class="spn-main" aria-label="{E(t["main"])}">{"".join(items)}'
-            f'<li class="spn-cta nav-help"><a href="{pre}Ways_to_Help.html#donate"{donate_cur}>{E(t["donate"])}</a></li></ul>')
+    donate = '' if page == 'Space.html' else f'<li class="spn-cta nav-help"><a href="{pre}Ways_to_Help.html#donate"{donate_cur}>{E(t["donate"])}</a></li>'
+    main = (f'<ul class="spn-main" aria-label="{E(t["main"])}">{"".join(items)}{donate}</ul>')
     s = replace_ul(s, 'spn-main', main)
     sw = language_switch(lang, page, s)
     if not sw: return None

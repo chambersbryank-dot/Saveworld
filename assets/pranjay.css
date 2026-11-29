@@ -2868,7 +2868,11 @@ html[dir=rtl] body.pranjay.topics-page section.az-group:nth-of-type(4n) h2::afte
 /* MAPS-LAUNCHES: World Map, satellite map, Voyages, Upcoming Launches.
    Glass chips share one recipe. Solution cards keep the shared sol-card skin. */
 html body.pranjay.world-map-page{
-  background:#ebebeb !important;color:#171717 !important;
+  background-color:#ebebeb !important;color:#171717 !important;
+  background-image:url("hero/page-marks.svg?v=20261129a") !important;
+  background-repeat:repeat-y !important;
+  background-position:center top !important;
+  background-size:100% auto !important;
   --wm-navh:var(--spn-h, 140px)
 }
 html body.pranjay.world-map-page .wm-main{background:#ebebeb !important;color:#171717 !important}
@@ -2880,28 +2884,64 @@ html body.pranjay.world-map-page nav#topnav{
 html body.pranjay.world-map-page nav#topnav::before{opacity:0 !important;background:none !important}
 html body.pranjay.world-map-page nav#topnav.spn-solid,
 html body.pranjay.world-map-page nav#topnav.spn-open{background:rgba(235,235,235,.96) !important}
+html body.pranjay.world-map-page .wm-screen{background:#fff}
 html body.pranjay.world-map-page .wm-hero{
-  height:auto !important;min-height:clamp(240px,36vh,480px)
+  position:relative;isolation:isolate;overflow:hidden;
+  height:auto !important;min-height:0 !important;
+  display:flex;align-items:center;justify-content:center;
+  background:#ebebeb !important;color:#111 !important;
+  padding:calc(var(--spn-h, 140px) + .85rem) 1.25rem 1.35rem
+}
+html body.pranjay.world-map-page .wm-hero-media,
+html body.pranjay.world-map-page .wm-hero-shade,
+html body.pranjay.world-map-page .wm-hero .hero-space,
+html body.pranjay.world-map-page .wm-hero .hero-video-credit{display:none !important}
+html body.pranjay.world-map-page .wm-hero .hero-mark{
+  position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden
+}
+html body.pranjay.world-map-page .wm-hero .hero-mark::before{
+  content:"";position:absolute;z-index:0;pointer-events:none;
+  width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
+  right:-9%;top:12vh;opacity:.4;mix-blend-mode:multiply;
+  border:0 solid transparent;
+  border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
+}
+html body.pranjay.world-map-page .wm-hero .hero-mark::after{
+  content:"";position:absolute;top:-4vh;left:0;width:100%;height:100vh;z-index:1;
+  border:0 solid transparent;
+  border-image:url("hero/watermark.svg?v=20261129h") 0 fill / 1 / 0 stretch;
+  opacity:.5;pointer-events:none
+}
+@media (max-width:700px){
+  html body.pranjay.world-map-page .wm-hero .hero-mark::before{width:min(118vw,640px);right:-34%;top:8vh;opacity:.32}
+  html body.pranjay.world-map-page .wm-hero .hero-mark::after{opacity:.42}
 }
 html body.pranjay.world-map-page .wm-hero-content{
-  height:auto;flex-direction:column;
-  padding:calc(var(--spn-h, 140px) + .75rem) 1rem 1.4rem
+  position:relative;z-index:1;height:auto;flex-direction:column;padding:0 1rem
+}
+html body.pranjay.world-map-page .wm-title{
+  color:#111 !important;
+  text-shadow:0 0 1px #fff,0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff !important
 }
 html body.pranjay.world-map-page .hub-bluf{
   margin:.55rem auto 0;max-width:46rem;
-  color:#fff;font-weight:400;line-height:1.45;text-align:center;
-  text-shadow:0 1px 8px rgba(0,0,0,.75)
+  color:#111 !important;font-weight:400;line-height:1.45;text-align:center;
+  text-shadow:0 0 1px #fff,0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff !important
 }
+html body.pranjay.world-map-page .wm-cats,
+html body.pranjay.world-map-page .wm-key{gap:.7em !important}
 html body.pranjay.world-map-page .wm-cat,
 html body.pranjay.world-map-page a.wm-space-jump,
 html body.pranjay.world-map-page .wm-zoom button,
 html body.pranjay.world-map-page .wm-hubsel select{
-  color:#171717 !important;text-shadow:none !important;font-weight:500 !important;
+  width:auto !important;max-width:100%;box-sizing:border-box;min-height:0 !important;
+  padding:.7em !important;white-space:normal !important;text-align:center;line-height:1.2 !important;
+  border-radius:999px !important;color:#171717 !important;text-shadow:none !important;text-decoration:none !important;
   background:rgba(255,255,255,.28) !important;background-image:none !important;
-  border:1.5px solid rgba(255,255,255,.95) !important;border-radius:999px !important;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08) !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08) !important;
   -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);
-  min-height:44px
+  font-weight:500 !important;font-size:1.1rem !important
 }
 html body.pranjay.world-map-page .wm-cat[aria-pressed="true"]{
   background:#0a4f78 !important;color:#fff !important;border-color:#0a4f78 !important
@@ -2950,15 +2990,17 @@ html body.pranjay.hub-page .sat-view .wm-cats{
 }
 html body.pranjay.hub-page .sat-view .wm-cat,
 html body.pranjay.hub-page .sat-view .wm-zoom button,
-html body.pranjay.hub-page .sat-view .sat-orbits .band-btn,
+html body.pranjay.hub-page .sat-view .sat-orbits a.band-btn,
 html body.pranjay.hub-page .sat-view .sat-mission{
-  width:auto !important;flex:0 0 auto;
+  width:auto !important;flex:0 0 auto;max-width:100%;box-sizing:border-box;
+  display:inline-flex;align-items:center;justify-content:center;text-decoration:none !important;
   color:#171717 !important;text-shadow:none !important;font-weight:500 !important;
-  font-size:1rem !important;line-height:1.15 !important;
-  padding:.4rem .9rem !important;min-height:44px !important;
+  font-size:1.1rem !important;line-height:1.2 !important;white-space:normal !important;
+  padding:.7em !important;min-height:0 !important;
   background:rgba(255,255,255,.28) !important;background-image:none !important;
   border:1.5px solid rgba(255,255,255,.95) !important;border-radius:999px !important;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08) !important
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)
 }
 html body.pranjay.hub-page .sat-view .wm-cat[aria-pressed="true"],
 html body.pranjay.hub-page .sat-view .band-btn[aria-pressed="true"]{
@@ -2972,17 +3014,64 @@ html body.pranjay.hub-page .sat-card p,
 html body.pranjay.hub-page .sat-kind,
 html body.pranjay.hub-page .sat-photo-credit{font-weight:400 !important;color:#171717 !important}
 html body.pranjay.space-page{background:#ebebeb !important;color:#171717 !important}
+html body.pranjay.space-page .voy-hero{
+  position:relative;isolation:isolate;overflow:hidden;
+  min-height:0 !important;height:auto !important;
+  background:#ebebeb !important;color:#111 !important;
+  padding:calc(var(--spn-h, 140px) + .85rem) 1.25rem 1.35rem
+}
+html body.pranjay.space-page .voy-hero .voy-still,
+html body.pranjay.space-page .voy-hero video,
+html body.pranjay.space-page .voy-hero .voy-shade,
+html body.pranjay.space-page .voy-hero .hero-video-credit{display:none !important}
+html body.pranjay.space-page .voy-hero::before{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
+  right:-9%;top:12vh;opacity:.4;mix-blend-mode:multiply;
+  border:0 solid transparent;
+  border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
+}
+html body.pranjay.space-page .voy-hero::after{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  border:0 solid transparent;
+  border-image:url("hero/watermark.svg?v=20261129h") 0 fill / 1 / 0 stretch;
+  opacity:.5
+}
+html body.pranjay.space-page .voy-hero h1,
+html body.pranjay.space-page .voy-hero .page-hero-content p{
+  color:#111 !important;
+  text-shadow:0 0 1px #fff,0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff !important
+}
 html body.pranjay.space-page .voy-hero .page-hero-content{
-  padding-top:calc(var(--spn-h, 140px) + 1.2rem)
+  position:relative;z-index:1;
+  padding-top:0;text-align:center
+}
+html body.pranjay.space-page main{position:relative}
+html body.pranjay.space-page .voy-wrap,
+html body.pranjay.space-page .voy-hero{position:relative;z-index:2}
+html body.pranjay.space-page span.voy-stick{
+  position:absolute;z-index:1;left:var(--x);top:var(--y);
+  transform:rotate(var(--a));display:inline-block;max-width:14rem;margin:0;
+  color:#5c6770;opacity:.48;font-family:Georgia,'Times New Roman',serif;
+  font-size:.95rem;line-height:1.3;pointer-events:none
+}
+html[dir=rtl] body.pranjay.space-page span.voy-stick{
+  left:auto;right:var(--x);transform:rotate(calc(var(--a) * -1))
+}
+@media (max-width:700px){
+  html body.pranjay.space-page .voy-stick-more{display:none !important}
 }
 html body.pranjay.space-page .voy-wrap{width:min(1150px, calc(100% - 3rem));margin-inline:auto}
+html body.pranjay.space-page #voy-switch{display:flex;flex-flow:row wrap;justify-content:center;gap:.7em}
 html body.pranjay.space-page .voy-tab,
 html body.pranjay.space-page #voy-scene .sat-more{
-  color:#171717 !important;font-weight:500 !important;text-shadow:none !important;
+  width:auto !important;max-width:100%;box-sizing:border-box;min-height:0 !important;
+  padding:.7em !important;white-space:normal !important;line-height:1.2 !important;
+  color:#171717 !important;font-weight:500 !important;font-size:1.1rem !important;text-shadow:none !important;
   background:rgba(255,255,255,.28) !important;background-image:none !important;
   border:1.5px solid rgba(255,255,255,.95) !important;border-radius:999px !important;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08) !important;
-  min-height:44px;padding:.4rem .9rem
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)
 }
 html body.pranjay.space-page .voy-tab[aria-pressed="true"]{
   background:#0a4f78 !important;color:#fff !important;border-color:#0a4f78 !important
@@ -2996,14 +3085,45 @@ html body.pranjay.space-page #voy-scene h2{font-weight:700 !important;color:#0a4
 html body.pranjay.space-page #voy-scene p,
 html body.pranjay.space-page #voy-scene figcaption{font-weight:400 !important;color:#171717 !important}
 html body.pranjay.ul-page .ul-hero{position:relative}
-html body.pranjay.ul-page .ul-title-video{
-  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0
-}
+html body.pranjay.ul-page .ul-title-video{display:none !important}
 html body.pranjay.ul-page .ul-hero-copy,
 html body.pranjay.ul-page .ul-canvas-band{position:relative;z-index:1}
 html body.pranjay.ul-page .ul-hero-copy{
-  background:rgba(235,235,235,.94);border-radius:20px;
-  padding:.85rem 1.1rem;box-sizing:border-box
+  background:transparent;border-radius:0;
+  padding:.85rem 1.1rem;box-sizing:border-box;text-align:center
+}
+html body.pranjay.ul-page .ul-video-credit{display:none !important}
+html body.pranjay.ul-page .ul-hero{isolation:isolate;overflow:hidden}
+html body.pranjay.ul-page .ul-hero .hero-mark{
+  position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden
+}
+html body.pranjay.ul-page .ul-hero .hero-mark::before{
+  content:"";position:absolute;z-index:0;pointer-events:none;
+  width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
+  right:-9%;top:8vh;opacity:.4;mix-blend-mode:multiply;
+  border:0 solid transparent;
+  border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
+}
+html body.pranjay.ul-page .ul-hero .hero-mark::after{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  border:0 solid transparent;
+  border-image:url("hero/watermark.svg?v=20261129h") 0 fill / 1 / 0 stretch;
+  opacity:.5
+}
+html body.pranjay.ul-page a.sp-stick-link{color:#5c6770 !important;text-shadow:none !important}
+html body.pranjay.ul-page span.voy-stick{
+  position:absolute;z-index:1;left:var(--x);top:var(--y);
+  transform:rotate(var(--a));display:inline-block;max-width:14rem;margin:0;
+  color:#5c6770;opacity:.48;font-family:Georgia,'Times New Roman',serif;
+  font-size:.95rem;line-height:1.3;pointer-events:none
+}
+html[dir=rtl] body.pranjay.ul-page span.voy-stick{
+  left:auto;right:var(--x);transform:rotate(calc(var(--a) * -1))
+}
+@media (max-width:700px){
+  html body.pranjay.ul-page .voy-stick-more{display:none !important}
+  html body.pranjay.ul-page .ul-hero .hero-mark::before{width:min(118vw,640px);right:-34%;opacity:.32}
+  html body.pranjay.ul-page .ul-hero .hero-mark::after{opacity:.42}
 }
 html body.pranjay.ul-page .la-btn,
 html body.pranjay.ul-page .lw-pick-select{
@@ -3049,4 +3169,99 @@ html body.pranjay.ul-page #lw-list > li:last-child{
 }
 @media (prefers-reduced-motion:reduce){
   html body.pranjay.ul-page .ul-title-video{display:none}
+}
+/* Title band: the same faint formula watermark Home and Solutions use, on any
+   template title that does not already carry a .hero-mark. */
+html body.pranjay .page-hero:not(:has(.hero-mark)){
+  position:relative;isolation:isolate
+}
+html body.pranjay .page-hero:not(:has(.hero-mark))::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  border:0 solid transparent;
+  border-image:url("hero/watermark.svg?v=20261129h") 0 fill / 1 / 0 stretch;
+  opacity:.5
+}
+@media (max-width:700px){
+  html body.pranjay .page-hero:not(:has(.hero-mark))::before{opacity:.42}
+}
+html body.pranjay.orbits-page .ox{
+  background:#fff;color:#171717;
+  width:min(1100px, calc(100% - 3rem));margin:1.25rem auto 2.5rem;
+  padding:1.25rem 1.25rem 2rem;border-radius:20px;box-sizing:border-box
+}
+html body.pranjay.orbits-page .ox-back,
+html body.pranjay.orbits-page .ox-picks{display:flex;flex-wrap:wrap;gap:.7em;justify-content:center;margin:0 0 1rem}
+html body.pranjay.orbits-page .ox a.btn,
+html body.pranjay.orbits-page .ox-picks button{
+  width:auto;max-width:100%;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;
+  color:#171717;font-weight:500;font-size:1.1rem;line-height:1.2;white-space:normal;text-decoration:none;
+  padding:.7em;min-height:0;font-family:inherit;cursor:pointer;
+  background:rgba(255,255,255,.28);border:1.5px solid rgba(255,255,255,.95);border-radius:999px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08);
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)
+}
+html body.pranjay.orbits-page .ox-picks button[aria-pressed="true"]{
+  background:#0a4f78;color:#fff;border-color:#0a4f78
+}
+html body.pranjay.orbits-page .ox-fig{max-width:640px;margin:0 auto 1rem}
+html body.pranjay.orbits-page .ox-fig svg{width:100%;height:auto;display:block}
+html body.pranjay.orbits-page .ox h2{color:#0a4f78;font-size:1.35rem;margin:1.4rem 0 .4rem}
+html body.pranjay.orbits-page .ox p{font-size:1.05rem;line-height:1.45}
+html body.pranjay.orbits-page .ox-band.is-on{outline:3px solid #0a4f78;outline-offset:4px}
+html body.pranjay.orbits-page .ox [data-ring="leo"].is-on,
+html body.pranjay.orbits-page .ox [data-ring="geo"].is-on,
+html body.pranjay.orbits-page .ox [data-ring="sso"].is-on{stroke-width:8px}
+html body.pranjay.orbits-page .ox [data-ring="meo"].is-on{stroke-opacity:.55}
+html body.pranjay.orbits-page .ox-note{font-size:.95rem}
+html[dir="rtl"] body.pranjay.orbits-page .ox-fig svg{direction:ltr}
+html body.pranjay.hub-page.hp-space .hub-hero .page-hero-content{
+  margin-left:auto !important;margin-right:auto !important;text-align:center !important
+}
+html body.pranjay.hub-page.hp-space .hub-hero .page-hero-content h1,
+html body.pranjay.hub-page.hp-space .hub-hero .page-hero-content p{
+  text-align:center !important;margin-left:auto;margin-right:auto
+}
+html body.pranjay.hub-page.hp-space .sat-donate{
+  display:flex;justify-content:center;margin:.85rem auto 0
+}
+html body.pranjay.hub-page.hp-space .sat-donate a{
+  width:auto;max-width:100%;box-sizing:border-box;
+  display:inline-flex;align-items:center;justify-content:center;
+  color:#171717 !important;text-shadow:none !important;text-decoration:none;
+  font-weight:500;font-size:1.1rem;line-height:1.2;white-space:normal;
+  padding:.7em;min-height:0;font-family:inherit;
+  background:rgba(255,255,255,.28) !important;
+  border:1.5px solid rgba(255,255,255,.95);border-radius:999px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08);
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)
+}
+html body.pranjay.orbits-page{
+  background:#ebebeb url("hero/page-marks.svg?v=20261129a") center top / 100% auto repeat-y
+}
+html body.pranjay.orbits-page .page-hero{
+  position:relative;isolation:isolate;overflow:hidden;background:#ebebeb;color:#111;text-align:center;
+  padding:calc(var(--spn-h, 140px) + .85rem) 1.25rem 1.35rem
+}
+html body.pranjay.orbits-page .page-hero .hero-mark{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+html body.pranjay.orbits-page .page-hero .hero-mark::before{
+  content:"";position:absolute;z-index:0;pointer-events:none;
+  width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
+  right:-9%;top:12vh;opacity:.4;mix-blend-mode:multiply;
+  border:0 solid transparent;
+  border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
+}
+html body.pranjay.orbits-page .page-hero .hero-mark::after{
+  content:"";position:absolute;top:-4vh;left:0;width:100%;height:100vh;z-index:1;
+  border:0 solid transparent;
+  border-image:url("hero/watermark.svg?v=20261129h") 0 fill / 1 / 0 stretch;
+  opacity:.5;pointer-events:none
+}
+html body.pranjay.orbits-page .page-hero h1,
+html body.pranjay.orbits-page .page-hero p{
+  position:relative;z-index:1;color:#111 !important;
+  text-shadow:0 0 2px #fff, 0 0 12px #fff, 0 1px 0 #fff !important
+}
+@media (max-width:700px){
+  html body.pranjay.orbits-page .page-hero .hero-mark::before{width:min(118vw,640px);right:-34%;top:8vh;opacity:.32}
+  html body.pranjay.orbits-page .page-hero .hero-mark::after{opacity:.42}
 }
