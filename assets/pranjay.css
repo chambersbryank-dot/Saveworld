@@ -619,7 +619,7 @@ html body.pranjay.sol-page main#directory{position:relative;z-index:0;overflow-x
 html body.pranjay.sol-page main#directory::before{
   content:"";position:absolute;z-index:-1;pointer-events:none;
   width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
-  right:-9%;top:4.25rem;opacity:.36;
+  right:-9%;top:4.25rem;opacity:.4;mix-blend-mode:multiply;
   border:0 solid transparent;
   border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
@@ -630,7 +630,7 @@ html body.pranjay.sol-page .hero-mark::after{
   opacity:.5;pointer-events:none
 }
 @media (max-width:700px){
-  html body.pranjay.sol-page main#directory::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.3}
+  html body.pranjay.sol-page main#directory::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.32}
   html body.pranjay.sol-page .hero-mark::after{opacity:.42}
 }
 html body.pranjay.sol-page .sol-banner .spb-text{position:relative;z-index:1}
@@ -782,7 +782,7 @@ html body.pranjay.sol-page .sol-jump a,
 html body.pranjay.sol-page .sol-top a,
 html body.pranjay.sol-page .sd-reset{
   color:#0a4f78 !important;text-shadow:none !important;font-weight:500 !important;
-  background:rgba(255,255,255,.55) !important;background-image:none !important;
+  background:rgba(255,255,255,.82) !important;background-image:none !important;
   border:1.5px solid rgba(255,255,255,.95) !important;border-radius:999px !important;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08) !important;
   -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)
@@ -791,7 +791,7 @@ html body.pranjay.sol-page .sol-filters button:hover,
 html body.pranjay.sol-page .sol-jump a:hover,
 html body.pranjay.sol-page .sol-top a:hover,
 html body.pranjay.sol-page .sd-reset:hover{
-  background:rgba(255,255,255,.68) !important;color:#0a4f78 !important
+  background:rgba(255,255,255,.9) !important;color:#0a4f78 !important
 }
 html body.pranjay.sol-page .sol-filters button[aria-pressed="true"]{
   background:#0a4f78 !important;color:#fff !important
