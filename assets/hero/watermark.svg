@@ -8,12 +8,31 @@
       <text x="1288" y="560" font-size="20" stroke="none">&#x2207; &#x00D7; E = &#x2212;&#x2202;B/&#x2202;t</text>
       <text x="1288" y="608" font-size="20" stroke="none">i&#x210F; &#x2202;&#x03A8;/&#x2202;t = &#x0124;&#x03A8;</text>
       <text x="1180" y="930" font-size="20" stroke="none">N = R&#x22C6; &#x00B7; f&#x209A; &#x00B7; n&#x2091; &#x00B7; f&#x2097; &#x00B7; f&#x1D62; &#x00B7; f&#x1D9C; &#x00B7; L</text>
+      <g transform="translate(1436 196) rotate(30)">
+        <text font-size="22" stroke="none">e<tspan font-size="13" dy="-9">i&#x03C0;</tspan><tspan dy="9"> + 1 = 0</tspan></text>
+      </g>
+      <g transform="translate(48 820) rotate(30)">
+        <text font-size="22" stroke="none">PV = nRT</text>
+      </g>
+      <g transform="translate(1336 760) rotate(30)">
+        <text font-size="16" stroke="none">&#x03C1;(&#x2202;v/&#x2202;t + v&#x00B7;&#x2207;v) = &#x2212;&#x2207;p + &#x03BC;&#x2207;&#x00B2;v</text>
+      </g>
     </g>
-    <g transform="translate(86 400)" fill="none">
-      <path d="M18 8 C 48 28, -8 48, 18 68 S 48 108, 18 128 S -8 168, 18 188"/>
-      <path d="M18 8 C -12 28, 44 48, 18 68 S -12 108, 18 128 S 44 168, 18 188"/>
-      <path d="M8 38 H28 M6 78 H30 M8 118 H28 M7 158 H29" stroke-width="1"/>
+    <!-- DNA double strand with base-pair rungs, 67 degrees -->
+    <g transform="translate(128 388) rotate(67)" fill="none">
+      <path d="M0 5 C 22 16, 40 -6, 62 5 S 102 16, 124 5 S 160 -6, 176 5"/>
+      <path d="M0 24 C 22 13, 40 35, 62 24 S 102 13, 124 24 S 160 35, 176 24"/>
+      <path d="M16 8 L16 21 M40 7 L40 22 M64 8 L64 21 M88 7 L88 22 M112 8 L112 21 M136 7 L136 22 M158 8 L158 21" stroke-width="1.15"/>
     </g>
+    <text x="104" y="378" font-size="13" fill="#5c6e7c" stroke="none" fill-opacity=".62">DNA</text>
+    <!-- RNA hairpin: paired stem with rungs, then a loop, 80 degrees -->
+    <g transform="translate(1508 330) rotate(80)" fill="none">
+      <path d="M0 4 C 22 13, 40 -5, 62 4 S 106 13, 128 4 S 168 -5, 184 4"/>
+      <path d="M0 22 C 22 13, 40 31, 62 22 S 106 13, 128 22 S 168 31, 184 22"/>
+      <path d="M16 7 L16 19 M40 6 L40 20 M64 7 L64 19 M88 6 L88 20 M112 7 L112 19 M136 6 L136 20 M160 7 L160 19" stroke-width="1.15"/>
+      <path d="M184 4 C 212 0, 220 26, 184 22"/>
+    </g>
+    <text x="1456" y="322" font-size="13" fill="#5c6e7c" stroke="none" fill-opacity=".62">RNA</text>
     <g transform="translate(70 640)" fill="none">
       <line x1="36" y1="18" x2="8" y2="58"/>
       <line x1="36" y1="18" x2="66" y2="54"/>
