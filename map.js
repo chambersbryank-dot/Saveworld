@@ -207,7 +207,9 @@
     zout.textContent = '−';
     zfit.textContent = '⌂';
     [zin, zout, zfit, zsize].forEach(function (b) { zbar.appendChild(b); });
-    mapEl.parentElement.appendChild(zbar);
+    var tools = document.getElementById('wm-tools');
+    if (tools) tools.appendChild(zbar);
+    else mapEl.parentElement.appendChild(zbar);
     zin.addEventListener('click', function () { map.zoomIn(); });
     zout.addEventListener('click', function () { map.zoomOut(); });
     zfit.addEventListener('click', function () { fitPlanet(); });

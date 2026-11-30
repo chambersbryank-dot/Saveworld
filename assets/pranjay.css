@@ -80,7 +80,27 @@ html body.pranjay nav#topnav::before{
   -webkit-mask-image:linear-gradient(to bottom,#000 0,#000 calc(100% - 26px),transparent 100%);
   mask-image:linear-gradient(to bottom,#000 0,#000 calc(100% - 26px),transparent 100%)
 }
-body.pranjay #topnav .spn{position:relative;z-index:1}
+body.pranjay #topnav .spn{position:relative;z-index:1;isolation:isolate}
+/* The brand and the language labels sit in their own layer, above the
+   glass. Blur stays on the bar's ::before. A filter or a shadow on the
+   text itself is what made "Home - Saving Planets" and the language
+   names look soft. */
+html body.pranjay #topnav .spn-brand,
+html body.pranjay #topnav .spn-util a,
+html body.pranjay #topnav .spn-ls,
+html body.pranjay #topnav .spn-trig{
+  text-shadow:none !important;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  font-synthesis:none;
+  letter-spacing:0
+}
+html body.pranjay #topnav .spn-brand{font-weight:700;color:#111 !important}
+html body.pranjay #topnav .spn-ls{font-weight:600;color:#111 !important}
+html body.pranjay #topnav .spn-logo img{
+  filter:none !important;
+  transform:none !important
+}
 html body.pranjay nav#topnav.spn-solid,
 html body.pranjay nav#topnav.spn-open,
 html[lang="it"] body.pranjay nav#topnav.spn-solid,
@@ -2875,21 +2895,25 @@ html body.pranjay.world-map-page{
   background-size:100% auto !important;
   --wm-navh:var(--spn-h, 140px)
 }
-html body.pranjay.world-map-page .wm-main{background:#ebebeb !important;color:#171717 !important}
-html body.pranjay.world-map-page nav#topnav{
-  background:rgba(235,235,235,.92) !important;
-  -webkit-backdrop-filter:blur(16px) saturate(1.4) !important;
-  backdrop-filter:blur(16px) saturate(1.4) !important
+html body.pranjay.world-map-page .wm-main{
+  background:transparent !important;color:#171717 !important;
+  position:relative;z-index:0
 }
-html body.pranjay.world-map-page nav#topnav::before{opacity:0 !important;background:none !important}
-html body.pranjay.world-map-page nav#topnav.spn-solid,
-html body.pranjay.world-map-page nav#topnav.spn-open{background:rgba(235,235,235,.96) !important}
-html body.pranjay.world-map-page .wm-screen{background:#fff}
+html body.pranjay.world-map-page .wm-main::before{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
+  right:-9%;top:4.25rem;opacity:.4;mix-blend-mode:multiply;
+  border:0 solid transparent;
+  border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
+}
+html body.pranjay.world-map-page .wm-screen{
+  background:transparent !important;gap:0 !important;position:relative;z-index:1
+}
 html body.pranjay.world-map-page .wm-hero{
   position:relative;isolation:isolate;overflow:hidden;
   height:auto !important;min-height:0 !important;
   display:flex;align-items:center;justify-content:center;
-  background:#ebebeb !important;color:#111 !important;
+  background:transparent !important;color:#111 !important;
   padding:calc(var(--spn-h, 140px) + .85rem) 1.25rem 1.35rem
 }
 html body.pranjay.world-map-page .wm-hero-media,
@@ -2899,13 +2923,7 @@ html body.pranjay.world-map-page .wm-hero .hero-video-credit{display:none !impor
 html body.pranjay.world-map-page .wm-hero .hero-mark{
   position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden
 }
-html body.pranjay.world-map-page .wm-hero .hero-mark::before{
-  content:"";position:absolute;z-index:0;pointer-events:none;
-  width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
-  right:-9%;top:12vh;opacity:.4;mix-blend-mode:multiply;
-  border:0 solid transparent;
-  border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
-}
+html body.pranjay.world-map-page .wm-hero .hero-mark::before{content:none;display:none;border-image:none}
 html body.pranjay.world-map-page .wm-hero .hero-mark::after{
   content:"";position:absolute;top:-4vh;left:0;width:100%;height:100vh;z-index:1;
   border:0 solid transparent;
@@ -2913,8 +2931,20 @@ html body.pranjay.world-map-page .wm-hero .hero-mark::after{
   opacity:.5;pointer-events:none
 }
 @media (max-width:700px){
-  html body.pranjay.world-map-page .wm-hero .hero-mark::before{width:min(118vw,640px);right:-34%;top:8vh;opacity:.32}
+  html body.pranjay.world-map-page .wm-main::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.32}
   html body.pranjay.world-map-page .wm-hero .hero-mark::after{opacity:.42}
+}
+html body.pranjay.world-map-page .wm-space-jump-wrap,
+html body.pranjay.world-map-page .wm-key,
+html body.pranjay.world-map-page .wm-tools{background:#fff;margin:0 !important}
+html body.pranjay.world-map-page .wm-tools{
+  display:flex;justify-content:center;align-items:center;
+  min-height:76px;padding:.7em 1rem 1rem;box-sizing:border-box
+}
+html body.pranjay.world-map-page .wm-zoom{
+  position:static !important;inset:auto !important;top:auto !important;
+  z-index:1;display:flex;flex-flow:row wrap;justify-content:center;
+  align-items:center;gap:.7em;max-width:100%;margin:0
 }
 html body.pranjay.world-map-page .wm-hero-content{
   position:relative;z-index:1;height:auto;flex-direction:column;padding:0 1rem

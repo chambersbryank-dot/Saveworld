@@ -7,12 +7,12 @@ body.world-map-page{background:#001428}
 .wm-screen{box-sizing:border-box;height:auto;min-height:0;margin-top:0;
   padding:0 0 .35rem;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:.4rem}
 body.world-map-page{--wm-glow:rgba(70,170,255,.62)}
-html body.world-map-page nav#topnav{background:transparent !important;-webkit-backdrop-filter:blur(7px) saturate(1.15) !important;backdrop-filter:blur(7px) saturate(1.15) !important}
-html body.world-map-page nav#topnav::before{inset:0 0 -36px 0;opacity:1;background:
+html body.world-map-page:not(.pranjay) nav#topnav{background:transparent !important;-webkit-backdrop-filter:blur(7px) saturate(1.15) !important;backdrop-filter:blur(7px) saturate(1.15) !important}
+html body.world-map-page:not(.pranjay) nav#topnav::before{inset:0 0 -36px 0;opacity:1;background:
   linear-gradient(180deg,rgba(2,8,16,.88),rgba(2,8,16,.62) 46%,rgba(2,8,16,.22) 78%,rgba(2,8,16,0)),
   radial-gradient(78% 170% at 50% 145%,var(--wm-glow),transparent 70%)}
-html body.world-map-page nav#topnav.spn-solid,html body.world-map-page nav#topnav.spn-open{background:rgba(7,16,24,.96) !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
-body.world-map-page nav#topnav .spn-brand,body.world-map-page nav#topnav .spn-util a{text-shadow:0 1px 2px rgba(0,0,0,.9)}
+html body.world-map-page:not(.pranjay) nav#topnav.spn-solid,html body.world-map-page:not(.pranjay) nav#topnav.spn-open{background:rgba(7,16,24,.96) !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+body.world-map-page:not(.pranjay) nav#topnav .spn-brand,body.world-map-page:not(.pranjay) nav#topnav .spn-util a{text-shadow:0 1px 2px rgba(0,0,0,.9)}
 @media (prefers-reduced-motion:reduce){body.world-map-page{--wm-glow:rgba(70,170,255,.5)}}
 .wm-title{flex:none;margin:0;max-width:100%;text-align:center;color:#fff;font-size:clamp(1.05rem,.8rem + 1vw,1.5rem);line-height:1.25;font-weight:700;letter-spacing:.01em}
 .wm-hero,.wm-key,.wm-credit,.wm-space-jump-wrap{padding-inline:clamp(.6rem,2vw,1.5rem)}
