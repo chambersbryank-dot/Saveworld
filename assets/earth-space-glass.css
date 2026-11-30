@@ -176,3 +176,27 @@ html body.pranjay.ul-page .lw-more > summary{
 @media (prefers-reduced-motion:reduce){
   html body.pranjay.ul-page .lw-media iframe{display:none !important}
 }
+/* Orbits: one open top. The Earth photograph is large and sits under the nav, beside the film. */
+html body.pranjay.orbits-page .page-hero{
+  background:transparent !important;overflow:visible !important;min-height:0 !important
+}
+html body.pranjay.orbits-page .page-hero .hero-mark::before{
+  width:min(86vw,860px) !important;top:-1vh !important;right:auto !important;
+  inset-inline-end:-8% !important;opacity:.92 !important
+}
+html body.pranjay.orbits-page .ox{
+  background:transparent !important;border-radius:0 !important;box-shadow:none !important;margin-top:0 !important
+}
+html body.pranjay.orbits-page .ox-formulas{
+  display:flex;flex-wrap:wrap;gap:.7em;justify-content:center;margin:.8rem 0 0
+}
+html body.pranjay.orbits-page .ox-formulas a{
+  width:auto !important;max-width:100%;display:inline-flex;align-items:center;justify-content:center;
+  padding:.7em !important;border-radius:999px !important;color:#171717 !important;text-decoration:none !important;
+  background:rgba(255,255,255,.28) !important;border:1.5px solid rgba(255,255,255,.95) !important;
+  font-weight:500 !important;font-size:1.1rem !important;line-height:1.2 !important;
+  backdrop-filter:blur(18px) saturate(180%)
+}
+@media (min-width:900px){
+  html body.pranjay.orbits-page .ox .crs-film{width:min(560px,52%);margin-inline:0 auto}
+}
