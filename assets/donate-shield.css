@@ -1,5 +1,5 @@
-/* Donate verification shield. Our own icon. Not a Charity Navigator, Candid, or BBB seal.
-   Icon only. The check name is a tooltip and must not cover the Donate button. */
+/* Vetted-org medal. Our own badge. Not a Charity Navigator, Candid, GuideStar, or BBB seal.
+   The check name is a glass chip. It never takes pointer events, so a hover cannot flicker. */
 .donate-pair{
   display:inline-flex;
   align-items:center;
@@ -37,40 +37,53 @@
   text-decoration:none;
   vertical-align:middle;
 }
-.sp-shield-icon{width:28px;height:32px;flex:none;display:block;filter:drop-shadow(0 1px 1px rgba(4,40,64,.28))}
+.sp-shield-icon{width:36px;height:36px;flex:none;display:block;filter:none}
 .sp-shield-label{
   position:absolute;
+  isolation:isolate;
   z-index:80;
   inset-inline-start:0;
   inset-inline-end:auto;
   bottom:calc(100% + 10px);
   top:auto;
   width:max-content;
-  max-width:min(15rem, calc(100vw - 24px));
-  padding:.4rem .7rem;
-  border-radius:8px;
-  background:#06344e;
-  color:#e7f6ff;
-  border:1px solid #8fd3ff;
-  box-shadow:0 8px 20px rgba(4,24,40,.35);
-  font-size:.82rem;
-  font-weight:700;
-  line-height:1.35;
-  letter-spacing:.01em;
+  max-width:min(16rem, calc(100vw - 24px));
+  padding:.7em;
+  border-radius:999px;
+  color:#171717;
+  background:rgba(255,255,255,.28);
+  border:1.5px solid rgba(255,255,255,.95);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4);
+  font-size:1.1rem;
+  font-weight:500;
+  line-height:1.2;
+  letter-spacing:0;
   text-align:center;
+  text-shadow:none;
+  filter:none;
   white-space:normal;
   overflow-wrap:anywhere;
   pointer-events:none;
   visibility:hidden;
 }
-html:not(.dark) .sp-shield-label{background:#f4fbff;color:#06344c;border-color:#0b4a6e}
+.sp-shield-label::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  border-radius:inherit;
+  pointer-events:none;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);
+  backdrop-filter:blur(18px) saturate(180%);
+}
 .sp-shield.is-shown .sp-shield-label,
 .sp-shield:focus-visible .sp-shield-label,
-.sp-shield-label.is-floating{visibility:visible;pointer-events:auto}
+.sp-shield-label.is-floating{visibility:visible;pointer-events:none}
 .sp-shield.is-dismissed .sp-shield-label,
 .sp-shield.is-dismissed:focus-visible .sp-shield-label{visibility:hidden;pointer-events:none}
-.sp-shield:hover,.sp-shield:focus-visible{box-shadow:0 0 0 3px rgba(0,156,222,.35)}
-.sp-shield:focus-visible{outline:3px solid #8fd3ff;outline-offset:3px}
+.sp-shield{transition:transform .18s ease}
+.sp-shield:hover{transform:translateY(-1px)}
+.sp-shield:focus-visible{outline:3px solid #0a4f78;outline-offset:3px}
 html.dark .sp-shield:focus-visible{outline-color:#8fd3ff}
 .sp-shield-sample{
   display:flex;
@@ -80,8 +93,8 @@ html.dark .sp-shield:focus-visible{outline-color:#8fd3ff}
   background:transparent;
   border:0;
 }
-.sp-shield-sample .sp-shield{width:48px;height:48px;justify-content:center}
-.sp-shield-sample .sp-shield-icon{width:36px;height:42px}
+.sp-shield-sample .sp-shield{width:auto;height:auto;min-width:44px;min-height:44px;justify-content:center}
+.sp-shield-sample .sp-shield-icon{width:120px;height:120px}
 .shield-checks{padding-inline-start:1.2rem}
 .shield-checks li{margin:.35rem 0}
 .shield-table{width:100%;border-collapse:collapse;font-size:.92rem}
@@ -92,6 +105,7 @@ html.dark .sp-shield:focus-visible{outline-color:#8fd3ff}
 }
 @media (prefers-reduced-motion:reduce){
   .sp-shield,.sp-shield-icon,.sp-shield-label{transition:none;animation:none}
+  .sp-shield:hover,.sp-shield:focus-visible{transform:none}
 }
 
 #donations .wh-card .donate-pair,#donations .wh-card .sp-shield{position:relative;z-index:2}

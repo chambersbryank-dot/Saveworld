@@ -204,6 +204,9 @@
   }
 
   function sync(el) {
+    // The example medal keeps its chip in the page. Moving that chip on hover
+    // collapses the line under the cursor and the hover flips on and off.
+    if (el.closest && el.closest(".sp-shield-sample")) return;
     var focused = el === document.activeElement || el.contains(document.activeElement);
     var on = !el.classList.contains("is-dismissed") && (el.dataset.pinned === "1" || el.dataset.hover === "1" || focused);
     el.classList.toggle("is-shown", on);
