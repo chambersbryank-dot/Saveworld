@@ -1871,3 +1871,12 @@ html body a.sticky-help:focus-visible{outline:3px solid #fff !important;outline-
 .sol-card.sd-off,.sol-hub.sd-empty{display:none !important}
 body.sd-on .sp-collapsed .grid>.sol-card:not(.sd-off){display:block !important}body.sd-on .sp-more{display:none}
 /* SD:END */
+
+/* GIVE-HELP:START
+   Tabler Icons heart-handshake, MIT. Copyright (c) 2020-2024 Paweł Kuna.
+   The file assets/icons/give-help.svg keeps the paths and the license notice.
+   It marks links that invite people to come together and help.
+*/
+a.help-btn[href*="#roll-up-your-sleeves"]{display:inline-flex;align-items:center;gap:.4rem}
+a.help-btn[href*="#roll-up-your-sleeves"]::before{content:"";width:1.15em;height:1.15em;flex:none;background:url("assets/icons/give-help.svg") center/contain no-repeat}
+/* GIVE-HELP:END */
