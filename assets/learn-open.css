@@ -73,6 +73,72 @@ html body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) .sp-anim-banner.is-p
   color:#333 !important;background:transparent !important;text-shadow:none !important;
   text-align:center;margin:.12rem auto;max-width:46rem;font-size:.8rem;left:auto !important;right:auto !important;bottom:auto !important
 }
+html body.toc-sub.open-earth:not(.pranjay):not(:has(.page-hero)):not(:has(.k1-hero)):not(:has(.tt-banner)) main{padding-top:10.5rem}
+@media (max-width:800px){
+  html body.toc-sub.open-earth:not(.pranjay):not(:has(.page-hero)):not(:has(.k1-hero)):not(:has(.tt-banner)) main{padding-top:5.5rem}
+}
+html body.toc-sub.open-earth:not(.pranjay):not(:has(.page-hero)):not(:has(.k1-hero)):not(:has(.tt-banner)) main h1{
+  color:#111;text-align:center;text-shadow:0 0 18px #fff,0 0 8px #fff
+}
 html body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) .sp-earth-credit{
   margin:.35rem auto 0;text-align:center;color:#333;font-size:.85rem
+}
+/* Amazing Facts, Kids World, lesson pages, Match, the play pages, and Top Ten. */
+html body.toc-sub.open-earth:not(.pranjay) :is(.page-hero,.k1-hero,.tt-banner){
+  background:transparent !important;background-image:none !important;
+  height:auto !important;min-height:0 !important;color:#171717 !important;
+  padding:10.5rem 1.25rem .5rem !important;
+  overflow:visible !important;contain:none !important;isolation:auto !important
+}
+@media (max-width:800px){
+  html body.toc-sub.open-earth:not(.pranjay) :is(.page-hero,.k1-hero,.tt-banner){padding-top:5.5rem !important}
+}
+html body.toc-sub.open-earth:not(.pranjay) :is(.page-hero,.k1-hero,.tt-banner) h1{
+  color:#111 !important;text-shadow:0 0 18px #fff,0 0 8px #fff
+}
+html body.toc-sub.open-earth:not(.pranjay) :is(.page-hero,.k1-hero,.tt-banner) p{
+  color:#171717 !important;text-shadow:none !important
+}
+html body.toc-sub.open-earth:not(.pranjay) .page-hero.af-hero::before,
+html body.toc-sub.open-earth:not(.pranjay) .page-hero.af-hero::after,
+html body.toc-sub.open-earth:not(.pranjay) .k1-hero::before,
+html body.toc-sub.open-earth:not(.pranjay) .tt-banner::after,
+html body.toc-sub.open-earth:not(.pranjay) .af-motion-toggle,
+html body.toc-sub.open-earth:not(.pranjay) .match-hero .hero-overlay{
+  content:none !important;display:none !important;background:none !important;animation:none !important
+}
+html body.toc-sub.open-earth:not(.pranjay) .page-hero.match-hero.hero{
+  display:flex !important;flex-direction:column;align-items:center;
+  height:auto !important;min-height:0 !important;
+  padding:10.5rem 1.25rem .5rem !important;background:transparent !important;overflow:visible !important
+}
+html body.toc-sub.open-earth:not(.pranjay) .match-hero .page-hero-content{order:1;width:100%;position:relative !important;top:auto !important}
+html.dark body.toc-sub.open-earth:not(.pranjay) main :is(.w-card,.tt-card) :is(h2,h3,p,li,a,small,span){color:#e8eef5}
+html body.toc-sub.open-earth:not(.pranjay) .match-hero .hero-media{
+  order:2;display:block !important;position:relative !important;inset:auto !important;
+  width:min(560px,92%);height:auto;margin:.7rem auto 0
+}
+html body.toc-sub.open-earth:not(.pranjay) .match-hero .hero-video,
+html body.toc-sub.open-earth:not(.pranjay) .match-hero .hero-video-off{
+  position:relative !important;width:100%;height:auto;display:block !important
+}
+html body.toc-sub.open-earth:not(.pranjay) .match-hero .hero-video-credit{
+  order:3;display:block !important;position:static !important;color:#333 !important;text-align:center;
+  background:transparent !important;border-radius:0 !important;box-shadow:none !important
+}
+html body.toc-sub.open-earth:not(.pranjay) .match-hero :is(.hero-space,.hs-caps){display:none !important}
+html body.toc-sub.open-earth.top-ten-page .tt-banner{display:grid !important;justify-items:center}
+html body.toc-sub.open-earth.top-ten-page .tt-banner .spb-text{grid-row:1;position:relative;z-index:2;text-align:center}
+html body.toc-sub.open-earth.top-ten-page .tt-banner .spb-media,
+html body.toc-sub.open-earth.top-ten-page .tt-banner .spb-video{
+  grid-row:2;grid-column:1;display:block !important;position:relative !important;inset:auto !important;
+  width:min(720px,92%) !important;height:auto !important;margin:0
+}
+html body.toc-sub.open-earth.top-ten-page .tt-banner .spb-video{z-index:1}
+html body.toc-sub.open-earth.top-ten-page .tt-banner .spb-media img{
+  position:relative !important;inset:auto !important;width:100%;height:auto
+}
+html body.toc-sub.open-earth.top-ten-page .tt-banner .spb-credit{grid-row:3}
+@media (prefers-reduced-motion:reduce){
+  html body.toc-sub.open-earth.top-ten-page .tt-banner .spb-video{display:none !important}
 }
