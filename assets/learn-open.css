@@ -1,33 +1,33 @@
 /* Learn pages: the same open title as the courses. The photo banner is cleared; the Earth photograph sits under the nav. */
-html:has(body.toc-sub.learn-page:not(.pranjay)){overflow-x:clip}
-html.dark body.toc-sub.learn-page:not(.pranjay),
-body.toc-sub.learn-page:not(.pranjay){background:#ebebeb !important;color:#171717}
-html.dark body.toc-sub.learn-page:not(.pranjay) #topnav,
-html.dark body.toc-sub.learn-page:not(.pranjay) #topnav a,
-body.toc-sub.learn-page:not(.pranjay) #topnav,
-body.toc-sub.learn-page:not(.pranjay) #topnav a{color:#111}
-html.dark body.toc-sub.learn-page:not(.pranjay) main :is(h2,h3,p,li,a,small,span,label){color:#171717}
-body.toc-sub.learn-page:not(.pranjay) main{position:relative}
-body.toc-sub.learn-page:not(.pranjay) main::before{
+html:has(body.toc-sub:is(.learn-page,.open-earth):not(.pranjay)){overflow-x:clip}
+html.dark body.toc-sub:is(.learn-page,.open-earth):not(.pranjay),
+body.toc-sub:is(.learn-page,.open-earth):not(.pranjay){background:#ebebeb !important;color:#171717}
+html.dark body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) #topnav,
+html.dark body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) #topnav a,
+body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) #topnav,
+body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) #topnav a{color:#111}
+html.dark body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) main :is(h2,h3,p,li,a,small,span,label){color:#171717}
+body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) main{position:relative}
+body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) main::before{
   content:"";position:absolute;z-index:0;pointer-events:none;
   width:min(86vw,860px);aspect-ratio:1;height:auto;max-width:none;
   right:auto;inset-inline-end:-8%;top:0;opacity:.9;mix-blend-mode:multiply;
   border:0 solid transparent;
   border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
-body.toc-sub.learn-page:not(.pranjay) .page-hero.hero-learn{
+body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) .page-hero.hero-learn{
   position:relative;z-index:1;
   background:transparent !important;background-image:none !important;
   height:auto !important;min-height:0 !important;color:#111
 }
-body.toc-sub.learn-page:not(.pranjay) .page-hero.hero-learn h1{
+body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) .page-hero.hero-learn h1{
   color:#111 !important;
   text-shadow:0 0 18px #fff,0 0 8px #fff
 }
-body.toc-sub.learn-page:not(.pranjay) .page-hero.hero-learn p{
+body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) .page-hero.hero-learn p{
   color:#171717 !important;text-shadow:none
 }
-body.toc-sub.learn-page:not(.pranjay) :is(a.btn,button.btn){
+body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) :is(a.btn,button.btn){
   display:inline-flex;align-items:center;justify-content:center;
   width:max-content;max-width:100%;
   padding:.7em;border-radius:999px;color:#171717;text-decoration:none;
@@ -39,35 +39,40 @@ body.toc-sub.learn-page:not(.pranjay) :is(a.btn,button.btn){
   font-weight:500;font-size:1.1rem;line-height:1.2
 }
 /* Calculators, labs and guides: clear the dark photo banner. The pictures and their credits stay in the page. */
-html body.toc-sub.learn-page:not(.pranjay) .page-hero.hero-learn.pg-anim{
+html body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) .page-hero.pg-anim{
   display:block !important;
   background:transparent !important;background-image:none !important;
   min-height:0 !important;height:auto !important;
   padding:10.5rem 1.25rem .4rem !important;
   overflow:visible !important;contain:none !important;isolation:auto !important
 }
-html body.toc-sub.learn-page:not(.pranjay) .page-hero.hero-learn .page-hero-content{
+html body.toc-sub.open-earth:not(.pranjay) .page-hero h1,
+html body.toc-sub.open-earth:not(.pranjay) .page-hero .hero-title-row h1{
+  color:#111 !important;text-shadow:0 0 18px #fff,0 0 8px #fff
+}
+html body.toc-sub.open-earth:not(.pranjay) .page-hero p{color:#171717 !important;text-shadow:none}
+html body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) .page-hero .page-hero-content{
   position:relative;z-index:1
 }
 @media (max-width:800px){
-  html body.toc-sub.learn-page:not(.pranjay) .page-hero.hero-learn.pg-anim{padding-top:5.5rem !important}
+  html body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) .page-hero.pg-anim{padding-top:5.5rem !important}
 }
-html body.toc-sub.learn-page:not(.pranjay) .page-hero.pg-anim::before,
-html body.toc-sub.learn-page:not(.pranjay) .page-hero.pg-anim::after{
+html body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) .page-hero.pg-anim::before,
+html body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) .page-hero.pg-anim::after{
   content:none !important;display:none !important;background:none !important
 }
-html body.toc-sub.learn-page:not(.pranjay) .sp-anim-banner .spx-slide,
-html body.toc-sub.learn-page:not(.pranjay) .sp-anim-banner .spb-sweep,
-html body.toc-sub.learn-page:not(.pranjay) .sp-anim-banner .spb-pause,
-html body.toc-sub.learn-page:not(.pranjay) .sp-anim-banner .spb-media{
+html body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) .sp-anim-banner .spx-slide,
+html body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) .sp-anim-banner .spb-sweep,
+html body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) .sp-anim-banner .spb-pause,
+html body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) .sp-anim-banner .spb-media{
   display:none !important
 }
-html body.toc-sub.learn-page:not(.pranjay) .page-hero .hero-credit,
-html body.toc-sub.learn-page:not(.pranjay) .sp-anim-banner.is-playing .spx-cred{
+html body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) .page-hero .hero-credit,
+html body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) .sp-anim-banner.is-playing .spx-cred{
   position:static !important;display:block !important;width:auto !important;
   color:#333 !important;background:transparent !important;text-shadow:none !important;
   text-align:center;margin:.12rem auto;max-width:46rem;font-size:.8rem;left:auto !important;right:auto !important;bottom:auto !important
 }
-html body.toc-sub.learn-page:not(.pranjay) .sp-earth-credit{
+html body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) .sp-earth-credit{
   margin:.35rem auto 0;text-align:center;color:#333;font-size:.85rem
 }
