@@ -38,3 +38,36 @@ body.toc-sub.learn-page:not(.pranjay) :is(a.btn,button.btn){
   backdrop-filter:blur(18px) saturate(180%);
   font-weight:500;font-size:1.1rem;line-height:1.2
 }
+/* Calculators, labs and guides: clear the dark photo banner. The pictures and their credits stay in the page. */
+html body.toc-sub.learn-page:not(.pranjay) .page-hero.hero-learn.pg-anim{
+  display:block !important;
+  background:transparent !important;background-image:none !important;
+  min-height:0 !important;height:auto !important;
+  padding:10.5rem 1.25rem .4rem !important;
+  overflow:visible !important;contain:none !important;isolation:auto !important
+}
+html body.toc-sub.learn-page:not(.pranjay) .page-hero.hero-learn .page-hero-content{
+  position:relative;z-index:1
+}
+@media (max-width:800px){
+  html body.toc-sub.learn-page:not(.pranjay) .page-hero.hero-learn.pg-anim{padding-top:5.5rem !important}
+}
+html body.toc-sub.learn-page:not(.pranjay) .page-hero.pg-anim::before,
+html body.toc-sub.learn-page:not(.pranjay) .page-hero.pg-anim::after{
+  content:none !important;display:none !important;background:none !important
+}
+html body.toc-sub.learn-page:not(.pranjay) .sp-anim-banner .spx-slide,
+html body.toc-sub.learn-page:not(.pranjay) .sp-anim-banner .spb-sweep,
+html body.toc-sub.learn-page:not(.pranjay) .sp-anim-banner .spb-pause,
+html body.toc-sub.learn-page:not(.pranjay) .sp-anim-banner .spb-media{
+  display:none !important
+}
+html body.toc-sub.learn-page:not(.pranjay) .page-hero .hero-credit,
+html body.toc-sub.learn-page:not(.pranjay) .sp-anim-banner.is-playing .spx-cred{
+  position:static !important;display:block !important;width:auto !important;
+  color:#333 !important;background:transparent !important;text-shadow:none !important;
+  text-align:center;margin:.12rem auto;max-width:46rem;font-size:.8rem;left:auto !important;right:auto !important;bottom:auto !important
+}
+html body.toc-sub.learn-page:not(.pranjay) .sp-earth-credit{
+  margin:.35rem auto 0;text-align:center;color:#333;font-size:.85rem
+}
