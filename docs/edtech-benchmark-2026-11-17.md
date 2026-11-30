@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-17 HST
 **Method:** Live page checks (open_page + browser snapshots). Not prior knowledge.
-**Context:** ~286 solutions, 6 languages, Lesson Builder, Match, World Map pins, TES integration, aerospace/jet propulsion track, sister site beforesavingplanets.com.
+**Context:** ~286 solutions, 6 languages, Lesson Builder, Match, World Map pins, aerospace/jet propulsion track, sister site beforesavingplanets.com.
 
 ## Comparison Matrix
 
@@ -22,7 +22,7 @@
 - World Map pins + solution hubs tied to real projects.
 - Teacher Sheets with specific NGSS/CCSS codes + Classroom/IMSCC exports.
 - Aerospace/jet propulsion track + sister site integration.
-- TES integration + Lesson Builder + Match.
+- Lesson Builder + Match.
 - PWA, static speed, privacy-focused search (MIT open-source).
 
 ## Top Gaps (Priority)
@@ -32,7 +32,7 @@
 4. **Medium:** Live or recorded expert sessions (Nat Geo Explorer Classroom model).
 5. **Medium:** Full course depth parity (more problem sets, exams, transcripts) on existing aerospace track.
 6. **Low:** Additional languages or auto-translation quality review.
-7. **Low:** OER Commons / TES deeper syndication.
+7. **Low:** OER Commons syndication.
 
 ## Actionable Recommendations (Priority)
 - **P1 (this quarter):** Build simple quiz/skill layer on top solutions and courses. Export to Classroom. Tag more standards.
@@ -40,6 +40,6 @@
 - **P2:** Partner for short expert videos or live classroom slots (space/aerospace first).
 - **P2:** Add 2-3 interactive map or simulation modules (ocean cleanup, orbital).
 - **P3:** Native review of AR/HE translations; expand to 1-2 more languages if demand.
-- **P3:** Formal OER Commons listing + improved TES collections.
+- **P3:** Formal OER Commons listing.
 
 Live pages checked: savingplanets.com (home, Teachers, Courses), ocw.mit.edu, oyc.yale.edu, online.stanford.edu, khanacademy.org, pbslearningmedia.org, science.nasa.gov/kids/earth, education.nationalgeographic.org, ck12.org.

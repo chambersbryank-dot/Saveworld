@@ -22,7 +22,7 @@
 | Accessibility | High (skip links, alt text, RTL for ar/he, Lighthouse 100) | MIT/Yale strong; Khan/PBS account walls | SP excellent. |
 | Course depth & structure | 305 solutions, Five W’s, Teacher Sheets, B.S. Aero self-study path (4 tracks, years 1–4, live + planned cards) | MIT 2500+ full courses; Khan mastery practice; Yale lecture series; NASA short explainers | SP unique: positive-action solutions + aerospace track. Depth lower than university OCW. |
 | Languages | 6 (en, fr, es, ar, it, he) with hreflang | Khan 50+; others mostly EN | SP ahead of most university sites; behind Khan. |
-| Teacher tools | NGSS/CCSS tags, grade/subject filters, printable sheets, TES + OER Commons export, Classroom exports | PBS: state standards, Google Classroom, lesson create, classes. Khan: assign, track, Khanmigo. MIT: OER reuse + attribution. | SP has standards tags + TES/OER. Gaps: class management, progress tracking, full Classroom sync. |
+| Teacher tools | NGSS/CCSS tags, grade/subject filters, printable sheets, OER Commons listing, Classroom exports | PBS: state standards, Google Classroom, lesson create, classes. Khan: assign, track, Khanmigo. MIT: OER reuse + attribution. | SP has standards tags and an OER Commons listing. Gaps: class management, progress tracking, full Classroom sync. |
 | Content quality | Sourced, hand-checked numbers, no-doom framing, related solutions, glossary | High (university lectures, NASA, NatGeo explorers). PBS video-heavy. | SP distinctive: verified solutions + planet-health framing. |
 
 ## Where savingplanets.com Is Ahead
@@ -30,7 +30,7 @@
 - Interactive World Map with pins.
 - 6-language coverage including RTL.
 - Teacher Sheets with NGSS/Common Core tags + grade filters.
-- TES integration + OER Commons listing.
+- OER Commons listing.
 - Aerospace / jet-propulsion self-study undergraduate path (modeled on Embry-Riddle catalog, clearly labeled non-accredited).
 - Sister site beforesavingplanets.com.
 - Static, fast, accessible site with Lesson Builder and Match tools.
@@ -49,7 +49,7 @@
    Expand beyond NGSS/CCSS to state standards (PBS model) and more granular subject filters.
 
 5. **Medium – University / OER pathway**  
-   Strengthen Undergraduate_Studies with more live courses, clearer sequencing, and additional degree-path models. Increase OER Commons / TES volume.
+   Strengthen Undergraduate_Studies with more live courses, clearer sequencing, and additional degree-path models. Increase the OER Commons listing.
 
 6. **Low – Scale of content**  
    305 solutions vs MIT’s 2500+ courses. Focus on quality depth over raw count.

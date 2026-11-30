@@ -31,7 +31,7 @@ That covers every crawler-based engine below. What's missing is platform-specifi
 | Common Sense Education | Editorial reviews | n/a | EN | Editorial pick only; can pitch, no guaranteed listing (not re-verified) | P3 |
 | PBS LearningMedia | Partner content only | n/a | EN/ES | Not open to submissions (not re-verified) | Skip |
 | Scootle (AU) | Teacher portal, Education Services Australia | n/a | EN | Teacher-login portal of curated resources; no public submission route; reach AU teachers via contacts (Scootle Community) | P3 |
-| UK: Oak National Academy, TES resources, STEM Learning (stem.org.uk), Scoilnet (IE) | Teacher platforms | n/a | EN | TES free upload of teacher sheets; STEM Learning resource suggestions (not re-verified) | P2 (TES upload of teacher sheets) |
+| UK: Oak National Academy, STEM Learning (stem.org.uk), Scoilnet (IE) | Teacher platforms | n/a | EN | STEM Learning resource suggestions (not re-verified) | P3 |
 | Eduscol / Éduthèque (FR) | Ministry-curated | n/a | FR | Institutional partners only (not re-verified) | P4 |
 | Procomún / INTEF (ES) | OER repository | n/a | ES | Free registered upload of open resources (not re-verified) | P2 for Spain |
 | Edraak (Arabic MOOCs) / TelmidTICE (MA ministry) | Curated platforms | n/a | AR/FR | Partnership only (not re-verified) | P4; outreach later |
@@ -46,7 +46,7 @@ That covers every crawler-based engine below. What's missing is platform-specifi
 1. Add an IndexNow key file (`<key>.txt` at root) plus `scripts/indexnow-ping.py`, run from weekly-sync.sh: POST changed URLs from sitemap lastmod to api.indexnow.org. Low risk.
 2. Add placeholders for verification meta tags in the seo-fix.py head template (google-site-verification, msvalidate.01, yandex-verification). Fill them in once the user provides codes.
 3. Check that robots.txt allows Bingbot, YandexBot, MojeekBot and Brave's crawler, and that sitemap lastmod is accurate. Both were done by the parallel SEO job; re-check after it lands.
-4. Draft descriptions for submissions (Curlie EN/FR/ES/AR, OER Commons metadata, TES teacher-sheet listings).
+4. Draft descriptions for submissions (Curlie EN/FR/ES/AR, OER Commons metadata).
 5. Track referrers in GA4 for bing, duckduckgo, ecosia, qwant, brave, startpage, chatgpt, perplexity.
 
 ### User actions (need sign-in)
@@ -56,7 +56,7 @@ That covers every crawler-based engine below. What's missing is platform-specifi
 4. Submit the homepage at search.brave.com/submit-url.
 5. OER Commons: free account, then "Submit from Web" for the Solutions page and Teachers page.
 6. Curlie: suggest the site once in the most specific category (e.g. Science/Environment, or Kids & Teens), plus World/Français etc.
-7. TES (UK/AU) and Procomún (ES): upload teacher sheets.
+7. Procomún (ES): upload teacher sheets.
 8. Yandex Webmaster (optional, 10 minutes).
 
 ## Sources
