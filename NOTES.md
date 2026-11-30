@@ -36,7 +36,7 @@ Orbits explained, in all six languages, keeps one open title and film. The title
 
 Teacher Sheets, the Lesson Builder, the Teacher Guide, and GLOBE, in all six languages, use the same light field. The title is dark on the open page. The Earth photograph is large and sits up under the nav. Teacher Sheets keeps its loop: a real frame, then muted inline playback, and the still when motion is reduced. The four-sentence summary stays. The sheets, the courses, and the guide text stay.
 
-Every course page, in all six languages, uses that same open title. The Earth photograph is large and sits up under the nav, including on Introduction to Aerospace Engineering. A course with equations keeps a Formula Help link for those equations. Propulsion’s visible heading reads Propulsion (AERO 410), with the name translated and the code kept, matching Introduction to Aerospace Engineering (AERO 101). The units, examples, quizzes, and sources stay.
+Every course page, in all six languages, uses that same open title. The Earth photograph is large and sits up under the nav, including on Introduction to Aerospace Engineering. A course with equations keeps a Formula Help link for those equations. Propulsion’s visible heading reads Propulsion (AERO 410), with the name translated and the code kept, matching Introduction to Aerospace Engineering (AERO 101). The units, examples, quizzes, and sources stay. The Learn pages that open with the study hero use that same open title: the dark photo banner is cleared, the type is dark, and the Earth photograph sits under the nav. The lesson text stays.
 
 ## Launch page
 

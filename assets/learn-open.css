@@ -1,0 +1,40 @@
+/* Learn pages: the same open title as the courses. The photo banner is cleared; the Earth photograph sits under the nav. */
+html:has(body.toc-sub.learn-page){overflow-x:clip}
+html.dark body.toc-sub.learn-page,
+body.toc-sub.learn-page{background:#ebebeb !important;color:#171717}
+html.dark body.toc-sub.learn-page #topnav,
+html.dark body.toc-sub.learn-page #topnav a,
+body.toc-sub.learn-page #topnav,
+body.toc-sub.learn-page #topnav a{color:#111}
+html.dark body.toc-sub.learn-page main :is(h2,h3,p,li,a,small,span,label){color:#171717}
+body.toc-sub.learn-page main{position:relative}
+body.toc-sub.learn-page main::before{
+  content:"";position:absolute;z-index:0;pointer-events:none;
+  width:min(86vw,860px);aspect-ratio:1;height:auto;max-width:none;
+  right:auto;inset-inline-end:-8%;top:0;opacity:.9;mix-blend-mode:multiply;
+  border:0 solid transparent;
+  border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
+}
+body.toc-sub.learn-page .page-hero.hero-learn{
+  position:relative;z-index:1;
+  background:transparent !important;background-image:none !important;
+  height:auto !important;min-height:0 !important;color:#111
+}
+body.toc-sub.learn-page .page-hero.hero-learn h1{
+  color:#111 !important;
+  text-shadow:0 0 18px #fff,0 0 8px #fff
+}
+body.toc-sub.learn-page .page-hero.hero-learn p{
+  color:#171717 !important;text-shadow:none
+}
+body.toc-sub.learn-page :is(a.btn,button.btn){
+  display:inline-flex;align-items:center;justify-content:center;
+  width:max-content;max-width:100%;
+  padding:.7em;border-radius:999px;color:#171717;text-decoration:none;
+  background:rgba(255,255,255,.28);
+  border:1.5px solid rgba(255,255,255,.95);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08);
+  -webkit-backdrop-filter:blur(18px) saturate(180%);
+  backdrop-filter:blur(18px) saturate(180%);
+  font-weight:500;font-size:1.1rem;line-height:1.2
+}
