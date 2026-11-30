@@ -286,7 +286,7 @@ def box(lang, quality=False, disclosure=False, when_iso=None, when_label=None, l
     iso = when_iso or REVIEWED
     label = when_label or t['when']
     facts = t['facts'] if quality else (t['hub_facts'] if disclosure else t['facts_named'])
-    pair = f'<a href="#founders">{e(t["pair"])}</a>' if linked else e(t['pair'])
+    pair = f'<a href="About.html#who-we-are">{e(t["pair"])}</a>' if linked else e(t['pair'])
     who = f'{pair} {e(t["reviewed_w"])} · {e(t["cao"])}: <time datetime="{e(iso)}">{_latins(e(label))}</time>'
     return (f'<section class="crs-review" id="authorship" aria-label="{e(t["h"])}">'
             f'<p class="crs-meta">{_latins(e(facts))}</p>'
@@ -296,7 +296,7 @@ def founders(lang, disclosure=False):
     t = T[lang]
     extra = f' {_latins(e(t["hub_disclose"]))}' if disclosure else ''
     return (f'<p class="lic-foot crs-founders" id="founders">{e(t["foot_f"])} {e(t["foot_c"])}{extra} '
-            f'<a href="About.html">{e(t["about"])}</a> · <a href="Editorial_Policy.html">{e(t["policy"])}</a></p>')
+            f'<a href="About.html#who-we-are">{e(t["about"])}</a> · <a href="Editorial_Policy.html">{e(t["policy"])}</a></p>')
 
 def disclose(lang):
     return _latins(e(T[lang]['disclose']))
