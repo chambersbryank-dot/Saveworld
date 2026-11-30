@@ -8,12 +8,12 @@
   var MAIL = 'hello@savingplanets.com';
   var lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
   var T = {
-    en: { ask: 'Ask about this launch', remind: 'Remind me', cal: 'Add to calendar', gcal: 'Google Calendar', subj: 'Launch question', body: 'Hi Saving Planets team,\n\nI have a question about this launch:\n\n', may: 'Time may change', askL: 'Email a question about {m}', calL: 'Download a calendar file for {m}', gcalL: 'Add {m} to Google Calendar (opens in a new tab)', note: 'Launch times shift often. Re-add this event to update it. Your calendar uses this time. Watch:', net: 'NET' },
-    fr: { ask: 'Poser une question sur ce lancement', remind: 'Me le rappeler', cal: 'Ajouter au calendrier', gcal: 'Google Agenda', subj: 'Question sur un lancement', body: 'Bonjour l\u2019équipe Saving Planets,\n\nJ\u2019ai une question sur ce lancement :\n\n', may: 'L\u2019heure peut changer', askL: 'Envoyer une question sur {m}', calL: 'Télécharger un fichier agenda pour {m}', gcalL: 'Ajouter {m} à Google Agenda (nouvel onglet)', note: 'Les horaires de lancement changent souvent. Ajoutez à nouveau cet événement pour le mettre à jour. Calendrier :', net: 'Pas avant' },
-    es: { ask: 'Preguntar por este lanzamiento', remind: 'Recuérdame', cal: 'Añadir al calendario', gcal: 'Google Calendar', subj: 'Pregunta sobre un lanzamiento', body: 'Hola, equipo de Saving Planets:\n\nTengo una pregunta sobre este lanzamiento:\n\n', may: 'La hora puede cambiar', askL: 'Enviar una pregunta sobre {m}', calL: 'Descargar un archivo de calendario para {m}', gcalL: 'Añadir {m} a Google Calendar (nueva pestaña)', note: 'Los horarios de lanzamiento cambian a menudo. Vuelve a añadir este evento para actualizarlo. Calendario:', net: 'No antes de' },
-    it: { ask: 'Chiedi di questo lancio', remind: 'Ricordamelo', cal: 'Aggiungi al calendario', gcal: 'Google Calendar', subj: 'Domanda su un lancio', body: 'Ciao team di Saving Planets,\n\nho una domanda su questo lancio:\n\n', may: 'L\u2019orario può cambiare', askL: 'Invia una domanda su {m}', calL: 'Scarica un file calendario per {m}', gcalL: 'Aggiungi {m} a Google Calendar (nuova scheda)', note: 'Gli orari di lancio cambiano spesso. Aggiungi di nuovo questo evento per aggiornarlo. Calendario:', net: 'Non prima del' },
-    ar: { ask: 'اسأل عن هذا الإطلاق', remind: 'ذكّرني', cal: 'أضف إلى التقويم', gcal: 'تقويم Google', subj: 'سؤال عن إطلاق', body: 'مرحبًا فريق Saving Planets،\n\nلدي سؤال عن هذا الإطلاق:\n\n', may: 'قد يتغير الموعد', askL: 'أرسل سؤالًا عن {m}', calL: 'نزّل ملف تقويم لـ {m}', gcalL: 'أضف {m} إلى تقويم Google (علامة تبويب جديدة)', note: 'تتغير مواعيد الإطلاق كثيرًا. أعد إضافة هذا الحدث لتحديثه. الجدول:', net: 'ليس قبل' },
-    he: { ask: 'שאלו על השיגור הזה', remind: 'הזכירו לי', cal: 'הוסיפו ליומן', gcal: 'יומן Google', subj: 'שאלה על שיגור', body: 'שלום צוות Saving Planets,\n\nיש לי שאלה על השיגור הזה:\n\n', may: 'השעה עשויה להשתנות', askL: 'שלחו שאלה על {m}', calL: 'הורידו קובץ יומן עבור {m}', gcalL: 'הוסיפו את {m} ליומן Google (כרטיסייה חדשה)', note: 'מועדי שיגור משתנים לעיתים קרובות. הוסיפו את האירוע שוב כדי לעדכן אותו. לוח השיגורים:', net: 'לא לפני' }
+    en: { ask: 'Ask about this launch', remind: 'Remind me', cal: 'Add to my calendar', gcal: 'Google Calendar', subj: 'Launch question', body: 'Hi Saving Planets team,\n\nI have a question about this launch:\n\n', may: 'Time may change', askL: 'Email a question about {m}', calL: 'Download a calendar file for {m}', gcalL: 'Add {m} to Google Calendar (opens in a new tab)', note: 'Launch times shift often. Re-add this event to update it. Your calendar uses this time. Watch:', net: 'NET' },
+    fr: { ask: 'Poser une question sur ce lancement', remind: 'Me le rappeler', cal: 'Ajouter à mon calendrier', gcal: 'Google Agenda', subj: 'Question sur un lancement', body: 'Bonjour l\u2019équipe Saving Planets,\n\nJ\u2019ai une question sur ce lancement :\n\n', may: 'L\u2019heure peut changer', askL: 'Envoyer une question sur {m}', calL: 'Télécharger un fichier agenda pour {m}', gcalL: 'Ajouter {m} à Google Agenda (nouvel onglet)', note: 'Les horaires de lancement changent souvent. Ajoutez à nouveau cet événement pour le mettre à jour. Calendrier :', net: 'Pas avant' },
+    es: { ask: 'Preguntar por este lanzamiento', remind: 'Recuérdame', cal: 'Añadir a mi calendario', gcal: 'Google Calendar', subj: 'Pregunta sobre un lanzamiento', body: 'Hola, equipo de Saving Planets:\n\nTengo una pregunta sobre este lanzamiento:\n\n', may: 'La hora puede cambiar', askL: 'Enviar una pregunta sobre {m}', calL: 'Descargar un archivo de calendario para {m}', gcalL: 'Añadir {m} a Google Calendar (nueva pestaña)', note: 'Los horarios de lanzamiento cambian a menudo. Vuelve a añadir este evento para actualizarlo. Calendario:', net: 'No antes de' },
+    it: { ask: 'Chiedi di questo lancio', remind: 'Ricordamelo', cal: 'Aggiungi al mio calendario', gcal: 'Google Calendar', subj: 'Domanda su un lancio', body: 'Ciao team di Saving Planets,\n\nho una domanda su questo lancio:\n\n', may: 'L\u2019orario può cambiare', askL: 'Invia una domanda su {m}', calL: 'Scarica un file calendario per {m}', gcalL: 'Aggiungi {m} a Google Calendar (nuova scheda)', note: 'Gli orari di lancio cambiano spesso. Aggiungi di nuovo questo evento per aggiornarlo. Calendario:', net: 'Non prima del' },
+    ar: { ask: 'اسأل عن هذا الإطلاق', remind: 'ذكّرني', cal: 'أضف إلى تقويمي', gcal: 'تقويم Google', subj: 'سؤال عن إطلاق', body: 'مرحبًا فريق Saving Planets،\n\nلدي سؤال عن هذا الإطلاق:\n\n', may: 'قد يتغير الموعد', askL: 'أرسل سؤالًا عن {m}', calL: 'نزّل ملف تقويم لـ {m}', gcalL: 'أضف {m} إلى تقويم Google (علامة تبويب جديدة)', note: 'تتغير مواعيد الإطلاق كثيرًا. أعد إضافة هذا الحدث لتحديثه. الجدول:', net: 'ليس قبل' },
+    he: { ask: 'שאלו על השיגור הזה', remind: 'הזכירו לי', cal: 'הוסיפו ליומן שלי', gcal: 'יומן Google', subj: 'שאלה על שיגור', body: 'שלום צוות Saving Planets,\n\nיש לי שאלה על השיגור הזה:\n\n', may: 'השעה עשויה להשתנות', askL: 'שלחו שאלה על {m}', calL: 'הורידו קובץ יומן עבור {m}', gcalL: 'הוסיפו את {m} ליומן Google (כרטיסייה חדשה)', note: 'מועדי שיגור משתנים לעיתים קרובות. הוסיפו את האירוע שוב כדי לעדכן אותו. לוח השיגורים:', net: 'לא לפני' }
   };
   var t = T[lang] || T.en;
   var PAGE = location.origin + location.pathname + '#launches';
@@ -101,17 +101,29 @@
     if (busy) return; var r = launches(); if (!r || !r.length) return;
     busy = true;
     try {
-      if (nextEl.querySelector('.lw-mission') && !nextEl.querySelector('.la-acts')) {
-        var cd = nextEl.querySelector('.lw-countdown'), a = actions(r[0]);
-        /* Offer the calendar right under the stream buttons, so viewers can add the launch where they watch it. */
-        var st = nextEl.querySelector('.lw-acts') || nextEl.querySelectorAll('.lw-stage')[nextEl.querySelectorAll('.lw-stage').length - 1];
-        if (st && st.parentNode) st.parentNode.insertBefore(a, st.nextSibling);
-        else cd && cd.parentNode === nextEl ? nextEl.insertBefore(a, cd.nextSibling) : nextEl.appendChild(a);
+      function byId(id) {
+        for (var i = 0; i < r.length; i++) if (String(r[i].id || '') === id) return r[i];
+        return null;
       }
-      var lis = listEl.children, rest = r.slice(1, 20);
+      if (nextEl.querySelector('.lw-mission') && !nextEl.querySelector('.la-acts')) {
+        var hero = byId((nextEl.querySelector('.lw-countdown') || {}).getAttribute ? nextEl.querySelector('.lw-countdown').getAttribute('data-lid') : '') || r[0];
+        var slot = nextEl.querySelector('.lw-slot');
+        var box = actions(hero);
+        if (slot) slot.appendChild(box);
+        else nextEl.appendChild(box);
+      }
+      var lis = listEl.children;
       if (lis.length && !listEl.querySelector('.la-acts')) {
         urls.forEach(function (u) { if (!document.querySelector('a[href="' + u + '"]')) URL.revokeObjectURL(u); });
-        for (var i = 0; i < lis.length && i < rest.length; i++) { lis[i].classList.add('la-row'); lis[i].appendChild(actions(rest[i])); }
+        for (var i = 0; i < lis.length; i++) {
+          var id = lis[i].getAttribute('data-lid') || '';
+          var item = byId(id);
+          if (!item) continue;
+          lis[i].classList.add('la-row');
+          var place = lis[i].querySelector('.lw-slot');
+          if (place) place.appendChild(actions(item));
+          else lis[i].appendChild(actions(item));
+        }
       }
     } finally { busy = false; }
   }

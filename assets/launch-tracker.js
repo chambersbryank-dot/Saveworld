@@ -285,12 +285,12 @@
   };
   var pk = PICK[lang] || PICK.en;
   var ADD = {
-    en: { watchLive:'Watch live', play:'View The Launch Here', playNsf:'Play live coverage', yourTime:'Your time:', going:"What's going up", coming:'Coming up', tba:'TBA', onMap:'See it on the satellite map', watchTba:'Watch link: TBA. No public stream was listed.', nsf:'Live coverage by NASASpaceflight (independent, not SpaceX’s official feed).', nsfChannel:'NASASpaceflight channel', officialSx:'Official SpaceX webcast & mission guide', altView:'Alternate view' },
-    fr: { watchLive:'Regarder en direct', play:'Voir le lancement ici', playNsf:'Lire la couverture en direct', yourTime:'Votre heure :', going:'Ce qui décolle', coming:'À venir', tba:'À confirmer', onMap:'Voir sur la carte des satellites', watchTba:'Lien du direct : à confirmer. Aucun flux public n’est indiqué.', nsf:'Couverture en direct par NASASpaceflight (indépendante, ce n’est pas le flux officiel de SpaceX).', nsfChannel:'Chaîne NASASpaceflight', officialSx:'Webcast officiel de SpaceX et guide de mission', altView:'Vue alternative' },
-    es: { watchLive:'Ver en vivo', play:'Ver el lanzamiento aquí', playNsf:'Reproducir la cobertura en vivo', yourTime:'Tu hora:', going:'Qué sube', coming:'Próximamente', tba:'Por confirmar', onMap:'Verlo en el mapa de satélites', watchTba:'Enlace del directo: por confirmar. No hay una transmisión pública indicada.', nsf:'Cobertura en vivo de NASASpaceflight (independiente, no es la señal oficial de SpaceX).', nsfChannel:'Canal de NASASpaceflight', officialSx:'Webcast oficial de SpaceX y guía de la misión', altView:'Vista alternativa' },
-    ar: { watchLive:'شاهد البث المباشر', play:'شاهد الإطلاق هنا', playNsf:'تشغيل التغطية المباشرة', yourTime:'وقتك المحلي:', going:'ما الذي ينطلق', coming:'القادم', tba:'غير مؤكد', onMap:'شاهده على خريطة الأقمار', watchTba:'رابط المشاهدة: غير مؤكد. لا يوجد بث عام مذكور.', nsf:'تغطية مباشرة من NASASpaceflight (مستقلة، وليست البث الرسمي لسبيس إكس).', nsfChannel:'قناة NASASpaceflight', officialSx:'البث الرسمي لسبيس إكس ودليل المهمة', altView:'عرض بديل' },
-    it: { watchLive:'Guarda in diretta', play:'Guarda il lancio qui', playNsf:'Avvia la copertura in diretta', yourTime:'Il tuo orario:', going:'Che cosa sale', coming:'In arrivo', tba:'Da confermare', onMap:'Vedilo sulla mappa dei satelliti', watchTba:'Link della diretta: da confermare. Nessun flusso pubblico è indicato.', nsf:'Copertura in diretta di NASASpaceflight (indipendente, non è il feed ufficiale di SpaceX).', nsfChannel:'Canale NASASpaceflight', officialSx:'Webcast ufficiale di SpaceX e guida della missione', altView:'Vista alternativa' },
-    he: { watchLive:'צפו בשידור החי', play:'צפו בשיגור כאן', playNsf:'נגנו את הסיקור החי', yourTime:'השעה אצלכם:', going:'מה עולה', coming:'בהמשך', tba:'טרם פורסם', onMap:'ראו במפת הלוויינים', watchTba:'קישור לצפייה: טרם פורסם. אין שידור פומבי ברשימה.', nsf:'שידור חי של NASASpaceflight (עצמאי, לא הערוץ הרשמי של ספייס אקס).', nsfChannel:'הערוץ של NASASpaceflight', officialSx:'השידור הרשמי של ספייס אקס ומדריך המשימה', altView:'תצוגה חלופית' }
+    en: { watchLive:'Watch live', play:'View The Launch Here', playNsf:'Play live coverage', yourTime:'Your time:', going:"What's going up", coming:'Coming up', tba:'TBA', onMap:'See it on the satellite map', watchTba:'Watch link: TBA. No public stream was listed.', nsf:'Live coverage by NASASpaceflight (independent, not SpaceX’s official feed).', nsfChannel:'NASASpaceflight channel', officialSx:'Official SpaceX webcast & mission guide', altView:'Alternate view', more:'More details' },
+    fr: { watchLive:'Regarder en direct', play:'Voir le lancement ici', playNsf:'Lire la couverture en direct', yourTime:'Votre heure :', going:'Ce qui décolle', coming:'À venir', tba:'À confirmer', onMap:'Voir sur la carte des satellites', watchTba:'Lien du direct : à confirmer. Aucun flux public n’est indiqué.', nsf:'Couverture en direct par NASASpaceflight (indépendante, ce n’est pas le flux officiel de SpaceX).', nsfChannel:'Chaîne NASASpaceflight', officialSx:'Webcast officiel de SpaceX et guide de mission', altView:'Vue alternative', more:'Plus de détails' },
+    es: { watchLive:'Ver en vivo', play:'Ver el lanzamiento aquí', playNsf:'Reproducir la cobertura en vivo', yourTime:'Tu hora:', going:'Qué sube', coming:'Próximamente', tba:'Por confirmar', onMap:'Verlo en el mapa de satélites', watchTba:'Enlace del directo: por confirmar. No hay una transmisión pública indicada.', nsf:'Cobertura en vivo de NASASpaceflight (independiente, no es la señal oficial de SpaceX).', nsfChannel:'Canal de NASASpaceflight', officialSx:'Webcast oficial de SpaceX y guía de la misión', altView:'Vista alternativa', more:'Más detalles' },
+    ar: { watchLive:'شاهد البث المباشر', play:'شاهد الإطلاق هنا', playNsf:'تشغيل التغطية المباشرة', yourTime:'وقتك المحلي:', going:'ما الذي ينطلق', coming:'القادم', tba:'غير مؤكد', onMap:'شاهده على خريطة الأقمار', watchTba:'رابط المشاهدة: غير مؤكد. لا يوجد بث عام مذكور.', nsf:'تغطية مباشرة من NASASpaceflight (مستقلة، وليست البث الرسمي لسبيس إكس).', nsfChannel:'قناة NASASpaceflight', officialSx:'البث الرسمي لسبيس إكس ودليل المهمة', altView:'عرض بديل', more:'مزيد من التفاصيل' },
+    it: { watchLive:'Guarda in diretta', play:'Guarda il lancio qui', playNsf:'Avvia la copertura in diretta', yourTime:'Il tuo orario:', going:'Che cosa sale', coming:'In arrivo', tba:'Da confermare', onMap:'Vedilo sulla mappa dei satelliti', watchTba:'Link della diretta: da confermare. Nessun flusso pubblico è indicato.', nsf:'Copertura in diretta di NASASpaceflight (indipendente, non è il feed ufficiale di SpaceX).', nsfChannel:'Canale NASASpaceflight', officialSx:'Webcast ufficiale di SpaceX e guida della missione', altView:'Vista alternativa', more:'Altri dettagli' },
+    he: { watchLive:'צפו בשידור החי', play:'צפו בשיגור כאן', playNsf:'נגנו את הסיקור החי', yourTime:'השעה אצלכם:', going:'מה עולה', coming:'בהמשך', tba:'טרם פורסם', onMap:'ראו במפת הלוויינים', watchTba:'קישור לצפייה: טרם פורסם. אין שידור פומבי ברשימה.', nsf:'שידור חי של NASASpaceflight (עצמאי, לא הערוץ הרשמי של ספייס אקס).', nsfChannel:'הערוץ של NASASpaceflight', officialSx:'השידור הרשמי של ספייס אקס ומדריך המשימה', altView:'תצוגה חלופית', more:'פרטים נוספים' }
   };
   var ui = ADD[lang] || ADD.en;
   /* Post-launch facts, checked 13 Nov 2026 ~6:10 PM HST against @SpaceX posts and the SpaceX Flight 15 page
@@ -837,48 +837,135 @@
   }
 
   function abOf(l) { return (l && l.status && l.status.abbrev) || ''; }
+  function reducedMotion() {
+    return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  }
+  /* Provider or agency stills only, and only when the listing names a free license and a credit. */
+  function freeImage(l) {
+    if (isRestricted(l)) return null;
+    var pools = [];
+    if (l && l.image) pools.push(l.image);
+    var cfg = l && l.rocket && l.rocket.configuration;
+    if (cfg && cfg.image) pools.push(cfg.image);
+    for (var i = 0; i < pools.length; i++) {
+      var img = pools[i] || {};
+      var url = img.image_url || img.url;
+      if (!url || blockedUrl(url)) continue;
+      var licObj = img.license;
+      var lic = typeof licObj === 'string' ? licObj : (licObj && licObj.name) || '';
+      if (!/cc by|creative commons|public domain|esa standard/i.test(lic)) continue;
+      var credit = String(img.credit || '').trim();
+      if (!credit || credit.toLowerCase() === 'unknown') continue;
+      return { url: url, credit: credit, license: String(lic) };
+    }
+    return null;
+  }
+  function youtubeEmbed(l) {
+    if (reducedMotion()) return null;
+    var emb = officialEmbed(l);
+    if (!emb || emb.kind !== 'youtube') return null;
+    return emb;
+  }
+  function countBox(l) {
+    return '<div class="lw-countdown" role="timer" aria-label="' + esc(t.next) + '" data-net="' + esc(l.net || '') + '" data-ab="' + esc(abOf(l)) + '" data-lid="' + esc(l.id || '') + '" data-watch="' + esc(watchUrl(l) || '') + '" data-f15="' + (isStarship15(l) ? '1' : '0') + '"></div>';
+  }
+  var EARTH = {
+    en: 'Earth photograph: NASA/NOAA DSCOVR EPIC.',
+    fr: 'Photographie de la Terre : NASA/NOAA DSCOVR EPIC.',
+    es: 'Fotografía de la Tierra: NASA/NOAA DSCOVR EPIC.',
+    ar: 'صورة الأرض: NASA/NOAA DSCOVR EPIC.',
+    it: 'Fotografia della Terra: NASA/NOAA DSCOVR EPIC.',
+    he: 'תצלום כדור הארץ: NASA/NOAA DSCOVR EPIC.'
+  };
+  function mediaHtml(l) {
+    var img = freeImage(l);
+    var yt = youtubeEmbed(l);
+    var cls = 'lw-media' + (img ? ' lw-has-photo' : ' lw-plain');
+    var html = '<div class="' + cls + '">';
+    if (img) html += '<img alt="" width="1280" height="720" decoding="async" src="' + esc(img.url) + '">';
+    if (yt) {
+      var src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(yt.id) + '?rel=0&autoplay=1&mute=1&playsinline=1';
+      html += '<iframe title="' + esc(yt.title || missionName(l)) + '" data-src="' + esc(src) + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+    }
+    html += countBox(l);
+    html += '<p class="lw-photo-credit">' + (img
+      ? esc(img.credit) + ' · ' + esc(img.license)
+      : esc(EARTH[lang] || EARTH.en)) + '</p></div>';
+    return html;
+  }
+  function factsHtml(l) {
+    var site = padName(l);
+    return '<h3 class="lw-mission">' + esc(missionName(l)) + '</h3>' +
+      '<p class="lw-meta">' + esc(rocket(l)) + '</p>' +
+      '<p class="lw-meta">' + esc(provider(l)) + '</p>' +
+      (site ? '<p class="lw-meta">' + esc(site) + '</p>' : '') +
+      '<p class="lw-when">' + localLine(l.net) + '</p>' +
+      '<div class="lw-slot"></div>';
+  }
+  function moreHtml(l) {
+    return '<details class="lw-more"><summary>' + esc(ui.more) + '</summary>' +
+      '<div class="lw-blurbs">' + metaLine(l) + watchBtn(l) + goingHtml(l) + blurbHtml(l) + '</div></details>';
+  }
+  function armEmbeds(root) {
+    var frames = root.querySelectorAll('iframe[data-src]');
+    function start(f) { if (!f.getAttribute('src')) f.src = f.getAttribute('data-src'); }
+    if (!window.IntersectionObserver) { for (var i = 0; i < frames.length; i++) start(frames[i]); return; }
+    var io = new IntersectionObserver(function (ents) {
+      ents.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        start(en.target);
+        io.unobserve(en.target);
+      });
+    }, { rootMargin: '240px' });
+    for (var j = 0; j < frames.length; j++) io.observe(frames[j]);
+  }
   function render(data) {
     var r = FEED.filter((data && data.results) || [], Date.now());
     if (!r.length) { showError(); return; }
+    var now = Date.now();
+    var future = r.filter(function (l) { var x = new Date(l.net).getTime(); return !isNaN(x) && x > now; });
+    var hero = future[0] || r[0];
+    var heroMs = new Date(hero.net).getTime();
+    var soon = !isNaN(heroMs) && heroMs > now && (heroMs - now) <= 24 * 3600000;
+    var rest = r.filter(function (l) { return l !== hero; });
+    var upcomingRest = rest.filter(function (l) {
+      var x = new Date(l.net).getTime();
+      return !isNaN(x) && x > now;
+    });
+    var pastRest = rest.filter(function (l) { return upcomingRest.indexOf(l) < 0; });
+    var cards = upcomingRest.slice(0, 6);
+    var later = pastRest.concat(upcomingRest.slice(6));
 
-    var n = r[0];
-    var status = n.status && n.status.abbrev ? ' · ' + esc(t.status) + ': ' + esc(n.status.abbrev) : '';
-    var where = n.pad && n.pad.location && n.pad.location.name ? '<br>' + esc(n.pad.location.name) : '';
+    nextEl.className = 'lw-next' + (soon ? ' is-soon' : '');
+    var titleBand = document.querySelector('.ul-hero');
+    if (titleBand && titleBand.parentNode) titleBand.parentNode.insertBefore(nextEl, titleBand.nextSibling);
     nextEl.innerHTML =
-      '<p class="lw-kicker">' + esc(FEED.isPast(n) ? FEED.recentLabel : t.next) + '</p>' +
-      '<h3 class="lw-mission">' + esc(missionName(n)) + '</h3>' +
-      '<p class="lw-meta">' + esc(provider(n)) + ' · ' + esc(rocket(n)) + '</p>' +
-      '<p class="lw-when">' + esc(fmt(n.net, {
-        weekday: 'short', month: 'short', day: 'numeric', year: 'numeric',
-        hour: 'numeric', minute: '2-digit', timeZoneName: 'short'
-      })) + status + where + '</p>' +
-      '<p class="lw-local">' + localLine(n.net) + '</p>' +
-      metaLine(n) +
-      '<div class="lw-countdown" role="timer" aria-label="' + esc(t.next) + '" data-net="' + esc(n.net || '') + '" data-ab="' + esc(abOf(n)) + '" data-lid="' + esc(n.id || '') + '" data-watch="' + esc(watchUrl(n) || '') + '" data-f15="' + (isStarship15(n) ? '1' : '0') + '"></div>' +
-      watchBtn(n) +
-      '<div class="lw-blurbs">' + goingHtml(n) + blurbHtml(n) + '</div>';
+      mediaHtml(hero) +
+      '<div class="lw-facts">' +
+      '<p class="lw-kicker">' + esc(FEED.isPast(hero) ? FEED.recentLabel : t.next) + '</p>' +
+      factsHtml(hero) +
+      '</div>' + moreHtml(hero);
 
-    var cd = nextEl.querySelector('.lw-countdown');
-    var netMs = new Date(n.net).getTime();
     if (timer) clearInterval(timer);
-    if (isNaN(netMs)) { cd.innerHTML = ''; }
-    else { tick(netMs, cd); timer = setInterval(function () { tick(netMs, cd); tickCards(); }, 1000); }
-    tickCards();
+    function tickAll() {
+      var nodes = document.querySelectorAll('.lw-countdown');
+      for (var i = 0; i < nodes.length; i++) {
+        var ms = new Date(nodes[i].getAttribute('data-net')).getTime();
+        if (!isNaN(ms)) tick(ms, nodes[i]);
+      }
+    }
+    tickAll();
+    timer = setInterval(tickAll, 1000);
 
-    listEl.innerHTML = r.slice(1, 20).map(function (l) {
-      var st = l.status && l.status.abbrev ? ' · ' + esc(l.status.abbrev) : '';
-      return '<li class="lw-card" data-lid="' + esc(l.id || '') + '" data-watch="' + esc(watchUrl(l) || '') + '">' +
-        '<div class="lw-card-top">' +
-        '<span class="lw-l-name">' + esc(missionName(l)) +
-        '<span class="lw-l-sub">' + esc(provider(l)) + ' · ' + esc(rocket(l)) + st + '</span></span>' +
-        '<span class="lw-l-date">' + esc(fmt(l.net, { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' })) + '</span>' +
-        '</div>' +
-        '<p class="lw-local">' + localLine(l.net) + '</p>' +
-        '<div class="lw-mini" data-net="' + esc(l.net || '') + '" data-ab="' + esc(abOf(l)) + '" data-f15="' + (isStarship15(l) ? '1' : '0') + '" role="timer"></div>' +
-        metaLine(l) + watchBtn(l) +
-        '<div class="lw-blurbs">' + goingHtml(l) + blurbHtml(l) + '</div></li>';
-    }).join('');
-    tickCards();
+    function card(l, wide) {
+      return '<li class="lw-card' + (wide ? ' lw-wide' : ' lw-later') + '" data-lid="' + esc(l.id || '') + '" data-watch="' + esc(watchUrl(l) || '') + '">' +
+        (wide ? mediaHtml(l) : '') +
+        '<div class="lw-facts">' + factsHtml(l) + moreHtml(l) + '</div></li>';
+    }
+    listEl.innerHTML = cards.map(function (l) { return card(l, true); }).join('') +
+      later.map(function (l) { return card(l, false); }).join('');
+    armEmbeds(nextEl);
+    armEmbeds(listEl);
   }
 
   nextEl.addEventListener('click', onPlay);

@@ -1,0 +1,178 @@
+/* The All Solutions liquid-glass button: .7em padding, 1.1rem, weight 500,
+   radius 999px, hugged to the words. A pressed chip is the same blue as
+   the Solutions filters. */
+html body.pranjay.orbits-page .ox-picks button,
+html body.pranjay.orbits-page .ox a.btn,
+html body.pranjay.orbits-page .ox-jump,
+html body.pranjay.orbits-page .crs-film-tools .btn,
+html body.pranjay.orbits-page .crs-film-tools summary,
+html body.pranjay.orbits-page .crs-film-script > summary,
+html body.pranjay.orbits-page .crs-film-tools select,
+html body.pranjay.orbits-page button.crs-film-unmute,
+html body.pranjay.world-map-page .wm-cat,
+html body.pranjay.world-map-page .wm-tools button,
+html body.pranjay.world-map-page .wm-tools a,
+html body.pranjay.hub-page.hp-space .wm-cat,
+html body.pranjay.hub-page.hp-space .sat-donate a,
+html body.pranjay.hub-page.hp-space details.sat-list > summary,
+html body.pranjay.earth-satellite-page .se-levels label,
+html body.pranjay.earth-satellite-page .se-sat,
+html body.pranjay.space-page .voy-tab,
+html body.pranjay.ul-page a.sol-top-a,
+html body.pranjay.space-map-page .sm-ctrl button,
+html body.pranjay.space-map-page .sm-legend button,
+html body.pranjay.space-map-page button.sm-card-open{
+  width:auto !important;max-width:100%;box-sizing:border-box;
+  display:inline-flex !important;align-items:center;justify-content:center;
+  min-height:0 !important;min-width:0 !important;
+  padding:.7em !important;white-space:normal !important;text-align:center;
+  line-height:1.2 !important;letter-spacing:0 !important;text-transform:none !important;
+  border-radius:999px !important;color:#171717 !important;text-shadow:none !important;
+  text-decoration:none !important;background:rgba(255,255,255,.28) !important;
+  background-image:none !important;border:1.5px solid rgba(255,255,255,.95) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);
+  backdrop-filter:blur(18px) saturate(180%);
+  font-weight:500 !important;font-size:1.1rem !important;font-family:inherit;
+  cursor:pointer
+}
+html body.pranjay.orbits-page .ox-picks button[aria-pressed="true"],
+html body.pranjay.world-map-page .wm-cat[aria-pressed="true"],
+html body.pranjay.hub-page.hp-space .wm-cat[aria-pressed="true"],
+html body.pranjay.space-page .voy-tab[aria-pressed="true"],
+html body.pranjay.earth-satellite-page .se-levels label:has(input:checked),
+html body.pranjay.earth-satellite-page .se-sat[aria-pressed="true"],
+html body.pranjay.space-map-page .sm-legend button.is-on{
+  background:#0a4f78 !important;color:#fff !important;border-color:#0a4f78 !important
+}
+html body.pranjay.orbits-page .ox-picks button:hover,
+html body.pranjay.orbits-page .crs-film-tools .btn:hover,
+html body.pranjay.orbits-page .crs-film-tools summary:hover,
+html body.pranjay.orbits-page .crs-film-script > summary:hover,
+html body.pranjay.orbits-page button.crs-film-unmute:hover,
+html body.pranjay.orbits-page .ox-jump:hover{
+  background:rgba(255,255,255,.42) !important;color:#171717 !important
+}
+html body.pranjay.orbits-page .ox-picks button[aria-pressed="true"]:hover{
+  background:#0a4f78 !important;color:#fff !important
+}
+html body.pranjay.orbits-page .ox-jump{
+  margin:.7rem auto 0
+}
+html body.pranjay.orbits-page .page-hero-content{display:flex;flex-direction:column;align-items:center}
+html body.pranjay.orbits-page section.ox-band{scroll-margin-top:calc(var(--spn-h, 140px) + .6rem)}
+html body.pranjay.ul-page .lw-head{justify-content:space-between !important}
+html body.pranjay.ul-page .lw-head .sol-top{margin-inline-start:auto !important}
+html body.pranjay.orbits-page button.crs-film-unmute{
+  position:absolute;z-index:6;left:.85rem;right:auto;bottom:.85rem;top:auto;width:auto
+}
+html body.pranjay.orbits-page button.crs-film-unmute[hidden]{display:none !important}
+
+/* Branding loops: a real frame is on screen, then the loop plays.
+   Reduced motion keeps the still and does not run the video. */
+html body.pranjay.ul-page .ul-hero{
+  min-height:max(32vh,240px);overflow:hidden
+}
+html body.pranjay.ul-page .ul-title-still,
+html body.pranjay.ul-page .ul-title-video{
+  display:block !important;position:absolute;inset:0;width:100%;height:100%;
+  max-width:none;object-fit:cover;z-index:0;pointer-events:none;margin:0
+}
+html body.pranjay.ul-page .ul-hero::before{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(235,235,235,.55),rgba(235,235,235,.34) 46%,rgba(235,235,235,.62))
+}
+html body.pranjay.ul-page .ul-hero-copy{position:relative;z-index:2}
+html body.pranjay.space-page .voy-hero{
+  min-height:max(32vh,240px) !important
+}
+html body.pranjay.space-page .voy-hero .voy-still,
+html body.pranjay.space-page .voy-hero video{
+  display:block !important;position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;z-index:0;pointer-events:none
+}
+html body.pranjay.space-page .voy-hero .voy-shade{display:block !important;z-index:1;background:linear-gradient(180deg,rgba(235,235,235,.55),rgba(235,235,235,.34) 46%,rgba(235,235,235,.62))}
+html body.pranjay.space-page .voy-hero .hero-video-credit{display:block !important;position:relative;z-index:1}
+html body.pranjay.world-map-page .wm-hero{min-height:max(32vh,240px) !important}
+html body.pranjay.world-map-page .wm-hero-media{display:block !important}
+html body.pranjay.world-map-page .wm-hero-media::after{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(235,235,235,.62),rgba(235,235,235,.4) 45%,rgba(235,235,235,.68))
+}
+@media (prefers-reduced-motion:reduce){
+  html body.pranjay.ul-page .ul-title-video,
+  html body.pranjay.space-page .voy-hero video,
+  html body.pranjay.world-map-page .wm-hero-video{display:none !important;}
+  html body.pranjay.ul-page .ul-title-still,
+  html body.pranjay.space-page .voy-hero .voy-still,
+  html body.pranjay.world-map-page .wm-hero-still{display:block !important}
+}
+/* Launch page: full-screen next flight, then six wide cards. */
+html body.pranjay.ul-page .launch-widget{overflow:visible !important}
+html body.pranjay.ul-page .lw-pick{min-height:0 !important}
+html body.pranjay.ul-page #lw-next{
+  display:grid !important;min-height:70vh;padding:0 !important;overflow:hidden;
+  background:#ebebeb;border-radius:20px
+}
+html body.pranjay.ul-page #lw-next.is-soon{
+  width:100vw;max-width:100vw;margin-inline:calc(50% - 50vw);
+  min-height:100vh;border-radius:0
+}
+html body.pranjay.ul-page .lw-media{
+  position:relative;min-height:42vh;aspect-ratio:16/9;overflow:hidden;
+  background:#ebebeb url("hero/earth-watermark.webp?v=20261129a") center/cover no-repeat
+}
+html body.pranjay.ul-page #lw-next.is-soon .lw-media{min-height:72vh;aspect-ratio:auto}
+html body.pranjay.ul-page .lw-media img,
+html body.pranjay.ul-page .lw-media iframe{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0
+}
+html body.pranjay.ul-page .lw-countdown{
+  position:absolute;z-index:3;left:0;right:0;bottom:8%;
+  display:flex;justify-content:center;gap:.75rem;margin:0;pointer-events:none
+}
+html body.pranjay.ul-page .lw-has-photo .lw-unit b{
+  font-size:clamp(2rem,6vw,4.6rem);color:#fff;font-weight:700;text-shadow:0 2px 14px #000
+}
+html body.pranjay.ul-page .lw-has-photo .lw-unit small{color:#fff;text-shadow:0 1px 6px #000}
+html body.pranjay.ul-page .lw-plain .lw-unit b{
+  font-size:clamp(2rem,6vw,4.2rem);color:#111;font-weight:700
+}
+html body.pranjay.ul-page .lw-unit{text-align:center}
+html body.pranjay.ul-page .lw-unit small{display:block;font-size:.85rem}
+html body.pranjay.ul-page .lw-facts{
+  position:relative;z-index:2;padding:1rem 1.25rem 1.15rem;background:rgba(255,255,255,.9)
+}
+html body.pranjay.ul-page .lw-photo-credit{
+  position:absolute;z-index:4;top:.55rem;inset-inline-start:.7rem;margin:0;
+  font-size:.8rem;color:#fff;text-shadow:0 1px 4px #000
+}
+html body.pranjay.ul-page .lw-plain .lw-photo-credit{color:#171717;text-shadow:none}
+html body.pranjay.ul-page #lw-list{
+  display:flex !important;flex-direction:column !important;flex-wrap:nowrap !important;
+  gap:1rem;list-style:none;margin:1rem 0 0;padding:0
+}
+html body.pranjay.ul-page #lw-list > li.lw-wide,
+html body.pranjay.ul-page #lw-list > li.lw-later{
+  flex:1 1 auto !important;width:100% !important;max-width:100% !important;
+  margin-inline:0 !important;box-sizing:border-box
+}
+html body.pranjay.ul-page .lw-wide{
+  display:grid !important;grid-template-columns:minmax(0,1.35fr) minmax(18rem,.85fr);
+  background:#fff;border-radius:20px;overflow:hidden;border:1px solid rgba(23,23,23,.08)
+}
+html body.pranjay.ul-page .lw-wide .lw-media,
+html body.pranjay.ul-page .lw-wide .lw-facts{min-width:0}
+html body.pranjay.ul-page .lw-wide .lw-media{min-height:220px;aspect-ratio:16/9}
+html body.pranjay.ul-page .lw-later{background:#fff;border-radius:16px;padding:.2rem .2rem .4rem}
+html body.pranjay.ul-page .lw-more{margin-top:.55rem}
+html body.pranjay.ul-page .lw-more > summary{
+  cursor:pointer;font-weight:600;color:#0a4f78;min-height:44px;display:inline-flex;align-items:center
+}
+@media (max-width:800px){
+  html body.pranjay.ul-page .lw-wide{grid-template-columns:1fr}
+  html body.pranjay.ul-page #lw-next.is-soon{min-height:100svh}
+}
+@media (prefers-reduced-motion:reduce){
+  html body.pranjay.ul-page .lw-media iframe{display:none !important}
+}

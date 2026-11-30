@@ -203,7 +203,8 @@
       return '<option value="' + esc(id) + '">' + esc(nameOf(l) + (rocket(l) ? ' — ' + rocket(l) : '') + ' — ' + when) + '</option>';
     }).join('');
     sel.selectedIndex = star;
-    show(rows[star]);
+    panel.hidden = true;
+    panel.innerHTML = '';
   }
   sel.addEventListener('change', function () { show(byId[sel.value] || null); });
   if (!window.SPLaunchFeed) return;

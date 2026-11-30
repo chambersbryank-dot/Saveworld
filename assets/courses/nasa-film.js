@@ -66,6 +66,11 @@
         if (file) {
           holder = document.createElement('video');
           holder.setAttribute('playsinline', '');
+          holder.setAttribute('webkit-playsinline', '');
+          holder.playsInline = true;
+          holder.muted = true;
+          holder.defaultMuted = true;
+          if (fig.getAttribute('data-autoplay') === '1') holder.setAttribute('muted', '');
           holder.preload = 'none';
           holder.width = Number(fig.getAttribute('data-w')) || 640;
           holder.height = Number(fig.getAttribute('data-h')) || 360;
@@ -332,7 +337,12 @@
       // The YouTube frame shifts inside itself as its player draws. Starting it
       // a few seconds after load keeps that shift out of the first paint.
       // Only the featured film autoplays. Every other film waits for a click.
-      var kick = function () { window.setTimeout(function () { boot(fig); }, 5000); };
+      // Orbits Explained sets data-autoplay-ms="1000" and stays muted.
+      var wait = Number(fig.getAttribute('data-autoplay-ms'));
+      if (!wait || wait < 0) wait = 5000;
+      var unmute = fig.querySelector('.crs-film-unmute');
+      if (unmute) unmute.removeAttribute('hidden');
+      var kick = function () { window.setTimeout(function () { boot(fig); }, wait); };
       if (document.readyState === 'complete') kick();
       else window.addEventListener('load', kick);
     }
