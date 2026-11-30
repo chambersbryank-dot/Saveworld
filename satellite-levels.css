@@ -25,3 +25,75 @@
   .se-levels,.se-list,.se-lead,.se-jump,.se-teach{display:none !important}
   .se-card,.se-card h2,.se-card h3,.se-card p,.se-card li{color:#000 !important}
 }
+/* Light field, same title treatment as All Solutions. The explorer stays. */
+html body.pranjay.earth-satellite-page{background:#ebebeb !important;color:#171717 !important}
+html body.pranjay.earth-satellite-page main#main{position:relative;background:#ebebeb;overflow-x:clip}
+html body.pranjay.earth-satellite-page main#main::before{
+  content:"";position:absolute;z-index:0;pointer-events:none;
+  width:min(88vh,980px);aspect-ratio:1;height:auto;right:-9%;top:4.25rem;opacity:.4;
+  mix-blend-mode:multiply;border:0 solid transparent;
+  border-image:url("assets/hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
+}
+html body.pranjay.earth-satellite-page .page-hero,
+html body.pranjay.earth-satellite-page .page-hero.hero-space{
+  position:relative;z-index:1;isolation:isolate;
+  background:#ebebeb none !important;background-image:none !important;
+  color:#111 !important;height:auto !important;min-height:0 !important;
+  padding:calc(var(--nav-height, 140px) + .85rem) 1.25rem .45rem !important;
+  text-align:center
+}
+html body.pranjay.earth-satellite-page .page-hero::after{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.5;
+  border:0 solid transparent;
+  border-image:url("assets/hero/watermark.svg?v=20261129h") 0 fill / 1 / 0 stretch
+}
+html body.pranjay.earth-satellite-page .page-hero-content{position:relative;z-index:1}
+html body.pranjay.earth-satellite-page .page-hero h1,
+html body.pranjay.earth-satellite-page .page-hero p{
+  color:#111 !important;
+  text-shadow:0 0 1px #fff,0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff !important
+}
+html body.pranjay.earth-satellite-page .se-wrap{
+  position:relative;z-index:1;max-width:1200px;margin:0 auto;box-sizing:border-box;
+  background:#fff;color:#171717;padding:1.2rem 1.5rem 2.5rem
+}
+html body.pranjay.earth-satellite-page .se-lead{display:none}
+html body.pranjay.earth-satellite-page .se-lead,
+html body.pranjay.earth-satellite-page .se-note,
+html body.pranjay.earth-satellite-page .se-levels legend,
+html body.pranjay.earth-satellite-page .se-card,
+html body.pranjay.earth-satellite-page .se-card h2,
+html body.pranjay.earth-satellite-page .se-card h3,
+html body.pranjay.earth-satellite-page .se-card p,
+html body.pranjay.earth-satellite-page .se-card li{color:#171717}
+html body.pranjay.earth-satellite-page .se-card a,
+html body.pranjay.earth-satellite-page .se-wrap a{color:#0a4f78}
+html body.pranjay.earth-satellite-page .se-card{
+  background:#fff;border:1px solid rgba(23,23,23,.12);box-shadow:none
+}
+html body.pranjay.earth-satellite-page .se-levels label,
+html body.pranjay.earth-satellite-page .se-sat{
+  border:1.5px solid rgba(255,255,255,.95);border-radius:999px;
+  background:rgba(255,255,255,.55);color:#171717;
+  font-weight:500;font-size:1.1rem;text-shadow:none;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08);
+  transition:transform .18s ease
+}
+html body.pranjay.earth-satellite-page .se-levels label:hover,
+html body.pranjay.earth-satellite-page .se-sat:hover{transform:translateY(-1px)}
+html body.pranjay.earth-satellite-page .se-levels label:has(input:checked),
+html body.pranjay.earth-satellite-page .se-sat[aria-pressed="true"]{
+  background:#0a4f78;color:#fff;border-color:#0a4f78
+}
+@media (min-width:900px){
+  html body.pranjay.earth-satellite-page .se-list{top:calc(var(--spn-h, 140px) + 8px)}
+}
+@media (max-width:700px){
+  html body.pranjay.earth-satellite-page main#main::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.32}
+}
+@media (prefers-reduced-motion:reduce){
+  html body.pranjay.earth-satellite-page .se-levels label,
+  html body.pranjay.earth-satellite-page .se-sat,
+  html body.pranjay.earth-satellite-page .se-levels label:hover,
+  html body.pranjay.earth-satellite-page .se-sat:hover{transition:none;transform:none}
+}
