@@ -76,7 +76,7 @@ html body.pranjay.about-page .ab-cards > .sol-card:last-child{
 .af-eq:hover,.af-eq:focus-visible{background:#fff;color:#0a4f78}
 @media (min-width:1200px){
   html body.pranjay.about-page .af-field{
-    position:absolute;inset:0;max-width:none;margin:0;padding:0;display:block;
+    position:fixed;inset:0;height:100vh;max-width:none;margin:0;padding:0;display:block;
     pointer-events:none;z-index:3
   }
   html body.pranjay.about-page main{padding-inline:10.5rem}
@@ -84,14 +84,14 @@ html body.pranjay.about-page .ab-cards > .sol-card:last-child{
     position:absolute;width:8.6rem;pointer-events:auto;
     animation:af-bob 12s ease-in-out infinite alternate
   }
-  html body.pranjay.about-page .af-eq:nth-child(1){inset-inline-start:1%;top:8%}
-  html body.pranjay.about-page .af-eq:nth-child(2){inset-inline-start:2.2%;top:28%}
-  html body.pranjay.about-page .af-eq:nth-child(3){inset-inline-start:.8%;top:50%}
-  html body.pranjay.about-page .af-eq:nth-child(4){inset-inline-start:2.5%;top:72%}
-  html body.pranjay.about-page .af-eq:nth-child(5){inset-inline-end:1%;top:14%}
-  html body.pranjay.about-page .af-eq:nth-child(6){inset-inline-end:2.4%;top:34%}
-  html body.pranjay.about-page .af-eq:nth-child(7){inset-inline-end:.8%;top:56%}
-  html body.pranjay.about-page .af-eq:nth-child(8){inset-inline-end:2.2%;top:78%}
+  html body.pranjay.about-page .af-eq:nth-child(1){inset-inline-start:1%;top:18%}
+  html body.pranjay.about-page .af-eq:nth-child(2){inset-inline-start:2%;top:38%}
+  html body.pranjay.about-page .af-eq:nth-child(3){inset-inline-start:1%;top:58%}
+  html body.pranjay.about-page .af-eq:nth-child(4){inset-inline-start:2.2%;top:78%}
+  html body.pranjay.about-page .af-eq:nth-child(5){inset-inline-end:1%;top:22%}
+  html body.pranjay.about-page .af-eq:nth-child(6){inset-inline-end:2%;top:42%}
+  html body.pranjay.about-page .af-eq:nth-child(7){inset-inline-end:1%;top:62%}
+  html body.pranjay.about-page .af-eq:nth-child(8){inset-inline-end:2.2%;top:80%}
   html body.pranjay.about-page .af-eq:hover,
   html body.pranjay.about-page .af-eq:focus-visible{animation-play-state:paused}
 }
