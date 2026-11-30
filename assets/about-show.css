@@ -37,6 +37,21 @@ html body.pranjay.about-page .ab-cards > .sol-card{
   width:calc((100% - 3.75rem) / 4);
   max-width:calc((100% - 3.75rem) / 4)
 }
+html body.pranjay.about-page .ab-policy{
+  display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:1.25rem;margin:0 auto;max-width:68rem
+}
+html body.pranjay.about-page .ab-policy > .sol-card{
+  flex:0 0 calc((100% - 2.5rem) / 3);
+  width:calc((100% - 2.5rem) / 3);
+  max-width:calc((100% - 2.5rem) / 3);
+  padding:.15rem 0 .2rem
+}
+html body.pranjay.about-page .who-card h3{
+  margin:0 0 .4rem;color:#0a4f78;font-weight:800;font-size:1.2rem;line-height:1.2
+}
+@media (max-width:800px){
+  html body.pranjay.about-page .ab-policy > .sol-card{flex-basis:100%;width:100%;max-width:100%}
+}
 html body.pranjay.about-page .ab-cards > .sol-card:last-child{
   flex-basis:min(22rem,100%);width:min(22rem,100%);max-width:min(22rem,100%)
 }
