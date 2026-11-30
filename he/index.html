@@ -100,6 +100,41 @@ body.toc-home nav.edu-links{display:flex;flex-wrap:wrap;justify-content:center;a
 body.toc-home nav.edu-links .edu-bubble{display:inline-flex;align-items:center;box-sizing:border-box;min-height:56px;padding:.55rem .95rem;font:700 1rem/1.2 Montserrat,"Segoe UI",sans-serif}
 body.toc-home nav.edu-links .lb-small{display:block;font-weight:500;font-size:1rem;line-height:1.2;min-height:1.2em}body.toc-home{background:#ebebeb;color:#171717}body.toc-home .hero.space-hero{background:#ebebeb}body.toc-home .hero-kicker,body.toc-home .hero-welcome,body.toc-home .welcome-minus,body.toc-home .hero-example{color:#171717}body.toc-home .welcome-brand,body.toc-home .hero-space-word{color:#0a4f78}body.toc-home .hero-kicker,body.toc-home .hero-welcome,body.toc-home .hero-example{color:#111}
 
+/* HOME-CLS: the finished hero grid, so the late skin does not move the title. */
+@media (min-width:1300px){
+  body.toc-home.pranjay .hero.space-hero{min-height:1105px}
+}
+@media (min-width:768px){
+  html:has(body.toc-home.pranjay){--spn-h:136px;--nav-height:136px}
+  html body.toc-home.pranjay #topnav .spn{row-gap:12px}
+  html body.toc-home.pranjay #topnav .spn-brand{min-height:64px}
+  html body.toc-home.pranjay #topnav .spn-logo{width:64px;height:64px;margin:0}
+  html body.toc-home.pranjay #topnav .spn-main{gap:.7rem}
+}
+body.pranjay .hero.space-hero{
+  --stack:minmax(2.75rem,1fr);
+  display:grid !important;
+  grid-template-columns:minmax(0,1fr) max-content minmax(0,1fr);
+  grid-template-rows:var(--spn-h, 136px) var(--stack) auto var(--stack) auto var(--stack) auto var(--stack) auto var(--stack) auto auto;
+  align-items:center;justify-items:center;
+  height:auto !important;min-height:100vh;min-height:100svh;
+  box-sizing:border-box;padding-bottom:3rem !important;background:#ebebeb !important
+}
+body.pranjay .hero-content{display:contents;width:auto;max-width:none;padding:0 !important}
+body.pranjay .hero-kicker{grid-column:1 / -1;grid-row:3}
+body.pranjay .hero-welcome{grid-column:2;grid-row:5}
+body.pranjay .hero-example{grid-column:2;grid-row:7}
+body.pranjay .hero-ctas{grid-column:1 / -1;grid-row:9}
+body.pranjay .hero-kicker,body.pranjay .hero-ctas{width:min(46rem,calc(100% - 2rem));margin:0 !important}
+body.pranjay .hero-welcome{width:max-content !important;max-width:min(var(--hero-copy, 100vw), calc(100vw - 1.5rem)) !important;justify-self:center;margin:0 !important}
+body.pranjay .hero-example{width:0 !important;min-width:100% !important;max-width:100% !important;justify-self:stretch !important;margin:0 !important;box-sizing:border-box;font-size:1.375rem !important;font-weight:500 !important;line-height:1.45 !important}
+body.pranjay .hero.space-hero::before{content:"";position:absolute;z-index:0;left:50%;top:48%;width:min(54rem,94vw);height:72%;transform:translate(-50%,-50%);pointer-events:none}
+body.pranjay .hero .home-vision{grid-column:2;grid-row:11;margin:0 !important;padding:0 !important;width:0 !important;min-width:100% !important;max-width:100% !important;justify-self:stretch !important;box-sizing:border-box}
+body.pranjay .hero .home-vision #vision-h{margin:0 0 .4em !important;font-size:clamp(1.85rem, 4.4vw, 2.45rem) !important;font-weight:700 !important;line-height:1.15 !important}
+body.pranjay .hero .home-vision .hv-p{margin:0 auto !important;max-width:none !important;font-size:1.375rem !important;font-weight:500 !important;line-height:1.45 !important}
+body.pranjay .hero-ctas .hero-cta{margin:0 !important}
+
+
 </style><link rel="preload" as="style" href="../assets/donate-shield.css?v=20261130b" onload="this.onload=null;this.rel='stylesheet'"><noscript class="crit-ns"><link rel="stylesheet" href="../assets/donate-shield.css?v=20261130b"></noscript><script src="../assets/donate-shield.js?v=20261130b" defer></script></head>
 <body class="toc-home pranjay" data-glass-tint="site"><svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
 <linearGradient id="spShFace" x1="32" y1="2" x2="32" y2="70" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e7fbff"/><stop offset=".18" stop-color="#8ad8f2"/><stop offset=".55" stop-color="#0e7eaa"/><stop offset="1" stop-color="#06344e"/></linearGradient>
