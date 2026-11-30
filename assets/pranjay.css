@@ -1702,12 +1702,19 @@ html body.pranjay.ul-page .ul-hero .ul-hero-tag{
   color:#111 !important;
   text-shadow:0 0 1px #fff,0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff !important
 }
-html body.pranjay.ul-page .ul-canvas-band{
-  position:relative;width:min(1100px,100%);height:240px;margin:1rem auto 0;
-  border-radius:12px;overflow:hidden;background:#050b18
+html body.pranjay.ul-page .ul-bluf{
+  margin:.35rem auto 0;max-width:46rem;color:#171717 !important;font-weight:400 !important;
+  font-size:1.05rem;line-height:1.55;text-align:center
 }
-html body.pranjay.ul-page .ul-hero-canvas{position:absolute;inset:0;width:100%;height:100%}
-html body.pranjay.ul-page .ul-hero .hero-credit{color:rgba(255,255,255,.85) !important}
+html body.pranjay.ul-page .ul-after{
+  width:min(1100px, calc(100% - 3rem));margin:0 auto 1.5rem;color:#171717;text-align:center
+}
+html body.pranjay.ul-page .ul-after .ul-hero-tag{
+  color:#171717 !important;font-weight:400 !important;text-shadow:none !important
+}
+html body.pranjay.ul-page .ul-canvas-band,
+html body.pranjay.ul-page .ul-hero-canvas,
+html body.pranjay.ul-page .ul-hero-pause{display:none !important}
 html body.pranjay.ul-page .sp-hub{scroll-margin-top:calc(var(--spn-h, 96px) + .6rem)}
 html body.pranjay.ul-page .lw-head{justify-content:flex-start !important;gap:.75rem}
 html body.pranjay.ul-page .lw-head h2{flex:0 1 auto}
@@ -1715,12 +1722,21 @@ html body.pranjay.ul-page .lw-head .sol-top{margin:0 !important;flex:none}
 html body.pranjay.ul-page .lw-live{margin-inline-start:auto}
 html body.pranjay.ul-page .lw-pick{min-height:42rem}
 html body.pranjay.ul-page #lw-next{min-height:48rem}
-html body.pranjay.ul-page .launch-widget .lw-box,
+html body.pranjay.ul-page .launch-widget,
+html body.pranjay.ul-page .impact.ul-how{
+  background:#fff !important;color:#171717 !important;
+  width:min(1100px, calc(100% - 3rem));margin:1.25rem auto 2.5rem;
+  padding:1.25rem 1.25rem 2rem;border-radius:20px;box-sizing:border-box
+}
+html body.pranjay.ul-page .launch-widget .lw-box{
+  background:transparent !important;color:#171717 !important;
+  border:0 !important;box-shadow:none !important;padding:0 !important
+}
 html body.pranjay.ul-page .impact-box,
 html body.pranjay.ul-page .lw-pick-panel,
 html body.pranjay.ul-page .lw-next{
   background:#f1f1f1 !important;color:#171717 !important;
-  border:1px solid rgba(23,23,23,.12) !important
+  border:1px solid rgba(23,23,23,.12) !important;border-radius:20px
 }
 html body.pranjay.ul-page .lw-pick-label,
 html body.pranjay.ul-page .lw-note,
@@ -2243,12 +2259,9 @@ html body.pranjay.info-page a.sticky-help{display:none !important}
     padding:calc(var(--spn-h, 88px) + .6rem) .9rem .85rem !important
   }
   html body.pranjay.ul-page .ul-hero .ul-hero-copy{position:relative !important;width:100%;z-index:1}
-  html body.pranjay.ul-page .ul-canvas-band{
-    height:auto;overflow:visible;display:flex;flex-direction:column;align-items:center;background:transparent
-  }
-  html body.pranjay.ul-page .ul-hero-canvas{
-    position:relative !important;height:180px;border-radius:12px;background:#050b18
-  }
+  html body.pranjay.ul-page .launch-widget,
+  html body.pranjay.ul-page .impact.ul-how,
+  html body.pranjay.ul-page .ul-after{width:min(1100px, calc(100% - 1.8rem))}
   html body.pranjay.ul-page .ul-hero .hero-credit,
   html body.pranjay.ul-page .ul-hero-pause{
     position:relative !important;left:auto !important;right:auto !important;
@@ -3122,7 +3135,6 @@ html body.pranjay.ul-page .ul-hero-copy{
   background:transparent;border-radius:0;
   padding:.85rem 1.1rem;box-sizing:border-box;text-align:center
 }
-html body.pranjay.ul-page .ul-video-credit{display:none !important}
 html body.pranjay.ul-page .ul-hero{isolation:isolate;overflow:hidden}
 html body.pranjay.ul-page .ul-hero .hero-mark{
   position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden
@@ -3156,16 +3168,54 @@ html[dir=rtl] body.pranjay.ul-page span.voy-stick{
   html body.pranjay.ul-page .ul-hero .hero-mark::after{opacity:.42}
 }
 html body.pranjay.ul-page .la-btn,
-html body.pranjay.ul-page .lw-pick-select{
-  color:#171717 !important;font-weight:500 !important;text-shadow:none !important;
-  background:rgba(255,255,255,.55) !important;background-image:none !important;
-  border:1.5px solid rgba(255,255,255,.95) !important;border-radius:999px !important;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 8px 18px rgba(16,24,40,.08) !important
+html body.pranjay.ul-page a.lw-watch,
+html body.pranjay.ul-page .lw-play,
+html body.pranjay.ul-page .lw-pick-select,
+html body.pranjay.ul-page .next-solutions a{
+  width:auto !important;max-width:100%;box-sizing:border-box;min-height:44px !important;
+  padding:.7em !important;white-space:normal !important;text-align:center;line-height:1.2 !important;
+  border-radius:999px !important;color:#171717 !important;text-shadow:none !important;text-decoration:none !important;
+  background:rgba(255,255,255,.28) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);
+  font-weight:500 !important;font-size:1.1rem !important;font-family:inherit !important;
+  letter-spacing:0 !important;text-transform:none !important
 }
+html body.pranjay.ul-page .la-btn:hover,
+html body.pranjay.ul-page a.lw-watch:hover,
+html body.pranjay.ul-page .lw-play:hover,
+html body.pranjay.ul-page .next-solutions a:hover{background:rgba(255,255,255,.42) !important;color:#171717 !important}
+html body.pranjay.ul-page .la-btn:focus-visible,
+html body.pranjay.ul-page a.lw-watch:focus-visible,
+html body.pranjay.ul-page .lw-play:focus-visible,
+html body.pranjay.ul-page .lw-pick-select:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
 html body.pranjay.ul-page .la-remind,
 html body.pranjay.ul-page .la-may{color:#171717 !important;font-weight:400 !important;letter-spacing:0 !important;text-transform:none !important}
 html body.pranjay.ul-page .lw-mission,
-html body.pranjay.ul-page .lw-l-name{font-weight:700 !important;color:#0a4f78 !important}
+html body.pranjay.ul-page .lw-l-name{font-weight:800 !important;color:#0a4f78 !important}
+html body.pranjay.ul-page .launch-widget h2,
+html body.pranjay.ul-page .impact h2{font-weight:800 !important;color:#111 !important}
+html body.pranjay.ul-page .lw-blurb-k,
+html body.pranjay.ul-page .lw-blurb-t,
+html body.pranjay.ul-page .lw-blurb-src,
+html body.pranjay.ul-page .lw-extra,
+html body.pranjay.ul-page .lw-nsf,
+html body.pranjay.ul-page .lw-watch-note,
+html body.pranjay.ul-page .lw-local,
+html body.pranjay.ul-page .lw-note,
+html body.pranjay.ul-page .lw-credit,
+html body.pranjay.ul-page .lw-blurb-note,
+html body.pranjay.ul-page .impact-box p,
+html body.pranjay.ul-page .impact-box li{color:#171717 !important;font-weight:400 !important;letter-spacing:0 !important;text-transform:none !important}
+html body.pranjay.ul-page .lw-blurb-block{
+  background:#fff !important;border:1px solid rgba(23,23,23,.12) !important;border-radius:12px;color:#171717 !important
+}
+html body.pranjay.ul-page .lw-blurb-src a,
+html body.pranjay.ul-page .lw-blurb-link a,
+html body.pranjay.ul-page .lw-nsf a,
+html body.pranjay.ul-page .lw-cite{color:#0a4f78 !important;font-weight:400 !important}
+html body.pranjay.ul-page .lw-badge{color:#171717 !important;background:#fff !important;border:1px solid rgba(23,23,23,.2) !important}
 html body.pranjay.ul-page .lw-l-sub,
 html body.pranjay.ul-page .lw-meta,
 html body.pranjay.ul-page .lw-when,
