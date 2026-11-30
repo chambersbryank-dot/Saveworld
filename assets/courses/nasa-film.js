@@ -1,5 +1,6 @@
-/* Hub film player. Plyr and the YouTube iframe load only after the page is idle,
-   or when the poster is chosen. The film file itself is not changed. */
+/* Hub film player. Plyr loads when the poster is chosen. A YouTube id uses
+   the embed. A data-src MP4 uses that file, with caption tracks and the
+   same cite, transcript, and logo controls. */
 (function () {
   var figs = document.querySelectorAll('figure.crs-film');
   if (!figs.length) return;
@@ -50,16 +51,46 @@
     var poster = fig.querySelector('.crs-film-poster');
     var frame = fig.querySelector('.crs-film-frame');
     var id = fig.getAttribute('data-id') || '';
-    if (!/^[A-Za-z0-9_-]{11}$/.test(id) || !poster || !frame) return;
+    var src = fig.getAttribute('data-src') || '';
+    var file = /\.mp4(?:$|\?)/.test(src);
+    if ((!file && !/^[A-Za-z0-9_-]{11}$/.test(id)) || !poster || !frame) return;
     loadCss(fig.getAttribute('data-plyr-css'), function () {
       loadScript(fig.getAttribute('data-plyr'), function (err) {
         if (err || !window.Plyr) {
           fig.removeAttribute('data-booted');
           return;
         }
-        var holder = document.createElement('div');
-        holder.setAttribute('data-plyr-provider', 'youtube');
-        holder.setAttribute('data-plyr-embed-id', id);
+        var chosen = fig.querySelector('.crs-film-cc-lang');
+        var capLang = (chosen && chosen.value) || fig.getAttribute('data-lang') || 'en';
+        var holder;
+        if (file) {
+          holder = document.createElement('video');
+          holder.setAttribute('playsinline', '');
+          holder.preload = 'none';
+          holder.width = Number(fig.getAttribute('data-w')) || 640;
+          holder.height = Number(fig.getAttribute('data-h')) || 360;
+          var posterImg = poster.querySelector('img');
+          if (posterImg && posterImg.getAttribute('src')) holder.poster = posterImg.getAttribute('src');
+          var source = document.createElement('source');
+          source.src = src;
+          source.type = 'video/mp4';
+          holder.appendChild(source);
+          var tracks = [];
+          try { tracks = JSON.parse(fig.getAttribute('data-tracks') || '[]'); } catch (e) {}
+          tracks.forEach(function (tr) {
+            var el = document.createElement('track');
+            el.kind = 'captions';
+            el.src = tr.src;
+            el.srclang = tr.lang;
+            el.label = tr.label;
+            if (tr.lang === capLang) el.default = true;
+            holder.appendChild(el);
+          });
+        } else {
+          holder = document.createElement('div');
+          holder.setAttribute('data-plyr-provider', 'youtube');
+          holder.setAttribute('data-plyr-embed-id', id);
+        }
         poster.replaceWith(holder);
         var i18n = {};
         var raw = fig.getAttribute('data-i18n');
@@ -75,21 +106,25 @@
           markers.push({ time: Number(b.getAttribute('data-t')), label: span.textContent });
         });
         var titleEl = fig.querySelector('.crs-film-title');
-        var player = new window.Plyr(holder, {
+        var opts = {
           autoplay: false,
           clickToPlay: true,
           playsinline: true,
           keyboard: { focused: true, global: false },
           tooltips: { controls: true, seek: true },
           ratio: '16:9',
-          settings: ['speed'],
+          settings: file ? ['captions', 'speed'] : ['speed'],
           speed: { selected: 1, options: [0.5, 0.75, 1, 1.25, 1.5, 1.75, 2] },
           markers: { enabled: true, points: markers },
-          youtube: { noCookie: true, rel: 0, showinfo: 0, iv_load_policy: 3, modestbranding: 1 },
-          urls: { youtube: { api: fig.getAttribute('data-meta') } },
+          captions: file ? { active: true, language: capLang, update: true } : { active: false, update: false },
           title: titleEl ? titleEl.textContent.trim() : '',
           i18n: i18n,
-        });
+        };
+        if (!file) {
+          opts.youtube = { noCookie: true, rel: 0, showinfo: 0, iv_load_policy: 3, modestbranding: 1 };
+          opts.urls = { youtube: { api: fig.getAttribute('data-meta') } };
+        }
+        var player = new window.Plyr(holder, opts);
         fig._player = player;
         player.on('ready', function () {
           var speed = fig.querySelector('.crs-film-speed');
@@ -103,7 +138,20 @@
             player.muted = true;
           }
           var ret = player.play();
-          if (ret && ret.catch) ret.catch(function () {});
+          if (ret && ret.catch) {
+            ret.catch(function () {
+              if (!file) return;
+              player.muted = true;
+              syncMute();
+              var again = player.play();
+              if (again && again.catch) again.catch(function () {});
+            });
+          }
+          if (file && holder.textTracks) {
+            for (var ti = 0; ti < holder.textTracks.length; ti++) {
+              holder.textTracks[ti].mode = holder.textTracks[ti].language === capLang ? 'showing' : 'disabled';
+            }
+          }
           syncMute();
         });
         player.on('timeupdate', follow);
@@ -237,10 +285,23 @@
         if (fig._player) fig._player.speed = Number(speed.value) || 1;
       });
     }
+    function showCaptions(lang) {
+      var video = fig.querySelector('video');
+      if (video && video.textTracks) {
+        for (var i = 0; i < video.textTracks.length; i++) {
+          var tr = video.textTracks[i];
+          tr.mode = tr.language === lang ? 'showing' : 'disabled';
+        }
+      }
+      var dl = fig.querySelector('a.crs-film-tx');
+      var base = fig.getAttribute('data-dl');
+      if (dl && base) dl.setAttribute('href', base.replace('{lang}', lang));
+    }
     var select = fig.querySelector('.crs-film-cc-lang');
     if (select) {
       select.addEventListener('change', function () {
         var lang = select.value;
+        showCaptions(lang);
         if (lang === pageLang) {
           var ol = fig.querySelector('.crs-film-lines');
           if (!ol) return;
