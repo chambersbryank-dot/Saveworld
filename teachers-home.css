@@ -289,3 +289,269 @@ body.teachers-page .page-hero.hero-teach .page-hero-content p{color:#fff;text-sh
     text-shadow:none !important;
   }
 }
+
+/* TEACH-TEMPLATE: the All Solutions title, cards, and glass buttons.
+   Learning text stays. The title video stays in the page and is not shown. */
+html:has(body.pranjay.teachers-page){overflow-x:clip}
+html body.pranjay.teachers-page{
+  background-color:#ebebeb !important;
+  background-image:url("assets/hero/page-marks.svg?v=20261129a") !important;
+  background-repeat:repeat-y !important;
+  background-position:center top !important;
+  background-size:100% auto !important;
+  color:#171717 !important
+}
+html body.pranjay.teachers-page::before{
+  content:"";position:absolute;z-index:0;pointer-events:none;
+  width:min(86vw,860px);aspect-ratio:1;height:auto;max-width:none;
+  right:-8%;top:0;opacity:.9;mix-blend-mode:multiply;
+  border:0 solid transparent;
+  border-image:url("assets/hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
+}
+html body.pranjay.teachers-page > *{position:relative;z-index:1}
+@media (max-width:700px){
+  html body.pranjay.teachers-page::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.32}
+}
+html body.pranjay.teachers-page .page-hero.hero-teach{
+  height:auto !important;min-height:0 !important;max-height:none !important;
+  display:flex !important;align-items:center;justify-content:center;
+  background:transparent !important;background-image:none !important;
+  color:#111 !important;overflow:visible !important;
+  padding:calc(var(--spn-h, 140px) + .85rem) 1.25rem 1.1rem !important
+}
+html body.pranjay.teachers-page .page-hero .hero-mark{display:none !important}
+html body.pranjay.teachers-page .t-hero-media{display:block !important;position:absolute;inset:0;z-index:0;overflow:hidden}
+html body.pranjay.teachers-page .t-hero-still,
+html body.pranjay.teachers-page .t-hero-video{
+  display:block !important;position:absolute;inset:0;width:100%;height:100%;object-fit:cover
+}
+html body.pranjay.teachers-page .t-hero-shade{
+  display:block !important;position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(235,235,235,.72),rgba(235,235,235,.5) 46%,rgba(235,235,235,.74))
+}
+html body.pranjay.teachers-page .page-hero-content{position:relative;z-index:2}
+@media (prefers-reduced-motion:reduce){
+  html body.pranjay.teachers-page .t-hero-video{display:none !important}
+  html body.pranjay.teachers-page .t-hero-still{display:block !important}
+}
+html body.pranjay.teachers-page .page-hero.hero-teach h1{
+  color:#111 !important;text-align:center;margin:0 0 .55rem !important;
+  font-size:clamp(2rem, 5vw, 3rem) !important;
+  text-shadow:0 0 1px #fff,0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff !important
+}
+html body.pranjay.edu-page.teachers-page .hero-teach .page-hero-content p.hub-bluf{
+  margin:.55rem auto 0;max-width:46rem;
+  color:#111 !important;font-weight:400 !important;font-size:1.05rem;line-height:1.55;text-align:center;
+  text-shadow:0 0 1px #fff,0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff !important
+}
+html body.pranjay.teachers-page .t-photo-credit{
+  margin:1.5rem auto .4rem;max-width:46rem;padding:0 1rem;
+  color:#171717;font-size:.78rem;font-weight:500;line-height:1.4;text-align:center
+}
+html body.pranjay.teachers-page .sp-hub,
+html body.pranjay.teachers-page section.t-home{
+  background:transparent !important;color:#171717 !important
+}
+html body.pranjay.teachers-page .t-home h2,
+html body.pranjay.teachers-page .t-home h3,
+html body.pranjay.teachers-page .t-subh,
+html body.pranjay.teachers-page .t-topic>summary,
+html body.pranjay.teachers-page .t-topic-name,
+html body.pranjay.teachers-page .t-courses>summary,
+html body.pranjay.teachers-page .t-year>summary,
+html body.pranjay.teachers-page .t-std-label,
+html body.pranjay.teachers-page .t-live,
+html body.pranjay.teachers-page .t-courses-body,
+html body.pranjay.teachers-page .t-kit h3,
+html body.pranjay.teachers-page .t-kit h4{color:#111 !important}
+html body.pranjay.teachers-page .t-lead,
+html body.pranjay.teachers-page .t-hook,
+html body.pranjay.teachers-page .t-time,
+html body.pranjay.teachers-page .t-credit,
+html body.pranjay.teachers-page .t-kit-note,
+html body.pranjay.teachers-page .t-path span{color:#171717 !important}
+html body.pranjay.teachers-page .t-topic-meta,
+html body.pranjay.teachers-page .t-topic>summary::after{color:#0a4f78 !important}
+html body.pranjay.teachers-page .t-path,
+html body.pranjay.teachers-page .t-card,
+html body.pranjay.teachers-page .t-kit,
+html body.pranjay.teachers-page .t-topic,
+html body.pranjay.teachers-page .t-courses,
+html body.pranjay.teachers-page .t-year{
+  background:#f1f1f1 !important;background-image:none !important;
+  color:#171717 !important;border:1px solid rgba(23,23,23,.14) !important;
+  border-radius:20px !important;box-shadow:none !important
+}
+html body.pranjay.teachers-page .t-topic[open]{background:#f1f1f1 !important}
+html body.pranjay.teachers-page .t-card-title,
+html body.pranjay.teachers-page .t-path strong,
+html body.pranjay.teachers-page .t-home a{color:#0a4f78}
+html body.pranjay.teachers-page .t-card-title{font-weight:800}
+html body.pranjay.teachers-page .t-shot img{height:180px !important;object-fit:cover}
+html body.pranjay.teachers-page .t-feature,
+html body.pranjay.teachers-page .t-cat,
+html body.pranjay.teachers-page .t-kit-list{
+  display:flex !important;flex-wrap:wrap;align-items:flex-start;
+  justify-content:flex-start;gap:1.25rem !important
+}
+html body.pranjay.teachers-page .t-feature > .t-card,
+html body.pranjay.teachers-page .t-cat > .t-card,
+html body.pranjay.teachers-page .t-kit-list > .t-card{
+  flex:0 0 calc((100% - 3.75rem) / 4);
+  width:calc((100% - 3.75rem) / 4);
+  max-width:calc((100% - 3.75rem) / 4);
+  margin:0 !important
+}
+@media (max-width:1100px){
+  html body.pranjay.teachers-page .t-feature > .t-card,
+  html body.pranjay.teachers-page .t-cat > .t-card,
+  html body.pranjay.teachers-page .t-kit-list > .t-card{
+    flex-basis:calc((100% - 2.5rem) / 3);
+    width:calc((100% - 2.5rem) / 3);
+    max-width:calc((100% - 2.5rem) / 3)
+  }
+}
+@media (max-width:800px){
+  html body.pranjay.teachers-page .t-feature > .t-card,
+  html body.pranjay.teachers-page .t-cat > .t-card,
+  html body.pranjay.teachers-page .t-kit-list > .t-card{
+    flex-basis:calc((100% - 1.25rem) / 2);
+    width:calc((100% - 1.25rem) / 2);
+    max-width:calc((100% - 1.25rem) / 2)
+  }
+}
+@media (max-width:560px){
+  html body.pranjay.teachers-page .t-feature > .t-card,
+  html body.pranjay.teachers-page .t-cat > .t-card,
+  html body.pranjay.teachers-page .t-kit-list > .t-card{
+    flex-basis:100%;width:100%;max-width:100%
+  }
+}
+html body.pranjay.teachers-page .t-feature > .t-card:last-child,
+html body.pranjay.teachers-page .t-cat > .t-card:last-child,
+html body.pranjay.teachers-page .t-kit-list > .t-card:last-child{
+  flex:0 0 100%;
+  width:min(100%, 44rem);
+  max-width:min(100%, 44rem);
+  margin-inline:auto !important
+}
+html body.pranjay.teachers-page .t-chip,
+html body.pranjay.teachers-page .sp9-adopt .btn,
+html body.pranjay.teachers-page .edu-bubble.glass,
+html body.pranjay.teachers-page .shr a.shr-cr,
+html body.pranjay.teachers-page .shr button.shr-copy{
+  width:auto !important;padding:.7em !important;border-radius:999px !important;
+  color:#171717 !important;text-shadow:none !important;text-decoration:none !important;
+  background:rgba(255,255,255,.28) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%) !important;
+  backdrop-filter:blur(18px) saturate(180%) !important;
+  font-weight:500 !important;font-size:1.1rem !important
+}
+html body.pranjay.teachers-page .t-chip:hover,
+html body.pranjay.teachers-page .sp9-adopt .btn:hover,
+html body.pranjay.teachers-page .edu-bubble.glass:hover{
+  background:rgba(255,255,255,.42) !important;color:#171717 !important;filter:none !important
+}
+html body.pranjay.teachers-page .t-chip[aria-pressed=true]{
+  background:#0a4f78 !important;color:#fff !important;border-color:#0a4f78 !important;
+  font-weight:700 !important
+}
+html body.pranjay.teachers-page .t-type,
+html body.pranjay.teachers-page .t-kicker{
+  color:#fff !important;background:#0a4f78 !important;background-image:none !important;
+  border:0 !important;box-shadow:none !important;text-shadow:none !important;
+  -webkit-backdrop-filter:none !important;backdrop-filter:none !important
+}
+html body.pranjay.teachers-page .t-std{
+  color:#171717 !important;background:#fff !important;
+  border:1px solid rgba(23,23,23,.28) !important
+}
+html body.pranjay.teachers-page .t-std option{color:#171717;background:#fff}
+html body.pranjay.teachers-page .crs-review{margin:.85rem auto .2rem;text-align:center}
+html body.pranjay.teachers-page .crs-checks{
+  display:flex;flex-wrap:wrap;justify-content:center;align-items:center;
+  gap:.15rem .85rem;list-style:none;margin:0;padding:0;
+  font-size:.8rem;font-weight:650;line-height:1.35;color:#171717
+}
+html body.pranjay.teachers-page .crs-checks li{
+  display:inline-flex;align-items:center;gap:.38rem;min-height:44px;margin:0;max-width:100%
+}
+html body.pranjay.teachers-page .crs-check-i{width:1.35rem;height:1.35rem;flex:none}
+html body.pranjay.teachers-page .t-selfstudy{
+  margin:.2rem auto .4rem;max-width:46rem;text-align:center;color:#171717 !important
+}
+
+/* Teacher sub-pages: the same watermark title. The page text stays. */
+html:has(body.pranjay.teachers-sub){overflow-x:clip}
+html body.pranjay.teachers-sub{
+  background-color:#ebebeb !important;
+  background-image:url("assets/hero/page-marks.svg?v=20261129a") !important;
+  background-repeat:repeat-y !important;
+  background-position:center top !important;
+  background-size:100% auto !important;
+  color:#171717 !important
+}
+html body.pranjay.teachers-sub::before{
+  content:"";position:absolute;z-index:0;pointer-events:none;
+  width:min(86vw,860px);aspect-ratio:1;height:auto;max-width:none;
+  right:-8%;top:0;opacity:.9;mix-blend-mode:multiply;
+  border:0 solid transparent;
+  border-image:url("assets/hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
+}
+html body.pranjay.teachers-sub > *{position:relative;z-index:1}
+@media (max-width:700px){
+  html body.pranjay.teachers-sub::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.32}
+}
+html body.pranjay.teachers-sub .page-hero{
+  height:auto !important;min-height:0 !important;max-height:none !important;
+  background:transparent !important;background-image:none !important;
+  color:#111 !important;overflow:visible !important;
+  padding:calc(var(--spn-h, 140px) + .85rem) 1.25rem 1.1rem !important;
+  display:flex;align-items:center;justify-content:center;text-align:center
+}
+html body.pranjay.teachers-sub .page-hero video,
+html body.pranjay.teachers-sub .page-hero .hero-video,
+html body.pranjay.teachers-sub .page-hero .hero-media,
+html body.pranjay.teachers-sub .page-hero .hero-overlay,
+html body.pranjay.teachers-sub .page-hero .hero-space,
+html body.pranjay.teachers-sub .page-hero img.hero-still{display:none !important}
+html body.pranjay.teachers-sub .page-hero h1{
+  color:#111 !important;text-align:center;margin:0 0 .55rem !important;
+  font-size:clamp(2rem, 5vw, 3rem) !important;
+  text-shadow:0 0 1px #fff,0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff !important
+}
+html body.pranjay.teachers-sub .hub-bluf{
+  margin:.55rem auto 0;max-width:46rem;
+  color:#111 !important;font-weight:400 !important;font-size:1.05rem;line-height:1.55;text-align:center;
+  text-shadow:0 0 1px #fff,0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff !important
+}
+html body.pranjay.teachers-sub .t-photo-credit,
+html body.pranjay.teachers-sub .t-selfstudy{
+  margin:.8rem auto;max-width:46rem;padding:0 1rem;
+  color:#171717 !important;font-size:1rem;font-weight:400;line-height:1.5;text-align:center
+}
+html body.pranjay.teachers-sub .t-photo-credit{font-size:.78rem;font-weight:500}
+html body.pranjay.teachers-sub .edu-wrap,
+html body.pranjay.teachers-sub main{color:#171717}
+html body.pranjay.teachers-sub .edu-wrap h2,
+html body.pranjay.teachers-sub main h2{color:#111}
+html body.pranjay.teachers-sub .lb-form,
+html body.pranjay.teachers-sub .edu-card,
+html body.pranjay.teachers-sub .glass{
+  background:#f1f1f1 !important;color:#171717 !important;
+  border:1px solid rgba(23,23,23,.14) !important;border-radius:20px
+}
+html body.pranjay.teachers-sub .edu-wrap button,
+html body.pranjay.teachers-sub .lb-form button,
+html body.pranjay.teachers-sub .btn,
+html body.pranjay.teachers-sub .edu-bubble{
+  color:#171717 !important;text-shadow:none !important;
+  background:rgba(255,255,255,.28) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;border-radius:999px !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);
+  backdrop-filter:blur(18px) saturate(180%);
+  font-weight:500 !important
+}
