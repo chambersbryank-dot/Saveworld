@@ -562,3 +562,25 @@ html body.pranjay.teachers-sub .edu-bubble{
   backdrop-filter:blur(18px) saturate(180%);
   font-weight:500 !important
 }
+/* An open hub spans the row. Closed hubs stay their own height, and the
+   sheets inside wrap at about 220px instead of squeezing into the cell. */
+html body.pranjay.teachers-page .t-topic-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));
+  align-items:start;gap:.75rem
+}
+html body.pranjay.teachers-page .t-topic{width:auto;max-width:none;min-width:0;flex:none}
+html body.pranjay.teachers-page .t-topic[open]{grid-column:1 / -1;width:100%}
+html body.pranjay.teachers-page .t-topic > .t-cat,
+html body.pranjay.teachers-page .t-year > .t-cat{
+  display:grid !important;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));
+  align-items:start;gap:1.25rem !important
+}
+html body.pranjay.teachers-page .t-topic > .t-cat > .t-card,
+html body.pranjay.teachers-page .t-year > .t-cat > .t-card{
+  flex:none !important;width:auto !important;max-width:none !important;min-width:0
+}
+html body.pranjay.teachers-page .t-topic > .t-cat > .t-card:last-child,
+html body.pranjay.teachers-page .t-year > .t-cat > .t-card:last-child{
+  grid-column:1 / -1;width:min(100%,44rem) !important;max-width:min(100%,44rem) !important;
+  justify-self:center
+}
