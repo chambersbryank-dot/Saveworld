@@ -634,3 +634,15 @@ fetch('/assets/data/solution-added.json').then(function(r){return r.json()}).the
     add({n:'partner',host:h.slice(0,64),kind:'donate',page:slug||'page'});flush()},true);
 })();
 /* SPEV:END */
+/* AF-SCATTER: shared formula field. About and Home keep their own markup. */
+(function(){
+  var b=document.body;if(!b||document.querySelector(".af-field"))return;
+  var c=" "+(b.className||"")+" ",page=(location.pathname.split("/").pop()||"");
+  var on=c.indexOf(" af-earth ")!==-1||c.indexOf(" soln-page ")!==-1||c.indexOf(" myth-page ")!==-1||page==="Undergraduate_Studies.html";
+  if(!on)return;
+  var p=location.pathname.split("/").length>2?"../":"";
+  var l=document.createElement("link");l.rel="stylesheet";l.href=p+"assets/scatter-formulas.css?v=20261201a";
+  document.head.appendChild(l);
+  var s=document.createElement("script");s.src=p+"assets/scatter-formulas.js?v=20261201a";s.defer=true;
+  document.head.appendChild(s);
+})();

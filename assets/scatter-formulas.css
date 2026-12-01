@@ -1,0 +1,38 @@
+/* Shared scattered formulas. Plain Georgia text, never a pill.
+   The field is fixed in the side gutters reserved by the critical CSS. */
+.af-field{
+  position:fixed;inset:0;pointer-events:none;z-index:4
+}
+html body.pranjay.teachers-page > .af-field,
+html body.pranjay.teachers-sub > .af-field,
+html body.pranjay.af-earth > .af-field{
+  position:fixed !important;inset:0 !important;z-index:4 !important;pointer-events:none !important
+}
+.af-eq{
+  position:absolute;pointer-events:auto;display:block;width:max-content;
+  margin:0;padding:.08rem .12rem;border:0;border-radius:0;background:none;
+  box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;
+  color:#243038;font-family:Georgia,"Times New Roman",serif;font-weight:500;
+  line-height:1.15;text-decoration:none;white-space:nowrap;
+  text-shadow:0 0 8px #ebebeb,0 0 2px #fff;
+  --r:var(--lr,-8deg);transform:rotate(var(--r))
+}
+html[dir=rtl] .af-eq{--r:calc(var(--lr,-8deg) * -1)}
+.af-eq:hover,.af-eq:focus-visible{text-decoration:underline}
+.af-eq:focus-visible{outline:2px solid #0a4f78;outline-offset:3px}
+@keyframes af-drift{
+  from{transform:rotate(var(--r)) translate3d(0,0,0)}
+  to{transform:rotate(calc(var(--r) + 2.5deg)) translate3d(0,-10px,0)}
+}
+@media (prefers-reduced-motion:no-preference){
+  .af-eq{animation:af-drift 18s ease-in-out infinite alternate;animation-delay:calc(var(--i) * -2.4s)}
+}
+@media (prefers-reduced-motion:reduce){
+  .af-eq{animation:none !important;transform:rotate(var(--r)) !important}
+}
+@media (max-width:800px){
+  .af-eq.af-d{display:none !important}
+}
+@media (min-width:801px){
+  .af-eq.af-ph{display:none !important}
+}
