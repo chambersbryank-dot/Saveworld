@@ -46,6 +46,13 @@
 .t-topic-meta{font-weight:650;color:#8fd3ff;white-space:nowrap}
 .t-topic[open]>summary{border-block-end:1px solid rgba(255,255,255,.18)}
 .t-topic .t-cat{padding:.85rem}
+/* An open hub can hold hundreds of sheets. Keep the summary and the first
+   cards on screen; the rest scroll inside the list. */
+html body.pranjay.teachers-page .t-topic[open] > .t-cat,
+html body.pranjay.teachers-page .t-year[open] > .t-cat,
+html body.pranjay.teachers-page .t-courses[open] > .t-courses-body{
+  max-height:min(58vh, 34rem);overflow-y:auto;overscroll-behavior:contain
+}
 .t-browse-in{margin:0 0 1rem;padding-inline:0;max-width:none}
 .t-std-label{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:.35rem 0 .2rem;font-weight:700;color:#e8eef5}
 .t-std{min-height:44px;border-radius:999px;padding:0 .9rem;font:inherit;color:#e8eef5;background:#0b1220;border:1px solid rgba(143,211,255,.75)}

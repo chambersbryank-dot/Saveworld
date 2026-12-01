@@ -36,7 +36,17 @@
     var summary = e.target.closest && e.target.closest('summary');
     if (!summary || !root.contains(summary)) return;
     var d = summary.parentElement;
-    setTimeout(function () { if (d && d.tagName === 'DETAILS') sync(d); }, 0);
+    setTimeout(function () {
+      if (!d || d.tagName !== 'DETAILS') return;
+      sync(d);
+      if (!d.open) return;
+      if (d.classList.contains('t-topic')) {
+        hubs().forEach(function (h) { if (h !== d && h.open) { h.open = false; sync(h); } });
+      }
+      if (d.classList.contains('t-topic') || d.classList.contains('t-year') || d.classList.contains('t-courses')) {
+        d.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      }
+    }, 0);
   });
   root.querySelectorAll('.t-years').forEach(function (box) {
     box.addEventListener('toggle', function (e) {
