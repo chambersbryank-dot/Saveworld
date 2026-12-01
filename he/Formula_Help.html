@@ -97,12 +97,37 @@ html body.pranjay.edu-page main .fh-sec h2{color:#0a4f78 !important}
   var a=document.getElementById('fh-back');
   if(!a) return;
   var raw='';
-  try{ raw=new URLSearchParams(location.search).get('return')||''; }catch(e){ raw=''; }
-  if(!raw||raw.length>180) return;
-  if(/^[a-z][a-z0-9+.-]*:/i.test(raw)||raw.indexOf('//')>=0||raw.indexOf('\\')>=0||raw.indexOf('..')>=0) return;
-  var path=raw.split('#')[0].split('?')[0];
-  if(!/^[A-Za-z0-9_.\/-]+\.html$/.test(path)) return;
-  a.setAttribute('href', raw);
+  try{ raw=new URLSearchParams(location.search).get('return')||''; }catch(e){ return; }
+  if(raw==='Aerodynamics_I.html#top'){ a.setAttribute('href','Aerodynamics_I.html#top'); return; }
+  if(raw==='Aerospace_Structures.html#top'){ a.setAttribute('href','Aerospace_Structures.html#top'); return; }
+  if(raw==='Aircraft_Performance.html#top'){ a.setAttribute('href','Aircraft_Performance.html#top'); return; }
+  if(raw==='Avionics_Systems_Engineering.html#top'){ a.setAttribute('href','Avionics_Systems_Engineering.html#top'); return; }
+  if(raw==='Calculus_I.html#top'){ a.setAttribute('href','Calculus_I.html#top'); return; }
+  if(raw==='Calculus_II.html#top'){ a.setAttribute('href','Calculus_II.html#top'); return; }
+  if(raw==='Calculus_III.html#top'){ a.setAttribute('href','Calculus_III.html#top'); return; }
+  if(raw==='Capstone_Design.html#top'){ a.setAttribute('href','Capstone_Design.html#top'); return; }
+  if(raw==='Circuits.html#top'){ a.setAttribute('href','Circuits.html#top'); return; }
+  if(raw==='Differential_Equations.html#top'){ a.setAttribute('href','Differential_Equations.html#top'); return; }
+  if(raw==='Dynamics.html#top'){ a.setAttribute('href','Dynamics.html#top'); return; }
+  if(raw==='Engineering_Graphics_CAD.html#top'){ a.setAttribute('href','Engineering_Graphics_CAD.html#top'); return; }
+  if(raw==='Flight_Dynamics_Controls.html#top'){ a.setAttribute('href','Flight_Dynamics_Controls.html#top'); return; }
+  if(raw==='Fluid_Mechanics.html#top'){ a.setAttribute('href','Fluid_Mechanics.html#top'); return; }
+  if(raw==='General_Chemistry_I.html#top'){ a.setAttribute('href','General_Chemistry_I.html#top'); return; }
+  if(raw==='Heat_Transfer.html#top'){ a.setAttribute('href','Heat_Transfer.html#top'); return; }
+  if(raw==='Intro_to_Aerospace_Engineering.html#top'){ a.setAttribute('href','Intro_to_Aerospace_Engineering.html#top'); return; }
+  if(raw==='Intro_to_Programming.html#top'){ a.setAttribute('href','Intro_to_Programming.html#top'); return; }
+  if(raw==='Linear_Algebra.html#top'){ a.setAttribute('href','Linear_Algebra.html#top'); return; }
+  if(raw==='Mechanics_of_Materials.html#top'){ a.setAttribute('href','Mechanics_of_Materials.html#top'); return; }
+  if(raw==='Numerical_Methods.html#top'){ a.setAttribute('href','Numerical_Methods.html#top'); return; }
+  if(raw==='Orbital_Mechanics.html#top'){ a.setAttribute('href','Orbital_Mechanics.html#top'); return; }
+  if(raw==='Physics_I.html#top'){ a.setAttribute('href','Physics_I.html#top'); return; }
+  if(raw==='Physics_II.html#top'){ a.setAttribute('href','Physics_II.html#top'); return; }
+  if(raw==='Probability_Statistics.html#top'){ a.setAttribute('href','Probability_Statistics.html#top'); return; }
+  if(raw==='Propulsion.html#top'){ a.setAttribute('href','Propulsion.html#top'); return; }
+  if(raw==='Spacecraft_Design.html#top'){ a.setAttribute('href','Spacecraft_Design.html#top'); return; }
+  if(raw==='Statics.html#top'){ a.setAttribute('href','Statics.html#top'); return; }
+  if(raw==='Sustainable_Aviation.html#top'){ a.setAttribute('href','Sustainable_Aviation.html#top'); return; }
+  if(raw==='Thermodynamics.html#top'){ a.setAttribute('href','Thermodynamics.html#top'); return; }
 })();
 </script></main>
 <!-- SI-NOTE:START --><aside class="si-note" role="note" lang="he" dir="rtl" data-pagefind-ignore style="max-width:60rem;margin:1.5rem auto;padding:.75rem 1rem;border-radius:10px;background:rgba(255,255,255,.06);font-size:.95rem;line-height:1.6"><p style="margin:0">דף זה תורגם מאנגלית על ידי SI. מצאתם טעות או ניסוח טוב יותר? כתבו לנו ל-<a href="mailto:translators@savingplanets.com?subject=Translation%20correction"><bdi>translators@savingplanets.com</bdi></a>. אנחנו קוראים כל הודעה, ובאישורכם נודה לכם בניוזלטר שלנו כחלק מ-<bdi>Language Partners</bdi>. <a href="Corrections_Policy.html">איך אנחנו מטפלים בתיקונים</a></p></aside><!-- SI-NOTE:END -->
