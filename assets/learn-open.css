@@ -142,3 +142,17 @@ html body.toc-sub.open-earth.top-ten-page .tt-banner .spb-credit{grid-row:3}
 @media (prefers-reduced-motion:reduce){
   html body.toc-sub.open-earth.top-ten-page .tt-banner .spb-video{display:none !important}
 }
+
+/* Phones: the Earth artwork on main::before reaches past the right edge (page was 421px wide on a 390px phone). Clip it on the body too. */
+@media (max-width:767px){
+  html body.toc-sub:is(.learn-page,.open-earth):not(.pranjay){overflow-x:clip}
+  html.sp-has-lb body.toc-sub:is(.learn-page,.open-earth):not(.pranjay){padding-bottom:calc(var(--sp-lb-h,0px) + 16px)}
+}
+
+/* Phones: long site names (Italian) wrap instead of pushing the menu button off screen. */
+@media (max-width:767px){
+  html body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) #topnav .spn-brand{min-width:0;flex:0 1 auto;max-width:calc(100% - 56px);white-space:normal;line-height:1.15}
+  html[lang=it] body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) #topnav .spn-brand{font-size:.95rem}
+  html body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) #topnav .spn-toggle{flex:none}
+  html body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) .cite-txt{overflow-wrap:anywhere;word-break:break-word;max-width:100%}
+}
