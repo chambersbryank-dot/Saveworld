@@ -362,3 +362,61 @@ html body.pranjay.crs-page .page-hero.hero-learn{
 }
 html body.pranjay.crs-page .crs-fh{margin:.7rem 0 0;text-align:center}
 html body.pranjay.crs-page .crs-fh a.btn{display:inline-flex}
+
+/* AERO 410 uses AERO 101's open-title Earth: same photograph, size, place and multiply blend.
+   The shared course rule paints that Earth at .9. AERO 410 keeps the picture and lowers it. */
+html body.pranjay.crs-page:has(.crs[data-course="prop"]) main::before{
+  content:"" !important;
+  position:absolute;z-index:-1;pointer-events:none;
+  width:min(86vw,860px) !important;aspect-ratio:1;height:auto;max-width:none;
+  right:auto !important;inset-inline-end:-8% !important;top:0 !important;
+  opacity:.22 !important;
+  mix-blend-mode:multiply;
+  border:0 solid transparent;
+  border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch !important;
+  background:none !important
+}
+
+/* AERO 410 unit rows follow AERO 101: the glass pill hugs the unit name.
+   The week and the one-sentence description stay outside the pill. */
+html body.pranjay.crs-page:has(.crs[data-course="prop"]) .crs-need{
+  margin:.2rem auto .75rem;padding:.45rem .8rem;border-radius:14px;
+  border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.05);
+  font-size:.95rem;line-height:1.35;text-align:center
+}
+html body.pranjay.crs-page:has(.crs[data-course="prop"]) .crs-need b{font-weight:800}
+html body.pranjay.crs-page:has(.crs[data-course="prop"]) .crs-fh a{
+  color:#0a4f78;font-weight:500;text-decoration:underline;text-underline-offset:.14em;
+  background:none;border:0;box-shadow:none;border-radius:0;padding:0;width:auto
+}
+html body.pranjay.crs-page:has(.crs[data-course="prop"]) .crs-units-title{
+  text-align:center;margin:1.15rem 0 .65rem
+}
+html body.pranjay.crs-page:has(.crs[data-course="prop"]) .crs-urow{
+  margin:.3rem 0;border-bottom:1px solid rgba(23,23,23,.14)
+}
+html body.pranjay.crs-page:has(.crs[data-course="prop"]) .crs-fold.crs-urow>summary{
+  display:block !important;cursor:pointer;list-style:none;padding:.2rem 0 !important;margin:0;
+  min-height:0;font-weight:400;background:transparent !important;background-image:none !important;
+  border:0 !important;box-shadow:none !important;border-radius:0 !important;width:auto !important;
+  color:#171717 !important;text-shadow:none
+}
+html body.pranjay.crs-page:has(.crs[data-course="prop"]) .crs-urow>summary::-webkit-details-marker{display:none}
+html body.pranjay.crs-page:has(.crs[data-course="prop"]) .crs-fold.crs-urow>summary::before{content:none}
+html body.pranjay.crs-page:has(.crs[data-course="prop"]) .crs-fold.crs-urow>summary::after{content:"";display:block;clear:both}
+html body.pranjay.crs-page:has(.crs[data-course="prop"]) .crs-fold.crs-urow>summary h2{
+  float:inline-start;display:flex;width:fit-content;max-width:calc(100% - 1rem);
+  margin:0 .7rem .15rem 0 !important;font-size:1rem;font-weight:700
+}
+html[dir="rtl"] body.pranjay.crs-page:has(.crs[data-course="prop"]) .crs-fold.crs-urow>summary h2{margin:0 0 .15rem .7rem !important}
+html body.pranjay.crs-page:has(.crs[data-course="prop"]) .crs-umeta{
+  display:block;clear:both;font-size:.95rem;line-height:1.35;font-weight:400;
+  background:none !important;border:0 !important;box-shadow:none !important;
+  border-radius:0 !important;padding:0 !important;width:auto !important;color:#171717
+}
+html body.pranjay.crs-page:has(.crs[data-course="prop"]) .crs-wk{
+  font-weight:800;white-space:nowrap;margin-inline-end:.35rem
+}
+html body.pranjay.crs-page:has(.crs[data-course="prop"]) .crs-ubtn{
+  width:max-content !important;max-width:100% !important
+}
