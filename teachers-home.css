@@ -311,13 +311,13 @@ html body.pranjay.teachers-page{
 html body.pranjay.teachers-page::before{
   content:"";position:absolute;z-index:0;pointer-events:none;
   width:min(86vw,860px);aspect-ratio:1;height:auto;max-width:none;
-  right:-8%;top:0;opacity:.9;mix-blend-mode:multiply;
+  right:-8%;top:0;opacity:.12;mix-blend-mode:multiply;
   border:0 solid transparent;
   border-image:url("assets/hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
 html body.pranjay.teachers-page > *{position:relative;z-index:1}
 @media (max-width:700px){
-  html body.pranjay.teachers-page::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.32}
+  html body.pranjay.teachers-page::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.12}
 }
 html body.pranjay.teachers-page .page-hero.hero-teach{
   height:auto !important;min-height:0 !important;max-height:none !important;
@@ -503,13 +503,13 @@ html body.pranjay.teachers-sub{
 html body.pranjay.teachers-sub::before{
   content:"";position:absolute;z-index:0;pointer-events:none;
   width:min(86vw,860px);aspect-ratio:1;height:auto;max-width:none;
-  right:-8%;top:0;opacity:.9;mix-blend-mode:multiply;
+  right:-8%;top:0;opacity:.12;mix-blend-mode:multiply;
   border:0 solid transparent;
   border-image:url("assets/hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
 html body.pranjay.teachers-sub > *{position:relative;z-index:1}
 @media (max-width:700px){
-  html body.pranjay.teachers-sub::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.32}
+  html body.pranjay.teachers-sub::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.12}
 }
 html body.pranjay.teachers-sub .page-hero{
   height:auto !important;min-height:0 !important;max-height:none !important;
