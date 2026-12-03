@@ -7,9 +7,9 @@
 
 html:has(body.pranjay),
 html.dark:has(body.pranjay){background:#ebebeb !important}
-html body.pranjay{background:#ebebeb !important;color:#171717 !important;font-family:SPMont,"Segoe UI",sans-serif !important}
-html[lang=ar] body.pranjay{font-family:"Noto Sans Arabic",SPMont,"Segoe UI",sans-serif !important}
-html[lang=he] body.pranjay{font-family:"Noto Sans Hebrew",SPMont,"Segoe UI",sans-serif !important}
+html body.pranjay{background:#ebebeb !important;color:#171717 !important;font-family:SPMont,Montserrat,"Segoe UI",sans-serif !important}
+html[lang=ar] body.pranjay{font-family:"Noto Sans Arabic",SPMont,Montserrat,"Segoe UI",sans-serif !important}
+html[lang=he] body.pranjay{font-family:"Noto Sans Hebrew",SPMont,Montserrat,"Segoe UI",sans-serif !important}
 html.dark body.pranjay{background:#ebebeb !important;color:#171717 !important}
 body.pranjay .home-find{width:100%;min-width:0;box-sizing:border-box}
 body.pranjay .home-find .hf-row,
@@ -108,7 +108,7 @@ html[lang="it"] body.pranjay nav#topnav.spn-open{
   background:transparent !important;
   box-shadow:none !important
 }
-body.pranjay #topnav .spn{font-family:SPMont,"Segoe UI",sans-serif}
+body.pranjay #topnav .spn{font-family:SPMont,Montserrat,"Segoe UI",sans-serif}
 html[lang=ar] body.pranjay #topnav .spn{font-family:"Noto Sans Arabic",Inter,"Segoe UI",sans-serif;letter-spacing:0}
 html[lang=he] body.pranjay #topnav .spn{font-family:"Noto Sans Hebrew",Inter,"Segoe UI",sans-serif;letter-spacing:0}
 body.pranjay #topnav .spn-brand,
@@ -134,7 +134,7 @@ body.pranjay #topnav .spn-toggle span{background:#171717 !important}
    bars, and jump links clear it. The inline script may replace either
    value with the measured height. */
 @media (min-width:768px){
-  html:has(body.pranjay){--spn-h:140px;--nav-height:140px}
+  html:has(body.pranjay){--spn-h:136px;--nav-height:136px}
   html body.pranjay #topnav .spn{
     display:grid;grid-template-columns:auto minmax(0,1fr);
     row-gap:12px;align-items:center
@@ -1929,13 +1929,10 @@ html body.pranjay.myth-page .sp-hub > h2{text-shadow:0 0 1px #fff,0 1px 0 #fff,0
 html body.pranjay.crs-page main{position:relative;z-index:0;overflow-x:clip;color:#171717 !important}
 html body.pranjay.crs-page main::before{
   content:"";position:absolute;z-index:-1;pointer-events:none;
-  width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
-  right:-9%;top:22rem;opacity:.4;mix-blend-mode:multiply;
+  width:min(86vw,860px);height:min(86vw,860px);aspect-ratio:1;max-width:none;
+  right:auto;inset-inline-end:-8%;top:0;opacity:.4;mix-blend-mode:multiply;
   border:0 solid transparent;
   border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
-}
-@media (max-width:700px){
-  html body.pranjay.crs-page main::before{width:min(88vh,720px);right:-22%;top:16rem;opacity:.32}
 }
 html body.pranjay.crs-page .page-hero.hero-learn{
   background:transparent !important;background-image:none !important;color:#111 !important;
@@ -3421,3 +3418,18 @@ html body.pranjay.orbits-page .page-hero p{
   html body.pranjay.crs-page #topnav .spn-brand{min-width:0;flex:1 1 auto;max-width:calc(100% - 56px);white-space:normal;line-height:1.15;font-size:.95rem}
   html body.pranjay.crs-page #topnav .spn-toggle{flex:none}
 }
+
+
+/* Desktop: reserve the two-row bar (8 + 64 + 12 + 44 + 8 = 136) so a late font or the live --spn-h measurement cannot shift the page. */
+@media (min-width:768px){
+  html:has(body.pranjay){--spn-h:136px;--nav-height:136px}
+  html body.pranjay nav#topnav .spn{min-height:136px;box-sizing:border-box}
+  html body.pranjay #topnav .spn-main{min-height:44px}
+}
+/* Education, course and teacher pages: no floating Donate / Help. */
+html body.pranjay.edu-page a.sticky-help,
+html body.pranjay.teachers-page a.sticky-help,
+html body.pranjay.teachers-sub a.sticky-help,
+html body.pranjay.learn-page a.sticky-help,
+html body.pranjay.myth-page a.sticky-help,
+html body.pranjay.crs-page a.sticky-help{display:none !important}

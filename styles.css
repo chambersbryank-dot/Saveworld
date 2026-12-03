@@ -1881,3 +1881,68 @@ a.help-btn[href*="#roll-up-your-sleeves"]{display:inline-flex;align-items:center
 a.help-btn[href*="#roll-up-your-sleeves"]::before{content:"";width:1.15em;height:1.15em;flex:none;background:url("assets/icons/give-help.svg") center/contain no-repeat}
 /* GIVE-HELP:END */
 .wh-photo-credit{margin:1.4rem auto .35rem;padding:0 1rem;max-width:40rem;text-align:center;font-size:.75rem;line-height:1.35;font-weight:500;color:#171717}
+
+
+/* Desktop: reserve the two-row site bar so late fonts or --spn-h updates don't shift the page. */
+@media (min-width:768px){
+  :root,html:has(#topnav){--spn-h:136px !important;--nav-height:136px !important}
+  html body #topnav .spn{min-height:136px;box-sizing:border-box}
+  html body #topnav .spn-main{min-height:44px}
+}
+/* Education, course and teacher pages: no floating Donate / Help. */
+body.learn-page a.sticky-help,
+body.edu-page a.sticky-help,
+body.crs-page a.sticky-help,
+body.teachers-page a.sticky-help,
+body.teachers-sub a.sticky-help,
+body.myth-page a.sticky-help,
+body.kids-world-page a.sticky-help,
+body.play-page a.sticky-help,
+body.gloss-page a.sticky-help,
+body.open-earth.toc-sub a.sticky-help{display:none !important}
+/* Phones: keep a floating Donate / Help, but leave room so it does not sit on the last lines. */
+@media (max-width:767px){
+  html.sp-fab main,html.sp-fab body{padding-bottom:calc(var(--fab-pad,72px) + env(safe-area-inset-bottom,0px)) !important}
+}
+
+/* Course heroes are only as tall as their title. The generic toc-sub hero is min-height 34vh, which made the course column jump once pranjay.css set min-height:0. */
+html body.pranjay.crs-page .page-hero.hero-learn,
+html body.toc-sub.learn-page .page-hero.hero-learn{
+  height:auto !important;min-height:0 !important;box-sizing:border-box !important;
+  padding:112px 20px 32px !important
+}
+html body.pranjay.crs-page.learn-page .page-hero.hero-learn:has(.crs-program){
+  padding:112px 0 0 !important
+}
+@media (min-width:768px){
+  :root{--spn-h:136px !important;--nav-height:136px !important}
+  html body.pranjay.crs-page .page-hero.hero-learn,
+  html body.toc-sub.learn-page .page-hero.hero-learn{
+    padding:160px 20px 32px !important
+  }
+  html body.pranjay.crs-page.learn-page .page-hero.hero-learn:has(.crs-program){
+    padding:160px 0 0 !important
+  }
+}
+
+
+/* Unit-row meta is regular weight; only the pill title stays mid-weight. */
+html body.pranjay.crs-page .crs-urow-sum,
+html body.pranjay.crs-page .crs-fold.crs-urow>summary,
+html body.pranjay.crs-page .crs-umeta,
+html body.pranjay.crs-page .crs-wk{
+  font-weight:400 !important
+}
+html body.pranjay.crs-page .crs-urow-sum .crs-ubtn,
+html body.pranjay.crs-page .crs-fold.crs-urow>summary .crs-ubtn{
+  font-weight:500 !important
+}
+
+
+/* First-paint course TOC and Formula Help: same box as courses.css so late CSS cannot shift the column. */
+html body.pranjay.crs-page .crs-toc ul{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;padding:0;margin:1rem 0}
+html body.pranjay.crs-page .crs-toc a{display:inline-flex;align-items:center;min-height:44px;padding:0 .9rem;border:1px solid rgba(255,255,255,.28);border-radius:999px;text-decoration:none;color:inherit;background:rgba(255,255,255,.05);box-sizing:border-box}
+html body.pranjay.crs-page .crs-ocw{display:flex;flex-wrap:wrap;gap:.35rem;margin:.2rem 0 1rem;padding:.45rem 0}
+html body.pranjay.crs-page .crs-ocw a{display:inline-flex;align-items:center;min-height:44px;padding:0 .9rem;border-radius:999px;border:1px solid rgba(255,255,255,.28);text-decoration:none;color:inherit;background:rgba(255,255,255,.05);box-sizing:border-box}
+html body.pranjay.crs-page .crs-fh{margin:.7rem 0 0;text-align:center}
+html body.pranjay.crs-page .crs-fh a.btn{display:inline-flex;align-items:center;justify-content:center;width:max-content;max-width:100%;box-sizing:border-box;padding:.7em;white-space:normal;text-align:center;line-height:1.2;border-radius:999px}
