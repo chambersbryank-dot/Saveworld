@@ -259,6 +259,13 @@ html body.pranjay.crs-page:not(:has(#bs-aero)) :is(button.btn,a.btn,button.crs-a
   background:rgba(255,255,255,.42) !important;
   color:#171717 !important
 }
+html body.pranjay.crs-page:not(:has(#bs-aero)) summary.btn:hover{
+  background:rgba(255,255,255,.42) !important;
+  color:#171717 !important
+}
+html body.pranjay.crs-page:not(:has(#bs-aero)) summary.btn:hover h2{
+  color:#171717 !important
+}
 html body.pranjay.crs-page:not(:has(#bs-aero)) :is(button.btn,a.btn,button.crs-act,a.crs-act,.crs-ubtn,summary.btn:not(:has(h2))):focus-visible{
   outline:3px solid #0a4f78 !important;
   outline-offset:3px
@@ -267,6 +274,12 @@ html body.pranjay.crs-page:not(:has(#bs-aero)) :is(button.btn,a.btn,button.crs-a
   background:#0a4f78 !important;
   color:#fff !important;
   border-color:#0a4f78 !important
+}
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs[data-course="aero101"]) .crs-ubtn{
+  font-weight:700 !important
+}
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs[data-course="aero101"]) .crs-umeta{
+  font-weight:400 !important
 }
 html body.pranjay.crs-page:has(.crs[data-course="aero101"]) main::before{
   content:none !important;

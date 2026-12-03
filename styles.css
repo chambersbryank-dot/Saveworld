@@ -451,7 +451,7 @@ body.toc-sub .launch-widget h2 { margin: 0; color: #fff; font-family: "Montserra
 .launch-widget .lw-pick-field::after{content:"";position:absolute;inset-inline-end:1.05rem;top:50%;width:.5rem;height:.5rem;border-inline-end:2px solid #fff;border-bottom:2px solid #fff;transform:translateY(-70%) rotate(45deg);pointer-events:none}
 .launch-widget .lw-pick-select{appearance:none;-webkit-appearance:none;min-height:48px;width:100%;box-sizing:border-box;border-radius:999px;color:#fff;font:inherit;font-weight:750;padding:.4rem 2.6rem .4rem 1.05rem;cursor:pointer;background-color:#0a4f78;background-image:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,.06)),linear-gradient(#0a4f78,#0a4f78);border:1px solid rgba(160,225,255,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -1px 0 rgba(255,255,255,.08),0 6px 20px rgba(0,40,70,.28);text-shadow:0 1px 2px rgba(0,0,0,.45)}
 .launch-widget .lw-pick-select option{color:#10243a;background:#fff;text-shadow:none}
-.launch-widget .lw-pick-select:hover{background-image:linear-gradient(180deg,rgba(255,255,255,.24),rgba(255,255,255,.08)),linear-gradient(#0a4f78,#0a4f78)}
+.launch-widget .lw-pick-select:hover{background:rgba(255,255,255,.42) !important;color:#171717 !important;background-image:none !important}
 .launch-widget .lw-pick-select:focus-visible{outline:3px solid #ffd54a;outline-offset:3px}
 .launch-widget .lw-pick-panel{margin-top:.35rem;padding:1rem 1.1rem;border-radius:16px;background:rgba(0,20,40,.35);border:1px solid rgba(160,225,255,.35)}
 .launch-widget .lw-pick-panel h3{margin:.15rem 0 .35rem;color:#fff;font-size:1.25rem}
@@ -1550,12 +1550,12 @@ html.dark .nav-sub{background:#0f1b26}@supports ((backdrop-filter:blur(1px)) or 
 .hero-ctas .btn{font-size:1.1rem;padding:.8rem 1.4rem}
 .hero-cta{display:inline-flex;align-items:center;gap:.45rem}/* Liquid Glass: translucent, page background shows through; solid fallback without backdrop-filter */
 .hero-ctas .hero-cta,.wm-cta .btn,.nav-help a,.sticky-help{border-radius:999px !important;color:#fff !important;background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,.06)),var(--lg-tint) !important;border:1px solid rgba(255,255,255,.35) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -1px 0 rgba(255,255,255,.08),0 6px 20px rgba(0,0,0,.28) !important;-webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);text-shadow:0 1px 2px rgba(0,0,0,.45)}
-.hero-ctas .hero-cta:hover,.wm-cta .btn:hover,.nav-help a:hover,.sticky-help:hover{background:linear-gradient(180deg,rgba(255,255,255,.3),rgba(255,255,255,.1)),var(--lg-tint) !important}
+.hero-ctas .hero-cta:hover,.wm-cta .btn:hover,.nav-help a:hover,.sticky-help:hover{background:rgba(255,255,255,.42) !important;color:#171717 !important}
 .hero-ctas .hero-cta:focus-visible,.wm-cta .btn:focus-visible,.nav-help a:focus-visible,.sticky-help:focus-visible{outline:3px solid #fff;outline-offset:3px}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.hero-ctas .hero-cta,.wm-cta .btn,.nav-help a,.sticky-help{background:var(--lg-solid) !important}}
 /* Course buttons use the Explore-solutions water crystal, not the page's space tint. */
 body.toc-sub .crs .btn{display:inline-flex !important;width:auto !important;justify-self:start;align-self:start;max-width:100%;align-items:center;justify-content:center;box-sizing:border-box;white-space:normal;text-align:center;text-decoration:none;margin:.25rem 0 !important;min-height:0 !important;padding:.45em .9em !important;font-size:1rem !important;font-weight:700;line-height:1.3;cursor:pointer;border-radius:999px !important;color:#fff !important;background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,.06)),#0a4f78 !important;border:1px solid rgba(160,225,255,.55) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -1px 0 rgba(255,255,255,.08),0 6px 20px rgba(0,40,70,.28),0 0 12px rgba(0,156,222,.35) !important;-webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);text-shadow:0 1px 2px rgba(0,0,0,.45)}
-body.toc-sub .crs .btn:hover{background:linear-gradient(180deg,rgba(255,255,255,.3),rgba(255,255,255,.1)),#0a4f78 !important}
+body.toc-sub .crs .btn:hover{background:rgba(255,255,255,.42) !important;color:#171717 !important}
 body.toc-sub .crs .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
 body.toc-sub .crs summary.btn h2{flex:0 1 auto;margin:0;font-size:1rem;font-weight:700}
 body.toc-sub .crs .crs-quizapp label.btn{width:100% !important;justify-self:stretch;align-self:stretch;justify-content:flex-start;text-align:start}
@@ -1841,7 +1841,9 @@ html body a.sticky-help{
 }
 html body .nav-help a:hover,
 html body a.sticky-help:hover{
-  background-image:linear-gradient(180deg,rgba(255,255,255,.24),rgba(255,255,255,.08)),linear-gradient(#0a4f78,#0a4f78) !important;
+  background:rgba(255,255,255,.42) !important;
+  color:#171717 !important;
+  background-image:none !important;
 }
 html body .nav-help a:focus-visible,
 html body a.sticky-help:focus-visible{outline:3px solid #fff !important;outline-offset:3px}
@@ -1933,9 +1935,9 @@ html body.pranjay.crs-page .crs-umeta,
 html body.pranjay.crs-page .crs-wk{
   font-weight:400 !important
 }
-html body.pranjay.crs-page .crs-urow-sum .crs-ubtn,
-html body.pranjay.crs-page .crs-fold.crs-urow>summary .crs-ubtn{
-  font-weight:500 !important
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs[data-course="aero101"]) .crs-urow-sum .crs-ubtn,
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs[data-course="aero101"]) .crs-fold.crs-urow>summary .crs-ubtn{
+  font-weight:700 !important
 }
 
 
