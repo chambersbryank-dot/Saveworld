@@ -1,4 +1,4 @@
-/* iPhone fixes for the aerospace course pages (AERO 101, AERO 410, AERO 420) and Undergraduate Studies.
+/* iPhone fixes for every AERO course page (including AERO 101, AERO 410, and AERO 420), Undergraduate Studies, and the Learn Aero / Jet / Rocket track hubs.
    Phones only (max-width:767px). Desktop is untouched.
    1. The site bar no longer follows the page: it scrolls away with the top of the page (menu links stay in normal flow).
    2. No sticky chip bars or track bars; the in-page links flow with the text.
@@ -17,6 +17,7 @@
   html body.pranjay.crs-page nav.roman-jump,
   html body.pranjay.crs-page .az-nav{position:static !important;top:auto !important}
   html body.pranjay.crs-page .crs-sticky.is-stuck{position:static !important}
+  html body.pranjay.crs-page .crs-sticky.is-stuck .crs-track-d{display:block !important}
   html body.pranjay.crs-page .sp-hub > .sol-top,
   html body.pranjay.crs-page .sp-fold > .sol-top{display:none !important}
   html body.pranjay.crs-page .sp-hub{display:block !important}
@@ -44,7 +45,7 @@
 
   /* 4. Lighter Earth on phones, and flat text (no halo). */
   html body.pranjay.crs-page main::before,
-  html body.pranjay.crs-page:has(.crs[data-course="aero101"]) main::before{opacity:.22 !important}
+  html body.pranjay.crs-page:has(.crs[data-course="aero101"]) main::before{opacity:.12 !important}
   html body.pranjay.crs-page main :where(h1,h2,h3,h4,p,li,summary,a,span,strong,em){text-shadow:none !important}
 
   html body.pranjay.crs-page a.sp-stick-link{opacity:.2 !important}
@@ -52,4 +53,16 @@
   /* 5. Long site names (Italian: "Pagina iniziale - Saving Planets") pushed the menu button off the screen. */
   html body.pranjay.crs-page #topnav .spn-brand{min-width:0;flex:1 1 auto;max-width:calc(100% - 56px);white-space:normal;line-height:1.15;font-size:.95rem}
   html body.pranjay.crs-page #topnav .spn-toggle{flex:none}
+
+  /* The course-button rule (body.toc-sub .btn{position:static}) was pulling the film play circle off the left edge. */
+  html body.pranjay.crs-page .crs-film-play{position:absolute !important;inset-inline-start:50% !important;top:50% !important}
+}
+
+/* Aerospace track hubs (Learn Aero / Jet / Rocket) are not course pages, so the rules above do not match them. */
+@media (max-width:767px){
+  html body.learn-page:not(.crs-page) nav#topnav{position:absolute !important;top:0 !important;left:0 !important;right:0 !important;width:100% !important}
+  html body.learn-page:not(.crs-page) nav#topnav.spn-solid,
+  html body.learn-page:not(.crs-page) nav#topnav.scrolled{position:absolute !important}
+  html body.learn-page:not(.crs-page) main{padding-inline:1rem !important;box-sizing:border-box;max-width:100%}
+  html body.learn-page:not(.crs-page) table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
 }

@@ -395,7 +395,7 @@ body.pranjay .hero-mark{
 }
 body.pranjay .hero-earth{
   position:absolute;width:min(88vh,980px);height:auto;max-width:none;
-  right:-9%;top:12vh;bottom:auto;opacity:.4;
+  right:-9%;top:12vh;bottom:auto;opacity:.12;
   mix-blend-mode:multiply;
   -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 34%,#000 78%,transparent 100%);
   mask-image:linear-gradient(90deg,transparent 0%,#000 34%,#000 78%,transparent 100%);
@@ -414,7 +414,7 @@ body.pranjay .hero.space-hero::before{
   pointer-events:none
 }
 @media (max-width:700px){
-  body.pranjay .hero-earth{width:min(118vw,640px);right:-34%;top:36vh;opacity:.32}
+  body.pranjay .hero-earth{width:min(118vw,640px);right:-34%;top:36vh;opacity:.12}
   body.pranjay .hero-marks{opacity:.42}
 }
 body.pranjay .hero-ctas .hero-cta{margin:0 !important}
@@ -586,7 +586,7 @@ body.pranjay footer.fv2::before{
   content:"";position:absolute;z-index:0;left:-16%;top:auto;bottom:0;
   width:min(1000px,192vw);aspect-ratio:1;height:auto;
   background:url("hero/earth-watermark.webp?v=20261129a") center/cover no-repeat;
-  opacity:.4;mix-blend-mode:multiply;pointer-events:none;
+  opacity:.12;mix-blend-mode:multiply;pointer-events:none;
   -webkit-mask-image:radial-gradient(circle at 46% 42%, #000 0%, #000 58%, transparent 76%);
   mask-image:radial-gradient(circle at 46% 42%, #000 0%, #000 58%, transparent 76%)
 }
@@ -596,7 +596,7 @@ html[dir=rtl] body.pranjay footer.fv2::before{
   mask-image:radial-gradient(circle at 54% 42%, #000 0%, #000 58%, transparent 76%)
 }
 @media (max-width:700px){
-  body.pranjay footer.fv2::before{top:auto;bottom:0;left:-22%;opacity:.32}
+  body.pranjay footer.fv2::before{top:auto;bottom:0;left:-22%;opacity:.12}
   html[dir=rtl] body.pranjay footer.fv2::before{left:auto;right:-22%}
 }
 body.pranjay footer.fv2{
@@ -722,7 +722,7 @@ html body.pranjay.sol-page main#directory{position:relative;z-index:0;overflow-x
 html body.pranjay.sol-page main#directory::before{
   content:"";position:absolute;z-index:-1;pointer-events:none;
   width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
-  right:-9%;top:4.25rem;opacity:.4;mix-blend-mode:multiply;
+  right:-9%;top:4.25rem;opacity:.12;mix-blend-mode:multiply;
   border:0 solid transparent;
   border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
@@ -733,7 +733,7 @@ html body.pranjay.sol-page .hero-mark::after{
   opacity:.5;pointer-events:none
 }
 @media (max-width:700px){
-  html body.pranjay.sol-page main#directory::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.32}
+  html body.pranjay.sol-page main#directory::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.12}
   html body.pranjay.sol-page .hero-mark::after{opacity:.42}
 }
 html body.pranjay.sol-page .sol-banner .spb-text{position:relative;z-index:1}
@@ -1089,7 +1089,7 @@ html body.pranjay.ul-page main::before,
 html body.pranjay.myth-page main::before{
   content:"";position:absolute;z-index:-1;pointer-events:none;
   width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
-  right:-9%;top:4.25rem;opacity:.4;mix-blend-mode:multiply;
+  right:-9%;top:4.25rem;opacity:.12;mix-blend-mode:multiply;
   border:0 solid transparent;
   border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
@@ -1146,7 +1146,7 @@ html body.pranjay.checks-page main::before,
 html body.pranjay.about-page main::before,
 html body.pranjay.bq-page main::before,
 html body.pranjay.ul-page main::before,
-html body.pranjay.edu-page main::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.32}
+html body.pranjay.edu-page main::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.12}
   html body.pranjay.help-page main::before{top:16rem}
 }
 html body.pranjay.checks-page main{
@@ -1591,7 +1591,7 @@ html body.pranjay.myth-page main a:not(.help-btn):not(.btn):not(.sol-top-a):not(
 
 html body.pranjay.about-page main::before{top:22rem}
 @media (max-width:700px){
-  html body.pranjay.about-page main::before{top:16rem;opacity:.32}
+  html body.pranjay.about-page main::before{top:16rem;opacity:.12}
 }
 html body.pranjay.about-page .sp-hub{scroll-margin-top:calc(var(--spn-h, 96px) + .6rem)}
 html body.pranjay.about-page main h3,
@@ -1627,7 +1627,7 @@ html body.pranjay.about-page .team-card{
 
 html body.pranjay.bq-page main::before{top:20rem}
 @media (max-width:700px){
-  html body.pranjay.bq-page main::before{top:16rem;opacity:.32}
+  html body.pranjay.bq-page main::before{top:16rem;opacity:.12}
 }
 html body.pranjay.bq-page .page-hero.learn-hero{
   display:flex !important;flex-direction:column !important;align-items:center !important;
@@ -1689,7 +1689,7 @@ html body.pranjay.bq-page .bq-src a{color:#0a4f78 !important}
 
 html body.pranjay.ul-page main::before{top:28rem}
 @media (max-width:700px){
-  html body.pranjay.ul-page main::before{top:22rem;opacity:.32}
+  html body.pranjay.ul-page main::before{top:22rem;opacity:.12}
 }
 html body.pranjay.ul-page .ul-hero{
   background:#ebebeb !important;color:#111 !important;
@@ -1766,7 +1766,7 @@ html body.pranjay.edu-page main::before,
 
 html body.pranjay.myth-page main::before{top:22rem}
 @media (max-width:700px){
-  html body.pranjay.edu-page main::before{top:16rem;opacity:.32}
+  html body.pranjay.edu-page main::before{top:16rem;opacity:.12}
 }
 html body.pranjay.edu-page.toc-sub .page-hero.hero-learn.pg-anim,
 html body.pranjay.edu-page.toc-sub .page-hero.hero-kids.pg-anim,
@@ -1920,7 +1920,7 @@ html body.pranjay.myth-page a.help-btn{
 }
 
 @media (max-width:700px){
-  html body.pranjay.myth-page main::before{width:min(88vh,720px);right:-22%;top:16rem;opacity:.32}
+  html body.pranjay.myth-page main::before{width:min(88vh,720px);right:-22%;top:16rem;opacity:.12}
   html body.pranjay.myth-page .hero-mark::after{opacity:.42}
   html body.pranjay.myth-page .page-hero .spx-slide{flex-basis:46%;height:120px}
 }
@@ -1930,7 +1930,7 @@ html body.pranjay.crs-page main{position:relative;z-index:0;overflow-x:clip;colo
 html body.pranjay.crs-page main::before{
   content:"";position:absolute;z-index:-1;pointer-events:none;
   width:min(86vw,860px);height:min(86vw,860px);aspect-ratio:1;max-width:none;
-  right:auto;inset-inline-end:-8%;top:0;opacity:.4;mix-blend-mode:multiply;
+  right:auto;inset-inline-end:-8%;top:0;opacity:.12;mix-blend-mode:multiply;
   border:0 solid transparent;
   border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
@@ -2037,7 +2037,7 @@ html body.pranjay.hub-page main{position:relative;z-index:0;overflow-x:clip;colo
 html body.pranjay.hub-page main::before{
   content:"";position:absolute;z-index:-1;pointer-events:none;
   width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
-  right:-9%;top:22rem;opacity:.4;mix-blend-mode:multiply;
+  right:-9%;top:22rem;opacity:.12;mix-blend-mode:multiply;
   border:0 solid transparent;
   border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
@@ -2103,7 +2103,7 @@ html body.pranjay.hub-page main a:not(.sol-top-a):not(.share-btn):not(.sp-stick-
 html body.pranjay.hub-page .sp-art-credit{color:#171717 !important;font-size:.78rem;text-align:center}
 html body.pranjay.hub-page a.sticky-help{display:none !important}
 @media (max-width:700px){
-  html body.pranjay.hub-page main::before{width:min(88vh,720px);right:-22%;top:16rem;opacity:.32}
+  html body.pranjay.hub-page main::before{width:min(88vh,720px);right:-22%;top:16rem;opacity:.12}
   html body.pranjay.hub-page .page-hero .spx-slide{flex-basis:46%;height:120px}
 }
 
@@ -2111,7 +2111,7 @@ html body.pranjay.pol-page main{position:relative;z-index:0;overflow-x:clip;colo
 html body.pranjay.pol-page main::before{
   content:"";position:absolute;z-index:-1;pointer-events:none;
   width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
-  right:-9%;top:22rem;opacity:.4;mix-blend-mode:multiply;
+  right:-9%;top:22rem;opacity:.12;mix-blend-mode:multiply;
   border:0 solid transparent;
   border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
@@ -2175,7 +2175,7 @@ html body.pranjay.pol-page main a:not(.sol-top-a):not(.share-btn){color:#0a4f78}
 html body.pranjay.pol-page .sp-art-credit{color:#171717 !important;font-size:.78rem;text-align:center}
 html body.pranjay.pol-page a.sticky-help{display:none !important}
 @media (max-width:700px){
-  html body.pranjay.pol-page main::before{width:min(88vh,720px);right:-22%;top:16rem;opacity:.32}
+  html body.pranjay.pol-page main::before{width:min(88vh,720px);right:-22%;top:16rem;opacity:.12}
   html body.pranjay.pol-page .page-hero .spx-slide{flex-basis:46%;height:120px;min-height:120px;max-height:120px}
 }
 
@@ -2183,7 +2183,7 @@ html body.pranjay.info-page main{position:relative;z-index:0;overflow-x:clip;col
 html body.pranjay.info-page main::before{
   content:"";position:absolute;z-index:-1;pointer-events:none;
   width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
-  right:-9%;top:22rem;opacity:.4;mix-blend-mode:multiply;
+  right:-9%;top:22rem;opacity:.12;mix-blend-mode:multiply;
   border:0 solid transparent;
   border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
@@ -2247,7 +2247,7 @@ html body.pranjay.info-page main a:not(.sol-top-a):not(.share-btn){color:#0a4f78
 html body.pranjay.info-page .sp-art-credit{color:#171717 !important;font-size:.78rem;text-align:center}
 html body.pranjay.info-page a.sticky-help{display:none !important}
 @media (max-width:700px){
-  html body.pranjay.info-page main::before{width:min(88vh,720px);right:-22%;top:16rem;opacity:.32}
+  html body.pranjay.info-page main::before{width:min(88vh,720px);right:-22%;top:16rem;opacity:.12}
   html body.pranjay.info-page .page-hero .spx-slide{flex-basis:46%;height:120px;min-height:120px;max-height:120px}
 }
 
@@ -2284,7 +2284,7 @@ html body.pranjay.soln-page main{position:relative;z-index:0;overflow-x:clip;col
 html body.pranjay.soln-page main::before{
   content:"";position:absolute;z-index:-1;pointer-events:none;
   width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
-  right:-9%;top:22rem;opacity:.4;mix-blend-mode:multiply;
+  right:-9%;top:22rem;opacity:.12;mix-blend-mode:multiply;
   border:0 solid transparent;
   border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
@@ -2406,7 +2406,7 @@ html body.pranjay.soln-page a.help-btn{color:#fff !important}
 html body.pranjay.soln-page .sp-art-credit{color:#171717 !important;font-size:.78rem;text-align:center}
 html body.pranjay.soln-page a.sticky-help{display:none !important}
 @media (max-width:700px){
-  html body.pranjay.soln-page main::before{width:min(88vh,720px);right:-22%;top:16rem;opacity:.32}
+  html body.pranjay.soln-page main::before{width:min(88vh,720px);right:-22%;top:16rem;opacity:.12}
   html body.pranjay.soln-page .page-hero .spx-slide{flex-basis:46%;height:120px;min-height:120px;max-height:120px}
 }
 
@@ -2912,7 +2912,7 @@ html body.pranjay.world-map-page .wm-main{
 html body.pranjay.world-map-page .wm-main::before{
   content:"";position:absolute;z-index:-1;pointer-events:none;
   width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
-  right:-9%;top:4.25rem;opacity:.4;mix-blend-mode:multiply;
+  right:-9%;top:4.25rem;opacity:.12;mix-blend-mode:multiply;
   border:0 solid transparent;
   border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
@@ -2941,7 +2941,7 @@ html body.pranjay.world-map-page .wm-hero .hero-mark::after{
   opacity:.5;pointer-events:none
 }
 @media (max-width:700px){
-  html body.pranjay.world-map-page .wm-main::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.32}
+  html body.pranjay.world-map-page .wm-main::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.12}
   html body.pranjay.world-map-page .wm-hero .hero-mark::after{opacity:.42}
 }
 html body.pranjay.world-map-page .wm-space-jump-wrap,
@@ -3067,7 +3067,7 @@ html body.pranjay.space-page .voy-hero .hero-video-credit{display:none !importan
 html body.pranjay.space-page .voy-hero::before{
   content:"";position:absolute;z-index:-1;pointer-events:none;
   width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
-  right:-9%;top:12vh;opacity:.4;mix-blend-mode:multiply;
+  right:-9%;top:12vh;opacity:.12;mix-blend-mode:multiply;
   border:0 solid transparent;
   border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
@@ -3139,7 +3139,7 @@ html body.pranjay.ul-page .ul-hero .hero-mark{
 html body.pranjay.ul-page .ul-hero .hero-mark::before{
   content:"";position:absolute;z-index:0;pointer-events:none;
   width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
-  right:-9%;top:8vh;opacity:.4;mix-blend-mode:multiply;
+  right:-9%;top:8vh;opacity:.12;mix-blend-mode:multiply;
   border:0 solid transparent;
   border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
@@ -3161,7 +3161,7 @@ html[dir=rtl] body.pranjay.ul-page span.voy-stick{
 }
 @media (max-width:700px){
   html body.pranjay.ul-page .voy-stick-more{display:none !important}
-  html body.pranjay.ul-page .ul-hero .hero-mark::before{width:min(118vw,640px);right:-34%;opacity:.32}
+  html body.pranjay.ul-page .ul-hero .hero-mark::before{width:min(118vw,640px);right:-34%;opacity:.12}
   html body.pranjay.ul-page .ul-hero .hero-mark::after{opacity:.42}
 }
 html body.pranjay.ul-page .la-btn,
@@ -3323,7 +3323,7 @@ html body.pranjay.orbits-page .page-hero .hero-mark{position:absolute;inset:0;z-
 html body.pranjay.orbits-page .page-hero .hero-mark::before{
   content:"";position:absolute;z-index:0;pointer-events:none;
   width:min(88vh,980px);aspect-ratio:1;height:auto;max-width:none;
-  right:-9%;top:12vh;opacity:.4;mix-blend-mode:multiply;
+  right:-9%;top:12vh;opacity:.12;mix-blend-mode:multiply;
   border:0 solid transparent;
   border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
@@ -3339,7 +3339,7 @@ html body.pranjay.orbits-page .page-hero p{
   text-shadow:0 0 2px #fff, 0 0 12px #fff, 0 1px 0 #fff !important
 }
 @media (max-width:700px){
-  html body.pranjay.orbits-page .page-hero .hero-mark::before{width:min(118vw,640px);right:-34%;top:8vh;opacity:.32}
+  html body.pranjay.orbits-page .page-hero .hero-mark::before{width:min(118vw,640px);right:-34%;top:8vh;opacity:.12}
   html body.pranjay.orbits-page .page-hero .hero-mark::after{opacity:.42}
 }
 
@@ -3409,7 +3409,7 @@ html body.pranjay.orbits-page .page-hero p{
 
   /* 4. Lighter Earth on phones, and flat text (no halo). */
   html body.pranjay.crs-page main::before,
-  html body.pranjay.crs-page:has(.crs[data-course="aero101"]) main::before{opacity:.22 !important}
+  html body.pranjay.crs-page:has(.crs[data-course="aero101"]) main::before{opacity:.12 !important}
   html body.pranjay.crs-page main :where(h1,h2,h3,h4,p,li,summary,a,span,strong,em){text-shadow:none !important}
 
   html body.pranjay.crs-page a.sp-stick-link{opacity:.2 !important}

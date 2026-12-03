@@ -11,7 +11,7 @@ body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) main{position:relative}
 body.toc-sub:is(.learn-page,.open-earth):not(.pranjay) main::before{
   content:"";position:absolute;z-index:0;pointer-events:none;
   width:min(86vw,860px);aspect-ratio:1;height:auto;max-width:none;
-  right:auto;inset-inline-end:-8%;top:0;opacity:.9;mix-blend-mode:multiply;
+  right:auto;inset-inline-end:-8%;top:0;opacity:.12;mix-blend-mode:multiply;
   border:0 solid transparent;
   border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
