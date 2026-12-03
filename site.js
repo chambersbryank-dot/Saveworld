@@ -383,7 +383,7 @@
   var y0=f.classList.contains('fab-off')?window.innerHeight-r.height/2-16:r.top+r.height/2,pts=[[r.left+4,y0-r.height/2+4],[r.right-4,y0-r.height/2+4],[r.left+r.width/2,y0],[r.left+4,y0+r.height/2-4],[r.right-4,y0+r.height/2-4]];
   var home=document.body&&document.body.classList.contains('toc-home');
   for(var i=0;i<pts.length;i++){var es=document.elementsFromPoint(pts[i][0],pts[i][1]);for(var j=0;j<es.length;j++){var e=es[j];if(e===f||f.contains(e)||fabs.indexOf(e)>-1)continue;if(home&&e.closest&&e.closest('video.hero-video,.hero-media,.hero-mark'))continue;if(e.closest&&e.closest(sel))return true;if(home&&e.closest&&e.closest('a,.dom-chip,button,input,summary,.home-vision,.hero-example,.hero-kicker,.hero-welcome,.hero-video-credit'))return true}}return false}
- function run(){tk=false;fabs=[].slice.call(document.querySelectorAll('.sticky-help,.spow-b'));if(fabs.length)document.documentElement.classList.add('sp-fab');fabs.forEach(function(f){f.classList.toggle('fab-off',hit(f))})}
+ function run(){tk=false;fabs=[].slice.call(document.querySelectorAll('.sticky-help,.spow-b')).filter(function(f){return getComputedStyle(f).display!=='none'});if(fabs.length)document.documentElement.classList.add('sp-fab');else document.documentElement.classList.remove('sp-fab');fabs.forEach(function(f){f.classList.toggle('fab-off',hit(f))})}
  function q(){if(!tk){tk=true;requestAnimationFrame(run)}}window.addEventListener('scroll',q,{passive:true});window.addEventListener('resize',q);document.addEventListener('click',function(){setTimeout(q,50)});setTimeout(run,300);
 })();
 /* UX-OCT15:END */
