@@ -281,6 +281,100 @@ html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs[data-course="aero101"]) 
 html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs[data-course="aero101"]) .crs-umeta{
   font-weight:400 !important
 }
+/* Unit rows: full-width left-aligned button, description always on the next line.
+   overflow-wrap:anywhere was splitting "Week" mid-word and a flex-row summary
+   parked the blurb beside short pills. */
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs-fold.crs-urow > summary.crs-urow-sum,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs-urow-sum{
+  display:flex !important;
+  flex-direction:column !important;
+  flex-wrap:nowrap !important;
+  align-items:stretch !important;
+  justify-content:flex-start !important;
+  text-align:start !important;
+  width:100% !important;
+  gap:0
+}
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs-urow-sum > .sp-hub,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs-urow-sum h2{
+  display:block !important;
+  width:100% !important;
+  max-width:100% !important;
+  margin:0 !important;
+  text-align:start !important
+}
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs[data-course="aero101"]) .crs-ubtn{
+  display:block !important;
+  width:100% !important;
+  max-width:100% !important;
+  box-sizing:border-box !important;
+  text-align:start !important;
+  justify-content:flex-start !important;
+  font-weight:700 !important;
+  overflow-wrap:break-word !important;
+  word-break:normal !important;
+  hyphens:manual !important
+}
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs-ubtn .crs-wk-lab,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs-ubtn .crs-wk-lab *{
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:keep-all !important;
+  hyphens:none !important
+}
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs-urow-sum .crs-umeta{
+  display:block !important;
+  width:100% !important;
+  max-width:100% !important;
+  margin:.4rem 0 0 !important;
+  text-align:start !important;
+  font-weight:400 !important;
+  float:none !important
+}
+/* Course credits sit just above the footer so footer-v2 cannot fold them into the collapsed Credits panel. */
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs-bottom-credits{
+  max-width:720px;
+  margin:.8rem auto 1rem;
+  padding:0 1rem;
+  text-align:start;
+  color:#171717
+}
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs-bottom-credits #authorship,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs-bottom-credits .crs-review,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs-bottom-credits .crs-meta,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs-bottom-credits #tudelft-credit{
+  margin:.35rem 0 0 !important;
+  text-align:start !important;
+  color:#171717 !important;
+  font-size:.85rem !important;
+  font-weight:400 !important;
+  max-width:100%
+}
+
+/* Undergraduate Studies: every page button is the same white liquid glass as AERO 101 tools. */
+html body.pranjay.crs-page:has(#bs-aero) :is(button.btn, a.btn, summary.btn, .crs-track, .share-btn, footer button, footer [type=submit]){
+  background:rgba(255,255,255,.28) !important;
+  background-image:none !important;
+  color:#171717 !important;
+  text-shadow:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);
+  backdrop-filter:blur(18px) saturate(180%);
+  border-radius:999px !important
+}
+html body.pranjay.crs-page:has(#bs-aero) :is(button.btn, a.btn, summary.btn, .crs-track, .share-btn, footer button, footer [type=submit]):hover{
+  background:rgba(255,255,255,.42) !important;
+  color:#171717 !important
+}
+html body.pranjay.crs-page:has(#bs-aero) :is(button.btn, a.btn, summary.btn, .crs-track, .share-btn, footer button, footer [type=submit]):is([aria-pressed="true"],[aria-expanded="true"]){
+  background:rgba(255,255,255,.55) !important;
+  color:#171717 !important;
+  border-color:rgba(23,23,23,.35) !important
+}
+html body.pranjay.crs-page:has(#bs-aero) :is(.crs-track, .crs-track .crs-track-n, .crs-track .crs-track-d, summary.btn, summary.btn h2){
+  color:#171717 !important
+}
 html body.pranjay.crs-page:has(.crs[data-course="aero101"]) main::before{
   content:none !important;
   border-image:none !important;
