@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "Le η de Brayton idéal dépend…",
+   "opts": [
+    "un rapport de pressions",
+    "du carburant",
+    "de la taille",
+    "l’altitude seulement"
+   ],
+   "ok": 0,
+   "why": "Formule.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "La chaleur est apportée à…",
+   "opts": [
+    "volume constant",
+    "T constante",
+    "pression nulle",
+    "pression constante"
+   ],
+   "ok": 3,
+   "why": "Chambre de combustion.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "η₀ = …",
+   "opts": [
+    "η_p/η_th",
+    "1",
+    "η_th × η_p",
+    "η_th + η_p"
+   ],
+   "ok": 2,
+   "why": "Chaîne.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Comprimer de l’air…",
+   "opts": [
+    "le liquéfie",
+    "le chauffe",
+    "le refroidit",
+    "rien"
+   ],
+   "ok": 1,
+   "why": "Isentropique.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Le rendement de Brayton dépend de la température maximale.",
+   "ok": false,
+   "why": "Le rendement idéal ne dépend que de π.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Tout le travail du compresseur est perdu.",
+   "ok": false,
+   "why": "La turbine le récupère sur le gaz chaud.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Le rendement thermique dit tout.",
+   "ok": false,
+   "why": "Multipliez par le rendement propulsif.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Une turbine à gaz suit le cycle de Brayton : compression isentropique, apport de chaleur à pression constante, détente isentropique et rejet de chaleur.",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Le rendement thermique idéal ne dépend que du taux de compression : η_th = 1 − π^(−(γ−1)/γ).",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "La compression isentropique élève la température selon T₂/T₁ = π^((γ−1)/γ).",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Le travail du compresseur par kg vaut c_p(T₂ − T₁) ; la turbine doit le fournir avant qu’il en reste pour le jet.",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Rendement global η₀ = η_th × η_p : de la chaleur à la puissance de poussée utile.",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « Cycle de Brayton » ?",
+   "opts": [
+    "Comprimer, brûler, détendre.",
+    "p₂/p₁.",
+    "1 − π^(−0.2857).",
+    "c_pΔT."
+   ],
+   "ok": 0,
+   "why": "Cycle de Brayton: Comprimer, brûler, détendre.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « Taux de compression π » ?",
+   "opts": [
+    "1 − π^(−0.2857).",
+    "c_pΔT.",
+    "η_th η_p.",
+    "p₂/p₁."
+   ],
+   "ok": 3,
+   "why": "Taux de compression π: p₂/p₁.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « η_th » ?",
+   "opts": [
+    "c_pΔT.",
+    "η_th η_p.",
+    "1 − π^(−0.2857).",
+    "Réversible et adiabatique."
+   ],
+   "ok": 2,
+   "why": "η_th: 1 − π^(−0.2857).",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « Travail du compresseur » ?",
+   "opts": [
+    "η_th η_p.",
+    "c_pΔT.",
+    "Réversible et adiabatique.",
+    "Comprimer, brûler, détendre."
+   ],
+   "ok": 1,
+   "why": "Travail du compresseur: c_pΔT.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « Rendement global » ?",
+   "opts": [
+    "η_th η_p.",
+    "Réversible et adiabatique.",
+    "Comprimer, brûler, détendre.",
+    "p₂/p₁."
+   ],
+   "ok": 0,
+   "why": "Rendement global: η_th η_p.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « Isentropique » ?",
+   "opts": [
+    "Comprimer, brûler, détendre.",
+    "p₂/p₁.",
+    "1 − π^(−0.2857).",
+    "Réversible et adiabatique."
+   ],
+   "ok": 3,
+   "why": "Isentropique: Réversible et adiabatique.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Quel terme correspond à « Comprimer, brûler, détendre. » ?",
+   "opts": [
+    "Taux de compression π",
+    "Cycle de Brayton",
+    "η_th",
+    "Travail du compresseur"
+   ],
+   "ok": 1,
+   "why": "Cycle de Brayton: Comprimer, brûler, détendre.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Quel terme correspond à « p₂/p₁. » ?",
+   "opts": [
+    "Taux de compression π",
+    "η_th",
+    "Travail du compresseur",
+    "Rendement global"
+   ],
+   "ok": 0,
+   "why": "Taux de compression π: p₂/p₁.",
+   "topic": "Le cycle de Brayton et le rendement thermique",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Cycle de Brayton",
+   "b": "Comprimer, brûler, détendre."
+  },
+  {
+   "f": "Taux de compression π",
+   "b": "p₂/p₁."
+  },
+  {
+   "f": "η_th",
+   "b": "1 − π^(−0.2857)."
+  },
+  {
+   "f": "Travail du compresseur",
+   "b": "c_pΔT."
+  },
+  {
+   "f": "Rendement global",
+   "b": "η_th η_p."
+  },
+  {
+   "f": "Isentropique",
+   "b": "Réversible et adiabatique."
+  },
+  {
+   "f": "Le rendement de Brayton dépend de la température maximale.",
+   "b": "Le rendement idéal ne dépend que de π."
+  },
+  {
+   "f": "Tout le travail du compresseur est perdu.",
+   "b": "La turbine le récupère sur le gaz chaud."
+  },
+  {
+   "f": "Le rendement thermique dit tout.",
+   "b": "Multipliez par le rendement propulsif."
+  },
+  {
+   "f": "Le η de Brayton idéal dépend…",
+   "b": "un rapport de pressions"
+  },
+  {
+   "f": "La chaleur est apportée à…",
+   "b": "pression constante"
+  },
+  {
+   "f": "η₀ = …",
+   "b": "η_th × η_p"
+  },
+  {
+   "f": "Comprimer de l’air…",
+   "b": "le chauffe"
+  },
+  {
+   "f": "Trouvez le rendement de Brayton idéal pour des taux de compression de 10 et 30 (γ = 1.4).",
+   "b": "48.2% et 62.2%."
+  },
+  {
+   "f": "De l’air à 288 K est comprimé d’un taux de 30. Trouvez T₂.",
+   "b": "T₂ = 761 K."
+  },
+  {
+   "f": "Rendement à π = 20 ?",
+   "b": "57.5%."
+  },
+  {
+   "f": "Rendement à π = 40 ?",
+   "b": "65.1%."
+  },
+  {
+   "f": "Rendement global pour η_th = 0.5 et η_p = 0.8 ?",
+   "b": "0.40."
+  },
+  {
+   "f": "Pourquoi ne pas augmenter π indéfiniment ?",
+   "b": "La sortie du compresseur devient trop chaude et lourde ; la turbine limite."
+  },
+  {
+   "f": "Trouvez le rendement de Brayton idéal pour des taux de compression de 10 et 30 (γ = 1.4). Trouvez le travail du compresseur par kg.",
+   "b": "w_c = 475 kJ/kg."
+  }
+ ]
+}

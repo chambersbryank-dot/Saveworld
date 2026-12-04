@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "Turbine work equals…",
+   "opts": [
+    "compressor work",
+    "thrust",
+    "fuel energy",
+    "zero"
+   ],
+   "ok": 0,
+   "why": "Shared shaft.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "T₄ is limited by…",
+   "opts": [
+    "Mach",
+    "fuel color",
+    "altitude",
+    "materials"
+   ],
+   "ok": 3,
+   "why": "Blades.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "η_c < 1 means…",
+   "opts": [
+    "no change",
+    "free work",
+    "more work needed",
+    "less work"
+   ],
+   "ok": 2,
+   "why": "Losses.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Afterburners raise…",
+   "opts": [
+    "bypass",
+    "thrust",
+    "efficiency",
+    "range"
+   ],
+   "ok": 1,
+   "why": "Extra heat.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "The turbine makes the thrust.",
+   "ok": false,
+   "why": "It mainly drives the compressor; the nozzle makes thrust.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Hotter is always possible.",
+   "ok": false,
+   "why": "Materials limit T₄.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Afterburners are efficient.",
+   "ok": false,
+   "why": "They burn fuel at low pressure.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Stations: free stream, inlet, compressor exit, burner exit (turbine inlet), turbine exit and nozzle exit.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "The turbine drives the compressor on a shared shaft: c_p(T₄ − T₅) = c_p(T₃ − T₂) for ideal flow with equal c_p.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Higher turbine inlet temperature gives more specific thrust and efficiency, limited by blade materials and cooling.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Real compressors and turbines have isentropic efficiencies below 1, so more work is needed and less is recovered.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Afterburners add fuel after the turbine for extra thrust at a large fuel cost.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Turbojet”?",
+   "opts": [
+    "Compressor–burner–turbine–nozzle.",
+    "Turbine inlet temperature.",
+    "Turbine = compressor.",
+    "Ideal/actual ΔT."
+   ],
+   "ok": 0,
+   "why": "Turbojet: Compressor–burner–turbine–nozzle.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “T₄”?",
+   "opts": [
+    "Turbine = compressor.",
+    "Ideal/actual ΔT.",
+    "Burn after the turbine.",
+    "Turbine inlet temperature."
+   ],
+   "ok": 3,
+   "why": "T₄: Turbine inlet temperature.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Work balance”?",
+   "opts": [
+    "Ideal/actual ΔT.",
+    "Burn after the turbine.",
+    "Turbine = compressor.",
+    "0 free stream to 9 nozzle exit."
+   ],
+   "ok": 2,
+   "why": "Work balance: Turbine = compressor.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “η_c”?",
+   "opts": [
+    "Burn after the turbine.",
+    "Ideal/actual ΔT.",
+    "0 free stream to 9 nozzle exit.",
+    "Compressor–burner–turbine–nozzle."
+   ],
+   "ok": 1,
+   "why": "η_c: Ideal/actual ΔT.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Afterburner”?",
+   "opts": [
+    "Burn after the turbine.",
+    "0 free stream to 9 nozzle exit.",
+    "Compressor–burner–turbine–nozzle.",
+    "Turbine inlet temperature."
+   ],
+   "ok": 0,
+   "why": "Afterburner: Burn after the turbine.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Station numbers”?",
+   "opts": [
+    "Compressor–burner–turbine–nozzle.",
+    "Turbine inlet temperature.",
+    "Turbine = compressor.",
+    "0 free stream to 9 nozzle exit."
+   ],
+   "ok": 3,
+   "why": "Station numbers: 0 free stream to 9 nozzle exit.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Which term matches “Compressor–burner–turbine–nozzle.”?",
+   "opts": [
+    "T₄",
+    "Turbojet",
+    "Work balance",
+    "η_c"
+   ],
+   "ok": 1,
+   "why": "Turbojet: Compressor–burner–turbine–nozzle.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Which term matches “Turbine inlet temperature.”?",
+   "opts": [
+    "T₄",
+    "Work balance",
+    "η_c",
+    "Afterburner"
+   ],
+   "ok": 0,
+   "why": "T₄: Turbine inlet temperature.",
+   "topic": "Turbojets: Components and Cycle Analysis",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Turbojet",
+   "b": "Compressor–burner–turbine–nozzle."
+  },
+  {
+   "f": "T₄",
+   "b": "Turbine inlet temperature."
+  },
+  {
+   "f": "Work balance",
+   "b": "Turbine = compressor."
+  },
+  {
+   "f": "η_c",
+   "b": "Ideal/actual ΔT."
+  },
+  {
+   "f": "Afterburner",
+   "b": "Burn after the turbine."
+  },
+  {
+   "f": "Station numbers",
+   "b": "0 free stream to 9 nozzle exit."
+  },
+  {
+   "f": "The turbine makes the thrust.",
+   "b": "It mainly drives the compressor; the nozzle makes thrust."
+  },
+  {
+   "f": "Hotter is always possible.",
+   "b": "Materials limit T₄."
+  },
+  {
+   "f": "Afterburners are efficient.",
+   "b": "They burn fuel at low pressure."
+  },
+  {
+   "f": "Turbine work equals…",
+   "b": "compressor work"
+  },
+  {
+   "f": "T₄ is limited by…",
+   "b": "materials"
+  },
+  {
+   "f": "η_c < 1 means…",
+   "b": "more work needed"
+  },
+  {
+   "f": "Afterburners raise…",
+   "b": "thrust"
+  },
+  {
+   "f": "With a 475 kJ/kg compressor (Unit 2) and turbine inlet 1600 K (sample value), find the turbine exit temperature.",
+   "b": "T₅ = 1127 K."
+  },
+  {
+   "f": "Find the thrust of a turbojet moving 100 kg/s from 250 to 450 m/s.",
+   "b": "20 kN."
+  },
+  {
+   "f": "Why cool turbine blades?",
+   "b": "Gas is hotter than the metal can survive."
+  },
+  {
+   "f": "What does an afterburner raise?",
+   "b": "V_e and thrust."
+  },
+  {
+   "f": "With a 475 kJ/kg compressor (Unit 2) and turbine inlet 1600 K (sample value), find the turbine exit temperature. A real compressor with η_c = 0.85 needs how much work for the same pressure ratio?",
+   "b": "559 kJ/kg."
+  },
+  {
+   "f": "The turbine drives the compressor on a shared shaft",
+   "b": "c_p(T₄ − T₅) = c_p(T₃ − T₂) for ideal flow with equal c_p."
+  },
+  {
+   "f": "Compressor–burner–turbine–nozzle.",
+   "b": "Turbojet"
+  }
+ ]
+}

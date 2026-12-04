@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "Δv = …",
+   "opts": [
+    "V_e ln(m₀/m_f)",
+    "V_e m₀",
+    "F/m",
+    "Isp"
+   ],
+   "ok": 0,
+   "why": "ציולקובסקי.",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "F מוגבל־הספק = …",
+   "opts": [
+    "PV_e",
+    "P/η",
+    "ṁg",
+    "2ηP/V_e"
+   ],
+   "ok": 3,
+   "why": "אנרגיה.",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "V_e של Hall ב־1800 s…",
+   "opts": [
+    "300 m/s",
+    "100 km/s",
+    "17.65 km/s",
+    "1.8 km/s"
+   ],
+   "ok": 2,
+   "why": "הכפילו.",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "שלבים עוזרים בכך ש…",
+   "opts": [
+    "כלום",
+    "השלכת מסה ריקה",
+    "מוסיפים דלק",
+    "העלאת g"
+   ],
+   "ok": 1,
+   "why": "יחס מסות.",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Isp גבוה פירושו דחף גבוה.",
+   "ok": false,
+   "why": "ההספק מגביל את הדחף.",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Δv ליניארי בחומר ההנעה.",
+   "ok": false,
+   "why": "הוא לוגריתמי.",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "מנועים חשמליים לא צריכים חומר הנעה.",
+   "ok": false,
+   "why": "הם עדיין פולטים מסה.",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "ציולקובסקי: Δv = V_e ln(m₀/m_f).",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "שלבים משליכים מסה ריקה כך שלשלבים מאוחרים יש יחסי מסות טובים יותר.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "מנועים חשמליים (יונים, Hall) מגיעים ל־Isp גבוה מאוד אך מוגבלים בהספק.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "הספק הסילון ½ṁV_e² = ηP, ולכן הדחף F = 2ηP/V_e: V_e גבוה יותר פירושו פחות דחף לאותו הספק.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "הנעה חשמלית מתאימה למשימות ארוכות וסבלניות; רקטות כימיות מתאימות לשיגור ולתמרונים מהירים.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„משוואת הטיל”?",
+   "opts": [
+    "Δv = V_e ln(m₀/m_f).",
+    "m₀/m_f.",
+    "השלכת מכלים ריקים.",
+    "חשמלי, Isp גבוה."
+   ],
+   "ok": 0,
+   "why": "משוואת הטיל: Δv = V_e ln(m₀/m_f).",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„יחס מסה”?",
+   "opts": [
+    "השלכת מכלים ריקים.",
+    "חשמלי, Isp גבוה.",
+    "F = 2ηP/V_e.",
+    "m₀/m_f."
+   ],
+   "ok": 3,
+   "why": "יחס מסה: m₀/m_f.",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„חלוקה לשלבים”?",
+   "opts": [
+    "חשמלי, Isp גבוה.",
+    "F = 2ηP/V_e.",
+    "השלכת מכלים ריקים.",
+    "תקציב שינוי מהירות."
+   ],
+   "ok": 2,
+   "why": "חלוקה לשלבים: השלכת מכלים ריקים.",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„מנוע Hall”?",
+   "opts": [
+    "F = 2ηP/V_e.",
+    "חשמלי, Isp גבוה.",
+    "תקציב שינוי מהירות.",
+    "Δv = V_e ln(m₀/m_f)."
+   ],
+   "ok": 1,
+   "why": "מנוע Hall: חשמלי, Isp גבוה.",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„מוגבל־הספק”?",
+   "opts": [
+    "F = 2ηP/V_e.",
+    "תקציב שינוי מהירות.",
+    "Δv = V_e ln(m₀/m_f).",
+    "m₀/m_f."
+   ],
+   "ok": 0,
+   "why": "מוגבל־הספק: F = 2ηP/V_e.",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„Δv”?",
+   "opts": [
+    "Δv = V_e ln(m₀/m_f).",
+    "m₀/m_f.",
+    "השלכת מכלים ריקים.",
+    "תקציב שינוי מהירות."
+   ],
+   "ok": 3,
+   "why": "Δv: תקציב שינוי מהירות.",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "איזה מונח מתאים ל„Δv = V_e ln(m₀/m_f).”?",
+   "opts": [
+    "יחס מסה",
+    "משוואת הטיל",
+    "חלוקה לשלבים",
+    "מנוע Hall"
+   ],
+   "ok": 1,
+   "why": "משוואת הטיל: Δv = V_e ln(m₀/m_f).",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "איזה מונח מתאים ל„m₀/m_f.”?",
+   "opts": [
+    "יחס מסה",
+    "חלוקה לשלבים",
+    "מנוע Hall",
+    "מוגבל־הספק"
+   ],
+   "ok": 0,
+   "why": "יחס מסה: m₀/m_f.",
+   "topic": "משוואת הרקטה והנעה חשמלית",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  }
+ ],
+ "cards": [
+  {
+   "f": "משוואת הטיל",
+   "b": "Δv = V_e ln(m₀/m_f)."
+  },
+  {
+   "f": "יחס מסה",
+   "b": "m₀/m_f."
+  },
+  {
+   "f": "חלוקה לשלבים",
+   "b": "השלכת מכלים ריקים."
+  },
+  {
+   "f": "מנוע Hall",
+   "b": "חשמלי, Isp גבוה."
+  },
+  {
+   "f": "מוגבל־הספק",
+   "b": "F = 2ηP/V_e."
+  },
+  {
+   "f": "Δv",
+   "b": "תקציב שינוי מהירות."
+  },
+  {
+   "f": "Isp גבוה פירושו דחף גבוה.",
+   "b": "ההספק מגביל את הדחף."
+  },
+  {
+   "f": "Δv ליניארי בחומר ההנעה.",
+   "b": "הוא לוגריתמי."
+  },
+  {
+   "f": "מנועים חשמליים לא צריכים חומר הנעה.",
+   "b": "הם עדיין פולטים מסה."
+  },
+  {
+   "f": "Δv = …",
+   "b": "V_e ln(m₀/m_f)"
+  },
+  {
+   "f": "F מוגבל־הספק = …",
+   "b": "2ηP/V_e"
+  },
+  {
+   "f": "V_e של Hall ב־1800 s…",
+   "b": "17.65 km/s"
+  },
+  {
+   "f": "שלבים עוזרים בכך ש…",
+   "b": "השלכת מסה ריקה"
+  },
+  {
+   "f": "למנוע Hall ‏Isp של 1800 s (ערך דוגמה). מצאו V_e.",
+   "b": "V_e = 17,652 m/s."
+  },
+  {
+   "f": "יחס מסות עבור Δv = V_e?",
+   "b": "e = 2.718."
+  },
+  {
+   "f": "למה לא לשגר עם מנועי Hall?",
+   "b": "הדחף נמוך בהרבה מהמשקל."
+  },
+  {
+   "f": "למה שלבים?",
+   "b": "להשליך מסה מתה."
+  },
+  {
+   "f": "למנוע Hall ‏Isp של 1800 s (ערך דוגמה). מצאו V_e. עם 4.5 kW ונצילות 0.5 (ערכי דוגמה), מצאו את הדחף.",
+   "b": "F = 0.255 N."
+  },
+  {
+   "f": "למנוע Hall ‏Isp של 1800 s (ערך דוגמה). מצאו V_e. חללית של 1000 kg משתמשת ב־100 kg חומר הנעה. השוו את ה־Δv עם מנוע זה ועם מנוע כימי של 300 s.",
+   "b": "כ־1860 m/s לעומת 310 m/s."
+  },
+  {
+   "f": "הספק הסילון ½ṁV_e² = ηP, ולכן הדחף F = 2ηP/V_e",
+   "b": "V_e גבוה יותר פירושו פחות דחף לאותו הספק."
+  }
+ ]
+}

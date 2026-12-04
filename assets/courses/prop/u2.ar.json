@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "η برايتون المثالية تعتمد على…",
+   "opts": [
+    "نسبة ضغوط",
+    "الوقود",
+    "الحجم",
+    "الارتفاع فقط"
+   ],
+   "ok": 0,
+   "why": "صيغة.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "تُضاف الحرارة عند…",
+   "opts": [
+    "حجم ثابت",
+    "T ثابتة",
+    "ضغط صفري",
+    "ضغط ثابت"
+   ],
+   "ok": 3,
+   "why": "غرفة الاحتراق.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "η₀ = …",
+   "opts": [
+    "η_p/η_th",
+    "1",
+    "η_th × η_p",
+    "η_th + η_p"
+   ],
+   "ok": 2,
+   "why": "سلسلة.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "ضغط الهواء…",
+   "opts": [
+    "يسيّله",
+    "يسخّنه",
+    "يبرّده",
+    "لا شيء"
+   ],
+   "ok": 1,
+   "why": "أيزنتروبي.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "كفاءة برايتون تعتمد على درجة الحرارة القصوى.",
+   "ok": false,
+   "why": "الكفاءة المثالية تعتمد على π فقط.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "كل شغل الضاغط مفقود.",
+   "ok": false,
+   "why": "يستعيده التوربين من الغاز الساخن.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "الكفاءة الحرارية هي القصة كلها.",
+   "ok": false,
+   "why": "اضرب في الكفاءة الدفعية.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "يعمل التوربين الغازي وفق دورة برايتون: انضغاط أيزنتروبي، وإضافة حرارة عند ضغط ثابت، وتمدد أيزنتروبي، وطرد حرارة.",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "تعتمد الكفاءة الحرارية المثالية على نسبة الضغط فقط: η_th = 1 − π^(−(γ−1)/γ).",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "يرفع الانضغاط الأيزنتروبي درجة الحرارة وفق T₂/T₁ = π^((γ−1)/γ).",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "شغل الضاغط لكل kg هو c_p(T₂ − T₁)؛ ويجب أن يوفره التوربين قبل أن يتبقى شيء للنفث.",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "الكفاءة الكلية η₀ = η_th × η_p: من الحرارة إلى قدرة الدفع المفيدة.",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «دورة برايتون»؟",
+   "opts": [
+    "اضغط، احرق، مدّد.",
+    "p₂/p₁.",
+    "1 − π^(−0.2857).",
+    "c_pΔT."
+   ],
+   "ok": 0,
+   "why": "دورة برايتون: اضغط، احرق، مدّد.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «نسبة الضغط π»؟",
+   "opts": [
+    "1 − π^(−0.2857).",
+    "c_pΔT.",
+    "η_th η_p.",
+    "p₂/p₁."
+   ],
+   "ok": 3,
+   "why": "نسبة الضغط π: p₂/p₁.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «η_th»؟",
+   "opts": [
+    "c_pΔT.",
+    "η_th η_p.",
+    "1 − π^(−0.2857).",
+    "عكوس وأديباتي."
+   ],
+   "ok": 2,
+   "why": "η_th: 1 − π^(−0.2857).",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «شغل الضاغط»؟",
+   "opts": [
+    "η_th η_p.",
+    "c_pΔT.",
+    "عكوس وأديباتي.",
+    "اضغط، احرق، مدّد."
+   ],
+   "ok": 1,
+   "why": "شغل الضاغط: c_pΔT.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «الكفاءة الكلية»؟",
+   "opts": [
+    "η_th η_p.",
+    "عكوس وأديباتي.",
+    "اضغط، احرق، مدّد.",
+    "p₂/p₁."
+   ],
+   "ok": 0,
+   "why": "الكفاءة الكلية: η_th η_p.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «أيزنتروبي»؟",
+   "opts": [
+    "اضغط، احرق، مدّد.",
+    "p₂/p₁.",
+    "1 − π^(−0.2857).",
+    "عكوس وأديباتي."
+   ],
+   "ok": 3,
+   "why": "أيزنتروبي: عكوس وأديباتي.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "أي مصطلح يطابق «اضغط، احرق، مدّد.»؟",
+   "opts": [
+    "نسبة الضغط π",
+    "دورة برايتون",
+    "η_th",
+    "شغل الضاغط"
+   ],
+   "ok": 1,
+   "why": "دورة برايتون: اضغط، احرق، مدّد.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "أي مصطلح يطابق «p₂/p₁.»؟",
+   "opts": [
+    "نسبة الضغط π",
+    "η_th",
+    "شغل الضاغط",
+    "الكفاءة الكلية"
+   ],
+   "ok": 0,
+   "why": "نسبة الضغط π: p₂/p₁.",
+   "topic": "دورة برايتون والكفاءة الحرارية",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  }
+ ],
+ "cards": [
+  {
+   "f": "دورة برايتون",
+   "b": "اضغط، احرق، مدّد."
+  },
+  {
+   "f": "نسبة الضغط π",
+   "b": "p₂/p₁."
+  },
+  {
+   "f": "η_th",
+   "b": "1 − π^(−0.2857)."
+  },
+  {
+   "f": "شغل الضاغط",
+   "b": "c_pΔT."
+  },
+  {
+   "f": "الكفاءة الكلية",
+   "b": "η_th η_p."
+  },
+  {
+   "f": "أيزنتروبي",
+   "b": "عكوس وأديباتي."
+  },
+  {
+   "f": "كفاءة برايتون تعتمد على درجة الحرارة القصوى.",
+   "b": "الكفاءة المثالية تعتمد على π فقط."
+  },
+  {
+   "f": "كل شغل الضاغط مفقود.",
+   "b": "يستعيده التوربين من الغاز الساخن."
+  },
+  {
+   "f": "الكفاءة الحرارية هي القصة كلها.",
+   "b": "اضرب في الكفاءة الدفعية."
+  },
+  {
+   "f": "η برايتون المثالية تعتمد على…",
+   "b": "نسبة ضغوط"
+  },
+  {
+   "f": "تُضاف الحرارة عند…",
+   "b": "ضغط ثابت"
+  },
+  {
+   "f": "η₀ = …",
+   "b": "η_th × η_p"
+  },
+  {
+   "f": "ضغط الهواء…",
+   "b": "يسخّنه"
+  },
+  {
+   "f": "أوجد كفاءة برايتون المثالية لنسبتي ضغط 10 و30 (γ = 1.4).",
+   "b": "48.2% و62.2%."
+  },
+  {
+   "f": "يُضغط هواء عند 288 K بنسبة 30. أوجد T₂.",
+   "b": "T₂ = 761 K."
+  },
+  {
+   "f": "الكفاءة عند π = 20؟",
+   "b": "57.5%."
+  },
+  {
+   "f": "الكفاءة عند π = 40؟",
+   "b": "65.1%."
+  },
+  {
+   "f": "الكفاءة الكلية لـ η_th = 0.5 وη_p = 0.8؟",
+   "b": "0.40."
+  },
+  {
+   "f": "لماذا لا نرفع π بلا حدود؟",
+   "b": "يصبح مخرج الضاغط شديد الحرارة وثقيلًا؛ والتوربين يفرض حدودًا."
+  },
+  {
+   "f": "أوجد كفاءة برايتون المثالية لنسبتي ضغط 10 و30 (γ = 1.4). أوجد شغل الضاغط لكل kg.",
+   "b": "w_c = 475 kJ/kg."
+  }
+ ]
+}

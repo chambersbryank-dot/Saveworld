@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "V_e escala con…",
+   "opts": [
+    "√(T₀/M)",
+    "M",
+    "T₀²",
+    "1/T₀"
+   ],
+   "ok": 0,
+   "why": "Fórmula.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "El mayor Isp químico…",
+   "opts": [
+    "la pólvora",
+    "el agua",
+    "solo el queroseno",
+    "H₂/O₂"
+   ],
+   "ok": 3,
+   "why": "Gases ligeros.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Un p_e/p₀ menor da…",
+   "opts": [
+    "igual",
+    "cero",
+    "mayor V_e",
+    "menor V_e"
+   ],
+   "ok": 2,
+   "why": "Más expansión.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Las pruebas del RS-25 alcanzaron…",
+   "opts": [
+    "200%",
+    "113%",
+    "50%",
+    "150%"
+   ],
+   "ok": 1,
+   "why": "NASA.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Los gases de escape más pesados son mejores.",
+   "ok": false,
+   "why": "Los más ligeros dan mayor V_e.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Las toberas más grandes siempre ayudan.",
+   "ok": false,
+   "why": "No al nivel del mar.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "La regulación solo cambia el gasto.",
+   "ok": false,
+   "why": "La presión de cámara también cambia.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Velocidad ideal de salida: V_e = √(2γRT₀/(γ − 1) × (1 − (p_e/p₀)^((γ−1)/γ))), con R la constante del gas por kg de gases de escape.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Gases calientes y ligeros (T₀/M alto) dan un V_e alto: los motores de hidrógeno–oxígeno lideran el Isp químico.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Mayores relaciones de expansión bajan p_e y suben V_e, pero una tobera dimensionada para el vacío se sobreexpande al nivel del mar.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "El coeficiente de empuje y la presión de cámara relacionan el tamaño de la tobera con el empuje.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "La regulación varía el gasto de propulsante y la presión de cámara; la NASA expresa los niveles de potencia del RS-25 como porcentaje del empuje nominal.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Relación de expansión»?",
+   "opts": [
+    "A_e/A*.",
+    "p_e < p_a.",
+    "p_e > p_a.",
+    "Gases más ligeros, chorro más rápido."
+   ],
+   "ok": 0,
+   "why": "Relación de expansión: A_e/A*.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Sobreexpandida»?",
+   "opts": [
+    "p_e > p_a.",
+    "Gases más ligeros, chorro más rápido.",
+    "Porcentaje del empuje nominal.",
+    "p_e < p_a."
+   ],
+   "ok": 3,
+   "why": "Sobreexpandida: p_e < p_a.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Subexpandida»?",
+   "opts": [
+    "Gases más ligeros, chorro más rápido.",
+    "Porcentaje del empuje nominal.",
+    "p_e > p_a.",
+    "Fija el empuje para un tamaño de tobera."
+   ],
+   "ok": 2,
+   "why": "Subexpandida: p_e > p_a.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Masa molar»?",
+   "opts": [
+    "Porcentaje del empuje nominal.",
+    "Gases más ligeros, chorro más rápido.",
+    "Fija el empuje para un tamaño de tobera.",
+    "A_e/A*."
+   ],
+   "ok": 1,
+   "why": "Masa molar: Gases más ligeros, chorro más rápido.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Nivel de potencia»?",
+   "opts": [
+    "Porcentaje del empuje nominal.",
+    "Fija el empuje para un tamaño de tobera.",
+    "A_e/A*.",
+    "p_e < p_a."
+   ],
+   "ok": 0,
+   "why": "Nivel de potencia: Porcentaje del empuje nominal.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Presión de cámara»?",
+   "opts": [
+    "A_e/A*.",
+    "p_e < p_a.",
+    "p_e > p_a.",
+    "Fija el empuje para un tamaño de tobera."
+   ],
+   "ok": 3,
+   "why": "Presión de cámara: Fija el empuje para un tamaño de tobera.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué término corresponde a «A_e/A*.»?",
+   "opts": [
+    "Sobreexpandida",
+    "Relación de expansión",
+    "Subexpandida",
+    "Masa molar"
+   ],
+   "ok": 1,
+   "why": "Relación de expansión: A_e/A*.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué término corresponde a «p_e < p_a.»?",
+   "opts": [
+    "Sobreexpandida",
+    "Subexpandida",
+    "Masa molar",
+    "Nivel de potencia"
+   ],
+   "ok": 0,
+   "why": "Sobreexpandida: p_e < p_a.",
+   "topic": "Toberas de cohete, propulsantes y regulación de empuje",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Relación de expansión",
+   "b": "A_e/A*."
+  },
+  {
+   "f": "Sobreexpandida",
+   "b": "p_e < p_a."
+  },
+  {
+   "f": "Subexpandida",
+   "b": "p_e > p_a."
+  },
+  {
+   "f": "Masa molar",
+   "b": "Gases más ligeros, chorro más rápido."
+  },
+  {
+   "f": "Nivel de potencia",
+   "b": "Porcentaje del empuje nominal."
+  },
+  {
+   "f": "Presión de cámara",
+   "b": "Fija el empuje para un tamaño de tobera."
+  },
+  {
+   "f": "Los gases de escape más pesados son mejores.",
+   "b": "Los más ligeros dan mayor V_e."
+  },
+  {
+   "f": "Las toberas más grandes siempre ayudan.",
+   "b": "No al nivel del mar."
+  },
+  {
+   "f": "La regulación solo cambia el gasto.",
+   "b": "La presión de cámara también cambia."
+  },
+  {
+   "f": "V_e escala con…",
+   "b": "√(T₀/M)"
+  },
+  {
+   "f": "El mayor Isp químico…",
+   "b": "H₂/O₂"
+  },
+  {
+   "f": "Un p_e/p₀ menor da…",
+   "b": "mayor V_e"
+  },
+  {
+   "f": "Las pruebas del RS-25 alcanzaron…",
+   "b": "113%"
+  },
+  {
+   "f": "Gases con γ = 1.2, masa molar de 13 g/mol y T₀ = 3500 K (valores de ejemplo) se expanden hasta p_e/p₀ = 0.001. Halla V_e e Isp.",
+   "b": "V_e = 4286 m/s; Isp = 437 s."
+  },
+  {
+   "f": "La NASA dice que los nuevos RS-25 funcionan al 111% y se probaron hasta el 113%. Halla el 113% en lbf a partir de 469856 lbf nominales.",
+   "b": "530937 lbf."
+  },
+  {
+   "f": "¿Por qué importa T₀/M?",
+   "b": "V_e escala con √(T₀/M)."
+  },
+  {
+   "f": "¿Qué le pasa a una tobera de vacío al nivel del mar?",
+   "b": "Sobreexpansión; menor empuje y riesgo de desprendimiento del flujo."
+  },
+  {
+   "f": "Gases con γ = 1.2, masa molar de 13 g/mol y T₀ = 3500 K (valores de ejemplo) se expanden hasta p_e/p₀ = 0.001. Halla V_e e Isp. Repite para p_e/p₀ = 0.01.",
+   "b": "V_e = 3794 m/s."
+  },
+  {
+   "f": "Velocidad ideal de salida",
+   "b": "V_e = √(2γRT₀/(γ − 1) × (1 − (p_e/p₀)^((γ−1)/γ))), con R la constante del gas por kg de gases de escape."
+  },
+  {
+   "f": "Gases calientes y ligeros (T₀/M alto) dan un V_e alto",
+   "b": "los motores de hidrógeno–oxígeno lideran el Isp químico."
+  }
+ ]
+}

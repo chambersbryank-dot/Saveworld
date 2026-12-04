@@ -337,7 +337,7 @@
         missed.forEach(function (m) {
           lines.push(m.q.q, T.yours + ': ' + m.yours, T.right + ': ' + m.expect, m.q.why, m.q.src || '', '');
         });
-        saveText('aero101-' + (box.dataset.unit || 'quiz') + '.txt', lines.join('\n'));
+        saveText(course + '-' + (box.dataset.unit || 'quiz') + '.txt', lines.join('\n'));
         window.print();
       }));
       stage.appendChild(actions);

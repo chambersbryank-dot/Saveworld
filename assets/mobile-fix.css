@@ -45,7 +45,7 @@
 
   /* 4. Lighter Earth on phones, and flat text (no halo). */
   html body.pranjay.crs-page main::before{opacity:.12 !important}
-  html body.pranjay.crs-page:has(.crs[data-course="aero101"]) main::before{opacity:.24 !important}
+  html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) main::before{opacity:.24 !important}
   html body.pranjay.crs-page main :where(h1,h2,h3,h4,p,li,summary,a,span,strong,em){text-shadow:none !important}
 
   html body.pranjay.crs-page a.sp-stick-link{opacity:.2 !important}
