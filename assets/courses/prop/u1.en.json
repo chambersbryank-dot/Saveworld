@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "η_p = …",
+   "opts": [
+    "2/(1 + V_e/V₀)",
+    "V_e/V₀",
+    "1 − V₀/V_e",
+    "FV_e"
+   ],
+   "ok": 0,
+   "why": "Froude.",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Specific thrust units…",
+   "opts": [
+    "N",
+    "kg/s",
+    "s",
+    "N·s/kg"
+   ],
+   "ok": 3,
+   "why": "F/ṁ.",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Efficient engines move…",
+   "opts": [
+    "no air",
+    "only fuel",
+    "lots of air slowly",
+    "little air fast"
+   ],
+   "ok": 2,
+   "why": "Low V_e/V₀.",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Thrust power is…",
+   "opts": [
+    "F/ṁ",
+    "FV₀",
+    "FV_e",
+    "ṁV_e²"
+   ],
+   "ok": 1,
+   "why": "Useful power.",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "More exhaust speed always means more efficiency.",
+   "ok": false,
+   "why": "Propulsive efficiency falls as V_e/V₀ grows.",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Thrust pushes on the air behind.",
+   "ok": false,
+   "why": "It is the reaction to accelerating the flow.",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Pressure thrust is always zero.",
+   "ok": false,
+   "why": "Only for a perfectly expanded nozzle.",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Thrust is the net momentum flux out of the engine plus a pressure term: F = ṁ_eV_e − ṁ_0V_0 + (p_e − p_0)A_e.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "For an air-breathing engine with small fuel flow and a matched nozzle, F ≈ ṁ(V_e − V_0).",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Specific thrust F/ṁ (N·s/kg) tells you how much thrust each kilogram per second of air gives.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Propulsive efficiency η_p = 2/(1 + V_e/V_0) is the share of jet kinetic power that becomes useful thrust power F·V_0.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Accelerating a lot of air a little (V_e close to V_0) is efficient but needs a big engine; that is the turbofan’s trade.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Thrust”?",
+   "opts": [
+    "Net momentum flux + pressure term.",
+    "F/ṁ.",
+    "2/(1 + V_e/V₀).",
+    "F·V₀."
+   ],
+   "ok": 0,
+   "why": "Thrust: Net momentum flux + pressure term.",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Specific thrust”?",
+   "opts": [
+    "2/(1 + V_e/V₀).",
+    "F·V₀.",
+    "½ṁ(V_e² − V₀²).",
+    "F/ṁ."
+   ],
+   "ok": 3,
+   "why": "Specific thrust: F/ṁ.",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “η_p”?",
+   "opts": [
+    "F·V₀.",
+    "½ṁ(V_e² − V₀²).",
+    "2/(1 + V_e/V₀).",
+    "p_e = p₀."
+   ],
+   "ok": 2,
+   "why": "η_p: 2/(1 + V_e/V₀).",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Thrust power”?",
+   "opts": [
+    "½ṁ(V_e² − V₀²).",
+    "F·V₀.",
+    "p_e = p₀.",
+    "Net momentum flux + pressure term."
+   ],
+   "ok": 1,
+   "why": "Thrust power: F·V₀.",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Jet power”?",
+   "opts": [
+    "½ṁ(V_e² − V₀²).",
+    "p_e = p₀.",
+    "Net momentum flux + pressure term.",
+    "F/ṁ."
+   ],
+   "ok": 0,
+   "why": "Jet power: ½ṁ(V_e² − V₀²).",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Matched nozzle”?",
+   "opts": [
+    "Net momentum flux + pressure term.",
+    "F/ṁ.",
+    "2/(1 + V_e/V₀).",
+    "p_e = p₀."
+   ],
+   "ok": 3,
+   "why": "Matched nozzle: p_e = p₀.",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Which term matches “Net momentum flux + pressure term.”?",
+   "opts": [
+    "Specific thrust",
+    "Thrust",
+    "η_p",
+    "Thrust power"
+   ],
+   "ok": 1,
+   "why": "Thrust: Net momentum flux + pressure term.",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Which term matches “F/ṁ.”?",
+   "opts": [
+    "Specific thrust",
+    "η_p",
+    "Thrust power",
+    "Jet power"
+   ],
+   "ok": 0,
+   "why": "Specific thrust: F/ṁ.",
+   "topic": "Thrust, Momentum and Propulsive Efficiency",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Thrust",
+   "b": "Net momentum flux + pressure term."
+  },
+  {
+   "f": "Specific thrust",
+   "b": "F/ṁ."
+  },
+  {
+   "f": "η_p",
+   "b": "2/(1 + V_e/V₀)."
+  },
+  {
+   "f": "Thrust power",
+   "b": "F·V₀."
+  },
+  {
+   "f": "Jet power",
+   "b": "½ṁ(V_e² − V₀²)."
+  },
+  {
+   "f": "Matched nozzle",
+   "b": "p_e = p₀."
+  },
+  {
+   "f": "More exhaust speed always means more efficiency.",
+   "b": "Propulsive efficiency falls as V_e/V₀ grows."
+  },
+  {
+   "f": "Thrust pushes on the air behind.",
+   "b": "It is the reaction to accelerating the flow."
+  },
+  {
+   "f": "Pressure thrust is always zero.",
+   "b": "Only for a perfectly expanded nozzle."
+  },
+  {
+   "f": "η_p = …",
+   "b": "2/(1 + V_e/V₀)"
+  },
+  {
+   "f": "Specific thrust units…",
+   "b": "N·s/kg"
+  },
+  {
+   "f": "Efficient engines move…",
+   "b": "lots of air slowly"
+  },
+  {
+   "f": "Thrust power is…",
+   "b": "FV₀"
+  },
+  {
+   "f": "An engine moves 100 kg/s of air from 250 m/s to 600 m/s (sample values). Find the thrust.",
+   "b": "F = 35 kN."
+  },
+  {
+   "f": "η_p if V_e = 300 m/s at V₀ = 250 m/s?",
+   "b": "0.909."
+  },
+  {
+   "f": "Why do fighters use small, fast jets?",
+   "b": "High specific thrust at the cost of efficiency."
+  },
+  {
+   "f": "When does pressure thrust matter?",
+   "b": "When the nozzle exit pressure differs from ambient, as in many rockets."
+  },
+  {
+   "f": "An engine moves 100 kg/s of air from 250 m/s to 600 m/s (sample values). Find the thrust. Find its propulsive efficiency.",
+   "b": "η_p = 0.588."
+  },
+  {
+   "f": "An engine moves 100 kg/s of air from 250 m/s to 600 m/s (sample values). Find the thrust. Check that efficiency with powers.",
+   "b": "8.75/14.875 = 0.588."
+  },
+  {
+   "f": "Thrust is the net momentum flux out of the engine plus a pressure term",
+   "b": "F = ṁ_eV_e − ṁ_0V_0 + (p_e − p_0)A_e."
+  }
+ ]
+}

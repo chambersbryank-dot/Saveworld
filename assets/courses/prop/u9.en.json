@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "Δv = …",
+   "opts": [
+    "V_e ln(m₀/m_f)",
+    "V_e m₀",
+    "F/m",
+    "Isp"
+   ],
+   "ok": 0,
+   "why": "Tsiolkovsky.",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Power-limited F = …",
+   "opts": [
+    "PV_e",
+    "P/η",
+    "ṁg",
+    "2ηP/V_e"
+   ],
+   "ok": 3,
+   "why": "Energy.",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Hall V_e at 1800 s…",
+   "opts": [
+    "300 m/s",
+    "100 km/s",
+    "17.65 km/s",
+    "1.8 km/s"
+   ],
+   "ok": 2,
+   "why": "Multiply.",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Staging helps by…",
+   "opts": [
+    "nothing",
+    "dropping empty mass",
+    "adding fuel",
+    "raising g"
+   ],
+   "ok": 1,
+   "why": "Mass ratio.",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "High Isp means high thrust.",
+   "ok": false,
+   "why": "Power limits thrust.",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Δv is linear in propellant.",
+   "ok": false,
+   "why": "It is logarithmic.",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Electric engines need no propellant.",
+   "ok": false,
+   "why": "They still expel mass.",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Tsiolkovsky: Δv = V_e ln(m₀/m_f).",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Staging drops empty mass so later stages see better mass ratios.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Electric thrusters (ion, Hall) reach very high Isp but are limited by power.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Jet power ½ṁV_e² = ηP, so thrust F = 2ηP/V_e: higher V_e means less thrust for the same power.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Electric propulsion suits long, patient missions; chemical rockets suit launch and quick maneuvers.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Rocket equation”?",
+   "opts": [
+    "Δv = V_e ln(m₀/m_f).",
+    "m₀/m_f.",
+    "Discard empty tanks.",
+    "Electric, high Isp."
+   ],
+   "ok": 0,
+   "why": "Rocket equation: Δv = V_e ln(m₀/m_f).",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Mass ratio”?",
+   "opts": [
+    "Discard empty tanks.",
+    "Electric, high Isp.",
+    "F = 2ηP/V_e.",
+    "m₀/m_f."
+   ],
+   "ok": 3,
+   "why": "Mass ratio: m₀/m_f.",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Staging”?",
+   "opts": [
+    "Electric, high Isp.",
+    "F = 2ηP/V_e.",
+    "Discard empty tanks.",
+    "Velocity change budget."
+   ],
+   "ok": 2,
+   "why": "Staging: Discard empty tanks.",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Hall thruster”?",
+   "opts": [
+    "F = 2ηP/V_e.",
+    "Electric, high Isp.",
+    "Velocity change budget.",
+    "Δv = V_e ln(m₀/m_f)."
+   ],
+   "ok": 1,
+   "why": "Hall thruster: Electric, high Isp.",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Power-limited”?",
+   "opts": [
+    "F = 2ηP/V_e.",
+    "Velocity change budget.",
+    "Δv = V_e ln(m₀/m_f).",
+    "m₀/m_f."
+   ],
+   "ok": 0,
+   "why": "Power-limited: F = 2ηP/V_e.",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Δv”?",
+   "opts": [
+    "Δv = V_e ln(m₀/m_f).",
+    "m₀/m_f.",
+    "Discard empty tanks.",
+    "Velocity change budget."
+   ],
+   "ok": 3,
+   "why": "Δv: Velocity change budget.",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Which term matches “Δv = V_e ln(m₀/m_f).”?",
+   "opts": [
+    "Mass ratio",
+    "Rocket equation",
+    "Staging",
+    "Hall thruster"
+   ],
+   "ok": 1,
+   "why": "Rocket equation: Δv = V_e ln(m₀/m_f).",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Which term matches “m₀/m_f.”?",
+   "opts": [
+    "Mass ratio",
+    "Staging",
+    "Hall thruster",
+    "Power-limited"
+   ],
+   "ok": 0,
+   "why": "Mass ratio: m₀/m_f.",
+   "topic": "The Rocket Equation and Electric Propulsion",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Rocket equation",
+   "b": "Δv = V_e ln(m₀/m_f)."
+  },
+  {
+   "f": "Mass ratio",
+   "b": "m₀/m_f."
+  },
+  {
+   "f": "Staging",
+   "b": "Discard empty tanks."
+  },
+  {
+   "f": "Hall thruster",
+   "b": "Electric, high Isp."
+  },
+  {
+   "f": "Power-limited",
+   "b": "F = 2ηP/V_e."
+  },
+  {
+   "f": "Δv",
+   "b": "Velocity change budget."
+  },
+  {
+   "f": "High Isp means high thrust.",
+   "b": "Power limits thrust."
+  },
+  {
+   "f": "Δv is linear in propellant.",
+   "b": "It is logarithmic."
+  },
+  {
+   "f": "Electric engines need no propellant.",
+   "b": "They still expel mass."
+  },
+  {
+   "f": "Δv = …",
+   "b": "V_e ln(m₀/m_f)"
+  },
+  {
+   "f": "Power-limited F = …",
+   "b": "2ηP/V_e"
+  },
+  {
+   "f": "Hall V_e at 1800 s…",
+   "b": "17.65 km/s"
+  },
+  {
+   "f": "Staging helps by…",
+   "b": "dropping empty mass"
+  },
+  {
+   "f": "A Hall thruster has Isp 1800 s (sample value). Find V_e.",
+   "b": "V_e = 17,652 m/s."
+  },
+  {
+   "f": "Mass ratio for Δv = V_e?",
+   "b": "e = 2.718."
+  },
+  {
+   "f": "Why not launch with Hall thrusters?",
+   "b": "Thrust is far below weight."
+  },
+  {
+   "f": "Why stage?",
+   "b": "Drop dead mass."
+  },
+  {
+   "f": "A Hall thruster has Isp 1800 s (sample value). Find V_e. With 4.5 kW and efficiency 0.5 (sample values), find thrust.",
+   "b": "F = 0.255 N."
+  },
+  {
+   "f": "A Hall thruster has Isp 1800 s (sample value). Find V_e. A 1000 kg craft uses 100 kg of propellant. Compare Δv with this thruster and with a 300 s chemical engine.",
+   "b": "About 1860 m/s versus 310 m/s."
+  },
+  {
+   "f": "Jet power ½ṁV_e² = ηP, so thrust F = 2ηP/V_e",
+   "b": "higher V_e means less thrust for the same power."
+  }
+ ]
+}

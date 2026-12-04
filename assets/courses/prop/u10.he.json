@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "דלק סילוני מול סוללה (ספר לימוד)…",
+   "opts": [
+    "172×",
+    "2×",
+    "10×",
+    "1000×"
+   ],
+   "ok": 0,
+   "why": "43/0.25.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "mc",
+   "q": "נקודת התורפה של המימן…",
+   "opts": [
+    "מסה",
+    "אנרגיה",
+    "צבע",
+    "נפח"
+   ],
+   "ok": 3,
+   "why": "צפיפות.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "mc",
+   "q": "פוטנציאל הביומסה לפי DOE…",
+   "opts": [
+    "1 מיליון טון",
+    "אף אחת",
+    ">1 מיליארד טון בשנה",
+    "1 טון"
+   ],
+   "ok": 2,
+   "why": "Billion-Ton Report.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "mc",
+   "q": "אנרגיית ה־SAF של LANL לעומת דלק סילוני…",
+   "opts": [
+    "+100%",
+    "+12%",
+    "−50%",
+    "זהה"
+   ],
+   "ok": 1,
+   "why": "DOE.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "tf",
+   "q": "מימן דל באנרגיה.",
+   "ok": false,
+   "why": "לכל קילוגרם הוא עולה על דלק סילוני; לכל ליטר לא.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "tf",
+   "q": "סוללות ישתוו בקרוב לדלק סילוני.",
+   "ok": false,
+   "why": "הפער גדול מ־100×.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "tf",
+   "q": "SAF דורש מנועים חדשים.",
+   "ok": false,
+   "why": "הוא מתוכנן לפעול במנועים הקיימים.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "tf",
+   "q": "אנרגיה סגולית (MJ/kg) קובעת כמה רחוק מטוס יכול לטוס לכל קילוגרם שהוא נושא; דלק סילוני ≈ 43 MJ/kg, מימן נוזלי ≈ 120 MJ/kg וסוללות טובות ≈ 0.25 MJ/kg (ערכי ספר לימוד).",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "tf",
+   "q": "SAF מיוצר מביומסה, מפסולת או מפחמן שנלכד, ויכול לשמש ישירות במנועים קיימים בכפוף למגבלות ערבוב.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "tf",
+   "q": "למימן אנרגיה גבוהה לקילוגרם אך צפיפות נמוכה מאוד, ולכן המכלים גדולים וכבדים.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "tf",
+   "q": "סוללות מתאימות לטיסות קצרות ולמטוסים קטנים; האנרגיה הסגולית הנמוכה שלהן מגבילה את הטווח.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "tf",
+   "q": "פליטות מחזור החיים תלויות באופן ייצור הדלק, לא רק במה שיוצא מהמנוע.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„SAF”?",
+   "opts": [
+    "דלק תעופה בר־קיימא.",
+    "MJ/kg.",
+    "מימן נוזלי.",
+    "פועל במנועים הנוכחיים."
+   ],
+   "ok": 0,
+   "why": "SAF: דלק תעופה בר־קיימא.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„אנרגיה סגולית”?",
+   "opts": [
+    "מימן נוזלי.",
+    "פועל במנועים הנוכחיים.",
+    "מהייצור ועד הבעירה.",
+    "MJ/kg."
+   ],
+   "ok": 3,
+   "why": "אנרגיה סגולית: MJ/kg.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„LH₂”?",
+   "opts": [
+    "פועל במנועים הנוכחיים.",
+    "מהייצור ועד הבעירה.",
+    "מימן נוזלי.",
+    "מחקר הביומסה של DOE."
+   ],
+   "ok": 2,
+   "why": "LH₂: מימן נוזלי.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„דלק תחליפי ישיר”?",
+   "opts": [
+    "מהייצור ועד הבעירה.",
+    "פועל במנועים הנוכחיים.",
+    "מחקר הביומסה של DOE.",
+    "דלק תעופה בר־קיימא."
+   ],
+   "ok": 1,
+   "why": "דלק תחליפי ישיר: פועל במנועים הנוכחיים.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„מחזור חיים”?",
+   "opts": [
+    "מהייצור ועד הבעירה.",
+    "מחקר הביומסה של DOE.",
+    "דלק תעופה בר־קיימא.",
+    "MJ/kg."
+   ],
+   "ok": 0,
+   "why": "מחזור חיים: מהייצור ועד הבעירה.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„Billion-Ton Report”?",
+   "opts": [
+    "דלק תעופה בר־קיימא.",
+    "MJ/kg.",
+    "מימן נוזלי.",
+    "מחקר הביומסה של DOE."
+   ],
+   "ok": 3,
+   "why": "Billion-Ton Report: מחקר הביומסה של DOE.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "mc",
+   "q": "איזה מונח מתאים ל„דלק תעופה בר־קיימא.”?",
+   "opts": [
+    "אנרגיה סגולית",
+    "SAF",
+    "LH₂",
+    "דלק תחליפי ישיר"
+   ],
+   "ok": 1,
+   "why": "SAF: דלק תעופה בר־קיימא.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  },
+  {
+   "type": "mc",
+   "q": "איזה מונח מתאים ל„MJ/kg.”?",
+   "opts": [
+    "אנרגיה סגולית",
+    "LH₂",
+    "דלק תחליפי ישיר",
+    "מחזור חיים"
+   ],
+   "ok": 0,
+   "why": "אנרגיה סגולית: MJ/kg.",
+   "topic": "הנעה בת־קיימא: SAF, מימן ותעופה חשמלית",
+   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+  }
+ ],
+ "cards": [
+  {
+   "f": "SAF",
+   "b": "דלק תעופה בר־קיימא."
+  },
+  {
+   "f": "אנרגיה סגולית",
+   "b": "MJ/kg."
+  },
+  {
+   "f": "LH₂",
+   "b": "מימן נוזלי."
+  },
+  {
+   "f": "דלק תחליפי ישיר",
+   "b": "פועל במנועים הנוכחיים."
+  },
+  {
+   "f": "מחזור חיים",
+   "b": "מהייצור ועד הבעירה."
+  },
+  {
+   "f": "Billion-Ton Report",
+   "b": "מחקר הביומסה של DOE."
+  },
+  {
+   "f": "מימן דל באנרגיה.",
+   "b": "לכל קילוגרם הוא עולה על דלק סילוני; לכל ליטר לא."
+  },
+  {
+   "f": "סוללות ישתוו בקרוב לדלק סילוני.",
+   "b": "הפער גדול מ־100×."
+  },
+  {
+   "f": "SAF דורש מנועים חדשים.",
+   "b": "הוא מתוכנן לפעול במנועים הקיימים."
+  },
+  {
+   "f": "דלק סילוני מול סוללה (ספר לימוד)…",
+   "b": "172×"
+  },
+  {
+   "f": "נקודת התורפה של המימן…",
+   "b": "נפח"
+  },
+  {
+   "f": "פוטנציאל הביומסה לפי DOE…",
+   "b": ">1 מיליארד טון בשנה"
+  },
+  {
+   "f": "אנרגיית ה־SAF של LANL לעומת דלק סילוני…",
+   "b": "+12%"
+  },
+  {
+   "f": "פי כמה יותר אנרגיה לכל kg יש בדלק סילוני לעומת סוללה (ערכי ספר לימוד)?",
+   "b": "פי 172."
+  },
+  {
+   "f": "איך מימן נוזלי משתווה לדלק סילוני לכל kg?",
+   "b": "פי 2.79."
+  },
+  {
+   "f": "DOE אומרת ש־SAF מביו־אצטון של LANL מכיל 12% יותר אנרגיה מדלק סילוני רגיל. בעזרת 43 MJ/kg כבסיס (ערך ספר לימוד), אמדו את האנרגיה שלו.",
+   "b": "כ־48.2 MJ/kg."
+  },
+  {
+   "f": "מסת סוללה לאגירת האנרגיה של 1 kg דלק סילוני?",
+   "b": "172 kg."
+  },
+  {
+   "f": "מסת מימן לאנרגיה של 1000 kg דלק סילוני?",
+   "b": "358 kg."
+  },
+  {
+   "f": "ציינו חומר גלם ל־SAF.",
+   "b": "ביומסה, פסולת רטובה או CO שיורי."
+  },
+  {
+   "f": "למה קשה לאחסן מימן?",
+   "b": "צפיפות נמוכה מאוד; מכלים קריוגניים."
+  }
+ ]
+}

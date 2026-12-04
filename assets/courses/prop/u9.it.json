@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "Δv = …",
+   "opts": [
+    "V_e ln(m₀/m_f)",
+    "V_e m₀",
+    "F/m",
+    "Isp"
+   ],
+   "ok": 0,
+   "why": "Tsiolkovsky.",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "F limitata dalla potenza = …",
+   "opts": [
+    "PV_e",
+    "P/η",
+    "ṁg",
+    "2ηP/V_e"
+   ],
+   "ok": 3,
+   "why": "Energia.",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "V_e di un Hall a 1800 s…",
+   "opts": [
+    "300 m/s",
+    "100 km/s",
+    "17.65 km/s",
+    "1.8 km/s"
+   ],
+   "ok": 2,
+   "why": "Moltiplica.",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Gli stadi aiutano perché…",
+   "opts": [
+    "niente",
+    "scartando massa vuota",
+    "aggiungono carburante",
+    "aumentando g"
+   ],
+   "ok": 1,
+   "why": "Rapporto di massa.",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Isp alto significa spinta alta.",
+   "ok": false,
+   "why": "La potenza limita la spinta.",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Il Δv è lineare nel propellente.",
+   "ok": false,
+   "why": "È logaritmico.",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "I motori elettrici non hanno bisogno di propellente.",
+   "ok": false,
+   "why": "Espellono comunque massa.",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Tsiolkovsky: Δv = V_e ln(m₀/m_f).",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "La stadiazione scarta massa vuota così gli stadi successivi hanno rapporti di massa migliori.",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "I propulsori elettrici (ionici, Hall) raggiungono Isp molto alti ma sono limitati dalla potenza.",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Potenza del getto ½ṁV_e² = ηP, quindi spinta F = 2ηP/V_e: V_e più alta significa meno spinta a parità di potenza.",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "La propulsione elettrica è adatta a missioni lunghe e pazienti; i razzi chimici al lancio e a manovre rapide.",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Equazione del razzo»?",
+   "opts": [
+    "Δv = V_e ln(m₀/m_f).",
+    "m₀/m_f.",
+    "Scartare i serbatoi vuoti.",
+    "Elettrico, Isp alto."
+   ],
+   "ok": 0,
+   "why": "Equazione del razzo: Δv = V_e ln(m₀/m_f).",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Rapporto di massa»?",
+   "opts": [
+    "Scartare i serbatoi vuoti.",
+    "Elettrico, Isp alto.",
+    "F = 2ηP/V_e.",
+    "m₀/m_f."
+   ],
+   "ok": 3,
+   "why": "Rapporto di massa: m₀/m_f.",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Stadi»?",
+   "opts": [
+    "Elettrico, Isp alto.",
+    "F = 2ηP/V_e.",
+    "Scartare i serbatoi vuoti.",
+    "Bilancio di variazione di velocità."
+   ],
+   "ok": 2,
+   "why": "Stadi: Scartare i serbatoi vuoti.",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Propulsore Hall»?",
+   "opts": [
+    "F = 2ηP/V_e.",
+    "Elettrico, Isp alto.",
+    "Bilancio di variazione di velocità.",
+    "Δv = V_e ln(m₀/m_f)."
+   ],
+   "ok": 1,
+   "why": "Propulsore Hall: Elettrico, Isp alto.",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Limitato dalla potenza»?",
+   "opts": [
+    "F = 2ηP/V_e.",
+    "Bilancio di variazione di velocità.",
+    "Δv = V_e ln(m₀/m_f).",
+    "m₀/m_f."
+   ],
+   "ok": 0,
+   "why": "Limitato dalla potenza: F = 2ηP/V_e.",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Δv»?",
+   "opts": [
+    "Δv = V_e ln(m₀/m_f).",
+    "m₀/m_f.",
+    "Scartare i serbatoi vuoti.",
+    "Bilancio di variazione di velocità."
+   ],
+   "ok": 3,
+   "why": "Δv: Bilancio di variazione di velocità.",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Quale termine corrisponde a «Δv = V_e ln(m₀/m_f).»?",
+   "opts": [
+    "Rapporto di massa",
+    "Equazione del razzo",
+    "Stadi",
+    "Propulsore Hall"
+   ],
+   "ok": 1,
+   "why": "Equazione del razzo: Δv = V_e ln(m₀/m_f).",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Quale termine corrisponde a «m₀/m_f.»?",
+   "opts": [
+    "Rapporto di massa",
+    "Stadi",
+    "Propulsore Hall",
+    "Limitato dalla potenza"
+   ],
+   "ok": 0,
+   "why": "Rapporto di massa: m₀/m_f.",
+   "topic": "L’equazione del razzo e la propulsione elettrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Equazione del razzo",
+   "b": "Δv = V_e ln(m₀/m_f)."
+  },
+  {
+   "f": "Rapporto di massa",
+   "b": "m₀/m_f."
+  },
+  {
+   "f": "Stadi",
+   "b": "Scartare i serbatoi vuoti."
+  },
+  {
+   "f": "Propulsore Hall",
+   "b": "Elettrico, Isp alto."
+  },
+  {
+   "f": "Limitato dalla potenza",
+   "b": "F = 2ηP/V_e."
+  },
+  {
+   "f": "Δv",
+   "b": "Bilancio di variazione di velocità."
+  },
+  {
+   "f": "Isp alto significa spinta alta.",
+   "b": "La potenza limita la spinta."
+  },
+  {
+   "f": "Il Δv è lineare nel propellente.",
+   "b": "È logaritmico."
+  },
+  {
+   "f": "I motori elettrici non hanno bisogno di propellente.",
+   "b": "Espellono comunque massa."
+  },
+  {
+   "f": "Δv = …",
+   "b": "V_e ln(m₀/m_f)"
+  },
+  {
+   "f": "F limitata dalla potenza = …",
+   "b": "2ηP/V_e"
+  },
+  {
+   "f": "V_e di un Hall a 1800 s…",
+   "b": "17.65 km/s"
+  },
+  {
+   "f": "Gli stadi aiutano perché…",
+   "b": "scartando massa vuota"
+  },
+  {
+   "f": "Un propulsore Hall ha Isp di 1800 s (valore d’esempio). Trova V_e.",
+   "b": "V_e = 17,652 m/s."
+  },
+  {
+   "f": "Rapporto di massa per Δv = V_e?",
+   "b": "e = 2.718."
+  },
+  {
+   "f": "Perché non decollare con propulsori Hall?",
+   "b": "La spinta è molto inferiore al peso."
+  },
+  {
+   "f": "Perché usare stadi?",
+   "b": "Per scartare massa morta."
+  },
+  {
+   "f": "Un propulsore Hall ha Isp di 1800 s (valore d’esempio). Trova V_e. Con 4.5 kW e rendimento 0.5 (valori d’esempio), trova la spinta.",
+   "b": "F = 0.255 N."
+  },
+  {
+   "f": "Un propulsore Hall ha Isp di 1800 s (valore d’esempio). Trova V_e. Un veicolo da 1000 kg usa 100 kg di propellente. Confronta il Δv con questo propulsore e con un motore chimico da 300 s.",
+   "b": "Circa 1860 m/s contro 310 m/s."
+  },
+  {
+   "f": "Potenza del getto ½ṁV_e² = ηP, quindi spinta F = 2ηP/V_e",
+   "b": "V_e più alta significa meno spinta a parità di potenza."
+  }
+ ]
+}

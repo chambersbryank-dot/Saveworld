@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "TSFC = …",
+   "opts": [
+    "ṁ_f/F",
+    "F/ṁ_f",
+    "FV₀",
+    "LHV/F"
+   ],
+   "ok": 0,
+   "why": "Definition.",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "CO₂ per kg jet fuel (textbook)…",
+   "opts": [
+    "1 kg",
+    "0.3 kg",
+    "10 kg",
+    "≈3.16 kg"
+   ],
+   "ok": 3,
+   "why": "Chemistry.",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "Range grows with…",
+   "opts": [
+    "weight",
+    "drag",
+    "η₀ × LHV",
+    "TSFC"
+   ],
+   "ok": 2,
+   "why": "Breguet.",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "η₀ example…",
+   "opts": [
+    "1.2",
+    "0.339",
+    "0.9",
+    "0.05"
+   ],
+   "ok": 1,
+   "why": "Worked.",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "Fuel weighs more than its CO₂.",
+   "ok": false,
+   "why": "CO₂ is about 3.16 times the fuel mass.",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "TSFC higher is better.",
+   "ok": false,
+   "why": "Lower is better.",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "Efficiency only affects cost.",
+   "ok": false,
+   "why": "It cuts emissions too.",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "Fuel power is ṁ_f × LHV; jet fuel’s lower heating value is about 43 MJ/kg (textbook value).",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "Overall efficiency η₀ = F·V₀/(ṁ_f·LHV).",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "Thrust-specific fuel consumption TSFC = ṁ_f/F; lower is better.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "Burning 1 kg of jet fuel makes about 3.16 kg of CO₂ (textbook value), since carbon picks up oxygen from the air.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "In the Breguet range equation, range grows with η₀ × LHV, so a better engine flies farther or burns less fuel.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “LHV”?",
+   "opts": [
+    "Fuel energy per kg.",
+    "FV₀/(ṁ_f LHV).",
+    "Fuel per thrust.",
+    "≈3.16 (textbook)."
+   ],
+   "ok": 0,
+   "why": "LHV: Fuel energy per kg.",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “η₀”?",
+   "opts": [
+    "Fuel per thrust.",
+    "≈3.16 (textbook).",
+    "Range equation.",
+    "FV₀/(ṁ_f LHV)."
+   ],
+   "ok": 3,
+   "why": "η₀: FV₀/(ṁ_f LHV).",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “TSFC”?",
+   "opts": [
+    "≈3.16 (textbook).",
+    "Range equation.",
+    "Fuel per thrust.",
+    "ṁ_f × LHV."
+   ],
+   "ok": 2,
+   "why": "TSFC: Fuel per thrust.",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “CO₂ factor”?",
+   "opts": [
+    "Range equation.",
+    "≈3.16 (textbook).",
+    "ṁ_f × LHV.",
+    "Fuel energy per kg."
+   ],
+   "ok": 1,
+   "why": "CO₂ factor: ≈3.16 (textbook).",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Breguet”?",
+   "opts": [
+    "Range equation.",
+    "ṁ_f × LHV.",
+    "Fuel energy per kg.",
+    "FV₀/(ṁ_f LHV)."
+   ],
+   "ok": 0,
+   "why": "Breguet: Range equation.",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Fuel power”?",
+   "opts": [
+    "Fuel energy per kg.",
+    "FV₀/(ṁ_f LHV).",
+    "Fuel per thrust.",
+    "ṁ_f × LHV."
+   ],
+   "ok": 3,
+   "why": "Fuel power: ṁ_f × LHV.",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "Which term matches “Fuel energy per kg.”?",
+   "opts": [
+    "η₀",
+    "LHV",
+    "TSFC",
+    "CO₂ factor"
+   ],
+   "ok": 1,
+   "why": "LHV: Fuel energy per kg.",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "Which term matches “FV₀/(ṁ_f LHV).”?",
+   "opts": [
+    "η₀",
+    "TSFC",
+    "CO₂ factor",
+    "Breguet"
+   ],
+   "ok": 0,
+   "why": "η₀: FV₀/(ṁ_f LHV).",
+   "topic": "Fuel Burn, TSFC and Emissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  }
+ ],
+ "cards": [
+  {
+   "f": "LHV",
+   "b": "Fuel energy per kg."
+  },
+  {
+   "f": "η₀",
+   "b": "FV₀/(ṁ_f LHV)."
+  },
+  {
+   "f": "TSFC",
+   "b": "Fuel per thrust."
+  },
+  {
+   "f": "CO₂ factor",
+   "b": "≈3.16 (textbook)."
+  },
+  {
+   "f": "Breguet",
+   "b": "Range equation."
+  },
+  {
+   "f": "Fuel power",
+   "b": "ṁ_f × LHV."
+  },
+  {
+   "f": "Fuel weighs more than its CO₂.",
+   "b": "CO₂ is about 3.16 times the fuel mass."
+  },
+  {
+   "f": "TSFC higher is better.",
+   "b": "Lower is better."
+  },
+  {
+   "f": "Efficiency only affects cost.",
+   "b": "It cuts emissions too."
+  },
+  {
+   "f": "TSFC = …",
+   "b": "ṁ_f/F"
+  },
+  {
+   "f": "CO₂ per kg jet fuel (textbook)…",
+   "b": "≈3.16 kg"
+  },
+  {
+   "f": "Range grows with…",
+   "b": "η₀ × LHV"
+  },
+  {
+   "f": "η₀ example…",
+   "b": "0.339"
+  },
+  {
+   "f": "The Unit 5 turbofan (70 kN at 250 m/s) burns 1.2 kg/s of fuel with LHV 43 MJ/kg (sample values). Find η₀.",
+   "b": "η₀ = 0.339."
+  },
+  {
+   "f": "Thermal efficiency if η₀ = 0.339 and η_p = 0.8?",
+   "b": "0.424."
+  },
+  {
+   "f": "Does cutting fuel cut CO₂ in proportion?",
+   "b": "Yes, for the same fuel."
+  },
+  {
+   "f": "The Unit 5 turbofan (70 kN at 250 m/s) burns 1.2 kg/s of fuel with LHV 43 MJ/kg (sample values). Find η₀. Find its TSFC.",
+   "b": "TSFC = 17.14 mg/(N·s)."
+  },
+  {
+   "f": "The Unit 5 turbofan (70 kN at 250 m/s) burns 1.2 kg/s of fuel with LHV 43 MJ/kg (sample values). Find η₀. Find CO₂ per hour.",
+   "b": "13,651 kg of CO₂ per hour."
+  },
+  {
+   "f": "Fuel energy per kg.",
+   "b": "LHV"
+  },
+  {
+   "f": "FV₀/(ṁ_f LHV).",
+   "b": "η₀"
+  }
+ ]
+}

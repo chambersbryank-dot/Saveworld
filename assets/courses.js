@@ -39,7 +39,7 @@ if(ocw){var links=[].slice.call(ocw.querySelectorAll('a'));
  window.addEventListener('hashchange',mark);mark()}
 var opened=[];window.addEventListener('beforeprint',function(){root.querySelectorAll('details:not([open])').forEach(function(d){d.open=true;opened.push(d)})});
 window.addEventListener('afterprint',function(){opened.forEach(function(d){d.open=false});opened=[]});prog();
-if(root.getAttribute('data-course')==='aero101'){
+if(/^(aero101|prop)$/.test(root.getAttribute('data-course')||'')){
   function crsPlaceTops(){
     var limit=1.75*(window.innerHeight||0);
     var sy=window.scrollY||window.pageYOffset||0;

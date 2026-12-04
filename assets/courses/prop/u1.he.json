@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "η_p = …",
+   "opts": [
+    "2/(1 + V_e/V₀)",
+    "V_e/V₀",
+    "1 − V₀/V_e",
+    "FV_e"
+   ],
+   "ok": 0,
+   "why": "פרוד.",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "יחידות הדחף הסגולי…",
+   "opts": [
+    "N",
+    "kg/s",
+    "s",
+    "N·s/kg"
+   ],
+   "ok": 3,
+   "why": "F/ṁ.",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "מנועים יעילים מזיזים…",
+   "opts": [
+    "אין אוויר",
+    "רק דלק",
+    "הרבה אוויר לאט",
+    "מעט אוויר מהר"
+   ],
+   "ok": 2,
+   "why": "Low V_e/V₀.",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "הספק דחף הוא…",
+   "opts": [
+    "F/ṁ",
+    "FV₀",
+    "FV_e",
+    "ṁV_e²"
+   ],
+   "ok": 1,
+   "why": "הספק מועיל.",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "מהירות פליטה גבוהה יותר פירושה תמיד נצילות גבוהה יותר.",
+   "ok": false,
+   "why": "נצילות ההנעה יורדת ככל ש־V_e/V₀ גדל.",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "הדחף דוחף את האוויר שמאחור.",
+   "ok": false,
+   "why": "הוא התגובה להאצת הזרימה.",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "דחף הלחץ תמיד אפס.",
+   "ok": false,
+   "why": "רק בנחיר מותאם לחלוטין.",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "דחף הוא שטף התנע נטו היוצא מהמנוע ועוד איבר לחץ: F = ṁ_eV_e − ṁ_0V_0 + (p_e − p_0)A_e.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "למנוע נושם אוויר עם ספיקת דלק קטנה ונחיר מותאם, F ≈ ṁ(V_e − V_0).",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "דחף סגולי F/ṁ ‏(N·s/kg) אומר כמה דחף נותן כל קילוגרם לשנייה של אוויר.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "נצילות ההנעה η_p = 2/(1 + V_e/V_0) היא החלק מההספק הקינטי של הסילון שהופך להספק דחף מועיל F·V_0.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "האצה קטנה של הרבה אוויר (V_e קרובה ל־V_0) יעילה אך דורשת מנוע גדול; זו הפשרה של הטורבו־מניפה.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„דחף”?",
+   "opts": [
+    "שטף תנע נטו + איבר לחץ.",
+    "F/ṁ.",
+    "2/(1 + V_e/V₀).",
+    "F·V₀."
+   ],
+   "ok": 0,
+   "why": "דחף: שטף תנע נטו + איבר לחץ.",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„דחף סגולי”?",
+   "opts": [
+    "2/(1 + V_e/V₀).",
+    "F·V₀.",
+    "½ṁ(V_e² − V₀²).",
+    "F/ṁ."
+   ],
+   "ok": 3,
+   "why": "דחף סגולי: F/ṁ.",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„η_p”?",
+   "opts": [
+    "F·V₀.",
+    "½ṁ(V_e² − V₀²).",
+    "2/(1 + V_e/V₀).",
+    "p_e = p₀."
+   ],
+   "ok": 2,
+   "why": "η_p: 2/(1 + V_e/V₀).",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„הספק דחף”?",
+   "opts": [
+    "½ṁ(V_e² − V₀²).",
+    "F·V₀.",
+    "p_e = p₀.",
+    "שטף תנע נטו + איבר לחץ."
+   ],
+   "ok": 1,
+   "why": "הספק דחף: F·V₀.",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„הספק סילון”?",
+   "opts": [
+    "½ṁ(V_e² − V₀²).",
+    "p_e = p₀.",
+    "שטף תנע נטו + איבר לחץ.",
+    "F/ṁ."
+   ],
+   "ok": 0,
+   "why": "הספק סילון: ½ṁ(V_e² − V₀²).",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„נחיר מותאם”?",
+   "opts": [
+    "שטף תנע נטו + איבר לחץ.",
+    "F/ṁ.",
+    "2/(1 + V_e/V₀).",
+    "p_e = p₀."
+   ],
+   "ok": 3,
+   "why": "נחיר מותאם: p_e = p₀.",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "איזה מונח מתאים ל„שטף תנע נטו + איבר לחץ.”?",
+   "opts": [
+    "דחף סגולי",
+    "דחף",
+    "η_p",
+    "הספק דחף"
+   ],
+   "ok": 1,
+   "why": "דחף: שטף תנע נטו + איבר לחץ.",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "איזה מונח מתאים ל„F/ṁ.”?",
+   "opts": [
+    "דחף סגולי",
+    "η_p",
+    "הספק דחף",
+    "הספק סילון"
+   ],
+   "ok": 0,
+   "why": "דחף סגולי: F/ṁ.",
+   "topic": "דחף, תנע ונצילות הנעה",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  }
+ ],
+ "cards": [
+  {
+   "f": "דחף",
+   "b": "שטף תנע נטו + איבר לחץ."
+  },
+  {
+   "f": "דחף סגולי",
+   "b": "F/ṁ."
+  },
+  {
+   "f": "η_p",
+   "b": "2/(1 + V_e/V₀)."
+  },
+  {
+   "f": "הספק דחף",
+   "b": "F·V₀."
+  },
+  {
+   "f": "הספק סילון",
+   "b": "½ṁ(V_e² − V₀²)."
+  },
+  {
+   "f": "נחיר מותאם",
+   "b": "p_e = p₀."
+  },
+  {
+   "f": "מהירות פליטה גבוהה יותר פירושה תמיד נצילות גבוהה יותר.",
+   "b": "נצילות ההנעה יורדת ככל ש־V_e/V₀ גדל."
+  },
+  {
+   "f": "הדחף דוחף את האוויר שמאחור.",
+   "b": "הוא התגובה להאצת הזרימה."
+  },
+  {
+   "f": "דחף הלחץ תמיד אפס.",
+   "b": "רק בנחיר מותאם לחלוטין."
+  },
+  {
+   "f": "η_p = …",
+   "b": "2/(1 + V_e/V₀)"
+  },
+  {
+   "f": "יחידות הדחף הסגולי…",
+   "b": "N·s/kg"
+  },
+  {
+   "f": "מנועים יעילים מזיזים…",
+   "b": "הרבה אוויר לאט"
+  },
+  {
+   "f": "הספק דחף הוא…",
+   "b": "FV₀"
+  },
+  {
+   "f": "מנוע מזיז 100 kg/s אוויר מ־250 m/s ל־600 m/s (ערכי דוגמה). מצאו את הדחף.",
+   "b": "F = 35 kN."
+  },
+  {
+   "f": "η_p אם V_e = 300 m/s ב־V₀ = 250 m/s?",
+   "b": "0.909."
+  },
+  {
+   "f": "למה מטוסי קרב משתמשים בסילונים קטנים ומהירים?",
+   "b": "דחף סגולי גבוה על חשבון הנצילות."
+  },
+  {
+   "f": "מתי דחף הלחץ חשוב?",
+   "b": "כשלחץ היציאה מהנחיר שונה מלחץ הסביבה, כמו ברקטות רבות."
+  },
+  {
+   "f": "מנוע מזיז 100 kg/s אוויר מ־250 m/s ל־600 m/s (ערכי דוגמה). מצאו את הדחף. מצאו את נצילות ההנעה שלו.",
+   "b": "η_p = 0.588."
+  },
+  {
+   "f": "מנוע מזיז 100 kg/s אוויר מ־250 m/s ל־600 m/s (ערכי דוגמה). מצאו את הדחף. בדקו נצילות זו בעזרת ההספקים.",
+   "b": "8.75/14.875 = 0.588."
+  },
+  {
+   "f": "דחף הוא שטף התנע נטו היוצא מהמנוע ועוד איבר לחץ",
+   "b": "F = ṁ_eV_e − ṁ_0V_0 + (p_e − p_0)A_e."
+  }
+ ]
+}

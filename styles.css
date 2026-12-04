@@ -1935,8 +1935,8 @@ html body.pranjay.crs-page .crs-umeta,
 html body.pranjay.crs-page .crs-wk{
   font-weight:400 !important
 }
-html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs[data-course="aero101"]) .crs-urow-sum .crs-ubtn,
-html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs[data-course="aero101"]) .crs-fold.crs-urow>summary .crs-ubtn{
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs-urow-sum .crs-ubtn,
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs-fold.crs-urow>summary .crs-ubtn{
   font-weight:700 !important
 }
 

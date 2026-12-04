@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "En una garganta bloqueada M = …",
+   "opts": [
+    "1",
+    "0",
+    "2",
+    "0.5"
+   ],
+   "ok": 0,
+   "why": "Sónico.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "El flujo supersónico se acelera en un…",
+   "opts": [
+    "conducto convergente",
+    "conducto de sección constante",
+    "ninguna",
+    "conducto divergente"
+   ],
+   "ok": 3,
+   "why": "Área–Mach.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "p*/p₀ para el aire…",
+   "opts": [
+    "1",
+    "0.1",
+    "0.528",
+    "0.833"
+   ],
+   "ok": 2,
+   "why": "γ = 1.4.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "T₀/T a M = 0.8…",
+   "opts": [
+    "0.8",
+    "1.128",
+    "1.8",
+    "1"
+   ],
+   "ok": 1,
+   "why": "Fórmula.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Las toberas siempre son convergentes.",
+   "ok": false,
+   "why": "Las salidas supersónicas necesitan una parte divergente.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Los valores estáticos y de remanso son iguales.",
+   "ok": false,
+   "why": "Difieren a alta velocidad.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "El bloqueo detiene todo el flujo.",
+   "ok": false,
+   "why": "Limita el gasto másico para unas condiciones aguas arriba dadas.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Temperatura de remanso T₀ = T(1 + (γ − 1)M²/2); la presión de remanso se obtiene con el exponente isentrópico γ/(γ − 1).",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "En la garganta de una tobera bloqueada M = 1, con T*/T₀ = 0.833 y p*/p₀ = 0.528 para el aire.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "El flujo subsónico se acelera en un conducto convergente; el supersónico, en uno divergente. A/A* da el área necesaria para cada número de Mach.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Velocidad ideal de salida: V_e = √(2c_pT₀(1 − (p_e/p₀)^((γ−1)/γ))).",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Las tomas frenan el aire a velocidad subsónica para el compresor; las pérdidas de presión de remanso reducen empuje y eficiencia.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Temperatura de remanso»?",
+   "opts": [
+    "T(1 + 0.2M²) para el aire.",
+    "M = 1 en la garganta.",
+    "Área para un número de Mach.",
+    "0.528."
+   ],
+   "ok": 0,
+   "why": "Temperatura de remanso: T(1 + 0.2M²) para el aire.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Bloqueado»?",
+   "opts": [
+    "Área para un número de Mach.",
+    "0.528.",
+    "Para salidas supersónicas.",
+    "M = 1 en la garganta."
+   ],
+   "ok": 3,
+   "why": "Bloqueado: M = 1 en la garganta.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «A/A*»?",
+   "opts": [
+    "0.528.",
+    "Para salidas supersónicas.",
+    "Área para un número de Mach.",
+    "p₀ conservada en la toma."
+   ],
+   "ok": 2,
+   "why": "A/A*: Área para un número de Mach.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «p*/p₀»?",
+   "opts": [
+    "Para salidas supersónicas.",
+    "0.528.",
+    "p₀ conservada en la toma.",
+    "T(1 + 0.2M²) para el aire."
+   ],
+   "ok": 1,
+   "why": "p*/p₀: 0.528.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Convergente–divergente»?",
+   "opts": [
+    "Para salidas supersónicas.",
+    "p₀ conservada en la toma.",
+    "T(1 + 0.2M²) para el aire.",
+    "M = 1 en la garganta."
+   ],
+   "ok": 0,
+   "why": "Convergente–divergente: Para salidas supersónicas.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Recuperación de presión»?",
+   "opts": [
+    "T(1 + 0.2M²) para el aire.",
+    "M = 1 en la garganta.",
+    "Área para un número de Mach.",
+    "p₀ conservada en la toma."
+   ],
+   "ok": 3,
+   "why": "Recuperación de presión: p₀ conservada en la toma.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué término corresponde a «T(1 + 0.2M²) para el aire.»?",
+   "opts": [
+    "Bloqueado",
+    "Temperatura de remanso",
+    "A/A*",
+    "p*/p₀"
+   ],
+   "ok": 1,
+   "why": "Temperatura de remanso: T(1 + 0.2M²) para el aire.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué término corresponde a «M = 1 en la garganta.»?",
+   "opts": [
+    "Bloqueado",
+    "A/A*",
+    "p*/p₀",
+    "Convergente–divergente"
+   ],
+   "ok": 0,
+   "why": "Bloqueado: M = 1 en la garganta.",
+   "topic": "Flujo compresible: tomas de aire y toberas",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Temperatura de remanso",
+   "b": "T(1 + 0.2M²) para el aire."
+  },
+  {
+   "f": "Bloqueado",
+   "b": "M = 1 en la garganta."
+  },
+  {
+   "f": "A/A*",
+   "b": "Área para un número de Mach."
+  },
+  {
+   "f": "p*/p₀",
+   "b": "0.528."
+  },
+  {
+   "f": "Convergente–divergente",
+   "b": "Para salidas supersónicas."
+  },
+  {
+   "f": "Recuperación de presión",
+   "b": "p₀ conservada en la toma."
+  },
+  {
+   "f": "Las toberas siempre son convergentes.",
+   "b": "Las salidas supersónicas necesitan una parte divergente."
+  },
+  {
+   "f": "Los valores estáticos y de remanso son iguales.",
+   "b": "Difieren a alta velocidad."
+  },
+  {
+   "f": "El bloqueo detiene todo el flujo.",
+   "b": "Limita el gasto másico para unas condiciones aguas arriba dadas."
+  },
+  {
+   "f": "En una garganta bloqueada M = …",
+   "b": "1"
+  },
+  {
+   "f": "El flujo supersónico se acelera en un…",
+   "b": "conducto divergente"
+  },
+  {
+   "f": "p*/p₀ para el aire…",
+   "b": "0.528"
+  },
+  {
+   "f": "T₀/T a M = 0.8…",
+   "b": "1.128"
+  },
+  {
+   "f": "Halla T₀/T y p₀/p a Mach 0.8.",
+   "b": "T₀/T = 1.128; p₀/p = 1.524."
+  },
+  {
+   "f": "Halla A/A* para Mach 2.",
+   "b": "A/A* = 1.6875."
+  },
+  {
+   "f": "Un gas a T₀ = 1000 K se expande hasta la mitad de su presión de remanso (valores de ejemplo). Halla V_e.",
+   "b": "V_e = 601 m/s."
+  },
+  {
+   "f": "¿Relación de presión crítica para el aire?",
+   "b": "p*/p₀ = 0.528."
+  },
+  {
+   "f": "T*/T₀?",
+   "b": "0.833."
+  },
+  {
+   "f": "¿A/A* a Mach 1.5?",
+   "b": "1.176."
+  },
+  {
+   "f": "¿A/A* a Mach 3?",
+   "b": "4.235."
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "V_e גדל כמו…",
+   "opts": [
+    "√(T₀/M)",
+    "M",
+    "T₀²",
+    "1/T₀"
+   ],
+   "ok": 0,
+   "why": "נוסחה.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "ה־Isp הכימי הגבוה ביותר…",
+   "opts": [
+    "אבק שריפה",
+    "מים",
+    "קרוסין בלבד",
+    "H₂/O₂"
+   ],
+   "ok": 3,
+   "why": "פליטה קלה.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "p_e/p₀ נמוך יותר נותן…",
+   "opts": [
+    "זהה",
+    "אפס",
+    "V_e גבוה יותר",
+    "V_e נמוך יותר"
+   ],
+   "ok": 2,
+   "why": "יותר התפשטות.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "ניסויי RS-25 הגיעו ל…",
+   "opts": [
+    "200%",
+    "113%",
+    "50%",
+    "150%"
+   ],
+   "ok": 1,
+   "why": "NASA.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "פליטה כבדה יותר עדיפה.",
+   "ok": false,
+   "why": "פליטה קלה יותר נותנת V_e גבוה יותר.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "נחירים גדולים יותר תמיד עוזרים.",
+   "ok": false,
+   "why": "לא בגובה פני הים.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "המצערת משנה רק את הספיקה.",
+   "ok": false,
+   "why": "גם לחץ התא משתנה.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "מהירות יציאה אידיאלית: V_e = √(2γRT₀/(γ − 1) × (1 − (p_e/p₀)^((γ−1)/γ))), כאשר R הוא קבוע הגז לכל kg של גזי פליטה.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "פליטה חמה וקלה (T₀/M גבוה) נותנת V_e גבוה: מנועי מימן–חמצן מובילים ב־Isp הכימי.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "יחסי התפשטות גדולים יותר מורידים את p_e ומעלים את V_e, אך נחיר שתוכנן לריק נמצא בהתפשטות־יתר בגובה פני הים.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "מקדם הדחף ולחץ התא מקשרים בין גודל הנחיר לדחף.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "ויסות משנה את ספיקת חומר ההנעה ואת לחץ התא; NASA מציינת את רמות ההספק של RS-25 כאחוז מהדחף הנומינלי.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„יחס התפשטות”?",
+   "opts": [
+    "A_e/A*.",
+    "p_e < p_a.",
+    "p_e > p_a.",
+    "פליטה קלה יותר, סילון מהיר יותר."
+   ],
+   "ok": 0,
+   "why": "יחס התפשטות: A_e/A*.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„בהתפשטות־יתר”?",
+   "opts": [
+    "p_e > p_a.",
+    "פליטה קלה יותר, סילון מהיר יותר.",
+    "אחוז מהדחף הנומינלי.",
+    "p_e < p_a."
+   ],
+   "ok": 3,
+   "why": "בהתפשטות־יתר: p_e < p_a.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„בהתפשטות־חסר”?",
+   "opts": [
+    "פליטה קלה יותר, סילון מהיר יותר.",
+    "אחוז מהדחף הנומינלי.",
+    "p_e > p_a.",
+    "קובע את הדחף לגודל נחיר נתון."
+   ],
+   "ok": 2,
+   "why": "בהתפשטות־חסר: p_e > p_a.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„מסה מולרית”?",
+   "opts": [
+    "אחוז מהדחף הנומינלי.",
+    "פליטה קלה יותר, סילון מהיר יותר.",
+    "קובע את הדחף לגודל נחיר נתון.",
+    "A_e/A*."
+   ],
+   "ok": 1,
+   "why": "מסה מולרית: פליטה קלה יותר, סילון מהיר יותר.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„רמת הספק”?",
+   "opts": [
+    "אחוז מהדחף הנומינלי.",
+    "קובע את הדחף לגודל נחיר נתון.",
+    "A_e/A*.",
+    "p_e < p_a."
+   ],
+   "ok": 0,
+   "why": "רמת הספק: אחוז מהדחף הנומינלי.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„לחץ התא”?",
+   "opts": [
+    "A_e/A*.",
+    "p_e < p_a.",
+    "p_e > p_a.",
+    "קובע את הדחף לגודל נחיר נתון."
+   ],
+   "ok": 3,
+   "why": "לחץ התא: קובע את הדחף לגודל נחיר נתון.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "איזה מונח מתאים ל„A_e/A*.”?",
+   "opts": [
+    "בהתפשטות־יתר",
+    "יחס התפשטות",
+    "בהתפשטות־חסר",
+    "מסה מולרית"
+   ],
+   "ok": 1,
+   "why": "יחס התפשטות: A_e/A*.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "איזה מונח מתאים ל„p_e < p_a.”?",
+   "opts": [
+    "בהתפשטות־יתר",
+    "בהתפשטות־חסר",
+    "מסה מולרית",
+    "רמת הספק"
+   ],
+   "ok": 0,
+   "why": "בהתפשטות־יתר: p_e < p_a.",
+   "topic": "נחירי רקטה, חומרי הנעה וויסות דחף",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  }
+ ],
+ "cards": [
+  {
+   "f": "יחס התפשטות",
+   "b": "A_e/A*."
+  },
+  {
+   "f": "בהתפשטות־יתר",
+   "b": "p_e < p_a."
+  },
+  {
+   "f": "בהתפשטות־חסר",
+   "b": "p_e > p_a."
+  },
+  {
+   "f": "מסה מולרית",
+   "b": "פליטה קלה יותר, סילון מהיר יותר."
+  },
+  {
+   "f": "רמת הספק",
+   "b": "אחוז מהדחף הנומינלי."
+  },
+  {
+   "f": "לחץ התא",
+   "b": "קובע את הדחף לגודל נחיר נתון."
+  },
+  {
+   "f": "פליטה כבדה יותר עדיפה.",
+   "b": "פליטה קלה יותר נותנת V_e גבוה יותר."
+  },
+  {
+   "f": "נחירים גדולים יותר תמיד עוזרים.",
+   "b": "לא בגובה פני הים."
+  },
+  {
+   "f": "המצערת משנה רק את הספיקה.",
+   "b": "גם לחץ התא משתנה."
+  },
+  {
+   "f": "V_e גדל כמו…",
+   "b": "√(T₀/M)"
+  },
+  {
+   "f": "ה־Isp הכימי הגבוה ביותר…",
+   "b": "H₂/O₂"
+  },
+  {
+   "f": "p_e/p₀ נמוך יותר נותן…",
+   "b": "V_e גבוה יותר"
+  },
+  {
+   "f": "ניסויי RS-25 הגיעו ל…",
+   "b": "113%"
+  },
+  {
+   "f": "גזי פליטה עם γ = 1.2, מסה מולרית 13 g/mol ו־T₀ = 3500 K (ערכי דוגמה) מתפשטים עד p_e/p₀ = 0.001. מצאו V_e ו־Isp.",
+   "b": "V_e = 4286 m/s; Isp = 437 s."
+  },
+  {
+   "f": "NASA אומרת שמנועי RS-25 חדשים פועלים ב־111% ונבדקו עד 113%. מצאו את 113% ב־lbf מתוך 469856 lbf נומינליים.",
+   "b": "530937 lbf."
+  },
+  {
+   "f": "למה T₀/M חשוב?",
+   "b": "V_e גדל כמו √(T₀/M)."
+  },
+  {
+   "f": "מה קורה לנחיר ריק בגובה פני הים?",
+   "b": "התפשטות־יתר; דחף נמוך יותר וסיכון להיפרדות זרימה."
+  },
+  {
+   "f": "גזי פליטה עם γ = 1.2, מסה מולרית 13 g/mol ו־T₀ = 3500 K (ערכי דוגמה) מתפשטים עד p_e/p₀ = 0.001. מצאו V_e ו־Isp. חזרו על החישוב עבור p_e/p₀ = 0.01.",
+   "b": "V_e = 3794 m/s."
+  },
+  {
+   "f": "מהירות יציאה אידיאלית",
+   "b": "V_e = √(2γRT₀/(γ − 1) × (1 − (p_e/p₀)^((γ−1)/γ))), כאשר R הוא קבוע הגז לכל kg של גזי פליטה."
+  },
+  {
+   "f": "פליטה חמה וקלה (T₀/M גבוה) נותנת V_e גבוה",
+   "b": "מנועי מימן–חמצן מובילים ב־Isp הכימי."
+  }
+ ]
+}

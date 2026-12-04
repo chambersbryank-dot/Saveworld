@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "Δv = …",
+   "opts": [
+    "V_e ln(m₀/m_f)",
+    "V_e m₀",
+    "F/m",
+    "Isp"
+   ],
+   "ok": 0,
+   "why": "Tsiolkovski.",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "F limitado por potencia = …",
+   "opts": [
+    "PV_e",
+    "P/η",
+    "ṁg",
+    "2ηP/V_e"
+   ],
+   "ok": 3,
+   "why": "Energía.",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "V_e de un Hall a 1800 s…",
+   "opts": [
+    "300 m/s",
+    "100 km/s",
+    "17.65 km/s",
+    "1.8 km/s"
+   ],
+   "ok": 2,
+   "why": "Multiplica.",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Las etapas ayudan al…",
+   "opts": [
+    "nada",
+    "desechando masa vacía",
+    "añadir combustible",
+    "aumentando g"
+   ],
+   "ok": 1,
+   "why": "Relación de masas.",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Un Isp alto significa mucho empuje.",
+   "ok": false,
+   "why": "La potencia limita el empuje.",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "El Δv es lineal en el propulsante.",
+   "ok": false,
+   "why": "Es logarítmico.",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Los motores eléctricos no necesitan propulsante.",
+   "ok": false,
+   "why": "Igual expulsan masa.",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Tsiolkovski: Δv = V_e ln(m₀/m_f).",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Las etapas desechan masa vacía para que las siguientes tengan mejores relaciones de masas.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Los propulsores eléctricos (iónicos, Hall) alcanzan Isp muy altos pero están limitados por la potencia.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Potencia del chorro ½ṁV_e² = ηP, así que el empuje F = 2ηP/V_e: mayor V_e significa menos empuje con la misma potencia.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "La propulsión eléctrica conviene a misiones largas y pacientes; los cohetes químicos al lanzamiento y a maniobras rápidas.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Ecuación del cohete»?",
+   "opts": [
+    "Δv = V_e ln(m₀/m_f).",
+    "m₀/m_f.",
+    "Desechar los tanques vacíos.",
+    "Eléctrico, Isp alto."
+   ],
+   "ok": 0,
+   "why": "Ecuación del cohete: Δv = V_e ln(m₀/m_f).",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Relación de masa»?",
+   "opts": [
+    "Desechar los tanques vacíos.",
+    "Eléctrico, Isp alto.",
+    "F = 2ηP/V_e.",
+    "m₀/m_f."
+   ],
+   "ok": 3,
+   "why": "Relación de masa: m₀/m_f.",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Etapas»?",
+   "opts": [
+    "Eléctrico, Isp alto.",
+    "F = 2ηP/V_e.",
+    "Desechar los tanques vacíos.",
+    "Presupuesto de cambio de velocidad."
+   ],
+   "ok": 2,
+   "why": "Etapas: Desechar los tanques vacíos.",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Propulsor Hall»?",
+   "opts": [
+    "F = 2ηP/V_e.",
+    "Eléctrico, Isp alto.",
+    "Presupuesto de cambio de velocidad.",
+    "Δv = V_e ln(m₀/m_f)."
+   ],
+   "ok": 1,
+   "why": "Propulsor Hall: Eléctrico, Isp alto.",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Limitado por potencia»?",
+   "opts": [
+    "F = 2ηP/V_e.",
+    "Presupuesto de cambio de velocidad.",
+    "Δv = V_e ln(m₀/m_f).",
+    "m₀/m_f."
+   ],
+   "ok": 0,
+   "why": "Limitado por potencia: F = 2ηP/V_e.",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Δv»?",
+   "opts": [
+    "Δv = V_e ln(m₀/m_f).",
+    "m₀/m_f.",
+    "Desechar los tanques vacíos.",
+    "Presupuesto de cambio de velocidad."
+   ],
+   "ok": 3,
+   "why": "Δv: Presupuesto de cambio de velocidad.",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué término corresponde a «Δv = V_e ln(m₀/m_f).»?",
+   "opts": [
+    "Relación de masa",
+    "Ecuación del cohete",
+    "Etapas",
+    "Propulsor Hall"
+   ],
+   "ok": 1,
+   "why": "Ecuación del cohete: Δv = V_e ln(m₀/m_f).",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué término corresponde a «m₀/m_f.»?",
+   "opts": [
+    "Relación de masa",
+    "Etapas",
+    "Propulsor Hall",
+    "Limitado por potencia"
+   ],
+   "ok": 0,
+   "why": "Relación de masa: m₀/m_f.",
+   "topic": "La ecuación del cohete y la propulsión eléctrica",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Ecuación del cohete",
+   "b": "Δv = V_e ln(m₀/m_f)."
+  },
+  {
+   "f": "Relación de masa",
+   "b": "m₀/m_f."
+  },
+  {
+   "f": "Etapas",
+   "b": "Desechar los tanques vacíos."
+  },
+  {
+   "f": "Propulsor Hall",
+   "b": "Eléctrico, Isp alto."
+  },
+  {
+   "f": "Limitado por potencia",
+   "b": "F = 2ηP/V_e."
+  },
+  {
+   "f": "Δv",
+   "b": "Presupuesto de cambio de velocidad."
+  },
+  {
+   "f": "Un Isp alto significa mucho empuje.",
+   "b": "La potencia limita el empuje."
+  },
+  {
+   "f": "El Δv es lineal en el propulsante.",
+   "b": "Es logarítmico."
+  },
+  {
+   "f": "Los motores eléctricos no necesitan propulsante.",
+   "b": "Igual expulsan masa."
+  },
+  {
+   "f": "Δv = …",
+   "b": "V_e ln(m₀/m_f)"
+  },
+  {
+   "f": "F limitado por potencia = …",
+   "b": "2ηP/V_e"
+  },
+  {
+   "f": "V_e de un Hall a 1800 s…",
+   "b": "17.65 km/s"
+  },
+  {
+   "f": "Las etapas ayudan al…",
+   "b": "desechando masa vacía"
+  },
+  {
+   "f": "Un propulsor Hall tiene Isp de 1800 s (valor de ejemplo). Halla V_e.",
+   "b": "V_e = 17,652 m/s."
+  },
+  {
+   "f": "¿Relación de masas para Δv = V_e?",
+   "b": "e = 2.718."
+  },
+  {
+   "f": "¿Por qué no despegar con propulsores Hall?",
+   "b": "El empuje está muy por debajo del peso."
+  },
+  {
+   "f": "¿Por qué usar etapas?",
+   "b": "Para desechar masa muerta."
+  },
+  {
+   "f": "Un propulsor Hall tiene Isp de 1800 s (valor de ejemplo). Halla V_e. Con 4.5 kW y eficiencia de 0.5 (valores de ejemplo), halla el empuje.",
+   "b": "F = 0.255 N."
+  },
+  {
+   "f": "Un propulsor Hall tiene Isp de 1800 s (valor de ejemplo). Halla V_e. Una nave de 1000 kg usa 100 kg de propulsante. Compara el Δv con este propulsor y con un motor químico de 300 s.",
+   "b": "Unos 1860 m/s frente a 310 m/s."
+  },
+  {
+   "f": "Potencia del chorro ½ṁV_e² = ηP, así que el empuje F = 2ηP/V_e",
+   "b": "mayor V_e significa menos empuje con la misma potencia."
+  }
+ ]
+}
