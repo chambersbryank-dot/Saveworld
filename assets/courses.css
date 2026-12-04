@@ -210,6 +210,18 @@ html body.pranjay.crs-page:not(:has(#bs-aero)) .crs-need{
   text-align:center;
   margin-inline:auto
 }
+/* AERO 101 only: the prerequisites line is smaller than the title narrative
+   (1.1rem) and is its own centered block under that paragraph. Other courses,
+   including AERO 410, keep the shared rule above. */
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs-need{
+  font-size:.82rem;
+  line-height:1.35;
+  text-align:center;
+  max-width:min(44rem, 100%);
+  margin-block:.2rem .75rem;
+  margin-inline:auto;
+  box-sizing:border-box
+}
 html body.pranjay.crs-page:not(:has(#bs-aero)) .crs > :not(style):not(.crs-need){
   width:min(44rem, 100%);
   max-width:min(44rem, 100%);
@@ -230,6 +242,11 @@ html body.pranjay.crs-page:not(:has(#bs-aero)) .crs-acts{
   text-align:center
 }
 html body.pranjay.crs-page:not(:has(#bs-aero)) .crs-totop{display:none !important}
+/* AERO 101 only: the floating Back to top may show once its scroll threshold
+   clears the hidden attribute. AERO 410 and the other courses stay hidden. */
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs[data-course="aero101"]) .crs-totop:not([hidden]){
+  display:inline-flex !important
+}
 /* Solutions glass pills, hugged to the words. Transcript rows and the menu stay as they are. */
 html body.pranjay.crs-page:not(:has(#bs-aero)) :is(button.btn,a.btn,button.crs-act,a.crs-act,.crs-ubtn,summary.btn:not(:has(h2))){
   width:max-content !important;

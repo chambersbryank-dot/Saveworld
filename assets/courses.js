@@ -41,7 +41,7 @@ var opened=[];window.addEventListener('beforeprint',function(){root.querySelecto
 window.addEventListener('afterprint',function(){opened.forEach(function(d){d.open=false});opened=[]});prog();
 if(root.getAttribute('data-course')==='aero101'){
   function crsPlaceTops(){
-    var limit=1.75*(window.innerHeight||0);
+    var limit=2.5*(window.innerHeight||0);
     var sy=window.scrollY||window.pageYOffset||0;
     root.querySelectorAll('p.sol-top').forEach(function(p){
       var host=p.closest('.sp-fold, .sp-hub, aside')||p.parentElement||p;
