@@ -66,3 +66,72 @@
   html body.learn-page:not(.crs-page) main{padding-inline:1rem !important;box-sizing:border-box;max-width:100%}
   html body.learn-page:not(.crs-page) table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
 }
+
+/* Course tools: the Download control uses the top-nav dropdown look (all widths).
+   Trigger = #topnav .spn-trig (styles.css + pranjay.css): Montserrat 700 15px uppercase, near-black, small caret,
+   light #f4f4f4 glass pill on hover/open. Panel and items = #topnav .spn-sub / .spn-sub a (pranjay.css). */
+html body.pranjay.crs-page .crs-acts .crs-dl>button#aero-dl-btn.crs-act{
+  appearance:none;-webkit-appearance:none;
+  display:inline-flex !important;align-items:center;gap:.4rem;
+  min-height:44px !important;height:auto !important;padding:0 .6rem !important;
+  background:transparent !important;background-image:none !important;border:0 !important;border-radius:6px !important;
+  box-shadow:none !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  color:#171717 !important;font:700 15px/1 "Montserrat","Segoe UI",sans-serif !important;
+  text-transform:uppercase;letter-spacing:0 !important;text-shadow:none !important;white-space:nowrap;
+  -webkit-font-smoothing:antialiased;font-synthesis:none;cursor:pointer;
+  transition:background-color .2s ease,color .2s ease;transform:none !important
+}
+html body.pranjay.crs-page .crs-acts .crs-dl>button#aero-dl-btn.crs-act::after{
+  content:"";width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid currentColor;
+  transition:transform .2s ease
+}
+html body.pranjay.crs-page .crs-acts .crs-dl>button#aero-dl-btn.crs-act:hover,
+html body.pranjay.crs-page .crs-acts .crs-dl>button#aero-dl-btn.crs-act[aria-expanded="true"]{
+  background:#f4f4f4 !important;color:#171717 !important;border-radius:16px !important;box-shadow:inset 0 1px 0 #fff !important
+}
+html body.pranjay.crs-page .crs-acts .crs-dl>button#aero-dl-btn.crs-act[aria-expanded="true"]::after{transform:rotate(180deg)}
+html body.pranjay.crs-page .crs-acts .crs-dl>button#aero-dl-btn.crs-act:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:2px}
+@media (min-width:768px) and (max-width:1279px){
+  html body.pranjay.crs-page .crs-acts .crs-dl>button#aero-dl-btn.crs-act{padding:0 .35rem !important;font-size:13px !important}
+}
+html body.crs-page .crs-dl>#aero-dl.crs-dl-pop{
+  top:calc(100% + 2px);min-width:240px;max-width:min(240px,calc(100vw - 2rem));box-sizing:border-box;
+  background:#eee;background-image:none;border:1.5px solid rgba(255,255,255,.9);border-radius:22px;padding:.4rem;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 18px rgba(255,255,255,.45),0 8px 24px rgba(16,24,40,.05),0 22px 48px rgba(16,24,40,.07);
+  -webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);
+  color:#171717;font-family:SPMont,Montserrat,"Segoe UI",sans-serif;font-size:1rem;line-height:normal
+}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  html body.crs-page .crs-dl>#aero-dl.crs-dl-pop{background:rgba(238,238,238,.78)}
+}
+html[lang=ar] body.crs-page .crs-dl>#aero-dl.crs-dl-pop{font-family:"Noto Sans Arabic",Inter,"Segoe UI",sans-serif;line-height:1.75}
+html[lang=he] body.crs-page .crs-dl>#aero-dl.crs-dl-pop{font-family:"Noto Sans Hebrew",Inter,"Segoe UI",sans-serif;line-height:1.75}
+html body.crs-page .crs-dl>#aero-dl.crs-dl-pop a{
+  position:relative;display:flex;align-items:center;justify-content:space-between;gap:.75rem;
+  margin:.12rem .1rem;padding:.35rem .85rem;min-height:44px;box-sizing:border-box;
+  border:1px solid transparent;border-radius:16px;background:transparent;
+  color:#171717;font-family:inherit;font-weight:500;font-size:1rem;line-height:inherit;letter-spacing:-.01em;
+  text-decoration:none;text-align:start;text-shadow:none
+}
+html body.crs-page .crs-dl>#aero-dl.crs-dl-pop a+a{margin-top:calc(.12rem + 1px)}
+html body.crs-page .crs-dl>#aero-dl.crs-dl-pop a+a::before{
+  content:"";position:absolute;left:calc(-.1rem - 1px);right:calc(-.1rem - 1px);top:calc(-.12rem - 2px);height:1px;background:rgba(23,23,23,.1);pointer-events:none
+}
+html body.crs-page .crs-dl>#aero-dl.crs-dl-pop a::after{
+  content:"";width:18px;height:18px;flex:none;margin-inline-start:auto;background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat
+}
+html[dir=rtl] body.crs-page .crs-dl>#aero-dl.crs-dl-pop a::after{transform:scaleX(-1)}
+html body.crs-page .crs-dl>#aero-dl.crs-dl-pop a:hover,
+html body.crs-page .crs-dl>#aero-dl.crs-dl-pop a:focus-visible{
+  background:#f4f4f4;color:#171717;border-color:rgba(255,255,255,.95);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 8px 20px rgba(16,24,40,.06)
+}
+html body.crs-page .crs-dl>#aero-dl.crs-dl-pop a:focus-visible{outline:3px solid #0a4f78;outline-offset:2px}
+/* Phones: centre the Download panel on the tool bar so it never runs off either edge (LTR and RTL). */
+@media (max-width:767px){
+  html body.crs-page nav.crs-acts{position:relative}
+  html body.crs-page nav.crs-acts .crs-dl{position:static}
+  html body.crs-page .crs-dl>#aero-dl.crs-dl-pop{left:50%;right:auto;transform:translateX(-50%)}
+}
