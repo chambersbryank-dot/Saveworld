@@ -1,5 +1,5 @@
 /* iPhone fixes for every AERO course page (including AERO 101, AERO 410, and AERO 420), Undergraduate Studies, and the Learn Aero / Jet / Rocket track hubs.
-   Phones (max-width:767px), plus the course-tools Download control (all widths) near the end of this file.
+   Phones (max-width:767px), the course-tools Download control (all widths), and the site-bar reset for 768px and up near the end of this file.
    1. The site bar no longer follows the page: it scrolls away with the top of the page (menu links stay in normal flow).
    2. No sticky chip bars or track bars; the in-page links flow with the text.
    3. Wide content (tables, equations, film posters, iframes) fits the screen or scrolls inside its own box.
@@ -356,6 +356,28 @@ html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="pro
 html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) :is(#outcomes,#readings),
 html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) :is(#outcomes,#readings) :is(h1,h2,h3,h4,h5,h6,p,li,ul,ol,a,span,strong,b,em,dt,dd,legend,label,th,td,cite,figcaption,bdi){
   font-weight:400 !important
+}
+
+/* The inline critical CSS turns the bar into a closed drawer up to 1139px (panel hidden, 413-449px tall),
+   while styles.css already hides the menu button from 768px. Result: only the logo showed, and the
+   bar's frosted ::before (pranjay.css) blurred the top half of the page. Same reset Undergraduate Studies uses. */
+@media (min-width:768px){
+  #topnav .spn{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:1rem;align-items:center;max-width:1280px;margin:0 auto}
+  #topnav .spn-panel{display:contents;position:static;opacity:1;visibility:visible;transform:none;max-height:none;overflow:visible;background:transparent;box-shadow:none;padding:0}
+  #topnav .spn-toggle{display:none}
+  #topnav .spn-brand{grid-column:1;grid-row:1}
+  #topnav .spn-util{grid-column:2;grid-row:1;display:flex;flex-direction:row;flex-wrap:nowrap;align-items:center}
+  #topnav .spn-main{grid-column:1/-1;grid-row:2;display:flex;flex-direction:row;flex-wrap:nowrap;align-items:center;visibility:visible;opacity:1}
+  #topnav .spn-main>li+li{border-top:0}
+  #topnav .spn-trig{width:auto}
+  #topnav .spn-sub{display:block;position:absolute;visibility:hidden}
+  #topnav .spn-ls-n{display:none}
+  #topnav .spn-ls-c{display:inline}
+}
+/* Narrow tablets: let the language row wrap instead of running past the right edge. */
+@media (min-width:768px) and (max-width:1139px){
+  #topnav .spn-util{flex-wrap:wrap;row-gap:.25rem}
+  #topnav .spn-main{flex-wrap:wrap}
 }
 
 /* Glossary (AERO 101 and 410): title stays bold (h2 in the fold). Terms and
