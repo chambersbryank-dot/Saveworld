@@ -306,10 +306,10 @@ html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="pro
 html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs ul.crs-mis .crs-ok{
   font-weight:700
 }
-/* For Instructors: only the section title (h2 outside the panel) is bold;
+/* For Teachers: only the section title (h2 outside the panel) is bold;
    everything inside the panel, including any sub-headings, is regular. */
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) #instructors,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) #instructors :is(h1,h2,h3,h4,h5,h6,p,li,ul,ol,a,span,strong,b,em,dt,dd,legend,label){
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) :is(#teachers,#instructors),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) :is(#teachers,#instructors) :is(h1,h2,h3,h4,h5,h6,p,li,ul,ol,a,span,strong,b,em,dt,dd,legend,label){
   font-weight:400
 }
 
