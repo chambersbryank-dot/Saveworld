@@ -1,338 +1,338 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "Corrected weight flow is…",
-   "opts": [
-    "ẇ √θ / δ",
-    "ẇ × δ",
-    "θ / δ",
-    "عدد ماخ"
-   ],
-   "ok": 0,
-   "why": "NASA Glenn.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "The surge line is…",
-   "opts": [
-    "the design pressure ratio",
-    "the fan bypass",
-    "ambient pressure",
-    "an unstable boundary"
-   ],
-   "ok": 3,
-   "why": "NASA Glenn map.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Three stages at 1.5 give…",
-   "opts": [
-    "1.5",
-    "2.25",
-    "3.375",
-    "4.5"
-   ],
-   "ok": 2,
-   "why": "الحاصل.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Lecture 30 names…",
-   "opts": [
-    "the rocket equation",
-    "film cooling",
-    "grain design",
-    "jet noise"
-   ],
-   "ok": 1,
-   "why": "16.50 calendar.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "Corrected flow is the raw mass flow.",
-   "ok": false,
-   "why": "NASA multiplies by √θ and divides by δ so the Mach-number function stays the same.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "Surge is the best efficiency point.",
-   "ok": false,
-   "why": "Surge is the unstable boundary on the map.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "Turbine cooling is only regenerative rocket cooling.",
-   "ok": false,
-   "why": "The 16.50 calendar names internal, film and impingement cooling of turbine blades.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "NASA Glenn defines the corrected weight flow as weight flow times the square root of theta, divided by delta. Theta is total temperature over the sea-level reference temperature (518 R on that page) and delta is total pressure over the reference pressure. The corrected flow per unit area is then a function of Mach number.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "A 2018 NASA Glenn compressor-map paper (AIAA 2018-5010) describes a map with an operating line, a surge line, and speed lines. Efficiency, corrected mass flow and pressure ratio are read from corrected shaft speed and an R-line. The operating line moves toward surge when power is taken from the machine.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "NASA Glenn’s centrifugal-compressor page says each blade produces a pressure variation like an airfoil, and that designers use test and computation because the flow is three-dimensional, unsteady and viscous. Performance is described by pressure ratio, shaft speed and efficiency.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "If each stage multiplies pressure by the same ratio, the overall ratio is the product. Three sample stages at 1.5 give 1.5³ = 3.375. Those stage ratios are sample values, not a published engine.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "The MIT 16.50 syllabus calendar (CC BY-NC-SA) titles lecture 28 “Turbine solidity; mass flow limits; blade temperature,” lecture 29 “Turbine cooling; general trends and systems; internal cooling,” and lecture 30 “Film cooling; thermal stresses; impingement cooling.” Solidity, blade temperature, and those three cooling methods are the turbine topics this unit names. The notes themselves stay on MIT OpenCourseWare.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «Corrected flow»؟",
-   "opts": [
-    "ẇ √θ / δ.",
-    "T_t / T_ref.",
-    "Unstable boundary on a map.",
-    "A corrected-speed curve."
-   ],
-   "ok": 0,
-   "why": "Corrected flow: ẇ √θ / δ.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «Theta»؟",
-   "opts": [
-    "Unstable boundary on a map.",
-    "A corrected-speed curve.",
-    "Coolant laid on the blade surface.",
-    "T_t / T_ref."
-   ],
-   "ok": 3,
-   "why": "Theta: T_t / T_ref.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «Surge line»؟",
-   "opts": [
-    "A corrected-speed curve.",
-    "Coolant laid on the blade surface.",
-    "Unstable boundary on a map.",
-    "Overall ratio is the product."
-   ],
-   "ok": 2,
-   "why": "Surge line: Unstable boundary on a map.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «Speed line»؟",
-   "opts": [
-    "Coolant laid on the blade surface.",
-    "A corrected-speed curve.",
-    "Overall ratio is the product.",
-    "ẇ √θ / δ."
-   ],
-   "ok": 1,
-   "why": "Speed line: A corrected-speed curve.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «Film cooling»؟",
-   "opts": [
-    "Coolant laid on the blade surface.",
-    "Overall ratio is the product.",
-    "ẇ √θ / δ.",
-    "T_t / T_ref."
-   ],
-   "ok": 0,
-   "why": "Film cooling: Coolant laid on the blade surface.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «Stage stack»؟",
-   "opts": [
-    "ẇ √θ / δ.",
-    "T_t / T_ref.",
-    "Unstable boundary on a map.",
-    "Overall ratio is the product."
-   ],
-   "ok": 3,
-   "why": "Stage stack: Overall ratio is the product.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "أي مصطلح يطابق «ẇ √θ / δ.»؟",
-   "opts": [
-    "Theta",
-    "Corrected flow",
-    "Surge line",
-    "Speed line"
-   ],
-   "ok": 1,
-   "why": "Corrected flow: ẇ √θ / δ.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "أي مصطلح يطابق «T_t / T_ref.»؟",
-   "opts": [
-    "Theta",
-    "Surge line",
-    "Speed line",
-    "Film cooling"
-   ],
-   "ok": 0,
-   "why": "Theta: T_t / T_ref.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  }
- ],
- "cards": [
-  {
-   "f": "Corrected flow",
-   "b": "ẇ √θ / δ."
-  },
-  {
-   "f": "Theta",
-   "b": "T_t / T_ref."
-  },
-  {
-   "f": "Surge line",
-   "b": "Unstable boundary on a map."
-  },
-  {
-   "f": "Speed line",
-   "b": "A corrected-speed curve."
-  },
-  {
-   "f": "Film cooling",
-   "b": "Coolant laid on the blade surface."
-  },
-  {
-   "f": "Stage stack",
-   "b": "Overall ratio is the product."
-  },
-  {
-   "f": "Corrected flow is the raw mass flow.",
-   "b": "NASA multiplies by √θ and divides by δ so the Mach-number function stays the same."
-  },
-  {
-   "f": "Surge is the best efficiency point.",
-   "b": "Surge is the unstable boundary on the map."
-  },
-  {
-   "f": "Turbine cooling is only regenerative rocket cooling.",
-   "b": "The 16.50 calendar names internal, film and impingement cooling of turbine blades."
-  },
-  {
-   "f": "Corrected weight flow is…",
-   "b": "ẇ √θ / δ"
-  },
-  {
-   "f": "The surge line is…",
-   "b": "an unstable boundary"
-  },
-  {
-   "f": "Three stages at 1.5 give…",
-   "b": "3.375"
-  },
-  {
-   "f": "Lecture 30 names…",
-   "b": "film cooling"
-  },
-  {
-   "f": "A sample weight flow is 100 lb/s at a total temperature of 576 R, with delta = 1. NASA’s reference temperature on the corrected-airflow page is 518 R. Find the corrected weight flow.",
-   "b": "W_c = 105.4 lb/s."
-  },
-  {
-   "f": "Three compressor stages each have a sample pressure ratio of 1.5. Find the overall ratio.",
-   "b": "3.375."
-  },
-  {
-   "f": "Which turbine-cooling methods does the MIT 16.50 calendar name?",
-   "b": "Internal, film and impingement cooling."
-  },
-  {
-   "f": "Corrected weight flow if the same 100 lb/s is at 518 R and delta = 1?",
-   "b": "100 lb/s, because θ = 1."
-  },
-  {
-   "f": "What does the surge line mark on that NASA Glenn map?",
-   "b": "The boundary the operating line must not cross; flow there is unstable."
-  },
-  {
-   "f": "Why does NASA Glenn say centrifugal-compressor blades are not sized from one formula?",
-   "b": "The flow is three-dimensional, unsteady and viscous, so designers use test and computation."
-  },
-  {
-   "f": "Name one film-cooling lecture on the 16.50 calendar.",
-   "b": "Lecture 30."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "التدفق الكتلي المصحح هو…",
+      "opts": [
+        "ẇ √θ / δ",
+        "ẇ × δ",
+        "θ / δ",
+        "عدد ماخ"
+      ],
+      "ok": 0,
+      "why": "NASA Glenn.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "خط السرج هو…",
+      "opts": [
+        "نسبة ضغط التصميم",
+        "عبور المروحة",
+        "الضغط المحيط",
+        "حدًا غير مستقر"
+      ],
+      "ok": 3,
+      "why": "NASA Glenn map.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "ثلاث مراحل بنسبة 1.5 تعطي…",
+      "opts": [
+        "1.5",
+        "2.25",
+        "3.375",
+        "4.5"
+      ],
+      "ok": 2,
+      "why": "الحاصل.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "المحاضرة 30 تسمّي…",
+      "opts": [
+        "معادلة الصاروخ",
+        "التبريد بفيلم",
+        "تصميم الحبة",
+        "ضوضاء النفث"
+      ],
+      "ok": 1,
+      "why": "رزنامة 16.50.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "tf",
+      "q": "التدفق المصحح هو التدفق الكتلي الخام.",
+      "ok": false,
+      "why": "تضرب ناسا في √θ وتقسم على δ كي تبقى دالة عدد ماخ كما هي.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "tf",
+      "q": "السرج هو نقطة أفضل كفاءة.",
+      "ok": false,
+      "why": "السرج هو الحد غير المستقر على الخريطة.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "tf",
+      "q": "تبريد التوربين ليس إلا التبريد التجديدي للصواريخ.",
+      "ok": false,
+      "why": "رزنامة 16.50 تسمّي التبريد الداخلي وتبريد الفيلم وتبريد الاصطدام لريش التوربين.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "tf",
+      "q": "تعرّف ناسا غلين التدفق الكتلي المصحح بأنه تدفق الوزن مضروبًا في الجذر التربيعي لثيتا، ومقسومًا على دلتا. ثيتا هي درجة الحرارة الكلية مقسومة على درجة حرارة المرجع عند مستوى سطح البحر (518 R في تلك الصفحة) ودلتا هي الضغط الكلي مقسومًا على ضغط المرجع. يصبح التدفق المصحح لوحدة المساحة عندئذ دالة في عدد ماخ.",
+      "ok": true,
+      "why": "هذا مذكور في الوحدة.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "tf",
+      "q": "تصف ورقة لمركز ناسا غلين عام 2018 عن خرائط الضاغط (AIAA 2018-5010) خريطة فيها خط تشغيل وخط سرج وخطوط سرعة. تُقرأ الكفاءة والتدفق الكتلي المصحح ونسبة الضغط من سرعة العمود المصححة ومن خط R. ينزاح خط التشغيل نحو السرج عندما تُستخرج قدرة من الآلة.",
+      "ok": true,
+      "why": "هذا مذكور في الوحدة.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "tf",
+      "q": "تقول صفحة ناسا غلين عن الضواغط الطاردة المركزية إن كل ريشة تُحدث تغيّرًا في الضغط كما يفعل جناح هوائي، وإن المصممين يستخدمون الاختبار والحساب لأن الجريان ثلاثي الأبعاد وغير مستقر ولزج. توصف الأداء بنسبة الضغط وسرعة العمود والكفاءة.",
+      "ok": true,
+      "why": "هذا مذكور في الوحدة.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "tf",
+      "q": "إذا ضرب كل مرحلة الضغط في النسبة نفسها، فإن النسبة الإجمالية هي الحاصل. ثلاث مراحل مثال بنسبة 1.5 تعطي 1.5³ = 3.375. نسب المراحل هذه قيم مثال، وليست لمحرك منشور.",
+      "ok": true,
+      "why": "هذا مذكور في الوحدة.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "tf",
+      "q": "رزنامة منهج MIT 16.50 (CC BY-NC-SA) تعنون المحاضرة 28 “Turbine solidity; mass flow limits; blade temperature,” والمحاضرة 29 “Turbine cooling; general trends and systems; internal cooling,” والمحاضرة 30 “Film cooling; thermal stresses; impingement cooling.” الصلادة ودرجة حرارة الريشة وطرائق التبريد الثلاث هذه هي موضوعات التوربين التي تسمّيها هذه الوحدة. تبقى الملاحظات نفسها على MIT OpenCourseWare.",
+      "ok": true,
+      "why": "هذا مذكور في الوحدة.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "ما الذي يطابق «Corrected flow»؟",
+      "opts": [
+        "ẇ √θ / δ.",
+        "T_t / T_ref.",
+        "حد غير مستقر على خريطة.",
+        "منحنى سرعة مصححة."
+      ],
+      "ok": 0,
+      "why": "التدفق المصحح: ẇ √θ / δ.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "ما الذي يطابق «Theta»؟",
+      "opts": [
+        "حد غير مستقر على خريطة.",
+        "منحنى سرعة مصححة.",
+        "مائع تبريد يُفرَش على سطح الريشة.",
+        "T_t / T_ref."
+      ],
+      "ok": 3,
+      "why": "ثيتا: T_t / T_ref.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "ما الذي يطابق «Surge line»؟",
+      "opts": [
+        "منحنى سرعة مصححة.",
+        "مائع تبريد يُفرَش على سطح الريشة.",
+        "حد غير مستقر على خريطة.",
+        "النسبة الإجمالية هي الحاصل."
+      ],
+      "ok": 2,
+      "why": "خط السرج: حد غير مستقر على خريطة.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "ما الذي يطابق «Speed line»؟",
+      "opts": [
+        "مائع تبريد يُفرَش على سطح الريشة.",
+        "منحنى سرعة مصححة.",
+        "النسبة الإجمالية هي الحاصل.",
+        "ẇ √θ / δ."
+      ],
+      "ok": 1,
+      "why": "خط السرعة: منحنى سرعة مصححة.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "ما الذي يطابق «Film cooling»؟",
+      "opts": [
+        "مائع تبريد يُفرَش على سطح الريشة.",
+        "النسبة الإجمالية هي الحاصل.",
+        "ẇ √θ / δ.",
+        "T_t / T_ref."
+      ],
+      "ok": 0,
+      "why": "التبريد بفيلم: مائع يُفرَش على سطح الريشة.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "ما الذي يطابق «Stage stack»؟",
+      "opts": [
+        "ẇ √θ / δ.",
+        "T_t / T_ref.",
+        "حد غير مستقر على خريطة.",
+        "النسبة الإجمالية هي الحاصل."
+      ],
+      "ok": 3,
+      "why": "تكديس المراحل: النسبة الإجمالية هي الحاصل.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "أي مصطلح يطابق «ẇ √θ / δ.»؟",
+      "opts": [
+        "ثيتا",
+        "التدفق المصحح",
+        "خط السرج",
+        "خط السرعة"
+      ],
+      "ok": 1,
+      "why": "التدفق المصحح: ẇ √θ / δ.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "أي مصطلح يطابق «T_t / T_ref.»؟",
+      "opts": [
+        "ثيتا",
+        "خط السرج",
+        "خط السرعة",
+        "التبريد بفيلم"
+      ],
+      "ok": 0,
+      "why": "ثيتا: T_t / T_ref.",
+      "topic": "خرائط الضاغط والريش وتبريد التوربين",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    }
+  ],
+  "cards": [
+    {
+      "f": "التدفق المصحح",
+      "b": "ẇ √θ / δ."
+    },
+    {
+      "f": "ثيتا",
+      "b": "T_t / T_ref."
+    },
+    {
+      "f": "خط السرج",
+      "b": "حد غير مستقر على خريطة."
+    },
+    {
+      "f": "خط السرعة",
+      "b": "منحنى سرعة مصححة."
+    },
+    {
+      "f": "التبريد بفيلم",
+      "b": "مائع تبريد يُفرَش على سطح الريشة."
+    },
+    {
+      "f": "تكديס المراحل",
+      "b": "النسبة الإجمالية هي الحاصل."
+    },
+    {
+      "f": "التدفق المصحح هو التدفق الكتلي الخام.",
+      "b": "تضرب ناسا في √θ وتقسم على δ كي تبقى دالة عدد ماخ كما هي."
+    },
+    {
+      "f": "السرج هو نقطة أفضل كفاءة.",
+      "b": "السرج هو الحد غير المستقر على الخريطة."
+    },
+    {
+      "f": "تبريد التوربين ليس إلا التبريد التجديدي للصواريخ.",
+      "b": "رزنامة 16.50 تسمّي التبريد الداخلي وتبريد الفيلم وتبريد الاصطدام لريش التوربين."
+    },
+    {
+      "f": "التدفق الكتلي المصحح هو…",
+      "b": "ẇ √θ / δ"
+    },
+    {
+      "f": "خط السرج هو…",
+      "b": "حدًا غير مستقر"
+    },
+    {
+      "f": "ثلاث مراحل بنسبة 1.5 تعطي…",
+      "b": "3.375"
+    },
+    {
+      "f": "المحاضرة 30 تسمّي…",
+      "b": "التبريد بفيلم"
+    },
+    {
+      "f": "تدفق وزن مثالي هو 100 lb/s عند درجة حرارة كلية 576 R، مع دلتا = 1. درجة حرارة المرجع لدى ناسا في صفحة التدفق الهوائي المصحح هي 518 R. أوجد التدفق الكتلي المصحح.",
+      "b": "W_c = 105.4 lb/s."
+    },
+    {
+      "f": "ثلاث مراحل ضاغط لكل منها نسبة ضغط مثال 1.5. أوجد النسبة الإجمالية.",
+      "b": "3.375."
+    },
+    {
+      "f": "ما طرائق تبريد التوربين التي تسمّيها رزنامة MIT 16.50؟",
+      "b": "التبريد الداخلي، والتبريد بفيلم، والتبريد بالاصطدام."
+    },
+    {
+      "f": "ما التدفق الكتلي المصحح إذا كان الـ 100 lb/s نفسه عند 518 R ودلتا = 1؟",
+      "b": "100 lb/s، لأن θ = 1."
+    },
+    {
+      "f": "ماذا يعلّم خط السرج على خريطة ناسا غلين تلك؟",
+      "b": "الحد الذي يجب ألا يتجاوزه خط التشغيل؛ الجريان هناك غير مستقر."
+    },
+    {
+      "f": "لماذا تقول ناسا غلين إن ريش الضاغط الطارد المركزي لا تُقاس من صيغة واحدة؟",
+      "b": "الجريان ثلاثي الأبعاد وغير مستقر ولزج، لذا يستخدم المصممون الاختبار والحساب."
+    },
+    {
+      "f": "سمّ محاضرة واحدة عن التبريد بفيلم في رزنامة 16.50.",
+      "b": "المحاضرة 30."
+    }
+  ]
 }
