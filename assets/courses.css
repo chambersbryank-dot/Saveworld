@@ -51,7 +51,7 @@
  .crs details>summary{display:none}.crs-unit,.crs-lab{break-before:page}.crs-x,.crs-ok,.crs-fb{color:#000!important}.crs-nojs{display:block!important}.crs-fc-one{display:none}.crs-fc-list{display:grid!important}.crs,.crs *{color:#000!important}.crs-eq,.crs-fs .crs-math,.crs-disc,.crs-safe,.crs-mis li{background:none!important;border-color:#000!important}.crs a[href^=http]::after{content:" (" attr(href) ")";font-size:.8em;word-break:break-all}}
 
 /* Nov 2: OCW-style section tabs (scripts/build-course-ocw.py). Sticky jump bar; sections stay in the page. */
-.crs-ocw{display:flex;flex-wrap:wrap;gap:.35rem;position:static;top:auto;z-index:4;margin:.2rem 0 1rem;padding:.45rem 0;background:rgba(7,16,24,.94)}
+.crs-ocw{display:flex;flex-wrap:wrap;gap:.35rem;position:sticky;top:5.2rem;z-index:4;margin:.2rem 0 1rem;padding:.45rem 0;background:rgba(7,16,24,.94)}
 .crs-ocw a{display:inline-flex;align-items:center;min-height:44px;padding:0 .9rem;border-radius:999px;border:1px solid rgba(255,255,255,.28);text-decoration:none;color:inherit;background:rgba(255,255,255,.05)}
 .crs-ocw a[aria-current="page"]{background:#ffd54a;color:#071018;border-color:#ffd54a}
 .crs-ocw-sec,.crs-ocw-h{scroll-margin-top:8.5rem}
@@ -93,7 +93,7 @@ body.toc-sub.learn-page .page-hero.hero-learn:has(.crs-program){min-height:0!imp
 .crs-film-title{font-weight:800}
 @media (max-width:700px){.crs-week{padding-inline-end:11rem}}
 .crs:has(#bs-aero){max-width:1180px;padding:.65rem 1rem 1.15rem}
-.crs-sticky{position:static;top:auto;z-index:30;display:flex;flex-wrap:wrap;gap:.4rem .6rem;align-items:flex-start;justify-content:space-between;margin:.15rem 0 .45rem;padding:.4rem .5rem;background:rgba(7,16,24,.94);border:1px solid rgba(143,211,255,.4);border-radius:16px;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.crs-sticky{position:sticky;top:var(--nav-height,88px);z-index:30;display:flex;flex-wrap:wrap;gap:.4rem .6rem;align-items:flex-start;justify-content:space-between;margin:.15rem 0 .45rem;padding:.4rem .5rem;background:rgba(7,16,24,.94);border:1px solid rgba(143,211,255,.4);border-radius:16px;box-shadow:0 8px 22px rgba(0,0,0,.28)}
 .crs-tracks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:.4rem;flex:1 1 280px;margin:0}
 @media (min-width:900px){.crs-sticky{flex-direction:column;align-items:stretch}.crs-tracks{grid-template-columns:repeat(4,minmax(0,1fr));flex:none}}
 .crs-track{min-height:44px;text-align:start;border-radius:14px;padding:.4rem .7rem;cursor:pointer;color:#fff;font:inherit;border:1px solid rgba(255,255,255,.4);background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,.06)),rgba(12,28,56,.72);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 6px 16px rgba(0,0,0,.25)}
@@ -106,7 +106,7 @@ body.toc-sub.learn-page .page-hero.hero-learn:has(.crs-program){min-height:0!imp
 .crs-tip>summary::-webkit-details-marker{display:none}
 .crs-tip>p{margin:.15rem 0 .35rem;max-width:36rem;font-size:.9rem;line-height:1.45}
 .crs-sticky.is-stuck{padding:.35rem .5rem}
-.crs-sticky.is-stuck .crs-track-d{display:block}
+.crs-sticky.is-stuck .crs-track-d{display:none}
 .crs-jumps{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center}
 body.toc-sub .crs-jumps{position:static;top:auto;right:auto;left:auto;width:auto;z-index:auto}
 .crs-jumps a{min-height:44px;display:inline-flex;align-items:center;padding:0 .8rem;border-radius:999px;text-decoration:none;color:inherit;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.06)}
@@ -148,7 +148,23 @@ html[dir="rtl"] .crs-fold[open]>summary::before{content:"▾"}
 .crs-hook{display:block}
 .crs-film{margin:.7rem 0 0}
 .crs-film-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .55rem;margin:0 0 .5rem}
-.crs-film-badge,.crs-film-time{display:inline;align-items:baseline;min-height:0;padding:0;border:0;border-radius:0;font-size:inherit;font-weight:400;letter-spacing:normal;text-transform:none;color:inherit;background:none;box-shadow:none}
+.crs-film-badge,.crs-film-time{display:inline-flex;align-items:center;min-height:32px;padding:0 .7rem;border-radius:999px;font-size:.78rem;font-weight:800;color:#f7fbff;background:rgba(0,156,222,.22);border:1px solid rgba(0,156,222,.75)}
+
+/* AERO 101 and Undergraduate Studies only (410 stays as live until Bryan reviews 101). */
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs-film-badge,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs-film-time,
+html body.pranjay.crs-page:has(#bs-aero) .crs-film-badge,
+html body.pranjay.crs-page:has(#bs-aero) .crs-film-time{
+  display:inline;align-items:baseline;min-height:0;padding:0;border:0;border-radius:0;
+  font-size:inherit;font-weight:400;letter-spacing:normal;text-transform:none;color:inherit;background:none;box-shadow:none
+}
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs-ocw,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs-sticky,
+html body.pranjay.crs-page:has(#bs-aero) .crs-sticky,
+html body.pranjay.crs-page:has(#bs-aero) #trackbar.crs-sticky{
+  position:static;top:auto
+}
+html body.pranjay.crs-page:has(#bs-aero) .crs-sticky.is-stuck .crs-track-d{display:block}
 .crs-film-unmute{min-height:44px;padding:0 .9rem;border-radius:999px;border:1px solid #ffd54a;background:#10283f;color:#fff;font:inherit;font-weight:800;cursor:pointer}
 .crs-film-unmute[hidden]{display:none}
 .crs-film-brand{margin-inline-start:auto;display:inline-flex;align-items:center;gap:.4rem;font-weight:800}
@@ -202,15 +218,15 @@ html body.pranjay.crs-page .crs-meta a{color:#0a4f78;text-decoration:underline;t
    is bold; everything below — list items, problem statements, givens, answers,
    explanations, and any bold terms inside — is regular body text. Common misconceptions: the heading and the Myth/Actually
    labels (and translations) are bold; the rest of each line is regular. Colors are unchanged. */
-html body.pranjay.crs-page .crs p:has(+ ul.crs-obj),
-html body.pranjay.crs-page .crs h3:has(+ ul.crs-obj),
-html body.pranjay.crs-page .crs p:has(+ ul.crs-key),
-html body.pranjay.crs-page .crs h3:has(+ ul.crs-key),
-html body.pranjay.crs-page .crs p:has(+ ol.crs-prac),
-html body.pranjay.crs-page .crs h3:has(+ p + ol.crs-prac),
-html body.pranjay.crs-page .crs h3:has(+ ol.crs-prac),
-html body.pranjay.crs-page .crs h3:has(+ ul.crs-mis),
-html body.pranjay.crs-page .crs .crs-planet > h3{
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs p:has(+ ul.crs-obj),
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs h3:has(+ ul.crs-obj),
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs p:has(+ ul.crs-key),
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs h3:has(+ ul.crs-key),
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs p:has(+ ol.crs-prac),
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs h3:has(+ p + ol.crs-prac),
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs h3:has(+ ol.crs-prac),
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs h3:has(+ ul.crs-mis),
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs .crs-planet > h3{
   font-weight:700;
   font-family:inherit;
   font-style:normal;
@@ -218,22 +234,22 @@ html body.pranjay.crs-page .crs .crs-planet > h3{
   text-transform:none;
   color:#171717
 }
-html body.pranjay.crs-page .crs p:has(+ ul.crs-obj),
-html body.pranjay.crs-page .crs p:has(+ ul.crs-key),
-html body.pranjay.crs-page .crs p:has(+ ol.crs-prac){
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs p:has(+ ul.crs-obj),
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs p:has(+ ul.crs-key),
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs p:has(+ ol.crs-prac){
   font-size:1rem;
   line-height:1.5
 }
-html body.pranjay.crs-page .crs ul.crs-obj,
-html body.pranjay.crs-page .crs ul.crs-obj li,
-html body.pranjay.crs-page .crs ul.crs-obj :is(strong,b),
-html body.pranjay.crs-page .crs ul.crs-key,
-html body.pranjay.crs-page .crs ul.crs-key li,
-html body.pranjay.crs-page .crs ul.crs-key :is(strong,b),
-html body.pranjay.crs-page .crs ol.crs-prac,
-html body.pranjay.crs-page .crs ol.crs-prac li,
-html body.pranjay.crs-page .crs ol.crs-prac p,
-html body.pranjay.crs-page .crs ol.crs-prac :is(strong,b){
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs ul.crs-obj,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs ul.crs-obj li,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs ul.crs-obj :is(strong,b),
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs ul.crs-key,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs ul.crs-key li,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs ul.crs-key :is(strong,b),
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs ol.crs-prac,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs ol.crs-prac li,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs ol.crs-prac p,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs ol.crs-prac :is(strong,b){
   font-weight:400;
   font-family:inherit;
   font-size:1rem;
@@ -243,9 +259,9 @@ html body.pranjay.crs-page .crs ol.crs-prac :is(strong,b){
   color:#171717;
   line-height:1.5
 }
-html body.pranjay.crs-page .crs ul.crs-mis,
-html body.pranjay.crs-page .crs ul.crs-mis li,
-html body.pranjay.crs-page .crs ul.crs-mis p{
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs ul.crs-mis,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs ul.crs-mis li,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs ul.crs-mis p{
   font-weight:400;
   font-family:inherit;
   font-size:1rem;
@@ -254,20 +270,20 @@ html body.pranjay.crs-page .crs ul.crs-mis p{
   text-transform:none;
   line-height:1.5
 }
-html body.pranjay.crs-page .crs ul.crs-mis .crs-x,
-html body.pranjay.crs-page .crs ul.crs-mis .crs-ok{
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs ul.crs-mis .crs-x,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs ul.crs-mis .crs-ok{
   font-weight:700
 }
-html body.pranjay.crs-page .crs .crs-planet p,
-html body.pranjay.crs-page .crs .crs-planet .crs-src,
-html body.pranjay.crs-page .crs .crs-planet :is(strong,b){
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs .crs-planet p,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs .crs-planet .crs-src,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs .crs-planet :is(strong,b){
   font-weight:400;
   font-family:inherit;
   font-style:normal;
   letter-spacing:normal;
   text-transform:none
 }
-html body.pranjay.crs-page .crs .crs-planet a{
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs .crs-planet a{
   font-weight:400
 }
 
@@ -277,20 +293,31 @@ html body.pranjay.crs-page .crs .crs-planet a{
    labels). All other text is regular weight. In-content Show answer / Show the
    steps / Show full solution controls are plain underlined text, not pills.
    Kept as buttons: unit and section dropdowns (summary with an h2/h3), Quiz and
-   Flashcards Start launchers (.crs-go), Download / Expand / Collapse
-   (nav.crs-acts), and the featured-film Unmute control. */
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs :is(p,li,td,th,dt,dd,label,legend,span,strong,b,figcaption,blockquote,cite,small,em,a){
+   Flashcards Start launchers (.crs-go), and the featured-film Unmute control.
+   The course toolbar (Expand / Collapse / Download / For Instructors) is plain text. */
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs :is(p,li,td,th,dt,dd,label,legend,span,strong,b,figcaption,blockquote,cite,small,em,a){
   font-weight:400
 }
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs :is(h2,h3,h4),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs .gc-h,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs p:has(+ ul.crs-obj),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs p:has(+ ol.crs-prac),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs ul.crs-mis .crs-x,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs ul.crs-mis .crs-ok{
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs :is(h2,h3,h4),
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs .gc-h,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs p:has(+ ul.crs-obj),
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs p:has(+ ol.crs-prac),
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs ul.crs-mis .crs-x,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .crs ul.crs-mis .crs-ok{
   font-weight:700
 }
-html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs summary.btn:not(:has(h2)):not(:has(h3)){
+/* For Instructors: only the section title (h2 outside the panel) is bold;
+   everything inside the panel, including any sub-headings, is regular. */
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) #instructors,
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) #instructors :is(h1,h2,h3,h4,h5,h6,p,li,ul,ol,a,span,strong,b,em,dt,dd,legend,label){
+  font-weight:400
+}
+
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) :is(#outcomes,#readings),
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) :is(#outcomes,#readings) :is(h1,h2,h3,h4,h5,h6,p,li,ul,ol,a,span,strong,b,em,dt,dd,legend,label,th,td,cite,figcaption,bdi){
+  font-weight:400
+}
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs[data-course="aero101"]) .crs summary.btn:not(:has(h2)):not(:has(h3)){
   display:inline !important;
   width:auto !important;
   max-width:none !important;
@@ -316,8 +343,8 @@ html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101
   cursor:pointer;
   list-style:none
 }
-html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs summary.btn:not(:has(h2)):not(:has(h3)):hover,
-html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs summary.btn:not(:has(h2)):not(:has(h3)):is([aria-expanded="true"],[open]){
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs[data-course="aero101"]) .crs summary.btn:not(:has(h2)):not(:has(h3)):hover,
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs[data-course="aero101"]) .crs summary.btn:not(:has(h2)):not(:has(h3)):is([aria-expanded="true"],[open]){
   background:none !important;
   color:#0a4f78 !important;
   border:0 !important
@@ -522,7 +549,7 @@ html body.pranjay.crs-page:has(#bs-aero) .page-hero h1#bs-aero-title .crs-h-self
 }
 
 /* AERO 101 only: Earth watermark option B (24% opacity, same size). Other course pages stay at 12%. */
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) main::before{
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) main::before{
   opacity:.24 !important
 }
 
@@ -559,7 +586,7 @@ html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="pro
   white-space:nowrap !important
 }
 @media (max-width:767px){
-  html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .page-hero.hero-learn .page-hero-content h1,
+  html body.pranjay.crs-page:has(.crs[data-course="aero101"]) .page-hero.hero-learn .page-hero-content h1,
   html body.pranjay.crs-page:has(#bs-aero) .page-hero.hero-learn .page-hero-content h1#bs-aero-title{
     font-size:20.25px !important;
     width:calc(100vw - 2rem) !important;
