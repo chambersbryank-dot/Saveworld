@@ -2745,7 +2745,7 @@ html body.pranjay.crs-page.learn-page #bs-aero .crs-grid{
   gap:1.5rem !important;margin-top:1.5rem !important
 }
 html body.pranjay.crs-page.learn-page #trackbar.crs-sticky{
-  position:sticky;top:var(--spn-h, 105px);
+  position:static;top:auto;
   display:flex;flex-direction:column;align-items:stretch;
   gap:1.5rem !important;margin:1.5rem 0 0 !important;padding:0 !important;
   background:transparent !important;border:0 !important;box-shadow:none !important
