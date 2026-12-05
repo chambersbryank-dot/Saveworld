@@ -146,3 +146,137 @@ html body.toc-home.pranjay .hero-earth{
     opacity:.12;
   }
 }
+
+/* About page polish: typography, Earth B, Who we are, bottom credits.
+   Scoped to body.pranjay.about-page so the homepage is untouched. */
+html body.pranjay.about-page{
+  font-family:SPMont,Montserrat,"Segoe UI",sans-serif;
+  color:#171717;
+  font-weight:400;
+  line-height:1.55;
+}
+html body.pranjay.about-page :is(h1,h2,h3){
+  font-family:SPMont,Montserrat,"Segoe UI",sans-serif;
+  font-weight:700;
+  color:#171717;
+}
+html body.pranjay.about-page main :is(p,li,td,th,figcaption,label,dt,dd){
+  font-weight:400;
+}
+html body.pranjay.about-page .who-card h3,
+html body.pranjay.about-page .team-card h3{
+  font-weight:700;
+  color:#171717;
+}
+html body.pranjay.about-page .who-card p,
+html body.pranjay.about-page .who-roles,
+html body.pranjay.about-page .who-together,
+html body.pranjay.about-page .team-card p,
+html body.pranjay.about-page .team-credit{
+  color:#171717;
+  font-weight:400;
+  line-height:1.55;
+}
+html body.pranjay.about-page .who-together{
+  max-width:46rem;
+  margin:.95rem auto 0;
+  text-align:center;
+}
+html body.pranjay.about-page .who-roles{
+  max-width:46rem;
+  margin:.7rem auto 0;
+  text-align:center;
+}
+html body.pranjay.about-page .who-card{
+  background:#f1f1f1;
+  border:1px solid rgba(23,23,23,.14);
+  border-radius:20px;
+  padding:1rem 1.1rem;
+  text-align:start;
+}
+html body.pranjay.about-page .team-credit{margin:.8rem 0 0;text-align:center}
+
+/* Earth B: 24% opacity, same treatment intended for AERO 101. */
+html body.pranjay.about-page main{position:relative}
+html body.pranjay.about-page main::before{
+  content:"" !important;
+  position:absolute;
+  inset-inline-end:-8%;
+  top:0;
+  width:min(86vw,860px);
+  aspect-ratio:1;
+  pointer-events:none;
+  z-index:0;
+  background:none;
+  border:0;
+  border-image-source:url("hero/earth-watermark.webp?v=20261129a");
+  border-image-slice:0 fill;
+  border-image-width:0;
+  border-image-outset:0;
+  border-image-repeat:stretch;
+  opacity:.24;
+  mix-blend-mode:multiply;
+}
+
+/* Standards Alignment labels: text, not pills. */
+html body.pranjay.about-page .home-std li{
+  border:0;
+  border-radius:0;
+  background:none;
+  box-shadow:none;
+  padding:.15rem .35rem 0 0;
+  font-weight:400;
+}
+
+/* No floating Donate / Help. Sitewide header stays. */
+html body.pranjay.about-page a.sticky-help{display:none !important}
+
+/* Back to top only after the first two screens (About-scoped; courses.css untouched). */
+html body.pranjay.about-page p.sol-top:not([data-top-ok]){display:none !important}
+
+/* Bottom credits, start-aligned like AERO 101. */
+html body.pranjay.about-page .ab-bottom-credits{
+  max-width:1100px;
+  margin:.15rem auto 1.1rem;
+  padding:0 1rem;
+  text-align:start;
+  color:#171717;
+}
+html body.pranjay.about-page .ab-bottom-credits p{
+  margin:.15rem 0;
+  font-size:.85rem;
+  font-weight:400;
+  line-height:1.4;
+  color:#171717;
+}
+html body.pranjay.about-page .ab-bottom-credits a{
+  color:#171717;
+  font-weight:400;
+  text-decoration:underline;
+  text-underline-offset:2px;
+}
+
+/* In-content controls stay plain text or liquid-glass, never a dark-blue fill. */
+html body.pranjay.about-page a.btn-nav:hover,
+html body.pranjay.about-page a.btn:hover{
+  background:rgba(255,255,255,.42) !important;
+  color:#171717 !important;
+  background-image:none !important;
+}
+html body.pranjay.about-page .ms-tl a{
+  color:#0a4f78;
+  font-weight:400;
+}
+html body.pranjay.about-page p.sol-top a.sol-top-a{
+  font-weight:400;
+}
+html body.pranjay.about-page .ab-bottom-credits :is(p,.wh-photo-credit,.ab-review){
+  text-align:start !important;
+  font-weight:400;
+  font-size:.85rem;
+  line-height:1.4;
+  margin:.15rem 0;
+  max-width:none;
+  padding:0;
+  color:#171717;
+}
