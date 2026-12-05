@@ -31,6 +31,8 @@ NASA_ROT = (G + 'aircraft-rotations/', 'NASA Glenn: aircraft rotations')
 NASA_ISP = (G + 'specific-impulse/', 'NASA Glenn: specific impulse')
 NASA_ROCK = (G + 'ideal-rocket-equation/', 'NASA Glenn: ideal rocket equation')
 NASA_RTH = (G + 'rocket-thrust-equation/', 'NASA Glenn: rocket thrust equation')
+NASA_SFC = ('https://www.grc.nasa.gov/www/k-12/airplane/sfc.html', 'NASA Glenn: specific fuel consumption')
+NASA_ASTAR = ('https://www.grc.nasa.gov/www/k-12/airplane/astar.html', 'NASA Glenn: compressible area ratio')
 NASA_SUS = ('https://www.nasa.gov/aeronautics/sustainable-aviation/', 'NASA: Sustainable aviation')
 OS_BERN = (OS + '14-6-bernoullis-equation', 'OpenStax University Physics Volume 1, 14.6 Bernoulli’s equation')
 OS_N2 = (OS + '5-3-newtons-second-law', 'OpenStax University Physics Volume 1, 5.3 Newton’s second law')
@@ -70,14 +72,15 @@ UI = {
     'source': T('Source', 'Source', 'Fuente', 'المصدر', 'Fonte', 'מקור'),
     'contents': T('Formulas on this page', 'Formules de cette page', 'Fórmulas de esta página', 'صيغ هذه الصفحة', 'Formule di questa pagina', 'נוסחאות בעמוד זה'),
     'from': T('From the course, Example {n}.', 'Tiré du cours, exemple {n}.', 'Del curso, ejemplo {n}.', 'من المقرر، المثال {n}.', 'Dal corso, esempio {n}.', 'מתוך הקורס, דוגמה {n}.'),
+    'from410': T('From AERO 410, Example {n}.', 'D’après AERO 410, exemple {n}.', 'De AERO 410, ejemplo {n}.', 'من مقرر AERO 410، المثال {n}.', 'Da AERO 410, esempio {n}.', 'מתוך AERO 410, דוגמה {n}.'),
     'answer': T('Answer:', 'Réponse :', 'Respuesta:', 'الإجابة:', 'Risposta:', 'תשובה:'),
     'credit': T(
-        'Every number below is a checked example from Introduction to Aerospace Engineering. Saving Planets does not grant credit for this page.',
-        'Chaque nombre ci-dessous est un exemple vérifié d’Introduction à l’ingénierie aérospatiale. Saving Planets ne délivre pas de crédit pour cette page.',
-        'Cada número de abajo es un ejemplo verificado de Introducción a la ingeniería aeroespacial. Saving Planets no otorga crédito por esta página.',
-        'كل رقم أدناه مثال تم التحقق منه من مقدمة هندسة الطيران والفضاء. لا تمنح Saving Planets شهادة عن هذه الصفحة.',
-        'Ogni numero qui sotto è un esempio verificato di Introduzione all’ingegneria aerospaziale. Saving Planets non rilascia crediti per questa pagina.',
-        'כל מספר למטה הוא דוגמה שנבדקה מתוך מבוא להנדסת אווירונאוטיקה וחלל. Saving Planets אינה נותנת קרדיט אקדמי על עמוד זה.',
+        'Every number below is a checked example from Introduction to Aerospace Engineering (AERO 101) or, where noted, from Jet Engines and Rockets (AERO 410). Saving Planets does not grant credit for this page.',
+        'Chaque nombre ci-dessous est un exemple vérifié d’Introduction à l’ingénierie aérospatiale (AERO 101) ou, lorsqu’indiqué, de Moteurs à réaction et fusées (AERO 410). Saving Planets ne délivre pas de crédit pour cette page.',
+        'Cada número de abajo es un ejemplo verificado de Introducción a la ingeniería aeroespacial (AERO 101) o, cuando se indica, de Motores a reacción y cohetes (AERO 410). Saving Planets no otorga crédito por esta página.',
+        'كل رقم أدناه مثال تم التحقق منه من مقدمة هندسة الطيران والفضاء (AERO 101) أو، حيث يُذكر، من المحركات النفاثة والصواريخ (AERO 410). لا تمنح Saving Planets شهادة عن هذه الصفحة.',
+        'Ogni numero qui sotto è un esempio verificato di Introduzione all’ingegneria aerospaziale (AERO 101) o, dove indicato, di Motori a getto e razzi (AERO 410). Saving Planets non rilascia crediti per questa pagina.',
+        'כל מספר למטה הוא דוגמה שנבדקה מתוך מבוא להנדסת אווירונאוטיקה וחלל (AERO 101) או, במקומות שמצוין, מתוך מנועי סילון ורקטות (AERO 410). Saving Planets אינה נותנת קרדיט אקדמי על עמוד זה.',
     ),
     'stick': {
         'bernoulli': T('Bernoulli’s equation, Formula Help', 'Équation de Bernoulli, aide aux formules', 'Ecuación de Bernoulli, ayuda con fórmulas', 'معادلة برنولي، مساعدة الصيغ', 'Equazione di Bernoulli, aiuto sulle formule', 'משוואת ברנולי, עזרה בנוסחאות'),
@@ -340,6 +343,47 @@ def formula_captions(text):
     return out
 
 
+
+EXTRA_IDS = ['tsfc', 'areamach']
+EXTRA_TITLES = {
+    'tsfc': T('Thrust-specific fuel consumption', 'Consommation spécifique de carburant (TSFC)', 'Consumo específico de combustible (TSFC)', 'الاستهلاك النوعي للوقود للدفع (TSFC)', 'Consumo specifico di combustibile (TSFC)', 'צריכת דלק סגולית לדחף (TSFC)'),
+    'areamach': T('Area-Mach relation', 'Relation aire-Mach', 'Relación área-Mach', 'علاقة المساحة وعدد ماخ', 'Relazione area-Mach', 'יחס שטח–מאך'),
+}
+EQ['tsfc'] = 'TSFC = ṁ_f / F'
+EQ['areamach'] = 'A / A* = {[(γ+1)/2]^[−(γ+1)/(2(γ−1))]} / M × [1 + M²(γ−1)/2]^[(γ+1)/(2(γ−1))]'
+EX['tsfc'] = ('6.2', ['1.2/70,000 kg/(N·s).'], '17.14 mg/(N·s)')
+EX['areamach'] = ('3.2', ['Area–Mach relation with γ = 1.4, at Mach 2.'], 'A/A* = 1.6875')
+MEAN['tsfc'] = T(
+    'TSFC is the fuel mass flow needed for each unit of thrust. A lower TSFC means the engine burns less fuel for the same thrust. NASA Glenn writes this as TSFC = ṁ_f / F.',
+    'Le TSFC est le débit massique de carburant nécessaire pour chaque unité de poussée. Un TSFC plus bas signifie que le moteur brûle moins de carburant pour la même poussée. La NASA Glenn l’écrit TSFC = ṁ_f / F.',
+    'El TSFC es el flujo másico de combustible necesario por cada unidad de empuje. Un TSFC menor significa que el motor quema menos combustible para el mismo empuje. NASA Glenn lo escribe TSFC = ṁ_f / F.',
+    'الاستهلاك النوعي TSFC هو تدفق كتلة الوقود اللازم لكل وحدة دفع. كلما انخفض TSFC احترق وقود أقل لنفس الدفع. تكتبه ناسا غلين: TSFC = ṁ_f / F.',
+    'Il TSFC è la portata in massa di combustibile necessaria per ogni unità di spinta. Un TSFC più basso significa che il motore brucia meno combustibile a parità di spinta. NASA Glenn lo scrive TSFC = ṁ_f / F.',
+    'TSFC הוא ספיקת המסה של הדלק הנדרשת לכל יחידת דחף. TSFC נמוך יותר פירושו שהמנוע שורף פחות דלק לאותו דחף. בנאס״א גלן נכתב TSFC = ṁ_f / F.',
+)
+MEAN['areamach'] = T(
+    'For isentropic choked flow, the duct area divided by the throat area depends only on the Mach number and the ratio of specific heats. At the throat, M = 1 and A = A*. NASA Glenn gives this compressible area-ratio equation.',
+    'Pour un écoulement isentropique étranglé, l’aire du conduit divisée par l’aire du col ne dépend que du nombre de Mach et du rapport des chaleurs spécifiques. Au col, M = 1 et A = A*. La NASA Glenn donne cette équation du rapport d’aires compressibles.',
+    'En un flujo isentrópico ahogado, el área del conducto dividida por el área de la garganta depende solo del número de Mach y de la razón de calores específicos. En la garganta, M = 1 y A = A*. NASA Glenn da esta ecuación del cociente de áreas en flujo compresible.',
+    'لتدفق أيزنتروبي مختنق، تعتمد مساحة المجرى مقسومة على مساحة الرقبة على عدد ماخ ونسبة السعات الحرارية فقط. عند الرقبة M = 1 و A = A*. تعطي ناسا غلين معادلة نسبة المساحة هذه للجريان القابل للانضغاط.',
+    'Per un flusso isoentropico strozzato, l’area del condotto divisa per l’area della gola dipende solo dal numero di Mach e dal rapporto dei calori specifici. Alla gola, M = 1 e A = A*. NASA Glenn dà questa equazione del rapporto d’area in flusso comprimibile.',
+    'בזרימה איזנטרופית חנוקה, שטח הצינור חלקי שטח הצוואר תלוי רק במספר מאך וביחס קיבולי החום. בצוואר, M = 1 ו-A = A*. נאס״א גלן נותנת את משוואת יחס השטח הדחיס הזה.',
+)
+SYMS['tsfc'] = [
+    ('TSFC', T('thrust-specific fuel consumption, kg/(N·s) in this calculation', 'consommation spécifique de carburant, kg/(N·s) dans ce calcul', 'consumo específico de combustible, kg/(N·s) en este cálculo', 'الاستهلاك النوعي للوقود للدفع، kg/(N·s) في هذا الحساب', 'consumo specifico di combustibile, kg/(N·s) in questo calcolo', 'צריכת דלק סגולית לדחף, kg/(N·s) בחישוב זה')),
+    ('ṁ_f', T('fuel mass flow, kg/s', 'débit massique de carburant, kg/s', 'flujo másico de combustible, kg/s', 'تدفق كتلة الوقود، kg/s', 'portata in massa di combustibile, kg/s', 'ספיקת מסת דלק, kg/s')),
+    ('F', T('thrust, N', 'poussée, N', 'empuje, N', 'الدفع، N', 'spinta, N', 'דחף, N')),
+]
+SYMS['areamach'] = [
+    ('A', T('cross-section area at a station, m²', 'aire de section en une station, m²', 'área de la sección en una estación, m²', 'مساحة المقطع عند محطة، m²', 'area della sezione in una stazione, m²', 'שטח חתך בתחנה, m²')),
+    ('A*', T('sonic throat area, m²', 'aire du col sonique, m²', 'área de la garganta sónica, m²', 'مساحة الرقبة الصوتية، m²', 'area della gola sonica, m²', 'שטח צוואר קולי, m²')),
+    ('M', T('Mach number', 'nombre de Mach', 'número de Mach', 'عدد ماخ', 'numero di Mach', 'מספר מאך')),
+    ('γ', T('ratio of specific heats (1.4 for air in the example)', 'rapport des chaleurs spécifiques (1,4 pour l’air dans l’exemple)', 'razón de calores específicos (1,4 para el aire en el ejemplo)', 'نسبة السعات الحرارية (1.4 للهواء في المثال)', 'rapporto dei calori specifici (1,4 per l’aria nell’esempio)', 'יחס קיבולי חום (1.4 לאוויר בדוגמה)')),
+]
+SRC['tsfc'] = [NASA_SFC]
+SRC['areamach'] = [NASA_ASTAR]
+
+
 def unique_ids():
     seen = []
     for i in IDS:
@@ -399,7 +443,7 @@ def section_html(lang, fid, title, closer):
         f'<h3>{esc(UI["meaning"][lang])}</h3><p>{esc(MEAN[fid][lang])}</p>'
         f'<h3>{esc(UI["symbols"][lang])}</h3><dl>{syms}</dl>'
         f'<h3>{esc(UI["example"][lang])}</h3>'
-        f'<p>{esc(UI["from"][lang].replace("{n}", n))}</p>'
+        f'<p>{esc((UI["from410"] if fid in EXTRA_IDS else UI["from"])[lang].replace("{n}", n))}</p>'
         f'<ol>{lis}</ol>'
         f'<p><strong>{esc(UI["answer"][lang])}</strong> <span dir="ltr">{esc(ans)}</span></p>'
         f'<h3>{esc(UI["source"][lang])}</h3>{src}'
@@ -412,8 +456,12 @@ def page_body(lang, titles):
     for fid, title in zip(IDS, titles):
         first.setdefault(fid, title)
     order = unique_ids()
-    toc = ''.join(f'<li><a href="#{fid}">{title}</a></li>' for fid, title in ((i, first[i]) for i in order))
-    blocks = ''.join(section_html(lang, fid, first[fid], fid == order[-1]) for fid in order)
+    extra = [(fid, EXTRA_TITLES[fid][lang]) for fid in EXTRA_IDS]
+    toc = ''.join(f'<li><a href="#{fid}">{title}</a></li>' for fid, title in list((i, first[i]) for i in order) + extra)
+    all_ids = order + EXTRA_IDS
+    titles_map = dict(first)
+    titles_map.update({fid: title for fid, title in extra})
+    blocks = ''.join(section_html(lang, fid, titles_map[fid], fid == all_ids[-1]) for fid in all_ids)
     # The default target is the course. The script replaces it only for a safe return.
     return (
         f'<div class="fh"><p class="fh-back"><a id="fh-back" href="{esc(COURSE)}#top">{esc(UI["back"][lang])}</a></p>'
