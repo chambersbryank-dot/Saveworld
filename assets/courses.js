@@ -41,12 +41,18 @@ var opened=[];window.addEventListener('beforeprint',function(){root.querySelecto
 window.addEventListener('afterprint',function(){opened.forEach(function(d){d.open=false});opened=[]});prog();
 if(/^(aero101|prop)$/.test(root.getAttribute('data-course')||'')){
   function crsPlaceTops(){
-    var limit=1.75*(window.innerHeight||0);
-    var sy=window.scrollY||window.pageYOffset||0;
+    /* Back to top never shows in the first two screens: each link must start more than
+       2 viewport heights below the top of the page. Links are placed top to bottom so that
+       hiding one cannot pull a later one back into the first two screens. */
+    var vh=Math.max(window.innerHeight||0,document.documentElement.clientHeight||0);
+    var limit=2*vh;
     root.querySelectorAll('p.sol-top').forEach(function(p){
-      var host=p.closest('.sp-fold, .sp-hub, aside')||p.parentElement||p;
-      var y=host.getBoundingClientRect().top+sy;
-      p.hidden=y<limit;
+      p.setAttribute('data-top-ok','');p.hidden=false;
+      var a=p.querySelector('a')||p;
+      var y=a.getBoundingClientRect().top+(window.scrollY||window.pageYOffset||0);
+      var ok=vh>0&&y>limit;
+      p.hidden=!ok;
+      if(ok)p.setAttribute('data-top-ok','');else p.removeAttribute('data-top-ok');
     });
   }
   var crsTopT;

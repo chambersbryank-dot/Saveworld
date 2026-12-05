@@ -131,7 +131,10 @@ html body.crs-page .crs-dl>#aero-dl.crs-dl-pop a:focus-visible{
 html body.crs-page .crs-dl>#aero-dl.crs-dl-pop a:focus-visible{outline:3px solid #0a4f78;outline-offset:2px}
 /* Phones: centre the Download panel on the tool bar so it never runs off either edge (LTR and RTL). */
 @media (max-width:767px){
-  html body.crs-page nav.crs-acts{position:relative}
-  html body.crs-page nav.crs-acts .crs-dl{position:static}
+  html body.pranjay.crs-page:has(#aero-dl) nav.crs-acts{position:relative !important}
+  html body.pranjay.crs-page:has(#aero-dl) nav.crs-acts .crs-dl{position:static !important}
   html body.crs-page .crs-dl>#aero-dl.crs-dl-pop{left:50%;right:auto;transform:translateX(-50%)}
 }
+/* AERO 101 and 410: Back to top stays hidden until courses.js has checked that it starts more than
+   two screens down (data-top-ok). Nothing shows in the first two screens, even before the script runs. */
+html body.crs-page .crs:is([data-course="aero101"],[data-course="prop"]) p.sol-top:not([data-top-ok]){display:none !important}
