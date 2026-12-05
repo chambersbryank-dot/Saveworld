@@ -134,3 +134,15 @@ html body.pranjay .af-eq:focus-visible{color:#0a4f78;background:none;outline:3px
 @media (prefers-reduced-motion:reduce){
   html body.pranjay .af-eq{animation:none !important;transform:rotate(var(--r))}
 }
+
+/* Homepage hero Earth watermark: same 12% opacity as footer.fv2::before, sized to match it. */
+html body.toc-home.pranjay .hero-earth{
+  width:min(1000px,192vw);
+  opacity:.12;
+}
+@media (max-width:700px){
+  html body.toc-home.pranjay .hero-earth{
+    width:min(1000px,192vw);
+    opacity:.12;
+  }
+}
