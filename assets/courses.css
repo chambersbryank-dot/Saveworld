@@ -339,8 +339,6 @@ html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="pro
   text-align:start;
   color:#171717
 }
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs-bottom-credits #authorship,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs-bottom-credits .crs-review,
 html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs-bottom-credits .crs-meta,
 html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs-bottom-credits #tudelft-credit,
 html body.pranjay.crs-page:has(.crs[data-course="prop"]) .crs-bottom-credits .lic-foot{
@@ -720,4 +718,79 @@ html body.pranjay.crs-page .crs-film-cite button.crs-film-link{margin:0 0 .35rem
 /* Transparent bars and section-title rows must not blur/saturate the Earth watermark behind them (it drew a tinted box). */
 html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) :is(nav.crs-acts,.crs-fold:not(.crs-urow)>summary.btn){
   -webkit-backdrop-filter:none !important;backdrop-filter:none !important
+}
+
+/* AERO 101 and 410 review badges: one centered row. Later than #aero101-lock
+   (font-weight:650, overflow-wrap:anywhere, align-items:flex-start) and the
+   old bottom-credits left-align. flex-wrap plus nowrap on each item. */
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) section.crs-review#authorship{
+  display:block !important;
+  width:100% !important;
+  max-width:none !important;
+  margin:.55rem auto .15rem !important;
+  padding:0 1rem !important;
+  box-sizing:border-box !important;
+  text-align:center !important;
+  background:none !important;
+  border:0 !important;
+  box-shadow:none !important;
+}
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) section.crs-review#authorship > ul.crs-checks{
+  display:flex !important;
+  flex-flow:row wrap !important;
+  justify-content:center !important;
+  align-items:center !important;
+  gap:.3rem .95rem !important;
+  width:100% !important;
+  max-width:none !important;
+  margin:0 auto !important;
+  padding:0 !important;
+  list-style:none !important;
+  font-size:.8rem !important;
+  font-weight:400 !important;
+  line-height:1.35 !important;
+  color:#171717 !important;
+  text-shadow:none !important;
+}
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) section.crs-review#authorship > ul.crs-checks > li{
+  display:inline-flex !important;
+  flex-flow:row nowrap !important;
+  align-items:center !important;
+  justify-content:flex-start !important;
+  gap:.38rem !important;
+  width:auto !important;
+  max-width:100% !important;
+  min-height:0 !important;
+  margin:0 !important;
+  padding:0 !important;
+  font-size:.8rem !important;
+  font-weight:400 !important;
+  line-height:1.35 !important;
+  white-space:nowrap !important;
+  color:#171717 !important;
+  text-shadow:none !important;
+}
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) section.crs-review#authorship > ul.crs-checks > li :is(span,a,time){
+  font-size:.8rem !important;
+  font-weight:400 !important;
+  line-height:1.35 !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:keep-all !important;
+  hyphens:none !important;
+  text-align:start !important;
+  color:#171717 !important;
+  text-shadow:none !important;
+  text-decoration-thickness:auto !important;
+}
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) section.crs-review#authorship > ul.crs-checks > li a{
+  text-decoration:underline !important;
+  text-underline-offset:.14em !important;
+}
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) section.crs-review#authorship .crs-check-i{
+  width:1.15rem !important;
+  height:1.15rem !important;
+  flex:0 0 auto !important;
+  display:block !important;
+  filter:none !important;
 }
