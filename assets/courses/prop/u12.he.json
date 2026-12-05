@@ -1,338 +1,338 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "The burn-rate law is…",
-   "opts": [
-    "r = a P^n",
-    "r = P / a",
-    "r = constant",
-    "r = V_e"
-   ],
-   "ok": 0,
-   "why": "NASA TM X-52393.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "mc",
-   "q": "A thinner wall…",
-   "opts": [
-    "lowers hoop stress",
-    "does not change stress",
-    "stops burning",
-    "raises hoop stress"
-   ],
-   "ok": 3,
-   "why": "S = P R / t.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "mc",
-   "q": "An ablative liner…",
-   "opts": [
-    "is a liquid coolant",
-    "is the igniter",
-    "decomposes and erodes",
-    "never changes shape"
-   ],
-   "ok": 2,
-   "why": "NASA TM X-52393.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "mc",
-   "q": "Thrust vector control…",
-   "opts": [
-    "is specific impulse",
-    "changes the thrust direction",
-    "only changes chamber pressure",
-    "is the burn-rate law"
-   ],
-   "ok": 1,
-   "why": "The report’s definition.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "tf",
-   "q": "The burn-rate exponent is universal.",
-   "ok": false,
-   "why": "That report says it is a property of the propellant, typically 0.4 to almost 1.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "tf",
-   "q": "A thinner case wall lowers hoop stress.",
-   "ok": false,
-   "why": "Stress is pressure times radius over thickness, so a thinner wall raises stress.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "tf",
-   "q": "Ablation means the liner does not change.",
-   "ok": false,
-   "why": "That report says the ablative material decomposes and erodes.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "tf",
-   "q": "NASA TM X-52393 (Lewis Research Center) says a solid grain is a mixture of fuel and oxidizer that burns without a separate injected oxidizer. Grains are classed as end-burning or internal-burning, by which surface is allowed to burn. The same report gives the burn-rate law r = a P^n, with the exponent n typically from 0.4 to almost 1.0. The coefficient a and the exponent belong to that propellant; the numbers below are samples, not a published formula for a named motor. The same report says a steady state is reached when the gas produced equals the gas leaving the chamber, and that the designer sets that pressure with the propellant, the nozzle size, and the burning-surface area. MIT 16.50 lecture 9 is titled “Solid propellant gas generators; stability; grain designs.”",
-   "ok": true,
-   "why": "זה כתוב ביחידה.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "tf",
-   "q": "A 1974 NASA motor-analysis report defines web thickness as the thickness of propellant consumed normal to the burning surface. At a constant rate, time is web divided by r.",
-   "ok": true,
-   "why": "זה כתוב ביחידה.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "tf",
-   "q": "NASA Glenn’s ideal exit-speed formula uses one ratio of specific heats. The MIT 16.50 calendar (CC BY-NC-SA) has lectures on nozzle flow of reacting gases and on temperature-dependent specific heats, because a real exhaust does not keep one gamma. Changing gamma in the NASA formula changes the speed. That comparison is a sensitivity check, not a reacting-flow solution.",
-   "ok": true,
-   "why": "זה כתוב ביחידה.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "tf",
-   "q": "That report says a solid-motor case is usually a cylinder, that the principal wall stress is the hoop stress, and that typical chamber pressures are 400 to 1000 psi. OpenStax defines stress as force over area. A diameter cut of a cylinder equates the pressure force P × 2 R_c × L to the two wall forces 2 × S × t_w × L, so S = P R_c / t_w. Thinner walls need a stronger material, which is the design point that report states.",
-   "ok": true,
-   "why": "זה כתוב ביחידה.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "tf",
-   "q": "The same report says an ablative liner (plastic or rubber with refractory fibers) gives off decomposition gases and erodes, and is used where throat growth is acceptable. A refractory liner is used where the contour must not change. Insulation between grain and case keeps hot gas off the wall. Thrust vector control means changing the direction of thrust: liquids often gimbal the engine; solids move the nozzle, or use jet tabs, or inject fluid through the nozzle wall. A thrust F turned by a small angle δ has a side component F sin δ.",
-   "ok": true,
-   "why": "זה כתוב ביחידה.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "mc",
-   "q": "מה מתאים ל„Grain”?",
-   "opts": [
-    "The solid fuel-oxidizer charge.",
-    "Burns on the end face.",
-    "Thickness consumed normal to the surface.",
-    "S = P R_c / t_w."
-   ],
-   "ok": 0,
-   "why": "Grain: The solid fuel-oxidizer charge.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "mc",
-   "q": "מה מתאים ל„End-burning”?",
-   "opts": [
-    "Thickness consumed normal to the surface.",
-    "S = P R_c / t_w.",
-    "Liner that decomposes and erodes.",
-    "Burns on the end face."
-   ],
-   "ok": 3,
-   "why": "End-burning: Burns on the end face.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "mc",
-   "q": "מה מתאים ל„Web”?",
-   "opts": [
-    "S = P R_c / t_w.",
-    "Liner that decomposes and erodes.",
-    "Thickness consumed normal to the surface.",
-    "Steering by turning the thrust."
-   ],
-   "ok": 2,
-   "why": "Web: Thickness consumed normal to the surface.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "mc",
-   "q": "מה מתאים ל„מאמץ טבעתי”?",
-   "opts": [
-    "Liner that decomposes and erodes.",
-    "S = P R_c / t_w.",
-    "Steering by turning the thrust.",
-    "The solid fuel-oxidizer charge."
-   ],
-   "ok": 1,
-   "why": "מאמץ טבעתי: S = P R_c / t_w.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "mc",
-   "q": "מה מתאים ל„Ablative”?",
-   "opts": [
-    "Liner that decomposes and erodes.",
-    "Steering by turning the thrust.",
-    "The solid fuel-oxidizer charge.",
-    "Burns on the end face."
-   ],
-   "ok": 0,
-   "why": "Ablative: Liner that decomposes and erodes.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "mc",
-   "q": "מה מתאים ל„TVC”?",
-   "opts": [
-    "The solid fuel-oxidizer charge.",
-    "Burns on the end face.",
-    "Thickness consumed normal to the surface.",
-    "Steering by turning the thrust."
-   ],
-   "ok": 3,
-   "why": "TVC: Steering by turning the thrust.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "mc",
-   "q": "איזה מונח מתאים ל„The solid fuel-oxidizer charge.”?",
-   "opts": [
-    "End-burning",
-    "Grain",
-    "Web",
-    "מאמץ טבעתי"
-   ],
-   "ok": 1,
-   "why": "Grain: The solid fuel-oxidizer charge.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  },
-  {
-   "type": "mc",
-   "q": "איזה מונח מתאים ל„Burns on the end face.”?",
-   "opts": [
-    "End-burning",
-    "Web",
-    "מאמץ טבעתי",
-    "Ablative"
-   ],
-   "ok": 0,
-   "why": "End-burning: Burns on the end face.",
-   "topic": "Solid Grains, Reacting Nozzles, Cases and Thrust Vectoring",
-   "src": "https://ntrs.nasa.gov/citations/19680010362",
-   "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-  }
- ],
- "cards": [
-  {
-   "f": "Grain",
-   "b": "The solid fuel-oxidizer charge."
-  },
-  {
-   "f": "End-burning",
-   "b": "Burns on the end face."
-  },
-  {
-   "f": "Web",
-   "b": "Thickness consumed normal to the surface."
-  },
-  {
-   "f": "מאמץ טבעתי",
-   "b": "S = P R_c / t_w."
-  },
-  {
-   "f": "Ablative",
-   "b": "Liner that decomposes and erodes."
-  },
-  {
-   "f": "TVC",
-   "b": "Steering by turning the thrust."
-  },
-  {
-   "f": "The burn-rate exponent is universal.",
-   "b": "That report says it is a property of the propellant, typically 0.4 to almost 1."
-  },
-  {
-   "f": "A thinner case wall lowers hoop stress.",
-   "b": "Stress is pressure times radius over thickness, so a thinner wall raises stress."
-  },
-  {
-   "f": "Ablation means the liner does not change.",
-   "b": "That report says the ablative material decomposes and erodes."
-  },
-  {
-   "f": "The burn-rate law is…",
-   "b": "r = a P^n"
-  },
-  {
-   "f": "A thinner wall…",
-   "b": "raises hoop stress"
-  },
-  {
-   "f": "An ablative liner…",
-   "b": "decomposes and erodes"
-  },
-  {
-   "f": "Thrust vector control…",
-   "b": "changes the thrust direction"
-  },
-  {
-   "f": "Sample coefficients, not a named propellant: a = 0.05 and n = 0.4, with P = 1000 psi (the top of that report’s typical 400 to 1000 psi range). Find the burn rate.",
-   "b": "r = 0.792 in/s."
-  },
-  {
-   "f": "Sample case: P = 1000 psi, R_c = 60 in, t_w = 0.5 in. Find the hoop stress.",
-   "b": "S = 120,000 psi."
-  },
-  {
-   "f": "A sample thrust of 1,000,000 lbf is turned by 5°. Find the side component.",
-   "b": "About 87,200 lbf."
-  },
-  {
-   "f": "Burn rate if n = 0 and a = 0.05, at any pressure?",
-   "b": "0.05 in/s. The pressure term drops out."
-  },
-  {
-   "f": "What does an end-burning grain burn on?",
-   "b": "The end face, not an internal port. The report’s classification."
-  },
-  {
-   "f": "Why is one gamma not enough for a reacting nozzle?",
-   "b": "Composition and temperature change the specific heats, so gamma is not one number. The MIT calendar lists that as its own lectures."
-  },
-  {
-   "f": "When does that NASA report say an ablative nozzle liner is acceptable?",
-   "b": "When performance is not seriously hurt by a change in nozzle contour or throat area."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "חוק קצב הבערה הוא…",
+      "opts": [
+        "r = a P^n",
+        "r = P / a",
+        "r = constant",
+        "r = V_e"
+      ],
+      "ok": 0,
+      "why": "NASA TM X-52393.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "דופן דקה יותר…",
+      "opts": [
+        "מוריד את מאמץ החישוק",
+        "אינו משנה את המאמץ",
+        "מפסיק לבעור",
+        "מעלה את מאמץ החישוק"
+      ],
+      "ok": 3,
+      "why": "S = P R / t.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "ציפוי אבלטיבי…",
+      "opts": [
+        "הוא נוזל קירור",
+        "הוא המצת",
+        "מתפרק ונסחק",
+        "לעולם אינו משנה צורה"
+      ],
+      "ok": 2,
+      "why": "NASA TM X-52393.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "בקרת וקטור דחף…",
+      "opts": [
+        "הוא דחף סגולי",
+        "משנה את כיוון הדחף",
+        "משנה רק את לחץ התא",
+        "הוא חוק קצב הבערה"
+      ],
+      "ok": 1,
+      "why": "ההגדרה של הדוח.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "tf",
+      "q": "מעריך קצב הבערה הוא אוניברסלי.",
+      "ok": false,
+      "why": "הדוח ההוא אומר שזו תכונה של חומר הדחף, בדרך כלל 0.4 עד כמעט 1.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "tf",
+      "q": "דופן מארז דקה יותר מורידה את מאמץ החישוק.",
+      "ok": false,
+      "why": "המאמץ הוא לחץ כפול רדיוס חלקי עובי, ולכן דופן דקה יותר מעלה את המאמץ.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "tf",
+      "q": "אבלציה פירושה שהציפוי אינו משתנה.",
+      "ok": false,
+      "why": "הדוח ההוא אומר שהחומר האבלטיבי מתפרק ונסחק.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "tf",
+      "q": "NASA TM X-52393 (מרכז המחקר לואיס) אומר שגרעין מוצק הוא תערובת של דלק ומחמצן שבוערת בלי מחמצן שמוזרק בנפרד. הגרעינים מסווגים כשריפה קצה או שריפה פנימית, לפי איזה משטח מורשים לבעור. אותו דוח נותן את חוק קצב הבערה r = a P^n, כאשר המעריך n הוא בדרך כלל בין 0.4 לכמעט 1.0. המקדם a והמעריך שייכים לאותו חומר דחף; המספרים למטה הם דוגמאות, לא נוסחה שפורסמה למנוע בשם. אותו דוח אומר שמגיעים למצב יציב כשהגז הנוצר שווה לגז שיוצא מהתא, ושהמתכנן קובע את הלחץ הזה באמצעות חומר הדחף, גודל הנחיר ושטח משטח הבערה. הרצאה 9 של MIT 16.50 נקראת “Solid propellant gas generators; stability; grain designs.”",
+      "ok": true,
+      "why": "זה כתוב ביחידה.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "tf",
+      "q": "דוח ניתוח מנועים של נאס״א משנת 1974 מגדיר את עובי ה־web כעובי חומר הדחף שנצרך בניצב למשטח הבערה. בקצב קבוע, הזמן הוא ה־web מחולק ב־r.",
+      "ok": true,
+      "why": "זה כתוב ביחידה.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "tf",
+      "q": "נוסחת מהירות היציאה האידיאלית של נאס״א גלן משתמשת ביחס אחד של חומים סגוליים. בלוח MIT 16.50 (CC BY-NC-SA) יש הרצאות על זרימת נחיר של גזים מגיבים ועל חומים סגוליים התלויים בטמפרטורה, כי פליטה אמיתית אינה שומרת על גמא אחד. שינוי הגמא בנוסחת נאס״א משנה את המהירות. ההשוואה הזאת היא בדיקת רגישות, לא פתרון של זרימה מגיבה.",
+      "ok": true,
+      "why": "זה כתוב ביחידה.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "tf",
+      "q": "הדוח ההוא אומר שמארז של מנוע דלק מוצק הוא בדרך כלל גליל, שהמאמץ העיקרי בדופן הוא מאמץ החישוק, ושלחצי תא אופייניים הם 400 עד 1000 psi. OpenStax מגדיר מאמץ ככוח חלקי שטח. חתך קוטר של גליל משווה את כוח הלחץ P × 2 R_c × L לשני כוחות הדופן 2 × S × t_w × L, ולכן S = P R_c / t_w. דפנות דקות יותר דורשות חומר חזק יותר, וזו נקודת התכן שהדוח מציין.",
+      "ok": true,
+      "why": "זה כתוב ביחידה.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "tf",
+      "q": "אותו דוח אומר שציפוי אבלטיבי (פלסטיק או גומי עם סיבים עמידי אש) פולט גזי פירוק ונסחק, ומשמש במקום שבו גידול צוואר הנחיר מקובל. ציפוי עמיד אש משמש במקום שבו אסור שהמתאר ישתנה. בידוד בין הגרעין למארז מרחיק גז חם מהדופן. בקרת וקטור דחף פירושה שינוי כיוון הדחף: במנועים נוזליים לרוב מטים את המנוע בגימבל; במוצקים מזיזים את הנחיר, או משתמשים בלשוניות סילון, או מזריקים נוזל דרך דופן הנחיר. דחף F שסובב בזווית קטנה δ יש לו רכיב צד F sin δ.",
+      "ok": true,
+      "why": "זה כתוב ביחידה.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "מה מתאים ל„Grain”?",
+      "opts": [
+        "מטען הדלק-מחמצן המוצק.",
+        "בוער במשטח הקצה.",
+        "עובי שנצרך בניצב למשטח.",
+        "S = P R_c / t_w."
+      ],
+      "ok": 0,
+      "why": "גרעין: מטען הדלק-מחמצן המוצק.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "מה מתאים ל„End-burning”?",
+      "opts": [
+        "עובי שנצרך בניצב למשטח.",
+        "S = P R_c / t_w.",
+        "ציפוי שמתפרק ונסחק.",
+        "בוער במשטח הקצה."
+      ],
+      "ok": 3,
+      "why": "שריפת קצה: בוער במשטח הקצה.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "מה מתאים ל„Web”?",
+      "opts": [
+        "S = P R_c / t_w.",
+        "ציפוי שמתפרק ונסחק.",
+        "עובי שנצרך בניצב למשטח.",
+        "היגוי על ידי סיבוב הדחף."
+      ],
+      "ok": 2,
+      "why": "Web: עובי שנצרך בניצב למשטח.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "מה מתאים ל„מאמץ טבעתי”?",
+      "opts": [
+        "ציפוי שמתפרק ונסחק.",
+        "S = P R_c / t_w.",
+        "היגוי על ידי סיבוב הדחף.",
+        "מטען הדלק-מחמצן המוצק."
+      ],
+      "ok": 1,
+      "why": "מאמץ טבעתי: S = P R_c / t_w.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "מה מתאים ל„Ablative”?",
+      "opts": [
+        "ציפוי שמתפרק ונסחק.",
+        "היגוי על ידי סיבוב הדחף.",
+        "מטען הדלק-מחמצן המוצק.",
+        "בוער במשטח הקצה."
+      ],
+      "ok": 0,
+      "why": "אבלטיבי: ציפוי שמתפרק ונסחק.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "מה מתאים ל„TVC”?",
+      "opts": [
+        "מטען הדלק-מחמצן המוצק.",
+        "בוער במשטח הקצה.",
+        "עובי שנצרך בניצב למשטח.",
+        "היגוי על ידי סיבוב הדחף."
+      ],
+      "ok": 3,
+      "why": "בקרת וקטור דחף: היגוי על ידי סיבוב הדחף.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "איזה מונח מתאים ל„The solid fuel-oxidizer charge.”?",
+      "opts": [
+        "שריפת קצה",
+        "גרעין",
+        "Web",
+        "מאמץ טבעתי"
+      ],
+      "ok": 1,
+      "why": "גרעין: מטען הדלק-מחמצן המוצק.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "איזה מונח מתאים ל„Burns on the end face.”?",
+      "opts": [
+        "שריפת קצה",
+        "Web",
+        "מאמץ טבעתי",
+        "אבלטיבי"
+      ],
+      "ok": 0,
+      "why": "שריפת קצה: בוער במשטח הקצה.",
+      "topic": "גרעינים מוצקים, נחירים מגיבים, מארזים ובקרת וקטור דחף",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "גרעין",
+      "b": "מטען הדלק-מחמצן המוצק."
+    },
+    {
+      "f": "שריפת קצה",
+      "b": "בוער במשטח הקצה."
+    },
+    {
+      "f": "Web",
+      "b": "עובי שנצרך בניצב למשטח."
+    },
+    {
+      "f": "מאמץ טבעתי",
+      "b": "S = P R_c / t_w."
+    },
+    {
+      "f": "אבלטיבי",
+      "b": "ציפוי שמתפרק ונסחק."
+    },
+    {
+      "f": "TVC",
+      "b": "היגוי על ידי סיבוב הדחף."
+    },
+    {
+      "f": "מעריך קצב הבערה הוא אוניברסלי.",
+      "b": "הדוח ההוא אומר שזו תכונה של חומר הדחף, בדרך כלל 0.4 עד כמעט 1."
+    },
+    {
+      "f": "דופן מארז דקה יותר מורידה את מאמץ החישוק.",
+      "b": "המאמץ הוא לחץ כפול רדיוס חלקי עובי, ולכן דופן דקה יותר מעלה את המאמץ."
+    },
+    {
+      "f": "אבלציה פירושה שהציפוי אינו משתנה.",
+      "b": "הדוח ההוא אומר שהחומר האבלטיבי מתפרק ונסחק."
+    },
+    {
+      "f": "חוק קצב הבערה הוא…",
+      "b": "r = a P^n"
+    },
+    {
+      "f": "דופן דקה יותר…",
+      "b": "מעלה את מאמץ החישוק"
+    },
+    {
+      "f": "ציפוי אבלטיבי…",
+      "b": "מתפרק ונסחק"
+    },
+    {
+      "f": "בקרת וקטור דחף…",
+      "b": "משנה את כיוון הדחף"
+    },
+    {
+      "f": "מקדמים לדוגמה, לא חומר דחף בשם: a = 0.05 ו־n = 0.4, עם P = 1000 psi (הקצה העליון של טווח 400 עד 1000 psi הטיפוסי באותו דוח). מצאו את קצב הבערה.",
+      "b": "r = 0.792 in/s."
+    },
+    {
+      "f": "מארז לדוגמה: P = 1000 psi, R_c = 60 in, t_w = 0.5 in. מצאו את מאמץ החישוק.",
+      "b": "S = 120,000 psi."
+    },
+    {
+      "f": "דחף לדוגמה של 1,000,000 lbf מסובב ב־5°. מצאו את רכיב הצד.",
+      "b": "כ־87,200 lbf."
+    },
+    {
+      "f": "מה קצב הבערה אם n = 0 ו־a = 0.05, בכל לחץ?",
+      "b": "0.05 in/s. איבר הלחץ נעלם."
+    },
+    {
+      "f": "על מה בוער גרעין שריפת קצה?",
+      "b": "משטח הקצה, לא פתח פנימי. הסיווג של הדוח."
+    },
+    {
+      "f": "מדוע גמא אחד אינו מספיק לנחיר מגיב?",
+      "b": "ההרכב והטמפרטורה משנים את החומים הסגוליים, ולכן גמא אינו מספר אחד. לוח MIT מציין זאת כהרצאות נפרדות."
+    },
+    {
+      "f": "מתי אומר דוח נאס״א ההוא שציפוי נחיר אבלטיבי מקובל?",
+      "b": "כאשר הביצועים אינם נפגעים באופן משמעותי משינוי במתאר הנחיר או בשטח הצוואר."
+    }
+  ]
 }
