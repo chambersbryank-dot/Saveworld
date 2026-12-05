@@ -721,3 +721,105 @@ html body.pranjay.crs-page .crs-film-cite button.crs-film-link{margin:0 0 .35rem
 html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) :is(nav.crs-acts,.crs-fold:not(.crs-urow)>summary.btn){
   -webkit-backdrop-filter:none !important;backdrop-filter:none !important
 }
+
+/* AERO 101 and 410 credibility row: three equal checks, centered, one line until the row wraps.
+   Whole items wrap. A phrase stays on one line unless it is wider than the row.
+   Beats the bottom-credits start alignment, the inlined .crs-checks weight/glow/anywhere wrap,
+   and mobile-fix.css overflow-wrap:anywhere. */
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs-bottom-credits{
+  max-width:100%
+}
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs-bottom-credits :is(p.lic-foot, #tudelft-credit){
+  max-width:720px !important;
+  margin-top:.35rem !important;
+  margin-inline:auto !important;
+  text-align:start !important;
+  font-size:.85rem !important;
+  font-weight:400 !important
+}
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs-bottom-credits .crs-review{
+  display:block !important;
+  width:100% !important;
+  max-width:100% !important;
+  margin:.35rem 0 0 !important;
+  padding:0 !important;
+  border:0 !important;
+  background:none !important;
+  box-shadow:none !important;
+  text-align:center !important
+}
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs-bottom-credits .crs-checks{
+  display:flex !important;
+  flex-flow:row wrap !important;
+  justify-content:center !important;
+  align-items:center !important;
+  gap:.35rem 1.15rem !important;
+  width:100% !important;
+  margin:0 !important;
+  padding:0 !important;
+  list-style:none !important;
+  font-size:.82rem !important;
+  font-weight:400 !important;
+  line-height:1.35 !important;
+  color:#171717 !important;
+  text-shadow:none !important
+}
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs-bottom-credits .crs-checks li{
+  display:inline-flex !important;
+  flex:0 0 auto !important;
+  flex-direction:row !important;
+  flex-wrap:nowrap !important;
+  align-items:center !important;
+  justify-content:flex-start !important;
+  gap:.38rem !important;
+  width:max-content !important;
+  max-width:100% !important;
+  min-width:0 !important;
+  min-height:0 !important;
+  margin:0 !important;
+  padding:0 !important;
+  font-size:.82rem !important;
+  font-weight:400 !important;
+  line-height:1.35 !important;
+  color:#171717 !important;
+  text-shadow:none !important;
+  white-space:nowrap !important
+}
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs-bottom-credits .crs-checks li :is(span, time, bdi){
+  font-size:.82rem !important;
+  font-weight:400 !important;
+  line-height:1.35 !important;
+  color:#171717 !important;
+  text-shadow:none !important
+}
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs-bottom-credits .crs-checks li span{
+  display:block !important;
+  min-width:0 !important;
+  max-width:100% !important;
+  text-align:start !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  hyphens:none !important
+}
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs-bottom-credits .crs-checks li a{
+  font-size:.82rem !important;
+  font-weight:400 !important;
+  line-height:1.35 !important;
+  color:#0a4f78 !important;
+  text-shadow:none !important;
+  text-decoration:underline !important;
+  text-underline-offset:.14em !important
+}
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs-bottom-credits .crs-check-i{
+  width:1.15rem !important;
+  height:1.15rem !important;
+  flex:none !important;
+  filter:none !important
+}
+/* A phrase wider than the row wraps at spaces. Shorter items stay one line. */
+@media (max-width:900px){
+  html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"])) .crs-bottom-credits .crs-checks li span{
+    white-space:normal !important
+  }
+}
