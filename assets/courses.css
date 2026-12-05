@@ -247,6 +247,11 @@ html body.pranjay.crs-page:not(:has(#bs-aero)) .crs-totop{display:none !importan
 html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs[data-course="aero101"]) .crs-totop:not([hidden]){
   display:inline-flex !important
 }
+/* AERO 101: in-page Back to top stays hidden until script marks a link
+   at or past 3 viewports. No-JS and first paint stay hidden. */
+html body.pranjay.crs-page:has(.crs[data-course="aero101"]) p.sol-top:not(.is-past){
+  display:none !important
+}
 /* Solutions glass pills, hugged to the words. Transcript rows and the menu stay as they are. */
 html body.pranjay.crs-page:not(:has(#bs-aero)) :is(button.btn,a.btn,button.crs-act,a.crs-act,.crs-ubtn,summary.btn:not(:has(h2))){
   width:max-content !important;
