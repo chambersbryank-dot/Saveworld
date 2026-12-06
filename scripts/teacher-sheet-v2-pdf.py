@@ -6,6 +6,7 @@ Needs Python Playwright and Chrome (or Playwright's Chromium). Usage: python3 sc
 import importlib.util, json, os, sys, glob, asyncio, html, tempfile
 spec = importlib.util.spec_from_file_location('tsv2', os.path.join(os.path.dirname(__file__), 'teacher-sheet-v2.py'))
 T = importlib.util.module_from_spec(spec); spec.loader.exec_module(T)
+IMG_BASE = 'file://' + os.getcwd() + '/'
 CSS = """
 @page{size:Letter;margin:16mm 15mm 18mm}
 body{font-family:"Helvetica Neue",Arial,sans-serif;font-size:10.5pt;line-height:1.42;color:#111}
@@ -21,14 +22,19 @@ thead th{background:#e5e7eb} tbody th{font-weight:600;background:#f9fafb} tr{bre
 .ts-lead{font-size:11.5pt}
 .ts-made,.ts-review{border:1.5px solid #14532d;border-radius:6px;padding:4px 10px;margin:.6em 0;break-inside:avoid}
 .ts-made h3,.ts-review h3{border:0;margin-top:.3em;color:#14532d}
-.ts-key{break-before:page;page-break-before:always}
+.ts-key,.ts-student,.ts-cards{break-before:page;page-break-before:always}
+.ts-student>h3,.ts-cards>h3{font-size:16pt;margin-top:0}
+.ts-fig img,.ts-card img{max-width:100%;height:auto}.ts-card img{max-width:70%}.ts-fig,.ts-card{break-inside:avoid;margin:.4em 0}
+.ts-credit{font-size:8.5pt;color:#374151}.ts-qr{width:24mm;height:24mm}.ts-qrcell{width:30mm;text-align:center}
+.ts-write td{height:16mm}.ts-namedate{margin:.2em 0 .8em;color:#374151}.ts-lines p{border-bottom:1px solid #9ca3af;margin:.9em 0}
+.ts-teachit td{break-inside:avoid}
 .ts-key>h3{font-size:16pt;margin-top:0;border-bottom:2px solid #0b2545;padding-bottom:3px;break-after:avoid}
 a{color:#0b2545} .ts-ref{text-decoration:none;color:inherit}
 .ts-sources li{word-break:break-word}
 .lic{font-size:9pt;color:#374151;margin-top:1.2em;border-top:1px solid #9ca3af;padding-top:4px}
 """
 def doc(page, d):
-    body = T.render(d, f'<p class="brand">Saving Planets &middot; Teacher sheet</p><h1>{T.E(d["title"])}</h1>', '', '', None, 'https://www.savingplanets.com/', page=page)
+    body = T.render(d, f'<p class="brand">Saving Planets &middot; Teacher sheet</p><h1>{T.E(d["title"])}</h1>', '', '', None, 'https://www.savingplanets.com/', page=page, img_base=IMG_BASE, pdf_mode=True)
     url = 'https://www.savingplanets.com/' + page
     lic = ('<p class="lic">Original text: &copy; Saving Planets, licensed CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/), '
            'the same license as the savingplanets.com website. Facts belong to their sources and are credited above. No third-party images are used. '
