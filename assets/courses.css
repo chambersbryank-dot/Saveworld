@@ -385,7 +385,7 @@ html body.pranjay.crs-page:not(:has(#bs-aero)) .crs-acts{
 }
 html body.pranjay.crs-page:not(:has(#bs-aero)) .crs-totop{display:none !important}
 /* Solutions glass pills, hugged to the words. Transcript rows and the menu stay as they are. */
-html body.pranjay.crs-page:not(:has(#bs-aero)) :is(button.btn,a.btn,button.crs-act,a.crs-act,.crs-ubtn,summary.btn:not(:has(h2))){
+html body.pranjay.crs-page:not(:has(#bs-aero)) :is(button.btn,a.btn,button.crs-act:not(:where(#aero-dl-btn)),a.crs-act,.crs-ubtn,summary.btn:not(:has(h2))){
   width:max-content !important;
   max-width:100% !important;
   min-height:0 !important;
@@ -409,7 +409,7 @@ html body.pranjay.crs-page:not(:has(#bs-aero)) :is(button.btn,a.btn,button.crs-a
   font-size:1.1rem !important;
   cursor:pointer
 }
-html body.pranjay.crs-page:not(:has(#bs-aero)) :is(button.btn,a.btn,button.crs-act,a.crs-act,.crs-ubtn,summary.btn:not(:has(h2))):hover{
+html body.pranjay.crs-page:not(:has(#bs-aero)) :is(button.btn,a.btn,button.crs-act:not(:where(#aero-dl-btn)),a.crs-act,.crs-ubtn,summary.btn:not(:has(h2))):hover{
   background:rgba(255,255,255,.42) !important;
   color:#171717 !important
 }
@@ -420,11 +420,11 @@ html body.pranjay.crs-page:not(:has(#bs-aero)) summary.btn:hover{
 html body.pranjay.crs-page:not(:has(#bs-aero)) summary.btn:hover h2{
   color:#171717 !important
 }
-html body.pranjay.crs-page:not(:has(#bs-aero)) :is(button.btn,a.btn,button.crs-act,a.crs-act,.crs-ubtn,summary.btn:not(:has(h2))):focus-visible{
+html body.pranjay.crs-page:not(:has(#bs-aero)) :is(button.btn,a.btn,button.crs-act:not(:where(#aero-dl-btn)),a.crs-act,.crs-ubtn,summary.btn:not(:has(h2))):focus-visible{
   outline:3px solid #0a4f78 !important;
   outline-offset:3px
 }
-html body.pranjay.crs-page:not(:has(#bs-aero)) :is(button.btn,a.btn,button.crs-act,.crs-ubtn,summary.btn:not(:has(h2))):is([aria-pressed="true"],[aria-expanded="true"]){
+html body.pranjay.crs-page:not(:has(#bs-aero)) :is(button.btn,a.btn,button.crs-act:not(:where(#aero-dl-btn)),.crs-ubtn,summary.btn:not(:has(h2))):is([aria-pressed="true"],[aria-expanded="true"]){
   background:#0a4f78 !important;
   color:#fff !important;
   border-color:#0a4f78 !important

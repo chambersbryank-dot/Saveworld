@@ -63,3 +63,27 @@ if(/^(aero101|prop)$/.test(root.getAttribute('data-course')||'')){
   crsPlaceTops();
 }
 })();
+/* Keep the course Download menu, which uses the nav dropdown rules, inside the
+   screen on a phone. Shift it only when it would paint past the viewport. */
+(function(){
+  var pop=document.getElementById("aero-dl"),btn=document.getElementById("aero-dl-btn");
+  if(!pop||!btn)return;
+  function viewW(){
+    var a=window.innerWidth||0,b=document.documentElement.clientWidth||0;
+    var v=window.visualViewport&&window.visualViewport.width||0,n=[];
+    if(a)n.push(a);if(b)n.push(b);if(v)n.push(v);
+    return Math.min.apply(null,n);
+  }
+  function place(){
+    if(pop.hidden){pop.style.transform="";return}
+    pop.style.transform="";
+    var r=pop.getBoundingClientRect(),m=12,vw=viewW(),dx=0;
+    if(r.left<m)dx=m-r.left;
+    if(r.right+dx>vw-m)dx+=(vw-m)-(r.right+dx);
+    if(r.left+dx<m)dx=m-r.left;
+    if(dx)pop.style.transform="translateX("+dx+"px)";
+  }
+  new MutationObserver(place).observe(pop,{attributes:true,attributeFilter:["hidden"]});
+  window.addEventListener("resize",place);
+  btn.addEventListener("click",function(){requestAnimationFrame(place)});
+})();

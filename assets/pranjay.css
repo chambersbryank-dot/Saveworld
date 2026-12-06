@@ -88,7 +88,8 @@ body.pranjay #topnav .spn{position:relative;z-index:1;isolation:isolate}
 html body.pranjay #topnav .spn-brand,
 html body.pranjay #topnav .spn-util a,
 html body.pranjay #topnav .spn-ls,
-html body.pranjay #topnav .spn-trig{
+html body.pranjay #topnav .spn-trig,
+html body.pranjay .crs-dl > #aero-dl-btn{
   text-shadow:none !important;
   -webkit-font-smoothing:antialiased;
   -moz-osx-font-smoothing:grayscale;
@@ -109,22 +110,30 @@ html[lang="it"] body.pranjay nav#topnav.spn-open{
   box-shadow:none !important
 }
 body.pranjay #topnav .spn{font-family:SPMont,Montserrat,"Segoe UI",sans-serif}
+body.pranjay .crs-dl{font-family:SPMont,Montserrat,"Segoe UI",sans-serif;font-size:1rem;line-height:normal}
 html[lang=ar] body.pranjay #topnav .spn{font-family:"Noto Sans Arabic",Inter,"Segoe UI",sans-serif;letter-spacing:0}
+html[lang=ar] body.pranjay .crs-dl{font-family:"Noto Sans Arabic",Inter,"Segoe UI",sans-serif;letter-spacing:0;font-size:1rem;line-height:normal}
 html[lang=he] body.pranjay #topnav .spn{font-family:"Noto Sans Hebrew",Inter,"Segoe UI",sans-serif;letter-spacing:0}
+html[lang=he] body.pranjay .crs-dl{font-family:"Noto Sans Hebrew",Inter,"Segoe UI",sans-serif;letter-spacing:0;font-size:1rem;line-height:normal}
 body.pranjay #topnav .spn-brand,
 body.pranjay #topnav .spn-util a,
 body.pranjay #topnav .spn-trig,
+body.pranjay .crs-dl > #aero-dl-btn,
 body.pranjay #topnav .spn-ls{color:#171717 !important}
 body.pranjay #topnav .spn-brand:hover,
 body.pranjay #topnav .spn-util a:hover,
 body.pranjay #topnav .spn-trig:hover,
+body.pranjay .crs-dl > #aero-dl-btn:hover,
 body.pranjay #topnav .spn-ls:hover{color:#0a4f78 !important}
-body.pranjay #topnav .spn-dd.is-open>.spn-trig{
+body.pranjay #topnav .spn-dd.is-open>.spn-trig,
+body.pranjay .crs-dl > #aero-dl-btn[aria-expanded="true"]{
   background:#f4f4f4 !important;color:#171717 !important;border-radius:16px;box-shadow:inset 0 1px 0 #fff
 }
 body.pranjay #topnav .spn-dd.is-current>.spn-trig{box-shadow:inset 0 -2px 0 #0a4f78}
 body.pranjay #topnav a:focus-visible,
-body.pranjay #topnav button:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:2px}
+body.pranjay #topnav button:focus-visible,
+body.pranjay .crs-dl > #aero-dl-btn:focus-visible,
+body.pranjay .crs-dl > #aero-dl a:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:2px}
 body.pranjay #topnav .spn-toggle{border-color:rgba(23,23,23,.35) !important;background:rgba(255,255,255,.55) !important}
 body.pranjay #topnav .spn-toggle span{background:#171717 !important}
 /* Desktop: the logo and the language row stay on line 1. Solutions and
@@ -164,7 +173,8 @@ body.pranjay #topnav .spn-toggle span{background:#171717 !important}
 /* Dropdowns overlay. Desktop menus are absolute; the phone panel is absolute
    and its submenus stay inside that overlay, so neither grows the page. */
 html body.pranjay #topnav .spn-sub,
-html body.pranjay #topnav .spn-dd:nth-last-child(-n+3) .spn-sub{
+html body.pranjay #topnav .spn-dd:nth-last-child(-n+3) .spn-sub,
+html body.pranjay .crs-dl > #aero-dl{
   position:absolute !important;
 }
 @media (max-width:767px){
@@ -193,7 +203,8 @@ html body.pranjay #topnav .spn-dd:nth-last-child(-n+3) .spn-sub{
   }
 }
 /* Dropdown: edge-defined light panel, near-black labels, right-aligned line icon, hover pill, hairline. */
-html body.pranjay #topnav .spn-sub{
+html body.pranjay #topnav .spn-sub,
+html body.pranjay .crs-dl > #aero-dl{
   background:#eee !important;
   background-image:none !important;
   border:1.5px solid rgba(255,255,255,.9) !important;
@@ -205,22 +216,29 @@ html body.pranjay #topnav .spn-sub{
   color:#171717 !important
 }
 @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
-  html body.pranjay #topnav .spn-sub{background:rgba(238,238,238,.78) !important}
+  html body.pranjay #topnav .spn-sub,
+  html body.pranjay .crs-dl > #aero-dl{background:rgba(238,238,238,.78) !important}
 }
-body.pranjay #topnav .spn-sub li+li{border-top:1px solid rgba(23,23,23,.1) !important}
-body.pranjay #topnav .spn-sub a{
+body.pranjay #topnav .spn-sub li+li,
+body.pranjay .crs-dl > #aero-dl a+a{border-top:1px solid rgba(23,23,23,.1) !important}
+body.pranjay #topnav .spn-sub a,
+body.pranjay .crs-dl > #aero-dl a{
   justify-content:space-between;gap:.75rem;margin:.12rem .1rem;padding:.35rem .85rem !important;
   border:1px solid transparent;border-radius:16px;color:#171717 !important;
   font-family:inherit;font-weight:500 !important;font-size:1rem !important;letter-spacing:-.01em;min-height:44px
 }
-body.pranjay #topnav .spn-sub a::after{
+body.pranjay #topnav .spn-sub a::after,
+body.pranjay .crs-dl > #aero-dl a::after{
   content:"";width:18px;height:18px;flex:none;margin-inline-start:auto;background:currentColor;
   -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;
   mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat
 }
-html[dir=rtl] body.pranjay #topnav .spn-sub a::after{transform:scaleX(-1)}
+html[dir=rtl] body.pranjay #topnav .spn-sub a::after,
+html[dir=rtl] body.pranjay .crs-dl > #aero-dl a::after{transform:scaleX(-1)}
 body.pranjay #topnav .spn-sub a:hover,
-body.pranjay #topnav .spn-sub a:focus-visible{
+body.pranjay #topnav .spn-sub a:focus-visible,
+body.pranjay .crs-dl > #aero-dl a:hover,
+body.pranjay .crs-dl > #aero-dl a:focus-visible{
   background:#f4f4f4 !important;color:#171717 !important;border-color:rgba(255,255,255,.95) !important;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 8px 20px rgba(16,24,40,.06)
 }
@@ -660,6 +678,7 @@ html body.pranjay .share-bar .share-sr{
 @media (prefers-reduced-transparency:reduce){
   html body.pranjay nav#topnav,
   html body.pranjay #topnav .spn-sub,
+  html body.pranjay .crs-dl > #aero-dl,
   body.pranjay .hero-ctas .hero-cta,
   body.pranjay .edu-bubble,
   body.pranjay .nav-help a,
@@ -676,7 +695,8 @@ html body.pranjay .share-bar .share-sr{
   body.pranjay .home-find button,
   body.pranjay .home-find input,
   body.pranjay .nav-help a,
-  body.pranjay #topnav .spn-sub{border:1px solid ButtonText !important;forced-color-adjust:auto}
+  body.pranjay #topnav .spn-sub,
+  body.pranjay .crs-dl > #aero-dl{border:1px solid ButtonText !important;forced-color-adjust:auto}
 }
 
 /* All Solutions uses the same field, nav, glass, type, and footer.
