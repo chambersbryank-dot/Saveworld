@@ -584,3 +584,45 @@ html body.pranjay.teachers-page .t-year > .t-cat > .t-card:last-child{
   grid-column:1 / -1;width:min(100%,44rem) !important;max-width:min(100%,44rem) !important;
   justify-self:center
 }
+
+/* TEACHER-REFRESH (Dec 6, 2026): Teachers hub matches the homepage and AERO 101.
+   Selected filter = brighter glass with a water-blue rim, never a dark-blue fill.
+   Type tags and grade pills are light glass and readable. Kit sheets sit two to a row. */
+html body.pranjay.teachers-page .t-chip[aria-pressed=true]{
+  background:rgba(255,255,255,.72) !important;color:#0a4f78 !important;
+  border:2px solid rgba(10,79,120,.55) !important;font-weight:600 !important
+}
+html body.pranjay.teachers-page .t-chip[aria-pressed=true]:hover{background:rgba(255,255,255,.85) !important;color:#0a4f78 !important}
+html body.pranjay.teachers-page .t-chip:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
+html body.pranjay.teachers-page .t-type,
+html body.pranjay.teachers-page .t-kicker{
+  color:#0a4f78 !important;background:rgba(255,255,255,.6) !important;
+  border:1px solid rgba(10,79,120,.35) !important;font-weight:600 !important
+}
+html body.pranjay.teachers-page .t-pill,
+html body.pranjay.teachers-page .t-code{
+  color:#171717 !important;background:rgba(255,255,255,.55) !important;
+  border:1px solid rgba(23,23,23,.2) !important;font-weight:500 !important
+}
+html body.pranjay.teachers-page .t-pills:empty{display:none}
+html body.pranjay.teachers-page .t-std{
+  background:#ebebeb !important;color:#171717 !important;
+  border:1px solid rgba(23,23,23,.38) !important;border-radius:999px !important;
+  font-family:inherit !important;font-weight:500 !important;padding:.55em .9em !important
+}
+html body.pranjay.teachers-page .t-std:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
+html body.pranjay.teachers-page .t-kit-list > .t-card,
+html body.pranjay.teachers-page .t-kit-list > .t-card:last-child{
+  flex:0 0 calc((100% - 1.25rem) / 2) !important;
+  width:calc((100% - 1.25rem) / 2) !important;
+  max-width:calc((100% - 1.25rem) / 2) !important;
+  margin:0 !important
+}
+@media (max-width:560px){
+  html body.pranjay.teachers-page .t-kit-list > .t-card,
+  html body.pranjay.teachers-page .t-kit-list > .t-card:last-child{flex-basis:100% !important;width:100% !important;max-width:100% !important}
+}
+html body.pranjay.teachers-page .t-kit-list > .t-card:last-child:nth-child(odd){
+  flex-basis:100% !important;width:100% !important;max-width:100% !important
+}
+/* TEACHER-REFRESH:END */

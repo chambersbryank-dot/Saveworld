@@ -26,3 +26,34 @@
   .lp-plan{break-inside:auto}
   .lp-plan li{break-inside:avoid}
 }
+
+/* TEACHER-REFRESH (Dec 6, 2026): the planner uses the light glass template like Lesson Builder. */
+html body.pranjay.lesson-plan-page .sp9-adopt{display:flex;flex-wrap:wrap;justify-content:center;text-align:center;margin:1rem auto .2rem;padding-inline:1rem}
+html body.pranjay.lesson-plan-page .lp-lead{margin-inline:auto;text-align:center}
+html body.pranjay.lesson-plan-page .lp-form{
+  background:#f1f1f1 !important;color:#171717 !important;
+  border:1px solid rgba(23,23,23,.14) !important;border-radius:20px !important
+}
+html body.pranjay.lesson-plan-page .lp-form label,
+html body.pranjay.lesson-plan-page .lp-field{font-weight:600}
+html body.pranjay.lesson-plan-page .lp-sols label{font-weight:400}
+html body.pranjay.lesson-plan-page .lp-form select{
+  background:#ebebeb !important;color:#171717 !important;
+  border:1px solid rgba(23,23,23,.38) !important;border-radius:999px !important;
+  font-weight:500 !important;padding:.55em .9em !important
+}
+html body.pranjay.lesson-plan-page .lp-sols{background:rgba(255,255,255,.5);border:1px solid rgba(23,23,23,.14) !important}
+html body.pranjay.lesson-plan-page .lp-actions button{
+  width:auto !important;max-width:100%;min-height:44px;padding:.7em !important;line-height:1.2;
+  border-radius:999px !important;color:#171717 !important;text-shadow:none !important;
+  background:rgba(255,255,255,.28) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);
+  font:500 1.1rem/1.2 inherit !important;font-family:inherit !important
+}
+html body.pranjay.lesson-plan-page .lp-actions button:hover{background:rgba(255,255,255,.42) !important;color:#171717 !important}
+html body.pranjay.lesson-plan-page .lp-actions button:focus-visible,
+html body.pranjay.lesson-plan-page .lp-form select:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
+html body.pranjay.lesson-plan-page .lp-actions button[hidden]{display:none !important}
+/* TEACHER-REFRESH:END */
