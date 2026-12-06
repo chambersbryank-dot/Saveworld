@@ -636,3 +636,7 @@ html body.pranjay.teachers-page details.t-courses:not([open])>div{
   content-visibility:hidden;
   contain-intrinsic-size:0 1px;
 }
+
+/* TEACHER-REFRESH: reserve the learning-tools row so late layout cannot shift it */
+html body.pranjay nav.edu-links{min-height:12.5rem}
+@media(min-width:701px){html body.pranjay nav.edu-links{min-height:7.5rem}}
