@@ -36,7 +36,7 @@ def link_hubs(s):
         linked = f'<a href="{href}" rel="noopener">{who}</a>'
         for card in (e['card'],):
             rx = re.compile(
-                r'(<a class="photo-link" href="' + re.escape(card) + r'">.*?</a></div>\s*'
+                r'(<a class="photo-link" href="' + re.escape(card) + r'"[^>]*>.*?</a></div>\s*'
                 r'<p class="photo-credit agency-credit">)(.*?)(</p>)', re.S)
             def repl(m, who=who, linked=linked):
                 inner = m.group(2)

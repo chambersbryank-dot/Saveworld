@@ -13,7 +13,7 @@ SWAP = {  # (hub page, solution card href): (new src, w, h, alt)
 }
 for (hub, href), (src, w, h, alt) in SWAP.items():
     s = open(hub, encoding='utf8').read()
-    rx = re.compile(r'(<a class="photo-link" href="' + re.escape(href) + r'">)<img [^>]*>')
+    rx = re.compile(r'(<a class="photo-link" href="' + re.escape(href) + r'"[^>]*>)<img [^>]*>')
     s2 = rx.sub(lambda m: m.group(1) + f'<img src="{src}" alt="{alt}" width="{w}" height="{h}" loading="lazy" decoding="async">', s, count=1)
     if s2 != s and src not in rx.search(s).group(0): open(hub, 'w', encoding='utf8').write(s2); print('hub-dup-images:', hub, href, '->', src)
 # Oct 23 (founder): the other hubs (Oceans, Rivers, Polar, Forests, Earth Observation) repeated card photos too. Each repeat now gets
@@ -45,7 +45,7 @@ def _credit(e):
 for e in AG:
     for hub in e['hubs']:
         s = open(hub, encoding='utf8').read(); o = s
-        rx = re.compile(r'(<div class="image-container"><a class="photo-link" href="' + re.escape(e['card']) + r'">)<img [^>]*>(?:<span class="si-credit">[^<]*</span>)?(</a></div>)(?:<p class="photo-credit agency-credit">.*?</p>)?')
+        rx = re.compile(r'(<div class="image-container"><a class="photo-link" href="' + re.escape(e['card']) + r'"[^>]*>)<img [^>]*>(?:<span class="si-credit">[^<]*</span>)?(</a></div>)(?:<p class="photo-credit agency-credit">.*?</p>)?')
         s = rx.sub(lambda m: m.group(1) + _img(e) + m.group(2) + _credit(e), s, count=1)
         if s != o: open(hub, 'w', encoding='utf8').write(s); print('hub-agency-images:', hub, e['card'], '->', e['stem'])
 # translation memory: alt text + localized credit line
@@ -83,7 +83,7 @@ for L in ('fr', 'es', 'ar', 'it', 'he'):
             pre_t, post_t = (tpl.split('{x}', 1) + [''])[:2]
             cr = ('<p class="photo-credit agency-credit">' + _html.escape(pre_t, quote=False) + linked
                   + _html.escape(post_t, quote=False) + '</p>')
-            rx = re.compile(r'(<div class="image-container"><a class="photo-link" href="' + re.escape(e['card']) + r'">)<img [^>]*>(?:<span class="si-credit">[^<]*</span>)?(</a></div>)(?:<p class="photo-credit agency-credit">.*?</p>)?')
+            rx = re.compile(r'(<div class="image-container"><a class="photo-link" href="' + re.escape(e['card']) + r'"[^>]*>)<img [^>]*>(?:<span class="si-credit">[^<]*</span>)?(</a></div>)(?:<p class="photo-credit agency-credit">.*?</p>)?')
             s = rx.sub(lambda mm: mm.group(1) + img + mm.group(2) + cr, s, count=1)
             if s != o:  # the English card changed the same way, so re-stamp the i18n-source hash (nothing else needs re-translating)
                 import importlib.util; sp = importlib.util.spec_from_file_location('i18nb', 'scripts/i18n-build.py'); ib = importlib.util.module_from_spec(sp); sp.loader.exec_module(ib)
@@ -92,6 +92,6 @@ for L in ('fr', 'es', 'ar', 'it', 'he'):
 for hub in ('Oceans.html', 'Rivers.html', 'Lakes.html', 'Polar.html', 'Deforestation.html', 'Earth_Observation.html', 'Space.html'):
     if not os.path.exists(hub): continue
     s = open(hub, encoding='utf8').read()
-    c = collections.Counter(re.sub(r'[?.][0-9a-f]{12}\.|\?.*', '.', m) for m in re.findall(r'<a class="photo-link" href="[^"]+"><img [^>]*src="([^"]+)"', s))
+    c = collections.Counter(re.sub(r'[?.][0-9a-f]{12}\.|\?.*', '.', m) for m in re.findall(r'<a class="photo-link" href="[^"]+"[^>]*><img [^>]*src="([^"]+)"', s))
     d = [k for k, v in c.items() if v > 1]
     if d: print('hub-dup-images WARNING', hub, d)

@@ -121,6 +121,36 @@ def build_css(merged, order, have=frozenset()):
     css = re.sub(r'\s*([{};:,>])\s*', r'\1', css).replace(';}', '}')
     return css
 
+
+def absolutize_css_urls(css):
+    """Rewrite stylesheet-relative url() so they still resolve after the CSS is inlined in HTML.
+
+    assets/*.css writes fonts/, hero/, images/ (and a bare OceanBeach.JPG) relative to /assets/.
+    Root sheets such as styles.css write assets/.... Playwright copies those urls as-is into the
+    critical block. In the page they would resolve from the HTML path (fonts/... and ../fonts/...
+    404). Root-absolute /assets/... works on every page, including language folders. KaTeX fonts
+    live under /assets/vendor/katex/fonts/. Already-absolute, data:, and http(s) urls are left alone.
+    """
+    def repl(m):
+        q, raw = m.group(1), m.group(2)
+        path = raw.strip()
+        if path.startswith(('data:', 'https:', 'http:', '//', '#')):
+            return m.group(0)
+        while path.startswith('../'):
+            path = path[3:]
+        if path.startswith('./'):
+            path = path[2:]
+        if path.startswith('/'):
+            return m.group(0)
+        if path.startswith('fonts/KaTeX_'):
+            return f'url({q}/assets/vendor/katex/{path}{q})'
+        if path.startswith('assets/'):
+            return f'url({q}/{path}{q})'
+        if path.startswith(('fonts/', 'hero/', 'images/')) or path.split('?')[0] == 'OceanBeach.JPG':
+            return f'url({q}/assets/{path}{q})'
+        return m.group(0)
+    return re.sub(r"url\(\s*(['\"]?)([^'\"()]+)\1\s*\)", repl, css)
+
 def apply(f, s, css):
     s = BLOCK.sub('', s)
     s = re.sub(r'<noscript class="crit-ns">.*?</noscript>', '', s, flags=re.S)
@@ -200,9 +230,12 @@ def main():
             s = open(f, encoding='utf8').read()
             order = [name(h) for h in links(apply(f, s, None))]
             css = None if revert else build_css(cache[k]['merged'], order, page_classes(s))
-            # Oct 17: katex.min.css lives in assets/vendor/katex/, so its relative font urls must point there (were 404 at /fonts/).
-            if css is not None: css = re.sub(r"url\((['\"]?)(?:\./)?fonts/(KaTeX_)", r"url(\1/assets/vendor/katex/fonts/\2", css)
-            if css is not None and '/' in f: css = re.sub(r"url\((['\"]?)(?!['\"]|data:|https?:|/)", r"url(\1../", css)
+            # Oct 17: katex fonts; Dec 6: also fonts/, hero/ and assets/ (inlined urls resolved from the HTML and 404'd).
+            if css is not None:
+                css = absolutize_css_urls(css)
+                # Language-folder pages: remaining relative urls (not already /assets/...) still need ../
+                if '/' in f:
+                    css = re.sub(r"url\((['\"]?)(?!['\"]|data:|https?:|/)", r"url(\1../", css)
             s2 = apply(f, s, css)
             if css: sizes[k] = len(css)
             if s2 != s: open(f, 'w', encoding='utf8').write(s2); n += 1
