@@ -22,6 +22,32 @@
 .cite-copy:hover { background: #009cde; color: #fff; }
 .print-sheet { font: inherit; cursor: pointer; border: 0; }
 #teachers, .teacher-box { scroll-margin-top: calc(var(--spn-h, 96px) + 0.6rem); }
+/* 44px tap target for citation links; keep the visible [n] as plain text, not a button. */
+a.ts-ref {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  vertical-align: middle;
+  box-sizing: border-box;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  font: inherit;
+  font-weight: inherit;
+  line-height: 1;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  box-shadow: none;
+  border-radius: 0;
+}
+@media print {
+  a.ts-ref { display: inline; min-width: 0; min-height: 0; vertical-align: baseline; }
+}
+
 .teacher-actions { display: flex; flex-wrap: wrap; gap: 0.15rem 0.25rem; align-items: center; font-weight: 400; }
 /* Plain text, not pills. Beat shared .btn-nav / .print-sheet fills. */
 .teacher-actions .sheet-text,
