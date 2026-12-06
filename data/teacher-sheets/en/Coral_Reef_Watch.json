@@ -1,0 +1,397 @@
+{
+ "page": "Coral_Reef_Watch.html",
+ "title": "Coral Reef Watch: Reading a Satellite Heat Warning",
+ "version": "2.0 (pilot draft)",
+ "sources_checked": "December 6, 2026",
+ "lead": "A 45-minute lesson for grades 6 to 8 (ages 11 to 14). Students use NOAA's own method to add up ocean heat stress, week by week, and decide when a reef needs a warning.",
+ "glance": [
+  [
+   "Subject",
+   "Earth and space science, with math (decimals and expressions)"
+  ],
+  [
+   "Age and grade",
+   "Ages 11 to 14, grades 6 to 8"
+  ],
+  [
+   "Time",
+   "45 minutes in class, about 10 minutes to prepare"
+  ],
+  [
+   "Materials",
+   "Printed or projected student tasks, pencils, calculators (optional)"
+  ],
+  [
+   "Safety",
+   "Classroom only. No special safety needs."
+  ],
+  [
+   "Classroom trial",
+   "Not yet trialed in a classroom."
+  ]
+ ],
+ "big_question": "How can a satellite warn that a coral reef is in danger before the corals turn white?",
+ "goals": [
+  "Explain what coral bleaching is and why ocean heat causes it.",
+  "Calculate a Degree Heating Week value from a table of weekly heat-stress readings.",
+  "Use NOAA's alert-level table to decide what warning a reef should get, and explain the choice with evidence."
+ ],
+ "success": [
+  "I can say in one sentence why corals turn white when the water is too warm.",
+  "I can add only the readings that count and get the right number of degree heating weeks.",
+  "I can name the alert level and point to the row of the table that proves it."
+ ],
+ "background": [
+  [
+   "What bleaching is",
+   "When water is too warm, corals push out the tiny algae living in their tissues and turn completely white [3]. A bleached coral is not dead. It can recover if the stress does not last, but it is under more stress and can die if the heat continues [3]. Rising ocean temperature caused by climate change is the leading cause of bleaching; runoff, pollution, strong sunlight and extreme low tides can also cause it [3]. Not all bleaching is from heat: cold water bleached corals in the Florida Keys in January 2010 [3]."
+  ],
+  [
+   "What Coral Reef Watch measures",
+   "NOAA Coral Reef Watch produces daily satellite maps at 5 km resolution, with records from 1985 to the present [2]. These products allow direct monitoring of 95% of the world's coral reefs [2]. Two measures matter for this lesson. The HotSpot is how much warmer the sea surface is today than the usual warmest month at that place (HotSpot = SST − MMM, where SST is sea surface temperature and MMM is the Maximum Monthly Mean) [1]. The Degree Heating Week (DHW) adds up HotSpots of 1 °C or more over the last 12 weeks, so it measures both how hot and how long [1]."
+  ],
+  [
+   "Why the 12-week total matters",
+   "Corals respond to heat building up over time, not just one hot day [1]. NOAA reports that reef-wide bleaching tends to appear when DHW reaches 4 °C-weeks, and that by 8 °C-weeks bleaching with the death of heat-sensitive corals can be expected [1]. In its alert table updated in December 2023, NOAA lists Alert Levels 3, 4 and 5 at 12, 16 and 20 °C-weeks [1]. NOAA's own example: daily HotSpots of 1.0, 2.0, 0.8 and 1.2 °C give 0.6 °C-weeks, because the 0.8 is below 1 °C and does not count, and each daily value is divided by 7 [1]."
+  ],
+  [
+   "Why it matters to people",
+   "Coral reefs cover only 1% of the ocean but give habitat to at least 25% of the world's marine life [4]. They protect shorelines from waves, storms and floods, and bring billions of dollars to local economies through tourism and fishing [4]. In 2005 the United States lost half of its Caribbean coral reefs in one year to a massive bleaching event [3]."
+  ]
+ ],
+ "words": [
+  [
+   "coral bleaching",
+   "When stressed corals push out the algae that live inside them and turn white.",
+   "[3]"
+  ],
+  [
+   "sea surface temperature (SST)",
+   "How warm the very top of the ocean is.",
+   "[1]"
+  ],
+  [
+   "Maximum Monthly Mean (MMM)",
+   "The usual temperature of the warmest month at one place, averaged over many years.",
+   "[1]"
+  ],
+  [
+   "HotSpot",
+   "How many degrees warmer today is than the MMM.",
+   "[1]"
+  ],
+  [
+   "Degree Heating Week (DHW)",
+   "A 12-week total of the heat stress that counts (HotSpots of 1 °C or more). Unit: °C-weeks.",
+   "[1]"
+  ]
+ ],
+ "mistakes": [
+  "Adding every number in the table. Only HotSpots of 1 °C or more count toward DHW [1]. Have students circle the readings that count before they add.",
+  "Thinking a bleached coral is dead. It is alive but stressed, and can recover if the heat ends [3].",
+  "Reading only the DHW. The alert levels also need today's HotSpot to be at least 1 °C [1]. A reef can have a high DHW and still show No Stress today (see Task 3)."
+ ],
+ "prereq": "Adding decimals to one place, reading a table, and the idea that living things need conditions in a certain range.",
+ "plan_minutes": 45,
+ "plan": [
+  [
+   "Engage",
+   "6",
+   "Read aloud: in 2005 the United States lost half of its Caribbean coral reefs in one year [3]. Ask the big question. Do not explain yet.",
+   "Students write a one-line prediction: \"A satellite could warn us by...\"."
+  ],
+  [
+   "Explore",
+   "10",
+   "Hand out the practice table (Task 1). Ask: which weeks were warmer than usual? Which were much warmer?",
+   "Pairs circle every week with a HotSpot of 1.0 or more. Evidence: circles in the right places."
+  ],
+  [
+   "Explain",
+   "10",
+   "Introduce HotSpot, DHW and the 1 °C rule with the Words to teach. Work NOAA's example (1.0, 2.0, 0.8, 1.2 gives 0.6) on the board [1].",
+   "Students explain in their own words why 0.8 is left out."
+  ],
+  [
+   "Elaborate",
+   "12",
+   "Show NOAA's alert-level table (Task 2). Ask for the warning at week 9, then at week 12.",
+   "Students calculate the DHW, choose the level and write the row that proves it."
+  ],
+  [
+   "Evaluate",
+   "7",
+   "Set the exit task. Return the predictions.",
+   "Students answer the big question in three sentences using two numbers and a source number, then revise their prediction."
+  ]
+ ],
+ "prep": [
+  "Print Tasks 1 to 3 for each student, or project them.",
+  "Open NOAA's 5km methodology page once so you can show the official alert table [1].",
+  "Optional: open today's Coral Reef Watch heat-stress map from the page above to show a real example at the end."
+ ],
+ "short": "For a 25-minute version, skip Engage and do Task 1 and Task 2 only. To stretch to two lessons, add a second day where students look at today's real map and describe one region.",
+ "tasks_intro": "Practice data: the twelve weekly numbers below are made-up practice values for one imaginary reef. They are not real readings. The rules and the alert table are NOAA's [1].",
+ "data_table": {
+  "head": [
+   "Week",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "row": [
+   "HotSpot (°C)",
+   "0",
+   "0.5",
+   "1.0",
+   "1.5",
+   "2.0",
+   "2.0",
+   "1.5",
+   "0.8",
+   "1.0",
+   "0",
+   "0",
+   "0"
+  ]
+ },
+ "tasks": [
+  [
+   "Task 1: which weeks count?",
+   [
+    "Circle every week with a HotSpot of 1.0 °C or more.",
+    "How many weeks did you circle?",
+    "Why does week 8 (0.8 °C) not count? Use the 1 °C rule."
+   ]
+  ],
+  [
+   "Task 2: add up the heat stress",
+   [
+    "Add the circled values from week 1 to week 9. This weekly total is the DHW at the end of week 9, in °C-weeks.",
+    "The HotSpot in week 9 is 1.0 °C. Use the alert table to name the alert level at week 9.",
+    "What does NOAA say that level means for the corals?"
+   ]
+  ],
+  [
+   "Task 3: the quiet weeks",
+   [
+    "At week 12 the HotSpot is 0. The 12-week window still covers weeks 1 to 12. What is the DHW at week 12?",
+    "What alert level does the reef get at week 12, and why is it different from week 9?",
+    "Should a reef manager stop worrying at week 12? Give one reason."
+   ]
+  ],
+  [
+   "Exit task: answer the big question",
+   [
+    "In three sentences, explain how a satellite can warn that a reef is in danger before the corals turn white. Use two numbers and write the source number after each, like this: [1]."
+   ]
+  ]
+ ],
+ "alert_table": {
+  "head": [
+   "Stress level",
+   "Rule (HotSpot and DHW)",
+   "What NOAA says it means"
+  ],
+  "rows": [
+   [
+    "No Stress",
+    "HotSpot 0 or less",
+    "No heat stress today"
+   ],
+   [
+    "Bleaching Watch",
+    "HotSpot above 0 but below 1",
+    "Warmer than usual"
+   ],
+   [
+    "Bleaching Warning",
+    "HotSpot 1 or more and DHW above 0, below 4",
+    "Risk of possible bleaching"
+   ],
+   [
+    "Alert Level 1",
+    "HotSpot 1 or more and DHW 4 to below 8",
+    "Risk of reef-wide bleaching"
+   ],
+   [
+    "Alert Level 2",
+    "HotSpot 1 or more and DHW 8 to below 12",
+    "Risk of reef-wide bleaching with mortality of heat-sensitive corals"
+   ],
+   [
+    "Alert Level 3",
+    "HotSpot 1 or more and DHW 12 to below 16",
+    "Risk of multi-species mortality"
+   ],
+   [
+    "Alert Level 4",
+    "HotSpot 1 or more and DHW 16 to below 20",
+    "Risk of severe, multi-species mortality (more than 50% of corals)"
+   ],
+   [
+    "Alert Level 5",
+    "HotSpot 1 or more and DHW 20 or more",
+    "Risk of near complete mortality (more than 80% of corals)"
+   ]
+  ],
+  "caption": "Coral bleaching heat stress levels, as updated by NOAA Coral Reef Watch in December 2023 [1]. Wording shortened."
+ },
+ "answers": [
+  [
+   "Task 1",
+   "Weeks 3, 4, 5, 6, 7 and 9: six weeks. Week 8 does not count because 0.8 is below the 1 °C threshold [1]."
+  ],
+  [
+   "Task 2",
+   "1.0 + 1.5 + 2.0 + 2.0 + 1.5 + 1.0 = 9.0 °C-weeks. HotSpot is 1.0 and DHW is between 8 and 12, so the reef is at Alert Level 2: risk of reef-wide bleaching with mortality of heat-sensitive corals [1]. (Simplification: NOAA adds daily HotSpots divided by 7; using weekly values here gives the same idea in fewer steps.)"
+  ],
+  [
+   "Task 3",
+   "DHW is still 9.0 °C-weeks, because the heat in weeks 3 to 9 is inside the 12-week window. The level is No Stress, because today's HotSpot is 0 and every alert level needs a HotSpot of 1 or more [1]. A manager should keep watching: NOAA notes that heat stress in the last three months may still have harmed the corals, even though recovery may be under way [1]."
+  ],
+  [
+   "Exit task (strong answer)",
+   "A satellite measures sea surface temperature every day and compares it with the usual warmest month [1]. Coral Reef Watch adds up the extra heat over 12 weeks, and at 4 °C-weeks reef-wide bleaching tends to appear [1]. Because the total builds up week by week, managers can be warned before the corals turn white."
+  ]
+ ],
+ "support": [
+  [
+   "Needs more support",
+   "Give the table with the counting weeks already shaded. Provide the sentence starter: \"Week 8 does not count because...\". Allow a calculator."
+  ],
+  [
+   "Ready for more challenge",
+   "Use NOAA's daily example (1.0, 2.0, 0.8, 1.2) and show why dividing by 7 gives 0.6 °C-weeks [1]. Then ask: why would NOAA use daily values instead of weekly ones?"
+  ],
+  [
+   "Multilingual learners",
+   "Pre-teach bleaching, heat and warning with a picture of healthy and bleached coral. Accept labeled tables and short sentences."
+  ],
+  [
+   "Ways to show learning",
+   "Written answer, a one-minute spoken explanation, or a color-coded table showing the alert level each week. All use the same rubric."
+  ]
+ ],
+ "rubric": {
+  "head": [
+   "Criterion",
+   "Strong (3)",
+   "Secure (2)",
+   "Developing (1)"
+  ],
+  "rows": [
+   [
+    "Calculation",
+    "Correct DHW of 9.0 with only the counting weeks added.",
+    "Small slip, but the 1 °C rule is used.",
+    "Adds every value, or no total."
+   ],
+   [
+    "Using the table",
+    "Correct level at weeks 9 and 12, with the row named.",
+    "One level correct.",
+    "Level guessed without the table."
+   ],
+   [
+    "Explanation",
+    "Explains heat building up over time and cites two numbers with sources.",
+    "Explains the idea, one number cited.",
+    "Repeats the question or gives no evidence."
+   ]
+  ]
+ },
+ "planet": {
+  "people": "Coastal communities depend on reefs for protection from waves, storms and floods, and for tourism and fishing income [4]. Early warnings help reef managers act before the damage is done.",
+  "nature": "Reefs give habitat to at least 25% of the world's marine life [4]. A warning system that watches 95% of the world's reefs every day [2] helps protect that life, which is part of keeping our whole planet healthy."
+ },
+ "alignment": [
+  [
+   "NGSS MS-ESS3-3",
+   "Apply scientific principles to design a method for monitoring and minimizing a human impact on the environment.",
+   "Partial",
+   "Covered: how a real monitoring method works, using ocean warming, the leading cause of bleaching [3]. Not covered: students designing or testing their own method."
+  ],
+  [
+   "CCSS RST.6-8.7",
+   "Integrate quantitative or technical information expressed in words in a text with a version of that information expressed visually (e.g., in a flowchart, diagram, model, graph, or table).",
+   "Strong",
+   "Students move between the written rules and the data and alert tables."
+  ],
+  [
+   "CCSS RST.6-8.1",
+   "Cite specific textual evidence to support analysis of science and technical texts.",
+   "Strong",
+   "Exit task requires two cited numbers."
+  ],
+  [
+   "CCSS 6.EE.B.6",
+   "Use variables to represent numbers and write expressions when solving a real-world or mathematical problem.",
+   "Partial",
+   "Covered: reading HotSpot = SST − MMM and a running total. Not covered: students writing their own expressions."
+  ]
+ ],
+ "alignment_note": "Strong means a main focus of the lesson. Partial means only part of the standard is addressed, and the table says which part. Standard wording is quoted from nextgenscience.org, including the Common Core connections listed there [5][6].",
+ "sources": [
+  [
+   "NOAA Coral Reef Watch 5km Methodology Page",
+   "NOAA Coral Reef Watch",
+   "https://coralreefwatch.noaa.gov/product/5km/methodology.php",
+   "U.S. Government work, public domain"
+  ],
+  [
+   "NOAA Coral Reef Watch Daily 5km Satellite Coral Bleaching Heat Stress Monitoring Products (Version 3.1)",
+   "NOAA Coral Reef Watch",
+   "https://coralreefwatch.noaa.gov/product/5km/",
+   "U.S. Government work, public domain"
+  ],
+  [
+   "What is coral bleaching?",
+   "NOAA National Ocean Service (page updated September 23, 2026)",
+   "https://oceanservice.noaa.gov/facts/coral_bleach.html",
+   "U.S. Government work, public domain"
+  ],
+  [
+   "Corals Tutorial: Why are coral reefs important?",
+   "NOAA National Ocean Service",
+   "https://oceanservice.noaa.gov/education/tutorial_corals/coral07_importance.html",
+   "U.S. Government work, public domain"
+  ],
+  [
+   "MS-ESS3-3 Earth and Human Activity",
+   "NGSS Lead States, nextgenscience.org",
+   "https://www.nextgenscience.org/pe/ms-ess3-3-earth-and-human-activity",
+   "Standard text quoted for alignment"
+  ],
+  [
+   "MS-ESS3-2 Earth and Human Activity (lists the Common Core connections RST.6-8.1, RST.6-8.7 and 6.EE.B.6)",
+   "NGSS Lead States, nextgenscience.org",
+   "https://www.nextgenscience.org/pe/ms-ess3-2-earth-and-human-activity",
+   "Standard text quoted for alignment"
+  ]
+ ],
+ "site_links": [
+  [
+   "Coral Reef Watch (NOAA): the full topic page with its Five W's and sources",
+   "Coral_Reef_Watch.html"
+  ],
+  [
+   "Glossary: coral bleaching",
+   "Glossary.html#coral-bleaching"
+  ]
+ ],
+ "further": "For teachers: source [1] has NOAA's full explanation of HotSpot and DHW, with its worked example. Source [3] is a short, readable explainer students can use.",
+ "standards_codes": [
+  "MS-ESS3-3",
+  "CCSS RST.6-8.1"
+ ]
+}
