@@ -3541,10 +3541,49 @@ html body.pranjay.pranjay.lab-page main input[type=number]{
 }
 html body.pranjay.lab-page .dt-bar{max-width:min(1100px,calc(100% - 2rem));margin-inline:auto;box-sizing:border-box}
 /* Superpowers stays, as a light glass pill on teacher and lab pages. */
-html body.pranjay:is(.teachers-page,.teachers-sub,.lab-page) .spow-b{
+html body.pranjay:is(.teachers-page,.teachers-sub,.lab-page,.gloss-page,.facts-page) .spow-b{
   color:#171717 !important;background:rgba(255,255,255,.55) !important;background-image:none !important;
   border:1.5px solid rgba(255,255,255,.95) !important;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 8px 20px rgba(16,24,40,.12) !important;
   -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);font-weight:600 !important
 }
-html body.pranjay:is(.teachers-page,.teachers-sub,.lab-page) .spow-b:hover{background:rgba(255,255,255,.75) !important;color:#171717 !important}
+html body.pranjay:is(.teachers-page,.teachers-sub,.lab-page,.gloss-page,.facts-page) .spow-b:hover{background:rgba(255,255,255,.75) !important;color:#171717 !important}
+/* TEACHER-REFRESH: ?sheet=1 headings clearly readable on the light sheet */
+html body.pranjay.sheet-view main .page-hero h1{color:#0b0b0b!important;-webkit-text-fill-color:#0b0b0b!important;font-weight:700!important;text-shadow:none!important;opacity:1!important}
+html body.pranjay.sheet-view main .eli10 h2,html body.pranjay.sheet-view main .five-ws>h2,html body.pranjay.sheet-view main .teacher-box h2{font-size:1.5rem!important;font-weight:700!important;color:#0b0b0b!important;-webkit-text-fill-color:#0b0b0b!important;opacity:1!important;text-shadow:none!important;background:none!important;padding-bottom:.3rem!important;border-bottom:2px solid #0a4f78!important;margin-bottom:.7rem!important}
+html body.pranjay.sheet-view main .teacher-box h3,html body.pranjay.sheet-view main .five-ws .w-card h3,html body.pranjay.sheet-view main .std-box h3{font-size:1.15rem!important;font-weight:700!important;color:#0b0b0b!important;-webkit-text-fill-color:#0b0b0b!important;opacity:1!important}
+html body.pranjay.sheet-view main .eli10 strong,html body.pranjay.sheet-view main .gc-h{color:#0b0b0b!important;font-weight:700!important;opacity:1!important}
+/* TEACHER-REFRESH: Amazing Facts (facts-page) on the light standard */
+html body.pranjay.facts-page .af-hero{background:transparent!important;min-height:0!important;padding:calc(var(--nav-height,88px) + .5rem) 1.25rem .6rem!important;box-shadow:none!important}
+html body.pranjay.facts-page .af-hero::before,html body.pranjay.facts-page .af-hero::after{content:none!important;display:none!important;animation:none!important}
+html body.pranjay.facts-page .af-hero .af-motion-toggle{display:none!important}
+html body.pranjay.facts-page .af-hero h1,html body.pranjay.facts-page .af-hero p{color:#171717!important;text-shadow:none!important}
+html body.pranjay.facts-page .af-hero h1{font-weight:700!important}
+html body.pranjay.facts-page .af-hero p{font-weight:400!important}
+html body.pranjay.facts-page .af-hero p.af-hero-credit{color:#3a3a3a!important;font-size:.75rem!important}
+html body.pranjay.facts-page .five-ws,html body.pranjay.facts-page .ws-grid{background:transparent!important}
+html body.pranjay.facts-page .w-card{background:#f1f1f1!important;background-image:none!important;color:#171717!important;border:1px solid rgba(23,23,23,.12)!important;box-shadow:0 8px 18px rgba(16,24,40,.06)!important}
+html body.pranjay.facts-page .w-card h3{color:#111!important;font-weight:700!important;text-shadow:none!important;background:transparent!important}
+html body.pranjay.facts-page .w-card p{color:#171717!important;font-weight:400!important;text-shadow:none!important;background:transparent!important}
+html body.pranjay.facts-page .w-card p.fact-credit{color:#3a3a3a!important}
+html body.pranjay.facts-page .w-card p.fact-source{color:#2a2a2a!important}
+html body.pranjay.facts-page .w-card a{color:#0a4f78!important}
+html body.pranjay.facts-page main p,html body.pranjay.facts-page main li{font-weight:400}
+html body.pranjay.facts-page .af-hero p.af-hero-credit{display:none!important}
+html body.pranjay.facts-page .impact-bar,html body.pranjay.facts-page #actions,html body.pranjay.facts-page .scoreboard{background:transparent!important;background-color:transparent!important;color:#171717!important}
+html body.pranjay.facts-page .impact-bar .stat-number,html body.pranjay.facts-page .sb-num,html body.pranjay.facts-page .imp-num{color:#0a4f78!important;text-shadow:none!important;-webkit-text-fill-color:#0a4f78!important}
+html body.pranjay.facts-page .impact-bar .stat-label,html body.pranjay.facts-page .sb-label,html body.pranjay.facts-page .imp-label{color:#171717!important;text-shadow:none!important;font-weight:400!important}
+html body.pranjay.facts-page .sb-item,html body.pranjay.facts-page .impact-strip,html body.pranjay.facts-page .mission-block{background:#f1f1f1!important;background-image:none!important;color:#171717!important;border:1px solid rgba(23,23,23,.12)!important;border-radius:16px!important;box-shadow:0 8px 18px rgba(16,24,40,.06)!important}
+html body.pranjay.facts-page .sb-item a.sb-link{color:#171717!important;text-decoration:none!important}
+html body.pranjay.facts-page .mission-block h2,html body.pranjay.facts-page .mission-block p{color:#171717!important;text-shadow:none!important}
+html body.pranjay.facts-page main a:not(.dt-btn):not(.sb-link):not(.btn):not(.help-btn){color:#0a4f78!important;text-shadow:none!important;-webkit-text-fill-color:#0a4f78!important}
+html body.pranjay.facts-page main .sb-src,html body.pranjay.facts-page main .af-debris,html body.pranjay.facts-page main .stats-src{color:#2a2a2a!important;text-shadow:none!important}
+html body.pranjay.facts-page main .brand-blue{color:#0a4f78!important}
+html body.pranjay.facts-page .myth-xlink,html body.pranjay.facts-page .myth-xlink h2,html body.pranjay.facts-page .myth-xlink p{color:#171717!important;text-shadow:none!important;background-color:transparent!important}
+/* TEACHER-REFRESH: Glossary letter jump as small glass pills */
+html body.pranjay.gloss-page .gloss-jump a{display:inline-flex;align-items:center;justify-content:center;min-width:2.3em;min-height:2.3em;padding:.35em .6em!important;color:#171717!important;font-weight:500!important;text-decoration:none!important;background:rgba(255,255,255,.28)!important;border:1.5px solid rgba(255,255,255,.95)!important;border-radius:999px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08)!important;-webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)}
+html body.pranjay.gloss-page .gloss-jump a:hover{background:rgba(255,255,255,.42)!important}
+html body.pranjay.gloss-page .gloss-jump a:focus-visible{outline:3px solid #0a4f78;outline-offset:2px}
+html body.pranjay.gloss-page .gloss dd{font-weight:400!important;color:#171717!important}
+html body.pranjay.gloss-page .gloss dt{font-weight:700!important;color:#111!important}
+html body.pranjay .gc-show+.gc-fallback::before{content:"\00B7";display:inline-block;margin:0 .55rem 0 .35rem;color:#555;text-decoration:none}
