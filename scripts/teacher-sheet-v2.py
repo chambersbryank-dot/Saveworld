@@ -27,6 +27,29 @@ def ul(items, tag='ul', cls=''):
     c = f' class="{cls}"' if cls else ''
     return f'<{tag}{c}>' + ''.join(f'<li>{refs(i)}</li>' for i in items) + f'</{tag}>'
 
+def fig(src, alt, w=None, img_base=''):
+    """Figure with real alt text. src is relative to the site root; img_base is '' on the site and a file:// base for the PDF build."""
+    wid = f' style="max-width:{int(w)}%"' if w else ''
+    return f'<figure class="ts-fig"><img src="{E(img_base + src)}" alt="{E(alt)}" loading="lazy"{wid}></figure>'
+def blocks(items, img_base=''):
+    """Ordered content blocks for student pages and answer keys. Each item is a one-key dict:
+    h (h4 heading), h3 (h3 heading), p (paragraph), ol, ul (lists), table ({head, rows, cls}), fig ({src, alt, w}),
+    namedate (Name and Date line), writing (blank lines to write on, n)."""
+    o = []
+    for it in items:
+        (k, v), = it.items()
+        if k == 'h': o.append(f'<h4>{refs(v)}</h4>')
+        elif k == 'h3': o.append(f'<h3>{refs(v)}</h3>')
+        elif k == 'p': o.append(f'<p>{refs(v)}</p>')
+        elif k == 'ol': o.append(ul(v, 'ol', 'ts-questions'))
+        elif k == 'ul': o.append(ul(v))
+        elif k == 'table': o.append(table(v['head'], v['rows'], v.get('cls', 'ts-table'), v.get('caption')))
+        elif k == 'fig': o.append(fig(v['src'], v['alt'], v.get('w'), img_base))
+        elif k == 'namedate': o.append('<p class="ts-namedate">Name: ______________________________ &nbsp; Date: ______________</p>')
+        elif k == 'writing': o.append('<div class="ts-lines" aria-hidden="true">' + '<p>&nbsp;</p>' * int(v) + '</div>')
+        else: raise ValueError('unknown block ' + k)
+    return ''.join(o)
+
 # Standing labels and print rule (Dec 6, 2026): the Answer Key is a clear heading and starts a new printed page.
 # Translations are used when a sheet is built in that language; English pages stay in English.
 ANSWER_KEY_LABEL = {
@@ -37,9 +60,24 @@ ANSWER_KEY_LABEL = {
     'he': 'מפתח תשובות',
     'ar': 'مفتاح الإجابات',
 }
+TS_FIG_CSS = (
+    '<style>\n'
+    '.ts-fig, .ts-card { margin: .6rem 0; }\n'
+    '.ts-fig img, .ts-card img { max-width: 100%; height: auto; }\n'
+    '.ts-card img { max-width: min(100%, 34rem); }\n'
+    '.ts-credit { font-size: .85em; }\n'
+    '.ts-write td { height: 3.4rem; }\n'
+    '@media print {\n'
+    '  .ts-student, .ts-cards { break-before: page; page-break-before: always; }\n'
+    '  .ts-fig, .ts-card, .ts-student table, .ts-student li { break-inside: avoid; page-break-inside: avoid; }\n'
+    '}\n'
+    '</style>'
+)
 TS_PRINT_CSS = (
     '<style>\n'
     '@media print {\n'
+    '  html, html.dark { background: #fff !important; color-scheme: light !important; }\n'
+    '  html body, html body.pranjay, html body.pranjay.toc-sub[class], html body main, .sp-hub.teacher-box { background: #fff !important; }\n'
     '  .ts-key { break-before: page; page-break-before: always; }\n'
     '  .ts-key > h3 { break-after: avoid; page-break-after: avoid; }\n'
     '}\n'
@@ -57,7 +95,7 @@ def answer_key_label(page='', d=None):
         return d['answer_key_label']
     return ANSWER_KEY_LABEL[sheet_lang(page, d)]
 
-def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', page=''):
+def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', page='', img_base='', pdf_mode=False):
     o = [head_html]
     o.append(f'<p class="ts-kicker">Teacher sheet</p><p class="ts-title"><strong>{E(d["title"])}</strong></p>')
     o.append(f'<p class="ts-lead">{refs(d["lead"])}</p>')
@@ -76,7 +114,7 @@ def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', p
     o.append('<p>Success criteria, in student words:</p>' + ul(d['success']))
     o.append('<h3>Teacher background</h3>')
     for h, p in d['background']:
-        o.append(f'<h4>{E(h)}</h4><p>{refs(p)}</p>')
+        o.append(f'<h4>{E(h)}</h4>' + (ul(p) if isinstance(p, list) else f'<p>{refs(p)}</p>'))
     o.append('<h4>Words to teach</h4>' + table(['Word', 'Student-friendly meaning', 'Source'], d['words']))
     o.append('<h4>Common mistakes and how to fix them</h4>' + ul(d['mistakes']))
     o.append(f'<p class="ts-prereq"><strong>Skills students should already have:</strong> {refs(d["prereq"])}</p>')
@@ -84,38 +122,84 @@ def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', p
     o.append(table(['Stage', 'Minutes', 'What the teacher does', 'What students do and what you see'], d['plan'], 'ts-table ts-plan'))
     o.append('<h4>Before class</h4>' + ul(d['prep']))
     o.append(f'<h4>If you have less time</h4><p>{refs(d["short"])}</p>')
-    o.append('<h3>Student tasks</h3>')
-    o.append(f'<p class="ts-data-note">{refs(d["tasks_intro"])}</p>')
-    dt = d['data_table']
-    if 'row' in dt:
-        o.append(table(dt['head'], [dt['row']], 'ts-table ts-data'))
+    if d.get('student_pages'):
+        o.append(TS_FIG_CSS)
+        # Approved-template layout: separate student pages, image cards, support, rubric, then the Answer Key on a new page.
+        for sp in d['student_pages']:
+            o.append(f'<div class="ts-student"><h3>{E(sp["title"])}</h3>' + blocks(sp['blocks'], img_base) + '</div>')
+        if d.get('image_cards'):
+            ic = d['image_cards']
+            o.append(f'<div class="ts-cards"><h3>{E(ic["title"])}</h3><p>{refs(ic["intro"])}</p>')
+            for c in ic['cards']:
+                o.append(f'<figure class="ts-card"><figcaption class="ts-card-h"><strong>{E(c["title"])}</strong></figcaption>'
+                         f'<img src="{E(img_base + c["src"])}" alt="{E(c["alt"])}" loading="lazy">'
+                         f'<p>{refs(c["caption"])}</p><p class="ts-credit">{refs(c["credit"])}</p></figure>')
+            o.append('</div>')
+        o.append('<h3>Support, challenge and access</h3>' + table(['Need', 'What to offer'], d['support']))
+        o.append('<h3>How to assess it</h3>' + (f'<p>{refs(d["rubric_intro"])}</p>' if d.get('rubric_intro') else '') + table(d['rubric']['head'], d['rubric']['rows'], 'ts-table ts-rubric'))
+        o.append(TS_PRINT_CSS)
+        o.append(f'<div class="ts-key"><h3>{E(answer_key_label(page, d))}</h3>' + blocks(d['answers_blocks'], img_base) + '</div>')
     else:
-        o.append(table(dt['head'], dt['rows'], 'ts-table ts-data'))
-    if d.get('alert_table'):
-        a = d['alert_table']; o.append(table(a['head'], a['rows'], 'ts-table ts-ref-table', a.get('caption')))
-    for h, qs in d['tasks']:
-        o.append(f'<h4>{E(h)}</h4>' + ul(qs, 'ol', 'ts-questions'))
-    o.append(TS_PRINT_CSS)
-    o.append(f'<div class="ts-key"><h3>{E(answer_key_label(page, d))}</h3>')
-    for h, p in d['answers']:
-        o.append(f'<h4>{E(h)}</h4><p>{refs(p)}</p>')
-    o.append('</div>')
-    o.append('<h3>Support, challenge and access</h3>' + table(['Need', 'What to offer'], d['support']))
-    o.append('<h3>How to assess it</h3>' + table(d['rubric']['head'], d['rubric']['rows'], 'ts-table ts-rubric'))
+        o.append('<h3>Student tasks</h3>')
+        o.append(f'<p class="ts-data-note">{refs(d["tasks_intro"])}</p>')
+        dt = d['data_table']
+        if 'row' in dt:
+            o.append(table(dt['head'], [dt['row']], 'ts-table ts-data'))
+        else:
+            o.append(table(dt['head'], dt['rows'], 'ts-table ts-data'))
+        if d.get('alert_table'):
+            a_ = d['alert_table']; o.append(table(a_['head'], a_['rows'], 'ts-table ts-ref-table', a_.get('caption')))
+        for h, qs in d['tasks']:
+            o.append(f'<h4>{E(h)}</h4>' + ul(qs, 'ol', 'ts-questions'))
+        o.append(TS_PRINT_CSS)
+        o.append(f'<div class="ts-key"><h3>{E(answer_key_label(page, d))}</h3>')
+        for h, p in d['answers']:
+            o.append(f'<h4>{E(h)}</h4><p>{refs(p)}</p>')
+        o.append('</div>')
+        o.append('<h3>Support, challenge and access</h3>' + table(['Need', 'What to offer'], d['support']))
+        o.append('<h3>How to assess it</h3>' + table(d['rubric']['head'], d['rubric']['rows'], 'ts-table ts-rubric'))
     o.append('<h3>How this helps save planets</h3><div class="ts-planet">'
              f'<p><strong>For people:</strong> {refs(d["planet"]["people"])}</p>'
              f'<p><strong>For nature:</strong> {refs(d["planet"]["nature"])}</p></div>')
     o.append('<h3>How this lesson fits the standards</h3>')
     o.append(table(['Standard', 'Official wording', 'How well it fits', 'What is and is not covered'], d['alignment'], 'ts-table ts-align'))
+    if d.get('dimensions'):
+        o.append('<h4>The three dimensions of NGSS learning</h4>' + table(d['dimensions']['head'], d['dimensions']['rows'], 'ts-table ts-dims'))
     o.append(f'<p class="ts-align-note">{refs(d["alignment_note"])}</p>')
     o.append(standards_html + '<!-- STD-SLOT -->')
     o.append('<h3 id="ts-sources">Sources and further reading</h3>')
-    o.append(f'<p>Each source was opened and checked on {E(d["sources_checked"])}. Source numbers match the brackets on this sheet. This sheet was not reviewed or endorsed by NOAA, NASA, or the NGSS or Common Core organizations.</p><ol class="ts-sources">')
+    o.append(f'<p>Each source was opened and checked on {E(d["sources_checked"])}. Source numbers match the brackets on this sheet. ' + refs(d.get('endorse_note', 'This sheet was not reviewed or endorsed by NOAA, NASA, or the NGSS or Common Core organizations.')) + '</p><ol class="ts-sources">')
     for i, (t, c, u, lic) in enumerate(d['sources'], 1):
-        o.append(f'<li id="ts-src-{i}">&ldquo;{E(t)},&rdquo; {E(c)}. <a href="{E(u)}" target="_blank" rel="noopener">{E(u)}</a>. {E(lic)}.</li>')
+        o.append(f'<li id="ts-src-{i}">&ldquo;{E(t)},&rdquo; {E(c)}. <a href="{E(u)}" target="_blank" rel="noopener">{E(u)}</a>.' + (f' {E(lic)}.' if lic else '') + '</li>')
     o.append('</ol>')
-    if d.get('site_links'):
-        o.append('<h4>On savingplanets.com</h4>' + '<ul class="ts-site-links">' + ''.join(f'<li><a href="{E(base + u)}">{E(t)}{(" (" + E(base + u) + ")") if base else ""}</a></li>' for t, u in d['site_links']) + '</ul>')
+    teach_start = len(o)
+    if d.get('source_extra'):
+        for t_ in d['source_extra']: o.append(f'<p>{refs(t_)}</p>')
+    if d.get('design'):
+        o.append(f'<h4>How this sheet is designed</h4><p>{E(d["design"])}</p>')
+    if d.get('credits'):
+        o.append(f'<h4>License and credits</h4><p>{E(d["credits"])}</p>')
+    if d.get('site_links') and not d.get('teach_it_intro'):
+        # Ocean sheets (Dec 6): short "On savingplanets.com" list.
+        o.append('<h4>On savingplanets.com</h4>' + '<ul class="ts-site-links">' + ''.join(f'<li><a href="{E(base + u)}">{E(t)}{(" (" + E(base + u) + ")") if base else ""}</a></li>' for t, u, *_ in d['site_links']) + '</ul>')
+    elif d.get('site_links'):
+        teach_start = len(o)
+        # Approved-template "Teach it with savingplanets.com" section (Webb, Dec 6): blurbs; QR codes in the PDF only.
+        o.append('<h3 id="ts-teach-it">Teach it with savingplanets.com</h3>')
+        o.append(f'<p>{E(d["teach_it_intro"])}</p>')
+        if pdf_mode:
+            rows = []
+            for ln in d['site_links']:
+                t_, u_ = ln[0], ln[1]; blurb = ln[2] if len(ln) > 2 else ''; qr = ln[3] if len(ln) > 3 else ''
+                cell = f'<strong>{E(t_)}</strong>' + (f'<br>{E(blurb)}' if blurb else '') + f'<br><a href="{E(base + u_)}">{E(base + u_)}</a>'
+                q = f'<img class="ts-qr" src="{E(img_base + qr)}" alt="QR code for {E(base + u_)}">' if qr else ''
+                rows.append(f'<tr><td>{cell}</td><td class="ts-qrcell">{q}</td></tr>')
+            o.append('<div class="ts-table-wrap"><table class="ts-table ts-teachit"><thead><tr><th scope="col">Classroom link</th><th scope="col">Scan</th></tr></thead><tbody>' + ''.join(rows) + '</tbody></table></div>')
+        else:
+            o.append('<ul class="ts-site-links">' + ''.join(
+                f'<li><a href="{E(ln[0+1])}">{E(ln[0])}</a>' + (f' {E(ln[2])}' if len(ln) > 2 and ln[2] else '') + '</li>' for ln in d['site_links']) + '</ul>')
+    teach_html = ''.join(o[teach_start:]) if d.get('teach_it_intro') and d.get('site_links') else ''
+    if teach_html: del o[teach_start:]
     if d.get('further'):
         o.append(f'<p>{refs(d["further"])}</p>')
     o.append('<div class="ts-review" role="note"><h3>Curriculum review</h3>'
@@ -127,6 +211,7 @@ def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', p
                  ['Founder approval', '', '', ''],
                  ['Classroom trial', '', '', 'Not yet trialed.']], 'ts-table ts-log')
              + '<p>Tried this in class? Tell us how it went, or what to fix, through the <a href="' + base + 'Contact.html#dept-teachers">Teachers and Schools section of the Contact page</a>' + (' (' + base + 'Contact.html#dept-teachers)' if base else '') + '. Corrections are credited.</p></div>')
+    o.append(teach_html)
     return ''.join(o)
 
 def standards_block(page):
