@@ -180,6 +180,29 @@ def saves_block(lang):
             '</div></section><!-- WEBBSAVES:END -->')
 
 
+def fix_where(s, lang):
+    """Rewrite the Where card text (the one that gives the magnitude), using plain string search."""
+    t = P[lang]
+    pos = 0
+    while True:
+        i = s.find('<div class="w-card"><h3>', pos)
+        if i < 0:
+            break
+        j = s.find('</div>', i)
+        card = s[i:j]
+        k = card.find('</h3><p>')
+        e = card.find('</p>', k + 8)
+        text = card[k + 8:e]
+        if '31' in text or text == E(t['where']):
+            rest = card[e + 4:]
+            if S03 not in rest:
+                rest += src(lang, S03, t['where_s2'])
+            card = card[:k + 8] + E(t['where']) + '</p>' + rest
+            return s[:i] + card + s[j:]
+        pos = j
+    raise SystemExit(f'{lang}: Where card not found')
+
+
 ACCORDING = [(', according to NASA.', ' (NASA).'), (', selon la NASA.', ' (NASA).'), (', según la NASA.', ' (NASA).'),
              (' وفق NASA.', ' (NASA).'), (', secondo la NASA.', ' (NASA).'), (', לפי NASA.', ' (NASA).')]
 
@@ -208,11 +231,7 @@ def apply(lang):
         body = body.replace('<div class="impact-box">', f'<div class="impact-box"><p class="hub-label">{E(t["label"])}</p>', 1)
     s = s[:m.start()] + f'<section class="sp-hub impact" id="impact">{body}</section>' + ir_block(lang) + saves_block(lang) + s[m.end():]
     # Where card: correct magnitude and add NASA's comparison.
-    s, n = re.subn(r'(<div class="w-card"><h3>[^<]*</h3><p>)([^<]*31[^<]*)(</p>)((?:<p class="fact-source">.*?</p>)+)(</div>)',
-                   lambda mm: mm.group(1) + E(t['where']) + mm.group(3) + mm.group(4)
-                   + ('' if S03 in mm.group(4) else src(lang, S03, t['where_s2'])) + mm.group(5), s, count=1, flags=re.S)
-    if n == 0 and t['where'] not in html.unescape(s):
-        raise SystemExit(f'{lang}: Where card not found')
+    s = fix_where(s, lang)
     # Last reviewed.
     s = re.sub(r'(<span class="rv-label">[^<]*</span> )<time datetime="[^"]*">[^<]*</time>(<span aria-hidden="true"> · </span><a href="#solution">)[^<]*(</a>)',
                lambda mm: mm.group(1) + f'<time datetime="2026-12">{t["month"]}</time>' + mm.group(2) + t['nsrc'] + mm.group(3), s, count=1)
