@@ -3433,3 +3433,157 @@ html body.pranjay.teachers-sub a.sticky-help,
 html body.pranjay.learn-page a.sticky-help,
 html body.pranjay.myth-page a.sticky-help,
 html body.pranjay.crs-page a.sticky-help{display:none !important}
+
+/* TEACHER-REFRESH (Dec 6, 2026): teacher sheet pages (solution pages with a For Teachers box),
+   the ?sheet=1 view and Contact match the homepage and AERO 101: regular body text, headings bold,
+   white liquid-glass pills (never a dark-blue fill), Donate words in the shared green.
+   The plain-text Print / Email / Related teacher sheet controls keep their own rules in batchb.css. */
+html body.pranjay.soln-page .sp-hub,
+html body.pranjay.soln-page .sp-hub :is(p,li,dd,dt,blockquote,figcaption,label,legend),
+html body.pranjay.info-page .sp-hub,
+html body.pranjay.info-page .sp-hub :is(p,li,dd,dt,label){font-weight:400}
+html body.pranjay.soln-page .sp-hub :is(h2,h3,h4,strong,b,.w-label,.std-list strong),
+html body.pranjay.info-page .sp-hub :is(h2,h3,h4,strong,b){font-weight:700}
+html body.pranjay.soln-page .teacher-box .teacher-src,
+html body.pranjay.soln-page .std-box .std-note{font-weight:400 !important}
+html body.pranjay.info-page .sp-hub a{overflow-wrap:break-word;word-break:normal}
+/* Glass pills on solution pages: Donate, Return to Ways to Help, partner links, title buttons. */
+html body.pranjay.pranjay.soln-page a.help-btn,
+html body.pranjay.pranjay.soln-page .page-hero a.title-donate.help-btn,
+html body.pranjay.pranjay.soln-page .btn.hero-cta,
+html body.pranjay.pranjay.soln-page a.gr-app,
+html body.pranjay.pranjay.soln-page .next-solutions li a,
+html body.pranjay.pranjay.soln-page button.cite-copy,
+html body.pranjay.pranjay.soln-page .mote-float a{
+  display:inline-flex !important;align-items:center;justify-content:center;
+  width:auto !important;max-width:100%;box-sizing:border-box;min-height:44px !important;
+  padding:.7em !important;white-space:normal !important;text-align:center;line-height:1.2 !important;
+  border-radius:999px !important;color:#171717 !important;text-shadow:none !important;text-decoration:none !important;
+  background:rgba(255,255,255,.28) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%) !important;backdrop-filter:blur(18px) saturate(180%) !important;
+  font-family:inherit !important;font-weight:500 !important;font-size:1rem !important;
+  letter-spacing:0 !important;text-transform:none !important;filter:none !important
+}
+html body.pranjay.pranjay.soln-page button.cite-copy{min-height:36px !important;padding:.45em .9em !important;font-size:.9rem !important}
+html body.pranjay.pranjay.soln-page a.help-btn[data-sp-donate],
+html body.pranjay.pranjay.soln-page .page-hero a.title-donate.help-btn{color:#0a5c28 !important;animation:sp-donate-green 2.8s ease-in-out infinite}
+html body.pranjay.pranjay.soln-page a.help-btn:hover,
+html body.pranjay.pranjay.soln-page .btn.hero-cta:hover,
+html body.pranjay.pranjay.soln-page a.gr-app:hover,
+html body.pranjay.pranjay.soln-page .next-solutions li a:hover,
+html body.pranjay.pranjay.soln-page button.cite-copy:hover,
+html body.pranjay.pranjay.soln-page .mote-float a:hover{background:rgba(255,255,255,.42) !important;color:#171717 !important;filter:none !important}
+html body.pranjay.pranjay.soln-page a.help-btn[data-sp-donate]:hover,
+html body.pranjay.pranjay.soln-page .page-hero a.title-donate.help-btn:hover{color:#0a5c28 !important}
+html body.pranjay.pranjay.soln-page a.help-btn:focus-visible,
+html body.pranjay.pranjay.soln-page .btn.hero-cta:focus-visible,
+html body.pranjay.pranjay.soln-page a.gr-app:focus-visible,
+html body.pranjay.pranjay.soln-page .next-solutions li a:focus-visible,
+html body.pranjay.pranjay.soln-page button.cite-copy:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){
+  html body.pranjay.pranjay.soln-page a.help-btn[data-sp-donate],
+  html body.pranjay.pranjay.soln-page .page-hero a.title-donate.help-btn{animation:none !important}
+}
+@media (forced-colors:active){
+  html body.pranjay.pranjay.soln-page a.help-btn,
+  html body.pranjay.pranjay.soln-page .btn.hero-cta,
+  html body.pranjay.pranjay.soln-page .next-solutions li a,
+  html body.pranjay.pranjay.soln-page button.cite-copy{border:1px solid ButtonText !important;forced-color-adjust:auto}
+}
+/* Google Classroom inside the For Teachers box: same as AERO 101. Heading bold, the rest plain text links. */
+html body.pranjay.soln-page .teacher-box .gc-panel{padding:0 !important;border:0 !important;border-radius:0 !important;background:none !important;box-shadow:none !important}
+html body.pranjay.soln-page .teacher-box .gc-h{font-weight:700 !important;color:#171717 !important}
+html body.pranjay.soln-page .teacher-box .gc-panel :is(legend,label,p:not(.gc-h)),
+html body.pranjay.soln-page .teacher-box :is(.gc-copy,.gc-later){font-weight:400 !important}
+html body.pranjay.soln-page .teacher-box :is(.gc-show,.gc-print),
+html body.pranjay.soln-page .teacher-box .gc-panel :is(a.gc-fallback,a.gc-student){
+  display:inline !important;min-height:0 !important;padding:0 !important;margin:0 !important;
+  border:0 !important;border-radius:0 !important;background:none !important;box-shadow:none !important;
+  font-weight:400 !important;color:#0a4f78 !important;text-decoration:underline !important;
+  -webkit-appearance:none !important;appearance:none !important
+}
+html body.pranjay.soln-page .teacher-box .gc-panel label:has(input:checked){text-decoration:underline}
+/* The sheet view is for teachers: no Donate / Help in the bar, like the education pages. */
+html body.pranjay.sheet-view #topnav .spn-cta.nav-help{display:none !important}
+/* TEACHER-REFRESH:END */
+/* TEACHER-REFRESH: the Standards Alignment heading reads dark on the light box. */
+html body.pranjay.soln-page .std-box h3,
+html body.pranjay.soln-page .std-box .std-note{color:#171717 !important}
+html body.pranjay.soln-page .std-box h3{color:#111 !important}
+/* TEACHER-REFRESH: Orbit Lab (lab-page) controls match the light glass. The video play cards and charts keep their dark stage. */
+html body.pranjay.pranjay.lab-page main button:not(.ytf):not(.spb-pause):not(.share-btn):not(.dt-btn):not([role=tab]),
+html body.pranjay.pranjay.lab-page main button[type=submit],
+html body.pranjay.pranjay.lab-page .dt-btn{
+  width:auto !important;max-width:100%;min-height:44px !important;box-sizing:border-box;
+  padding:.6em .9em !important;line-height:1.2 !important;border-radius:999px !important;
+  color:#171717 !important;text-shadow:none !important;
+  background:rgba(255,255,255,.28) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);
+  font-family:inherit !important;font-weight:500 !important;font-size:1rem !important
+}
+html body.pranjay.pranjay.lab-page main button:not(.ytf):not(.spb-pause):not(.share-btn):hover,
+html body.pranjay.pranjay.lab-page .dt-btn:hover{background:rgba(255,255,255,.42) !important;color:#171717 !important}
+html body.pranjay.pranjay.lab-page main button[aria-pressed=true]:not(.ytf):not(.spb-pause):not(.share-btn):not(.dt-btn):not([role=tab]),
+html body.pranjay.pranjay.lab-page main button.is-on:not(.ytf):not(.spb-pause):not(.share-btn):not(.dt-btn):not([role=tab]),
+html body.pranjay.pranjay.lab-page main button.active:not(.ytf):not(.spb-pause):not(.share-btn):not(.dt-btn):not([role=tab]),
+html body.pranjay.pranjay.lab-page main button[aria-current]:not(.ytf):not(.spb-pause):not(.share-btn):not(.dt-btn):not([role=tab]){
+  background:rgba(255,255,255,.72) !important;color:#0a4f78 !important;border:2px solid rgba(10,79,120,.55) !important;font-weight:600 !important
+}
+html body.pranjay.pranjay.lab-page main button:focus-visible,
+html body.pranjay.pranjay.lab-page .dt-btn:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
+html body.pranjay.pranjay.lab-page main input[type=number]{
+  background:#ebebeb !important;color:#171717 !important;border:1px solid rgba(23,23,23,.38) !important;
+  border-radius:12px !important;font-family:inherit !important;font-weight:500 !important;box-shadow:none !important
+}
+html body.pranjay.lab-page .dt-bar{max-width:min(1100px,calc(100% - 2rem));margin-inline:auto;box-sizing:border-box}
+/* Superpowers stays, as a light glass pill on teacher and lab pages. */
+html body.pranjay:is(.teachers-page,.teachers-sub,.lab-page,.gloss-page,.facts-page) .spow-b{
+  color:#171717 !important;background:rgba(255,255,255,.55) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 8px 20px rgba(16,24,40,.12) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);font-weight:600 !important
+}
+html body.pranjay:is(.teachers-page,.teachers-sub,.lab-page,.gloss-page,.facts-page) .spow-b:hover{background:rgba(255,255,255,.75) !important;color:#171717 !important}
+/* TEACHER-REFRESH: ?sheet=1 headings clearly readable on the light sheet */
+html body.pranjay.sheet-view main .page-hero h1{color:#0b0b0b!important;-webkit-text-fill-color:#0b0b0b!important;font-weight:700!important;text-shadow:none!important;opacity:1!important}
+html body.pranjay.sheet-view main .eli10 h2,html body.pranjay.sheet-view main .five-ws>h2,html body.pranjay.sheet-view main .teacher-box h2{font-size:1.5rem!important;font-weight:700!important;color:#0b0b0b!important;-webkit-text-fill-color:#0b0b0b!important;opacity:1!important;text-shadow:none!important;background:none!important;padding-bottom:.3rem!important;border-bottom:2px solid #0a4f78!important;margin-bottom:.7rem!important}
+html body.pranjay.sheet-view main .teacher-box h3,html body.pranjay.sheet-view main .five-ws .w-card h3,html body.pranjay.sheet-view main .std-box h3{font-size:1.15rem!important;font-weight:700!important;color:#0b0b0b!important;-webkit-text-fill-color:#0b0b0b!important;opacity:1!important}
+html body.pranjay.sheet-view main .eli10 strong,html body.pranjay.sheet-view main .gc-h{color:#0b0b0b!important;font-weight:700!important;opacity:1!important}
+/* TEACHER-REFRESH: Amazing Facts (facts-page) on the light standard */
+html body.pranjay.facts-page .af-hero{background:transparent!important;min-height:0!important;padding:calc(var(--nav-height,88px) + .5rem) 1.25rem .6rem!important;box-shadow:none!important}
+html body.pranjay.facts-page .af-hero::before,html body.pranjay.facts-page .af-hero::after{content:none!important;display:none!important;animation:none!important}
+html body.pranjay.facts-page .af-hero .af-motion-toggle{display:none!important}
+html body.pranjay.facts-page .af-hero h1,html body.pranjay.facts-page .af-hero p{color:#171717!important;text-shadow:none!important}
+html body.pranjay.facts-page .af-hero h1{font-weight:700!important}
+html body.pranjay.facts-page .af-hero p{font-weight:400!important}
+html body.pranjay.facts-page .af-hero p.af-hero-credit{color:#3a3a3a!important;font-size:.75rem!important}
+html body.pranjay.facts-page .five-ws,html body.pranjay.facts-page .ws-grid{background:transparent!important}
+html body.pranjay.facts-page .w-card{background:#f1f1f1!important;background-image:none!important;color:#171717!important;border:1px solid rgba(23,23,23,.12)!important;box-shadow:0 8px 18px rgba(16,24,40,.06)!important}
+html body.pranjay.facts-page .w-card h3{color:#111!important;font-weight:700!important;text-shadow:none!important;background:transparent!important}
+html body.pranjay.facts-page .w-card p{color:#171717!important;font-weight:400!important;text-shadow:none!important;background:transparent!important}
+html body.pranjay.facts-page .w-card p.fact-credit{color:#3a3a3a!important}
+html body.pranjay.facts-page .w-card p.fact-source{color:#2a2a2a!important}
+html body.pranjay.facts-page .w-card a{color:#0a4f78!important}
+html body.pranjay.facts-page main p,html body.pranjay.facts-page main li{font-weight:400}
+html body.pranjay.facts-page .af-hero p.af-hero-credit{display:none!important}
+html body.pranjay.facts-page .impact-bar,html body.pranjay.facts-page #actions,html body.pranjay.facts-page .scoreboard{background:transparent!important;background-color:transparent!important;color:#171717!important}
+html body.pranjay.facts-page .impact-bar .stat-number,html body.pranjay.facts-page .sb-num,html body.pranjay.facts-page .imp-num{color:#0a4f78!important;text-shadow:none!important;-webkit-text-fill-color:#0a4f78!important}
+html body.pranjay.facts-page .impact-bar .stat-label,html body.pranjay.facts-page .sb-label,html body.pranjay.facts-page .imp-label{color:#171717!important;text-shadow:none!important;font-weight:400!important}
+html body.pranjay.facts-page .sb-item,html body.pranjay.facts-page .impact-strip,html body.pranjay.facts-page .mission-block{background:#f1f1f1!important;background-image:none!important;color:#171717!important;border:1px solid rgba(23,23,23,.12)!important;border-radius:16px!important;box-shadow:0 8px 18px rgba(16,24,40,.06)!important}
+html body.pranjay.facts-page .sb-item a.sb-link{color:#171717!important;text-decoration:none!important}
+html body.pranjay.facts-page .mission-block h2,html body.pranjay.facts-page .mission-block p{color:#171717!important;text-shadow:none!important}
+html body.pranjay.facts-page main a:not(.dt-btn):not(.sb-link):not(.btn):not(.help-btn){color:#0a4f78!important;text-shadow:none!important;-webkit-text-fill-color:#0a4f78!important}
+html body.pranjay.facts-page main .sb-src,html body.pranjay.facts-page main .af-debris,html body.pranjay.facts-page main .stats-src{color:#2a2a2a!important;text-shadow:none!important}
+html body.pranjay.facts-page main .brand-blue{color:#0a4f78!important}
+html body.pranjay.facts-page .myth-xlink,html body.pranjay.facts-page .myth-xlink h2,html body.pranjay.facts-page .myth-xlink p{color:#171717!important;text-shadow:none!important;background-color:transparent!important}
+/* TEACHER-REFRESH: Glossary letter jump as small glass pills */
+html body.pranjay.gloss-page .gloss-jump a{display:inline-flex;align-items:center;justify-content:center;min-width:2.3em;min-height:2.3em;padding:.35em .6em!important;color:#171717!important;font-weight:500!important;text-decoration:none!important;background:rgba(255,255,255,.28)!important;border:1.5px solid rgba(255,255,255,.95)!important;border-radius:999px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08)!important;-webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)}
+html body.pranjay.gloss-page .gloss-jump a:hover{background:rgba(255,255,255,.42)!important}
+html body.pranjay.gloss-page .gloss-jump a:focus-visible{outline:3px solid #0a4f78;outline-offset:2px}
+html body.pranjay.gloss-page .gloss dd{font-weight:400!important;color:#171717!important}
+html body.pranjay.gloss-page .gloss dt{font-weight:700!important;color:#111!important}
+html body.pranjay .gc-show+.gc-fallback::before{content:"\00B7";display:inline-block;margin:0 .55rem 0 .35rem;color:#555;text-decoration:none}
