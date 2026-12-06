@@ -2,8 +2,9 @@
 """Teacher sheet v2 (Dec 6, 2026 pilot, English only). Renders the new Tes-template structure into the
 For Teachers block of a topic page, from data/teacher-sheets/en/<Page>.json.
 
-Content only: every element uses semantic markup and ts-* class names, with no inline styles and no new CSS,
-so the styling work on teacher pages (separate PR) can style it. The generated STANDARDS block is kept verbatim.
+Content uses semantic markup and ts-* class names so the teacher-page restyle can style it. A small standing
+print rule (in a <style> the generator inserts) starts the Answer Key at the top of a new printed page, so
+future sheets inherit that without editing shared CSS. The generated STANDARDS block is kept verbatim.
 The For Teachers block stays between <!-- TEACHER:START --> and <!-- TEACHER:END -->, with id="teachers",
 class "teacher-box" and a .teacher-actions paragraph, so batchb.js (print, email, ?sheet=1 view, related
 sheets) keeps working unchanged.
@@ -25,7 +26,38 @@ def table(head, rows, cls='ts-table', caption=None):
 def ul(items, tag='ul', cls=''):
     c = f' class="{cls}"' if cls else ''
     return f'<{tag}{c}>' + ''.join(f'<li>{refs(i)}</li>' for i in items) + f'</{tag}>'
-def render(d, head_html, actions_html, standards_html, pdf_href=None, base=''):
+
+# Standing labels and print rule (Dec 6, 2026): the Answer Key is a clear heading and starts a new printed page.
+# Translations are used when a sheet is built in that language; English pages stay in English.
+ANSWER_KEY_LABEL = {
+    'en': 'Answer Key',
+    'es': 'Clave de respuestas',
+    'fr': 'Corrigé',
+    'it': 'Chiave delle risposte',
+    'he': 'מפתח תשובות',
+    'ar': 'مفتاح الإجابات',
+}
+TS_PRINT_CSS = (
+    '<style>\n'
+    '@media print {\n'
+    '  .ts-key { break-before: page; page-break-before: always; }\n'
+    '  .ts-key > h3 { break-after: avoid; page-break-after: avoid; }\n'
+    '}\n'
+    '</style>'
+)
+def sheet_lang(page='', d=None):
+    if d and d.get('lang') in ANSWER_KEY_LABEL:
+        return d['lang']
+    top = page.replace('\\', '/').split('/')[0] if page else ''
+    if top in ANSWER_KEY_LABEL:
+        return top
+    return 'en'
+def answer_key_label(page='', d=None):
+    if d and d.get('answer_key_label'):
+        return d['answer_key_label']
+    return ANSWER_KEY_LABEL[sheet_lang(page, d)]
+
+def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', page=''):
     o = [head_html]
     o.append(f'<p class="ts-kicker">Teacher sheet</p><p class="ts-title"><strong>{E(d["title"])}</strong></p>')
     o.append(f'<p class="ts-lead">{refs(d["lead"])}</p>')
@@ -63,7 +95,8 @@ def render(d, head_html, actions_html, standards_html, pdf_href=None, base=''):
         a = d['alert_table']; o.append(table(a['head'], a['rows'], 'ts-table ts-ref-table', a.get('caption')))
     for h, qs in d['tasks']:
         o.append(f'<h4>{E(h)}</h4>' + ul(qs, 'ol', 'ts-questions'))
-    o.append('<div class="ts-key"><h3>Answer key (for teachers)</h3>')
+    o.append(TS_PRINT_CSS)
+    o.append(f'<div class="ts-key"><h3>{E(answer_key_label(page, d))}</h3>')
     for h, p in d['answers']:
         o.append(f'<h4>{E(h)}</h4><p>{refs(p)}</p>')
     o.append('</div>')
@@ -123,7 +156,7 @@ def apply(page):
     std = std.group(0) if std else ''
     std = standards_block(page) or std
     pdf = pdf_path(page)
-    new = sec + '\n' + render(d, h2, actions, std, pdf if os.path.exists(pdf) else None) + '</section>'
+    new = sec + '\n' + render(d, h2, actions, std, pdf if os.path.exists(pdf) else None, page=page) + '</section>'
     out = src[:m.start(2)] + new + src[m.end(2):]
     if out != src:
         open(page, 'w', encoding='utf8').write(out); print('updated', page)
