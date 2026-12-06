@@ -64,8 +64,14 @@ html body.pranjay.af-earth input:not([type=checkbox]):not([type=radio]):not([typ
 <style>html[lang=he] body,html[lang=he] h1,html[lang=he] h2,html[lang=he] h3,html[lang=he] .hero-welcome{font-family:"Noto Sans Hebrew",Heebo,"Arial Hebrew",Arial,system-ui,sans-serif}</style><!-- PWA:START --><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0b3a5b"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Saving Planets"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><!-- PWA:END -->
 
 <link rel="preload" as="style" href="../teachers-home.css?v=20261206u" onload="this.onload=null;this.rel='stylesheet'"><noscript class="crit-ns"><link rel="stylesheet" href="../teachers-home.css?v=20261206u"></noscript><style id="t-hero-crit">
-body.teachers-page .page-hero.hero-teach{position:relative;overflow:visible;box-sizing:border-box;height:auto;min-height:0;display:flex;align-items:center;justify-content:center;background:transparent;color:#111;padding:calc(140px + .85rem) 1.25rem 1.1rem}
-body.teachers-page .t-hero-media,body.teachers-page .t-hero-shade,body.teachers-page .t-hero-still,body.teachers-page .t-hero-video{display:none}
+
+body.teachers-page .t-hero-media,body.teachers-page .t-hero-shade,body.teachers-page picture.t-hero-still-pic,body.teachers-page .t-hero-still{display:block;position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0}
+body.teachers-page .t-hero-still{object-fit:cover;max-width:none}
+body.teachers-page .t-hero-video{display:none}
+body.teachers-page .page-hero.hero-teach{position:relative;overflow:hidden;box-sizing:border-box;height:auto;min-height:max(34vh,260px);display:flex;align-items:center;justify-content:center;padding:calc(var(--nav-height,88px) + .5rem) 1.25rem 1.1rem;color:#fff}
+body.teachers-page details.t-topic:not([open])>ul.t-cat,
+body.teachers-page details.t-year:not([open])>ul.t-cat,
+body.teachers-page details.t-courses:not([open])>div{content-visibility:hidden;contain-intrinsic-size:0 1px}
 body.teachers-page .t-hero-still,body.teachers-page .t-hero-video{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
 body.teachers-page .page-hero.hero-teach .page-hero-content{position:relative;z-index:1;width:min(56rem,100%);padding:0 1.25rem;box-sizing:border-box}
 body.teachers-page .page-hero.hero-teach h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.08;margin:0 0 .5rem}
