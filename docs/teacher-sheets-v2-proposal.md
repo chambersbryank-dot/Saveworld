@@ -1,15 +1,22 @@
 # Teacher sheets v2: how the website sheets adopt the new template (Ocean pilot, English)
 
-Draft for review, December 6, 2026. Not for merge until Bryan approves. Content only: no CSS, no JS, no layout changes.
+December 6, 2026. Approved by Bryan to ship (10:02 AM HST). Content only: no CSS, no JS, no layout changes.
 
 ## What this PR does
 
-- Rebuilds the For Teachers block (the `#teachers` section, which is also what `?sheet=1` shows and prints) on two Ocean pages, following the structure of the new Tes-compliant teacher sheet template:
-  - Coral_Reef_Watch.html: "Coral Reef Watch: Reading a Satellite Heat Warning" (grades 6 to 8, 45 minutes; students calculate Degree Heating Weeks with NOAA's method and choose an alert level).
-  - Hawaiian_Monk_Seal_Recovery.html: "Hawaiian Monk Seal Recovery: Can One Seal Help a Species?" (grades 6 to 8, 45 minutes; ratios and rates from NOAA Fisheries data, plus the Honey Girl story).
+- Rebuilds the For Teachers block (the `#teachers` section, which is also what `?sheet=1` shows and prints) on seven Ocean pages, following the structure of the new Tes-compliant teacher sheet template. Every lesson is 60 minutes, grades 6 to 8:
+  - Coral_Reef_Watch.html: "Coral Reef Watch: Reading a Satellite Heat Warning" (Degree Heating Weeks with NOAA's method; choose an alert level).
+  - Hawaiian_Monk_Seal_Recovery.html: "Hawaiian Monk Seal Recovery: Can One Seal Help a Species?" (ratios and rates from NOAA Fisheries data).
+  - Tsunami_Early_Warning.html: "Tsunami Early Warning: Racing the Wave" (DART sensor data and arrival-time math; GUARDIAN labeled "Potential solution on the horizon").
+  - Hawaii_Wildlife_Fund.html: "Hawaiʻi Wildlife Fund: Why Every Hawksbill Counts" (monitoring numbers and human impacts).
+  - Blue_Ventures.html: "Blue Ventures: Do Short Octopus Fishing Breaks Work?" (percent change from two peer-reviewed studies; short-term gains vs long-term decline).
+  - Rare_Fish_Forever.html: "Rare Fish Forever: Sharing the Sea With a Reserve" (three fishery designs; ratios; judging self-reported results).
+  - Mote_Marine_Laboratory.html: "Mote Marine Laboratory: Clones, Spawning and Reef Restoration" (card model for asexual vs sexual reproduction, MS-LS3-2).
 - Content lives in `data/teacher-sheets/en/<Page>.json`. `scripts/teacher-sheet-v2.py` renders it into the existing `<!-- TEACHER:START -->` ... `<!-- TEACHER:END -->` block. It is idempotent.
-- Standards are stated honestly. The two pages get page overrides in `assets/data/standards.json` (MS-ESS3-3 and CCSS RST.6-8.1 only). MS-LS2-5 is dropped because neither lesson has students evaluate competing design solutions. Each sheet also has its own "How this lesson fits the standards" table (Strong or Partial, with what is and is not covered).
-- `scripts/build-standards.py` gets one change. On v2 pages it puts the generated Standards block at a `<!-- STD-SLOT -->` marker instead of at the end of the block, so a later standards run cannot move or remove it. Tested: running the generator leaves both pilot pages byte-identical.
+- Each sheet has a built teacher PDF, `assets/teacher-sheets/<Page>-teacher-sheet.pdf`, made from the same data file by `scripts/teacher-sheet-v2-pdf.py` (run it before `teacher-sheet-v2.py`). The teacher box links it as plain text ("Download the teacher sheet (PDF)"), no button.
+- The answer key is visible on the public page and prints (Bryan's decision, Dec 6, 2026).
+- Standards are stated honestly with page overrides in `assets/data/standards.json`; MS-LS2-5 is only claimed where the lesson evaluates competing designs, and MS-LS3-2 is added for Mote. Each sheet has a "How this lesson fits the standards" table (Strong or Partial, with what is and is not covered).
+- `scripts/build-standards.py` gets one change. On v2 pages it puts the generated Standards block at a `<!-- STD-SLOT -->` marker, so a later standards run cannot move or remove it. Tested: running the generator leaves all seven pages byte-identical.
 
 ## Structure (website version, top to bottom)
 
@@ -22,10 +29,10 @@ Draft for review, December 6, 2026. Not for merge until Bryan approves. Content 
 | Big question, goals, success criteria | `.ts-bigq`, `ol`, `ul` | Backward design (UbD) |
 | Teacher background with numbered sources | `h4` + `p`, refs link to `#ts-src-n` | Every fact has a source number |
 | Words to teach; common mistakes; prerequisites | table, `ul`, `.ts-prereq` | |
-| Lesson plan, 5E, timed | `table.ts-plan` | 45 minutes on the web version (the Tes sample is 60) |
+| Lesson plan, 5E, timed | `table.ts-plan` | 60 minutes, same as the Tes sample |
 | Before class; if you have less time | `h4` + `ul`/`p` | |
 | Student pages | "Student tasks": data table, reference table, `ol.ts-questions` | Practice data is labeled as made up; NOAA rules are real |
-| Answer key (teacher only) | `details.ts-key` (collapsed) | See open question 1 |
+| Answer key | `div.ts-key` (visible, prints) | Decided Dec 6, 2026 |
 | Support, challenge and access (UDL) | table | |
 | How to assess it (rubric) | `table.ts-rubric` | |
 | How this helps save planets (people and nature) | `.ts-planet` | Required on every solution sheet |
@@ -49,18 +56,14 @@ The website keeps its own license (CC BY-NC-SA 4.0, in the footer). CC BY-SA 4.0
 - COS-36 (teacher page restyle): no CSS here. New elements use `ts-*` classes so the restyle can target them. Notes for that work:
   - Tables are unstyled today.
   - h3 headings inside the teacher box are very light on the light sheet background and hard to read.
-  - The answer key `details` stays closed when printing.
-- Teachers.html `data-codes` for these two cards will drop MS-LS2-5 the next time build-standards.py runs. That edit is left out of this PR to avoid a conflict with the Teachers.html restyle.
+- Teachers.html `data-codes` for these cards will drop MS-LS2-5 the next time build-standards.py runs. That edit is left out of this PR to avoid a conflict with the Teachers.html restyle.
 
-## Open questions for Bryan
+## Decisions (Bryan, Dec 6, 2026)
 
-1. Answer key on a public page. Students can open it. Options:
-   - (a) Keep it collapsed, as in this draft.
-   - (b) Show it only in print. That needs a CSS hook from COS-36.
-   - (c) Leave it out of the website and keep it only in the downloadable teacher PDF.
-2. Website PDFs. Printing the `?sheet=1` view gives about 7 pages per sheet. Should we also offer a built teacher PDF with the answer key, made from the same data file?
-3. Lesson length. 45 minutes on the web and 60 on Tes, or the same everywhere?
-4. Translations. English first. The other five languages follow only after the English text is approved and fact-checked by a person.
+1. Answer key visible on the public page and printed.
+2. A built, downloadable teacher PDF per sheet, linked as plain text in the teacher box.
+3. Lessons are 60 minutes everywhere.
+4. Translations: English first; the other five languages follow only after the English text is fact-checked by a person.
 
 ## Rollout after approval
 

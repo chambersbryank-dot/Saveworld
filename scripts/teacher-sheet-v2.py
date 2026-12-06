@@ -25,11 +25,13 @@ def table(head, rows, cls='ts-table', caption=None):
 def ul(items, tag='ul', cls=''):
     c = f' class="{cls}"' if cls else ''
     return f'<{tag}{c}>' + ''.join(f'<li>{refs(i)}</li>' for i in items) + f'</{tag}>'
-def render(d, head_html, actions_html, standards_html):
+def render(d, head_html, actions_html, standards_html, pdf_href=None, base=''):
     o = [head_html]
     o.append(f'<p class="ts-kicker">Teacher sheet</p><p class="ts-title"><strong>{E(d["title"])}</strong></p>')
     o.append(f'<p class="ts-lead">{refs(d["lead"])}</p>')
     o.append(actions_html)
+    if pdf_href:
+        o.append(f'<p class="ts-download"><a href="{E(pdf_href)}" download>Download the teacher sheet (PDF)</a></p>')
     o.append('<div class="ts-made" role="note"><h3>How this sheet was made and checked</h3>'
              '<p>Written and structured by Saving Planets, with SI support for research and first drafts. Every fact is traced to a numbered source in Sources and further reading. '
              'Before release, the sheet is reviewed for classroom use and curriculum fit by Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist). '
@@ -61,10 +63,10 @@ def render(d, head_html, actions_html, standards_html):
         a = d['alert_table']; o.append(table(a['head'], a['rows'], 'ts-table ts-ref-table', a.get('caption')))
     for h, qs in d['tasks']:
         o.append(f'<h4>{E(h)}</h4>' + ul(qs, 'ol', 'ts-questions'))
-    o.append('<details class="ts-key"><summary>Answer key (for teachers)</summary>')
+    o.append('<div class="ts-key"><h3>Answer key (for teachers)</h3>')
     for h, p in d['answers']:
         o.append(f'<h4>{E(h)}</h4><p>{refs(p)}</p>')
-    o.append('</details>')
+    o.append('</div>')
     o.append('<h3>Support, challenge and access</h3>' + table(['Need', 'What to offer'], d['support']))
     o.append('<h3>How to assess it</h3>' + table(d['rubric']['head'], d['rubric']['rows'], 'ts-table ts-rubric'))
     o.append('<h3>How this helps save planets</h3><div class="ts-planet">'
@@ -80,7 +82,7 @@ def render(d, head_html, actions_html, standards_html):
         o.append(f'<li id="ts-src-{i}">&ldquo;{E(t)},&rdquo; {E(c)}. <a href="{E(u)}" target="_blank" rel="noopener">{E(u)}</a>. {E(lic)}.</li>')
     o.append('</ol>')
     if d.get('site_links'):
-        o.append('<h4>On savingplanets.com</h4>' + '<ul class="ts-site-links">' + ''.join(f'<li><a href="{E(u)}">{E(t)}</a></li>' for t, u in d['site_links']) + '</ul>')
+        o.append('<h4>On savingplanets.com</h4>' + '<ul class="ts-site-links">' + ''.join(f'<li><a href="{E(base + u)}">{E(t)}{(" (" + E(base + u) + ")") if base else ""}</a></li>' for t, u in d['site_links']) + '</ul>')
     if d.get('further'):
         o.append(f'<p>{refs(d["further"])}</p>')
     o.append('<div class="ts-review" role="note"><h3>Curriculum review</h3>'
@@ -91,8 +93,20 @@ def render(d, head_html, actions_html, standards_html):
                  ['Curriculum review', 'Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist)', '', 'Classroom use and curriculum fit.'],
                  ['Founder approval', '', '', ''],
                  ['Classroom trial', '', '', 'Not yet trialed.']], 'ts-table ts-log')
-             + '<p>Tried this in class? Tell us how it went, or what to fix, through the <a href="Contact.html#dept-teachers">Teachers and Schools section of the Contact page</a>. Corrections are credited.</p></div>')
+             + '<p>Tried this in class? Tell us how it went, or what to fix, through the <a href="' + base + 'Contact.html#dept-teachers">Teachers and Schools section of the Contact page</a>' + (' (' + base + 'Contact.html#dept-teachers)' if base else '') + '. Corrections are credited.</p></div>')
     return ''.join(o)
+
+def standards_block(page):
+    """Same output as build-standards.py block('en', page), so the two scripts agree."""
+    D = json.load(open('assets/data/standards.json', encoding='utf8'))
+    cs = D['pages'].get(page)
+    if not cs: return None
+    lis = ''.join(f'<li><a href="{D["codes"][c]["url"]}" target="_blank" rel="noopener"><strong>{E(c.replace("CCSS.ELA-LITERACY.", "CCSS "))}</strong></a> <span class="std-band">(Grade {D["codes"][c]["band"]})</span> <span lang="en">{E(D["codes"][c]["text"])}</span></li>' for c in cs)
+    return ('<!-- STANDARDS:START --><div class="std-box"><h3>Standards Alignment</h3><p class="std-note">U.S. Next Generation Science Standards (NGSS) and Common Core. Official text, in English.</p>'
+            f'<ul class="std-list">{lis}</ul></div><!-- STANDARDS:END -->')
+
+def pdf_path(page):
+    return 'assets/teacher-sheets/' + page.replace('.html', '') + '-teacher-sheet.pdf'
 
 def apply(page):
     d = json.load(open(f'data/teacher-sheets/en/{page.replace(".html", "")}.json', encoding='utf8'))
@@ -107,10 +121,9 @@ def apply(page):
     actions = act.group(0) if act else '<p class="teacher-actions"><a href="Teachers.html">All teacher sheets</a></p>'
     std = re.search(r'<!-- STANDARDS:START -->.*?<!-- STANDARDS:END -->', block, re.S)
     std = std.group(0) if std else ''
-    keep = d.get('standards_codes')
-    if keep and std:  # same result build-standards.py gives once assets/data/standards.json has the page override
-        std = re.sub(r'<li>.*?</li>', lambda li: li.group(0) if re.search(r'<strong>([^<]+)</strong>', li.group(0)).group(1) in keep else '', std, flags=re.S)
-    new = sec + '\n' + render(d, h2, actions, std) + '</section>'
+    std = standards_block(page) or std
+    pdf = pdf_path(page)
+    new = sec + '\n' + render(d, h2, actions, std, pdf if os.path.exists(pdf) else None) + '</section>'
     out = src[:m.start(2)] + new + src[m.end(2):]
     if out != src:
         open(page, 'w', encoding='utf8').write(out); print('updated', page)
