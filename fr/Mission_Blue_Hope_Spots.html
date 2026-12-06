@@ -71,15 +71,21 @@ html body.pranjay.edu-page .page-hero .spb-media img,
 html body.pranjay.soln-page .page-hero .spb-media,
 html body.pranjay.soln-page .page-hero .spb-media img{
   position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
-  animation:none!important;transform:none!important;opacity:1!important
+  transform:none!important
+}
+html body.pranjay.edu-page .page-hero .spb-media img:not(.defer-photo-in),
+html body.pranjay.soln-page .page-hero .spb-media img:not(.defer-photo-in){
+  animation:none!important;opacity:1!important
 }
 html body.pranjay.edu-page .page-hero.pg-anim .spx-slide:not(.spx-0),
 html body.pranjay.soln-page .page-hero.pg-anim .spx-slide:not(.spx-0){display:block!important;opacity:1!important}
 html body.pranjay.edu-page .page-hero .spb-media,html body.pranjay.soln-page .page-hero .spb-media{background:#d5dbe0}
 html body.pranjay.edu-page .page-hero .spx-slide,html body.pranjay.soln-page .page-hero .spx-slide,html body.pranjay.lab-page .page-hero .spx-slide{background:#d5dbe0}
 
+html body.pranjay.edu-page .page-hero .spb-media img.defer-photo-in,html body.pranjay.soln-page .page-hero .spb-media img.defer-photo-in,html body.pranjay.lab-page .page-hero .spb-media img.defer-photo-in{animation:defer-photo-in .45s ease both!important}
+@keyframes defer-photo-in{from{opacity:0}to{opacity:1}}@media(prefers-reduced-motion:reduce){.defer-photo-in{animation:none!important}}
 </style><link rel="preload" as="style" href="../assets/pranjay.css?v=34d3aefc91" onload="this.onload=null;this.rel='stylesheet'"><noscript class="crit-ns"><link rel="stylesheet" href="../assets/pranjay.css?v=34d3aefc91"></noscript><link rel="preload" as="style" href="../styles.css?v=20261202f" onload="this.onload=null;this.rel='stylesheet'"><noscript class="crit-ns"><link rel="stylesheet" href="../styles.css?v=20261202f"></noscript>
-<link rel="preload" as="style" href="../batchb.css?v=20261206c" onload="this.onload=null;this.rel='stylesheet'"><noscript class="crit-ns"><link rel="stylesheet" href="../batchb.css?v=20261206c"></noscript>
+<link rel="preload" as="style" href="../batchb.css?v=20261206d" onload="this.onload=null;this.rel='stylesheet'"><noscript class="crit-ns"><link rel="stylesheet" href="../batchb.css?v=20261206d"></noscript>
 <link rel="preload" as="style" href="../extras.css?v=20261014u" onload="this.onload=null;this.rel='stylesheet'"><noscript class="crit-ns"><link rel="stylesheet" href="../extras.css?v=20261014u"></noscript>
 <link rel="preload" as="style" href="../batch-a.css?v=20261129c" onload="this.onload=null;this.rel='stylesheet'"><noscript class="crit-ns"><link rel="stylesheet" href="../batch-a.css?v=20261129c"></noscript>
 
@@ -93,7 +99,7 @@ html body.pranjay.edu-page .page-hero .spx-slide,html body.pranjay.soln-page .pa
 @media(min-width:1100px){html body.pranjay.soln-page main,html body.pranjay.myth-page main,html body.pranjay.af-scatter main{padding-inline:10rem;box-sizing:border-box;position:relative}}
 @media(min-width:801px) and (max-width:1099px){html body.pranjay.soln-page main,html body.pranjay.myth-page main,html body.pranjay.af-scatter main{padding-inline:7rem;box-sizing:border-box;position:relative}}
 @media(max-width:800px){html body.pranjay.soln-page main,html body.pranjay.myth-page main,html body.pranjay.af-scatter main{padding-inline:4.5rem;box-sizing:border-box;position:relative}}
-html body.pranjay.soln-page>footer,html body.pranjay.myth-page>footer,html body.pranjay.af-scatter>footer,html body.pranjay.soln-page .share-bar,html body.pranjay.myth-page .share-bar,html body.pranjay.af-scatter .share-bar{position:relative!important;z-index:6!important;background-color:#ebebeb!important}</style><script src="../assets/defer-photos.js?v=20261206b" defer></script>
+html body.pranjay.soln-page>footer,html body.pranjay.myth-page>footer,html body.pranjay.af-scatter>footer,html body.pranjay.soln-page .share-bar,html body.pranjay.myth-page .share-bar,html body.pranjay.af-scatter .share-bar{position:relative!important;z-index:6!important;background-color:#ebebeb!important}</style><script src="../assets/defer-photos.js?v=20261206c" defer></script>
 </head>
 <body class="pranjay soln-page hp-mission-blue-hope-spots toc-sub hope-spots-page" data-glass-tint="water" data-stick="water"><svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
 <linearGradient id="spShFace" x1="32" y1="2" x2="32" y2="70" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e7fbff"/><stop offset=".18" stop-color="#8ad8f2"/><stop offset=".55" stop-color="#0e7eaa"/><stop offset="1" stop-color="#06344e"/></linearGradient>

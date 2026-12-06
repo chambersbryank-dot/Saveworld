@@ -1,6 +1,7 @@
 /* Reveal reserved hero-strip, first Amazing Facts, and Teachers hero photos
-   only after a tap or keypress so the heading can be LCP. Pictures live in
-   <template class="defer-photo"> and are cloned into the reserved box. */
+   right after first paint (window load, then idle or a short timeout).
+   Pictures live in <template class="defer-photo"> and are cloned into the
+   reserved box with decoding=async and a short fade-in. */
 (function () {
   function arm() {
     if (arm.done) return;
@@ -8,11 +9,22 @@
     document.querySelectorAll('template.defer-photo').forEach(function (t) {
       var parent = t.parentNode;
       if (!parent) return;
-      parent.insertBefore(t.content.cloneNode(true), t);
+      var frag = t.content.cloneNode(true);
+      frag.querySelectorAll('img').forEach(function (img) {
+        img.decoding = 'async';
+        img.classList.add('defer-photo-in');
+      });
+      parent.insertBefore(frag, t);
       t.remove();
     });
   }
-  ['pointerdown', 'keydown', 'touchstart'].forEach(function (ev) {
-    window.addEventListener(ev, arm, { once: true, passive: true });
-  });
+  function afterPaint() {
+    if ('requestIdleCallback' in window) {
+      requestIdleCallback(function () { arm(); }, { timeout: 400 });
+    } else {
+      setTimeout(arm, 200);
+    }
+  }
+  if (document.readyState === 'complete') afterPaint();
+  else window.addEventListener('load', afterPaint, { once: true });
 })();
