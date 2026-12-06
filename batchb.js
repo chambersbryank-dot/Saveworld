@@ -7,7 +7,9 @@
             it: { copied: 'Copiato!', retrieved: 'Consultato il', from: 'da', accessed: 'Consultato il' },
             en: { copied: 'Copied!', retrieved: 'Retrieved', from: 'from', accessed: 'Accessed' } }[L] || null;
   T = T || { copied: 'Copied!', retrieved: 'Retrieved', from: 'from', accessed: 'Accessed' };
-  if (/[?&]sheet=1\b/.test(location.search) && document.body) document.body.classList.add('sheet-view');
+  // Sheet mode: ?sheet=1 or #sheet (the hash is a second signal in case a mail client drops the query).
+  var SHEETMODE = /[?&]sheet=1\b/.test(location.search) || /^#sheet\b/.test(location.hash);
+  if (SHEETMODE) { document.documentElement.classList.add('sheet-view'); if (document.body) document.body.classList.add('sheet-view'); }
   // --- glossary popovers: tap/click toggles (works on iPad), hover on mouse devices, Esc / outside tap closes
   var open = null, canHover = window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches;
   function pop(b) { return document.getElementById(b.getAttribute('aria-controls')); }
@@ -50,43 +52,95 @@
     ar: { print: 'اطبع أو احفظ كملف PDF', email: 'أرسل هذه الورقة بالبريد', subject: '{title} - ورقة معلم Saving Planets', body: 'هذه ورقة المعلم من Saving Planets عن {title}.\n\n{url}' },
     he: { print: 'הדפיסו או שמרו כ-PDF', email: 'שלחו את הדף באימייל', subject: '{title} - דף מורה של Saving Planets', body: 'זה דף המורה של Saving Planets על {title}.\n\n{url}' }
   }[L] || null);
+  var SHEET2 = ({
+    en: { back: 'Back to the page', full: 'Full screen', exit: 'Exit full screen', bar: 'Teacher sheet' },
+    fr: { back: 'Retour \u00e0 la page', full: 'Plein \u00e9cran', exit: 'Quitter le plein \u00e9cran', bar: 'Fiche enseignant' },
+    es: { back: 'Volver a la p\u00e1gina', full: 'Pantalla completa', exit: 'Salir de pantalla completa', bar: 'Ficha docente' },
+    it: { back: 'Torna alla pagina', full: 'Schermo intero', exit: 'Esci dallo schermo intero', bar: 'Scheda per l\u2019insegnante' },
+    ar: { back: '\u0627\u0644\u0639\u0648\u062f\u0629 \u0625\u0644\u0649 \u0627\u0644\u0635\u0641\u062d\u0629', full: '\u0645\u0644\u0621 \u0627\u0644\u0634\u0627\u0634\u0629', exit: '\u0625\u0646\u0647\u0627\u0621 \u0645\u0644\u0621 \u0627\u0644\u0634\u0627\u0634\u0629', bar: '\u0648\u0631\u0642\u0629 \u0627\u0644\u0645\u0639\u0644\u0645' },
+    he: { back: '\u05d7\u05d6\u05e8\u05d4 \u05dc\u05d3\u05e3', full: '\u05de\u05e1\u05da \u05de\u05dc\u05d0', exit: '\u05d9\u05e6\u05d9\u05d0\u05d4 \u05de\u05de\u05e1\u05da \u05de\u05dc\u05d0', bar: '\u05d3\u05e3 \u05de\u05d5\u05e8\u05d4' }
+  }[L] || { back: 'Back to the page', full: 'Full screen', exit: 'Exit full screen', bar: 'Teacher sheet' });
   SHEET = SHEET || { print: 'Print or save as PDF', email: 'Email this sheet', subject: '{title} - Saving Planets teacher sheet', body: 'Here is the Saving Planets teacher sheet for {title}.\n\n{url}' };
+  var h1 = document.querySelector('h1');
+  var title = h1 && h1.textContent.trim() ? h1.textContent.trim() : document.title.split('|')[0].trim();
+  var pageUrl = location.origin + location.pathname;
+  var sheetUrl = pageUrl + '?sheet=1#sheet';
+  var subject = SHEET.subject.replace('{title}', title);
+  var line = SHEET.body.split('\n\n{url}')[0].replace('{title}', title);
+  var mailto = 'mailto:?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(line + '\n\n' + sheetUrl);
+  function mkPrint(cls) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = cls || 'sheet-text sheet-print'; b.textContent = SHEET.print;
+    b.addEventListener('click', function () { close(); window.print(); });
+    return b;
+  }
+  function mkEmail(cls) {
+    var a = document.createElement('a');
+    a.className = cls || 'sheet-text sheet-email'; a.href = mailto; a.textContent = SHEET.email;
+    a.addEventListener('click', function (e) {
+      var data = { title: subject, text: line, url: sheetUrl };
+      var touch = ('ontouchend' in document) || (navigator.maxTouchPoints > 0);
+      if (touch && navigator.share && (!navigator.canShare || navigator.canShare(data))) {
+        e.preventDefault();
+        navigator.share(data).catch(function (err) { if (!err || err.name !== 'AbortError') location.href = mailto; });
+      }
+    });
+    return a;
+  }
+  function sep(parent) { parent.appendChild(document.createTextNode(' \u00b7 ')); }
+  // Full-screen control (Fullscreen API, WebKit-prefixed for Safari). Hidden where unsupported.
+  var de = document.documentElement;
+  var fsReq = de.requestFullscreen || de.webkitRequestFullscreen;
+  var fsOn = document.fullscreenEnabled || document.webkitFullscreenEnabled;
+  function fsEl() { return document.fullscreenElement || document.webkitFullscreenElement; }
+  function mkFull() {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'sheet-full'; b.textContent = SHEET2.full;
+    if (!fsReq || !fsOn) { b.hidden = true; return b; }
+    function sync() { b.textContent = fsEl() ? SHEET2.exit : SHEET2.full; }
+    b.addEventListener('click', function () {
+      try {
+        if (fsEl()) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); }
+        else { var r = fsReq.call(de); if (r && r.catch) r.catch(function () { b.hidden = true; }); }
+      } catch (e) { b.hidden = true; }
+    });
+    document.addEventListener('fullscreenchange', sync);
+    document.addEventListener('webkitfullscreenchange', sync);
+    return b;
+  }
+  if (SHEETMODE && !document.querySelector('.sheet-bar')) {
+    var bar = document.createElement('div');
+    bar.className = 'sheet-bar';
+    bar.setAttribute('role', 'navigation');
+    bar.setAttribute('aria-label', SHEET2.bar);
+    var brand = document.createElement('span'); brand.className = 'sheet-brand'; brand.textContent = 'Saving Planets';
+    var back = document.createElement('a'); back.className = 'sheet-back'; back.href = location.pathname; back.textContent = SHEET2.back;
+    bar.appendChild(back);
+    bar.appendChild(brand);
+    bar.appendChild(mkPrint('sheet-print'));
+    bar.appendChild(mkEmail('sheet-email'));
+    bar.appendChild(mkFull());
+    var mainEl = document.querySelector('main');
+    // Some pages keep the teacher box after </main>; the sheet view keeps everything in one column.
+    var tbOut = document.querySelector('.teacher-box');
+    if (mainEl && tbOut && !mainEl.contains(tbOut)) mainEl.appendChild(tbOut);
+    if (mainEl && mainEl.parentNode) mainEl.parentNode.insertBefore(bar, mainEl); else document.body.insertBefore(bar, document.body.firstChild);
+    document.title = title + ' - ' + SHEET2.bar + ' | Saving Planets';
+  }
   if (tb) {
     var actions = tb.querySelector('.teacher-actions');
     if (actions) {
       var all = actions.querySelector('a[href*="Teachers.html"]');
       var allHref = all ? all.getAttribute('href') : 'Teachers.html';
       var allText = all ? all.textContent.trim() : '';
-      var h1 = document.querySelector('h1');
-      var title = h1 && h1.textContent.trim() ? h1.textContent.trim() : document.title.split('|')[0].trim();
-      var url = location.origin + location.pathname + '?sheet=1';
-      var subject = SHEET.subject.replace('{title}', title);
-      var body = SHEET.body.replace('{title}', title).replace('{url}', url);
-      var mailto = 'mailto:?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-      function sep() { actions.appendChild(document.createTextNode(' \u00b7 ')); }
       actions.textContent = '';
-      var printBtn = document.createElement('button');
-      printBtn.type = 'button';
-      printBtn.className = 'sheet-text sheet-print';
-      printBtn.textContent = SHEET.print;
-      printBtn.addEventListener('click', function () { close(); window.print(); });
-      actions.appendChild(printBtn);
-      sep();
-      var emailA = document.createElement('a');
-      emailA.className = 'sheet-text sheet-email';
-      emailA.href = mailto;
-      emailA.textContent = SHEET.email;
-      emailA.addEventListener('click', function (e) {
-        var data = { title: subject, text: body, url: url };
-        var touch = ('ontouchend' in document) || (navigator.maxTouchPoints > 0);
-        if (touch && navigator.share && (!navigator.canShare || navigator.canShare(data))) {
-          e.preventDefault();
-          navigator.share(data).catch(function () { location.href = mailto; });
-        }
-      });
-      actions.appendChild(emailA);
+      if (!SHEETMODE) {
+        actions.appendChild(mkPrint());
+        sep(actions);
+        actions.appendChild(mkEmail());
+      }
       if (allText) {
-        sep();
+        if (!SHEETMODE) sep(actions);
         var allA = document.createElement('a');
         allA.className = 'sheet-text';
         allA.href = allHref;
@@ -95,7 +149,6 @@
       }
     }
   }
-
   // Related teacher sheets: 3 neighbors in the same Teachers.html category.
   var REL_LABEL = ({
     en: 'Related teacher sheets',
@@ -140,7 +193,7 @@
         if (ri) rp.appendChild(document.createTextNode(' \u00b7 '));
         ra = document.createElement('a');
         ra.className = 'sheet-text';
-        ra.href = rels[ri].slug + '?sheet=1';
+        ra.href = rels[ri].slug + '?sheet=1#sheet';
         ra.textContent = rels[ri].title;
         rp.appendChild(ra);
       }
