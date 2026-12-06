@@ -271,7 +271,7 @@ UNITS.append(
  'quiz': [_q('Plate flux…', ['662 W/m²', '993 W/m²', '24.5 W/m²', '1000 W/m²'], 0, 'σΔT⁴/1.5.'), _q('With shield…', ['24.5 W/m²', '331 W/m²', '66 W/m²', '2.45 W/m²'], 0, '÷ 40.5.'),
           _q('F₂₁…', ['0.25', '1', '4', '0.5'], 0, 'Reciprocity.'), _q('Good shields have…', ['low ε', 'high ε', 'high k', 'high h'], 0, 'Weak emitters.')],
  'cards': [('View factor', 'Fraction of radiation intercepted.'), ('Reciprocity', 'A₁F₁₂ = A₂F₂₁.'), ('Radiosity', 'All radiation leaving a surface.'), ('Radiation shield', 'Low-ε barrier.'), ('MLI', 'Multilayer insulation.'), ('Gray surface', 'ε independent of wavelength.')],
- 'planet': {'text': ['NASA says Parker Solar Probe, launched August 12, 2018, is protected by a 4.5-inch (11.43 cm) carbon-composite shield that withstands nearly 2,500 °F (1,377 °C) as the spacecraft passes about 3.9 million miles (6.2 million km) from the Sun.',
+ 'planet': {'text': ['NASA says Parker Solar Probe, launched August 12, 2018, is protected by a 4.5-inch (11.43 cm) carbon-composite shield that withstands nearly 2,500 °F (1,377 °C) as the spacecraft passes about 3.8 million miles (6.2 million km) from the Sun.',
                      'In 2021 Parker became the first spacecraft to fly through the Sun’s corona; its shield keeps the instruments behind it in shadow, the same idea as this unit’s radiation shield.'],
             'site': [('Spacecraft Design', 'Spacecraft_Design.html'), ('Earth Observation', 'Earth_Observation.html')],
             'src': [_PSP]},

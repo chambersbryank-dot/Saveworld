@@ -626,3 +626,13 @@ html body.pranjay.teachers-page .t-kit-list > .t-card:last-child:nth-child(odd){
   flex-basis:100% !important;width:100% !important;max-width:100% !important
 }
 /* TEACHER-REFRESH:END */
+
+/* TEACHER-REFRESH perf (Dec 6, 2026): hero picture fill; skip layout of closed topic lists */
+html body.pranjay.teachers-page picture.t-hero-still-pic{position:absolute;inset:0;width:100%;height:100%;display:block;margin:0;padding:0}
+html body.pranjay.teachers-page picture.t-hero-still-pic img.t-hero-still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+html body.pranjay.teachers-page details.t-topic:not([open])>ul.t-cat,
+html body.pranjay.teachers-page details.t-year:not([open])>ul.t-cat,
+html body.pranjay.teachers-page details.t-courses:not([open])>div{
+  content-visibility:hidden;
+  contain-intrinsic-size:0 1px;
+}
