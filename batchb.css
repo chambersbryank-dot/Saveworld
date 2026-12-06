@@ -49,9 +49,18 @@
 @media print {
   @page { size: auto; margin: 10mm; }
   html, body { background: #fff !important; color: #000 !important; font-size: 10pt; }
-  body.toc-sub > *:not(.page-hero):not(.eli10):not(#solution):not(.teacher-box) { display: none !important; }
+  /* Teacher sheet, Explain Like I'm 10, and Five W's live inside main — not as
+     direct children of body. Keep main, hide chrome, then show only those blocks. */
+  body.toc-sub > *:not(main):not(.page-hero):not(.eli10):not(#solution):not(.teacher-box) { display: none !important; }
+  body.toc-sub main { display: block !important; background: none !important; }
+  body.toc-sub main::before,
+  body.toc-sub main::after { display: none !important; content: none !important; }
+  body.toc-sub main > *:not(.page-hero):not(.eli10):not(#solution):not(.teacher-box) { display: none !important; }
+  .eli10 .sol-top, #solution .sol-top, .teacher-box .sol-top { display: none !important; }
   .page-hero { background: none !important; min-height: 0 !important; padding: 0 !important; margin: 0 0 4mm !important; }
-  .page-hero::before, .page-hero::after, .page-hero img, .page-hero-content > :not(h1), .page-hero video { display: none !important; }
+  .page-hero::before, .page-hero::after, .page-hero img, .page-hero-content > :not(h1):not(.hero-title-row), .page-hero video { display: none !important; }
+  .page-hero .hero-title-row, .page-hero h1 { display: block !important; opacity: 1 !important; visibility: visible !important; animation: none !important; transform: none !important; width: auto !important; height: auto !important; }
+  .page-hero .donate-pair, .page-hero .title-donate, .page-hero .sp-shield-wrap, .page-hero .spb-pause { display: none !important; }
   .page-hero h1 { color: #000 !important; text-shadow: none !important; font-size: 18pt !important; margin: 0 !important; }
   .eli10, .teacher-box, .five-ws { background: none !important; border: 1px solid #999 !important; box-shadow: none !important; margin: 0 0 3mm !important; padding: 3mm 4mm !important; max-width: none !important; color: #000 !important; }
   .eli10 h2, .teacher-box h2, .five-ws h2 { font-size: 12pt !important; margin: 0 0 1.5mm !important; color: #000 !important; }
