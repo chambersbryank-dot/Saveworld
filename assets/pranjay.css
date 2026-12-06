@@ -3499,7 +3499,7 @@ html body.pranjay.soln-page .teacher-box .gc-panel :is(legend,label,p:not(.gc-h)
 html body.pranjay.soln-page .teacher-box :is(.gc-copy,.gc-later){font-weight:400 !important}
 html body.pranjay.soln-page .teacher-box :is(.gc-show,.gc-print),
 html body.pranjay.soln-page .teacher-box .gc-panel :is(a.gc-fallback,a.gc-student){
-  display:inline !important;min-height:0 !important;padding:0 !important;margin:0 !important;
+  display:inline-flex !important;align-items:center;min-height:44px !important;min-width:44px !important;box-sizing:border-box;padding:.35em 0 !important;margin:0 !important;
   border:0 !important;border-radius:0 !important;background:none !important;box-shadow:none !important;
   font-weight:400 !important;color:#0a4f78 !important;text-decoration:underline !important;
   -webkit-appearance:none !important;appearance:none !important
