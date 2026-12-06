@@ -21,13 +21,14 @@ thead th{background:#e5e7eb} tbody th{font-weight:600;background:#f9fafb} tr{bre
 .ts-lead{font-size:11.5pt}
 .ts-made,.ts-review{border:1.5px solid #14532d;border-radius:6px;padding:4px 10px;margin:.6em 0;break-inside:avoid}
 .ts-made h3,.ts-review h3{border:0;margin-top:.3em;color:#14532d}
-.ts-key{break-before:page}
+.ts-key{break-before:page;page-break-before:always}
+.ts-key>h3{font-size:16pt;margin-top:0;border-bottom:2px solid #0b2545;padding-bottom:3px;break-after:avoid}
 a{color:#0b2545} .ts-ref{text-decoration:none;color:inherit}
 .ts-sources li{word-break:break-word}
 .lic{font-size:9pt;color:#374151;margin-top:1.2em;border-top:1px solid #9ca3af;padding-top:4px}
 """
 def doc(page, d):
-    body = T.render(d, f'<p class="brand">Saving Planets &middot; Teacher sheet</p><h1>{T.E(d["title"])}</h1>', '', '', None, 'https://www.savingplanets.com/')
+    body = T.render(d, f'<p class="brand">Saving Planets &middot; Teacher sheet</p><h1>{T.E(d["title"])}</h1>', '', '', None, 'https://www.savingplanets.com/', page=page)
     url = 'https://www.savingplanets.com/' + page
     lic = ('<p class="lic">Original text: &copy; Saving Planets, licensed CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/), '
            'the same license as the savingplanets.com website. Facts belong to their sources and are credited above. No third-party images are used. '

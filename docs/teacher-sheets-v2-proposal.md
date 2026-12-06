@@ -14,7 +14,7 @@ December 6, 2026. Approved by Bryan to ship (10:02 AM HST). Content only: no CSS
   - Mote_Marine_Laboratory.html: "Mote Marine Laboratory: Clones, Spawning and Reef Restoration" (card model for asexual vs sexual reproduction, MS-LS3-2).
 - Content lives in `data/teacher-sheets/en/<Page>.json`. `scripts/teacher-sheet-v2.py` renders it into the existing `<!-- TEACHER:START -->` ... `<!-- TEACHER:END -->` block. It is idempotent.
 - Each sheet has a built teacher PDF, `assets/teacher-sheets/<Page>-teacher-sheet.pdf`, made from the same data file by `scripts/teacher-sheet-v2-pdf.py` (run it before `teacher-sheet-v2.py`). The teacher box links it as plain text ("Download the teacher sheet (PDF)"), no button.
-- The answer key is visible on the public page and prints (Bryan's decision, Dec 6, 2026).
+- The Answer Key is visible on the public page and prints, under a clear "Answer Key" heading, and starts at the top of a new page in print and in the built PDF (Bryan's decisions, Dec 6, 2026).
 - Standards are stated honestly with page overrides in `assets/data/standards.json`; MS-LS2-5 is only claimed where the lesson evaluates competing designs, and MS-LS3-2 is added for Mote. Each sheet has a "How this lesson fits the standards" table (Strong or Partial, with what is and is not covered).
 - `scripts/build-standards.py` gets one change. On v2 pages it puts the generated Standards block at a `<!-- STD-SLOT -->` marker, so a later standards run cannot move or remove it. Tested: running the generator leaves all seven pages byte-identical.
 
@@ -32,7 +32,7 @@ December 6, 2026. Approved by Bryan to ship (10:02 AM HST). Content only: no CSS
 | Lesson plan, 5E, timed | `table.ts-plan` | 60 minutes, same as the Tes sample |
 | Before class; if you have less time | `h4` + `ul`/`p` | |
 | Student pages | "Student tasks": data table, reference table, `ol.ts-questions` | Practice data is labeled as made up; NOAA rules are real |
-| Answer key | `div.ts-key` (visible, prints) | Decided Dec 6, 2026 |
+| Answer Key | `div.ts-key` (visible on screen and in print) with the heading "Answer Key". In print and in the built PDF it starts at the top of a new page (`break-before: page` / `page-break-before: always`, inserted by the generator). | Decided Dec 6, 2026 |
 | Support, challenge and access (UDL) | table | |
 | How to assess it (rubric) | `table.ts-rubric` | |
 | How this helps save planets (people and nature) | `.ts-planet` | Required on every solution sheet |
