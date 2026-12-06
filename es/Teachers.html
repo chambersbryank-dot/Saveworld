@@ -64,7 +64,7 @@ html body.pranjay.af-earth input:not([type=checkbox]):not([type=radio]):not([typ
 <!-- PWA:START --><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0b3a5b"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Saving Planets"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><!-- PWA:END -->
 <link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
 
-<link rel="preload" as="style" href="../teachers-home.css?v=20261206u" onload="this.onload=null;this.rel='stylesheet'"><noscript class="crit-ns"><link rel="stylesheet" href="../teachers-home.css?v=20261206u"></noscript><style id="t-hero-crit">
+<link rel="preload" as="style" href="../teachers-home.css?v=20261206v" onload="this.onload=null;this.rel='stylesheet'"><noscript class="crit-ns"><link rel="stylesheet" href="../teachers-home.css?v=20261206v"></noscript><style id="t-hero-crit">
 
 body.teachers-page .t-hero-media,body.teachers-page .t-hero-shade,body.teachers-page picture.t-hero-still-pic,body.teachers-page .t-hero-still{display:block;position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0}
 body.teachers-page .t-hero-still{object-fit:cover;max-width:none}
@@ -115,6 +115,13 @@ body.teachers-page .sp9-adopt .btn{font-size:1.1rem;line-height:1.2;padding:.8re
 #topnav .spn-ls-n{display:none}
 #topnav .spn-ls-c{display:inline}
 }
+
+html body.pranjay.teachers-page .t-topic-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));align-items:start;gap:.75rem}
+html body.pranjay.teachers-page .t-topic{width:auto;max-width:none;min-width:0;flex:none}
+html body.pranjay.teachers-page .t-topic[open]{grid-column:1 / -1;width:100%}
+html body.pranjay nav.edu-links{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin:1rem auto;max-width:1000px;padding:0 1rem;min-height:12.5rem;box-sizing:border-box}
+@media(min-width:701px){html body.pranjay nav.edu-links{min-height:7.5rem}}
+html body.pranjay.teachers-page > .sp-lb{position:fixed !important;inset:auto 0 0;z-index:1001;pointer-events:none}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.savingplanets.com/#organization", "@type": "Organization", "name": "Saving Planets", "url": "https://www.savingplanets.com", "logo": {"@type": "ImageObject", "url": "https://www.savingplanets.com/assets/SavePlanetLogo.jpg"}, "sameAs": ["https://x.com/WeSavingPlanets", "https://www.youtube.com/@SavingPlanets", "https://www.pinterest.com/savingplanets"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://www.savingplanets.com/#website", "name": "Saving Planets", "url": "https://www.savingplanets.com/", "inLanguage": "es", "publisher": {"@id": "https://www.savingplanets.com/#organization"}, "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://www.savingplanets.com/es/Search.html?q={search_term_string}"}, "query-input": "required name=search_term_string"}}</script>

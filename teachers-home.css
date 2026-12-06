@@ -315,7 +315,8 @@ html body.pranjay.teachers-page::before{
   border:0 solid transparent;
   border-image:url("assets/hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
-html body.pranjay.teachers-page > *{position:relative;z-index:1}
+html body.pranjay.teachers-page > *:not(.sp-lb){position:relative;z-index:1}
+html body.pranjay.teachers-page > .sp-lb{position:fixed !important;inset:auto 0 0;z-index:1001;pointer-events:none}
 @media (max-width:700px){
   html body.pranjay.teachers-page::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.12}
 }
