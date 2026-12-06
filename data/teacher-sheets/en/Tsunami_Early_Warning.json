@@ -1,0 +1,322 @@
+{
+ "page": "Tsunami_Early_Warning.html",
+ "title": "Tsunami Early Warning: Racing the Wave",
+ "lead": "A 60-minute lesson for grades 6 to 8 (ages 11 to 14). Students read deep-ocean sensor data, work out when a tsunami will arrive, and decide what a coastal town should do with the time it has.",
+ "glance": [
+  [
+   "Subject",
+   "Earth science (natural hazards), with math (rates and time)"
+  ],
+  [
+   "Age and grade",
+   "Ages 11 to 14, grades 6 to 8"
+  ],
+  [
+   "Time",
+   "60 minutes in class, about 15 minutes to prepare"
+  ],
+  [
+   "Materials",
+   "Printed or projected student tasks, pencils, calculators, a world map or globe (optional)"
+  ],
+  [
+   "Safety",
+   "Classroom only. Be sensitive: some students may have lived through earthquakes or tsunamis."
+  ],
+  [
+   "Classroom trial",
+   "Not yet trialed in a classroom."
+  ]
+ ],
+ "big_question": "How can scientists warn a town about a tsunami hours before it arrives, and why do some people still have only minutes?",
+ "goals": [
+  "Describe how a deep-ocean DART station detects a tsunami and reports it.",
+  "Use distance and speed to estimate when a tsunami will reach a coast.",
+  "Explain why natural warning signs still matter when official warnings exist."
+ ],
+ "success": [
+  "I can explain what the seafloor sensor measures and why 1 cm matters.",
+  "I can divide distance by speed and turn hours into hours and minutes.",
+  "I can say what to do on a beach after an earthquake, and why."
+ ],
+ "background": [
+  [
+   "How a DART station works",
+   "A DART station has a pressure recorder on the seafloor and a buoy at the surface. The seafloor recorder can detect a tsunami as small as 1 cm [1]. It records pressure and temperature every 15 seconds. When it detects an event, it switches to event mode and sends 15-second values for the first few minutes, then 1-minute averages [1]. The data travel by sound to the buoy and then on to the warning centers [1]."
+  ],
+  [
+   "Why speed depends on depth",
+   "Tsunamis are giant waves caused by earthquakes or volcanic eruptions under the sea [2]. Their speed depends on the depth of the ocean, not on the distance from the source. Over deep water they can travel as fast as jet planes, slowing only when they reach shallow water, where they build up to much greater heights [2]."
+  ],
+  [
+   "Newer tools",
+   "NASA's experimental GUARDIAN system reads tiny distortions in satellite navigation signals caused when the ocean surface moves. During the July 2025 Kamchatka tsunami, it sent notices to experts in as little as 20 minutes after the earthquake and confirmed signs of the tsunami about 30 to 40 minutes before waves reached Hawaiʻi [4]. GUARDIAN is not part of official warnings yet: its results must be read by trained experts [4]. Potential solution on the horizon: we will keep this sheet updated."
+  ],
+  [
+   "When there is no time",
+   "Near the source, a tsunami can arrive within minutes. The National Weather Service says that if you are on the beach and feel an earthquake, or see the ocean drain away or rise fast, or hear a loud roar from the ocean, move to high ground or inland right away, without waiting for an official warning [3]."
+  ]
+ ],
+ "words": [
+  [
+   "tsunami",
+   "A series of giant waves caused by an earthquake or volcanic eruption under the sea.",
+   "[2]"
+  ],
+  [
+   "DART",
+   "Deep-ocean Assessment and Reporting of Tsunamis: a seafloor pressure recorder plus a surface buoy.",
+   "[1]"
+  ],
+  [
+   "event mode",
+   "When a DART station starts sending its readings fast because it detected a possible tsunami.",
+   "[1]"
+  ],
+  [
+   "natural warning",
+   "A sign from nature, such as a strong earthquake or the sea pulling back, that a tsunami may be coming.",
+   "[3]"
+  ]
+ ],
+ "mistakes": [
+  "Thinking a tsunami is one big wave that looks huge in the open ocean. Out in deep water its height does not increase much; it grows as the water gets shallow [2].",
+  "Thinking faraway distance means slower waves. Speed depends on depth, not distance [2].",
+  "Waiting for a phone alert after feeling a strong earthquake on the beach. Natural warnings mean move now [3]."
+ ],
+ "prereq": "Dividing decimals, converting hours to minutes, and reading a table.",
+ "plan": [
+  [
+   "Engage",
+   "8",
+   "Show a world map. Ask the big question. Ask: how could anyone know a wave is coming hours away?",
+   "Students write a prediction and one question."
+  ],
+  [
+   "Explore",
+   "15",
+   "Hand out Task 1 (practice sensor readings). Ask: when did the reading first change by 1 cm or more?",
+   "Pairs find the first reading over the threshold and work out how long after the start it came. Evidence: correct row and time."
+  ],
+  [
+   "Explain",
+   "12",
+   "Teach how DART works and why depth controls speed, using the background [1][2].",
+   "Students label a simple sketch: seafloor sensor, sound link, buoy, satellite, warning center."
+  ],
+  [
+   "Elaborate",
+   "13",
+   "Set Task 2 (travel time) and Task 3 (the warning timeline).",
+   "Students calculate arrival time and decide what a town can do in that time."
+  ],
+  [
+   "Evaluate",
+   "12",
+   "Set the exit task. Return the predictions.",
+   "Students answer the big question using two facts with source numbers, then revise their prediction."
+  ]
+ ],
+ "prep": [
+  "Print Tasks 1 to 3 for each student, or project them.",
+  "Optional: open NOAA's DART description page so you can show a real station [1].",
+  "Check your school's own earthquake and tsunami safety plan if you live near a coast."
+ ],
+ "short": "For a 30-minute version, do Task 2 and Task 3 only. To spread it over two days, stop after Explain and start day two with Task 2.",
+ "tasks_intro": "Practice data: the sensor readings, distance and speed below are made-up practice numbers for an imaginary event. The 1 cm detection limit, the 15-second interval and the safety advice are real [1][3].",
+ "data_table": {
+  "head": [
+   "Time after start (seconds)",
+   "0",
+   "15",
+   "30",
+   "45",
+   "60",
+   "75",
+   "90",
+   "105"
+  ],
+  "rows": [
+   [
+    "Change in water height (cm)",
+    "0",
+    "0",
+    "0.2",
+    "0.4",
+    "0.9",
+    "1.3",
+    "2.1",
+    "2.6"
+   ]
+  ]
+ },
+ "tasks": [
+  [
+   "Task 1: read the seafloor sensor",
+   [
+    "A DART recorder can detect a change as small as 1 cm [1]. At what time does the change first reach 1 cm or more?",
+    "How many readings did it take to get there, counting from 0 seconds?",
+    "Why is a reading every 15 seconds better than one every hour for warnings?"
+   ]
+  ],
+  [
+   "Task 2: race the wave",
+   [
+    "Practice event: the coast is 2,400 miles from the earthquake, and the wave crosses deep ocean at about 500 miles per hour. How many hours until it arrives?",
+    "Write your answer in hours and minutes.",
+    "Near the coast the water gets shallow. Will the wave speed up or slow down there? Use source [2]."
+   ]
+  ],
+  [
+   "Task 3: the warning timeline",
+   [
+    "Practice event: the warning is confirmed 1 hour after the earthquake. How much time is left before the wave arrives (use your Task 2 answer)?",
+    "List three things a town could do in that time.",
+    "GUARDIAN confirmed signs of the 2025 tsunami about 30 to 40 minutes before waves reached Hawaiʻi [4]. Why is it described as experimental, not official?"
+   ]
+  ],
+  [
+   "Exit task: answer the big question",
+   [
+    "In three or four sentences, explain how scientists can warn a town hours ahead, and why people near the source may have only minutes. Use two facts and write the source number after each, like this: [1]."
+   ]
+  ]
+ ],
+ "answers": [
+  [
+   "Task 1",
+   "75 seconds, when the change reaches 1.3 cm. That is the sixth reading (0, 15, 30, 45, 60, 75). Readings every 15 seconds catch the change within seconds, so warnings can go out sooner [1]."
+  ],
+  [
+   "Task 2",
+   "2,400 ÷ 500 = 4.8 hours. 0.8 × 60 = 48, so 4 hours 48 minutes. It slows down in shallow water and grows taller [2]."
+  ],
+  [
+   "Task 3",
+   "4 hours 48 minutes − 1 hour = 3 hours 48 minutes. Possible actions: sound sirens and send phone alerts; move people from beaches and low-lying areas to high ground; move boats or close ports; open shelters. GUARDIAN results must still be interpreted by trained experts, and the system is being tested before it can be relied on for official warnings [4]."
+  ],
+  [
+   "Exit task (strong answer)",
+   "Deep-ocean DART stations detect a tsunami as small as 1 cm and send readings every 15 seconds to warning centers [1]. Because the wave's speed depends on depth [2], forecasters can estimate when it will reach each coast and warn towns far away hours ahead. Near the source the wave can arrive within minutes, so people must act on natural warnings, like a strong earthquake, right away [3]."
+  ]
+ ],
+ "support": [
+  [
+   "Needs more support",
+   "Highlight the 1 cm row in the table. Give the steps for Task 2: divide, then multiply the decimal part by 60. Allow a calculator."
+  ],
+  [
+   "Ready for more challenge",
+   "Use the same speed to find how far the wave travels in 15 minutes. Then explain why forecasters need many stations, not one."
+  ],
+  [
+   "Multilingual learners",
+   "Pre-teach wave, earthquake, warning and high ground with pictures. Accept a labeled timeline instead of sentences."
+  ],
+  [
+   "Ways to show learning",
+   "Written answer, a one-minute spoken warning message for the town, or a labeled timeline. All use the same rubric."
+  ]
+ ],
+ "rubric": {
+  "head": [
+   "Criterion",
+   "Strong (3)",
+   "Secure (2)",
+   "Developing (1)"
+  ],
+  "rows": [
+   [
+    "Data and math",
+    "Correct threshold time and arrival time in hours and minutes.",
+    "One slip, but the method is right.",
+    "Method unclear or missing."
+   ],
+   [
+    "Science",
+    "Explains detection and depth-controlled speed correctly.",
+    "Explains one of the two.",
+    "Repeats facts without linking them."
+   ],
+   [
+    "Safety reasoning",
+    "Explains why natural warnings mean act now, with a source.",
+    "Mentions natural warnings without the reason.",
+    "No safety reasoning."
+   ]
+  ]
+ },
+ "planet": {
+  "people": "Early detection gives coastal towns time to move people to high ground, and safety advice helps people act within minutes when needed [1][3].",
+  "nature": "A tsunami is a natural process that people cannot stop. This solution works with nature instead of against it: by reading the ocean closely, people can live beside it more safely. Saving planets includes keeping the people on them safe."
+ },
+ "alignment": [
+  [
+   "NGSS MS-ESS3-2",
+   "Analyze and interpret data on natural hazards to forecast future catastrophic events and inform the development of technologies to mitigate their effects.",
+   "Partial",
+   "Covered: reading sensor data and forecasting a tsunami's arrival; how detection technology reduces harm. Not covered: analyzing long-term records of past hazards."
+  ],
+  [
+   "CCSS RST.6-8.7",
+   "Integrate quantitative or technical information expressed in words in a text with a version of that information expressed visually (e.g., in a flowchart, diagram, model, graph, or table).",
+   "Strong",
+   "Students move between the background text, the data table and their station sketch."
+  ],
+  [
+   "CCSS RST.6-8.1",
+   "Cite specific textual evidence to support analysis of science and technical texts.",
+   "Strong",
+   "Exit task requires two cited facts."
+  ],
+  [
+   "CCSS MP.2",
+   "Reason abstractly and quantitatively.",
+   "Strong",
+   "Tasks 1 to 3 turn the situation into numbers and back into decisions."
+  ]
+ ],
+ "alignment_note": "Strong means a main focus of the lesson. Partial means only part of the standard is addressed, and the table says which part. Standard wording is quoted from nextgenscience.org, including the Common Core connections listed there [5].",
+ "sources": [
+  [
+   "Deep-ocean Assessment and Reporting of Tsunamis (DART) Description",
+   "NOAA National Data Buoy Center",
+   "https://www.ndbc.noaa.gov/dart/dart.shtml",
+   "U.S. Government work, public domain"
+  ],
+  [
+   "What is a tsunami?",
+   "NOAA National Ocean Service",
+   "https://oceanservice.noaa.gov/facts/tsunami.html",
+   "U.S. Government work, public domain"
+  ],
+  [
+   "During a Tsunami",
+   "NOAA National Weather Service",
+   "https://www.weather.gov/safety/tsunami-during",
+   "U.S. Government work, public domain"
+  ],
+  [
+   "NASA's GUARDIAN Tsunami Detection Tech Catches Wave in Real Time",
+   "NASA Jet Propulsion Laboratory, September 12, 2025",
+   "https://www.jpl.nasa.gov/news/nasas-guardian-tsunami-detection-tech-catches-wave-in-real-time/",
+   "NASA material, used factually"
+  ],
+  [
+   "MS-ESS3-2 Earth and Human Activity (lists the Common Core connections RST.6-8.1, RST.6-8.7 and MP.2)",
+   "NGSS Lead States, nextgenscience.org",
+   "https://www.nextgenscience.org/pe/ms-ess3-2-earth-and-human-activity",
+   "Standard text quoted for alignment"
+  ]
+ ],
+ "site_links": [
+  [
+   "The Science of Tsunami Detection: the full topic page, with every detection tool and its source",
+   "Tsunami_Early_Warning.html"
+  ]
+ ],
+ "further": "For teachers: source [1] explains a DART station in detail, and source [3] has the official safety steps to share with families.",
+ "version": "2.0 (pilot draft)",
+ "sources_checked": "December 6, 2026",
+ "plan_minutes": 60
+}
