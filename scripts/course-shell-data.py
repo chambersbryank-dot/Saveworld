@@ -730,3 +730,201 @@ COURSES['cad101'] = {
            [('https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-vehicle', 'U.S. EPA: Greenhouse gas emissions from a typical passenger vehicle')]),
     ],
 }
+
+# ---------------------------------------------------------------------------------------------
+
+# Intro to Programming for Engineers (ENGR 130)
+# ---------------------------------------------------------------------------------------------
+CREDIT_ORGS.update({'colab.research.google.com': 'Google', 'jupyter.org': 'Project Jupyter', 'docs.python.org': 'Python Software Foundation',
+                    'cs50.harvard.edu': 'Harvard University (CS50)',
+                    'waterservices.usgs.gov': 'U.S. Geological Survey', 'waterdata.usgs.gov': 'U.S. Geological Survey', 'data.giss.nasa.gov': 'NASA Goddard Institute for Space Studies',
+                    'numpy.org': 'NumPy', 'matplotlib.org': 'Matplotlib', 'docs.pytest.org': 'pytest', 'fisheries.noaa.gov': 'NOAA Fisheries'})
+
+
+def _prog_book(lang, lic_w, free_w):
+    py = _LI('https://docs.python.org/3/tutorial/', 'The official Python tutorial')
+    ocw = _LI('https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/', 'MIT OpenCourseWare 6.100L: Introduction to CS and Programming Using Python')
+    cs = _LI('https://cs50.harvard.edu/python/', 'Harvard CS50’s Introduction to Programming with Python')
+    lead = T('Free courses and guides used throughout this course: ', 'Cours et guides gratuits utilisés tout au long du cours : ',
+             'Cursos y guías gratuitos usados a lo largo del curso: ', 'دورات وأدلة مجانية تُستخدم في المقرر كله: ',
+             'Corsi e guide gratuiti usati in tutto il corso: ', 'קורסים ומדריכים חינמיים שבהם משתמשים לאורך הקורס: ')[lang]
+    return f'<p>{lead}{py}; {ocw}; {cs}.</p>'
+
+
+COURSES['prog101'] = {
+    'page': 'Intro_to_Programming.html',
+    'title': {
+        'en': ('Introduction to Programming', 'FOR ENGINEERS (ENGR 130)'),
+        'fr': ('Initiation à la programmation', 'POUR INGÉNIEURS (ENGR 130)'),
+        'es': ('Introducción a la programación', 'PARA INGENIEROS (ENGR 130)'),
+        'ar': ('مدخل إلى البرمجة', 'للمهندسين (<bdi dir="ltr">ENGR 130</bdi>)'),
+        'it': ('Programmazione di base', 'PER INGEGNERI (ENGR 130)'),
+        'he': ('מבוא לתכנות', 'למהנדסים (<bdi dir="ltr">ENGR 130</bdi>)'),
+    },
+    'prereq': T(
+        'High-school algebra. No programming experience is needed; Physics I and Calculus I help in the last unit but are not required.',
+        'Algèbre du lycée. Aucune expérience de programmation n’est nécessaire ; Physique I et Analyse I aident pour la dernière unité sans être obligatoires.',
+        'Álgebra de secundaria. No se necesita experiencia en programación; Física I y Cálculo I ayudan en la última unidad, pero no son obligatorios.',
+        'الجبر من المرحلة الثانوية. لا حاجة إلى خبرة في البرمجة؛ ويفيد مقرر الفيزياء 1 والتفاضل والتكامل 1 في الوحدة الأخيرة لكنهما ليسا شرطًا.',
+        'Algebra delle superiori. Non serve esperienza di programmazione; Fisica I e Analisi I aiutano nell’ultima unità ma non sono obbligatorie.',
+        'אלגברה של תיכון. לא נדרש ניסיון בתכנות; פיזיקה 1 וחשבון אינפיניטסימלי 1 עוזרים ביחידה האחרונה אך אינם חובה.'),
+    'teachers': teachers_text(
+        T('programming in Python', 'en programmation Python', 'por la programación en Python', 'في البرمجة بلغة بايثون', 'nella programmazione in Python', 'בתכנות בפייתון'),
+        T('9', '9', '9', 'التسع', '9', 'תשע')),
+    'book': _prog_book,
+    'book_lbl': T('Free sources', 'Sources libres', 'Fuentes gratuitas', 'مصادر مجانية', 'Fonti gratuite', 'מקורות חינמיים'),
+    'tools': {'colab.research.google.com': 'u1', 'jupyter.org': 'u1', 'docs.python.org/3/tutorial': 'u1', '6-100l': 'u1', 'cs50.harvard.edu': 'u1'},
+    'name': T('Intro to Programming for Engineers', 'Introduction à la programmation pour ingénieurs', 'Introducción a la programación para ingenieros',
+              'مدخل إلى البرمجة للمهندسين', 'Introduzione alla programmazione per ingegneri', 'מבוא לתכנות למהנדסים'),
+    'from_tpl': T('From Intro to Programming for Engineers, Example {n}.', 'Tiré d’Introduction à la programmation pour ingénieurs, exemple {n}.',
+                  'De Introducción a la programación para ingenieros, ejemplo {n}.', 'من مقرر مدخل إلى البرمجة للمهندسين، المثال {n}.',
+                  'Da Introduzione alla programmazione per ingegneri, esempio {n}.', 'מתוך מבוא לתכנות למהנדסים, דוגמה {n}.'),
+    'formulas': [
+        _F('prog-range', 'R = v₀² sin 2θ / g', 'R = v₀² sin(2θ) / g',
+           T('Range of a projectile', 'Portée d’un projectile', 'Alcance de un proyectil', 'مدى المقذوف', 'Gittata di un proiettile', 'טווח של קליע'),
+           T('Without air resistance, a projectile launched and landing at the same height travels a distance that depends on the launch speed squared and on the angle. A simulation loop should match this exact answer, which makes it a good test of your code.',
+             'Sans résistance de l’air, un projectile lancé et retombant à la même hauteur parcourt une distance qui dépend du carré de la vitesse de lancement et de l’angle. Une boucle de simulation doit retrouver cette réponse exacte : c’est un bon test de votre code.',
+             'Sin resistencia del aire, un proyectil lanzado y que cae a la misma altura recorre una distancia que depende del cuadrado de la velocidad de lanzamiento y del ángulo. Un bucle de simulación debe coincidir con esta respuesta exacta, lo que sirve para probar el código.',
+             'من دون مقاومة الهواء، يقطع المقذوف المنطلق والهابط على الارتفاع نفسه مسافة تعتمد على مربع سرعة الإطلاق وعلى الزاوية. ينبغي أن تطابق حلقة المحاكاة هذا الجواب الدقيق، وهو اختبار جيد لشيفرتك.',
+             'Senza resistenza dell’aria, un proiettile lanciato e che ricade alla stessa altezza percorre una distanza che dipende dal quadrato della velocità di lancio e dall’angolo. Un ciclo di simulazione deve ritrovare questa risposta esatta, ed è un buon test del codice.',
+             'ללא התנגדות אוויר, קליע שנורה ונוחת באותו גובה עובר מרחק התלוי בריבוע מהירות השיגור ובזווית. לולאת סימולציה צריכה להתאים לתשובה המדויקת הזו, וזו בדיקה טובה לקוד שלכם.'),
+           [sym('R', 'the horizontal range', 'la portée horizontale', 'el alcance horizontal', 'المدى الأفقي', 'la gittata orizzontale', 'הטווח האופקי'),
+            sym('v₀, θ', 'the launch speed and launch angle', 'la vitesse et l’angle de lancement', 'la velocidad y el ángulo de lanzamiento', 'سرعة الإطلاق وزاويته', 'la velocità e l’angolo di lancio', 'מהירות השיגור וזווית השיגור'),
+            sym('g', 'the acceleration of gravity, 9.81 m/s²', 'l’accélération de la pesanteur, 9,81 m/s²', 'la aceleración de la gravedad, 9,81 m/s²', 'تسارع الجاذبية 9.81 م/ث²', 'l’accelerazione di gravità, 9,81 m/s²', 'תאוצת הכובד, 9.81 מ׳/ש׳²')],
+           ('9.1', ['A projectile is launched at 20 m/s at 45°.', 'R = 20² × sin 90° / 9.81 = 400 / 9.81.', 'The simulation loop with dt = 0.001 s also prints 40.77 m.'], 'R ≈ 40.77 m'),
+           [('https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion', 'OpenStax University Physics Volume 1, 4.3 Projectile Motion')]),
+        _F('prog-period', 'T = 2π√(r³/GM)', 'T = 2π √(r³ / GM)',
+           T('Orbital period', 'Période orbitale', 'Período orbital', 'الزمن الدوري للمدار', 'Periodo orbitale', 'זמן מחזור מסלולי'),
+           T('The time for one circular orbit grows with the radius to the power three-halves. Use it as the stopping rule of an orbit simulation, then check that the spacecraft ends up where it started.',
+             'La durée d’une orbite circulaire croît comme le rayon à la puissance trois demis. On s’en sert comme condition d’arrêt d’une simulation d’orbite, puis on vérifie que le vaisseau revient à son point de départ.',
+             'El tiempo de una órbita circular crece con el radio elevado a tres medios. Úsalo como condición de parada de una simulación de órbita y comprueba después que la nave termina donde empezó.',
+             'يزداد زمن دورة واحدة في مدار دائري مع نصف القطر مرفوعًا إلى القوة ثلاثة أنصاف. استخدمه شرطًا لإيقاف محاكاة المدار، ثم تحقق من أن المركبة تعود إلى نقطة البداية.',
+             'Il tempo di un’orbita circolare cresce come il raggio elevato a tre mezzi. Usatelo come condizione di arresto di una simulazione orbitale, poi verificate che la navicella torni al punto di partenza.',
+             'זמן מחזור אחד במסלול מעגלי גדל עם הרדיוס בחזקת שלוש שניות. משתמשים בו כתנאי עצירה של סימולציית מסלול, ואז בודקים שהחללית חוזרת לנקודת ההתחלה.'),
+           [sym('T', 'the period, in seconds', 'la période, en secondes', 'el período, en segundos', 'الزمن الدوري بالثواني', 'il periodo, in secondi', 'זמן המחזור, בשניות'),
+            sym('r', 'the orbit radius, measured from Earth’s center', 'le rayon de l’orbite, mesuré depuis le centre de la Terre', 'el radio de la órbita, medido desde el centro de la Tierra', 'نصف قطر المدار مقيسًا من مركز الأرض', 'il raggio dell’orbita, misurato dal centro della Terra', 'רדיוס המסלול, נמדד ממרכז כדור הארץ'),
+            sym('GM', 'Earth’s gravitational parameter, 3.986 × 10¹⁴ m³/s²', 'le paramètre gravitationnel de la Terre, 3,986 × 10¹⁴ m³/s²', 'el parámetro gravitacional de la Tierra, 3,986 × 10¹⁴ m³/s²', 'ثابت الجاذبية الأرضي 3.986 × 10¹⁴ م³/ث²', 'il parametro gravitazionale terrestre, 3,986 × 10¹⁴ m³/s²', 'פרמטר הכובד של כדור הארץ, 3.986 × 10¹⁴ מ׳³/ש׳²')],
+           ('9.2', ['An orbit 400 km above Earth has r = 6.771 × 10⁶ m.', 'T = 2π √((6.771 × 10⁶)³ / 3.986 × 10¹⁴) ≈ 5,545 s.', '5,545 s ÷ 60 = 92.4 min, the time the simulation runs.'], 'T ≈ 92.4 minutes'),
+           [('https://openstax.org/books/university-physics-volume-1/pages/13-4-satellite-orbits-and-energy', 'OpenStax University Physics Volume 1, 13.4 Satellite Orbits and Energy')]),
+        _F('prog-rate', 'rate = Δppm / Δyears', 'rate = (ppm_end − ppm_start) / (year_end − year_start)',
+           T('Average rate of change from data', 'Taux de variation moyen à partir de données', 'Tasa media de cambio a partir de datos', 'متوسط معدل التغيّر من البيانات', 'Tasso medio di variazione dai dati', 'קצב שינוי ממוצע מנתונים'),
+           T('The average rate of change between two data points is the change in the value divided by the change in time. In code it is one line, and it turns a column of numbers from a data file into a trend you can report.',
+             'Le taux de variation moyen entre deux points est la variation de la valeur divisée par la variation du temps. En code, c’est une seule ligne, et elle transforme une colonne de nombres d’un fichier en tendance que l’on peut présenter.',
+             'La tasa media de cambio entre dos puntos es el cambio del valor dividido por el cambio del tiempo. En código es una sola línea y convierte una columna de números de un archivo en una tendencia que se puede presentar.',
+             'متوسط معدل التغيّر بين نقطتين هو التغيّر في القيمة مقسومًا على التغيّر في الزمن. وفي الشيفرة هو سطر واحد، ويحوّل عمودًا من الأرقام في ملف بيانات إلى اتجاه يمكن عرضه.',
+             'Il tasso medio di variazione tra due punti è la variazione del valore divisa per la variazione del tempo. Nel codice è una sola riga e trasforma una colonna di numeri di un file in una tendenza da presentare.',
+             'קצב השינוי הממוצע בין שתי נקודות הוא השינוי בערך חלקי השינוי בזמן. בקוד זו שורה אחת, והיא הופכת עמודת מספרים מקובץ נתונים למגמה שאפשר לדווח עליה.'),
+           [sym('ppm', 'CO₂ in parts per million (the annual mean)', 'le CO₂ en parties par million (moyenne annuelle)', 'el CO₂ en partes por millón (media anual)', 'ثاني أكسيد الكربون بالجزء في المليون (المتوسط السنوي)', 'la CO₂ in parti per milione (media annua)', 'CO₂ בחלקים למיליון (הממוצע השנתי)'),
+            sym('year', 'the year of each annual mean', 'l’année de chaque moyenne annuelle', 'el año de cada media anual', 'سنة كل متوسط سنوي', 'l’anno di ogni media annua', 'השנה של כל ממוצע שנתי')],
+           ('5.1', ['NOAA’s Mauna Loa annual means: 416.41 ppm in 2021 and 427.35 ppm in 2025.', 'rate = (427.35 − 416.41) / (2025 − 2021) = 10.94 / 4.'], 'About 2.73 ppm per year (the program prints 2.73)'),
+           [('https://gml.noaa.gov/ccgg/trends/data.html', 'NOAA Global Monitoring Laboratory: Trends in atmospheric CO₂, data'), ('https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.csv', 'NOAA GML: Mauna Loa CO₂ annual means (CSV)')]),
+        _F('prog-linear', 'ppm = ppm₀ + r · t', 'ppm(t) = ppm₀ + r · t',
+           T('Constant-rate scenario', 'Scénario à taux constant', 'Escenario de tasa constante', 'سيناريو المعدل الثابت', 'Scenario a tasso costante', 'תרחיש בקצב קבוע'),
+           T('If a quantity grows by the same amount each step, its value after t steps is the starting value plus rate times t. A while loop that adds the rate once per year until a target is reached follows this rule; it is a scenario, not a forecast.',
+             'Si une grandeur croît de la même quantité à chaque pas, sa valeur après t pas est la valeur initiale plus le taux fois t. Une boucle while qui ajoute le taux une fois par an jusqu’à atteindre une cible suit cette règle ; c’est un scénario, pas une prévision.',
+             'Si una magnitud crece la misma cantidad en cada paso, su valor tras t pasos es el valor inicial más la tasa por t. Un bucle while que suma la tasa una vez al año hasta alcanzar un objetivo sigue esta regla; es un escenario, no un pronóstico.',
+             'إذا نمت كمية بالمقدار نفسه في كل خطوة، فقيمتها بعد t خطوة هي القيمة الابتدائية مضافًا إليها المعدل مضروبًا في t. وحلقة while التي تضيف المعدل مرة كل سنة حتى بلوغ هدف تتبع هذه القاعدة؛ إنه سيناريو لا توقع.',
+             'Se una grandezza cresce della stessa quantità a ogni passo, il suo valore dopo t passi è il valore iniziale più il tasso per t. Un ciclo while che aggiunge il tasso una volta all’anno fino a raggiungere un obiettivo segue questa regola; è uno scenario, non una previsione.',
+             'אם גודל גדל באותה כמות בכל צעד, ערכו אחרי t צעדים הוא הערך ההתחלתי ועוד הקצב כפול t. לולאת while שמוסיפה את הקצב פעם בשנה עד שמגיעים ליעד פועלת לפי הכלל הזה; זה תרחיש, לא תחזית.'),
+           [sym('ppm₀', 'the starting value (the 2025 annual mean, 427.35 ppm)', 'la valeur de départ (moyenne annuelle 2025, 427,35 ppm)', 'el valor inicial (media anual de 2025, 427,35 ppm)', 'القيمة الابتدائية (المتوسط السنوي لعام 2025، 427.35 جزءًا في المليون)', 'il valore iniziale (media annua 2025, 427,35 ppm)', 'הערך ההתחלתי (הממוצע השנתי ל־2025, 427.35 ppm)'),
+            sym('r', 'the assumed yearly increase (2.5 ppm per year)', 'l’augmentation annuelle supposée (2,5 ppm par an)', 'el aumento anual supuesto (2,5 ppm al año)', 'الزيادة السنوية المفترضة (2.5 جزء في المليون سنويًا)', 'l’aumento annuo ipotizzato (2,5 ppm all’anno)', 'העלייה השנתית המשוערת (2.5 ppm בשנה)'),
+            sym('t', 'the number of years', 'le nombre d’années', 'el número de años', 'عدد السنوات', 'il numero di anni', 'מספר השנים')],
+           ('2.3', ['Start from the 2025 mean, 427.35 ppm, and add 2.5 ppm a year.', 'The loop stops when ppm ≥ 450: 427.35 + 10 × 2.5 = 452.35.', 'Ten steps after 2025 is the year 2035.'], 'Passes 450 ppm in 2035, at 452.35 ppm (a scenario, not a forecast)'),
+           [('https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.csv', 'NOAA GML: Mauna Loa CO₂ annual means (CSV)')]),
+    ],
+}
+
+
+# ---------------------------------------------------------------------------------------------
+# Statics (ENGR 211)
+# ---------------------------------------------------------------------------------------------
+CREDIT_ORGS.update({'engineeringstatics.org': 'Daniel W. Baker and William Haynes'})
+
+
+def _statics_book(lang, lic_w, free_w):
+    es = ('<p><a href="https://engineeringstatics.org/" rel="noopener" lang="en"><bdi dir="ltr">Engineering Statics: Open and Interactive</bdi></a>. '
+          '<bdi dir="ltr">Daniel W. Baker</bdi> ' + AND[lang] + ' <bdi dir="ltr">William Haynes</bdi>. '
+          '<bdi dir="ltr">Released Fall 2020</bdi>. ' + lic_w + ' <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener license">CC BY-NC-SA 4.0</a>. ' + free_w + '</p>')
+    up = _LI('https://openstax.org/books/university-physics-volume-1/pages/12-introduction', 'University Physics Volume 1, chapter 12: Static Equilibrium and Elasticity')
+    lead = T('Also used: ', 'Également utilisé : ', 'También se usa: ', 'يُستخدم أيضًا: ', 'Usato anche: ', 'בשימוש גם: ')[lang]
+    return es + f'<p>{lead}{up}, <bdi dir="ltr">OpenStax, Rice University</bdi>.</p>'
+
+
+COURSES['statics'] = {
+    'page': 'Statics.html',
+    'title': {
+        'en': ('Forces and Equilibrium', 'STATICS (ENGR 211)'),
+        'fr': ('Forces et équilibre', 'STATIQUE (ENGR 211)'),
+        'es': ('Fuerzas y equilibrio', 'ESTÁTICA (ENGR 211)'),
+        'ar': ('القوى والاتزان', 'الاستاتيكا (<bdi dir="ltr">ENGR 211</bdi>)'),
+        'it': ('Forze ed equilibrio', 'STATICA (ENGR 211)'),
+        'he': ('כוחות ושיווי משקל', 'סטטיקה (<bdi dir="ltr">ENGR 211</bdi>)'),
+    },
+    'prereq': T(
+        'Physics I (forces, Newton’s laws, torque, free-body diagrams); Calculus I and II (derivatives and integrals, for distributed loads and centroids); vectors (components, dot and cross products, reviewed in Unit 1).',
+        'Physique I (forces, lois de Newton, moment, diagrammes de corps libre) ; Analyse I et II (dérivées et intégrales, pour les charges réparties et les centroïdes) ; vecteurs (composantes, produits scalaire et vectoriel, revus à l’unité 1).',
+        'Física I (fuerzas, leyes de Newton, momento, diagramas de cuerpo libre); Cálculo I y II (derivadas e integrales, para cargas distribuidas y centroides); vectores (componentes, productos escalar y vectorial, repasados en la unidad 1).',
+        'الفيزياء 1 (القوى، وقوانين نيوتن، والعزم، ومخططات الجسم الحر)؛ التفاضل والتكامل 1 و2 (المشتقات والتكاملات، للأحمال الموزعة والمراكز الهندسية)؛ المتجهات (المركبات والضرب القياسي والاتجاهي، تُراجع في الوحدة 1).',
+        'Fisica I (forze, leggi di Newton, momento, diagrammi di corpo libero); Analisi I e II (derivate e integrali, per carichi distribuiti e baricentri); vettori (componenti, prodotti scalare e vettoriale, ripassati nell’unità 1).',
+        'פיזיקה 1 (כוחות, חוקי ניוטון, מומנט, דיאגרמות גוף חופשי); חשבון אינפיניטסימלי 1 ו־2 (נגזרות ואינטגרלים, לעומסים מבוזרים ולמרכזי שטח); וקטורים (רכיבים, מכפלה סקלרית ווקטורית, נסקרים ביחידה 1).'),
+    'teachers': teachers_text(
+        T('statics: forces, moments and equilibrium', 'en statique : forces, moments et équilibre', 'por la estática: fuerzas, momentos y equilibrio',
+          'في الاستاتيكا: القوى والعزوم والاتزان', 'nella statica: forze, momenti ed equilibrio', 'בסטטיקה: כוחות, מומנטים ושיווי משקל'),
+        T('10', '10', '10', 'العشر', '10', 'עשר')),
+    'book': _statics_book,
+    'tools': {'engineeringstatics.org': 'u1', '2-001': 'u1', 'university-physics-volume-1': 'u4', 'vector-addition': 'u1', 'balancing-act': 'u3', 'under-pressure': 'u8'},
+    'name': T('Statics', 'Statique', 'Estática', 'الاستاتيكا', 'Statica', 'סטטיקה'),
+    'from_tpl': T('From Statics, Example {n}.', 'Tiré de Statique, exemple {n}.', 'De Estática, ejemplo {n}.', 'من مقرر الاستاتيكا، المثال {n}.', 'Da Statica, esempio {n}.', 'מתוך סטטיקה, דוגמה {n}.'),
+    'formulas': [
+        _F('statics-unitvec', 'F = F û = F r / |r|', 'F⃗ = F û,   û = r⃗ / |r⃗|',
+           T('Force vector from a direction', 'Vecteur force à partir d’une direction', 'Vector fuerza a partir de una dirección', 'متجه القوة من اتجاه', 'Vettore forza da una direzione', 'וקטור כוח מכיוון'),
+           T('A force along a cable has a known size and a direction given by two points. Divide the position vector between the points by its length to get a unit vector, then multiply by the size of the force to get its x, y and z components.',
+             'Une force le long d’un câble a une intensité connue et une direction donnée par deux points. On divise le vecteur position entre les points par sa longueur pour obtenir un vecteur unitaire, puis on le multiplie par l’intensité pour obtenir les composantes x, y et z.',
+             'Una fuerza a lo largo de un cable tiene una magnitud conocida y una dirección dada por dos puntos. Se divide el vector posición entre los puntos por su longitud para obtener un vector unitario y se multiplica por la magnitud de la fuerza para obtener sus componentes x, y y z.',
+             'للقوة المؤثرة على امتداد كابل مقدار معلوم واتجاه تحدده نقطتان. نقسم متجه الموضع بين النقطتين على طوله فنحصل على متجه وحدة، ثم نضربه في مقدار القوة فنحصل على مركباتها x وy وz.',
+             'Una forza lungo un cavo ha un’intensità nota e una direzione data da due punti. Si divide il vettore posizione tra i punti per la sua lunghezza per ottenere un versore, poi si moltiplica per l’intensità della forza per ottenere le componenti x, y e z.',
+             'לכוח לאורך כבל יש גודל ידוע וכיוון שנקבע לפי שתי נקודות. מחלקים את וקטור המיקום בין הנקודות באורכו כדי לקבל וקטור יחידה, ומכפילים בגודל הכוח כדי לקבל את הרכיבים x, y ו־z.'),
+           [sym('F', 'the size of the force', 'l’intensité de la force', 'la magnitud de la fuerza', 'مقدار القوة', 'l’intensità della forza', 'גודל הכוח'),
+            sym('r⃗', 'the position vector from one point of the cable to the other', 'le vecteur position d’un point du câble à l’autre', 'el vector posición de un punto del cable al otro', 'متجه الموضع من نقطة في الكابل إلى الأخرى', 'il vettore posizione da un punto del cavo all’altro', 'וקטור המיקום מנקודה אחת בכבל לשנייה'),
+            sym('û', 'the unit vector (length 1) along the cable', 'le vecteur unitaire (de longueur 1) le long du câble', 'el vector unitario (longitud 1) a lo largo del cable', 'متجه الوحدة (طوله 1) على امتداد الكابل', 'il versore (lunghezza 1) lungo il cavo', 'וקטור היחידה (באורך 1) לאורך הכבל')],
+           ('1.3', ['A cable pulls with 1.2 kN from A(0, 0, 0) toward B(2, 3, 6) m.', 'r = (2, 3, 6) m, |r| = √(4 + 9 + 36) = 7 m, so û = (2/7, 3/7, 6/7).', 'F = 1200 û = (343, 514, 1029) N.'], 'F = (343, 514, 1029) N'),
+           [('https://engineeringstatics.org/Chapter_02-unit-vectors.html', 'Engineering Statics: Open and Interactive, 2.5 Unit Vectors')]),
+        _F('statics-equilibrium', 'ΣF = 0,  ΣM = 0', 'ΣF_y = 0,   ΣM_A = 0',
+           T('Equilibrium of a rigid body', 'Équilibre d’un solide', 'Equilibrio de un cuerpo rígido', 'اتزان الجسم الصلب', 'Equilibrio di un corpo rigido', 'שיווי משקל של גוף קשיח'),
+           T('A body at rest has no net force and no net moment. Take moments about a support to remove one unknown at a time, then balance the vertical forces to find the remaining reaction.',
+             'Un corps au repos n’a ni force résultante ni moment résultant. On prend les moments autour d’un appui pour éliminer une inconnue à la fois, puis on équilibre les forces verticales pour trouver la réaction restante.',
+             'Un cuerpo en reposo no tiene fuerza neta ni momento neto. Se toman momentos respecto a un apoyo para eliminar una incógnita cada vez y luego se equilibran las fuerzas verticales para hallar la reacción restante.',
+             'الجسم الساكن لا تؤثر عليه محصلة قوة ولا محصلة عزم. نأخذ العزوم حول أحد المساند لإلغاء مجهول في كل مرة، ثم نوازن القوى الرأسية لإيجاد رد الفعل المتبقي.',
+             'Un corpo a riposo non ha forza risultante né momento risultante. Si prendono i momenti rispetto a un appoggio per eliminare un’incognita alla volta, poi si bilanciano le forze verticali per trovare la reazione rimanente.',
+             'לגוף במנוחה אין כוח שקול ואין מומנט שקול. לוקחים מומנטים סביב תמיכה כדי לבטל נעלם אחד בכל פעם, ואז מאזנים את הכוחות האנכיים כדי למצוא את התגובה שנותרה.'),
+           [sym('ΣF_y', 'the sum of the vertical forces', 'la somme des forces verticales', 'la suma de las fuerzas verticales', 'مجموع القوى الرأسية', 'la somma delle forze verticali', 'סכום הכוחות האנכיים'),
+            sym('ΣM_A', 'the sum of the moments about support A', 'la somme des moments autour de l’appui A', 'la suma de los momentos respecto al apoyo A', 'مجموع العزوم حول المسند A', 'la somma dei momenti rispetto all’appoggio A', 'סכום המומנטים סביב התמיכה A')],
+           ('4.1', ['A 6 m simply supported beam (pin at A, roller at B) carries 12 kN at 2 m from A.', 'ΣM_A = 0: 6 R_B = 12 × 2, so R_B = 4 kN.', 'ΣF_y = 0: R_A = 12 − R_B = 8 kN.'], 'R_A = 8 kN, R_B = 4 kN'),
+           [('https://engineeringstatics.org/Chapter_05-equations-of-equilibrium.html', 'Engineering Statics: Open and Interactive, 5.3 Equations of Equilibrium')]),
+        _F('statics-fluid', 'F = ½ ρ g h² b', 'F = ½ ρ g h² b,   acting h/3 above the bottom',
+           T('Water force on a vertical gate', 'Force de l’eau sur une vanne verticale', 'Fuerza del agua sobre una compuerta vertical', 'قوة الماء على بوابة رأسية', 'Forza dell’acqua su una paratoia verticale', 'כוח המים על שער אנכי'),
+           T('Water pressure grows with depth, so it pushes harder at the bottom of a gate. The pressure load is a triangle; its area is the resultant force and it acts one third of the way up from the bottom.',
+             'La pression de l’eau augmente avec la profondeur : elle pousse plus fort en bas d’une vanne. La charge de pression est un triangle ; son aire est la force résultante et elle s’exerce au tiers de la hauteur à partir du bas.',
+             'La presión del agua crece con la profundidad, así que empuja más en la parte baja de una compuerta. La carga de presión es un triángulo; su área es la fuerza resultante y actúa a un tercio de la altura desde el fondo.',
+             'يزداد ضغط الماء مع العمق، فيدفع بقوة أكبر عند قاع البوابة. حمل الضغط مثلث، ومساحته هي القوة المحصلة وتؤثر عند ثلث الارتفاع من القاع.',
+             'La pressione dell’acqua cresce con la profondità, quindi spinge di più in basso su una paratoia. Il carico di pressione è un triangolo; la sua area è la forza risultante e agisce a un terzo dell’altezza dal fondo.',
+             'לחץ המים גדל עם העומק, ולכן הוא דוחף חזק יותר בתחתית השער. עומס הלחץ הוא משולש; שטחו הוא הכוח השקול והוא פועל בשליש הגובה מהתחתית.'),
+           [sym('ρ', 'the density of water, 1,000 kg/m³', 'la masse volumique de l’eau, 1 000 kg/m³', 'la densidad del agua, 1.000 kg/m³', 'كثافة الماء 1000 كغ/م³', 'la densità dell’acqua, 1.000 kg/m³', 'צפיפות המים, 1,000 ק״ג/מ׳³'),
+            sym('g', 'the acceleration of gravity, 9.81 m/s²', 'l’accélération de la pesanteur, 9,81 m/s²', 'la aceleración de la gravedad, 9,81 m/s²', 'تسارع الجاذبية 9.81 م/ث²', 'l’accelerazione di gravità, 9,81 m/s²', 'תאוצת הכובד, 9.81 מ׳/ש׳²'),
+            sym('h, b', 'the water depth and the width of the gate', 'la profondeur de l’eau et la largeur de la vanne', 'la profundidad del agua y el ancho de la compuerta', 'عمق الماء وعرض البوابة', 'la profondità dell’acqua e la larghezza della paratoia', 'עומק המים ורוחב השער')],
+           ('8.2', ['A vertical gate 2 m wide holds water 3 m deep.', 'F = ½ × 1000 × 9.81 × 3² × 2 = 88,290 N.', 'It acts h/3 = 1 m above the bottom (2 m below the surface).'], 'F ≈ 88.3 kN, 1 m above the bottom'),
+           [('https://engineeringstatics.org/Chapter_07-fluid-statics.html', 'Engineering Statics: Open and Interactive, 7.9 Fluid Statics')]),
+        _F('statics-friction', 'tan θ ≤ μₛ', 'a block on a slope holds if tan θ ≤ μ_s',
+           T('Will it slip on a slope?', 'Va-t-il glisser sur une pente ?', '¿Resbalará en una pendiente?', 'هل سينزلق على منحدر؟', 'Scivolerà su un piano inclinato?', 'האם יחליק על מדרון?'),
+           T('Dry friction can supply any force up to a limit. On a slope, a block stays put as long as the tangent of the slope angle is no larger than the coefficient of static friction. The mass cancels out.',
+             'Le frottement sec peut fournir n’importe quelle force jusqu’à une limite. Sur une pente, un bloc reste en place tant que la tangente de l’angle de la pente ne dépasse pas le coefficient de frottement statique. La masse s’élimine.',
+             'El rozamiento seco puede aportar cualquier fuerza hasta un límite. En una pendiente, un bloque se mantiene mientras la tangente del ángulo de la pendiente no supere el coeficiente de rozamiento estático. La masa se cancela.',
+             'يستطيع الاحتكاك الجاف توفير أي قوة حتى حد معين. وعلى منحدر يبقى الجسم ثابتًا ما دام ظل زاوية المنحدر لا يتجاوز معامل الاحتكاك السكوني. والكتلة تُحذف.',
+             'L’attrito secco può fornire qualsiasi forza fino a un limite. Su un piano inclinato un blocco resta fermo finché la tangente dell’angolo non supera il coefficiente di attrito statico. La massa si semplifica.',
+             'חיכוך יבש יכול לספק כל כוח עד גבול מסוים. על מדרון גוש נשאר במקומו כל עוד הטנגנס של זווית המדרון אינו גדול ממקדם החיכוך הסטטי. המסה מצטמצמת.'),
+           [sym('θ', 'the angle of the slope', 'l’angle de la pente', 'el ángulo de la pendiente', 'زاوية المنحدر', 'l’angolo del piano inclinato', 'זווית המדרון'),
+            sym('μₛ', 'the coefficient of static friction between the surfaces', 'le coefficient de frottement statique entre les surfaces', 'el coeficiente de rozamiento estático entre las superficies', 'معامل الاحتكاك السكوني بين السطحين', 'il coefficiente di attrito statico tra le superfici', 'מקדם החיכוך הסטטי בין המשטחים')],
+           ('10.1', ['A 50 kg crate sits on a 20° slope with μ_s = 0.4.', 'tan 20° = 0.364, which is less than 0.4.', 'Friction needed = mg sin 20° = 167.8 N; available = 0.4 mg cos 20° = 184.4 N.'], 'The crate stays put'),
+           [('https://engineeringstatics.org/Chapter_09-dry-friction.html', 'Engineering Statics: Open and Interactive, 9.1 Dry Friction')]),
+    ],
+}
