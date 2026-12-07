@@ -917,3 +917,6 @@ html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="pro
 
 /* Faint formula sticks: the equation is painted by CSS (decorative); the link's accessible name is its aria-label. */
 a.sp-stick-link>span[data-eq]::before{content:attr(data-eq)}
+
+/* Toolbar buttons (Expand, Collapse, Download) meet the 24px minimum target size. */
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs) .crs-acts .crs-dl>button#aero-dl-btn.crs-act{min-height:24px!important;box-sizing:border-box}
