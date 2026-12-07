@@ -833,3 +833,98 @@ COURSES['prog101'] = {
            [('https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.csv', 'NOAA GML: Mauna Loa CO₂ annual means (CSV)')]),
     ],
 }
+
+
+# ---------------------------------------------------------------------------------------------
+# Statics (ENGR 211)
+# ---------------------------------------------------------------------------------------------
+CREDIT_ORGS.update({'engineeringstatics.org': 'Daniel W. Baker and William Haynes'})
+
+
+def _statics_book(lang, lic_w, free_w):
+    es = ('<p><a href="https://engineeringstatics.org/" rel="noopener" lang="en"><bdi dir="ltr">Engineering Statics: Open and Interactive</bdi></a>. '
+          '<bdi dir="ltr">Daniel W. Baker</bdi> ' + AND[lang] + ' <bdi dir="ltr">William Haynes</bdi>. '
+          '<bdi dir="ltr">Released Fall 2020</bdi>. ' + lic_w + ' <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener license">CC BY-NC-SA 4.0</a>. ' + free_w + '</p>')
+    up = _LI('https://openstax.org/books/university-physics-volume-1/pages/12-introduction', 'University Physics Volume 1, chapter 12: Static Equilibrium and Elasticity')
+    lead = T('Also used: ', 'Également utilisé : ', 'También se usa: ', 'يُستخدم أيضًا: ', 'Usato anche: ', 'בשימוש גם: ')[lang]
+    return es + f'<p>{lead}{up}, <bdi dir="ltr">OpenStax, Rice University</bdi>.</p>'
+
+
+COURSES['statics'] = {
+    'page': 'Statics.html',
+    'title': {
+        'en': ('Forces and Equilibrium', 'STATICS (ENGR 211)'),
+        'fr': ('Forces et équilibre', 'STATIQUE (ENGR 211)'),
+        'es': ('Fuerzas y equilibrio', 'ESTÁTICA (ENGR 211)'),
+        'ar': ('القوى والاتزان', 'الاستاتيكا (<bdi dir="ltr">ENGR 211</bdi>)'),
+        'it': ('Forze ed equilibrio', 'STATICA (ENGR 211)'),
+        'he': ('כוחות ושיווי משקל', 'סטטיקה (<bdi dir="ltr">ENGR 211</bdi>)'),
+    },
+    'prereq': T(
+        'Physics I (forces, Newton’s laws, torque, free-body diagrams); Calculus I and II (derivatives and integrals, for distributed loads and centroids); vectors (components, dot and cross products, reviewed in Unit 1).',
+        'Physique I (forces, lois de Newton, moment, diagrammes de corps libre) ; Analyse I et II (dérivées et intégrales, pour les charges réparties et les centroïdes) ; vecteurs (composantes, produits scalaire et vectoriel, revus à l’unité 1).',
+        'Física I (fuerzas, leyes de Newton, momento, diagramas de cuerpo libre); Cálculo I y II (derivadas e integrales, para cargas distribuidas y centroides); vectores (componentes, productos escalar y vectorial, repasados en la unidad 1).',
+        'الفيزياء 1 (القوى، وقوانين نيوتن، والعزم، ومخططات الجسم الحر)؛ التفاضل والتكامل 1 و2 (المشتقات والتكاملات، للأحمال الموزعة والمراكز الهندسية)؛ المتجهات (المركبات والضرب القياسي والاتجاهي، تُراجع في الوحدة 1).',
+        'Fisica I (forze, leggi di Newton, momento, diagrammi di corpo libero); Analisi I e II (derivate e integrali, per carichi distribuiti e baricentri); vettori (componenti, prodotti scalare e vettoriale, ripassati nell’unità 1).',
+        'פיזיקה 1 (כוחות, חוקי ניוטון, מומנט, דיאגרמות גוף חופשי); חשבון אינפיניטסימלי 1 ו־2 (נגזרות ואינטגרלים, לעומסים מבוזרים ולמרכזי שטח); וקטורים (רכיבים, מכפלה סקלרית ווקטורית, נסקרים ביחידה 1).'),
+    'teachers': teachers_text(
+        T('statics: forces, moments and equilibrium', 'en statique : forces, moments et équilibre', 'por la estática: fuerzas, momentos y equilibrio',
+          'في الاستاتيكا: القوى والعزوم والاتزان', 'nella statica: forze, momenti ed equilibrio', 'בסטטיקה: כוחות, מומנטים ושיווי משקל'),
+        T('10', '10', '10', 'العشر', '10', 'עשר')),
+    'book': _statics_book,
+    'tools': {'engineeringstatics.org': 'u1', '2-001': 'u1', 'university-physics-volume-1': 'u4', 'vector-addition': 'u1', 'balancing-act': 'u3', 'under-pressure': 'u8'},
+    'name': T('Statics', 'Statique', 'Estática', 'الاستاتيكا', 'Statica', 'סטטיקה'),
+    'from_tpl': T('From Statics, Example {n}.', 'Tiré de Statique, exemple {n}.', 'De Estática, ejemplo {n}.', 'من مقرر الاستاتيكا، المثال {n}.', 'Da Statica, esempio {n}.', 'מתוך סטטיקה, דוגמה {n}.'),
+    'formulas': [
+        _F('statics-unitvec', 'F = F û = F r / |r|', 'F⃗ = F û,   û = r⃗ / |r⃗|',
+           T('Force vector from a direction', 'Vecteur force à partir d’une direction', 'Vector fuerza a partir de una dirección', 'متجه القوة من اتجاه', 'Vettore forza da una direzione', 'וקטור כוח מכיוון'),
+           T('A force along a cable has a known size and a direction given by two points. Divide the position vector between the points by its length to get a unit vector, then multiply by the size of the force to get its x, y and z components.',
+             'Une force le long d’un câble a une intensité connue et une direction donnée par deux points. On divise le vecteur position entre les points par sa longueur pour obtenir un vecteur unitaire, puis on le multiplie par l’intensité pour obtenir les composantes x, y et z.',
+             'Una fuerza a lo largo de un cable tiene una magnitud conocida y una dirección dada por dos puntos. Se divide el vector posición entre los puntos por su longitud para obtener un vector unitario y se multiplica por la magnitud de la fuerza para obtener sus componentes x, y y z.',
+             'للقوة المؤثرة على امتداد كابل مقدار معلوم واتجاه تحدده نقطتان. نقسم متجه الموضع بين النقطتين على طوله فنحصل على متجه وحدة، ثم نضربه في مقدار القوة فنحصل على مركباتها x وy وz.',
+             'Una forza lungo un cavo ha un’intensità nota e una direzione data da due punti. Si divide il vettore posizione tra i punti per la sua lunghezza per ottenere un versore, poi si moltiplica per l’intensità della forza per ottenere le componenti x, y e z.',
+             'לכוח לאורך כבל יש גודל ידוע וכיוון שנקבע לפי שתי נקודות. מחלקים את וקטור המיקום בין הנקודות באורכו כדי לקבל וקטור יחידה, ומכפילים בגודל הכוח כדי לקבל את הרכיבים x, y ו־z.'),
+           [sym('F', 'the size of the force', 'l’intensité de la force', 'la magnitud de la fuerza', 'مقدار القوة', 'l’intensità della forza', 'גודל הכוח'),
+            sym('r⃗', 'the position vector from one point of the cable to the other', 'le vecteur position d’un point du câble à l’autre', 'el vector posición de un punto del cable al otro', 'متجه الموضع من نقطة في الكابل إلى الأخرى', 'il vettore posizione da un punto del cavo all’altro', 'וקטור המיקום מנקודה אחת בכבל לשנייה'),
+            sym('û', 'the unit vector (length 1) along the cable', 'le vecteur unitaire (de longueur 1) le long du câble', 'el vector unitario (longitud 1) a lo largo del cable', 'متجه الوحدة (طوله 1) على امتداد الكابل', 'il versore (lunghezza 1) lungo il cavo', 'וקטור היחידה (באורך 1) לאורך הכבל')],
+           ('1.3', ['A cable pulls with 1.2 kN from A(0, 0, 0) toward B(2, 3, 6) m.', 'r = (2, 3, 6) m, |r| = √(4 + 9 + 36) = 7 m, so û = (2/7, 3/7, 6/7).', 'F = 1200 û = (343, 514, 1029) N.'], 'F = (343, 514, 1029) N'),
+           [('https://engineeringstatics.org/Chapter_02-unit-vectors.html', 'Engineering Statics: Open and Interactive, 2.5 Unit Vectors')]),
+        _F('statics-equilibrium', 'ΣF = 0,  ΣM = 0', 'ΣF_y = 0,   ΣM_A = 0',
+           T('Equilibrium of a rigid body', 'Équilibre d’un solide', 'Equilibrio de un cuerpo rígido', 'اتزان الجسم الصلب', 'Equilibrio di un corpo rigido', 'שיווי משקל של גוף קשיח'),
+           T('A body at rest has no net force and no net moment. Take moments about a support to remove one unknown at a time, then balance the vertical forces to find the remaining reaction.',
+             'Un corps au repos n’a ni force résultante ni moment résultant. On prend les moments autour d’un appui pour éliminer une inconnue à la fois, puis on équilibre les forces verticales pour trouver la réaction restante.',
+             'Un cuerpo en reposo no tiene fuerza neta ni momento neto. Se toman momentos respecto a un apoyo para eliminar una incógnita cada vez y luego se equilibran las fuerzas verticales para hallar la reacción restante.',
+             'الجسم الساكن لا تؤثر عليه محصلة قوة ولا محصلة عزم. نأخذ العزوم حول أحد المساند لإلغاء مجهول في كل مرة، ثم نوازن القوى الرأسية لإيجاد رد الفعل المتبقي.',
+             'Un corpo a riposo non ha forza risultante né momento risultante. Si prendono i momenti rispetto a un appoggio per eliminare un’incognita alla volta, poi si bilanciano le forze verticali per trovare la reazione rimanente.',
+             'לגוף במנוחה אין כוח שקול ואין מומנט שקול. לוקחים מומנטים סביב תמיכה כדי לבטל נעלם אחד בכל פעם, ואז מאזנים את הכוחות האנכיים כדי למצוא את התגובה שנותרה.'),
+           [sym('ΣF_y', 'the sum of the vertical forces', 'la somme des forces verticales', 'la suma de las fuerzas verticales', 'مجموع القوى الرأسية', 'la somma delle forze verticali', 'סכום הכוחות האנכיים'),
+            sym('ΣM_A', 'the sum of the moments about support A', 'la somme des moments autour de l’appui A', 'la suma de los momentos respecto al apoyo A', 'مجموع العزوم حول المسند A', 'la somma dei momenti rispetto all’appoggio A', 'סכום המומנטים סביב התמיכה A')],
+           ('4.1', ['A 6 m simply supported beam (pin at A, roller at B) carries 12 kN at 2 m from A.', 'ΣM_A = 0: 6 R_B = 12 × 2, so R_B = 4 kN.', 'ΣF_y = 0: R_A = 12 − R_B = 8 kN.'], 'R_A = 8 kN, R_B = 4 kN'),
+           [('https://engineeringstatics.org/Chapter_05-equations-of-equilibrium.html', 'Engineering Statics: Open and Interactive, 5.3 Equations of Equilibrium')]),
+        _F('statics-fluid', 'F = ½ ρ g h² b', 'F = ½ ρ g h² b,   acting h/3 above the bottom',
+           T('Water force on a vertical gate', 'Force de l’eau sur une vanne verticale', 'Fuerza del agua sobre una compuerta vertical', 'قوة الماء على بوابة رأسية', 'Forza dell’acqua su una paratoia verticale', 'כוח המים על שער אנכי'),
+           T('Water pressure grows with depth, so it pushes harder at the bottom of a gate. The pressure load is a triangle; its area is the resultant force and it acts one third of the way up from the bottom.',
+             'La pression de l’eau augmente avec la profondeur : elle pousse plus fort en bas d’une vanne. La charge de pression est un triangle ; son aire est la force résultante et elle s’exerce au tiers de la hauteur à partir du bas.',
+             'La presión del agua crece con la profundidad, así que empuja más en la parte baja de una compuerta. La carga de presión es un triángulo; su área es la fuerza resultante y actúa a un tercio de la altura desde el fondo.',
+             'يزداد ضغط الماء مع العمق، فيدفع بقوة أكبر عند قاع البوابة. حمل الضغط مثلث، ومساحته هي القوة المحصلة وتؤثر عند ثلث الارتفاع من القاع.',
+             'La pressione dell’acqua cresce con la profondità, quindi spinge di più in basso su una paratoia. Il carico di pressione è un triangolo; la sua area è la forza risultante e agisce a un terzo dell’altezza dal fondo.',
+             'לחץ המים גדל עם העומק, ולכן הוא דוחף חזק יותר בתחתית השער. עומס הלחץ הוא משולש; שטחו הוא הכוח השקול והוא פועל בשליש הגובה מהתחתית.'),
+           [sym('ρ', 'the density of water, 1,000 kg/m³', 'la masse volumique de l’eau, 1 000 kg/m³', 'la densidad del agua, 1.000 kg/m³', 'كثافة الماء 1000 كغ/م³', 'la densità dell’acqua, 1.000 kg/m³', 'צפיפות המים, 1,000 ק״ג/מ׳³'),
+            sym('g', 'the acceleration of gravity, 9.81 m/s²', 'l’accélération de la pesanteur, 9,81 m/s²', 'la aceleración de la gravedad, 9,81 m/s²', 'تسارع الجاذبية 9.81 م/ث²', 'l’accelerazione di gravità, 9,81 m/s²', 'תאוצת הכובד, 9.81 מ׳/ש׳²'),
+            sym('h, b', 'the water depth and the width of the gate', 'la profondeur de l’eau et la largeur de la vanne', 'la profundidad del agua y el ancho de la compuerta', 'عمق الماء وعرض البوابة', 'la profondità dell’acqua e la larghezza della paratoia', 'עומק המים ורוחב השער')],
+           ('8.2', ['A vertical gate 2 m wide holds water 3 m deep.', 'F = ½ × 1000 × 9.81 × 3² × 2 = 88,290 N.', 'It acts h/3 = 1 m above the bottom (2 m below the surface).'], 'F ≈ 88.3 kN, 1 m above the bottom'),
+           [('https://engineeringstatics.org/Chapter_07-fluid-statics.html', 'Engineering Statics: Open and Interactive, 7.9 Fluid Statics')]),
+        _F('statics-friction', 'tan θ ≤ μₛ', 'a block on a slope holds if tan θ ≤ μ_s',
+           T('Will it slip on a slope?', 'Va-t-il glisser sur une pente ?', '¿Resbalará en una pendiente?', 'هل سينزلق على منحدر؟', 'Scivolerà su un piano inclinato?', 'האם יחליק על מדרון?'),
+           T('Dry friction can supply any force up to a limit. On a slope, a block stays put as long as the tangent of the slope angle is no larger than the coefficient of static friction. The mass cancels out.',
+             'Le frottement sec peut fournir n’importe quelle force jusqu’à une limite. Sur une pente, un bloc reste en place tant que la tangente de l’angle de la pente ne dépasse pas le coefficient de frottement statique. La masse s’élimine.',
+             'El rozamiento seco puede aportar cualquier fuerza hasta un límite. En una pendiente, un bloque se mantiene mientras la tangente del ángulo de la pendiente no supere el coeficiente de rozamiento estático. La masa se cancela.',
+             'يستطيع الاحتكاك الجاف توفير أي قوة حتى حد معين. وعلى منحدر يبقى الجسم ثابتًا ما دام ظل زاوية المنحدر لا يتجاوز معامل الاحتكاك السكوني. والكتلة تُحذف.',
+             'L’attrito secco può fornire qualsiasi forza fino a un limite. Su un piano inclinato un blocco resta fermo finché la tangente dell’angolo non supera il coefficiente di attrito statico. La massa si semplifica.',
+             'חיכוך יבש יכול לספק כל כוח עד גבול מסוים. על מדרון גוש נשאר במקומו כל עוד הטנגנס של זווית המדרון אינו גדול ממקדם החיכוך הסטטי. המסה מצטמצמת.'),
+           [sym('θ', 'the angle of the slope', 'l’angle de la pente', 'el ángulo de la pendiente', 'زاوية المنحدر', 'l’angolo del piano inclinato', 'זווית המדרון'),
+            sym('μₛ', 'the coefficient of static friction between the surfaces', 'le coefficient de frottement statique entre les surfaces', 'el coeficiente de rozamiento estático entre las superficies', 'معامل الاحتكاك السكوني بين السطحين', 'il coefficiente di attrito statico tra le superfici', 'מקדם החיכוך הסטטי בין המשטחים')],
+           ('10.1', ['A 50 kg crate sits on a 20° slope with μ_s = 0.4.', 'tan 20° = 0.364, which is less than 0.4.', 'Friction needed = mg sin 20° = 167.8 N; available = 0.4 mg cos 20° = 184.4 N.'], 'The crate stays put'),
+           [('https://engineeringstatics.org/Chapter_09-dry-friction.html', 'Engineering Statics: Open and Interactive, 9.1 Dry Friction')]),
+    ],
+}
