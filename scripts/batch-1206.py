@@ -164,10 +164,19 @@ def write_english():
         for bad in ('cabo pulmo', 'cabo_pulmo', 'angelfish', '463%'):
             if bad in low:
                 raise SystemExit(f'leftover {bad} in {p["file"]}')
-        if 'hreflang="he"' not in page:
-            raise SystemExit('hreflang missing ' + p['file'])
+        page = add_hreflang(page, p['file'])
         open(p['file'], 'w', encoding='utf8').write(page)
         print('wrote', p['file'])
+
+def add_hreflang(page, fn):
+    """Full reciprocal hreflang set on the English page (en, 5 languages, x-default)."""
+    if '<link rel="alternate" hreflang="fr"' in page:
+        return page
+    xd = f'<link rel="alternate" hreflang="x-default" href="https://www.savingplanets.com/{fn}">'
+    if xd not in page:
+        raise SystemExit('x-default hreflang missing ' + fn)
+    block = ''.join(f'<link rel="alternate" hreflang="{l}" href="https://www.savingplanets.com/{l}/{fn}">\n' for l in ('fr', 'es', 'ar', 'it', 'he'))
+    return page.replace(xd, block + xd, 1)
 
 # ---------- translations ----------
 def collect_strings(p):
