@@ -7,40 +7,29 @@ import importlib.util, json, os, sys, glob, asyncio, html, tempfile
 spec = importlib.util.spec_from_file_location('tsv2', os.path.join(os.path.dirname(__file__), 'teacher-sheet-v2.py'))
 T = importlib.util.module_from_spec(spec); spec.loader.exec_module(T)
 IMG_BASE = 'file://' + os.getcwd() + '/'
+FONT = 'file://' + os.getcwd() + '/assets/fonts/'
 CSS = """
+@font-face{font-family:SPMont;font-style:normal;font-weight:500 800;src:url("@F@latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:SPMont;font-style:normal;font-weight:500 800;src:url("@F@latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @page{size:Letter;margin:16mm 15mm 18mm}
-body{font-family:"Helvetica Neue",Arial,sans-serif;font-size:10.5pt;line-height:1.42;color:#111}
-.brand{font-size:9pt;font-weight:700;letter-spacing:.06em;color:#14532d;text-transform:uppercase;margin:0}
-h1{font-size:20pt;margin:.2em 0 .3em;color:#0b2545}
-h3{font-size:13pt;color:#0b2545;margin:1.1em 0 .35em;border-bottom:1.5px solid #0b2545;padding-bottom:2px;break-after:avoid}
-h4{font-size:11pt;margin:.8em 0 .2em;color:#1f2937;break-after:avoid}
-p{margin:.3em 0 .5em} ul,ol{margin:.2em 0 .6em;padding-left:1.4em} li{margin:.15em 0}
-table{border-collapse:collapse;width:100%;margin:.4em 0 .8em;font-size:9.5pt;break-inside:auto}
-th,td{border:1px solid #6b7280;padding:4px 6px;vertical-align:top;text-align:left}
-thead th{background:#e5e7eb} tbody th{font-weight:600;background:#f9fafb} tr{break-inside:avoid}
-.ts-kicker,.ts-title{display:none}
-.ts-lead{font-size:11.5pt}
-.ts-made,.ts-review{border:1.5px solid #14532d;border-radius:6px;padding:4px 10px;margin:.6em 0;break-inside:avoid}
-.ts-made h3,.ts-review h3{border:0;margin-top:.3em;color:#14532d}
+html,body{margin:0;background:#fff}
+html body.pranjay.soln-page .teacher-box{background:#fff !important;border:0 !important;border-radius:0;padding:0 !important}
 .ts-key,.ts-student,.ts-cards{break-before:page;page-break-before:always}
-.ts-student>h3,.ts-cards>h3{font-size:16pt;margin-top:0}
-.ts-fig img,.ts-card img{max-width:100%;height:auto}.ts-card img{max-width:70%}.ts-fig,.ts-card{break-inside:avoid;margin:.4em 0}
-.ts-credit{font-size:8.5pt;color:#374151}.ts-qr{width:24mm;height:24mm}.ts-qrcell{width:30mm;text-align:center}
-.ts-write td{height:16mm}.ts-namedate{margin:.2em 0 .8em;color:#374151}.ts-lines p{border-bottom:1px solid #9ca3af;margin:.9em 0}
-.ts-teachit td{break-inside:avoid}
-.ts-key>h3{font-size:16pt;margin-top:0;border-bottom:2px solid #0b2545;padding-bottom:3px;break-after:avoid}
-a{color:#0b2545} .ts-ref{text-decoration:none;color:inherit}
-.ts-sources li{word-break:break-word}
-.lic{font-size:9pt;color:#374151;margin-top:1.2em;border-top:1px solid #9ca3af;padding-top:4px}
-"""
+.ts-student>h3,.ts-cards>h3,.ts-key>h3{margin-top:0 !important;font-size:1.3em !important;break-after:avoid}
+h3,h4{break-after:avoid} tr{break-inside:avoid}
+.ts-fig img,.ts-card img{max-width:100%;height:auto}.ts-card img{max-width:70%}.ts-fig,.ts-card{break-inside:avoid}
+.ts-qr{width:24mm;height:24mm}.ts-qrcell{width:30mm;text-align:center}
+.ts-write td{height:16mm}.ts-teachit td{break-inside:avoid}
+.lic{font-size:8.5pt;margin-top:1.2em;border-top:1px solid #8a9aa6;padding-top:4px}
+""".replace('@F@', FONT + 'montserrat-')
 def doc(page, d):
-    body = T.render(d, f'<p class="brand">Saving Planets &middot; Teacher sheet</p><h1>{T.E(d["title"])}</h1>', '', '', None, 'https://www.savingplanets.com/', page=page, img_base=IMG_BASE, pdf_mode=True)
+    body = T.render(d, f'<p class="ts-kicker">Saving Planets &middot; Teacher sheet</p><h1>{T.E(d["title"])}</h1>', '', '', None, 'https://www.savingplanets.com/', page=page, img_base=IMG_BASE, pdf_mode=True)
     url = 'https://www.savingplanets.com/' + page
     lic = ('<p class="lic">Original text: &copy; Saving Planets, licensed CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/), '
            'the same license as the savingplanets.com website. Facts belong to their sources and are credited above. No third-party images are used. '
            f'Online version: {T.E(url)}?sheet=1</p>')
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{T.E(d["title"])} | Saving Planets teacher sheet</title>'
-            f'<meta name="author" content="Saving Planets"><style>{CSS}</style></head><body>{body}{lic}</body></html>')
+            f'<meta name="author" content="Saving Planets"><style>{T.sheet_css()}{CSS}</style></head><body class="pranjay soln-page"><section class="sp-hub teacher-box">{body}{lic}</section></body></html>')
 async def build(pages):
     from playwright.async_api import async_playwright
     async with async_playwright() as p:
