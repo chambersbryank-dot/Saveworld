@@ -34,7 +34,10 @@ CREDIT_ORGS = {
 def add_credits(items_html, credit_word):
     def one(m):
         li = m.group(0)
-        href = re.search(r'href="https?://(?:www\.)?([^/"]+)', li).group(1)
+        hm = re.search(r'href="https?://(?:www\.)?([^/"]+)', li)
+        if not hm:
+            return li   # an internal link needs no credit
+        href = hm.group(1)
         org = CREDIT_ORGS.get(href)
         if not org:
             raise SystemExit('no credit line for ' + href)
@@ -442,5 +445,190 @@ COURSES['chem110'] = {
             'example': ('5.4', ['A reaction has ΔH = +40.0 kJ and ΔS = +120 J/K = 0.120 kJ/K. At 298 K:', 'ΔG = 40.0 − 298 × 0.120 = 40.0 − 35.8 = +4.2 kJ.', 'Set ΔG = 0: T = ΔH / ΔS = 40.0 ÷ 0.120 = 333 K.'], 'ΔG = +4.2 kJ at 298 K (not spontaneous); spontaneous above about 333 K'),
             'sources': [('https://openstax.org/books/chemistry-2e/pages/16-4-free-energy', 'OpenStax Chemistry 2e, 16.4 Free Energy')],
         },
+    ],
+}
+
+
+def _F(fid, stick, eq, title, meaning, symbols, example, sources):
+    return {'id': fid, 'stick': stick, 'eq': eq, 'title': title, 'meaning': meaning, 'symbols': symbols, 'example': example, 'sources': sources}
+
+
+def _openstax_book(slug, name, authors, year):
+    def build(lang, lic_w, free_w):
+        return book_line(lang, lic_w, free_w, f'https://openstax.org/details/books/{slug}', name, authors, year)
+    return build
+
+
+CREDIT_ORGS.update({'geogebra.org': 'GeoGebra', 'earth.nullschool.net': 'Cameron Beccario', 'usgs.gov': 'U.S. Geological Survey'})
+
+# ---------------------------------------------------------------------------------------------
+# Calculus II (MATH 111)
+# ---------------------------------------------------------------------------------------------
+COURSES['calc2'] = {
+    'page': 'Calculus_II.html',
+    'title': {
+        'en': ('Integration and Series', 'CALCULUS II (MATH 111)'),
+        'fr': ('Intégration et séries', 'ANALYSE II (MATH 111)'),
+        'es': ('Integración y series', 'CÁLCULO II (MATH 111)'),
+        'ar': ('التكامل والمتسلسلات', 'التفاضل والتكامل 2 (<bdi dir="ltr">MATH 111</bdi>)'),
+        'it': ('Integrazione e serie', 'ANALISI II (MATH 111)'),
+        'he': ('אינטגרלים וטורים', 'חשבון אינפיניטסימלי 2 (<bdi dir="ltr">MATH 111</bdi>)'),
+    },
+    'prereq': T(
+        'Calculus I (limits, derivatives, the chain rule, basic integrals and substitution, the Fundamental Theorem); trigonometric identities; exponentials and logarithms.',
+        'Analyse I (limites, dérivées, dérivation en chaîne, intégrales de base et changement de variable, théorème fondamental) ; identités trigonométriques ; exponentielles et logarithmes.',
+        'Cálculo I (límites, derivadas, regla de la cadena, integrales básicas y sustitución, teorema fundamental); identidades trigonométricas; exponenciales y logaritmos.',
+        'التفاضل والتكامل 1 (النهايات، والمشتقات، وقاعدة السلسلة، والتكاملات الأساسية والتعويض، والمبرهنة الأساسية)؛ المتطابقات المثلثية؛ والدوال الأسية واللوغاريتمية.',
+        'Analisi I (limiti, derivate, regola della catena, integrali di base e sostituzione, teorema fondamentale); identità trigonometriche; esponenziali e logaritmi.',
+        'חשבון אינפיניטסימלי 1 (גבולות, נגזרות, כלל השרשרת, אינטגרלים בסיסיים והצבה, המשפט היסודי); זהויות טריגונומטריות; פונקציות מעריכיות ולוגריתמים.'),
+    'teachers': teachers_text(
+        T('integral calculus, series and differential equations', 'en calcul intégral, séries et équations différentielles',
+          'por el cálculo integral, las series y las ecuaciones diferenciales', 'في التكامل والمتسلسلات والمعادلات التفاضلية',
+          'nel calcolo integrale, nelle serie e nelle equazioni differenziali', 'בחשבון אינטגרלי, בטורים ובמשוואות דיפרנציאליות'),
+        T('7', '7', '7', 'السبع', '7', 'שבע')),
+    'book': _openstax_book('calculus-volume-2', 'Calculus Volume 2', ['Gilbert Strang', 'Edwin “Jed” Herman'], 'Published 2016'),
+    'tools': {'desmos.com': 'u1', '18-01sc': 'u1', '18-02sc': 'u7'},
+    'name': T('Calculus II', 'Analyse II', 'Cálculo II', 'التفاضل والتكامل 2', 'Analisi II', 'חשבון אינפיניטסימלי 2'),
+    'from_tpl': T('From Calculus II, Example {n}.', 'Tiré d’Analyse II, exemple {n}.', 'De Cálculo II, ejemplo {n}.',
+                  'من مقرر التفاضل والتكامل 2، المثال {n}.', 'Da Analisi II, esempio {n}.', 'מתוך חשבון אינפיניטסימלי 2, דוגמה {n}.'),
+    'formulas': [
+        _F('calc2-parts', '∫ u dv = uv − ∫ v du', '∫ u dv = uv − ∫ v du',
+           T('Integration by parts', 'Intégration par parties', 'Integración por partes', 'التكامل بالتجزئة', 'Integrazione per parti', 'אינטגרציה בחלקים'),
+           T('Integration by parts turns a product that is hard to integrate into one that is easier. It undoes the product rule: pick u so it gets simpler when differentiated, and dv so it is easy to integrate.',
+             'L’intégration par parties transforme un produit difficile à intégrer en un autre plus simple. Elle inverse la dérivée d’un produit : choisissez u qui se simplifie en dérivant, et dv facile à intégrer.',
+             'La integración por partes convierte un producto difícil de integrar en otro más fácil. Deshace la regla del producto: elige u que se simplifique al derivar y dv fácil de integrar.',
+             'يحوّل التكامل بالتجزئة حاصل ضرب يصعب تكامله إلى حاصل أسهل. وهو يعكس قاعدة الضرب: اختر u بحيث يبسُط عند الاشتقاق، وdv بحيث يسهل تكامله.',
+             'L’integrazione per parti trasforma un prodotto difficile da integrare in uno più semplice. Inverte la regola del prodotto: scegliete u che si semplifica derivando e dv facile da integrare.',
+             'אינטגרציה בחלקים הופכת מכפלה שקשה לבצע לה אינטגרל לכזו שקל יותר. היא הופכת את כלל המכפלה: בחרו u שמתפשט בגזירה ו־dv שקל לבצע לו אינטגרל.'),
+           [sym('u', 'the part you differentiate (it gets simpler)', 'la partie que l’on dérive (elle se simplifie)', 'la parte que se deriva (se simplifica)', 'الجزء الذي نشتقه (فيبسُط)', 'la parte che si deriva (si semplifica)', 'החלק שגוזרים (הוא מתפשט)'),
+            sym('dv', 'the part you integrate', 'la partie que l’on intègre', 'la parte que se integra', 'الجزء الذي نكامله', 'la parte che si integra', 'החלק שמבצעים לו אינטגרל'),
+            sym('du, v', 'the derivative of u, and an antiderivative of dv', 'la dérivée de u et une primitive de dv', 'la derivada de u y una antiderivada de dv', 'مشتقة u ودالة أصلية للدالة dv', 'la derivata di u e una primitiva di dv', 'הנגזרת של u ופונקציה קדומה של dv')],
+           ('1.1', ['Find ∫₀¹ x eˣ dx. Let u = x and dv = eˣ dx, so du = dx and v = eˣ.', '∫ x eˣ dx = x eˣ − ∫ eˣ dx = (x − 1)eˣ.', 'From 0 to 1: 0 − (−1) = 1.'], 'The integral is 1'),
+           [('https://openstax.org/books/calculus-volume-2/pages/3-1-integration-by-parts', 'OpenStax Calculus Volume 2, 3.1 Integration by Parts')]),
+        _F('calc2-disk', 'V = π ∫ₐᵇ [f(x)]² dx', 'V = π ∫ₐᵇ [f(x)]² dx',
+           T('Volume by disks', 'Volume par disques', 'Volumen por discos', 'الحجم بطريقة الأقراص', 'Volume per dischi', 'נפח בשיטת הדיסקות'),
+           T('Slice a solid of revolution into thin disks. Each disk has area π times the radius squared, so adding up the slices gives the volume.',
+             'On découpe un solide de révolution en disques minces. Chaque disque a pour aire π fois le rayon au carré ; additionner les tranches donne le volume.',
+             'Se corta un sólido de revolución en discos delgados. Cada disco tiene área π por el radio al cuadrado; sumar las rebanadas da el volumen.',
+             'نقطّع المجسم الدوراني إلى أقراص رقيقة. مساحة كل قرص π مضروبة في مربع نصف القطر، وجمع الشرائح يعطي الحجم.',
+             'Si taglia un solido di rotazione in dischi sottili. Ogni disco ha area π per il raggio al quadrato; sommando le fette si ottiene il volume.',
+             'חותכים גוף סיבוב לדיסקות דקות. שטח כל דיסקה הוא π כפול הרדיוס בריבוע, וסכום הפרוסות נותן את הנפח.'),
+           [sym('f(x)', 'the radius of the disk at x (the height of the curve)', 'le rayon du disque en x (hauteur de la courbe)', 'el radio del disco en x (altura de la curva)', 'نصف قطر القرص عند x (ارتفاع المنحنى)', 'il raggio del disco in x (altezza della curva)', 'רדיוס הדיסקה ב־x (גובה העקום)'),
+            sym('a, b', 'where the region starts and ends along the axis', 'début et fin de la région le long de l’axe', 'dónde empieza y termina la región sobre el eje', 'بداية المنطقة ونهايتها على المحور', 'dove la regione inizia e finisce lungo l’asse', 'היכן האזור מתחיל ונגמר לאורך הציר'),
+            sym('dx', 'the thickness of one slice', 'l’épaisseur d’une tranche', 'el grosor de una rebanada', 'سُمك شريحة واحدة', 'lo spessore di una fetta', 'עובי פרוסה אחת')],
+           ('2.1', ['The region under y = √x, 0 ≤ x ≤ 4, is spun about the x-axis. The disk radius is √x.', 'V = ∫₀⁴ π x dx = π [x²/2]₀⁴ = 8π.'], 'V = 8π ≈ 25.1 cubic units'),
+           [('https://openstax.org/books/calculus-volume-2/pages/2-2-determining-volumes-by-slicing', 'OpenStax Calculus Volume 2, 2.2 Determining Volumes by Slicing')]),
+        _F('calc2-geometric', 'Σ a rⁿ = a / (1 − r)', 'Σₙ₌₀^∞ a rⁿ = a / (1 − r),   |r| < 1',
+           T('Geometric series', 'Série géométrique', 'Serie geométrica', 'المتسلسلة الهندسية', 'Serie geometrica', 'טור הנדסי'),
+           T('A geometric series adds terms that each shrink by the same ratio. If the ratio is between −1 and 1, the sum settles at the first term divided by one minus the ratio.',
+             'Une série géométrique additionne des termes qui diminuent chacun du même rapport. Si la raison est comprise entre −1 et 1, la somme se stabilise au premier terme divisé par un moins la raison.',
+             'Una serie geométrica suma términos que se reducen con la misma razón. Si la razón está entre −1 y 1, la suma se estabiliza en el primer término dividido por uno menos la razón.',
+             'المتسلسلة الهندسية تجمع حدودًا يتقلص كل منها بالنسبة نفسها. وإذا كانت النسبة بين −1 و1 استقر المجموع عند الحد الأول مقسومًا على واحد ناقص النسبة.',
+             'Una serie geometrica somma termini che si riducono tutti dello stesso rapporto. Se il rapporto è tra −1 e 1, la somma si stabilizza al primo termine diviso per uno meno il rapporto.',
+             'טור הנדסי מחבר איברים שכל אחד קטן מקודמו באותו יחס. אם היחס נמצא בין −1 ל־1, הסכום מתייצב על האיבר הראשון חלקי אחד פחות היחס.'),
+           [sym('a', 'the first term', 'le premier terme', 'el primer término', 'الحد الأول', 'il primo termine', 'האיבר הראשון'),
+            sym('r', 'the ratio between one term and the next', 'le rapport entre un terme et le suivant', 'la razón entre un término y el siguiente', 'النسبة بين حد والحد التالي', 'il rapporto tra un termine e il successivo', 'היחס בין איבר לבא אחריו'),
+            sym('|r| < 1', 'needed for the sum to exist (the series converges)', 'condition pour que la somme existe (la série converge)', 'condición para que exista la suma (la serie converge)', 'شرط وجود المجموع (تتقارب المتسلسلة)', 'condizione perché la somma esista (la serie converge)', 'תנאי לקיום הסכום (הטור מתכנס)')],
+           ('5.2', ['Each year a lake loses 10% of a stored pollutant, and 5 tonnes are added.', 'After many years the amount is 5 + 5(0.9) + 5(0.9)² + …, a geometric series with a = 5 and r = 0.9.', 'Sum = 5 / (1 − 0.9).'], 'Sum = 50 tonnes'),
+           [('https://openstax.org/books/calculus-volume-2/pages/5-2-infinite-series', 'OpenStax Calculus Volume 2, 5.2 Infinite Series')]),
+        _F('calc2-maclaurin', 'eˣ = 1 + x + x²/2! + x³/3! + …', 'eˣ = Σₙ₌₀^∞ xⁿ / n! = 1 + x + x²/2! + x³/3! + …',
+           T('Maclaurin series for eˣ', 'Série de Maclaurin de eˣ', 'Serie de Maclaurin de eˣ', 'متسلسلة ماكلورين للدالة eˣ', 'Serie di Maclaurin di eˣ', 'טור מקלורן של eˣ'),
+           T('The exponential function can be written as an endless sum of powers of x. Using only the first few terms gives a good estimate when x is small.',
+             'La fonction exponentielle s’écrit comme une somme infinie de puissances de x. Les premiers termes suffisent à donner une bonne estimation quand x est petit.',
+             'La función exponencial se escribe como una suma infinita de potencias de x. Los primeros términos dan una buena estimación cuando x es pequeño.',
+             'يمكن كتابة الدالة الأسية كمجموع لا نهائي من قوى x. واستخدام الحدود الأولى فقط يعطي تقديرًا جيدًا عندما تكون x صغيرة.',
+             'La funzione esponenziale si scrive come somma infinita di potenze di x. I primi termini bastano per una buona stima quando x è piccolo.',
+             'את פונקציית האקספוננט אפשר לכתוב כסכום אינסופי של חזקות של x. הסכום של האיברים הראשונים בלבד נותן הערכה טובה כש־x קטן.'),
+           [sym('x', 'the input (small values converge fastest)', 'la valeur d’entrée (les petites valeurs convergent le plus vite)', 'el valor de entrada (los valores pequeños convergen más rápido)', 'قيمة الدخل (القيم الصغيرة تتقارب أسرع)', 'il valore in ingresso (i valori piccoli convergono più in fretta)', 'ערך הקלט (ערכים קטנים מתכנסים מהר יותר)'),
+            sym('n!', 'n factorial, 1 × 2 × 3 × … × n', 'n factorielle, 1 × 2 × 3 × … × n', 'n factorial, 1 × 2 × 3 × … × n', 'مضروب n، أي 1 × 2 × 3 × … × n', 'n fattoriale, 1 × 2 × 3 × … × n', 'n עצרת, 1 × 2 × 3 × … × n'),
+            sym('xⁿ / n!', 'the nth term', 'le n-ième terme', 'el n-ésimo término', 'الحد ذو الرتبة n', 'l’n-esimo termine', 'האיבר ה־n')],
+           ('6.1', ['Estimate e^0.1 with the first four terms.', '1 + 0.1 + 0.1²/2 + 0.1³/6 = 1 + 0.1 + 0.005 + 0.000167.'], 'e^0.1 ≈ 1.105167 (true value 1.105171)'),
+           [('https://openstax.org/books/calculus-volume-2/pages/6-3-taylor-and-maclaurin-series', 'OpenStax Calculus Volume 2, 6.3 Taylor and Maclaurin Series')]),
+    ],
+}
+
+# ---------------------------------------------------------------------------------------------
+# Calculus III (MATH 210)
+# ---------------------------------------------------------------------------------------------
+COURSES['calc3'] = {
+    'page': 'Calculus_III.html',
+    'title': {
+        'en': ('Multivariable', 'CALCULUS III (MATH 210)'),
+        'fr': ('Plusieurs variables', 'ANALYSE III (MATH 210)'),
+        'es': ('De varias variables', 'CÁLCULO III (MATH 210)'),
+        'ar': ('متعدد المتغيرات', 'التفاضل والتكامل 3 (<bdi dir="ltr">MATH 210</bdi>)'),
+        'it': ('A più variabili', 'ANALISI III (MATH 210)'),
+        'he': ('מרובה משתנים', 'חשבון אינפיניטסימלי 3 (<bdi dir="ltr">MATH 210</bdi>)'),
+    },
+    'prereq': T(
+        'Calculus I and II (derivatives, integrals, substitution and integration by parts, parametric and polar curves); basic trigonometry; the equation of a circle and a sphere.',
+        'Analyse I et II (dérivées, intégrales, changement de variable et intégration par parties, courbes paramétrées et polaires) ; trigonométrie de base ; équation d’un cercle et d’une sphère.',
+        'Cálculo I y II (derivadas, integrales, sustitución e integración por partes, curvas paramétricas y polares); trigonometría básica; ecuación de una circunferencia y de una esfera.',
+        'التفاضل والتكامل 1 و2 (المشتقات، والتكاملات، والتعويض والتكامل بالتجزئة، والمنحنيات الوسيطية والقطبية)؛ حساب المثلثات الأساسي؛ ومعادلة الدائرة والكرة.',
+        'Analisi I e II (derivate, integrali, sostituzione e integrazione per parti, curve parametriche e polari); trigonometria di base; equazione di una circonferenza e di una sfera.',
+        'חשבון אינפיניטסימלי 1 ו־2 (נגזרות, אינטגרלים, הצבה ואינטגרציה בחלקים, עקומות פרמטריות וקוטביות); טריגונומטריה בסיסית; משוואת מעגל וספירה.'),
+    'teachers': teachers_text(
+        T('multivariable calculus', 'en analyse à plusieurs variables', 'por el cálculo de varias variables',
+          'في حساب التفاضل والتكامل متعدد المتغيرات', 'nell’analisi a più variabili', 'בחשבון אינפיניטסימלי מרובה משתנים'),
+        T('8', '8', '8', 'الثماني', '8', 'שמונה')),
+    'book': _openstax_book('calculus-volume-3', 'Calculus Volume 3', ['Gilbert Strang', 'Edwin “Jed” Herman'], 'Published 2016'),
+    'tools': {'desmos.com/3d': 'u3', 'geogebra.org/3d': 'u3', 'vector-addition': 'u1', '18-02sc': 'u4', 'nullschool': 'u7', '3d-elevation-program': 'u4'},
+    'name': T('Calculus III', 'Analyse III', 'Cálculo III', 'التفاضل والتكامل 3', 'Analisi III', 'חשבון אינפיניטסימלי 3'),
+    'from_tpl': T('From Calculus III, Example {n}.', 'Tiré d’Analyse III, exemple {n}.', 'De Cálculo III, ejemplo {n}.',
+                  'من مقرر التفاضل والتكامل 3، المثال {n}.', 'Da Analisi III, esempio {n}.', 'מתוך חשבון אינפיניטסימלי 3, דוגמה {n}.'),
+    'formulas': [
+        _F('calc3-dot', 'a · b = |a||b| cos θ', 'a · b = |a| |b| cos θ',
+           T('Dot product and angle', 'Produit scalaire et angle', 'Producto escalar y ángulo', 'الضرب القياسي والزاوية', 'Prodotto scalare e angolo', 'מכפלה סקלרית וזווית'),
+           T('The dot product multiplies the parts of two vectors that point the same way. It equals the product of their lengths times the cosine of the angle between them, so it finds angles and projections.',
+             'Le produit scalaire multiplie les parties de deux vecteurs qui vont dans le même sens. Il vaut le produit de leurs longueurs par le cosinus de l’angle entre eux ; il donne donc angles et projections.',
+             'El producto escalar multiplica las partes de dos vectores que apuntan en el mismo sentido. Es igual al producto de sus longitudes por el coseno del ángulo entre ellos, así que sirve para hallar ángulos y proyecciones.',
+             'يضرب الضرب القياسي الأجزاء المتجهة في الاتجاه نفسه من متجهين. وهو يساوي حاصل ضرب طوليهما في جيب تمام الزاوية بينهما، فيُستخدم لإيجاد الزوايا والمساقط.',
+             'Il prodotto scalare moltiplica le parti di due vettori che vanno nello stesso verso. È uguale al prodotto delle lunghezze per il coseno dell’angolo tra loro, quindi serve a trovare angoli e proiezioni.',
+             'המכפלה הסקלרית מכפילה את החלקים של שני וקטורים שפונים לאותו כיוון. היא שווה למכפלת האורכים כפול הקוסינוס של הזווית ביניהם, ולכן היא מוצאת זוויות והטלות.'),
+           [sym('a · b', 'the dot product (a single number)', 'le produit scalaire (un seul nombre)', 'el producto escalar (un solo número)', 'الضرب القياسي (عدد واحد)', 'il prodotto scalare (un solo numero)', 'המכפלה הסקלרית (מספר אחד)'),
+            sym('|a|, |b|', 'the lengths of the vectors', 'les longueurs des vecteurs', 'las longitudes de los vectores', 'طولا المتجهين', 'le lunghezze dei vettori', 'אורכי הווקטורים'),
+            sym('θ', 'the angle between the vectors', 'l’angle entre les vecteurs', 'el ángulo entre los vectores', 'الزاوية بين المتجهين', 'l’angolo tra i vettori', 'הזווית בין הווקטורים')],
+           ('1.1', ['a = ⟨1, 2, 2⟩ and b = ⟨2, −1, 2⟩. |a| = √(1 + 4 + 4) = 3 and |b| = 3.', 'a · b = 2 − 2 + 4 = 4.', 'cos θ = 4 / (3 × 3) = 4/9.'], 'θ = arccos(0.444) ≈ 63.6°'),
+           [('https://openstax.org/books/calculus-volume-3/pages/2-3-the-dot-product', 'OpenStax Calculus Volume 3, 2.3 The Dot Product')]),
+        _F('calc3-gradient', '∇f = ⟨∂f/∂x, ∂f/∂y⟩', '∇f = ⟨∂f/∂x, ∂f/∂y⟩',
+           T('Gradient', 'Gradient', 'Gradiente', 'التدرج', 'Gradiente', 'גרדיאנט'),
+           T('The gradient points in the direction where a function rises fastest, and its length is that fastest rate of change. On a hill it points straight uphill.',
+             'Le gradient pointe dans la direction où la fonction croît le plus vite, et sa longueur est ce taux maximal. Sur une colline, il pointe droit vers le haut de la pente.',
+             'El gradiente apunta en la dirección en que la función crece más rápido, y su longitud es esa razón máxima de cambio. En una colina apunta cuesta arriba.',
+             'يشير التدرج إلى الاتجاه الذي تزداد فيه الدالة أسرع ما يمكن، وطوله هو أكبر معدل تغيّر. وعلى تل يشير إلى أعلى المنحدر مباشرة.',
+             'Il gradiente punta nella direzione in cui la funzione cresce più in fretta, e la sua lunghezza è quel tasso massimo. Su una collina punta dritto in salita.',
+             'הגרדיאנט מצביע בכיוון שבו הפונקציה עולה הכי מהר, ואורכו הוא קצב השינוי המרבי. על גבעה הוא מצביע ישר במעלה.'),
+           [sym('∇f', 'the gradient vector of f', 'le vecteur gradient de f', 'el vector gradiente de f', 'متجه تدرج الدالة f', 'il vettore gradiente di f', 'וקטור הגרדיאנט של f'),
+            sym('∂f/∂x', 'the partial derivative: how f changes as only x changes', 'la dérivée partielle : variation de f quand seul x change', 'la derivada parcial: cómo cambia f cuando solo cambia x', 'المشتقة الجزئية: كيف تتغير f عندما تتغير x وحدها', 'la derivata parziale: come cambia f quando cambia solo x', 'הנגזרת החלקית: איך f משתנה כש־x בלבד משתנה'),
+            sym('|∇f|', 'the steepest rate of change', 'le taux de variation maximal', 'la razón de cambio máxima', 'أكبر معدل تغيّر', 'il tasso di variazione massimo', 'קצב השינוי המרבי')],
+           ('4.1', ['A hill has height h(x, y) = 500 − 0.01x² − 0.02y² (meters). At (100, 50): ∇h = ⟨−0.02x, −0.04y⟩ = ⟨−2, −2⟩.', '|∇h| = √(4 + 4) = 2√2.'], '|∇h| ≈ 2.83 m per m (the steepest slope)'),
+           [('https://openstax.org/books/calculus-volume-3/pages/4-6-directional-derivatives-and-the-gradient', 'OpenStax Calculus Volume 3, 4.6 Directional Derivatives and the Gradient')]),
+        _F('calc3-fubini', '∬ f dA = ∫∫ f dy dx', '∬_R f(x, y) dA = ∫ₐᵇ ∫_c^d f(x, y) dy dx',
+           T('Double integral over a rectangle', 'Intégrale double sur un rectangle', 'Integral doble sobre un rectángulo', 'التكامل الثنائي على مستطيل', 'Integrale doppio su un rettangolo', 'אינטגרל כפול על מלבן'),
+           T('A double integral adds up f over a flat region, like the volume under a surface. Over a rectangle you can do it as two ordinary integrals, one after the other.',
+             'Une intégrale double additionne f sur une région plane, comme le volume sous une surface. Sur un rectangle, on la calcule comme deux intégrales ordinaires, l’une après l’autre.',
+             'Una integral doble suma f sobre una región plana, como el volumen bajo una superficie. Sobre un rectángulo se calcula como dos integrales ordinarias, una tras otra.',
+             'يجمع التكامل الثنائي قيم f على منطقة مستوية، مثل الحجم تحت سطح. وعلى مستطيل يمكن إجراؤه كتكاملين عاديين يتبع أحدهما الآخر.',
+             'Un integrale doppio somma f su una regione piana, come il volume sotto una superficie. Su un rettangolo si calcola come due integrali ordinari, uno dopo l’altro.',
+             'אינטגרל כפול מסכם את f על אזור שטוח, כמו נפח מתחת למשטח. על מלבן אפשר לחשב אותו כשני אינטגרלים רגילים, זה אחר זה.'),
+           [sym('R', 'the rectangle [a, b] × [c, d]', 'le rectangle [a, b] × [c, d]', 'el rectángulo [a, b] × [c, d]', 'المستطيل [a, b] × [c, d]', 'il rettangolo [a, b] × [c, d]', 'המלבן [a, b] × [c, d]'),
+            sym('dA', 'a small piece of area, dx dy', 'un petit élément d’aire, dx dy', 'un pequeño elemento de área, dx dy', 'قطعة صغيرة من المساحة، dx dy', 'un piccolo elemento di area, dx dy', 'חתיכת שטח קטנה, dx dy'),
+            sym('f(x, y)', 'the height of the surface (or the density) at each point', 'la hauteur de la surface (ou la densité) en chaque point', 'la altura de la superficie (o la densidad) en cada punto', 'ارتفاع السطح (أو الكثافة) عند كل نقطة', 'l’altezza della superficie (o la densità) in ogni punto', 'גובה המשטח (או הצפיפות) בכל נקודה')],
+           ('5.1', ['Evaluate ∬ xy dA over R = [0, 2] × [0, 3].', '∫₀² x dx = 2 and ∫₀³ y dy = 4.5, and the integral separates.', '2 × 4.5 = 9.'], 'The integral is 9'),
+           [('https://openstax.org/books/calculus-volume-3/pages/5-1-double-integrals-over-rectangular-regions', 'OpenStax Calculus Volume 3, 5.1 Double Integrals over Rectangular Regions')]),
+        _F('calc3-green', '∮ P dx + Q dy = ∬ (∂Q/∂x − ∂P/∂y) dA', '∮_C P dx + Q dy = ∬_D (∂Q/∂x − ∂P/∂y) dA',
+           T('Green’s theorem', 'Théorème de Green', 'Teorema de Green', 'مبرهنة غرين', 'Teorema di Green', 'משפט גרין'),
+           T('Green’s theorem links the circulation around a closed curve to the “spin” of the field inside it. A hard line integral can become an easier double integral, or the other way round.',
+             'Le théorème de Green relie la circulation le long d’une courbe fermée à la « rotation » du champ à l’intérieur. Une intégrale curviligne difficile peut devenir une intégrale double plus simple, et inversement.',
+             'El teorema de Green relaciona la circulación alrededor de una curva cerrada con el «giro» del campo en su interior. Una integral de línea difícil puede volverse una integral doble más fácil, o al revés.',
+             'تربط مبرهنة غرين الدوران حول منحنى مغلق بـ«دوران» الحقل في داخله. وقد يتحول تكامل خطي صعب إلى تكامل ثنائي أسهل، أو العكس.',
+             'Il teorema di Green collega la circolazione lungo una curva chiusa alla «rotazione» del campo al suo interno. Un integrale di linea difficile può diventare un integrale doppio più semplice, o viceversa.',
+             'משפט גרין קושר בין הסירקולציה סביב עקום סגור ל«סיבוב» של השדה בתוכו. אינטגרל קווי קשה יכול להפוך לאינטגרל כפול קל יותר, או להפך.'),
+           [sym('C', 'a closed curve, traveled counterclockwise', 'une courbe fermée, parcourue dans le sens antihoraire', 'una curva cerrada, recorrida en sentido antihorario', 'منحنى مغلق يُقطع عكس اتجاه عقارب الساعة', 'una curva chiusa, percorsa in senso antiorario', 'עקום סגור, הנסרק נגד כיוון השעון'),
+            sym('D', 'the region inside C', 'la région à l’intérieur de C', 'la región dentro de C', 'المنطقة داخل C', 'la regione dentro C', 'האזור שבתוך C'),
+            sym('P, Q', 'the components of the field F = ⟨P, Q⟩', 'les composantes du champ F = ⟨P, Q⟩', 'las componentes del campo F = ⟨P, Q⟩', 'مركبتا الحقل F = ⟨P, Q⟩', 'le componenti del campo F = ⟨P, Q⟩', 'רכיבי השדה F = ⟨P, Q⟩'),
+            sym('∂Q/∂x − ∂P/∂y', 'the spin of the field at each point', 'la rotation du champ en chaque point', 'el giro del campo en cada punto', 'دوران الحقل عند كل نقطة', 'la rotazione del campo in ogni punto', 'הסיבוב של השדה בכל נקודה')],
+           ('7.2', ['F = ⟨−y, x⟩ around the unit circle. Here P = −y and Q = x.', '∂Q/∂x − ∂P/∂y = 1 − (−1) = 2.', '∬ 2 dA = 2 × (area of the unit disk) = 2 × π.'], 'Circulation = 2π (the same as the direct line integral)'),
+           [('https://openstax.org/books/calculus-volume-3/pages/6-4-greens-theorem', 'OpenStax Calculus Volume 3, 6.4 Green’s Theorem')]),
     ],
 }

@@ -45,7 +45,7 @@
 
   /* 4. Lighter Earth on phones, and flat text (no halo). */
   html body.pranjay.crs-page main::before{opacity:.12 !important}
-  html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) main::before{opacity:.24 !important}
+  html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) main::before{opacity:.24 !important}
   html body.pranjay.crs-page main :where(h1,h2,h3,h4,p,li,summary,a,span,strong,em){text-shadow:none !important}
 
   html body.pranjay.crs-page a.sp-stick-link{opacity:.2 !important}
@@ -137,7 +137,7 @@ html body.crs-page .crs-dl>#aero-dl.crs-dl-pop a:focus-visible{outline:3px solid
 }
 /* AERO 101 and 410: Back to top stays hidden until courses.js has checked that it starts more than
    two screens down (data-top-ok). Nothing shows in the first two screens, even before the script runs. */
-html body.crs-page .crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"]) p.sol-top:not([data-top-ok]){display:none !important}
+html body.crs-page .crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"]) p.sol-top:not([data-top-ok]){display:none !important}
 
 /* Undergraduate Studies review lines: PR 512 stacked and centered them and added SVG checks,
    but left min-height:44px (40px on phones) from .crs-checks li in courses.css and in the
@@ -175,8 +175,8 @@ html body.pranjay.crs-page:has(#bs-aero) .page-hero #authorship .crs-check-i{
 
 /* Featured-film labels (Featured film, Credit: NASA, duration) are body-weight plain text,
    not pills. Beats the copy of the old pill rule still inlined in study-tracks-css. */
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-film-bar .crs-film-badge,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-film-bar .crs-film-time,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-film-bar .crs-film-badge,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-film-bar .crs-film-time,
 html body.pranjay.crs-page:has(#bs-aero) .crs-film-bar .crs-film-badge,
 html body.pranjay.crs-page:has(#bs-aero) .crs-film-bar .crs-film-time{
   display:inline !important;align-items:baseline !important;
@@ -187,17 +187,17 @@ html body.pranjay.crs-page:has(#bs-aero) .crs-film-bar .crs-film-time{
   font-weight:400 !important;font-size:1rem !important;font-family:inherit !important;letter-spacing:normal !important;
   text-transform:none !important;color:#171717 !important;line-height:1.4 !important
 }
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-film-bar,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-film-bar,
 html body.pranjay.crs-page:has(#bs-aero) .crs-film-bar{font-weight:400}
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-film-bar .crs-film-badge:nth-child(2),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-film-bar .crs-film-badge:nth-child(2),
 html body.pranjay.crs-page:has(#bs-aero) .crs-film-bar .crs-film-badge:nth-child(2){font-size:.9em}
 
 /* Course pages: track bars, year buttons, OCW tabs and toolbars stay in normal flow at every width.
    They used to be position:sticky (courses.css, pranjay.css, and the in-page study-tracks-css copy)
    with a script that toggled .is-stuck. Phones were already unstuck in the 767px block above. */
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-sticky,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-ocw,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) nav.crs-acts,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-sticky,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-ocw,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) nav.crs-acts,
 html body.pranjay.crs-page:has(#bs-aero) .crs-sticky,
 html body.pranjay.crs-page:has(#bs-aero) .crs-sticky#trackbar,
 html body.pranjay.crs-page.learn-page:has(#bs-aero) #trackbar.crs-sticky,
@@ -206,102 +206,102 @@ html body.pranjay.crs-page:has(#bs-aero) .az-nav{
   position:static !important;top:auto !important;bottom:auto !important
 }
 html body.pranjay.crs-page:has(#bs-aero) .crs-sticky.is-stuck,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-sticky.is-stuck{position:static !important;top:auto !important}
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-sticky.is-stuck{position:static !important;top:auto !important}
 html body.pranjay.crs-page:has(#bs-aero) .crs-sticky.is-stuck .crs-track-d{display:block !important}
 
 /* Learning objectives, Key concepts, and Practice problems: label/lead-in/instruction bold; items, answers, and inner b/strong regular. */
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs p:has(+ ul.crs-obj),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs h3:has(+ ul.crs-obj),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs p:has(+ ul.crs-key),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs h3:has(+ ul.crs-key),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs p:has(+ ol.crs-prac),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs h3:has(+ p + ol.crs-prac),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs h3:has(+ ol.crs-prac),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs h3:has(+ ul.crs-mis),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs .crs-planet > h3{
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs p:has(+ ul.crs-obj),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs h3:has(+ ul.crs-obj),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs p:has(+ ul.crs-key),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs h3:has(+ ul.crs-key),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs p:has(+ ol.crs-prac),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs h3:has(+ p + ol.crs-prac),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs h3:has(+ ol.crs-prac),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs h3:has(+ ul.crs-mis),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs .crs-planet > h3{
   font-weight:700 !important;font-family:inherit !important;font-style:normal !important;
   letter-spacing:normal !important;text-transform:none !important;color:#171717 !important
 }
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs p:has(+ ul.crs-obj),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs p:has(+ ul.crs-key),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs p:has(+ ol.crs-prac){
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs p:has(+ ul.crs-obj),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs p:has(+ ul.crs-key),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs p:has(+ ol.crs-prac){
   font-size:1rem !important
 }
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-obj,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-obj li,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-obj :is(strong,b),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-key,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-key li,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-key :is(strong,b),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ol.crs-prac,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ol.crs-prac li,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ol.crs-prac p,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ol.crs-prac :is(strong,b){
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-obj,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-obj li,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-obj :is(strong,b),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-key,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-key li,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-key :is(strong,b),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ol.crs-prac,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ol.crs-prac li,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ol.crs-prac p,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ol.crs-prac :is(strong,b){
   font-weight:400 !important;font-family:inherit !important;font-size:1rem !important;
   font-style:normal !important;letter-spacing:normal !important;text-transform:none !important;
   color:#171717 !important
 }
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-mis,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-mis li,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-mis p{
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-mis,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-mis li,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-mis p{
   font-weight:400 !important;font-family:inherit !important;font-size:1rem !important;
   font-style:normal !important;letter-spacing:normal !important;text-transform:none !important
 }
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-mis .crs-x,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-mis .crs-ok{
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-mis .crs-x,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-mis .crs-ok{
   font-weight:700 !important
 }
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs .crs-planet p,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs .crs-planet .crs-src,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs .crs-planet :is(strong,b){
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs .crs-planet p,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs .crs-planet .crs-src,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs .crs-planet :is(strong,b){
   font-weight:400 !important;font-family:inherit !important;
   font-style:normal !important;letter-spacing:normal !important;text-transform:none !important
 }
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs .crs-planet a{
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs .crs-planet a{
   font-weight:400 !important
 }
 
 /* Google Classroom on course pages: heading bold; controls are plain text, no button chrome. */
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-panel{padding:0 !important;border:0 !important;border-radius:0 !important;background:none !important;box-shadow:none !important}
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-h{font-weight:700 !important;color:#171717 !important}
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-panel legend,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-panel label,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-panel p:not(.gc-h),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-copy,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-later{font-weight:400 !important;background:none !important;border:0 !important;box-shadow:none !important}
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-show,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-print,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-panel a.gc-fallback,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-panel a.gc-student{
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-panel{padding:0 !important;border:0 !important;border-radius:0 !important;background:none !important;box-shadow:none !important}
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-h{font-weight:700 !important;color:#171717 !important}
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-panel legend,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-panel label,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-panel p:not(.gc-h),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-copy,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-later{font-weight:400 !important;background:none !important;border:0 !important;box-shadow:none !important}
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-show,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-print,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-panel a.gc-fallback,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-panel a.gc-student{
   display:inline !important;min-height:0 !important;padding:0 !important;margin:0 !important;
   border:0 !important;border-radius:0 !important;background:none !important;box-shadow:none !important;
   font-weight:400 !important;color:#0a4f78 !important;text-decoration:underline !important;
   appearance:none !important;-webkit-appearance:none !important
 }
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-panel label:has(input:checked){text-decoration:underline !important}
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .gc-panel label:has(input:checked){text-decoration:underline !important}
 
 /* AERO 101/410 shared typography: headings + agreed exceptions bold; all other text regular.
    In-content Show answer/steps/solution and the course toolbar (Expand / Collapse / Download / For Instructors) are plain text, not pills. */
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs :is(p,li,td,th,dt,dd,label,legend,span,strong,b,figcaption,blockquote,cite,small,em,a){
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs :is(p,li,td,th,dt,dd,label,legend,span,strong,b,figcaption,blockquote,cite,small,em,a){
   font-weight:400 !important
 }
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs :is(h2,h3,h4),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs .gc-h,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs p:has(+ ul.crs-obj),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs p:has(+ ol.crs-prac),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-mis .crs-x,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-mis .crs-ok{
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs :is(h2,h3,h4),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs .gc-h,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs p:has(+ ul.crs-obj),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs p:has(+ ol.crs-prac),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-mis .crs-x,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs ul.crs-mis .crs-ok{
   font-weight:700 !important
 }
-html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs summary.btn:not(:has(h2)):not(:has(h3)){
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs summary.btn:not(:has(h2)):not(:has(h3)){
   display:inline !important;width:auto !important;max-width:none !important;min-height:0 !important;
   padding:0 !important;border:0 !important;border-radius:0 !important;background:none !important;
   box-shadow:none !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;
   font:inherit !important;font-size:1rem !important;font-weight:400 !important;color:#0a4f78 !important;
   text-decoration:underline !important;text-align:start !important;line-height:1.5 !important
 }
-html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs summary.btn:not(:has(h2)):not(:has(h3)):hover,
-html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs summary.btn:not(:has(h2)):not(:has(h3)):is([aria-expanded="true"]){
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs summary.btn:not(:has(h2)):not(:has(h3)):hover,
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs summary.btn:not(:has(h2)):not(:has(h3)):is([aria-expanded="true"]){
   background:none !important;color:#0a4f78 !important;border:0 !important
 }
 
@@ -310,7 +310,7 @@ html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101
    Hover/open is a subtle underline and opacity only, never dark blue.
    Download keeps the top-nav dropdown font (Montserrat 700 15px uppercase + caret)
    and the PR 518 dropdown panel; only the trigger pill is removed. */
-html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) nav.crs-acts :is(button.crs-act,a.crs-act){
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) nav.crs-acts :is(button.crs-act,a.crs-act){
   appearance:none !important;-webkit-appearance:none !important;
   display:inline !important;align-items:unset;gap:unset;
   width:auto !important;max-width:none !important;min-height:0 !important;min-width:0 !important;height:auto !important;
@@ -323,38 +323,38 @@ html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101
   text-shadow:none !important;line-height:1.5 !important;white-space:normal !important;
   cursor:pointer;transform:none !important;transition:opacity .15s ease
 }
-html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) nav.crs-acts .crs-dl>button#aero-dl-btn.crs-act{
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) nav.crs-acts .crs-dl>button#aero-dl-btn.crs-act{
   display:inline-flex !important;align-items:center !important;gap:.4rem !important;
   font:700 15px/1 Montserrat,"Segoe UI",sans-serif !important;
   text-transform:uppercase !important;letter-spacing:0 !important;color:#171717 !important;
   white-space:nowrap !important
 }
-html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) nav.crs-acts :is(button.crs-act,a.crs-act):hover,
-html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) nav.crs-acts :is(button.crs-act,a.crs-act):focus-visible,
-html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) nav.crs-acts :is(button.crs-act,a.crs-act)[aria-expanded="true"],
-html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) nav.crs-acts :is(button.crs-act,a.crs-act)[aria-pressed="true"]{
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) nav.crs-acts :is(button.crs-act,a.crs-act):hover,
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) nav.crs-acts :is(button.crs-act,a.crs-act):focus-visible,
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) nav.crs-acts :is(button.crs-act,a.crs-act)[aria-expanded="true"],
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) nav.crs-acts :is(button.crs-act,a.crs-act)[aria-pressed="true"]{
   background:none !important;background-image:none !important;color:#171717 !important;
   border:0 !important;border-radius:0 !important;box-shadow:none !important;
   text-decoration:underline !important;text-underline-offset:.14em !important;opacity:.72 !important
 }
-html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) nav.crs-acts :is(button.crs-act,a.crs-act):focus-visible{
+html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) nav.crs-acts :is(button.crs-act,a.crs-act):focus-visible{
   outline:3px solid #0a4f78 !important;outline-offset:2px
 }
 @media (min-width:768px) and (max-width:1279px){
-  html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) nav.crs-acts .crs-dl>button#aero-dl-btn.crs-act{
+  html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) nav.crs-acts .crs-dl>button#aero-dl-btn.crs-act{
     font-size:13px !important;padding:0 !important
   }
 }
 
 /* For Teachers: only the section title is bold; everything inside the panel is regular, including sub-headings. */
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) :is(#teachers,#instructors),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) :is(#teachers,#instructors) :is(h1,h2,h3,h4,h5,h6,p,li,ul,ol,a,span,strong,b,em,dt,dd,legend,label){
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) :is(#teachers,#instructors),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) :is(#teachers,#instructors) :is(h1,h2,h3,h4,h5,h6,p,li,ul,ol,a,span,strong,b,em,dt,dd,legend,label){
   font-weight:400 !important
 }
 
 /* Learning Outcomes and Readings: only the section title is bold; everything inside, including sub-headings, item/book titles and labels, is regular. */
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) :is(#outcomes,#readings),
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) :is(#outcomes,#readings) :is(h1,h2,h3,h4,h5,h6,p,li,ul,ol,a,span,strong,b,em,dt,dd,legend,label,th,td,cite,figcaption,bdi){
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) :is(#outcomes,#readings),
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) :is(#outcomes,#readings) :is(h1,h2,h3,h4,h5,h6,p,li,ul,ol,a,span,strong,b,em,dt,dd,legend,label,th,td,cite,figcaption,bdi){
   font-weight:400 !important
 }
 
@@ -383,26 +383,26 @@ html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="pro
 /* Glossary (AERO 101 and 410): title stays bold (h2 in the fold). Terms and
    definitions are regular weight; terms are distinguished by column layout and a
    slightly darker color, not by bold. */
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-gl{
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-gl{
   display:flex;flex-direction:column;gap:.1rem;margin:.35rem 0 0;padding:0
 }
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-gl .crs-gl-ltr{
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-gl .crs-gl-ltr{
   margin:1rem 0 .35rem;padding:.15rem 0 .2rem;
   border-bottom:1px solid rgba(23,23,23,.18);
   color:#334155;font-weight:400 !important;font-size:.82rem;letter-spacing:.08em;line-height:1.3
 }
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-gl .crs-gl-row{
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-gl .crs-gl-row{
   display:grid;grid-template-columns:minmax(8.5rem,17rem) minmax(0,1fr);
   column-gap:1.15rem;row-gap:.15rem;align-items:start;
   padding:.32rem 0;border-bottom:1px solid rgba(23,23,23,.07)
 }
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-gl dt,
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-gl dd{
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-gl dt,
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-gl dd{
   margin:0;padding:0;font-weight:400 !important;line-height:1.45
 }
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-gl dt{
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-gl dt{
   color:#0f172a !important
 }
-html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-gl dd{
+html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-gl dd{
   color:inherit
 }
