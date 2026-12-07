@@ -344,3 +344,163 @@ B = [
           dict(lat=48.8350, lng=2.3850, label='Bercy swimming site, Paris', basis='approx')],
  ),
 ]
+
+
+# ---------------- batch C (Dec 6, 2026) ----------------
+SON_AR = 'https://sonoraninstitute.org/files/AR-2025-011526-Web-English.pdf'
+SON_DON = 'https://sonoraninstitute.org/donate/'
+SON_HOME = 'https://sonoraninstitute.org/'
+M334 = 'https://www.ibwc.gov/minutes/minute-334/'
+N_SON_AR = 'Sonoran Institute, 2025 Annual Report (PDF)'
+N_SON_DON = 'Sonoran Institute, Donate'
+N_M334 = 'IBWC, Minute 334 page'
+MFM_PLEDGE = 'https://mousefreemarion.org/the-mouse-free-marion-project-secures-a-major-transformational-pledge/'
+MFM_OCT = 'https://mousefreemarion.org/dashing-through-the-snow-mfm-projects-all-female-field-team-heads-to-marion-island-on-a-winter-relief-voyage/'
+MFM_EOI = 'https://mousefreemarion.org/call-for-expressions-of-interest-helicopter-services-for-aerial-baiting-trial-marion-island-april-may-2027/'
+MFM_NL = 'https://mousefreemarion.org/wp-content/uploads/2026/07/Mouse-Free-Marion-Project-Quarterly-Newsletter_Issue-18-July-2026.pdf'
+MFM_HOME = 'https://mousefreemarion.org/'
+MFM_DON = 'https://mousefreemarion.org/donate/'
+N_MFM_PLEDGE = 'Mouse-Free Marion, funding pledge announcement (Feb. 25, 2026)'
+N_MFM_OCT = 'Mouse-Free Marion, field team update (Oct. 13, 2026)'
+N_MFM_EOI = 'Mouse-Free Marion, aerial baiting trial notice (Feb. 16, 2026)'
+N_MFM_NL = 'Mouse-Free Marion, Quarterly Newsletter, Issue 18 (July 2026)'
+N_MFM_HOME = 'Mouse-Free Marion, Conservation Campaign'
+N_MFM_DON = 'Mouse-Free Marion, Donate'
+MQ_AAD = 'https://www.antarctica.gov.au/news/2024/macquarie-islands-astounding-recovery-ten-years-on-from-rats-mice-and-rabbits/'
+MQ_PWS = 'https://parks.tas.gov.au/explore-our-parks/macquarie-island-world-heritage-area'
+MQ_UN = 'https://whc.unesco.org/en/list/629/'
+MQ_MAG = 'https://www.antarctica.gov.au/magazine/issue-25-december-2013/science-conference/managing-the-cost-of-pest-eradication/'
+N_MQ_AAD = 'Australian Antarctic Program, Macquarie Island recovery story (May 29, 2024)'
+N_MQ_PWS = 'Tasmania Parks and Wildlife Service, Macquarie Island World Heritage Area'
+N_MQ_UN = 'UNESCO World Heritage Centre, Macquarie Island'
+N_MQ_MAG = 'Australian Antarctic Program magazine, Managing the cost of pest eradication (Dec. 2013)'
+
+C = [
+ dict(
+    file='Colorado_River_Delta.html', title='Colorado River Delta Restoration', hub='rivers', region='americas',
+    glass='rivers', tint='water', stick='water', klass='nonprofit',
+    img='assets/Colorado_River_Delta_MODIS.jpg', w=1200, h=675,
+    alt='A NASA satellite view of the Colorado River Delta region, with farmland, desert and the northern Gulf of California',
+    credit='Image: Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC, public domain, via Wikimedia Commons.',
+    credit_url='https://commons.wikimedia.org/wiki/File:Colorado_River_Delta_(MODIS_2016-09-25).jpg',
+    blurb='In Mexico\'s Colorado River Delta, the Sonoran Institute and its partners have turned a dry landscape into an 880-acre cottonwood-willow forest.',
+    label='Nonprofit solution · active',
+    eli=['The Colorado River is used so much that the Delta, its last stretch in Mexico, became a dry landscape.',
+         'The Sonoran Institute and its partners plant native trees and help water flow back into the old river channel.',
+         'Birds and other wildlife are returning, and neighbors in the city of Mexicali now have cleaner, greener places to enjoy.'],
+    who=dict(text=['The Sonoran Institute is a nonprofit that has run a Colorado River Delta program for more than 20 years, with partners and local communities.',
+                   'It works with the Raise the River Coalition, a group that also wants to protect the Delta permanently.'],
+             sources=[(N_SON_AR, SON_AR)]),
+    what=dict(text=['Together with partners, the Sonoran Institute has turned a dry landscape into an 880-acre cottonwood-willow forest.',
+                    'Through Minute 323, a 2017 agreement between the United States and Mexico, it helped bring steady water flows into the river channel.'],
+              sources=[(N_SON_AR, SON_AR)]),
+    when=dict(text=['The Sonoran Institute says the Colorado reached the sea for 220 days over the last nine years.',
+                    'On September 2, 2026, the United States and Mexico signed Minute 334, which covers 2027 and 2028 and replaces the earlier Colorado River measures.'],
+              sources=[(N_SON_AR, SON_AR), (N_M334, M334)]),
+    where=dict(text=['The work is in the Colorado River Delta in Mexico, including the Laguna Grande wetland, and in the city of Mexicali, Baja California.'],
+               sources=[(N_SON_AR, SON_AR)]),
+    why=dict(text=['The Sonoran Institute wants a Delta where the river flows again, where plants, animals and communities thrive, and where the river connects to the sea once more.',
+                   'Its report says Mexico\'s government named the Delta one of the country\'s top three priorities in its national restoration plan.'],
+             sources=[(N_SON_AR, SON_AR)]),
+    impact='The Sonoran Institute reports an 880-acre cottonwood-willow forest, and says Minute 323 was critical to restoring more than 1,000 acres of the Delta with the Raise the River Coalition. Strategic water releases have kept water flowing more than 200 days in a single year. The river is under heavy strain: the report says flow forecasts for the Colorado fell from 17.5 million acre-feet a year to 10 million. Minute 334 continues the habitat maintenance and monitoring work for 2027 and 2028, with the cost of $5,579,283 shared by the two governments and a coalition of nonprofits. It does not set a new pulse flow for the Delta.',
+    impact_src=[(N_SON_AR, SON_AR), (N_M334, M334)],
+    people='In Mexicali, the Sonoran Institute\'s Mexicali Fluye project has mobilized thousands of residents to clean drains and turn neglected spaces into parks, green spaces and a bird-watching tower. Government agencies, universities and others joined to build the city\'s first master plan for its 100 miles of drains.',
+    people_src=(N_SON_AR, SON_AR),
+    nature='Native cottonwood and willow trees and returning water bring back habitat for birds and other wildlife along a river that has rarely reached the sea. Healing a river delta saves a living part of our planet, for the wildlife that depends on it and the people who live beside it.',
+    nature_src=(N_SON_AR, SON_AR),
+    donate=SON_DON, volunteer=SON_HOME, vol_label='Official Site',
+    donate_why='The Sonoran Institute takes gifts on its official donate page.',
+    official=SON_DON, button='Donate',
+    ways='The Sonoran Institute reports an 880-acre cottonwood-willow forest in Mexico\'s Colorado River Delta, and you can support its work with a gift.',
+    help='The Sonoran Institute takes gifts for its river restoration work on its official donate page.',
+    next=[('Kissimmee River Restoration', 'Kissimmee_River_Restoration.html'), ('Elwha River Restoration', 'Elwha_River_Restoration.html'), ('Commonwealth Environmental Water Holder', 'Commonwealth_Environmental_Water_Holder.html')],
+    related=['Kissimmee_River_Restoration.html', 'Elwha_River_Restoration.html', 'Commonwealth_Environmental_Water_Holder.html', 'Rivers.html'],
+    sources=[(N_SON_AR, SON_AR), (N_M334, M334), (N_SON_DON, SON_DON)],
+    pins=[dict(lat=31.74, lng=-114.66, label='Colorado River Delta, Mexico', basis='page')],
+ ),
+ dict(
+    file='Mouse_Free_Marion.html', title='Mouse-Free Marion', hub='polar', region='eurafrica',
+    glass='earth', tint='water', stick='water', klass='nonprofit', horizon=True,
+    horizon_note='Mouse-Free Marion has not yet removed the mice, and it does not yet have all the funding it needs. The project says it has secured about 60% of its funding target. Saving Planets will keep visitors updated as the aerial baiting trial and the main operation move forward.',
+    img='assets/Marion_Island_EO1.jpg', w=1200, h=675,
+    alt='A NASA satellite view of Marion Island, a green and brown volcanic island surrounded by dark blue ocean',
+    credit='Image: NASA Earth Observatory (Jesse Allen), EO-1 ALI, public domain, via Wikimedia Commons.',
+    credit_url='https://commons.wikimedia.org/wiki/File:Marion_Island,_South_Africa,_EO-1_ALI_satellite_image,_5_May_2009.jpg',
+    blurb='Mouse-Free Marion plans to remove invasive house mice from South Africa\'s Marion Island, where the mice are preying on albatrosses and petrels.',
+    label='Potential solution on the horizon',
+    eli=['Marion Island is a remote island in the southern Indian Ocean where many seabirds, including wandering albatrosses, raise their chicks.',
+         'House mice were brought there by accident long ago, and now they attack the birds.',
+         'The plan is to remove every mouse with bait dropped from helicopters so the birds can be safe. It has not been done yet.'],
+    who=dict(text=['Mouse-Free Marion is a partnership between BirdLife South Africa and South Africa\'s Department of Forestry, Fisheries and the Environment.',
+                   'BirdLife South Africa set up the Mouse-Free Marion Non-Profit Company to carry out the project, and groups such as BirdLife International, the RSPB and SANCCOB endorse it.'],
+             sources=[(N_MFM_EOI, MFM_EOI), (N_MFM_HOME, MFM_HOME)]),
+    what=dict(text=['The project plans to remove invasive house mice from the island. The full operation will be a complex, island-wide aerial baiting programme, which means bait pellets that kill mice are spread from helicopters.',
+                    'Other animals could eat the bait too, so the trial team will monitor non-target species such as scavenging birds and invertebrates.'],
+              sources=[(N_MFM_EOI, MFM_EOI), (N_MFM_OCT, MFM_OCT)]),
+    when=dict(text=['In February 2026 the project announced a US$10 million pledge, which brought it to about 60% of its funding target.',
+                    'An aerial baiting trial over about 1,050 hectares, with two helicopter bait applications, is planned for April–May 2027. The sources we reviewed give no date for the full operation.'],
+              sources=[(N_MFM_PLEDGE, MFM_PLEDGE), (N_MFM_OCT, MFM_OCT)]),
+    where=dict(text=['Marion Island is a sub-Antarctic island in the southern Indian Ocean, between South Africa and Antarctica. It is part of South Africa\'s only Special Nature Reserve.',
+                     'The 2027 trial will cover 1,050 hectares and reach 7 km inland from the coast, up to the polar desert.'],
+               sources=[(N_MFM_EOI, MFM_EOI), (N_MFM_NL, MFM_NL)]),
+    why=dict(text=['The project says 19 of the 29 bird species on Marion Island will become locally extinct if the mice are not removed.',
+                   'House mice arrived by accident in the early 19th century. In recent years they have begun preying on albatrosses and petrels, and the project calls this unsustainable.'],
+             sources=[(N_MFM_HOME, MFM_HOME), (N_MFM_EOI, MFM_EOI)]),
+    impact='The mice are still on Marion Island, so there is no result to report yet. What exists today is about 60% of the funding target, a smaller hand-baiting trial completed in 2025, field research on the island and a planned aerial baiting trial for April–May 2027. The project says its plan builds on more than 700 successful island eradications elsewhere. Aerial baiting can also put other animals at risk, which is why the trial will monitor scavenging birds and invertebrates. The sources we reviewed do not name the bait\'s active ingredient.',
+    impact_src=[(N_MFM_HOME, MFM_HOME), (N_MFM_PLEDGE, MFM_PLEDGE), (N_MFM_NL, MFM_NL), (N_MFM_OCT, MFM_OCT)],
+    people='Governments, BirdLife South Africa, researchers, field assistants who spend a year on the island and donors all share this work. Hundreds of donors have already given. The project says it will give a roadmap for future island conservation around the world and advances four of the United Nations\' Sustainable Development Goals for 2030.',
+    people_src=(N_MFM_HOME, MFM_HOME),
+    nature='Marion Island is one of the foremost breeding grounds for threatened or endangered seabirds, including the wandering albatross. Removing the mice would let albatrosses, petrels and the island\'s wider ecosystem recover. Saving this island saves a living part of our planet, and what is learned here helps people protect other islands too.',
+    nature_src=(N_MFM_HOME, MFM_HOME),
+    donate=MFM_DON, volunteer=MFM_HOME, vol_label='Official Site',
+    donate_why='Mouse-Free Marion takes gifts on its official donate page, and it is a registered Public Benefit Organisation in South Africa.',
+    official=MFM_DON, button='Donate',
+    ways='Mouse-Free Marion has about 60% of its funding target and plans an aerial baiting trial for April–May 2027, and you can help with a gift.',
+    help='Mouse-Free Marion takes gifts on its official donate page.',
+    next=[('Gough Island Restoration Programme', 'Gough_Island_Restoration.html'), ('South Georgia Habitat Restoration', 'South_Georgia_Habitat_Restoration.html'), ('Macquarie Island Pest Eradication', 'Macquarie_Island.html')],
+    related=['Gough_Island_Restoration.html', 'South_Georgia_Habitat_Restoration.html', 'Macquarie_Island.html', 'Polar.html'],
+    sources=[(N_MFM_PLEDGE, MFM_PLEDGE), (N_MFM_OCT, MFM_OCT), (N_MFM_EOI, MFM_EOI), (N_MFM_NL, MFM_NL), (N_MFM_HOME, MFM_HOME), (N_MFM_DON, MFM_DON)],
+    pins=[dict(lat=-46.9061, lng=37.7369, label='Marion Island, South Africa', basis='page')],
+ ),
+ dict(
+    file='Macquarie_Island.html', title='Macquarie Island Pest Eradication', hub='polar', region='asiaoceania',
+    glass='earth', tint='water', stick='water', klass='government',
+    img='assets/Macquarie_King_Penguins.jpg', w=1200, h=675,
+    alt='A crowd of king penguins standing together on Macquarie Island',
+    credit='Photo: Krudller, CC BY-SA 4.0, via Wikimedia Commons.',
+    credit_url='https://commons.wikimedia.org/wiki/File:King_Penguins,_Macquarie_Island.jpg',
+    blurb='The Tasmanian and Australian governments removed rabbits, rats and mice from Macquarie Island, and the island was declared pest free in 2014.',
+    label='Government solution · active',
+    eli=['Rabbits, rats and mice were brought to Macquarie Island by people long ago, and they harmed the plants and the birds\' eggs.',
+         'Two governments worked for years to remove them all, using bait dropped from helicopters, a virus that affects rabbits and trained dogs.',
+         'Now the plants have grown back and seabirds are returning, and rangers work hard to keep new pests out.'],
+    who=dict(text=['The Macquarie Island Pest Eradication Project was managed by the Tasmania Parks and Wildlife Service, with support from the Australian Antarctic Division.',
+                   'The Tasmanian and Australian governments paid for it together.'],
+             sources=[(N_MQ_AAD, MQ_AAD)]),
+    what=dict(text=['The project went after rabbits, ship rats and mice at the same time, using aerial baiting, the calicivirus and hunting dogs.',
+                    'Dogs and their handlers covered more than 90,000 km of the island.'],
+              sources=[(N_MQ_AAD, MQ_AAD), (N_MQ_PWS, MQ_PWS)]),
+    when=dict(text=['Funding was provided in 2007, and the aerial baiting phase was completed in July 2011.',
+                    'In 2014, after two years with no rat, mouse or rabbit seen, the island was declared pest free.'],
+              sources=[(N_MQ_PWS, MQ_PWS), (N_MQ_AAD, MQ_AAD)]),
+    where=dict(text=['Macquarie Island is a sub-Antarctic island 1,500 km south-east of Tasmania, about halfway between Australia and Antarctica.',
+                     'It is a World Heritage site, and Tasmania manages it as a nature reserve.'],
+               sources=[(N_MQ_UN, MQ_UN), (N_MQ_PWS, MQ_PWS)]),
+    why=dict(text=['Rabbits stripped the hillsides of plants, which caused erosion and landslides, and rodents preyed on eggs and invertebrates.',
+                   'In one case a landslide killed hundreds of king penguins at Lusitania Bay.'],
+             sources=[(N_MQ_AAD, MQ_AAD), (N_MQ_PWS, MQ_PWS)]),
+    impact='The Australian Antarctic Division reported in May 2024 that tussock grasses and large flowering plants have recovered strongly, including on albatross nesting slopes, and that seabirds are returning. The campaign cost about $25 million. The poison baiting also killed native birds: an Australian Antarctic Program report says at least 2,500 birds died over the two baiting periods, including 760 threatened giant petrels, mostly scavengers that fed on dead rodents and rabbits. The team removed and buried carcasses to reduce the harm, and the Division says the affected species are now bouncing back. Gentoo penguin numbers are declining for reasons nobody yet knows, and avian influenza is a looming threat. The sources we reviewed do not name the bait\'s active ingredient.',
+    impact_src=[(N_MQ_AAD, MQ_AAD), (N_MQ_MAG, MQ_MAG)],
+    people='Macquarie Island is a World Heritage site and a rare natural laboratory: UNESCO says it is the only place on Earth where rocks from the Earth\'s mantle are being actively exposed above sea level. Rangers and scientists keep monitoring it, all cargo is screened for pests, and visits are limited and need permission from the Tasmania Parks and Wildlife Service.',
+    people_src=(N_MQ_UN, MQ_UN),
+    nature='Tussocks grow tall again and hold the slopes together, and seabirds such as albatrosses can nest without rats eating their eggs and chicks. Healing this island saves a living part of our planet, for the wildlife that nests here and the people who study and protect it.',
+    nature_src=(N_MQ_AAD, MQ_AAD),
+    official=MQ_PWS, button='Official Site', extra_buttons=[('Read the Australian Antarctic Program story', MQ_AAD)],
+    ways='The Tasmanian and Australian governments removed rabbits, rats and mice from Macquarie Island, and it has been declared pest free since 2014.',
+    help='This is a public program with no public donate page. The Tasmania Parks and Wildlife Service page explains the island and how visits are limited.',
+    next=[('South Georgia Habitat Restoration', 'South_Georgia_Habitat_Restoration.html'), ('Gough Island Restoration Programme', 'Gough_Island_Restoration.html'), ('Penguin Watch: Count Penguins from Home', 'Penguin_Watch.html')],
+    related=['South_Georgia_Habitat_Restoration.html', 'Gough_Island_Restoration.html', 'Mouse_Free_Marion.html', 'Polar.html'],
+    sources=[(N_MQ_AAD, MQ_AAD), (N_MQ_PWS, MQ_PWS), (N_MQ_UN, MQ_UN), (N_MQ_MAG, MQ_MAG)],
+    pins=[dict(lat=-54.63, lng=158.86, label='Macquarie Island, Tasmania, Australia', basis='page')],
+ ),
+]
