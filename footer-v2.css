@@ -24,6 +24,6 @@ footer.fv2{padding:2rem 1rem 1.2rem;text-align:start}
 @media (max-width:759px){.fv2 .fv2-cols{grid-template-columns:1fr}}
 
 /* Dec 7 2026: accessibility (Lighthouse/axe). Footer links get a 24px tap target; the language-banner button gets 4.5:1 text contrast. */
-.fv2 details.fv2-col li a{display:inline-block;padding-block:.22rem}
+.fv2 details.fv2-col li a{display:inline-flex!important;min-height:24px!important;padding-block:0!important;box-sizing:border-box}
 html .sp-lb a.sp-lb-go{background:#0077b3;border-color:#0077b3;color:#fff}
 html .sp-lb a.sp-lb-go:hover{background:#005f8f;border-color:#005f8f}
