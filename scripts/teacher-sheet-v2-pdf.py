@@ -30,6 +30,29 @@ def doc(page, d):
            f'Online version: {T.E(url)}?sheet=1</p>')
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{T.E(d["title"])} | Saving Planets teacher sheet</title>'
             f'<meta name="author" content="Saving Planets"><style>{T.sheet_css()}{CSS}</style></head><body class="pranjay soln-page"><section class="sp-hub teacher-box">{body}{lic}</section></body></html>')
+
+def keywords(d):
+    """Document keywords for search: lesson type, grade band, the topic and the subject terms."""
+    if d.get('keywords'): return list(d['keywords'])
+    topic = d['title'].split(':')[0].strip()
+    subj = [(x.strip()[5:] if x.strip().startswith('with ') else x.strip()) for x in __import__('re').split(r'[,()]', dict((k, v) for k, v in d['glance']).get('Subject', '')) if len(x.strip()) > 2]
+    return ['teacher sheet', 'lesson plan', 'grades 6-8', 'ages 11-14', '60-minute lesson', 'NGSS', 'Common Core', topic] + subj
+def stamp(path, d):
+    """Proper document properties (Title, Author, Subject, Keywords, language) for search engines and screen readers."""
+    from pypdf import PdfWriter, PdfReader
+    from pypdf.generic import NameObject, TextStringObject, BooleanObject, DictionaryObject
+    w = PdfWriter(clone_from=PdfReader(path))
+    w.add_metadata({'/Title': d['title'] + ': teacher sheet (grades 6-8, 60-minute lesson)', '/Author': 'Saving Planets',
+                    '/Subject': T._plain(d['lead']), '/Keywords': ', '.join(keywords(d)), '/Creator': 'Saving Planets teacher sheet generator'})
+    root = w._root_object
+    root[NameObject('/Lang')] = TextStringObject('en-US')
+    vp = root.get('/ViewerPreferences')
+    vp = vp.get_object() if vp is not None else DictionaryObject()
+    vp[NameObject('/DisplayDocTitle')] = BooleanObject(True)
+    root[NameObject('/ViewerPreferences')] = vp
+    tmp = path + '.tmp'
+    with open(tmp, 'wb') as f: w.write(f)
+    os.replace(tmp, path)
 async def build(pages):
     from playwright.async_api import async_playwright
     async with async_playwright() as p:
@@ -49,7 +72,7 @@ async def build(pages):
                       margin=dict(top='16mm', bottom='18mm', left='15mm', right='15mm'))
             try: await pg.pdf(tagged=True, outline=True, **kw)
             except TypeError: await pg.pdf(**kw)
-            os.unlink(tmp); print('pdf', out)
+            os.unlink(tmp); stamp(out, d); print('pdf', out)
         await b.close()
 if __name__ == '__main__':
     pages = sys.argv[1:] or [os.path.basename(p).replace('.json', '.html') for p in sorted(glob.glob('data/teacher-sheets/en/*.json'))]
