@@ -13,14 +13,27 @@ Usage: python3 scripts/teacher-sheet-v2.py [Page.html ...]   (default: every fil
 Idempotent."""
 import json, re, sys, os, html, glob
 E = lambda s: html.escape(str(s), quote=True)
+_CITE = re.compile(r'\s*((?:\[\d+\])+)')
+_SEEN = {}   # citation number -> times cited so far in this render (ids ts-r<n>-<k>, for the back links in Sources)
+def _cite_links(group, sep):
+    out = []
+    for n in re.findall(r'\d+', group):
+        k = _SEEN[n] = _SEEN.get(n, 0) + 1
+        out.append(f'<a class="ts-ref" id="ts-r{n}-{k}" href="#ts-src-{n}" aria-label="Source {n}">{n}</a>')
+    return sep.join(out)
 def refs(s):
-    return re.sub(r'\[(\d+)\]', r'<a class="ts-ref" href="#ts-src-\1">[\1]</a>', E(s))
+    """Bracketed source numbers [n] become superscript links down to the numbered entry in Sources (Dec 6, 2026).
+    A cell that holds only source numbers shows them as plain linked numbers."""
+    t = E(s)
+    if re.fullmatch(r'\s*(?:\[\d+\])+\s*', t):
+        return '<span class="ts-cite-cell">' + _cite_links(t, ', ') + '</span>'
+    return _CITE.sub(lambda m: '<sup class="ts-cite">' + _cite_links(m.group(1), '<span class="ts-comma">,</span>') + '</sup>', t)
 def table(head, rows, cls='ts-table', caption=None):
     o = [f'<div class="ts-table-wrap"><table class="{cls}">']
     if caption: o.append(f'<caption>{refs(caption)}</caption>')
     o.append('<thead><tr>' + ''.join(f'<th scope="col">{E(h)}</th>' for h in head) + '</tr></thead><tbody>')
     for r in rows:
-        o.append('<tr>' + f'<th scope="row">{refs(r[0])}</th>' + ''.join(f'<td>{refs(c)}</td>' for c in r[1:]) + '</tr>')
+        o.append('<tr>' + f'<th scope="row">{refs(r[0])}</th>' + ''.join(f'<td data-label="{E(head[i + 1]) if i + 1 < len(head) else ""}">{refs(c)}</td>' for i, c in enumerate(r[1:])) + '</tr>')
     o.append('</tbody></table></div>')
     return ''.join(o)
 def ul(items, tag='ul', cls=''):
@@ -96,8 +109,9 @@ def answer_key_label(page='', d=None):
     return ANSWER_KEY_LABEL[sheet_lang(page, d)]
 
 def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', page='', img_base='', pdf_mode=False):
+    _SEEN.clear()
     o = [head_html]
-    o.append(f'<p class="ts-kicker">Teacher sheet</p><p class="ts-title"><strong>{E(d["title"])}</strong></p>')
+    if not pdf_mode: o.append(f'<p class="ts-kicker">Teacher sheet</p><p class="ts-title"><strong>{E(d["title"])}</strong></p>')
     o.append(f'<p class="ts-lead">{refs(d["lead"])}</p>')
     o.append(actions_html)
     if pdf_href:
@@ -168,9 +182,10 @@ def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', p
     o.append(f'<p class="ts-align-note">{refs(d["alignment_note"])}</p>')
     o.append(standards_html + '<!-- STD-SLOT -->')
     o.append('<h3 id="ts-sources">Sources and further reading</h3>')
-    o.append(f'<p>Each source was opened and checked on {E(d["sources_checked"])}. Source numbers match the brackets on this sheet. ' + refs(d.get('endorse_note', 'This sheet was not reviewed or endorsed by NOAA, NASA, or the NGSS or Common Core organizations.')) + '</p><ol class="ts-sources">')
+    o.append(f'<p>Each source was opened and checked on {E(d["sources_checked"])}. Source numbers match the superscript numbers on this sheet: select a number to jump here, and the arrow beside a source to return to the text. ' + refs(d.get('endorse_note', 'This sheet was not reviewed or endorsed by NOAA, NASA, or the NGSS or Common Core organizations.')) + '</p><ol class="ts-sources">')
     for i, (t, c, u, lic) in enumerate(d['sources'], 1):
-        o.append(f'<li id="ts-src-{i}">&ldquo;{E(t)},&rdquo; {E(c)}. <a href="{E(u)}" target="_blank" rel="noopener">{E(u)}</a>.' + (f' {E(lic)}.' if lic else '') + '</li>')
+        o.append(f'<li id="ts-src-{i}">&ldquo;{E(t)},&rdquo; {E(c)}. <a href="{E(u)}" target="_blank" rel="noopener">{E(u)}</a>.' + (f' {E(lic)}.' if lic else '')
+                 + (f' <a class="ts-back" href="#ts-r{i}-1" aria-label="Back to where source {i} is cited" title="Back to the text">&#8593;</a>' if _SEEN.get(str(i)) else '') + '</li>')
     o.append('</ol>')
     teach_start = len(o)
     if d.get('source_extra'):
@@ -226,6 +241,25 @@ def standards_block(page):
 def pdf_path(page):
     return 'assets/teacher-sheets/' + page.replace('.html', '') + '-teacher-sheet.pdf'
 
+CSS_PREFIX = 'html body.pranjay.soln-page .teacher-box'
+CSS_TPL = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'teacher-sheet-v2.css.tpl')
+def sheet_css():
+    """The shared teacher sheet design, with the @P@ scope expanded (used in batchb.css and inlined into the teacher PDFs)."""
+    return open(CSS_TPL, encoding='utf8').read().replace('@P@', CSS_PREFIX).strip() + '\n'
+def sync_css(path='batchb.css'):
+    """Write the shared design into batchb.css between TS-V2 markers (idempotent). Bump the ?v= cache strings separately."""
+    css = open(path, encoding='utf8').read()
+    block = '/* TS-V2:START */\n' + sheet_css() + '/* TS-V2:END */\n'
+    if '/* TS-V2:START */' in css:
+        new = re.sub(r'/\* TS-V2:START \*/.*?/\* TS-V2:END \*/\n', lambda m: block, css, count=1, flags=re.S)
+    else:
+        m = re.search(r'/\* 44px tap target for citation links.*?\n@media print \{\n  a\.ts-ref \{[^\n]*\}\n\}\n', css, re.S)
+        if not m: raise SystemExit('batchb.css: citation block not found')
+        new = css[:m.start()] + block + css[m.end():]
+    if new != css:
+        open(path, 'w', encoding='utf8').write(new); print('updated', path)
+    else: print('unchanged', path)
+
 def apply(page):
     d = json.load(open(f'data/teacher-sheets/en/{page.replace(".html", "")}.json', encoding='utf8'))
     src = open(page, encoding='utf8').read()
@@ -248,5 +282,6 @@ def apply(page):
     else: print('unchanged', page)
 
 if __name__ == '__main__':
+    sync_css()
     pages = sys.argv[1:] or [os.path.basename(p).replace('.json', '.html') for p in sorted(glob.glob('data/teacher-sheets/en/*.json'))]
     for p in pages: apply(p)
