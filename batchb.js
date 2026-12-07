@@ -145,6 +145,27 @@
         setMeta('meta[property="og:title"]', 'property', 'og:title', document.title);
       }
     } catch (e) {}
+    // Land on the teacher sheet itself, not the top of the lesson page (Dec 6, 2026). The sticky bar height is the offset.
+    // Re-aligns while images and fonts settle, and stops as soon as the reader scrolls on their own.
+    try {
+      var sheetEl = document.querySelector('.ts-v2') || tb;
+      if (sheetEl) {
+        var userMoved = false, aligned = 0;
+        var markMoved = function () { userMoved = true; };
+        ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (ev) { window.addEventListener(ev, markMoved, { passive: true, once: true }); });
+        var landOnSheet = function () {
+          if (userMoved || aligned > 6) return;
+          aligned++;
+          var barEl = document.querySelector('.sheet-bar');
+          var off = barEl ? barEl.getBoundingClientRect().height : 0;
+          var target = Math.max(0, Math.round(sheetEl.getBoundingClientRect().top + window.pageYOffset - off - 8));
+          if (Math.abs(window.pageYOffset - target) > 2) window.scrollTo(0, target);
+        };
+        landOnSheet();
+        window.addEventListener('load', function () { landOnSheet(); setTimeout(landOnSheet, 300); setTimeout(landOnSheet, 900); });
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(landOnSheet);
+      }
+    } catch (e) {}
   }
   if (tb) {
     var actions = tb.querySelector('.teacher-actions');
