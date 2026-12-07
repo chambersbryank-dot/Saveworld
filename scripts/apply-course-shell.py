@@ -105,6 +105,7 @@ def build(cid, lang):
         h = subprocess.check_output(['git', 'show', f'{SRC_REF}:{rel}'], cwd=ROOT).decode('utf-8')
         if 'class="crs-acts"' in h:
             raise SystemExit(f'{rel} is already in the shell at {SRC_REF}; nothing to convert')
+    h0 = h
     ref = rd(lang, REF)
     L = lambda d: d[lang]
 
@@ -223,7 +224,7 @@ def build(cid, lang):
     # units
     units_html = seg['units']
     uhead = units_html
-    unit_starts = [m.start() for m in re.finditer(r'<div class="sp-fold sp-hub sp-stick"><details class="crs-fold"><summary class="btn"><h2 id="u\d+-h">', units_html)]
+    unit_starts = [m.start() for m in re.finditer(r'<div class="sp-fold sp-hub sp-stick"(?: data-stick="[a-z0-9]+")?><details class="crs-fold"><summary class="btn"><h2 id="u\d+-h">', units_html)]
     units_inner_end = units_html.rfind('</div>')
     new_units = []
     tools = cfg.get('tools', {})
@@ -302,6 +303,10 @@ def build(cid, lang):
         after_crs = after_crs[:jm.end()] + ref_rows_js + after_crs[jm.end():]
 
     out = head + main_open + sticks + new_hero + crs + after_crs
+    # nothing that teaches may get lost: quizzes, worked examples and maths must all still be there
+    for k in ('class="crs-quiz', 'crs-nojs', 'class="crs-unit"', 'class="crs-fc'):
+        if h0.count(k) > out.count(k):
+            raise SystemExit(f'{lang}/{page}: {k} count dropped from {h0.count(k)} to {out.count(k)}')
     # sticks wrapper in old body sat before the hero; drop whatever the old page had there
     return out
 

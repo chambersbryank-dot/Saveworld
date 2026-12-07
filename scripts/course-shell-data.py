@@ -20,6 +20,13 @@ CREDIT_ORGS = {
     'desmos.com': 'Desmos Studio',
     'gml.noaa.gov': 'NOAA Global Monitoring Laboratory',
     'oyc.yale.edu': 'Open Yale Courses',
+    'bipm.org': 'Bureau International des Poids et Mesures (BIPM)',
+    'nist.gov': 'National Institute of Standards and Technology (NIST)',
+    'nssdc.gsfc.nasa.gov': 'NASA Space Science Data Coordinated Archive',
+    'khanacademy.org': 'Khan Academy',
+    'noaa.gov': 'NOAA',
+    'ptable.com': 'Michael Dayah',
+    'pubchem.ncbi.nlm.nih.gov': 'U.S. National Library of Medicine',
 }
 
 
@@ -226,12 +233,12 @@ def sym(symbol, en, fr, es, ar, it, he):
 COURSES['phys110'] = {
     'page': 'Physics_I.html',
     'title': {
-        'en': ('Calculus-Based Mechanics', 'PHYSICS I + LAB (PHYS 110 + PHYS 110L)'),
-        'fr': ('Mécanique avec calcul différentiel', 'PHYSIQUE I + TP (PHYS 110 + PHYS 110L)'),
-        'es': ('Mecánica con cálculo', 'FÍSICA I + LABORATORIO (PHYS 110 + PHYS 110L)'),
-        'ar': ('الميكانيكا القائمة على التفاضل والتكامل', 'الفيزياء 1 + المختبر (<bdi dir="ltr">PHYS 110 + PHYS 110L</bdi>)'),
-        'it': ('Meccanica con l’analisi', 'FISICA I + LABORATORIO (PHYS 110 + PHYS 110L)'),
-        'he': ('מכניקה מבוססת חשבון אינפיניטסימלי', 'פיזיקה 1 + מעבדה (<bdi dir="ltr">PHYS 110 + PHYS 110L</bdi>)'),
+        'en': ('Calculus-Based', 'PHYSICS I + LAB (PHYS 110)'),
+        'fr': ('Avec calcul différentiel', 'PHYSIQUE I + TP (PHYS 110)'),
+        'es': ('Con cálculo', 'FÍSICA I + LAB (PHYS 110)'),
+        'ar': ('بالتفاضل والتكامل', 'الفيزياء 1 + المختبر (<bdi dir="ltr">PHYS 110</bdi>)'),
+        'it': ('Con l’analisi', 'FISICA I + LAB (PHYS 110)'),
+        'he': ('עם חשבון אינפיניטסימלי', 'פיזיקה 1 + מעבדה (<bdi dir="ltr">PHYS 110</bdi>)'),
     },
     'prereq': T(
         'Algebra and trigonometry; Calculus I, at least at the same time (derivatives as rates of change, integrals as areas); vectors in two dimensions; SI units.',
@@ -335,12 +342,12 @@ COURSES['phys110'] = {
 COURSES['chem110'] = {
     'page': 'General_Chemistry_I.html',
     'title': {
-        'en': ('Atoms, Reactions and Energy', 'GENERAL CHEMISTRY I + LAB (CHEM 110 + CHEM 110L)'),
-        'fr': ('Atomes, réactions et énergie', 'CHIMIE GÉNÉRALE I + TP (CHEM 110 + CHEM 110L)'),
-        'es': ('Átomos, reacciones y energía', 'QUÍMICA GENERAL I + LABORATORIO (CHEM 110 + CHEM 110L)'),
-        'ar': ('الذرات والتفاعلات والطاقة', 'الكيمياء العامة 1 + المختبر (<bdi dir="ltr">CHEM 110 + CHEM 110L</bdi>)'),
-        'it': ('Atomi, reazioni ed energia', 'CHIMICA GENERALE I + LABORATORIO (CHEM 110 + CHEM 110L)'),
-        'he': ('אטומים, תגובות ואנרגיה', 'כימיה כללית 1 + מעבדה (<bdi dir="ltr">CHEM 110 + CHEM 110L</bdi>)'),
+        'en': ('General', 'CHEMISTRY I + LAB (CHEM 110)'),
+        'fr': ('Chimie', 'GÉNÉRALE I + TP (CHEM 110)'),
+        'es': ('Química', 'GENERAL I + LAB (CHEM 110)'),
+        'ar': ('الكيمياء', 'العامة 1 + المختبر (<bdi dir="ltr">CHEM 110</bdi>)'),
+        'it': ('Chimica', 'GENERALE I + LAB (CHEM 110)'),
+        'he': ('כימיה', 'כללית 1 + מעבדה (<bdi dir="ltr">CHEM 110</bdi>)'),
     },
     'prereq': T(
         'Algebra (solving for one unknown, ratios and percentages), scientific notation and base-10 logarithms, unit conversions, and a scientific calculator.',
