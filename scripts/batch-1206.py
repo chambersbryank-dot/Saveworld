@@ -116,7 +116,7 @@ def page_main(p, teacher, cite, related):
     horizon = ''
     if p.get('horizon'):
         horizon = (f'<section class="sp-hub impact tsunami-caveat" id="note" aria-labelledby="note-h"><h2 id="note-h">{E(UI["en"]["horizon"])}</h2>'
-                   f'<p>{E(p["horizon_note"])}</p></section>')
+                   f'<div class="impact-box"><p>{E(p["horizon_note"])}</p></div></section>')
     if p.get('donate'):
         reviewed = ('<!-- REVIEWED:START --><div class="review-row"><p class="page-reviewed" aria-label="Page review and sources" data-pagefind-ignore>'
                     + rv + '</p><a class="btn help-btn return-wth" href="Ways_to_Help.html#donate">Return to Ways to Help</a></div><!-- REVIEWED:END -->')
