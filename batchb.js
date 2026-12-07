@@ -126,6 +126,25 @@
     if (mainEl && tbOut && !mainEl.contains(tbOut)) mainEl.appendChild(tbOut);
     if (mainEl && mainEl.parentNode) mainEl.parentNode.insertBefore(bar, mainEl); else document.body.insertBefore(bar, document.body.firstChild);
     document.title = title + ' - ' + SHEET2.bar + ' | Saving Planets';
+    // Descriptive snippet for the sheet view (canonical stays on the lesson page, so search engines fold ?sheet=1 into it).
+    try {
+      var leadEl = tb && tb.querySelector('.ts-lead');
+      var lead = leadEl ? leadEl.textContent.replace(/\s+/g, ' ').trim() : '';
+      var setMeta = function (sel, attr, key, val) {
+        var m = document.querySelector(sel);
+        if (!m) { m = document.createElement('meta'); m.setAttribute(attr, key); document.head.appendChild(m); }
+        m.setAttribute('content', val);
+      };
+      if (lead) {
+        var ttEl = tb.querySelector('.ts-title'), tsName = ttEl ? ttEl.textContent.replace(/\s+/g, ' ').trim() : title;
+        if (ttEl) document.title = tsName + ' - ' + SHEET2.bar + ' | Saving Planets';
+        var desc = tsName + ' (teacher sheet): ' + lead;
+        if (desc.length > 300) desc = desc.slice(0, 297).replace(/\s+\S*$/, '') + '...';
+        setMeta('meta[name="description"]', 'name', 'description', desc);
+        setMeta('meta[property="og:description"]', 'property', 'og:description', desc);
+        setMeta('meta[property="og:title"]', 'property', 'og:title', document.title);
+      }
+    } catch (e) {}
   }
   if (tb) {
     var actions = tb.querySelector('.teacher-actions');

@@ -115,7 +115,7 @@ def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', p
     o.append(f'<p class="ts-lead">{refs(d["lead"])}</p>')
     o.append(actions_html)
     if pdf_href:
-        o.append(f'<p class="ts-download"><a href="{E(pdf_href)}" download>Download the teacher sheet (PDF)</a></p>')
+        o.append(f'<p class="ts-download"><a href="{E(pdf_href)}" download>Download the teacher sheet (PDF): {E(d["title"])}</a></p>')
     o.append('<div class="ts-made" role="note"><h3>How this sheet was made and checked</h3>'
              '<p>Written and structured by Saving Planets, with SI support for research and first drafts. Every fact is traced to a numbered source in Sources and further reading. '
              'Before release, the sheet is reviewed for classroom use and curriculum fit by Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist). '
@@ -260,6 +260,78 @@ def sync_css(path='batchb.css'):
         open(path, 'w', encoding='utf8').write(new); print('updated', path)
     else: print('unchanged', path)
 
+# ---- SEO (Dec 6, 2026): LearningResource JSON-LD, PDF alternate link, Teachers hub index ----
+SITE = 'https://www.savingplanets.com/'
+CC_URL = 'https://creativecommons.org/licenses/by-nc-sa/4.0/'
+LR_RX = re.compile(r'<script type="application/ld\+json">((?:(?!</script>).)*?"@type": ?"LearningResource"(?:(?!</script>).)*?)</script>\n?', re.S)
+def _plain(s):
+    return re.sub(r'\s*\[\d+\]', '', str(s)).strip()
+def iso_date(s):
+    import datetime
+    return datetime.datetime.strptime(s, '%B %d, %Y').date().isoformat()
+def topic_name(src, d):
+    m = re.search(r'<script type="application/ld\+json">(\{(?:(?!</script>).)*?"@type": ?"Article"(?:(?!</script>).)*?)</script>', src, re.S)
+    if m:
+        try: return json.loads(m.group(1)).get('headline') or d['title']
+        except Exception: pass
+    return d['title']
+def learning_resource(page, d, src):
+    D = json.load(open('assets/data/standards.json', encoding='utf8'))
+    U = SITE + page
+    al = []
+    for std, text, level, note in d['alignment']:
+        code = std.replace('NGSS ', '').replace('CCSS ', '')
+        if std.startswith('NGSS'): fw, url = 'Next Generation Science Standards (NGSS)', f'https://www.nextgenscience.org/search-standards?keys={code}'
+        elif code.startswith('MP.'): fw, url = 'Common Core State Standards (Mathematics)', 'https://www.thecorestandards.org/Math/Practice/'
+        elif re.match(r'^\d\.[A-Z]+\.', code): fw, url = 'Common Core State Standards (Mathematics)', 'https://www.thecorestandards.org/Math/Content/' + code.replace('.', '/') + '/'
+        else: fw, url = 'Common Core State Standards (ELA)', 'https://www.thecorestandards.org/ELA-Literacy/' + code.replace('.', '/') + '/'
+        al.append({'@type': 'AlignmentObject', 'alignmentType': 'teaches', 'educationalFramework': fw, 'targetName': std, 'targetUrl': url,
+                   'targetDescription': f'{level} fit. {_plain(text)}'})
+    lr = {'@context': 'https://schema.org', '@type': 'LearningResource', '@id': U + '#teacher-sheet',
+          'name': d['title'] + ': teacher sheet', 'description': _plain(d['lead']), 'url': U, 'mainEntityOfPage': U, 'inLanguage': 'en',
+          'learningResourceType': 'lesson plan', 'educationalUse': 'instruction',
+          'audience': {'@type': 'EducationalAudience', 'educationalRole': 'teacher'},
+          'educationalLevel': 'Grades 6-8', 'typicalAgeRange': '11-14', 'timeRequired': 'PT60M', 'isAccessibleForFree': True,
+          'license': CC_URL, 'teaches': [_plain(g) for g in d['goals']],
+          'about': [{'@type': 'Thing', 'name': topic_name(src, d)}],
+          'educationalAlignment': al,
+          'datePublished': iso_date(d['sources_checked']), 'dateModified': iso_date(d['sources_checked']),
+          'publisher': {'@id': SITE + '#organization'}, 'author': {'@id': SITE + '#organization'}}
+    if os.path.exists(pdf_path(page)):
+        lr['encoding'] = {'@type': 'MediaObject', 'name': d['title'] + ': teacher sheet (PDF)', 'contentUrl': SITE + pdf_path(page), 'encodingFormat': 'application/pdf'}
+    lr['citation'] = [{'@type': 'CreativeWork', 'name': t, 'url': u} for t, c, u, *_ in d['sources'] if u.startswith('http')]
+    return lr
+def head_seo(src, page, d):
+    """Insert or refresh the LearningResource JSON-LD and the PDF alternate link in <head> (idempotent)."""
+    head, rest = src.split('</head>', 1)
+    head = LR_RX.sub('', head)
+    head = re.sub(r'<link rel="alternate" type="application/pdf"[^>]*>\n?', '', head)
+    if not head.endswith('\n'): head += '\n'
+    if os.path.exists(pdf_path(page)):
+        head += f'<link rel="alternate" type="application/pdf" href="{pdf_path(page)}" title="{E(d["title"])}: teacher sheet (PDF)">\n'
+    head += '<script type="application/ld+json">' + json.dumps(learning_resource(page, d, src), ensure_ascii=False) + '</script>\n'
+    return head + '</head>' + rest
+
+HUB_RX = re.compile(r'<!-- TS-INDEX:START -->.*?<!-- TS-INDEX:END -->', re.S)
+def hub_block():
+    items = []
+    for f in sorted(glob.glob('data/teacher-sheets/en/*.json')):
+        d = json.load(open(f, encoding='utf8')); pg = d['page']
+        if not os.path.exists(pg): continue
+        items.append((d['title'], pg, pdf_path(pg) if os.path.exists(pdf_path(pg)) else None))
+    items.sort(key=lambda x: x[0].lower())
+    lis = ''.join(f'<li><a href="{E(pg)}#teachers">{E(t)}</a>' + (f' <span class="ts-hub-pdf">(<a href="{E(pdf)}">PDF</a>)</span>' if pdf else '') + '</li>' for t, pg, pdf in items)
+    return ('<!-- TS-INDEX:START --><section class="sp-hub ts-hub" id="teacher-sheets" aria-labelledby="ts-hub-h"><style>.ts-hub{max-width:62rem;margin:1.5rem auto;padding:0 1rem}.ts-hub ul{columns:2 22rem;column-gap:2rem;padding-inline-start:1.2rem;margin:.6rem 0}.ts-hub li{break-inside:avoid;margin:.25rem 0;line-height:1.4}.ts-hub a{display:inline-block;padding:.2rem 0;min-height:44px;box-sizing:border-box}.ts-hub .ts-hub-pdf{white-space:nowrap}</style>'
+            f'<h2 id="ts-hub-h">New teacher sheets</h2><p>{len(items)} sheets so far. Each is a 60-minute lesson for grades 6 to 8 with a numbered source list, an Answer Key and a downloadable PDF. More are added regularly.</p>'
+            f'<ul>{lis}</ul></section><!-- TS-INDEX:END -->')
+def update_hub(path='Teachers.html'):
+    s = open(path, encoding='utf8').read()
+    blk = hub_block()
+    if HUB_RX.search(s): new = HUB_RX.sub(lambda m: blk, s, count=1)
+    else: new = s.replace('<!-- TEACHHOME:END -->', '<!-- TEACHHOME:END -->' + blk, 1)
+    if new != s: open(path, 'w', encoding='utf8').write(new); print('updated', path)
+    else: print('unchanged', path)
+
 def apply(page):
     d = json.load(open(f'data/teacher-sheets/en/{page.replace(".html", "")}.json', encoding='utf8'))
     src = open(page, encoding='utf8').read()
@@ -277,6 +349,7 @@ def apply(page):
     pdf = pdf_path(page)
     new = sec + '\n' + render(d, h2, actions, std, pdf if os.path.exists(pdf) else None, page=page) + '</section>'
     out = src[:m.start(2)] + new + src[m.end(2):]
+    out = head_seo(out, page, d)
     if out != src:
         open(page, 'w', encoding='utf8').write(out); print('updated', page)
     else: print('unchanged', page)
@@ -285,3 +358,4 @@ if __name__ == '__main__':
     sync_css()
     pages = sys.argv[1:] or [os.path.basename(p).replace('.json', '.html') for p in sorted(glob.glob('data/teacher-sheets/en/*.json'))]
     for p in pages: apply(p)
+    update_hub()
