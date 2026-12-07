@@ -94,7 +94,7 @@ for f in sorted(glob.glob('scripts/courses/*.py')):
     m = importlib.import_module('courses.' + n)
     if getattr(m, 'STATUS', '') == 'live': MODS.append(m)
 LIVE = {m.ID: m for m in MODS}
-SHELL_COURSES = {'calc1'}  # courses converted to the AERO 101 shell by scripts/apply-course-shell.py
+SHELL_COURSES = {'calc1', 'phys110'}  # courses converted to the AERO 101 shell by scripts/apply-course-shell.py
 DONE = {}  # course ID -> languages it is fully translated (and built) in
 
 def katex(texs):
