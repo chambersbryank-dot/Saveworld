@@ -58,6 +58,6 @@ jobs:
         with:
           node-version: 20
       - name: Install SEO lint dependency
-        run: pip install --quiet beautifulsoup4 || true
+        run: pip install --quiet beautifulsoup4 lxml || true
       - name: IndexNow + SEO lint (post-deploy)
         run: bash scripts/post-deploy.sh || true
