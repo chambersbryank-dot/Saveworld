@@ -13,6 +13,7 @@ scripts/course-shell-data.py. Pages written by this script are no longer produce
 scripts/build-courses.py (it skips them, like AERO 101 and AERO 410).
 """
 import html
+import os
 import importlib.util
 import re
 import subprocess
@@ -20,6 +21,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+SRC_REF = os.environ.get('SRC_REF', 'HEAD')  # git ref the pre-shell pages are read from
 LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
 REF = 'Intro_to_Aerospace_Engineering.html'
 
@@ -100,9 +102,9 @@ def build(cid, lang):
     if 'class="crs-acts"' in h:
         # Already converted in the working tree: start again from the committed page.
         rel = page if lang == 'en' else f'{lang}/{page}'
-        h = subprocess.check_output(['git', 'show', f'HEAD:{rel}'], cwd=ROOT).decode('utf-8')
+        h = subprocess.check_output(['git', 'show', f'{SRC_REF}:{rel}'], cwd=ROOT).decode('utf-8')
         if 'class="crs-acts"' in h:
-            raise SystemExit(f'{rel} is already in the shell at HEAD; nothing to convert')
+            raise SystemExit(f'{rel} is already in the shell at {SRC_REF}; nothing to convert')
     ref = rd(lang, REF)
     L = lambda d: d[lang]
 
