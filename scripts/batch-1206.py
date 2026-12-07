@@ -20,6 +20,10 @@ def load(name, path):
 
 PG = load('pages1206', 'scripts/batch-1206-pages.py')
 TRM = load('tr1206', 'scripts/batch-1206-tr.py')
+for _x in ('b', 'c'):
+    _p = f'scripts/batch-1206-tr-{_x}.py'
+    if os.path.exists(_p):
+        TRM.EXTRA.update(load('tr1206' + _x, _p).EXTRA)
 BATCH = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith('-') else 'a'
 ORDER = ['a', 'b', 'c']
 PAGES = list(getattr(PG, BATCH.upper()))
@@ -70,11 +74,27 @@ NAMES_EN = names('en')
 def src(name, url):
     return f'<p class="fact-source">Source: <a href="{E(url)}" target="_blank" rel="noopener">{E(name)}</a></p>'
 
+SHELL_FILE = 'Instituto_Terra.html'   # batch A page: generic For Teachers block + refreshed template (Cabo_Pulmo.html now carries a full teacher sheet)
+
 def shell_blocks():
-    s = open('Cabo_Pulmo.html', encoding='utf8').read()
+    """Read a batch A page and map it back to the Cabo placeholders write_english() expects."""
+    s = open(SHELL_FILE, encoding='utf8').read()
+    a = PG.A[0]
+    desc = re.search(r'<meta name="description" content="([^"]*)"', s).group(1)
+    for d in (desc, html.unescape(desc), E(a['blurb']), a['blurb']):
+        s = s.replace(d, "After fishing stopped at Mexico&#x27;s Cabo Pulmo, fish biomass grew 463% in ten years (1999–2009).")
+    for x in (E(a['alt']), a['alt']):
+        s = s.replace(x, 'A king angelfish on the reef at Cabo Pulmo, Baja California Sur')
+    s = s.replace('Instituto_Terra_Forest', 'Cabo_Pulmo_Angelfish')
+    s = s.replace('Instituto%20Terra', 'Cabo%20Pulmo%20National%20Park')
+    s = s.replace('Instituto Terra', 'Cabo Pulmo National Park')
+    s = s.replace('Instituto_Terra.html', 'Cabo_Pulmo.html').replace('hp-instituto-terra', 'hp-cabo-pulmo')
+    s = s.replace('<meta name="sp:category" content="forests">', '<meta name="sp:category" content="ocean">')
+    s = s.replace('"name": "Forests", "item": "https://www.savingplanets.com/Deforestation.html"', '"name": "Ocean", "item": "https://www.savingplanets.com/Oceans.html"')
     t = s[s.find('<!-- TEACHER:START -->'):s.find('<!-- TEACHER:END -->') + len('<!-- TEACHER:END -->')]
     c = s[s.find('<!-- CITE:START -->'):s.find('<!-- CITE:END -->') + len('<!-- CITE:END -->')]
     assert t and c
+    assert 'ts-kicker' not in t, 'teacher block must be the generic one'
     return s, t, c
 
 def related_html(p):
@@ -161,7 +181,7 @@ def write_english():
         cites = ','.join('{"@type": "CreativeWork", "url": "%s"}' % u for n, u in p['sources'])
         page = re.sub(r'"citation": \[.*?\]', '"citation": [' + cites + ']', page, count=1, flags=re.S)
         low = page.lower()
-        for bad in ('cabo pulmo', 'cabo_pulmo', 'angelfish', '463%'):
+        for bad in ('cabo pulmo', 'cabo_pulmo', 'angelfish', '463%', 'instituto', 'atlantic forest', 'aimor'):
             if bad in low:
                 raise SystemExit(f'leftover {bad} in {p["file"]}')
         page = add_hreflang(page, p['file'])
