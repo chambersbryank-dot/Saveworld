@@ -335,7 +335,12 @@ def update_hub(path='Teachers.html'):
 EARLY = ('<script>/*sheet-early*/(function(){var d=document,e=d.documentElement;'
          'if(!(/[?&]sheet=1\\b/.test(location.search)||/^#sheet\\b/.test(location.hash)))return;'
          "e.classList.add('sheet-view');function b(){if(d.body){d.body.classList.add('sheet-view');return 1}}"
-         'if(!b()){new MutationObserver(function(m,o){if(b())o.disconnect()}).observe(e,{childList:true})}})();</script>')
+         'if(!b()){new MutationObserver(function(m,o){if(b())o.disconnect()}).observe(e,{childList:true})}'
+         "var s=d.createElement('style');s.textContent='html.sheet-view:not(.sheet-ready) body{visibility:hidden}';d.head.appendChild(s);"
+         "var t0=Date.now();function r(){requestAnimationFrame(function(){e.classList.add('sheet-ready')})}"
+         "function ok(){var l=d.querySelectorAll('link[rel=preload][as=style],link[rel=stylesheet]');for(var i=0;i<l.length;i++){if(l[i].rel=='preload'||!l[i].sheet)return 0}return 1}"
+         "function t(){if(ok()||Date.now()-t0>3500)r();else setTimeout(t,40)}"
+         "d.addEventListener('DOMContentLoaded',t);setTimeout(r,5000)})();</script>")
 def early_class(src):
     # Dec 6, 2026: put the sheet-view class on <html> and <body> before first paint, so ?sheet=1 does not reflow when batchb.js (deferred) runs.
     if '/*sheet-early*/' in src: return re.sub(r'<script>/\*sheet-early\*/.*?</script>', lambda m: EARLY, src, count=1, flags=re.S)
