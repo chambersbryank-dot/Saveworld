@@ -3,6 +3,7 @@
 Everything here is written for the course it sits in. Titles, prerequisites, the For Teachers
 paragraph, the textbook line and the formula sticks are not shared between courses.
 """
+import html
 import re
 from urllib.parse import quote
 
@@ -56,7 +57,7 @@ def sticks_html(cid, lang, page):
         # the visible equation must be part of the accessible name (axe: label-content-name-mismatch)
         label = f['stick'] + ', ' + f['title'][lang] + ', ' + FH_SUFFIX[lang]
         link = (f'<a class="sp-stick-link" href="{href}" aria-label="{label}" '
-                f'style="--x:{x}%;--y:{y}%;--a:{a}deg"><span aria-hidden="true">{f["stick"]}</span></a>')
+                f'style="--x:{x}%;--y:{y}%;--a:{a}deg"><span aria-hidden="true" data-eq="{html.escape(f["stick"])}"></span></a>')
         out.append(link)
     return ('<div class="crs-study-sticks" style="position:absolute;inset:0;height:0;pointer-events:none">' + out[0] + '</div>'
             + ''.join(out[1:]) + '\n')
