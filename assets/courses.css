@@ -914,3 +914,6 @@ html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="pro
 html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-gl dd{
   color:inherit
 }
+
+/* Faint formula sticks: the equation is painted by CSS (decorative); the link's accessible name is its aria-label. */
+a.sp-stick-link>span[data-eq]::before{content:attr(data-eq)}

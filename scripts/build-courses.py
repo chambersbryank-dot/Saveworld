@@ -119,7 +119,7 @@ _TEX = [('\\tau', 'τ'), ('\\mu', 'μ'), ('\\rho', 'ρ'), ('\\nu', 'ν'), ('\\th
         ('\\pi', 'π'), ('\\sigma', 'σ'), ('\\omega', 'ω'), ('\\alpha', 'α'), ('\\beta', 'β'), ('\\gamma', 'γ'),
         ('\\cdot', '·'), ('\\times', '×'), ('\\leq', '≤'), ('\\geq', '≥'), ('\\approx', '≈'), ('\\infty', '∞'),
         ('\\,', ' '), ('\\ ', ' ')]
-def tex_plain(tex):
+def _tex_plain_old(tex):
     """Readable equation text for copy and read-aloud. KaTeX's visual layer copies as broken glyphs."""
     s = tex
     s = re.sub(r'\\frac\{([^{}]+)\}\{([^{}]+)\}', r'(\1)/(\2)', s)
@@ -129,6 +129,11 @@ def tex_plain(tex):
     s = s.replace('{', '').replace('}', '')
     s = re.sub(r'\\[a-zA-Z]+', '', s)
     return re.sub(r'\s+', ' ', s).strip()
+def tex_plain(tex):
+    """Equation text under each rendered equation; the converter lives in scripts/tex-plain.py."""
+    spec = importlib.util.spec_from_file_location('tex_plain_mod', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tex-plain.py'))
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    return m.tex_plain(tex)
 # English equation captions on AERO 101. A future course rebuild keeps the Formula Help link.
 AERO_HELP = {
     'Steady, level, unaccelerated flight': 'level', 'Weight': 'weight', 'Weighted trade-study score': 'trade',
