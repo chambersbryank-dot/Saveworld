@@ -632,3 +632,101 @@ COURSES['calc3'] = {
            [('https://openstax.org/books/calculus-volume-3/pages/6-4-greens-theorem', 'OpenStax Calculus Volume 3, 6.4 Green’s Theorem')]),
     ],
 }
+
+# ---------------------------------------------------------------------------------------------
+# Engineering Graphics & CAD (ENGR 120)
+# ---------------------------------------------------------------------------------------------
+CREDIT_ORGS.update({'learn.onshape.com': 'Onshape', 'onshape.com': 'Onshape', 'freecad.org': 'FreeCAD', 'wiki.freecad.org': 'FreeCAD'})
+_LI = lambda url, text: f'<a href="{url}" rel="noopener" lang="en"><bdi dir="ltr">{text}</bdi></a>'
+
+
+def _cad_book(lang, lic_w, free_w):
+    ocw = _LI('https://ocw.mit.edu/courses/2-007-design-and-manufacturing-i-spring-2009/', 'MIT OpenCourseWare 2.007: Design and Manufacturing I')
+    ons = _LI('https://learn.onshape.com/', 'Onshape Learning Center')
+    fc = _LI('https://wiki.freecad.org/Getting_started', 'FreeCAD wiki: Getting started')
+    lead = T('Free courses and guides used throughout this course: ', 'Cours et guides gratuits utilisés tout au long du cours : ',
+             'Cursos y guías gratuitos usados a lo largo del curso: ', 'دورات وأدلة مجانية تُستخدم في المقرر كله: ',
+             'Corsi e guide gratuiti usati in tutto il corso: ', 'קורסים ומדריכים חינמיים שבהם משתמשים לאורך הקורס: ')[lang]
+    return f'<p>{lead}{ocw}; {ons}; {fc}.</p>'
+
+
+COURSES['cad101'] = {
+    'page': 'Engineering_Graphics_CAD.html',
+    'title': {
+        'en': ('Engineering', 'GRAPHICS & CAD (ENGR 120)'),
+        'fr': ('Dessin', 'TECHNIQUE ET CAO (ENGR 120)'),
+        'es': ('Dibujo de', 'INGENIERÍA Y CAD (ENGR 120)'),
+        'ar': ('الرسم', 'الهندسي وCAD (<bdi dir="ltr">ENGR 120</bdi>)'),
+        'it': ('Disegno', 'TECNICO E CAD (ENGR 120)'),
+        'he': ('גרפיקה', 'הנדסית ו-CAD (<bdi dir="ltr">ENGR 120</bdi>)'),
+    },
+    'prereq': T(
+        'High-school geometry and trigonometry; comfort with a computer and mouse (a three-button mouse helps for 3D). No drawing talent is required.',
+        'Géométrie et trigonométrie du lycée ; aisance avec un ordinateur et une souris (une souris à trois boutons aide en 3D). Aucun talent de dessinateur n’est requis.',
+        'Geometría y trigonometría de secundaria; soltura con el ordenador y el ratón (un ratón de tres botones ayuda en 3D). No hace falta talento para dibujar.',
+        'الهندسة وحساب المثلثات من المرحلة الثانوية؛ والإلمام بالحاسوب والفأرة (فأرة بثلاثة أزرار تفيد في الأبعاد الثلاثة). لا يلزم موهبة في الرسم.',
+        'Geometria e trigonometria delle superiori; dimestichezza con computer e mouse (un mouse a tre pulsanti aiuta in 3D). Non serve talento per il disegno.',
+        'גיאומטריה וטריגונומטריה של תיכון; נוחות עם מחשב ועכבר (עכבר עם שלושה כפתורים עוזר בתלת־ממד). אין צורך בכישרון ציור.'),
+    'teachers': teachers_text(
+        T('technical drawing, tolerancing and 3D modeling', 'en dessin technique, tolérancement et modélisation 3D',
+          'por el dibujo técnico, el tolerancionado y el modelado 3D', 'في الرسم الهندسي والتفاوتات والنمذجة ثلاثية الأبعاد',
+          'nel disegno tecnico, nelle tolleranze e nella modellazione 3D', 'בשרטוט הנדסי, בטולרנסים ובמידול תלת־ממדי'),
+        T('9', '9', '9', 'التسع', '9', 'תשע')),
+    'book': _cad_book,
+    'book_lbl': T('Free sources', 'Sources libres', 'Fuentes gratuitas', 'مصادر مجانية', 'Fonti gratuite', 'מקורות חינמיים'),
+    'tools': {'onshape.com/en/products/free': 'u6', 'learn.onshape.com': 'u6', 'freecad.org/': 'u6', 'ocw.mit.edu/courses/2-007': 'u1'},
+    'name': T('Engineering Graphics & CAD', 'Dessin technique et CAO', 'Dibujo de ingeniería y CAD', 'الرسم الهندسي وCAD', 'Disegno tecnico e CAD', 'גרפיקה הנדסית ו-CAD'),
+    'from_tpl': T('From Engineering Graphics & CAD, Example {n}.', 'Tiré de Dessin technique et CAO, exemple {n}.', 'De Dibujo de ingeniería y CAD, ejemplo {n}.',
+                  'من مقرر الرسم الهندسي وCAD، المثال {n}.', 'Da Disegno tecnico e CAD, esempio {n}.', 'מתוך גרפיקה הנדסית ו-CAD, דוגמה {n}.'),
+    'formulas': [
+        _F('cad-fit', 'c = H − s', 'c_min = H_min − s_max,   c_max = H_max − s_min',
+           T('Clearance of a hole-and-shaft fit', 'Jeu d’un ajustement arbre-alésage', 'Holgura de un ajuste eje-agujero', 'خلوص التوافق بين العمود والثقب', 'Gioco di un accoppiamento albero-foro', 'מרווח בהתאמה בין פיר לחור'),
+           T('A fit says how a shaft sits in a hole. The smallest gap is the smallest hole minus the largest shaft; the largest gap is the largest hole minus the smallest shaft. A negative result means the parts overlap (an interference, or press, fit).',
+             'Un ajustement décrit comment un arbre s’installe dans un alésage. Le jeu minimal est l’alésage minimal moins l’arbre maximal ; le jeu maximal est l’alésage maximal moins l’arbre minimal. Un résultat négatif signifie un serrage (ajustement serré).',
+             'Un ajuste describe cómo encaja un eje en un agujero. La holgura mínima es el agujero mínimo menos el eje máximo; la máxima es el agujero máximo menos el eje mínimo. Un resultado negativo significa interferencia (ajuste a presión).',
+             'يصف التوافق كيف يستقر العمود في الثقب. أصغر خلوص هو أصغر ثقب ناقص أكبر عمود، وأكبر خلوص هو أكبر ثقب ناقص أصغر عمود. والناتج السالب يعني تداخلًا (توافق ضغط).',
+             'Un accoppiamento descrive come un albero sta in un foro. Il gioco minimo è il foro minimo meno l’albero massimo; il gioco massimo è il foro massimo meno l’albero minimo. Un risultato negativo indica interferenza (accoppiamento forzato).',
+             'התאמה מתארת איך פיר יושב בחור. המרווח הקטן ביותר הוא החור הקטן ביותר פחות הפיר הגדול ביותר; המרווח הגדול ביותר הוא החור הגדול ביותר פחות הפיר הקטן ביותר. תוצאה שלילית פירושה חפיפה (התאמת לחץ).'),
+           [sym('H_min, H_max', 'smallest and largest allowed hole size', 'dimensions minimale et maximale de l’alésage', 'tamaño mínimo y máximo permitido del agujero', 'أصغر وأكبر مقاس مسموح للثقب', 'dimensione minima e massima ammessa del foro', 'הגודל הקטן והגדול ביותר המותר לחור'),
+            sym('s_min, s_max', 'smallest and largest allowed shaft size', 'dimensions minimale et maximale de l’arbre', 'tamaño mínimo y máximo permitido del eje', 'أصغر وأكبر مقاس مسموح للعمود', 'dimensione minima e massima ammessa dell’albero', 'הגודל הקטן והגדול ביותר המותר לפיר'),
+            sym('c_min, c_max', 'the smallest and largest clearance', 'le jeu minimal et maximal', 'la holgura mínima y máxima', 'أصغر وأكبر خلوص', 'il gioco minimo e massimo', 'המרווח הקטן והגדול ביותר')],
+           ('5.1', ['A Ø25 H7/g6 fit: hole 25.000–25.021 mm, shaft 24.980–24.993 mm.', 'c_min = 25.000 − 24.993 = 0.007 mm.', 'c_max = 25.021 − 24.980 = 0.041 mm.'], 'Clearance 0.007–0.041 mm: a precise sliding fit'),
+           [('https://www.iso.org/standard/45975.html', 'ISO 286-1: ISO code system for tolerances on linear sizes, basis of tolerances, deviations and fits')]),
+        _F('cad-position', 'Ø = 2√(Δx² + Δy²)', 'Ø_pos = 2 √(Δx² + Δy²)',
+           T('Position error of a hole', 'Erreur de position d’un trou', 'Error de posición de un agujero', 'خطأ موضع الثقب', 'Errore di posizione di un foro', 'שגיאת מיקום של חור'),
+           T('A position tolerance is a circle: the hole’s axis must land inside it. Measure how far the axis is off in x and in y; twice the distance from the true spot is the diameter of the circle that would just contain it.',
+             'Une tolérance de position est un cercle : l’axe du trou doit y tomber. On mesure l’écart de l’axe en x et en y ; deux fois sa distance au point théorique est le diamètre du cercle qui le contiendrait juste.',
+             'Una tolerancia de posición es un círculo: el eje del agujero debe caer dentro. Se mide cuánto se desvía el eje en x y en y; el doble de su distancia al punto teórico es el diámetro del círculo que lo contendría justo.',
+             'تفاوت الموضع دائرة: يجب أن يقع محور الثقب داخلها. نقيس انحراف المحور في x وفي y، وضعف بعده عن الموضع النظري هو قطر الدائرة التي تحتويه تمامًا.',
+             'Una tolleranza di posizione è un cerchio: l’asse del foro deve cadervi dentro. Si misura di quanto l’asse è fuori in x e in y; il doppio della distanza dal punto teorico è il diametro del cerchio che lo conterrebbe appena.',
+             'טולרנס מיקום הוא עיגול: ציר החור חייב ליפול בתוכו. מודדים כמה הציר סוטה ב־x וב־y; כפול המרחק מהנקודה התאורטית הוא קוטר העיגול שיכיל אותו בדיוק.'),
+           [sym('Δx, Δy', 'measured offsets from the true position', 'écarts mesurés par rapport à la position théorique', 'desviaciones medidas respecto a la posición teórica', 'الانحرافات المقيسة عن الموضع النظري', 'scostamenti misurati dalla posizione teorica', 'הסטיות הנמדדות מהמיקום התאורטי'),
+            sym('Ø_pos', 'the position error, as a diameter (compare it with the tolerance)', 'l’erreur de position, en diamètre (à comparer à la tolérance)', 'el error de posición, como diámetro (compárelo con la tolerancia)', 'خطأ الموضع على شكل قطر (قارنه بالتفاوت)', 'l’errore di posizione, come diametro (da confrontare con la tolleranza)', 'שגיאת המיקום כקוטר (משווים לטולרנס)')],
+           ('4.1', ['A hole should be at (50, 30) mm. It measures (50.03, 29.98) mm. The position tolerance is Ø0.1.', 'Δx = 0.03 and Δy = 0.02.', 'Ø = 2√(0.0009 + 0.0004) = 0.072.'], 'Ø0.072 ≤ Ø0.1: the hole passes'),
+           [('https://www.asme.org/codes-standards/find-codes-standards/y14-5-dimensioning-tolerancing', 'ASME Y14.5: Dimensioning and Tolerancing')]),
+        _F('cad-fuel', 'fuel saved ≈ 6–8% of fuel used', 'fuel saved ≈ (6% to 8%) × yearly fuel use,   for a car 10% lighter',
+           T('Fuel saved by a lighter car', 'Carburant économisé par une voiture plus légère', 'Combustible ahorrado por un coche más ligero', 'الوقود الموفَّر في سيارة أخف', 'Carburante risparmiato da un’auto più leggera', 'דלק שנחסך ברכב קל יותר'),
+           T('Lightweighting is a design choice that CAD makes visible: remove material where it does no work. The U.S. Department of Energy reports that a 10% lighter vehicle improves fuel economy by about 6–8%. Apply that range to the fuel the car uses in a year.',
+             'L’allègement est un choix de conception que la CAO rend visible : retirer la matière là où elle ne travaille pas. Le Département de l’Énergie des États-Unis indique qu’un véhicule 10 % plus léger améliore l’économie de carburant d’environ 6 à 8 %. On applique cette plage au carburant consommé en un an.',
+             'El aligeramiento es una decisión de diseño que el CAD hace visible: quitar material donde no trabaja. El Departamento de Energía de EE. UU. indica que un vehículo 10 % más ligero mejora la economía de combustible en torno a un 6–8 %. Se aplica ese intervalo al combustible que el coche gasta en un año.',
+             'التخفيف من الوزن قرار تصميمي يجعله CAD مرئيًا: أزل المادة حيث لا تعمل. تفيد وزارة الطاقة الأمريكية بأن مركبة أخف بنسبة 10٪ تحسّن اقتصاد الوقود بنحو 6–8٪. نطبّق هذا المدى على الوقود الذي تستهلكه السيارة في السنة.',
+             'L’alleggerimento è una scelta progettuale che il CAD rende visibile: togliere materiale dove non lavora. Il Dipartimento dell’Energia degli Stati Uniti indica che un veicolo più leggero del 10% migliora il consumo di circa il 6–8%. Si applica questo intervallo al carburante usato in un anno.',
+             'הקלת משקל היא החלטת תכנון שה־CAD הופך לגלויה: מסירים חומר במקום שבו הוא לא עובד. משרד האנרגיה האמריקאי מדווח שרכב קל ב־10% משפר את יעילות הדלק בכ־6–8%. מחילים את הטווח הזה על הדלק שהרכב צורך בשנה.'),
+           [sym('6% to 8%', 'the Department of Energy’s range for a 10% weight reduction', 'la plage du Département de l’Énergie pour 10 % de poids en moins', 'el intervalo del Departamento de Energía para un 10 % menos de peso', 'مدى وزارة الطاقة لخفض الوزن بنسبة 10٪', 'l’intervallo del Dipartimento dell’Energia per il 10% di peso in meno', 'הטווח של משרד האנרגיה להפחתת משקל של 10%'),
+            sym('yearly fuel use', 'distance per year ÷ 100 × litres per 100 km', 'distance par an ÷ 100 × litres aux 100 km', 'distancia al año ÷ 100 × litros por 100 km', 'المسافة السنوية ÷ 100 × لترات لكل 100 كم', 'distanza annua ÷ 100 × litri ogni 100 km', 'מרחק בשנה ÷ 100 × ליטרים ל־100 ק״מ')],
+           ('9.2', ['A 1,500 kg car is lightened by 10% (150 kg). It uses 8 L/100 km and drives 15,000 km a year.', 'Yearly fuel = 15,000 ÷ 100 × 8 = 1,200 L.', '6%: 72 L. 8%: 96 L.'], 'About 72–96 L of fuel saved per year'),
+           [('https://www.energy.gov/cmei/vehicles/materials-technologies', 'U.S. Department of Energy: Materials Technologies')]),
+        _F('cad-co2', 'CO₂ ≈ 2.35 kg per litre', 'CO₂ (kg) ≈ 2.35 × fuel burned (L)',
+           T('CO₂ from gasoline', 'CO₂ de l’essence', 'CO₂ de la gasolina', 'ثاني أكسيد الكربون الناتج عن البنزين', 'CO₂ della benzina', 'CO₂ מבנזין'),
+           T('Burning one gallon of gasoline releases 8,887 grams of CO₂, according to the U.S. EPA. Divide by 3.785 litres per gallon and you get about 2.35 kg for each litre, so fuel saved converts directly to CO₂ avoided.',
+             'Selon l’EPA américaine, brûler un gallon d’essence libère 8 887 grammes de CO₂. En divisant par 3,785 litres par gallon, on obtient environ 2,35 kg par litre : le carburant économisé se convertit directement en CO₂ évité.',
+             'Según la EPA de EE. UU., quemar un galón de gasolina libera 8.887 gramos de CO₂. Dividido entre 3,785 litros por galón, resultan unos 2,35 kg por litro, así que el combustible ahorrado se convierte directamente en CO₂ evitado.',
+             'وفق وكالة حماية البيئة الأمريكية، يُطلق حرق غالون واحد من البنزين 8887 غرامًا من ثاني أكسيد الكربون. وبالقسمة على 3.785 لتر للغالون نحصل على نحو 2.35 كغ لكل لتر، فيتحول الوقود الموفَّر مباشرة إلى انبعاثات مُجنَّبة.',
+             'Secondo l’EPA statunitense, bruciare un gallone di benzina libera 8.887 grammi di CO₂. Dividendo per 3,785 litri per gallone si ottengono circa 2,35 kg per litro, quindi il carburante risparmiato si converte direttamente in CO₂ evitata.',
+             'לפי ה־EPA האמריקאית, שריפת גלון בנזין משחררת 8,887 גרם CO₂. אם מחלקים ב־3.785 ליטרים לגלון מקבלים כ־2.35 ק״ג לליטר, ולכן דלק שנחסך מתורגם ישירות ל־CO₂ שנמנע.'),
+           [sym('2.35 kg/L', '8,887 g per gallon ÷ 3.785 L per gallon', '8 887 g par gallon ÷ 3,785 L par gallon', '8.887 g por galón ÷ 3,785 L por galón', '8887 غرامًا للغالون ÷ 3.785 لتر للغالون', '8.887 g per gallone ÷ 3,785 L per gallone', '8,887 גרם לגלון ÷ 3.785 ליטרים לגלון'),
+            sym('fuel burned', 'litres of gasoline', 'litres d’essence', 'litros de gasolina', 'لترات البنزين', 'litri di benzina', 'ליטרים של בנזין')],
+           ('9.3', ['EPA: 8,887 g of CO₂ per gallon of gasoline. 8.887 kg ÷ 3.785 L = 2.35 kg/L.', 'For 72 L: 72 × 2.35 = 169 kg. For 96 L: 96 × 2.35 = 225 kg.'], 'About 170–225 kg of CO₂ per car per year (a simplified estimate)'),
+           [('https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-vehicle', 'U.S. EPA: Greenhouse gas emissions from a typical passenger vehicle')]),
+    ],
+}
