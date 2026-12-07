@@ -53,7 +53,8 @@ def sticks_html(cid, lang, page):
     for i, f in enumerate(forms):
         x, y, a = STICK_POS[i]
         href = f'Formula_Help.html?return={page}%23top#{f["id"]}'
-        label = f['title'][lang] + ', ' + FH_SUFFIX[lang]
+        # the visible equation must be part of the accessible name (axe: label-content-name-mismatch)
+        label = f['stick'] + ', ' + f['title'][lang] + ', ' + FH_SUFFIX[lang]
         link = (f'<a class="sp-stick-link" href="{href}" aria-label="{label}" '
                 f'style="--x:{x}%;--y:{y}%;--a:{a}deg"><span aria-hidden="true">{f["stick"]}</span></a>')
         out.append(link)
