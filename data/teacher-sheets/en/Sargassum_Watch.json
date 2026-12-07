@@ -1,0 +1,354 @@
+{
+ "title": "Sargassum: Tracking a Seaweed Belt From Space",
+ "lead": "A 60-minute lesson for grades 6 to 8 (ages 11 to 14). Students flag seaweed in practice satellite data, test a claim about growth with real numbers, and sort what scientists know from what they are still testing.",
+ "glance": [
+  [
+   "Subject",
+   "Life science (ocean ecosystems) and Earth science (satellite observation), with math (percents and growth)"
+  ],
+  [
+   "Age and grade",
+   "Ages 11 to 14, grades 6 to 8"
+  ],
+  [
+   "Time",
+   "60 minutes in class, about 15 minutes to prepare"
+  ],
+  [
+   "Materials",
+   "Printed or projected student tasks, pencils, calculators, colored pencils"
+  ],
+  [
+   "Safety",
+   "Classroom only. No special safety needs."
+  ],
+  [
+   "Classroom trial",
+   "Not yet trialed in a classroom."
+  ]
+ ],
+ "big_question": "How can a satellite find a seaweed belt that stretches across an ocean, and how sure are scientists about why it keeps growing?",
+ "goals": [
+  "Explain how satellites tell floating seaweed from plain seawater.",
+  "Use numbers from real reports to test a claim about growth, and say what two numbers can and cannot show.",
+  "Sort statements into measured facts, reasoned judgment and possibilities still being tested."
+ ],
+ "success": [
+  "I can say in one sentence how a satellite spots sargassum.",
+  "I can explain why two numbers alone cannot prove a rate of growth.",
+  "I can tell a measured fact from a possible explanation."
+ ],
+ "background": [
+  [
+   "What sargassum is and why it matters",
+   "Sargassum is a floating brown algae, commonly called seaweed [1]. In moderate amounts in the open ocean it gives habitat to turtles, invertebrates, fish and birds, and adds oxygen to the water through photosynthesis [1]. Too much near shore can tangle and suffocate marine life, and mats that sink can smother corals and seagrasses. On beaches, decomposing sargassum releases hydrogen sulfide, a rotten-egg-smelling gas that can be a problem for ecosystems and tourism [1][2]."
+  ],
+  [
+   "The Great Atlantic Sargassum Belt",
+   "Before 2011 most open-ocean sargassum floated in patches in the Gulf of Mexico and the Sargasso Sea [2]. A huge belt of it, from West Africa to the Gulf of Mexico, started in 2011 and has formed every year since except 2013 [2]. NASA says sargassum has been thinning in the Sargasso Sea while growing in the tropical Atlantic, a trend underway since 2011 [1]. Ocean currents and winds shape the belt [1][2]. Although the belt looks continuous on a map, it is made of separate mats scattered across the surface [1]."
+  ],
+  [
+   "How satellites see it",
+   "Sargassum has plant structure and chlorophyll, so it reflects more near-infrared light than plain seawater [1]. Scientists flag pixels where the reflectance spikes above what seawater produces, then use the size of the spike to estimate density, the fraction of the ocean surface covered in each pixel [1]. Density can be turned into biomass, the total weight of sargassum [1]. NASA's PACE satellite, launched in February 2024, now feeds the Sargassum Watch System with daily and weekly maps [1]."
+  ],
+  [
+   "What is known, and what is still being tested",
+   "A 2019 report said the biggest bloom, in 2018, held more than 20 million tons of sargassum [2]. NOAA's science center reported 38 million metric tons for July 2025 [3], and NASA says June 2026 was the second-highest year in the satellite record, slightly behind 2025 [1]. Why the belt keeps growing is still being studied. In 2019 the researchers called their evidence for nutrient causes preliminary, and said the blooms did not occur because of increased water temperature [2]. In 2026 a USF scientist said the exact mechanism is still being investigated and may involve ocean warming, several nutrient sources, and the way large mats attract other organisms such as nitrogen-fixing bacteria [1]."
+  ]
+ ],
+ "words": [
+  [
+   "sargassum",
+   "A floating brown seaweed that forms mats on the ocean surface.",
+   "[1]"
+  ],
+  [
+   "reflectance",
+   "How much of the light that hits a surface bounces back to the sensor.",
+   "[1]"
+  ],
+  [
+   "pixel",
+   "One tiny square of a satellite image. Each pixel has its own measurement.",
+   "[1]"
+  ],
+  [
+   "biomass",
+   "The total weight of living material in an area.",
+   "[1]"
+  ],
+  [
+   "hypothesis",
+   "A possible explanation that is still being tested.",
+   "[1][2]"
+  ]
+ ],
+ "mistakes": [
+  "Thinking the belt is one solid carpet. It is made of separate mats scattered across the ocean, even though the map looks continuous [1].",
+  "Treating \"possibly related to ocean warming\" as a proven cause. The scientists say the mechanism is still being investigated [1].",
+  "Comparing \"tons\" and \"metric tons\" without checking. A metric ton is 1,000 kilograms. The 2019 report says \"tons\" and the 2025 report says \"metric tons\" [2][3]."
+ ],
+ "prereq": "Finding fractions and percents of a set, multiplying and dividing with a calculator, and reading a short informational text.",
+ "plan": [
+  [
+   "Engage",
+   "7",
+   "Ask the big question. Read aloud the sentence about rotten-egg smell on beaches and the sentence about dolphins and fish using mats in the open ocean [1][2].",
+   "Students say why the same seaweed can be helpful and harmful."
+  ],
+  [
+   "Explore",
+   "15",
+   "Hand out Task 1. Students flag the practice pixels and work out the fraction flagged.",
+   "Pairs agree on the flagged pixels. Evidence: completed table."
+  ],
+  [
+   "Explain",
+   "10",
+   "Introduce the belt and the words to teach [1][2]. Show how reflectance and density link to biomass.",
+   "Students explain in their own words why a satellite needs plain seawater as a comparison."
+  ],
+  [
+   "Elaborate",
+   "16",
+   "Set Task 2 (numbers over time) and Task 3 (what is known, and what is being tested?).",
+   "Students test a growth claim and sort statements."
+  ],
+  [
+   "Evaluate",
+   "12",
+   "Set the exit task. Return to the big question.",
+   "Students write a claim with two cited numbers and one limit."
+  ]
+ ],
+ "prep": [
+  "Print Tasks 1 to 3, or project them.",
+  "Open NASA's July 2026 article [1] once; it has the maps and chart you can show on screen."
+ ],
+ "short": "For a 30-minute version, do Task 1 and the exit task. To stretch to two lessons, add a day where students read the maps and chart in the NASA article and describe the seasonal pattern.",
+ "tasks_intro": "Practice data: the ten reflectance values below are made-up practice values, not real satellite measurements. All numbers about the belt in Tasks 2 and 3 come from NASA, the University of South Florida and NOAA [1][2][3].",
+ "data_table": {
+  "head": [
+   "Pixel",
+   "Near-infrared reflectance (practice units)"
+  ],
+  "rows": [
+   [
+    "A",
+    "2"
+   ],
+   [
+    "B",
+    "3"
+   ],
+   [
+    "C",
+    "2"
+   ],
+   [
+    "D",
+    "9"
+   ],
+   [
+    "E",
+    "12"
+   ],
+   [
+    "F",
+    "11"
+   ],
+   [
+    "G",
+    "3"
+   ],
+   [
+    "H",
+    "2"
+   ],
+   [
+    "I",
+    "8"
+   ],
+   [
+    "J",
+    "2"
+   ]
+  ]
+ },
+ "tasks": [
+  [
+   "Task 1: find the seaweed pixels",
+   [
+    "Plain seawater in this practice set reads about 2 to 3. Flag every pixel with a reflectance above 5. Which pixels do you flag?",
+    "What fraction and what percent of the ten pixels did you flag?",
+    "Why do scientists need to know what plain seawater reads before they flag a pixel?",
+    "NASA says the belt looks continuous on a map but is made of separate mats [1]. Explain how a map of flagged pixels could look continuous even if the mats are scattered."
+   ]
+  ],
+  [
+   "Task 2: numbers over time",
+   [
+    "A 2019 report says the 2018 bloom held more than 20 million tons [2]. NOAA reports 38 million metric tons for July 2025 [3]. About how many times larger is 38 than 20?",
+    "A USF scientist says the total amount has been \"more than doubling every five years\" since 2011 [1]. If an amount doubles every 5 years, how many times larger is it after 10 years? After 15 years?",
+    "Do the 2018 and 2025 numbers alone prove \"more than doubling every five years\"? Give two reasons."
+   ]
+  ],
+  [
+   "Task 3: what is known, and what is still being tested?",
+   [
+    "Sort each statement as a measured fact, reasoned judgment, or a possibility still being tested: (a) The belt formed every year from 2011 to 2018 except 2013. (b) The nutrient evidence is preliminary and based on limited field data. (c) The mechanism may be related to ocean warming, nutrient sources and mats that attract nitrogen-fixing bacteria.",
+    "In 2019 the researchers said the blooms did not occur because of increased water temperature [2]. In 2026 a USF scientist said the mechanism may be related to ocean warming [1]. Describe how the explanation changed, and say why that is normal in science."
+   ]
+  ],
+  [
+   "Exit task: answer the big question",
+   [
+    "Write a claim about how well satellites help coastal towns prepare for sargassum. Include two numbers or facts with source numbers, one limit, and one sentence of reasoning."
+   ]
+  ]
+ ],
+ "answers": [
+  [
+   "Task 1",
+   "1. Pixels D (9), E (12), F (11) and I (8) are above 5. 2. 4 of 10 pixels, which is 4/10 = 40%. 3. The seaweed signal is a spike above what seawater alone produces, so without the seawater reading there is nothing to compare against [1]. 4. If neighboring pixels each contain some mats, they are all flagged, so the flagged pixels touch each other and look like a solid belt even though each pixel is only partly covered [1]."
+  ],
+  [
+   "Task 2",
+   "1. 38 ÷ 20 = 1.9, so about 1.9 times, and at most that, because the 2019 number is \"more than 20 million\". 2. After 10 years: 2 × 2 = 4 times. After 15 years: 2 × 2 × 2 = 8 times. 3. Reasons (any two): the two numbers are seven years apart, so 1.9 times is a slower rate than doubling every five years would give; a rate needs a whole series of measurements, not two points; the 2018 figure says \"tons\" and the 2025 figure says \"metric tons\"; the figures come from different reports and may not measure exactly the same thing [1][2][3]. The statement about doubling comes from a longer satellite record, which is why the NASA chart matters [1]."
+  ],
+  [
+   "Task 3",
+   "1. (a) Measured fact: it comes from satellite observation [2]. (b) Reasoned judgment: the researchers say the evidence is preliminary and they need more research [2]. (c) A possibility still being tested: the scientist says the exact mechanism is still being investigated [1]. 2. In 2019 the researchers said the blooms did not occur because of increased water temperature. In 2026 the scientist listed ocean warming as a possible factor along with nutrient sources and mats attracting nitrogen-fixing bacteria [1][2]. That is normal: scientists test explanations as more data arrive, and they say clearly which parts are not yet settled."
+  ],
+  [
+   "Exit task (strong answer)",
+   "Satellites help coastal towns prepare because they can see the whole belt and the local beaches every day: a USF scientist says satellite observations are the only method that captures both scales on a daily basis [1]. The belt reached a record 38 million metric tons in July 2025 [3]. One limit is that a satellite shows how much sargassum is offshore, but whether a particular beach is hit depends on local winds and currents that are hard to predict. Daily maps give time to get ready."
+  ]
+ ],
+ "support": [
+  [
+   "Needs more support",
+   "Give the table with the seawater range shaded and the flagged pixels started. Provide the sentence starter: \"A pixel is flagged when its reflectance is above ___ because...\". Allow a calculator."
+  ],
+  [
+   "Ready for more challenge",
+   "NASA's chart uses the MODIS record since March 2000 [1]. Describe in two sentences what the chart shows about the seasons and about 2011, and say what a reader can and cannot conclude from one chart."
+  ],
+  [
+   "Multilingual learners",
+   "Pre-teach seaweed, beach, satellite, map, grow and smell with pictures. Accept labeled sketches and short answers."
+  ],
+  [
+   "Ways to show learning",
+   "Written answer, a one-minute spoken explanation, or a labeled map with a caption. All use the same rubric."
+  ]
+ ],
+ "rubric": {
+  "head": [
+   "Criterion",
+   "Strong (3)",
+   "Secure (2)",
+   "Developing (1)"
+  ],
+  "rows": [
+   [
+    "Finding the seaweed",
+    "Correct pixels, fraction and percent, and explains why seawater is the comparison.",
+    "Pixels correct but no explanation.",
+    "Pixels or method missing."
+   ],
+   [
+    "Using numbers",
+    "Ratio and doubling correct, and gives two reasons the two numbers cannot prove a rate.",
+    "Calculations correct, one reason.",
+    "Method or reasons missing."
+   ],
+   [
+    "Known versus possible",
+    "Sorts all statements correctly and explains why explanations change.",
+    "Two of three sorted correctly.",
+    "Sorting unclear."
+   ]
+  ]
+ },
+ "planet": {
+  "people": "A USF scientist says satellite tracking helps communities know the current extent of sargassum and prepare for what is coming [1]. Too much sargassum on beaches can affect people's health and tourism [1][2].",
+  "nature": "In the open ocean, sargassum is habitat for turtles, fish and birds [1]. Too much near shore can suffocate marine life and smother corals and seagrasses [1]. Watching the belt helps scientists understand a large change in the Atlantic."
+ },
+ "alignment": [
+  [
+   "CCSS RST.6-8.8",
+   "Distinguish among facts, reasoned judgment based on research findings, and speculation in a text.",
+   "Strong",
+   "Task 3 (fact, reasoned judgment and possibility)."
+  ],
+  [
+   "CCSS RST.6-8.1",
+   "Cite specific textual evidence to support analysis of science and technical texts.",
+   "Strong",
+   "Exit task requires two cited facts."
+  ],
+  [
+   "NGSS MS-LS2-4",
+   "Construct an argument supported by empirical evidence that changes to physical or biological components of an ecosystem affect populations.",
+   "Partial",
+   "Covered: using evidence from real reports to discuss how changes in the ocean (more nutrients, mats near shore) affect marine life and coasts. Not covered: students analyzing population data themselves."
+  ],
+  [
+   "CCSS 6.RP.A.3",
+   "Use ratio and rate reasoning to solve real-world and mathematical problems, e.g., by reasoning about tables of equivalent ratios, tape diagrams, double number line diagrams, or equations.",
+   "Partial",
+   "Covered: fractions, percents and growth by repeated doubling in Tasks 1 and 2. Not covered: ratio tables with unit rates."
+  ]
+ ],
+ "alignment_note": "Strong means a main focus of the lesson. Partial means only part of the standard is addressed, and the table says which part. Standard wording is quoted from nextgenscience.org and thecorestandards.org [4][5][6].",
+ "sources": [
+  [
+   "Sizing Up the Sargassum Belt (July 29, 2026)",
+   "NASA Earth Observatory",
+   "https://science.nasa.gov/earth/earth-observatory/sizing-up-the-sargassum-belt/",
+   "NASA content; credit NASA Earth Observatory"
+  ],
+  [
+   "Scientists Discover the Biggest Seaweed Bloom in the World (July 4, 2019)",
+   "University of South Florida College of Marine Science",
+   "https://www.usf.edu/marine-science/news/2019/scientists-discover-the-biggest-seaweed-bloom-in-the-world.aspx",
+   "University news release; facts quoted factually"
+  ],
+  [
+   "The USF Sargassum Outlook for the month of July estimates 38 million metric tons (August 12, 2025)",
+   "NOAA National Centers for Coastal Ocean Science",
+   "https://coastalscience.noaa.gov/multimedia/the-usf-sargassum-outlook-for-the-month-of-july-estimates-38-million-metric-tons/",
+   "U.S. Government work, public domain"
+  ],
+  [
+   "MS-LS2-4 Ecosystems: Interactions, Energy, and Dynamics",
+   "NGSS Lead States, nextgenscience.org",
+   "https://www.nextgenscience.org/pe/ms-ls2-4-ecosystems-interactions-energy-and-dynamics",
+   "Standard text quoted for alignment"
+  ],
+  [
+   "Common Core State Standards: English Language Arts, Science and Technical Subjects, Grades 6-8 (RST.6-8.1, RST.6-8.7, RST.6-8.8)",
+   "Common Core State Standards Initiative",
+   "https://www.thecorestandards.org/ELA-Literacy/RST/6-8/",
+   "Standard text quoted for alignment"
+  ],
+  [
+   "Common Core State Standards: Mathematics, Grade 6, Ratios and Proportional Relationships (6.RP.A.3)",
+   "Common Core State Standards Initiative",
+   "https://www.thecorestandards.org/Math/Content/6/RP/",
+   "Standard text quoted for alignment"
+  ]
+ ],
+ "site_links": [
+  [
+   "Sargassum Watch System (USF): the full topic page, with its Five W's and sources",
+   "Sargassum_Watch.html"
+  ]
+ ],
+ "further": "For current conditions, the University of South Florida Optical Oceanography Lab runs the Sargassum Watch System at optics.marine.usf.edu/projects/saws.html. That page did not load when we checked it on December 6, 2026, so no fact on this sheet comes from it. Source [1] lists the USF monthly outlook and the research behind the maps in its references.",
+ "page": "Sargassum_Watch.html",
+ "version": "2.0 (draft)",
+ "sources_checked": "December 6, 2026",
+ "plan_minutes": 60
+}

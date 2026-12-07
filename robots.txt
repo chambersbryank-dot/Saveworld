@@ -2,6 +2,8 @@ User-agent: *
 Allow: /
 # Every HTML page is allowed, including /fr/ /es/ /ar/ /it/ /he/.
 # Pages marked noindex (404 and redirects) stay out of the sitemap.
+# Teacher sheet PDFs are public and meant to be found: /assets/teacher-sheets/ is crawlable and listed in sitemap-teacher-sheets.xml.
+Allow: /assets/teacher-sheets/
 # Build artifacts and binary search blobs (not pages; the browser still loads them for search)
 Disallow: /search/semantic-vectors.bin
 Disallow: /search/semantic-index.json
