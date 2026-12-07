@@ -39,7 +39,7 @@ if(ocw){var links=[].slice.call(ocw.querySelectorAll('a'));
  window.addEventListener('hashchange',mark);mark()}
 var opened=[];window.addEventListener('beforeprint',function(){root.querySelectorAll('details:not([open])').forEach(function(d){d.open=true;opened.push(d)})});
 window.addEventListener('afterprint',function(){opened.forEach(function(d){d.open=false});opened=[]});prog();
-if(/^(aero101|prop|calc1|phys110|chem110|calc2)$/.test(root.getAttribute('data-course')||'')){
+if(/^(aero101|prop|calc1|phys110|chem110|calc2|calc3)$/.test(root.getAttribute('data-course')||'')){
   function crsPlaceTops(){
     /* Back to top never shows in the first two screens: each link must start more than
        2 viewport heights below the top of the page. Links are placed top to bottom so that
