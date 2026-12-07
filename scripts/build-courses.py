@@ -94,6 +94,7 @@ for f in sorted(glob.glob('scripts/courses/*.py')):
     m = importlib.import_module('courses.' + n)
     if getattr(m, 'STATUS', '') == 'live': MODS.append(m)
 LIVE = {m.ID: m for m in MODS}
+SHELL_COURSES = {'calc1'}  # courses converted to the AERO 101 shell by scripts/apply-course-shell.py
 DONE = {}  # course ID -> languages it is fully translated (and built) in
 
 def katex(texs):
@@ -928,6 +929,8 @@ if __name__ == '__main__':
             for m in MODS:
                 if m.PAGE == 'Propulsion.html':
                     continue  # AERO 410 stays frozen while OER Commons review is open
+                if m.ID in SHELL_COURSES:
+                    continue  # page now comes from scripts/apply-course-shell.py (AERO 101 shell); do not overwrite it
                 f = out(m.PAGE)
                 if LANG == 'en' or LANG in DONE.get(m.ID, ()):
                     title = _(m.TITLE) + ' (' + m.CODE + ')'
