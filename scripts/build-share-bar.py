@@ -21,7 +21,7 @@ T = {
             mail='Correo', mailA='Compartir por correo', copy='Copiar enlace', copied='Copiado',
             spread='Ayuda a correr la voz'),
  'ar': dict(h='شارك هذه الصفحة', share='مشاركة', shareA='شارك هذه الصفحة',
-            x='المشاركة على X', fb='المشاركة على فيسبوك', li='المشاركة على لينكدإن',
+            x='المشاركة على X', fb='المشاركة على Facebook', li='المشاركة على LinkedIn',
             mail='بريد', mailA='المشاركة بالبريد', copy='نسخ الرابط', copied='تم النسخ',
             spread='ساعد في نشر الخبر'),
  'it': dict(h='Condividi questa pagina', share='Condividi', shareA='Condividi questa pagina',
