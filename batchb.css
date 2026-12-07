@@ -22,31 +22,112 @@
 .cite-copy:hover { background: #009cde; color: #fff; }
 .print-sheet { font: inherit; cursor: pointer; border: 0; }
 #teachers, .teacher-box { scroll-margin-top: calc(var(--spn-h, 96px) + 0.6rem); }
-/* 44px tap target for citation links; keep the visible [n] as plain text, not a button. */
-a.ts-ref {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 44px;
-  min-height: 44px;
-  vertical-align: middle;
-  box-sizing: border-box;
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 2px;
-  font: inherit;
-  font-weight: inherit;
-  line-height: 1;
-  background: none;
-  border: 0;
-  padding: 0;
-  margin: 0;
-  box-shadow: none;
-  border-radius: 0;
+/* TS-V2:START */
+/* Teacher sheet design (Dec 6, 2026): the master template for every website For Teachers section (all languages).
+   Tokens follow the AERO 101 course page: SPMont/Montserrat, #171717 text, #111 headings, #0a4f78 accent, #f1f1f1 pane,
+   1.12rem h3, and the AERO 101 Earth watermark (24%, multiply, same size and placement).
+   Source: scripts/teacher-sheet-v2.css.tpl. scripts/teacher-sheet-v2.py (sync_css) expands it into batchb.css; the PDF script inlines it,
+   so the website and the teacher PDFs share one design. html body.pranjay.soln-page .teacher-box = html body.pranjay.soln-page .teacher-box */
+html body.pranjay.soln-page .teacher-box { --ts-ink:#171717; --ts-head:#111; --ts-accent:#0a4f78; --ts-tint:#e8f0f5; --ts-line:#8a9aa6; --ts-soft:#eceff1;
+  position:relative; isolation:isolate; overflow:hidden; margin-block:1rem;
+  font-family:SPMont, Montserrat, "Segoe UI", sans-serif; font-size:1rem; line-height:1.4; color:var(--ts-ink) !important;
+  background:#f1f1f1 !important; border:1px solid rgba(23,23,23,.14) !important; border-radius:14px; padding:.75rem 1rem .85rem !important; }
+html body.pranjay.soln-page .teacher-box::before { content:"" !important; position:absolute; z-index:-1; pointer-events:none; width:min(86vw,860px); height:min(86vw,860px); aspect-ratio:1; max-width:none;
+  inset-inline-end:-8%; top:0; opacity:.24; mix-blend-mode:multiply; border:0 solid transparent; background:none;
+  border-image:url("assets/hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch; }
+html body.pranjay.soln-page .teacher-box :is(p,li,td,th,dd,figcaption,label,legend,span,strong) { font-family:inherit; }
+html body.pranjay.soln-page .teacher-box :is(p,li,td,th,dd,figcaption,label,legend) { color:var(--ts-ink) !important; line-height:1.4; }
+html body.pranjay.soln-page .teacher-box p { margin:.2rem 0 .45rem; }
+html body.pranjay.soln-page .teacher-box ul, html body.pranjay.soln-page .teacher-box ol { margin:.15rem 0 .5rem; padding-inline-start:1.3rem; }
+html body.pranjay.soln-page .teacher-box li { margin:.08rem 0; }
+html body.pranjay.soln-page .teacher-box > h2 { margin:0 0 .3rem !important; font-size:1.5rem !important; line-height:1.2; font-weight:700; color:var(--ts-head) !important; }
+html body.pranjay.soln-page .teacher-box .sol-top { margin:0; }
+html body.pranjay.soln-page .teacher-box .ts-kicker { margin:.1rem 0 0; font-size:.75rem; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:var(--ts-accent) !important; }
+html body.pranjay.soln-page .teacher-box .ts-title, html body.pranjay.soln-page .teacher-box h1 { margin:.1rem 0 .4rem; padding-bottom:.3rem; font-size:1.4rem !important; line-height:1.2; font-weight:700; color:var(--ts-head) !important; border-bottom:2px solid var(--ts-accent); }
+html body.pranjay.soln-page .teacher-box .ts-title strong { font-weight:700; color:inherit !important; }
+html body.pranjay.soln-page .teacher-box .ts-lead { margin:.25rem 0 .5rem; font-size:1.05rem; }
+html body.pranjay.soln-page .teacher-box h3 { margin:1.1rem 0 .35rem !important; padding:0 0 .18rem; font-size:1.12rem !important; line-height:1.25; font-weight:700; color:var(--ts-head) !important; border-bottom:2px solid var(--ts-accent); background:none !important; }
+html body.pranjay.soln-page .teacher-box h4 { margin:.75rem 0 .15rem !important; font-size:1rem !important; line-height:1.3; font-weight:700; color:var(--ts-head) !important; }
+html body.pranjay.soln-page .teacher-box a { color:var(--ts-accent); }
+html body.pranjay.soln-page .teacher-box .ts-made, html body.pranjay.soln-page .teacher-box .ts-review { margin:.55rem 0; padding:.4rem .8rem .45rem; background:var(--ts-tint); border:1px solid #b9cdd9; border-inline-start:4px solid var(--ts-accent); border-radius:6px; }
+html body.pranjay.soln-page .teacher-box .ts-made h3, html body.pranjay.soln-page .teacher-box .ts-review h3 { margin:.05rem 0 .2rem !important; padding:0; border:0; font-size:1rem !important; color:var(--ts-accent) !important; }
+html body.pranjay.soln-page .teacher-box .ts-made p, html body.pranjay.soln-page .teacher-box .ts-review p { margin:.15rem 0 .3rem; }
+html body.pranjay.soln-page .teacher-box .ts-meta { font-size:.9em; }
+html body.pranjay.soln-page .teacher-box .ts-planet { margin:.15rem 0; padding:.35rem .8rem; background:var(--ts-tint); border:1px solid #b9cdd9; border-inline-start:4px solid var(--ts-accent); border-radius:6px; }
+html body.pranjay.soln-page .teacher-box .ts-table-wrap { margin:.3rem 0 .65rem; overflow-x:auto; max-width:100%; }
+html body.pranjay.soln-page .teacher-box table.ts-table { width:100%; border-collapse:collapse; margin:0; font-size:.95em; line-height:1.35; }
+html body.pranjay.soln-page .teacher-box table.ts-table caption { text-align:start; font-weight:700; padding:0 0 .2rem; }
+html body.pranjay.soln-page .teacher-box table.ts-table :is(th,td) { padding:.28rem .5rem; border:1px solid var(--ts-line); text-align:start; vertical-align:top; background:transparent; }
+html body.pranjay.soln-page .teacher-box table.ts-table thead th { background:#dfe6ea; color:var(--ts-head) !important; font-size:.9em; font-weight:700; }
+html body.pranjay.soln-page .teacher-box table.ts-table tbody th { background:var(--ts-soft); font-weight:700; }
+html body.pranjay.soln-page .teacher-box table.ts-table tr { break-inside:avoid; }
+html body.pranjay.soln-page .teacher-box table.ts-glance thead th { background:var(--ts-accent); color:#fff !important; }
+html body.pranjay.soln-page .teacher-box table.ts-glance tbody th { width:9.5rem; background:var(--ts-tint); font-size:.95em; }
+html body.pranjay.soln-page .teacher-box table.ts-glance :is(th,td) { padding:.32rem .65rem; }
+html body.pranjay.soln-page .teacher-box .ts-cite-cell a.ts-ref { position:relative; display:inline-block; padding:0 .2rem; font-weight:600; text-decoration:none; color:var(--ts-accent); }
+html body.pranjay.soln-page .teacher-box .ts-cite-cell a.ts-ref::after { content:""; position:absolute; inset:-.7rem -.4rem; }
+html body.pranjay.soln-page .teacher-box sup.ts-cite { position:relative; top:-.05em; font-size:.72em; line-height:0; vertical-align:super; font-weight:600; white-space:nowrap; }
+html body.pranjay.soln-page .teacher-box sup.ts-cite a.ts-ref { position:relative; display:inline-block; min-width:.7em; padding:0 .12em; color:var(--ts-accent); text-decoration:none; font:inherit; background:none; border:0; }
+html body.pranjay.soln-page .teacher-box sup.ts-cite a.ts-ref::after { content:""; position:absolute; inset:-1.1rem -.7rem; }
+html body.pranjay.soln-page .teacher-box sup.ts-cite a.ts-ref:hover, html body.pranjay.soln-page .teacher-box sup.ts-cite a.ts-ref:focus-visible { text-decoration:underline; }
+html body.pranjay.soln-page .teacher-box sup.ts-cite .ts-comma { padding:0 .02em; }
+html body.pranjay.soln-page .teacher-box .ts-sources { margin:.25rem 0 .5rem; font-size:.92em; line-height:1.35; }
+html body.pranjay.soln-page .teacher-box .ts-sources li { margin:.22rem 0; padding:.04rem .3rem; border-radius:4px; overflow-wrap:anywhere; scroll-margin-top:calc(var(--spn-h, 96px) + 3.5rem); }
+html body.pranjay.soln-page .teacher-box .ts-sources li:target { background:#fff6cc; }
+html body.pranjay.soln-page .teacher-box a.ts-back { position:relative; display:inline-block; margin-inline-start:.35rem; padding:0 .25rem; color:var(--ts-accent); text-decoration:none; font-weight:700; }
+html body.pranjay.soln-page .teacher-box a.ts-back::after { content:""; position:absolute; inset:-.8rem -.6rem; }
+html body.pranjay.soln-page .teacher-box .std-box { margin:.55rem 0; padding:.4rem .8rem .5rem !important; background:rgba(255,255,255,.55) !important; border:1px solid rgba(23,23,23,.18) !important; border-radius:8px; }
+html body.pranjay.soln-page .teacher-box .std-box h3 { margin:.05rem 0 .15rem !important; padding:0; border:0; font-size:1rem !important; }
+html body.pranjay.soln-page .teacher-box .std-box .std-note, html body.pranjay.soln-page .teacher-box .teacher-src { margin:.1rem 0 .3rem; font-size:.9em; }
+html body.pranjay.soln-page .teacher-box .std-list { margin:0; padding-inline-start:1.2rem; }
+html body.pranjay.soln-page .teacher-box .std-list li { margin:.15rem 0; }
+html body.pranjay.soln-page .teacher-box :is(.ts-student,.ts-cards,.ts-key) { margin-top:1.3rem; padding-top:.05rem; border-top:2px dashed var(--ts-line); }
+html body.pranjay.soln-page .teacher-box :is(.ts-student,.ts-cards,.ts-key) > h3 { margin-top:.55rem !important; }
+html body.pranjay.soln-page .teacher-box .ts-fig, html body.pranjay.soln-page .teacher-box .ts-card { margin:.4rem 0; }
+html body.pranjay.soln-page .teacher-box .ts-card { padding:.35rem .55rem .45rem; background:rgba(255,255,255,.55); border:1px solid rgba(23,23,23,.18); border-radius:8px; }
+html body.pranjay.soln-page .teacher-box .ts-card-h { margin:0 0 .15rem; }
+html body.pranjay.soln-page .teacher-box .ts-card p { margin:.15rem 0; }
+html body.pranjay.soln-page .teacher-box .ts-credit { font-size:.85em; }
+html body.pranjay.soln-page .teacher-box .ts-namedate { margin:.15rem 0 .5rem; }
+html body.pranjay.soln-page .teacher-box .ts-lines p { margin:.7rem 0; border-bottom:1px solid var(--ts-line); }
+html body.pranjay.soln-page .teacher-box .ts-download { margin:.25rem 0 .4rem; }
+html body.pranjay.soln-page .teacher-box .ts-site-links { margin:.15rem 0 .4rem; }
+html body.pranjay.soln-page .teacher-box .teacher-actions { margin:.2rem 0 .1rem; }
+html body.pranjay.soln-page .teacher-box .gc-panel { display:flex !important; flex-wrap:wrap; align-items:center; gap:0 .9rem; margin:.25rem 0 .35rem !important; padding:.05rem .8rem !important; max-width:none; background:rgba(255,255,255,.55) !important; border:1px solid rgba(23,23,23,.18) !important; border-radius:8px !important; }
+html body.pranjay.soln-page .teacher-box .gc-panel p { margin:0; }
+html body.pranjay.soln-page .teacher-box .gc-panel .gc-h { margin:0; font-size:.95em; }
+html body.pranjay.soln-page .teacher-box .gc-panel fieldset { display:flex; flex-wrap:wrap; align-items:center; gap:0 .8rem; margin:0; padding:0; border:0; min-width:0; }
+html body.pranjay.soln-page .teacher-box .gc-panel legend { float:left; margin:0 .6rem 0 0; padding:0; font-weight:400; }
+html body.pranjay.soln-page .teacher-box .gc-panel .gc-official { margin:.2rem 0; flex:1 1 100%; }
+html body.pranjay.soln-page .teacher-box .gc-panel .gc-copy { flex:1 1 100%; margin:0 0 .4rem; font-size:.9em; }
+html body.pranjay.soln-page .teacher-box .teacher-related { margin:.25rem 0; }
+@media (max-width:640px) {
+  html body.pranjay.soln-page .teacher-box { padding:.65rem .7rem .8rem !important; }
+  html body.pranjay.soln-page .teacher-box > h2 { font-size:1.3rem !important; }
+  html body.pranjay.soln-page .teacher-box .ts-title, html body.pranjay.soln-page .teacher-box h1 { font-size:1.2rem !important; }
+  html body.pranjay.soln-page .teacher-box :is(.ts-glance,.ts-plan,.ts-align,.ts-rubric,.ts-log,.ts-dims,.ts-teachit) thead { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+  html body.pranjay.soln-page .teacher-box :is(.ts-glance,.ts-plan,.ts-align,.ts-rubric,.ts-log,.ts-dims,.ts-teachit) :is(tbody,tr,th,td) { display:block; width:auto; }
+  html body.pranjay.soln-page .teacher-box :is(.ts-glance,.ts-plan,.ts-align,.ts-rubric,.ts-log,.ts-dims,.ts-teachit) tr { margin:0 0 .4rem; border:1px solid var(--ts-line); border-radius:6px; overflow:hidden; background:rgba(255,255,255,.6); }
+  html body.pranjay.soln-page .teacher-box :is(.ts-glance,.ts-plan,.ts-align,.ts-rubric,.ts-log,.ts-dims,.ts-teachit) :is(th,td) { border:0 !important; padding:.15rem .6rem; }
+  html body.pranjay.soln-page .teacher-box table.ts-table tbody th, html body.pranjay.soln-page .teacher-box table.ts-glance tbody th { width:auto; padding-top:.3rem; }
+  html body.pranjay.soln-page .teacher-box :is(.ts-plan,.ts-align,.ts-rubric,.ts-log,.ts-dims) td[data-label]::before { content:attr(data-label) ": "; font-weight:700; color:var(--ts-head); }
 }
 @media print {
-  a.ts-ref { display: inline; min-width: 0; min-height: 0; vertical-align: baseline; }
+  html body.pranjay.soln-page .teacher-box { font-size:10.5pt; overflow:visible; }
+  html body.pranjay.soln-page .teacher-box::before { display:none !important; }
+  html body.pranjay.soln-page .teacher-box :is(.ts-student,.ts-cards,.ts-key) { margin-top:0; border-top:0; padding-top:0; }
+  html body.pranjay.soln-page .teacher-box a.ts-ref::after, html body.pranjay.soln-page .teacher-box a.ts-back::after { display:none; }
+  html body.pranjay.soln-page .teacher-box, html body.pranjay.soln-page .teacher-box * { text-shadow:none !important; }
 }
+@media screen {
+  html body.pranjay.soln-page.sheet-view .teacher-box { position:relative !important; background:transparent !important; border:0 !important; overflow:visible; isolation:auto; }
+  html body.pranjay.soln-page.sheet-view .teacher-box::before { display:none !important; }
+  html body.pranjay.soln-page.sheet-view main { position:relative !important; isolation:isolate; overflow:clip !important; }
+  html body.pranjay.soln-page.sheet-view main::before { display:block !important; content:"" !important; position:absolute; z-index:-1; pointer-events:none; width:min(86vw,860px); height:min(86vw,860px); aspect-ratio:1; max-width:none;
+    inset-inline-end:-8%; top:0; opacity:.24; mix-blend-mode:multiply; border:0 solid transparent; background:none;
+    border-image:url("assets/hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch; }
+}
+/* TS-V2:END */
 
 .teacher-actions { display: flex; flex-wrap: wrap; gap: 0.15rem 0.25rem; align-items: center; font-weight: 400; }
 /* Plain text, not pills. Beat shared .btn-nav / .print-sheet fills. */
