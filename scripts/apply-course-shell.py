@@ -215,7 +215,7 @@ def build(cid, lang):
 
     # readings: one textbook paragraph, then the standard line
     closing = re.search(r'<section id="readings"><p>(.*?)</p>', seg['readings'], re.S).group(1)
-    book_lbl = ref_book_lbl
+    book_lbl = cfg['book_lbl'][lang] if 'book_lbl' in cfg else ref_book_lbl   # courses without one textbook name their own label
     lic_w = re.search(r'\. ([^<:：]+[:：]) <a href="https://creativecommons[^>]*license"', ref_readings).group(1)
     free_w = re.search(r'</a>\. ([^<]*)</p><p>', ref_readings).group(1)
     book = cfg['book'](lang, lic_w, free_w)
