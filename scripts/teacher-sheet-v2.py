@@ -332,6 +332,15 @@ def update_hub(path='Teachers.html'):
     if new != s: open(path, 'w', encoding='utf8').write(new); print('updated', path)
     else: print('unchanged', path)
 
+EARLY = ('<script>/*sheet-early*/(function(){var d=document,e=d.documentElement;'
+         'if(!(/[?&]sheet=1\\b/.test(location.search)||/^#sheet\\b/.test(location.hash)))return;'
+         "e.classList.add('sheet-view');function b(){if(d.body){d.body.classList.add('sheet-view');return 1}}"
+         'if(!b()){new MutationObserver(function(m,o){if(b())o.disconnect()}).observe(e,{childList:true})}})();</script>')
+def early_class(src):
+    # Dec 6, 2026: put the sheet-view class on <html> and <body> before first paint, so ?sheet=1 does not reflow when batchb.js (deferred) runs.
+    if '/*sheet-early*/' in src: return re.sub(r'<script>/\*sheet-early\*/.*?</script>', lambda m: EARLY, src, count=1, flags=re.S)
+    return src.replace('</head>', EARLY + '</head>', 1)
+
 def apply(page):
     d = json.load(open(f'data/teacher-sheets/en/{page.replace(".html", "")}.json', encoding='utf8'))
     src = open(page, encoding='utf8').read()
@@ -350,6 +359,7 @@ def apply(page):
     new = sec + '\n' + render(d, h2, actions, std, pdf if os.path.exists(pdf) else None, page=page) + '</section>'
     out = src[:m.start(2)] + new + src[m.end(2):]
     out = head_seo(out, page, d)
+    out = early_class(out)
     if out != src:
         open(page, 'w', encoding='utf8').write(out); print('updated', page)
     else: print('unchanged', page)
