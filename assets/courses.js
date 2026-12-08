@@ -40,7 +40,11 @@ if(ocw){var links=[].slice.call(ocw.querySelectorAll('a'));
 var opened=[];window.addEventListener('beforeprint',function(){root.querySelectorAll('details:not([open])').forEach(function(d){d.open=true;opened.push(d)})});
 window.addEventListener('afterprint',function(){opened.forEach(function(d){d.open=false});opened=[]});prog();
 if(/^(aero101|prop|calc1|phys110|chem110|calc2|calc3|cad101)$/.test(root.getAttribute('data-course')||'')){
+  var crsPhone=window.matchMedia?window.matchMedia('(max-width:767px)'):null;
   function crsPlaceTops(){
+    /* Dec 8: phones skip the work. mobile-fix.css hides every .sp-fold/.sp-hub back-to-top link below 768px, so
+       measuring and toggling them only cost style and layout passes during load (Lighthouse mobile). */
+    if(crsPhone&&crsPhone.matches)return;
     /* Back to top never shows in the first two screens: each link must start more than
        2 viewport heights below the top of the page. Links are placed top to bottom so that
        hiding one cannot pull a later one back into the first two screens. */
@@ -76,4 +80,18 @@ if(/^(aero101|prop|calc1|phys110|chem110|calc2|calc3|cad101)$/.test(root.getAttr
   document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[role="doc-backlink"]');if(a)open((a.getAttribute('href')||'').slice(1))});
   window.addEventListener('hashchange',function(){open(location.hash.slice(1))});
   if(/^#ref-/.test(location.hash))open(location.hash.slice(1));
+})();
+/* Dec 8 (Lighthouse mobile): pre-rendered KaTeX inside closed sections waits in <template class="crs-kx"> and is put in place
+   the moment its section opens (summary click, any script that opens it, a #hash jump), and for print. The plain-text line
+   under each formula (p.crs-eqtext) is always in the page. */
+(function(){
+  if(!document.querySelector('template.crs-kx'))return;
+  function fill(t){if(t.parentNode)t.parentNode.replaceChild(document.importNode(t.content,true),t)}
+  function fillIn(el){if(el&&el.querySelectorAll)[].forEach.call(el.querySelectorAll('template.crs-kx'),fill)}
+  function all(){fillIn(document)}
+  document.addEventListener('click',function(e){var s=e.target&&e.target.closest&&e.target.closest('summary');if(s)fillIn(s.parentElement)},true);
+  document.addEventListener('toggle',function(e){if(e.target&&e.target.open)fillIn(e.target)},true);
+  window.addEventListener('beforeprint',all);
+  if(window.matchMedia){var mq=window.matchMedia('print'),f=function(e){if(e.matches)all()};if(mq.addEventListener)mq.addEventListener('change',f);else if(mq.addListener)mq.addListener(f)}
+  [].forEach.call(document.querySelectorAll('template.crs-kx'),function(t){if(!t.closest('details:not([open])'))fill(t)});
 })();
