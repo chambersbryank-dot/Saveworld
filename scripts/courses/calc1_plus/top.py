@@ -2,6 +2,7 @@
 plus the updates the ten-unit layout needs elsewhere on the page (outcomes, For Teachers count, exams, formula sheet,
 constants, glossary letters, scripts, meta keywords). SI translations."""
 import html
+import os
 import re
 import unicodedata
 
@@ -425,4 +426,28 @@ def apply(s, lang, O, H, UNITS, EXMAP, bidi):
     man = json.load(open(os.path.join(os.path.dirname(__file__), '../../../assets/data/media-manifest.json')))
     key = 'courses/Calculus_I_Study_Guide%s.pdf' % ('' if lang == 'en' else '_' + lang)
     s = re.sub(r'https://media\.savingplanets\.com/courses/Calculus_I_Study_Guide[^"]*\.pdf', man[key]['url'], s)
+    # Readings: the companion Solving Guide PDF (scripts/calc1-solving-guide.py builds it from this page)
+    sg = ('' if lang == 'en' else '../') + 'assets/courses/Calculus_I_Solving_Guide' + ('' if lang == 'en' else '_' + lang) + '.pdf'
+    sgp = sg.replace('../', '')
+    npages = ''
+    if os.path.exists(os.path.join(os.path.dirname(__file__), '../../../', sgp)):
+        import subprocess  # pdfinfo (poppler); pypdf clashes with scripts/courses/struct.py here
+        try:
+            out = subprocess.run(['pdfinfo', os.path.join(os.path.dirname(__file__), '../../../', sgp)], capture_output=True, text=True).stdout
+            npages = int(re.search(r'Pages:\s+(\d+)', out).group(1))
+        except Exception:
+            npages = ''
+    SGH = T('Companion solving guide', 'Guide de résolution compagnon', 'Guía de resolución complementaria', 'دليل الحل المرافق', 'Guida alla risoluzione di accompagnamento', 'מדריך פתרון נלווה')
+    SGT = T('Saving Planets Calculus I Solving Guide', 'Guide de résolution Saving Planets, Analyse I', 'Guía de resolución Saving Planets de Cálculo I', 'دليل الحل من Saving Planets للتفاضل والتكامل 1', 'Guida alla risoluzione Saving Planets di Analisi I', 'מדריך הפתרון של Saving Planets לחשבון דיפרנציאלי ואינטגרלי 1')
+    SGM = T('PDF, {n} pages', 'PDF, {n} pages', 'PDF, {n} páginas', 'PDF، {n} صفحة', 'PDF, {n} pagine', 'PDF, {n} עמודים')
+    SGD = T('Every unit’s solving roadmap, algebra refresher, worked examples, Try it checkpoint, practice set and common misconceptions in one printable file, each unit tied to its exact OpenStax Calculus Volume 1 sections, with an answer key at the end. Free original Saving Planets work; not endorsed by OpenStax.',
+            'La feuille de route, le rappel d’algèbre, les exemples résolus, l’exercice « À vous », la série d’exercices et les erreurs courantes de chaque unité dans un seul fichier imprimable, chaque unité reliée à ses sections exactes d’OpenStax Calculus Volume 1, avec un corrigé à la fin. Œuvre originale et gratuite de Saving Planets ; non approuvée par OpenStax.',
+            'La hoja de ruta, el repaso de álgebra, los ejemplos resueltos, el «Inténtalo», la serie de práctica y los errores comunes de cada unidad en un solo archivo imprimible, cada unidad vinculada a sus secciones exactas de OpenStax Calculus Volume 1, con clave de respuestas al final. Obra original y gratuita de Saving Planets; no avalada por OpenStax.',
+            'خريطة طريق الحل ومراجعة الجبر والأمثلة المحلولة و«جرّب بنفسك» ومجموعة التمارين والأخطاء الشائعة لكل وحدة في ملف واحد قابل للطباعة، وكل وحدة مرتبطة بأقسامها الدقيقة من OpenStax Calculus Volume 1، مع مفتاح للإجابات في النهاية. عمل أصلي مجاني من Saving Planets؛ لا تزكّيه OpenStax.',
+            'Il percorso di risoluzione, il ripasso di algebra, gli esempi svolti, il «Prova tu», la serie di esercizi e gli errori comuni di ogni unità in un unico file stampabile, ogni unità collegata alle sue sezioni esatte di OpenStax Calculus Volume 1, con le soluzioni alla fine. Opera originale e gratuita di Saving Planets; non approvata da OpenStax.',
+            'מפת הדרכים לפתרון, חזרה באלגברה, דוגמאות פתורות, „נסו בעצמכם”, סדרת תרגול וטעויות נפוצות של כל יחידה בקובץ אחד להדפסה, כל יחידה מקושרת לסעיפים המדויקים שלה ב־OpenStax Calculus Volume 1, עם מפתח תשובות בסוף. יצירה מקורית וחינמית של Saving Planets; אינה מאושרת על ידי OpenStax.')
+    meta = ' (' + L(SGM, lang).replace('{n}', str(npages)) + ')' if npages else ''
+    block = (f'<div class="crs-book" id="solving-guide"><h3>{L(SGH, lang)}</h3><p><a href="{sg}" type="application/pdf">{html.escape(L(SGT, lang))}</a>{meta}. {L(SGD, lang)}</p></div>')
+    s = re.sub(r'<div class="crs-book" id="solving-guide">.*?</div>', '', s)
+    s = re.sub(r'(<section id="readings"><div class="crs-book">.*?</div>)', lambda m: m.group(1) + block, s, count=1, flags=re.S)
     return s
