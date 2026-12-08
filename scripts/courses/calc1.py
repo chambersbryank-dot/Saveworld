@@ -376,3 +376,18 @@ def CHECKS():
             ('cp.2', 4 * .2 * .64, .512), ('cp.3', 4 * .3 * .49, .588), ('cp.4', 4 * .4 * .36, .576),
             ('trap', 2 * (P(0) / 2 + sum(P(t) for t in (2, 4, 6, 8, 10)) + P(12) / 2), 37.32), ('midp', 2 * sum(P(t) for t in (1, 3, 5, 7, 9, 11)), 38.64),
             ('P2', P(2), 2.5), ('P4', P(4), 4.330), ('err mid', 2 * sum(P(t) for t in (1, 3, 5, 7, 9, 11)) - 120 / pi, .44), ('err trap', 2 * (sum(P(t) for t in (2, 4, 6, 8, 10))) - 120 / pi, -.88)]
+
+
+# Dec 7 2026 (Template+): the live page has ten units (scripts/calc1-template-plus.py); the Canvas and Classroom exports list these.
+EXPORT_UNITS = [
+    {'id': 'u1', 'title': 'Functions and the Algebra Toolkit'},
+    {'id': 'u2', 'title': 'Limits'},
+    {'id': 'u3', 'title': 'Continuity, the IVT and Limits at Infinity'},
+    {'id': 'u4', 'title': 'The Derivative'},
+    {'id': 'u5', 'title': 'Differentiation Rules'},
+    {'id': 'u6', 'title': 'Implicit, Inverse, Exponential and Log Derivatives'},
+    {'id': 'u7', 'title': 'Related Rates and Approximation'},
+    {'id': 'u8', 'title': 'Extrema, the Mean Value Theorem and Graph Shape'},
+    {'id': 'u9', 'title': 'Optimization and Antiderivatives'},
+    {'id': 'u10', 'title': 'Integrals and the Fundamental Theorem'},
+]

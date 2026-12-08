@@ -156,8 +156,8 @@
     opts.itemtype = opts.itemtype || 'assignment';
     el.appendChild(panel(opts));
   }
-  function slotOpts(slot) {
-    return {
+  document.querySelectorAll('.gc-slot').forEach(function (slot) {
+    mount(slot, {
       url: slot.getAttribute('data-gc-url'),
       title: slot.getAttribute('data-gc-title') || document.title,
       body: slot.getAttribute('data-gc-body') || '',
@@ -168,17 +168,6 @@
         return /^#[A-Za-z0-9_-]*$/.test(frag) ? frag : '';
       })(),
       answerKey: !!document.querySelector('.crs')
-    };
-  }
-  // Dec 7: a slot inside a closed unit is built the first time that unit opens (long course pages
-  // were building every panel at load, one long main-thread task). Print opens every unit, so it still builds.
-  document.querySelectorAll('.gc-slot').forEach(function (slot) {
-    var shut = slot.closest('details:not([open])');
-    if (!shut) { mount(slot, slotOpts(slot)); return; }
-    shut.addEventListener('toggle', function once() {
-      if (!shut.open) return;
-      shut.removeEventListener('toggle', once);
-      mount(slot, slotOpts(slot));
     });
   });
   document.querySelectorAll('.teacher-box').forEach(function (box) {

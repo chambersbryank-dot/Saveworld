@@ -404,6 +404,8 @@ def apply(s, lang, O, H, UNITS, EXMAP, bidi):
     pre = '' if lang == 'en' else '../'
     m = re.search(r'assets/courses\.js\?v=[^"]+" defer></script>', s)
     add = f'<script src="{pre}assets/courses/nasa-film.js?v=20261128a" defer></script><script src="{pre}assets/courses/check.js?v=20261204a" defer></script>'
+    s = re.sub(r'(assets/courses\.js\?v=)[0-9a-z]+', r'\g<1>20261207i', s)  # courses.js changed on Dec 7 (one layout read for Back to top)
+    m = re.search(r'assets/courses\.js\?v=[^"]+" defer></script>', s)
     if 'assets/courses/check.js' not in s:
         s = s[:m.end()] + add + s[m.end():]
     return s
