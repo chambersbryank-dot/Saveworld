@@ -404,7 +404,9 @@ def apply(s, lang, O, H, UNITS, EXMAP, bidi):
     # display:none also skips the style and layout work for it (mobile Total Blocking Time 450 ms -> 150 ms in tests).
     # Opening a section, Expand Sections, print and #links (the browser opens the section first) work as before.
     if 'id="crs-closed-skip"' not in s:
-        s = s.replace('</head>', '<style id="crs-closed-skip">.crs details:not([open])>:not(summary){display:none}</style></head>', 1)
+        s = s.replace('</head>', '<style id="crs-closed-skip">.crs details:not([open])>:not(summary){display:none}'
+                      # batchb.css (solution-page print rules) hides every child of main except a few solution blocks; keep the course
+                      '@media print{html body.toc-sub.crs-page main#main>.crs[class]{display:block!important}}</style></head>', 1)
     # course scripts: films and the flashcard/quiz app
     pre = '' if lang == 'en' else '../'
     m = re.search(r'assets/courses\.js\?v=[^"]+" defer></script>', s)
@@ -413,4 +415,9 @@ def apply(s, lang, O, H, UNITS, EXMAP, bidi):
     m = re.search(r'assets/courses\.js\?v=[^"]+" defer></script>', s)
     if 'assets/courses/check.js' not in s:
         s = s[:m.end()] + add + s[m.end():]
+    # study-guide PDF: point at the current upload (media manifest)
+    import json, os
+    man = json.load(open(os.path.join(os.path.dirname(__file__), '../../../assets/data/media-manifest.json')))
+    key = 'courses/Calculus_I_Study_Guide%s.pdf' % ('' if lang == 'en' else '_' + lang)
+    s = re.sub(r'https://media\.savingplanets\.com/courses/Calculus_I_Study_Guide[^"]*\.pdf', man[key]['url'], s)
     return s
