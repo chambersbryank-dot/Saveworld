@@ -162,13 +162,15 @@ class Reg:
         out = [f'<a class="crs-back" href="#ref-{n}" role="doc-backlink" aria-label="{t["back"].format(n=n)}"><span aria-hidden="true">↩</span></a>']
         for k in range(2, self.cites[key] + 1):
             out.append(f'<a class="crs-back" href="#ref-{n}-{k}" role="doc-backlink" aria-label="{t["back2"].format(k=k, n=n)}"><span aria-hidden="true">↩<sup>{k}</sup></span></a>')
-        return ' '.join(out)
+        return '<span class="crs-backs">' + ' '.join(out) + '</span>'
 
     def render(self):
         lis = []
         for key in self.order:
             n = self.num[key]
-            lis.append(f'<li id="src-{n}" class="crs-srcitem">{self.entries[key]()} {self.backlinks(key)}</li>')
+            ent = self.entries[key]()
+            assert ent.endswith('</span>')
+            lis.append(f'<li id="src-{n}" class="crs-srcitem">{ent[:-7]} {self.backlinks(key)}</span></li>')
         return '\n'.join(lis)
 
 
