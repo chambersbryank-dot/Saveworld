@@ -70,3 +70,10 @@ if(/^(aero101|prop|calc1|phys110|chem110|calc2|calc3|cad101)$/.test(root.getAttr
   crsPlaceTops();
 }
 })();
+/* Footnote back-links: open the closed section that holds the citation before the browser scrolls to it. */
+(function(){
+  function open(id){var t=id&&document.getElementById(id);if(!t)return;for(var d=t.closest('details');d;d=d.parentElement&&d.parentElement.closest('details')){if(!d.open)d.open=true}}
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[role="doc-backlink"]');if(a)open((a.getAttribute('href')||'').slice(1))});
+  window.addEventListener('hashchange',function(){open(location.hash.slice(1))});
+  if(/^#ref-/.test(location.hash))open(location.hash.slice(1));
+})();
