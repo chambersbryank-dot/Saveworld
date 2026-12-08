@@ -62,6 +62,12 @@
         }
         var chosen = fig.querySelector('.crs-film-cc-lang');
         var capLang = (chosen && chosen.value) || fig.getAttribute('data-lang') || 'en';
+        // data-cc="1": MIT lecture videos open with YouTube's captions on, in the page language when YouTube can translate the English track.
+        var ytCc = '';
+        if (!file && fig.getAttribute('data-cc')) {
+          var pl = fig.getAttribute('data-lang') || 'en';
+          ytCc = pl === 'he' ? 'iw' : pl;
+        }
         var holder;
         if (file) {
           holder = document.createElement('video');
@@ -121,17 +127,26 @@
           settings: file ? ['captions', 'speed'] : ['speed'],
           speed: { selected: 1, options: [0.5, 0.75, 1, 1.25, 1.5, 1.75, 2] },
           markers: { enabled: true, points: markers },
-          captions: file ? { active: true, language: capLang, update: true } : { active: false, update: false },
+          captions: file ? { active: true, language: capLang, update: true } : { active: !!ytCc, language: ytCc || 'en', update: false },
+          hl: ytCc || undefined,
           title: titleEl ? titleEl.textContent.trim() : '',
           i18n: i18n,
         };
         if (!file) {
           opts.youtube = { noCookie: true, rel: 0, showinfo: 0, iv_load_policy: 3, modestbranding: 1 };
+          if (ytCc) { opts.youtube.cc_load_policy = 1; opts.youtube.cc_lang_pref = ytCc; opts.youtube.hl = ytCc; }
           opts.urls = { youtube: { api: fig.getAttribute('data-meta') } };
         }
         var player = new window.Plyr(holder, opts);
         fig._player = player;
         player.on('ready', function () {
+          if (ytCc && player.embed && player.embed.loadModule) {
+            try {
+              player.embed.loadModule('captions');
+              addCcToggle();
+              // (no setOption: a forced languageCode could pick a human track in another language)
+            } catch (e) {}
+          }
           var speed = fig.querySelector('.crs-film-speed');
           if (speed) player.speed = Number(speed.value) || 1;
           if (fig._seek != null) player.currentTime = fig._seek;
@@ -159,6 +174,27 @@
           }
           syncMute();
         });
+        var CC_LABEL = { en: 'Captions', fr: 'Sous-titres', es: 'Subtítulos', ar: 'الترجمة النصية', he: 'כתוביות', it: 'Sottotitoli' };
+        function addCcToggle() {
+          var tools = fig.querySelector('.crs-film-tools');
+          if (!tools || tools.querySelector('.crs-film-ccbtn')) return;
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'btn crs-film-ccbtn';
+          b.setAttribute('aria-pressed', 'true');
+          var lab = CC_LABEL[fig.getAttribute('data-lang') || 'en'] || CC_LABEL.en;
+          b.textContent = lab + ' ✓';
+          b.addEventListener('click', function () {
+            var on = b.getAttribute('aria-pressed') !== 'true';
+            b.setAttribute('aria-pressed', on ? 'true' : 'false');
+            b.textContent = on ? lab + ' ✓' : lab;
+            try {
+              if (on) player.embed.loadModule('captions');
+              else player.embed.unloadModule('captions');
+            } catch (e) {}
+          });
+          tools.insertBefore(b, tools.firstChild);
+        }
         player.on('timeupdate', follow);
         player.on('seeked', follow);
         player.on('ratechange', function () {
