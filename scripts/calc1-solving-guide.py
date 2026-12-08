@@ -238,7 +238,7 @@ def out_path(lang): return 'assets/courses/Calculus_I_Solving_Guide' + ('' if la
 async def build(langs):
     global EARTH
     from PIL import Image
-    EARTH = tempfile.mktemp(suffix='.jpg')
+    fd, EARTH = tempfile.mkstemp(suffix='.jpg'); os.close(fd)
     im = Image.open('assets/hero/earth-watermark.webp').convert('RGB'); im.thumbnail((640, 640)); im.save(EARTH, quality=72)
     from playwright.async_api import async_playwright
     async with async_playwright() as p:
