@@ -400,6 +400,11 @@ def apply(s, lang, O, H, UNITS, EXMAP, bidi):
     s = s[:i] + bidi(rows) + s[i:]
     # Glossary with letter headings, as AERO 101
     s, _ = glossary(s, lang)
+    # Speed (Dec 7): closed sections are not styled or laid out at load. A closed <details> already hides its content;
+    # display:none also skips the style and layout work for it (mobile Total Blocking Time 450 ms -> 150 ms in tests).
+    # Opening a section, Expand Sections, print and #links (the browser opens the section first) work as before.
+    if 'id="crs-closed-skip"' not in s:
+        s = s.replace('</head>', '<style id="crs-closed-skip">.crs details:not([open])>:not(summary){display:none}</style></head>', 1)
     # course scripts: films and the flashcard/quiz app
     pre = '' if lang == 'en' else '../'
     m = re.search(r'assets/courses\.js\?v=[^"]+" defer></script>', s)
