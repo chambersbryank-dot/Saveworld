@@ -406,7 +406,12 @@ def apply(s, lang, O, H, UNITS, EXMAP, bidi):
     if 'id="crs-closed-skip"' not in s:
         s = s.replace('</head>', '<style id="crs-closed-skip">.crs details:not([open])>:not(summary){display:none}'
                       # batchb.css (solution-page print rules) hides every child of main except a few solution blocks; keep the course
-                      '@media print{html body.toc-sub.crs-page main#main>.crs[class]{display:block!important}}</style></head>', 1)
+                      '@media print{html body.toc-sub.crs-page main#main>.crs[class]{display:block!important}}'
+                      # AERO title T1 without :has(.crs): the course div arrives late on this long page, so the title would reflow (CLS)
+                      'html body.pranjay.crs-page .page-hero.hero-learn .page-hero-content h1{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:.12em!important;font-size:36px!important;font-weight:600!important;letter-spacing:-0.01em!important;line-height:1.2!important;color:#111!important;text-shadow:none!important;text-align:center!important;text-transform:none!important;overflow-wrap:normal!important;word-break:normal!important;hyphens:manual!important}'
+                      'html body.pranjay.crs-page .page-hero.hero-learn .page-hero-content h1 .crs-t-line{display:block!important;font-size:inherit!important;font-weight:inherit!important;letter-spacing:inherit!important;line-height:inherit!important;color:inherit!important;text-shadow:none!important;text-transform:none!important;white-space:nowrap!important}'
+                      '@media (max-width:767px){html body.pranjay.crs-page .page-hero.hero-learn .page-hero-content h1{font-size:20.25px!important;width:calc(100vw - 2rem)!important;max-width:calc(100vw - 2rem)!important;margin-left:calc(50% - (100vw - 2rem) / 2)!important;margin-right:calc(50% - (100vw - 2rem) / 2)!important}}'
+                      '</style></head>', 1)
     # course scripts: films and the flashcard/quiz app
     pre = '' if lang == 'en' else '../'
     m = re.search(r'assets/courses\.js\?v=[^"]+" defer></script>', s)
