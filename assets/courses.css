@@ -926,3 +926,23 @@ html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs) .crs-acts .crs-dl>butto
 /* Dec 8: openly licensed step-by-step animations (Calculus I). Controls stay on; the clip is not autoplayed. */
 .crs-anim{margin:.8rem 0 1rem;max-width:100%}.crs-anim video{display:block;width:100%;height:auto;border-radius:12px;background:#fff}.crs-anim figcaption{margin-top:.5rem}
 @media print{.crs-anim video{max-width:100%;height:auto}}
+/* Footnote citations and the Sources list (Calculus I; reusable on any deep-math course). Numbers link down to
+   #src-N, each source links back (↩). Works without JS; Sources is always visible and prints. */
+@media (prefers-reduced-motion:no-preference){html:has(.crs-sources){scroll-behavior:smooth}}
+.crs-cite{font-size:.72em;line-height:0;margin-inline-start:.08em;white-space:nowrap}
+.crs-cite a{position:relative;padding:0 .2em;text-decoration:underline;text-underline-offset:2px;scroll-margin-top:calc(var(--spn-h,96px) + 6rem)}
+.crs-cite a::after{content:"";position:absolute;inset:-1em -.8em}
+.crs-cite+.crs-cite{margin-inline-start:.9em}
+.crs-cite a:target{background:#fff6cc;color:#0b3d91;border-radius:4px}
+.crs-anim-note{display:block;margin-top:.3rem}
+.crs-anim figcaption bdi{white-space:nowrap}
+.crs-sources{scroll-margin-top:10rem}
+.crs-sources-lead{max-width:62rem}
+.crs-sources-list{margin:.6rem 0 0;padding-inline-start:2.2rem}
+.crs-srcitem{margin:.4rem 0;padding:.45rem .6rem;border-radius:8px;overflow-wrap:anywhere;scroll-margin-top:calc(var(--spn-h,96px) + 6rem);line-height:1.5}
+.crs-srcitem:target{background:#fff6cc;color:#14213d}
+.crs-srcitem:target a{color:#0b3d91}
+.crs-srcnote{display:block;margin-top:.15rem;font-size:.92em;opacity:.95}
+.crs-back{display:inline-block;min-width:28px;min-height:28px;line-height:28px;text-align:center;text-decoration:none;font-weight:800;vertical-align:middle}
+html[dir=rtl] .crs-back>span{display:inline-block;transform:scaleX(-1)}
+@media print{.crs-back{display:none}.crs-srcitem{break-inside:avoid;background:none!important}.crs-cite a{color:#000!important;background:none!important}.crs-sources{break-before:page}}

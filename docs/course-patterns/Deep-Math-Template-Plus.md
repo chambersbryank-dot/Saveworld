@@ -79,7 +79,7 @@ The rule: a new course has at least as many of each element as AERO 101, with ma
 - Films: MIT OpenCourseWare videos (CC BY-NC-SA 4.0) from MIT 18.01, 18.01SC and RES.18-005. Each unit has 2 to 3 films where a real MIT video exists. Record the title, series, length and upload date in scripts/courses/calc1_plus/films.py. The player credits the license and links the MIT terms of use, and offers APA and MLA citations.
 - Player: Plyr with the YouTube no-cookie embed, a poster image first (no iframe until the learner presses play), speed control, "Cite this video", and the iPad-safe embed.
 - Captions: see section 7.
-- Readings: link the exact OpenStax Calculus Volume 1 section for each unit (CC BY-NC-SA 4.0), plus OCW pages. Credit line: "OpenStax, Calculus Volume 1, CC BY-NC-SA 4.0; not endorsed by OpenStax."
+- Readings: link the exact OpenStax Calculus Volume 1 section for each unit (CC BY-NC-SA 4.0), plus OCW pages. Credit them with numbered footnotes and the Sources list (section 14), not with inline credit lines.
 - Companion Solving Guide: a free PDF in six languages compiled from the page itself (roadmaps, Algebra you need, worked examples, Try it, practice, misconceptions, answer key at the end), styled like the AERO 101 course and v2 teacher sheets. Link it from Readings.
 - Any site-hosted video must be H.264 MP4 (yuv420p, faststart) so it plays on iPad Safari.
 
@@ -180,3 +180,34 @@ Usable later, with conditions (see section 6):
 Not used, and why:
 - 3Blue1Brown: no open license. The FAQ allows clips under 60 seconds with attribution, and full lessons need a licensing inquiry. Link out only.
 - Any GIF or video without a license stated on its page.
+
+## 14. Sources and citation style (footnotes, numbered captions, APA 7 plus TASL)
+
+Added December 8, 2026, from Calculus I (live: https://www.savingplanets.com/Calculus_I.html#sources). Script: scripts/calc1-footnotes.py. Same idea as the Webb 2024 YR4 teacher sheet: clickable superscript numbers that jump to a numbered Sources list.
+
+Rules
+- No inline credit lines, "Credit:" fragments or license boxes in the body. Every attribution is a superscript number placed after the item it supports (a reading link, a video or figure caption, a "How this helps save the planet" sentence).
+- Markup of a citation: sup class crs-cite containing a link with href="#src-N", id="ref-N", role="doc-noteref" and a translated aria-label ("Source N"). A repeated source reuses its number; later citations get ids ref-N-2, ref-N-3.
+- One always-visible section id="sources" role="doc-endnotes" near the bottom (after the last unit and rubric, before Related courses), never inside a collapsed fold. Heading is translated in all six languages (Sources, Sources, Fuentes, المصادر, מקורות, Fonti). It is an ordered list; each item has id="src-N", a translated note, and one or more back-links (role="doc-backlink", the arrow ↩, translated aria-label) to ref-N. The arrow is mirrored in Arabic and Hebrew.
+- Numbering: in order of first citation on the page (document order), as in APA numbered styles.
+- Captions: every video and figure gets a numbered caption below it in a figure/figcaption pair, numbered per unit: "Video 3.2." and "Figure 7.1." (unit number, then running number in that unit). The caption is a short thesis-style sentence ("Newton's method closing in on the zero of f(x) = x² − 9, starting at x₁ = 8.") followed by its superscript source number. Captions are translated into the six languages; the numbers are the same in every language. Keep the alt text or aria-label on the media itself.
+- Page text never makes the reader hunt: the explanation of what a figure shows stays in the caption note under it.
+
+Entry format: APA 7 with TASL (Title, Author, Source link, License) in one entry
+- Numbered list, order of first citation. Descriptor in square brackets: [Video], [Animated image], [Diagram], [Interactive simulation], [Course materials], [Web application].
+- Entries are bibliographic data, so they stay in English (marked lang="en", direction left-to-right inside right-to-left pages). The note after each entry (license sentence, what we changed, "linked for study only") is translated.
+- OpenStax figure or text that is adapted (template; use only when material is really adapted): Strang, G., Herman, E., et al. (2016). Figure X.Y: Title [Diagram]. In Calculus Volume 1. OpenStax. exact section URL. Adapted by Saving Planets (say what changed). CC BY-NC-SA 4.0 (license link). Access for free at openstax.org.
+- OpenStax reading reference (not adapted): Strang, G., Herman, E., et al. (2016). Section title in sentence case. In Calculus Volume 1. OpenStax. section URL. License: CC BY-NC-SA 4.0 (link). Access for free at openstax.org. Linked as a reading; not reproduced here. The first OpenStax entry is the whole book and carries the longer statement (free open textbook; we do not reproduce its text, problems or figures; anything we adapt will be marked "adapted and translated by Saving Planets" and shared under CC BY-NC-SA 4.0).
+- MIT OpenCourseWare video: Strang, G. (2010, September 15). Title [Video]. MIT OpenCourseWare. YouTube URL. Use the lecturer as author only when certain (Strang for RES.18-005, Jerison for 18.01 Fall 2006); otherwise "MIT OpenCourseWare." as group author and YouTube as the site. Note: series name, CC BY-NC-SA 4.0 with link, link to the OCW terms of use, "Linked for free study only; Saving Planets is not affiliated with or endorsed by MIT." License verified in each video's description (it says Creative Commons BY-NC-SA).
+- CC0 animation: Bertolotti, J. (2022). Riemann Sum [Animated image]. Wikimedia Commons. file page URL. License: CC0 1.0 (public domain dedication). Note any conversion (GIF to MP4).
+- Government or organization pages: Organization. (n.d.). Title in sentence case. URL. Use (n.d.) when the page shows no date. Add a license line only when one is stated on the source.
+- Use real years, real figure numbers and real titles. If a date or license cannot be verified, do not invent it: write (n.d.) and leave the license out.
+
+License-safety verdict (CC BY-NC-SA 4.0)
+- Section 3(a)(2) of the license lets you satisfy attribution "in any reasonable manner based on the medium, means, and context", and says a link to a resource that holds the required information can be reasonable. Superscript numbers to an always-visible, printed Sources list with the creator, title, source link and license link meet that, and are standard in textbooks.
+- OpenStax asks for its own credit line, "Access for free at openstax.org" (plus the book title, authors and license). Putting it in the Sources entry for each OpenStax item, next to the license link, is a reasonable place. Reuse of an OpenStax figure should also carry the line in the caption note if the figure is shown without its entry nearby.
+- Marking adaptations: if the material is changed (a translated or reworked passage or figure), the entry must say so ("adapted and translated by Saving Planets") and the adapted material must be shared under CC BY-NC-SA 4.0 (ShareAlike). Original Saving Planets text that only cites a section needs no marking.
+- No endorsement: never imply OpenStax, MIT or any author endorses Saving Planets (the Sources lead says so). No OpenStax logos or covers.
+- NonCommercial: adapted OpenStax or MIT material must stay on free pages without ads or paid access around it. Original content can be commercial; adapted material cannot. Keep donation or sponsor blocks away from adapted material.
+- Residual risks: the license is not a lawyer's opinion; Bryan's attorney can confirm. Keep every adapted item in the same list so it can be audited, and re-check the scan (no copied or closely paraphrased OpenStax text) whenever new problems are written.
+- Print: the Sources list prints (page break before it), back-links are hidden in print, and the numbers stay visible.
