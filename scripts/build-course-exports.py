@@ -82,7 +82,8 @@ def doc(lang, title, intro, body, rtl):
 def build_one(lang, mod, h1):
     t = T[lang]
     rtl = lang in ('ar', 'he')
-    units = ''.join(f'<li><a href="{page_url(lang, mod.PAGE, "#" + u["id"])}">{E(u["title"] if lang=="en" else u["title"])}</a></li>' for u in mod.UNITS)
+    # EXPORT_UNITS: a course whose live page has more units than its module (Calculus I Template+, Dec 7) lists them there.
+    units = ''.join(f'<li><a href="{page_url(lang, mod.PAGE, "#" + u["id"])}">{E(u["title"] if lang=="en" else u["title"])}</a></li>' for u in getattr(mod, 'EXPORT_UNITS', mod.UNITS))
     # unit titles stay English in the module; the live page is translated. Link text uses the English title plus the code, which is stable.
     labs = ''.join(f'<li><a href="{page_url(lang, mod.PAGE, "#" + L["id"])}">{E(L["title"])}</a></li>' for L in mod.LABS)
     items = [

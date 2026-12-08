@@ -46,11 +46,18 @@ if(/^(aero101|prop|calc1|phys110|chem110|calc2|calc3|cad101)$/.test(root.getAttr
        hiding one cannot pull a later one back into the first two screens. */
     var vh=Math.max(window.innerHeight||0,document.documentElement.clientHeight||0);
     var limit=2*vh;
-    root.querySelectorAll('p.sol-top').forEach(function(p){
-      p.setAttribute('data-top-ok','');p.hidden=false;
-      var a=p.querySelector('a')||p;
-      var y=a.getBoundingClientRect().top+(window.scrollY||window.pageYOffset||0);
-      var ok=vh>0&&y>limit;
+    /* Dec 7: one layout read for all links (was one forced layout per link, slow on the long Template+ pages).
+       Show every link, read every position once, then walk top to bottom: a hidden link moves the later
+       ones up by at most its own height plus margins, so subtracting that keeps the two-screen rule safe. */
+    var ps=[].slice.call(root.querySelectorAll('p.sol-top'));
+    ps.forEach(function(p){p.setAttribute('data-top-ok','');p.hidden=false});
+    var sy=window.scrollY||window.pageYOffset||0;
+    var m=ps.map(function(p){var a=p.querySelector('a')||p,cs=getComputedStyle(p);
+      return{y:a.getBoundingClientRect().top+sy,h:p.offsetHeight+(parseFloat(cs.marginTop)||0)+(parseFloat(cs.marginBottom)||0)}});
+    var shift=0;
+    ps.forEach(function(p,i){
+      var ok=vh>0&&(m[i].y-shift)>limit;
+      if(!ok)shift+=m[i].h;
       p.hidden=!ok;
       if(ok)p.setAttribute('data-top-ok','');else p.removeAttribute('data-top-ok');
     });
