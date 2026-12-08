@@ -948,3 +948,17 @@ html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs) .crs-acts .crs-dl>butto
 .crs-back::after{content:"";position:absolute;inset:-.7em -.1em}
 html[dir=rtl] .crs-back>span{display:inline-block;transform:scaleX(-1)}
 @media print{.crs-back{display:none}.crs-srcitem{break-inside:avoid;background:none!important}.crs-cite a{color:#000!important;background:none!important}.crs-sources{break-before:page}}
+/* Additional Studies: Precalculus Toolkit (Calculus I). Panels reuse .crs-deeper; closed by default, opened for print. */
+.crs-toolkit>p:first-child{margin-top:.4rem}
+.crs-tk-body{padding:.1rem .95rem .9rem}
+.crs-tk-body h4{margin:.9rem 0 .35rem;font-size:1rem;font-weight:800}
+.crs-tk .crs-prac>li{margin:.55rem 0}
+.crs-tk-deeper{margin-top:.8rem}
+.crs-refresh{margin:.2rem 0 .7rem;padding:.4rem .75rem;border-inline-start:3px solid #7cc4ff;border-radius:6px;background:rgba(255,255,255,.05);font-size:.95rem}
+@media print{.crs-tk{border:0!important}.crs-tk>summary{display:block!important}.crs-tk-body{padding:0}}
+.crs-nw{white-space:nowrap}
+/* Dec 8 (Lighthouse mobile): the long Sources list at the page bottom is laid out only when it nears the screen.
+   Anchors (#src-N), find-in-page and screen readers still reach it; print always lays it out. */
+.crs-sources{content-visibility:auto;contain-intrinsic-size:auto 17000px}
+@media (min-width:768px){.crs-sources{contain-intrinsic-size:auto 10000px}}
+@media print{.crs-sources{content-visibility:visible;contain-intrinsic-size:none}}

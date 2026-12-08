@@ -211,3 +211,12 @@ License-safety verdict (CC BY-NC-SA 4.0)
 - NonCommercial: adapted OpenStax or MIT material must stay on free pages without ads or paid access around it. Original content can be commercial; adapted material cannot. Keep donation or sponsor blocks away from adapted material.
 - Residual risks: the license is not a lawyer's opinion; Bryan's attorney can confirm. Keep every adapted item in the same list so it can be audited, and re-check the scan (no copied or closely paraphrased OpenStax text) whenever new problems are written.
 - Print: the Sources list prints (page break before it), back-links are hidden in print, and the numbers stay visible.
+
+## 15. Additional Studies (supplementary review) and mobile speed rules
+
+- Additional Studies sit in one collapsible fold right under the "Prerequisites" line (#glance), closed by default. Calculus I update 1 is "Additional Studies: Precalculus Toolkit" (#precalc-toolkit) with four panels: review of functions, domain and range, composition, transformations of graphs. Each panel has an explanation in our own words, a "Key idea" KaTeX formula, 2 worked examples, 4 practice problems (hint plus revealable answer), 1 "Common mistake" note and a "Go deeper in the textbook" link to the matching OpenStax Calculus Volume 1 Chapter 1 section, cited through the footnote and Sources system.
+- The main textbook does not change: the Readings "Course textbook" card, the per-unit OpenStax readings and the book's Sources entry stay. Additional Studies are supplementary.
+- Content is original. No OpenStax text, examples or figures. Every answer is checked twice by script (scripts/calc1-toolkit-check.py).
+- Unit 1 opens with a small "Need a refresher?" line that links to the fold.
+- Source of truth: scripts/courses/calc1_plus/toolkit.py (six languages), built into the pages by scripts/calc1-precalc-toolkit.py, which renumbers Sources in order of first use.
+- Mobile speed: pre-rendered KaTeX inside closed sections waits in template.crs-kx (scripts/calc1-lazy-katex.py) and assets/courses.js puts it in place when the section opens and before printing. Re-run the script after anything re-renders the KaTeX. The Sources list uses content-visibility:auto (laid out only near the screen, always in print). The back-to-top placement skips phones, where mobile-fix.css hides those links.
