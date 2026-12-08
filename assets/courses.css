@@ -936,13 +936,15 @@ html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs) .crs-acts .crs-dl>butto
 .crs-cite a:target{background:#fff6cc;color:#0b3d91;border-radius:4px}
 .crs-anim-note{display:block;margin-top:.3rem}
 .crs-anim figcaption bdi{white-space:nowrap}
-.crs-sources{scroll-margin-top:10rem}
+.crs-sources{position:relative;z-index:2;scroll-margin-top:10rem}
 .crs-sources-lead{max-width:62rem}
 .crs-sources-list{margin:.6rem 0 0;padding-inline-start:2.2rem}
 .crs-srcitem{margin:.4rem 0;padding:.45rem .6rem;border-radius:8px;overflow-wrap:anywhere;scroll-margin-top:calc(var(--spn-h,96px) + 6rem);line-height:1.5}
 .crs-srcitem:target{background:#fff6cc;color:#14213d}
 .crs-srcitem:target a{color:#0b3d91}
 .crs-srcnote{display:block;margin-top:.15rem;font-size:.92em;opacity:.95}
-.crs-back{display:inline-block;min-width:28px;min-height:28px;line-height:28px;text-align:center;text-decoration:none;font-weight:800;vertical-align:middle}
+.crs-backs{white-space:nowrap}
+.crs-back{position:relative;padding:0 .55em;text-decoration:none}
+.crs-back::after{content:"";position:absolute;inset:-.7em -.1em}
 html[dir=rtl] .crs-back>span{display:inline-block;transform:scaleX(-1)}
 @media print{.crs-back{display:none}.crs-srcitem{break-inside:avoid;background:none!important}.crs-cite a{color:#000!important;background:none!important}.crs-sources{break-before:page}}
