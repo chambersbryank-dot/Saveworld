@@ -208,7 +208,8 @@ ANIM = {
 
 def anim_entry(tr, a):
     d = ANIM[a]
-    bib = f'{d["who"]} ({d["yr"]}). <i>{d["title"]}</i> [Animated image]. Wikimedia Commons. {A(d["url"])}'
+    who = d["who"] if d["who"].endswith('.') else d["who"] + '.'
+    bib = f'{who} ({d["yr"]}). <i>{d["title"]}</i> [Animated image]. Wikimedia Commons. {A(d["url"])}'
     return (f'<span class="crs-bib">{ltr(bib)}</span> '
             f'<span class="crs-srcnote">{tr["lic"]}: <a href="{CC0}" rel="noopener license"><bdi dir="ltr">CC0 1.0</bdi></a> ({tr["pd"]}). {tr["anim"]}</span>')
 
