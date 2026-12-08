@@ -922,3 +922,7 @@ a.sp-stick-link>span[data-eq]::before{content:attr(data-eq)}
 
 /* Toolbar buttons (Expand, Collapse, Download) meet the 24px minimum target size. */
 html body.pranjay.crs-page:not(:has(#bs-aero)):has(.crs) .crs-acts .crs-dl>button#aero-dl-btn.crs-act{min-height:24px!important;box-sizing:border-box}
+
+/* Dec 8: openly licensed step-by-step animations (Calculus I). Controls stay on; the clip is not autoplayed. */
+.crs-anim{margin:.8rem 0 1rem;max-width:100%}.crs-anim video{display:block;width:100%;height:auto;border-radius:12px;background:#fff}.crs-anim figcaption{margin-top:.5rem}
+@media print{.crs-anim video{max-width:100%;height:auto}}
