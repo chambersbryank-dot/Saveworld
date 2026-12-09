@@ -180,7 +180,7 @@
           if (!tools || tools.querySelector('.crs-film-ccbtn')) return;
           var b = document.createElement('button');
           b.type = 'button';
-          b.className = 'btn crs-film-ccbtn';
+          b.className = 'crs-film-link crs-film-ccbtn';
           b.setAttribute('aria-pressed', 'true');
           var lab = CC_LABEL[fig.getAttribute('data-lang') || 'en'] || CC_LABEL.en;
           b.textContent = lab + ' ✓';
