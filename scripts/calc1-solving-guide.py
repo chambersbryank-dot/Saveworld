@@ -130,6 +130,22 @@ def build_html(lang):
             for a in el.find_all('a', href=True):
                 if 'openstax.org/books/calculus-volume-1' in a['href']:
                     links.append(f'<li><a href="{E(a["href"])}" lang="en"><bdi dir="ltr">{E(a.get_text(strip=True).replace("OpenStax Calculus 1, ", ""))}</bdi></a></li>')
+        if not links:
+            # Dec 9 (Bryan): the course page no longer links to the book in the body; each reading is plain text plus a superscript
+            # to its numbered Sources entry. The guide lists the same readings as plain text with that superscript, and the
+            # superscript jumps to the Sources entry on the online course page (the guide has no Sources list of its own).
+            for el in res:
+                for li in (el.find_all('li') if getattr(el, 'name', None) in ('ul', 'ol') else []):
+                    sup = li.find('sup', class_='crs-cite')
+                    if sup is None or 'OpenStax' not in li.get_text(): continue  # OpenStax readings only, as before
+                    a = sup.find('a', href=True)
+                    rtitle = ''
+                    for c in li.contents:
+                        if c is sup: break
+                        rtitle += c.get_text() if hasattr(c, 'get_text') else str(c)
+                    rtitle = re.split(r'\s*[:：]\s', rtitle.strip(), maxsplit=1)[0].replace('OpenStax Calculus 1, ', '').strip()
+                    n = a.get_text(strip=True)
+                    links.append(f'<li><bdi dir="ltr" lang="en">{E(rtitle)}</bdi><sup class="g-cite"><a href="{page_url(lang)}{E(a["href"])}">{E(n)}</a></sup></li>')
         u.append(f'<h3>{E(S["read"][lang])}</h3><ul class="g-os">{"".join(links)}</ul>')
         for lab in ['Problem-solving roadmap', 'Algebra you need']:
             t, els = get(lab)
@@ -213,6 +229,7 @@ ol.crs-prac li,ol.g-ans li{margin:.2rem 0 .35rem;break-inside:avoid}
 ol.crs-prac li p,ol.g-ans li p{margin:.05rem 0}
 .crs-how bdi{display:inline-block;max-width:100%}
 .katex-mathml{display:none}
+sup.g-cite{font-size:.72em;line-height:0}sup.g-cite a{text-decoration:none;color:inherit}
 figure{margin:.3rem 0}figcaption{font-size:.9em}
 .lic{font-size:8.5pt;margin-top:1.2em;border-top:1px solid #8a9aa6;padding-top:4px;break-inside:avoid}
 [dir=rtl] .teacher-box{font-family:SPMont,"Noto Sans Arabic","Noto Sans Hebrew",sans-serif}
