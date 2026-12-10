@@ -74,12 +74,44 @@ if(/^(aero101|prop|calc1|phys110|chem110|calc2|calc3|cad101)$/.test(root.getAttr
   crsPlaceTops();
 }
 })();
-/* Footnote back-links: open the closed section that holds the citation before the browser scrolls to it. */
+/* Footnote back-links and "Back to text" (Dec 10, Bryan). Superscripts and back-links are plain #hash links, so they work without JS.
+   With JS: (1) a click on a superscript remembers which one it was (the current history entry is stamped with its #ref id, then the
+   jump to Sources pushes a new entry, so the browser Back button and an iPad swipe return to it); (2) the Sources entry it lands on
+   shows a visible "Back to text" link to that exact superscript; (3) any back-link opens the closed sections that hold the citation
+   (outermost first), scrolls it into view below the sticky header (scroll-margin-top in CSS) and flashes it briefly. */
 (function(){
-  function open(id){var t=id&&document.getElementById(id);if(!t)return;for(var d=t.closest('details');d;d=d.parentElement&&d.parentElement.closest('details')){if(!d.open)d.open=true}}
-  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[role="doc-backlink"]');if(a)open((a.getAttribute('href')||'').slice(1))});
-  window.addEventListener('hashchange',function(){open(location.hash.slice(1))});
-  if(/^#ref-/.test(location.hash))open(location.hash.slice(1));
+  var L=(document.documentElement.lang||'en').slice(0,2),
+      TXT={en:'Back to text',fr:'Retour au texte',es:'Volver al texto',ar:'العودة إلى النص',he:'חזרה לטקסט',it:'Torna al testo'}[L]||'Back to text';
+  function jump(t){try{t.scrollIntoView({behavior:'auto',block:'start'})}catch(e){t.scrollIntoView()}}
+  function settle(t){jump(t);requestAnimationFrame(function(){jump(t)});setTimeout(function(){jump(t)},250);setTimeout(function(){jump(t)},700);setTimeout(function(){jump(t)},1300)}
+  function flash(t){t.classList.remove('crs-flash');void t.offsetWidth;t.classList.add('crs-flash');setTimeout(function(){t.classList.remove('crs-flash')},2200)}
+  function open(id,after){var t=id&&document.getElementById(id);if(!t)return;var ds=[],closed=false;for(var d=t.closest('details');d;d=d.parentElement&&d.parentElement.closest('details'))ds.push(d);
+    for(var i=ds.length-1;i>=0;i--)if(!ds[i].open){ds[i].open=true;closed=true}
+    if(after||closed){settle(t);if(/^ref-/.test(id))flash(t)}}
+  var last=null;
+  try{last=sessionStorage.getItem('crs-lastcite')}catch(e){}
+  function clearReturn(){document.querySelectorAll('.crs-return').forEach(function(x){x.remove()});document.querySelectorAll('.crs-back.is-return').forEach(function(x){x.classList.remove('is-return')})}
+  function showReturn(){
+    clearReturn();
+    var m=/^#(src-[\w-]+)$/.exec(location.hash);if(!m)return;
+    var li=document.getElementById(m[1]),c=document.getElementById(last);
+    if(!li)return;
+    settle(li); /* long smooth jumps overshoot while the sections they pass render, so settle on the entry */
+    if(!c||c.getAttribute('href')!=='#'+m[1])return;
+    var r=document.createElement('a');r.className='crs-return';r.href='#'+last;
+    var ar=document.createElement('span');ar.setAttribute('aria-hidden','true');ar.textContent='\u21a9';
+    r.appendChild(ar);r.appendChild(document.createTextNode(' '+TXT));li.appendChild(r);
+    var b=li.querySelector('.crs-back[href="#'+last+'"]');if(b)b.classList.add('is-return');
+  }
+  document.addEventListener('click',function(e){
+    var c=e.target.closest&&e.target.closest('.crs-cite a[href^="#src-"]');
+    if(c&&c.id){last=c.id;try{sessionStorage.setItem('crs-lastcite',last)}catch(x){}
+      try{history.replaceState(history.state,'','#'+c.id)}catch(x){}return}
+    var a=e.target.closest&&e.target.closest('a[role="doc-backlink"],a.crs-return');
+    if(a)open((a.getAttribute('href')||'').slice(1),true)});
+  window.addEventListener('hashchange',function(){open(location.hash.slice(1),/^#ref-/.test(location.hash));showReturn()});
+  if(/^#ref-/.test(location.hash))open(location.hash.slice(1),true);
+  showReturn();
 })();
 /* Dec 8 (Lighthouse mobile): pre-rendered KaTeX inside closed sections waits in <template class="crs-kx"> and is put in place
    the moment its section opens (summary click, any script that opens it, a #hash jump), and for print. The plain-text line

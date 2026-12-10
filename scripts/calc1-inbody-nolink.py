@@ -37,7 +37,8 @@ def renumber(lang, s):
     lis = []
     for k in order:
         n = num[k]
-        backs = [f'<a class="crs-back" href="#ref-{n}" role="doc-backlink" aria-label="{tr["back"].format(n=n)}"><span aria-hidden="true">↩</span></a>']
+        # Dec 10 (Bryan): an entry cited more than once labels every back-link (↩¹ ↩² ...), each with its own aria-label.
+        backs = [f'<a class="crs-back" href="#ref-{n}" role="doc-backlink" aria-label="{tr["back2"].format(k=1, n=n)}"><span aria-hidden="true">↩<sup>1</sup></span></a>'] if cnt[k] > 1 else [f'<a class="crs-back" href="#ref-{n}" role="doc-backlink" aria-label="{tr["back"].format(n=n)}"><span aria-hidden="true">↩</span></a>']
         for c in range(2, cnt[k] + 1):
             backs.append(f'<a class="crs-back" href="#ref-{n}-{c}" role="doc-backlink" aria-label="{tr["back2"].format(k=c, n=n)}"><span aria-hidden="true">↩<sup>{c}</sup></span></a>')
         lis.append(f'<li id="src-{n}" class="crs-srcitem">{bodies[k]} <span class="crs-backs">{" ".join(backs)}</span></span></li>')

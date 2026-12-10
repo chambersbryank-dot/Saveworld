@@ -159,7 +159,9 @@ class Reg:
     def backlinks(self, key):
         n = self.num[key]
         t = self.tr
-        out = [f'<a class="crs-back" href="#ref-{n}" role="doc-backlink" aria-label="{t["back"].format(n=n)}"><span aria-hidden="true">↩</span></a>']
+        # Dec 10 (Bryan): an entry cited more than once labels every back-link (↩¹ ↩² ...), each with its own aria-label.
+
+        out = [f'<a class="crs-back" href="#ref-{n}" role="doc-backlink" aria-label="{t["back2"].format(k=1, n=n)}"><span aria-hidden="true">↩<sup>1</sup></span></a>'] if self.cites[key] > 1 else [f'<a class="crs-back" href="#ref-{n}" role="doc-backlink" aria-label="{t["back"].format(n=n)}"><span aria-hidden="true">↩</span></a>']
         for k in range(2, self.cites[key] + 1):
             out.append(f'<a class="crs-back" href="#ref-{n}-{k}" role="doc-backlink" aria-label="{t["back2"].format(k=k, n=n)}"><span aria-hidden="true">↩<sup>{k}</sup></span></a>')
         return '<span class="crs-backs">' + ' '.join(out) + '</span>'
