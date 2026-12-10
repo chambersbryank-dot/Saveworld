@@ -107,8 +107,10 @@ def build(lang, s, keys):
         wrong, right = t[lang]
         b.append(f'<ul class="crs-mis"><li><p><span class="crs-x">{esc(ui["mis"])}</span> {render(lang, wrong, m)}</p>'
                  f'<p><span class="crs-ok">{esc(ui["fix"])}</span> {render(lang, right, m)}</p></li></ul>')
-        b.append(f'<p class="crs-tk-deeper"><strong>{esc(ui["deeper"])}:</strong> <a href="{p["url"]}" rel="noopener" lang="en">'
-                 f'<bdi dir="ltr">{esc(p["link"])}</bdi>{esc(ui["eng"])}</a>.{cite_tag(keys[p["url"]])}</p>')
+        # Dec 9 (Bryan): no direct link to the book in the "Go deeper in the textbook" line. The section title is plain text,
+        # followed by the clickable superscript; the numbered Sources entry keeps the OpenStax link. Update 2 follows this rule.
+        b.append(f'<p class="crs-tk-deeper"><strong>{esc(ui["deeper"])}:</strong> '
+                 f'<bdi dir="ltr">{esc(p["link"])}</bdi>{esc(ui["eng"])}.{cite_tag(keys[p["url"]])}</p>')
         b.append('</div></details>')
         out.append(''.join(b))
     out.append(f'</section></details><p class="sol-top"><a class="sol-top-a" href="#top">{lab["top"]}</a></p></div>')
