@@ -160,6 +160,29 @@ def build_data(l, LOC, launches):
     return dict(ui=U[l], lang=l, hubs=[dict(f=f, n=n) for f, n in hubs], sols=items, sites=launches)
 
 # ---------- page ----------
+def mark_map_current(nav):
+    """Kids_Map.html is a different page, so the nav copied from it has no current-page state for
+    Earth & Space Map. Match scripts/build-home-nav.py: is-current on the map dropdown (the top-bar
+    underline) and aria-current="page" on the World_Map.html item. A map-only rebuild otherwise
+    drops the highlight, which is what #557 did on en/fr/es/ar/it (he/ is not rebuilt here)."""
+    def repl(m):
+        li = m.group(0)
+        if ' is-current' not in li[:80]:
+            li = li.replace('<li class="spn-dd">', '<li class="spn-dd is-current">', 1)
+        li = re.sub(
+            r'(<a href="(?:\.\./)?World_Map\.html")(?![^>]*\baria-current=)',
+            r'\1 aria-current="page"',
+            li,
+            count=1,
+        )
+        return li
+    out, n = re.subn(
+        r'<li class="spn-dd[^"]*">(?:(?!</li>).)*?id="spn-map".*?</ul></li>',
+        repl, nav, count=1, flags=re.S)
+    if n != 1:
+        print('build-map: warning: Earth & Space Map nav item not marked current')
+    return out
+
 def page_html(l, data, n_by):
     u = U[l]; shell = rd(d(l) + 'Kids_Map.html')
     head = shell[:shell.index('</head>')]
@@ -181,6 +204,7 @@ def page_html(l, data, n_by):
     body_open = re.sub(r'class="[^"]*"', 'class="toc-sub world-map-page"', body_open)
     nav = re.search(r'<a class="skip-link".*?</nav>', shell, re.S).group(0)
     nav = re.sub(r'(<li class="lang-switch".*?</li>)', lambda m: m.group(1).replace('Kids_Map.html', 'World_Map.html'), nav, flags=re.S)
+    nav = mark_map_current(nav)
     foot = shell[shell.index('</main>'):]
     foot = re.sub(r'<script src="(?:\.\./)?(?:edu|edu-extras)\.js[^"]*"[^>]*></script>', '', foot)
     foot = re.sub(r'<!-- GEN [0-9a-f]+ -->', '', foot)
