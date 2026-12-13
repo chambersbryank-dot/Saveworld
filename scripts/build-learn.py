@@ -314,6 +314,8 @@ if __name__ == '__main__':
         ch += wr(d(l) + 'Aero_Guide.html', aero_guide(l)); ch += wr(d(l) + 'Aero_Math.html', math_page(l, K, 'aero')); ch += wr(d(l) + 'Aero_Lab.html', aero_lab(l, K))
         ch += wr(d(l) + 'Physics_Guide.html', aero_guide(l, LP, 'Physics_Guide.html', 'Physics_Math.html', 'Physics_Lab.html')); ch += wr(d(l) + 'Physics_Math.html', math_page(l, K, 'phys')); ch += wr(d(l) + 'Physics_Lab.html', phys_lab(l, K))
     for l in LANGS: ch += xlinks(l)
+    import refresh_layout as RL  # Dec 13: AERO 101 / homepage (pranjay) layout for the pages in RL.PLAN; Learn.html and Orbit_Lab.html are kept as hand-edited
+    RL.apply(PAGES)
     import sitemap_pages
     today = datetime.date.today().isoformat()
     for l in LANGS:
