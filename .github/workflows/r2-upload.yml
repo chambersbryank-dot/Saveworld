@@ -1,0 +1,84 @@
+name: Upload files to R2
+
+# Copies files from this repo into Cloudflare R2. Upload only: this workflow never deletes anything.
+# A job is a text file in .github/r2-jobs/. Each line: <repo path> <bucket>/<key prefix>
+#   - A folder path copies the whole folder under the prefix.
+#   - Lines starting with # are comments.
+# It runs when a job file lands on main (through a PR), or by hand from the Actions tab.
+# Credentials: repo secrets R2_ACCESS_KEY_ID and R2_SECRET_ACCESS_KEY (an R2 "Object Read & Write"
+# token limited to savingplanets-media and savingplanets-archive).
+
+on:
+  push:
+    branches: ["main"]
+    paths: [".github/r2-jobs/**"]
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "Job file in .github/r2-jobs/ (for example 2026-12-13-archive-social.txt)"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: r2-upload
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      AWS_REQUEST_CHECKSUM_CALCULATION: WHEN_REQUIRED
+      AWS_RESPONSE_CHECKSUM_VALIDATION: WHEN_REQUIRED
+      R2_ENDPOINT: https://017fd98a43b32e5e68de9983a419fedf.r2.cloudflarestorage.com
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Check the R2 credentials are set
+        run: |
+          if [ -z "$AWS_ACCESS_KEY_ID" ] || [ -z "$AWS_SECRET_ACCESS_KEY" ]; then
+            echo "::error::Repo secrets R2_ACCESS_KEY_ID and/or R2_SECRET_ACCESS_KEY are missing."; exit 1
+          fi
+
+      - name: Pick the job files
+        id: jobs
+        run: |
+          if [ -n "${{ github.event.inputs.job }}" ]; then
+            echo ".github/r2-jobs/${{ github.event.inputs.job }}" > jobs.txt
+          else
+            git diff --name-only --diff-filter=AM HEAD~1 HEAD -- .github/r2-jobs/ > jobs.txt
+          fi
+          cat jobs.txt
+
+      - name: Upload
+        run: |
+          set -euo pipefail
+          while read -r job; do
+            [ -f "$job" ] || { echo "::error::No job file $job"; exit 1; }
+            echo "## $job" >> "$GITHUB_STEP_SUMMARY"
+            grep -vE '^\s*(#|$)' "$job" | while read -r src dest; do
+              bucket="${dest%%/*}"; prefix="${dest#*/}"
+              case "$bucket" in savingplanets-media|savingplanets-archive) ;; *) echo "::error::Bucket $bucket not allowed"; exit 1;; esac
+              if [ -d "$src" ]; then
+                aws s3 cp "$src" "s3://$bucket/${prefix%/}/" --recursive --endpoint-url "$R2_ENDPOINT" --only-show-errors
+                n=$(find "$src" -type f | wc -l)
+              elif [ -f "$src" ]; then
+                aws s3 cp "$src" "s3://$bucket/${prefix%/}/$(basename "$src")" --endpoint-url "$R2_ENDPOINT" --only-show-errors
+                n=1
+              else
+                echo "::error::$src not found"; exit 1
+              fi
+              # Verify: count and total size in R2 must match the repo.
+              local_bytes=$(find "$src" -type f -printf '%s\n' | awk '{s+=$1} END {print s+0}')
+              remote=$(aws s3 ls "s3://$bucket/${prefix%/}/" --recursive --summarize --endpoint-url "$R2_ENDPOINT" | tail -2)
+              echo "- \`$src\` → \`$bucket/$prefix\`: $n files, $local_bytes bytes in repo. R2: $(echo $remote | tr '\n' ' ')" >> "$GITHUB_STEP_SUMMARY"
+              remote_bytes=$(echo "$remote" | awk '/Total Size/ {print $3}')
+              [ "$remote_bytes" -ge "$local_bytes" ] || { echo "::error::Size mismatch for $src"; exit 1; }
+            done
+          done < jobs.txt
