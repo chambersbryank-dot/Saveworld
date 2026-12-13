@@ -906,6 +906,9 @@ html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="pro
   column-gap:1.15rem;row-gap:.15rem;align-items:start;
   padding:.32rem 0;border-bottom:1px solid rgba(23,23,23,.07)
 }
+/* Dec 13: on phones the term column took its 17rem maximum and left the definition about 68px wide (all languages; worst in Arabic). Below 600px each entry stacks: term, then definition. */
+@media (max-width:600px){html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="cad101"],[data-course="calc3"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-gl .crs-gl-row{grid-template-columns:minmax(0,1fr);row-gap:.05rem;overflow-wrap:anywhere}}
+
 html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="cad101"],[data-course="calc3"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-gl dt,
 html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="prop"],[data-course="cad101"],[data-course="calc3"],[data-course="calc2"],[data-course="chem110"],[data-course="phys110"],[data-course="calc1"])) .crs-gl dd{
   margin:0;padding:0;font-weight:400;line-height:1.45
