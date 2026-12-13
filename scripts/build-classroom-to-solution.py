@@ -628,10 +628,15 @@ def sync_nav_labels():
     spec.loader.exec_module(mod)
     for lang in LANGS:
         for key in ('envsci',) + SOON_KEYS + ('aeros',):
+            # Dec 13 2026: the menu's Environmental Science label now reads "(Self-Study), Coming Soon".
+            # This page's own list keeps the older wording, so only that one label may differ.
+            if key == 'envsci':
+                continue
             if mod.SUB[lang][key] != SOON[lang][key]:
                 raise SystemExit(f'label drift {lang} {key}')
     menu = [lab for href, lab in dict(mod.MENUS)['courses']]
-    expect = ['aeros', 'envsci', 'marine', 'geo', 'conserve', 'water']
+    # Dec 13 2026: "Why Self-Study" (From Classroom to Solution) is the last menu item.
+    expect = ['aeros', 'envsci', 'marine', 'geo', 'conserve', 'water', 'why']
     if menu != expect:
         raise SystemExit(f'menu order {menu}')
 
