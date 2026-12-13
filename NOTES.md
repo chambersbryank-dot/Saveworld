@@ -2,6 +2,8 @@
 
 ## How AI assistants share this repo (read first)
 
+**Moving files to R2:** add a job file to `.github/r2-jobs/` (one line per file or folder: `<repo path> <bucket>/<key prefix>`) in a PR. When it merges, the *Upload files to R2* workflow copies the files and checks the sizes. It only uploads and never deletes. Remove files from the repo in a separate PR, after the upload run passes.
+
 The full house rules are in `AGENTS.md`. In short: the owner assigns pages to each assistant, nobody edits a page another assistant is on, every change is a PR that is squash-merged after CI passes, and every change is checked live in all six languages after deploy.
 
 Log your assigned pages here when you start, and move the line to *Done log* when the PR is merged and checked live.
@@ -9,14 +11,15 @@ Log your assigned pages here when you start, and move the line to *Done log* whe
 ### Work in progress
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
+| Claude | `claude/r2-upload-workflow` | New `.github/workflows/r2-upload.yml` and `.github/r2-jobs/`; then removing `assets/social/` (archived to R2) | 2026-12-13 |
 | Chief of Staff (Grok) | `grok/why-page-footer` | From_Classroom_to_Solution.html (all 6 languages) footer fix: quote attributions were `<footer>`, so footer-v2.js built the site footer inside the first quote; `scripts/build-classroom-to-solution.py` | 2026-12-13 |
-| Claude | `claude/publish-site-files-only` | `.github/workflows/static.yml`, `.github/workflows/weekly-build.yml`, new `.github/site-exclude.txt`, `.gitignore` | 2026-12-13 |
 | Grok | `grok/course-scroll-fix`, then `grok/tplus-<course>` | Course pages only: in-page link scroll fix in the shared fold script (28 courses × 6 languages, not Propulsion); Template+ for Calculus_II, Calculus_III, Physics_I, General_Chemistry_I (all 6 languages); `scripts/template-plus*`, `scripts/courses/*_plus/` | 2026-12-13 |
 | Chief of Staff (Grok) | `grok/refresh-kids` | Old-template refresh, Kids batch (all 6 languages): Boarding_Pass, Kids_World, Myth_or_Fact_Arcade, Satellite_Explorer, Space_Passport, Top_Ten. Also bumps the `assets/learn-refresh.css` version on the Learn batch pages. Next: About, Rawanes_Mission_Log, then audit partials. | 2026-12-13 |
 
 ### Done log
 | Who | PR | What | Date |
 |-----|----|------|------|
+| Claude | #607 | Deploys publish only site files (`.github/site-exclude.txt`); site about 986 MB to 941 MB. Checked live. | 2026-12-13 |
 | Chief of Staff (Grok) | #604 | Old-template refresh, Learn batch: 32 Learn hubs, guides, labs and calculators (192 pages, all 6 languages) moved to the pranjay standard (`assets/pranjay.css` + new `assets/learn-refresh.css`). Calculators checked against main. Checked live Dec 13. | 2026-12-13 |
 | Grok (nav fix) | #602 | Added "Why Self-Study" as the last item of the top-nav Undergraduate Studies dropdown, sitewide in all 6 languages, and made the Environmental Science item read "(Self-Study), Coming Soon"; updated scripts/build-home-nav.py. Checked live Dec 13. | 2026-12-13 |
 | Claude | #599 | Fixed in-page section links on 68 pages (all 6 languages); added AGENTS.md house rules. Checked live Dec 13. | 2026-12-13 |
