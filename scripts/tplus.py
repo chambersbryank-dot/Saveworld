@@ -181,6 +181,22 @@ def lazy_katex(s):
     return ''.join(out)
 
 
+CLOSED_SKIP = ('<style id="crs-closed-skip">.crs details:not([open])>:not(summary){display:none}'
+               '@media print{html body.toc-sub.crs-page main#main>.crs[class]{display:block!important}}</style>')
+
+
+def course_scripts(s, lang):
+    """The film player (nasa-film.js) and the quiz/flashcard app (check.js), as on Calculus I. Without them the
+    posters, Start buttons and decks render but do nothing."""
+    if 'assets/courses/check.js' in s:
+        return s
+    pre = '' if lang == 'en' else '../'
+    m = re.search(r'assets/courses\.js\?v=[^"]+" defer></script>', s)
+    add = (f'<script src="{pre}assets/courses/nasa-film.js?v=20261209a" defer></script>'
+           f'<script src="{pre}assets/courses/check.js?v=20261204a" defer></script>')
+    return s[:m.end()] + add + s[m.end():]
+
+
 class Course:
     def __init__(self, cid):
         self.cid = cid
@@ -608,6 +624,10 @@ class Course:
     # ---------- whole page ----------
     def build(self, lang):
         s = self.base(lang)
+        # Speed (as Calculus I, Dec 7): closed sections get display:none, so they cost no style/layout work at load
+        if 'id="crs-closed-skip"' not in s:
+            s = s.replace('</head>', CLOSED_SKIP + '</head>', 1)
+        s = course_scripts(s, lang)
         H = self.labels(s)
         banks = {}
         for n, u in enumerate(self.UNITS, 1):
