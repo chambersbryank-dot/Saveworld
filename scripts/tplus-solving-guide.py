@@ -29,6 +29,31 @@ COURSES = {
             'ההפניות לספר הן ל־Calculus Volume 2 מאת Gilbert Strang ו־Edwin “Jed” Herman, OpenStax, Rice University (2016), חינם ב־{u} ברישיון CC BY-NC-SA 4.0, ולספרי OpenStax חינמיים אחרים היכן שצוין. מדריך זה הוא יצירה מקורית של Saving Planets, שנוצרה בעזרת SI. הוא אינו קשור ל־OpenStax או ל־Rice University, ואינו ממומן או מאושר על ידן. טקסט מקורי © Saving Planets, ברישיון CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). חינם; לא למכירה. ללא נקודות זכות אקדמיות.')),
 }
 
+def _derive_calc3():
+    """Calculus III reuses the Calculus II strings with the course name, unit count, book and topic list swapped."""
+    c2 = COURSES['calc2']
+    def sw(t, pairs):
+        out = {}
+        for k, v in t.items():
+            for a, b in pairs.get(k, []) + pairs.get('*', []):
+                v = v.replace(a, b)
+            out[k] = v
+        return out
+    names = {'en': [('Calculus II', 'Calculus III')], 'fr': [('Analyse II', 'Analyse III')], 'es': [('Cálculo II', 'Cálculo III')],
+             'ar': [('والتكامل 2', 'والتكامل 3')], 'it': [('Analisi II', 'Analisi III')],
+             'he': [('חשבון דיפרנציאלי ואינטגרלי 2', 'חשבון אינפיניטסימלי 3'), ('חשבון אינפיניטסימלי 2', 'חשבון אינפיניטסימלי 3')]}
+    units = {'en': [('all 7 units', 'all 8 units')], 'fr': [('les 7 unités', 'les 8 unités')], 'es': [('las 7 unidades', 'las 8 unidades')],
+             'ar': [('الوحدات السبع', 'الوحدات الثماني')], 'it': [('tutte le 7 unità', 'tutte le 8 unità')], 'he': [('7 היחידות', '8 היחידות')]}
+    book = {l: [('Calculus Volume 2', 'Calculus Volume 3')] for l in names}
+    pairs = {l: names[l] + units[l] + book[l] for l in names}
+    d = dict(c2, page='Calculus_III.html', units=8, book='calculus-volume-3', prefix='OpenStax Calculus 3, ',
+             osb='https://openstax.org/details/books/calculus-volume-3',
+             keywords='calculus, Calculus III, multivariable calculus, solving guide, worked examples, practice problems, answer key, OpenStax Calculus Volume 3, vectors, partial derivatives, multiple integrals, vector fields, line integrals, Green\u2019s theorem, Stokes\u2019 theorem, divergence theorem')
+    for k in ('title', 'lead', 'credit'):
+        d[k] = sw(c2[k], pairs)
+    return d
+COURSES['calc3'] = _derive_calc3()
+
 def load(cid):
     C = COURSES[cid]
     stem = C['page'][:-5]
