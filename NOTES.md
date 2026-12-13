@@ -9,11 +9,11 @@ Log your assigned pages here when you start, and move the line to *Done log* whe
 ### Work in progress
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
-| Claude | `claude/fix-broken-anchors` (PR #599) | Aditya_L1, Enceladus, PRELUDE, SOLAR_1, Three_Shields, Titan, Vigil, Space, Voyages, Spread_the_Word, Satellite_Explorer (all 6 languages); Mote_Marine_Laboratory; he/Topics; `scripts/sx_media.py`, `scripts/newsletter-draft.js` | 2026-12-13 |
 
 ### Done log
 | Who | PR | What | Date |
 |-----|----|------|------|
+| Claude | #599 | Fixed in-page section links on 68 pages (all 6 languages); added AGENTS.md house rules. Checked live Dec 13. | 2026-12-13 |
 
 ### Open items found in the Dec 13 audit (unclaimed)
 - **Site size:** the published site is about 965 MB. GitHub Pages refuses sites over 1 GB. Move large media in `assets/` to R2 (media.savingplanets.com) and stop publishing `scripts/` (32 MB).
