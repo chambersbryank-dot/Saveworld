@@ -10,6 +10,7 @@ Log your assigned pages here when you start, and move the line to *Done log* whe
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
 | Grok | `grok/course-scroll-fix`, then `grok/tplus-<course>` | Course pages only: in-page link scroll fix in the shared fold script (28 courses × 6 languages, not Propulsion); Template+ for Calculus_II, Calculus_III, Physics_I, General_Chemistry_I (all 6 languages); `scripts/template-plus*`, `scripts/courses/*_plus/` | 2026-12-13 |
+| Chief of Staff (Grok) | `grok/refresh-learn` | Old-template refresh, Learn batch (all 6 languages): Learn_Aero, Learn_Chemistry, Learn_Engineering, Learn_Jet_Propulsion, Learn_Math, Learn_Orbits, Learn_Physics, Learn_Rocket_Propulsion, Aero_Guide, Aero_Math, Aero_Lab, Orbits_Guide, Orbit_Math, Physics_Guide, Physics_Math, Physics_Lab, Calculators + 11 *_Calculator pages, Homeschool, AP_IB_Physics, Student_Questions, Match. Next: Kids, About, Rawanes_Mission_Log, then audit partials. | 2026-12-13 |
 
 ### Done log
 | Who | PR | What | Date |
