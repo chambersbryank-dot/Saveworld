@@ -27,7 +27,7 @@ GROUPS = [
  # The separate Space and Project Rawane top-level menus are gone; Rawane's Mission Log stays linked from Project Rawane,
  # Myth vs Fact stays in Kids.
  ('sol', ['Solutions.html', 'Oceans.html', 'Rivers.html', 'Lakes.html', 'Polar.html', 'Deforestation.html', 'Earth_Observation.html', 'Space.html', 'Topics.html', 'World_Map.html']),
- ('le', ['Learn.html', 'Undergraduate_Studies.html', 'Orbits_Guide.html', 'Orbit_Math.html', 'Orbit_Lab.html', 'Aero_Guide.html', 'Aero_Math.html', 'Aero_Lab.html', 'Physics_Guide.html', 'Physics_Math.html', 'Physics_Lab.html', 'Cadets.html', 'AP_IB_Physics.html', 'Careers.html']),
+ ('le', ['Learn.html', 'Undergraduate_Studies.html', 'Orbit_Math.html', 'Aero_Guide.html', 'Aero_Math.html', 'Aero_Lab.html', 'Physics_Guide.html', 'Physics_Math.html', 'Physics_Lab.html', 'Cadets.html', 'AP_IB_Physics.html', 'Careers.html']),
  ('kids', ['Play_and_Learn.html', 'Kids_Map.html', 'Amazing_Facts.html', 'Satellite_Explorer.html', 'Myth_vs_Fact.html', 'Big_Questions.html', 'Glossary.html', 'Top_Ten.html']),
  ('teach', ['Teachers.html', 'Lesson_Builder.html']),  # SI Helper pilot retired: no public nav link
  ('ab', ['About.html', 'Editorial_Policy.html', 'Corrections.html', 'Press.html', 'Privacy.html']),

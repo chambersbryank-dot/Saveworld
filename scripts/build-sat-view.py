@@ -4,8 +4,9 @@ import html, json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 V = '20261118i'
-# map.css cache key. Kept off V so a rebuild does not point Space pages at an older stylesheet.
+# map.css and sat-view.js cache keys. Kept off V so a rebuild does not point Space pages at older files.
 CSSV = '20261213a'
+JSV = '20261213b'
 LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
 
 # regime: leo (sun-synchronous counts as LEO), meo, geo, heo, l1, l2, l5, cruise, note
@@ -617,12 +618,12 @@ def main():
         if share:
             t = collapse(t, r'(?:\.\./)?assets/share-bar\.css\?v=[^"]+', share.group(1))
         t = re.sub(r'((?:\.\./)?map\.css\?v=)[0-9a-z]+', lambda m: m.group(1) + CSSV, t)
-        t = re.sub(r'((?:\.\./)?assets/sat-view\.js\?v=)[0-9a-z]+', lambda m: m.group(1) + V, t)
+        t = re.sub(r'((?:\.\./)?assets/sat-view\.js\?v=)[0-9a-z]+', lambda m: m.group(1) + JSV, t)
         if 'map.css?v=' not in t and 'sat-view.js' in t:
             t = t.replace(f'<script src="{pre}assets/sat-view.js', css_preload(f'{pre}map.css?v={CSSV}') + f'\n<script src="{pre}assets/sat-view.js', 1)
         if 'sat-view.js' not in t:
             pre = '' if lang == 'en' else '../'
-            t = t.replace('</body>', f'<link rel="stylesheet" href="{pre}map.css?v={V}">\n<script src="{pre}assets/sat-view.js?v={V}" defer></script>\n</body>', 1)
+            t = t.replace('</body>', f'<link rel="stylesheet" href="{pre}map.css?v={CSSV}">\n<script src="{pre}assets/sat-view.js?v={JSV}" defer></script>\n</body>', 1)
         open(path, 'w', encoding='utf-8').write(t)
         short = [s['id'] for s in sats if len(s['brief']) < 3]
         missing = [s['id'] for s in sats if not s['photo'] and not s['shot']]
