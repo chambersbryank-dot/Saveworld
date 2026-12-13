@@ -359,7 +359,7 @@ body.cts-page .page-hero.hero-learn .page-hero-content h1#cts-title{display:bloc
 body.cts-page .cts{max-width:1100px;margin:0 auto;padding:.4rem 1.15rem 2rem}
 body.cts-page .cts-field{margin:0 0 1.75rem;scroll-margin-top:calc(var(--spn-h,96px) + .6rem)}
 body.cts-page .cts-field h2{margin:0 0 .35rem;font-weight:700;color:#111;font-size:clamp(1.45rem,2.4vw,1.85rem)}
-body.cts-page .cts-lead,body.cts-page .cts-diff,body.cts-page .cts-prog,body.cts-page .cts-tr,body.cts-page .cts-quote p,body.cts-page .cts-quote footer{font-weight:500}
+body.cts-page .cts-lead,body.cts-page .cts-diff,body.cts-page .cts-prog,body.cts-page .cts-tr,body.cts-page .cts-quote p{font-weight:500}
 body.cts-page .cts-lead{margin:.15rem 0 .75rem;max-width:46rem;line-height:1.5}
 body.cts-page .cts-grid{display:flex;flex-wrap:wrap;gap:1.25rem;align-items:stretch}
 body.cts-page .cts-card{flex:1 1 15.5rem;max-width:100%;background:#f1f1f1;color:#171717;border:1.5px solid rgba(255,255,255,.95);border-radius:22px;box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 10px 28px rgba(16,24,40,.08);padding:.85rem .95rem .95rem}
@@ -371,7 +371,7 @@ body.cts-page .cts-diff{margin:.8rem 0 .3rem;max-width:46rem;line-height:1.5}
 body.cts-page .cts-prog{margin:.15rem 0 0;max-width:46rem;line-height:1.45}
 body.cts-page .cts-quote{margin:.85rem 0 .35rem;padding:.75rem .95rem;border-inline-start:3px solid #0a4f78;background:rgba(255,255,255,.55);border-radius:14px;max-width:46rem}
 body.cts-page .cts-quote p{margin:0;line-height:1.5}
-body.cts-page .cts-quote footer{margin-top:.4rem;font-size:.92rem}
+body.cts-page .cts-quote .cts-attrib{margin:.4rem 0 0;font-size:.92rem;font-weight:500;text-align:start}
 body.cts-page .cts-tr{margin:.35rem 0 0;max-width:46rem;line-height:1.5}
 body.cts-page a.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.7em 1.1em;border-radius:999px;text-decoration:none;font-weight:500;font-size:1.1rem;line-height:1.2;color:#171717;background:rgba(255,255,255,.28);border:1.5px solid rgba(255,255,255,.95);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08);-webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)}
 body.cts-page a.btn:hover{background:rgba(255,255,255,.42);color:#171717}
@@ -416,7 +416,7 @@ def quote_html(lang, key, n):
     sup = (f'<sup class="crs-cite"><a href="#src-{n}" id="ref-{n}" role="doc-noteref" '
            f'aria-label="{E(T[lang]["src"].format(n=n))}">{n}</a></sup>')
     original = f'<p lang="en" dir="ltr">“{E(q["en"])}”{sup}</p>'
-    block = f'<blockquote class="cts-quote" cite="{E(q["url"])}">{original}<footer>{E(q["who"][lang])}</footer></blockquote>'
+    block = f'<blockquote class="cts-quote" cite="{E(q["url"])}">{original}<p class="cts-attrib">{E(q["who"][lang])}</p></blockquote>'
     if lang != 'en':
         block += f'<p class="cts-tr"><span>{E(T[lang]["tr"])}:</span> {E(q["tr"][lang])}</p>'
     return block
@@ -548,6 +548,20 @@ def retarget_shell(s):
     return s
 
 
+def use_home_footer(s, lang):
+    """Dec 13 2026: give this page the homepage footer of the same language, so the
+    footer matches index.html. Quote attributions are <p class="cts-attrib">, never
+    <footer>: footer-v2.js turns the first <footer> on the page into the site footer."""
+    src = 'index.html' if lang == 'en' else f'{lang}/index.html'
+    h = open(src, encoding='utf-8').read()
+    i = h.rfind('<footer')
+    hf = h[i:h.find('</footer>', i) + 9]
+    a = s.rfind('<footer')
+    if a < 0:
+        raise SystemExit(f'no footer to replace for {lang}')
+    return s[:a] + hf + s[s.find('</footer>', a) + 9:]
+
+
 def write_page(lang):
     src = 'Undergraduate_Studies.html' if lang == 'en' else f'{lang}/Undergraduate_Studies.html'
     dest = PAGE if lang == 'en' else f'{lang}/{PAGE}'
@@ -567,6 +581,12 @@ def write_page(lang):
     if 'id="cts-css"' not in s:
         s = s.replace('</head>', CTS_CSS + '\n</head>', 1)
     s = set_meta(s, lang)
+    s = use_home_footer(s, lang)
+    # Match the homepage footer: site.js adds a compact newsletter block (and its
+    # Privacy link) to the footer of pages without data-no-newsletter.
+    if 'data-no-newsletter' not in s.split('<body', 1)[1].split('>', 1)[0]:
+        s = s.replace('<body class="pranjay crs-page toc-sub learn-page cts-page"',
+                      '<body class="pranjay crs-page toc-sub learn-page cts-page" data-no-newsletter', 1)
     # Share links picked up the filename. Refresh the visible share sentence if it still names the old page title.
     open(dest, 'w', encoding='utf-8').write(s)
     print('wrote', dest)
