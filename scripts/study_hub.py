@@ -167,7 +167,7 @@ function openChain(el){
 function fromHash(){
  var id="";try{id=decodeURIComponent((location.hash||"").replace(/^#/,""))}catch(e){return}
  if(!id)return;var el=document.getElementById(id);if(!el)return;openChain(el);
- var watch=el.closest&&(el.closest(".crs-film-feature")||el.closest("section.crs-watch"));
+ var watch=el.closest&&!el.closest("sup")&&(el.closest(".crs-film-feature")||el.closest("section.crs-watch"));
  var target=watch||el;
  if(target.scrollIntoView)target.scrollIntoView({block:"start",inline:"nearest",behavior:"instant"})
 }
