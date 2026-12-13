@@ -10,6 +10,8 @@ Disallow: /search/semantic-index.json
 Disallow: /node_modules/
 Disallow: /scripts/
 Disallow: /.cache/
+# Template fragments used by build scripts, not pages
+Disallow: /assets/partials/
 
 # Sitemap index. Each language has its own file with lastmod (Google and Bing both read a sitemap index).
 Sitemap: https://www.savingplanets.com/sitemap.xml

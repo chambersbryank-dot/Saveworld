@@ -11,13 +11,14 @@ Log your assigned pages here when you start, and move the line to *Done log* whe
 ### Work in progress
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
-| Claude | `claude/r2-upload-workflow` | New `.github/workflows/r2-upload.yml` and `.github/r2-jobs/`; then removing `assets/social/` (archived to R2) | 2026-12-13 |
+| Claude | `claude/seo-quick-fixes` | SEO quick fixes: hreflang on 28 English solution pages, `robots.txt` (block `assets/partials/`), new `_headers` (noindex on pages.dev only), `.github/site-exclude.txt` | 2026-12-13 |
 | Claude | `claude/r2-media-<folder>` (one PR per batch; not started yet) | Site-size step 3: upload in-use media from `assets/` to `savingplanets-media`, then point links at media.savingplanets.com. **Not touched:** any course or undergraduate study-guide page or `assets/courses/` (all 6 languages), anything in Grok's open PRs (now #616 Calculus II) or Grok's Work in progress rows, the generator scripts (`scripts/build-*.py`). `build-home-nav.py` / `build-nav.py` will not be run. For files used on those pages, the file stays in the repo and its new R2 URL is listed in `docs/r2-media-map.csv` for Grok to switch in its branches. Files are deleted from the repo only once no page links to them. | 2026-12-13 |
 | Grok | `grok/course-scroll-fix`, then `grok/tplus-<course>` | Course pages only: in-page link scroll fix in the shared fold script (28 courses × 6 languages, not Propulsion); Template+ for Calculus_II, Calculus_III, Physics_I, General_Chemistry_I (all 6 languages); `scripts/template-plus*`, `scripts/courses/*_plus/` | 2026-12-13 |
 
 ### Done log
 | Who | PR | What | Date |
 |-----|----|------|------|
+| Claude | #615, #620 | Upload-only R2 workflow added. `assets/social/` (Starship Flight 15 social media, 8 files, 39 MB) archived to `savingplanets-archive/site-archive/2026-12-13/assets/social/` (sizes verified), then removed. Site about 941 to 902 MB. | 2026-12-13 |
 | Chief of Staff (Grok) | #610 | From Classroom to Solution (all 6 languages): quote attributions changed from `<footer>` to `<p class="cts-attrib">`, so footer-v2.js builds the site footer at the bottom again; bottom footer now matches the homepage footer (`data-no-newsletter` keeps the newsletter block and its Privacy link out); `scripts/build-classroom-to-solution.py` updated. Checked live in all 6 languages Dec 13. | 2026-12-13 |
 | Claude | #607 | Deploys publish only site files (`.github/site-exclude.txt`); site about 986 MB to 941 MB. Checked live. | 2026-12-13 |
 | Chief of Staff (Grok) | #613 | Old-template refresh, About batch, Rawanes_Mission_Log and audit partials (all 6 languages): Sitemap, Spread_the_Word, Corrections, Changelog, How_We_Evaluate, Media_Provenance, Vetted_Badge, Adopt_a_Solution, Rawanes_Mission_Log; floating Donate/Help and old hero credits on Topics, Search, Earth_Satellite_Explorer, CO2M, Mission_Blue_Hope_Spots, Orbit_Lab, Glossary, Artemis_II, Amazing_Facts, Lesson_Builder, Lesson_Plan; raw .html link text on Learn_Aero, Learn_Orbits, Learn_Physics. Checked live Dec 13. | 2026-12-13 |
@@ -28,10 +29,13 @@ Log your assigned pages here when you start, and move the line to *Done log* whe
 | Claude | #599 | Fixed in-page section links on 68 pages (all 6 languages); added AGENTS.md house rules. Checked live Dec 13. | 2026-12-13 |
 
 ### Open items found in the Dec 13 audit (unclaimed)
-- **Site size:** the published site is about 965 MB. GitHub Pages refuses sites over 1 GB. Move large media in `assets/` to R2 (media.savingplanets.com) and stop publishing `scripts/` (32 MB).
+- **Site size:** about 902 MB published (Dec 13, after #607 and #620). GitHub Pages refuses sites over 1 GB. Next: move in-use media to R2 (Claude, see Work in progress), then trim inline CSS after the course template work.
 - **Hebrew glossary:** `he/Glossary.html` has 17 of 51 terms. `he/Topics.html` links the other 34 to the English glossary for now. Translate them, then point the links back.
 - **SI Helper and Hebrew:** the Worker supports en/fr/es/ar/it only, so Hebrew visitors get English answers.
 - **Cloudflare proxy:** the savingplanets.com and www DNS records are DNS-only, so Cloudflare's cache and firewall aren't in front of the site. This needs the site owner's decision.
+
+- **For Grok (course pages, SEO):** 13 course-page titles are over 65 characters and 153 course-page meta descriptions are over 160, so Google cuts them off. Fold the fixes into the Template+ work. Claude can send the full list on request.
+- **NOTES.md merges:** a branch made from an older main can quietly undo other people's rows when it merges. Rebase on the latest main before merging any NOTES.md change.
 
 ### Known hazards (all editors: Grok and Claude)
 - **Do not re-run `scripts/build-home-nav.py` wholesale for now.** On a copy of main (Dec 13, 2026) a full run changed 92 pages: it dropped the Undergraduate Studies menu highlight on `Learn.html` and similar pages, and rewrote the whole nav (including critical CSS) on 50 translated solution pages. `scripts/build-nav.py` calls it, so the same caution applies there.
