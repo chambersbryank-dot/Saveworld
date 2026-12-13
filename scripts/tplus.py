@@ -547,7 +547,7 @@ class Course:
         # 3. every other external link, in document order
         def link(m):
             url, attrs, text = m.group(1), m.group(2), m.group(3)
-            if 'license' in attrs or url in (CC, TERMS) or url.startswith('https://media.savingplanets.com/') or 'savingplanets.com' in url:
+            if 'license' in attrs or url in (CC, TERMS) or url.startswith('https://media.savingplanets.com/') or re.match(r'https?://(?:[\w-]+\.)*savingplanets\.com(?:[/?#]|$)', url):
                 return m.group(0)
             if url in [B['details'] for B in books.values()]:
                 B = [B for B in books.values() if B['details'] == url][0]
