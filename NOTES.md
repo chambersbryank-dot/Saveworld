@@ -9,12 +9,13 @@ Log your assigned pages here when you start, and move the line to *Done log* whe
 ### Work in progress
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
-| Grok | `grok/course-scroll-fix`, then `grok/tplus-<course>` | Course pages only: in-page link scroll fix in the shared fold script (28 courses × 6 languages, not Propulsion); Template+ for Calculus_II, Calculus_III, Physics_I, General_Chemistry_I (all 6 languages); `scripts/tplus.py`, `scripts/tplus-solving-guide.py`, `scripts/courses/*_plus/`; Solving Guide PDFs on R2 only | 2026-12-13 |
-| Chief of Staff (Grok) | `grok/refresh-learn` | Old-template refresh, Learn batch (all 6 languages): Learn_Aero, Learn_Chemistry, Learn_Engineering, Learn_Jet_Propulsion, Learn_Math, Learn_Orbits, Learn_Physics, Learn_Rocket_Propulsion, Aero_Guide, Aero_Math, Aero_Lab, Orbits_Guide, Orbit_Math, Physics_Guide, Physics_Math, Physics_Lab, Calculators + 11 *_Calculator pages, Homeschool, AP_IB_Physics, Student_Questions, Match. Next: Kids, About, Rawanes_Mission_Log, then audit partials. | 2026-12-13 |
+| Grok | `grok/course-scroll-fix`, then `grok/tplus-<course>` | Course pages only: in-page link scroll fix in the shared fold script (28 courses × 6 languages, not Propulsion); Template+ for Calculus_II, Calculus_III, Physics_I, General_Chemistry_I (all 6 languages); `scripts/template-plus*`, `scripts/courses/*_plus/` | 2026-12-13 |
+| Chief of Staff (Grok) | `grok/refresh-kids` | Old-template refresh, Kids batch (all 6 languages): Boarding_Pass, Kids_World, Myth_or_Fact_Arcade, Satellite_Explorer, Space_Passport, Top_Ten. Also bumps the `assets/learn-refresh.css` version on the Learn batch pages. Next: About, Rawanes_Mission_Log, then audit partials. | 2026-12-13 |
 
 ### Done log
 | Who | PR | What | Date |
 |-----|----|------|------|
+| Chief of Staff (Grok) | #604 | Old-template refresh, Learn batch: 32 Learn hubs, guides, labs and calculators (192 pages, all 6 languages) moved to the pranjay standard (`assets/pranjay.css` + new `assets/learn-refresh.css`). Calculators checked against main. Checked live Dec 13. | 2026-12-13 |
 | Grok (nav fix) | #602 | Added "Why Self-Study" as the last item of the top-nav Undergraduate Studies dropdown, sitewide in all 6 languages, and made the Environmental Science item read "(Self-Study), Coming Soon"; updated scripts/build-home-nav.py. Checked live Dec 13. | 2026-12-13 |
 | Claude | #599 | Fixed in-page section links on 68 pages (all 6 languages); added AGENTS.md house rules. Checked live Dec 13. | 2026-12-13 |
 
