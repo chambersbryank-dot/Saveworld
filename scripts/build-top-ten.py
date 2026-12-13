@@ -266,6 +266,8 @@ def links():
         def blk(m):
             return re.sub(r'href="\.\./([A-Za-z0-9_\-]+\.html)(#[^"]*)?"', lambda mm: f'href="{mm.group(1)}{mm.group(2) or ""}"' if os.path.exists(f'{l}/{mm.group(1)}') else mm.group(0), m.group(0))
         ch += wr(p, re.sub(r'<!-- TOPTEN:START -->.*?<!-- TOPTEN:END -->', blk, s, flags=re.S))
+    # Dec 13: AERO 101 / homepage (pranjay) layout, all six languages, once the translated pages exist (i18n-build copies this English page)
+    import refresh_layout as RL; RL.apply([PAGE])
     print(f'build-top-ten --links: {ch} pages updated')
 if __name__ == '__main__':
     import sys
