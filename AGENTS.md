@@ -3,8 +3,8 @@
 Read this before changing anything. It applies to every assistant that edits this repo.
 
 ## Who edits what
-- More than one assistant edits this site. The owner assigns pages: before you touch a page, the owner tells the other assistants which pages you're on. Never edit a page someone else is working on. Record your assignment under *Work in progress* in `NOTES.md`.
-- Every change goes through a pull request: open the PR, wait for CI to pass, then squash-merge. Never push straight to `main`. Name branches `<assistant>/<topic>` (for example `claude/…`).
+- Two assistants edit this site: Claude, and Chief of Staff (Grok). Cursor has also been used. The owner assigns pages: before you touch a page, the owner tells the other assistants which pages you're on. Never edit a page someone else is working on. Record your assignment under *Work in progress* in `NOTES.md`.
+- Every change goes through a pull request: open the PR, wait for CI to pass, then squash-merge. Never push straight to `main`. Name branches `<assistant>/<topic>`: `claude/…` for Claude, `grok/…` for Chief of Staff (Grok).
 - After merging, check the live page at www.savingplanets.com in all 6 languages before calling it done. Deploys can take about 25 minutes.
 
 ## The site
