@@ -500,8 +500,8 @@ def sentences(lang, page, limit=5):
     if not os.path.exists(path):
         return []
     raw = open(path, encoding='utf-8', errors='replace').read()
-    raw = re.sub(r'<script[\s\S]*?</script>', ' ', raw)
-    raw = re.sub(r'<style[\s\S]*?</style>', ' ', raw)
+    raw = re.sub(r'<script\b[^>]*>[\s\S]*?</script>', ' ', raw, flags=re.I)
+    raw = re.sub(r'<style\b[^>]*>[\s\S]*?</style>', ' ', raw, flags=re.I)
     m = re.search(r'<main[\s\S]*?</main>', raw)
     body = m.group(0) if m else raw
     out = []
