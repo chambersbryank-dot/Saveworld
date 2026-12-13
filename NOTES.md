@@ -9,6 +9,7 @@ Log your assigned pages here when you start, and move the line to *Done log* whe
 ### Work in progress
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
+| Claude | `claude/publish-site-files-only` | `.github/workflows/static.yml`, `.github/workflows/weekly-build.yml`, new `.github/site-exclude.txt`, `.gitignore` | 2026-12-13 |
 | Grok | `grok/course-scroll-fix`, then `grok/tplus-<course>` | Course pages only: in-page link scroll fix in the shared fold script (28 courses × 6 languages, not Propulsion); Template+ for Calculus_II, Calculus_III, Physics_I, General_Chemistry_I (all 6 languages); `scripts/template-plus*`, `scripts/courses/*_plus/` | 2026-12-13 |
 | Chief of Staff (Grok) | `grok/refresh-kids` | Old-template refresh, Kids batch (all 6 languages): Boarding_Pass, Kids_World, Myth_or_Fact_Arcade, Satellite_Explorer, Space_Passport, Top_Ten. Also bumps the `assets/learn-refresh.css` version on the Learn batch pages. Next: About, Rawanes_Mission_Log, then audit partials. | 2026-12-13 |
 
