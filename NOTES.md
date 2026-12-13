@@ -26,6 +26,10 @@ Log your assigned pages here when you start, and move the line to *Done log* whe
 - **SI Helper and Hebrew:** the Worker supports en/fr/es/ar/it only, so Hebrew visitors get English answers.
 - **Cloudflare proxy:** the savingplanets.com and www DNS records are DNS-only, so Cloudflare's cache and firewall aren't in front of the site. This needs the site owner's decision.
 
+### Known hazards (all editors: Grok and Claude)
+- **Do not re-run `scripts/build-home-nav.py` wholesale for now.** On a copy of main (Dec 13, 2026) a full run changed 92 pages: it dropped the Undergraduate Studies menu highlight on `Learn.html` and similar pages, and rewrote the whole nav (including critical CSS) on 50 translated solution pages. `scripts/build-nav.py` calls it, so the same caution applies there.
+- Until the script is repaired, edit nav markup directly, and only on the pages you are changing. Before committing any nav regeneration, check how many pages the diff touches.
+
 ---
 ## Benchmark: savingplanets.com vs Leading Educational Sites (Dec 8, 2026)
 
