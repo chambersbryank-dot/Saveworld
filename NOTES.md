@@ -1,5 +1,27 @@
 # Saveworld / Saving Planets Project Notes
 
+## How AI assistants share this repo (read first)
+
+The full house rules are in `AGENTS.md`. In short: the owner assigns pages to each assistant, nobody edits a page another assistant is on, every change is a PR that is squash-merged after CI passes, and every change is checked live in all six languages after deploy.
+
+Log your assigned pages here when you start, and move the line to *Done log* when the PR is merged and checked live.
+
+### Work in progress
+| Who | Branch | Area / files | Started |
+|-----|--------|--------------|---------|
+| Claude | `claude/fix-broken-anchors` (PR #599) | Aditya_L1, Enceladus, PRELUDE, SOLAR_1, Three_Shields, Titan, Vigil, Space, Voyages, Spread_the_Word, Satellite_Explorer (all 6 languages); Mote_Marine_Laboratory; he/Topics; `scripts/sx_media.py`, `scripts/newsletter-draft.js` | 2026-12-13 |
+
+### Done log
+| Who | PR | What | Date |
+|-----|----|------|------|
+
+### Open items found in the Dec 13 audit (unclaimed)
+- **Site size:** the published site is about 965 MB. GitHub Pages refuses sites over 1 GB. Move large media in `assets/` to R2 (media.savingplanets.com) and stop publishing `scripts/` (32 MB).
+- **Hebrew glossary:** `he/Glossary.html` has 17 of 51 terms. `he/Topics.html` links the other 34 to the English glossary for now. Translate them, then point the links back.
+- **SI Helper and Hebrew:** the Worker supports en/fr/es/ar/it only, so Hebrew visitors get English answers.
+- **Cloudflare proxy:** the savingplanets.com and www DNS records are DNS-only, so Cloudflare's cache and firewall aren't in front of the site. This needs the site owner's decision.
+
+---
 ## Benchmark: savingplanets.com vs Leading Educational Sites (Dec 8, 2026)
 
 Live pages checked: savingplanets.com (home, Teachers, Undergraduate Studies, World Map, Lesson Builder, fr/), ocw.mit.edu, oyc.yale.edu, khanacademy.org, pbslearningmedia.org, science.nasa.gov/kids/earth (Climate Kids successor), education.nationalgeographic.org, ck12.org.

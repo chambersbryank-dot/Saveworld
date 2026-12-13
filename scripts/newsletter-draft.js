@@ -242,7 +242,7 @@ function build(lang, sols, factKeys, launchList, joke, corr = [], extra = {}) {
   // 3. Launches
   const lHtml = (launchList && launchList.length ? `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:14px;border-collapse:collapse">` + launchList.map(l =>
     `<tr><td dir="${dir}" style="padding:8px 0;border-bottom:1px solid #e3edf4;text-align:${al}"><strong>${esc(fmtDay(l.date, lang))}</strong><br>${esc(t.vehicle)}: ${esc(l.vehicle)}${l.provider ? ' (' + esc(l.provider) + ')' : ''}<br>${esc(t.mission)}: ${esc(l.mission)}</td></tr>`).join('') + '</table>'
-    : `<p style="margin:0">${esc(t.noLaunch)}</p>`) + `<p style="margin:12px 0 0;font-size:14px">${esc(t.shift)} ${a(P + 'Project-Rawane.html#launches', t.schedule + ' →', true)}</p>`;
+    : `<p style="margin:0">${esc(t.noLaunch)}</p>`) + `<p style="margin:12px 0 0;font-size:14px">${esc(t.shift)} ${a(P + 'Artemis_II.html#launches', t.schedule + ' →', true)}</p>`;
   // 3b. Corrections & Updates (hidden when empty)
   const cHtml = corr.length ? `<p style="margin:0 0 10px;font-size:14px">${esc(t.corrIntro)}</p>` + corr.map(c => `<p style="margin:0 0 12px">${esc((c.what && (c.what[lang] || c.what.en)) || '')}${c.page ? ' ' + a(P + c.page, t.read + ' →', true) : ''}<br><span style="font-size:13px;color:#5b7486">${esc(fmtDate(c.date + 'T12:00:00-10:00', lang))} · ${esc(t.caught)}: ${esc((c.caught_by && (c.caught_by[lang] || c.caught_by.en)) || '')}</span></p>`).join('') + `<p style="margin:0;font-size:13px">${esc(t.corrInvite)} <a href="mailto:errors@savingplanets.com?subject=Found%20an%20error%20or%20bug%2C%20please%20fix" style="color:#009cde;font-weight:700">errors@savingplanets.com</a>.</p>` : '';
   // 4. Suggest
