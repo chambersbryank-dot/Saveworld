@@ -1,0 +1,53 @@
+/* LEARN-REFRESH (Dec 13, 2026): Learn hubs, guides, math pages, labs and calculators on the pranjay (AERO 101 / homepage) light standard.
+   Linked only from those pages. Style only: the page-specific dark-theme controls become the white liquid-glass look used by AERO 101, Orbit Lab and the homepage. */
+html body.pranjay.edu-page main button:not(.ytf):not(.spb-pause):not(.share-btn):not(.dt-btn):not(.spn-trig),
+html body.pranjay.edu-page main summary.btn,
+html body.pranjay.edu-page main a.btn,
+html body.pranjay.edu-page #match-form .sp9-actions button.btn{
+  width:auto;max-width:100%;min-height:44px;box-sizing:border-box;
+  padding:.6em .9em;line-height:1.2;border-radius:999px !important;
+  color:#171717 !important;text-shadow:none !important;
+  background:rgba(255,255,255,.28) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);
+  font-family:inherit;font-weight:500 !important
+}
+html body.pranjay.edu-page main button:not(.ytf):not(.spb-pause):not(.share-btn):not(.dt-btn):not(.spn-trig):hover,
+html body.pranjay.edu-page main summary.btn:hover,
+html body.pranjay.edu-page main a.btn:hover,
+html body.pranjay.edu-page #match-form .sp9-actions button.btn:hover{background:rgba(255,255,255,.42) !important;color:#171717 !important}
+html body.pranjay.edu-page main button:is([aria-pressed=true],[aria-checked=true],[aria-selected=true],.is-on,.active,.on,[aria-current]):not(.ytf):not(.spb-pause):not(.share-btn):not(.dt-btn){
+  background:rgba(255,255,255,.72) !important;color:#0a4f78 !important;border:2px solid rgba(10,79,120,.55) !important;font-weight:600 !important
+}
+html body.pranjay.edu-page main :is(button,summary,a.btn):focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
+html body.pranjay.edu-page main input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),
+html body.pranjay.edu-page main select,
+html body.pranjay.edu-page main textarea{
+  background:#ebebeb !important;color:#171717 !important;border:1px solid rgba(23,23,23,.38) !important;
+  border-radius:12px !important;box-shadow:none !important;font-family:inherit
+}
+html body.pranjay.edu-page main input::placeholder{color:#5c6770 !important;opacity:1}
+html body.pranjay.edu-page main :is(input,select,textarea):focus-visible{outline:3px solid #0a4f78 !important;outline-offset:2px}
+html body.pranjay.edu-page .cx{background:rgba(255,255,255,.55);border:1px solid rgba(23,23,23,.14);box-shadow:0 8px 24px rgba(16,24,40,.06)}
+html body.pranjay.edu-page .cx-out li,
+html body.pranjay.edu-page .rclips li{background:rgba(255,255,255,.72);color:#171717;border:1px solid rgba(23,23,23,.12)}
+html body.pranjay.edu-page .cx-out .k{color:#3d4852}
+html body.pranjay.edu-page .cx-msg{color:#8a1c1c}
+html body.pranjay.edu-page main pre{background:#f4f6f8 !important;color:#171717 !important;border:1px solid rgba(23,23,23,.14);border-radius:12px}
+html body.pranjay.edu-page main pre code{color:inherit !important;background:none !important}
+html body.pranjay.edu-page .pg-credit{max-width:min(1100px,calc(100% - 2rem));margin:1.2rem auto .4rem;font-size:.8rem;color:#5c6770;text-align:end}
+/* Floating formula links (AERO 101 sp-stick-link): the formula text and a 24px tap target. */
+html body.pranjay.edu-page a.sp-stick-link>span[data-eq]::before{content:attr(data-eq)}
+html body.pranjay.edu-page a.sp-stick-link{display:inline-flex;align-items:center;min-height:24px;min-width:24px}
+html body.pranjay.edu-page main .lw ul > li > a:first-child:last-child{display:inline-block;min-height:24px;padding-block:2px}
+@media (max-width:767px){html body.pranjay.edu-page a.sp-stick-link{opacity:.2}}
+html body.pranjay.edu-page main > .share-bar{position:relative;z-index:2}
+html body.pranjay.edu-page .sp9-opt input[type=checkbox]{width:24px;height:24px;flex:0 0 24px}
+html body.pranjay.edu-page main ol > li > a:first-child,
+html body.pranjay.edu-page main ul > li > a:first-child:last-child{display:inline-block;min-height:24px;padding-block:2px}
+html body.pranjay.edu-page main li > label > input[type=checkbox]{width:24px;height:24px}
+/* Formula links sit in the side gutters on wide screens only, so they never cover a control. */
+html body.pranjay.edu-page a.sp-stick-link{max-width:9rem;font-size:.85rem;white-space:normal;overflow-wrap:anywhere}
+@media (max-width:1279px){html body.pranjay.edu-page a.sp-stick-link{display:none}}
+html body.pranjay.edu-page main a.sol-top-a{min-height:24px;display:inline-flex;align-items:center}
