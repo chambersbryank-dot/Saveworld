@@ -10,11 +10,11 @@ Log your assigned pages here when you start, and move the line to *Done log* whe
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
 | Grok | `grok/course-scroll-fix`, then `grok/tplus-<course>` | Course pages only: in-page link scroll fix in the shared fold script (28 courses × 6 languages, not Propulsion); Template+ for Calculus_II, Calculus_III, Physics_I, General_Chemistry_I (all 6 languages); `scripts/template-plus*`, `scripts/courses/*_plus/` | 2026-12-13 |
-| Grok (nav fix) | grok/nav-why-self-study | Top-nav Undergraduate Studies dropdown only, sitewide, all 6 languages (nav generators scripts/build-home-nav.py, scripts/build-nav.py, plus scripts/build-classroom-to-solution.py label sync; ul#spn-courses markup in every page). Adds "Why Self-Study" and aligns the Environmental Science label. | 2026-12-13 |
 
 ### Done log
 | Who | PR | What | Date |
 |-----|----|------|------|
+| Grok (nav fix) | #602 | Added "Why Self-Study" as the last item of the top-nav Undergraduate Studies dropdown, sitewide in all 6 languages, and made the Environmental Science item read "(Self-Study), Coming Soon"; updated scripts/build-home-nav.py. Checked live Dec 13. | 2026-12-13 |
 | Claude | #599 | Fixed in-page section links on 68 pages (all 6 languages); added AGENTS.md house rules. Checked live Dec 13. | 2026-12-13 |
 
 ### Open items found in the Dec 13 audit (unclaimed)
