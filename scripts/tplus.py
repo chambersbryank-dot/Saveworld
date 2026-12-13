@@ -217,7 +217,10 @@ class Course:
     # ---------- base page ----------
     def base(self, lang):
         p = self.page if lang == 'en' else f'{lang}/{self.page}'
-        return subprocess.run(['git', 'show', f'{self.CFG["base"]}:{p}'], capture_output=True, text=True, check=True).stdout
+        s = subprocess.run(['git', 'show', f'{self.CFG["base"]}:{p}'], capture_output=True, text=True, check=True).stdout
+        for x, y in self.CFG.get('base_fix', []):  # fixes to the old page's own text (for example a source that does not say what it is cited for)
+            s = s.replace(x, y)
+        return s
 
     def labels(self, s):
         i = s.index('<section class="crs-unit" id="u1"')
