@@ -329,3 +329,169 @@ a.wm-orbit-link:focus-visible{outline:3px solid #fff;outline-offset:2px}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.wm-cat,.wm-hubsel select,.wm-m.wm-c{background-image:none;background-color:#0a4f78}}
 @media (prefers-reduced-transparency:reduce),(prefers-contrast:more){.wm-cat,.wm-hubsel select,.wm-m.wm-c,.wm-swatch{background-image:none;background-color:#0a4f78;text-shadow:none}}
 @media (max-height:500px){.wm-screen{min-height:320px}}
+
+/* SATMAP-AERO: Space.html#satmap matches the AERO 101 column, type, and liquid-glass button.
+   Map pins (orb-btn, lag-pt, sso-mark, orb-lab) keep their diagram size. */
+html body.pranjay.hub-page.hp-space .sat-view{
+  background:transparent !important;color:#171717 !important;
+  padding-top:1.15rem !important;padding-bottom:2rem !important;
+  padding-inline:0 !important
+}
+html body.pranjay.hub-page.hp-space .sat-view :is(h2,h3,.sat-title){
+  color:#111 !important;font-weight:700 !important;font-family:inherit !important;
+  line-height:1.25;text-shadow:none !important
+}
+html body.pranjay.hub-page.hp-space .sat-view .sat-explain h3{
+  margin:.15rem 0 .55rem;font-size:1.12rem
+}
+html body.pranjay.hub-page.hp-space .sat-view :is(.sat-explain,.sat-scale,details.sat-list){
+  width:min(46rem,100%);max-width:min(46rem,100%);
+  margin-inline:auto !important;
+  padding-inline:clamp(1rem,2.5vw,1.5rem) !important;
+  box-sizing:border-box;text-align:start
+}
+html body.pranjay.hub-page.hp-space .sat-view :is(.sat-explain p,.sat-orbit-note p,.sat-card p,.sat-cruise > p,.sat-scale){
+  margin:.6rem 0;font-weight:400 !important;font-size:1.05rem;line-height:1.55;color:#171717 !important;opacity:1
+}
+html body.pranjay.hub-page.hp-space .sat-view .sat-scale{font-size:.9rem;line-height:1.5}
+html body.pranjay.hub-page.hp-space .sat-view :is(.sat-kind,.sat-photo-credit){
+  font-size:.82rem;font-weight:400 !important;line-height:1.4;color:#171717 !important;opacity:1
+}
+html body.pranjay.hub-page.hp-space .sat-view :is(.sat-explain,.sat-scale,.sat-orbit-note,.sat-card,.sat-cruise) a:not(.sat-more){
+  color:#0a4f78 !important;font-weight:500
+}
+html body.pranjay.hub-page.hp-space .sat-view :is(.sat-count,.sat-ring-key){
+  padding-inline:clamp(.75rem,2vw,1.25rem);box-sizing:border-box;
+  color:#171717 !important;font-weight:500
+}
+html body.pranjay.hub-page.hp-space .sat-view .sat-ring-key{font-weight:700}
+html body.pranjay.hub-page.hp-space .sat-view .wm-cats{
+  display:flex !important;flex-flow:row wrap;justify-content:center;
+  height:auto !important;min-height:0;overflow:visible !important;
+  gap:.7em !important;margin:0 0 1rem;
+  padding-inline:clamp(.35rem,1.5vw,.75rem);box-sizing:border-box
+}
+html body.pranjay.hub-page.hp-space .sat-view :is(.wm-zoom,.sat-orbits,.sat-more-row,.sat-mission-list,.sat-list ul){
+  display:flex !important;flex-flow:row wrap;justify-content:center;align-items:center;
+  gap:.7em !important
+}
+html body.pranjay.hub-page.hp-space .sat-view .sat-list ul{
+  list-style:none;margin:.85rem 0 0;padding:0
+}
+html body.pranjay.hub-page.hp-space .sat-view :is(
+  .wm-cat,
+  .wm-zoom button,
+  a.band-btn,
+  .sat-mission,
+  a.sat-more,
+  button.sat-close,
+  details.sat-list > summary,
+  .sat-list button
+){
+  -webkit-appearance:none;appearance:none;
+  width:max-content !important;max-width:100% !important;height:auto !important;
+  min-height:0 !important;flex:0 0 auto;
+  box-sizing:border-box;display:inline-flex !important;align-items:center;justify-content:center;
+  padding:.7em !important;white-space:normal !important;overflow:visible !important;
+  text-align:center !important;line-height:1.2 !important;letter-spacing:0 !important;text-transform:none !important;
+  border-radius:999px !important;color:#171717 !important;text-shadow:none !important;text-decoration:none !important;
+  background:rgba(255,255,255,.28) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);
+  font-family:inherit !important;font-weight:500 !important;font-size:1.1rem !important;cursor:pointer
+}
+html body.pranjay.hub-page.hp-space .sat-view :is(
+  .wm-cat,
+  .wm-zoom button,
+  a.band-btn,
+  .sat-mission,
+  a.sat-more,
+  button.sat-close,
+  details.sat-list > summary,
+  .sat-list button
+):hover{
+  background:rgba(255,255,255,.42) !important;color:#171717 !important;filter:none;transform:none
+}
+html body.pranjay.hub-page.hp-space .sat-view :is(
+  .wm-cat,
+  .wm-zoom button,
+  a.band-btn,
+  .sat-mission,
+  a.sat-more,
+  button.sat-close,
+  details.sat-list > summary,
+  .sat-list button
+):focus-visible{
+  outline:3px solid #0a4f78 !important;outline-offset:3px
+}
+html body.pranjay.hub-page.hp-space .sat-view :is(.wm-cat,a.band-btn,.sat-mission)[aria-pressed="true"],
+html body.pranjay.hub-page.hp-space .sat-view details.sat-list[open] > summary{
+  background:#0a4f78 !important;color:#fff !important;border-color:#0a4f78 !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.35) !important
+}
+html body.pranjay.hub-page.hp-space .sat-view :is(.wm-cat,a.band-btn,.sat-mission)[aria-pressed="true"]:hover,
+html body.pranjay.hub-page.hp-space .sat-view details.sat-list[open] > summary:hover{
+  background:#0a4f78 !important;color:#fff !important
+}
+html body.pranjay.hub-page.hp-space .sat-view details.sat-list{text-align:center}
+html body.pranjay.hub-page.hp-space .sat-view details.sat-list > summary{
+  list-style:none;margin-inline:auto
+}
+html body.pranjay.hub-page.hp-space .sat-view details.sat-list > summary::-webkit-details-marker{display:none}
+html body.pranjay.hub-page.hp-space .sat-view :is(.sat-card,.sat-orbit-note,.sat-cruise,.sat-band){
+  background:#f1f1f1 !important;color:#171717 !important;
+  border:1px solid rgba(23,23,23,.14) !important;border-radius:20px !important;
+  padding:1.05rem 1.25rem 1.15rem !important;box-sizing:border-box
+}
+html body.pranjay.hub-page.hp-space .sat-view .sat-card{position:relative}
+html body.pranjay.hub-page.hp-space .sat-view .sat-title{
+  margin:.15rem 0 .45rem !important;padding-inline:4rem;text-align:center
+}
+html body.pranjay.hub-page.hp-space .sat-view button.sat-close{
+  position:absolute;z-index:2;top:.65rem;inset-inline-end:.65rem;min-width:2.75rem !important
+}
+html body.pranjay.hub-page.hp-space .sat-view .wm-zoom button{min-width:2.75rem !important}
+html body.pranjay.hub-page.hp-space .sat-view .sat-legend{padding:0;margin:.55rem 0 0}
+html body.pranjay.hub-page.hp-space .sat-view .sat-legend li{
+  padding:.55rem .8rem;line-height:1.45
+}
+html body.pranjay.hub-page.hp-space .sat-view .sat-band{
+  inset-inline-start:auto;inset-inline-end:.75rem;width:min(18rem,calc(100% - 1.5rem))
+}
+html body.pranjay.hub-page.hp-space .sat-view .sat-band h3{margin:0 0 .35rem;padding-inline-end:2.4rem}
+html body.pranjay.hub-page.hp-space .sat-view .sat-stage{border-radius:20px}
+@media (max-width:767px){
+  html body.pranjay.hub-page.hp-space .sat-view :is(.sat-explain,.sat-scale,details.sat-list){
+    padding-inline:1rem !important
+  }
+  html body.pranjay.hub-page.hp-space .sat-view :is(.sat-card,.sat-orbit-note,.sat-cruise){
+    padding:1rem 1.05rem 1.1rem !important
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  html body.pranjay.hub-page.hp-space .sat-view :is(.wm-cat,.sat-mission,a.band-btn,a.sat-more,button.sat-close):hover{transform:none}
+}
+@media (prefers-reduced-transparency:reduce),(prefers-contrast:more){
+  html body.pranjay.hub-page.hp-space .sat-view :is(.wm-cat,.wm-zoom button,a.band-btn,.sat-mission,a.sat-more,button.sat-close,details.sat-list > summary,.sat-list button){
+    background:#fff !important;-webkit-backdrop-filter:none;backdrop-filter:none;text-shadow:none
+  }
+  html body.pranjay.hub-page.hp-space .sat-view :is(.wm-cat,a.band-btn,.sat-mission)[aria-pressed="true"],
+  html body.pranjay.hub-page.hp-space .sat-view details.sat-list[open] > summary{
+    background:#0a4f78 !important;color:#fff !important
+  }
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  html body.pranjay.hub-page.hp-space .sat-view :is(.wm-cat,.wm-zoom button,a.band-btn,.sat-mission,a.sat-more,button.sat-close,details.sat-list > summary,.sat-list button){
+    background:#fff !important
+  }
+  html body.pranjay.hub-page.hp-space .sat-view :is(.wm-cat,a.band-btn,.sat-mission)[aria-pressed="true"],
+  html body.pranjay.hub-page.hp-space .sat-view details.sat-list[open] > summary{
+    background:#0a4f78 !important;color:#fff !important
+  }
+}
+@media (forced-colors:active){
+  html body.pranjay.hub-page.hp-space .sat-view :is(.wm-cat,.wm-zoom button,a.band-btn,.sat-mission,a.sat-more,button.sat-close,details.sat-list > summary,.sat-list button){
+    background:ButtonFace !important;color:ButtonText !important;border:1px solid ButtonText !important;forced-color-adjust:auto
+  }
+}
