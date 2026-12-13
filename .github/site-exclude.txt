@@ -1,0 +1,19 @@
+# Files and folders that stay in the repo but are NOT published to www.savingplanets.com.
+# Used by the deploy workflows (rsync --exclude-from). One pattern per line.
+.git/
+.github/
+.gitignore
+node_modules/
+.cache/
+scripts/
+i18n/
+docs/
+tools/
+workers/
+*.py
+NOTES.md
+AGENTS.md
+README.md
+README-old.md
+package.json
+package-lock.json
