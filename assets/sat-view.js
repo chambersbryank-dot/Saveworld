@@ -9,6 +9,64 @@
   var rtl = (document.documentElement.getAttribute('dir') || '') === 'rtl';
   var SAT = '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="6.2" y="6.2" width="3.6" height="3.6" rx=".4" fill="#fff"/><rect x="1" y="7" width="4.2" height="2" rx=".3" fill="#fff"/><rect x="10.8" y="7" width="4.2" height="2" rx=".3" fill="#fff"/></svg>';
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function openOrbit(id) {
+    var d = document.getElementById('orbit-' + id);
+    if (!d) { location.hash = 'orbit-' + id; return; }
+    d.open = true;
+    if (d.scrollIntoView) d.scrollIntoView({ block: 'start' });
+  }
+  function lagCopy(lang) {
+    var pages = { soho: 'SOHO.html', dscovr: 'DSCOVR_EPIC.html', aditya: 'Aditya_L1.html', imap: 'IMAP.html', webb: 'Webb_2024_YR4.html', roman: 'Nancy_Grace_Roman.html' };
+    var pack = {
+      en: {
+        l1: { name: 'L1', who: 'SOHO, DSCOVR, Aditya-L1, IMAP, ACE', about: 'L1 sits between the Sun and Earth, about 1.5 million km sunward, so a craft there watches the Sun all the time.', bluf: 'These missions watch the Sun and the solar wind from L1.', missions: [['SOHO','soho'],['DSCOVR','dscovr'],['Aditya-L1','aditya'],['IMAP','imap'],['ACE','']] },
+        l2: { name: 'L2', who: 'Webb, Euclid, Roman', about: 'L2 is on the night side, about 1.5 million km past Earth, a cold steady place for telescopes. Webb is here, not at L1.', bluf: 'Webb and Euclid work at L2. Roman is still being commissioned. Gaia finished its survey and left L2.', missions: [['Webb','webb'],['Euclid',''],['Roman','roman']] },
+        l3: { name: 'L3', who: 'No active mission', about: 'L3 sits on the far side of the Sun, about as far from the Sun as Earth is, and Earth cannot see it.', bluf: 'No spacecraft stays at L3.', missions: [] },
+        l4: { name: 'L4', who: 'No active mission', about: 'L4 leads Earth by 60 degrees. It is a stable point of the Sun–Earth pair.', bluf: 'No Earth mission works at L4.', missions: [] },
+        l5: { name: 'L5', who: 'No active mission', about: 'L5 follows Earth by 60 degrees. It is a stable point of the Sun–Earth pair.', bluf: 'No Earth mission works at L5.', missions: [] }
+      },
+      fr: {
+        l1: { name: 'L1', who: 'SOHO, DSCOVR, Aditya-L1, IMAP, ACE', about: 'L1 est entre le Soleil et la Terre, à environ 1,5 million de km vers le Soleil, donc un engin y voit le Soleil en continu.', bluf: 'Ces missions observent le Soleil et le vent solaire depuis L1.', missions: [['SOHO','soho'],['DSCOVR','dscovr'],['Aditya-L1','aditya'],['IMAP','imap'],['ACE','']] },
+        l2: { name: 'L2', who: 'Webb, Euclid, Roman', about: 'L2 est du côté nuit, à environ 1,5 million de km au-delà de la Terre, un endroit froid et stable pour les télescopes. Webb est ici, pas en L1.', bluf: 'Webb et Euclid travaillent en L2. Roman est encore en mise en service. Gaia a fini son relevé et a quitté L2.', missions: [['Webb','webb'],['Euclid',''],['Roman','roman']] },
+        l3: { name: 'L3', who: 'Aucune mission active', about: 'L3 est de l’autre côté du Soleil, à peu près aussi loin du Soleil que la Terre, et la Terre ne le voit pas.', bluf: 'Aucun engin ne reste en L3.', missions: [] },
+        l4: { name: 'L4', who: 'Aucune mission active', about: 'L4 précède la Terre de 60 degrés. C’est un point stable du couple Soleil–Terre.', bluf: 'Aucune mission terrestre ne travaille en L4.', missions: [] },
+        l5: { name: 'L5', who: 'Aucune mission active', about: 'L5 suit la Terre de 60 degrés. C’est un point stable du couple Soleil–Terre.', bluf: 'Aucune mission terrestre ne travaille en L5.', missions: [] }
+      },
+      es: {
+        l1: { name: 'L1', who: 'SOHO, DSCOVR, Aditya-L1, IMAP, ACE', about: 'L1 está entre el Sol y la Tierra, a unos 1,5 millones de km hacia el Sol, así que una nave allí ve el Sol todo el tiempo.', bluf: 'Estas misiones vigilan el Sol y el viento solar desde L1.', missions: [['SOHO','soho'],['DSCOVR','dscovr'],['Aditya-L1','aditya'],['IMAP','imap'],['ACE','']] },
+        l2: { name: 'L2', who: 'Webb, Euclid, Roman', about: 'L2 está en el lado nocturno, a unos 1,5 millones de km más allá de la Tierra, un lugar frío y estable para telescopios. Webb está aquí, no en L1.', bluf: 'Webb y Euclid trabajan en L2. Roman sigue en puesta en marcha. Gaia terminó su censo y dejó L2.', missions: [['Webb','webb'],['Euclid',''],['Roman','roman']] },
+        l3: { name: 'L3', who: 'Ninguna misión activa', about: 'L3 está al otro lado del Sol, más o menos tan lejos del Sol como la Tierra, y la Tierra no lo ve.', bluf: 'Ninguna nave permanece en L3.', missions: [] },
+        l4: { name: 'L4', who: 'Ninguna misión activa', about: 'L4 va 60 grados por delante de la Tierra. Es un punto estable del par Sol–Tierra.', bluf: 'Ninguna misión de la Tierra trabaja en L4.', missions: [] },
+        l5: { name: 'L5', who: 'Ninguna misión activa', about: 'L5 va 60 grados por detrás de la Tierra. Es un punto estable del par Sol–Tierra.', bluf: 'Ninguna misión de la Tierra trabaja en L5.', missions: [] }
+      },
+      ar: {
+        l1: { name: 'L1', who: 'SOHO، DSCOVR، Aditya-L1، IMAP، ACE', about: 'يقع L1 بين الشمس والأرض، على بعد نحو 1.5 مليون كم باتجاه الشمس، فترى المركبة الشمس طوال الوقت.', bluf: 'تراقب هذه المهام الشمس والرياح الشمسية من L1.', missions: [['SOHO','soho'],['DSCOVR','dscovr'],['Aditya-L1','aditya'],['IMAP','imap'],['ACE','']] },
+        l2: { name: 'L2', who: 'Webb، Euclid، Roman', about: 'يقع L2 في جهة الليل، على بعد نحو 1.5 مليون كم أبعد من الأرض، وهو مكان بارد وثابت للتلسكوبات. ويب هنا وليس في L1.', bluf: 'يعمل ويب وإقليدس عند L2. رومان ما يزال في التشغيل التجريبي. أنهى غايا مسحه وغادر L2.', missions: [['Webb','webb'],['Euclid',''],['Roman','roman']] },
+        l3: { name: 'L3', who: 'لا مهمة نشطة', about: 'يقع L3 في الجهة البعيدة من الشمس، على بعد يقارب بعد الأرض عن الشمس، والأرض لا تراه.', bluf: 'لا تبقى مركبة عند L3.', missions: [] },
+        l4: { name: 'L4', who: 'لا مهمة نشطة', about: 'يتقدم L4 الأرض بستين درجة. وهو نقطة مستقرة لزوج الشمس والأرض.', bluf: 'لا تعمل مهمة أرضية عند L4.', missions: [] },
+        l5: { name: 'L5', who: 'لا مهمة نشطة', about: 'يتبع L5 الأرض بستين درجة. وهو نقطة مستقرة لزوج الشمس والأرض.', bluf: 'لا تعمل مهمة أرضية عند L5.', missions: [] }
+      },
+      it: {
+        l1: { name: 'L1', who: 'SOHO, DSCOVR, Aditya-L1, IMAP, ACE', about: 'L1 sta tra il Sole e la Terra, a circa 1,5 milioni di km verso il Sole, così una sonda lì vede il Sole di continuo.', bluf: 'Queste missioni osservano il Sole e il vento solare da L1.', missions: [['SOHO','soho'],['DSCOVR','dscovr'],['Aditya-L1','aditya'],['IMAP','imap'],['ACE','']] },
+        l2: { name: 'L2', who: 'Webb, Euclid, Roman', about: 'L2 è dal lato notte, a circa 1,5 milioni di km oltre la Terra, un posto freddo e stabile per i telescopi. Webb è qui, non in L1.', bluf: 'Webb ed Euclid lavorano in L2. Roman è ancora in commissioning. Gaia ha finito il rilievo e ha lasciato L2.', missions: [['Webb','webb'],['Euclid',''],['Roman','roman']] },
+        l3: { name: 'L3', who: 'Nessuna missione attiva', about: 'L3 sta dall’altra parte del Sole, circa alla stessa distanza dal Sole della Terra, e la Terra non lo vede.', bluf: 'Nessuna sonda resta in L3.', missions: [] },
+        l4: { name: 'L4', who: 'Nessuna missione attiva', about: 'L4 precede la Terra di 60 gradi. È un punto stabile della coppia Sole–Terra.', bluf: 'Nessuna missione terrestre lavora in L4.', missions: [] },
+        l5: { name: 'L5', who: 'Nessuna missione attiva', about: 'L5 segue la Terra di 60 gradi. È un punto stabile della coppia Sole–Terra.', bluf: 'Nessuna missione terrestre lavora in L5.', missions: [] }
+      },
+      he: {
+        l1: { name: 'L1', who: 'SOHO, DSCOVR, Aditya-L1, IMAP, ACE', about: 'L1 נמצא בין השמש לכדור הארץ, כ-1.5 מיליון ק״מ לכיוון השמש, ולכן חללית שם רואה את השמש כל הזמן.', bluf: 'המשימות האלה צופות בשמש וברוח השמש מ-L1.', missions: [['SOHO','soho'],['DSCOVR','dscovr'],['Aditya-L1','aditya'],['IMAP','imap'],['ACE','']] },
+        l2: { name: 'L2', who: 'Webb, Euclid, Roman', about: 'L2 בצד הלילה, כ-1.5 מיליון ק״מ מעבר לכדור הארץ, מקום קר ויציב לטלסקופים. ווב כאן, לא ב-L1.', bluf: 'ווב ואוקלידס עובדים ב-L2. רומן עדיין בהרצה. גאיה סיימה את הסקר ועזבה את L2.', missions: [['Webb','webb'],['Euclid',''],['Roman','roman']] },
+        l3: { name: 'L3', who: 'אין משימה פעילה', about: 'L3 בצד הרחוק של השמש, בערך באותו מרחק מהשמש כמו כדור הארץ, וכדור הארץ לא רואה אותו.', bluf: 'אף חללית לא נשארת ב-L3.', missions: [] },
+        l4: { name: 'L4', who: 'אין משימה פעילה', about: 'L4 מקדים את כדור הארץ ב-60 מעלות. זו נקודה יציבה של זוג השמש–ארץ.', bluf: 'אין משימת ארץ שעובדת ב-L4.', missions: [] },
+        l5: { name: 'L5', who: 'אין משימה פעילה', about: 'L5 עוקב אחרי כדור הארץ ב-60 מעלות. זו נקודה יציבה של זוג השמש–ארץ.', bluf: 'אין משימת ארץ שעובדת ב-L5.', missions: [] }
+      }
+    };
+    var copy = pack[lang] || pack.en;
+    Object.keys(copy).forEach(function (id) {
+      copy[id].pages = pages;
+    });
+    return copy;
+  }
   var started = false;
   function wantNow() {
     var h = (location.hash || '').replace(/^#/, '');
@@ -44,9 +102,71 @@
     var earth = cut + 'earth.webp';
     var earthLg = earth;
     var openId = '';
+    var popPin = false;
+    var pop = document.createElement('div');
+    pop.className = 'sat-pop';
+    pop.hidden = true;
+    pop.setAttribute('role', 'dialog');
+    pop.setAttribute('aria-modal', 'false');
+    stage.appendChild(pop);
+    pop.addEventListener('mouseleave', function (e) {
+      if (popPin) return;
+      if (e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest('.lag-pt')) return;
+      closeLag(false);
+    });
+    var LAG = lagCopy((document.documentElement.getAttribute('lang') || 'en').slice(0, 2));
     var canvas = document.createElement('div');
     canvas.className = 'sat-canvas';
     stage.appendChild(canvas);
+    function closeLag(unpin) {
+      pop.hidden = true;
+      pop.innerHTML = '';
+      if (unpin) popPin = false;
+    }
+    function placePop(btn) {
+      var sr = stage.getBoundingClientRect();
+      var br = btn.getBoundingClientRect();
+      var gap = 16;
+      var pw = pop.offsetWidth || 220;
+      var ph = pop.offsetHeight || 120;
+      var left = (br.right - sr.left) + gap;
+      if (rtl) left = (br.left - sr.left) - gap - pw;
+      if (left + pw > sr.width - 8) left = (br.left - sr.left) - gap - pw;
+      if (left < 8) left = (br.right - sr.left) + gap;
+      if (left < 8) left = 8;
+      var top = (br.top - sr.top) + (br.height / 2) - (ph / 2);
+      if (top < 8) top = 8;
+      if (top + ph > sr.height - 8) top = Math.max(8, sr.height - 8 - ph);
+      pop.style.left = left + 'px';
+      pop.style.top = top + 'px';
+    }
+    function openLag(id, btn, pin) {
+      var info = LAG[id];
+      if (!info) return;
+      if (pin) popPin = true;
+      selectedLg = id;
+      [].forEach.call(canvas.querySelectorAll('.lag-pt'), function (el) {
+        var on = el.getAttribute('data-lg') === id;
+        el.classList.toggle('is-on', on);
+        el.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      var links = (info.missions || []).map(function (pair) {
+        var name = pair[0], key = pair[1], href = key && info.pages[key];
+        if (!href) return esc(name);
+        return '<a href="' + esc(pre + href) + '">' + esc(name) + '</a>';
+      }).join(' · ');
+      pop.innerHTML = '<button type="button" class="sat-pop-x" aria-label="' + esc(ui.close || 'Close') + '">×</button>' +
+        '<p class="sat-pop-h"><b>' + esc(info.name) + '</b> · ' + (links || esc(info.who || '')) + '</p>' +
+        '<p>' + esc(info.about) + '</p>' +
+        '<p class="sat-pop-bluf">' + esc(info.bluf) + '</p>';
+      pop.hidden = false;
+      pop.querySelector('.sat-pop-x').addEventListener('click', function () { closeLag(true); if (btn && btn.focus) btn.focus(); });
+      placePop(btn);
+      if (pin) pop.querySelector('.sat-pop-x').focus();
+    }
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !pop.hidden) { closeLag(true); }
+    });
 
     function craft(s) { return s.regime === 'l1' || s.regime === 'l2' || s.regime === 'l5' || s.regime === 'cruise'; }
     function kindWord(s) { return craft(s) ? (ui.kindCraft || 'Spacecraft') : (ui.kindSat || 'Satellite'); }
@@ -436,6 +556,7 @@
       showOrbitNote();
     }
     function layout(which) {
+      closeLag(true);
       var poster = document.getElementById('sat-poster');
       if (poster) poster.remove();
       var groups = { leo: [], meo: [], geo: [], heo: [], l1: [], l2: [], l5: [], cruise: [] };
@@ -509,7 +630,7 @@
         function go(ev) {
           if (ev.type === 'keydown' && ev.key !== 'Enter' && ev.key !== ' ') return;
           ev.preventDefault();
-          location.href = 'Orbits_Explained.html#' + id;
+          openOrbit(id);
         }
         el.addEventListener('click', go);
         el.addEventListener('keydown', go);
@@ -524,7 +645,7 @@
         badge.setAttribute('aria-pressed', selectedBand === 'sso' ? 'true' : 'false');
         var ssoInfo = bandCopy('sso') || {};
         badge.setAttribute('aria-label', (ui.ssoMark || 'SSO') + (ssoInfo.t ? '. ' + ssoInfo.t : ''));
-        badge.addEventListener('click', function () { location.href = 'Orbits_Explained.html#sso'; });
+        badge.addEventListener('click', function () { openOrbit('sso'); });
         canvas.appendChild(badge);
       }
       pts.forEach(function (p) {
@@ -545,25 +666,25 @@
         if (which !== 'far') addLabel(p.x, p.y, shortName(p.s), reg, function () { openCard(p.s, b); });
       });
       lgs.forEach(function (g) {
+        var info = LAG[g.id] || { name: g.name, missions: [], about: '', bluf: '' };
         var b = document.createElement('button');
         b.type = 'button';
         b.className = 'lag-pt' + (selectedLg === g.id ? ' is-on' : '');
+        b.innerHTML = '<span class="lag-name">' + esc(g.name) + '</span>';
         b.setAttribute('data-lg', g.id);
         b.setAttribute('data-x', g.x);
         b.setAttribute('data-y', g.y);
         b.setAttribute('aria-pressed', selectedLg === g.id ? 'true' : 'false');
-        b.setAttribute('aria-label', g.name);
-        b.addEventListener('click', function () {
-          selectedLg = g.id;
-          [].forEach.call(canvas.querySelectorAll('.lag-pt'), function (el) {
-            var on = el.getAttribute('data-lg') === selectedLg;
-            el.classList.toggle('is-on', on);
-            el.setAttribute('aria-pressed', on ? 'true' : 'false');
-          });
-          selectBand(g.id);
+        b.setAttribute('aria-label', info.name + (info.who ? '. ' + info.who : ''));
+        b.addEventListener('click', function (ev) { ev.stopPropagation(); openLag(g.id, b, true); });
+        b.addEventListener('mouseenter', function () { if (!popPin) openLag(g.id, b, false); });
+        b.addEventListener('mouseleave', function (e) {
+          if (popPin) return;
+          if (e.relatedTarget && pop.contains(e.relatedTarget)) return;
+          closeLag(false);
         });
+        b.addEventListener('focus', function () { openLag(g.id, b, false); });
         canvas.appendChild(b);
-        if (which !== 'far') addLabel(g.x, g.y, g.name, g.id, function () { b.click(); });
       });
       applyView();
       if (selectedBand) paintBand(selectedBand);
@@ -679,7 +800,21 @@
           });
         });
       }
-      note.hidden = !note.innerHTML;
+      var lg = '<ul class="sat-lg-key">' + ['l1', 'l2', 'l3', 'l4', 'l5'].map(function (id) {
+        var info = LAG[id];
+        if (!info) return '';
+        return '<li><button type="button" class="sat-mission" data-lg="' + id + '">' + esc(info.name) + ' · ' + esc(info.who) + '</button></li>';
+      }).join('') + '</ul>';
+      note.innerHTML = lg + note.innerHTML;
+      [].forEach.call(note.querySelectorAll('.sat-lg-key button'), function (b) {
+        b.addEventListener('click', function () {
+          var id = b.getAttribute('data-lg');
+          setCat('beyond');
+          var pt = canvas.querySelector('.lag-pt[data-lg="' + id + '"]');
+          if (pt) openLag(id, pt, true);
+        });
+      });
+      note.hidden = false;
     }
     function setCat(next) {
       cat = next === 'lagrange' ? 'beyond' : (next === 'all' ? 'weather' : next);
@@ -729,7 +864,7 @@
     ['leo', 'meo', 'geo', 'heo', 'sso'].forEach(function (id, i, all) {
       var b = document.createElement('a');
       b.className = 'band-btn is-' + id;
-      b.href = 'Orbits_Explained.html#' + id;
+      b.href = '#orbit-' + id;
       b.textContent = id.toUpperCase();
       if (id === 'sso') b.setAttribute('aria-label', (ui.ssoMark || 'SSO') + '. SSO');
       b.setAttribute('data-band', id);
@@ -759,6 +894,22 @@
       ro.observe(stage);
     }
     if (list) {
+      ['l1', 'l2', 'l3', 'l4', 'l5'].forEach(function (id) {
+        var info = LAG[id];
+        if (!info) return;
+        var li = document.createElement('li');
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'sat-mission';
+        b.textContent = info.name + ' · ' + info.who;
+        b.addEventListener('click', function () {
+          setCat('beyond');
+          var pt = canvas.querySelector('.lag-pt[data-lg="' + id + '"]');
+          if (pt) openLag(id, pt, true);
+        });
+        li.appendChild(b);
+        list.appendChild(li);
+      });
       sats.forEach(function (s) {
         var li = document.createElement('li');
         var b = document.createElement('button');

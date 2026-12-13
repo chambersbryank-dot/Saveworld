@@ -39,7 +39,6 @@ MENUS = [
  ]),
  ('courses', [
   ('Undergraduate_Studies.html', 'aeros'), (None, 'envsci'),
-  ('Orbits_Guide.html', 'orbits'), ('Orbit_Lab.html', 'olab'),
  ]),
  ('map', [
   ('World_Map.html', 'map'), ('Space.html#satmap', 'sats'), ('Voyages.html', 'voyages'),
