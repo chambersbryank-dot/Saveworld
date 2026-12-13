@@ -2,20 +2,14 @@
 
 ## How AI assistants share this repo (read first)
 
-Claude (Anthropic), Grok and Cursor all work in this repository. These rules keep anyone from overwriting someone else's work. The site owner has the final say on anything here.
+The full house rules are in `AGENTS.md`. In short: the owner assigns pages to each assistant, nobody edits a page another assistant is on, every change is a PR that is squash-merged after CI passes, and every change is checked live in all six languages after deploy.
 
-1. **Never commit straight to `main`.** Work on your own branch and open a pull request. The site owner merges.
-   - Claude: `claude/<topic>`, Grok: `grok/<topic>`, Cursor: `cursor/<topic>`.
-2. **Claim before you start.** Add a line to *Work in progress* below (who, branch, files or areas, date) and push it to your branch. If an area is already claimed, pick something else or ask the site owner.
-3. **Start fresh.** Pull the latest `main` before you branch, and rebase on it again before opening the PR.
-4. **Keep PRs small and focused.** One topic per PR, so two branches rarely touch the same file.
-5. **Finish the loop.** When your PR is merged or closed, move your line from *Work in progress* to *Done log* with the PR number.
-6. **Don't touch Cloudflare or DNS settings, delete Workers, or delete storage without the site owner's written OK.**
+Log your assigned pages here when you start, and move the line to *Done log* when the PR is merged and checked live.
 
 ### Work in progress
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
-| Claude | `claude/fix-broken-anchors` | In-page section links (sources, skip links, back-to-top, he/Topics glossary links); `scripts/sx_media.py`, `scripts/newsletter-draft.js` | 2026-12-13 |
+| Claude | `claude/fix-broken-anchors` (PR #599) | Aditya_L1, Enceladus, PRELUDE, SOLAR_1, Three_Shields, Titan, Vigil, Space, Voyages, Spread_the_Word, Satellite_Explorer (all 6 languages); Mote_Marine_Laboratory; he/Topics; `scripts/sx_media.py`, `scripts/newsletter-draft.js` | 2026-12-13 |
 
 ### Done log
 | Who | PR | What | Date |
