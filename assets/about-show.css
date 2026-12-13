@@ -135,16 +135,38 @@ html body.pranjay .af-eq:focus-visible{color:#0a4f78;background:none;outline:3px
   html body.pranjay .af-eq{animation:none !important;transform:rotate(var(--r))}
 }
 
-/* Homepage hero Earth watermark: same 12% opacity as footer.fv2::before, sized to match it. */
+/* Homepage hero Earth only. Other pages keep the shared 12% watermark in pranjay.css.
+   The globe is raised and saturated so it reads on the gray field. A scrim sits
+   in front of the image and behind the copy, tight to the text column, so the
+   sides of the Earth stay vivid. Formulas at the edges get their own soft plate. */
 html body.toc-home.pranjay .hero-earth{
   width:min(1000px,192vw);
-  opacity:.12;
+  opacity:.86;
+  filter:saturate(1.55) contrast(1.14) brightness(1.06);
+  -webkit-mask-image:radial-gradient(circle closest-side at 50% 50%, #000 0%, #000 78%, transparent 96%);
+  mask-image:radial-gradient(circle closest-side at 50% 50%, #000 0%, #000 78%, transparent 96%);
 }
 @media (max-width:700px){
   html body.toc-home.pranjay .hero-earth{
     width:min(1000px,192vw);
-    opacity:.12;
+    opacity:.86;
+    filter:saturate(1.55) contrast(1.14) brightness(1.06);
   }
+}
+html body.toc-home.pranjay .hero.space-hero::before{
+  z-index:1;
+  width:min(48rem, calc(100% - .75rem));
+  height:94%;
+  background:radial-gradient(closest-side,
+    rgba(235,235,235,.84) 0%,
+    rgba(235,235,235,.78) 58%,
+    rgba(235,235,235,.42) 78%,
+    rgba(235,235,235,0) 94%);
+}
+html body.toc-home.pranjay .af-eq{
+  background:rgba(235,235,235,.66);
+  box-shadow:0 0 14px 8px rgba(235,235,235,.78);
+  border-radius:8px;
 }
 
 /* About page polish: typography, Earth B, Who we are, bottom credits.
