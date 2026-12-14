@@ -184,6 +184,37 @@ def _derive_cad():
                  'הפניות הקריאה הן לעמודים ציבוריים חינמיים הנזכרים בכל יחידה (NPTEL, ISO, Onshape, FreeCAD, NIST וסוכנות הגנת הסביבה של ארה״ב EPA); לכל מקור תנאים משלו. מדריך זה הוא יצירה מקורית של Saving Planets, שנוצרה בעזרת SI. הוא אינו קשור לארגונים אלה, ואינו ממומן או מאושר על ידם. טקסט מקורי © Saving Planets, ברישיון CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). חינם; לא למכירה. ללא נקודות זכות אקדמיות.'))
 COURSES['cad'] = _derive_cad()
 
+def _derive_aero101():
+    """AERO 101 (Dec 14 2026). The original course shell: each unit has Key equations, worked examples, practice and
+    misconceptions but no roadmap, algebra refresher or Try it, so load() skips what is missing and adds Key equations.
+    Readings are the unit's own free NASA / FAA links (Free texts and simulators); unit 10 has none, so it gets the
+    NASA sustainable-aviation page from its Go Deeper list."""
+    return dict(COURSES['cad'], page='Intro_to_Aerospace_Engineering.html', units=10, book='', prefix='', osb='https://www.nasa.gov/',
+        reads={10: [('NASA: Sustainable aviation', 'https://www.nasa.gov/aeronautics/sustainable-aviation/')]}, shell=True,
+        keywords='aerospace engineering, AERO 101, introduction to aerospace engineering, atmosphere, lift, drag, airfoils, aircraft performance, stability, propulsion, rocket equation, orbits, sustainable aviation, solving guide, worked examples, practice problems, answer key',
+        title=T('Saving Planets AERO 101 Solving Guide', 'Guide de résolution Saving Planets, AERO 101', 'Guía de resolución Saving Planets de AERO 101',
+                'دليل الحل من Saving Planets لمقرر AERO 101', 'Guida alla risoluzione Saving Planets di AERO 101', 'מדריך הפתרון של Saving Planets ל־AERO 101'),
+        lead=T('The six-step method, then the key equations, worked examples, practice problems and common misconceptions for all 10 units of the free AERO 101: Introduction to Aerospace Engineering course, each unit with its free NASA or FAA reading. Answer key at the end.',
+               'La méthode en six étapes, puis les équations clés, les exemples résolus, les exercices et les erreurs courantes des 10 unités du cours gratuit AERO 101 : Introduction à l’ingénierie aérospatiale, chaque unité avec sa lecture gratuite de la NASA ou de la FAA. Corrigé à la fin.',
+               'El método de seis pasos y, después, las ecuaciones clave, los ejemplos resueltos, los ejercicios y los errores comunes de las 10 unidades del curso gratuito AERO 101: Introducción a la ingeniería aeroespacial, cada unidad con su lectura gratuita de la NASA o la FAA. Clave de respuestas al final.',
+               'طريقة الخطوات الست، ثم المعادلات الأساسية والأمثلة المحلولة والتمارين والأخطاء الشائعة لكل الوحدات العشر في مقرر AERO 101 المجاني: مدخل إلى هندسة الطيران والفضاء، ولكل وحدة قراءتها المجانية من NASA أو FAA. مفتاح الإجابات في النهاية.',
+               'Il metodo in sei passi, poi le equazioni chiave, gli esempi svolti, gli esercizi e gli errori comuni di tutte le 10 unità del corso gratuito AERO 101: Introduzione all’ingegneria aerospaziale, ogni unità con la sua lettura gratuita della NASA o della FAA. Soluzioni alla fine.',
+               'שיטת ששת השלבים, ואחריה המשוואות המרכזיות, הדוגמאות הפתורות, התרגילים והטעויות הנפוצות של כל 10 היחידות של הקורס החינמי AERO 101: מבוא להנדסת תעופה וחלל, לכל יחידה הקריאה החינמית שלה מ־NASA או מ־FAA. מפתח תשובות בסוף.'),
+        use_p=T('For each unit: open the listed free source, study the key equations and the worked examples line by line, then work the practice set on paper without looking. Check your answers in the key, and reread the common misconceptions for anything you missed.',
+                'Pour chaque unité : ouvrez la source gratuite indiquée, étudiez les équations clés et les exemples résolus ligne par ligne, puis faites les exercices sur papier sans regarder. Vérifiez vos réponses dans le corrigé et relisez les erreurs courantes pour tout ce que vous avez manqué.',
+                'En cada unidad: abre la fuente gratuita indicada, estudia las ecuaciones clave y los ejemplos resueltos línea por línea y luego resuelve los ejercicios en papel sin mirar. Comprueba tus respuestas en la clave y relee los errores comunes en lo que hayas fallado.',
+                'في كل وحدة: افتح المصدر المجاني المذكور، وادرس المعادلات الأساسية والأمثلة المحلولة سطرًا سطرًا، ثم حلّ التمارين على الورق دون النظر إلى الحلول. راجع إجاباتك في المفتاح، وأعد قراءة الأخطاء الشائعة في كل ما فاتك.',
+                'Per ogni unità: apri la fonte gratuita indicata, studia le equazioni chiave e gli esempi svolti riga per riga, poi risolvi gli esercizi su carta senza guardare. Controlla le risposte nelle soluzioni e rileggi gli errori comuni per ciò che hai sbagliato.',
+                'בכל יחידה: פתחו את המקור החינמי המצוין, למדו את המשוואות המרכזיות ואת הדוגמאות הפתורות שורה אחר שורה, ואז פתרו את התרגילים על נייר בלי להציץ. בדקו את התשובות במפתח וקראו שוב את הטעויות הנפוצות בכל מה שפספסתם.'),
+        read=T('Read first (free source)', 'À lire d’abord (source gratuite)', 'Lee primero (fuente gratuita)', 'اقرأ أولًا (مصدر مجاني)', 'Leggi prima (fonte gratuita)', 'קראו קודם (מקור חינמי)'),
+        credit=T('Reading references point to free public sources named in each unit (NASA and the U.S. Federal Aviation Administration); each source keeps its own terms. This guide is original Saving Planets work, created with SI assistance. It is not affiliated with, sponsored by or endorsed by NASA or the FAA. Original text © Saving Planets, licensed CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Free; not for sale. No university credit.',
+                 'Les références de lecture renvoient aux sources publiques gratuites citées dans chaque unité (la NASA et la Federal Aviation Administration des États-Unis) ; chaque source garde ses propres conditions. Ce guide est une œuvre originale de Saving Planets, créée avec l’aide de l’IS. Il n’est ni affilié à la NASA ou à la FAA, ni parrainé ni approuvé par elles. Texte original © Saving Planets, licence CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Gratuit ; ne peut être vendu. Aucun crédit universitaire.',
+                 'Las referencias de lectura remiten a las fuentes públicas gratuitas citadas en cada unidad (la NASA y la Administración Federal de Aviación de EE. UU.); cada fuente conserva sus propias condiciones. Esta guía es obra original de Saving Planets, creada con ayuda de IS. No está afiliada a la NASA ni a la FAA, ni patrocinada ni avalada por ellas. Texto original © Saving Planets, licencia CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Gratis; no se vende. Sin créditos universitarios.',
+                 'تشير مراجع القراءة إلى مصادر عامة مجانية مذكورة في كل وحدة (NASA وإدارة الطيران الفيدرالية الأمريكية FAA)، ولكل مصدر شروطه الخاصة. هذا الدليل عمل أصلي من Saving Planets، أُعدّ بمساعدة الذكاء المصطنع (SI). وهو غير تابع لـ NASA أو FAA ولا برعايتهما ولا بتزكيتهما. النص الأصلي © Saving Planets، بترخيص CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). مجاني؛ لا يُباع. لا يمنح ساعات جامعية.',
+                 'I riferimenti di lettura rimandano alle fonti pubbliche gratuite citate in ogni unità (la NASA e la Federal Aviation Administration degli Stati Uniti); ogni fonte mantiene le proprie condizioni. Questa guida è un’opera originale di Saving Planets, creata con l’aiuto dell’IS. Non è affiliata alla NASA o alla FAA, né sponsorizzata o approvata da esse. Testo originale © Saving Planets, licenza CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Gratuita; non in vendita. Nessun credito universitario.',
+                 'הפניות הקריאה הן למקורות ציבוריים חינמיים הנזכרים בכל יחידה (NASA ומינהל התעופה הפדרלי של ארה״ב, FAA); לכל מקור תנאים משלו. מדריך זה הוא יצירה מקורית של Saving Planets, שנוצרה בעזרת SI. הוא אינו קשור ל־NASA או ל־FAA, ואינו ממומן או מאושר על ידן. טקסט מקורי © Saving Planets, ברישיון CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). חינם; לא למכירה. ללא נקודות זכות אקדמיות.'))
+COURSES['aero101'] = _derive_aero101()
+
 def load(cid):
     C = COURSES[cid]
     stem = C['page'][:-5]
@@ -221,6 +252,15 @@ def load(cid):
         x2 = '        u.append(f\'<h3>{E(S["read"][lang])}</h3>'
         assert x2 in src
         src = src.replace(x2, "        if not links: links = [f'<li><a href=\"{E(uu)}\" lang=\"en\"><bdi dir=\"ltr\">{E(tt)}</bdi></a></li>' for tt, uu in READS.get(n, [])]\n" + x2, 1)
+    if C.get('shell'):  # AERO 101: the course shell has no roadmap / algebra / Try it; add Key equations; any free link is a reading
+        for a, b in [("if 'openstax.org/books/' in a['href']:", "if a['href'].startswith('http'):"),
+                     ("        for lab in ['Problem-solving roadmap', 'Algebra you need']:\n            t, els = get(lab)\n            frag = ''.join(str(e) for e in els if e.name in ('ol', 'ul'))",
+                      "        for lab in ['Key equations', 'Problem-solving roadmap', 'Algebra you need']:\n            if lab not in L: continue\n            t, els = get(lab)\n            frag = ''.join(str(e) for e in els if e.name in ('ol', 'ul', 'figure'))"),
+                     ("        t, els = get('Try it: finish the steps')\n        u.append(f'<h3>{E(t)}</h3>')\n        for el in els:",
+                      "        t, els = get('Try it: finish the steps') if 'Try it: finish the steps' in L else ('', [])\n        if t: u.append(f'<h3>{E(t)}</h3>')\n        for el in els:"),
+                     ('.katex-mathml{display:none}', '.katex-mathml{display:none}\n.crs-eqtext{display:none}')]:
+            assert a in src, a
+            src = src.replace(a, b)
     import re
     src = re.sub(r"'/Keywords': '[^']*'", "'/Keywords': " + repr(C['keywords']), src)
     m = type(sys)('guide_' + cid); m.__file__ = os.path.join(ROOT, 'scripts', 'calc1-solving-guide.py')
