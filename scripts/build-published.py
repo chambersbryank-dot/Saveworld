@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Nov 20 2026: where the free materials are officially published.
 
-One verified listing (do not add platforms here):
+Verified listings only (each checked public on the platform before it is added; Tes and other
+platforms are added only once their public listing URL is confirmed):
   OER Commons, Introduction to Aerospace Engineering (AERO 101), Nov 19 2026
+  OER Commons, Propulsion (AERO 410), Nov 19 2026 (listing public, checked Dec 14 2026)
 
 Writes, in all six languages:
   index.html                         <!-- PUBLISHED --> crystal-water strip (existing .hv-chip)
   About.html                         <!-- MILESTONES --> dated list, one li per entry
-  Intro_to_Aerospace_Engineering.html <!-- OERPUB --> small link in the license line
+  Intro_to_Aerospace_Engineering.html, Propulsion.html <!-- OERPUB --> small link in the license line
 
 Idempotent. Run from the repo root. i18n-build ignores PUBLISHED and MILESTONES, so this
 script fills those blocks in each language after translation. The AERO 101 sentence also
@@ -18,6 +20,7 @@ os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
 RTL = {'ar', 'he'}
 OER = 'https://oercommons.org/courses/introduction-to-aerospace-engineering-aero-101'
+OER410 = 'https://oercommons.org/courses/propulsion-aero-410'
 
 def bdi(name):
     return f'<bdi>{name}</bdi>'
@@ -25,32 +28,44 @@ def bdi(name):
 # Platform name and the course code stay untranslated.
 HOME = {
  'en': {'h': 'Our free materials are published on',
-        'oer': f'{bdi("OER Commons")} — {bdi("AERO 101")}: Introduction to Aerospace Engineering'},
+        'oer': f'{bdi("OER Commons")} — {bdi("AERO 101")}: Introduction to Aerospace Engineering',
+        'oer410': f'{bdi("OER Commons")} — {bdi("AERO 410")}: Propulsion'},
  'fr': {'h': 'Nos ressources gratuites sont publiées sur',
-        'oer': f'{bdi("OER Commons")} — {bdi("AERO 101")}: Introduction à l’ingénierie aérospatiale'},
+        'oer': f'{bdi("OER Commons")} — {bdi("AERO 101")}: Introduction à l’ingénierie aérospatiale',
+        'oer410': f'{bdi("OER Commons")} — {bdi("AERO 410")}: Propulsion aérospatiale'},
  'es': {'h': 'Nuestros materiales gratuitos están publicados en',
-        'oer': f'{bdi("OER Commons")} — {bdi("AERO 101")}: Introducción a la ingeniería aeroespacial'},
+        'oer': f'{bdi("OER Commons")} — {bdi("AERO 101")}: Introducción a la ingeniería aeroespacial',
+        'oer410': f'{bdi("OER Commons")} — {bdi("AERO 410")}: Propulsión'},
  'it': {'h': 'I nostri materiali gratuiti sono pubblicati su',
-        'oer': f'{bdi("OER Commons")} — {bdi("AERO 101")}: Introduzione all’ingegneria aerospaziale'},
+        'oer': f'{bdi("OER Commons")} — {bdi("AERO 101")}: Introduzione all’ingegneria aerospaziale',
+        'oer410': f'{bdi("OER Commons")} — {bdi("AERO 410")}: Propulsione'},
  'ar': {'h': 'موادنا المجانية منشورة على',
-        'oer': f'{bdi("OER Commons")} — {bdi("AERO 101")}: مقدمة في هندسة الطيران والفضاء'},
+        'oer': f'{bdi("OER Commons")} — {bdi("AERO 101")}: مقدمة في هندسة الطيران والفضاء',
+        'oer410': f'{bdi("OER Commons")} — {bdi("AERO 410")}: الدفع'},
  'he': {'h': 'החומרים החינמיים שלנו מתפרסמים ב',
-        'oer': f'{bdi("OER Commons")} — {bdi("AERO 101")}: מבוא להנדסת אווירונאוטיקה וחלל'},
+        'oer': f'{bdi("OER Commons")} — {bdi("AERO 101")}: מבוא להנדסת אווירונאוטיקה וחלל',
+        'oer410': f'{bdi("OER Commons")} — {bdi("AERO 410")}: הנעה'},
 }
 # Whole clause is the link so the accessible name says what was published and where.
 MS = {
  'en': {'h': 'Milestones', 'items': [
-     ('2026-11-19', 'Nov 19, 2026', OER, f'Introduction to Aerospace Engineering ({bdi("AERO 101")}) published on {bdi("OER Commons")}')]},
+     ('2026-11-19', 'Nov 19, 2026', OER, f'Introduction to Aerospace Engineering ({bdi("AERO 101")}) published on {bdi("OER Commons")}'),
+     ('2026-11-19', 'Nov 19, 2026', OER410, f'Propulsion ({bdi("AERO 410")}) published on {bdi("OER Commons")}')]},
  'fr': {'h': 'Jalons', 'items': [
-     ('2026-11-19', '19 nov. 2026', OER, f'Introduction à l’ingénierie aérospatiale ({bdi("AERO 101")}) publiée sur {bdi("OER Commons")}')]},
+     ('2026-11-19', '19 nov. 2026', OER, f'Introduction à l’ingénierie aérospatiale ({bdi("AERO 101")}) publiée sur {bdi("OER Commons")}'),
+     ('2026-11-19', '19 nov. 2026', OER410, f'Propulsion aérospatiale ({bdi("AERO 410")}) publiée sur {bdi("OER Commons")}')]},
  'es': {'h': 'Hitos', 'items': [
-     ('2026-11-19', '19 nov. 2026', OER, f'Introducción a la ingeniería aeroespacial ({bdi("AERO 101")}) publicada en {bdi("OER Commons")}')]},
+     ('2026-11-19', '19 nov. 2026', OER, f'Introducción a la ingeniería aeroespacial ({bdi("AERO 101")}) publicada en {bdi("OER Commons")}'),
+     ('2026-11-19', '19 nov. 2026', OER410, f'Propulsión ({bdi("AERO 410")}) publicada en {bdi("OER Commons")}')]},
  'it': {'h': 'Tappe', 'items': [
-     ('2026-11-19', '19 nov. 2026', OER, f'Introduzione all’ingegneria aerospaziale ({bdi("AERO 101")}) pubblicata su {bdi("OER Commons")}')]},
+     ('2026-11-19', '19 nov. 2026', OER, f'Introduzione all’ingegneria aerospaziale ({bdi("AERO 101")}) pubblicata su {bdi("OER Commons")}'),
+     ('2026-11-19', '19 nov. 2026', OER410, f'Propulsione ({bdi("AERO 410")}) pubblicata su {bdi("OER Commons")}')]},
  'ar': {'h': 'معالم', 'items': [
-     ('2026-11-19', f'{bdi("19")} نوفمبر {bdi("2026")}', OER, f'نُشرت مقدمة في هندسة الطيران والفضاء ({bdi("AERO 101")}) على {bdi("OER Commons")}')]},
+     ('2026-11-19', f'{bdi("19")} نوفمبر {bdi("2026")}', OER, f'نُشرت مقدمة في هندسة الطيران والفضاء ({bdi("AERO 101")}) على {bdi("OER Commons")}'),
+     ('2026-11-19', f'{bdi("19")} نوفمبر {bdi("2026")}', OER410, f'نُشر مقرر الدفع ({bdi("AERO 410")}) على {bdi("OER Commons")}')]},
  'he': {'h': 'אבני דרך', 'items': [
-     ('2026-11-19', f'{bdi("19")} בנובמבר {bdi("2026")}', OER, f'מבוא להנדסת אווירונאוטיקה וחלל ({bdi("AERO 101")}) פורסם ב-{bdi("OER Commons")}')]},
+     ('2026-11-19', f'{bdi("19")} בנובמבר {bdi("2026")}', OER, f'מבוא להנדסת אווירונאוטיקה וחלל ({bdi("AERO 101")}) פורסם ב-{bdi("OER Commons")}'),
+     ('2026-11-19', f'{bdi("19")} בנובמבר {bdi("2026")}', OER410, f'הנעה ({bdi("AERO 410")}) פורסמה ב-{bdi("OER Commons")}')]},
 }
 # Must match i18n/courses/aero101.json (build-courses.py translates this sentence).
 OER_LINE = {
@@ -73,7 +88,7 @@ def home_block(lang):
            '#published .hv-chip span{display:block;min-width:0;max-width:100%;white-space:normal;text-align:center;line-height:1.35}</style>')
     return ('<!-- PUBLISHED:START -->' + css
             + '<section class="home-vision" id="published" aria-labelledby="pub-h">'
-            + f'<h2 id="pub-h">{t["h"]}</h2><p class="hv-chips">{chip(OER, t["oer"])}</p>'
+            + f'<h2 id="pub-h">{t["h"]}</h2><p class="hv-chips">{chip(OER, t["oer"])} {chip(OER410, t["oer410"])}</p>'
             + '</section><!-- PUBLISHED:END -->')
 
 def ms_block(lang):
@@ -93,9 +108,9 @@ def ms_block(lang):
             + '<!-- Add the next milestone as another li.w-card, oldest first. -->'
             + f'<ol class="ws-grid ms-tl">{items}</ol></section><!-- MILESTONES:END -->')
 
-def oer_block(lang):
+def oer_block(lang, url=OER):
     # A small link in the license line. The platform name stays in Latin.
-    return ('<!-- OERPUB:START --><a class="crs-oer" href="' + OER
+    return ('<!-- OERPUB:START --><a class="crs-oer" href="' + url
             + '" target="_blank" rel="noopener">' + bdi('OER Commons') + '</a><!-- OERPUB:END -->')
 
 def put(path, rx, block, anchor):
@@ -133,6 +148,7 @@ def main():
         n += put(pre + 'index.html', hr, home_block(lang), '<!-- HOMENUM:START -->')
         n += put(pre + 'About.html', mr, ms_block(lang), '<!-- SOURCES:START -->')
         n += put(pre + 'Intro_to_Aerospace_Engineering.html', cr, oer_block(lang), '</p><!-- LICENSE:END -->')
+        n += put(pre + 'Propulsion.html', cr, oer_block(lang, OER410), '</p><!-- LICENSE:END -->')
     print(f'build-published: {n} file(s) updated')
 
 if __name__ == '__main__':
