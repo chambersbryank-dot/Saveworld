@@ -23,8 +23,10 @@ HERO = ('<div class="hero-media" aria-hidden="true"><video class="hero-video" mu
         'data-poster="assets/videos/hero-loop.jpg" width="1280" height="546"><source data-src="https://media.savingplanets.com/videos/hero-loop.97191e628115.mp4" type="video/mp4"></video>'
         '<div class="hero-overlay"></div></div><p class="hero-video-credit">Created by the Founder and SI.</p>')
 s = open('index.html', encoding='utf8').read()
-s = put(s, 'HERO-VIDEO', HERO, r'<section class="hero space-hero">')
-s = s.replace('<section class="hero space-hero">', '<section class="hero space-hero has-video">', 1) if 'has-video' not in s else s
+# Dec 13 2026: the homepage hero video is hand-managed now (hero-video inside the hero, no HERO-VIDEO markers); only add it when the page has none.
+if 'class="hero-video"' not in s and ('<!-- HERO-VIDEO:START -->' in s or '<section class="hero space-hero">' in s):
+  s = put(s, 'HERO-VIDEO', HERO, r'<section class="hero space-hero">')
+  s = s.replace('<section class="hero space-hero">', '<section class="hero space-hero has-video">', 1) if 'has-video' not in s else s
 open('index.html', 'w', encoding='utf8').write(s)
 
 # 2) Badges on solution cards

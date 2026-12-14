@@ -299,6 +299,11 @@ def page_pass(p, l):
     return wr(p, s[:m.start()] + nav(l, os.path.basename(p), bh, bt) + s[m.end():])
 
 if __name__ == '__main__':
+    # Dec 13 2026: wholesale nav rewrites are refused unless asked for explicitly (NOTES.md > Known hazards: a full run changes 92+ pages,
+    # drops the Undergraduate Studies highlight and rewrites the nav on 50 translated solution pages). Opt in with SP_ALLOW_WHOLESALE_NAV=1
+    # and check how many pages the diff touches before committing.
+    if os.environ.get('SP_ALLOW_WHOLESALE_NAV') != '1':
+        raise SystemExit('%s rewrites the navigation on every page and is refused by default (see NOTES.md, Known hazards). Set SP_ALLOW_WHOLESALE_NAV=1 to run it on purpose.' % os.path.basename(__file__))
     n = 0
     for l in LANGS:
         for p in sorted(glob.glob(d(l) + '*.html')): n += page_pass(p, l)

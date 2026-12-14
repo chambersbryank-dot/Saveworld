@@ -327,3 +327,10 @@ if __name__ == '__main__':
         for P in PAGES:
             ch += sitemap_pages.ensure_url(f'{SITE}{d(l)}{P}', today, 'monthly', '0.8')
     print(f'build-kids-p1: langs={LANGS} arcade claims={counts} writes={ch}')
+
+# Dec 13 2026: keep the refreshed (AERO 101 / homepage "pranjay") layout on the pages this generator writes. The pass is idempotent and skips pages that are already refreshed.
+try:
+    import refresh_layout as _RL
+    _RL.apply(['Space_Passport.html', 'Myth_or_Fact_Arcade.html', 'Boarding_Pass.html'])
+except ImportError:
+    pass

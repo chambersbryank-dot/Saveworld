@@ -26,7 +26,10 @@ def main():
     sec = (f'<section class="five-ws" id="feature-policy"><h2>{E(H)}</h2><div class="impact-box">'
            + ''.join(f'<p>{E(p, quote=False)}</p>' for p in PARAS) + '</div></section>')
     t = open('About.html', encoding='utf8').read()
-    t2 = put(t, 'FEATPOL', sec, r'<section class="five-ws" id="criteria">.*?</section>')
+    if '<!-- FEATPOL:START -->' in t:  # Dec 13 2026: About is hand-edited now (sp-hub sections); leave the existing policy block alone
+        t2 = t
+    else:
+        t2 = put(t, 'FEATPOL', sec, r'<section class="(?:[^"]* )?five-ws" id="criteria"[^>]*>.*?</section>')
     if t2 != t: open('About.html', 'w', encoding='utf8').write(t2)
     line = ('<p class="feat-policy-link"><strong>Showcase, not partnership:</strong> '
             '<a href="About.html#feature-policy">How we feature solutions from around the world</a></p>')

@@ -336,3 +336,10 @@ def post_translate():
 
 if __name__ == '__main__':
     post_translate() if '--translated' in sys.argv else main()
+
+# Dec 13 2026: keep the refreshed (AERO 101 / homepage "pranjay") layout on the pages this generator writes. The pass is idempotent and skips pages that are already refreshed.
+try:
+    import refresh_layout as _RL
+    _RL.apply(['Satellite_Explorer.html'])
+except ImportError:
+    pass
