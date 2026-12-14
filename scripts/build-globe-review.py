@@ -421,7 +421,8 @@ def install_video(chunk, prefix, credit_label):
               'NASA/Shane Kimbrough (ISS065-E-144117, June 23, 2021); '
               'NASA/Glenn Benson (KSC-20230412-PH-GEB01_0006). Public domain.')
     poster = f'{prefix}assets/videos/globe-review-poster.jpg'
-    src = f'{prefix}assets/videos/globe-review-hero.mp4'
+    # Dec 14: the hero film plays from R2 (media.savingplanets.com); the URL comes from the media manifest.
+    src = json.load(open('assets/data/media-manifest.json', encoding='utf-8'))['videos/globe-review-hero.mp4']['url']
     return f'''<section class="page-hero space-hero pg-anim has-video gr-hero">
 <div class="hero-media" aria-hidden="true"><img class="gr-hero-still" src="{poster}" alt="" width="1920" height="1080"><video class="hero-video gr-hero-video" muted loop playsinline preload="none" poster="{poster}" width="1920" height="1080"><source data-src="{src}" type="video/mp4"></video><div class="hero-overlay"></div></div>
 {content_html}
@@ -550,7 +551,7 @@ def build(lang):
         raise SystemExit(f'{path}: draft banner still present')
     if 'Pacific_Clouds_Sunset_ISS' in out:
         raise SystemExit(f'{path}: sunset image still referenced')
-    if 'globe-review-hero.mp4' not in out:
+    if 'globe-review-hero.' not in out:
         raise SystemExit(f'{path}: title video missing')
     if '<a class="sticky-help"' in out:
         raise SystemExit(f'{path}: donate button remains')
