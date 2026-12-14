@@ -91,7 +91,7 @@ CFG = {
         'pre': {'short': 'OpenStax Prealgebra 2e', 'pages': 'https://openstax.org/books/prealgebra-2e/pages/',
                 'details': 'https://openstax.org/details/books/prealgebra-2e', 'title': 'Prealgebra 2e',
                 'authors': 'Marecek, L., Anthony-Smith, M., & Mathis, A. H.', 'yr': '2020',
-                'secs': {'6.2': 'Solve General Applications of Percent', '9.6': 'Solve Geometry Applications: Volume and Surface Area'}},
+                'secs': {'6.2': 'Solve General Applications of Percent', '6.5': 'Solve Proportions and their Applications', '9.6': 'Solve Geometry Applications: Volume and Surface Area'}},
     },
     'films': FILMS,
     'film_who': film_who,
