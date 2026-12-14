@@ -12,6 +12,7 @@ Log your assigned pages here when you start, and move the line to *Done log* whe
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
 | Claude | claude/crit-css-pilot | Page weight, batch 1 (pilot): `scripts/build-critical.py` gains a shared, cached first-screen CSS file per page template (`assets/crit/`) instead of the ~88 KB inline block; pilot on 6 solution pages × 6 languages, then the rest of the solution-page template in later batches. Course pages last. No build-nav / build-home-nav runs. | 2026-12-14 |
+| Grok | `grok/sargassum-sheet-pdf` | Sargassum_Watch (English page only; owner approved the Tes edition Dec 14): replace `assets/teacher-sheets/Sargassum_Watch-teacher-sheet.pdf` with the approved CC BY-SA Tes PDF, sync the page's For Teachers block and sheet license to it (`data/teacher-sheets/en/Sargassum_Watch.json`, `assets/teacher-sheets/img/Sargassum_Watch/`, `scripts/teacher-sheet-v2.py` license_url support), `docs/tes/` Sargassum files. Not touched: any other page, the 5 translated Sargassum_Watch pages, the page footer license, nav scripts. | 2026-12-14 |
 
 ### Done log
 | Who | PR | What | Date |
