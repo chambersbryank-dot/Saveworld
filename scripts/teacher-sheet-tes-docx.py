@@ -66,5 +66,17 @@ cp = D.core_properties
 cp.title = re.sub('<[^>]+>', '', title) + ': teacher sheet'; cp.author = 'Saving Planets'; cp.language = 'en-US'
 cp.comments = 'Saving Planets teacher sheet. CC BY-SA 4.0.'
 D.save(out); os.unlink(tmp); os.unlink(raw)
-subprocess.run(['zip', '-q', '-d', out, '*/'], check=False)
+# Tidy the saved file with the standard library (no zip tool needed): drop directory entries, and replace the
+# picture-file path pandoc leaves in each picture's inner description (pic:cNvPr) with the real alt text (wp:docPr).
+import zipfile
+with zipfile.ZipFile(out) as zin:
+    items = [(i, zin.read(i.filename)) for i in zin.infolist() if not i.filename.endswith('/')]
+with zipfile.ZipFile(out + '.tmp', 'w', zipfile.ZIP_DEFLATED) as zout:
+    for i, data in items:
+        if i.filename == 'word/document.xml':
+            x = data.decode('utf8')
+            x = re.sub(r'(<wp:docPr descr="([^"]*)"[^>]*/>.*?<pic:cNvPr descr=")[^"]*(")', lambda m: m.group(1) + m.group(2) + m.group(3), x, flags=re.S)
+            data = x.encode('utf8')
+        zout.writestr(i, data)
+os.replace(out + '.tmp', out)
 print('docx', out)
