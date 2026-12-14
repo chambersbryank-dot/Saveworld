@@ -86,12 +86,27 @@ def hero_css(merged, sheet, have):
         if buf: out.append((cur + '{' + ''.join(buf) + '}') if cur else ''.join(buf))
     for sh, w, sel, decl in merged.get('__hero__', []):
         if sh != sheet: continue
-        keep = [x.strip() for x in sel.split(',') if set(re.findall(r'\.([\w-]+)', x)) <= have]
+        keep = [x.strip() for x in split_sel(sel) if set(re.findall(r'\.([\w-]+)', x)) <= have]
         if not keep: continue
         if w != cur: flush(); buf = []; cur = w
         buf.append(','.join(keep) + '{' + decl + '}')
     flush()
     return ''.join(out)
+
+def split_sel(sel):
+    """Split a selector list on top-level commas only. Dec 13: a plain split(',') cut lists inside :is()/:has()/:where(),
+    left unbalanced parentheses in the inlined CSS, and the browser then dropped every rule after it (course pages lost
+    their hero and course styles until the full CSS arrived: layout shift and slow first paint on phones)."""
+    out, depth, start, q = [], 0, 0, None
+    for i, ch in enumerate(sel):
+        if q:
+            if ch == q: q = None
+        elif ch in '"\'': q = ch
+        elif ch in '([': depth += 1
+        elif ch in ')]': depth -= 1
+        elif ch == ',' and depth == 0: out.append(sel[start:i]); start = i + 1
+    out.append(sel[start:])
+    return out
 
 def split_rules(css):
     out, depth, start = [], 0, 0
@@ -109,7 +124,7 @@ def keep_rule(r, have):
         inner = [x for x in split_rules(r[r.index('{') + 1:r.rindex('}')]) if keep_rule(x, have)]
         return (head + '{' + ''.join(inner) + '}') if inner else None
     if head.startswith('@') or not have: return r
-    sels = [x for x in head.split(',') if set(c for c in re.findall(r'\.([\w-]+)', re.sub(r':not\([^)]*\)', '', x)) if not JSCLS.match(c)) <= have]
+    sels = [x for x in split_sel(head) if set(c for c in re.findall(r'\.([\w-]+)', re.sub(r':not\([^)]*\)', '', x)) if not JSCLS.match(c)) <= have]
     return (','.join(sels) + r[len(r.split('{', 1)[0]):]) if sels else None
 
 def build_css(merged, order, have=frozenset()):
