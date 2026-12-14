@@ -115,16 +115,25 @@ REVIEW_STEPS = [('fact_check', 'Fact check by a person', '', ''),
                 ('curriculum', 'Curriculum review', 'Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist)', 'Classroom use and curriculum fit.'),
                 ('founder', 'Founder approval', '', ''),
                 ('trial', 'Classroom trial', '', 'Not yet trialed.')]
-REQUIRED_REVIEW = ('fact_check', 'curriculum', 'founder')
+REQUIRED_REVIEW = ('fact_check', 'curriculum', 'founder')  # default; a sheet's data may set "review_required"
+def required(d): return tuple(d.get('review_required') or REQUIRED_REVIEW)
+def curriculum_review(d): return 'curriculum' in required(d)
+REVIEW_TEXT_STAFF = ('Before release, the sheet is reviewed for classroom use and curriculum fit by Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist). '
+                     'They review and assist with curriculum buildout. They are not the authors of the science.')
+REVIEW_TEXT_FOUNDER = 'Before release, every fact is checked by a person against its numbered source, and the sheet is approved by the Founder.'
+def review_text(d): return REVIEW_TEXT_STAFF if curriculum_review(d) else REVIEW_TEXT_FOUNDER
 REVIEW_NAMES = {'fact_check': 'fact check', 'curriculum': 'curriculum review', 'founder': 'Founder approval'}
 def review_status(d):
     r = d.get('review') or {}
-    done = [k for k in REQUIRED_REVIEW if (r.get(k) or {}).get('date')]
-    if len(done) == len(REQUIRED_REVIEW):
-        return f"Reviewed by a person: fact check, curriculum review and Founder approval completed {r['founder']['date']}."
+    req = required(d)
+    done = [k for k in req if (r.get(k) or {}).get('date')]
+    if len(done) == len(req):
+        names = [REVIEW_NAMES[k] for k in req]
+        names = ', '.join(names[:-1]) + ' and ' + names[-1] if len(names) > 1 else names[0]
+        return f"Reviewed by a person: {names} completed {r['founder']['date']}."
     if not done:
         return 'Review by a person: pending.'
-    left = [REVIEW_NAMES[k] for k in REQUIRED_REVIEW if k not in done]
+    left = [REVIEW_NAMES[k] for k in req if k not in done]
     parts = '; '.join(f"{REVIEW_NAMES[k]} {r[k]['date']}" for k in done)
     return f"Reviewed by a person: {parts}. In progress: {' and '.join(left)}."
 def review_rows(d):
@@ -134,6 +143,7 @@ def review_rows(d):
              'Figures traced to the numbered sources.' + ('' if checked else ' Not yet checked by a person.')]]
     for k, step, who, notes in REVIEW_STEPS:
         e = r.get(k) or {}
+        if k not in required(d) and not e.get('date'): continue
         rows.append([step, e.get('who') or who, e.get('date', ''), e.get('notes') or notes])
     return rows
 
@@ -147,8 +157,7 @@ def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', p
         o.append(f'<p class="ts-download"><a href="{E(pdf_href)}" download>Download the teacher sheet (PDF): {E(d["title"])}</a></p>')
     o.append('<div class="ts-made" role="note"><h3>How this sheet was made and checked</h3>'
              '<p>Written and structured by Saving Planets, with SI support for research and first drafts. Every fact is traced to a numbered source in Sources and further reading. '
-             'Before release, the sheet is reviewed for classroom use and curriculum fit by Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist). '
-             'They review and assist with curriculum buildout. They are not the authors of the science.</p>'
+             + review_text(d) + '</p>'
              f'<p class="ts-meta">Version {E(d["version"])}. Sources checked {E(d["sources_checked"])}. {E(review_status(d))}</p></div>')
     glance = [[k, (f"Sources last checked {d['sources_checked']}. {review_status(d)}" if k == 'Last reviewed' else v)] for k, v in d['glance']]
     o.append('<h3>At a glance</h3>' + table(['Item', 'Details'], glance, 'ts-table ts-glance'))
@@ -247,8 +256,8 @@ def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', p
     if teach_html: del o[teach_start:]
     if d.get('further'):
         o.append(f'<p>{refs(d["further"])}</p>')
-    o.append('<div class="ts-review" role="note"><h3>Curriculum review</h3>'
-             '<p>Before release, this sheet is reviewed for classroom use and curriculum fit by Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist). They review and assist with curriculum buildout. They are not the authors of the science.</p>'
+    o.append('<div class="ts-review" role="note"><h3>' + ('Curriculum review' if curriculum_review(d) else 'Review log') + '</h3>'
+             '<p>' + review_text(d) + '</p>'
              + table(['Step', 'Who', 'Date', 'Notes'], review_rows(d), 'ts-table ts-log')
              + ('' if variant == 'tes' else '<p>Tried this in class? Tell us how it went, or what to fix, through the <a href="' + base + 'Contact.html#dept-teachers">Teachers and Schools section of the Contact page</a>' + (' (' + base + 'Contact.html#dept-teachers)' if base else '') + '. Corrections are credited.</p>') + '</div>')
     o.append(teach_html)
