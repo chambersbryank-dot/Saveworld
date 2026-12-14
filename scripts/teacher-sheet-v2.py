@@ -143,7 +143,6 @@ def review_rows(d):
              'Figures traced to the numbered sources.' + ('' if checked else ' Not yet checked by a person.')]]
     for k, step, who, notes in REVIEW_STEPS:
         e = r.get(k) or {}
-        if k not in required(d) and not e.get('date'): continue
         rows.append([step, e.get('who') or who, e.get('date', ''), e.get('notes') or notes])
     return rows
 
@@ -259,7 +258,7 @@ def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', p
     o.append('<div class="ts-review" role="note"><h3>' + ('Curriculum review' if curriculum_review(d) else 'Review log') + '</h3>'
              '<p>' + review_text(d) + '</p>'
              + table(['Step', 'Who', 'Date', 'Notes'], review_rows(d), 'ts-table ts-log')
-             + ('' if variant == 'tes' else '<p>Tried this in class? Tell us how it went, or what to fix, through the <a href="' + base + 'Contact.html#dept-teachers">Teachers and Schools section of the Contact page</a>' + (' (' + base + 'Contact.html#dept-teachers)' if base else '') + '. Corrections are credited.</p>') + '</div>')
+             + ('<p>Tried this in class? Tell us how it went, or what to fix, through the Teachers and Schools section of the Contact page. Corrections are credited.</p>' if variant == 'tes' else '<p>Tried this in class? Tell us how it went, or what to fix, through the <a href="' + base + 'Contact.html#dept-teachers">Teachers and Schools section of the Contact page</a>' + (' (' + base + 'Contact.html#dept-teachers)' if base else '') + '. Corrections are credited.</p>') + '</div>')
     o.append(teach_html)
     return ''.join(o)
 
