@@ -1,0 +1,39 @@
+name: One-off link check (Calculus I)
+# Temporary: runs only on this draft PR and is never merged.
+on:
+  pull_request:
+    paths: [".github/workflows/link-check-oneoff.yml"]
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check outside links on Calculus I
+        run: |
+          python3 - <<'PY'
+          import re, urllib.request, urllib.error, concurrent.futures, html, ssl
+          t = open('Calculus_I.html', encoding='utf-8').read()
+          urls = sorted({html.unescape(u) for u in re.findall(r'href="(https?://[^"#]+)', t) if 'savingplanets.com' not in u})
+          print(len(urls), 'unique outside links')
+          ua = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+          def check(u):
+              for method in ('HEAD', 'GET'):
+                  try:
+                      r = urllib.request.urlopen(urllib.request.Request(u, method=method, headers={'User-Agent': ua, 'Accept-Language': 'en'}), timeout=25)
+                      return u, r.status, r.geturl()
+                  except urllib.error.HTTPError as e:
+                      if method == 'HEAD' and e.code in (403, 405, 404, 400, 429): continue
+                      return u, e.code, ''
+                  except Exception as e:
+                      if method == 'HEAD': continue
+                      return u, 'ERR ' + type(e).__name__, ''
+          with concurrent.futures.ThreadPoolExecutor(6) as ex:
+              res = list(ex.map(check, urls))
+          bad = [r for r in res if not (isinstance(r[1], int) and r[1] < 400)]
+          moved = [r for r in res if isinstance(r[1], int) and r[1] < 400 and r[2] and r[2].rstrip('/') != r[0].rstrip('/')]
+          print('OK', len(res) - len(bad)); print('PROBLEMS', len(bad))
+          for u, s, _ in bad: print('BAD', s, u)
+          for u, s, f in moved: print('MOVED', u, '->', f)
+          PY
