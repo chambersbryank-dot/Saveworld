@@ -398,6 +398,10 @@ class Course:
         return f'<bdi dir="ltr">{E(nm)}</bdi>' if lang in RTL else E(nm)
 
     def osx(self, sec):
+        BK = self.CFG['book']
+        if BK.get('kind') == 'notes':  # no OpenStax text: open lecture notes, one URL per section, cited from CFG['web']
+            title, url = BK['secs'][sec]
+            return (f'{BK["short"]}, {title}', url)
         title = self.CFG['book']['secs'][sec]
         slug = self.CFG['book'].get('slug', {}).get(sec) or (sec.replace('.', '-') + '-' + re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-'))
         return (f'{self.CFG["book"]["short"]}, {sec} {title}', self.CFG['book']['pages'] + slug)
@@ -470,7 +474,7 @@ class Course:
         tr = FN.T[lang]
         reg = FN.Reg(tr)
         BK = self.CFG['book']
-        books = {BK['pages']: BK, **{B['pages']: B for B in self.CFG.get('other_books', {}).values()}}
+        books = {B['pages']: B for B in [BK, *self.CFG.get('other_books', {}).values()] if B.get('kind') != 'notes'}
         WEB = self.CFG['web']
 
         def book_of(url):
