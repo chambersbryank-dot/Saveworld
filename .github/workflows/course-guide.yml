@@ -1,0 +1,102 @@
+name: Build a course Solving Guide
+
+# Builds a course's Solving Guide PDFs in Actions and puts them on R2, so no PDF ever enters the repo and nobody needs
+# the R2 token on their own machine. Added Dec 14 2026 for AERO 101; works for any course in scripts/tplus-solving-guide.py.
+# - Runs by hand (Actions > Build a course Solving Guide > Run workflow, pick a branch, give the course id), or on a push
+#   to a branch whose name ends in "guide-build" that changes .github/guide-build.txt (one line: the course id).
+# - Steps: npm ci (KaTeX 0.18 from package-lock, for build-time formulas) -> scripts/tplus-solving-guide.py <cid>
+#   -> scripts/guide-r2.py <cid> (upload only, content-hashed keys under courses/, size checked) -> for aero101 also
+#   scripts/aero101-toolkit.py (toolkit panels + guide card on the six pages).
+# - Commits only text results to that branch: scripts/courses/<cid>_plus/guide_urls.json, assets/data/media-manifest.json
+#   and any rebuilt pages. Then open or update a PR as usual. It never pushes to main and never deletes anything in R2.
+
+on:
+  workflow_dispatch:
+    inputs:
+      cid:
+        description: "Course id in scripts/tplus-solving-guide.py (for example aero101)"
+        required: true
+  push:
+    branches: ['**guide-build']
+    paths: ['.github/guide-build.txt']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: course-guide-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    if: github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      AWS_REQUEST_CHECKSUM_CALCULATION: WHEN_REQUIRED
+      AWS_RESPONSE_CHECKSUM_VALIDATION: WHEN_REQUIRED
+      R2_ENDPOINT: https://017fd98a43b32e5e68de9983a419fedf.r2.cloudflarestorage.com
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+
+      - name: Check the R2 credentials are set
+        run: |
+          if [ -z "$AWS_ACCESS_KEY_ID" ] || [ -z "$AWS_SECRET_ACCESS_KEY" ]; then
+            echo "::error::Repo secrets R2_ACCESS_KEY_ID and/or R2_SECRET_ACCESS_KEY are missing."; exit 1
+          fi
+
+      - name: Course id
+        id: cid
+        env:
+          CID_IN: ${{ github.event.inputs.cid }}
+        run: |
+          cid="$CID_IN"
+          [ -n "$cid" ] || cid="$(grep -vE '^\s*(#|$)' .github/guide-build.txt | head -1 | tr -d '[:space:]')"
+          [[ "$cid" =~ ^[a-z0-9]+$ ]] || { echo "::error::Bad course id '$cid'"; exit 1; }
+          echo "cid=$cid" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Node packages (KaTeX)
+        run: |
+          npm ci --no-audit --no-fund
+          node -p "'katex ' + require('katex/package.json').version"
+
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Python packages and fonts
+        run: |
+          pip install --quiet playwright beautifulsoup4 pypdf pillow
+          if [ ! -x /usr/bin/google-chrome ]; then python -m playwright install --with-deps chromium; fi
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core >/dev/null
+
+      - name: Build the Solving Guide PDFs
+        run: python3 scripts/tplus-solving-guide.py "${{ steps.cid.outputs.cid }}"
+
+      - name: Upload the PDFs to R2
+        run: |
+          python3 scripts/guide-r2.py "${{ steps.cid.outputs.cid }}" | tee /tmp/upload.txt
+          { echo "## Solving Guide uploads"; echo '```'; cat /tmp/upload.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          for u in $(python3 -c "import json,sys;print(' '.join(v[0] for v in json.load(open('scripts/courses/${{ steps.cid.outputs.cid }}_plus/guide_urls.json')).values()))"); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' -I "$u"); echo "$code $u"
+            [ "$code" = "200" ] || echo "::warning::$u answered $code (the public URL can take a moment)"
+          done
+
+      - name: Rebuild the course pages (AERO 101)
+        if: steps.cid.outputs.cid == 'aero101'
+        run: NODE_PATH="$PWD/node_modules" python3 scripts/aero101-toolkit.py
+
+      - name: Commit the results to this branch
+        run: |
+          rm -f assets/courses/*_Solving_Guide*.pdf
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A scripts/courses/ assets/data/media-manifest.json '*.html'
+          if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
+          git diff --cached --stat
+          git commit -q -m "Solving Guide for ${{ steps.cid.outputs.cid }}: PDFs on R2, guide card and pages rebuilt (Actions)"
+          git push origin HEAD:${{ github.ref_name }}
