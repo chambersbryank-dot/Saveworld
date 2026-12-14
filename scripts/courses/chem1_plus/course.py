@@ -49,7 +49,7 @@ WEB = {
     'https://ptable.com/': ('Dayah, M.', 'n.d.', 'Ptable', '', ''),
     'https://www.khanacademy.org/science/chemistry': ('Khan Academy', 'n.d.', 'Chemistry', '', ''),
     'https://www.usgs.gov/special-topics/water-science-school/science/ph-and-water': ('U.S. Geological Survey', 'n.d.', 'pH and water', '', ''),
-    'https://oceancolor.gsfc.nasa.gov/': ('NASA', 'n.d.', 'Ocean Color', '', ''),
+    'https://www.earthdata.nasa.gov/centers/ob-daac': ('NASA Earthdata', 'n.d.', 'Ocean Biology DAAC (OB.DAAC)', '', ''),
     'https://physics.nist.gov/cuu/Constants/': ('National Institute of Standards and Technology', 'n.d.', 'Fundamental physical constants', '', ''),
     OCW5: ('MIT OpenCourseWare', '2014', '5.111SC Principles of chemical science (Fall 2014)', '[Course materials]', CC),
     OCW5 + 'resources/lecture-videos/': ('MIT OpenCourseWare', '2014', '5.111SC Principles of chemical science: Lecture videos', '[Video lecture page]', CC),
