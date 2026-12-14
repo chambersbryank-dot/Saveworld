@@ -54,6 +54,35 @@ def _derive_calc3():
     return d
 COURSES['calc3'] = _derive_calc3()
 
+def _derive_phys1():
+    """Physics I reuses the Calculus II strings with the course name, unit count, book and authors swapped (Dec 13 2026)."""
+    c2 = COURSES['calc2']
+    def sw(t, pairs):
+        out = {}
+        for k, v in t.items():
+            for a, b in pairs.get(k, []):
+                v = v.replace(a, b)
+            out[k] = v
+        return out
+    names = {'en': [('Calculus II', 'Physics I')], 'fr': [('Analyse II', 'Physique I')], 'es': [('Cálculo II', 'Física I')],
+             'ar': [('للتفاضل والتكامل 2', 'للفيزياء 1'), ('التفاضل والتكامل 2', 'الفيزياء 1')], 'it': [('Analisi II', 'Fisica I')],
+             'he': [('חשבון דיפרנציאלי ואינטגרלי 2', 'פיזיקה 1'), ('חשבון אינפיניטסימלי 2', 'פיזיקה 1')]}
+    units = {'en': [('all 7 units', 'all 8 units')], 'fr': [('les 7 unités', 'les 8 unités')], 'es': [('las 7 unidades', 'las 8 unidades')],
+             'ar': [('الوحدات السبع', 'الوحدات الثماني')], 'it': [('tutte le 7 unità', 'tutte le 8 unità')], 'he': [('7 היחידות', '8 היחידות')]}
+    authors = {'en': ' by Gilbert Strang and Edwin “Jed” Herman', 'fr': ' de Gilbert Strang et Edwin “Jed” Herman', 'es': ' de Gilbert Strang y Edwin “Jed” Herman',
+               'ar': ' من تأليف Gilbert Strang وEdwin “Jed” Herman', 'it': ' di Gilbert Strang ed Edwin “Jed” Herman', 'he': ' מאת Gilbert Strang ו־Edwin “Jed” Herman'}
+    new = {'en': ' by Samuel J. Ling, Jeff Sanny and William Moebs', 'fr': ' de Samuel J. Ling, Jeff Sanny et William Moebs', 'es': ' de Samuel J. Ling, Jeff Sanny y William Moebs',
+           'ar': ' من تأليف Samuel J. Ling وJeff Sanny وWilliam Moebs', 'it': ' di Samuel J. Ling, Jeff Sanny e William Moebs', 'he': ' מאת Samuel J. Ling, Jeff Sanny ו־William Moebs'}
+    book = {l: [('Calculus Volume 2', 'University Physics Volume 1'), (authors[l], new[l])] for l in names}
+    pairs = {l: names[l] + units[l] + book[l] for l in names}
+    d = dict(c2, page='Physics_I.html', units=8, book='university-physics-volume-1', prefix='OpenStax University Physics 1, ',
+             osb='https://openstax.org/details/books/university-physics-volume-1',
+             keywords='physics, Physics I, mechanics, solving guide, worked examples, practice problems, answer key, OpenStax University Physics Volume 1, kinematics, Newton\u2019s laws, work and energy, momentum, rotation, gravitation, oscillations, fluids')
+    for k in ('title', 'lead', 'credit'):
+        d[k] = sw(c2[k], pairs)
+    return d
+COURSES['phys1'] = _derive_phys1()
+
 def load(cid):
     C = COURSES[cid]
     stem = C['page'][:-5]
