@@ -238,10 +238,12 @@ function placeArc() {
   const n = chips.length;
   chips.forEach((c, i) => {
     if (narrow || !n) return;
-    const u = n === 1 ? 0.5 : i / (n - 1);
-    const t = rtl ? 1 - u : u;
-    const x = (0.14 + t * 0.72) * 100;
-    const y = (0.78 - Math.sin(t * Math.PI) * 0.66) * 100;
+    // Ring around the search bar (AERO 101 template): spread evenly, first chip at the top for odd counts.
+    const a0 = n % 2 ? -Math.PI / 2 : -Math.PI / 4;
+    const a = a0 + i * 2 * Math.PI / n;
+    const cx = Math.cos(a) * (rtl ? -1 : 1);
+    const x = 50 + cx * 38;
+    const y = 50 + Math.sin(a) * 40;
     c.style.setProperty('--x', x.toFixed(1) + '%');
     c.style.setProperty('--y', y.toFixed(1) + '%');
   });

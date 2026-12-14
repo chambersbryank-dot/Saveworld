@@ -241,7 +241,7 @@ def add_msg(l, s):  # group / suggestion labels into #sp-msg (idempotent; all 6 
         d = re.sub(r'<span data-k="(?:g-[a-z]+|sugg)">.*?</span>', '', m.group(0))
         return d[:-6] + ''.join(f'<span data-k="{k}">{v[l]}</span>' for k, v in MSG_X.items()) + '</div>'
     return re.sub(r'<div[^>]*id="sp-msg"[^>]*>.*?</div>', fix, s, count=1, flags=re.S)
-SUI_V = '20261111b'
+SUI_V = '20261213a'  # Dec 13 2026: SI questions on a ring around the search bar; light AERO 101 look in assets/search-aero.css (linked before </body>)
 if __name__ == '__main__':
     print('build-search-page: result types for', result_types(), 'pages')
     for l in LANGS:
