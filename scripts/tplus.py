@@ -676,6 +676,8 @@ class Course:
         pages = {k: lazy_katex(v) for k, v in pages.items()}
         if not write:
             return pages
+        from kx_external import externalize
+        pages = externalize(pages, self.page)
         os.makedirs(f'assets/courses/{self.cid}', exist_ok=True)
         for lang, s in pages.items():
             p = self.page if lang == 'en' else f'{lang}/{self.page}'
