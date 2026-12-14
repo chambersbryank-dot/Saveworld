@@ -421,7 +421,7 @@ dict(id='labC', title='Lab C: Spectrophotometric analysis of a dye solution', we
  home=['PhET Beer’s Law Lab: change concentration, path length and wavelength, and record absorbance to build your own calibration curve.', 'Kitchen version: make a series of food-coloring dilutions in identical clear glasses and rank them by eye against a white card. This shows the idea but does not give real absorbance numbers.'],
  sims=[('PhET: Beer’s Law Lab', 'https://phet.colorado.edu/en/simulations/beers-law-lab'), ('PhET: Concentration', 'https://phet.colorado.edu/en/simulations/concentration')],
  planet='The same idea helps satellites judge ocean and lake health. NASA’s ocean color missions measure the colors of light leaving the water to estimate chlorophyll, a sign of plankton.',
- planet_src=[('NASA Ocean Color', 'https://oceancolor.gsfc.nasa.gov/')]),
+ planet_src=[('NASA Ocean Biology DAAC', 'https://www.earthdata.nasa.gov/centers/ob-daac')]),
 ]
 EXAMS = [
  ('Midterm practice set (Units 1–3)', [
