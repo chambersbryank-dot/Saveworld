@@ -702,7 +702,7 @@ def he_card(h):
     if not m: return h
     k = 'assets/og/en/' + m.group(1) + '.jpg'; v = json.load(open('assets/og/manifest.json')).get(k)
     if not v: return h
-    url = 'https://www.savingplanets.com/' + k + '?v=' + v[:8]
+    url = 'https://media.savingplanets.com/' + k + '?v=' + v[:8]  # Dec 14: share images from R2
     return re.sub(r'(<meta (?:property="og:image"|name="twitter:image") content=")[^"]*"', lambda x: x.group(1) + url + '"', h)
 
 def fix_switch(h):
