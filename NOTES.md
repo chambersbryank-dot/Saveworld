@@ -11,6 +11,7 @@ Log your assigned pages here when you start, and move the line to *Done log* whe
 ### Work in progress
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
+| Claude | `claude/webb-sheet-tes-version` | Webb_2024_YR4 (EN sheet + PDF), `data/teacher-sheets/`, `scripts/teacher-sheet-v2*.py`, new `scripts/teacher-sheet-tes-docx.py`, `docs/tes/` | 2026-12-13 |
 | Claude | `claude/seo-quick-fixes` | SEO quick fixes: hreflang on 28 English solution pages, `robots.txt` (block `assets/partials/`), new `_headers` (noindex on pages.dev only), `.github/site-exclude.txt` | 2026-12-13 |
 | Claude | `claude/r2-media-<batch>` (one PR per batch; batch 1 = videos on Mote_Marine_Laboratory and Space, 6 languages) | Site-size step 3: upload in-use media from `assets/` to `savingplanets-media`, then point links at media.savingplanets.com. **Not touched:** any course or undergraduate study-guide page or `assets/courses/` (all 6 languages), anything in Grok's open PRs (now #616 Calculus II) or Grok's Work in progress rows, the generator scripts (`scripts/build-*.py`). `build-home-nav.py` / `build-nav.py` will not be run. For files used on those pages, the file stays in the repo and its new R2 URL is listed in `docs/r2-media-map.csv` for Grok to switch in its branches. Files are deleted from the repo only once no page links to them. | 2026-12-13 |
 | Grok | `grok/tplus-<course>` (batch 3: `grok/tplus-fdc`, then `grok/tplus-cad`, then `grok/tplus-aero101`) | Course pages only: Template+ for Flight_Dynamics_Controls, Engineering_Graphics_CAD and Intro_to_Aerospace_Engineering (AERO 101), all 6 languages, one PR each, plus their `assets/courses/<id>/`, `assets/courses/watch-meta/` and Solving Guide cards. Also `scripts/build-critical.py` (selector-split fix, #633). Not AERO 410/Propulsion. | 2026-12-13 |
@@ -43,6 +44,9 @@ Log your assigned pages here when you start, and move the line to *Done log* whe
 
 - **For Grok (course pages, SEO):** 13 course-page titles are over 65 characters and 153 course-page meta descriptions are over 160, so Google cuts them off. Fold the fixes into the Template+ work. Claude can send the full list on request.
 - **NOTES.md merges:** a branch made from an older main can quietly undo other people's rows when it merges. Rebase on the latest main before merging any NOTES.md change.
+
+- **Teacher sheet sign-offs:** reviewers sign in the shared sign-off sheet (Claude Sheet "Saving Planets review sign-off log"). Copy each signed row into `review` in the sheet's data (Tes: `data/teacher-sheets/tes/<Page>.json` under `set`), then rebuild. Never fill a step that wasn't signed.
+- **Tes version of a teacher sheet:** `python3 scripts/teacher-sheet-v2-pdf.py --tes <Page>.html` then `python3 scripts/teacher-sheet-tes-docx.py docs/tes/<slug>.html`. Output in `docs/tes/` (not published).
 
 ### Known hazards (all editors: Grok and Claude)
 - **Do not re-run `scripts/build-home-nav.py` wholesale for now.** On a copy of main (Dec 13, 2026) a full run changed 92 pages: it dropped the Undergraduate Studies menu highlight on `Learn.html` and similar pages, and rewrote the whole nav (including critical CSS) on 50 translated solution pages. `scripts/build-nav.py` calls it, so the same caution applies there.
