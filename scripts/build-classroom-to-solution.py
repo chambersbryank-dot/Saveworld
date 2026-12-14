@@ -2,7 +2,7 @@
 """From Classroom to Solution, six languages, plus the coming-soon study labels.
 
 The four new guides are plain text in the Undergraduate Studies menu, the same
-pattern as B.S. Environmental Science (Coming Soon): not a link, and not a degree.
+pattern as B.S. Environmental Science (Self-Study), Coming Soon: not a link, and not a degree.
 A Why button at the bottom of Undergraduate Studies opens this page.
 Idempotent. Does not add this page to the top nav.
 """
@@ -18,7 +18,7 @@ SOON_KEYS = ('marine', 'geo', 'conserve', 'water')
 # Same strings as scripts/build-home-nav.py SUB. Plain text, not degrees.
 SOON = {
  'en': {
-  'envsci': 'B.S. Environmental Science (Coming Soon)',
+  'envsci': 'B.S. Environmental Science (Self-Study), Coming Soon',
   'marine': 'B.S. Marine Biology (Self-Study), Coming Soon',
   'geo': 'B.S. Geospatial Science & Remote Sensing (Self-Study), Coming Soon',
   'conserve': 'B.S. Conservation Biology & Wildlife Ecology (Self-Study), Coming Soon',
@@ -26,7 +26,7 @@ SOON = {
   'aeros': 'B.S. Aerospace Engineering (Self-Study)',
  },
  'fr': {
-  'envsci': 'Sciences de l’environnement, B. Sc. (bientôt disponible)',
+  'envsci': 'Sciences de l’environnement, B. Sc. (autoformation), bientôt disponible',
   'marine': 'Biologie marine, B. Sc. (autoformation), bientôt disponible',
   'geo': 'Science géospatiale et télédétection, B. Sc. (autoformation), bientôt disponible',
   'conserve': 'Biologie de la conservation et écologie de la faune, B. Sc. (autoformation), bientôt disponible',
@@ -34,7 +34,7 @@ SOON = {
   'aeros': 'Génie aérospatial, B. Sc. (autoformation)',
  },
  'es': {
-  'envsci': 'Ciencias ambientales, B.S. (próximamente)',
+  'envsci': 'Ciencias ambientales, B.S. (autoestudio), próximamente',
   'marine': 'Biología marina, B.S. (autoestudio), próximamente',
   'geo': 'Ciencia geoespacial y teledetección, B.S. (autoestudio), próximamente',
   'conserve': 'Biología de la conservación y ecología de la fauna silvestre, B.S. (autoestudio), próximamente',
@@ -42,7 +42,7 @@ SOON = {
   'aeros': 'Ingeniería aeroespacial, B.S. (autoestudio)',
  },
  'ar': {
-  'envsci': 'بكالوريوس علوم البيئة (قريبًا)',
+  'envsci': 'بكالوريوس علوم البيئة (تعلّم ذاتي)، قريبًا',
   'marine': 'بكالوريوس علم الأحياء البحرية (تعلّم ذاتي)، قريبًا',
   'geo': 'بكالوريوس العلوم الجغرافية المكانية والاستشعار عن بُعد (تعلّم ذاتي)، قريبًا',
   'conserve': 'بكالوريوس بيولوجيا الحفظ وإيكولوجيا الحياة البرية (تعلّم ذاتي)، قريبًا',
@@ -50,7 +50,7 @@ SOON = {
   'aeros': 'بكالوريوس هندسة الطيران والفضاء (تعلّم ذاتي)',
  },
  'it': {
-  'envsci': 'Scienze ambientali, B.S. (prossimamente)',
+  'envsci': 'Scienze ambientali, B.S. (autoapprendimento), prossimamente',
   'marine': 'Biologia marina, B.S. (autoapprendimento), prossimamente',
   'geo': 'Scienza geospaziale e telerilevamento, B.S. (autoapprendimento), prossimamente',
   'conserve': 'Biologia della conservazione ed ecologia della fauna selvatica, B.S. (autoapprendimento), prossimamente',
@@ -58,7 +58,7 @@ SOON = {
   'aeros': 'Ingegneria aerospaziale, B.S. (autoapprendimento)',
  },
  'he': {
-  'envsci': 'תואר ראשון במדעי הסביבה (בקרוב)',
+  'envsci': 'תואר ראשון במדעי הסביבה (לימוד עצמי), בקרוב',
   'marine': 'תואר ראשון בביולוגיה ימית (לימוד עצמי), בקרוב',
   'geo': 'תואר ראשון במדע גאו-מרחבי וחישה מרחוק (לימוד עצמי), בקרוב',
   'conserve': 'תואר ראשון בביולוגיה של שימור ואקולוגיה של חיות בר (לימוד עצמי), בקרוב',
