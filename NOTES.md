@@ -11,6 +11,7 @@ Log your assigned pages here when you start, and move the line to *Done log* whe
 ### Work in progress
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
+| Claude | claude/crit-css-pilot | Page weight, batch 1 (pilot): `scripts/build-critical.py` gains a shared, cached first-screen CSS file per page template (`assets/crit/`) instead of the ~88 KB inline block; pilot on 6 solution pages × 6 languages, then the rest of the solution-page template in later batches. Course pages last. No build-nav / build-home-nav runs. | 2026-12-14 |
 
 ### Done log
 | Who | PR | What | Date |
