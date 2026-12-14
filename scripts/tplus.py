@@ -42,6 +42,17 @@ CC = FN.CC
 TERMS = FN.TERMS
 
 
+CAPTIONS_LINE = {'calc2', 'calc3', 'phys1', 'chem1'}  # courses whose film note is the captions line (Calculus I has its own builder)
+CAPTIONS = {
+    'en': 'Captions for this lecture are available on YouTube.',
+    'fr': 'Les sous-titres de ce cours sont disponibles sur YouTube.',
+    'es': 'Los subtítulos de esta clase están disponibles en YouTube.',
+    'ar': 'تتوفر الترجمة النصية لهذا الدرس على YouTube.',
+    'it': 'I sottotitoli di questa lezione sono disponibili su YouTube.',
+    'he': 'הכתוביות להרצאה זו זמינות ב-YouTube.',
+}
+
+
 def T(en, fr, es, ar, it, he):
     return {'en': en, 'fr': fr, 'es': es, 'ar': ar, 'it': it, 'he': he}
 
@@ -254,6 +265,8 @@ class Course:
         y, mo, d = (int(x) for x in v['date'].split('-'))
         p = p.replace('(n.d.)', f'({y}, {MONTHS[mo - 1]} {d})').replace(', n.d., ', f', {d} {MON3[mo - 1]} {y}, ')
         p = p.replace(f'<p class="crs-film-note">{E(AW.CITE_ND[lang])}</p>', '', 1)
+        if self.cid in CAPTIONS_LINE:  # Dec 13 2026 (Bryan): one plain captions line, as on Calculus I (#638)
+            p = p.replace(f'<p class="crs-film-note">{E(AW.MISSING[lang])}</p>', f'<p class="crs-film-note">{E(CAPTIONS[lang])}</p>')
         p = p.replace('<figure class="crs-film crs-film-deep" data-id=', '<figure class="crs-film crs-film-deep" data-cc="1" data-id=', 1)
         fm = next((m for k, m in self.CFG.get('film_meta', {}).items() if k in v['source']), None)
         if fm:  # series with its own license and terms (Open Yale Courses): swap the MIT license and terms links in the credit line
