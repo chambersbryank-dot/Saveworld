@@ -325,7 +325,7 @@ def learning_resource(page, d, src):
           'learningResourceType': 'lesson plan', 'educationalUse': 'instruction',
           'audience': {'@type': 'EducationalAudience', 'educationalRole': 'teacher'},
           'educationalLevel': 'Grades 6-8', 'typicalAgeRange': '11-14', 'timeRequired': 'PT60M', 'isAccessibleForFree': True,
-          'license': CC_URL, 'teaches': [_plain(g) for g in d['goals']],
+          'license': d.get('license_url', CC_URL), 'teaches': [_plain(g) for g in d['goals']],
           'about': [{'@type': 'Thing', 'name': topic_name(src, d)}],
           'educationalAlignment': al,
           'datePublished': iso_date(d['sources_checked']), 'dateModified': iso_date(d['sources_checked']),
