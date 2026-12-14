@@ -1,0 +1,44 @@
+name: Sync share images to R2
+
+# Keeps savingplanets-media/assets/og/ an exact mirror of the repo's assets/og/ (share images for
+# og:image / twitter:image, plus manifest.json and share/credits.json), so pages can point their
+# share tags at https://media.savingplanets.com/assets/og/... and the published site stays small.
+# The generators (build-og.py and others) still write and read assets/og/ in the repo as before;
+# this workflow uploads whatever changed after it lands on main.
+# Upload only: it never deletes anything from R2. Same R2 token as r2-upload.yml.
+# Compares each file's MD5 with the object's ETag, so only new or changed files are sent.
+
+on:
+  push:
+    branches: ["main"]
+    paths: ["assets/og/**", ".github/workflows/r2-og-sync.yml", "scripts/r2-og-sync.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: r2-og-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      AWS_REQUEST_CHECKSUM_CALCULATION: WHEN_REQUIRED
+      AWS_RESPONSE_CHECKSUM_VALIDATION: WHEN_REQUIRED
+      R2_ENDPOINT: https://017fd98a43b32e5e68de9983a419fedf.r2.cloudflarestorage.com
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the R2 credentials are set
+        run: |
+          if [ -z "$AWS_ACCESS_KEY_ID" ] || [ -z "$AWS_SECRET_ACCESS_KEY" ]; then
+            echo "::error::Repo secrets R2_ACCESS_KEY_ID and/or R2_SECRET_ACCESS_KEY are missing."; exit 1
+          fi
+
+      - name: Upload new and changed share images, then verify the whole mirror
+        run: python3 scripts/r2-og-sync.py

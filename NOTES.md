@@ -11,6 +11,8 @@ Log your assigned pages here when you start, and move the line to *Done log* whe
 ### Work in progress
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
+| Claude | `claude/r2-og-sync`, `claude/r2-og-switch` | Site size: share images to R2 (owner OK Dec 14, approved courses included). New `.github/workflows/r2-og-sync.yml` + `scripts/r2-og-sync.py` mirror `assets/og/` to `savingplanets-media/assets/og/` (upload only). Then og:image / twitter:image on all pages (6 languages) point at `media.savingplanets.com/assets/og/...`, generators that write the full URL switch host, and the deploy stops publishing `/assets/og/` (files stay in the repo for the generators). | 2026-12-14 |
+| Claude | `claude/approved-course-seo` | Owner OK Dec 14: titles and descriptions (head only, 6 languages) on Intro_to_Aerospace_Engineering (AERO 101), Propulsion (AERO 410) and Calculus_I, including the Propulsion duplicates. | 2026-12-14 |
 
 ### Done log
 | Who | PR | What | Date |
