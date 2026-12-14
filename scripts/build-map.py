@@ -213,9 +213,9 @@ def world_map_card_url(l):
         man = json.load(open(man_path, encoding='utf8'))
         ver = man.get(rel)
         if isinstance(ver, str) and ver:
-            return f'https://media.savingplanets.com/{rel}?v={ver[:8]}'  # Dec 14: share images from R2
+            return f'{SITE}{rel}?v={ver[:8]}'
     if os.path.exists(rel):
-        return 'https://media.savingplanets.com/' + rel
+        return SITE + rel
     return None
 
 def apply_world_map_meta(head, l, u):
