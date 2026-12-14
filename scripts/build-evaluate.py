@@ -144,7 +144,7 @@ def write_pages():
         if 'hreflang="he"' not in head:
             head = head.replace('<link rel="alternate" hreflang="x-default"', he + '\n<link rel="alternate" hreflang="x-default"', 1)
         img_lang = lang if os.path.exists(f'assets/og/{lang}/About.jpg') else 'en'
-        img = f'https://www.savingplanets.com/assets/og/{img_lang}/About.jpg'
+        img = f'https://media.savingplanets.com/assets/og/{img_lang}/About.jpg'
         page = head + '</head>' + rest
         page = re.sub(r'(<meta property="og:image" content=")[^"]*"', r'\1' + img + '"', page, count=1)
         page = re.sub(r'(<meta name="twitter:image" content=")[^"]*"', r'\1' + img + '"', page, count=1)
