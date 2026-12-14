@@ -152,6 +152,38 @@ def _derive_fdc():
                  'הפניות הקריאה הן לרשימות ההרצאה של MIT OpenCourseWare מהקורסים 16.333 Aircraft Stability and Control (סתיו 2004) ו־16.30 Feedback Control Systems (סתיו 2010), חינם ב־{u} ברישיון CC BY-NC-SA 4.0. מדריך זה הוא יצירה מקורית של Saving Planets, שנוצרה בעזרת SI. הוא אינו קשור ל־MIT או ל־MIT OpenCourseWare, ואינו ממומן או מאושר על ידם. טקסט מקורי © Saving Planets, ברישיון CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). חינם; לא למכירה. ללא נקודות זכות אקדמיות.'))
 COURSES['fdc'] = _derive_fdc()
 
+def _derive_cad():
+    """Engineering Graphics & CAD (Dec 13 2026): readings are free course pages (NPTEL, ISO, Onshape, FreeCAD, NIST, EPA), not an
+    OpenStax book, so the lead, credit, use_p and read strings are written fresh; each unit's reading comes from its CFG sec."""
+    cdir = os.path.join(ROOT, 'scripts', 'courses'); sys.path.append(cdir)
+    import importlib
+    course = importlib.import_module('cad_plus.course')
+    notes = course.CFG['book']['secs']
+    reads = {}
+    for n in range(1, 10):
+        sec = importlib.import_module(f'cad_plus.u{n}').U['sec']
+        reads[n] = [notes[sec]]
+    sys.path.remove(cdir)
+    f = COURSES['fdc']
+    return dict(f, page='Engineering_Graphics_CAD.html', units=9, reads=reads, prefix='',
+        keywords='engineering graphics, CAD, technical drawing, orthographic projection, isometric, sectional views, dimensioning, GD&T, tolerances and fits, parametric modelling, assemblies, 3D printing, design for sustainability, solving guide, worked examples, practice problems, answer key',
+        title=T('Saving Planets Engineering Graphics & CAD Solving Guide', 'Guide de résolution Saving Planets, Dessin technique et CAO', 'Guía de resolución Saving Planets de Dibujo técnico y CAD',
+                'دليل الحل من Saving Planets للرسم الهندسي والتصميم بمساعدة الحاسوب', 'Guida alla risoluzione Saving Planets di Disegno tecnico e CAD', 'מדריך הפתרון של Saving Planets לשרטוט הנדסי ו־CAD'),
+        lead=T('Step-by-step roadmaps, worked examples, “Try it” checkpoints, practice sets and common mistakes for all 9 units of the free Engineering Graphics & CAD course, each tied to the free course page it builds on. Answer key at the end.',
+               'Feuilles de route pas à pas, exemples résolus, exercices « À vous », séries d’exercices et erreurs courantes pour les 9 unités du cours gratuit Dessin technique et CAO, chacun relié à la page de cours gratuite sur laquelle il s’appuie. Corrigé à la fin.',
+               'Hojas de ruta paso a paso, ejemplos resueltos, puntos de control «Inténtalo», series de práctica y errores comunes para las 9 unidades del curso gratuito Dibujo técnico y CAD, cada uno vinculado a la página de curso gratuita en la que se basa. Clave de respuestas al final.',
+               'خرائط طريق خطوة بخطوة، وأمثلة محلولة، ونقاط تحقق «جرّب بنفسك»، ومجموعات تمارين، وأخطاء شائعة لكل الوحدات التسع في مقرر الرسم الهندسي والتصميم بمساعدة الحاسوب المجاني، وكلٌّ منها مرتبط بصفحة المقرر المجانية التي يستند إليها. مفتاح الإجابات في النهاية.',
+               'Percorsi passo per passo, esempi svolti, verifiche «Prova tu», serie di esercizi ed errori comuni per tutte le 9 unità del corso gratuito Disegno tecnico e CAD, ciascuno collegato alla pagina di corso gratuita su cui si basa. Soluzioni alla fine.',
+               'מפות דרכים שלב אחר שלב, דוגמאות פתורות, נקודות בדיקה „נסו בעצמכם”, סדרות תרגול וטעויות נפוצות לכל 9 היחידות של הקורס החינמי שרטוט הנדסי ו־CAD, כל אחד מקושר לעמוד הקורס החינמי שעליו הוא נשען. מפתח תשובות בסוף.'),
+        read=T('Read first (free course page)', 'À lire d’abord (page de cours gratuite)', 'Lee primero (página de curso gratuita)', 'اقرأ أولًا (صفحة مقرر مجانية)', 'Leggi prima (pagina di corso gratuita)', 'קראו קודם (עמוד קורס חינמי)'),
+        credit=T('Reading references point to free public pages named in each unit (NPTEL, ISO, Onshape, FreeCAD, NIST and the U.S. EPA); each source keeps its own terms. This guide is original Saving Planets work, created with SI assistance. It is not affiliated with, sponsored by or endorsed by those organizations. Original text © Saving Planets, licensed CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Free; not for sale. No university credit.',
+                 'Les références de lecture renvoient aux pages publiques gratuites citées dans chaque unité (NPTEL, ISO, Onshape, FreeCAD, NIST et l’EPA américaine) ; chaque source garde ses propres conditions. Ce guide est une œuvre originale de Saving Planets, créée avec l’aide de l’IS. Il n’est ni affilié à ces organisations, ni parrainé ni approuvé par elles. Texte original © Saving Planets, licence CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Gratuit ; ne peut être vendu. Aucun crédit universitaire.',
+                 'Las referencias de lectura remiten a las páginas públicas gratuitas citadas en cada unidad (NPTEL, ISO, Onshape, FreeCAD, NIST y la EPA de EE. UU.); cada fuente conserva sus propias condiciones. Esta guía es obra original de Saving Planets, creada con ayuda de IS. No está afiliada a esas organizaciones, ni patrocinada ni avalada por ellas. Texto original © Saving Planets, licencia CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Gratis; no se vende. Sin créditos universitarios.',
+                 'تشير مراجع القراءة إلى صفحات عامة مجانية مذكورة في كل وحدة (NPTEL وISO وOnshape وFreeCAD وNIST ووكالة حماية البيئة الأمريكية EPA)، ولكل مصدر شروطه الخاصة. هذا الدليل عمل أصلي من Saving Planets، أُعدّ بمساعدة الذكاء المصطنع (SI). وهو غير تابع لتلك الجهات ولا برعايتها ولا بتزكيتها. النص الأصلي © Saving Planets، بترخيص CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). مجاني؛ لا يُباع. لا يمنح ساعات جامعية.',
+                 'I riferimenti di lettura rimandano alle pagine pubbliche gratuite citate in ogni unità (NPTEL, ISO, Onshape, FreeCAD, NIST ed EPA degli Stati Uniti); ogni fonte mantiene le proprie condizioni. Questa guida è un’opera originale di Saving Planets, creata con l’aiuto dell’IS. Non è affiliata a tali organizzazioni, né sponsorizzata o approvata da esse. Testo originale © Saving Planets, licenza CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Gratuita; non in vendita. Nessun credito universitario.',
+                 'הפניות הקריאה הן לעמודים ציבוריים חינמיים הנזכרים בכל יחידה (NPTEL, ISO, Onshape, FreeCAD, NIST וסוכנות הגנת הסביבה של ארה״ב EPA); לכל מקור תנאים משלו. מדריך זה הוא יצירה מקורית של Saving Planets, שנוצרה בעזרת SI. הוא אינו קשור לארגונים אלה, ואינו ממומן או מאושר על ידם. טקסט מקורי © Saving Planets, ברישיון CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). חינם; לא למכירה. ללא נקודות זכות אקדמיות.'))
+COURSES['cad'] = _derive_cad()
+
 def load(cid):
     C = COURSES[cid]
     stem = C['page'][:-5]
