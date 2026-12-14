@@ -195,11 +195,23 @@ def vid(fid, tier, why):
             'page': 'https://www.youtube.com/watch?v=' + fid, 'source': source, 'why': why, 'date': date}
 
 
+CAPTIONS = {
+    'en': 'Captions for this lecture are available on YouTube.',
+    'fr': 'Les sous-titres de ce cours sont disponibles sur YouTube.',
+    'es': 'Los subtítulos de esta clase están disponibles en YouTube.',
+    'ar': 'تتوفر الترجمة النصية لهذا الدرس على YouTube.',
+    'it': 'I sottotitoli di questa lezione sono disponibili su YouTube.',
+    'he': 'הכתוביות להרצאה זו זמינות ב-YouTube.',
+}
+
+
 def player(lang, v):
     p = AW._player(lang, v)
     y, mo, d = (int(x) for x in v['date'].split('-'))
     p = p.replace('(n.d.)', f'({y}, {MONTHS[mo - 1]} {d})').replace(', n.d., ', f', {d} {MON3[mo - 1]} {y}, ')
     p = p.replace(f'<p class="crs-film-note">{E(AW.CITE_ND[lang])}</p>', '', 1)
+    # Dec 13 2026 (Bryan, OER Commons): one plain captions line instead of the "could not be retrieved" note.
+    p = p.replace(f'<p class="crs-film-note">{E(AW.MISSING[lang])}</p>', f'<p class="crs-film-note">{E(CAPTIONS[lang])}</p>')
     assert 'n.d.' not in p, v['id']
     return p
 
