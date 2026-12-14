@@ -113,6 +113,45 @@ def _derive_chem1():
     return d
 COURSES['chem1'] = _derive_chem1()
 
+def _derive_fdc():
+    """Flight Dynamics & Controls (Dec 13 2026): readings are MIT OpenCourseWare lecture notes, not an OpenStax book, so the
+    lead, credit, use_p and read strings are written fresh and each unit's reading comes from its CFG sec (READS)."""
+    cdir = os.path.join(ROOT, 'scripts', 'courses'); sys.path.append(cdir)  # appended: scripts/courses/struct.py must not shadow the stdlib
+    import importlib
+    course = importlib.import_module('fdc_plus.course')
+    notes = course.CFG['book']['secs']
+    reads = {}
+    for n in range(1, 11):
+        sec = importlib.import_module(f'fdc_plus.u{n}').U['sec']
+        reads[n] = [notes[sec]]
+    sys.path.remove(cdir)
+    c2 = COURSES['calc2']
+    return dict(c2, page='Flight_Dynamics_Controls.html', units=10, book='__none__', prefix='MIT OpenCourseWare, ',
+        osb='https://ocw.mit.edu/', reads=reads,
+        keywords='flight dynamics, flight controls, aircraft stability and control, solving guide, worked examples, practice problems, answer key, MIT OpenCourseWare, static stability, trim, dynamic modes, transfer functions, PID control, root locus, Bode plots, spacecraft attitude control',
+        title=T('Saving Planets Flight Dynamics & Controls Solving Guide', 'Guide de résolution Saving Planets, Dynamique du vol et commandes', 'Guía de resolución Saving Planets de Dinámica de vuelo y control',
+                'دليل الحل من Saving Planets لديناميكا الطيران والتحكم', 'Guida alla risoluzione Saving Planets di Dinamica del volo e controlli', 'מדריך הפתרון של Saving Planets לדינמיקת טיסה ובקרה'),
+        lead=T('Step-by-step roadmaps, worked examples, “Try it” checkpoints, practice sets and common mistakes for all 10 units of the free Flight Dynamics & Controls course, each tied to the free MIT OpenCourseWare lecture notes it builds on. Answer key at the end.',
+               'Feuilles de route pas à pas, exemples résolus, exercices « À vous », séries d’exercices et erreurs courantes pour les 10 unités du cours gratuit Dynamique du vol et commandes, chacun relié aux notes de cours gratuites du MIT OpenCourseWare sur lesquelles il s’appuie. Corrigé à la fin.',
+               'Hojas de ruta paso a paso, ejemplos resueltos, puntos de control «Inténtalo», series de práctica y errores comunes para las 10 unidades del curso gratuito Dinámica de vuelo y control, cada uno vinculado a los apuntes gratuitos de MIT OpenCourseWare en los que se basa. Clave de respuestas al final.',
+               'خرائط طريق خطوة بخطوة، وأمثلة محلولة، ونقاط تحقق «جرّب بنفسك»، ومجموعات تمارين، وأخطاء شائعة لكل الوحدات العشر في مقرر ديناميكا الطيران والتحكم المجاني، وكلٌّ منها مرتبط بملاحظات المحاضرات المجانية من MIT OpenCourseWare التي يستند إليها. مفتاح الإجابات في النهاية.',
+               'Percorsi passo per passo, esempi svolti, verifiche «Prova tu», serie di esercizi ed errori comuni per tutte le 10 unità del corso gratuito Dinamica del volo e controlli, ciascuno collegato agli appunti gratuiti di MIT OpenCourseWare su cui si basa. Soluzioni alla fine.',
+               'מפות דרכים שלב אחר שלב, דוגמאות פתורות, נקודות בדיקה „נסו בעצמכם”, סדרות תרגול וטעויות נפוצות לכל 10 היחידות של הקורס החינמי דינמיקת טיסה ובקרה, כל אחד מקושר לרשימות ההרצאה החינמיות של MIT OpenCourseWare שעליהן הוא נשען. מפתח תשובות בסוף.'),
+        read=T('Read first (MIT OpenCourseWare)', 'À lire d’abord (MIT OpenCourseWare)', 'Lee primero (MIT OpenCourseWare)', 'اقرأ أولًا (MIT OpenCourseWare)', 'Leggi prima (MIT OpenCourseWare)', 'קראו קודם (MIT OpenCourseWare)'),
+        use_p=T('For each unit: read the listed lecture notes, follow the roadmap, study the worked examples line by line, finish the Try it on paper, then work the practice set without looking. Check your answers in the key, and reread the common misconceptions for anything you missed.',
+                'Pour chaque unité : lisez les notes de cours indiquées, suivez la feuille de route, étudiez les exemples résolus ligne par ligne, terminez le « À vous » sur papier, puis faites la série d’exercices sans regarder. Vérifiez vos réponses dans le corrigé et relisez les erreurs courantes pour tout ce que vous avez manqué.',
+                'En cada unidad: lee los apuntes indicados, sigue la hoja de ruta, estudia los ejemplos resueltos línea por línea, termina el «Inténtalo» en papel y luego resuelve la serie de práctica sin mirar. Comprueba tus respuestas en la clave y relee los errores comunes en lo que hayas fallado.',
+                'في كل وحدة: اقرأ ملاحظات المحاضرة المذكورة، واتبع خريطة الطريق، وادرس الأمثلة المحلولة سطرًا سطرًا، وأكمل «جرّب بنفسك» على الورق، ثم حلّ مجموعة التمارين دون النظر إلى الحلول. راجع إجاباتك في المفتاح، وأعد قراءة الأخطاء الشائعة فيما أخطأت فيه.',
+                'Per ogni unità: leggi gli appunti indicati, segui il percorso, studia gli esempi svolti riga per riga, completa il «Prova tu» su carta, poi risolvi la serie di esercizi senza guardare. Controlla le risposte nelle soluzioni e rileggi gli errori comuni per ciò che hai sbagliato.',
+                'בכל יחידה: קראו את רשימות ההרצאה המצוינות, עקבו אחר מפת הדרכים, למדו את הדוגמאות הפתורות שורה אחר שורה, השלימו את „נסו בעצמכם” על נייר, ואז פתרו את סדרת התרגול בלי להציץ. בדקו את התשובות במפתח וקראו שוב את הטעויות הנפוצות בכל מה שפספסתם.'),
+        credit=T('Reading references point to MIT OpenCourseWare lecture notes from 16.333 Aircraft Stability and Control (Fall 2004) and 16.30 Feedback Control Systems (Fall 2010), free at {u} under CC BY-NC-SA 4.0. This guide is original Saving Planets work, created with SI assistance. It is not affiliated with, sponsored by or endorsed by MIT or MIT OpenCourseWare. Original text © Saving Planets, licensed CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Free; not for sale. No university credit.',
+                 'Les références de lecture renvoient aux notes de cours du MIT OpenCourseWare de 16.333 Aircraft Stability and Control (automne 2004) et 16.30 Feedback Control Systems (automne 2010), gratuites sur {u} sous licence CC BY-NC-SA 4.0. Ce guide est une œuvre originale de Saving Planets, créée avec l’aide de l’IS. Il n’est ni affilié au MIT ou à MIT OpenCourseWare, ni parrainé ni approuvé par eux. Texte original © Saving Planets, licence CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Gratuit ; ne peut être vendu. Aucun crédit universitaire.',
+                 'Las referencias de lectura remiten a los apuntes de MIT OpenCourseWare de 16.333 Aircraft Stability and Control (otoño de 2004) y 16.30 Feedback Control Systems (otoño de 2010), gratis en {u} con licencia CC BY-NC-SA 4.0. Esta guía es obra original de Saving Planets, creada con ayuda de IS. No está afiliada al MIT ni a MIT OpenCourseWare, ni patrocinada ni avalada por ellos. Texto original © Saving Planets, licencia CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Gratis; no se vende. Sin créditos universitarios.',
+                 'تشير مراجع القراءة إلى ملاحظات محاضرات MIT OpenCourseWare من المقررين 16.333 Aircraft Stability and Control (خريف 2004) و16.30 Feedback Control Systems (خريف 2010)، مجانًا على {u} بترخيص CC BY-NC-SA 4.0. هذا الدليل عمل أصلي من Saving Planets، أُعدّ بمساعدة الذكاء المصطنع (SI). وهو غير تابع لـ MIT أو MIT OpenCourseWare ولا برعايتهما ولا بتزكيتهما. النص الأصلي © Saving Planets، بترخيص CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). مجاني؛ لا يُباع. لا يمنح ساعات جامعية.',
+                 'I riferimenti di lettura rimandano agli appunti di MIT OpenCourseWare di 16.333 Aircraft Stability and Control (autunno 2004) e 16.30 Feedback Control Systems (autunno 2010), gratuiti su {u} con licenza CC BY-NC-SA 4.0. Questa guida è un’opera originale di Saving Planets, creata con l’aiuto dell’IS. Non è affiliata al MIT o a MIT OpenCourseWare, né sponsorizzata o approvata da essi. Testo originale © Saving Planets, licenza CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Gratuita; non in vendita. Nessun credito universitario.',
+                 'הפניות הקריאה הן לרשימות ההרצאה של MIT OpenCourseWare מהקורסים 16.333 Aircraft Stability and Control (סתיו 2004) ו־16.30 Feedback Control Systems (סתיו 2010), חינם ב־{u} ברישיון CC BY-NC-SA 4.0. מדריך זה הוא יצירה מקורית של Saving Planets, שנוצרה בעזרת SI. הוא אינו קשור ל־MIT או ל־MIT OpenCourseWare, ואינו ממומן או מאושר על ידם. טקסט מקורי © Saving Planets, ברישיון CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). חינם; לא למכירה. ללא נקודות זכות אקדמיות.'))
+COURSES['fdc'] = _derive_fdc()
+
 def load(cid):
     C = COURSES[cid]
     stem = C['page'][:-5]
@@ -144,12 +183,19 @@ def load(cid):
     assert a in src; src = src.replace(a, b)
     src = src.replace('.g-hint{margin-bottom:0}', '.g-hint{margin-bottom:0}\n.g-phint{font-size:.9em;color:#333}.g-phint p{display:inline;margin:0}')
     src = src.replace("if __name__ == '__main__':", "if False:")
+    if C.get('reads'):
+        x1 = "        _, res = get('Free texts and simulators')"
+        assert x1 in src; src = src.replace(x1, "        res = get('Free texts and simulators')[1] if 'Free texts and simulators' in L else []")
+        x2 = '        u.append(f\'<h3>{E(S["read"][lang])}</h3>'
+        assert x2 in src
+        src = src.replace(x2, "        if not links: links = [f'<li><a href=\"{E(uu)}\" lang=\"en\"><bdi dir=\"ltr\">{E(tt)}</bdi></a></li>' for tt, uu in READS.get(n, [])]\n" + x2, 1)
     import re
     src = re.sub(r"'/Keywords': '[^']*'", "'/Keywords': " + repr(C['keywords']), src)
     m = type(sys)('guide_' + cid); m.__file__ = os.path.join(ROOT, 'scripts', 'calc1-solving-guide.py')
+    m.READS = C.get('reads', {})
     exec(compile(src, m.__file__, 'exec'), m.__dict__)
-    for k in ('title', 'lead', 'read', 'credit'):
-        m.S[k] = C[k]
+    for k in ('title', 'lead', 'read', 'credit', 'use_p'):
+        if k in C: m.S[k] = C[k]
     return m
 
 if __name__ == '__main__':
