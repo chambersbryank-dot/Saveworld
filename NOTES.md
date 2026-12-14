@@ -55,7 +55,7 @@ Log your assigned pages here when you start, and move the line to *Done log* whe
 | Claude | #599 | Fixed in-page section links on 68 pages (all 6 languages); added AGENTS.md house rules. Checked live Dec 13. | 2026-12-13 |
 
 ### Publishing status (owner, Dec 14)
-- **Approved and published Dec 14, 2026:** AERO 101 (Intro to Aerospace Engineering), AERO 410 (Propulsion) and Math, per the owner. Future changes to these go through STEM review and owner approval again before any listing update.
+- **Approved and published Dec 14, 2026:** AERO 101 (Intro to Aerospace Engineering), AERO 410 (Propulsion) and Calculus, per the owner. Future changes to these go through STEM review and owner approval again before any listing update.
 
 ### Pending from the Dec 13 site-fix handover (Claude)
 - **Last duplicates in the SEO lint:** Propulsion (AERO 410) title (en/fr) and description (all 6) — owned by another agent.
