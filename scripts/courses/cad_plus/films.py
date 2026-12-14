@@ -32,7 +32,7 @@ FILMS = {
     'Neb9IdIctmI': ('Lec 4: Slicing Methods (Part A)', AMT, 2558, '2021-08-30'),
 }
 
-# unit -> films, in page order (u5 film to confirm against the lecture content; u9 still needs a film)
+# unit -> films, in page order (u5: the working-drawing lecture has no tolerance teaching; u5 says so; u9 still needs a film)
 UNIT_FILMS = {
     1: ['jEo6VZkaPdI', 'S0aPzfgLdk8'],
     2: ['YaxmcE1Yx8I', 'OgyP6OgHEIo', 'nLX2bMrmn7o'],
