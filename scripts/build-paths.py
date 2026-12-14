@@ -144,3 +144,10 @@ if __name__ == '__main__':
         for p in PAGES:
             ch += sitemap_pages.ensure_url(f'{SITE}{d(l)}{p}', today, 'monthly', '0.7')
     print(f'build-paths: writes={ch}')
+
+# Dec 13 2026: keep the refreshed (AERO 101 / homepage "pranjay") layout on the pages this generator writes. The pass is idempotent and skips pages that are already refreshed.
+try:
+    import refresh_layout as _RL
+    _RL.apply(['AP_IB_Physics.html', 'Homeschool.html'])
+except ImportError:
+    pass

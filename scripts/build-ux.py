@@ -353,6 +353,7 @@ T['he'] = dict(filt='הצגה', all='הכול', dom=[('מים', ''), ('יבשה'
    # (he/index.html was one build behind: 212 vs 231). Strings are the existing i18n/he.json translations; nav stays i18n-built.
    cta1='גלו את כל הפתרונות', cta2='דרכים לעזור', imp=['פתרונות אמיתיים ומבוססי מקורות', 'מרכזי פתרונות', 'שפות', 'כלי למידה לילדים ולמורים'],
    seeall='ראו את כל {n} פתרונות ה{d}', news='עדכונים אחרונים', newsintro='מה השתנה באתר לאחרונה. הירשמו לתקציר השבועי כדי לקבל זאת כל שבוע.')
+T['he'].setdefault('cta3', 'התאימו לי פתרון')  # Dec 13 2026: the Hebrew home hero already shows this third button (Match.html); the generator had no string for it
 COUNT_RE = re.compile(r'\b[1-9][0-9]{2}(?=(\+)? (real|soluciones|solutions|soluzioni|حل))')
 def page_pass(p, l, n):
     s = rd(p); o = s

@@ -76,9 +76,16 @@ BLOCK = ('<!-- ARTEMIS-GALLERY:START --><section class="art-gallery" id="moments
          '</section><!-- ARTEMIS-GALLERY:END -->')
 
 s = open(P, encoding='utf-8').read(); s0 = s
-s = re.sub(r'<!-- ARTEMIS-GALLERY:START -->.*?<!-- ARTEMIS-GALLERY:END -->', '', s, flags=re.S)
-i = s.index('<section class="five-ws" id="tracker">'); j = s.index('</section>', i) + len('</section>')
-s = s[:j] + BLOCK + s[j:]
+_gal = re.compile(r'<!-- ARTEMIS-GALLERY:START -->.*?<!-- ARTEMIS-GALLERY:END -->', re.S)
+if _gal.search(s):  # Dec 13 2026: replace the gallery where it already sits (the tracker section now carries sp-hub classes)
+    s = _gal.sub(lambda m: BLOCK, s, count=1)
+else:
+    _t = re.search(r'<section class="(?:[^"]* )?five-ws" id="tracker"[^>]*>', s)
+    if _t:
+        j = s.index('</section>', _t.end()) + len('</section>')
+        s = s[:j] + BLOCK + s[j:]
+    else:
+        print('artemis-gallery: tracker section not found, gallery not added')
 if s != s0: open(P, 'w', encoding='utf-8').write(s)
 
 # --- translations (numbers converted with NASA's own metric figures: 130 km, 432,210 km, 6,545 km)

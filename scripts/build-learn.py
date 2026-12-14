@@ -9,6 +9,13 @@ import re, os, sys, json, glob, shutil, datetime, subprocess, importlib.util
 sys.path.insert(0, 'scripts')
 spec = importlib.util.spec_from_file_location('sf', 'scripts/build-spotfire.py'); sf = importlib.util.module_from_spec(spec); spec.loader.exec_module(sf)
 SITE, LANGS, d, rd, wr, esc = sf.SITE, sf.LANGS, sf.d, sf.rd, sf.wr, sf.esc
+# Dec 13 2026: Learn.html and Orbit_Lab.html (all six languages) are hand-edited now (AERO 101 / homepage layout, nav, new Orbit Lab). Once they exist this generator leaves them alone;
+# delete a file first if it ever has to be rebuilt from scratch.
+HAND_EDITED = {'Learn.html', 'Orbit_Lab.html'}
+_wr_orig = wr
+def wr(f, s):
+    if os.path.basename(f) in HAND_EDITED and os.path.exists(f): return 0
+    return _wr_orig(f, s)
 import learn_calc, learn_orbit_math as OM, learn_text as LT, learn_extras as LX, aero_calc, learn_aero as LA, phys_calc, learn_phys as LP
 V = '20261016P'  # cache version for learn.css / orbit-lab.js / katex
 PAGES = ['Learn.html', 'Orbits_Guide.html', 'Orbit_Math.html', 'Orbit_Lab.html', 'Aero_Guide.html', 'Aero_Math.html', 'Aero_Lab.html', 'Physics_Guide.html', 'Physics_Math.html', 'Physics_Lab.html']

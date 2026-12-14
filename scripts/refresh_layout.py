@@ -134,31 +134,41 @@ def wrap_h2(s, lang, stick):
     out.append(body[last:])
     return s[:i] + ''.join(out) + s[j:], n
 
-def refresh(path, page, setname, lab):
+def refresh(path, page, setname, lab, full=False):
+    """Bring one page to the refreshed layout. A page that is already 'pranjay' only gets the stylesheet version bumped, unless full=True:
+    then the parts a generator may have re-emitted in the old layout (light hero, heading rows with Back to top, formula stickers) are
+    checked one by one and only the missing ones are added (every step is a no-op when it is already in place)."""
     s = open(os.path.join(ROOT, path), encoding='utf-8').read()
-    if re.search(r'<body\b[^>]*\bclass="[^"]*\bpranjay\b', s):
+    pran = bool(re.search(r'<body\b[^>]*\bclass="[^"]*\bpranjay\b', s))
+    lang = path.split('/')[0] if '/' in path else 'en'
+    if pran and not full:
         s2 = re.sub(r'(assets/learn-refresh\.css\?v=)[0-9a-f]+', r'\g<1>' + LR, s)
         if s2 != s: open(os.path.join(ROOT, path), 'w', encoding='utf-8').write(s2); return 'version'
         return 'already'
-    lang = path.split('/')[0] if '/' in path else 'en'
-    # 1 body class
-    bm = re.search(r'(<body\b[^>]*?\bclass=")([^"]*)"', s)
-    cls = bm.group(2).split()
-    add = ['pranjay', 'edu-page'] + (['lab-page'] if lab else [])
-    cls = add + [c for c in cls if c not in add]
-    s = s[:bm.start()] + bm.group(1) + ' '.join(cls) + '"' + s[bm.end():]
-    # 2 stylesheet
+    o = s
+    n_css = 0
+    if not pran:
+        # 1 body class
+        bm = re.search(r'(<body\b[^>]*?\bclass=")([^"]*)"', s)
+        cls = bm.group(2).split()
+        add = ['pranjay', 'edu-page'] + (['lab-page'] if lab else [])
+        cls = add + [c for c in cls if c not in add]
+        s = s[:bm.start()] + bm.group(1) + ' '.join(cls) + '"' + s[bm.end():]
+    # 2 stylesheets: learn-open.css -> pranjay.css, then learn-refresh.css right after it (a generator may already have copied the new links)
     n_css = len(re.findall(r'assets/learn-open\.css\?v=[\w.-]+', s))
     s = re.sub(r'assets/learn-open\.css\?v=[\w.-]+', 'assets/pranjay.css?v=' + PJ, s)
     if 'pranjay.css' not in s:
         return 'NO-CSS-LINK'
-    pj = re.search(r'<link rel="stylesheet" href="((?:\.\./)?)assets/pranjay\.css\?v=[0-9a-f]+">\n?', s)
-    blk = pj.group(0).rstrip('\n') + '\n<link rel="stylesheet" href="%sassets/learn-refresh.css?v=%s">\n' % (pj.group(1), LR)
-    s = s[:pj.start()] + s[pj.end():]
-    st = re.search(r'<link rel="stylesheet" href="(?:\.\./)?styles\.css\?v=[^"]+">', s)
-    s = s[:st.start()] + blk + s[st.start():]
+    if 'learn-refresh.css' in s:
+        s = re.sub(r'(assets/learn-refresh\.css\?v=)[0-9a-f]+', r'\g<1>' + LR, s)
+    else:
+        pj = None
+        for m in re.finditer(r'<link\b[^>]*href="((?:\.\./)?)assets/pranjay\.css\?v=[0-9a-f]+"[^>]*>\n?', s):
+            if 'preload' not in m.group(0): pj = m; break
+        if not pj: return 'NO-CSS-LINK'
+        s = s[:pj.end()] + '<link rel="stylesheet" href="%sassets/learn-refresh.css?v=%s">\n' % (pj.group(1), LR) + s[pj.end():]
     # 3 hero
-    if page == 'Match.html':
+    if page == 'Match.html' and not pran:
         hm = re.search(r'<section class="page-hero hero-learn match-hero hero has-video">.*?</section>', s, re.S)
         sec = hm.group(0)
         h1 = re.search(r'<h1[^>]*>(.*?)</h1>', sec, re.S).group(1)
@@ -176,13 +186,14 @@ def refresh(path, page, setname, lab):
     s, nh = re.subn(r'<a class="sticky-help" href="[^"]*">[^<]*</a>', '', s)
     # 5 heading rows with Back to top + formula stickers
     s, nw = wrap_h2(s, lang, STICKATTR[setname or 'general'])
-    if page != 'Match.html' and setname:
+    if page != 'Match.html' and setname and 'sp-stick-link' not in s:
         s = s.replace('<main id="main">', '<main id="main">' + sticks(page, lang, setname), 1)
+    if s == o: return 'already'
     open(os.path.join(ROOT, path), 'w', encoding='utf-8').write(s)
-    return 'css%d hero:%s help%d h2:%d' % (n_css, hs, nh, nw)
+    return ('full ' if pran else '') + 'css%d hero:%s help%d h2:%d' % (n_css, hs, nh, nw)
 
 
-def apply(pages, langs=LANGS, log=True):
+def apply(pages, langs=LANGS, log=True, full=True):
     """Refresh each listed page (names like 'Learn_Aero.html') in the given languages; returns the number changed."""
     n = 0
     for page in pages:
@@ -191,7 +202,7 @@ def apply(pages, langs=LANGS, log=True):
         for l in langs:
             p = l + page
             if not os.path.exists(os.path.join(ROOT, p)): continue
-            r = refresh(p, page, sset, lab)
+            r = refresh(p, page, sset, lab, full)
             if r not in ('already',): n += 1
             if log and r not in ('already', 'version'): print('refresh_layout', p, r)
     return n

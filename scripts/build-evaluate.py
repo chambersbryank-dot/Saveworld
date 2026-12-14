@@ -189,3 +189,10 @@ def apply():
 
 if __name__ == '__main__':
     apply()
+
+# Dec 13 2026: keep the refreshed (AERO 101 / homepage "pranjay") layout on the pages this generator writes. The pass is idempotent and skips pages that are already refreshed.
+try:
+    import refresh_layout as _RL
+    _RL.apply(['How_We_Evaluate.html'])
+except ImportError:
+    pass
