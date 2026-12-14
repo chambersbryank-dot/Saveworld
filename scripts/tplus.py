@@ -255,6 +255,11 @@ class Course:
         p = p.replace('(n.d.)', f'({y}, {MONTHS[mo - 1]} {d})').replace(', n.d., ', f', {d} {MON3[mo - 1]} {y}, ')
         p = p.replace(f'<p class="crs-film-note">{E(AW.CITE_ND[lang])}</p>', '', 1)
         p = p.replace('<figure class="crs-film crs-film-deep" data-id=', '<figure class="crs-film crs-film-deep" data-cc="1" data-id=', 1)
+        fm = next((m for k, m in self.CFG.get('film_meta', {}).items() if k in v['source']), None)
+        if fm:  # series with its own license and terms (Open Yale Courses): swap the MIT license and terms links in the credit line
+            assert f'href="{AW.CC}" rel="noopener license">CC BY-NC-SA 4.0</a>' in p and f'href="{AW.OCW_TERMS}"' in p
+            p = p.replace(f'href="{AW.CC}" rel="noopener license">CC BY-NC-SA 4.0</a>', f'href="{fm["lic_url"]}" rel="noopener license">{fm["lic"]}</a>')
+            p = p.replace(f'href="{AW.OCW_TERMS}"', f'href="{fm["terms_url"]}"')
         poster = self.CFG.get('posters', {}).get(v['id'])
         if poster:  # Dec 13 rule: no new media in the repo; posters are served from R2
             p = re.sub(r'src="(?:\.\./)?assets/courses/posters/' + re.escape(v['id']) + r'\.webp"', f'src="{poster}"', p)
@@ -497,6 +502,8 @@ class Course:
             def ent():
                 bib = f'{who}. ({yr}). <i>{html.escape(title)}</i>{" " + desc if desc else ""}. {FN.A(url)}'
                 ln = f' {tr["lic"]}: <a href="{CC}" rel="noopener license"><bdi dir="ltr">CC BY-NC-SA 4.0</bdi></a>.' if lic == 'ccncsa' else ''
+                if lic == 'ccncsa3':
+                    ln = f' {tr["lic"]}: <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/us/" rel="noopener license"><bdi dir="ltr">CC BY-NC-SA 3.0</bdi></a>.'
                 return f'<span class="crs-bib">{FN.ltr(bib)}</span> <span class="crs-srcnote">{tr["web"]}{ln}</span>'
             return reg.cite(('web', url), ent)
 
@@ -507,6 +514,11 @@ class Course:
                 series = re.sub(r', MIT OpenCourseWare$', '', source)
                 who, plat = self.CFG['film_who'](source)
                 bib = f'{who} ({FN.short_date(date)}). <i>{html.escape(title)}</i> [Video]. {plat}. {FN.A(url)}'
+                fm = next((m for k, m in self.CFG.get('film_meta', {}).items() if k in source), None)
+                if fm:  # a series with its own license and terms (for example Open Yale Courses)
+                    return (f'<span class="crs-bib">{FN.ltr(bib)}</span> '
+                            f'<span class="crs-srcnote">{tr["series"]} {FN.ltr(html.escape(source))}. {tr["lic"]}: <a href="{fm["lic_url"]}" rel="noopener license"><bdi dir="ltr">{fm["lic"]}</bdi></a> · '
+                            f'<a href="{fm["terms_url"]}" rel="noopener">{L(fm["terms"], lang)}</a>. {L(fm["vidnote"], lang)}</span>')
                 return (f'<span class="crs-bib">{FN.ltr(bib)}</span> '
                         f'<span class="crs-srcnote">{tr["series"]} {FN.ltr(html.escape(series))}. {tr["lic"]}: <a href="{CC}" rel="noopener license"><bdi dir="ltr">CC BY-NC-SA 4.0</bdi></a> · '
                         f'<a href="{TERMS}" rel="noopener">{tr["terms"]}</a>. {tr["vidnote"]}</span>')
@@ -566,7 +578,7 @@ class Course:
         # 3. every other external link, in document order
         def link(m):
             url, attrs, text = m.group(1), m.group(2), m.group(3)
-            if 'license' in attrs or url in (CC, TERMS) or url.startswith('https://media.savingplanets.com/') or re.match(r'https?://(?:[\w-]+\.)*savingplanets\.com(?:[/?#]|$)', url):
+            if 'license' in attrs or url in (CC, TERMS) or url in [m['terms_url'] for m in self.CFG.get('film_meta', {}).values()] or url.startswith('https://media.savingplanets.com/') or re.match(r'https?://(?:[\w-]+\.)*savingplanets\.com(?:[/?#]|$)', url):
                 return m.group(0)
             if url in [B['details'] for B in books.values()]:
                 B = [B for B in books.values() if B['details'] == url][0]
