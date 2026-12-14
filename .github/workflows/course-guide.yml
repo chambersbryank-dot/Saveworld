@@ -59,7 +59,7 @@ jobs:
           [[ "$cid" =~ ^[a-z0-9]+$ ]] || { echo "::error::Bad course id '$cid'"; exit 1; }
           echo "cid=$cid" >> "$GITHUB_OUTPUT"
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with: { node-version: 20 }
       - name: Node packages (KaTeX)
         run: |
