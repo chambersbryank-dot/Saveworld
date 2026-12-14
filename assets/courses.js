@@ -116,9 +116,17 @@ if(/^(aero101|prop|calc1|phys110|chem110|calc2|calc3|cad101)$/.test(root.getAttr
 /* Dec 8 (Lighthouse mobile): pre-rendered KaTeX inside closed sections waits in <template class="crs-kx"> and is put in place
    the moment its section opens (summary click, any script that opens it, a #hash jump), and for print. The plain-text line
    under each formula (p.crs-eqtext) is always in the page. */
+/* Dec 13: on pages with <meta name="crs-kx"> the formulas live in one shared JSON file (scripts/kx_external.py); each
+   template holds only its index (data-kx). The file is fetched after load, or at once when a section opens first. */
 (function(){
   if(!document.querySelector('template.crs-kx'))return;
-  function fill(t){if(t.parentNode)t.parentNode.replaceChild(document.importNode(t.content,true),t)}
+  var meta=document.querySelector('meta[name="crs-kx"]'),src=meta&&meta.getAttribute('content'),data=null,wait=[],asked=false;
+  function load(cb){if(data){cb();return}wait.push(cb);if(asked)return;asked=true;
+    fetch(src).then(function(r){return r.json()}).then(function(d){data=d;wait.splice(0).forEach(function(f){f()})}).catch(function(){asked=false})}
+  function put(t){if(t.parentNode)t.parentNode.replaceChild(document.importNode(t.content,true),t)}
+  function fill(t){var k=t.getAttribute('data-kx');
+    if(k===null||!src){put(t);return}
+    load(function(){if(!t.parentNode||data[+k]==null)return;t.innerHTML=data[+k];put(t)})}
   function fillIn(el){if(el&&el.querySelectorAll)[].forEach.call(el.querySelectorAll('template.crs-kx'),fill)}
   function all(){fillIn(document)}
   document.addEventListener('click',function(e){var s=e.target&&e.target.closest&&e.target.closest('summary');if(s)fillIn(s.parentElement)},true);
@@ -126,4 +134,5 @@ if(/^(aero101|prop|calc1|phys110|chem110|calc2|calc3|cad101)$/.test(root.getAttr
   window.addEventListener('beforeprint',all);
   if(window.matchMedia){var mq=window.matchMedia('print'),f=function(e){if(e.matches)all()};if(mq.addEventListener)mq.addEventListener('change',f);else if(mq.addListener)mq.addListener(f)}
   [].forEach.call(document.querySelectorAll('template.crs-kx'),function(t){if(!t.closest('details:not([open])'))fill(t)});
+  if(src){var pre=function(){setTimeout(function(){load(function(){})},1500)};if(document.readyState==='complete')pre();else window.addEventListener('load',pre)}
 })();
