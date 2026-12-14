@@ -6,10 +6,14 @@ Every film was checked on YouTube on Dec 13 2026 (title, channel, length, upload
 - NPTEL "Fundamentals of Additive Manufacturing Technologies", Prof. Sajan Kapil, IIT Guwahati: channel "NPTEL IIT Guwahati",
   playlist PLwdnzlV3ogoWI8QEu4hsT-n_r8UbWbquy; course page https://archive.nptel.ac.in/noc/courses/noc21/SEM2/noc21-me115/ .
   (Lectures 1, 2 and 18 are unlisted on YouTube, so they are not used.)
+- NPTEL "System Design for Sustainability", Prof. Sharmistha Banerjee, IIT Guwahati: channel "NPTEL IIT Guwahati"; course page
+  https://nptel.ac.in/courses/107103081 (its week 12 lists "Design for Sustainability – Engineering Design Criteria and Guidelines"; the course page
+  says "Distributed under Creative Commons Attribution-NonCommercial-ShareAlike"). Both videos checked on YouTube Dec 13 2026 (embeddable, listed).
 NPTEL states on https://nptel.ac.in/aboutus: "Distributed under Creative Commons Attribution-NonCommercial-ShareAlike."
 """
 EGD = 'Engineering Graphics and Design, NPTEL, IIT Delhi'
 AMT = 'Fundamentals of Additive Manufacturing Technologies, NPTEL, IIT Guwahati'
+SDS = 'System Design for Sustainability, NPTEL, IIT Guwahati'
 
 FILMS = {
     'jEo6VZkaPdI': ('W1 L4 Visualization and drawing', EGD, 4393, '2021-07-16'),
@@ -30,9 +34,11 @@ FILMS = {
     'Om5FrY7LEos': ('W10 L4 Drawing from Solid Model', EGD, 1352, '2021-09-24'),
     'VRi2LMm6jHU': ('W7 L2 Example Sectional View of Assembly', EGD, 2032, '2021-09-03'),
     'Neb9IdIctmI': ('Lec 4: Slicing Methods (Part A)', AMT, 2558, '2021-08-30'),
+    '00bKZfQaHDI': ('Lec 35: Design for Sustainability – Engineering Design Criteria and Guidelines', SDS, 2941, '2024-07-25'),
+    'leLWXH_D8mM': ('Lec 6: Diverse Approaches to Design for Sustainability (Part A)', SDS, 4436, '2018-08-04'),
 }
 
-# unit -> films, in page order (u5: the working-drawing lecture has no tolerance teaching; u5 says so; u9 still needs a film)
+# unit -> films, in page order (u5: the working-drawing lecture has no tolerance teaching; u5 says so)
 UNIT_FILMS = {
     1: ['jEo6VZkaPdI', 'S0aPzfgLdk8'],
     2: ['YaxmcE1Yx8I', 'OgyP6OgHEIo', 'nLX2bMrmn7o'],
@@ -42,7 +48,7 @@ UNIT_FILMS = {
     6: ['RqC1SDU7JoI', 'CT4rEcUB6Xk', 'oIveOOcF-DA'],
     7: ['9P8deqSGef4', 'Om5FrY7LEos', 'VRi2LMm6jHU'],
     8: ['Neb9IdIctmI'],
-    9: [],
+    9: ['00bKZfQaHDI', 'leLWXH_D8mM'],
 }
 
 

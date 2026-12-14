@@ -32,6 +32,7 @@ FILM_META = {'IIT Delhi': _meta('Delhi', 'IIT Delhi'), 'IIT Guwahati': _meta('Gu
 CC = 'ccncsa'
 EGD = 'https://nptel.ac.in/courses/112102304'
 AMT = 'https://nptel.ac.in/courses/112103306'
+SDS = 'https://nptel.ac.in/courses/107103081'
 M007 = 'https://ocw.mit.edu/courses/2-007-design-and-manufacturing-i-spring-2009/'
 M00B = 'https://ocw.mit.edu/courses/2-00b-toy-product-design-spring-2008/'
 ONS = 'https://learn.onshape.com/'
@@ -58,6 +59,7 @@ NOTES = {
 WEB = {
     EGD: ('NPTEL, IIT Delhi', 'n.d.', 'Engineering graphics and design', '[Video course]', ''),
     AMT: ('NPTEL, IIT Guwahati', 'n.d.', 'Fundamentals of additive manufacturing technologies', '[Video course]', ''),
+    SDS: ('NPTEL, IIT Guwahati', 'n.d.', 'System design for sustainability', '[Video course]', ''),
     M007: ('MIT OpenCourseWare', '2009', '2.007 Design and manufacturing I (Spring 2009)', '[Course materials]', CC),
     M00B: ('MIT OpenCourseWare', '2008', '2.00B Toy product design (Spring 2008)', '[Course materials]', CC),
     ONS: ('Onshape', 'n.d.', 'Onshape learning center', '', ''),
