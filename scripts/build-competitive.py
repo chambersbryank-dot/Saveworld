@@ -22,12 +22,13 @@ def help_kind(url):
     return 'volunteer' if u else 'none'
 
 # UI strings. Org quotations stay in the organization's words.
+# Dec 13 2026 (Bryan): homepage title "Ocean Floor to Outer Space: Free STEM | Saving Planets", translated, 30-60 characters.
 UI = {
  'en': dict(
     h1='<h1 class="hero-welcome"><span class="welcome-brand">Saving Planets</span> <span class="welcome-minus">from the ocean floor to orbit</span></h1>',
     sub='Every working fix for the planet — checked for you, explained for kids, and one click from helping.',
     desc='Free STEM courses, teacher tools, and planet-health solutions, from the ocean floor to orbit — checked for you, explained for kids, and one click from helping.',
-    title='From the ocean floor to orbit: free STEM courses and teacher tools | Saving Planets',
+    title='Ocean Floor to Outer Space: Free STEM | Saving Planets',
     match='Match me to a solution',
     how='How we check a Donate link',
     don='Donate', vol='Volunteer', learn='Learn', car='Careers', con='Contact',
@@ -53,7 +54,7 @@ UI = {
     h1='<h1 class="hero-welcome"><span class="welcome-brand">Saving Planets</span> <span class="welcome-minus">du plancher océanique à l\'orbite</span></h1>',
     sub='Chaque solution qui marche pour la planète — vérifiée pour vous, expliquée aux enfants, et à un clic d\'aider.',
     desc='Cours STEM gratuits, outils pour les enseignants et solutions pour la santé de la planète, du plancher océanique à l\'orbite — vérifiée pour vous, expliquée aux enfants, et à un clic d\'aider.',
-    title='Du plancher océanique à l\'orbite : cours STEM gratuits et outils enseignants | Saving Planets',
+    title='Des fonds marins à l\'espace : STEM gratuit | Saving Planets',
     match='Trouvez-moi une solution',
     how='Comment nous vérifions un lien Don',
     don='Faire un don', vol='Bénévolat', learn='Apprendre', car='Carrières', con='Contact',
@@ -79,7 +80,7 @@ UI = {
     h1='<h1 class="hero-welcome"><span class="welcome-brand">Saving Planets</span> <span class="welcome-minus">del fondo del océano a la órbita</span></h1>',
     sub='Cada arreglo que funciona para el planeta — revisado para ti, explicado para niños y a un clic de ayudar.',
     desc='Cursos STEM gratuitos, herramientas para docentes y soluciones para la salud del planeta, del fondo del océano a la órbita — revisado para ti, explicado para niños y a un clic de ayudar.',
-    title='Del fondo del océano a la órbita: cursos STEM gratis y herramientas docentes | Saving Planets',
+    title='Del fondo del mar al espacio: STEM gratis | Saving Planets',
     match='Encuéntrame una solución',
     how='Cómo comprobamos un enlace de donación',
     don='Donar', vol='Voluntariado', learn='Aprender', car='Empleo', con='Contacto',
@@ -105,7 +106,7 @@ UI = {
     h1='<h1 class="hero-welcome"><span class="welcome-brand">Saving Planets</span> <span class="welcome-minus">من قاع المحيط إلى المدار</span></h1>',
     sub='كل حل يعمل من أجل الكوكب — نراجعه لك، ونشرحه للأطفال، وبضغطة واحدة يمكن المساعدة.',
     desc='مقررات STEM مجانية، وأدوات للمعلمين، وحلول لصحة الكوكب، من قاع المحيط إلى المدار — نراجعها لك، ونشرحها للأطفال، وبضغطة واحدة يمكن المساعدة.',
-    title='من قاع المحيط إلى المدار: مقررات STEM مجانية وأدوات للمعلمين | Saving Planets',
+    title='من قاع المحيط إلى الفضاء: STEM مجانًا | Saving Planets',
     match='طابقني مع حل',
     how='كيف نتحقق من رابط التبرع',
     don='تبرّع', vol='تطوّع', learn='تعلّم', car='وظائف', con='تواصل',
@@ -131,7 +132,7 @@ UI = {
     h1='<h1 class="hero-welcome"><span class="welcome-brand">Saving Planets</span> <span class="welcome-minus">dal fondo dell\'oceano all\'orbita</span></h1>',
     sub='Ogni soluzione che funziona per il pianeta — controllata per te, spiegata ai bambini e a un clic dall\'aiutare.',
     desc='Corsi STEM gratuiti, strumenti per i docenti e soluzioni per la salute del pianeta, dal fondo dell\'oceano all\'orbita — controllata per te, spiegata ai bambini e a un clic dall\'aiutare.',
-    title='Dal fondo dell\'oceano all\'orbita: corsi STEM gratuiti e strumenti per docenti | Saving Planets',
+    title='Dal fondo del mare allo spazio: STEM gratis | Saving Planets',
     match='Abbinami a una soluzione',
     how='Come controlliamo un link per donare',
     don='Dona', vol='Volontariato', learn='Impara', car='Carriere', con='Contatti',
@@ -157,7 +158,7 @@ UI = {
     h1='<h1 class="hero-welcome"><span class="welcome-brand">Saving Planets</span> <span class="welcome-minus">מקרקעית האוקיינוס עד למסלול</span></h1>',
     sub='כל תיקון שעובד לכדור הארץ — נבדק עבורכם, מוסבר לילדים, ובמרחק לחיצה אחת מעזרה.',
     desc='קורסי STEM חינמיים, כלי מורים ופתרונות לבריאות כדור הארץ, מקרקעית האוקיינוס עד למסלול — נבדק עבורכם, מוסבר לילדים, ובמרחק לחיצה אחת מעזרה.',
-    title='מקרקעית האוקיינוס עד למסלול: קורסי STEM חינמיים וכלי מורים | Saving Planets',
+    title='מקרקעית האוקיינוס לחלל: STEM בחינם | Saving Planets',
     match='התאימו לי פתרון',
     how='איך אנחנו בודקים קישור תרומה',
     don='לתרומה', vol='להתנדבות', learn='ללמוד', car='קריירה', con='יצירת קשר',
