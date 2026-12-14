@@ -663,7 +663,11 @@ class Course:
         i = s.index('<section id="readings">')
         j = s.index('</div>', s.index('<p class="sol-top">', i)) + 6
         s = s[:j] + self.how(lang, H) + s[j:]
-        k = s.index('</div>', s.index('<div class="crs-book">', i)) + 6
+        cb = s.find('<div class="crs-book">', i)
+        if 0 <= cb < s.index('</section>', i):
+            k = s.index('</div>', cb) + 6
+        else:  # Readings without a textbook card (FDC, CAD): the guide card goes after the opening paragraph
+            k = s.index('</p>', i) + 4
         s = s[:k] + self.guide_card(lang) + s[k:]
         s = self.glossary(s, lang)
         s, nsrc, ncit = self.footnotes(lang, s)
