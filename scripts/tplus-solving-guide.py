@@ -83,6 +83,36 @@ def _derive_phys1():
     return d
 COURSES['phys1'] = _derive_phys1()
 
+def _derive_chem1():
+    """General Chemistry I reuses the Calculus II strings with the course name, unit count, book and authors swapped (Dec 13 2026)."""
+    c2 = COURSES['calc2']
+    def sw(t, pairs):
+        out = {}
+        for k, v in t.items():
+            for a, b in pairs.get(k, []):
+                v = v.replace(a, b)
+            out[k] = v
+        return out
+    names = {'en': [('Calculus II', 'General Chemistry I')], 'fr': [('Analyse II', 'Chimie générale I')], 'es': [('Cálculo II', 'Química general I')],
+             'ar': [('للتفاضل والتكامل 2', 'للكيمياء العامة 1'), ('التفاضل والتكامل 2', 'الكيمياء العامة 1')], 'it': [('Analisi II', 'Chimica generale I')],
+             'he': [('חשבון דיפרנציאלי ואינטגרלי 2', 'כימיה כללית 1'), ('חשבון אינפיניטסימלי 2', 'כימיה כללית 1')]}
+    units = {'en': [('all 7 units', 'all 5 units')], 'fr': [('les 7 unités', 'les 5 unités')], 'es': [('las 7 unidades', 'las 5 unidades')],
+             'ar': [('الوحدات السبع', 'الوحدات الخمس')], 'it': [('tutte le 7 unità', 'tutte le 5 unità')], 'he': [('7 היחידות', '5 היחידות')]}
+    authors = {'en': ' by Gilbert Strang and Edwin “Jed” Herman', 'fr': ' de Gilbert Strang et Edwin “Jed” Herman', 'es': ' de Gilbert Strang y Edwin “Jed” Herman',
+               'ar': ' من تأليف Gilbert Strang وEdwin “Jed” Herman', 'it': ' di Gilbert Strang ed Edwin “Jed” Herman', 'he': ' מאת Gilbert Strang ו־Edwin “Jed” Herman'}
+    new = {'en': ' by Paul Flowers, Klaus Theopold, Richard Langley and William R. Robinson', 'fr': ' de Paul Flowers, Klaus Theopold, Richard Langley et William R. Robinson',
+           'es': ' de Paul Flowers, Klaus Theopold, Richard Langley y William R. Robinson', 'ar': ' من تأليف Paul Flowers وKlaus Theopold وRichard Langley وWilliam R. Robinson',
+           'it': ' di Paul Flowers, Klaus Theopold, Richard Langley e William R. Robinson', 'he': ' מאת Paul Flowers, Klaus Theopold, Richard Langley ו־William R. Robinson'}
+    book = {l: [('Calculus Volume 2', 'Chemistry 2e'), (authors[l], new[l]), ('(2016)', '(2019)')] for l in names}
+    pairs = {l: names[l] + units[l] + book[l] for l in names}
+    d = dict(c2, page='General_Chemistry_I.html', units=5, book='chemistry-2e', prefix='OpenStax Chemistry 2e, ',
+             osb='https://openstax.org/details/books/chemistry-2e',
+             keywords='chemistry, General Chemistry I, solving guide, worked examples, practice problems, answer key, OpenStax Chemistry 2e, atomic theory, stoichiometry, molecular geometry and bonding, gases and solutions, thermodynamics')
+    for k in ('title', 'lead', 'credit'):
+        d[k] = sw(c2[k], pairs)
+    return d
+COURSES['chem1'] = _derive_chem1()
+
 def load(cid):
     C = COURSES[cid]
     stem = C['page'][:-5]
