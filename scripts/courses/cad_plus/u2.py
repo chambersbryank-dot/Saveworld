@@ -93,7 +93,7 @@ U = {
                   'Una barra tiene longitudes sobre los ejes de 45 mm y 70 mm. Halla cuánto mide cada una en proyección isométrica verdadera (k = 0,816).',
                   'قضيب أطوال محاوره 45 mm و70 mm. أوجد طول كل منهما في الإسقاط الأيزومتري الحقيقي (k = 0.816).',
                   'Una barra ha lunghezze sugli assi di 45 mm e 70 mm. Trova quanto appare lunga ciascuna nella vera proiezione isometrica (k = 0,816).',
-                  'לחפיף יש אורכי צירים של 45 mm ושל 70 mm. מצאו כמה כל אחד נראה בהיטל איזומטרי אמיתי (k = 0.816).'),
+                  'למוט יש אורכי צירים של 45 mm ושל 70 mm. מצאו כמה כל אחד נראה בהיטל איזומטרי אמיתי (k = 0.816).'),
   given=['Projected length = 0.816 × true length'],
   hint=T('Multiply each length by 0.816.', 'Multipliez chaque longueur par 0,816.', 'Multiplica cada longitud por 0,816.', 'اضرب كل طول في 0.816.', 'Moltiplica ogni lunghezza per 0,816.', 'כפלו כל אורך ב־0.816.'),
   sol=['0.816 × 45 = 36.7 mm', '0.816 × 70 = 57.1 mm'],
@@ -168,6 +168,6 @@ U = {
  ('NPTEL: Engineering Graphics and Design', EGD,
   T('Weeks 2 and 6 of the course cover multiview and isometric drawing, with exercises.', 'Les semaines 2 et 6 du cours traitent le dessin multivue et isométrique, avec des exercices.', 'Las semanas 2 y 6 del curso tratan el dibujo multivista e isométrico, con ejercicios.', 'يغطي الأسبوعان 2 و6 من المقرر الرسم متعدد المناظر والأيزومتري مع تمارين.', 'Le settimane 2 e 6 del corso trattano il disegno multivista e isometrico, con esercizi.', 'שבועות 2 ו־6 בקורס עוסקים בשרטוט רב־תצוגות ואיזומטרי, עם תרגילים.')),
  ('MIT OpenCourseWare 2.007: Design and Manufacturing I', M007,
-  T('Course materials that use engineering drawings and CAD throughout a design project.', 'Supports d’un cours qui utilise dessins techniques et CAO tout au long d’un projet de conception.', 'Materiales de un curso que usa dibujos técnicos y CAD durante un proyecto de diseño.', 'مواد مقرر يستخدم الرسومات الهندسية وCAD خلال مشروع تصميم.', 'Materiali di un corso che usa disegni tecnici e CAD lungo un progetto di progettazione.', 'חומרי קורס שמשתמש בשרטוטים הנדסיים וב־CAD לאורך פרויקט תכנון.')),
+  T('Course materials on mechanical design and manufacturing from MIT.', 'Supports de cours du MIT sur la conception et la fabrication mécaniques.', 'Materiales del MIT sobre diseño y fabricación mecánicos.', 'مواد مقرر من MIT عن التصميم والتصنيع الميكانيكي.', 'Materiali del MIT su progettazione e fabbricazione meccaniche.', 'חומרי קורס של MIT על תכנון וייצור מכני.')),
 ],
 }
