@@ -18,3 +18,8 @@ README-old.md
 package.json
 package-lock.json
 _headers
+
+# Dec 14: share images (assets/og/) are served from R2 (media.savingplanets.com/assets/og/, mirrored by
+# .github/workflows/r2-og-sync.yml). They stay in the repo for the generators but are not published.
+# Leading slash = only the top-level assets/og/, not assets/fonts/og/ (the card fonts).
+/assets/og/
