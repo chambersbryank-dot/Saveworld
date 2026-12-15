@@ -1,11 +1,11 @@
-/* Calculus I design and usability, batch 1 (Dec 14 2026). Loaded only on the six Calculus_I.html pages.
+/* Course Template+ design and usability (Calculus I master, Dec 14 2026). Loaded on pages built by scripts/course_ux.py.
    - Links to a unit or section (outline, Start Unit 1, Previous / Next) open the folded parts that hold the target first.
    - Phones: the Contents button opens and closes the course outline.
    - The outline marks the part of the course on screen ("you are here").
    - Language menu: closes on Escape or a click elsewhere. */
 (function () {
   var d = document, root = d.documentElement;
-  root.classList.add('c1-js');
+  root.classList.add('cux-js');
   function openTo(el) {
     for (var p = el; p; p = p.parentElement) if (p.tagName === 'DETAILS' && !p.open) p.open = true;
     if (el.tagName === 'DETAILS' && !el.open) el.open = true;
@@ -23,26 +23,26 @@
     return true;
   }
   d.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a.c1-go');
+    var a = e.target.closest && e.target.closest('a.cux-go');
     if (!a) return;
     var id = (a.getAttribute('href') || '').replace(/^#/, '');
     if (go(id)) {
       e.preventDefault();
-      var toc = d.querySelector('.c1-toc.c1-open');
-      if (toc && a.closest('.c1-toc')) toggle(false);
+      var toc = d.querySelector('.cux-toc.cux-open');
+      if (toc && a.closest('.cux-toc')) toggle(false);
     }
   });
   // outline as a panel on phones
-  var btn = d.querySelector('.c1-toc-btn'), toc = d.querySelector('.c1-toc');
+  var btn = d.querySelector('.cux-toc-btn'), toc = d.querySelector('.cux-toc');
   function toggle(on) {
     if (!btn || !toc) return;
-    toc.classList.toggle('c1-open', on);
+    toc.classList.toggle('cux-open', on);
     btn.setAttribute('aria-expanded', on ? 'true' : 'false');
     if (on) { var f = toc.querySelector('a'); if (f) f.focus(); }
   }
   if (btn && toc) {
-    btn.addEventListener('click', function () { toggle(!toc.classList.contains('c1-open')); });
-    d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && toc.classList.contains('c1-open')) { toggle(false); btn.focus(); } });
+    btn.addEventListener('click', function () { toggle(!toc.classList.contains('cux-open')); });
+    d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && toc.classList.contains('cux-open')) { toggle(false); btn.focus(); } });
   }
   // you are here
   if (toc && 'IntersectionObserver' in window) {
@@ -61,14 +61,22 @@
     watch.forEach(function (w) { io.observe(w); });
   }
   // wide screens: show the outline once the glance card has scrolled away, so it never covers the banner text
-  var gl = d.querySelector('.c1-glance');
+  var gl = d.querySelector('.cux-glance');
   if (gl && 'IntersectionObserver' in window) {
     new IntersectionObserver(function (es) {
-      es.forEach(function (en) { root.classList.toggle('c1-past-top', !en.isIntersecting && en.boundingClientRect.top < 0); });
+      es.forEach(function (en) { root.classList.toggle('cux-past-top', !en.isIntersecting && en.boundingClientRect.top < 0); });
     }).observe(gl);
-  } else root.classList.add('c1-past-top');
+  } else root.classList.add('cux-past-top');
+  // the outline and the Contents button step aside once the footer is on screen
+  // (footer-v2.js builds the site footer after this script runs, so look for it once the page has loaded)
+  window.addEventListener('load', function () {
+    var fs = d.querySelectorAll('footer'), foot = fs[fs.length - 1];
+    if (foot && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) { es.forEach(function (en) { root.classList.toggle('cux-at-foot', en.isIntersecting); }); }).observe(foot);
+    }
+  });
   // language menu
-  var lang = d.querySelector('#topnav .c1-lang');
+  var lang = d.querySelector('#topnav .cux-lang');
   if (lang) {
     d.addEventListener('click', function (e) { if (lang.open && !lang.contains(e.target)) lang.open = false; });
     lang.addEventListener('keydown', function (e) { if (e.key === 'Escape' && lang.open) { lang.open = false; lang.querySelector('summary').focus(); } });
