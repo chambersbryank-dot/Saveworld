@@ -37,7 +37,7 @@ FN = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(FN)
 
 LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
-VER = '20261214c'
+VER = '20261214d'
 
 
 def T(en, fr, es, ar, it, he):
