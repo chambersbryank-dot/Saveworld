@@ -117,6 +117,9 @@ def build(lang):
     if lang in TITLE1:
         a, b = TITLE1[lang]
         s = s.replace(f'crs-t-line1">{a}<', f'crs-t-line1">{b}<', 1)
+    # the two title lines are separate words for screen readers and search ("Single-variable Calculus I", not run together)
+    s, k = re.subn(r'(<span class="crs-t-line crs-t-line1">[^<]*</span>)(<span class="crs-t-line crs-t-line2">)', r'\1 \2', s, count=1)
+    assert k == 1
     if lang == 'en':
         for a, b in FOLD_EN:
             assert s.count(a) == 1, a
