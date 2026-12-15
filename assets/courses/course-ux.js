@@ -75,12 +75,6 @@
       new IntersectionObserver(function (es) { es.forEach(function (en) { root.classList.toggle('cux-at-foot', en.isIntersecting); }); }).observe(foot);
     }
   });
-  // language menu
-  var lang = d.querySelector('#topnav .cux-lang');
-  if (lang) {
-    d.addEventListener('click', function (e) { if (lang.open && !lang.contains(e.target)) lang.open = false; });
-    lang.addEventListener('keydown', function (e) { if (e.key === 'Escape' && lang.open) { lang.open = false; lang.querySelector('summary').focus(); } });
-  }
   // a page opened at #u3 (or another outline target) shows it open
   var h = location.hash.slice(1);
   if (h && /^(u\d+|units|teachers-h|outcomes|readings|how-to-solve|units-dimensions|precalc-toolkit|design-exercise|lab|exam|formulas|glossary|rubric)$/.test(h)) {

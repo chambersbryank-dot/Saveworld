@@ -37,7 +37,7 @@ FN = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(FN)
 
 LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
-VER = '20261214b'
+VER = '20261214c'
 
 
 def T(en, fr, es, ar, it, he):
@@ -262,11 +262,7 @@ def apply(s, lang, cfg, titles=None):
     if lang == 'en':
         for a_, b_ in FOLD_EN:
             s = s.replace(a_, b_)
-    # 6c. language menu around the six existing language links
-    m = re.search(r'<li class="lang-switch">(<span class="spn-lt" role="group" aria-label="[^"]*">.*?</span>)</li>', s, re.S)
-    cur = re.search(r'<a class="spn-ls"[^>]*aria-current="true"[^>]*aria-label="([^"]+)"', m.group(1)).group(1)
-    s = s[:m.start()] + (f'<li class="lang-switch"><details class="cux-lang"><summary aria-label="{L["lang"]}: {cur}">'
-                         f'<span lang="{lang}">{cur}</span></summary>{m.group(1)}</details></li>') + s[m.end():]
+    # 6c. (removed Dec 14 2026, owner) the language switch row stays exactly as on the home page: no drop-down
     # 2. formula links: out of the wallpaper layer, into a ribbon in the banner and one at the bottom (if the course has any)
     m = re.search(r'<div class="crs-study-sticks"[^>]*>(<a class="sp-stick-link".*?</a>)</div>((?:<a class="sp-stick-link".*?</a>)*)\n?', s, re.S)
     if m:
