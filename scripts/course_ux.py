@@ -316,7 +316,75 @@ def apply(s, lang, cfg, titles=None):
         s = s[:b_] + f'<nav class="cux-pn" aria-label="{L["prev"]} / {L["next"]}">{pv}{nx}</nav>' + s[b_:]
     # 7. off-site links only through the numbered sources
     s, nsrc, ncit = sources_only(s, lang, titles, cfg.get('extra_sources', {}))
+    if lang == 'fr':
+        s = french_colons(s)
     return s, {'units': nunits, 'weeks': weeks_total, 'sources': nsrc, 'citations': ncit, 'formulas': has_f}
+
+
+# ---------- French typography: a no-break space before colons in text (never in code, formulas, URLs or times) ----------
+_SKIP = re.compile(r'<(pre|code|script|style|template|math|svg|textarea)\b.*?</\1>|<bdi dir="ltr"[^>]*>.*?</bdi>|<[^>]+>', re.S)
+
+
+def french_colons(s):
+    out, pos = [], 0
+    for m in _SKIP.finditer(s):
+        out.append(_fr_text(s[pos:m.start()]))
+        out.append(m.group(0))
+        pos = m.end()
+    out.append(_fr_text(s[pos:]))
+    return ''.join(out)
+
+
+def _fr_text(t):
+    # "Licence:" / "Licence :" / "(CAO):" -> no-break space + colon, when the colon ends a label (space or end of text after it)
+    return re.sub(r'(?<=[^\s\d:/&;\u00a0\u202f])[ \t]?:(?=\s|$)', '&nbsp;:', t)
+
+
+def align_sources(s, s_en, lang):
+    """Give a page the English page's citation numbers, position by position, and the same Sources list in the same
+    order (entries in this language where the page has them; English entries with this language's notes otherwise).
+    Used when a language's footnote build cited a whole book where English cites its sections."""
+    tr = FN.T[lang]
+    num_en = [int(x) for x in re.findall(r'<sup class="crs-cite"><a href="#src-(\d+)"', s_en)]
+    sups = list(SUP.finditer(s))
+    assert len(sups) == len(num_en), (lang, len(sups), len(num_en))
+
+    def entries(page):
+        lo = page.index('<ol class="crs-sources-list">')
+        lc = page.index('</ol>', lo)
+        out = {}
+        for m in re.finditer(r'<li id="src-(\d+)" class="crs-srcitem">(.*?) <span class="crs-backs">.*?</span></span></li>', page[lo:lc], re.S):
+            out[int(m.group(1))] = m.group(2) + '</span>'
+        return out
+    mine, eng = entries(s), entries(s_en)
+    by_url = {}
+    for n, ent in mine.items():
+        u = re.search(r'<span class="crs-bib">.*?href="(https?://[^"]+)"', ent, re.S)
+        if u:
+            by_url.setdefault(u.group(1), ent)
+
+    def local(n):
+        ent = eng[n]
+        u = re.search(r'<span class="crs-bib">.*?href="(https?://[^"]+)"', ent, re.S).group(1)
+        if u in by_url:
+            return by_url[u]
+        bib = re.match(r'(<span class="crs-bib">.*?</span>) <span class="crs-srcnote">', ent, re.S).group(1)
+        if 'Access for free at openstax.org.' in ent:
+            note = (f'{tr["lic"]}: <a href="{FN.CC}" rel="noopener license"><bdi dir="ltr">CC BY-NC-SA 4.0</bdi></a>. '
+                    f'<span lang="en" dir="ltr">Access for free at openstax.org.</span> {tr["osx"]}')
+        else:
+            note = tr['web']
+        return f'{bib} <span class="crs-srcnote">{note}</span>'
+    reg = FN.Reg(tr)
+    out, pos = [], 0
+    for m, n in zip(sups, num_en):
+        out += [s[pos:m.start()], reg.cite(n, lambda n=n: local(n))]
+        pos = m.end()
+    out.append(s[pos:])
+    s = ''.join(out)
+    lo = s.index('<ol class="crs-sources-list">')
+    lc = s.index('</ol>', lo)
+    return s[:lo] + '<ol class="crs-sources-list">\n' + reg.render() + '\n' + s[lc:], len(reg.order)
 
 
 def path(page, lang):
@@ -324,6 +392,7 @@ def path(page, lang):
 
 
 def run(cid, write=True):
+    built_stats = {}
     from courses.ux_courses import UX
     cfg = UX[cid]
     pages = {l: subprocess.run(['git', 'show', f'{cfg["base"]}:{path(cfg["page"], l)}'], capture_output=True, text=True, check=True,
@@ -331,12 +400,25 @@ def run(cid, write=True):
     titles = {}  # English link texts name the new Sources entries on every page
     for m in re.finditer(r'<a [^>]*href="(https?://[^"]+)"[^>]*>(.*?)</a>', pages['en'], re.S):
         titles.setdefault(m.group(1), text(m.group(2)))
+    built = {}
     for lang in LANGS:
-        s, st = apply(pages[lang], lang, cfg, titles)
+        built[lang], st = apply(pages[lang], lang, cfg, titles)
+        if lang != 'en' and st['sources'] != built_stats['en']:
+            built[lang], st['sources'] = align_sources(built[lang], built['en'], lang)
+            st['aligned'] = True
+        if lang == 'en':
+            built_stats['en'] = st['sources']
         print(cid, lang, st)
-        if write:
-            open(os.path.join(ROOT, path(cfg['page'], lang)), 'w', encoding='utf8').write(s)
+    if write:
+        for lang in LANGS:
+            open(os.path.join(ROOT, path(cfg['page'], lang)), 'w', encoding='utf8').write(built[lang])
 
 
 if __name__ == '__main__':
-    run(sys.argv[1], write='--check' not in sys.argv)
+    if sys.argv[1] == '--fr-colons':  # French typography only, on pages that do not have the course design yet
+        for f in sys.argv[2:]:
+            p = os.path.join(ROOT, f)
+            src = open(p, encoding='utf8').read()  # read first: opening for writing empties the file
+            open(p, 'w', encoding='utf8').write(french_colons(src))
+    else:
+        run(sys.argv[1], write='--check' not in sys.argv)
