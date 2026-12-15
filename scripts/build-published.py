@@ -143,7 +143,7 @@ def host(url):
     return h[4:] if h.startswith('www.') else h
 
 
-CHECK = ('<svg class="pm-check" viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" focusable="false">'
+CHECK = ('<svg class="pm-check" viewBox="0 0 48 48" width="28" height="28" aria-hidden="true" focusable="false">'
          '<defs><linearGradient id="pm-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/>'
          '<stop offset="1" stop-color="#059669"/></linearGradient></defs>'
          '<circle cx="24" cy="24" r="22" fill="url(#pm-g)"/><circle cx="24" cy="24" r="22" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>'
@@ -152,24 +152,27 @@ CHECK = ('<svg class="pm-check" viewBox="0 0 48 48" width="44" height="44" aria-
 
 def ms_block(lang, orgs):
     P = PM[lang]
-    css = ('<style>#milestones .pm-lead{margin:-.4rem 0 1.1rem;opacity:.85}'
-           '#milestones .pm-orgs{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem}'
-           '#milestones .pm-org{max-width:52rem;margin:0 auto;width:100%;box-sizing:border-box;padding:1.25rem 1.4rem;border-radius:20px;'
-           'background:rgba(255,255,255,.72);border:1px solid rgba(5,150,105,.22);box-shadow:0 10px 30px rgba(16,24,40,.10),inset 0 1px 0 #fff;'
+    # Dec 15 2026 (owner, compact): centered grid, 3 across from 1100px, 4 from 1600px (4 does not fit cleanly at 1280-1440), 2 on tablet, 1 on phone; equal widths and
+    # heights; one-line BLUF (clamped with an ellipsis as a safety net).
+    css = ('<style>#milestones .pm-lead{margin:-.4rem 0 1rem;opacity:.85}'
+           '#milestones .pm-orgs{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem}'
+           '#milestones .pm-org{flex:0 0 100%;max-width:100%;box-sizing:border-box;display:flex;flex-direction:column;padding:.8rem .9rem;border-radius:16px;'
+           'background:rgba(255,255,255,.72);border:1px solid rgba(5,150,105,.22);box-shadow:0 8px 22px rgba(16,24,40,.10),inset 0 1px 0 #fff;'
            'backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%)}'
-           '#milestones .pm-top{display:flex;gap:1rem;align-items:flex-start}'
-           '#milestones .pm-body{min-width:0}'
-           '#milestones .pm-check{flex:0 0 44px;filter:drop-shadow(0 4px 10px rgba(5,150,105,.35))}'
-           '#milestones .pm-name{margin:0;font-size:1.25rem;line-height:1.25}'
+           '@media (min-width:640px){#milestones .pm-org{flex-basis:calc((100% - .8rem)/2);max-width:calc((100% - .8rem)/2)}}'
+           '@media (min-width:1100px){#milestones .pm-org{flex-basis:calc((100% - 1.6rem)/3);max-width:calc((100% - 1.6rem)/3)}}'
+           '@media (min-width:1600px){#milestones .pm-org{flex-basis:calc((100% - 2.4rem)/4);max-width:calc((100% - 2.4rem)/4)}}'
+           '#milestones .pm-top{display:flex;gap:.55rem;align-items:center;min-width:0}'
+           '#milestones .pm-check{flex:0 0 28px;width:28px;height:28px;filter:drop-shadow(0 3px 6px rgba(5,150,105,.35))}'
+           '#milestones .pm-name{margin:0;font-size:1rem;line-height:1.25;min-width:0}'
            '#milestones .pm-name a{color:#111;text-decoration:none;border-bottom:2px solid rgba(5,150,105,.45)}'
            '#milestones .pm-name a:hover{border-bottom-color:#059669}'
-           '#milestones .pm-about{margin:.45rem 0 .5rem;line-height:1.55}'
-           '#milestones .pm-site{margin:0 0 .6rem;font-size:.9rem}'
+           '#milestones .pm-about{margin:.5rem 0 .3rem;font-size:.78rem;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}'
+           '#milestones .pm-site{margin:0 0 .5rem;font-size:.72rem}'
            '#milestones .pm-site a{font-weight:600;color:#0a4f78}'
-           '#milestones .pm-kinds{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0;list-style:none}'
-           '#milestones .pm-kinds li{font-size:.8rem;font-weight:600;padding:.2rem .65rem;border-radius:999px;color:#047857;background:#d1fae5;border:1px solid rgba(5,150,105,.25)}'
-           '#milestones a:focus-visible{outline:3px solid #0a4f78;outline-offset:3px;border-radius:4px}'
-           '@media (max-width:600px){#milestones .pm-org{padding:1rem}}</style>')
+           '#milestones .pm-kinds{display:flex;flex-wrap:wrap;align-content:flex-start;gap:.3rem;margin:auto 0 0;padding:0;list-style:none;min-height:2.95rem}'
+           '#milestones .pm-kinds li{font-size:.68rem;line-height:1.2;font-weight:600;padding:.15rem .5rem;border-radius:999px;color:#047857;background:#d1fae5;border:1px solid rgba(5,150,105,.25)}'
+           '#milestones a:focus-visible{outline:3px solid #0a4f78;outline-offset:3px;border-radius:4px}</style>')
     cards = ''
     for o in orgs:
         name = bdi(esc(o['organization']))
@@ -178,11 +181,11 @@ def ms_block(lang, orgs):
         else:
             about = f'<span lang="en" dir="ltr">{esc(o["description"]["en"])}</span>'
         kinds = ''.join(f'<li>{P[k]}</li>' for k in KINDS if k in o['kinds'])
-        cards += (f'<li class="pm-org"><div class="pm-top">{CHECK}<div class="pm-body">'
-                  f'<h3 class="pm-name"><a href="{esc(o["url"])}" target="_blank" rel="noopener">{name}</a></h3>'
+        cards += (f'<li class="pm-org"><div class="pm-top">{CHECK}'
+                  f'<h3 class="pm-name"><a href="{esc(o["url"])}" target="_blank" rel="noopener">{name}</a></h3></div>'
                   f'<p class="pm-about">{about}</p>'
                   f'<p class="pm-site"><a href="{esc(o["url"])}" target="_blank" rel="noopener">{bdi(esc(host(o["url"])))} ↗</a></p>'
-                  f'<ul class="pm-kinds" aria-label="{P["kinds"]}">{kinds}</ul></div></div></li>')
+                  f'<ul class="pm-kinds" aria-label="{P["kinds"]}">{kinds}</ul></li>')
     return ('<!-- MILESTONES:START -->' + css
             + '<section class="five-ws" id="milestones" aria-labelledby="ms-h">'
             + f'<h2 id="ms-h">{P["h"]}</h2><p class="pm-lead">{P["lead"]}</p>'
