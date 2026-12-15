@@ -68,6 +68,92 @@ OUTLINE_BEFORE = ['precalc-toolkit', 'teachers-h', 'outcomes', 'readings', 'how-
 OUTLINE_AFTER = ['design-exercise', 'lab', 'exam', 'formulas', 'glossary', 'rubric']
 
 
+# ---------- 7. off-site links only through the numbered sources (owner, Dec 14) ----------
+import importlib.util as _ilu  # noqa: E402
+from urllib.parse import urlparse  # noqa: E402
+sys.path.insert(0, os.path.join(ROOT, 'scripts', 'courses'))
+_spec = _ilu.spec_from_file_location('fn', os.path.join(ROOT, 'scripts', 'calc1-footnotes.py'))
+FN = _ilu.module_from_spec(_spec)
+_spec.loader.exec_module(FN)
+SUP = re.compile(r'<sup class="crs-cite"><a href="#src-(\d+)" id="ref-[\d-]+" role="doc-noteref" aria-label="[^"]*">\d+</a></sup>')
+EN_TITLES = {}  # url -> link text on the English page (the Sources entries are in English on every page, as the rest)
+
+
+def new_entry(tr, url):
+    t = EN_TITLES[url]
+    host = urlparse(url).hostname or ''
+    if host == 'activecalculus.org':
+        bib = (f'Boelkins, M., Austin, D., &amp; Schlicker, S. (n.d.). <i>{html.escape(re.sub(r"^Active Calculus, ", "", t))}</i>. '
+               f'In <i>Active calculus</i>. {FN.A(url)}')
+    elif host == 'mathworld.wolfram.com':
+        bib = (f'Weisstein, E. W. (n.d.). <i>{html.escape(re.sub(r"^Wolfram MathWorld: ", "", t))}</i>. '
+               f'In <i>MathWorld: A Wolfram web resource</i>. {FN.A(url)}')
+    else:
+        raise KeyError('no Sources entry for ' + url)
+    return f'<span class="crs-bib">{FN.ltr(bib)}</span> <span class="crs-srcnote">{tr["web"]}</span>'
+
+
+def sources_only(s, lang):
+    """Unwrap every off-site link in the course text (not the film play buttons, not Saving Planets' own files): its words
+    stay, and its source is reached through a superscript number. Links with no Sources entry get one. Numbers are then
+    given again in page order, so the Sources list stays in order of first appearance, with back-links."""
+    tr = FN.T[lang]
+    a = s.index('<main')
+    b = s.index('<section class="sp-hub sp-stick crs-sources" id="sources"')
+    lo = s.index('<ol class="crs-sources-list">', b)
+    lc = s.index('</ol>', lo)
+    old = {}
+    for m in re.finditer(r'<li id="src-(\d+)" class="crs-srcitem">(.*?) <span class="crs-backs">.*?</span></span></li>', s[lo:lc], re.S):
+        old[m.group(1)] = m.group(2) + '</span>'
+    url_n = {}
+    for n, ent in old.items():
+        for u in re.findall(r'href="(https?://[^"]+)"', ent):
+            if 'creativecommons.org' not in u and 'ocw.mit.edu/pages/privacy' not in u:
+                url_n.setdefault(u, n)
+    body = s[a:b]
+    keep = []
+
+    def hold(m):
+        keep.append(m.group(0))
+        return f'\x03{len(keep) - 1}\x03'
+    body = re.sub(r'<template\b.*?</template>|<a class="crs-film-poster".*?</a>|<nav id="topnav".*?</nav>', hold, body, flags=re.S)
+    body = SUP.sub(lambda m: f'\x05o{m.group(1)}\x05', body)
+
+    def unlink(m):
+        url, inner = m.group(2), m.group(4)
+        if re.match(r'https?://(?:[\w-]+\.)*savingplanets\.com', url) or 'license' in (m.group(1) + m.group(3)):
+            return m.group(0)
+        if 'youtube.com/watch' in url:
+            return inner  # the film above already carries its number
+        return inner + '\x04' + (f'\x05o{url_n[url]}\x05' if url in url_n else f'\x05u{url}\x05')
+    body = re.sub(r'<a ([^>]*)href="(https?://[^"]+)"([^>]*)>(.*?)</a>', unlink, body, flags=re.S)
+
+    def tidy(m):  # a number already in the same item or paragraph is enough; otherwise the new number stays
+        blk = m.group(0)
+        for k in re.findall(r'\x04(\x05o\d+\x05)', blk):
+            if blk.replace('\x04' + k, '', 1).count(k):
+                blk = blk.replace('\x04' + k, '', 1)
+        return blk
+    body = re.sub(r'<(li|p|dd)\b(?:(?!</?\1\b).)*\x04(?:(?!</?\1\b).)*</\1>', tidy, body, flags=re.S)
+    body = body.replace('\x04', '')
+    body = re.sub(r'\x03(\d+)\x03', lambda m: keep[int(m.group(1))], body)
+    reg = FN.Reg(tr)
+
+    def cite(m):
+        k = m.group(1)
+        if k[0] == 'o':
+            return reg.cite(('o', k[1:]), lambda k=k: old[k[1:]])
+        url = k[1:]
+        return reg.cite(('u', url), lambda url=url: new_entry(tr, url))
+    body = re.sub('\x05([^\x05]+)\x05', cite, body)
+    assert '\x05' not in body and not re.search(r'<a [^>]*href="https?://(?!(?:[\w-]+\.)*savingplanets\.com|www\.youtube\.com/watch)', re.sub(r'<template\b.*?</template>|<nav id="topnav".*?</nav>|<a class="crs-film-poster".*?</a>', '', body, flags=re.S).replace('rel="noopener license"', '')) or lang, 'off-site link left'
+    s = s[:a] + body + s[b:]
+    lo = s.index('<ol class="crs-sources-list">')
+    lc = s.index('</ol>', lo)
+    s = s[:lo] + '<ol class="crs-sources-list">\n' + reg.render() + '\n' + s[lc:]
+    return s, len(reg.order), sum(reg.cites.values())
+
+
 def path(lang):
     return PAGE if lang == 'en' else f'{lang}/{PAGE}'
 
@@ -176,13 +262,21 @@ def build(lang):
         nx = (f'<a class="c1-go c1-next" href="#u{u + 1}"><small>{L["next"]}</small><span>{html.escape(titles[u + 1])}</span></a>' if u < 10 else '')
         nav = f'<nav class="c1-pn" aria-label="{L["prev"]} / {L["next"]}">{pv}{nx}</nav>'
         s = s[:b] + nav + s[b:]
+    s, nsrc, ncit = sources_only(s, lang)
+    STATS[lang] = (nsrc, ncit)
     return s
 
 
+STATS = {}
+
+
 def run(write=True):
+    en = subprocess.run(['git', 'show', f'{BASE}:{PAGE}'], capture_output=True, text=True, check=True).stdout
+    for m in re.finditer(r'<a [^>]*href="(https?://[^"]+)"[^>]*>(.*?)</a>', en, re.S):
+        EN_TITLES.setdefault(m.group(1), text(m.group(2)))
     for lang in LANGS:
         s = build(lang)
-        print(lang, 'ok', len(s) // 1024, 'KB', 'toc links', s.count('class="c1-go"'), 'units', s.count('class="crs-wk-lab"'))
+        print(lang, 'ok', len(s) // 1024, 'KB', 'toc links', s.count('class="c1-go"'), 'sources', STATS[lang][0], 'citations', STATS[lang][1])
         if write:
             open(path(lang), 'w', encoding='utf8').write(s)
 
