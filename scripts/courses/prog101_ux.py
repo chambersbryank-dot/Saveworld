@@ -136,6 +136,10 @@ def post(s, lang, root):
     calc = open(f'{root}/Calculus_I.html', encoding='utf8').read()
     blk = re.search(r'<style id="crs-closed-skip">.*?</style>', calc, re.S).group(0)
     rules = blk[blk.index('html body.pranjay.crs-page .page-hero.hero-learn .page-hero-content h1{'):-len('</style>')]
+    # the shared CSS keeps Sources unrendered behind a 10,000px placeholder (sized for Calculus I's 96 sources); this list
+    # is ~2,000px, so the page shrank by ~8,000px while scrolling. Render it normally (Dec 14 2026, owner via Grok).
+    rules += ('html body.pranjay.crs-page:has(.crs[data-course="prog101"]) .crs-sources'
+              '{content-visibility:visible!important;contain-intrinsic-size:none!important}')
     s, k = re.subn(r'(<style id="crs-closed-skip">.*?)(</style>)', lambda m: m.group(1) + rules + m.group(2), s, count=1, flags=re.S)
     assert k == 1
     # the critical CSS every Template+ course shares (Earth opacity, buttons, folds); the #575 shell carried an older copy
