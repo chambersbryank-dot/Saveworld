@@ -171,6 +171,8 @@ def sources_only(s, lang, titles, extra):
         host = urlparse(url).hostname or ''
         if host == 'savingplanets.com' or host.endswith('.savingplanets.com') or 'license' in (m.group(1) + m.group(3)):
             return m.group(0)
+        if host == 'ocw.mit.edu' and urlparse(url).path.startswith('/pages/privacy-and-terms-of-use'):
+            return m.group(0)  # part of a film's licence credit ("License: CC BY-NC-SA 4.0 · Terms of use"), kept beside the film
         if host in ('www.youtube.com', 'youtube.com') and '/watch' in url:
             return inner  # the film already carries its number in its caption
         if url in url_n:
@@ -222,7 +224,7 @@ def apply(s, lang, cfg, titles=None):
     # review date set by the owner for this course (the footer line; the glance card repeats it)
     if cfg.get('review'):
         iso = cfg['review']
-        s, k = re.subn(r'(\(CAO\)(?:&nbsp;| )?:\s*)<time datetime="[^"]+">[^<]*</time>', lambda m: f'{m.group(1)}<time datetime="{iso}">{DATES[iso][lang]}</time>', s)
+        s, k = re.subn(r'(\(CAO\)(?:&nbsp;| )?:\s*)<time datetime="[^"]+">.*?</time>', lambda m: f'{m.group(1)}<time datetime="{iso}">{DATES[iso][lang]}</time>', s)
         assert k == 1, k
     # assets and the body hook
     s = s.replace('</head>', f'<link rel="stylesheet" href="{pre}assets/courses/course-ux.css?v={VER}"></head>', 1)
@@ -279,7 +281,7 @@ def apply(s, lang, cfg, titles=None):
         s = s[:k] + rib(links[half:], 'cux-ribbon-bottom') + s[k:]
     has_f = bool(m)
     # 3. course at a glance
-    t = re.search(r'\(CAO\)(?:&nbsp;| )?:\s*<time datetime="([^"]+)">([^<]+)</time>', s)
+    t = re.search(r'\(CAO\)(?:&nbsp;| )?:\s*<time datetime="([^"]+)">(.*?)</time>', s)
     rows = (f'<dt>{L["level"]}</dt><dd>{L["level_v"]}</dd>'
             f'<dt>{L["length"]}</dt><dd>{L["length_v"].format(u=len(ranges), w=weeks_total)}</dd>')
     if cfg.get('book'):
