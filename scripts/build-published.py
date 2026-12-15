@@ -8,7 +8,7 @@ platforms are added only once their public listing URL is confirmed):
   OER Commons, Calculus I (MATH 110), Dec 13 2026 (listing public, checked Dec 14 2026)
 
 Writes, in all six languages:
-  index.html                         <!-- PUBLISHED --> crystal-water strip (existing .hv-chip)
+  index.html                         nothing: the home strip was removed Dec 14 2026 (owner); home_block() is kept for reference only
   About.html                         <!-- MILESTONES --> dated list, one li per entry
   Intro_to_Aerospace_Engineering.html, Propulsion.html, Calculus_I.html <!-- OERPUB --> small link in the license line
 
@@ -160,7 +160,12 @@ def main():
     cr = re.compile(r'<!-- OERPUB:START -->.*?<!-- OERPUB:END -->', re.S)
     for lang in LANGS:
         pre = '' if lang == 'en' else lang + '/'
-        n += put(pre + 'index.html', hr, home_block(lang), '<!-- HOMENUM:START -->')
+        # Dec 14 2026 (owner): the home "Our free materials are published on" strip is gone; remove it if it comes back
+        hp = pre + 'index.html'
+        h = open(hp, encoding='utf8').read()
+        if hr.search(h):
+            open(hp, 'w', encoding='utf8').write(hr.sub('', h))
+            n += 1
         n += put(pre + 'About.html', mr, ms_block(lang), '<!-- SOURCES:START -->')
         n += put(pre + 'Intro_to_Aerospace_Engineering.html', cr, oer_block(lang), '</p><!-- LICENSE:END -->')
         n += put(pre + 'Propulsion.html', cr, oer_block(lang, OER410), '</p><!-- LICENSE:END -->')
