@@ -11,6 +11,8 @@ Log your assigned pages here when you start, and move the line to *Done log* whe
 ### Work in progress
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
+| Claude | claude/calc2-study-build | Calculus_II (all 6 languages), owner + Chief of Staff note Dec 14: page-specific meta keywords (were the Kids Map ones), footer review date (CAO) from November 1 to December 13, 2026, and the six Study Guide PDFs (Download PDF) regenerated from the current pages to the Calculus I #648 standard, on R2 via a new Actions workflow (no PDFs in the repo). | 2026-12-14 |
+| Claude | claude/calc1-ux-* | Calculus_I (all 6 languages), design and usability batch 1 only, content unchanged (owner + Chief of Staff note Dec 14): solid header, decorative formulas in the top banner and page bottom only (clickable, labeled), course-at-a-glance card, sticky outline / Contents button / Previous-Next, equation plain text visually hidden (kept for screen readers), no empty scroll bars, one title style, one arrow, "Unit" naming, films play on press, language menu. Page-scoped CSS/JS only; other courses untouched until the owner approves. | 2026-12-14 |
 | Claude | claude/crit-css-pilot | Page weight, batch 1 (pilot): `scripts/build-critical.py` gains a shared, cached first-screen CSS file per page template (`assets/crit/`) instead of the ~88 KB inline block; pilot on 6 solution pages × 6 languages, then the rest of the solution-page template in later batches. Course pages last. No build-nav / build-home-nav runs. | 2026-12-14 |
 
 ### Done log
