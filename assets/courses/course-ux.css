@@ -124,3 +124,6 @@ html body.pranjay.crs-page.cux .crs details.crs-urow>summary::before,html body.p
 }
 /* unit cards: the week range after the unit number */
 html body.pranjay.crs-page.cux .cux-wk{font-weight:400;opacity:.8}
+/* glossary: full width like AERO 101 (692px); where a course shows "Back to top" beside its folds (Calculus I), it moves under the glossary (Dec 14 2026) */
+html body.pranjay.crs-page.cux .sp-fold:has(#glossary){grid-template-columns:minmax(0,1fr) 0!important}
+html body.pranjay.crs-page.cux .sp-fold:has(#glossary)>.sol-top{grid-column:1!important;grid-row:2;justify-self:end;margin:.2rem 0 0}
