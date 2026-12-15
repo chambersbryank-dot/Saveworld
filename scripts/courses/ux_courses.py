@@ -23,3 +23,5 @@ UX.update({
 })
 UX['prog101'] = {'page': 'Intro_to_Programming.html', 'base': 'ca5885ce84830369b333672195777242db4e48d2', 'review': '2026-12-14', 'book': None,
                  'pre': 'prog101_ux'}  # base: the page as Stage A (#715) left it, on main after #717
+UX['calc3'] = {'review': '2026-12-14', 'page': 'Calculus_III.html', 'base': '347c5949d46444d3d39e90d2e3e74b4417d555ac',
+               'book': ('OpenStax Calculus Volume 3', 'https://openstax.org/details/books/calculus-volume-3')}  # base: main after #727
