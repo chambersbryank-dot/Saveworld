@@ -8,16 +8,40 @@ The full house rules are in `AGENTS.md`. In short: the owner assigns pages to ea
 
 Log your assigned pages here when you start, and move the line to *Done log* when the PR is merged and checked live.
 
+
+### Handoff, Dec 14 2026 night (Claude → Grok and Bryan)
+
+Plan the owner approved (Dec 14): give every course the Calc I design first, then add content course by course. Status table: `TEMPLATE_PLUS_STATUS.md` (rerun `python3 scripts/template-plus-check.py`). Today: 7 of 30 complete (calc1, calc2, calc3, cad101, chem110, phys110, aero101).
+
+**Ready for review now**
+1. AERO 101 design (#731): STEM review + owner OK before any OER Commons listing update. Content unchanged; review date kept at Nov 27, 2026.
+2. Calculus III design (#728).
+3. Equation text on 21 courses (#729): spot-check a few pages in each language.
+
+**Next, in order (Claude builds; Grok can run the first step in parallel)**
+1. ENGR 130 content (WIP row above).
+2. Course shell for the 22 basic course pages (no Unit/Week labels yet), then the design step. Per course:
+   a. Data entry in `scripts/course-shell-data.py` (`COURSES['<id>']`), in 6 languages: two title lines, prerequisites, For Teachers text, textbook (or none), tool links, formula sticks. Copy the `prog101` entry as the pattern. **Grok can draft these entries** (this is most of the manual work); facts only from the course page and its sources.
+   b. `python3 scripts/apply-course-shell.py <id>`, then add `UX['<id>']` in `scripts/courses/ux_courses.py` and run `scripts/course_ux.py <id>`. A course with no Sources list needs a small `pre` step like `scripts/courses/prog101_ux.py` (empty Sources section + APA entries for its off-site links).
+   c. Flight Dynamics (`fdc`) has Template+ content but no shell, so it starts at step a.
+3. Content for each course (films, Try it, refreshers, hints, 20 quiz + 20 cards per unit, Solving and Study Guide PDFs): unit files in `scripts/courses/<id>_plus/` (pattern: `chem1_plus`), built by `scripts/tplus.py`. Draft in English from the course's own worked examples and problems, check every answer, then translate once per course. Films: one fetch of the course's MIT OpenCourseWare video page gives the lecture list; titles, lengths and dates must be read from the source.
+4. Every course PR: `python3 scripts/template-plus-check.py --strict <id>` must pass, or the gap goes in `scripts/courses/template_plus_exempt.json` and the PR with the reason.
+
+**Notes for anyone building**
+- `scripts/course_ux.py` rebuilds a page from its `base` commit; set `base` to the commit just before the design step, never one that already has it.
+- Shared stylesheets list course ids (`assets/courses.css`, `assets/mobile-fix.css`); a new course id must be added there (see #720) and the page's CSS version bumped.
+- Glossaries come out in the AERO 101 form from `scripts/glossary_dl.py` (used by build-courses.py, tplus.py and course builds).
+
 ### Work in progress
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
-| Claude | claude/prog-* | **Intro_to_Programming (ENGR 130) to Template+** (owner OK Dec 14; owner restated the target Dec 14), all 6 languages: A) course shell (#715, done); B+C) glance card, numbered sources, Unit N · Week N headings, readable equation lines, Calc I master design (outline, Contents button, language menu, French colons) (this PR). Later, only if the owner asks: more unit content (films, Try it, quizzes) and Solving/Study Guide PDFs. | 2026-12-14 |
+| Claude | claude/prog-* | **Intro_to_Programming (ENGR 130) Template+ content** (owner, Dec 14): design done (#718–#720, #724, #726); STILL TO DO, all 6 languages: films with numbered captions, Try it + refreshers + hints, quiz and flashcard banks (20+ per unit), Solving Guide and Study Guide PDFs. Plan: scripts/courses/prog101_plus/ (like chem1_plus) built by tplus.py, in 3 batches (units 1–3, 4–6, 7–9). Check with `python3 scripts/template-plus-check.py --strict prog101`. | 2026-12-14 |
 | Claude | claude/crit-css-pilot | Page weight, batch 1 (pilot): `scripts/build-critical.py` gains a shared, cached first-screen CSS file per page template (`assets/crit/`) instead of the ~88 KB inline block; pilot on 6 solution pages × 6 languages, then the rest of the solution-page template in later batches. Course pages last. No build-nav / build-home-nav runs. | 2026-12-14 |
 
 ### Done log
 | Who | PR | What | Date |
 |-----|----|------|------|
-| Claude | (this PR) | **AERO 101: Calc I master design** (owner OK Dec 14: Freshman Year to match; pages: Intro_to_Aerospace_Engineering.html ×6). DESIGN ONLY: aero101-tplus.py not rerun; units, films, sources (64 / 134 citations, unchanged), quizzes, cards and guides as before; review date stays November 27, 2026 (no new content review). `scripts/course_ux.py aero101` (UX['aero101'], base = main after #730) + scripts/courses/aero101_ux.py (two-line title in normal case: "Introduction to" / "Aerospace Engineering (AERO 101)" + translations). course_ux.py now reads a CAO date with <bdi> inside and keeps a film's "License · Terms of use" credit beside the film. Template+ checklist: AERO 101 complete. NEEDS: STEM review + owner OK before any OER Commons listing update (AERO 101 is published there). | 2026-12-14 |
+| Claude | #731 | **AERO 101: Calc I master design** (owner OK Dec 14: Freshman Year to match; pages: Intro_to_Aerospace_Engineering.html ×6). DESIGN ONLY: aero101-tplus.py not rerun; units, films, sources (64 / 134 citations, unchanged), quizzes, cards and guides as before; review date stays November 27, 2026 (no new content review). `scripts/course_ux.py aero101` (UX['aero101'], base = main after #730) + scripts/courses/aero101_ux.py (two-line title in normal case: "Introduction to" / "Aerospace Engineering (AERO 101)" + translations). course_ux.py now reads a CAO date with <bdi> inside and keeps a film's "License · Terms of use" credit beside the film. Template+ checklist: AERO 101 complete. NEEDS: STEM review + owner OK before any OER Commons listing update (AERO 101 is published there). | 2026-12-14 |
 | Claude | #730 | **Template+ checklist** (owner rule Dec 14: every course gets every Template+ feature in all 6 languages, or a written reason). New scripts/template-plus-check.py writes TEMPLATE_PLUS_STATUS.md (not deployed): per course, ✓ only when all six languages have the feature: Calc I design, numbered sources with back-links, films, numbered captions, Try it, refreshers, quiz and flashcard banks of 20+ items per unit, Solving Guide, Study Guide. Reasons go in scripts/courses/template_plus_exempt.json; `--strict <course>` exits 1 on any gap (use it in each course PR). Today: 6 of 30 complete (calc1, calc2, calc3, cad101, chem110, phys110). Report-only for now; a blocking CI step would fail every PR until the rollout is done. | 2026-12-14 |
 | Claude | #729 | **Readable equation text on 21 courses** (owner OK Dec 14, design-pass plan; pages ×6 languages: Aerodynamics_I, Aerospace_Structures, Aircraft_Performance, Avionics_Systems_Engineering, Capstone_Design, Circuits, Differential_Equations, Dynamics, Fluid_Mechanics, Heat_Transfer, Linear_Algebra, Mechanics_of_Materials, Numerical_Methods, Orbital_Mechanics, Physics_II, Probability_Statistics, Propulsion, Spacecraft_Design, Statics, Sustainable_Aviation, Thermodynamics). The plain-text line under each equation (.crs-eqtext) had lost fractions, roots and functions (e.g. "F_x=Fθ" for F_x = F cos θ, "R=_x^2+R_y^2" for R = √(R_x² + R_y²)); rewritten from each equation's own TeX with the existing scripts/fix-eqtext.py (896 lines). scripts/tex-plain.py now turns \| into ‖ (norms in Linear Algebra). Rendered equations unchanged. | 2026-12-14 |
 | Claude | #728 | **Calculus III: Calc I master design** (owner OK Dec 14, "design pass first" plan; pages: Calculus_III.html in en, fr, es, ar, it, he). `scripts/course_ux.py calc3` (UX['calc3'], base = main after #727; calc3_plus/course.py now sets CFG['ux'] like the Freshman courses): glance card (free self-study wording, 8 units over 14 weeks, OpenStax Calculus Volume 3), Unit N · Week(s) headings, outline + Contents, Previous/Next, French colons, formula ribbon, numbered sources 86 / citations 109 (same in all 6 languages), language row as on the home page. Checked: 1440/390 px en+ar, no JS errors; scroll height behaves like Calc I. Calc III already had Template+ content (films, Try it, quizzes, cards, guides). | 2026-12-14 |
