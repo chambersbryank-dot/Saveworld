@@ -138,4 +138,16 @@ def post(s, lang, root):
     rules = blk[blk.index('html body.pranjay.crs-page .page-hero.hero-learn .page-hero-content h1{'):-len('</style>')]
     s, k = re.subn(r'(<style id="crs-closed-skip">.*?)(</style>)', lambda m: m.group(1) + rules + m.group(2), s, count=1, flags=re.S)
     assert k == 1
+    # the critical CSS every Template+ course shares (Earth opacity, buttons, folds); the #575 shell carried an older copy
+    crit = re.search(r'<style id="crit"[^>]*>.*?</style>', calc, re.S).group(0)
+    s, k = re.subn(r'<style id="crit"[^>]*>.*?</style>', lambda m: crit, s, count=1, flags=re.S)
+    assert k == 1
+    # this course joins the Template+ course lists in that CSS (Earth at 0.24, unit buttons, actions row), on this page only
+    n = s.count(',[data-course="calc1"])')
+    s = s.replace(',[data-course="calc1"])', ',[data-course="calc1"],[data-course="prog101"])')
+    assert n > 10, n
+    # assets/courses.css and mobile-fix.css list prog101 from Dec 14 2026 (PR "ENGR 130 Earth"): fetch the new copies
+    for css in ('courses.css', 'mobile-fix.css'):
+        s, k = re.subn(rf'(assets/{re.escape(css)})\?v=\w+', r'\1?v=20261214p', s)
+        assert k >= 2, (css, k)
     return s
