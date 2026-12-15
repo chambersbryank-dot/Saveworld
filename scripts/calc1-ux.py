@@ -228,6 +228,11 @@ def build(lang):
     s = s[:j] + rib(links[:4], 'c1-ribbon-top') + s[j:]
     k = s.rindex('</main>')
     s = s[:k] + rib(links[4:], 'c1-ribbon-bottom') + s[k:]
+    # review date (owner re-approved Calculus I on Dec 14, 2026): the footer CAO line, which the glance card repeats
+    DT14 = {'en': 'December 14, 2026', 'fr': '14 décembre 2026', 'es': '14 de diciembre de 2026', 'ar': '14 ديسمبر 2026',
+            'it': '14 dicembre 2026', 'he': '14 בדצמבר 2026'}
+    s, k = re.subn(r'<time datetime="2026-12-13">[^<]*</time>', f'<time datetime="2026-12-14">{DT14[lang]}</time>', s)
+    assert k == 1, k
     # 3. course at a glance (the review date is the page's own review line)
     t = re.search(r'Current as Of[^<]*<time datetime="([^"]+)">([^<]+)</time>|\(CAO\):\s*<time datetime="([^"]+)">([^<]+)</time>', s)
     dt, dl = (t.group(1), t.group(2)) if t.group(1) else (t.group(3), t.group(4))
