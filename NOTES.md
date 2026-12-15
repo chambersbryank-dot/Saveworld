@@ -11,6 +11,7 @@ Log your assigned pages here when you start, and move the line to *Done log* whe
 ### Work in progress
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
+| Claude | claude/tes-sheets-coral-webb | Coral_Reef_Watch and Webb_2024_YR4 teacher sheets (English pages; no other-language editions exist): approved Tes v2.1 CC BY-SA PDFs replace the website PDFs at the same addresses, For Teachers block and JSON-LD license synced (as Sargassum #695). Then AERO 101 full Template+ (Intro_to_Aerospace_Engineering, all 6 languages) once the scope note is in. Sitewide footer license not touched (on hold, owner). | 2026-12-14 |
 | Claude | claude/crit-css-pilot | Page weight, batch 1 (pilot): `scripts/build-critical.py` gains a shared, cached first-screen CSS file per page template (`assets/crit/`) instead of the ~88 KB inline block; pilot on 6 solution pages × 6 languages, then the rest of the solution-page template in later batches. Course pages last. No build-nav / build-home-nav runs. | 2026-12-14 |
 
 ### Done log
