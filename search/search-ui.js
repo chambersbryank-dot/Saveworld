@@ -88,7 +88,7 @@ window.SP_SEARCH_STARTED = true;
   'cómo como los las del una uno es son para por con que qué quién cuál cuáles sus nuestro nuestra mi mis este esta estos fin semana puede puedo hacer y o se el la de en al desde más dos formas forma sencilla explica compara'.split(' ').forEach(w => STOP.add(w));
   'كيف ما ماذا من في على إلى عن مع هل التي الذي وكيف وما يمكن أن أو و بين نهاية الأسبوع عطلة اشرح ببساطة قارن طريقتين'.split(' ').forEach(w => STOP.add(w));
   // general/directory pages sink below solution & hub pages in keyword lists (they mention everything)
-  const GENERAL = /\/(index|Solutions|About|Amazing_Facts|Myth_vs_Fact|Community|Contact|Press|Ways_to_Help|Find_a_Cleanup|Rawanes_Mission_Log)\.html$/;
+  const GENERAL = /\/(index|Solutions|About|Amazing_Facts|Myth_vs_Fact|Community|Contact|Press|Ways_to_Help|Find_a_Cleanup)\.html$/;
   const keyTerms = q => [...new Set(q.toLowerCase().replace(/[^\p{L}\p{N}\s-]/gu, ' ').split(/\s+/).filter(w => w.length > 2 && !STOP.has(w) && !/^\d+$/.test(w)))].slice(0, 8);
 
   async function keyword(q) {
@@ -261,7 +261,7 @@ function showFollowUps(qs) {
   const topic = document.documentElement.getAttribute('data-sp-topic') || 'all';
   const pre = topic === 'all' ? '' : 'topic=' + encodeURIComponent(topic) + '&';
   box.classList.add('is-live');
-  box.innerHTML = qs.map((q, i) => '<a class="sp-q sp-crystal" data-t="' + topic + '" href="?' + pre + 'q=' + encodeURIComponent(q) + '" style="--i:' + i + '">' + esc(q) + '</a>').join('');
+  box.innerHTML = qs.map((q, i) => '<a class="sp-q sp-crystal" data-t="' + esc(topic) + '" href="?' + pre + 'q=' + encodeURIComponent(q) + '" style="--i:' + i + '">' + esc(q) + '</a>').join('');
   placeArc();
 }
 function dominantHub(items) {
