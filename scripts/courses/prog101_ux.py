@@ -115,3 +115,27 @@ def pre(s, lang, root):
     assert k == 1
     k = s.index('<!-- CRSREL:START -->')
     return s[:k] + _sources_section(lang, root) + s[k:]
+
+
+# the title in Calculus I's style: two short centred lines (36px / 600, 20.25px on phones), Calculus I's own CSS block
+TWO = {
+    'en': ('Introduction to Programming', 'for Engineers (ENGR 130)'),
+    'fr': ('Initiation à la programmation', 'pour ingénieurs (ENGR 130)'),
+    'es': ('Introducción a la programación', 'para ingenieros (ENGR 130)'),
+    'ar': ('مدخل إلى البرمجة', 'للمهندسين (<bdi dir="ltr">ENGR 130</bdi>)'),
+    'it': ('Programmazione di base', 'per ingegneri (ENGR 130)'),
+    'he': ('מבוא לתכנות', 'למהנדסים (<bdi dir="ltr">ENGR 130</bdi>)'),
+}
+
+
+def post(s, lang, root):
+    a, b = TWO[lang]
+    s, k = re.subn(r'<h1><span class="crs-t-line crs-t-line2">.*?</span></h1>',
+                   f'<h1><span class="crs-t-line crs-t-line1">{a}</span> <span class="crs-t-line crs-t-line2">{b}</span></h1>', s, count=1, flags=re.S)
+    assert k == 1, lang
+    calc = open(f'{root}/Calculus_I.html', encoding='utf8').read()
+    blk = re.search(r'<style id="crs-closed-skip">.*?</style>', calc, re.S).group(0)
+    rules = blk[blk.index('html body.pranjay.crs-page .page-hero.hero-learn .page-hero-content h1{'):-len('</style>')]
+    s, k = re.subn(r'(<style id="crs-closed-skip">.*?)(</style>)', lambda m: m.group(1) + rules + m.group(2), s, count=1, flags=re.S)
+    assert k == 1
+    return s
