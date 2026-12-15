@@ -1,0 +1,22 @@
+{
+  "_doc": "Organizations that publish Saving Planets materials, shown on the About page (Publishing milestones, #milestones). Owner rule Dec 15 2026: add an organization only after Chief of Staff has verified a live public listing there. Fields: organization, description (one or two sentences about the organization, from its own About page; give English as \"en\", Claude adds fr, es, ar, it, he), url (the organization's site), kinds (\"courses\" = Courses (Study Guides), \"teacher_sheets\" = Teacher Sheets), first_verified and last_verified (YYYY-MM-DD). After editing, run python3 scripts/build-published.py (the weekly build also runs it).",
+  "publishers": [
+    {
+      "organization": "OER Commons",
+      "description": {
+        "en": "OER Commons is a public digital library of open educational resources, launched in 2007 by ISKME (Institute for the Study of Knowledge Management in Education). Educators use it to find high-quality open materials and to work together on adapting, evaluating and using them.",
+        "fr": "OER Commons est une bibliothèque numérique publique de ressources éducatives libres, lancée en 2007 par l’ISKME (Institute for the Study of Knowledge Management in Education). Les enseignants s’en servent pour trouver des ressources libres de qualité et collaborer à leur adaptation, leur évaluation et leur usage.",
+        "es": "OER Commons es una biblioteca digital pública de recursos educativos abiertos, lanzada en 2007 por ISKME (Institute for the Study of Knowledge Management in Education). Los docentes la usan para encontrar recursos abiertos de calidad y colaborar en su adaptación, evaluación y uso.",
+        "ar": "OER Commons مكتبة رقمية عامة للموارد التعليمية المفتوحة، أطلقها معهد ISKME عام 2007. يستخدمها المعلمون للعثور على موارد مفتوحة عالية الجودة والتعاون في تكييفها وتقييمها واستخدامها.",
+        "it": "OER Commons è una biblioteca digitale pubblica di risorse educative aperte, lanciata nel 2007 da ISKME (Institute for the Study of Knowledge Management in Education). Gli insegnanti la usano per trovare risorse aperte di qualità e collaborare al loro adattamento, alla valutazione e all’uso.",
+        "he": "OER Commons היא ספרייה דיגיטלית ציבורית של משאבי לימוד פתוחים, שהשיק ב-2007 מכון ISKME. מורים משתמשים בה כדי למצוא משאבים פתוחים איכותיים ולשתף פעולה בהתאמתם, בהערכתם ובשימוש בהם."
+      },
+      "url": "https://oercommons.org/",
+      "kinds": [
+        "courses"
+      ],
+      "first_verified": "2026-11-19",
+      "last_verified": "2026-12-14"
+    }
+  ]
+}
