@@ -42,7 +42,7 @@ CC = FN.CC
 TERMS = FN.TERMS
 
 
-CAPTIONS_LINE = {'calc2', 'calc3', 'phys1', 'chem1'}  # courses whose film note is the captions line (Calculus I has its own builder)
+CAPTIONS_LINE = {'calc2', 'calc3', 'phys1', 'chem1', 'prog101'}  # courses whose film note is the captions line (Calculus I has its own builder)
 CAPTIONS = {
     'en': 'Captions for this lecture are available on YouTube.',
     'fr': 'Les sous-titres de ce cours sont disponibles sur YouTube.',
@@ -51,6 +51,14 @@ CAPTIONS = {
     'it': 'I sottotitoli di questa lezione sono disponibili su YouTube.',
     'he': 'הכתוביות להרצאה זו זמינות ב-YouTube.',
 }
+
+
+CODE_STYLE = 'direction:ltr;text-align:left;overflow-x:auto;padding:.75em;border-radius:6px;background:rgba(127,127,127,.12);font-size:.9em'
+
+
+def code_html(code, cls='crs-code'):
+    """A code listing or its output, in the markup the course pages already use (ENGR 130, Dec 15 2026)."""
+    return f'<pre class="{cls}" dir="ltr" style="{CODE_STYLE}"><code>{html.escape(code)}</code></pre>'
 
 
 def T(en, fr, es, ar, it, he):
@@ -252,6 +260,8 @@ class Course:
         H['fc'] = re.search(r'<h3>([^<]*)</h3><div class="crs-fc"', u).group(1)
         H['quiz'] = re.search(r'<h3>([^<]*)</h3><form class="crs-quiz"', u).group(1)
         H['back'] = re.search(r'<a class="sol-top-a" href="#top">(.*?)</a>', s).group(1)
+        m = re.search(r'<p><strong>([^<]*)</strong></p><pre class="crs-out"', s)
+        H['out'] = m.group(1) if m else ''  # "Output", on courses with code (ENGR 130)
         return H
 
     # ---------- films ----------
@@ -319,7 +329,7 @@ class Course:
         # 3. roadmap + algebra before the worked examples
         i = x.index(f'<h3>{H["worked"]}</h3>')
         road = (f'<h3>{t(LAB["roadmap"])}</h3><p>{t(LAB["roadmap_lead"])}</p><ol class="crs-how">' + ''.join(f'<li>{t(r)}</li>' for r in u['roadmap']) +
-                f'</ol><h3>{t(LAB["algebra"])}</h3><ul class="crs-how">' + ''.join(f'<li><bdi dir="ltr">{E(a)}</bdi></li>' for a in u['algebra']) + '</ul>')
+                f'</ol><h3>{t(self.lab("algebra"))}</h3><ul class="crs-how">' + ''.join(f'<li><bdi dir="ltr">{E(a)}</bdi></li>' for a in u['algebra']) + '</ul>')
         x = x[:i] + road + x[i:]
         # 4. extra worked examples + Try it, after the last worked card
         cards = [m.start() for m in re.finditer(r'<div class="crs-card crs-worked">', x)]
@@ -328,15 +338,20 @@ class Course:
         add = []
         for kk, w in enumerate(u.get('worked_add', []), k0 + 1):
             add.append(f'<div class="crs-card crs-worked"><p class="crs-q"><strong>{H["ex"]}{n}.{kk}</strong> {t(w["q"])}</p>'
-                       f'<details><summary class="btn">{H["steps"]}</summary><ol>' + ''.join(f'<li>{t(st)}</li>' for st in w['steps']) +
-                       f'</ol><p class="crs-ans"><strong>{H["ans"]}</strong> {t(w["a"])}</p></details></div>')
+                       + (code_html(w['code']) if w.get('code') else '') +
+                       f'<details><summary class="btn">{H["steps"]}</summary><ol>' + ''.join(f'<li>{t(st)}</li>' for st in w['steps']) + '</ol>'
+                       + (f'<p><strong>{H["out"]}</strong></p>' + code_html(w['out'], 'crs-out') if w.get('out') else '') +
+                       f'<p class="crs-ans"><strong>{H["ans"]}</strong> {t(w["a"])}</p></details></div>')
         ti = u['tryit']
         add.append(f'<h3>{t(LAB["tryit"])}</h3><div class="crs-card crs-worked crs-tryit"><p class="crs-q">{t(ti["q"])}</p>'
+                   + (code_html(ti['code']) if ti.get('code') else '') +
                    f'<p>{t(LAB["tryit_lead"])}</p><ol>' + ''.join(f'<li>{t(st)}</li>' for st in ti['given']) +
                    f'<li>{t(LAB["your_turn"])} …</li></ol>'
                    f'<details><summary class="btn">{t(LAB["hint"])}</summary><p>{t(ti["hint"])}</p></details>'
-                   f'<details><summary class="btn">{t(LAB["full"])}</summary><ol>' + ''.join(f'<li>{t(st)}</li>' for st in ti['sol']) +
-                   f'</ol><p class="crs-ans"><strong>{H["ans"]}</strong> {t(ti["a"])}</p></details></div>')
+                   f'<details><summary class="btn">{t(LAB["full"])}</summary><ol>' + ''.join(f'<li>{t(st)}</li>' for st in ti['sol']) + '</ol>'
+                   + (code_html(ti['sol_code']) if ti.get('sol_code') else '')
+                   + (f'<p><strong>{H["out"]}</strong></p>' + code_html(ti['out'], 'crs-out') if ti.get('out') else '') +
+                   f'<p class="crs-ans"><strong>{H["ans"]}</strong> {t(ti["a"])}</p></details></div>')
         x = x[:last] + ''.join(add) + x[last:]
         # 5. practice: a hint on every existing problem, then the new problems
         i = x.index('<ol class="crs-prac">')
@@ -419,6 +434,10 @@ class Course:
         slug = self.CFG['book'].get('slug', {}).get(sec) or (sec.replace('.', '-') + '-' + re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-'))
         return (f'{self.CFG["book"]["short"]}, {sec} {title}', self.CFG['book']['pages'] + slug)
 
+    def lab(self, k):
+        """a fixed label, or the course's own (ENGR 130: "Python you need" for "Algebra you need")"""
+        return self.CFG.get('lab', {}).get(k, LAB[k])
+
     def panel(self, pid):
         return [p for p in self.PANELS if p['id'] == pid][0]
 
@@ -432,12 +451,15 @@ class Course:
         for p in self.PANELS:
             b = [f'<details class="crs-deeper crs-tk" id="{p["id"]}"><summary class="btn"><h3>{t(p["title"])}</h3></summary><div class="crs-tk-body">']
             b += [f'<p>{t(e)}</p>' for e in p['explain']]
-            b.append(f'<h4>{t(LAB["key"])}</h4><figure class="crs-eq"><div class="crs-math">{tex_slot(p["tex"])}</div><p class="crs-eqtext" dir="ltr">{E(p["textx"])}</p></figure>')
+            if p.get('tex'):  # a panel about code (ENGR 130) has no key formula
+                b.append(f'<h4>{t(LAB["key"])}</h4><figure class="crs-eq"><div class="crs-math">{tex_slot(p["tex"])}</div><p class="crs-eqtext" dir="ltr">{E(p["textx"])}</p></figure>')
             b.append(f'<h4>{H["worked"]}</h4>')
             for k, e in enumerate(p['examples'], 1):
                 b.append(f'<div class="crs-card crs-worked"><p class="crs-q"><strong>{t(LAB["ex"])} <bdi dir="ltr">{k}</bdi></strong> {t(e["q"])}</p>'
-                         f'<details><summary class="btn">{H["steps"]}</summary><ol>' + ''.join(f'<li>{t(st)}</li>' for st in e['steps']) +
-                         f'</ol><p class="crs-ans"><strong>{H["ans"]}</strong> {t(e["a"])}</p></details></div>')
+                         + (code_html(e['code']) if e.get('code') else '') +
+                         f'<details><summary class="btn">{H["steps"]}</summary><ol>' + ''.join(f'<li>{t(st)}</li>' for st in e['steps']) + '</ol>'
+                         + (f'<p><strong>{H["out"]}</strong></p>' + code_html(e['out'], 'crs-out') if e.get('out') else '') +
+                         f'<p class="crs-ans"><strong>{H["ans"]}</strong> {t(e["a"])}</p></details></div>')
             b.append(f'<h4>{H["prac"]}</h4><p>{H["work"]}</p><ol class="crs-prac">')
             for q, hnt, ans in p['practice']:
                 b.append(f'<li><p>{t(q)}</p><details><summary class="btn">{t(LAB["hint"])}</summary><p>{t(hnt)}</p></details>'
@@ -446,7 +468,7 @@ class Course:
             m1, m2 = p['mistake']
             b.append(f'<ul class="crs-mis"><li><p><span class="crs-x">{t(LAB["mis"])}</span> {t(m1)}</p><p><span class="crs-ok">{t(LAB["fix"])}</span> {t(m2)}</p></li></ul>')
             nm, url = self.osx_any(p['read'])
-            b.append(f'<p class="crs-tk-deeper"><strong>{t(LAB["deeper_tb"])}:</strong> <a href="{EA(url)}" rel="noopener">{E(nm)}</a>{t(LAB["eng"])}.</p>')
+            b.append(f'<p class="crs-tk-deeper"><strong>{t(self.lab("deeper_tb"))}:</strong> <a href="{EA(url)}" rel="noopener">{E(nm)}</a>{t(LAB["eng"])}.</p>')
             b.append('</div></details>')
             out.append(''.join(b))
         out.append(f'</section></details><p class="sol-top"><a class="sol-top-a" href="#top">{H["back"]}</a></p></div>')
@@ -651,10 +673,15 @@ class Course:
         # Speed (as Calculus I, Dec 7): closed sections get display:none, so they cost no style/layout work at load
         if 'id="crs-closed-skip"' not in s:
             s = s.replace('</head>', CLOSED_SKIP + '</head>', 1)
+        hook = __import__('courses.' + self.CFG['hook'], fromlist=['pre']) if self.CFG.get('hook') else None
+        if hook:  # course-specific steps on the old page (ENGR 130: scripts/courses/prog101_ux.py), without its empty Sources list
+            s = hook.pre(s, lang, ROOT, sources=False)
         s = course_scripts(s, lang)
         H = self.labels(s)
         banks = {}
         for n, u in enumerate(self.UNITS, 1):
+            if u is None and self.CFG.get('partial'):  # built in batches (ENGR 130): a unit not written yet stays as it is
+                continue
             if u is None:  # draft run only
                 a = s.index(f'<section class="crs-unit" id="u{n}"')
                 b = s.index('</section></details>', a)
@@ -680,6 +707,8 @@ class Course:
             import course_ux
             s, st = course_ux.apply(s, lang, self.CFG['ux'])
             nsrc, ncit = st['sources'], st['citations']
+        if hook and hasattr(hook, 'post'):
+            s = hook.post(s, lang, ROOT)
         return s, banks, nsrc, ncit
 
     def run(self, write=True):
