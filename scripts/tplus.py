@@ -684,6 +684,10 @@ class Course:
         s = s[:k] + self.guide_card(lang) + s[k:]
         s = self.glossary(s, lang)
         s, nsrc, ncit = self.footnotes(lang, s)
+        if self.CFG.get('ux'):  # the Calculus I master design (scripts/course_ux.py), when the course has it switched on
+            import course_ux
+            s, st = course_ux.apply(s, lang, self.CFG['ux'])
+            nsrc, ncit = st['sources'], st['citations']
         return s, banks, nsrc, ncit
 
     def run(self, write=True):
