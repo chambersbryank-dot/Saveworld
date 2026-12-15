@@ -131,8 +131,12 @@ def new_entry(tr, url, title, extra):
         bib = (f'Weisstein, E. W. (n.d.). <i>{html.escape(re.sub(r"^Wolfram MathWorld: ", "", title))}</i>. '
                f'In <i>MathWorld: A Wolfram web resource</i>. {FN.A(url)}')
     elif url in extra:
-        who, yr, t, desc = extra[url]
+        who, yr, t, desc = extra[url][:4]
         bib = f'{who}. ({yr}). <i>{html.escape(t)}</i>{" " + desc if desc else ""}. {FN.A(url)}'
+        if extra[url][4:] == ('ocw',):  # MIT OpenCourseWare material: its licence and terms, as the page credited it
+            note = (f'{tr["lic"]}: <a href="{FN.CC}" rel="noopener license"><bdi dir="ltr">CC BY-NC-SA 4.0</bdi></a> · '
+                    f'<a href="https://ocw.mit.edu/pages/privacy-and-terms-of-use/" rel="noopener">{tr["terms"]}</a>. {tr["vidnote"]}')
+            return f'<span class="crs-bib">{FN.ltr(bib)}</span> <span class="crs-srcnote">{note}</span>'
     else:
         raise KeyError('no Sources entry for ' + url)
     return f'<span class="crs-bib">{FN.ltr(bib)}</span> <span class="crs-srcnote">{tr["web"]}</span>'
@@ -218,7 +222,7 @@ def apply(s, lang, cfg, titles=None):
     # review date set by the owner for this course (the footer line; the glance card repeats it)
     if cfg.get('review'):
         iso = cfg['review']
-        s, k = re.subn(r'(\(CAO\):\s*)<time datetime="[^"]+">[^<]*</time>', lambda m: f'{m.group(1)}<time datetime="{iso}">{DATES[iso][lang]}</time>', s)
+        s, k = re.subn(r'(\(CAO\)(?:&nbsp;| )?:\s*)<time datetime="[^"]+">[^<]*</time>', lambda m: f'{m.group(1)}<time datetime="{iso}">{DATES[iso][lang]}</time>', s)
         assert k == 1, k
     # assets and the body hook
     s = s.replace('</head>', f'<link rel="stylesheet" href="{pre}assets/courses/course-ux.css?v={VER}"></head>', 1)
@@ -279,7 +283,7 @@ def apply(s, lang, cfg, titles=None):
         s = s[:k] + rib(links[half:], 'cux-ribbon-bottom') + s[k:]
     has_f = bool(m)
     # 3. course at a glance
-    t = re.search(r'\(CAO\):\s*<time datetime="([^"]+)">([^<]+)</time>', s)
+    t = re.search(r'\(CAO\)(?:&nbsp;| )?:\s*<time datetime="([^"]+)">([^<]+)</time>', s)
     rows = (f'<dt>{L["level"]}</dt><dd>{L["level_v"]}</dd>'
             f'<dt>{L["length"]}</dt><dd>{L["length_v"].format(u=len(ranges), w=weeks_total)}</dd>')
     if cfg.get('book'):
@@ -397,6 +401,10 @@ def run(cid, write=True):
     cfg = UX[cid]
     pages = {l: subprocess.run(['git', 'show', f'{cfg["base"]}:{path(cfg["page"], l)}'], capture_output=True, text=True, check=True,
                                cwd=ROOT).stdout for l in LANGS}
+    if cfg.get('pre'):  # course-specific steps before the design (scripts/courses/<module>.py: pre(s, lang, root))
+        mod = __import__('courses.' + cfg['pre'], fromlist=['pre'])
+        pages = {l: mod.pre(pages[l], l, ROOT) for l in LANGS}
+        cfg = dict(cfg, extra_sources={**getattr(mod, 'EXTRA', {}), **cfg.get('extra_sources', {})})
     titles = {}  # English link texts name the new Sources entries on every page
     for m in re.finditer(r'<a [^>]*href="(https?://[^"]+)"[^>]*>(.*?)</a>', pages['en'], re.S):
         titles.setdefault(m.group(1), text(m.group(2)))
