@@ -97,7 +97,7 @@ TITLE = {
 }
 
 
-def pre(s, lang, root):
+def pre(s, lang, root, sources=True):  # sources=False: scripts/tplus.py builds the Sources list itself
     t = TITLE[lang]
     s, k = re.subn(r'<h1><span class="crs-t-line crs-t-line1">[^<]*</span>\s*<span class="crs-t-line crs-t-line2">.*?</span></h1>',
                    f'<h1><span class="crs-t-line crs-t-line1">{re.sub("<[^>]+>", "", t)}</span><span class="crs-t-line crs-t-line2">{t}</span></h1>', s, count=1, flags=re.S)
@@ -113,6 +113,8 @@ def pre(s, lang, root):
     # the lecture's credit line: its facts, licence and terms link go to its Sources entry
     s, k = re.subn(r'<p class="crs-src"><span lang="en">(?:<bdi dir="ltr">)?MIT 6\.0001 .*?</p>', '', s, count=1, flags=re.S)
     assert k == 1
+    if not sources:
+        return s
     k = s.index('<!-- CRSREL:START -->')
     return s[:k] + _sources_section(lang, root) + s[k:]
 
