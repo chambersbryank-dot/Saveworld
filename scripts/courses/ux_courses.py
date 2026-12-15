@@ -12,3 +12,12 @@ UX = {
     'calc1': {'page': 'Calculus_I.html', 'base': 'f97eafb6d8a2e8ecdc6baca79001bc2511017ab4', 'review': '2026-12-14',
               'book': ('OpenStax Calculus Volume 1', 'https://openstax.org/details/books/calculus-volume-1')},
 }
+UX.update({
+    'calc2': {'page': 'Calculus_II.html', 'base': '286e3532e422c2c25eb87eb7a847fe9aa2478e7f',
+              'book': ('OpenStax Calculus Volume 2', 'https://openstax.org/details/books/calculus-volume-2')},
+    'chem1': {'page': 'General_Chemistry_I.html', 'base': '286e3532e422c2c25eb87eb7a847fe9aa2478e7f',
+              'book': ('OpenStax Chemistry 2e', 'https://openstax.org/details/books/chemistry-2e')},
+    'phys1': {'page': 'Physics_I.html', 'base': '286e3532e422c2c25eb87eb7a847fe9aa2478e7f',
+              'book': ('OpenStax University Physics Volume 1', 'https://openstax.org/details/books/university-physics-volume-1')},
+    'cad': {'page': 'Engineering_Graphics_CAD.html', 'base': '286e3532e422c2c25eb87eb7a847fe9aa2478e7f', 'book': None},
+})
