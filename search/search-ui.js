@@ -261,7 +261,7 @@ function showFollowUps(qs) {
   const topic = document.documentElement.getAttribute('data-sp-topic') || 'all';
   const pre = topic === 'all' ? '' : 'topic=' + encodeURIComponent(topic) + '&';
   box.classList.add('is-live');
-  box.innerHTML = qs.map((q, i) => '<a class="sp-q sp-crystal" data-t="' + topic + '" href="?' + pre + 'q=' + encodeURIComponent(q) + '" style="--i:' + i + '">' + esc(q) + '</a>').join('');
+  box.innerHTML = qs.map((q, i) => '<a class="sp-q sp-crystal" data-t="' + esc(topic) + '" href="?' + pre + 'q=' + encodeURIComponent(q) + '" style="--i:' + i + '">' + esc(q) + '</a>').join('');
   placeArc();
 }
 function dominantHub(items) {
