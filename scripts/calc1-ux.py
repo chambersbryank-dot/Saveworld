@@ -70,6 +70,7 @@ OUTLINE_AFTER = ['design-exercise', 'lab', 'exam', 'formulas', 'glossary', 'rubr
 
 # ---------- 7. off-site links only through the numbered sources (owner, Dec 14) ----------
 import importlib.util as _ilu  # noqa: E402
+from urllib.parse import urlparse  # noqa: E402
 sys.path.insert(0, os.path.join(ROOT, 'scripts', 'courses'))
 _spec = _ilu.spec_from_file_location('fn', os.path.join(ROOT, 'scripts', 'calc1-footnotes.py'))
 FN = _ilu.module_from_spec(_spec)
@@ -80,10 +81,11 @@ EN_TITLES = {}  # url -> link text on the English page (the Sources entries are 
 
 def new_entry(tr, url):
     t = EN_TITLES[url]
-    if 'activecalculus.org' in url:
+    host = urlparse(url).hostname or ''
+    if host == 'activecalculus.org':
         bib = (f'Boelkins, M., Austin, D., &amp; Schlicker, S. (n.d.). <i>{html.escape(re.sub(r"^Active Calculus, ", "", t))}</i>. '
                f'In <i>Active calculus</i>. {FN.A(url)}')
-    elif 'mathworld.wolfram.com' in url:
+    elif host == 'mathworld.wolfram.com':
         bib = (f'Weisstein, E. W. (n.d.). <i>{html.escape(re.sub(r"^Wolfram MathWorld: ", "", t))}</i>. '
                f'In <i>MathWorld: A Wolfram web resource</i>. {FN.A(url)}')
     else:
