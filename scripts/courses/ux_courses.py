@@ -21,3 +21,5 @@ UX.update({
               'book': ('OpenStax University Physics Volume 1', 'https://openstax.org/details/books/university-physics-volume-1')},
     'cad': {'review': '2026-12-14', 'page': 'Engineering_Graphics_CAD.html', 'base': '286e3532e422c2c25eb87eb7a847fe9aa2478e7f', 'book': None},
 })
+UX['prog101'] = {'page': 'Intro_to_Programming.html', 'base': 'ca5885ce84830369b333672195777242db4e48d2', 'review': '2026-12-14', 'book': None,
+                 'pre': 'prog101_ux'}  # base: the page as Stage A (#715) left it, on main after #717
