@@ -642,16 +642,8 @@ class Course:
         for t, d in self.CFG.get('gloss_add', []):
             if key(E(L(t, lang))) not in have:
                 pairs.append((E(L(t, lang)), E(L(d, lang))))
-        pairs.sort(key=lambda p: key(p[0]))
-        out, cur = ['<dl class="crs-gl">'], None
-        for dt, dd in pairs:
-            ch = key(dt)[:1].upper()
-            if ch != cur:
-                out.append(f'<div class="crs-gl-ltr">{ch}</div>')
-                cur = ch
-            out.append(f'<div class="crs-gl-row"><dt>{dt}</dt><dd>{dd}</dd></div>')
-        out.append('</dl>')
-        return s[:a] + ''.join(out) + s[b:]
+        from glossary_dl import glossary_dl  # the shared AERO 101 form (Dec 14 2026)
+        return s[:a] + glossary_dl(pairs) + s[b:]
 
     # ---------- whole page ----------
     def build(self, lang):
