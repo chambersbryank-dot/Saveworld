@@ -5,7 +5,7 @@ from .common import L, Q, TF, C
 OCW = 'https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/'
 U = {
 'title': L('Functions ¦ Fonctions ¦ Funciones ¦ الدوال ¦ Funzioni ¦ פונקציות'),
-'sec': 'T4.8',
+'sec': 'Python tutorial §4.8',
 'refresh': ['tk-trace', 'tk-expr'],
 'films': [
  ('MjbuarJ7SE0', 'start', L('Breaking a problem into functions: specifications, parameters, scope, and why return is not the same as print. ¦ Découper un problème en fonctions : spécifications, paramètres, portée, et pourquoi return n’est pas print. ¦ Dividir un problema en funciones: especificaciones, parámetros, alcance y por qué return no es lo mismo que print. ¦ تقسيم المسألة إلى دوال: المواصفات، والمعاملات، والنطاق، ولماذا تختلف return عن print. ¦ Suddividere un problema in funzioni: specifiche, parametri, ambito, e perché return non è uguale a print. ¦ פירוק בעיה לפונקציות: מפרטים, פרמטרים, טווח, ולמה return שונה מ-print.')),

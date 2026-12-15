@@ -29,14 +29,19 @@ FILMS = {
 
 OCW = 'https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/'
 TUT = 'https://docs.python.org/3/tutorial/'
+OCW100 = 'https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/'
 PY = 'Python Software Foundation'
 CC = 'ccncsa'
 
 # the course "book": sections of the official Python tutorial (quiz sources and section references)
 NOTES = {
-    'T3': ('An informal introduction to Python', TUT + 'introduction.html'),
-    'T4': ('More control flow tools', TUT + 'controlflow.html'),
-    'T4.8': ('Defining functions', TUT + 'controlflow.html#defining-functions'),
+    'Python tutorial §3': ('An informal introduction to Python', TUT + 'introduction.html'),
+    'Python tutorial §4': ('More control flow tools', TUT + 'controlflow.html'),
+    'Python tutorial §4.8': ('Defining functions', TUT + 'controlflow.html#defining-functions'),
+    'Python tutorial §5': ('Data structures', TUT + 'datastructures.html'),
+    'Python tutorial §7.2': ('Reading and writing files', TUT + 'inputoutput.html#reading-and-writing-files'),
+    'Python tutorial §8': ('Errors and exceptions', TUT + 'errors.html'),
+    'NumPy basics': ('NumPy: the absolute basics for beginners', 'https://numpy.org/doc/stable/user/absolute_beginners.html'),
 }
 
 WEB = {url: (v[0], v[1], v[2], v[3], CC if len(v) > 4 and v[4] == 'ocw' else '') for url, v in EXTRA.items()}
@@ -50,6 +55,13 @@ WEB.update({
     'https://docs.python.org/3/reference/lexical_analysis.html#f-strings': (PY, 'n.d.', 'Lexical analysis: f-strings', '[Reference]', ''),
     'https://docs.python.org/3/tutorial/errors.html': (PY, 'n.d.', 'Errors and exceptions', '[Tutorial]', ''),
     'https://pythontutor.com/': ('Guo, P.', 'n.d.', 'Python Tutor: Visualize code execution', '[Online tool]', ''),
+    TUT + 'datastructures.html': (PY, 'n.d.', 'Data structures', '[Tutorial]', ''),
+    TUT + 'inputoutput.html#reading-and-writing-files': (PY, 'n.d.', 'Input and output: Reading and writing files', '[Tutorial]', ''),
+    OCW + 'resources/lecture-5-tuples-lists-aliasing-mutability-and-cloning/':
+        ('MIT OpenCourseWare', '2016', '6.0001 Lecture 5: Tuples, lists, aliasing, mutability, and cloning', '[Lecture video and notes]', CC),
+    OCW100 + 'resources/6100l-lecture-13-version-2_mp4/': ('MIT OpenCourseWare', '2022', '6.100L Lecture 13: Exceptions and assertions', '[Lecture video]', CC),
+    OCW100 + 'resources/6100l-lecture-14-multi_mp4/': ('MIT OpenCourseWare', '2022', '6.100L Lecture 14: Dictionaries', '[Lecture video]', CC),
+    OCW100 + 'resources/6100l-lecture-25-multi_mp4/': ('MIT OpenCourseWare', '2022', '6.100L Lecture 25: Plotting', '[Lecture video]', CC),
     OCW: ('MIT OpenCourseWare', '2016', '6.0001 Introduction to computer science and programming in Python (Fall 2016)', '[Course materials]', CC),
     OCW + 'resources/lecture-1-what-is-computation/': ('MIT OpenCourseWare', '2016', '6.0001 Lecture 1: What is computation?', '[Lecture video and notes]', CC),
     OCW + 'resources/lecture-2-branching-and-iteration/': ('MIT OpenCourseWare', '2016', '6.0001 Lecture 2: Branching and iteration', '[Lecture video and notes]', CC),
@@ -63,7 +75,7 @@ CFG = {
     'page': 'Intro_to_Programming.html',
     'base': os.environ.get('TPLUS_BASE', 'ca5885ce84830369b333672195777242db4e48d2'),  # Stage A (#715), on main after #717
     'units': 9,
-    'book': {'kind': 'notes', 'name': 'The Python tutorial', 'short': 'The Python tutorial', 'secs': NOTES},
+    'book': {'kind': 'notes', 'name': 'Free references', 'short': 'The Python tutorial', 'secs': NOTES},  # quiz source: "Free references, Python tutorial §3"
     'films': FILMS,
     'film_who': _C2['film_who'],
     'posters': {fid: _man[f'courses/posters/{fid}.webp']['url'] for fid in FILMS if f'courses/posters/{fid}.webp' in _man},

@@ -329,7 +329,7 @@ class Course:
         # 3. roadmap + algebra before the worked examples
         i = x.index(f'<h3>{H["worked"]}</h3>')
         road = (f'<h3>{t(LAB["roadmap"])}</h3><p>{t(LAB["roadmap_lead"])}</p><ol class="crs-how">' + ''.join(f'<li>{t(r)}</li>' for r in u['roadmap']) +
-                f'</ol><h3>{t(self.lab("algebra"))}</h3><ul class="crs-how">' + ''.join(f'<li><bdi dir="ltr">{E(a)}</bdi></li>' for a in u['algebra']) + '</ul>')
+                f'</ol><h3>{t(self.lab("algebra"))}</h3><ul class="crs-how">' + ''.join(f'<li>{code_html(a)}</li>' if '\n' in a else f'<li><bdi dir="ltr">{E(a)}</bdi></li>' for a in u['algebra']) + '</ul>')
         x = x[:i] + road + x[i:]
         # 4. extra worked examples + Try it, after the last worked card
         cards = [m.start() for m in re.finditer(r'<div class="crs-card crs-worked">', x)]
