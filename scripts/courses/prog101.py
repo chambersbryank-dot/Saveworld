@@ -407,7 +407,7 @@ GLOSSARY = sorted([('Algorithm', 'Precise step-by-step method.'), ('Array', 'Num
     ('Bisection', 'Root finding by halving an interval.'), ('CSV', 'Comma-separated values file.'), ('Dictionary', 'Key → value mapping.'), ('Edge case', 'Unusual input at a boundary.'), ('Euler-Cromer', 'Stable time-stepping: velocity first.'),
     ('Exception', 'Error raised during execution.'), ('f-string', 'Formatted string literal.'), ('Function', 'Named, reusable block of code.'), ('List', 'Ordered, mutable sequence.'), ('Loop', 'Repeated execution.'),
     ('Notebook', 'Document of runnable code cells.'), ('Pyodide', 'Python compiled to run in a web browser.'), ('Simulation', 'Stepping a model forward in time.'), ('Traceback', 'Report of where an error happened.'),
-    ('Unit test', 'Small check of one function.'), ('Variable', 'Name bound to a value.')])
+    ('Unit test', 'Small check of one function.'), ('Variable', 'Name bound to a value.')], key=lambda p: p[0].casefold())
 RUBRIC = [('4 · Mastery', 'Writes clear, tested functions; validates results against known answers; explains choices.'), ('3 · Proficient', 'Programs work with occasional bugs found by testing.'),
           ('2 · Developing', 'Can modify examples but struggles to write from scratch.'), ('1 · Beginning', 'Copies code without understanding; revisit the unit.')]
 WEIGHTS = [('Practice problems', '20%'), ('Coding labs', '35%'), ('Midterm practice set', '20%'), ('Final practice set', '25%')]

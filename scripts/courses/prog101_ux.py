@@ -129,6 +129,9 @@ TWO = {
 
 
 def post(s, lang, root):
+    # the glossary in the AERO 101 form: letter headers, one row per term, case-insensitive order (Dec 14 2026)
+    from glossary_dl import regroup
+    s = regroup(s)
     a, b = TWO[lang]
     s, k = re.subn(r'<h1><span class="crs-t-line crs-t-line2">.*?</span></h1>',
                    f'<h1><span class="crs-t-line crs-t-line1">{a}</span> <span class="crs-t-line crs-t-line2">{b}</span></h1>', s, count=1, flags=re.S)
