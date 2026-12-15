@@ -416,6 +416,8 @@ def run(cid, write=True):
             st['aligned'] = True
         if lang == 'en':
             built_stats['en'] = st['sources']
+        if cfg.get('pre') and hasattr(mod, 'post'):  # course-specific steps after the design
+            built[lang] = mod.post(built[lang], lang, ROOT)
         print(cid, lang, st)
     if write:
         for lang in LANGS:
