@@ -30,6 +30,6 @@ UX['aero101'] = {'review': '2026-12-15', 'page': 'Intro_to_Aerospace_Engineering
 # Sophomore Year, Phase 1 design pass (owner go Dec 16 2026; Calculus I master). No guide PDFs; Print this unit.
 # base = the stage A commit (course shell, scripts/apply-course-shell.py)
 Y2 = dict(no_guide_pdfs=True, print_unit=True, review='2026-12-16', year=2)
-UX['phys2'] = dict(Y2, base='2229308bd377cec52d09dc5ea19b5c771534beb9', page='Physics_II.html', book=('OpenStax University Physics Volume 2', 'https://openstax.org/details/books/university-physics-volume-2'))
-UX['dynamics'] = dict(Y2, base='2229308bd377cec52d09dc5ea19b5c771534beb9', page='Dynamics.html', book=('OpenStax University Physics Volume 1', 'https://openstax.org/details/books/university-physics-volume-1'))
-UX['circuits'] = dict(Y2, base='2229308bd377cec52d09dc5ea19b5c771534beb9', page='Circuits.html', book=('OpenStax University Physics Volume 2', 'https://openstax.org/details/books/university-physics-volume-2'))
+UX['phys2'] = dict(Y2, base='709fdcefd46914dbe2beabc875ebd0dafceec02e', page='Physics_II.html', book=('OpenStax University Physics Volume 2', 'https://openstax.org/details/books/university-physics-volume-2'))
+UX['dynamics'] = dict(Y2, base='709fdcefd46914dbe2beabc875ebd0dafceec02e', page='Dynamics.html', book=('OpenStax University Physics Volume 1', 'https://openstax.org/details/books/university-physics-volume-1'))
+UX['circuits'] = dict(Y2, base='709fdcefd46914dbe2beabc875ebd0dafceec02e', page='Circuits.html', book=('OpenStax University Physics Volume 2', 'https://openstax.org/details/books/university-physics-volume-2'))
