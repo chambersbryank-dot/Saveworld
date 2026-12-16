@@ -1,0 +1,84 @@
+name: Film posters and facts
+
+# Dec 15 2026 (owner OK): course-film posters and facts without anyone saving thumbnails by hand.
+# Run by hand from the Actions tab (or `gh workflow run film-posters.yml -f ids="ID1 ID2" -f branch=claude/...`):
+#   1. scripts/film-posters.py reads each video's title, length and upload date as YouTube shows them, and turns the
+#      video's own thumbnail into a 480x360 WebP;
+#   2. each poster is uploaded to R2: savingplanets-media/courses/posters/<ID>.webp (served at media.savingplanets.com);
+#      the size in R2 is checked against the file;
+#   3. assets/data/media-manifest.json and scripts/courses/film_meta.json are committed to the branch you name.
+# It never commits to main (merge through a PR as usual) and never deletes anything in R2.
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "YouTube video IDs, separated by spaces"
+        required: true
+      branch:
+        description: "Branch to commit the manifest and facts to (not main), e.g. claude/prog-batch2"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: film-posters-${{ github.event.inputs.branch }}
+  cancel-in-progress: false
+
+jobs:
+  posters:
+    runs-on: ubuntu-latest
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      AWS_REQUEST_CHECKSUM_CALCULATION: WHEN_REQUIRED
+      AWS_RESPONSE_CHECKSUM_VALIDATION: WHEN_REQUIRED
+      R2_ENDPOINT: https://017fd98a43b32e5e68de9983a419fedf.r2.cloudflarestorage.com
+      IDS: ${{ github.event.inputs.ids }}
+      BRANCH: ${{ github.event.inputs.branch }}
+    steps:
+      - name: Check the inputs
+        run: |
+          [[ "$BRANCH" =~ ^[A-Za-z0-9._/-]+$ ]] || { echo "::error::Bad branch name"; exit 1; }
+          [ "$BRANCH" != "main" ] || { echo "::error::Never commits to main: give a working branch"; exit 1; }
+          for id in $IDS; do [[ "$id" =~ ^[A-Za-z0-9_-]{11}$ ]] || { echo "::error::Not a YouTube ID: $id"; exit 1; }; done
+          if [ -z "$AWS_ACCESS_KEY_ID" ] || [ -z "$AWS_SECRET_ACCESS_KEY" ]; then
+            echo "::error::Repo secrets R2_ACCESS_KEY_ID and/or R2_SECRET_ACCESS_KEY are missing."; exit 1
+          fi
+
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.branch }}
+
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+
+      - name: Install yt-dlp and Pillow
+        run: pip install --quiet yt-dlp pillow
+
+      - name: Read the facts and make the posters
+        run: python3 scripts/film-posters.py $IDS | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload the posters to R2
+        run: |
+          set -euo pipefail
+          for id in $IDS; do
+            f="_posters/$id.webp"; key="courses/posters/$id.webp"
+            aws s3 cp "$f" "s3://savingplanets-media/$key" --endpoint-url "$R2_ENDPOINT" --only-show-errors \
+              --content-type image/webp --cache-control "public, max-age=86400"
+            local_bytes=$(stat -c %s "$f")
+            remote_bytes=$(aws s3api head-object --bucket savingplanets-media --key "$key" --endpoint-url "$R2_ENDPOINT" --query ContentLength --output text)
+            echo "- \`$key\`: $local_bytes bytes, R2 $remote_bytes" >> "$GITHUB_STEP_SUMMARY"
+            [ "$remote_bytes" = "$local_bytes" ] || { echo "::error::Size mismatch for $key"; exit 1; }
+          done
+
+      - name: Commit the manifest and facts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/data/media-manifest.json scripts/courses/film_meta.json
+          git diff --cached --quiet && { echo "Nothing to commit"; exit 0; }
+          git commit -m "Film posters and facts: $IDS"
+          git push origin "HEAD:$BRANCH"
