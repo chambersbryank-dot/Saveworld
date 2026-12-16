@@ -31,6 +31,10 @@ CREDIT_ORGS = {
     'pubchem.ncbi.nlm.nih.gov': 'U.S. National Library of Medicine',
     'www1.grc.nasa.gov': 'NASA Glenn Research Center',
     'grc.nasa.gov': 'NASA Glenn Research Center',
+    'nasa.gov': 'NASA',
+    'engineeringstatics.org': 'Daniel W. Baker and William Haynes, Engineering Statics: Open and Interactive',
+    'jirka.org': 'Jiří Lebl, Notes on Diffy Qs',
+    'digitalcommons.trinity.edu': 'William F. Trench, Trinity University',
     'textbooks.math.gatech.edu': 'Georgia Institute of Technology',
 }
 
@@ -80,7 +84,7 @@ FH_SUFFIX = T('Formula Help', 'aide aux formules', 'ayuda con fórmulas', 'مس�
 AND = T('and', 'et', 'y', 'و', 'e', 'ו')
 
 
-def book_line(lang, lic_w, free_w, url, title, authors, published):
+def book_line(lang, lic_w, free_w, url, title, authors, published, publisher='OpenStax, Rice University', lic=('by-nc-sa', 'CC BY-NC-SA 4.0')):
     """One textbook line in the AERO 101 style: linked title, authors, publisher, date, licence, 'free open textbook'."""
     names = [f'<bdi dir="ltr">{a}</bdi>' for a in authors]
     if len(names) == 1:
@@ -90,8 +94,8 @@ def book_line(lang, lic_w, free_w, url, title, authors, published):
     else:
         who = ', '.join(names[:-1]) + f' {AND[lang]} {names[-1]}'
     return (f'<p><a href="{url}" rel="noopener" lang="en"><bdi dir="ltr">{title}</bdi></a>. '
-            f'{who}. <bdi dir="ltr">OpenStax, Rice University</bdi>. '
-            f'<bdi dir="ltr">{published}</bdi>. ' + lic_w + ' <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener license">CC BY-NC-SA 4.0</a>. ' + free_w + '</p>')
+            f'{who}. ' + (f'<bdi dir="ltr">{publisher}</bdi>. ' if publisher else '') +
+            f'<bdi dir="ltr">{published}</bdi>. ' + lic_w + f' <a href="https://creativecommons.org/licenses/{lic[0]}/4.0/" rel="noopener license">{lic[1]}</a>. ' + free_w + '</p>')
 
 
 def calc1_book(lang, lic_w, free_w):
@@ -783,12 +787,17 @@ COURSES['prog101'] = {
 _PAGES = {}
 
 
+# Year 2 pages already in the shell are read from the commit before their shell (so their data still builds)
+PRE_SHELL = {'Physics_II.html': '01acbf84', 'Dynamics.html': '01acbf84', 'Circuits.html': '01acbf84'}
+
+
 def _page(lang, page):
     """the page before the shell: as committed at SRC_REF (default HEAD), so a converted working copy is never read"""
     import subprocess
     rel = page if lang == 'en' else f'{lang}/{page}'
     if rel not in _PAGES:
-        _PAGES[rel] = subprocess.check_output(['git', 'show', f'{os.environ.get("SRC_REF", "HEAD")}:{rel}'],
+        ref = PRE_SHELL.get(page) or os.environ.get("SRC_REF", "HEAD")
+        _PAGES[rel] = subprocess.check_output(['git', 'show', f'{ref}:{rel}'],
                                               cwd=os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')).decode('utf8')
     return _PAGES[rel]
 
@@ -878,3 +887,29 @@ COURSES['circuits'] = _y2('Circuits.html', 'ENGR 214',
     T('Electrical Engineering', 'Génie électrique', 'Ingeniería eléctrica', 'الهندسة الكهربائية', 'Ingegneria elettrica', 'הנדסת חשמל'),
     T('electric circuits', 'en circuits électriques', 'por los circuitos eléctricos', 'في الدوائر الكهربائية', 'nei circuiti elettrici', 'במעגלים חשמליים'),
     phys2_book)
+
+
+def statics_book(lang, lic_w, free_w):
+    # Licence checked Dec 16 2026: CC BY-NC-SA 4.0; publisher Daniel Baker and William Haynes, 2020.
+    return book_line(lang, lic_w, free_w, 'https://engineeringstatics.org/', 'Engineering Statics: Open and Interactive',
+                     ['Daniel W. Baker', 'William Haynes'], 'Published 2020', publisher=None)
+
+
+def diffyqs_book(lang, lic_w, free_w):
+    # Checked Dec 16 2026: version 6.12 (Dec 11 2026), dual-licensed CC BY-NC-SA 4.0 and CC BY-SA 4.0; we name CC BY-SA 4.0.
+    return book_line(lang, lic_w, free_w, 'https://www.jirka.org/diffyqs/', 'Notes on Diffy Qs: Differential Equations for Engineers',
+                     ['Jiří Lebl'], 'Version 6.12, 2026', publisher=None, lic=('by-sa', 'CC BY-SA 4.0'))
+
+
+COURSES['statics'] = _y2('Statics.html', 'ENGR 211',
+    T('Engineering Mechanics', 'Mécanique de l’ingénieur', 'Mecánica para ingeniería', 'الميكانيكا الهندسية', 'Meccanica per l’ingegneria', 'מכניקה הנדסית'),
+    T('engineering statics', 'en statique pour l’ingénieur', 'por la estática para ingeniería', 'في الاستاتيكا الهندسية', 'nella statica per l’ingegneria', 'בסטטיקה הנדסית'),
+    statics_book)
+COURSES['mom'] = _y2('Mechanics_of_Materials.html', 'ENGR 213',
+    T('Solid Mechanics', 'Mécanique des solides', 'Mecánica de sólidos', 'ميكانيكا الأجسام الصلبة', 'Meccanica dei solidi', 'מכניקת מוצקים'),
+    T('mechanics of materials', 'en résistance des matériaux', 'por la resistencia de materiales', 'في ميكانيكا المواد', 'nella meccanica dei materiali', 'במכניקת חומרים'),
+    phys1_book)
+COURSES['diffeq'] = _y2('Differential_Equations.html', 'MATH 220',
+    T('Ordinary Differential Equations', 'Équations différentielles ordinaires', 'Ecuaciones diferenciales ordinarias', 'المعادلات التفاضلية العادية', 'Equazioni differenziali ordinarie', 'משוואות דיפרנציאליות רגילות'),
+    T('differential equations', 'en équations différentielles', 'por las ecuaciones diferenciales', 'في المعادلات التفاضلية', 'nelle equazioni differenziali', 'במשוואות דיפרנציאליות'),
+    diffyqs_book)
