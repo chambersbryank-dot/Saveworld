@@ -9,7 +9,9 @@ platforms are added only once their public listing URL is confirmed):
 
 Writes, in all six languages:
   index.html                         nothing: the home strip was removed Dec 14 2026 (owner); home_block() is kept for reference only
-  About.html                         <!-- MILESTONES --> Publishing milestones: one card per organization in data/publishers.json (Dec 15 2026)
+  About.html                         <!-- MILESTONES --> Publishing milestones: one card per organization in data/publishers.json (Dec 15 2026),
+                                     then an "Also listed" line and "Outreach underway" (listed / outreach in the same file)
+  Solutions.html + 10 solution hubs  <!-- PMSTRIP --> one-line strip above the share bar, linking to About#milestones (Dec 15 2026)
   Intro_to_Aerospace_Engineering.html, Propulsion.html, Calculus_I.html <!-- OERPUB --> small link in the license line
 
 Idempotent. Run from the repo root. i18n-build ignores PUBLISHED and MILESTONES, so this
@@ -150,7 +152,7 @@ CHECK = ('<svg class="pm-check" viewBox="0 0 48 48" width="28" height="28" aria-
          '<path d="M14.5 24.5l6.5 6.5 13-14" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 
 
-def ms_block(lang, orgs):
+def ms_block(lang, orgs, extra=''):
     P = PM[lang]
     # Dec 15 2026 (owner, compact): centered grid, 3 across from 1100px, 4 from 1600px (4 does not fit cleanly at 1280-1440), 2 on tablet, 1 on phone; equal widths and
     # heights; one-line BLUF (clamped with an ellipsis as a safety net).
@@ -190,7 +192,155 @@ def ms_block(lang, orgs):
             + '<section class="five-ws" id="milestones" aria-labelledby="ms-h">'
             + f'<h2 id="ms-h">{P["h"]}</h2><p class="pm-lead">{P["lead"]}</p>'
             + '<!-- Built from data/publishers.json by scripts/build-published.py; edit the JSON, not here. -->'
-            + f'<ul class="pm-orgs">{cards}</ul></section><!-- MILESTONES:END -->')
+            + f'<ul class="pm-orgs">{cards}</ul>{extra}</section><!-- MILESTONES:END -->')
+
+
+# ---------- Listed + Outreach underway (owner approved Dec 15 2026) ----------
+# About: a plain "Also listed" line and an "Outreach underway" list under the cards (never styled or worded as published).
+# Solutions.html and the 10 solution hubs: one slim strip above the share bar, linking to About#milestones.
+HUBS = ['Solutions', 'Earth_Observation', 'Deforestation', 'Lakes', 'Oceans', 'Planetary_Defense', 'Polar', 'Rivers', 'Space',
+        'Space_Disposal', 'Space_Weather']
+STALE_DAYS = 30
+OUT = {
+ 'en': dict(listed='Also listed:', out_h='Outreach underway', status='Submitted, awaiting review',
+            out_lead='We’re reaching out to education organizations worldwide. These have our materials and are reviewing them.'),
+ 'fr': dict(listed='Également référencé :', out_h='Démarches en cours', status='Soumis, en attente d’examen',
+            out_lead='Nous allons à la rencontre d’organisations éducatives dans le monde entier. Celles-ci ont reçu nos ressources et les examinent.'),
+ 'es': dict(listed='También figura en:', out_h='Contactos en curso', status='Enviado, en espera de revisión',
+            out_lead='Estamos contactando con organizaciones educativas de todo el mundo. Estas tienen nuestros materiales y los están revisando.'),
+ 'it': dict(listed='Inoltre:', out_h='Contatti in corso', status='Inviato, in attesa di revisione',
+            out_lead='Stiamo contattando organizzazioni educative in tutto il mondo. Queste hanno ricevuto i nostri materiali e li stanno esaminando.'),
+ 'ar': dict(listed='مدرجون أيضًا:', out_h='تواصل جارٍ', status='أُرسلت، بانتظار المراجعة',
+            out_lead='نتواصل مع منظمات تعليمية حول العالم. وقد تسلّمت هذه المنظمات موادنا وهي تراجعها الآن.'),
+ 'he': dict(listed='רשומים גם:', out_h='פניות בתהליך', status='נשלח, ממתין לבדיקה',
+            out_lead='אנחנו פונים לארגוני חינוך ברחבי העולם. הארגונים האלה קיבלו את החומרים שלנו ובודקים אותם.'),
+}
+# region: (name on About, "in ..." form for the strip)
+REGIONS = {
+ 'uk': {'en': ('United Kingdom', 'the UK'), 'fr': ('Royaume-Uni', 'au Royaume-Uni'), 'es': ('Reino Unido', 'en el Reino Unido'),
+        'it': ('Regno Unito', 'nel Regno Unito'), 'ar': ('المملكة المتحدة', 'المملكة المتحدة'), 'he': ('בריטניה', 'בבריטניה')},
+ 'us': {'en': ('United States', 'US'), 'fr': ('États-Unis', 'aux États-Unis'), 'es': ('Estados Unidos', 'en Estados Unidos'),
+        'it': ('Stati Uniti', 'negli Stati Uniti'), 'ar': ('الولايات المتحدة', 'الولايات المتحدة'), 'he': ('ארצות הברית', 'בארצות הברית')},
+ 'europe': {'en': ('Europe', 'Europe'), 'fr': ('Europe', 'en Europe'), 'es': ('Europa', 'en Europa'),
+            'it': ('Europa', 'in Europa'), 'ar': ('أوروبا', 'أوروبا'), 'he': ('אירופה', 'באירופה')},
+ 'canada': {'en': ('Canada', 'Canada'), 'fr': ('Canada', 'au Canada'), 'es': ('Canadá', 'en Canadá'),
+            'it': ('Canada', 'in Canada'), 'ar': ('كندا', 'كندا'), 'he': ('קנדה', 'בקנדה')},
+}
+STRIP = {
+ 'en': ('Our free courses and teacher sheets are published on {pubs} · listed on the {listed} · outreach underway with {n} education organizations in {regions}.',
+        'See our publishing milestones →'),
+ 'fr': ('Nos cours et fiches enseignants gratuits sont publiés sur {pubs} · référencés sur {listed} · démarches en cours auprès de {n} organisations éducatives {regions}.',
+        'Voir nos jalons de publication →'),
+ 'es': ('Nuestros cursos y fichas para docentes gratuitos están publicados en {pubs} · figuran en {listed} · contactos en curso con {n} organizaciones educativas {regions}.',
+        'Ver nuestros hitos de publicación →'),
+ 'it': ('I nostri corsi e le schede per insegnanti gratuiti sono pubblicati su {pubs} · presenti su {listed} · contatti in corso con {n} organizzazioni educative {regions}.',
+        'Vedi le nostre tappe di pubblicazione →'),
+ 'ar': ('مقرراتنا وأوراق المعلمين المجانية منشورة على {pubs} · ومدرجة في {listed} · ونتواصل حاليًا مع {n} منظمات تعليمية في {regions}.',
+        'اطّلع على محطات النشر ←'),
+ 'he': ('הקורסים והדפים למורים החינמיים שלנו מתפרסמים ב-{pubs} · רשומים ב-{listed} · פנייה בתהליך ל-{n} ארגוני חינוך {regions}.',
+        'לאבני הדרך בפרסום ←'),
+}
+AND = {'en': ' and ', 'fr': ' et ', 'es': ' y ', 'it': ' e ', 'ar': ' و', 'he': ' ו'}
+
+
+def join(items, lang):
+    if lang == 'ar':  # Arabic links every item with و
+        return ' و'.join(items)
+    if len(items) < 2:
+        return ''.join(items)
+    sep = '، ' if lang == 'ar' else ', '
+    conj = AND[lang]
+    if lang == 'he' and re.match(r'^(?:<[^>]+>)*[A-Za-z0-9]', items[-1]):
+        conj = ' ו-'  # Hebrew joins "and" to a Latin name with a hyphen
+    return sep.join(items[:-1]) + conj + items[-1]
+
+
+def load_extra():
+    """data/publishers.json listed + outreach; an organization can't be both published and in outreach."""
+    import datetime
+    d = json.load(open(PUBLISHERS, encoding='utf-8'))
+    pubs = {o['organization'] for o in d.get('publishers', [])}
+    listed, outreach = d.get('listed', []), d.get('outreach', [])
+    for i, o in enumerate(listed):
+        for k in ('organization', 'url', 'note', 'last_verified'):
+            if not o.get(k):
+                raise SystemExit(f'{PUBLISHERS}: listed[{i}]: missing {k!r}')
+    today = datetime.date.today()
+    for i, o in enumerate(outreach):
+        where = f'{PUBLISHERS}: outreach[{i}]'
+        for k in ('organization', 'region', 'last_checked'):
+            if not o.get(k):
+                raise SystemExit(f'{where}: missing {k!r}')
+        if o['organization'] in pubs:
+            raise SystemExit(f'{where}: {o["organization"]} is also in publishers; remove it from outreach once it is published')
+        if o['region'] not in REGIONS:
+            raise SystemExit(f'{where}: unknown region {o["region"]!r} (add it to REGIONS in scripts/build-published.py)')
+        if o.get('url') and not re.match(r'^https://[^\s"<>]+$', o['url']):
+            raise SystemExit(f'{where}: url must be https://')
+        age = (today - datetime.date.fromisoformat(o['last_checked'])).days
+        if age > STALE_DAYS:
+            print(f'WARNING build-published: {o["organization"]} (outreach) last checked {age} days ago; Chief of Staff to recheck')
+    return listed, outreach
+
+
+def txt(t, lang):
+    return rtl_text(t) if lang in RTL else esc(t)
+
+
+def name_html(o):
+    n = bdi(esc(o['organization']))
+    return f'<a href="{esc(o["url"])}" target="_blank" rel="noopener">{n}</a>' if o.get('url') else n
+
+
+def extra_block(lang, listed, outreach):
+    """the About additions, inside #milestones after the cards"""
+    T = OUT[lang]
+    css = ('<style>#milestones .pm-listed{margin:1rem 0 0;font-size:.9rem;text-align:center}'
+           '#milestones .pm-listed a{font-weight:600;color:#0a4f78}'
+           '#milestones .pm-listed bdi{white-space:nowrap}'
+           '#milestones .pm-out-h{margin:1.4rem 0 .3rem;font-size:1.05rem}'
+           '#milestones .pm-out-lead{margin:0 0 .6rem;font-size:.88rem;opacity:.85}'
+           '#milestones .pm-out{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}'
+           '#milestones .pm-out li{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem .6rem;padding:.45rem .7rem;border-radius:10px;'
+           'background:rgba(255,255,255,.5);border:1px dashed rgba(100,116,139,.45);font-size:.88rem}'
+           '#milestones .pm-out .pm-o-name{font-weight:600}'
+           '#milestones .pm-out .pm-o-name a{color:#111}'
+           '#milestones .pm-out .pm-o-reg{opacity:.75}'
+           '#milestones .pm-out .pm-o-tag{margin-inline-start:auto;font-size:.72rem;line-height:1.2;padding:.15rem .5rem;border-radius:999px;'
+           'color:#475569;background:transparent;border:1px solid rgba(100,116,139,.55)}</style>')
+    h = ''
+    if listed:
+        bits = [f'{name_html(o)} ({txt(o["note"].get(lang) or o["note"]["en"], lang)})' for o in listed]
+        h += f'<p class="pm-listed"><strong>{T["listed"]}</strong> {join(bits, lang)}</p>'
+    if outreach:
+        rows = ''
+        for o in outreach:
+            st = (o.get('status') or {}).get(lang) or T['status']
+            rows += (f'<li><span class="pm-o-name">{name_html(o)}</span><span class="pm-o-reg">{esc(REGIONS[o["region"]][lang][0])}</span>'
+                     f'<span class="pm-o-tag">{txt(st, lang)}</span></li>')
+        h += (f'<h3 class="pm-out-h" id="outreach">{T["out_h"]}</h3><p class="pm-out-lead">{T["out_lead"]}</p>'
+              f'<ul class="pm-out">{rows}</ul>')
+    return css + h
+
+
+def strip_block(lang, orgs, listed, outreach, prefix):
+    pubs = join([f'<strong>{bdi(esc(o["organization"]))}</strong>' for o in orgs], lang)
+    lst = join([f'<strong>{bdi(esc(o["organization"]))}</strong>' for o in listed], lang)
+    regs = []
+    for o in outreach:
+        if o['region'] not in regs:
+            regs.append(o['region'])
+    regions = join([REGIONS[r][lang][1] for r in regs], lang)
+    body, more = STRIP[lang]
+    line = body.format(pubs=pubs, listed=lst, n=f'<bdi>{len(outreach)}</bdi>', regions=regions)
+    css = ('<style>.pm-strip{box-sizing:border-box;max-width:960px;margin:1.6rem auto 1rem;padding:.7rem 1rem;border-radius:14px;'
+           'background:rgba(255,255,255,.72);border:1px solid rgba(5,150,105,.22);box-shadow:0 6px 16px rgba(16,24,40,.08);'
+           'backdrop-filter:blur(12px) saturate(150%);-webkit-backdrop-filter:blur(12px) saturate(150%);'
+           'font-size:.85rem;line-height:1.5;text-align:center;color:#1f2937}'
+           '.pm-strip bdi{white-space:nowrap}.pm-strip p{margin:0}.pm-strip a{font-weight:600;color:#0a4f78;white-space:nowrap}'
+           '.pm-strip a:focus-visible{outline:3px solid #0a4f78;outline-offset:3px;border-radius:4px}</style>')
+    return ('<!-- PMSTRIP:START -->' + css + '<aside class="pm-strip" aria-label="' + html_attr(PM[lang]['h']) + '" data-pagefind-ignore>'
+            + f'<p>{line} <a href="{prefix}About.html#milestones">{more}</a></p></aside><!-- PMSTRIP:END -->')
 
 def html_attr(h):
     return re.sub(r'<[^>]+>', '', h).replace('"', '&quot;')
@@ -227,7 +377,9 @@ def check_json():
 def main():
     check_json()
     orgs = load_publishers()
+    listed, outreach = load_extra()
     n = 0
+    sr = re.compile(r'<!-- PMSTRIP:START -->.*?<!-- PMSTRIP:END -->', re.S)
     hr = re.compile(r'<!-- PUBLISHED:START -->.*?<!-- PUBLISHED:END -->', re.S)
     mr = re.compile(r'<!-- MILESTONES:START -->.*?<!-- MILESTONES:END -->', re.S)
     cr = re.compile(r'<!-- OERPUB:START -->.*?<!-- OERPUB:END -->', re.S)
@@ -239,7 +391,9 @@ def main():
         if hr.search(h):
             open(hp, 'w', encoding='utf8').write(hr.sub('', h))
             n += 1
-        n += put(pre + 'About.html', mr, ms_block(lang, orgs), '<!-- SOURCES:START -->')
+        n += put(pre + 'About.html', mr, ms_block(lang, orgs, extra_block(lang, listed, outreach)), '<!-- SOURCES:START -->')
+        for hub in HUBS:  # the strip goes just above the share bar
+            n += put(pre + hub + '.html', sr, strip_block(lang, orgs, listed, outreach, ''), '<!-- SHARE:START -->')
         n += put(pre + 'Intro_to_Aerospace_Engineering.html', cr, oer_block(lang), '</p><!-- LICENSE:END -->')
         n += put(pre + 'Propulsion.html', cr, oer_block(lang, OER410), '</p><!-- LICENSE:END -->')
         n += put(pre + 'Calculus_I.html', cr, oer_block(lang, OERCALC1), '</p><!-- LICENSE:END -->')

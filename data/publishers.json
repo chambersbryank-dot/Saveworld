@@ -53,5 +53,62 @@
       "first_verified": "2026-12-15",
       "last_verified": "2026-12-15"
     }
+  ],
+  "_doc_listed": "Listed (not published): platforms that list Saving Planets itself. Shown as one plain line under the cards on About. Fields: organization, url, note (six languages, what is listed), last_verified.",
+  "listed": [
+    {
+      "organization": "OER World Map",
+      "url": "https://oerworldmap.org/",
+      "note": {
+        "en": "lists Saving Planets as a service",
+        "fr": "référence Saving Planets comme service",
+        "es": "incluye Saving Planets como servicio",
+        "ar": "تُدرج Saving Planets كخدمة",
+        "it": "elenca Saving Planets come servizio",
+        "he": "מציגה את Saving Planets כשירות"
+      },
+      "last_verified": "2026-12-15"
+    }
+  ],
+  "_doc_outreach": "Outreach underway (owner rule Dec 15 2026): organizations we have submitted to and are waiting on. Never shown as published. Move an organization to publishers only after Chief of Staff verifies its live public listing. Fields: organization, region (uk, us, europe, canada; add others to REGIONS in scripts/build-published.py), status (optional, six languages; default \"Submitted, awaiting review\"), url (optional, the organization's site, add only once checked), last_checked (YYYY-MM-DD; the build warns after 30 days). Not on the public page until submitted: Teach Earth, Teachers Pay Teachers, NAAEE eePRO.",
+  "outreach": [
+    {
+      "organization": "Tes",
+      "region": "uk",
+      "last_checked": "2026-12-15",
+      "status": {
+        "en": "Teacher sheets submitted, awaiting Tes review",
+        "fr": "Fiches enseignants soumises, en attente d’examen par Tes",
+        "es": "Fichas para docentes enviadas, en espera de revisión de Tes",
+        "ar": "أُرسلت أوراق المعلمين، بانتظار مراجعة Tes",
+        "it": "Schede per insegnanti inviate, in attesa di revisione da parte di Tes",
+        "he": "דפים למורים נשלחו, ממתינים לבדיקה של Tes"
+      }
+    },
+    {
+      "organization": "ComPADRE",
+      "region": "us",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "organization": "UC Santa Cruz Climate Teaching Resource Library",
+      "region": "us",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "organization": "EGU Educational Resources",
+      "region": "europe",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "organization": "Reboot Education",
+      "region": "uk",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "organization": "Resources for Rethinking",
+      "region": "canada",
+      "last_checked": "2026-12-15"
+    }
   ]
 }
