@@ -232,7 +232,7 @@ def drop_guide_pdfs(s):
 
 # "Print this unit" + "Print whole course" (owner approved Dec 15 2026; Calculus I first: 'print_unit' in ux_courses.py).
 # assets/courses/print-unit.js builds the print copy; this adds the buttons, the menu entry, the labels and the two files.
-PU_VER = '20261215a'
+PU_VER = '20261216a'
 PU = {
  'unit': T('Print this unit', 'Imprimer cette unité', 'Imprimir esta unidad', 'اطبع هذه الوحدة', 'Stampa questa unità', 'הדפיסו את היחידה הזו'),
  'course': T('Print whole course', 'Imprimer tout le cours', 'Imprimir todo el curso', 'اطبع المقرر كاملًا', 'Stampa tutto il corso', 'הדפיסו את כל הקורס'),

@@ -19,6 +19,8 @@
   #crs-pu h2{font-size:14pt;margin:14pt 0 6pt;break-after:avoid}
   #crs-pu h3,#crs-pu h4{font-size:12pt;margin:12pt 0 4pt;break-after:avoid}
   #crs-pu .crs-kicker{display:none}
+  /* the copied unit keeps class crs-unit, which the course print rules start on a new page: not here (Dec 16 2026) */
+  #crs-pu .crs-unit,#crs-pu .crs-lab,#crs-pu section{break-before:auto!important;page-break-before:auto!important}
   #crs-pu .crs-card,#crs-pu .crs-worked,#crs-pu .crs-tryit,#crs-pu figure,#crs-pu .crs-pu-ans>ol>li,#crs-pu .crs-pu-quiz li{break-inside:avoid}
   #crs-pu .crs-card,#crs-pu .crs-worked{border:.6pt solid #999!important;border-radius:4pt;padding:6pt 8pt;margin:6pt 0}
   #crs-pu .crs-pu-film{margin:3pt 0;font-size:10pt}
