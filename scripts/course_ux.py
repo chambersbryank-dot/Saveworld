@@ -276,10 +276,15 @@ def add_print_unit(s, lang):
     return s
 
 
+# Leftover keywords tag from the old page template (Kids Planet Map), found on course pages Dec 16 2026: never on a course
+KIDS_KW = re.compile(r'<meta\b(?=[^>]*\bname="keywords")(?=[^>]*\bcontent="Kids Planet Map, playful, Oceans, Forests, Lakes, Rivers, Space, solutions")[^>]*>\n?')
+
+
 def apply(s, lang, cfg, titles=None):
     """One page (one language) of a Template+ course, before this step -> the page with the course design."""
     assert ' cux' not in s[s.index('<body'):s.index('<body') + 200] and 'c1ux' not in s, 'page already has the course design'
     titles = {} if titles is None else titles
+    s = KIDS_KW.sub('', s)
     if cfg.get('no_guide_pdfs'):
         s = drop_guide_pdfs(s)
     pre = '' if lang == 'en' else '../'
