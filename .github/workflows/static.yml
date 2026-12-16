@@ -31,10 +31,16 @@ jobs:
       - name: Refresh sitemap lastmod
         run: python3 scripts/i18n-sitemap.py
 
+      - name: Collect site files (build-only files stay out of the live site)
+        run: |
+          mkdir -p _site
+          rsync -a --exclude-from=.github/site-exclude.txt --exclude=_site/ ./ _site/
+          du -sh _site
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          path: '.'
+          path: '_site'
 
       # The artifact API can lag the upload step. Deploy then reports zero artifacts.
       - name: Wait for the Pages artifact
@@ -57,5 +63,7 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 20
+      - name: Install SEO lint dependency
+        run: pip install --quiet beautifulsoup4 lxml || true
       - name: IndexNow + SEO lint (post-deploy)
         run: bash scripts/post-deploy.sh || true

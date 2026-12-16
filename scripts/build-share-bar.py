@@ -21,7 +21,7 @@ T = {
             mail='Correo', mailA='Compartir por correo', copy='Copiar enlace', copied='Copiado',
             spread='Ayuda a correr la voz'),
  'ar': dict(h='شارك هذه الصفحة', share='مشاركة', shareA='شارك هذه الصفحة',
-            x='المشاركة على X', fb='المشاركة على فيسبوك', li='المشاركة على لينكدإن',
+            x='المشاركة على X', fb='المشاركة على Facebook', li='المشاركة على LinkedIn',
             mail='بريد', mailA='المشاركة بالبريد', copy='نسخ الرابط', copied='تم النسخ',
             spread='ساعد في نشر الخبر'),
  'it': dict(h='Condividi questa pagina', share='Condividi', shareA='Condividi questa pagina',
@@ -29,8 +29,8 @@ T = {
             mail='Email', mailA='Condividi via email', copy='Copia link', copied='Copiato',
             spread='Aiuta a far girare la voce'),
  'he': dict(h='שתפו את הדף', share='שיתוף', shareA='שתפו את הדף',
-            x='שיתוף ב-X', fb='שיתוף בפייסבוק', li='שיתוף בלינקדאין',
-            mail='דוא״ל', mailA='שיתוף בדוא״ל', copy='העתקת הקישור', copied='הועתק',
+            x='שיתוף ב-X', fb='שיתוף ב-Facebook', li='שיתוף ב-LinkedIn',
+            mail='דוא״ל', mailA='שיתוף דוא״ל', copy='העתקת הקישור', copied='הועתק',
             spread='עזרו להפיץ את הבשורה'),
 }
 SKIP_DIR = {'assets', 'scripts', 'node_modules', '.git', 'i18n', 'search'}

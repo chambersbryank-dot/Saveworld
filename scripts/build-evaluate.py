@@ -144,7 +144,7 @@ def write_pages():
         if 'hreflang="he"' not in head:
             head = head.replace('<link rel="alternate" hreflang="x-default"', he + '\n<link rel="alternate" hreflang="x-default"', 1)
         img_lang = lang if os.path.exists(f'assets/og/{lang}/About.jpg') else 'en'
-        img = f'https://www.savingplanets.com/assets/og/{img_lang}/About.jpg'
+        img = f'https://media.savingplanets.com/assets/og/{img_lang}/About.jpg'
         page = head + '</head>' + rest
         page = re.sub(r'(<meta property="og:image" content=")[^"]*"', r'\1' + img + '"', page, count=1)
         page = re.sub(r'(<meta name="twitter:image" content=")[^"]*"', r'\1' + img + '"', page, count=1)
@@ -152,14 +152,21 @@ def write_pages():
         # WebPage from shell may still say LearningResource fields; leave shell's JSON-LD (WebPage requested).
         open(path(lang), 'w', encoding='utf-8').write(page)
 
+VETTED = {'en': 'Vetted by Saving Planets', 'fr': 'Vérifié par Saving Planets', 'es': 'Revisado por Saving Planets',
+          'ar': 'راجعته Saving Planets', 'it': 'Controllato da Saving Planets', 'he': 'נבדק על ידי Saving Planets'}
+
 def link_about():
     for lang in LANGS:
         f = 'About.html' if lang == 'en' else f'{lang}/About.html'
         s = open(f, encoding='utf-8').read()
-        s = re.sub(r'<!-- EVALINK:START -->.*?<!-- EVALINK:END -->', '', s, flags=re.S)
-        link = (f'<!-- EVALINK:START --><p class="feat-policy-link"><a href="{PAGE}">{E(COPY[lang]["link"])}</a></p><!-- EVALINK:END -->')
-        if '<!-- FEATPOL:END -->' not in s: raise SystemExit(f'no feature policy on {f}')
-        s = s.replace('<!-- FEATPOL:END -->', '<!-- FEATPOL:END -->' + link, 1)
+        # Dec 14, 2026 (owner + Grok OK): the Vetted Badge page is linked here too, so it is not an orphan.
+        link = (f'<!-- EVALINK:START --><p class="feat-policy-link"><a href="{PAGE}">{E(COPY[lang]["link"])}</a> · '
+                f'<a href="Vetted_Badge.html">{E(VETTED[lang])}</a></p><!-- EVALINK:END -->')
+        if '<!-- EVALINK:START -->' in s:  # keep the block where it already is
+            s = re.sub(r'<!-- EVALINK:START -->.*?<!-- EVALINK:END -->', lambda m: link, s, count=1, flags=re.S)
+        else:
+            if '<!-- FEATPOL:END -->' not in s: raise SystemExit(f'no feature policy on {f}')
+            s = s.replace('<!-- FEATPOL:END -->', '<!-- FEATPOL:END -->' + link, 1)
         open(f, 'w', encoding='utf-8').write(s)
 
 def sitemap():
@@ -189,3 +196,10 @@ def apply():
 
 if __name__ == '__main__':
     apply()
+
+# Dec 13 2026: keep the refreshed (AERO 101 / homepage "pranjay") layout on the pages this generator writes. The pass is idempotent and skips pages that are already refreshed.
+try:
+    import refresh_layout as _RL
+    _RL.apply(['How_We_Evaluate.html'])
+except ImportError:
+    pass

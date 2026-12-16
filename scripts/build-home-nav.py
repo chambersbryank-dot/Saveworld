@@ -14,7 +14,7 @@ the utility row. Language links stay pointed at the current page. Idempotent.
 Run after build-nav.py (wired there) so a full nav rebuild does not put the
 long dropdown menu back.
 """
-import os, re, html, glob
+import os, re, html, glob, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 E = lambda s: html.escape(s, quote=False)
@@ -39,7 +39,9 @@ MENUS = [
  ]),
  ('courses', [
   ('Undergraduate_Studies.html', 'aeros'), (None, 'envsci'),
-  ('Orbits_Guide.html', 'orbits'), ('Orbit_Lab.html', 'olab'),
+  (None, 'marine'), (None, 'geo'), (None, 'conserve'), (None, 'water'),
+  # Dec 13 2026 (Bryan): last item, a normal link to the From Classroom to Solution page.
+  ('From_Classroom_to_Solution.html', 'why'),
  ]),
  ('map', [
   ('World_Map.html', 'map'), ('Space.html#satmap', 'sats'), ('Voyages.html', 'voyages'),
@@ -56,37 +58,67 @@ MENUS = [
 SUB = {
  'en': dict(all='All Solutions', oceans='Oceans', rivers='Rivers', observe='Earth Observation', space='Space', topics='Topics A to Z',
             aeros='B.S. Aerospace Engineering (Self-Study)',
-            envsci='B.S. Environmental Science (Coming Soon)',
+            envsci='B.S. Environmental Science (Self-Study), Coming Soon',
+            why='Why Self-Study',
+            marine='B.S. Marine Biology (Self-Study), Coming Soon',
+            geo='B.S. Geospatial Science & Remote Sensing (Self-Study), Coming Soon',
+            conserve='B.S. Conservation Biology & Wildlife Ecology (Self-Study), Coming Soon',
+            water='B.S. Water Resources & Environmental Engineering (Self-Study), Coming Soon',
             learn='Learn', orbits='Orbits guide', olab='Orbit Lab', sats='Satellite map', voyages='Voyages Beyond Earth',
             launches='Satellite Launch Tracker', lessons='Lesson Plan Builder', globe='GLOBE',
             editorial='Editorial Policy', privacy='Privacy', contact='Contact', corrections='Corrections'),
  'fr': dict(all='Toutes les solutions', oceans='Océan', rivers='Rivières', observe='Observation de la Terre', space='Espace', topics='Sujets de A à Z',
             aeros='Génie aérospatial, B. Sc. (autoformation)',
-            envsci='Sciences de l’environnement, B. Sc. (bientôt disponible)',
+            envsci='Sciences de l’environnement, B. Sc. (autoformation), bientôt disponible',
+            why='Pourquoi l’autoformation',
+            marine='Biologie marine, B. Sc. (autoformation), bientôt disponible',
+            geo='Science géospatiale et télédétection, B. Sc. (autoformation), bientôt disponible',
+            conserve='Biologie de la conservation et écologie de la faune, B. Sc. (autoformation), bientôt disponible',
+            water='Ressources en eau et génie de l’environnement, B. Sc. (autoformation), bientôt disponible',
             learn='Apprendre', orbits='Guide des orbites', olab='Laboratoire d’orbites', sats='Carte des satellites', voyages='Voyages au-delà de la Terre',
             launches='Suivi des lancements de satellites', lessons='Générateur de plans de cours', globe='GLOBE',
             editorial='Politique éditoriale', privacy='Confidentialité', contact='Contact', corrections='Corrections'),
  'es': dict(all='Todas las soluciones', oceans='Océano', rivers='Ríos', observe='Observación de la Tierra', space='Espacio', topics='Temas de la A a la Z',
             aeros='Ingeniería aeroespacial, B.S. (autoestudio)',
-            envsci='Ciencias ambientales, B.S. (próximamente)',
+            envsci='Ciencias ambientales, B.S. (autoestudio), próximamente',
+            why='Por qué el autoestudio',
+            marine='Biología marina, B.S. (autoestudio), próximamente',
+            geo='Ciencia geoespacial y teledetección, B.S. (autoestudio), próximamente',
+            conserve='Biología de la conservación y ecología de la fauna silvestre, B.S. (autoestudio), próximamente',
+            water='Recursos hídricos e ingeniería ambiental, B.S. (autoestudio), próximamente',
             learn='Aprender', orbits='Guía de órbitas', olab='Laboratorio de órbitas', sats='Mapa de satélites', voyages='Viajes más allá de la Tierra',
             launches='Rastreador de lanzamientos de satélites', lessons='Creador de planes de clase', globe='GLOBE',
             editorial='Política editorial', privacy='Privacidad', contact='Contacto', corrections='Correcciones'),
  'ar': dict(all='كل الحلول', oceans='المحيط', rivers='الأنهار', observe='رصد الأرض', space='الفضاء', topics='المواضيع من الألف إلى الياء',
             aeros='بكالوريوس هندسة الطيران والفضاء (تعلّم ذاتي)',
-            envsci='بكالوريوس علوم البيئة (قريبًا)',
+            envsci='بكالوريوس علوم البيئة (تعلّم ذاتي)، قريبًا',
+            why='لماذا التعلّم الذاتي',
+            marine='بكالوريوس علم الأحياء البحرية (تعلّم ذاتي)، قريبًا',
+            geo='بكالوريوس العلوم الجغرافية المكانية والاستشعار عن بُعد (تعلّم ذاتي)، قريبًا',
+            conserve='بكالوريوس بيولوجيا الحفظ وإيكولوجيا الحياة البرية (تعلّم ذاتي)، قريبًا',
+            water='بكالوريوس هندسة الموارد المائية والبيئة (تعلّم ذاتي)، قريبًا',
             learn='تعلّم', orbits='دليل المدارات', olab='مختبر المدارات', sats='خريطة الأقمار الصناعية', voyages='رحلات ما وراء الأرض',
             launches='متتبع إطلاق الأقمار الصناعية', lessons='منشئ خطط الدروس', globe='GLOBE',
             editorial='السياسة التحريرية', privacy='الخصوصية', contact='اتصل بنا', corrections='التصحيحات'),
  'it': dict(all='Tutte le soluzioni', oceans='Oceano', rivers='Fiumi', observe='Osservazione della Terra', space='Spazio', topics='Argomenti dalla A alla Z',
             aeros='Ingegneria aerospaziale, B.S. (autoapprendimento)',
-            envsci='Scienze ambientali, B.S. (prossimamente)',
+            envsci='Scienze ambientali, B.S. (autoapprendimento), prossimamente',
+            why='Perché l’autoapprendimento',
+            marine='Biologia marina, B.S. (autoapprendimento), prossimamente',
+            geo='Scienza geospaziale e telerilevamento, B.S. (autoapprendimento), prossimamente',
+            conserve='Biologia della conservazione ed ecologia della fauna selvatica, B.S. (autoapprendimento), prossimamente',
+            water='Risorse idriche e ingegneria ambientale, B.S. (autoapprendimento), prossimamente',
             learn='Impara', orbits='Guida alle orbite', olab='Laboratorio di orbite', sats='Mappa dei satelliti', voyages='Viaggi oltre la Terra',
             launches='Tracker dei lanci satellitari', lessons='Generatore di piani di lezione', globe='GLOBE',
             editorial='Politica editoriale', privacy='Privacy', contact='Contatti', corrections='Correzioni'),
  'he': dict(all='כל הפתרונות', oceans='אוקיינוס', rivers='נהרות', observe='תצפית על כדור הארץ', space='חלל', topics='נושאים מא׳ עד ת׳',
             aeros='תואר ראשון בהנדסת אווירונאוטיקה וחלל (לימוד עצמי)',
-            envsci='תואר ראשון במדעי הסביבה (בקרוב)',
+            envsci='תואר ראשון במדעי הסביבה (לימוד עצמי), בקרוב',
+            why='למה לימוד עצמי',
+            marine='תואר ראשון בביולוגיה ימית (לימוד עצמי), בקרוב',
+            geo='תואר ראשון במדע גאו-מרחבי וחישה מרחוק (לימוד עצמי), בקרוב',
+            conserve='תואר ראשון בביולוגיה של שימור ואקולוגיה של חיות בר (לימוד עצמי), בקרוב',
+            water='תואר ראשון במשאבי מים ובהנדסת הסביבה (לימוד עצמי), בקרוב',
             learn='למידה', orbits='מדריך מסלולים', olab='מעבדת מסלולים', sats='מפת הלוויינים', voyages='מסעות מעבר לכדור הארץ',
             launches='מעקב שיגורי לוויינים', lessons='בונה מערכי שיעור', globe='GLOBE',
             editorial='מדיניות המערכת', privacy='פרטיות', contact='יצירת קשר', corrections='תיקונים'),
@@ -133,7 +165,8 @@ def language_switch(lang, page, s):
 
 def nav_href(lang, href):
     # Courses.html lived in each language folder. Its replacement does too.
-    if href.split('#')[0] == 'Undergraduate_Studies.html':
+    # From_Classroom_to_Solution.html also lives in each language folder.
+    if href.split('#')[0] in ('Undergraduate_Studies.html', 'From_Classroom_to_Solution.html'):
         return href
     return ('' if lang == 'en' else '../') + href
 
@@ -141,9 +174,21 @@ def sub_label(lang, key):
     if key in LBL[lang]: return LBL[lang][key]
     return SUB[lang][key]
 
+def kept_state(s):
+    """Hand edits to keep (Dec 13 2026): menus marked is-current by hand, and whether the page has the Donate / Help button."""
+    span = ul_span(s, 'spn-main')
+    old = s[span[0]:span[1]] if span else ''
+    cur = set(re.findall(r'<li class="spn-dd is-current"><a [^>]*aria-controls="spn-([a-z]+)"', old))
+    return cur, ('nav-help' in old) if span else True
+
+def newer(cur, want):
+    """Never move a cache-busting version backwards: pages bumped by hand keep their newer version."""
+    return cur if cur > want else want
+
 def simplify(lang, s, page):
     t = LBL[lang]
     pre = '' if lang == 'en' else '../'
+    kept_cur, has_donate = kept_state(s)
     items = []
     for key, links in MENUS:
         for href, _ in links:
@@ -154,7 +199,7 @@ def simplify(lang, s, page):
                 raise SystemExit(f'missing nav page {path}')
         head = links[0][0]
         top = {'ab': 'about'}.get(key, key)
-        cur_top = any(href and href.split('#')[0] == page for href, _ in links)
+        cur_top = key in kept_cur or any(href and href.split('#')[0] == page for href, _ in links)
         lis = []
         for href, lab in links:
             if not href:
@@ -168,7 +213,7 @@ def simplify(lang, s, page):
             f'<a class="spn-trig spn-trig-link" href="{nav_href(lang, head)}" aria-expanded="false" aria-controls="spn-{key}">{E(t[top])}<span class="spn-chev" aria-hidden="true"></span></a>'
             f'<ul class="spn-sub" id="spn-{key}">{"".join(lis)}</ul></li>')
     donate_cur = ' aria-current="page"' if page == 'Ways_to_Help.html' else ''
-    donate = '' if page == 'Space.html' else f'<li class="spn-cta nav-help"><a href="{pre}Ways_to_Help.html#donate"{donate_cur}>{E(t["donate"])}</a></li>'
+    donate = '' if page == 'Space.html' or not has_donate else f'<li class="spn-cta nav-help"><a href="{pre}Ways_to_Help.html#donate"{donate_cur}>{E(t["donate"])}</a></li>'
     main = (f'<ul class="spn-main" aria-label="{E(t["main"])}">{"".join(items)}{donate}</ul>')
     s = replace_ul(s, 'spn-main', main)
     sw = language_switch(lang, page, s)
@@ -179,8 +224,8 @@ def simplify(lang, s, page):
             f'<li><a href="{search_href}"{search_cur}>{SEARCH_SVG}{E(SEARCH[lang])}</a></li>'
             f'<li><a href="{pre}index.html#newsletter">{E(t["news"])}</a></li></ul>')
     s = replace_ul(s, 'spn-util', util)
-    s = re.sub(r'styles\.css\?v=[^"\']+', 'styles.css?v=20261129s', s)
-    s = re.sub(r'site\.js\?v=[^"\']+', 'site.js?v=20261129c', s)
+    s = re.sub(r'styles\.css\?v=([^"\']+)', lambda m: 'styles.css?v=' + newer(m.group(1), '20261202f'), s)
+    s = re.sub(r'site\.js\?v=([^"\']+)', lambda m: 'site.js?v=' + newer(m.group(1), '20261202a'), s)
     return s
 
 def donate_anchor(lang):
@@ -191,23 +236,34 @@ def donate_anchor(lang):
     s = s.replace('class="wth-filters"', 'id="donate" class="wth-filters"', 1)
     open(f, 'w', encoding='utf-8').write(s)
 
-def pages():
+def pages(only=None):
+    if only:
+        for f in only:
+            f = os.path.relpath(f, ROOT) if os.path.isabs(f) else f
+            lang = f.split('/')[0] if '/' in f else 'en'
+            if lang not in LANGS or not os.path.exists(f): raise SystemExit(f'not a site page: {f}')
+            yield lang, f
+        return
     for lang in LANGS:
         folder = '' if lang == 'en' else lang + '/'
         for f in sorted(glob.glob(folder + '*.html')):
             yield lang, f
 
-def apply():
+def apply(only=None, dry=False):
     n = skip = 0
-    for lang, f in pages():
+    changed = []
+    for lang, f in pages(only):
         s = open(f, encoding='utf-8').read()
         if '<nav id="topnav">' not in s or ul_span(s, 'spn-main') is None: continue
         s2 = simplify(lang, s, os.path.basename(f))
         if s2 is None:
             skip += 1; print('skip, no language switch:', f); continue
         if s2 != s:
-            open(f, 'w', encoding='utf-8').write(s2); n += 1
-        if os.path.basename(f) == 'Ways_to_Help.html': donate_anchor(lang)
+            changed.append(f); n += 1
+            if not dry: open(f, 'w', encoding='utf-8').write(s2)
+        if os.path.basename(f) == 'Ways_to_Help.html' and not dry: donate_anchor(lang)
+    if dry:
+        print('\n'.join(changed)); print(f'dry run: {n} pages would change, skipped {skip}'); return
     for lang in LANGS:
         home = 'index.html' if lang == 'en' else f'{lang}/index.html'
         text = open(home, encoding='utf-8').read()
@@ -219,4 +275,17 @@ def apply():
     print(f'home nav: {n} pages, skipped {skip}, donate anchor on Ways to Help')
 
 if __name__ == '__main__':
-    apply()
+    # Dec 13 2026: wholesale nav rewrites are refused unless asked for explicitly (NOTES.md > Known hazards: a full run changes 92+ pages,
+    # drops the Undergraduate Studies highlight and rewrites the nav on 50 translated solution pages). Opt in with SP_ALLOW_WHOLESALE_NAV=1
+    # and check how many pages the diff touches before committing.
+    # Dec 13 2026 (repair): the script now keeps hand edits (a menu marked is-current by hand, a page without the Donate / Help button,
+    # a newer styles.css / site.js version), can run on named pages only, and has a dry run:
+    #   python3 scripts/build-home-nav.py fr/BOS_Foundation.html he/BOS_Foundation.html   only these pages (no opt-in needed)
+    #   python3 scripts/build-home-nav.py --dry-run                                        list the pages a full run would change
+    #   SP_ALLOW_WHOLESALE_NAV=1 python3 scripts/build-home-nav.py                         every page (check the dry run first)
+    args = sys.argv[1:]
+    dry = '--dry-run' in args
+    only = [a for a in args if not a.startswith('--')]
+    if not only and not dry and os.environ.get('SP_ALLOW_WHOLESALE_NAV') != '1':
+        raise SystemExit('%s rewrites the navigation on every page and is refused by default (see NOTES.md, Known hazards). Name the pages to update, run --dry-run, or set SP_ALLOW_WHOLESALE_NAV=1 to run it on purpose.' % os.path.basename(__file__))
+    apply(only or None, dry)

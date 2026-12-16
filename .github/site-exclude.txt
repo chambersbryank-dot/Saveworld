@@ -1,0 +1,27 @@
+# Files and folders that stay in the repo but are NOT published to www.savingplanets.com.
+# Used by the deploy workflows (rsync --exclude-from). One pattern per line.
+.git/
+.github/
+.gitignore
+node_modules/
+.cache/
+scripts/
+i18n/
+docs/
+tools/
+workers/
+*.py
+NOTES.md
+AGENTS.md
+README.md
+README-old.md
+package.json
+package-lock.json
+_headers
+
+# Dec 14: share images (assets/og/) are served from R2 (media.savingplanets.com/assets/og/, mirrored by
+# .github/workflows/r2-og-sync.yml). They stay in the repo for the generators but are not published.
+# Leading slash = only the top-level assets/og/, not assets/fonts/og/ (the card fonts).
+/assets/og/
+archive/
+TEMPLATE_PLUS_STATUS.md

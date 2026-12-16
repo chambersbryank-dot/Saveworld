@@ -79,6 +79,11 @@ def picture_for(tag, pre):
     local = src.split('?')[0]
     if local.startswith('../'):
         local = local[3:]
+    # Dec 15 2026: Ocean, Lakes, and Rivers homepage cards use photos that already
+    # exist (R2 srcsets for NOAA and BLM; Mono Lake has no derivatives). Do not
+    # encode new repo files over those cards.
+    if any(stem in local for stem in ('Mono_Lake_Tufa', 'NOAA_Hauling_Derelict_Nets', 'BLM_Trinity_River_Cleanup')):
+        return None
     if not local.startswith('assets/'):
         return None
     ss = attr(tag, 'srcset')

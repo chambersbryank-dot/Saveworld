@@ -1,344 +1,344 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "Doubling jet speed multiplies acoustic power by…",
-   "opts": [
-    "256",
-    "2",
-    "4",
-    "8"
-   ],
-   "ok": 0,
-   "why": "2⁸.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "A larger mass…",
-   "opts": [
-    "يرفعه",
-    "does not change it",
-    "sets the thrust",
-    "lowers the natural frequency"
-   ],
-   "ok": 3,
-   "why": "OpenStax.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "At fixed power, higher V_e…",
-   "opts": [
-    "does not change thrust",
-    "raises gamma",
-    "lowers thrust",
-    "raises thrust"
-   ],
-   "ok": 2,
-   "why": "F = 2ηP/V_e.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "MIT 16.522, per the 16.512 syllabus, covers…",
-   "opts": [
-    "only SAF",
-    "electric rockets",
-    "only turbofans",
-    "only wing design"
-   ],
-   "ok": 1,
-   "why": "16.512 syllabus.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "tf",
-   "q": "Jet noise grows only with the square of speed.",
-   "ok": false,
-   "why": "The NASA review reports the eighth power for that scaling.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "tf",
-   "q": "Critical speed is the redline temperature.",
-   "ok": false,
-   "why": "In this model it is the spin rate that matches the natural frequency.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "tf",
-   "q": "More specific impulse always means more thrust.",
-   "ok": false,
-   "why": "Not at fixed power. Thrust is 2 η P / V_e.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "tf",
-   "q": "A 2021 NASA jet-noise review says measured jet sound followed an eighth-power scaling: acoustic power proportional to ρ₀ A V⁸ / a₀⁵, where ρ₀ and a₀ are the ambient density and sound speed, A is the jet area and V is the jet speed. Doubling V multiplies that power by 2⁸ = 256, which is 24.1 dB. The law is the low-speed scaling those authors report, not a full engine-noise prediction.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "tf",
-   "q": "OpenStax University Physics gives the angular frequency of a mass on a spring as ω = √(k/m), so the frequency in hertz is that value divided by 2π. The MIT 16.50 calendar titles lecture 33 “Critical speeds and vibration” and lecture 38 “Rotordynamics of the jet engine.” The critical speed in this single-mass model is the spin rate that matches that natural frequency. A real engine shaft has more than one frequency; this is the first estimate.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "tf",
-   "q": "Unit 9 already uses the power-limited thrust F = 2 η P / V_e. The MIT 16.512 syllabus (CC BY-NC-SA) says a companion course, 16.522, covers electric rockets and small chemical rockets for satellite propulsion. At fixed power and efficiency, a higher exhaust speed means less thrust. That is why the electric rockets 16.522 treats are for long, low-thrust burns, not for launch.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "tf",
-   "q": "The sample specific impulses below (1800 s and 3000 s) are sample values for that comparison. They are not the rating of a named thruster.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «Eighth-power law»؟",
-   "opts": [
-    "Acoustic power scales as V⁸.",
-    "10 log₁₀ of a power ratio.",
-    "(1/2π) √(k/m).",
-    "Spin rate matching that frequency."
-   ],
-   "ok": 0,
-   "why": "Eighth-power law: Acoustic power scales as V⁸.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «Decibel step»؟",
-   "opts": [
-    "(1/2π) √(k/m).",
-    "Spin rate matching that frequency.",
-    "F = 2ηP/V_e.",
-    "10 log₁₀ of a power ratio."
-   ],
-   "ok": 3,
-   "why": "Decibel step: 10 log₁₀ of a power ratio.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «التردد الطبيعي»؟",
-   "opts": [
-    "Spin rate matching that frequency.",
-    "F = 2ηP/V_e.",
-    "(1/2π) √(k/m).",
-    "MIT electric-rocket course."
-   ],
-   "ok": 2,
-   "why": "التردد الطبيعي: (1/2π) √(k/m).",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «Critical speed»؟",
-   "opts": [
-    "F = 2ηP/V_e.",
-    "Spin rate matching that frequency.",
-    "MIT electric-rocket course.",
-    "Acoustic power scales as V⁸."
-   ],
-   "ok": 1,
-   "why": "Critical speed: Spin rate matching that frequency.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «محدود بالقدرة»؟",
-   "opts": [
-    "F = 2ηP/V_e.",
-    "MIT electric-rocket course.",
-    "Acoustic power scales as V⁸.",
-    "10 log₁₀ of a power ratio."
-   ],
-   "ok": 0,
-   "why": "محدود بالقدرة: F = 2ηP/V_e.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «16.522»؟",
-   "opts": [
-    "Acoustic power scales as V⁸.",
-    "10 log₁₀ of a power ratio.",
-    "(1/2π) √(k/m).",
-    "MIT electric-rocket course."
-   ],
-   "ok": 3,
-   "why": "16.522: MIT electric-rocket course.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "أي مصطلح يطابق «Acoustic power scales as V⁸.»؟",
-   "opts": [
-    "Decibel step",
-    "Eighth-power law",
-    "التردد الطبيعي",
-    "Critical speed"
-   ],
-   "ok": 1,
-   "why": "Eighth-power law: Acoustic power scales as V⁸.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "أي مصطلح يطابق «10 log₁₀ of a power ratio.»؟",
-   "opts": [
-    "Decibel step",
-    "التردد الطبيعي",
-    "Critical speed",
-    "محدود بالقدرة"
-   ],
-   "ok": 0,
-   "why": "Decibel step: 10 log₁₀ of a power ratio.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "أي مصطلح يطابق «(1/2π) √(k/m).»؟",
-   "opts": [
-    "Critical speed",
-    "محدود بالقدرة",
-    "16.522",
-    "التردد الطبيعي"
-   ],
-   "ok": 3,
-   "why": "التردد الطبيعي: (1/2π) √(k/m).",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  }
- ],
- "cards": [
-  {
-   "f": "Eighth-power law",
-   "b": "Acoustic power scales as V⁸."
-  },
-  {
-   "f": "Decibel step",
-   "b": "10 log₁₀ of a power ratio."
-  },
-  {
-   "f": "التردد الطبيعي",
-   "b": "(1/2π) √(k/m)."
-  },
-  {
-   "f": "Critical speed",
-   "b": "Spin rate matching that frequency."
-  },
-  {
-   "f": "محدود بالقدرة",
-   "b": "F = 2ηP/V_e."
-  },
-  {
-   "f": "16.522",
-   "b": "MIT electric-rocket course."
-  },
-  {
-   "f": "Jet noise grows only with the square of speed.",
-   "b": "The NASA review reports the eighth power for that scaling."
-  },
-  {
-   "f": "Critical speed is the redline temperature.",
-   "b": "In this model it is the spin rate that matches the natural frequency."
-  },
-  {
-   "f": "More specific impulse always means more thrust.",
-   "b": "Not at fixed power. Thrust is 2 η P / V_e."
-  },
-  {
-   "f": "Doubling jet speed multiplies acoustic power by…",
-   "b": "256"
-  },
-  {
-   "f": "A larger mass…",
-   "b": "lowers the natural frequency"
-  },
-  {
-   "f": "At fixed power, higher V_e…",
-   "b": "lowers thrust"
-  },
-  {
-   "f": "MIT 16.522, per the 16.512 syllabus, covers…",
-   "b": "electric rockets"
-  },
-  {
-   "f": "A sample jet’s speed doubles, and the NASA eighth-power scaling applies. By what factor does acoustic power rise, and by how many decibels?",
-   "b": "256 times, or 24.1 dB."
-  },
-  {
-   "f": "A sample disk has k = 1,000,000 N/m and m = 10 kg. Find the natural frequency.",
-   "b": "f = 50.3 Hz."
-  },
-  {
-   "f": "Acoustic-power factor if speed rises by 10% under the eighth-power law?",
-   "b": "1.1⁸ = 2.14."
-  },
-  {
-   "f": "Does a heavier disk raise or lower the natural frequency?",
-   "b": "It lowers it. Frequency goes as 1/√m."
-  },
-  {
-   "f": "At fixed power, which sample gives more thrust, 1800 s or 3000 s?",
-   "b": "1800 s. Thrust falls as exhaust speed rises."
-  },
-  {
-   "f": "What does the 16.512 syllabus say 16.522 covers?",
-   "b": "Electric rockets, and small chemical rockets for satellite propulsion."
-  },
-  {
-   "f": "A sample jet’s speed doubles, and the NASA eighth-power scaling applies. By what factor does acoustic power rise, and by how many decibels? The same sample power as a small thruster: 2.3 kW and η = 0.6. Compare thrust at sample specific impulses of 1800 s and 3000 s.",
-   "b": "0.156 N at 1800 s, and 0.0938 N at 3000 s."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "مضاعفة سرعة النفث تضرب القدرة الصوتية في…",
+      "opts": [
+        "256",
+        "2",
+        "4",
+        "8"
+      ],
+      "ok": 0,
+      "why": "2⁸.",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "كتلة أكبر…",
+      "opts": [
+        "يرفعه",
+        "لا يغيّره",
+        "يحدد الدفع",
+        "يخفض التردد الطبيعي"
+      ],
+      "ok": 3,
+      "why": "OpenStax.",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "عند قدرة ثابتة، V_e أعلى…",
+      "opts": [
+        "لا يغيّر الدفع",
+        "يرفع غاما",
+        "يخفض الدفع",
+        "يرفع الدفع"
+      ],
+      "ok": 2,
+      "why": "F = 2ηP/V_e.",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "يغطي MIT 16.522، بحسب منهج 16.512،…",
+      "opts": [
+        "الوقود المستدام فقط",
+        "الصواريخ الكهربائية",
+        "المروحيات التوربينية فقط",
+        "تصميم الجناح فقط"
+      ],
+      "ok": 1,
+      "why": "منهج 16.512.",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "tf",
+      "q": "ضوضاء النفث تنمو فقط مع مربع السرعة.",
+      "ok": false,
+      "why": "تذكر مراجعة ناسا الأسّ الثامن لذلك التدريج.",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "tf",
+      "q": "السرعة الحرجة هي درجة حرارة الخط الأحمر.",
+      "ok": false,
+      "why": "في هذا النموذج هي معدل الدوران الذي يطابق التردد الطبيعي.",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "tf",
+      "q": "اندفاع نوعي أكبر يعني دائمًا دفعًا أكبر.",
+      "ok": false,
+      "why": "ليس عند قدرة ثابتة. الدفع هو 2 η P / V_e.",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "tf",
+      "q": "تقول مراجعة لناسا عام 2021 عن ضوضاء النفث إن الصوت المقاس للنفث اتبع تدريجًا بأسّ ثامن: القدرة الصوتية تتناسب مع ρ₀ A V⁸ / a₀⁵، حيث ρ₀ وa₀ هما الكثافة وسرعة الصوت المحيطتان، وA مساحة النفث وV سرعته. مضاعفة V تضرب تلك القدرة في 2⁸ = 256، أي 24.1 dB. القانون هو تدريج السرعة المنخفضة الذي يذكره أولئك المؤلفون، وليس تنبؤًا كاملًا بضوضاء محرك.",
+      "ok": true,
+      "why": "هذا مذكور في الوحدة.",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "tf",
+      "q": "تعطي OpenStax University Physics التردد الزاوي لكتلة على نابض بالصيغة ω = √(k/m)، لذا فالتردد بالهرتز هو تلك القيمة مقسومة على 2π. رزنامة MIT 16.50 تعنون المحاضرة 33 “Critical speeds and vibration” والمحاضرة 38 “Rotordynamics of the jet engine.” السرعة الحرجة في نموذج الكتلة الواحدة هذا هي معدل الدوران الذي يطابق ذلك التردد الطبيعي. لعمود محرك حقيقي أكثر من تردد واحد؛ هذا تقدير أوّلي.",
+      "ok": true,
+      "why": "هذا مذكور في الوحدة.",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "tf",
+      "q": "تستخدم الوحدة 9 أصلًا الدفع المحدود بالقدرة F = 2 η P / V_e. يقول منهج MIT 16.512 (CC BY-NC-SA) إن مقررًا مرافقًا، 16.522، يغطي الصواريخ الكهربائية والصواريخ الكيميائية الصغيرة لدفع السواتل. عند قدرة وكفاءة ثابتتين، تعني سرعة عادم أعلى دفعًا أقل. لهذا فإن الصواريخ الكهربائية التي يعالجها 16.522 مخصّصة لحروق طويلة منخفضة الدفع، لا للإطلاق.",
+      "ok": true,
+      "why": "هذا مذكور في الوحدة.",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "tf",
+      "q": "اندفاعات نوعية المثال أدناه (1800 s و3000 s) قيم مثال لتلك المقارنة. وهي ليست تصنيفًا لدافع مسمّى.",
+      "ok": true,
+      "why": "هذا مذكور في الوحدة.",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "ما الذي يطابق «Eighth-power law»؟",
+      "opts": [
+        "القدرة الصوتية تتدرج كـ V⁸.",
+        "10 log₁₀ لنسبة قدرتين.",
+        "(1/2π) √(k/m).",
+        "معدل دوران يطابق ذلك التردد."
+      ],
+      "ok": 0,
+      "why": "قانون الأسّ الثامن: القدرة الصوتية تتدرج كـ V⁸.",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "ما الذي يطابق «Decibel step»؟",
+      "opts": [
+        "(1/2π) √(k/m).",
+        "معدل دوران يطابق ذلك التردد.",
+        "F = 2ηP/V_e.",
+        "10 log₁₀ لنسبة قدرتين."
+      ],
+      "ok": 3,
+      "why": "خطوة الديسيبل: 10 log₁₀ لنسبة قدرتين.",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "ما الذي يطابق «التردد الطبيعي»؟",
+      "opts": [
+        "معدل دوران يطابق ذلك التردد.",
+        "F = 2ηP/V_e.",
+        "(1/2π) √(k/m).",
+        "مقرر MIT عن الصواريخ الكهربائية."
+      ],
+      "ok": 2,
+      "why": "التردد الطبيعي: (1/2π) √(k/m).",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "ما الذي يطابق «Critical speed»؟",
+      "opts": [
+        "F = 2ηP/V_e.",
+        "معدل دوران يطابق ذلك التردد.",
+        "مقرر MIT عن الصواريخ الكهربائية.",
+        "القدرة الصوتية تتدرج كـ V⁸."
+      ],
+      "ok": 1,
+      "why": "السرعة الحرجة: معدل دوران يطابق ذلك التردد.",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "ما الذي يطابق «محدود بالقدرة»؟",
+      "opts": [
+        "F = 2ηP/V_e.",
+        "مقرر MIT عن الصواريخ الكهربائية.",
+        "القدرة الصوتية تتدرج كـ V⁸.",
+        "10 log₁₀ لنسبة قدرتين."
+      ],
+      "ok": 0,
+      "why": "محدود بالقدرة: F = 2ηP/V_e.",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "ما الذي يطابق «16.522»؟",
+      "opts": [
+        "القدرة الصوتية تتدرج كـ V⁸.",
+        "10 log₁₀ لنسبة قدرتين.",
+        "(1/2π) √(k/m).",
+        "مقرر MIT عن الصواريخ الكهربائية."
+      ],
+      "ok": 3,
+      "why": "16.522: مقرر MIT عن الصواريخ الكهربائية.",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "أي مصطلح يطابق «Acoustic power scales as V⁸.»؟",
+      "opts": [
+        "خطوة الديسيبل",
+        "قانون الأسّ الثامن",
+        "التردد الطبيعي",
+        "السرعة الحرجة"
+      ],
+      "ok": 1,
+      "why": "قانون الأسّ الثامن: القدرة الصوتية تتدرج كـ V⁸.",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "أي مصطلح يطابق «10 log₁₀ of a power ratio.»؟",
+      "opts": [
+        "خطوة الديسيبل",
+        "التردد الطبيعي",
+        "السرعة الحرجة",
+        "محدود بالقدرة"
+      ],
+      "ok": 0,
+      "why": "خطوة الديسيبل: 10 log₁₀ لنسبة قدرتين.",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "أي مصطلح يطابق «(1/2π) √(k/m).»؟",
+      "opts": [
+        "السرعة الحرجة",
+        "محدود بالقدرة",
+        "16.522",
+        "التردد الطبيعي"
+      ],
+      "ok": 3,
+      "why": "التردد الطبيعي: (1/2π) √(k/m).",
+      "topic": "ضوضاء المحرك وديناميكا الدوّار والصواريخ الكهربائية",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "قانون الأسّ الثامن",
+      "b": "القدرة الصوتية تتدرج كـ V⁸."
+    },
+    {
+      "f": "خطوة الديسيبل",
+      "b": "10 log₁₀ لنسبة قدرتين."
+    },
+    {
+      "f": "التردد الطبيعي",
+      "b": "(1/2π) √(k/m)."
+    },
+    {
+      "f": "السرعة الحرجة",
+      "b": "معدل دوران يطابق ذلك التردد."
+    },
+    {
+      "f": "محدود بالقدرة",
+      "b": "F = 2ηP/V_e."
+    },
+    {
+      "f": "16.522",
+      "b": "مقرر MIT عن الصواريخ الكهربائية."
+    },
+    {
+      "f": "ضوضاء النفث تنمو فقط مع مربع السرعة.",
+      "b": "تذكر مراجعة ناسا الأسّ الثامن لذلك التدريج."
+    },
+    {
+      "f": "السرعة الحرجة هي درجة حرارة الخط الأحمر.",
+      "b": "في هذا النموذج هي معدل الدوران الذي يطابق التردد الطبيعي."
+    },
+    {
+      "f": "اندفاع نوعي أكبر يعني دائمًا دفعًا أكبر.",
+      "b": "ليس عند قدرة ثابتة. الدفع هو 2 η P / V_e."
+    },
+    {
+      "f": "مضاعفة سرعة النفث تضرب القدرة الصوتية في…",
+      "b": "256"
+    },
+    {
+      "f": "كتلة أكبر…",
+      "b": "يخفض التردد الطبيعي"
+    },
+    {
+      "f": "عند قدرة ثابتة، V_e أعلى…",
+      "b": "يخفض الدفع"
+    },
+    {
+      "f": "يغطي MIT 16.522، بحسب منهج 16.512،…",
+      "b": "الصواريخ الكهربائية"
+    },
+    {
+      "f": "تتضاعف سرعة نفث مثال، وينطبق تدريج ناسا بأسّ ثامن. بأي عامل ترتفع القدرة الصوتية، وبكم ديسيبل؟",
+      "b": "256 ضعفًا، أو 24.1 dB."
+    },
+    {
+      "f": "قرص مثال له k = 1,000,000 N/m وm = 10 kg. أوجد التردد الطبيعي.",
+      "b": "f = 50.3 Hz."
+    },
+    {
+      "f": "ما عامل القدرة الصوتية إذا ارتفعت السرعة 10% وفق قانون الأسّ الثامن؟",
+      "b": "1.1⁸ = 2.14."
+    },
+    {
+      "f": "هل يرفع قرص أثقل التردد الطبيعي أم يخفضه؟",
+      "b": "يخفضه. التردد يسير كـ 1/√m."
+    },
+    {
+      "f": "عند قدرة ثابتة، أي مثال يعطي دفعًا أكبر، 1800 s أم 3000 s؟",
+      "b": "1800 s. ينخفض الدفع كلما ارتفعت سرعة العادم."
+    },
+    {
+      "f": "ماذا يقول منهج 16.512 إن 16.522 يغطيه؟",
+      "b": "الصواريخ الكهربائية، والصواريخ الكيميائية الصغيرة لدفع السواتل."
+    },
+    {
+      "f": "تتضاعف سرعة نفث مثال، وينطبق تدريج ناسا بأسّ ثامن. بأي عامل ترتفع القدرة الصوتية، وبكم ديسيبل؟ القدرة المثال نفسها لدافع صغير: 2.3 kW وη = 0.6. قارن الدفع عند اندفاعين نوعيين مثاليين 1800 s و3000 s.",
+      "b": "0.156 N عند 1800 s، و0.0938 N عند 3000 s."
+    }
+  ]
 }

@@ -97,8 +97,9 @@ def main():
             s2 = re.sub(r'<!-- LICABOUT:START -->.*?<!-- LICABOUT:END -->', '', s2, flags=re.S)
             sec = (f'<!-- LICABOUT:START --><section class="five-ws" id="licence"><h2>{h}</h2>' +
                    ''.join(f'<p>{p.format(cc=cc(l, False))}</p>' for p in ps) + '</section><!-- LICABOUT:END -->')
-            assert '<section class="five-ws" id="privacy">' in s2, f
-            s2 = s2.replace('<section class="five-ws" id="privacy">', sec + '<section class="five-ws" id="privacy">', 1)
+            _pv = re.search(r'<section class="(?:[^"]* )?five-ws" id="privacy"[^>]*>', s2)  # Dec 13 2026: the privacy section now carries sp-hub classes
+            assert _pv, f
+            s2 = s2[:_pv.start()] + sec + s2[_pv.start():]
         if s2 != s: open(f, 'w', encoding='utf8').write(s2); n += 1
     print(f'build-license: {n} pages')
 if __name__ == '__main__': main()

@@ -4,6 +4,7 @@
 // Usage:
 //   node scripts/indexnow-ping.js                 dry run: URLs changed since last successful ping (.indexnow-last) or HEAD~1
 //   node scripts/indexnow-ping.js --since <ref>   changed since a git ref
+//   (changed-file mode covers pages and the teacher sheet PDFs in assets/teacher-sheets/)
 //   node scripts/indexnow-ping.js --all           every <loc> in the per-language sitemaps (en/fr/es/ar/it/he)
 // One POST to https://api.indexnow.org/indexnow is shared with Bing, Yandex, Naver, and Seznam
 // (https://www.indexnow.org/documentation). Google does not participate. DuckDuckGo, Yahoo, and Ecosia
@@ -42,9 +43,10 @@ if (args.includes('--all')) urls = sitemap();
 else {
   try {
     const files = sh('git diff --name-only --diff-filter=AM ' + since + ' HEAD').split('\n')
-      .filter(f => /^((fr|es|ar|it|he)\/)?[^/]+\.html$/.test(f) && !NOINDEX.has(f.split('/').pop()) && fs.existsSync(f));
+      .filter(f => (/^((fr|es|ar|it|he)\/)?[^/]+\.html$/.test(f) || /^assets\/teacher-sheets\/[^/]+\.pdf$/.test(f)) && !NOINDEX.has(f.split('/').pop()) && fs.existsSync(f));
     urls = files.map(f => SITE + (f.replace(/(^|\/)index\.html$/, '$1')));
     if (files.length && fs.existsSync('sitemap.xml')) urls.push(SITE + 'sitemap.xml');
+    if (files.some(f => f.endsWith('.pdf')) && fs.existsSync('sitemap-teacher-sheets.xml')) urls.push(SITE + 'sitemap-teacher-sheets.xml');
   } catch (e) { console.log('IndexNow: ref ' + since + ' unknown; falling back to sitemap'); since = 'sitemap'; urls = sitemap(); }
 }
 urls = [...new Set(urls)];

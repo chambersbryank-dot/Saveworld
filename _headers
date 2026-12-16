@@ -1,0 +1,7 @@
+# Cloudflare Pages only (saveworld-aas.pages.dev). Not published to www.savingplanets.com.
+# The pages.dev copy and its previews are full duplicates of the site, so keep them out of search.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex

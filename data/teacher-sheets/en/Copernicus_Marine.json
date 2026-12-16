@@ -1,0 +1,358 @@
+{
+ "title": "Copernicus Marine: How Do You Read a Free Ocean Forecast?",
+ "lead": "A 60-minute lesson for grades 6 to 8 (ages 11 to 14). Students use the real numbers behind a free global ocean forecast to work out grid sizes and average download sizes, and learn to tell what scientists measured from what a computer model calculated.",
+ "glance": [
+  [
+   "Subject",
+   "Earth and space science (ocean observation and forecasting), with math (multiplying and dividing large numbers, rates and unit conversion)"
+  ],
+  [
+   "Age and grade",
+   "Ages 11 to 14, grades 6 to 8"
+  ],
+  [
+   "Time",
+   "60 minutes in class, about 15 minutes to prepare"
+  ],
+  [
+   "Materials",
+   "Printed or projected student tasks, pencils, calculators"
+  ],
+  [
+   "Safety",
+   "Classroom only. No special safety needs."
+  ],
+  [
+   "Classroom trial",
+   "Not yet trialed in a classroom."
+  ]
+ ],
+ "big_question": "A free ocean forecast says the water will be warm 100 meters down next Tuesday. Did someone measure that, or did a computer calculate it, and does the difference matter?",
+ "goals": [
+  "Explain what the Copernicus Marine Service provides, who funds it and who runs it.",
+  "Use grid numbers and usage numbers to work out sizes and averages, with units.",
+  "Separate what is measured from what a model calculates, and say why that matters when you trust a forecast."
+ ],
+ "success": [
+  "I can say what the service gives away for free and why that helps.",
+  "I can work out how many numbers a global ocean grid holds.",
+  "I can sort statements into \"measured\" and \"calculated by a model\"."
+ ],
+ "background": [
+  [
+   "What the service is",
+   "The Copernicus Marine Service is the marine part of the European Union's Copernicus Programme. It provides free, open-access, science-based information on the physical ocean, sea ice and ocean biogeochemistry, at global and regional scales [2]. The European Commission funds it and Mercator Ocean International runs it [2]."
+  ],
+  [
+   "How much it is used",
+   "A report dated 28 April 2026 says that in 2025 the website had over 1.6 million visits, and users downloaded almost 15,000 terabytes of data and made more than 11 billion requests [1]. The report lists visits, downloads and requests as separate counts [1]."
+  ],
+  [
+   "One product: the global ocean forecast",
+   "One product, the Global Ocean Physics Analysis and Forecast, gives a 10-day forecast of 3D ocean temperature, salinity and currents, plus sea level, mixed layer depth and sea ice, updated daily [3][4]. Its grid steps are 1/12 of a degree, which the sources call about 8 km, and it has 50 depth levels, from the surface down to 5,500 m on the product page [3][4]. A two-year rolling archive is available [4]."
+  ],
+  [
+   "Measured versus calculated",
+   "The product page lists its source as numerical models, and lists the observations fed into the model (data assimilation): sea level, sea surface temperature, in-situ temperature and salinity profiles, and sea ice concentration or thickness [3]. So the forecast is a calculation that starts from, and is kept close to, real measurements. Always ask which part of a number was measured and which part was calculated."
+  ]
+ ],
+ "words": [
+  [
+   "forecast",
+   "A computer-made estimate of what ocean conditions will be in the future.",
+   "[3]"
+  ],
+  [
+   "numerical model",
+   "A computer program that calculates the state of the ocean at points on a grid.",
+   "[3]"
+  ],
+  [
+   "data assimilation",
+   "Feeding real measurements into a model so it stays close to what was observed.",
+   "[3]"
+  ],
+  [
+   "grid",
+   "Evenly spaced points where a model gives a value. Here every 1/12 of a degree.",
+   "[3][4]"
+  ],
+  [
+   "terabyte",
+   "A unit of data size. 1 terabyte is 1,000 gigabytes, or 1,000,000 megabytes.",
+   ""
+  ]
+ ],
+ "mistakes": [
+  "Treating a forecast as a measurement. The product page lists numerical models as its source type [3].",
+  "Dividing requests by visits as if every request came from a website visit. The report counts them separately and does not say how they relate [1].",
+  "Reading 1/12° as \"1/12 of a kilometer\". The unit is a degree of latitude or longitude, which the sources call about 8 km [3][4].",
+  "Thinking an average download size tells you what a typical request downloads. An average can hide a few very large downloads."
+ ],
+ "prereq": "Multiplying and dividing whole numbers and decimals, converting units, and reading a short table.",
+ "plan": [
+  [
+   "Engage",
+   "7",
+   "Ask the big question. Show the 2025 usage numbers and ask what a \"terabyte\" might be.",
+   "Students guess who uses a free ocean forecast and why."
+  ],
+  [
+   "Explore",
+   "15",
+   "Hand out Task 1. Students work out the average download per request and per visit.",
+   "Pairs compare answers. Evidence: completed calculations."
+  ],
+  [
+   "Explain",
+   "10",
+   "Introduce the service and the forecast product [1][2][3]. Draw a grid on the board: 12 steps per degree.",
+   "Students explain what a grid is and what \"assimilation\" means in their own words."
+  ],
+  [
+   "Elaborate",
+   "16",
+   "Set Task 2 (grid math) and Task 3 (measured or calculated?).",
+   "Students calculate grid sizes, then sort statements and justify each one."
+  ],
+  [
+   "Evaluate",
+   "12",
+   "Set the exit task. Return to the big question.",
+   "Students write a claim with two cited numbers and one limit."
+  ]
+ ],
+ "prep": [
+  "Print Tasks 1 to 3, or project them.",
+  "Open the product page once [3]. It lists the grid, the levels and the observations that go into the model."
+ ],
+ "short": "For a 30-minute version, do Task 1 and the exit task. To stretch to two lessons, add a day where students draw a poster of how a measurement becomes a forecast.",
+ "tasks_intro": "All numbers in the table come from the sources in brackets. Task 3 uses made-up practice statements, labeled as such.",
+ "data_table": {
+  "head": [
+   "Fact",
+   "Number",
+   "Source"
+  ],
+  "rows": [
+   [
+    "Website visits in 2025",
+    "over 1.6 million",
+    "[1]"
+   ],
+   [
+    "Data downloaded in 2025",
+    "almost 15,000 terabytes",
+    "[1]"
+   ],
+   [
+    "Data requests in 2025",
+    "more than 11 billion",
+    "[1]"
+   ],
+   [
+    "Grid steps per degree, global forecast",
+    "12 (1/12 degree)",
+    "[3][4]"
+   ],
+   [
+    "Native grid size (columns × rows)",
+    "4,320 × 2,041",
+    "[4]"
+   ],
+   [
+    "Depth levels",
+    "50, from 0 to 5,500 m",
+    "[3]"
+   ],
+   [
+    "Forecast length",
+    "10 days, updated daily",
+    "[3][4]"
+   ]
+  ]
+ },
+ "tasks": [
+  [
+   "Task 1: how big is an average download?",
+   [
+    "Change 15,000 terabytes to megabytes (1 terabyte = 1,000,000 megabytes). Then divide by 11 billion requests to find the average download per request.",
+    "The report says \"almost\" 15,000 terabytes and \"more than\" 11 billion requests. Is the true average a little more or a little less than your answer? Explain.",
+    "Divide 11 billion requests by 1.6 million visits. Why should you not say \"each visit made this many requests\"?"
+   ]
+  ],
+  [
+   "Task 2: the forecast grid",
+   [
+    "There are 360 degrees around the globe and 12 grid steps per degree. How many grid columns is that? Does it match the table?",
+    "Multiply columns by rows (4,320 × 2,041) to find the number of grid points in one level.",
+    "Multiply by the 50 levels. How many values does one 3D variable, such as temperature, hold at one moment? Write the answer in words.",
+    "The levels go from 0 to 5,500 m. What is the average spacing between levels? The sources do not say whether the spacing is even, so say what your answer does and does not tell you."
+   ]
+  ],
+  [
+   "Task 3: measured or calculated?",
+   [
+    "Practice statements (made up for this lesson). Write M for measured or C for calculated by a model: (A) \"A float read 4.5 °C at 1,000 m.\" (B) \"The forecast shows the surface current at 0.5 m/s in five days.\" (C) \"A satellite measured the sea surface temperature this morning.\" (D) \"The forecast sea level for tomorrow at one grid point.\"",
+    "The product page lists sea level, sea surface temperature and in-situ profiles as observations fed into the model [3]. Why would feeding in measurements help a forecast?",
+    "A fisher asks whether the 10-day forecast is as trustworthy as tomorrow's. What would you say, and what information would you want before deciding?"
+   ]
+  ],
+  [
+   "Exit task: answer the big question",
+   [
+    "Write a claim about whether a forecast from this service is a measurement or a calculation. Include two numbers with source numbers, one limit, and one sentence of reasoning."
+   ]
+  ]
+ ],
+ "answers": [
+  [
+   "Task 1",
+   "1. 15,000 × 1,000,000 = 15,000,000,000 megabytes. 15,000,000,000 ÷ 11,000,000,000 ≈ 1.36 megabytes per request. 2. A little less. The report says \"almost\" 15,000 terabytes, so the true total is slightly smaller, and \"more than\" 11 billion requests, so the true count is slightly larger [1]. A smaller total divided by a larger count gives a smaller answer. 3. 11,000,000,000 ÷ 1,600,000 ≈ 6,875. The report lists visits and requests as separate counts and does not say every request came from a website visit [1], so the division does not describe one visit."
+  ],
+  [
+   "Task 2",
+   "1. 360 × 12 = 4,320 columns, which matches the table [4]. 2. 4,320 × 2,041 = 8,817,120, about 8.8 million points per level. 3. 8,817,120 × 50 = 440,856,000, about 441 million values (four hundred forty-one million). 4. 5,500 ÷ 50 = 110 m on average. It is only an average: the sources do not say the levels are evenly spaced, so it does not tell you the spacing at any one depth."
+  ],
+  [
+   "Task 3",
+   "1. A: M. B: C. C: M. D: C. 2. Measurements keep the calculation close to what is really happening, so errors do not grow unchecked. The sources list the inputs but do not give accuracy numbers, so the lesson does not say how much better. 3. A strong answer says forecasts are usually less certain further ahead, that these sources do not give accuracy figures for day 10 versus day 1, and that the fisher should look at the service's quality documents or at how past forecasts compared with measurements."
+  ],
+  [
+   "Exit task (strong answer)",
+   "A forecast from this service is mostly a calculation that is kept close to real measurements. The product page lists its source as numerical models and lists observations fed into it, such as sea surface temperature and in-situ profiles [3], and the grid holds about 441 million values for one 3D variable, far more than anyone could measure directly. One limit is that these sources do not say how accurate the forecast is at 10 days, so a user should check the quality documents before relying on it."
+  ]
+ ],
+ "support": [
+  [
+   "Needs more support",
+   "Give the multiplication set up with the numbers filled in and allow a calculator. Provide the sentence starter: \"A model is different from a measurement because...\"."
+  ],
+  [
+   "Ready for more challenge",
+   "Check the grid yourself: (2,041 − 1) ÷ 12 = 170 degrees of latitude, and the product page gives a latitude range from −80° to 90°, also 170 degrees [3][4]. Explain why a grid with 2,041 rows spans 2,040 steps, like a fence with 2,041 posts and 2,040 gaps."
+  ],
+  [
+   "Multilingual learners",
+   "Pre-teach forecast, ocean, grid, measure and model with pictures. Accept labeled diagrams and short answers."
+  ],
+  [
+   "Ways to show learning",
+   "Written answer, a one-minute spoken explanation, or a labeled sketch with a caption. All use the same rubric."
+  ]
+ ],
+ "rubric": {
+  "head": [
+   "Criterion",
+   "Strong (3)",
+   "Secure (2)",
+   "Developing (1)"
+  ],
+  "rows": [
+   [
+    "Rate and unit math",
+    "Unit conversion, average and \"a little less\" reasoning correct, with units.",
+    "One slip in the steps.",
+    "Method missing."
+   ],
+   [
+    "Grid math",
+    "Columns, points per level and total values correct, and the average-spacing limit stated.",
+    "One slip.",
+    "Method missing."
+   ],
+   [
+    "Measured versus calculated",
+    "Sorts all four statements and explains why measurements help.",
+    "Sorts three or four without explaining.",
+    "Sorting missing."
+   ]
+  ]
+ },
+ "planet": {
+  "people": "The service supports maritime safety and the development of renewable ocean energy, and its data and forecasts are free to everyone [2]. Sailors, fishers and coastal managers can use the same open information as scientists.",
+  "nature": "The service's information supports marine protection, climate monitoring and pollution tracking [2]. An ocean we can see and forecast is one we can look after."
+ },
+ "alignment": [
+  [
+   "CCSS 6.RP.A.3",
+   "Use ratio and rate reasoning to solve real-world and mathematical problems, e.g., by reasoning about tables of equivalent ratios, tape diagrams, double number line diagrams, or equations.",
+   "Strong",
+   "Task 1 (rates, unit conversion and averages)."
+  ],
+  [
+   "CCSS RST.6-8.7",
+   "Integrate quantitative or technical information expressed in words in a text with a version of that information expressed visually (e.g., in a flowchart, diagram, model, graph, or table).",
+   "Strong",
+   "Tasks 1 and 2 (reading the table and turning it into numbers)."
+  ],
+  [
+   "CCSS RST.6-8.1",
+   "Cite specific textual evidence to support analysis of science and technical texts.",
+   "Strong",
+   "Exit task requires two cited facts."
+  ],
+  [
+   "NGSS MS-ESS3-3",
+   "Apply scientific principles to design a method for monitoring and minimizing a human impact on the environment.",
+   "Partial",
+   "Covered: how a real service monitors the ocean and shares what it finds. Not covered: students designing and testing their own monitoring method."
+  ]
+ ],
+ "alignment_note": "Strong means a main focus of the lesson. Partial means only part of the standard is addressed, and the table says which part. Standard wording is quoted from nextgenscience.org and thecorestandards.org [5][6][7].",
+ "sources": [
+  [
+   "Copernicus Marine User Uptake in 2025: Growth, Reach and Real-World Impact (28 April 2026)",
+   "Copernicus Marine Service, Mercator Ocean International",
+   "https://marine.copernicus.eu/news/copernicus-marine-user-uptake-2025",
+   "Service facts quoted factually"
+  ],
+  [
+   "About",
+   "Copernicus Marine Service",
+   "https://marine.copernicus.eu/about",
+   "Service facts quoted factually"
+  ],
+  [
+   "Global Ocean Physics Analysis and Forecast (product GLOBAL_ANALYSISFORECAST_PHY_001_024)",
+   "Copernicus Marine Service",
+   "https://data.marine.copernicus.eu/product/GLOBAL_ANALYSISFORECAST_PHY_001_024/description",
+   "Product facts quoted factually"
+  ],
+  [
+   "Product User Manual for GLOBAL_ANALYSISFORECAST_PHY_001_024, Issue 2.4 (July 2026)",
+   "Copernicus Marine Service",
+   "https://documentation.marine.copernicus.eu/PUM/CMEMS-GLO-PUM-001-024.pdf",
+   "Product facts quoted factually"
+  ],
+  [
+   "MS-ESS3-3 Earth and Human Activity",
+   "NGSS Lead States, nextgenscience.org",
+   "https://www.nextgenscience.org/pe/ms-ess3-3-earth-and-human-activity",
+   "Standard text quoted for alignment"
+  ],
+  [
+   "Common Core State Standards: English Language Arts, Science and Technical Subjects, Grades 6-8 (RST.6-8.1, RST.6-8.7, RST.6-8.8)",
+   "Common Core State Standards Initiative",
+   "https://www.thecorestandards.org/ELA-Literacy/RST/6-8/",
+   "Standard text quoted for alignment"
+  ],
+  [
+   "Common Core State Standards: Mathematics, Grade 6, Ratios and Proportional Relationships (6.RP.A.3)",
+   "Common Core State Standards Initiative",
+   "https://www.thecorestandards.org/Math/Content/6/RP/",
+   "Standard text quoted for alignment"
+  ]
+ ],
+ "site_links": [
+  [
+   "Copernicus Marine Service: the full topic page, with its Five W's and sources",
+   "Copernicus_Marine.html"
+  ]
+ ],
+ "further": "For teachers: the product page and manual [3][4] list every variable and dataset. Two details differ slightly between pages: the product page gives a latitude range of −80° to 90°, while the manual's summary table says 89°S to 90°N, and the product page gives a depth range of 0 to 5,500 m while a search excerpt of the service's quality document describes 0 to 5,000 m. This sheet uses the product page and the manual's grid size, and does not use the quality document's figures, which this sheet did not open. The service also publishes a Quality Information Document; read it before telling students how accurate a forecast is.",
+ "page": "Copernicus_Marine.html",
+ "version": "2.0 (draft)",
+ "sources_checked": "December 6, 2026",
+ "plan_minutes": 60
+}

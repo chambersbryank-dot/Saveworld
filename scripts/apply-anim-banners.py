@@ -152,6 +152,9 @@ for f in sorted(glob.glob('*.html') + glob.glob('[a-z][a-z]/*.html')):
     if ONLY and base not in ONLY:
         continue
     s = open(f, encoding='utf8').read()
+    # Dec 6: thumbnail-strip pages keep their deferred first-paint treatment; do not turn them back into a slideshow.
+    if 'id="hero-strip-lcp"' in s or 'id="hero-strip-defer"' in s:
+        continue
     s2 = strip(s) if 'ANIMBAN' in s or 'pg-anim' in s else s
     asset = CFG['pages'].get(base)
     img = CFG['images'].get(asset) if asset else None

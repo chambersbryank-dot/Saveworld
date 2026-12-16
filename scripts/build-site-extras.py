@@ -109,7 +109,7 @@ FV2_VER = '20261103a'
 FV2_JS = '20261128s'
 _MAP_RX = re.compile(r'<!-- FOOTER-MAP:START -->[\s\S]*?<!-- FOOTER-MAP:END -->')
 _P_RX = re.compile(r'<p\b[^>]*>.*?</p>\s*', re.S)
-# Short copyright line (no Pexels / site-map links). The homepage line is this sentence plus the Pexels clause.
+# Short copyright line (no site-map links). The homepage line is this sentence plus the lake and river photo credits.
 _GENERIC_COPY = {
     'en': ('<p>&copy; 2026 Saving Planets • Positive action for a thriving Earth • Sources are listed on the page</p>',
            '<p>&copy; 2026 Saving Planets • Positive action for a thriving Earth</p>'),
@@ -135,7 +135,7 @@ def homepage_copyright(lang):
     foot = re.search(r'<footer\b.*?</footer>', rd(path), re.S)
     if not foot: raise SystemExit('no footer on ' + path)
     for para in re.findall(r'<p\b[^>]*>.*?</p>', foot.group(0), re.S):
-        if 'Pexels' in para and 'sitemap.xml' in para: return para
+        if 'sitemap.xml' in para and ('©' in para or '&copy;' in para): return para
     raise SystemExit('no homepage copyright paragraph on ' + path)
 
 def _strip_pitch(foot):
@@ -262,3 +262,10 @@ if __name__ == '__main__':
         print(f'site-extras: homepage footer policy on {apply_footers()} pages')
     else:
         main()
+
+# Dec 13 2026: keep the refreshed (AERO 101 / homepage "pranjay") layout on the pages this generator writes. The pass is idempotent and skips pages that are already refreshed.
+try:
+    import refresh_layout as _RL
+    _RL.apply(['Sitemap.html'])
+except ImportError:
+    pass

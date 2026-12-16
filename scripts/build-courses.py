@@ -5,6 +5,9 @@ Also: anim-banners.json entries (multi-photo banner from each module's BANNER/CR
   python3 scripts/build-courses.py           build
   python3 scripts/build-courses.py --check   arithmetic checks (module CHECKS) + every external link must load
 Course module fields: see scripts/courses/chem110.py (the template). Optional: LAB_NAME (lab heading) or LAB_TITLE (whole heading), REF_TITLE/REF_INTRO (the reference-links section; default Periodic table). Oct 24: phys110.py = course 2. Idempotent."""
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from glossary_dl import glossary_dl  # noqa: E402  (AERO 101 letter-grouped glossary, Dec 14 2026)
 import os, sys, re, json, glob, html, importlib, subprocess, urllib.request
 from urllib.parse import quote
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT); sys.path.insert(0, 'scripts')
@@ -94,6 +97,7 @@ for f in sorted(glob.glob('scripts/courses/*.py')):
     m = importlib.import_module('courses.' + n)
     if getattr(m, 'STATUS', '') == 'live': MODS.append(m)
 LIVE = {m.ID: m for m in MODS}
+SHELL_COURSES = {'calc1', 'phys110', 'chem110', 'calc2', 'calc3', 'cad101', 'prog101'}  # courses converted to the AERO 101 shell by scripts/apply-course-shell.py
 DONE = {}  # course ID -> languages it is fully translated (and built) in
 
 def katex(texs):
@@ -118,7 +122,7 @@ _TEX = [('\\tau', 'τ'), ('\\mu', 'μ'), ('\\rho', 'ρ'), ('\\nu', 'ν'), ('\\th
         ('\\pi', 'π'), ('\\sigma', 'σ'), ('\\omega', 'ω'), ('\\alpha', 'α'), ('\\beta', 'β'), ('\\gamma', 'γ'),
         ('\\cdot', '·'), ('\\times', '×'), ('\\leq', '≤'), ('\\geq', '≥'), ('\\approx', '≈'), ('\\infty', '∞'),
         ('\\,', ' '), ('\\ ', ' ')]
-def tex_plain(tex):
+def _tex_plain_old(tex):
     """Readable equation text for copy and read-aloud. KaTeX's visual layer copies as broken glyphs."""
     s = tex
     s = re.sub(r'\\frac\{([^{}]+)\}\{([^{}]+)\}', r'(\1)/(\2)', s)
@@ -128,6 +132,11 @@ def tex_plain(tex):
     s = s.replace('{', '').replace('}', '')
     s = re.sub(r'\\[a-zA-Z]+', '', s)
     return re.sub(r'\s+', ' ', s).strip()
+def tex_plain(tex):
+    """Equation text under each rendered equation; the converter lives in scripts/tex-plain.py."""
+    spec = importlib.util.spec_from_file_location('tex_plain_mod', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tex-plain.py'))
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    return m.tex_plain(tex)
 # English equation captions on AERO 101. A future course rebuild keeps the Formula Help link.
 AERO_HELP = {
     'Steady, level, unaccelerated flight': 'level', 'Weight': 'weight', 'Weighted trade-study score': 'trade',
@@ -243,8 +252,8 @@ def lab(C, K, L):
          f'<h4>{esc("Sample calculation")}</h4><ol>' + ''.join(f'<li>{esc(s)}</li>' for s in L['calc']) + '</ol>',
          f'<div class="crs-safe"><h4>{esc("Safety")}</h4>' + ul(L['safety']) + '</div>',
          f'<h4>{esc("Home or virtual alternative")}</h4>' + ul(L['home']) + '<p>' + ' · '.join(ext(t, h) for t, h in L['sims']) + '</p>',
-         f'<p class="crs-planet-s"><strong>{esc("Planet link:")}</strong> {esc(L["planet"])}' + (' ' + ' · '.join(ext(t, h) for t, h in L['planet_src']) if L['planet_src'] else '') + '</p>',
-         +(f'<p class="crs-done"><label><input type="checkbox" data-done="{L["id"]}"> {esc("I completed this lab (wet or virtual)")}</label></p>' if C.ID != 'aero101' else '') + '</div>']
+         f'<p class="crs-planet-s"><strong>{esc("Planet link:")}</strong> {esc(L["planet"])}' + (' ' + ' · '.join(ext(t, h) for t, h in L['planet_src']) if L['planet_src'] else '') + '</p>'
+         + (f'<p class="crs-done"><label><input type="checkbox" data-done="{L["id"]}"> {esc("I completed this lab (wet or virtual)")}</label></p>' if C.ID != 'aero101' else '') + '</div>']
     return ''.join(o)
 
 def pdf_key(C, l): return 'courses/' + C.PAGE[:-5] + '_Study_Guide' + ('' if l == 'en' else '_' + l) + '.pdf'
@@ -565,7 +574,7 @@ def course_page(C):
              f'<h3>{esc("Constants")}</h3>' + table(['Constant', 'Value'], C.CONSTANTS) + f'<p class="crs-src">{esc("Source:")} {ext(*C.CONST_SRC)}</p>' + top() + '</section>')
     o.append(f'<section id="ptable"><h2>{esc(getattr(C, "REF_TITLE", "Periodic table"))}</h2><p>{esc(getattr(C, "REF_INTRO", "Use one of these free interactive tables alongside the course."))}</p><ul class="crs-res">'
              + ''.join(f'<li>{ext(t, h)}: {esc(d)}</li>' for t, h, d in C.PTABLE) + '</ul>' + top() + '</section>')
-    o.append(f'<section id="glossary"><h2>{esc("Glossary")}</h2><dl class="crs-gl">' + ''.join(f'<dt>{esc(a)}</dt><dd>{esc(b)}</dd>' for a, b in C.GLOSSARY) + '</dl>' + top() + '</section>')
+    o.append(f'<section id="glossary"><h2>{esc("Glossary")}</h2>' + glossary_dl([(esc(a), esc(b)) for a, b in C.GLOSSARY]) + top() + '</section>')
     o.append(f'<section id="rubric"><h2>{esc("Self-assessment rubric")}</h2><p>{esc("No grade or credit is given. Use this to judge honestly where you are in each unit.")}</p>'
              + table(['Level', 'What it looks like'], C.RUBRIC) + f'<h3>{esc("Suggested weighting if you want a score")}</h3>' + table(['Part', 'Weight'], C.WEIGHTS)
              + f'<p>{esc("Aim for level 3 or better in every unit before moving to the next course.")}</p>' + top() + '</section>')
@@ -696,7 +705,7 @@ def he_card(h):
     if not m: return h
     k = 'assets/og/en/' + m.group(1) + '.jpg'; v = json.load(open('assets/og/manifest.json')).get(k)
     if not v: return h
-    url = 'https://www.savingplanets.com/' + k + '?v=' + v[:8]
+    url = 'https://media.savingplanets.com/' + k + '?v=' + v[:8]  # Dec 14: share images from R2
     return re.sub(r'(<meta (?:property="og:image"|name="twitter:image") content=")[^"]*"', lambda x: x.group(1) + url + '"', h)
 
 def fix_switch(h):
@@ -928,6 +937,8 @@ if __name__ == '__main__':
             for m in MODS:
                 if m.PAGE == 'Propulsion.html':
                     continue  # AERO 410 stays frozen while OER Commons review is open
+                if m.ID in SHELL_COURSES:
+                    continue  # page now comes from scripts/apply-course-shell.py (AERO 101 shell); do not overwrite it
                 f = out(m.PAGE)
                 if LANG == 'en' or LANG in DONE.get(m.ID, ()):
                     title = _(m.TITLE) + ' (' + m.CODE + ')'

@@ -9,7 +9,7 @@ CODE = 'AERO 320'
 TITLE = 'Aircraft Performance'
 LAB_NAME = 'Flight performance lab'
 TAGLINE = 'Range, endurance, climb and takeoff: the standard atmosphere and density altitude, the drag polar and best lift-to-drag ratio, thrust and power required, rate of climb, gliding flight, the Breguet range and endurance equations, takeoff and landing distances, turns and the V-n diagram, and how electric, hybrid and sustainable-fuel aircraft change the numbers, with six labs. Free, self-paced, and tied to NASA and DOE work on cleaner flight.'
-DESC = 'Free self-study Aircraft Performance: 10 units, worked examples, solved practice, quizzes, flashcards, 6 simulation, spreadsheet and home labs, practice exams, tied to fuel-saving wings and sustainable aviation fuel.'
+DESC = 'Aircraft Performance: free self-study, 10 units, quizzes, flashcards, simulation and home labs, practice exams, tied to sustainable aviation fuel.'
 ALT = 'The International Space Station seen from a departing spacecraft above Earth'
 _G = 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/'
 # The beginners-guide slug /foilsim/ is Conformal Mapping. FoilSim is the NASA STEM page.

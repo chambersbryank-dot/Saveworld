@@ -6,6 +6,7 @@ Rocket pins: Launch Library 2 (The Space Devs, the same feed as the Live Launch 
 Russia, China and North Korea excluded (sites and launches). Writes assets/data/map.<lang>.json + assets/data/map-launches.json.
 Idempotent. Run after i18n-build/post-processors and before build-ux.py (weekly-sync.sh). --no-fetch skips the launch refresh."""
 import re, os, json, html, sys, glob, datetime, urllib.request
+import langs as L10N
 SITE = 'https://www.savingplanets.com/'
 ASSETV = '20261112sv'  # Nov 12: more legend hubs, title video, satellite view link
 rd = lambda f: open(f, encoding='utf8').read()
@@ -19,6 +20,7 @@ d = lambda l: '' if l == 'en' else l + '/'
 
 U = {
  'en': dict(title="Earth & Space Map", desc="Solutions Around the World and in Space Enhancing Our Planet's Health Every Day",
+   og_alt="Solutions Around the World and in Space Enhancing Our Planet's Health Every Day",
    lead='Tap a pin to see a solution, where it works and a link to its page. Green pins are active now, blue pins are coming soon, and rocket pins list the next launches from that site.',
    active='Active now', upcoming='Coming soon', rocket='Launch site', hub='Hub', allhubs='All hubs', launches='Launches', show='Show',
    orbit='From Orbit', orbitintro='These solutions work in space, so they have no single place on Earth. Pins mark a launch site only when the solution page names it.',
@@ -32,6 +34,7 @@ U = {
    byline='Created by the Founder and SI.', phoneNote="We're building a better phone view of this map. For now, it's best viewed on an iPad or computer.", phoneClose='Close', earthAlt='Photorealistic flat map of Earth, NASA Blue Marble Next Generation',
    zoomIn='Zoom in', zoomOut='Zoom out', zoomFit='Fit the planet', smallerMap='Smaller map', largerMap='Larger map', mapControls='Map size'),
  'fr': dict(title='Carte de la Terre et de l’espace', desc='Des solutions dans le monde et dans l’espace qui améliorent la santé de notre planète chaque jour',
+   og_alt='Carte mondiale des solutions',
    lead="Touchez une épingle pour voir une solution, où elle agit et un lien vers sa page. Vert : active ; bleu : bientôt ; fusée : prochains lancements depuis ce site.",
    active='Active', upcoming='Bientôt', rocket='Site de lancement', hub='Pôle', allhubs='Tous les pôles', launches='Lancements', show='Afficher',
    orbit="Depuis l'orbite", orbitintro="Ces solutions agissent dans l'espace et n'ont pas de lieu unique sur Terre. Une épingle marque le site de lancement seulement quand la page le nomme.",
@@ -45,6 +48,7 @@ U = {
    byline='Créé par le fondateur et SI.', phoneNote="Nous préparons une meilleure vue de cette carte sur téléphone. Pour l'instant, elle se consulte mieux sur un iPad ou un ordinateur.", phoneClose='Fermer', earthAlt='Carte plate et photoréaliste de la Terre, NASA Blue Marble Next Generation',
    zoomIn='Agrandir', zoomOut='Réduire', zoomFit='Ajuster la planète', smallerMap='Carte plus petite', largerMap='Carte plus grande', mapControls='Taille de la carte'),
  'es': dict(title='Mapa de la Tierra y el espacio', desc='Soluciones en todo el mundo y en el espacio que mejoran la salud de nuestro planeta cada día',
+   og_alt='Mapa mundial de soluciones',
    lead='Toca un pin para ver una solución, dónde actúa y un enlace a su página. Verde: activa; azul: próximamente; cohete: próximos lanzamientos desde ese sitio.',
    active='Activa', upcoming='Próximamente', rocket='Sitio de lanzamiento', hub='Centro', allhubs='Todos los centros', launches='Lanzamientos', show='Mostrar',
    orbit='Desde la órbita', orbitintro='Estas soluciones actúan en el espacio y no tienen un único lugar en la Tierra. Un pin marca el sitio de lanzamiento solo cuando la página lo nombra.',
@@ -58,6 +62,7 @@ U = {
    byline='Creado por el fundador y SI.', phoneNote='Estamos preparando una mejor vista de este mapa en el teléfono. Por ahora, se ve mejor en un iPad o en una computadora.', phoneClose='Cerrar', earthAlt='Mapa plano y fotorrealista de la Tierra, NASA Blue Marble Next Generation',
    zoomIn='Acercar', zoomOut='Alejar', zoomFit='Ajustar el planeta', smallerMap='Mapa más pequeño', largerMap='Mapa más grande', mapControls='Tamaño del mapa'),
  'ar': dict(title='خريطة الأرض والفضاء', desc='حلول حول العالم وفي الفضاء تعزز صحة كوكبنا كل يوم',
+   og_alt='خريطة الحلول حول العالم',
    lead='اضغط على دبوس لترى الحل ومكان عمله ورابط صفحته. الأخضر: يعمل الآن، الأزرق: قريبًا، الصاروخ: الإطلاقات القادمة من ذلك الموقع.',
    active='يعمل الآن', upcoming='قريبًا', rocket='موقع إطلاق', hub='المركز', allhubs='كل المراكز', launches='الإطلاقات', show='عرض',
    orbit='من المدار', orbitintro='تعمل هذه الحلول في الفضاء، فليس لها مكان واحد على الأرض. يظهر دبوس موقع الإطلاق فقط عندما تذكره صفحة الحل.',
@@ -71,6 +76,7 @@ U = {
    byline='من إعداد المؤسس وSI.', phoneNote='نعمل على عرض أفضل لهذه الخريطة على الهاتف. إلى ذلك الحين، الأفضل مشاهدتها على iPad أو حاسوب.', phoneClose='إغلاق', earthAlt='خريطة مسطحة واقعية للأرض، NASA Blue Marble Next Generation',
    zoomIn='تكبير', zoomOut='تصغير', zoomFit='ملاءمة الكوكب', smallerMap='خريطة أصغر', largerMap='خريطة أكبر', mapControls='حجم الخريطة'),
  'it': dict(title='Mappa della Terra e dello spazio', desc='Soluzioni in tutto il mondo e nello spazio che migliorano ogni giorno la salute del nostro pianeta',
+   og_alt='Mappa mondiale delle soluzioni',
    lead='Tocca uno spillo per vedere una soluzione, dove opera e il link alla sua pagina. Verde: attiva; blu: in arrivo; razzo: prossimi lanci da quel sito.',
    active='Attiva', upcoming='In arrivo', rocket='Sito di lancio', hub='Polo', allhubs='Tutti i poli', launches='Lanci', show='Mostra',
    orbit="Dall'orbita", orbitintro="Queste soluzioni operano nello spazio e non hanno un unico luogo sulla Terra. Uno spillo indica il sito di lancio solo quando la pagina lo nomina.",
@@ -160,6 +166,113 @@ def build_data(l, LOC, launches):
     return dict(ui=U[l], lang=l, hubs=[dict(f=f, n=n) for f, n in hubs], sols=items, sites=launches)
 
 # ---------- page ----------
+def mark_map_current(nav):
+    """Kids_Map.html is a different page, so the nav copied from it has no current-page state for
+    Earth & Space Map. Match scripts/build-home-nav.py: is-current on the map dropdown (the top-bar
+    underline) and aria-current="page" on the World_Map.html item. A map-only rebuild otherwise
+    drops the highlight, which is what #557 did on en/fr/es/ar/it (he/ is not rebuilt here)."""
+    def repl(m):
+        li = m.group(0)
+        if ' is-current' not in li[:80]:
+            li = li.replace('<li class="spn-dd">', '<li class="spn-dd is-current">', 1)
+        li = re.sub(
+            r'(<a href="(?:\.\./)?World_Map\.html")(?![^>]*\baria-current=)',
+            r'\1 aria-current="page"',
+            li,
+            count=1,
+        )
+        return li
+    out, n = re.subn(
+        r'<li class="spn-dd[^"]*">(?:(?!</li>).)*?id="spn-map".*?</ul></li>',
+        repl, nav, count=1, flags=re.S)
+    if n != 1:
+        print('build-map: warning: Earth & Space Map nav item not marked current')
+    return out
+
+def alternate_langs():
+    """Languages named in hreflang. Hebrew is public, but he/World_Map.html is written by
+    i18n-build and build-map-he, not by the Kids_Map shell loop. Omitting it is what #557
+    did on en/fr/es/ar/it (the sitemap and he/World_Map.html already link all six)."""
+    langs = list(LANGS)
+    if L10N.HE_PUBLIC and os.path.exists('he/World_Map.html') and 'he' not in langs:
+        langs.append('he')
+    return langs
+
+def world_map_card_url(l):
+    """Share-card URL for this language. Keep the URL already on World_Map.html when it
+    points at World_Map.jpg (build-og's ?v= hash). Otherwise use assets/og/manifest.json,
+    the same hash build-og.py writes. Never the Kids Map card."""
+    rel = f'assets/og/{l}/World_Map.jpg'
+    page = d(l) + 'World_Map.html'
+    if os.path.exists(page):
+        old = re.search(r'<meta property="og:image" content="([^"]+)"', rd(page))
+        if old and f'/assets/og/{l}/World_Map.jpg' in old.group(1):
+            return old.group(1)
+    man_path = 'assets/og/manifest.json'
+    if os.path.exists(man_path):
+        man = json.load(open(man_path, encoding='utf8'))
+        ver = man.get(rel)
+        if isinstance(ver, str) and ver:
+            return f'{SITE}{rel}?v={ver[:8]}'
+    if os.path.exists(rel):
+        return SITE + rel
+    return None
+
+def apply_world_map_meta(head, l, u):
+    """The shell is Kids_Map.html. Swapping the .html name does not retarget the share
+    card, its alt, or the keywords, so a map-only rebuild publishes the kids image.
+    That is the og:image / twitter:image regression from #557."""
+    rel = f'assets/og/{l}/World_Map.jpg'
+    head = head.replace(f'assets/og/{l}/Kids_Map.jpg', rel)
+    url = world_map_card_url(l)
+    if url:
+        head = re.sub(
+            r'(<meta (?:property="og:image"|name="twitter:image") content=")[^"]*"',
+            lambda m, url=url: m.group(1) + url + '"', head)
+    if u.get('og_alt'):
+        alt = esc(u['og_alt'])
+        head = re.sub(
+            r'(<meta property="og:image:alt" content=")[^"]*"',
+            lambda m, alt=alt: m.group(1) + alt + '"', head, count=1)
+    kw = _world_map_keywords(l, u)
+    if kw:
+        head = re.sub(
+            r'(<meta name="keywords" content=")[^"]*"',
+            lambda m, kw=esc(kw): m.group(1) + kw + '"', head, count=1)
+    return head
+
+def _world_map_keywords(l, u):
+    """Keywords from this page's title and description. The kids shell's keyword tag
+    would otherwise stay ('Kids Planet Map', 'Carte de la planète pour les enfants', …)."""
+    fn = getattr(_world_map_keywords, 'fn', None)
+    if fn is None:
+        import importlib.util
+        p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'seo-keywords.py')
+        spec = importlib.util.spec_from_file_location('seo_keywords_map', p)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        fn = _world_map_keywords.fn = mod.keywords_from
+    return fn(u['title'] + ' | Saving Planets', u['h1'], u['desc'], l)
+
+def world_map_body_open(body_open):
+    """Keep the shell's body classes except Kids Map markers, and always include
+    toc-sub, world-map-page, and pranjay. map.css and pranjay.css style this page as
+    body.pranjay.world-map-page (the same class he/World_Map.html carries). Replacing
+    the whole class with only 'toc-sub world-map-page' is what #557 did."""
+    m = re.search(r'class="([^"]*)"', body_open)
+    classes = m.group(1).split() if m else []
+    drop = {'edu-page', 'kids-map-page'}
+    classes = [c for c in classes if c not in drop]
+    for c in ('toc-sub', 'world-map-page', 'pranjay'):
+        if c not in classes:
+            classes.append(c)
+    order = ['toc-sub', 'world-map-page', 'pranjay']
+    classes = [c for c in order if c in classes] + [c for c in classes if c not in order]
+    repl = 'class="' + ' '.join(classes) + '"'
+    if m:
+        return body_open[:m.start()] + repl + body_open[m.end():]
+    return body_open[:-1] + ' ' + repl + '>'
+
 def page_html(l, data, n_by):
     u = U[l]; shell = rd(d(l) + 'Kids_Map.html')
     head = shell[:shell.index('</head>')]
@@ -170,17 +283,18 @@ def page_html(l, data, n_by):
     head = re.sub(r'\n?<link rel="stylesheet" href="(?:\.\./)?edu\.css[^"]*">', '', head)
     head = re.sub(r'\n?<link rel="alternate" hreflang="[^"]+" href="[^"]+">', '', head)
     head = head.replace('Kids_Map.html', 'World_Map.html')
-    alts = ''.join(f'\n<link rel="alternate" hreflang="{x}" href="{SITE}{d(x)}World_Map.html">' for x in LANGS) + f'\n<link rel="alternate" hreflang="x-default" href="{SITE}World_Map.html">'
+    head = apply_world_map_meta(head, l, u)
+    alts = ''.join(f'\n<link rel="alternate" hreflang="{x}" href="{SITE}{d(x)}World_Map.html">' for x in alternate_langs()) + f'\n<link rel="alternate" hreflang="x-default" href="{SITE}World_Map.html">'
     pre = '' if l == 'en' else '../'
     ld = {"@context": "https://schema.org", "@type": "WebPage", "name": u['title'], "description": u['desc'], "url": f"{SITE}{d(l)}World_Map.html", "inLanguage": l,
           "datePublished": "2026-10-15", "dateModified": datetime.date.today().isoformat(), "isPartOf": {"@type": "WebSite", "name": "Saving Planets", "url": SITE}}
     head = re.sub(r'(<link rel="canonical"[^>]*>)', lambda m: m.group(1) + alts, head, count=1)
     head += (f'<link rel="stylesheet" href="{pre}assets/leaflet/leaflet.css?v=1.9.4">\n<link rel="stylesheet" href="{pre}map.css?v={ASSETV}">\n'
              f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
-    body_open = re.search(r'<body[^>]*>', shell).group(0)
-    body_open = re.sub(r'class="[^"]*"', 'class="toc-sub world-map-page"', body_open)
+    body_open = world_map_body_open(re.search(r'<body[^>]*>', shell).group(0))
     nav = re.search(r'<a class="skip-link".*?</nav>', shell, re.S).group(0)
     nav = re.sub(r'(<li class="lang-switch".*?</li>)', lambda m: m.group(1).replace('Kids_Map.html', 'World_Map.html'), nav, flags=re.S)
+    nav = mark_map_current(nav)
     foot = shell[shell.index('</main>'):]
     foot = re.sub(r'<script src="(?:\.\./)?(?:edu|edu-extras)\.js[^"]*"[^>]*></script>', '', foot)
     foot = re.sub(r'<!-- GEN [0-9a-f]+ -->', '', foot)

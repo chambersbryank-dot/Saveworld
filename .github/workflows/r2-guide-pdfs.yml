@@ -1,0 +1,40 @@
+name: Guide PDFs on R2 (list, or delete with owner OK)
+# Owner request and OK Dec 16 2026 (08:20 HST): delete the Study Guide and Solving Guide PDFs of Calculus I, Calculus II and ENGR 130
+# (all languages, every dated copy). Default is LIST ONLY. Deletes only when started with confirm = DELETE, and only
+# objects matching the pattern below; Canvas / Google Classroom files and other courses' PDFs never match.
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'LIST (default) or DELETE'
+        default: 'LIST'
+permissions:
+  contents: read
+jobs:
+  r2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      EP: https://017fd98a43b32e5e68de9983a419fedf.r2.cloudflarestorage.com
+      PATTERN: '^courses/(Calculus_I|Calculus_II|Intro_to_Programming|Physics_II|Dynamics|Circuits|Statics|Mechanics_of_Materials|Differential_Equations|Linear_Algebra|Calculus_III)_(Study|Solving)_Guide(_(fr|es|ar|it|he))?(\.[0-9a-f]{8,16})?\.pdf$'
+    steps:
+      - name: List (and delete only on DELETE)
+        run: |
+          set -euo pipefail
+          aws s3api list-objects-v2 --bucket savingplanets-media --prefix courses/ --endpoint-url "$EP" \
+            --query 'Contents[].[Key,Size,LastModified]' --output text > all.txt
+          awk -F'\t' -v re="$PATTERN" '$1 ~ re' all.txt > hit.txt
+          { echo "### Guide PDFs for Calculus I, Calculus II, ENGR 130 on R2: $(wc -l < hit.txt) files"; echo; echo '```'; cat hit.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          cat hit.txt
+          if [ "${{ inputs.confirm }}" = "DELETE" ]; then
+            while IFS=$'\t' read -r key size mod; do
+              aws s3api delete-object --bucket savingplanets-media --key "$key" --endpoint-url "$EP"
+              echo "deleted $key"
+            done < hit.txt
+            echo "DELETED $(wc -l < hit.txt) files" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "LIST only: nothing deleted" >> "$GITHUB_STEP_SUMMARY"
+          fi

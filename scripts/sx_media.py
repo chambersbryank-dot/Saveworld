@@ -79,7 +79,7 @@ def nasa_plus(stage):
 
 def live_strip():
     return ('<aside class="sx-live" aria-label="Next live launch"><span class="em" aria-hidden="true">🔴</span><span>Next live launch: watch it free on NASA+.</span> '
-            '<a href="https://www.nasa.gov/live/" rel="noopener" target="_blank">NASA live streams</a> · <a href="Project-Rawane.html#launches">Our live launch tracker</a></aside>')
+            '<a href="https://www.nasa.gov/live/" rel="noopener" target="_blank">NASA live streams</a> · <a href="Artemis_II.html#launches">Our live launch tracker</a></aside>')
 
 def videos():
     out = ''
