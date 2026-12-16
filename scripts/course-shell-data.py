@@ -4,6 +4,7 @@ Everything here is written for the course it sits in. Titles, prerequisites, the
 paragraph, the textbook line and the formula sticks are not shared between courses.
 """
 import html
+import os
 import re
 from urllib.parse import quote
 
@@ -28,6 +29,9 @@ CREDIT_ORGS = {
     'noaa.gov': 'NOAA',
     'ptable.com': 'Michael Dayah',
     'pubchem.ncbi.nlm.nih.gov': 'U.S. National Library of Medicine',
+    'www1.grc.nasa.gov': 'NASA Glenn Research Center',
+    'grc.nasa.gov': 'NASA Glenn Research Center',
+    'textbooks.math.gatech.edu': 'Georgia Institute of Technology',
 }
 
 
@@ -56,9 +60,9 @@ def sticks_html(cid, lang, page):
     out = []
     for i, f in enumerate(forms):
         x, y, a = STICK_POS[i]
-        href = f'Formula_Help.html?return={page}%23top#{f["id"]}'
+        href = f.get('href') or f'Formula_Help.html?return={page}%23top#{f["id"]}'
         # the visible equation must be part of the accessible name (axe: label-content-name-mismatch)
-        label = f['stick'] + ', ' + f['title'][lang] + ', ' + FH_SUFFIX[lang]
+        label = f['stick'] + ', ' + f['title'][lang] + ('' if f.get('href') else ', ' + FH_SUFFIX[lang])
         link = (f'<a class="sp-stick-link" href="{href}" aria-label="{label}" '
                 f'style="--x:{x}%;--y:{y}%;--a:{a}deg"><span aria-hidden="true" data-eq="{html.escape(f["stick"])}"></span></a>')
         out.append(link)
@@ -769,3 +773,108 @@ COURSES['prog101'] = {
            [('https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.csv', 'NOAA GML: Mauna Loa CO₂ annual means (CSV)')]),
     ],
 }
+
+
+# ---------------------------------------------------------------------------------------------
+# Sophomore Year, Phase 1 design pass (owner go Dec 16 2026). Built from each page's own text:
+# prerequisites = the page's "Before you start" list (each language); formula sticks = the first key equation of
+# several units, linked to that unit on the same page (Formula Help entries come with the content phase).
+# ---------------------------------------------------------------------------------------------
+_PAGES = {}
+
+
+def _page(lang, page):
+    """the page before the shell: as committed at SRC_REF (default HEAD), so a converted working copy is never read"""
+    import subprocess
+    rel = page if lang == 'en' else f'{lang}/{page}'
+    if rel not in _PAGES:
+        _PAGES[rel] = subprocess.check_output(['git', 'show', f'{os.environ.get("SRC_REF", "HEAD")}:{rel}'],
+                                              cwd=os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')).decode('utf8')
+    return _PAGES[rel]
+
+
+def page_prereq(page):
+    out = {}
+    for l in LANGS:
+        s = _page(l, page)
+        i = s.find('id="start"')
+        ul = re.search(r'<ul>(.*?)</ul>', s[i:i + 6000], re.S).group(1)
+        items = [re.sub(r'\s+', ' ', x).strip() for x in re.findall(r'<li>(.*?)</li>', ul, re.S)]
+        out[l] = ' '.join(x if x.endswith(('.', '。')) else x + '.' for x in items)
+    return out
+
+
+def _tidy(e):
+    """screen-reader equation text -> a short display form: (a)/(b) -> a/b for simple parts, x_(y) -> x_y, spaces around ="""
+    e = e.strip()
+    for _ in range(3):
+        e = re.sub(r'_\(([^()\s]+)\)', r'_\1', e)
+        e = re.sub(r'\(([^()\s]+)\)/\(([^()\s]+)\)', r'\1/\2', e)
+        e = re.sub(r'(?<![\w)])\(([^()\s]+)\)(?=/)', r'\1', e)
+        e = re.sub(r'(?<=/)\(([^()\s]+)\)', r'\1', e)
+    e = re.sub(r'\s*=\s*', ' = ', e)
+    return re.sub(r'\s+', ' ', e).strip()
+
+
+def page_sticks(page, n=6):
+    """first key equation of up to n units, spread over the course; title = that unit's title (each language)"""
+    en = _page('en', page)
+    picks = []
+    for u in re.findall(r'<section class="crs-unit" id="(u\d+)"', en):
+        a = en.find(f'<section class="crs-unit" id="{u}"')
+        b = en.find('<section class="crs-unit" id="', a + 10)
+        seg = en[a:b if b > 0 else len(en)]
+        eqs = [_tidy(html.unescape(re.sub(r'<[^>]+>', '', x)).split(',')[0]) for x in re.findall(r'<p class="crs-eqtext"[^>]*>(.*?)</p>', seg, re.S)]
+        eqs = [e for e in eqs if '=' in e and 3 <= len(e) <= 28]
+        if eqs:
+            picks.append((u, min(eqs, key=len)))
+    if len(picks) > n:  # spread over the course
+        step = len(picks) / n
+        picks = [picks[int(i * step)] for i in range(n)]
+    out = []
+    for u, eq in picks:
+        title = {}
+        for l in LANGS:
+            m = re.search(rf'<h2 id="{u}-h">(.*?)</h2>', _page(l, page), re.S)
+            title[l] = html.unescape(re.sub(r'<[^>]+>', '', m.group(1))).strip()
+        out.append({'id': f'{page[:-5].lower()}-{u}', 'stick': eq, 'title': title, 'href': f'#{u}'})
+    return out
+
+
+def page_title2(page, code):
+    """second title line: the page's own course name (each language) + the course code"""
+    out = {}
+    for l in LANGS:
+        h1 = html.unescape(re.sub(r'<[^>]+>', '', re.search(r'<h1>(.*?)</h1>', _page(l, page), re.S).group(1))).strip()
+        nb = code.replace(' ', '&nbsp;')  # a course code never breaks over two lines (Arabic/Hebrew phones)
+        out[l] = (h1.upper() if l in ('en', 'fr', 'es', 'it') else h1) + (f' (<bdi dir="ltr">{nb}</bdi>)' if l in ('ar', 'he') else f' ({nb})')
+    return out
+
+
+def phys2_book(lang, lic_w, free_w):
+    return book_line(lang, lic_w, free_w, 'https://openstax.org/details/books/university-physics-volume-2', 'University Physics Volume 2',
+                     ['Samuel J. Ling', 'Jeff Sanny', 'William Moebs'], 'Published 2016')
+
+
+_N10 = T('10', '10', '10', 'العشر', '10', 'עשר')
+
+
+def _y2(page, code, line1, field, book):
+    t2 = page_title2(page, code)
+    return {'page': page, 'title': {l: (line1[l], t2[l]) for l in LANGS}, 'prereq': page_prereq(page),
+            'teachers': teachers_text(field, _N10), 'book': book, 'formulas': page_sticks(page)}
+
+
+COURSES['phys2'] = _y2('Physics_II.html', 'PHYS 210',
+    T('Electricity and Magnetism', 'Électricité et magnétisme', 'Electricidad y magnetismo', 'الكهرباء والمغناطيسية', 'Elettricità e magnetismo', 'חשמל ומגנטיות'),
+    T('calculus-based electricity and magnetism', 'en électricité et magnétisme avec calcul différentiel', 'por la electricidad y el magnetismo con cálculo',
+      'في الكهرباء والمغناطيسية القائمة على التفاضل والتكامل', 'nell’elettricità e nel magnetismo con l’analisi', 'בחשמל ובמגנטיות מבוססי חשבון אינפיניטסימלי'),
+    phys2_book)
+COURSES['dynamics'] = _y2('Dynamics.html', 'ENGR 212',
+    T('Engineering Mechanics', 'Mécanique de l’ingénieur', 'Mecánica para ingeniería', 'الميكانيكا الهندسية', 'Meccanica per l’ingegneria', 'מכניקה הנדסית'),
+    T('engineering dynamics', 'en dynamique pour l’ingénieur', 'por la dinámica para ingeniería', 'في الديناميكا الهندسية', 'nella dinamica per l’ingegneria', 'בדינמיקה הנדסית'),
+    phys1_book)
+COURSES['circuits'] = _y2('Circuits.html', 'ENGR 214',
+    T('Electrical Engineering', 'Génie électrique', 'Ingeniería eléctrica', 'الهندسة الكهربائية', 'Ingegneria elettrica', 'הנדסת חשמל'),
+    T('electric circuits', 'en circuits électriques', 'por los circuitos eléctricos', 'في الدوائر الكهربائية', 'nei circuiti elettrici', 'במעגלים חשמליים'),
+    phys2_book)

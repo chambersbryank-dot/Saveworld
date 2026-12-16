@@ -26,3 +26,10 @@ UX['prog101'] = {'no_guide_pdfs': True, 'print_unit': True, 'page': 'Intro_to_Pr
 UX['calc3'] = {'review': '2026-12-14', 'page': 'Calculus_III.html', 'base': '347c5949d46444d3d39e90d2e3e74b4417d555ac',
                'book': ('OpenStax Calculus Volume 3', 'https://openstax.org/details/books/calculus-volume-3')}  # base: main after #727
 UX['aero101'] = {'review': '2026-12-15', 'page': 'Intro_to_Aerospace_Engineering.html', 'base': 'b1d434ff7941ea6bd360303f6ede72bc3428db79', 'book': None, 'pre': 'aero101_ux'}  # base: main after #730; design only, aero101-tplus.py is not rerun
+
+# Sophomore Year, Phase 1 design pass (owner go Dec 16 2026; Calculus I master). No guide PDFs; Print this unit.
+# base = the stage A commit (course shell, scripts/apply-course-shell.py)
+Y2 = dict(no_guide_pdfs=True, print_unit=True, review='2026-12-16', year=2)
+UX['phys2'] = dict(Y2, base='2229308bd377cec52d09dc5ea19b5c771534beb9', page='Physics_II.html', book=('OpenStax University Physics Volume 2', 'https://openstax.org/details/books/university-physics-volume-2'))
+UX['dynamics'] = dict(Y2, base='2229308bd377cec52d09dc5ea19b5c771534beb9', page='Dynamics.html', book=('OpenStax University Physics Volume 1', 'https://openstax.org/details/books/university-physics-volume-1'))
+UX['circuits'] = dict(Y2, base='2229308bd377cec52d09dc5ea19b5c771534beb9', page='Circuits.html', book=('OpenStax University Physics Volume 2', 'https://openstax.org/details/books/university-physics-volume-2'))
