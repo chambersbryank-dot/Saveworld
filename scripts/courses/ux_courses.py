@@ -23,7 +23,7 @@ UX.update({
 })
 UX['prog101'] = {'no_guide_pdfs': True, 'print_unit': True, 'page': 'Intro_to_Programming.html', 'base': 'ca5885ce84830369b333672195777242db4e48d2', 'review': '2026-12-14', 'book': None,
                  'pre': 'prog101_ux'}  # base: the page as Stage A (#715) left it, on main after #717
-UX['calc3'] = {'review': '2026-12-14', 'page': 'Calculus_III.html', 'base': '347c5949d46444d3d39e90d2e3e74b4417d555ac',
+UX['calc3'] = {'no_guide_pdfs': True, 'print_unit': True, 'year': 2, 'review': '2026-12-14', 'page': 'Calculus_III.html', 'base': '347c5949d46444d3d39e90d2e3e74b4417d555ac',
                'book': ('OpenStax Calculus Volume 3', 'https://openstax.org/details/books/calculus-volume-3')}  # base: main after #727
 UX['aero101'] = {'review': '2026-12-15', 'page': 'Intro_to_Aerospace_Engineering.html', 'base': 'b1d434ff7941ea6bd360303f6ede72bc3428db79', 'book': None, 'pre': 'aero101_ux'}  # base: main after #730; design only, aero101-tplus.py is not rerun
 
@@ -36,3 +36,4 @@ UX['circuits'] = dict(Y2, base='709fdcefd46914dbe2beabc875ebd0dafceec02e', page=
 UX['statics'] = dict(Y2, base='4e470856', page='Statics.html', book=('Engineering Statics: Open and Interactive', 'https://engineeringstatics.org/'))
 UX['mom'] = dict(Y2, base='4e470856', page='Mechanics_of_Materials.html', book=('OpenStax University Physics Volume 1', 'https://openstax.org/details/books/university-physics-volume-1'))
 UX['diffeq'] = dict(Y2, base='4e470856', page='Differential_Equations.html', book=('Notes on Diffy Qs', 'https://www.jirka.org/diffyqs/'))
+UX['linalg'] = dict(Y2, base='b719b5dc2dd0b57dc2a7b1a8e96b810250001989', page='Linear_Algebra.html', book=('Interactive Linear Algebra', 'https://textbooks.math.gatech.edu/ila/'))
