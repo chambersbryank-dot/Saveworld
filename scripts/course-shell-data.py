@@ -35,6 +35,11 @@ CREDIT_ORGS = {
     'engineeringstatics.org': 'Daniel W. Baker and William Haynes, Engineering Statics: Open and Interactive',
     'jirka.org': 'Jiří Lebl, Notes on Diffy Qs',
     'digitalcommons.trinity.edu': 'William F. Trench, Trinity University',
+    'hefferon.net': 'Jim Hefferon, Linear Algebra',
+    'math.mit.edu': 'MIT Department of Mathematics',
+    'gps.gov': 'U.S. Government (GPS.gov)',
+    'sealevel.nasa.gov': 'NASA',
+    'earth.jpl.nasa.gov': 'NASA Jet Propulsion Laboratory',
     'textbooks.math.gatech.edu': 'Georgia Institute of Technology',
 }
 
@@ -84,7 +89,7 @@ FH_SUFFIX = T('Formula Help', 'aide aux formules', 'ayuda con fórmulas', 'مس�
 AND = T('and', 'et', 'y', 'و', 'e', 'ו')
 
 
-def book_line(lang, lic_w, free_w, url, title, authors, published, publisher='OpenStax, Rice University', lic=('by-nc-sa', 'CC BY-NC-SA 4.0')):
+def book_line(lang, lic_w, free_w, url, title, authors, published, publisher='OpenStax, Rice University', lic=('by-nc-sa', 'CC BY-NC-SA 4.0'), lic_url=None):
     """One textbook line in the AERO 101 style: linked title, authors, publisher, date, licence, 'free open textbook'."""
     names = [f'<bdi dir="ltr">{a}</bdi>' for a in authors]
     if len(names) == 1:
@@ -95,7 +100,7 @@ def book_line(lang, lic_w, free_w, url, title, authors, published, publisher='Op
         who = ', '.join(names[:-1]) + f' {AND[lang]} {names[-1]}'
     return (f'<p><a href="{url}" rel="noopener" lang="en"><bdi dir="ltr">{title}</bdi></a>. '
             f'{who}. ' + (f'<bdi dir="ltr">{publisher}</bdi>. ' if publisher else '') +
-            f'<bdi dir="ltr">{published}</bdi>. ' + lic_w + f' <a href="https://creativecommons.org/licenses/{lic[0]}/4.0/" rel="noopener license">{lic[1]}</a>. ' + free_w + '</p>')
+            f'<bdi dir="ltr">{published}</bdi>. ' + lic_w + f' <a href="{lic_url or f"https://creativecommons.org/licenses/{lic[0]}/4.0/"}" rel="noopener license">{lic[1]}</a>. ' + free_w + '</p>')
 
 
 def calc1_book(lang, lic_w, free_w):
@@ -788,7 +793,8 @@ _PAGES = {}
 
 
 # Year 2 pages already in the shell are read from the commit before their shell (so their data still builds)
-PRE_SHELL = {'Physics_II.html': '01acbf84', 'Dynamics.html': '01acbf84', 'Circuits.html': '01acbf84'}
+PRE_SHELL = {'Physics_II.html': '01acbf84', 'Dynamics.html': '01acbf84', 'Circuits.html': '01acbf84',
+             'Statics.html': 'f9695ec5', 'Mechanics_of_Materials.html': 'f9695ec5', 'Differential_Equations.html': 'f9695ec5'}
 
 
 def _page(lang, page):
@@ -913,3 +919,17 @@ COURSES['diffeq'] = _y2('Differential_Equations.html', 'MATH 220',
     T('Ordinary Differential Equations', 'Équations différentielles ordinaires', 'Ecuaciones diferenciales ordinarias', 'المعادلات التفاضلية العادية', 'Equazioni differenziali ordinarie', 'משוואות דיפרנציאליות רגילות'),
     T('differential equations', 'en équations différentielles', 'por las ecuaciones diferenciales', 'في المعادلات التفاضلية', 'nelle equazioni differenziali', 'במשוואות דיפרנציאליות'),
     diffyqs_book)
+
+
+def ila_book(lang, lic_w, free_w):
+    # Checked Dec 16 2026: Dan Margalit and Joseph Rabinoff, Georgia Tech School of Mathematics, 2019;
+    # GNU Free Documentation License (the book names no version, so none is given here).
+    return book_line(lang, lic_w, free_w, 'https://textbooks.math.gatech.edu/ila/', 'Interactive Linear Algebra',
+                     ['Dan Margalit', 'Joseph Rabinoff'], 'Published 2019', publisher='Georgia Institute of Technology',
+                     lic=(None, 'GNU Free Documentation License'), lic_url='https://www.gnu.org/licenses/fdl.html')
+
+
+COURSES['linalg'] = _y2('Linear_Algebra.html', 'MATH 230',
+    T('Linear Algebra', 'Algèbre linéaire', 'Álgebra lineal', 'الجبر الخطي', 'Algebra lineare', 'אלגברה לינארית'),
+    T('linear algebra', 'en algèbre linéaire', 'por el álgebra lineal', 'في الجبر الخطي', 'nell’algebra lineare', 'באלגברה לינארית'),
+    ila_book)
