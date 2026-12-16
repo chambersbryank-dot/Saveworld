@@ -1,0 +1,6 @@
+# Files the weekly build (scripts/weekly-sync.sh) may change. Everything else is put back to the committed version by scripts/weekly-guard.py.
+# Only list a path once its generator reproduces the live file (see NOTES.md > Known hazards). Never list course pages or pages claimed in NOTES.md.
+# External data refreshed each week (not derived from pages):
+assets/data/roman.json         # build-roman.py: JPL Horizons distance + newest NASA image info
+assets/roman-latest.jpg
+assets/data/map-launches.json  # build-map.py: Launch Library upcoming launches

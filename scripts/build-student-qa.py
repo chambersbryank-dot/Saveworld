@@ -87,3 +87,10 @@ if __name__ == '__main__':
     for l in LANGS:
         ch += sitemap_pages.ensure_url(f'{SITE}{d(l)}{PAGE}', today, 'weekly', '0.6')
     print(f'build-student-qa: {len(es)} entries, writes={ch}')
+
+# Dec 13 2026: keep the refreshed (AERO 101 / homepage "pranjay") layout on the pages this generator writes. The pass is idempotent and skips pages that are already refreshed.
+try:
+    import refresh_layout as _RL
+    _RL.apply(['Student_Questions.html'])
+except ImportError:
+    pass

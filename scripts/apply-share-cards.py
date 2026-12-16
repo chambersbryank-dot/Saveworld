@@ -14,6 +14,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://www.savingplanets.com/'
+MEDIA = 'https://media.savingplanets.com/'  # Dec 14: share images are served from R2 (r2-og-sync.yml)
 LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
 
 def A(en, fr, es, ar, it, he):
@@ -257,7 +258,7 @@ def sub_attr(text, prop, value):
 
 def patch(path, image_key, lang, title):
     text = path.read_text(encoding='utf-8')
-    url = SITE + IMAGES[image_key]['file']
+    url = MEDIA + IMAGES[image_key]['file']
     alt = IMAGES[image_key]['alt'][lang]
     text = sub_attr(text, 'meta property="og:image"', url)
     text = sub_attr(text, 'meta name="twitter:image"', url)

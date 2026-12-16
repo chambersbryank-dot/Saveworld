@@ -9,7 +9,7 @@ CODE = 'AERO 340'
 TITLE = 'Orbital Mechanics'
 LAB_NAME = 'Astrodynamics lab'
 TAGLINE = 'Orbits, transfers and mission design: Newton’s gravity and the two-body problem, ellipses and orbital elements, Kepler’s equation, Hohmann transfers, plane changes, the rocket equation, the Earth’s bulge and sun-synchronous orbits, ground tracks, trips to Mars, and keeping orbits clean of debris, with six labs. Free, self-paced, and tied to Landsat, GOES weather satellites, NASA’s DART asteroid test and orbital-debris rules.'
-DESC = 'Free self-study Orbital Mechanics: 10 units, worked examples, solved practice, quizzes, flashcards, 6 PhET, NASA Eyes and spreadsheet labs, practice exams, tied to Earth-observing satellites and space sustainability.'
+DESC = 'Orbital Mechanics: free self-study course with 10 units, quizzes, flashcards, PhET and NASA Eyes labs, practice exams, tied to Earth-observing satellites.'
 # Shown under the title, before the contents list. Same line as AERO 101. The Founder is a role, never a person's name. Say SI, never AI.
 CREDIT = 'Course created by Saving Planets: the Founder sets direction and approves every page; SI researches, drafts, translates and checks sources.'
 ALT = 'An Atlas V rocket lifts off carrying the Landsat 9 Earth-observing satellite'

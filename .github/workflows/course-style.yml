@@ -1,0 +1,19 @@
+name: Course style check (report only)
+# "Matches Calculus I" check for course pages (owner OK Dec 15 2026): inline styles in course content, shared CSS versions
+# that differ from Calculus I, and classes with no shared rule. REPORT ONLY: the job never fails; the table goes in the
+# job summary. Making it blocking needs the owner's OK.
+on:
+  pull_request:
+    paths: ['**/*.html', 'assets/**/*.css', '*.css', 'scripts/course-style-check.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Course style check
+        continue-on-error: true
+        run: python3 scripts/course-style-check.py

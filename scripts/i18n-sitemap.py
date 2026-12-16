@@ -99,6 +99,23 @@ for l in LANGS:
     index.append(f'  <sitemap><loc>{SITE}{name}</loc><lastmod>{last}</lastmod></sitemap>\n')
     n += nloc
     print(f'  sitemap-{l}.xml {nloc} urls lastmod {last}')
+# Teacher sheet PDFs (Dec 2026 SEO pass for sheets): every downloadable PDF is its own crawlable URL, listed with lastmod
+# (committer date, or today when the file is new or modified). The sheet pages themselves are already in sitemap-en.xml.
+pdfs = sorted(glob.glob('assets/teacher-sheets/*.pdf'))
+if pdfs:
+    st = subprocess.run(['git', 'status', '--porcelain', '--', 'assets/teacher-sheets'], capture_output=True, text=True).stdout
+    dirty_pdf = {ln[3:].strip() for ln in st.splitlines()}
+    body, last = '', '0000-00-00'
+    for f in pdfs:
+        d = today if f in dirty_pdf else (commit_date(f)[1] or today)
+        last = max(last, d)
+        body += f'  <url><loc>{SITE}{f}</loc><lastmod>{d}</lastmod></url>\n'
+    name = 'sitemap-teacher-sheets.xml'
+    doc = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + '</urlset>\n'
+    old = open(name, encoding='utf8').read() if os.path.exists(name) else ''
+    if doc != old: open(name, 'w', encoding='utf8').write(doc)
+    index.append(f'  <sitemap><loc>{SITE}{name}</loc><lastmod>{last}</lastmod></sitemap>\n')
+    print(f'  {name} {len(pdfs)} PDFs lastmod {last}')
 index.append('</sitemapindex>\n')
 idx = ''.join(index)
 old = open('sitemap.xml', encoding='utf8').read() if os.path.exists('sitemap.xml') else ''

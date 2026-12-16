@@ -1,0 +1,39 @@
+# House rules for AI assistants (Saving Planets)
+
+Read this before changing anything. It applies to every assistant that edits this repo.
+
+## Who edits what
+- Two assistants edit this site: Claude, and Chief of Staff (Grok). Cursor has also been used. The owner assigns pages: before you touch a page, the owner tells the other assistants which pages you're on. Never edit a page someone else is working on. Record your assignment under *Work in progress* in `NOTES.md`.
+- Every change goes through a pull request: open the PR, wait for CI to pass, then squash-merge. Never push straight to `main`. Name branches `<assistant>/<topic>`: `claude/…` for Claude, `grok/…` for Chief of Staff (Grok).
+- After merging, check the live page at www.savingplanets.com in all 6 languages before calling it done. Deploys can take about 25 minutes.
+
+## The site
+- Mostly plain HTML and CSS, plus Python build scripts in `/scripts` and a little JavaScript.
+- Keep it HTML-first. Only add JavaScript for targeted learning tools (practice problems, simulations, calculators, maps). No heavy JS frameworks.
+- Six languages: English, French, Spanish, Arabic, Italian, Hebrew. Every change goes into all six. Arabic is Modern Standard Arabic, not Darija.
+- Site media lives in Cloudflare R2 (bucket `savingplanets-media`), not in the repo.
+- Videos must play in Safari on iPad.
+
+## Look and feel
+- "AERO template" or "template" means style, fonts and layout only, matching the AERO 101 course page. It never means content.
+- Buttons use the white liquid-glass style from AERO 101 and the home page.
+- Send the owner live links to review, not screenshots.
+
+## Sources and facts
+- Cite sources as clickable superscript numbers that jump to a numbered Sources list (APA 7) at the bottom of the page, with back-links.
+- Number figure and video captions (Figure 1.1, Video 1.1).
+- OpenStax sources include "CC BY-NC-SA 4.0" and "Access for free at openstax.org."
+- Never make up facts, numbers, quotes or testimonials. Only use real quotes with a source.
+
+## Tone and wording
+- No doom: never guilt or scare people into helping or giving. Keep it hopeful and practical.
+- Don't name staff in public copy, except on the About page.
+- Undergraduate programs are free self-study guides. Never suggest they're accredited degrees.
+
+## Publishing
+- Teacher sheets go to Tes. Course study guides go to OER Commons.
+- Nothing is published until it meets the platform's standard, then the STEM reviewer checks it, then the owner gives final approval.
+- Outreach emails are drafts only. The owner sends them.
+
+## Never without the owner's written OK
+- Changing Cloudflare or DNS settings, deleting Workers, or deleting storage.

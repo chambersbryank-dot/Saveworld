@@ -272,27 +272,33 @@ def main_html(lang, c, prefix):
     )
 
 def write_pages():
+    """Old addresses redirect into Space.html#orbits. The lesson itself lives on Space.html."""
+    hash_map = '{leo:"orbit-leo",meo:"orbit-meo",geo:"orbit-geo",heo:"orbit-heo",sso:"orbit-sso",lagrange:"orbit-lagrange",gto:"orbit-geo"}'
     for lang in ('en', 'fr', 'es', 'ar', 'it', 'he'):
-        src = ROOT / ('Space.html' if lang == 'en' else f'{lang}/Space.html')
-        text = src.read_text(encoding='utf-8')
-        head, rest = text.split('<body', 1)
-        head = head.replace('Space.html', 'Orbits_Explained.html')
         c = COPY[lang]
-        head = re.sub(r'<title>.*?</title>', f'<title>{e(c["title"])}</title>', head, count=1)
-        head = re.sub(r'(<meta name="description" content=")[^"]*', r'\1' + e(c['desc']), head, count=1)
-        head = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\1' + e(c['title']), head, count=1)
-        head = re.sub(r'(<meta property="og:description" content=")[^"]*', r'\1' + e(c['desc']), head, count=1)
-        head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', r'\1' + e(c['title']), head, count=1)
-        head = re.sub(r'(<meta name="twitter:title" content=")[^"]*', r'\1' + e(c['title']), head, count=1)
-        head = re.sub(r'(<meta name="twitter:description" content=")[^"]*', r'\1' + e(c['desc']), head, count=1)
-        head = head.replace('<meta name="sp:type" content="hub">', '<meta name="sp:type" content="page">')
-        body = '<body' + rest
-        body = re.sub(r'class="[^"]*"', 'class="pranjay orbits-page toc-sub"', body, count=1)
-        body = re.sub(r'<main\b.*?</main>', main_html(lang, c, '' if lang == 'en' else '../'), body, count=1, flags=re.S)
-        body = re.sub(r'\n<script src="[^"]*sat-view\.js[^"]*" defer></script>', '', body)
+        folder = '' if lang == 'en' else lang + '/'
+        rtl = ' dir="rtl"' if lang in ('ar', 'he') else ''
+        canon = f'https://www.savingplanets.com/{folder}Space.html#orbits'
+        page = (
+            '<!DOCTYPE html>\n'
+            f'<html lang="{lang}"{rtl}>\n<head>\n<meta charset="utf-8">\n'
+            f'<title>{e(c["title"])}</title>\n'
+            '<meta name="robots" content="noindex, follow">\n'
+            f'<link rel="canonical" href="{canon}">\n'
+            '<meta http-equiv="refresh" content="0; url=Space.html#orbits">\n'
+            '<script>(function(){var map=' + hash_map + ';'
+            'var h=(location.hash||"").replace(/^#/,"");'
+            'var id=map[h]||(h.indexOf("orbit-")===0?h:"orbits");'
+            'var u="Space.html#"+id;'
+            'var m=document.querySelector(\'meta[http-equiv="refresh"]\');'
+            'if(m)m.setAttribute("content","0; url="+u);location.replace(u);})();</script>\n'
+            '<link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">\n'
+            '</head>\n'
+            f'<body><p><a href="Space.html#orbits">{e(c["title"])}</a></p></body>\n</html>\n'
+        )
         out = ROOT / ('Orbits_Explained.html' if lang == 'en' else f'{lang}/Orbits_Explained.html')
-        out.write_text(head + body, encoding='utf-8')
-        print('wrote', out.relative_to(ROOT))
+        out.write_text(page, encoding='utf-8')
+        print('redirect', out.relative_to(ROOT))
 
 def patch_site():
     n_badge = n_help = n_nav = n_mark = 0
@@ -323,31 +329,15 @@ def patch_site():
     print('horizon badges removed', n_badge, 'world-map marks', n_mark, 'sticky removed', n_help, 'space nav removed', n_nav)
 
 def sitemaps():
-    block = (
-        '  <url><loc>https://www.savingplanets.com/{loc}Orbits_Explained.html</loc>'
-        '<xhtml:link rel="alternate" hreflang="en" href="https://www.savingplanets.com/Orbits_Explained.html"/>'
-        '<xhtml:link rel="alternate" hreflang="fr" href="https://www.savingplanets.com/fr/Orbits_Explained.html"/>'
-        '<xhtml:link rel="alternate" hreflang="es" href="https://www.savingplanets.com/es/Orbits_Explained.html"/>'
-        '<xhtml:link rel="alternate" hreflang="ar" href="https://www.savingplanets.com/ar/Orbits_Explained.html"/>'
-        '<xhtml:link rel="alternate" hreflang="it" href="https://www.savingplanets.com/it/Orbits_Explained.html"/>'
-        '<xhtml:link rel="alternate" hreflang="he" href="https://www.savingplanets.com/he/Orbits_Explained.html"/>'
-        '<xhtml:link rel="alternate" hreflang="x-default" href="https://www.savingplanets.com/Orbits_Explained.html"/>'
-        '<lastmod>2026-11-29</lastmod></url>\n'
-    )
-    langs = {'en': '', 'fr': 'fr/', 'es': 'es/', 'ar': 'ar/', 'it': 'it/', 'he': 'he/'}
-    for lang, loc in langs.items():
-        p = ROOT / f'sitemap-{lang}.xml'
+    """The lesson is on Space.html#orbits. Do not list the redirect URL."""
+    for p in ROOT.glob('sitemap*.xml'):
         t = p.read_text(encoding='utf-8')
-        if 'Orbits_Explained.html' in t:
-            continue
-        needle = f'https://www.savingplanets.com/{loc}Space.html</loc>'
-        i = t.find(needle)
-        if i < 0:
-            raise SystemExit('sitemap anchor missing ' + lang)
-        line_end = t.find('\n', i)
-        t = t[:line_end + 1] + block.format(loc=loc) + t[line_end + 1:]
-        p.write_text(t, encoding='utf-8')
-        print('sitemap', lang)
+        t2 = re.sub(
+            r'\n?  <url><loc>https://www\.savingplanets\.com/(?:[a-z]{2}/)?Orbits_Explained\.html</loc>[\s\S]*?</url>',
+            '', t)
+        if t2 != t:
+            p.write_text(t2, encoding='utf-8')
+            print('sitemap removed orbits page', p.name)
 
 def notes():
     p = ROOT / 'NOTES.md'
@@ -373,6 +363,4 @@ def notes():
 
 if __name__ == '__main__':
     write_pages()
-    patch_site()
     sitemaps()
-    notes()

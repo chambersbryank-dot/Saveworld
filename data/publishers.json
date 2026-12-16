@@ -1,0 +1,114 @@
+{
+  "_doc": "Organizations that publish Saving Planets materials, shown on the About page (Publishing milestones, #milestones). Owner rule Dec 15 2026: add an organization only after Chief of Staff has verified a live public listing there. Fields: organization, description (a one-line BLUF about the organization, about 35-45 characters so it fits one line on a card, from its own site; all six languages en, fr, es, ar, it, he), url (the organization's site), kinds (\"courses\" = Courses (Study Guides), \"teacher_sheets\" = Teacher Sheets), first_verified and last_verified (YYYY-MM-DD). After editing, run python3 scripts/build-published.py (the weekly build also runs it).",
+  "publishers": [
+    {
+      "organization": "OER Commons",
+      "description": {
+        "en": "Open educational resources library",
+        "fr": "Ressources éducatives libres en ligne",
+        "es": "Recursos educativos abiertos en línea",
+        "ar": "مكتبة موارد تعليمية مفتوحة",
+        "it": "Biblioteca di risorse educative aperte",
+        "he": "ספריית משאבי לימוד פתוחים"
+      },
+      "url": "https://oercommons.org/",
+      "kinds": [
+        "courses"
+      ],
+      "first_verified": "2026-11-19",
+      "last_verified": "2026-12-14"
+    },
+    {
+      "organization": "MERLOT",
+      "description": {
+        "en": "Cal State’s free open learning library",
+        "fr": "Bibliothèque éducative libre de Cal State",
+        "es": "Biblioteca educativa abierta de Cal State",
+        "ar": "مكتبة تعليمية مجانية من جامعة ولاية كاليفورنيا",
+        "it": "Biblioteca didattica gratuita di Cal State",
+        "he": "ספריית למידה חינמית של Cal State"
+      },
+      "url": "https://www.merlot.org/",
+      "kinds": [
+        "teacher_sheets"
+      ],
+      "first_verified": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "organization": "NCASE",
+      "description": {
+        "en": "Aviation and space education coalition",
+        "fr": "Coalition pour l’éducation aérospatiale",
+        "es": "Coalición para la educación aeroespacial",
+        "ar": "ائتلاف التعليم في مجال الطيران والفضاء",
+        "it": "Coalizione per l’educazione aerospaziale",
+        "he": "קואליציה לחינוך תעופה וחלל"
+      },
+      "url": "https://ncase.org/",
+      "kinds": [
+        "courses",
+        "teacher_sheets"
+      ],
+      "first_verified": "2026-12-15",
+      "last_verified": "2026-12-15"
+    }
+  ],
+  "_doc_listed": "Listed (not published): platforms that list Saving Planets itself. Shown as one plain line under the cards on About. Fields: organization, url, note (six languages, what is listed), last_verified.",
+  "listed": [
+    {
+      "organization": "OER World Map",
+      "url": "https://oerworldmap.org/",
+      "note": {
+        "en": "lists Saving Planets as a service",
+        "fr": "référence Saving Planets comme service",
+        "es": "incluye Saving Planets como servicio",
+        "ar": "تُدرج Saving Planets كخدمة",
+        "it": "elenca Saving Planets come servizio",
+        "he": "מציגה את Saving Planets כשירות"
+      },
+      "last_verified": "2026-12-15"
+    }
+  ],
+  "_doc_outreach": "Outreach underway (owner rule Dec 15 2026): organizations we have submitted to and are waiting on. Never shown as published. Move an organization to publishers only after Chief of Staff verifies its live public listing. Fields: organization, region (uk, us, europe, canada; add others to REGIONS in scripts/build-published.py), status (optional, six languages; default \"Submitted, awaiting review\"), url (optional, the organization's site, add only once checked), last_checked (YYYY-MM-DD; the build warns after 30 days). Not on the public page until submitted: Teach Earth, Teachers Pay Teachers, NAAEE eePRO.",
+  "outreach": [
+    {
+      "organization": "Tes",
+      "region": "uk",
+      "last_checked": "2026-12-15",
+      "status": {
+        "en": "Teacher sheets submitted, awaiting Tes review",
+        "fr": "Fiches enseignants soumises, en attente d’examen par Tes",
+        "es": "Fichas para docentes enviadas, en espera de revisión de Tes",
+        "ar": "أُرسلت أوراق المعلمين، بانتظار مراجعة Tes",
+        "it": "Schede per insegnanti inviate, in attesa di revisione da parte di Tes",
+        "he": "דפים למורים נשלחו, ממתינים לבדיקה של Tes"
+      }
+    },
+    {
+      "organization": "ComPADRE",
+      "region": "us",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "organization": "UC Santa Cruz Climate Teaching Resource Library",
+      "region": "us",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "organization": "EGU Educational Resources",
+      "region": "europe",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "organization": "Reboot Education",
+      "region": "uk",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "organization": "Resources for Rethinking",
+      "region": "canada",
+      "last_checked": "2026-12-15"
+    }
+  ]
+}

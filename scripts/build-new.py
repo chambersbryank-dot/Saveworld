@@ -152,3 +152,10 @@ def main():
         ch += sitemap_pages.ensure_url(f'{SITE}{d(l)}{PAGE}', today.isoformat(), 'weekly', '0.6')
     print(f'build-new: {len(dates)} dated solutions, writes={ch}')
 if __name__ == '__main__': main()
+
+# Dec 13 2026: keep the refreshed (AERO 101 / homepage "pranjay") layout on the pages this generator writes. The pass is idempotent and skips pages that are already refreshed.
+try:
+    import refresh_layout as _RL
+    _RL.apply(['Changelog.html'])
+except ImportError:
+    pass

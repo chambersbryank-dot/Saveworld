@@ -1,0 +1,65 @@
+name: Rebuild search index
+
+# Rebuilds the committed search indexes (pagefind/ and search/semantic-*, search/hubs.json) with scripts/build-search.mjs,
+# so nobody needs a local npm install. Added Dec 13 2026 for the @huggingface/transformers 3 -> 4 upgrade.
+# - Runs by hand (Actions > Rebuild search index > Run workflow) on any branch, or on a push to a branch whose name
+#   ends in "search-rebuild" that changes package.json / package-lock.json.
+# - Quick check: builds the index twice from the same pages, once with main's packages and once with this branch's,
+#   and compares them with scripts/search-compare.mjs (vector similarity + top results for test questions). If they
+#   differ, the job fails and nothing is committed.
+# - On a branch other than main it commits the new index to that branch (then open or update a PR as usual).
+#   On main it only builds and checks; it never pushes to main.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ['**search-rebuild']
+    paths: ['package.json', 'package-lock.json', '.github/workflows/search-index.yml', 'scripts/build-search.mjs']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: search-index-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Baseline index with main's packages
+        run: |
+          git fetch --depth=1 origin main
+          mkdir -p /tmp/branch-pkg && cp package.json package-lock.json /tmp/branch-pkg/
+          git show origin/main:package.json > package.json
+          git show origin/main:package-lock.json > package-lock.json
+          npm ci --no-audit --no-fund
+          node -p "'baseline transformers ' + JSON.parse(require('fs').readFileSync('node_modules/@huggingface/transformers/package.json')).version"
+          node scripts/build-search.mjs . /tmp/old
+      - name: New index with this branch's packages
+        run: |
+          cp /tmp/branch-pkg/package.json /tmp/branch-pkg/package-lock.json .
+          rm -rf node_modules
+          npm ci --no-audit --no-fund
+          node -p "'new transformers ' + JSON.parse(require('fs').readFileSync('node_modules/@huggingface/transformers/package.json')).version"
+          npm ls tar || true
+          node scripts/build-search.mjs . /tmp/new
+      - name: Quick check (old vs new index)
+        run: node scripts/search-compare.mjs /tmp/old /tmp/new | tee /tmp/compare.txt
+      - name: Commit the new index to this branch
+        if: github.ref != 'refs/heads/main'
+        run: |
+          rm -rf pagefind && cp -r /tmp/new/pagefind pagefind
+          cp /tmp/new/search/semantic-index.json /tmp/new/search/semantic-vectors.bin /tmp/new/search/hubs.json search/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A pagefind search/semantic-index.json search/semantic-vectors.bin search/hubs.json
+          if git diff --cached --quiet; then echo "Index unchanged"; exit 0; fi
+          { echo "Search index rebuilt with this branch's packages (Actions)"; echo; tail -n 30 /tmp/compare.txt; } > /tmp/msg.txt
+          git commit -q -F /tmp/msg.txt
+          git push origin HEAD:${{ github.ref_name }}

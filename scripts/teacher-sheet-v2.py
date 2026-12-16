@@ -1,0 +1,409 @@
+#!/usr/bin/env python3
+"""Teacher sheet v2 (Dec 6, 2026 pilot, English only). Renders the new Tes-template structure into the
+For Teachers block of a topic page, from data/teacher-sheets/en/<Page>.json.
+
+Content uses semantic markup and ts-* class names so the teacher-page restyle can style it. A small standing
+print rule (in a <style> the generator inserts) starts the Answer Key at the top of a new printed page, so
+future sheets inherit that without editing shared CSS. The generated STANDARDS block is kept verbatim.
+The For Teachers block stays between <!-- TEACHER:START --> and <!-- TEACHER:END -->, with id="teachers",
+class "teacher-box" and a .teacher-actions paragraph, so batchb.js (print, email, ?sheet=1 view, related
+sheets) keeps working unchanged.
+
+Usage: python3 scripts/teacher-sheet-v2.py [Page.html ...]   (default: every file in data/teacher-sheets/en)
+Idempotent."""
+import json, re, sys, os, html, glob
+E = lambda s: html.escape(str(s), quote=True)
+_CITE = re.compile(r'\s*((?:\[\d+\])+)')
+_SEEN = {}   # citation number -> times cited so far in this render (ids ts-r<n>-<k>, for the back links in Sources)
+def _cite_links(group, sep):
+    out = []
+    for n in re.findall(r'\d+', group):
+        k = _SEEN[n] = _SEEN.get(n, 0) + 1
+        out.append(f'<a class="ts-ref" id="ts-r{n}-{k}" href="#ts-src-{n}" aria-label="Source {n}">{n}</a>')
+    return sep.join(out)
+def refs(s):
+    """Bracketed source numbers [n] become superscript links down to the numbered entry in Sources (Dec 6, 2026).
+    A cell that holds only source numbers shows them as plain linked numbers."""
+    t = E(s)
+    if re.fullmatch(r'\s*(?:\[\d+\])+\s*', t):
+        return '<span class="ts-cite-cell">' + _cite_links(t, ', ') + '</span>'
+    return _CITE.sub(lambda m: '<sup class="ts-cite">' + _cite_links(m.group(1), '<span class="ts-comma">,</span>') + '</sup>', t)
+def table(head, rows, cls='ts-table', caption=None):
+    o = [f'<div class="ts-table-wrap"><table class="{cls}">']
+    if caption: o.append(f'<caption>{refs(caption)}</caption>')
+    o.append('<thead><tr>' + ''.join(f'<th scope="col">{E(h)}</th>' for h in head) + '</tr></thead><tbody>')
+    for r in rows:
+        o.append('<tr>' + f'<th scope="row">{refs(r[0])}</th>' + ''.join(f'<td data-label="{E(head[i + 1]) if i + 1 < len(head) else ""}">{refs(c)}</td>' for i, c in enumerate(r[1:])) + '</tr>')
+    o.append('</tbody></table></div>')
+    return ''.join(o)
+def ul(items, tag='ul', cls=''):
+    c = f' class="{cls}"' if cls else ''
+    return f'<{tag}{c}>' + ''.join(f'<li>{refs(i)}</li>' for i in items) + f'</{tag}>'
+
+def fig(src, alt, w=None, img_base=''):
+    """Figure with real alt text. src is relative to the site root; img_base is '' on the site and a file:// base for the PDF build."""
+    wid = f' style="max-width:{int(w)}%"' if w else ''
+    return f'<figure class="ts-fig"><img src="{E(img_base + src)}" alt="{E(alt)}" loading="lazy"{wid}></figure>'
+def blocks(items, img_base=''):
+    """Ordered content blocks for student pages and answer keys. Each item is a one-key dict:
+    h (h4 heading), h3 (h3 heading), p (paragraph), ol, ul (lists), table ({head, rows, cls}), fig ({src, alt, w}),
+    namedate (Name and Date line), writing (blank lines to write on, n)."""
+    o = []
+    for it in items:
+        (k, v), = it.items()
+        if k == 'h': o.append(f'<h4>{refs(v)}</h4>')
+        elif k == 'h3': o.append(f'<h3>{refs(v)}</h3>')
+        elif k == 'p': o.append(f'<p>{refs(v)}</p>')
+        elif k == 'ol': o.append(ul(v, 'ol', 'ts-questions'))
+        elif k == 'ul': o.append(ul(v))
+        elif k == 'table': o.append(table(v['head'], v['rows'], v.get('cls', 'ts-table'), v.get('caption')))
+        elif k == 'fig': o.append(fig(v['src'], v['alt'], v.get('w'), img_base))
+        elif k == 'namedate': o.append('<p class="ts-namedate">Name: ______________________________ &nbsp; Date: ______________</p>')
+        elif k == 'writing': o.append('<div class="ts-lines" aria-hidden="true">' + '<p>&nbsp;</p>' * int(v) + '</div>')
+        else: raise ValueError('unknown block ' + k)
+    return ''.join(o)
+
+# Standing labels and print rule (Dec 6, 2026): the Answer Key is a clear heading and starts a new printed page.
+# Translations are used when a sheet is built in that language; English pages stay in English.
+ANSWER_KEY_LABEL = {
+    'en': 'Answer Key',
+    'es': 'Clave de respuestas',
+    'fr': 'Corrigé',
+    'it': 'Chiave delle risposte',
+    'he': 'מפתח תשובות',
+    'ar': 'مفتاح الإجابات',
+}
+TS_FIG_CSS = (
+    '<style>\n'
+    '.ts-fig, .ts-card { margin: .6rem 0; }\n'
+    '.ts-fig img, .ts-card img { max-width: 100%; height: auto; }\n'
+    '.ts-card img { max-width: min(100%, 34rem); }\n'
+    '.ts-credit { font-size: .85em; }\n'
+    '.ts-write td { height: 3.4rem; }\n'
+    '@media print {\n'
+    '  .ts-student, .ts-cards { break-before: page; page-break-before: always; }\n'
+    '  .ts-fig, .ts-card, .ts-student table, .ts-student li { break-inside: avoid; page-break-inside: avoid; }\n'
+    '}\n'
+    '</style>'
+)
+TS_PRINT_CSS = (
+    '<style>\n'
+    '@media print {\n'
+    '  html, html.dark { background: #fff !important; color-scheme: light !important; }\n'
+    '  html body, html body.pranjay, html body.pranjay.toc-sub[class], html body main, .sp-hub.teacher-box { background: #fff !important; }\n'
+    '  .ts-key { break-before: page; page-break-before: always; }\n'
+    '  .ts-key > h3 { break-after: avoid; page-break-after: avoid; }\n'
+    '}\n'
+    '</style>'
+)
+def sheet_lang(page='', d=None):
+    if d and d.get('lang') in ANSWER_KEY_LABEL:
+        return d['lang']
+    top = page.replace('\\', '/').split('/')[0] if page else ''
+    if top in ANSWER_KEY_LABEL:
+        return top
+    return 'en'
+def answer_key_label(page='', d=None):
+    if d and d.get('answer_key_label'):
+        return d['answer_key_label']
+    return ANSWER_KEY_LABEL[sheet_lang(page, d)]
+
+# Dec 13, 2026: the review log is filled from data["review"], copied from the signed rows of the review sign-off log.
+# Keys: fact_check, curriculum, founder, trial; each {"who": role, "date": "Month D, YYYY", "notes": optional}.
+# A step with no entry stays blank. Never fill a step that has not been signed off.
+REVIEW_STEPS = [('fact_check', 'Fact check by a person', '', ''),
+                ('curriculum', 'Curriculum review', 'Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist)', 'Classroom use and curriculum fit.'),
+                ('founder', 'Founder approval', '', ''),
+                ('trial', 'Classroom trial', '', 'Not yet trialed.')]
+REQUIRED_REVIEW = ('fact_check', 'curriculum', 'founder')  # default; a sheet's data may set "review_required"
+def required(d): return tuple(d.get('review_required') or REQUIRED_REVIEW)
+def curriculum_review(d): return 'curriculum' in required(d)
+REVIEW_TEXT_STAFF = ('Before release, the sheet is reviewed for classroom use and curriculum fit by Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist). '
+                     'They review and assist with curriculum buildout. They are not the authors of the science.')
+REVIEW_TEXT_FOUNDER = 'Before release, every fact is checked by a person against its numbered source, and the sheet is approved by the Founder.'
+def review_text(d): return REVIEW_TEXT_STAFF if curriculum_review(d) else REVIEW_TEXT_FOUNDER
+REVIEW_NAMES = {'fact_check': 'fact check', 'curriculum': 'curriculum review', 'founder': 'Founder approval'}
+def review_status(d):
+    r = d.get('review') or {}
+    req = required(d)
+    done = [k for k in req if (r.get(k) or {}).get('date')]
+    if len(done) == len(req):
+        names = [REVIEW_NAMES[k] for k in req]
+        names = ', '.join(names[:-1]) + ' and ' + names[-1] if len(names) > 1 else names[0]
+        return f"Reviewed by a person: {names} completed {r['founder']['date']}."
+    if not done:
+        return 'Review by a person: pending.'
+    left = [REVIEW_NAMES[k] for k in req if k not in done]
+    parts = '; '.join(f"{REVIEW_NAMES[k]} {r[k]['date']}" for k in done)
+    return f"Reviewed by a person: {parts}. In progress: {' and '.join(left)}."
+def review_rows(d):
+    r = d.get('review') or {}
+    checked = bool(r.get('fact_check', {}).get('date'))
+    rows = [['Draft and source check', 'SI tools', d['sources_checked'],
+             'Figures traced to the numbered sources.' + ('' if checked else ' Not yet checked by a person.')]]
+    for k, step, who, notes in REVIEW_STEPS:
+        e = r.get(k) or {}
+        rows.append([step, e.get('who') or who, e.get('date', ''), e.get('notes') or notes])
+    return rows
+
+def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', page='', img_base='', pdf_mode=False, variant='web'):
+    _SEEN.clear()
+    o = [head_html]
+    if not pdf_mode: o.append(f'<p class="ts-kicker">Teacher sheet</p><p class="ts-title"><strong>{E(d["title"])}</strong></p>')
+    o.append(f'<p class="ts-lead">{refs(d["lead"])}</p>')
+    o.append(actions_html)
+    if pdf_href:
+        o.append(f'<p class="ts-download"><a href="{E(pdf_href)}" download>Download the teacher sheet (PDF): {E(d["title"])}</a></p>')
+    o.append('<div class="ts-made" role="note"><h3>How this sheet was made and checked</h3>'
+             '<p>Written and structured by Saving Planets, with SI support for research and first drafts. Every fact is traced to a numbered source in Sources and further reading. '
+             + review_text(d) + '</p>'
+             f'<p class="ts-meta">Version {E(d["version"])}. Sources checked {E(d["sources_checked"])}. {E(review_status(d))}</p></div>')
+    glance = [[k, (f"Sources last checked {d['sources_checked']}. {review_status(d)}" if k == 'Last reviewed' else v)] for k, v in d['glance']]
+    o.append('<h3>At a glance</h3>' + table(['Item', 'Details'], glance, 'ts-table ts-glance'))
+    o.append('<h3>Big question and learning goals</h3>')
+    o.append(f'<p class="ts-bigq"><strong>Big question:</strong> {refs(d["big_question"])}</p>')
+    o.append('<p>By the end of the lesson, students will be able to:</p>' + ul(d['goals'], 'ol'))
+    o.append('<p>Success criteria, in student words:</p>' + ul(d['success']))
+    o.append('<h3>Teacher background</h3>')
+    for h, p in d['background']:
+        o.append(f'<h4>{E(h)}</h4>' + (ul(p) if isinstance(p, list) else f'<p>{refs(p)}</p>'))
+    o.append('<h4>Words to teach</h4>' + table(['Word', 'Student-friendly meaning', 'Source'], d['words']))
+    o.append('<h4>Common mistakes and how to fix them</h4>' + ul(d['mistakes']))
+    o.append(f'<p class="ts-prereq"><strong>Skills students should already have:</strong> {refs(d["prereq"])}</p>')
+    o.append(f'<h3>Lesson plan: {d["plan_minutes"]} minutes</h3>')
+    o.append(table(['Stage', 'Minutes', 'What the teacher does', 'What students do and what you see'], d['plan'], 'ts-table ts-plan'))
+    o.append('<h4>Before class</h4>' + ul(d['prep']))
+    o.append(f'<h4>If you have less time</h4><p>{refs(d["short"])}</p>')
+    if d.get('student_pages'):
+        o.append(TS_FIG_CSS)
+        # Approved-template layout: separate student pages, image cards, support, rubric, then the Answer Key on a new page.
+        for sp in d['student_pages']:
+            o.append(f'<div class="ts-student"><h3>{E(sp["title"])}</h3>' + blocks(sp['blocks'], img_base) + '</div>')
+        if d.get('image_cards'):
+            ic = d['image_cards']
+            o.append(f'<div class="ts-cards"><h3>{E(ic["title"])}</h3><p>{refs(ic["intro"])}</p>')
+            for c in ic['cards']:
+                o.append(f'<figure class="ts-card"><figcaption class="ts-card-h"><strong>{E(c["title"])}</strong></figcaption>'
+                         f'<img src="{E(img_base + c["src"])}" alt="{E(c["alt"])}" loading="lazy">'
+                         f'<p>{refs(c["caption"])}</p><p class="ts-credit">{refs(c["credit"])}</p></figure>')
+            o.append('</div>')
+        o.append('<h3>Support, challenge and access</h3>' + table(['Need', 'What to offer'], d['support']))
+        o.append('<h3>How to assess it</h3>' + (f'<p>{refs(d["rubric_intro"])}</p>' if d.get('rubric_intro') else '') + table(d['rubric']['head'], d['rubric']['rows'], 'ts-table ts-rubric'))
+        o.append(TS_PRINT_CSS)
+        o.append(f'<div class="ts-key"><h3>{E(answer_key_label(page, d))}</h3>' + blocks(d['answers_blocks'], img_base) + '</div>')
+    else:
+        o.append('<h3>Student tasks</h3>')
+        o.append(f'<p class="ts-data-note">{refs(d["tasks_intro"])}</p>')
+        dt = d['data_table']
+        if 'row' in dt:
+            o.append(table(dt['head'], [dt['row']], 'ts-table ts-data'))
+        else:
+            o.append(table(dt['head'], dt['rows'], 'ts-table ts-data'))
+        if d.get('alert_table'):
+            a_ = d['alert_table']; o.append(table(a_['head'], a_['rows'], 'ts-table ts-ref-table', a_.get('caption')))
+        for h, qs in d['tasks']:
+            o.append(f'<h4>{E(h)}</h4>' + ul(qs, 'ol', 'ts-questions'))
+        o.append(TS_PRINT_CSS)
+        o.append(f'<div class="ts-key"><h3>{E(answer_key_label(page, d))}</h3>')
+        for h, p in d['answers']:
+            o.append(f'<h4>{E(h)}</h4><p>{refs(p)}</p>')
+        o.append('</div>')
+        o.append('<h3>Support, challenge and access</h3>' + table(['Need', 'What to offer'], d['support']))
+        o.append('<h3>How to assess it</h3>' + table(d['rubric']['head'], d['rubric']['rows'], 'ts-table ts-rubric'))
+    o.append('<h3>How this helps save planets</h3><div class="ts-planet">'
+             f'<p><strong>For people:</strong> {refs(d["planet"]["people"])}</p>'
+             f'<p><strong>For nature:</strong> {refs(d["planet"]["nature"])}</p></div>')
+    o.append('<h3>How this lesson fits the standards</h3>')
+    o.append(table(['Standard', 'Official wording', 'How well it fits', 'What is and is not covered'], d['alignment'], 'ts-table ts-align'))
+    if d.get('dimensions'):
+        o.append('<h4>The three dimensions of NGSS learning</h4>' + table(d['dimensions']['head'], d['dimensions']['rows'], 'ts-table ts-dims'))
+    o.append(f'<p class="ts-align-note">{refs(d["alignment_note"])}</p>')
+    o.append(standards_html + '<!-- STD-SLOT -->')
+    o.append('<h3 id="ts-sources">Sources and further reading</h3>')
+    o.append(f'<p>Each source was opened and checked on {E(d["sources_checked"])}. Source numbers match the superscript numbers on this sheet: select a number to jump here, and the arrow beside a source to return to the text. ' + refs(d.get('endorse_note', 'This sheet was not reviewed or endorsed by NOAA, NASA, or the NGSS or Common Core organizations.')) + '</p><ol class="ts-sources">')
+    for i, (t, c, u, lic) in enumerate(d['sources'], 1):
+        o.append(f'<li id="ts-src-{i}">&ldquo;{E(t)},&rdquo; {E(c)}. <a href="{E(u)}" target="_blank" rel="noopener">{E(u)}</a>.' + (f' {E(lic)}.' if lic else '')
+                 + (f' <a class="ts-back" href="#ts-r{i}-1" aria-label="Back to where source {i} is cited" title="Back to the text">&#8593;</a>' if _SEEN.get(str(i)) else '') + '</li>')
+    o.append('</ol>')
+    teach_start = len(o)
+    if d.get('source_extra'):
+        for t_ in d['source_extra']: o.append(f'<p>{refs(t_)}</p>')
+    if d.get('design'):
+        o.append(f'<h4>How this sheet is designed</h4><p>{E(d["design"])}</p>')
+    if d.get('credits'):
+        o.append(f'<h4>License and credits</h4><p>{E(d["credits"])}</p>')
+    if d.get('site_links') and not d.get('teach_it_intro'):
+        # Ocean sheets (Dec 6): short "On savingplanets.com" list.
+        o.append('<h4>On savingplanets.com</h4>' + '<ul class="ts-site-links">' + ''.join(f'<li><a href="{E(base + u)}">{E(t)}{(" (" + E(base + u) + ")") if base else ""}</a></li>' for t, u, *_ in d['site_links']) + '</ul>')
+    elif d.get('site_links'):
+        teach_start = len(o)
+        # Approved-template "Teach it with savingplanets.com" section (Webb, Dec 6): blurbs; QR codes in the PDF only.
+        o.append('<h3 id="ts-teach-it">Teach it with savingplanets.com</h3>')
+        o.append(f'<p>{E(d["teach_it_intro"])}</p>')
+        if pdf_mode:
+            rows = []
+            for ln in d['site_links']:
+                t_, u_ = ln[0], ln[1]; blurb = ln[2] if len(ln) > 2 else ''; qr = ln[3] if len(ln) > 3 else ''
+                cell = f'<strong>{E(t_)}</strong>' + (f'<br>{E(blurb)}' if blurb else '') + f'<br><a href="{E(base + u_)}">{E(base + u_)}</a>'
+                q = f'<img class="ts-qr" src="{E(img_base + qr)}" alt="QR code for {E(base + u_)}">' if qr else ''
+                rows.append(f'<tr><td>{cell}</td><td class="ts-qrcell">{q}</td></tr>')
+            o.append('<div class="ts-table-wrap"><table class="ts-table ts-teachit"><thead><tr><th scope="col">Classroom link</th><th scope="col">Scan</th></tr></thead><tbody>' + ''.join(rows) + '</tbody></table></div>')
+        else:
+            o.append('<ul class="ts-site-links">' + ''.join(
+                f'<li><a href="{E(ln[0+1])}">{E(ln[0])}</a>' + (f' {E(ln[2])}' if len(ln) > 2 and ln[2] else '') + '</li>' for ln in d['site_links']) + '</ul>')
+    teach_html = ''.join(o[teach_start:]) if d.get('teach_it_intro') and d.get('site_links') else ''
+    if teach_html: del o[teach_start:]
+    if d.get('further'):
+        o.append(f'<p>{refs(d["further"])}</p>')
+    o.append('<div class="ts-review" role="note"><h3>' + ('Curriculum review' if curriculum_review(d) else 'Review log') + '</h3>'
+             '<p>' + review_text(d) + '</p>'
+             + table(['Step', 'Who', 'Date', 'Notes'], review_rows(d), 'ts-table ts-log')
+             + ('<p>Tried this in class? Tell us how it went, or what to fix, through the Teachers and Schools section of the Contact page. Corrections are credited.</p>' if variant == 'tes' else '<p>Tried this in class? Tell us how it went, or what to fix, through the <a href="' + base + 'Contact.html#dept-teachers">Teachers and Schools section of the Contact page</a>' + (' (' + base + 'Contact.html#dept-teachers)' if base else '') + '. Corrections are credited.</p>') + '</div>')
+    o.append(teach_html)
+    return ''.join(o)
+
+def standards_block(page):
+    """Same output as build-standards.py block('en', page), so the two scripts agree."""
+    D = json.load(open('assets/data/standards.json', encoding='utf8'))
+    cs = D['pages'].get(page)
+    if not cs: return None
+    lis = ''.join(f'<li><a href="{D["codes"][c]["url"]}" target="_blank" rel="noopener"><strong>{E(c.replace("CCSS.ELA-LITERACY.", "CCSS "))}</strong></a> <span class="std-band">(Grade {D["codes"][c]["band"]})</span> <span lang="en">{E(D["codes"][c]["text"])}</span></li>' for c in cs)
+    return ('<!-- STANDARDS:START --><div class="std-box"><h3>Standards Alignment</h3><p class="std-note">U.S. Next Generation Science Standards (NGSS) and Common Core. Official text, in English.</p>'
+            f'<ul class="std-list">{lis}</ul></div><!-- STANDARDS:END -->')
+
+def pdf_path(page):
+    return 'assets/teacher-sheets/' + page.replace('.html', '') + '-teacher-sheet.pdf'
+
+CSS_PREFIX = 'html body.pranjay.soln-page .teacher-box'
+CSS_TPL = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'teacher-sheet-v2.css.tpl')
+def sheet_css():
+    """The shared teacher sheet design, with the @P@ scope expanded (used in batchb.css and inlined into the teacher PDFs)."""
+    return open(CSS_TPL, encoding='utf8').read().replace('@P@', CSS_PREFIX).strip() + '\n'
+def sync_css(path='batchb.css'):
+    """Write the shared design into batchb.css between TS-V2 markers (idempotent). Bump the ?v= cache strings separately."""
+    css = open(path, encoding='utf8').read()
+    block = '/* TS-V2:START */\n' + sheet_css() + '/* TS-V2:END */\n'
+    if '/* TS-V2:START */' in css:
+        new = re.sub(r'/\* TS-V2:START \*/.*?/\* TS-V2:END \*/\n', lambda m: block, css, count=1, flags=re.S)
+    else:
+        m = re.search(r'/\* 44px tap target for citation links.*?\n@media print \{\n  a\.ts-ref \{[^\n]*\}\n\}\n', css, re.S)
+        if not m: raise SystemExit('batchb.css: citation block not found')
+        new = css[:m.start()] + block + css[m.end():]
+    if new != css:
+        open(path, 'w', encoding='utf8').write(new); print('updated', path)
+    else: print('unchanged', path)
+
+# ---- SEO (Dec 6, 2026): LearningResource JSON-LD, PDF alternate link, Teachers hub index ----
+SITE = 'https://www.savingplanets.com/'
+CC_URL = 'https://creativecommons.org/licenses/by-nc-sa/4.0/'
+LR_RX = re.compile(r'<script type="application/ld\+json">((?:(?!</script>).)*?"@type": ?"LearningResource"(?:(?!</script>).)*?)</script>\n?', re.S)
+def _plain(s):
+    return re.sub(r'\s*\[\d+\]', '', str(s)).strip()
+def iso_date(s):
+    import datetime
+    return datetime.datetime.strptime(s, '%B %d, %Y').date().isoformat()
+def topic_name(src, d):
+    m = re.search(r'<script type="application/ld\+json">(\{(?:(?!</script>).)*?"@type": ?"Article"(?:(?!</script>).)*?)</script>', src, re.S)
+    if m:
+        try: return json.loads(m.group(1)).get('headline') or d['title']
+        except Exception: pass
+    return d['title']
+def learning_resource(page, d, src):
+    D = json.load(open('assets/data/standards.json', encoding='utf8'))
+    U = SITE + page
+    al = []
+    for std, text, level, note in d['alignment']:
+        code = std.replace('NGSS ', '').replace('CCSS ', '')
+        if std.startswith('NGSS'): fw, url = 'Next Generation Science Standards (NGSS)', f'https://www.nextgenscience.org/search-standards?keys={code}'
+        elif code.startswith('MP.'): fw, url = 'Common Core State Standards (Mathematics)', 'https://www.thecorestandards.org/Math/Practice/'
+        elif re.match(r'^\d\.[A-Z]+\.', code): fw, url = 'Common Core State Standards (Mathematics)', 'https://www.thecorestandards.org/Math/Content/' + code.replace('.', '/') + '/'
+        else: fw, url = 'Common Core State Standards (ELA)', 'https://www.thecorestandards.org/ELA-Literacy/' + code.replace('.', '/') + '/'
+        al.append({'@type': 'AlignmentObject', 'alignmentType': 'teaches', 'educationalFramework': fw, 'targetName': std, 'targetUrl': url,
+                   'targetDescription': f'{level} fit. {_plain(text)}'})
+    lr = {'@context': 'https://schema.org', '@type': 'LearningResource', '@id': U + '#teacher-sheet',
+          'name': d['title'] + ': teacher sheet', 'description': _plain(d['lead']), 'url': U, 'mainEntityOfPage': U, 'inLanguage': 'en',
+          'learningResourceType': 'lesson plan', 'educationalUse': 'instruction',
+          'audience': {'@type': 'EducationalAudience', 'educationalRole': 'teacher'},
+          'educationalLevel': 'Grades 6-8', 'typicalAgeRange': '11-14', 'timeRequired': 'PT60M', 'isAccessibleForFree': True,
+          'license': d.get('license_url', CC_URL), 'teaches': [_plain(g) for g in d['goals']],
+          'about': [{'@type': 'Thing', 'name': topic_name(src, d)}],
+          'educationalAlignment': al,
+          'datePublished': iso_date(d['sources_checked']), 'dateModified': iso_date(d['sources_checked']),
+          'publisher': {'@id': SITE + '#organization'}, 'author': {'@id': SITE + '#organization'}}
+    if os.path.exists(pdf_path(page)):
+        lr['encoding'] = {'@type': 'MediaObject', 'name': d['title'] + ': teacher sheet (PDF)', 'contentUrl': SITE + pdf_path(page), 'encodingFormat': 'application/pdf'}
+    lr['citation'] = [{'@type': 'CreativeWork', 'name': t, 'url': u} for t, c, u, *_ in d['sources'] if u.startswith('http')]
+    return lr
+def head_seo(src, page, d):
+    """Insert or refresh the LearningResource JSON-LD and the PDF alternate link in <head> (idempotent)."""
+    head, rest = src.split('</head>', 1)
+    head = LR_RX.sub('', head)
+    head = re.sub(r'<link rel="alternate" type="application/pdf"[^>]*>\n?', '', head)
+    if not head.endswith('\n'): head += '\n'
+    if os.path.exists(pdf_path(page)):
+        head += f'<link rel="alternate" type="application/pdf" href="{pdf_path(page)}" title="{E(d["title"])}: teacher sheet (PDF)">\n'
+    head += '<script type="application/ld+json">' + json.dumps(learning_resource(page, d, src), ensure_ascii=False) + '</script>\n'
+    return head + '</head>' + rest
+
+HUB_RX = re.compile(r'<!-- TS-INDEX:START -->.*?<!-- TS-INDEX:END -->', re.S)
+def hub_block():
+    items = []
+    for f in sorted(glob.glob('data/teacher-sheets/en/*.json')):
+        d = json.load(open(f, encoding='utf8')); pg = d['page']
+        if not os.path.exists(pg): continue
+        items.append((d['title'], pg, pdf_path(pg) if os.path.exists(pdf_path(pg)) else None))
+    items.sort(key=lambda x: x[0].lower())
+    lis = ''.join(f'<li><a href="{E(pg)}#teachers">{E(t)}</a>' + (f' <span class="ts-hub-pdf">(<a href="{E(pdf)}">PDF</a>)</span>' if pdf else '') + '</li>' for t, pg, pdf in items)
+    return ('<!-- TS-INDEX:START --><section class="sp-hub ts-hub" id="teacher-sheets" aria-labelledby="ts-hub-h"><style>.ts-hub{max-width:62rem;margin:1.5rem auto;padding:0 1rem}.ts-hub ul{columns:2 22rem;column-gap:2rem;padding-inline-start:1.2rem;margin:.6rem 0}.ts-hub li{break-inside:avoid;margin:.25rem 0;line-height:1.4}.ts-hub a{display:inline-block;padding:.2rem 0;min-height:44px;box-sizing:border-box}.ts-hub .ts-hub-pdf{white-space:nowrap}</style>'
+            f'<h2 id="ts-hub-h">New teacher sheets</h2><p>{len(items)} sheets so far. Each is a 60-minute lesson for grades 6 to 8 with a numbered source list, an Answer Key and a downloadable PDF. More are added regularly.</p>'
+            f'<ul>{lis}</ul></section><!-- TS-INDEX:END -->')
+def update_hub(path='Teachers.html'):
+    s = open(path, encoding='utf8').read()
+    blk = hub_block()
+    if HUB_RX.search(s): new = HUB_RX.sub(lambda m: blk, s, count=1)
+    else: new = s.replace('<!-- TEACHHOME:END -->', '<!-- TEACHHOME:END -->' + blk, 1)
+    if new != s: open(path, 'w', encoding='utf8').write(new); print('updated', path)
+    else: print('unchanged', path)
+
+EARLY = ('<script>/*sheet-early*/(function(){var d=document,e=d.documentElement;'
+         'if(!(/[?&]sheet=1\\b/.test(location.search)||/^#sheet\\b/.test(location.hash)))return;'
+         "e.classList.add('sheet-view');function b(){if(d.body){d.body.classList.add('sheet-view');return 1}}"
+         'if(!b()){new MutationObserver(function(m,o){if(b())o.disconnect()}).observe(e,{childList:true})}'
+         "var s=d.createElement('style');s.textContent='html.sheet-view:not(.sheet-ready) body{visibility:hidden}';d.head.appendChild(s);"
+         "var t0=Date.now();function r(){requestAnimationFrame(function(){e.classList.add('sheet-ready')})}"
+         "function ok(){var l=d.querySelectorAll('link[rel=preload][as=style],link[rel=stylesheet]');for(var i=0;i<l.length;i++){if(l[i].rel=='preload'||!l[i].sheet)return 0}return 1}"
+         "function t(){if(ok()||Date.now()-t0>3500)r();else setTimeout(t,40)}"
+         "d.addEventListener('DOMContentLoaded',t);setTimeout(r,5000)})();</script>")
+def early_class(src):
+    # Dec 6, 2026: put the sheet-view class on <html> and <body> before first paint, so ?sheet=1 does not reflow when batchb.js (deferred) runs.
+    if '/*sheet-early*/' in src: return re.sub(r'<script>/\*sheet-early\*/.*?</script>', lambda m: EARLY, src, count=1, flags=re.S)
+    return src.replace('</head>', EARLY + '</head>', 1)
+
+def apply(page):
+    d = json.load(open(f'data/teacher-sheets/en/{page.replace(".html", "")}.json', encoding='utf8'))
+    src = open(page, encoding='utf8').read()
+    m = re.search(r'(<!-- TEACHER:START -->)(.*?)(<!-- TEACHER:END -->)', src, re.S)
+    if not m: raise SystemExit(f'{page}: no TEACHER block')
+    block = m.group(2)
+    sec = re.match(r'\s*(<section[^>]*>)', block).group(1)
+    if 'ts-v2' not in sec: sec = sec.replace('class="', 'class="ts-v2 ', 1)
+    h2 = re.search(r'<h2[^>]*>.*?</h2>\s*(<p class="sol-top">.*?</p>)?', block, re.S).group(0)
+    act = re.search(r'<p class="teacher-actions">.*?</p>', block, re.S)
+    actions = act.group(0) if act else '<p class="teacher-actions"><a href="Teachers.html">All teacher sheets</a></p>'
+    std = re.search(r'<!-- STANDARDS:START -->.*?<!-- STANDARDS:END -->', block, re.S)
+    std = std.group(0) if std else ''
+    std = standards_block(page) or std
+    pdf = pdf_path(page)
+    new = sec + '\n' + render(d, h2, actions, std, pdf if os.path.exists(pdf) else None, page=page) + '</section>'
+    out = src[:m.start(2)] + new + src[m.end(2):]
+    out = head_seo(out, page, d)
+    out = early_class(out)
+    if out != src:
+        open(page, 'w', encoding='utf8').write(out); print('updated', page)
+    else: print('unchanged', page)
+
+if __name__ == '__main__':
+    sync_css()
+    pages = sys.argv[1:] or [os.path.basename(p).replace('.json', '.html') for p in sorted(glob.glob('data/teacher-sheets/en/*.json'))]
+    for p in pages: apply(p)
+    update_hub()

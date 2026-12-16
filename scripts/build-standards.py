@@ -171,7 +171,8 @@ def main():
             s = rd(p)
             if '<!-- TEACHER:END -->' not in s: continue
             page = os.path.basename(p)
-            s2 = put(s, 'STANDARDS', block(l, page), '</section><!-- TEACHER:END -->')
+            # Teacher sheet v2 pages mark where the block goes with <!-- STD-SLOT --> (Dec 6, 2026).
+            s2 = put(s, 'STANDARDS', block(l, page), '<!-- STD-SLOT -->' if '<!-- STD-SLOT -->' in s else '</section><!-- TEACHER:END -->')
             n += wr(p, s2)
         n += teachers(l) + lesson(l)
     css = rd('styles.css'); pat = re.compile(r'/\* STD:START \*/.*?/\* STD:END \*/', re.S); block_css = CSS.strip('\n')
