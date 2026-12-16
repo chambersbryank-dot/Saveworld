@@ -230,6 +230,52 @@ def drop_guide_pdfs(s):
     return s
 
 
+# "Print this unit" + "Print whole course" (owner approved Dec 15 2026; Calculus I first: 'print_unit' in ux_courses.py).
+# assets/courses/print-unit.js builds the print copy; this adds the buttons, the menu entry, the labels and the two files.
+PU_VER = '20261215a'
+PU = {
+ 'unit': T('Print this unit', 'Imprimer cette unité', 'Imprimir esta unidad', 'اطبع هذه الوحدة', 'Stampa questa unità', 'הדפיסו את היחידה הזו'),
+ 'course': T('Print whole course', 'Imprimer tout le cours', 'Imprimir todo el curso', 'اطبع المقرر كاملًا', 'Stampa tutto il corso', 'הדפיסו את כל הקורס'),
+ 'answers': T('Answers', 'Réponses', 'Respuestas', 'الإجابات', 'Risposte', 'תשובות'),
+ 'practice': T('Practice problems', 'Exercices', 'Ejercicios', 'التمارين', 'Esercizi', 'תרגילים'),
+ 'tryit_sol': T('Try it: full solution', 'À vous : solution complète', 'Inténtalo: solución completa', 'جرّب بنفسك: الحل الكامل', 'Prova tu: soluzione completa', 'נסו בעצמכם: פתרון מלא'),
+ 'key': T('Quiz answer key', 'Corrigé du quiz', 'Clave de respuestas del cuestionario', 'مفتاح إجابات الاختبار', 'Soluzioni del quiz', 'מפתח התשובות לבוחן'),
+ 'quiz': T('Self-check quiz', 'Quiz d’autoévaluation', 'Cuestionario de autoevaluación', 'اختبار ذاتي', 'Quiz di autoverifica', 'בוחן עצמי'),
+ 'cards': T('Flashcards', 'Cartes mémoire', 'Tarjetas de repaso', 'بطاقات المراجعة', 'Flashcard', 'כרטיסיות'),
+ 'hint': T('Hint', 'Indice', 'Pista', 'تلميح', 'Suggerimento', 'רמז'),
+ 'watch': T('Watch online:', 'À regarder en ligne :', 'Ver en línea:', 'شاهد عبر الإنترنت:', 'Guarda online:', 'לצפייה ברשת:'),
+ 'sources': T('Sources', 'Sources', 'Fuentes', 'المصادر', 'Fonti', 'מקורות'),
+ 'reviewed': T('Reviewed', 'Relu le', 'Revisado el', 'روجع في', 'Rivisto il', 'נבדק ב-'),
+ 'licence': T('Free self-study course by Saving Planets · CC BY-NC-SA 4.0', 'Cours gratuit en autoformation de Saving Planets · CC BY-NC-SA 4.0',
+              'Curso gratuito de autoaprendizaje de Saving Planets · CC BY-NC-SA 4.0', 'مقرر مجاني للتعلم الذاتي من Saving Planets · CC BY-NC-SA 4.0',
+              'Corso gratuito di autoapprendimento di Saving Planets · CC BY-NC-SA 4.0', 'קורס חינמי ללמידה עצמית של Saving Planets · CC BY-NC-SA 4.0'),
+ 'truth': T('True', 'Vrai', 'Verdadero', 'صح', 'Vero', 'נכון'),
+ 'fals': T('False', 'Faux', 'Falso', 'خطأ', 'Falso', 'לא נכון'),
+}
+
+
+def add_print_unit(s, lang):
+    """idempotent: remove any earlier copy, then add everything again"""
+    import json as _json
+    pre = '' if lang == 'en' else '../'
+    s = re.sub(r'<p class="crs-print-row">.*?</p>', '', s, flags=re.S)
+    s = re.sub(r'<button type="button" data-print-course>.*?</button>', '', s, flags=re.S)
+    s = re.sub(r'<!-- PRINTUNIT:START -->.*?<!-- PRINTUNIT:END -->', '', s, flags=re.S)
+    lab = PU['unit'][lang]
+
+    def btn(m):
+        return m.group(0) + f'<p class="crs-print-row"><button type="button" class="btn crs-btn crs-print-unit" data-unit="{m.group(1)}">{lab}</button></p>'
+    s, k = re.subn(r'<section class="crs-unit" id="(u\d+)"[^>]*>(?:<p class="crs-kicker">.*?</p>)?', btn, s, flags=re.S)
+    assert k >= 1, 'no units'
+    s, k = re.subn(r'(<span class="crs-dl-pop"[^>]*>)', lambda m: m.group(1) + f'<button type="button" data-print-course>{PU["course"][lang]}</button>', s, count=1)
+    assert k == 1, 'no Download menu'
+    cfg = _json.dumps({k2: v[lang] for k2, v in PU.items()}, ensure_ascii=False).replace('</', '<\\/')
+    s = s.replace('</head>', f'<!-- PRINTUNIT:START --><link rel="stylesheet" href="{pre}assets/courses/print-unit.css?v={PU_VER}"><!-- PRINTUNIT:END --></head>', 1)
+    s = s.replace('</body>', f'<!-- PRINTUNIT:START --><script type="application/json" id="crs-pu-i18n">{cfg}</script>'
+                  f'<script src="{pre}assets/courses/print-unit.js?v={PU_VER}" defer></script><!-- PRINTUNIT:END --></body>', 1)
+    return s
+
+
 def apply(s, lang, cfg, titles=None):
     """One page (one language) of a Template+ course, before this step -> the page with the course design."""
     assert ' cux' not in s[s.index('<body'):s.index('<body') + 200] and 'c1ux' not in s, 'page already has the course design'
@@ -338,6 +384,8 @@ def apply(s, lang, cfg, titles=None):
     s, nsrc, ncit = sources_only(s, lang, titles, cfg.get('extra_sources', {}))
     if lang == 'fr':
         s = french_colons(s)
+    if cfg.get('print_unit'):
+        s = add_print_unit(s, lang)
     return s, {'units': nunits, 'weeks': weeks_total, 'sources': nsrc, 'citations': ncit, 'formulas': has_f}
 
 

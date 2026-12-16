@@ -9,11 +9,11 @@ Everything else (unit word, week ranges, sections, formula links, review date, s
   extra_sources   url -> (author, year, title, description) for off-site links that have no Sources entry yet
 """
 UX = {
-    'calc1': {'no_guide_pdfs': True, 'page': 'Calculus_I.html', 'base': 'f97eafb6d8a2e8ecdc6baca79001bc2511017ab4', 'review': '2026-12-14',
+    'calc1': {'no_guide_pdfs': True, 'print_unit': True, 'page': 'Calculus_I.html', 'base': 'f97eafb6d8a2e8ecdc6baca79001bc2511017ab4', 'review': '2026-12-14',
               'book': ('OpenStax Calculus Volume 1', 'https://openstax.org/details/books/calculus-volume-1')},
 }
 UX.update({
-    'calc2': {'no_guide_pdfs': True, 'page': 'Calculus_II.html', 'base': '286e3532e422c2c25eb87eb7a847fe9aa2478e7f',
+    'calc2': {'no_guide_pdfs': True, 'print_unit': True, 'page': 'Calculus_II.html', 'base': '286e3532e422c2c25eb87eb7a847fe9aa2478e7f',
               'book': ('OpenStax Calculus Volume 2', 'https://openstax.org/details/books/calculus-volume-2')},
     'chem1': {'review': '2026-12-14', 'page': 'General_Chemistry_I.html', 'base': '286e3532e422c2c25eb87eb7a847fe9aa2478e7f',
               'book': ('OpenStax Chemistry 2e', 'https://openstax.org/details/books/chemistry-2e')},
@@ -21,7 +21,7 @@ UX.update({
               'book': ('OpenStax University Physics Volume 1', 'https://openstax.org/details/books/university-physics-volume-1')},
     'cad': {'review': '2026-12-14', 'page': 'Engineering_Graphics_CAD.html', 'base': '286e3532e422c2c25eb87eb7a847fe9aa2478e7f', 'book': None},
 })
-UX['prog101'] = {'no_guide_pdfs': True, 'page': 'Intro_to_Programming.html', 'base': 'ca5885ce84830369b333672195777242db4e48d2', 'review': '2026-12-14', 'book': None,
+UX['prog101'] = {'no_guide_pdfs': True, 'print_unit': True, 'page': 'Intro_to_Programming.html', 'base': 'ca5885ce84830369b333672195777242db4e48d2', 'review': '2026-12-14', 'book': None,
                  'pre': 'prog101_ux'}  # base: the page as Stage A (#715) left it, on main after #717
 UX['calc3'] = {'review': '2026-12-14', 'page': 'Calculus_III.html', 'base': '347c5949d46444d3d39e90d2e3e74b4417d555ac',
                'book': ('OpenStax Calculus Volume 3', 'https://openstax.org/details/books/calculus-volume-3')}  # base: main after #727
