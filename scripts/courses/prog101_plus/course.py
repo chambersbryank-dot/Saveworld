@@ -26,6 +26,18 @@ FILMS = {
     '0jljZRnHwOI': ('2. Branching and Iteration', F16, 43 * 60 + 30, '2017-02-15'),
     'MjbuarJ7SE0': ('4. Decomposition, Abstraction, and Functions', F16, 41 * 60 + 8, '2017-02-15'),
 }
+F22 = 'MIT 6.100L Introduction to CS and Programming Using Python (Fall 2022), MIT OpenCourseWare'
+M06 = 'MIT 18.03 Differential Equations (Spring 2006), MIT OpenCourseWare'
+# Batches 2-3 (Dec 15 2026): titles, lengths and upload dates as YouTube shows them, read by .github/workflows/film-posters.yml
+# into scripts/courses/film_meta.json (posters on R2 from the same run). A film whose length or date is still empty is left
+# out here, and scripts/tplus.py stops and names it rather than guess.
+SERIES = {'RvRKT-jXvko': F16, 'lTgLOuaQsvk': F22, 'qT3_7FMuv-U': F22, 'Jov7G7IpuLo': F22,
+          '9H6muyZjms0': F16, '6LOwPhPDwVc': F16, 'o9nW0uBqvEo': F16, 'LbKKzMag5Rc': M06}
+_meta = json.load(open(os.path.join(_here, '..', 'film_meta.json'), encoding='utf8'))
+for _fid, _series in SERIES.items():
+    _m = _meta.get(_fid, {})
+    if _m.get('seconds') and _m.get('upload_date'):
+        FILMS[_fid] = (_m['title'], _series, _m['seconds'], _m['upload_date'])
 
 OCW = 'https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/'
 TUT = 'https://docs.python.org/3/tutorial/'
@@ -57,6 +69,11 @@ WEB.update({
     'https://pythontutor.com/': ('Guo, P.', 'n.d.', 'Python Tutor: Visualize code execution', '[Online tool]', ''),
     TUT + 'datastructures.html': (PY, 'n.d.', 'Data structures', '[Tutorial]', ''),
     TUT + 'inputoutput.html#reading-and-writing-files': (PY, 'n.d.', 'Input and output: Reading and writing files', '[Tutorial]', ''),
+    OCW + 'resources/lecture-10-understanding-program-efficiency-part-1/':
+        ('MIT OpenCourseWare', '2016', '6.0001 Lecture 10: Understanding program efficiency, part 1', '[Lecture video and notes]', CC),
+    OCW + 'resources/lecture-12-searching-and-sorting/': ('MIT OpenCourseWare', '2016', '6.0001 Lecture 12: Searching and sorting', '[Lecture video and notes]', CC),
+    'https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/lecture-2-eulers-numerical-method-for-y-f-x-y/':
+        ('MIT OpenCourseWare', '2010', '18.03 Differential equations, Lecture 2: Euler’s numerical method for y′ = f(x, y)', '[Lecture video and notes]', CC),
     OCW + 'resources/lecture-5-tuples-lists-aliasing-mutability-and-cloning/':
         ('MIT OpenCourseWare', '2016', '6.0001 Lecture 5: Tuples, lists, aliasing, mutability, and cloning', '[Lecture video and notes]', CC),
     OCW100 + 'resources/6100l-lecture-13-version-2_mp4/': ('MIT OpenCourseWare', '2022', '6.100L Lecture 13: Exceptions and assertions', '[Lecture video]', CC),

@@ -266,6 +266,9 @@ class Course:
 
     # ---------- films ----------
     def vid(self, fid, tier, why):
+        if fid not in self.CFG['films']:  # never guess a film's length or date (ENGR 130 reads them from film_meta.json)
+            raise SystemExit(f'film {fid}: no title/length/upload date yet; run .github/workflows/film-posters.yml '
+                             f'(needs the YOUTUBE_API_KEY secret) or fill scripts/courses/film_meta.json')
         title, source, secs, date = self.CFG['films'][fid]
         return {'tier': tier, 'id': fid, 'length': f'{secs // 60}:{secs % 60:02d}' if secs < 3600 else f'{secs // 3600}:{secs % 3600 // 60:02d}:{secs % 60:02d}',
                 'kind': 'mit', 'title': title, 'page': 'https://www.youtube.com/watch?v=' + fid, 'source': source, 'why': why, 'date': date}
