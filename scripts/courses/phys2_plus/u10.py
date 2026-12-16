@@ -31,6 +31,8 @@ U = {
  T('Thin lens: 1/d_i = 1/f − 1/d_o. A positive d_i means a real image.'),
  T('E = hc/λ ≈ (1,240 eV·nm)/λ, with λ = 11,000 nm.'),
 ],
+'quiz_sec': {2: '16.2', 3: '16.5', 4: ('v3', '1.4')},  # the page's original questions cite their own sections (Chief of Staff review, Dec 16 2026)
+'quiz_why': {4: T('Only going from higher n to lower n, and only beyond the critical angle.')},
 'quiz_add': [
  Q(T('Green light of wavelength 530 nm has a frequency of…'),
    ['5.66 × 10¹⁴ Hz', '1.77 × 10⁻¹⁵ Hz', '5.66 × 10⁵ Hz', '1.59 × 10¹⁷ Hz'], 0, T('f = c/λ = (3.00 × 10⁸)/(530 × 10⁻⁹) = 5.66 × 10¹⁴ Hz'), '16.5'),

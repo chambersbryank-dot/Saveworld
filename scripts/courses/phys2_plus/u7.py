@@ -28,6 +28,7 @@ U = {
  T('Use Lenz’s law: the current in the coil feels a magnetic force. Which way does that force push?'),
  T('ε_max = NBAω. What happens to ω when the spin rate doubles?'),
 ],
+'quiz_sec': {2: '13.2', 3: '13.6'},  # the page's original questions cite their own sections (Chief of Staff review, Dec 16 2026)
 'quiz_add': [
  Q(T('A 0.50 T field passes straight through a 0.040 m² loop. The flux is…'),
    ['0.020 Wb', '0.080 Wb', '12.5 Wb', '0'], 0, T('Φ = BA = (0.50)(0.040) = 0.020 Wb')),

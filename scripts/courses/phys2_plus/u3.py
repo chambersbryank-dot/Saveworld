@@ -8,7 +8,7 @@ U = {
 'refresh': ['tk-antideriv', 'tk-derivs', 'tk-units'],
 'films': [
  ('uA_hXjJ2Ts8', 'start', T('Electric potential and the conservation of energy for a charge moving in a field.')),
- ('FLzJ2_DfNX0', 'deep', T('Conductors as equipotentials, and how a capacitor stores charge and energy.')),
+ ('FLzJ2_DfNX0', 'deep', T('The potential as the integral of the field, and the capacitor as a way to store charge and energy.')),
 ],
 'roadmap': [
  T('Decide whether you need energy (the potential, a scalar) or force (the field, a vector). Potentials add as plain numbers with signs.'),
@@ -30,6 +30,7 @@ U = {
  T('U = ½CV². Square the voltage first.'),
  T('E = −dV/dx. Differentiate 4x², then put in x = 2 m.'),
 ],
+'quiz_sec': {2: '8.1', 3: '8.3', 4: '7.5'},  # the page's original questions cite their own sections (Chief of Staff review, Dec 16 2026)
 'quiz_add': [
  Q(T('The potential 0.50 m from a −3.0 nC point charge is…'),
    ['−53.9 V', '+53.9 V', '−108 V', '−27.0 V'], 0, T('V = kq/r = (8.99 × 10⁹)(−3.0 × 10⁻⁹)/0.50 = −53.9 V'), '7.3'),

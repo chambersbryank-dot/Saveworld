@@ -29,6 +29,7 @@ U = {
  T('Draw a circle of radius r inside the wire. It encloses only the fraction r²/a² of the current.'),
  T('Draw an Ampèrian circle outside the toroid. How much net current passes through it?'),
 ],
+'quiz_sec': {1: '12.2', 2: '12.6', 3: '12.3', 4: '12.1'},  # the page's original questions cite their own sections (Chief of Staff review, Dec 16 2026)
 'quiz_add': [
  Q(T('A long wire carries 10 A. The field 0.10 m from it is…'),
    ['20 µT', '63 µT', '2.0 µT', '200 µT'], 0, T('B = μ₀I/(2πr) = (2 × 10⁻⁷)(10)/0.10 = 2.0 × 10⁻⁵ T = 20 µT'), '12.2'),
@@ -58,13 +59,13 @@ U = {
     T('Both give the field of a small source, falling as 1/r², to be added up over the whole source.'), '12.1'),
  Q(T('The current in a long wire doubles. The field everywhere around it changes by…'),
    ['×2', '×4', '×½', 'nothing'], 0, T('B ∝ I.'), '12.2'),
- Q(T('The value of μ₀ is…'),
-   ['4π × 10⁻⁷ T·m/A', '8.85 × 10⁻¹² C²/(N·m²)', '8.99 × 10⁹ N·m²/C²', '6.67 × 10⁻¹¹ N·m²/kg²'], 0,
-   T('μ₀ = 4π × 10⁻⁷ T·m/A ≈ 1.26 × 10⁻⁶ T·m/A'), '12.1'),
+ Q(T('Two long parallel wires 0.10 m apart each carry 5.0 A, in opposite directions. The force per meter between them is…'),
+   ['5.0 × 10⁻⁵ N/m, repulsive', '5.0 × 10⁻⁵ N/m, attractive', '2.5 × 10⁻⁴ N/m, repulsive', '5.0 × 10⁻⁶ N/m, repulsive'], 0,
+   T('F/L = μ₀I₁I₂/(2πd) = (2 × 10⁻⁷)(5.0)(5.0)/0.10 = 5.0 × 10⁻⁵ N/m; opposite currents repel.'), '12.3'),
  TF(T('An iron core inside a coil makes its magnetic field much stronger.'), True,
     T('Iron is ferromagnetic: its magnetic domains line up with the coil’s field and add to it.'), '12.7'),
  Q(T('A power line carrying 500 A is 25 m away. Its field at your position is…'),
-   ['4.0 µT', '40 µT', '0.40 µT', '20 µT'], 0, T('B = μ₀I/(2πr) = (2 × 10⁻⁷)(500)/25 = 4.0 × 10⁻⁶ T, less than a tenth of Earth’s field'), '12.2'),
+   ['4.0 µT', '40 µT', '0.40 µT', '20 µT'], 0, T('B = μ₀I/(2πr) = (2 × 10⁻⁷)(500)/25 = 4.0 × 10⁻⁶ T, well below Earth’s 25–65 µT field'), '12.2'),
 ],
 'cards_add': [
  C(T('Permeability of free space'), 'μ₀ = 4π × 10⁻⁷ T·m/A ≈ 1.26 × 10⁻⁶ T·m/A'),

@@ -28,6 +28,7 @@ U = {
  T('u = B²/(2μ₀), with B = 50 × 10⁻⁶ T and μ₀ = 4π × 10⁻⁷ T·m/A.'),
  T('The inductor’s EMF is L dI/dt. What happens to dI/dt when a switch cuts the current almost at once?'),
 ],
+'quiz_sec': {1: '14.2', 2: '14.2', 4: '14.5'},  # the page's original questions cite their own sections (Chief of Staff review, Dec 16 2026)
 'quiz_add': [
  Q(T('The current in a 0.20 H inductor changes at 50 A/s. The EMF across it is…'),
    ['10 V', '250 V', '4.0 × 10⁻³ V', '0.20 V'], 0, T('|ε| = L dI/dt = (0.20)(50) = 10 V'), '14.2'),

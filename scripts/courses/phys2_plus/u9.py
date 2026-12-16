@@ -28,6 +28,7 @@ U = {
  T('A transformer works by induction. Does a steady current change the flux?'),
  T('X_C = 1/(ωC). What happens to a fraction when its denominator grows?'),
 ],
+'quiz_sec': {1: '15.5', 2: '15.6', 3: '15.6', 4: '15.4'},  # the page's original questions cite their own sections (Chief of Staff review, Dec 16 2026)
 'quiz_add': [
  Q(T('A 240 V RMS supply has a peak voltage of…'),
    ['339 V', '170 V', '240 V', '480 V'], 0, T('V₀ = √2 × 240 ≈ 339 V'), '15.1'),
@@ -55,8 +56,8 @@ U = {
  TF(T('Raising the frequency raises an inductor’s reactance.'), True, T('X_L = ωL grows in proportion to the frequency.'), '15.2'),
  Q(T('A 1,000 W heater on 120 V RMS draws an RMS current of about…'),
    ['8.3 A', '0.12 A', '12 A', '5.9 A'], 0, T('A heater is a resistor, so I_rms = P/V_rms = 1,000/120 ≈ 8.3 A'), '15.4'),
- Q(T('Power is sent at 100 kV instead of 10 kV over the same line. The line loss changes by…'),
-   ['×1/100', '×1/10', '×10', 'nothing'], 0, T('I = P/V falls by 10, and the loss I²R falls by 10² = 100.'), '15.6'),
+ Q(T('A 60 W lamp runs on 120 V RMS. Its peak current is about…'),
+   ['0.71 A', '0.50 A', '0.35 A', '1.0 A'], 0, T('I_rms = P/V_rms = 0.50 A, and I₀ = √2 × 0.50 ≈ 0.71 A.'), '15.1'),
  Q(T('A series circuit with L = 25 mH and C = 10 µF resonates at about…'),
    ['318 Hz', '2.0 kHz', '50.3 Hz', '3.18 kHz'], 0, T('f₀ = 1/(2π√(LC)) = 1/(2π√((0.025)(10 × 10⁻⁶))) ≈ 318 Hz'), '15.5'),
  TF(T('A transformer can step up a steady DC voltage.'), False, T('A steady current makes a steady flux, and a steady flux induces no EMF.'), '15.6'),

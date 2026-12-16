@@ -28,6 +28,8 @@ U = {
  T('With no deflection, the electric and magnetic forces cancel: qE = qvB.'),
  T('Look at the angle between the magnetic force and the velocity. How much work does a force at that angle do?'),
 ],
+'quiz_sec': {2: '11.2', 4: '11.5'},  # the page's original questions cite their own sections (Chief of Staff review, Dec 16 2026)
+'quiz_why': {4: T('With the coil’s plane parallel to B, μ is perpendicular to B, so sin θ = 1.')},
 'quiz_add': [
  Q(T('A proton moves at 2.0 × 10⁶ m/s perpendicular to a 0.10 T field. The force on it is…'),
    ['3.2 × 10⁻¹⁴ N', '3.2 × 10⁻¹² N', '1.6 × 10⁻¹⁴ N', '0'], 0, T('F = evB = (1.602 × 10⁻¹⁹)(2.0 × 10⁶)(0.10) = 3.2 × 10⁻¹⁴ N')),
@@ -59,7 +61,9 @@ U = {
     T('r = mv/(qB), so the heavier ion makes the larger circle. This is how a mass spectrometer separates isotopes.'), '11.7'),
  Q(T('An alpha particle (charge 2e, mass about 4mₚ) and a proton enter the same field at the same speed. The alpha particle’s radius is…'),
    ['twice the proton’s', 'the same as the proton’s', 'half the proton’s', 'four times the proton’s'], 0, T('r ∝ m/q, and 4/2 = 2.')),
- TF(T('A charge that moves exactly along the field lines feels no magnetic force.'), True, T('θ = 0, so F = qvB sin 0 = 0.')),
+ Q(T('An electron moves at 3.0 × 10⁶ m/s perpendicular to a 2.0 mT field. Its orbit radius is…'),
+   ['8.5 mm', '0.85 mm', '8.5 cm', '15.7 m'], 0,
+   T('r = mₑv/(eB) = (9.11 × 10⁻³¹)(3.0 × 10⁶)/((1.602 × 10⁻¹⁹)(2.0 × 10⁻³)) = 8.5 × 10⁻³ m. (15.7 m is what a proton would get.)'), '11.3'),
 ],
 'cards_add': [
  C(T('Magnetic force on a charge'), T('F = qv × B, with size |q|vB sin θ')),

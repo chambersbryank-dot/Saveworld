@@ -31,7 +31,7 @@ UP2 = {
     '10.6': 'Household Wiring and Electrical Safety',
     '11.2': 'Magnetic Fields and Lines', '11.3': 'Motion of a Charged Particle in a Magnetic Field', '11.4': 'Magnetic Force on a Current-Carrying Conductor',
     '11.5': 'Force and Torque on a Current Loop', '11.6': 'The Hall Effect', '11.7': 'Applications of Magnetic Forces and Fields',
-    '12.1': 'The Biot-Savart Law', '12.2': 'Magnetic Field Due to a Thin Straight Wire', '12.3': 'Magnetic Force between Two Parallel Currents',
+    '12.1': 'The Biot–Savart Law', '12.2': 'Magnetic Field Due to a Thin Straight Wire', '12.3': 'Magnetic Force between Two Parallel Currents',
     '12.4': 'Magnetic Field of a Current Loop', '12.5': 'Ampère’s Law', '12.6': 'Solenoids and Toroids', '12.7': 'Magnetism in Matter',
     '13.1': 'Faraday’s Law', '13.2': 'Lenz’s Law', '13.3': 'Motional Emf', '13.4': 'Induced Electric Fields', '13.5': 'Eddy Currents', '13.6': 'Electric Generators and Back Emf',
     '14.1': 'Mutual Inductance', '14.2': 'Self-Inductance and Inductors', '14.3': 'Energy in a Magnetic Field', '14.4': 'RL Circuits',
@@ -80,6 +80,26 @@ WEB.update({
     'https://www.osha.gov/electrical': ('Occupational Safety and Health Administration', 'n.d.', 'Electrical: Overview', '', ''),
 })
 
+# Chief of Staff facts review, Dec 16 2026: fixes to the page's own English text (the translation pass carries them into the other five)
+BASE_FIX = [
+    ('<span class="crs-ok">Actually:</span> They show force direction; a moving charge can leave a curved line.</p>',
+     '<span class="crs-ok">Actually:</span> They show the direction of the force. A moving charge’s velocity need not point along the force, so it can drift off a curved field line.</p>'),
+    ('Every field line that leaves the planet comes back to it.</p>', 'With no magnetic charges, magnetic field lines have no starting or ending points.</p>'),
+    ('An RC circuit charges as V = V₀(1 − e^(−t/RC)); the time constant is τ = RC.', 'An RC circuit charges as V = ε(1 − e^(−t/RC)); the time constant is τ = RC.'),
+    ('<p class="crs-eqtext" dir="ltr">V_C=V₀(1-e^(-t/RC))</p>', '<p class="crs-eqtext" dir="ltr">V_C=ε(1-e^(-t/RC))</p>'),
+    ('<figcaption>Charging curve; ln(1 − V_C/V₀) = −t/RC is a straight line</figcaption>', '<figcaption>Charging curve; ln(1 − V_C/ε) = −t/RC is a straight line</figcaption>'),
+    ('Real resistance damps them (an RLC circuit, Unit 9).', 'Real resistance damps them (an RLC circuit, OpenStax 14.6).'),
+    ('<li>Household AC is sinusoidal; meters read RMS values, with V_rms = V₀/√2.</li>',
+     '<li>Household AC is sinusoidal: in the United States it alternates at 60 Hz, and much of Europe uses 50 Hz '
+     '(<a href="https://openstax.org/books/university-physics-volume-2/pages/15-1-ac-sources" rel="noopener">OpenStax UP2, 15.1 AC sources</a>). Meters read RMS values, with V_rms = V₀/√2.</li>'),
+    ('Find the resonant frequency of the RLC circuit above.', 'Find the resonant frequency of the circuit in Example 9.1.'),
+    ('Going from a denser medium, beyond the critical angle all light reflects.', 'Going from a higher-n medium into a lower-n one, beyond the critical angle all light reflects.'),
+    ('Angle beyond which light is totally reflected inside a denser medium.', 'Angle beyond which light is totally reflected inside the medium with the higher index of refraction.'),
+    ('Capacitors smooth power in electric cars, solar inverters and the grid; the same C = κε₀A/d sets their size. <a href="https://www.fueleconomy.gov/feg/evtech.shtml" rel="noopener">FuelEconomy.gov (DOE/EPA): All-electric vehicles</a></p>',
+     'Capacitors smooth power in electric cars, solar inverters and the grid; the same C = κε₀A/d sets their size. <a href="https://openstax.org/books/university-physics-volume-2/pages/8-1-capacitors-and-capacitance" rel="noopener">OpenStax UP2, 8.1 Capacitors and capacitance</a></p>'),
+]
+TEX_FIX = [(r'V_C=V_0\left(1-e^{-t/RC}\right)', r'V_C=\varepsilon\left(1-e^{-t/RC}\right)')]
+
 CFG = {
     'page': 'Physics_II.html',
     'base': os.environ.get('TPLUS_BASE', '709fdcefd46914dbe2beabc875ebd0dafceec02e'),  # stage A shell (claude/y2-design-b1); the design is applied after
@@ -92,10 +112,10 @@ CFG = {
         'v1': {'short': 'OpenStax University Physics 1', 'pages': 'https://openstax.org/books/university-physics-volume-1/pages/',
                'details': 'https://openstax.org/details/books/university-physics-volume-1', 'title': 'University physics volume 1',
                'authors': 'Ling, S. J., Sanny, J., Moebs, W., et al.', 'yr': '2016', 'secs': UP1, 'slug': UP1_SLUG},
-        'v3': {'short': 'OpenStax University Physics 3', 'pages': 'https://openstax.org/books/university-physics-volume-3/pages/',
+        'v3': {'name': 'OpenStax University Physics Volume 3', 'short': 'OpenStax University Physics 3', 'pages': 'https://openstax.org/books/university-physics-volume-3/pages/',
                'details': 'https://openstax.org/details/books/university-physics-volume-3', 'title': 'University physics volume 3',
                'authors': 'Ling, S. J., Sanny, J., Moebs, W., et al.', 'yr': '2016',
-               'secs': {'1.3': 'Refraction', '1.7': 'Polarization', '2.4': 'Thin Lenses'}},
+               'secs': {'1.3': 'Refraction', '1.4': 'Total Internal Reflection', '1.7': 'Polarization', '2.4': 'Thin Lenses'}},
     },
     'films': FILMS,
     'film_who': film_who,
@@ -122,12 +142,14 @@ CFG = {
             T('Set up before you compute: pick the Gaussian surface or Ampèrian loop, the direction to walk around each circuit loop, or the area '
               'vector for the flux, and write the equation with symbols.'),
             T('Solve with symbols first, then put in numbers with their units, and keep one or two extra digits until the end.'),
-            T('Check: does the answer have the right units, size and sign? Test it a second way: the field far from any charge distribution must '
-              'look like kQ/r², the currents into a junction must add to zero, and the direction must agree with Lenz’s law or the right-hand rule.'),
+            T('Check: does the answer have the right units, size and sign? Test it a second way: far from a charge distribution with net '
+              'charge Q ≠ 0 the field must look like kQ/r², the currents into a junction must add to zero, and the direction must agree with Lenz’s law or the right-hand rule.'),
         ],
         'after': T('Every unit adds its own roadmap for its kind of problem, an “Algebra you need” refresher and a “Try it” example with a hint. '
                    'If a vector, unit or calculus step feels rusty, open the Physics II Toolkit.'),
     },
+    'base_fix': BASE_FIX,
+    'tex_fix': TEX_FIX,
     'guide': None,  # no guide PDFs on the new Template+ (owner, Dec 15 2026)
 }
 

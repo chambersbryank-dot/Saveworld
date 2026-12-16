@@ -29,6 +29,7 @@ U = {
  T('Gauss’s law counts only the charge inside the surface. What is the total charge of a dipole?'),
  T('Use a cylinder around the line: E(2πrL) = λL/ε₀. Then see how E depends on r.'),
 ],
+'quiz_sec': {1: '6.2', 2: '6.4'},  # the page's original questions cite their own sections (Chief of Staff review, Dec 16 2026)
 'quiz_add': [
  Q(T('A closed surface encloses +2.0 nC and −5.0 nC. The net flux through it is…'),
    ['−339 N·m²/C', '+339 N·m²/C', '−791 N·m²/C', '0'], 0, T('Φ = Q_enc/ε₀ = (−3.0 × 10⁻⁹)/(8.85 × 10⁻¹²) = −339 N·m²/C'), '6.2'),

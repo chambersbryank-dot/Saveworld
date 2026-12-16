@@ -15,7 +15,7 @@ U = {
  T('Convert to SI units first: 1 µC = 10⁻⁶ C, 1 nC = 10⁻⁹ C, 1 cm = 0.01 m.'),
  T('For each charge, find the size kq/r² (or k|q₁q₂|/r² for a force) and draw its direction: away from a positive charge, toward a negative one.'),
  T('Split every vector into x and y components and add the components. This is superposition.'),
- T('Check the units (N or N/C) and the limit: far from a group of charges, the field looks like that of one charge equal to their sum.'),
+ T('Check the units (N or N/C) and the limit: far from a group of charges, the field looks like that of one charge equal to their sum (if that sum is not zero).'),
 ],
 'algebra': ['k = 8.99 × 10⁹ N·m²/C²', 'E = kq/r²', 'F = qE', '|E| = √(Eₓ² + E_y²)'],
 'tryit': dict(q=T('Charges of +2.0 nC sit at x = 0 and at x = 0.40 m on the x-axis. Find the electric field at x = 0.10 m.'),
@@ -30,6 +30,8 @@ U = {
  T('F = eE, then a = F/mₑ with mₑ = 9.11 × 10⁻³¹ kg. The electron is negative, so the force points opposite to E.'),
  T('Call the point’s distance from +q x. Set the two field sizes equal, kq/x² = k(4q)/(d − x)², and take square roots.'),
 ],
+'quiz_sec': {1: '5.3'},  # the page's original questions cite their own sections (Chief of Staff review, Dec 16 2026)
+'quiz_why': {1: T('F ∝ 1/r², so doubling r gives ¼ of the force.')},
 'quiz_add': [
  Q(T('Two 1.0 µC charges are 1.0 m apart. The force between them is…'),
    ['8.99 × 10⁻³ N', '8.99 × 10⁻⁶ N', '8.99 N', '8.99 × 10³ N'], 0, T('F = kq²/r² = (8.99 × 10⁹)(1.0 × 10⁻⁶)²/1.0² = 8.99 × 10⁻³ N'), '5.3'),

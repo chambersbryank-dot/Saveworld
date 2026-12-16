@@ -7,7 +7,7 @@ U = {
 'sec': '10.3',
 'refresh': ['tk-units', 'tk-prop', 'tk-derivs'],
 'films': [
- ('BvHqgbIVulc', 'start', T('Resistance: how charge flows in a conductor, Ohm’s law and the power used in a resistor.')),
+ ('BvHqgbIVulc', 'start', T('Capacitors and the energy stored in the field, then current in a wire, RC circuits and the EMF of a battery.')),
 ],
 'roadmap': [
  T('Draw the circuit and label every resistor, source and unknown current with an arrow. A guessed direction is fine.'),
@@ -16,7 +16,7 @@ U = {
  T('Solve the equations. A negative current only means that the real direction is opposite to your arrow.'),
  T('Check: the power delivered by the sources equals the power used in the resistors.'),
 ],
-'algebra': ['V = IR', 'R = ρL/A', 'P = IV = I²R = V²/R', 'V_C(t) = V₀(1 − e^(−t/RC))'],
+'algebra': ['V = IR', 'R = ρL/A', 'P = IV = I²R = V²/R', 'V_C(t) = ε(1 − e^(−t/RC))'],
 'tryit': dict(q=T('A 9.0 V battery drives a 3.0 Ω resistor in series with a parallel pair of 6.0 Ω and 12 Ω. Find the current from the battery and the power in the 3.0 Ω resistor.'),
   given=[T('3.0 Ω in series with (6.0 Ω in parallel with 12 Ω)'), 'V = 9.0 V'],
   hint=T('Replace the parallel pair with a single resistor first, then add the series resistor.'),
@@ -29,6 +29,8 @@ U = {
  T('Use I = neAv_d with A = πr² and r = 0.50 mm = 5.0 × 10⁻⁴ m, and solve for v_d.'),
  T('Cells in series add their voltages. Cells or panels in parallel add their currents.'),
 ],
+'quiz_sec': {1: '9.3', 2: '10.2', 3: '10.5'},  # the page's original questions cite their own sections (Chief of Staff review, Dec 16 2026)
+'quiz_why': {2: T('1/R_eq = 1/R + 1/R = 2/R, so R_eq = R/2.')},
 'quiz_add': [
  Q(T('A charge of 2.0 C passes a point in 4.0 s. The current is…'),
    ['0.50 A', '8.0 A', '2.0 A', '0.25 A'], 0, T('I = Q/t = 2.0/4.0 = 0.50 A'), '9.1'),
@@ -74,7 +76,7 @@ U = {
  C(T('Charging capacitor'), 'V_C = ε(1 − e^(−t/RC))'),
  C(T('Discharging capacitor'), 'V_C = V₀e^(−t/RC)'),
  C(T('Ideal ammeter'), T('Zero resistance, connected in series')),
- C(T('Ideal voltmeter'), T('Very high resistance, connected in parallel')),
+ C(T('Ideal voltmeter'), T('Infinite resistance (a real one: very high), connected in parallel')),
  C(T('Resistivity of copper'), T('ρ ≈ 1.68 × 10⁻⁸ Ω·m at 20 °C')),
  C(T('Conventional current'), T('Flows from + to −, opposite to the way the electrons move')),
 ],

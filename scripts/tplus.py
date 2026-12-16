@@ -242,6 +242,14 @@ class Course:
         s = subprocess.run(['git', 'show', f'{self.CFG["base"]}:{p}'], capture_output=True, text=True, check=True).stdout
         for x, y in self.CFG.get('base_fix', []):  # fixes to the old page's own text (for example a source that does not say what it is cited for)
             s = s.replace(x, y)
+        for old, new in self.CFG.get('tex_fix', []):  # a corrected display equation: re-rendered with KaTeX (Dec 16 2026)
+            ann = '<annotation encoding="application/x-tex">' + html.escape(old, quote=False) + '</annotation>'
+            while ann in s:
+                i = s.index(ann)
+                a0 = s.rindex('<span class="katex-display">', 0, i)
+                b0 = s.index('</div>', i)
+                r = subprocess.run(['node', 'scripts/katex-render.cjs'], input=json.dumps([new]), capture_output=True, text=True, check=True, cwd=ROOT)
+                s = s[:a0] + json.loads(r.stdout)[0] + s[b0:]
         return s
 
     def labels(self, s):
@@ -398,12 +406,17 @@ class Course:
             q = re.sub(r'^\s*(?:<bdi[^>]*>)?\d+(?:</bdi>)?[.)]\s*', '', re.search(r'<legend>(.*?)</legend>', body, re.S).group(1))
             opts = re.findall(r'<label><input[^>]*>\s*(.*?)</label>', body, re.S)
             why = re.search(r'<p class="crs-why"[^>]*>(.*?)</p>', body, re.S).group(1)
+            k1 = len(quiz) + 1
+            s1 = u.get('quiz_sec', {}).get(k1)  # Dec 16 2026: an original question can cite its own section
+            q_src, q_name = (self.sec_src(s1) if s1 else (src, srcname))
+            why_t = L(u['quiz_why'][k1], lang) if k1 in u.get('quiz_why', {}) else h2t(why, lang)
             quiz.append({'type': 'mc', 'topic': L(u['title'], lang), 'q': h2t(q, lang), 'opts': [h2t(o, lang) for o in opts],
-                         'ok': int(f.group(1)), 'why': h2t(why, lang), 'src': src, 'srcName': srcname})
+                         'ok': int(f.group(1)), 'why': why_t, 'src': q_src, 'srcName': q_name})
         for qq in u['quiz_add']:
             s2 = qq.get('sec') or sec
+            q_src, q_name = self.sec_src(s2)
             item = {'type': qq['type'], 'topic': L(u['title'], lang), 'q': iso(L(qq['q'], lang), lang), 'ok': qq['ok'],
-                    'why': iso(L(qq['why'], lang), lang), 'src': self.osx(s2)[1], 'srcName': f'{self.CFG["book"]["name"]}, {s2}'}
+                    'why': iso(L(qq['why'], lang), lang), 'src': q_src, 'srcName': q_name}
             if qq['type'] == 'mc':
                 item['opts'] = [iso(L(o, lang), lang) for o in qq['opts']]
             quiz.append(item)
@@ -443,6 +456,13 @@ class Course:
         title = self.CFG['book']['secs'][sec]
         slug = self.CFG['book'].get('slug', {}).get(sec) or (sec.replace('.', '-') + '-' + re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-'))
         return (f'{self.CFG["book"]["short"]}, {sec} {title}', self.CFG['book']['pages'] + slug)
+
+    def sec_src(self, sec):
+        """a quiz item's source: a section of the course book, or ('book key', section) in another book -> (url, name)"""
+        if isinstance(sec, tuple):
+            B = self.CFG['other_books'][sec[0]]
+            return self.osx_any(sec)[1], f'{B.get("name", B["short"])}, {sec[1]}'
+        return self.osx(sec)[1], f'{self.CFG["book"]["name"]}, {sec}'
 
     def lab(self, k):
         """a fixed label, or the course's own (ENGR 130: "Python you need" for "Algebra you need")"""
