@@ -1,0 +1,40 @@
+/* Print this unit (owner approved Dec 15 2026; Calculus I first). Used with assets/courses/print-unit.js. */
+.crs-print-row{margin:.2rem 0 .9rem;text-align:start}
+.crs-dl-pop button[data-print-course]{display:block;width:100%;margin:0;padding:.55rem .9rem;border:0;background:none;font:inherit;color:inherit;text-align:start;cursor:pointer}
+.crs-dl-pop button[data-print-course]:hover{text-decoration:underline}
+.crs-dl-pop button[data-print-course]:focus-visible{outline:3px solid #0a4f78;outline-offset:2px;border-radius:4px}
+#crs-pu{display:none}
+@media print{
+  /* beats the course print rules (e.g. html body.toc-sub[class]>#main:not(#crs-x), two ids): three ids here */
+  html.crs-pu-on body>*:not(#crs-pu):not(#crs-pu-x):not(#crs-pu-y),html.crs-pu-on body[class]>*:not(#crs-pu):not(#crs-pu-x):not(#crs-pu-y){display:none!important}
+  html.crs-pu-on body{background:#fff!important}
+  html.crs-pu-on body::before,html.crs-pu-on body::after,html.crs-pu-on main::before,html.crs-pu-on main::after{display:none!important;content:none!important}
+  /* the site print rule body.toc-sub>:not(main):not(...)…:not(#solution) hides other body children (one id): three ids here */
+  html.crs-pu-on body>#crs-pu#crs-pu:not(#crs-pu-x){display:block!important;color:#000;font:11pt/1.5 "Montserrat","Segoe UI",system-ui,sans-serif;max-width:none;margin:0;padding:0}
+  #crs-pu *{background:none!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;color:#000!important;text-shadow:none!important}
+  #crs-pu .crs-pu-head{border-bottom:1.5pt solid #000;margin:0 0 10pt;padding:0 0 6pt}
+  #crs-pu .crs-pu-course{margin:0;font-size:10pt;letter-spacing:.02em}
+  #crs-pu .crs-pu-unit{margin:2pt 0 4pt;font-size:17pt;line-height:1.25}
+  #crs-pu .crs-pu-meta{margin:0;font-size:8.5pt}
+  #crs-pu h2{font-size:14pt;margin:14pt 0 6pt;break-after:avoid}
+  #crs-pu h3,#crs-pu h4{font-size:12pt;margin:12pt 0 4pt;break-after:avoid}
+  #crs-pu .crs-kicker{display:none}
+  #crs-pu .crs-card,#crs-pu .crs-worked,#crs-pu .crs-tryit,#crs-pu figure,#crs-pu .crs-pu-ans>ol>li,#crs-pu .crs-pu-quiz li{break-inside:avoid}
+  #crs-pu .crs-card,#crs-pu .crs-worked{border:.6pt solid #999!important;border-radius:4pt;padding:6pt 8pt;margin:6pt 0}
+  #crs-pu .crs-pu-film{margin:3pt 0;font-size:10pt}
+  #crs-pu .crs-pu-hint{margin:4pt 0;font-size:10pt}
+  #crs-pu pre,#crs-pu code{font-family:ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word}
+  #crs-pu pre{border:.6pt solid #999!important;padding:4pt 6pt;break-inside:avoid}
+  #crs-pu .crs-eqtext{display:none!important}
+  #crs-pu .crs-pu-cards dl{columns:2;column-gap:14pt;margin:0}
+  #crs-pu .crs-pu-cards dt{font-weight:700;break-after:avoid}
+  #crs-pu .crs-pu-cards dd{margin:0 0 5pt;break-inside:avoid}
+  #crs-pu .crs-pu-opts{margin:2pt 0 6pt;padding-inline-start:18pt}
+  #crs-pu .crs-pu-answers{break-before:page}
+  #crs-pu .crs-pu-src{font-size:8.5pt}
+  #crs-pu .crs-pu-src ul{list-style:none;padding:0}
+  #crs-pu .crs-pu-src li{margin:0 0 3pt;break-inside:avoid}
+  #crs-pu a{text-decoration:none}
+  #crs-pu sup.crs-cite{font-size:7pt}
+  #crs-pu img{max-width:100%;height:auto}
+}
