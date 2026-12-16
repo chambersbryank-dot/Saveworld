@@ -9,6 +9,13 @@ import re, os, sys, json, glob, shutil, datetime, subprocess, importlib.util
 sys.path.insert(0, 'scripts')
 spec = importlib.util.spec_from_file_location('sf', 'scripts/build-spotfire.py'); sf = importlib.util.module_from_spec(spec); spec.loader.exec_module(sf)
 SITE, LANGS, d, rd, wr, esc = sf.SITE, sf.LANGS, sf.d, sf.rd, sf.wr, sf.esc
+# Dec 13 2026: Learn.html and Orbit_Lab.html (all six languages) are hand-edited now (AERO 101 / homepage layout, nav, new Orbit Lab). Once they exist this generator leaves them alone;
+# delete a file first if it ever has to be rebuilt from scratch.
+HAND_EDITED = {'Learn.html', 'Orbit_Lab.html'}
+_wr_orig = wr
+def wr(f, s):
+    if os.path.basename(f) in HAND_EDITED and os.path.exists(f): return 0
+    return _wr_orig(f, s)
 import learn_calc, learn_orbit_math as OM, learn_text as LT, learn_extras as LX, aero_calc, learn_aero as LA, phys_calc, learn_phys as LP
 V = '20261016P'  # cache version for learn.css / orbit-lab.js / katex
 PAGES = ['Learn.html', 'Orbits_Guide.html', 'Orbit_Math.html', 'Orbit_Lab.html', 'Aero_Guide.html', 'Aero_Math.html', 'Aero_Lab.html', 'Physics_Guide.html', 'Physics_Math.html', 'Physics_Lab.html']
@@ -314,6 +321,8 @@ if __name__ == '__main__':
         ch += wr(d(l) + 'Aero_Guide.html', aero_guide(l)); ch += wr(d(l) + 'Aero_Math.html', math_page(l, K, 'aero')); ch += wr(d(l) + 'Aero_Lab.html', aero_lab(l, K))
         ch += wr(d(l) + 'Physics_Guide.html', aero_guide(l, LP, 'Physics_Guide.html', 'Physics_Math.html', 'Physics_Lab.html')); ch += wr(d(l) + 'Physics_Math.html', math_page(l, K, 'phys')); ch += wr(d(l) + 'Physics_Lab.html', phys_lab(l, K))
     for l in LANGS: ch += xlinks(l)
+    import refresh_layout as RL  # Dec 13: AERO 101 / homepage (pranjay) layout for the pages in RL.PLAN; Learn.html and Orbit_Lab.html are kept as hand-edited
+    RL.apply(PAGES)
     import sitemap_pages
     today = datetime.date.today().isoformat()
     for l in LANGS:

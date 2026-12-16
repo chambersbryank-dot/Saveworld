@@ -9,7 +9,7 @@ CODE = 'AERO 310'
 TITLE = 'Aerodynamics I'
 LAB_NAME = 'Aerodynamics lab'
 TAGLINE = 'Lift, drag and airflow over wings: the standard atmosphere, Bernoulli and pitot tubes, conservation laws and rotor momentum theory, potential flow, airfoils and the Kutta–Joukowski theorem, thin airfoil theory, finite wings and induced drag, boundary layers, compressible flow and shocks, and aircraft performance, with six labs. Free, self-paced, and tied to winglets, supercritical wings, truss-braced wings, wind turbines and flight on Mars.'
-DESC = 'Free self-study Aerodynamics I: 10 units, worked examples, solved practice, quizzes, flashcards, 6 NASA FoilSim and home labs, practice exams, tied to winglets, efficient wings and wind turbines.'
+DESC = 'Aerodynamics I: free self-study course with 10 units, quizzes, flashcards, NASA FoilSim and home labs, practice exams, tied to winglets and wind turbines.'
 # Shown under the title, before the contents list. Same line as AERO 101. The Founder is a role, never a person's name. Say SI, never AI.
 CREDIT = 'Course created by Saving Planets: the Founder sets direction and approves every page; SI researches, drafts, translates and checks sources.'
 ALT = 'NASA photo of the Artemis II launch'

@@ -1,0 +1,387 @@
+{
+ "slug": "coral-reef-watch-satellite-heat-stress-lesson",
+ "drop": [
+  "tasks",
+  "answers",
+  "data_table",
+  "alert_table",
+  "tasks_intro"
+ ],
+ "replace": [
+  [
+   "Print Tasks 1 to 3 for each student, or project them.",
+   "Print Student pages A and B for each student, or project them. Keep the Answer Key pages back until students have finished."
+  ],
+  [
+   "Optional: open today's Coral Reef Watch heat-stress map from the page above to show a real example at the end.",
+   "Optional: open NOAA Coral Reef Watch's current heat-stress map (see source 2 in Sources) to show a real example at the end."
+  ],
+  [
+   "Show NOAA's alert-level table (Task 2).",
+   "Show NOAA's alert-level table (Student page B)."
+  ],
+  [
+   "Hand out the practice table (Task 1).",
+   "Hand out Student page A and look at the practice table (Task 1)."
+  ]
+ ],
+ "set": {
+  "version": "2.1",
+  "sources_checked": "December 13, 2026",
+  "glance": [
+   [
+    "Subject",
+    "Earth and space science, with math (decimals and expressions)"
+   ],
+   [
+    "Age and grade",
+    "Ages 11 to 14, grades 6 to 8"
+   ],
+   [
+    "Time",
+    "60 minutes in class, about 15 minutes to prepare"
+   ],
+   [
+    "What is included",
+    "Teacher guide, timed plan, two student pages with a chart, an alert table, support options, rubric, Answer Key, standards and sources. PDF and editable Word versions."
+   ],
+   [
+    "Materials",
+    "Printed or projected student tasks, pencils, calculators (optional)"
+   ],
+   [
+    "Safety",
+    "Classroom only. No special safety needs."
+   ],
+   [
+    "Classroom trial",
+    "Not yet trialed in a classroom."
+   ]
+  ],
+  "review_required": [
+   "fact_check",
+   "founder"
+  ],
+  "student_pages": [
+   {
+    "title": "Student page A: which weeks count?",
+    "blocks": [
+     {
+      "namedate": 1
+     },
+     {
+      "p": "Practice data: the twelve weekly numbers are made-up practice values for one imaginary reef. They are not real readings. The rules and the alert table are NOAA's [1]. To keep the arithmetic short, each number is one week's HotSpot and you add the counting weeks directly. NOAA's own method works with daily HotSpots, each divided by 7 [1]."
+     },
+     {
+      "fig": {
+       "src": "assets/teacher-sheets/img/Coral_Reef_Watch/fig-hotspot-weeks.png",
+       "w": 80,
+       "alt": "Bar chart of weekly HotSpot for an imaginary reef, weeks 1 to 12. The bars read 0, 0.5, 1.0, 1.5, 2.0, 2.0, 1.5, 0.8, 1.0, 0, 0 and 0 degrees Celsius. A dashed red line marks 1 degree Celsius. The chart title says the values are made up."
+      }
+     },
+     {
+      "table": {
+       "head": [
+        "Week",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+       ],
+       "rows": [
+        [
+         "HotSpot (°C)",
+         "0",
+         "0.5",
+         "1.0",
+         "1.5",
+         "2.0",
+         "2.0",
+         "1.5",
+         "0.8",
+         "1.0",
+         "0",
+         "0",
+         "0"
+        ]
+       ],
+       "cls": "ts-table ts-data"
+      }
+     },
+     {
+      "h": "Task 1: which weeks count?"
+     },
+     {
+      "ol": [
+       "Circle every week with a HotSpot of 1.0 °C or more.",
+       "How many weeks did you circle? ______",
+       "Why does week 8 (0.8 °C) not count? Use the 1 °C rule."
+      ]
+     },
+     {
+      "writing": 2
+     },
+     {
+      "h": "Task 2: add up the heat stress"
+     },
+     {
+      "ol": [
+       "Add the HotSpots you circled from week 1 to week 9. This total is the DHW at the end of week 9, in °C-weeks. DHW = ______ °C-weeks",
+       "The HotSpot in week 9 is 1.0 °C. Use the alert table on Student page B to name the alert level at week 9: ______________________",
+       "What does NOAA say that level means for the corals?"
+      ]
+     },
+     {
+      "writing": 2
+     }
+    ]
+   },
+   {
+    "title": "Student page B: the alert table and the quiet weeks",
+    "blocks": [
+     {
+      "namedate": 1
+     },
+     {
+      "h": "NOAA's alert table"
+     },
+     {
+      "table": {
+       "head": [
+        "Stress level",
+        "Rule (HotSpot and DHW)",
+        "What NOAA says it means"
+       ],
+       "rows": [
+        [
+         "No Stress",
+         "HotSpot 0 or less",
+         "No heat stress today"
+        ],
+        [
+         "Bleaching Watch",
+         "HotSpot above 0 but below 1",
+         "Warmer than usual"
+        ],
+        [
+         "Bleaching Warning",
+         "HotSpot 1 or more and DHW above 0, below 4",
+         "Risk of possible bleaching"
+        ],
+        [
+         "Alert Level 1",
+         "HotSpot 1 or more and DHW 4 to below 8",
+         "Risk of reef-wide bleaching"
+        ],
+        [
+         "Alert Level 2",
+         "HotSpot 1 or more and DHW 8 to below 12",
+         "Risk of reef-wide bleaching with mortality of heat-sensitive corals"
+        ],
+        [
+         "Alert Level 3",
+         "HotSpot 1 or more and DHW 12 to below 16",
+         "Risk of multi-species mortality"
+        ],
+        [
+         "Alert Level 4",
+         "HotSpot 1 or more and DHW 16 to below 20",
+         "Risk of severe, multi-species mortality (more than 50% of corals)"
+        ],
+        [
+         "Alert Level 5",
+         "HotSpot 1 or more and DHW 20 or more",
+         "Risk of near complete mortality (more than 80% of corals)"
+        ]
+       ],
+       "cls": "ts-table ts-ref-table",
+       "caption": "Coral bleaching heat stress levels, as updated by NOAA Coral Reef Watch in December 2023 [1]. Wording shortened."
+      }
+     },
+     {
+      "h": "Task 3: the quiet weeks"
+     },
+     {
+      "ol": [
+       "At week 12 the HotSpot is 0. The 12-week window still covers weeks 1 to 12. What is the DHW at week 12? ______ °C-weeks",
+       "What alert level does the reef get at week 12, and why is it different from week 9?",
+       "Should a reef manager stop worrying at week 12? Give one reason."
+      ]
+     },
+     {
+      "writing": 3
+     },
+     {
+      "h": "Exit task: answer the big question"
+     },
+     {
+      "p": "In three sentences, explain how a satellite can warn that a reef is in danger before the corals turn white. Use two numbers and write the source number after each, like this: [1]."
+     },
+     {
+      "writing": 5
+     }
+    ]
+   }
+  ],
+  "answers_blocks": [
+   {
+    "p": "Teacher only. Keep the answer key pages back when you hand out the student pages."
+   },
+   {
+    "h": "Task 1"
+   },
+   {
+    "ol": [
+     "Weeks 3, 4, 5, 6, 7 and 9. Week 8 does not count because 0.8 is below the 1 °C threshold [1].",
+     "Six weeks.",
+     "Week 8 is 0.8 °C. NOAA leaves out HotSpots below 1 °C, so it is not added [1]."
+    ]
+   },
+   {
+    "h": "Task 2"
+   },
+   {
+    "ol": [
+     "1.0 + 1.5 + 2.0 + 2.0 + 1.5 + 1.0 = 9.0 °C-weeks. (Simplification: NOAA adds daily HotSpots divided by 7; using weekly values here gives the same idea in fewer steps [1].)",
+     "The HotSpot is 1.0 and the DHW is 9.0, which is between 8 and 12, so the reef is at Alert Level 2 [1].",
+     "NOAA: risk of reef-wide bleaching with mortality of heat-sensitive corals [1]."
+    ]
+   },
+   {
+    "h": "Task 3"
+   },
+   {
+    "ol": [
+     "9.0 °C-weeks. The heat from weeks 3 to 9 is still inside the 12-week window.",
+     "No Stress. Today's HotSpot is 0, and every alert level needs a HotSpot of 1 or more [1]. At week 9 the HotSpot was 1.0 and the DHW was 9.0.",
+     "A manager should keep watching. NOAA notes that heat stress in the last three months may still have harmed the corals, even though recovery may be under way [1]."
+    ]
+   },
+   {
+    "h": "Exit task (strong answer)"
+   },
+   {
+    "p": "A satellite measures sea surface temperature every day and compares it with the usual warmest month [1]. Coral Reef Watch adds up the extra heat over 12 weeks, and NOAA reports that totals over 4 °C-weeks have been shown to cause significant coral bleaching [1]. Because the total builds up week by week, managers can be warned before the corals turn white."
+   },
+   {
+    "h": "Week-by-week table (for the color-coded table option)"
+   },
+   {
+    "p": "Weekly practice values, with the 12-week total so far (weeks 1 to 12 all sit inside one window). Alert levels follow the table on Student page B [1]."
+   },
+   {
+    "table": {
+     "head": [
+      "Week",
+      "HotSpot (°C)",
+      "DHW so far (°C-weeks)",
+      "Alert level that week"
+     ],
+     "rows": [
+      [
+       "1",
+       "0.0",
+       "0.0",
+       "No Stress"
+      ],
+      [
+       "2",
+       "0.5",
+       "0.0",
+       "Bleaching Watch"
+      ],
+      [
+       "3",
+       "1.0",
+       "1.0",
+       "Bleaching Warning"
+      ],
+      [
+       "4",
+       "1.5",
+       "2.5",
+       "Bleaching Warning"
+      ],
+      [
+       "5",
+       "2.0",
+       "4.5",
+       "Alert Level 1"
+      ],
+      [
+       "6",
+       "2.0",
+       "6.5",
+       "Alert Level 1"
+      ],
+      [
+       "7",
+       "1.5",
+       "8.0",
+       "Alert Level 2"
+      ],
+      [
+       "8",
+       "0.8",
+       "8.0",
+       "Bleaching Watch"
+      ],
+      [
+       "9",
+       "1.0",
+       "9.0",
+       "Alert Level 2"
+      ],
+      [
+       "10",
+       "0.0",
+       "9.0",
+       "No Stress"
+      ],
+      [
+       "11",
+       "0.0",
+       "9.0",
+       "No Stress"
+      ],
+      [
+       "12",
+       "0.0",
+       "9.0",
+       "No Stress"
+      ]
+     ],
+     "cls": "ts-table ts-data"
+    }
+   }
+  ],
+  "rubric_intro": "Score each row 1 to 3. Use the rows as a conversation guide, not a grade for the whole lesson.",
+  "design": "Planned backward from the goals (Understanding by Design). Taught in five stages (5E model). Support and challenge follow the CAST Universal Design for Learning Guidelines. Text contrast meets WCAG 2.2 level AA.",
+  "site_links": [
+   [
+    "Coral Reef Watch (NOAA): the lesson page, with its Five W's and sources",
+    "Coral_Reef_Watch.html"
+   ]
+  ],
+  "review": {
+   "fact_check": {
+    "who": "Founder",
+    "date": "December 13, 2026",
+    "notes": "Fact check: Founder approved Dec 13, 2026. Facts checked against NOAA Coral Reef Watch and NGSS source pages on Dec 13, 2026."
+   },
+   "founder": {
+    "who": "Founder",
+    "date": "December 13, 2026",
+    "notes": "Founder approved Dec 13, 2026."
+   }
+  }
+ }
+}

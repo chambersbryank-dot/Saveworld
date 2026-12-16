@@ -4,6 +4,9 @@ import html, json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 V = '20261118i'
+# map.css and sat-view.js cache keys. Kept off V so a rebuild does not point Space pages at older files.
+CSSV = '20261213a'
+JSV = '20261213b'
 LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
 
 # regime: leo (sun-synchronous counts as LEO), meo, geo, heo, l1, l2, l5, cruise, note
@@ -497,8 +500,8 @@ def sentences(lang, page, limit=5):
     if not os.path.exists(path):
         return []
     raw = open(path, encoding='utf-8', errors='replace').read()
-    raw = re.sub(r'<script[\s\S]*?</script>', ' ', raw)
-    raw = re.sub(r'<style[\s\S]*?</style>', ' ', raw)
+    raw = re.sub(r'(?is)<script\b[^>]*>.*?</script\b[^>]*>', ' ', raw)
+    raw = re.sub(r'(?is)<style\b[^>]*>.*?</style\b[^>]*>', ' ', raw)
     m = re.search(r'<main[\s\S]*?</main>', raw)
     body = m.group(0) if m else raw
     out = []
@@ -579,9 +582,11 @@ def main():
             'body.toc-sub #impact .impact-box{padding:1.6rem 1.8rem}'
             'body.toc-sub #impact .impact-box p{margin:0 0 .6rem;font-size:1rem;line-height:1.6}'
             'body.toc-sub #impact .impact-box p:last-child{margin-bottom:0}'
-            '.sat-view{margin:1.2rem auto 1.6rem;max-width:1200px;padding:0 1.5rem}'
-            '.sat-view .wm-cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12.5rem),1fr));gap:.7rem;margin:0 0 .85rem}'
-            '.sat-view .wm-cat{width:100%;min-height:44px}'
+            '.sat-view{margin:1.2rem auto 1.6rem;max-width:1200px;padding:1.15rem clamp(1rem,3vw,1.5rem) 2rem;box-sizing:border-box}'
+            '.sat-view .wm-cats{display:flex;flex-flow:row wrap;justify-content:center;gap:.7em;margin:0 0 .85rem;padding-inline:.35rem}'
+            '.sat-view .wm-cat{width:auto;max-width:100%;min-height:0;height:auto;padding:.7em;box-sizing:border-box;overflow:visible}'
+            '.sat-explain,.sat-scale,.sat-list{width:min(46rem,100%);margin-inline:auto;padding-inline:clamp(1rem,2.5vw,1.5rem);box-sizing:border-box}'
+            '.sat-card,.sat-orbit-note,.sat-cruise{padding:1.05rem 1.2rem;box-sizing:border-box}'
             '.sat-body{display:grid;gap:.75rem}'
             '@media (min-width:1000px){.sat-body{grid-template-columns:minmax(16.5rem,22rem) minmax(0,1fr)}.sat-body>.sat-count,.sat-body>.sat-ring-key{grid-column:1 / -1}.sat-body>.sat-layout{grid-column:2;grid-row:3}.sat-body>.sat-orbit-note{grid-column:1;grid-row:3;align-self:start}}'
             '.sat-stage{width:100%;height:clamp(18rem,48vh,22rem);min-height:18rem;border-radius:16px;background:#041525}'
@@ -608,17 +613,17 @@ def main():
                 r'<link rel="stylesheet" href="' + file_re + r'"></noscript>(?:</noscript>)*'
             )
             return pile.sub(lambda m: css_preload(href), src, count=1)
-        t = collapse(t, r'(?:\.\./)?map\.css\?v=[^"]+', f'{pre}map.css?v={V}')
+        t = collapse(t, r'(?:\.\./)?map\.css\?v=[^"]+', f'{pre}map.css?v={CSSV}')
         share = re.search(r'((?:\.\./)?assets/share-bar\.css\?v=[0-9a-z]+)', t)
         if share:
             t = collapse(t, r'(?:\.\./)?assets/share-bar\.css\?v=[^"]+', share.group(1))
-        t = re.sub(r'((?:\.\./)?map\.css\?v=)[0-9a-z]+', lambda m: m.group(1) + V, t)
-        t = re.sub(r'((?:\.\./)?assets/sat-view\.js\?v=)[0-9a-z]+', lambda m: m.group(1) + V, t)
+        t = re.sub(r'((?:\.\./)?map\.css\?v=)[0-9a-z]+', lambda m: m.group(1) + CSSV, t)
+        t = re.sub(r'((?:\.\./)?assets/sat-view\.js\?v=)[0-9a-z]+', lambda m: m.group(1) + JSV, t)
         if 'map.css?v=' not in t and 'sat-view.js' in t:
-            t = t.replace(f'<script src="{pre}assets/sat-view.js', css_preload(f'{pre}map.css?v={V}') + f'\n<script src="{pre}assets/sat-view.js', 1)
+            t = t.replace(f'<script src="{pre}assets/sat-view.js', css_preload(f'{pre}map.css?v={CSSV}') + f'\n<script src="{pre}assets/sat-view.js', 1)
         if 'sat-view.js' not in t:
             pre = '' if lang == 'en' else '../'
-            t = t.replace('</body>', f'<link rel="stylesheet" href="{pre}map.css?v={V}">\n<script src="{pre}assets/sat-view.js?v={V}" defer></script>\n</body>', 1)
+            t = t.replace('</body>', f'<link rel="stylesheet" href="{pre}map.css?v={CSSV}">\n<script src="{pre}assets/sat-view.js?v={JSV}" defer></script>\n</body>', 1)
         open(path, 'w', encoding='utf-8').write(t)
         short = [s['id'] for s in sats if len(s['brief']) < 3]
         missing = [s['id'] for s in sats if not s['photo'] and not s['shot']]

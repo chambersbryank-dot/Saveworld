@@ -224,7 +224,7 @@ def main():
     s = re.sub(r'<!-- DIFF:START -->.*?<!-- DIFF:END -->\n?', '', s, flags=re.S)
     s = re.sub(r'<section class="diff-strip"[^>]*>.*?</section>\n?', '', s, flags=re.S)
     if s != o: open('index.html', 'w', encoding='utf8').write(s)
-    for page, anchor in (('About.html', r'<section class="page-hero[^"]*">.*?</section>(\s*<p class="photo-credit">[^<]*</p>)?(\s*<nav aria-label="Breadcrumb".*?</nav>)?'),):
+    for page, anchor in (('About.html', r'<section class="page-hero[^"]*"[^>]*>.*?</section>(\s*<p class="photo-credit">[^<]*</p>)?(\s*<nav aria-label="Breadcrumb".*?</nav>)?'),):
         s = rd(page); o = s
         s = put(s, 'DIFF', strip, anchor); s = assets(s)
         if s != o: open(page, 'w', encoding='utf8').write(s)

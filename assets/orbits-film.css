@@ -2,7 +2,7 @@
    component the courses use. The logo sits on the top right of the frame. */
 .crs-film{margin:.2rem 0 1.25rem;color:#171717}
 .crs-film-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .55rem;margin:0 0 .5rem}
-.crs-film-badge,.crs-film-time{display:inline-flex;align-items:center;min-height:32px;padding:0 .7rem;border-radius:999px;font-size:.78rem;font-weight:800;color:#0a4f78;background:rgba(255,255,255,.7);border:1px solid rgba(10,79,120,.35)}
+.crs-film-badge,.crs-film-time{display:inline;align-items:baseline;min-height:0;padding:0;border:0;border-radius:0;font-size:inherit;font-weight:400;letter-spacing:normal;text-transform:none;color:inherit;background:none;box-shadow:none}
 .crs-film-unmute{min-height:44px;padding:0 .9rem;border-radius:999px;border:1px solid #0a4f78;background:#fff;color:#111;font:inherit;font-weight:800;cursor:pointer}
 .crs-film-unmute[hidden]{display:none}
 .crs-film-brand{position:absolute;z-index:5;top:.85rem;right:.85rem;left:auto;display:inline-flex;align-items:center;gap:.4rem;margin:0;padding:.15rem .55rem .15rem .2rem;border-radius:999px;background:rgba(255,255,255,.94);color:#111;font-weight:800;line-height:1;direction:ltr}

@@ -1,338 +1,338 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "Corrected weight flow is…",
-   "opts": [
-    "ẇ √θ / δ",
-    "ẇ × δ",
-    "θ / δ",
-    "Nombre de Mach"
-   ],
-   "ok": 0,
-   "why": "NASA Glenn.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "The surge line is…",
-   "opts": [
-    "the design pressure ratio",
-    "the fan bypass",
-    "ambient pressure",
-    "an unstable boundary"
-   ],
-   "ok": 3,
-   "why": "NASA Glenn map.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Three stages at 1.5 give…",
-   "opts": [
-    "1.5",
-    "2.25",
-    "3.375",
-    "4.5"
-   ],
-   "ok": 2,
-   "why": "Produit.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Lecture 30 names…",
-   "opts": [
-    "the rocket equation",
-    "film cooling",
-    "grain design",
-    "jet noise"
-   ],
-   "ok": 1,
-   "why": "16.50 calendar.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "Corrected flow is the raw mass flow.",
-   "ok": false,
-   "why": "NASA multiplies by √θ and divides by δ so the Mach-number function stays the same.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "Surge is the best efficiency point.",
-   "ok": false,
-   "why": "Surge is the unstable boundary on the map.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "Turbine cooling is only regenerative rocket cooling.",
-   "ok": false,
-   "why": "The 16.50 calendar names internal, film and impingement cooling of turbine blades.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "NASA Glenn defines the corrected weight flow as weight flow times the square root of theta, divided by delta. Theta is total temperature over the sea-level reference temperature (518 R on that page) and delta is total pressure over the reference pressure. The corrected flow per unit area is then a function of Mach number.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "A 2018 NASA Glenn compressor-map paper (AIAA 2018-5010) describes a map with an operating line, a surge line, and speed lines. Efficiency, corrected mass flow and pressure ratio are read from corrected shaft speed and an R-line. The operating line moves toward surge when power is taken from the machine.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "NASA Glenn’s centrifugal-compressor page says each blade produces a pressure variation like an airfoil, and that designers use test and computation because the flow is three-dimensional, unsteady and viscous. Performance is described by pressure ratio, shaft speed and efficiency.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "If each stage multiplies pressure by the same ratio, the overall ratio is the product. Three sample stages at 1.5 give 1.5³ = 3.375. Those stage ratios are sample values, not a published engine.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "The MIT 16.50 syllabus calendar (CC BY-NC-SA) titles lecture 28 “Turbine solidity; mass flow limits; blade temperature,” lecture 29 “Turbine cooling; general trends and systems; internal cooling,” and lecture 30 “Film cooling; thermal stresses; impingement cooling.” Solidity, blade temperature, and those three cooling methods are the turbine topics this unit names. The notes themselves stay on MIT OpenCourseWare.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Corrected flow » ?",
-   "opts": [
-    "ẇ √θ / δ.",
-    "T_t / T_ref.",
-    "Unstable boundary on a map.",
-    "A corrected-speed curve."
-   ],
-   "ok": 0,
-   "why": "Corrected flow: ẇ √θ / δ.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Theta » ?",
-   "opts": [
-    "Unstable boundary on a map.",
-    "A corrected-speed curve.",
-    "Coolant laid on the blade surface.",
-    "T_t / T_ref."
-   ],
-   "ok": 3,
-   "why": "Theta: T_t / T_ref.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Surge line » ?",
-   "opts": [
-    "A corrected-speed curve.",
-    "Coolant laid on the blade surface.",
-    "Unstable boundary on a map.",
-    "Overall ratio is the product."
-   ],
-   "ok": 2,
-   "why": "Surge line: Unstable boundary on a map.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Speed line » ?",
-   "opts": [
-    "Coolant laid on the blade surface.",
-    "A corrected-speed curve.",
-    "Overall ratio is the product.",
-    "ẇ √θ / δ."
-   ],
-   "ok": 1,
-   "why": "Speed line: A corrected-speed curve.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Film cooling » ?",
-   "opts": [
-    "Coolant laid on the blade surface.",
-    "Overall ratio is the product.",
-    "ẇ √θ / δ.",
-    "T_t / T_ref."
-   ],
-   "ok": 0,
-   "why": "Film cooling: Coolant laid on the blade surface.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Stage stack » ?",
-   "opts": [
-    "ẇ √θ / δ.",
-    "T_t / T_ref.",
-    "Unstable boundary on a map.",
-    "Overall ratio is the product."
-   ],
-   "ok": 3,
-   "why": "Stage stack: Overall ratio is the product.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Quel terme correspond à « ẇ √θ / δ. » ?",
-   "opts": [
-    "Theta",
-    "Corrected flow",
-    "Surge line",
-    "Speed line"
-   ],
-   "ok": 1,
-   "why": "Corrected flow: ẇ √θ / δ.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Quel terme correspond à « T_t / T_ref. » ?",
-   "opts": [
-    "Theta",
-    "Surge line",
-    "Speed line",
-    "Film cooling"
-   ],
-   "ok": 0,
-   "why": "Theta: T_t / T_ref.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  }
- ],
- "cards": [
-  {
-   "f": "Corrected flow",
-   "b": "ẇ √θ / δ."
-  },
-  {
-   "f": "Theta",
-   "b": "T_t / T_ref."
-  },
-  {
-   "f": "Surge line",
-   "b": "Unstable boundary on a map."
-  },
-  {
-   "f": "Speed line",
-   "b": "A corrected-speed curve."
-  },
-  {
-   "f": "Film cooling",
-   "b": "Coolant laid on the blade surface."
-  },
-  {
-   "f": "Stage stack",
-   "b": "Overall ratio is the product."
-  },
-  {
-   "f": "Corrected flow is the raw mass flow.",
-   "b": "NASA multiplies by √θ and divides by δ so the Mach-number function stays the same."
-  },
-  {
-   "f": "Surge is the best efficiency point.",
-   "b": "Surge is the unstable boundary on the map."
-  },
-  {
-   "f": "Turbine cooling is only regenerative rocket cooling.",
-   "b": "The 16.50 calendar names internal, film and impingement cooling of turbine blades."
-  },
-  {
-   "f": "Corrected weight flow is…",
-   "b": "ẇ √θ / δ"
-  },
-  {
-   "f": "The surge line is…",
-   "b": "an unstable boundary"
-  },
-  {
-   "f": "Three stages at 1.5 give…",
-   "b": "3.375"
-  },
-  {
-   "f": "Lecture 30 names…",
-   "b": "film cooling"
-  },
-  {
-   "f": "A sample weight flow is 100 lb/s at a total temperature of 576 R, with delta = 1. NASA’s reference temperature on the corrected-airflow page is 518 R. Find the corrected weight flow.",
-   "b": "W_c = 105.4 lb/s."
-  },
-  {
-   "f": "Three compressor stages each have a sample pressure ratio of 1.5. Find the overall ratio.",
-   "b": "3.375."
-  },
-  {
-   "f": "Which turbine-cooling methods does the MIT 16.50 calendar name?",
-   "b": "Internal, film and impingement cooling."
-  },
-  {
-   "f": "Corrected weight flow if the same 100 lb/s is at 518 R and delta = 1?",
-   "b": "100 lb/s, because θ = 1."
-  },
-  {
-   "f": "What does the surge line mark on that NASA Glenn map?",
-   "b": "The boundary the operating line must not cross; flow there is unstable."
-  },
-  {
-   "f": "Why does NASA Glenn say centrifugal-compressor blades are not sized from one formula?",
-   "b": "The flow is three-dimensional, unsteady and viscous, so designers use test and computation."
-  },
-  {
-   "f": "Name one film-cooling lecture on the 16.50 calendar.",
-   "b": "Lecture 30."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "Le débit massique corrigé est…",
+      "opts": [
+        "ẇ √θ / δ",
+        "ẇ × δ",
+        "θ / δ",
+        "Nombre de Mach"
+      ],
+      "ok": 0,
+      "why": "NASA Glenn.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "La ligne de pompage est…",
+      "opts": [
+        "le taux de pression de conception",
+        "le taux de dilution de la soufflante",
+        "la pression ambiante",
+        "une limite instable"
+      ],
+      "ok": 3,
+      "why": "NASA Glenn map.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "Trois étages à 1,5 donnent…",
+      "opts": [
+        "1.5",
+        "2.25",
+        "3.375",
+        "4.5"
+      ],
+      "ok": 2,
+      "why": "Produit.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "La leçon 30 nomme…",
+      "opts": [
+        "l’équation de la fusée",
+        "le refroidissement par film",
+        "la conception du grain",
+        "le bruit de jet"
+      ],
+      "ok": 1,
+      "why": "Calendrier 16.50.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "tf",
+      "q": "Le débit corrigé est le débit massique brut.",
+      "ok": false,
+      "why": "La NASA multiplie par √θ et divise par δ pour que la fonction du nombre de Mach reste la même.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "tf",
+      "q": "Le pompage est le point de meilleur rendement.",
+      "ok": false,
+      "why": "Le pompage est la limite instable sur la carte.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "tf",
+      "q": "Le refroidissement de turbine n’est que le refroidissement régénératif des fusées.",
+      "ok": false,
+      "why": "Le calendrier 16.50 nomme le refroidissement interne, par film et par impact des aubes de turbine.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "tf",
+      "q": "La NASA Glenn définit le débit massique corrigé comme le débit-poids multiplié par la racine carrée de thêta, puis divisé par delta. Thêta est la température totale divisée par la température de référence au niveau de la mer (518 R sur cette page) et delta est la pression totale divisée par la pression de référence. Le débit corrigé par unité d’aire est alors une fonction du nombre de Mach.",
+      "ok": true,
+      "why": "C’est écrit dans l’unité.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "tf",
+      "q": "Un article de 2018 de la NASA Glenn sur les cartes de compresseur (AIAA 2018-5010) décrit une carte avec une ligne de fonctionnement, une ligne de pompage et des lignes de régime. Le rendement, le débit massique corrigé et le taux de pression se lisent à partir du régime d’arbre corrigé et d’une ligne R. La ligne de fonctionnement se rapproche du pompage lorsqu’on prélève de la puissance sur la machine.",
+      "ok": true,
+      "why": "C’est écrit dans l’unité.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "tf",
+      "q": "La page de la NASA Glenn sur les compresseurs centrifuges indique que chaque aube produit une variation de pression comme un profil, et que les concepteurs s’appuient sur l’essai et le calcul parce que l’écoulement est tridimensionnel, instationnaire et visqueux. Les performances sont décrites par le taux de pression, le régime d’arbre et le rendement.",
+      "ok": true,
+      "why": "C’est écrit dans l’unité.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "tf",
+      "q": "Si chaque étage multiplie la pression par le même rapport, le rapport global est le produit. Trois étages d’exemple à 1,5 donnent 1,5³ = 3,375. Ces rapports d’étage sont des valeurs d’exemple, pas un moteur publié.",
+      "ok": true,
+      "why": "C’est écrit dans l’unité.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "tf",
+      "q": "Le calendrier du syllabus MIT 16.50 (CC BY-NC-SA) intitule la leçon 28 “Turbine solidity; mass flow limits; blade temperature,” la leçon 29 “Turbine cooling; general trends and systems; internal cooling,” et la leçon 30 “Film cooling; thermal stresses; impingement cooling.” La solidité, la température d’aube et ces trois méthodes de refroidissement sont les sujets turbine nommés dans cette unité. Les notes elles-mêmes restent sur MIT OpenCourseWare.",
+      "ok": true,
+      "why": "C’est écrit dans l’unité.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "Qu’est-ce qui correspond à « Corrected flow » ?",
+      "opts": [
+        "ẇ √θ / δ.",
+        "T_t / T_ref.",
+        "Limite instable sur une carte.",
+        "Une courbe de régime corrigé."
+      ],
+      "ok": 0,
+      "why": "Débit corrigé : ẇ √θ / δ.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "Qu’est-ce qui correspond à « Theta » ?",
+      "opts": [
+        "Limite instable sur une carte.",
+        "Une courbe de régime corrigé.",
+        "Fluide de refroidissement déposé à la surface de l’aube.",
+        "T_t / T_ref."
+      ],
+      "ok": 3,
+      "why": "Thêta : T_t / T_ref.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "Qu’est-ce qui correspond à « Surge line » ?",
+      "opts": [
+        "Une courbe de régime corrigé.",
+        "Fluide de refroidissement déposé à la surface de l’aube.",
+        "Limite instable sur une carte.",
+        "Le rapport global est le produit."
+      ],
+      "ok": 2,
+      "why": "Ligne de pompage : limite instable sur une carte.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "Qu’est-ce qui correspond à « Speed line » ?",
+      "opts": [
+        "Fluide de refroidissement déposé à la surface de l’aube.",
+        "Une courbe de régime corrigé.",
+        "Le rapport global est le produit.",
+        "ẇ √θ / δ."
+      ],
+      "ok": 1,
+      "why": "Ligne de régime : une courbe de régime corrigé.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "Qu’est-ce qui correspond à « Film cooling » ?",
+      "opts": [
+        "Fluide de refroidissement déposé à la surface de l’aube.",
+        "Le rapport global est le produit.",
+        "ẇ √θ / δ.",
+        "T_t / T_ref."
+      ],
+      "ok": 0,
+      "why": "Refroidissement par film : fluide déposé à la surface de l’aube.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "Qu’est-ce qui correspond à « Stage stack » ?",
+      "opts": [
+        "ẇ √θ / δ.",
+        "T_t / T_ref.",
+        "Limite instable sur une carte.",
+        "Le rapport global est le produit."
+      ],
+      "ok": 3,
+      "why": "Empilement d’étages : le rapport global est le produit.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "Quel terme correspond à « ẇ √θ / δ. » ?",
+      "opts": [
+        "Thêta",
+        "Débit corrigé",
+        "Ligne de pompage",
+        "Ligne de régime"
+      ],
+      "ok": 1,
+      "why": "Débit corrigé : ẇ √θ / δ.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "q": "Quel terme correspond à « T_t / T_ref. » ?",
+      "opts": [
+        "Thêta",
+        "Ligne de pompage",
+        "Ligne de régime",
+        "Refroidissement par film"
+      ],
+      "ok": 0,
+      "why": "Thêta : T_t / T_ref.",
+      "topic": "Cartes de compresseur, aubage et refroidissement de turbine",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Débit corrigé",
+      "b": "ẇ √θ / δ."
+    },
+    {
+      "f": "Thêta",
+      "b": "T_t / T_ref."
+    },
+    {
+      "f": "Ligne de pompage",
+      "b": "Limite instable sur une carte."
+    },
+    {
+      "f": "Ligne de régime",
+      "b": "Une courbe de régime corrigé."
+    },
+    {
+      "f": "Refroidissement par film",
+      "b": "Fluide de refroidissement déposé à la surface de l’aube."
+    },
+    {
+      "f": "Empilement d’étages",
+      "b": "Le rapport global est le produit."
+    },
+    {
+      "f": "Le débit corrigé est le débit massique brut.",
+      "b": "La NASA multiplie par √θ et divise par δ pour que la fonction du nombre de Mach reste la même."
+    },
+    {
+      "f": "Le pompage est le point de meilleur rendement.",
+      "b": "Le pompage est la limite instable sur la carte."
+    },
+    {
+      "f": "Le refroidissement de turbine n’est que le refroidissement régénératif des fusées.",
+      "b": "Le calendrier 16.50 nomme le refroidissement interne, par film et par impact des aubes de turbine."
+    },
+    {
+      "f": "Le débit massique corrigé est…",
+      "b": "ẇ √θ / δ"
+    },
+    {
+      "f": "La ligne de pompage est…",
+      "b": "une limite instable"
+    },
+    {
+      "f": "Trois étages à 1,5 donnent…",
+      "b": "3.375"
+    },
+    {
+      "f": "La leçon 30 nomme…",
+      "b": "le refroidissement par film"
+    },
+    {
+      "f": "Un débit-poids d’exemple est de 100 lb/s à une température totale de 576 R, avec delta = 1. La température de référence de la NASA sur la page du débit d’air corrigé est 518 R. Trouvez le débit massique corrigé.",
+      "b": "W_c = 105.4 lb/s."
+    },
+    {
+      "f": "Trois étages de compresseur ont chacun un taux de pression d’exemple de 1,5. Trouvez le rapport global.",
+      "b": "3.375."
+    },
+    {
+      "f": "Quelles méthodes de refroidissement de turbine le calendrier MIT 16.50 nomme-t-il ?",
+      "b": "Refroidissement interne, par film et par impact."
+    },
+    {
+      "f": "Débit massique corrigé si le même 100 lb/s est à 518 R et delta = 1 ?",
+      "b": "100 lb/s, parce que θ = 1."
+    },
+    {
+      "f": "Que marque la ligne de pompage sur cette carte de la NASA Glenn ?",
+      "b": "La limite que la ligne de fonctionnement ne doit pas franchir ; l’écoulement y est instable."
+    },
+    {
+      "f": "Pourquoi la NASA Glenn dit-elle que les aubes d’un compresseur centrifuge ne se dimensionnent pas avec une seule formule ?",
+      "b": "L’écoulement est tridimensionnel, instationnaire et visqueux, donc les concepteurs s’appuient sur l’essai et le calcul."
+    },
+    {
+      "f": "Nommez une leçon sur le refroidissement par film dans le calendrier 16.50.",
+      "b": "Leçon 30."
+    }
+  ]
 }

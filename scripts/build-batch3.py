@@ -86,3 +86,10 @@ f = 'Amazing_Facts.html'; s = open(f, encoding='utf8').read()
 XL = '<!-- MYTH-LINK:START --><section class="help-actions myth-xlink"><h2>Heard a Doom Headline?</h2><p>We check common doom myths against NASA, NOAA and ESA.</p><p><a class="btn" href="Myth_vs_Fact.html">Myth vs Fact</a></p></section><!-- MYTH-LINK:END -->'
 s = re.sub(r'<!-- MYTH-LINK:START -->.*?<!-- MYTH-LINK:END -->\n?', '', s, flags=re.S)
 s = s.replace('<footer>', XL + '\n<footer>', 1); open(f, 'w', encoding='utf8').write(s)
+
+# Dec 13 2026: keep the refreshed (AERO 101 / homepage "pranjay") layout on the pages this generator writes. The pass is idempotent and skips pages that are already refreshed.
+try:
+    import refresh_layout as _RL
+    _RL.apply(['Rawanes_Mission_Log.html'])
+except ImportError:
+    pass

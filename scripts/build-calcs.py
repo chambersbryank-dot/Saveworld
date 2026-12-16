@@ -76,6 +76,8 @@ if __name__ == '__main__':
     for l in LANGS:
         ch += wr(d(l) + 'Calculators.html', index_page(l))
         for c in CT.C: ch += wr(d(l) + c['page'], calc_page(c, l, K))
+    import refresh_layout as RL  # Dec 13: AERO 101 / homepage (pranjay) layout
+    RL.apply(PAGES)
     import sitemap_pages
     today = datetime.date.today().isoformat()
     for l in LANGS:

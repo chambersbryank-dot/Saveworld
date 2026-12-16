@@ -15,7 +15,7 @@ import os, re, sys, json, glob, hashlib, threading, http.server, socketserver, f
 os.chdir(os.path.join(os.path.dirname(__file__), '..'))
 CACHE = 'scripts/critical-cache.json'
 JSCLS = re.compile(r'(mw-|spn|topnav|sp-lb|is-|js-)')  # classes added by JS at runtime: never required to be in the HTML
-EXTRACT_V = '6'  # bump when the extraction JS changes (forces re-extract). v2: bare img/svg/video rules always kept (below-fold 1200px card images overflowed in RTL before the full CSS loaded). v3: .sp-video always kept; v4: class-coverage sampling + per-page rule filter (only selectors whose classes appear in the page). v5: mission widget (+ JS-built .mw-*) always kept. v6: .horizon-note/.horizon-badge always kept
+EXTRACT_V = '7'  # bump when the extraction JS changes (forces re-extract). v2: bare img/svg/video rules always kept (below-fold 1200px card images overflowed in RTL before the full CSS loaded). v3: .sp-video always kept; v4: class-coverage sampling + per-page rule filter (only selectors whose classes appear in the page). v5: mission widget (+ JS-built .mw-*) always kept. v6: .horizon-note/.horizon-badge always kept
 SKIP = {'index.html', 'Solutions.html', 'Satellite_Explorer.html', 'World_Map.html'}  # homepage head is owned by the hero generator (build-batch2 / hero-themes); never rewritten here. Solutions.html: A/B Oct 16 (6 Lighthouse runs each, gzip) showed no FCP gain and +15 KB HTML, so it keeps plain stylesheets. Satellite_Explorer + World_Map: JS-built layouts moved 3-7 in-fold elements when the full CSS arrived, so excluded
 LINK = re.compile(r'<link (?:rel="stylesheet" href="([^"]+\.css[^"]*)"|href="([^"]+\.css[^"]*)" rel="stylesheet")\s*/?>')
 BLOCK = re.compile(r'<!-- CRIT:START -->.*?<!-- CRIT:END -->', re.S)
@@ -23,7 +23,7 @@ JS = r"""(fold) => {
  const keep = [], DYN = /::?(hover|focus-visible|focus-within|focus|active|visited|target|before|after|placeholder|marker|selection|first-letter|first-line|backdrop|file-selector-button|-webkit-[\w-]+|-moz-[\w-]+)(\([^)]*\))?/g;
  const ALWAYS = /topnav|spn|skip-link|sp-lb|sp-video|mission-widget|mw-|horizon-/, HERO = /page-hero|space-hero|-hero\b/, BARE = /^(img|svg|video|picture|iframe|canvas|html|body|:root|\*|html\.dark|html\.dark body|html\[dir=rtl\]|\[dir=rtl\])$/;
  const nav = document.getElementById('topnav');
- const top = el => { if (nav && nav.contains(el)) return 0; const r = el.getBoundingClientRect(); if (!r.width && !r.height) return 1e9; return r.top + scrollY; };
+ const top = el => { if (nav && nav.contains(el)) return 0; let r = el.getBoundingClientRect(); if (!r.width && !r.height) { const p = el.parentElement; if (!p) return 1e9; r = p.getBoundingClientRect(); if (!r.width && !r.height) return 1e9; } return r.top + scrollY; };
  const hit = sel => { if (ALWAYS.test(sel) || sel.split(',').some(x => BARE.test(x.trim().replace(DYN, '')))) return true; let s = sel.replace(DYN, '').replace(/\(\s*\)/g, '');
    s = s.split(',').map(x => x.trim() || '*').join(','); let els; try { els = document.querySelectorAll(s); } catch (e) { return true; }
    for (const el of els) { if (top(el) < fold) return true; } return false; };
@@ -86,11 +86,35 @@ def hero_css(merged, sheet, have):
         if buf: out.append((cur + '{' + ''.join(buf) + '}') if cur else ''.join(buf))
     for sh, w, sel, decl in merged.get('__hero__', []):
         if sh != sheet: continue
-        keep = [x.strip() for x in sel.split(',') if set(re.findall(r'\.([\w-]+)', x)) <= have]
+        keep = [x.strip() for x in split_sel(sel) if set(re.findall(r'\.([\w-]+)', strip_fn(x))) <= have]
         if not keep: continue
         if w != cur: flush(); buf = []; cur = w
         buf.append(','.join(keep) + '{' + decl + '}')
     flush()
+    return ''.join(out)
+
+def split_sel(sel):
+    """Split a selector list on top-level commas only. Dec 13: a plain split(',') cut lists inside :is()/:has()/:where(),
+    left unbalanced parentheses in the inlined CSS, and the browser then dropped every rule after it (course pages lost
+    their hero and course styles until the full CSS arrived: layout shift and slow first paint on phones)."""
+    out, depth, start, q = [], 0, 0, None
+    for i, ch in enumerate(sel):
+        if q:
+            if ch == q: q = None
+        elif ch in '"\'': q = ch
+        elif ch in '([': depth += 1
+        elif ch in ')]': depth -= 1
+        elif ch == ',' and depth == 0: out.append(sel[start:i]); start = i + 1
+    out.append(sel[start:])
+    return out
+
+def strip_fn(sel):
+    """Drop every parenthesised group, so the class check only sees the compound selectors outside :is()/:has()/:not()."""
+    out, depth = [], 0
+    for ch in sel:
+        if ch == '(': depth += 1
+        elif ch == ')': depth = max(0, depth - 1)
+        elif depth == 0: out.append(ch)
     return ''.join(out)
 
 def split_rules(css):
@@ -109,7 +133,7 @@ def keep_rule(r, have):
         inner = [x for x in split_rules(r[r.index('{') + 1:r.rindex('}')]) if keep_rule(x, have)]
         return (head + '{' + ''.join(inner) + '}') if inner else None
     if head.startswith('@') or not have: return r
-    sels = [x for x in head.split(',') if set(c for c in re.findall(r'\.([\w-]+)', re.sub(r':not\([^)]*\)', '', x)) if not JSCLS.match(c)) <= have]
+    sels = [x for x in split_sel(head) if set(c for c in re.findall(r'\.([\w-]+)', strip_fn(x)) if not JSCLS.match(c)) <= have]
     return (','.join(sels) + r[len(r.split('{', 1)[0]):]) if sels else None
 
 def build_css(merged, order, have=frozenset()):
@@ -120,6 +144,36 @@ def build_css(merged, order, have=frozenset()):
     css = ''.join(parts)
     css = re.sub(r'\s*([{};:,>])\s*', r'\1', css).replace(';}', '}')
     return css
+
+
+def absolutize_css_urls(css):
+    """Rewrite stylesheet-relative url() so they still resolve after the CSS is inlined in HTML.
+
+    assets/*.css writes fonts/, hero/, images/ (and a bare OceanBeach.JPG) relative to /assets/.
+    Root sheets such as styles.css write assets/.... Playwright copies those urls as-is into the
+    critical block. In the page they would resolve from the HTML path (fonts/... and ../fonts/...
+    404). Root-absolute /assets/... works on every page, including language folders. KaTeX fonts
+    live under /assets/vendor/katex/fonts/. Already-absolute, data:, and http(s) urls are left alone.
+    """
+    def repl(m):
+        q, raw = m.group(1), m.group(2)
+        path = raw.strip()
+        if path.startswith(('data:', 'https:', 'http:', '//', '#')):
+            return m.group(0)
+        while path.startswith('../'):
+            path = path[3:]
+        if path.startswith('./'):
+            path = path[2:]
+        if path.startswith('/'):
+            return m.group(0)
+        if path.startswith('fonts/KaTeX_'):
+            return f'url({q}/assets/vendor/katex/{path}{q})'
+        if path.startswith('assets/'):
+            return f'url({q}/{path}{q})'
+        if path.startswith(('fonts/', 'hero/', 'images/')) or path.split('?')[0] == 'OceanBeach.JPG':
+            return f'url({q}/assets/{path}{q})'
+        return m.group(0)
+    return re.sub(r"url\(\s*(['\"]?)([^'\"()]+)\1\s*\)", repl, css)
 
 def apply(f, s, css):
     s = BLOCK.sub('', s)
@@ -200,9 +254,12 @@ def main():
             s = open(f, encoding='utf8').read()
             order = [name(h) for h in links(apply(f, s, None))]
             css = None if revert else build_css(cache[k]['merged'], order, page_classes(s))
-            # Oct 17: katex.min.css lives in assets/vendor/katex/, so its relative font urls must point there (were 404 at /fonts/).
-            if css is not None: css = re.sub(r"url\((['\"]?)(?:\./)?fonts/(KaTeX_)", r"url(\1/assets/vendor/katex/fonts/\2", css)
-            if css is not None and '/' in f: css = re.sub(r"url\((['\"]?)(?!['\"]|data:|https?:|/)", r"url(\1../", css)
+            # Oct 17: katex fonts; Dec 6: also fonts/, hero/ and assets/ (inlined urls resolved from the HTML and 404'd).
+            if css is not None:
+                css = absolutize_css_urls(css)
+                # Language-folder pages: remaining relative urls (not already /assets/...) still need ../
+                if '/' in f:
+                    css = re.sub(r"url\((['\"]?)(?!['\"]|data:|https?:|/)", r"url(\1../", css)
             s2 = apply(f, s, css)
             if css: sizes[k] = len(css)
             if s2 != s: open(f, 'w', encoding='utf8').write(s2); n += 1

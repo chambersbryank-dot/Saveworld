@@ -73,13 +73,13 @@ F = [
    'he': "מיתוסי אבדון על כדור הארץ והחלל, כל אחד נבדק מול מקור של NASA, ‏NOAA, ‏ESA או EPA שאפשר לקרוא בעצמכם."}),
   [('Myth_vs_Fact.html', ("Bust a myth", {'fr': "Démonter un mythe", 'es': "Desmentir un mito", 'ar': "افضح خرافة", 'it': "Sfata un mito", 'he': "הפריכו מיתוס"}))]),
  ('brief', 'index.html#newsletter', 'top10-newsletter.png', '',
-  ("Weekly News Brief", {'fr': "Le bulletin hebdomadaire", 'es': "Boletín semanal", 'ar': "النشرة الأسبوعية", 'it': "Notiziario settimanale", 'he': "העלון השבועי"}),
-  ("New solutions, one amazing fact and upcoming launches in your inbox every Monday. Free, and you can unsubscribe anytime.", {
-   'fr': "Nouvelles solutions, un fait étonnant et les prochains lancements dans votre boîte chaque lundi. Gratuit, désinscription à tout moment.",
-   'es': "Nuevas soluciones, un dato asombroso y los próximos lanzamientos en tu correo cada lunes. Gratis, y puedes darte de baja cuando quieras.",
-   'ar': "حلول جديدة وحقيقة مذهلة وعمليات الإطلاق القادمة في بريدك كل يوم اثنين. مجاناً، ويمكنك إلغاء الاشتراك في أي وقت.",
-   'it': "Nuove soluzioni, un fatto sorprendente e i prossimi lanci nella tua casella ogni lunedì. Gratis, e puoi annullare l'iscrizione quando vuoi.",
-   'he': "פתרונות חדשים, עובדה מדהימה אחת ושיגורים קרובים בתיבת הדואר שלכם בכל יום שני. בחינם, ואפשר לבטל בכל עת."}),
+  ("The Saving Planets Brief", {'fr': "Le Brief Saving Planets", 'es': "El Resumen de Saving Planets", 'ar': "نشرة Saving Planets", 'it': "Il Brief di Saving Planets", 'he': "התקציר של Saving Planets"}),
+  ("New solutions, one amazing fact and upcoming launches in your inbox every two weeks. Free, and you can unsubscribe anytime.", {
+   'fr': "Nouvelles solutions, un fait étonnant et les prochains lancements dans votre boîte toutes les deux semaines. Gratuit, désinscription à tout moment.",
+   'es': "Nuevas soluciones, un dato asombroso y los próximos lanzamientos en tu correo cada dos semanas. Gratis, y puedes darte de baja cuando quieras.",
+   'ar': "حلول جديدة وحقيقة مذهلة وعمليات الإطلاق القادمة في بريدك كل أسبوعين. مجاناً، ويمكنك إلغاء الاشتراك في أي وقت.",
+   'it': "Nuove soluzioni, un fatto sorprendente e i prossimi lanci nella tua casella ogni due settimane. Gratis, e puoi annullare l'iscrizione quando vuoi.",
+   'he': "פתרונות חדשים, עובדה מדהימה אחת ושיגורים קרובים בתיבת הדואר שלכם כל שבועיים. בחינם, ואפשר לבטל בכל עת."}),
   [('index.html#newsletter', ("Sign up free", {'fr': "S'inscrire gratuitement", 'es': "Suscríbete gratis", 'ar': "اشترك مجاناً", 'it': "Iscriviti gratis", 'he': "הירשמו בחינם"}))]),
  ('learn', 'Learn.html', 'top10-learn.png', '',
   ("Education Hub, Kids to PhD", {'fr': "Espace éducation, de l'école au doctorat", 'es': "Centro educativo, de niños a doctorado", 'ar': "مركز التعليم، من الأطفال إلى الدكتوراه", 'it': "Hub educativo, dai bambini al dottorato", 'he': "מרכז הלמידה, מילדים ועד דוקטורט"}),
@@ -266,6 +266,8 @@ def links():
         def blk(m):
             return re.sub(r'href="\.\./([A-Za-z0-9_\-]+\.html)(#[^"]*)?"', lambda mm: f'href="{mm.group(1)}{mm.group(2) or ""}"' if os.path.exists(f'{l}/{mm.group(1)}') else mm.group(0), m.group(0))
         ch += wr(p, re.sub(r'<!-- TOPTEN:START -->.*?<!-- TOPTEN:END -->', blk, s, flags=re.S))
+    # Dec 13: AERO 101 / homepage (pranjay) layout, all six languages, once the translated pages exist (i18n-build copies this English page)
+    import refresh_layout as RL; RL.apply([PAGE])
     print(f'build-top-ten --links: {ch} pages updated')
 if __name__ == '__main__':
     import sys

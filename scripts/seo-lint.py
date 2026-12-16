@@ -159,6 +159,9 @@ def main():
         if img.startswith(SITE):
             f = img[len(SITE):].split('?')[0]
             if not os.path.exists(f): add('og-image', p, 'file missing ' + f)
+        elif img.startswith('https://media.savingplanets.com/assets/og/'):  # Dec 14: R2 mirror of assets/og/ (r2-og-sync.yml)
+            f = img[len('https://media.savingplanets.com/'):].split('?')[0]
+            if not os.path.exists(f): add('og-image', p, 'file missing ' + f)
         if not g1('og:image:alt'): add('og-image-alt', p)
         tw = {m.get('name'): m.get('content', '') for m in soup.find_all('meta') if (m.get('name') or '').startswith('twitter:')}
         if tw.get('twitter:card') != 'summary_large_image': add('twitter-card', p, tw.get('twitter:card', 'missing'))

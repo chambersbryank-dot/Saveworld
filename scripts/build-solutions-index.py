@@ -189,7 +189,7 @@ def card(href, name, i, missing, also=(), owner_of=None):
     parts = [p for p in (i['desc'], i['what']) if p][:1]  # Oct 18 (owner cleanup): one short description per card, the full 5 W's are one tap away
     desc = ' '.join(f'<span>{esc(p)}</span>' for p in parts)
     extra = f' srcset="{r2["srcset"]}" sizes="{CARD_SIZES}" width="{r2["w"]}" height="{r2["h"]}"' if r2 else ''
-    img = (f'<div class="image-container"><a class="photo-link" href="{href}"><img src="{src}"{extra} alt="{esc(alt)}" loading="lazy" decoding="async"></a></div>'
+    img = (f'<div class="image-container"><a class="photo-link" href="{href}" aria-label="{esc(name)}"><img src="{src}"{extra} alt="{esc(alt)}" loading="lazy" decoding="async"></a></div>'
            + credit_html(cred)) if src else ''
     # Oct 19 (owner): 'Read the 5 W's' link removed; the title (and photo) open the solution page.
     return (f'<article class="card sol-card" data-url="{href}">{img}<h3><a href="{href}">{esc(name)}</a></h3>'
