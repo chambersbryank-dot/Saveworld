@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "TSFC = …",
+   "opts": [
+    "ṁ_f/F",
+    "F/ṁ_f",
+    "FV₀",
+    "LHV/F"
+   ],
+   "ok": 0,
+   "why": "Définition.",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "CO₂ par kg de kérosène (manuel)…",
+   "opts": [
+    "1 kg",
+    "0.3 kg",
+    "10 kg",
+    "≈3.16 kg"
+   ],
+   "ok": 3,
+   "why": "Chimie.",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "La distance franchissable croît avec…",
+   "opts": [
+    "au poids",
+    "à la traînée",
+    "η₀ × LHV",
+    "TSFC"
+   ],
+   "ok": 2,
+   "why": "Breguet.",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "Exemple de η₀…",
+   "opts": [
+    "1.2",
+    "0.339",
+    "0.9",
+    "0.05"
+   ],
+   "ok": 1,
+   "why": "Résolu.",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "Le carburant pèse plus que son CO₂.",
+   "ok": false,
+   "why": "Le CO₂ représente environ 3.16 fois la masse de carburant.",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "Une TSFC plus élevée est meilleure.",
+   "ok": false,
+   "why": "Plus faible, c’est mieux.",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "Le rendement n’affecte que le coût.",
+   "ok": false,
+   "why": "Il réduit aussi les émissions.",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "La puissance du carburant vaut ṁ_f × LHV ; le pouvoir calorifique inférieur du kérosène est d’environ 43 MJ/kg (valeur de manuel).",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "Rendement global η₀ = F·V₀/(ṁ_f·LHV).",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "Consommation spécifique TSFC = ṁ_f/F ; plus elle est faible, mieux c’est.",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "Brûler 1 kg de kérosène produit environ 3.16 kg de CO₂ (valeur de manuel), car le carbone capte de l’oxygène de l’air.",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "Dans l’équation de Bréguet, la distance franchissable croît avec η₀ × LHV : un meilleur moteur vole plus loin ou brûle moins de carburant.",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « LHV » ?",
+   "opts": [
+    "Énergie du carburant par kg.",
+    "FV₀/(ṁ_f LHV).",
+    "Carburant par unité de poussée.",
+    "≈3.16 (manuel)."
+   ],
+   "ok": 0,
+   "why": "LHV: Énergie du carburant par kg.",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « η₀ » ?",
+   "opts": [
+    "Carburant par unité de poussée.",
+    "≈3.16 (manuel).",
+    "Équation de la distance franchissable.",
+    "FV₀/(ṁ_f LHV)."
+   ],
+   "ok": 3,
+   "why": "η₀: FV₀/(ṁ_f LHV).",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « TSFC » ?",
+   "opts": [
+    "≈3.16 (manuel).",
+    "Équation de la distance franchissable.",
+    "Carburant par unité de poussée.",
+    "ṁ_f × LHV."
+   ],
+   "ok": 2,
+   "why": "TSFC: Carburant par unité de poussée.",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « Facteur CO₂ » ?",
+   "opts": [
+    "Équation de la distance franchissable.",
+    "≈3.16 (manuel).",
+    "ṁ_f × LHV.",
+    "Énergie du carburant par kg."
+   ],
+   "ok": 1,
+   "why": "Facteur CO₂: ≈3.16 (manuel).",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « Breguet » ?",
+   "opts": [
+    "Équation de la distance franchissable.",
+    "ṁ_f × LHV.",
+    "Énergie du carburant par kg.",
+    "FV₀/(ṁ_f LHV)."
+   ],
+   "ok": 0,
+   "why": "Breguet: Équation de la distance franchissable.",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « Puissance du carburant » ?",
+   "opts": [
+    "Énergie du carburant par kg.",
+    "FV₀/(ṁ_f LHV).",
+    "Carburant par unité de poussée.",
+    "ṁ_f × LHV."
+   ],
+   "ok": 3,
+   "why": "Puissance du carburant: ṁ_f × LHV.",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "Quel terme correspond à « Énergie du carburant par kg. » ?",
+   "opts": [
+    "η₀",
+    "LHV",
+    "TSFC",
+    "Facteur CO₂"
+   ],
+   "ok": 1,
+   "why": "LHV: Énergie du carburant par kg.",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "Quel terme correspond à « FV₀/(ṁ_f LHV). » ?",
+   "opts": [
+    "η₀",
+    "TSFC",
+    "Facteur CO₂",
+    "Breguet"
+   ],
+   "ok": 0,
+   "why": "η₀: FV₀/(ṁ_f LHV).",
+   "topic": "Consommation de carburant, TSFC et émissions",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  }
+ ],
+ "cards": [
+  {
+   "f": "LHV",
+   "b": "Énergie du carburant par kg."
+  },
+  {
+   "f": "η₀",
+   "b": "FV₀/(ṁ_f LHV)."
+  },
+  {
+   "f": "TSFC",
+   "b": "Carburant par unité de poussée."
+  },
+  {
+   "f": "Facteur CO₂",
+   "b": "≈3.16 (manuel)."
+  },
+  {
+   "f": "Breguet",
+   "b": "Équation de la distance franchissable."
+  },
+  {
+   "f": "Puissance du carburant",
+   "b": "ṁ_f × LHV."
+  },
+  {
+   "f": "Le carburant pèse plus que son CO₂.",
+   "b": "Le CO₂ représente environ 3.16 fois la masse de carburant."
+  },
+  {
+   "f": "Une TSFC plus élevée est meilleure.",
+   "b": "Plus faible, c’est mieux."
+  },
+  {
+   "f": "Le rendement n’affecte que le coût.",
+   "b": "Il réduit aussi les émissions."
+  },
+  {
+   "f": "TSFC = …",
+   "b": "ṁ_f/F"
+  },
+  {
+   "f": "CO₂ par kg de kérosène (manuel)…",
+   "b": "≈3.16 kg"
+  },
+  {
+   "f": "La distance franchissable croît avec…",
+   "b": "η₀ × LHV"
+  },
+  {
+   "f": "Exemple de η₀…",
+   "b": "0.339"
+  },
+  {
+   "f": "La turbosoufflante du module 5 (70 kN à 250 m/s) brûle 1.2 kg/s de carburant de LHV 43 MJ/kg (valeurs d’exemple). Trouvez η₀.",
+   "b": "η₀ = 0.339."
+  },
+  {
+   "f": "Rendement thermique si η₀ = 0.339 et η_p = 0.8 ?",
+   "b": "0.424."
+  },
+  {
+   "f": "Réduire le carburant réduit-il le CO₂ proportionnellement ?",
+   "b": "Oui, pour le même carburant."
+  },
+  {
+   "f": "La turbosoufflante du module 5 (70 kN à 250 m/s) brûle 1.2 kg/s de carburant de LHV 43 MJ/kg (valeurs d’exemple). Trouvez η₀. Trouvez sa TSFC.",
+   "b": "TSFC = 17.14 mg/(N·s)."
+  },
+  {
+   "f": "La turbosoufflante du module 5 (70 kN à 250 m/s) brûle 1.2 kg/s de carburant de LHV 43 MJ/kg (valeurs d’exemple). Trouvez η₀. Trouvez le CO₂ par heure.",
+   "b": "13651 kg de CO₂ par heure."
+  },
+  {
+   "f": "Dans l’équation de Bréguet, la distance franchissable croît avec η₀ × LHV",
+   "b": "un meilleur moteur vole plus loin ou brûle moins de carburant."
+  },
+  {
+   "f": "Énergie du carburant par kg.",
+   "b": "LHV"
+  }
+ ]
+}

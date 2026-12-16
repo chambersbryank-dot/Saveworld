@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "At a choked throat M = …",
+   "opts": [
+    "1",
+    "0",
+    "2",
+    "0.5"
+   ],
+   "ok": 0,
+   "why": "Sonic.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Supersonic flow accelerates in a…",
+   "opts": [
+    "converging duct",
+    "constant duct",
+    "none",
+    "diverging duct"
+   ],
+   "ok": 3,
+   "why": "Area–Mach.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "p*/p₀ for air…",
+   "opts": [
+    "1",
+    "0.1",
+    "0.528",
+    "0.833"
+   ],
+   "ok": 2,
+   "why": "γ = 1.4.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "T₀/T at M = 0.8…",
+   "opts": [
+    "0.8",
+    "1.128",
+    "1.8",
+    "1"
+   ],
+   "ok": 1,
+   "why": "Formula.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Nozzles always converge.",
+   "ok": false,
+   "why": "Supersonic exits need a diverging section.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Static and stagnation values are the same.",
+   "ok": false,
+   "why": "They differ at speed.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Choking stops all flow.",
+   "ok": false,
+   "why": "It caps the mass flow for given upstream conditions.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Stagnation temperature T₀ = T(1 + (γ − 1)M²/2); stagnation pressure follows by the isentropic power γ/(γ − 1).",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "At the throat of a choked nozzle M = 1, with T*/T₀ = 0.833 and p*/p₀ = 0.528 for air.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Subsonic flow speeds up in a converging duct; supersonic flow speeds up in a diverging one. A/A* gives the area needed for each Mach number.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Ideal exit velocity: V_e = √(2c_pT₀(1 − (p_e/p₀)^((γ−1)/γ))).",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Inlets slow air to subsonic speed for the compressor; losses in stagnation pressure cut thrust and efficiency.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Stagnation temperature”?",
+   "opts": [
+    "T(1 + 0.2M²) for air.",
+    "M = 1 at the throat.",
+    "Area for a Mach number.",
+    "0.528."
+   ],
+   "ok": 0,
+   "why": "Stagnation temperature: T(1 + 0.2M²) for air.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Choked”?",
+   "opts": [
+    "Area for a Mach number.",
+    "0.528.",
+    "For supersonic exits.",
+    "M = 1 at the throat."
+   ],
+   "ok": 3,
+   "why": "Choked: M = 1 at the throat.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “A/A*”?",
+   "opts": [
+    "0.528.",
+    "For supersonic exits.",
+    "Area for a Mach number.",
+    "Inlet p₀ kept."
+   ],
+   "ok": 2,
+   "why": "A/A*: Area for a Mach number.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “p*/p₀”?",
+   "opts": [
+    "For supersonic exits.",
+    "0.528.",
+    "Inlet p₀ kept.",
+    "T(1 + 0.2M²) for air."
+   ],
+   "ok": 1,
+   "why": "p*/p₀: 0.528.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Converging–diverging”?",
+   "opts": [
+    "For supersonic exits.",
+    "Inlet p₀ kept.",
+    "T(1 + 0.2M²) for air.",
+    "M = 1 at the throat."
+   ],
+   "ok": 0,
+   "why": "Converging–diverging: For supersonic exits.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Pressure recovery”?",
+   "opts": [
+    "T(1 + 0.2M²) for air.",
+    "M = 1 at the throat.",
+    "Area for a Mach number.",
+    "Inlet p₀ kept."
+   ],
+   "ok": 3,
+   "why": "Pressure recovery: Inlet p₀ kept.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Which term matches “T(1 + 0.2M²) for air.”?",
+   "opts": [
+    "Choked",
+    "Stagnation temperature",
+    "A/A*",
+    "p*/p₀"
+   ],
+   "ok": 1,
+   "why": "Stagnation temperature: T(1 + 0.2M²) for air.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Which term matches “M = 1 at the throat.”?",
+   "opts": [
+    "Choked",
+    "A/A*",
+    "p*/p₀",
+    "Converging–diverging"
+   ],
+   "ok": 0,
+   "why": "Choked: M = 1 at the throat.",
+   "topic": "Compressible Flow: Inlets and Nozzles",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Stagnation temperature",
+   "b": "T(1 + 0.2M²) for air."
+  },
+  {
+   "f": "Choked",
+   "b": "M = 1 at the throat."
+  },
+  {
+   "f": "A/A*",
+   "b": "Area for a Mach number."
+  },
+  {
+   "f": "p*/p₀",
+   "b": "0.528."
+  },
+  {
+   "f": "Converging–diverging",
+   "b": "For supersonic exits."
+  },
+  {
+   "f": "Pressure recovery",
+   "b": "Inlet p₀ kept."
+  },
+  {
+   "f": "Nozzles always converge.",
+   "b": "Supersonic exits need a diverging section."
+  },
+  {
+   "f": "Static and stagnation values are the same.",
+   "b": "They differ at speed."
+  },
+  {
+   "f": "Choking stops all flow.",
+   "b": "It caps the mass flow for given upstream conditions."
+  },
+  {
+   "f": "At a choked throat M = …",
+   "b": "1"
+  },
+  {
+   "f": "Supersonic flow accelerates in a…",
+   "b": "diverging duct"
+  },
+  {
+   "f": "p*/p₀ for air…",
+   "b": "0.528"
+  },
+  {
+   "f": "T₀/T at M = 0.8…",
+   "b": "1.128"
+  },
+  {
+   "f": "Find T₀/T and p₀/p at Mach 0.8.",
+   "b": "T₀/T = 1.128; p₀/p = 1.524."
+  },
+  {
+   "f": "Find A/A* for Mach 2.",
+   "b": "A/A* = 1.6875."
+  },
+  {
+   "f": "Gas at T₀ = 1000 K expands to half its stagnation pressure (sample values). Find V_e.",
+   "b": "V_e = 601 m/s."
+  },
+  {
+   "f": "Critical pressure ratio for air?",
+   "b": "p*/p₀ = 0.528."
+  },
+  {
+   "f": "T*/T₀?",
+   "b": "0.833."
+  },
+  {
+   "f": "A/A* at Mach 1.5?",
+   "b": "1.176."
+  },
+  {
+   "f": "A/A* at Mach 3?",
+   "b": "4.235."
+  }
+ ]
+}

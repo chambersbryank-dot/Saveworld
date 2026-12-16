@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "TSFC = …",
+   "opts": [
+    "ṁ_f/F",
+    "F/ṁ_f",
+    "FV₀",
+    "LHV/F"
+   ],
+   "ok": 0,
+   "why": "التعريف.",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "CO₂ لكل kg من وقود الطائرات (مرجعي)…",
+   "opts": [
+    "1 kg",
+    "0.3 kg",
+    "10 kg",
+    "≈3.16 kg"
+   ],
+   "ok": 3,
+   "why": "الكيمياء.",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "يزداد المدى مع…",
+   "opts": [
+    "الوزن",
+    "السحب",
+    "η₀ × LHV",
+    "TSFC"
+   ],
+   "ok": 2,
+   "why": "بريغيه.",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "مثال η₀…",
+   "opts": [
+    "1.2",
+    "0.339",
+    "0.9",
+    "0.05"
+   ],
+   "ok": 1,
+   "why": "محلول.",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "الوقود أثقل من CO₂ الناتج عنه.",
+   "ok": false,
+   "why": "CO₂ يقارب 3.16 ضعف كتلة الوقود.",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "TSFC الأعلى أفضل.",
+   "ok": false,
+   "why": "الأقل أفضل.",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "الكفاءة تؤثر في الكلفة فقط.",
+   "ok": false,
+   "why": "إنها تخفض الانبعاثات أيضًا.",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "قدرة الوقود هي ṁ_f × LHV؛ والقيمة الحرارية الدنيا لوقود الطائرات نحو 43 MJ/kg (قيمة مرجعية).",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "الكفاءة الكلية η₀ = F·V₀/(ṁ_f·LHV).",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "استهلاك الوقود النوعي للدفع TSFC = ṁ_f/F؛ والأقل أفضل.",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "حرق 1 kg من وقود الطائرات ينتج نحو 3.16 kg من CO₂ (قيمة مرجعية)، لأن الكربون يلتقط الأكسجين من الهواء.",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "tf",
+   "q": "في معادلة بريغيه للمدى، يزداد المدى مع η₀ × LHV، فالمحرك الأفضل يطير أبعد أو يحرق وقودًا أقل.",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «LHV»؟",
+   "opts": [
+    "طاقة الوقود لكل kg.",
+    "FV₀/(ṁ_f LHV).",
+    "الوقود لكل وحدة دفع.",
+    "≈3.16 (مرجعي)."
+   ],
+   "ok": 0,
+   "why": "LHV: طاقة الوقود لكل kg.",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «η₀»؟",
+   "opts": [
+    "الوقود لكل وحدة دفع.",
+    "≈3.16 (مرجعي).",
+    "معادلة المدى.",
+    "FV₀/(ṁ_f LHV)."
+   ],
+   "ok": 3,
+   "why": "η₀: FV₀/(ṁ_f LHV).",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «TSFC»؟",
+   "opts": [
+    "≈3.16 (مرجعي).",
+    "معادلة المدى.",
+    "الوقود لكل وحدة دفع.",
+    "ṁ_f × LHV."
+   ],
+   "ok": 2,
+   "why": "TSFC: الوقود لكل وحدة دفع.",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «معامل CO₂»؟",
+   "opts": [
+    "معادلة المدى.",
+    "≈3.16 (مرجعي).",
+    "ṁ_f × LHV.",
+    "طاقة الوقود لكل kg."
+   ],
+   "ok": 1,
+   "why": "معامل CO₂: ≈3.16 (مرجعي).",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «بريغيه»؟",
+   "opts": [
+    "معادلة المدى.",
+    "ṁ_f × LHV.",
+    "طاقة الوقود لكل kg.",
+    "FV₀/(ṁ_f LHV)."
+   ],
+   "ok": 0,
+   "why": "بريغيه: معادلة المدى.",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «قدرة الوقود»؟",
+   "opts": [
+    "طاقة الوقود لكل kg.",
+    "FV₀/(ṁ_f LHV).",
+    "الوقود لكل وحدة دفع.",
+    "ṁ_f × LHV."
+   ],
+   "ok": 3,
+   "why": "قدرة الوقود: ṁ_f × LHV.",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "أي مصطلح يطابق «طاقة الوقود لكل kg.»؟",
+   "opts": [
+    "η₀",
+    "LHV",
+    "TSFC",
+    "معامل CO₂"
+   ],
+   "ok": 1,
+   "why": "LHV: طاقة الوقود لكل kg.",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  },
+  {
+   "type": "mc",
+   "q": "أي مصطلح يطابق «FV₀/(ṁ_f LHV).»؟",
+   "opts": [
+    "η₀",
+    "TSFC",
+    "معامل CO₂",
+    "بريغيه"
+   ],
+   "ok": 0,
+   "why": "η₀: FV₀/(ṁ_f LHV).",
+   "topic": "استهلاك الوقود وTSFC والانبعاثات",
+   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
+  }
+ ],
+ "cards": [
+  {
+   "f": "LHV",
+   "b": "طاقة الوقود لكل kg."
+  },
+  {
+   "f": "η₀",
+   "b": "FV₀/(ṁ_f LHV)."
+  },
+  {
+   "f": "TSFC",
+   "b": "الوقود لكل وحدة دفع."
+  },
+  {
+   "f": "معامل CO₂",
+   "b": "≈3.16 (مرجعي)."
+  },
+  {
+   "f": "بريغيه",
+   "b": "معادلة المدى."
+  },
+  {
+   "f": "قدرة الوقود",
+   "b": "ṁ_f × LHV."
+  },
+  {
+   "f": "الوقود أثقل من CO₂ الناتج عنه.",
+   "b": "CO₂ يقارب 3.16 ضعف كتلة الوقود."
+  },
+  {
+   "f": "TSFC الأعلى أفضل.",
+   "b": "الأقل أفضل."
+  },
+  {
+   "f": "الكفاءة تؤثر في الكلفة فقط.",
+   "b": "إنها تخفض الانبعاثات أيضًا."
+  },
+  {
+   "f": "TSFC = …",
+   "b": "ṁ_f/F"
+  },
+  {
+   "f": "CO₂ لكل kg من وقود الطائرات (مرجعي)…",
+   "b": "≈3.16 kg"
+  },
+  {
+   "f": "يزداد المدى مع…",
+   "b": "η₀ × LHV"
+  },
+  {
+   "f": "مثال η₀…",
+   "b": "0.339"
+  },
+  {
+   "f": "المحرك التوربيني المروحي في الوحدة 5 (70 kN عند 250 m/s) يحرق 1.2 kg/s من الوقود بـ LHV قدرها 43 MJ/kg (قيم نموذجية). أوجد η₀.",
+   "b": "η₀ = 0.339."
+  },
+  {
+   "f": "الكفاءة الحرارية إذا كانت η₀ = 0.339 وη_p = 0.8؟",
+   "b": "0.424."
+  },
+  {
+   "f": "هل يخفض تقليل الوقود CO₂ بالنسبة نفسها؟",
+   "b": "نعم، للوقود نفسه."
+  },
+  {
+   "f": "المحرك التوربيني المروحي في الوحدة 5 (70 kN عند 250 m/s) يحرق 1.2 kg/s من الوقود بـ LHV قدرها 43 MJ/kg (قيم نموذجية). أوجد η₀. أوجد TSFC له.",
+   "b": "TSFC = 17.14 mg/(N·s)."
+  },
+  {
+   "f": "المحرك التوربيني المروحي في الوحدة 5 (70 kN عند 250 m/s) يحرق 1.2 kg/s من الوقود بـ LHV قدرها 43 MJ/kg (قيم نموذجية). أوجد η₀. أوجد CO₂ في الساعة.",
+   "b": "13651 kg من CO₂ في الساعة."
+  },
+  {
+   "f": "طاقة الوقود لكل kg.",
+   "b": "LHV"
+  },
+  {
+   "f": "FV₀/(ṁ_f LHV).",
+   "b": "η₀"
+  }
+ ]
+}

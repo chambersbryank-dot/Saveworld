@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "El trabajo de la turbina es igual a…",
+   "opts": [
+    "el trabajo del compresor",
+    "el empuje",
+    "la energía del combustible",
+    "cero"
+   ],
+   "ok": 0,
+   "why": "Eje común.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "T₄ está limitada por…",
+   "opts": [
+    "el Mach",
+    "el color del combustible",
+    "la altitud",
+    "materiales"
+   ],
+   "ok": 3,
+   "why": "Los álabes.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "η_c < 1 significa…",
+   "opts": [
+    "ningún cambio",
+    "trabajo gratis",
+    "se necesita más trabajo",
+    "menos trabajo"
+   ],
+   "ok": 2,
+   "why": "Pérdidas.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Los postcombustores aumentan…",
+   "opts": [
+    "la derivación",
+    "el empuje",
+    "la eficiencia",
+    "el rango"
+   ],
+   "ok": 1,
+   "why": "Calor extra.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "La turbina produce el empuje.",
+   "ok": false,
+   "why": "Sobre todo mueve el compresor; la tobera produce el empuje.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Siempre se puede ir más caliente.",
+   "ok": false,
+   "why": "Los materiales limitan T₄.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Los postcombustores son eficientes.",
+   "ok": false,
+   "why": "Queman combustible a baja presión.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Estaciones: corriente libre, toma, salida del compresor, salida de la cámara (entrada a turbina), salida de turbina y salida de tobera.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "La turbina mueve el compresor en un eje común: c_p(T₄ − T₅) = c_p(T₃ − T₂) para flujo ideal con c_p igual.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Una mayor temperatura de entrada a turbina da más empuje específico y eficiencia, limitada por los materiales de los álabes y la refrigeración.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Los compresores y turbinas reales tienen eficiencias isentrópicas menores que 1, así que se necesita más trabajo y se recupera menos.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Los postcombustores añaden combustible tras la turbina para obtener empuje extra a un gran coste de combustible.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Turborreactor»?",
+   "opts": [
+    "Compresor–cámara–turbina–tobera.",
+    "Temperatura de entrada a turbina.",
+    "Turbina = compresor.",
+    "ΔT ideal/real."
+   ],
+   "ok": 0,
+   "why": "Turborreactor: Compresor–cámara–turbina–tobera.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «T₄»?",
+   "opts": [
+    "Turbina = compresor.",
+    "ΔT ideal/real.",
+    "Quemar tras la turbina.",
+    "Temperatura de entrada a turbina."
+   ],
+   "ok": 3,
+   "why": "T₄: Temperatura de entrada a turbina.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Balance de trabajo»?",
+   "opts": [
+    "ΔT ideal/real.",
+    "Quemar tras la turbina.",
+    "Turbina = compresor.",
+    "0 corriente libre a 9 salida de tobera."
+   ],
+   "ok": 2,
+   "why": "Balance de trabajo: Turbina = compresor.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «η_c»?",
+   "opts": [
+    "Quemar tras la turbina.",
+    "ΔT ideal/real.",
+    "0 corriente libre a 9 salida de tobera.",
+    "Compresor–cámara–turbina–tobera."
+   ],
+   "ok": 1,
+   "why": "η_c: ΔT ideal/real.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Postcombustor»?",
+   "opts": [
+    "Quemar tras la turbina.",
+    "0 corriente libre a 9 salida de tobera.",
+    "Compresor–cámara–turbina–tobera.",
+    "Temperatura de entrada a turbina."
+   ],
+   "ok": 0,
+   "why": "Postcombustor: Quemar tras la turbina.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Números de estación»?",
+   "opts": [
+    "Compresor–cámara–turbina–tobera.",
+    "Temperatura de entrada a turbina.",
+    "Turbina = compresor.",
+    "0 corriente libre a 9 salida de tobera."
+   ],
+   "ok": 3,
+   "why": "Números de estación: 0 corriente libre a 9 salida de tobera.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué término corresponde a «Compresor–cámara–turbina–tobera.»?",
+   "opts": [
+    "T₄",
+    "Turborreactor",
+    "Balance de trabajo",
+    "η_c"
+   ],
+   "ok": 1,
+   "why": "Turborreactor: Compresor–cámara–turbina–tobera.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué término corresponde a «Temperatura de entrada a turbina.»?",
+   "opts": [
+    "T₄",
+    "Balance de trabajo",
+    "η_c",
+    "Postcombustor"
+   ],
+   "ok": 0,
+   "why": "T₄: Temperatura de entrada a turbina.",
+   "topic": "Turborreactores: componentes y análisis del ciclo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Turborreactor",
+   "b": "Compresor–cámara–turbina–tobera."
+  },
+  {
+   "f": "T₄",
+   "b": "Temperatura de entrada a turbina."
+  },
+  {
+   "f": "Balance de trabajo",
+   "b": "Turbina = compresor."
+  },
+  {
+   "f": "η_c",
+   "b": "ΔT ideal/real."
+  },
+  {
+   "f": "Postcombustor",
+   "b": "Quemar tras la turbina."
+  },
+  {
+   "f": "Números de estación",
+   "b": "0 corriente libre a 9 salida de tobera."
+  },
+  {
+   "f": "La turbina produce el empuje.",
+   "b": "Sobre todo mueve el compresor; la tobera produce el empuje."
+  },
+  {
+   "f": "Siempre se puede ir más caliente.",
+   "b": "Los materiales limitan T₄."
+  },
+  {
+   "f": "Los postcombustores son eficientes.",
+   "b": "Queman combustible a baja presión."
+  },
+  {
+   "f": "El trabajo de la turbina es igual a…",
+   "b": "el trabajo del compresor"
+  },
+  {
+   "f": "T₄ está limitada por…",
+   "b": "materiales"
+  },
+  {
+   "f": "η_c < 1 significa…",
+   "b": "se necesita más trabajo"
+  },
+  {
+   "f": "Los postcombustores aumentan…",
+   "b": "el empuje"
+  },
+  {
+   "f": "Con un compresor de 475 kJ/kg (unidad 2) y entrada a turbina a 1600 K (valor de ejemplo), halla la temperatura de salida de la turbina.",
+   "b": "T₅ = 1127 K."
+  },
+  {
+   "f": "Halla el empuje de un turborreactor que mueve 100 kg/s de 250 a 450 m/s.",
+   "b": "20 kN."
+  },
+  {
+   "f": "¿Por qué refrigerar los álabes de turbina?",
+   "b": "El gas está más caliente de lo que el metal puede soportar."
+  },
+  {
+   "f": "¿Qué aumenta un postcombustor?",
+   "b": "V_e y el empuje."
+  },
+  {
+   "f": "Con un compresor de 475 kJ/kg (unidad 2) y entrada a turbina a 1600 K (valor de ejemplo), halla la temperatura de salida de la turbina. ¿Cuánto trabajo necesita un compresor real con η_c = 0.85 para la misma relación de presiones?",
+   "b": "559 kJ/kg."
+  },
+  {
+   "f": "La turbina mueve el compresor en un eje común",
+   "b": "c_p(T₄ − T₅) = c_p(T₃ − T₂) para flujo ideal con c_p igual."
+  },
+  {
+   "f": "Compresor–cámara–turbina–tobera.",
+   "b": "Turborreactor"
+  }
+ ]
+}

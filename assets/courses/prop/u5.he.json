@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "bpr = …",
+   "opts": [
+    "ṁ_f/ṁ_c",
+    "ṁ_c/ṁ_f",
+    "V_f/V_e",
+    "F/ṁ"
+   ],
+   "ok": 0,
+   "why": "הגדרה.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "מניפות בעלות עקיפה גבוהה…",
+   "opts": [
+    "על־קוליות",
+    "לא מוסיפות דחף",
+    "שורפות דלק",
+    "מזיזות הרבה אוויר לאט"
+   ],
+   "ok": 3,
+   "why": "נצילות.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "טורבו־מדחף מתאים ל…",
+   "opts": [
+    "רקטות",
+    "חלל",
+    "מהירויות נמוכות",
+    "מאך 2"
+   ],
+   "ok": 2,
+   "why": "מגבלות מדחף.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "אותה ליבה, מוסיפים מניפה: הדחף…",
+   "opts": [
+    "אפס",
+    "עולה",
+    "יורדת",
+    "זהה"
+   ],
+   "ok": 1,
+   "why": "יותר אוויר.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "המניפה מייצרת מעט דחף.",
+   "ok": false,
+   "why": "במנועי עקיפה גבוהה היא מייצרת את רובו.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "עקיפה גבוהה יותר תמיד עדיפה.",
+   "ok": false,
+   "why": "משקל וגרר גדלים עם גודל המניפה.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "טורבו־מניפה שורף יותר דלק מטורבו־סילון.",
+   "ok": false,
+   "why": "הוא שורף פחות לאותו דחף.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "יחס עקיפה bpr = ṁ_fan/ṁ_core; ספיקה כוללת ṁ₀ = ṁ_fan + ṁ_core.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "דחף טורבו־מניפה לפי NASA Glenn: F = (ṁV)_e + bpr·ṁ_c·V_f − ṁ₀V₀.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "המניפה מאיצה מעט הרבה אוויר, ולכן לזרם שלה נצילות הנעה גבוהה.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "טורבו־מדחף ורוטורים פתוחים מעלים את העקיפה עוד יותר, ויעילים במהירויות נמוכות יותר.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "מניפות גדולות יותר מוסיפות משקל, גרר ורעש ודורשות מהירויות מניפה איטיות יותר, לעתים קרובות עם תיבת הילוכים.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„יחס עקיפה”?",
+   "opts": [
+    "ספיקת מניפה/ספיקת ליבה.",
+    "ליבה + מניפה − תנע הכניסה.",
+    "η_p גבוה.",
+    "עקיפה גבוהה מאוד באמצעות מדחף."
+   ],
+   "ok": 0,
+   "why": "יחס עקיפה: ספיקת מניפה/ספיקת ליבה.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„דחף טורבו־מניפה”?",
+   "opts": [
+    "η_p גבוה.",
+    "עקיפה גבוהה מאוד באמצעות מדחף.",
+    "מניפה איטית יותר, טורבינה מהירה יותר.",
+    "ליבה + מניפה − תנע הכניסה."
+   ],
+   "ok": 3,
+   "why": "דחף טורבו־מניפה: ליבה + מניפה − תנע הכניסה.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„זרם מניפה”?",
+   "opts": [
+    "עקיפה גבוהה מאוד באמצעות מדחף.",
+    "מניפה איטית יותר, טורבינה מהירה יותר.",
+    "η_p גבוה.",
+    "מניפה ללא מעטפת."
+   ],
+   "ok": 2,
+   "why": "זרם מניפה: η_p גבוה.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„טורבו־מדחף”?",
+   "opts": [
+    "מניפה איטית יותר, טורבינה מהירה יותר.",
+    "עקיפה גבוהה מאוד באמצעות מדחף.",
+    "מניפה ללא מעטפת.",
+    "ספיקת מניפה/ספיקת ליבה."
+   ],
+   "ok": 1,
+   "why": "טורבו־מדחף: עקיפה גבוהה מאוד באמצעות מדחף.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„מניפה עם תמסורת”?",
+   "opts": [
+    "מניפה איטית יותר, טורבינה מהירה יותר.",
+    "מניפה ללא מעטפת.",
+    "ספיקת מניפה/ספיקת ליבה.",
+    "ליבה + מניפה − תנע הכניסה."
+   ],
+   "ok": 0,
+   "why": "מניפה עם תמסורת: מניפה איטית יותר, טורבינה מהירה יותר.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„רוטור פתוח”?",
+   "opts": [
+    "ספיקת מניפה/ספיקת ליבה.",
+    "ליבה + מניפה − תנע הכניסה.",
+    "η_p גבוה.",
+    "מניפה ללא מעטפת."
+   ],
+   "ok": 3,
+   "why": "רוטור פתוח: מניפה ללא מעטפת.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "איזה מונח מתאים ל„ספיקת מניפה/ספיקת ליבה.”?",
+   "opts": [
+    "דחף טורבו־מניפה",
+    "יחס עקיפה",
+    "זרם מניפה",
+    "טורבו־מדחף"
+   ],
+   "ok": 1,
+   "why": "יחס עקיפה: ספיקת מניפה/ספיקת ליבה.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "איזה מונח מתאים ל„ליבה + מניפה − תנע הכניסה.”?",
+   "opts": [
+    "דחף טורבו־מניפה",
+    "זרם מניפה",
+    "טורבו־מדחף",
+    "מניפה עם תמסורת"
+   ],
+   "ok": 0,
+   "why": "דחף טורבו־מניפה: ליבה + מניפה − תנע הכניסה.",
+   "topic": "מנועי טורבו־מניפה וטורבו־מדחף",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  }
+ ],
+ "cards": [
+  {
+   "f": "יחס עקיפה",
+   "b": "ספיקת מניפה/ספיקת ליבה."
+  },
+  {
+   "f": "דחף טורבו־מניפה",
+   "b": "ליבה + מניפה − תנע הכניסה."
+  },
+  {
+   "f": "זרם מניפה",
+   "b": "η_p גבוה."
+  },
+  {
+   "f": "טורבו־מדחף",
+   "b": "עקיפה גבוהה מאוד באמצעות מדחף."
+  },
+  {
+   "f": "מניפה עם תמסורת",
+   "b": "מניפה איטית יותר, טורבינה מהירה יותר."
+  },
+  {
+   "f": "רוטור פתוח",
+   "b": "מניפה ללא מעטפת."
+  },
+  {
+   "f": "המניפה מייצרת מעט דחף.",
+   "b": "במנועי עקיפה גבוהה היא מייצרת את רובו."
+  },
+  {
+   "f": "עקיפה גבוהה יותר תמיד עדיפה.",
+   "b": "משקל וגרר גדלים עם גודל המניפה."
+  },
+  {
+   "f": "טורבו־מניפה שורף יותר דלק מטורבו־סילון.",
+   "b": "הוא שורף פחות לאותו דחף."
+  },
+  {
+   "f": "bpr = …",
+   "b": "ṁ_f/ṁ_c"
+  },
+  {
+   "f": "מניפות בעלות עקיפה גבוהה…",
+   "b": "מזיזות הרבה אוויר לאט"
+  },
+  {
+   "f": "טורבו־מדחף מתאים ל…",
+   "b": "מהירויות נמוכות"
+  },
+  {
+   "f": "אותה ליבה, מוסיפים מניפה: הדחף…",
+   "b": "עולה"
+  },
+  {
+   "f": "לטורבו־מניפה ספיקת ליבה של 100 kg/s ו־bpr = 10, עם V_e = 450 m/s, V_f = 300 m/s ו־V₀ = 250 m/s (ערכי דוגמה). מצאו את הספיקה הכוללת ואת הדחף.",
+   "b": "F = 70 kN."
+  },
+  {
+   "f": "η_p של זרם הליבה (450 ב־250 m/s)?",
+   "b": "0.714."
+  },
+  {
+   "f": "למה להוסיף תמסורת למניפה?",
+   "b": "כדי שהמניפה תסתובב לאט יותר מטורבינת הלחץ הנמוך."
+  },
+  {
+   "f": "למה משתמשים במדחפים במטוסים איטיים?",
+   "b": "יעילים במהירות נמוכה; הקצוות הופכים על־קוליים במהירות גבוהה."
+  },
+  {
+   "f": "לטורבו־מניפה ספיקת ליבה של 100 kg/s ו־bpr = 10, עם V_e = 450 m/s, V_f = 300 m/s ו־V₀ = 250 m/s (ערכי דוגמה). מצאו את הספיקה הכוללת ואת הדחף. השוו לטורבו־סילון עם אותה ספיקת ליבה ומהירות יציאה.",
+   "b": "20 kN: המניפה מכפילה את הדחף פי 3.5."
+  },
+  {
+   "f": "לטורבו־מניפה ספיקת ליבה של 100 kg/s ו־bpr = 10, עם V_e = 450 m/s, V_f = 300 m/s ו־V₀ = 250 m/s (ערכי דוגמה). מצאו את הספיקה הכוללת ואת הדחף. מצאו את נצילות ההנעה של זרם המניפה.",
+   "b": "η_p = 0.909."
+  },
+  {
+   "f": "דחף טורבו־מניפה לפי NASA Glenn",
+   "b": "F = (ṁV)_e + bpr·ṁ_c·V_f − ṁ₀V₀."
+  }
+ ]
+}

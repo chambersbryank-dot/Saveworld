@@ -1,0 +1,344 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "Duplicar la velocidad del chorro multiplica la potencia acústica por…",
+      "opts": [
+        "256",
+        "2",
+        "4",
+        "8"
+      ],
+      "ok": 0,
+      "why": "2⁸.",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "Una masa mayor…",
+      "opts": [
+        "la aumenta",
+        "no la cambia",
+        "fija el empuje",
+        "baja la frecuencia natural"
+      ],
+      "ok": 3,
+      "why": "OpenStax.",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "A potencia fija, un V_e más alto…",
+      "opts": [
+        "no cambia el empuje",
+        "sube gamma",
+        "baja el empuje",
+        "sube el empuje"
+      ],
+      "ok": 2,
+      "why": "F = 2ηP/V_e.",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "El MIT 16.522, según el temario 16.512, cubre…",
+      "opts": [
+        "solo el SAF",
+        "cohetes eléctricos",
+        "solo los turboventiladores",
+        "solo el diseño del ala"
+      ],
+      "ok": 1,
+      "why": "Temario 16.512.",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "tf",
+      "q": "El ruido de chorro crece solo con el cuadrado de la velocidad.",
+      "ok": false,
+      "why": "La revisión de la NASA reporta la octava potencia para esa escala.",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "tf",
+      "q": "La velocidad crítica es la temperatura de línea roja.",
+      "ok": false,
+      "why": "En este modelo es el régimen de giro que coincide con la frecuencia natural.",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "tf",
+      "q": "Más impulso específico significa siempre más empuje.",
+      "ok": false,
+      "why": "No a potencia fija. El empuje es 2 η P / V_e.",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "tf",
+      "q": "Una revisión de la NASA de 2021 sobre el ruido de chorro dice que el sonido de chorro medido seguía una ley de potencias octava: potencia acústica proporcional a ρ₀ A V⁸ / a₀⁵, donde ρ₀ y a₀ son la densidad y la velocidad del sonido ambientales, A es el área del chorro y V es la velocidad del chorro. Duplicar V multiplica esa potencia por 2⁸ = 256, que son 24,1 dB. La ley es la escala a baja velocidad que reportan esos autores, no una predicción completa del ruido de un motor.",
+      "ok": true,
+      "why": "Esto está escrito en la unidad.",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "tf",
+      "q": "OpenStax University Physics da la frecuencia angular de una masa en un resorte como ω = √(k/m), de modo que la frecuencia en hercios es ese valor dividido por 2π. El calendario del MIT 16.50 titula la lección 33 “Critical speeds and vibration” y la lección 38 “Rotordynamics of the jet engine.” La velocidad crítica en este modelo de una masa es el régimen de giro que coincide con esa frecuencia natural. El eje de un motor real tiene más de una frecuencia; esta es una primera estimación.",
+      "ok": true,
+      "why": "Esto está escrito en la unidad.",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "tf",
+      "q": "La unidad 9 ya usa el empuje limitado por la potencia F = 2 η P / V_e. El temario del MIT 16.512 (CC BY-NC-SA) dice que un curso compañero, 16.522, cubre cohetes eléctricos y cohetes químicos pequeños para la propulsión de satélites. A potencia y rendimiento fijos, una mayor velocidad de escape significa menos empuje. Por eso los cohetes eléctricos que trata 16.522 sirven para combustiones largas de bajo empuje, no para el lanzamiento.",
+      "ok": true,
+      "why": "Esto está escrito en la unidad.",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "tf",
+      "q": "Los impulsos específicos de ejemplo de abajo (1800 s y 3000 s) son valores de ejemplo para esa comparación. No son la calificación de un propulsor concreto.",
+      "ok": true,
+      "why": "Esto está escrito en la unidad.",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "¿Qué corresponde a «Eighth-power law»?",
+      "opts": [
+        "La potencia acústica escala como V⁸.",
+        "10 log₁₀ de una relación de potencias.",
+        "(1/2π) √(k/m).",
+        "Régimen de giro que coincide con esa frecuencia."
+      ],
+      "ok": 0,
+      "why": "Ley de potencias octava: la potencia acústica escala como V⁸.",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "¿Qué corresponde a «Decibel step»?",
+      "opts": [
+        "(1/2π) √(k/m).",
+        "Régimen de giro que coincide con esa frecuencia.",
+        "F = 2ηP/V_e.",
+        "10 log₁₀ de una relación de potencias."
+      ],
+      "ok": 3,
+      "why": "Paso en decibelios: 10 log₁₀ de una relación de potencias.",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "¿Qué corresponde a «Frecuencia natural»?",
+      "opts": [
+        "Régimen de giro que coincide con esa frecuencia.",
+        "F = 2ηP/V_e.",
+        "(1/2π) √(k/m).",
+        "Curso del MIT sobre cohetes eléctricos."
+      ],
+      "ok": 2,
+      "why": "Frecuencia natural: (1/2π) √(k/m).",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "¿Qué corresponde a «Critical speed»?",
+      "opts": [
+        "F = 2ηP/V_e.",
+        "Régimen de giro que coincide con esa frecuencia.",
+        "Curso del MIT sobre cohetes eléctricos.",
+        "La potencia acústica escala como V⁸."
+      ],
+      "ok": 1,
+      "why": "Velocidad crítica: régimen de giro que coincide con esa frecuencia.",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "¿Qué corresponde a «Limitado por potencia»?",
+      "opts": [
+        "F = 2ηP/V_e.",
+        "Curso del MIT sobre cohetes eléctricos.",
+        "La potencia acústica escala como V⁸.",
+        "10 log₁₀ de una relación de potencias."
+      ],
+      "ok": 0,
+      "why": "Limitado por potencia: F = 2ηP/V_e.",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "¿Qué corresponde a «16.522»?",
+      "opts": [
+        "La potencia acústica escala como V⁸.",
+        "10 log₁₀ de una relación de potencias.",
+        "(1/2π) √(k/m).",
+        "Curso del MIT sobre cohetes eléctricos."
+      ],
+      "ok": 3,
+      "why": "16.522: curso del MIT sobre cohetes eléctricos.",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "¿Qué término corresponde a «Acoustic power scales as V⁸.»?",
+      "opts": [
+        "Paso en decibelios",
+        "Ley de potencias octava",
+        "Frecuencia natural",
+        "Velocidad crítica"
+      ],
+      "ok": 1,
+      "why": "Ley de potencias octava: la potencia acústica escala como V⁸.",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "¿Qué término corresponde a «10 log₁₀ of a power ratio.»?",
+      "opts": [
+        "Paso en decibelios",
+        "Frecuencia natural",
+        "Velocidad crítica",
+        "Limitado por potencia"
+      ],
+      "ok": 0,
+      "why": "Paso en decibelios: 10 log₁₀ de una relación de potencias.",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    },
+    {
+      "type": "mc",
+      "q": "¿Qué término corresponde a «(1/2π) √(k/m).»?",
+      "opts": [
+        "Velocidad crítica",
+        "Limitado por potencia",
+        "16.522",
+        "Frecuencia natural"
+      ],
+      "ok": 3,
+      "why": "Frecuencia natural: (1/2π) √(k/m).",
+      "topic": "Ruido del motor, rotodinámica y cohetes eléctricos",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: Jet noise review (2021)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Ley de potencias octava",
+      "b": "La potencia acústica escala como V⁸."
+    },
+    {
+      "f": "Paso en decibelios",
+      "b": "10 log₁₀ de una relación de potencias."
+    },
+    {
+      "f": "Frecuencia natural",
+      "b": "(1/2π) √(k/m)."
+    },
+    {
+      "f": "Velocidad crítica",
+      "b": "Régimen de giro que coincide con esa frecuencia."
+    },
+    {
+      "f": "Limitado por potencia",
+      "b": "F = 2ηP/V_e."
+    },
+    {
+      "f": "16.522",
+      "b": "Curso del MIT sobre cohetes eléctricos."
+    },
+    {
+      "f": "El ruido de chorro crece solo con el cuadrado de la velocidad.",
+      "b": "La revisión de la NASA reporta la octava potencia para esa escala."
+    },
+    {
+      "f": "La velocidad crítica es la temperatura de línea roja.",
+      "b": "En este modelo es el régimen de giro que coincide con la frecuencia natural."
+    },
+    {
+      "f": "Más impulso específico significa siempre más empuje.",
+      "b": "No a potencia fija. El empuje es 2 η P / V_e."
+    },
+    {
+      "f": "Duplicar la velocidad del chorro multiplica la potencia acústica por…",
+      "b": "256"
+    },
+    {
+      "f": "Una masa mayor…",
+      "b": "baja la frecuencia natural"
+    },
+    {
+      "f": "A potencia fija, un V_e más alto…",
+      "b": "baja el empuje"
+    },
+    {
+      "f": "El MIT 16.522, según el temario 16.512, cubre…",
+      "b": "cohetes eléctricos"
+    },
+    {
+      "f": "La velocidad de un chorro de ejemplo se duplica, y se aplica la ley de potencias octava de la NASA. ¿Por qué factor sube la potencia acústica, y en cuántos decibelios?",
+      "b": "256 veces, o 24,1 dB."
+    },
+    {
+      "f": "Un disco de ejemplo tiene k = 1,000,000 N/m y m = 10 kg. Halla la frecuencia natural.",
+      "b": "f = 50.3 Hz."
+    },
+    {
+      "f": "¿Factor de potencia acústica si la velocidad sube un 10% según la ley de potencias octava?",
+      "b": "1.1⁸ = 2.14."
+    },
+    {
+      "f": "¿Un disco más pesado sube o baja la frecuencia natural?",
+      "b": "La baja. La frecuencia va como 1/√m."
+    },
+    {
+      "f": "A potencia fija, ¿qué ejemplo da más empuje, 1800 s o 3000 s?",
+      "b": "1800 s. El empuje baja cuando sube la velocidad de escape."
+    },
+    {
+      "f": "¿Qué dice el temario 16.512 que cubre 16.522?",
+      "b": "Cohetes eléctricos, y cohetes químicos pequeños para la propulsión de satélites."
+    },
+    {
+      "f": "La velocidad de un chorro de ejemplo se duplica, y se aplica la ley de potencias octava de la NASA. ¿Por qué factor sube la potencia acústica, y en cuántos decibelios? La misma potencia de ejemplo que un propulsor pequeño: 2,3 kW y η = 0,6. Compara el empuje a impulsos específicos de ejemplo de 1800 s y 3000 s.",
+      "b": "0,156 N a 1800 s, y 0,0938 N a 3000 s."
+    }
+  ]
+}

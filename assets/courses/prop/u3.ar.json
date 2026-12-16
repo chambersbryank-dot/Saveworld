@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "عند عنق مختنق M = …",
+   "opts": [
+    "1",
+    "0",
+    "2",
+    "0.5"
+   ],
+   "ok": 0,
+   "why": "صوتي.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "يتسارع الجريان فوق الصوتي في…",
+   "opts": [
+    "مجرى متقارب",
+    "مجرى ثابت المقطع",
+    "لا شيء",
+    "مجرى متباعد"
+   ],
+   "ok": 3,
+   "why": "المساحة–ماخ.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "p*/p₀ للهواء…",
+   "opts": [
+    "1",
+    "0.1",
+    "0.528",
+    "0.833"
+   ],
+   "ok": 2,
+   "why": "γ = 1.4.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "T₀/T عند M = 0.8…",
+   "opts": [
+    "0.8",
+    "1.128",
+    "1.8",
+    "1"
+   ],
+   "ok": 1,
+   "why": "صيغة.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "الفوهات متقاربة دائمًا.",
+   "ok": false,
+   "why": "المخارج فوق الصوتية تحتاج جزءًا متباعدًا.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "القيم الساكنة وقيم الركود متماثلة.",
+   "ok": false,
+   "why": "تختلف عند السرعات العالية.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "الاختناق يوقف كل الجريان.",
+   "ok": false,
+   "why": "إنه يحدّ معدل التدفق الكتلي لظروف المنبع المعطاة.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "درجة حرارة الركود T₀ = T(1 + (γ − 1)M²/2)؛ ويُستنتج ضغط الركود بالأس الأيزنتروبي γ/(γ − 1).",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "عند عنق فوهة مختنقة M = 1، مع T*/T₀ = 0.833 وp*/p₀ = 0.528 للهواء.",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "يتسارع الجريان دون الصوتي في مجرى متقارب؛ ويتسارع الجريان فوق الصوتي في مجرى متباعد. يعطي A/A* المساحة اللازمة لكل عدد ماخ.",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "سرعة الخروج المثالية: V_e = √(2c_pT₀(1 − (p_e/p₀)^((γ−1)/γ))).",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "تبطئ المآخذ الهواء إلى سرعة دون صوتية للضاغط؛ وخسائر ضغط الركود تقلل الدفع والكفاءة.",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «درجة حرارة الركود»؟",
+   "opts": [
+    "T(1 + 0.2M²) للهواء.",
+    "M = 1 عند العنق.",
+    "المساحة لعدد ماخ.",
+    "0.528."
+   ],
+   "ok": 0,
+   "why": "درجة حرارة الركود: T(1 + 0.2M²) للهواء.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «مختنق»؟",
+   "opts": [
+    "المساحة لعدد ماخ.",
+    "0.528.",
+    "للمخارج فوق الصوتية.",
+    "M = 1 عند العنق."
+   ],
+   "ok": 3,
+   "why": "مختنق: M = 1 عند العنق.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «A/A*»؟",
+   "opts": [
+    "0.528.",
+    "للمخارج فوق الصوتية.",
+    "المساحة لعدد ماخ.",
+    "الحفاظ على p₀ في المأخذ."
+   ],
+   "ok": 2,
+   "why": "A/A*: المساحة لعدد ماخ.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «p*/p₀»؟",
+   "opts": [
+    "للمخارج فوق الصوتية.",
+    "0.528.",
+    "الحفاظ على p₀ في المأخذ.",
+    "T(1 + 0.2M²) للهواء."
+   ],
+   "ok": 1,
+   "why": "p*/p₀: 0.528.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «متقاربة–متباعدة»؟",
+   "opts": [
+    "للمخارج فوق الصوتية.",
+    "الحفاظ على p₀ في المأخذ.",
+    "T(1 + 0.2M²) للهواء.",
+    "M = 1 عند العنق."
+   ],
+   "ok": 0,
+   "why": "متقاربة–متباعدة: للمخارج فوق الصوتية.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «استعادة الضغط»؟",
+   "opts": [
+    "T(1 + 0.2M²) للهواء.",
+    "M = 1 عند العنق.",
+    "المساحة لعدد ماخ.",
+    "الحفاظ على p₀ في المأخذ."
+   ],
+   "ok": 3,
+   "why": "استعادة الضغط: الحفاظ على p₀ في المأخذ.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "أي مصطلح يطابق «T(1 + 0.2M²) للهواء.»؟",
+   "opts": [
+    "مختنق",
+    "درجة حرارة الركود",
+    "A/A*",
+    "p*/p₀"
+   ],
+   "ok": 1,
+   "why": "درجة حرارة الركود: T(1 + 0.2M²) للهواء.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "أي مصطلح يطابق «M = 1 عند العنق.»؟",
+   "opts": [
+    "مختنق",
+    "A/A*",
+    "p*/p₀",
+    "متقاربة–متباعدة"
+   ],
+   "ok": 0,
+   "why": "مختنق: M = 1 عند العنق.",
+   "topic": "الجريان الانضغاطي: المآخذ والفوهات",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  }
+ ],
+ "cards": [
+  {
+   "f": "درجة حرارة الركود",
+   "b": "T(1 + 0.2M²) للهواء."
+  },
+  {
+   "f": "مختنق",
+   "b": "M = 1 عند العنق."
+  },
+  {
+   "f": "A/A*",
+   "b": "المساحة لعدد ماخ."
+  },
+  {
+   "f": "p*/p₀",
+   "b": "0.528."
+  },
+  {
+   "f": "متقاربة–متباعدة",
+   "b": "للمخارج فوق الصوتية."
+  },
+  {
+   "f": "استعادة الضغط",
+   "b": "الحفاظ على p₀ في المأخذ."
+  },
+  {
+   "f": "الفوهات متقاربة دائمًا.",
+   "b": "المخارج فوق الصوتية تحتاج جزءًا متباعدًا."
+  },
+  {
+   "f": "القيم الساكنة وقيم الركود متماثلة.",
+   "b": "تختلف عند السرعات العالية."
+  },
+  {
+   "f": "الاختناق يوقف كل الجريان.",
+   "b": "إنه يحدّ معدل التدفق الكتلي لظروف المنبع المعطاة."
+  },
+  {
+   "f": "عند عنق مختنق M = …",
+   "b": "1"
+  },
+  {
+   "f": "يتسارع الجريان فوق الصوتي في…",
+   "b": "مجرى متباعد"
+  },
+  {
+   "f": "p*/p₀ للهواء…",
+   "b": "0.528"
+  },
+  {
+   "f": "T₀/T عند M = 0.8…",
+   "b": "1.128"
+  },
+  {
+   "f": "أوجد T₀/T وp₀/p عند ماخ 0.8.",
+   "b": "T₀/T = 1.128; p₀/p = 1.524."
+  },
+  {
+   "f": "أوجد A/A* لماخ 2.",
+   "b": "A/A* = 1.6875."
+  },
+  {
+   "f": "غاز عند T₀ = 1000 K يتمدد إلى نصف ضغط ركوده (قيم نموذجية). أوجد V_e.",
+   "b": "V_e = 601 m/s."
+  },
+  {
+   "f": "نسبة الضغط الحرجة للهواء؟",
+   "b": "p*/p₀ = 0.528."
+  },
+  {
+   "f": "T*/T₀?",
+   "b": "0.833."
+  },
+  {
+   "f": "A/A* عند ماخ 1.5؟",
+   "b": "1.176."
+  },
+  {
+   "f": "A/A* عند ماخ 3؟",
+   "b": "4.235."
+  }
+ ]
+}

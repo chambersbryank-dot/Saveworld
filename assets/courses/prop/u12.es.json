@@ -1,0 +1,338 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "La ley de velocidad de combustión es…",
+      "opts": [
+        "r = a P^n",
+        "r = P / a",
+        "r = constant",
+        "r = V_e"
+      ],
+      "ok": 0,
+      "why": "NASA TM X-52393.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "Una pared más delgada…",
+      "opts": [
+        "baja la tensión circunferencial",
+        "no cambia la tensión",
+        "deja de arder",
+        "sube la tensión circunferencial"
+      ],
+      "ok": 3,
+      "why": "S = P R / t.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "Un revestimiento ablativo…",
+      "opts": [
+        "es un refrigerante líquido",
+        "es el ignitor",
+        "se descompone y se erosiona",
+        "nunca cambia de forma"
+      ],
+      "ok": 2,
+      "why": "NASA TM X-52393.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "El control vectorial de empuje…",
+      "opts": [
+        "es el impulso específico",
+        "cambia la dirección del empuje",
+        "solo cambia la presión de cámara",
+        "es la ley de velocidad de combustión"
+      ],
+      "ok": 1,
+      "why": "La definición del informe.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "tf",
+      "q": "El exponente de la velocidad de combustión es universal.",
+      "ok": false,
+      "why": "Ese informe dice que es una propiedad del propergol, típicamente de 0,4 a casi 1.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "tf",
+      "q": "Una pared de carcasa más delgada baja la tensión circunferencial.",
+      "ok": false,
+      "why": "La tensión es la presión por el radio entre el espesor, así que una pared más delgada sube la tensión.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "tf",
+      "q": "La ablación significa que el revestimiento no cambia.",
+      "ok": false,
+      "why": "Ese informe dice que el material ablativo se descompone y se erosiona.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "tf",
+      "q": "El memorando NASA TM X-52393 (Lewis Research Center) dice que un grano sólido es una mezcla de combustible y oxidante que arde sin un oxidante inyectado por separado. Los granos se clasifican como de combustión frontal o de combustión interna, según qué superficie se deja arder. El mismo informe da la ley de velocidad de combustión r = a P^n, con el exponente n típicamente entre 0,4 y casi 1,0. El coeficiente a y el exponente pertenecen a ese propergol; las cifras de abajo son ejemplos, no una fórmula publicada para un motor concreto. El mismo informe dice que se alcanza un régimen estacionario cuando el gas producido iguala al gas que sale de la cámara, y que el diseñador fija esa presión con el propergol, el tamaño de la tobera y el área de la superficie de combustión. La lección 9 del MIT 16.50 se titula “Solid propellant gas generators; stability; grain designs.”",
+      "ok": true,
+      "why": "Esto está escrito en la unidad.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "tf",
+      "q": "Un informe de análisis de motores de la NASA de 1974 define el espesor de web como el espesor de propergol consumido en la normal a la superficie de combustión. A ritmo constante, el tiempo es el web dividido por r.",
+      "ok": true,
+      "why": "Esto está escrito en la unidad.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "tf",
+      "q": "La fórmula de la NASA Glenn para la velocidad de salida ideal usa una sola relación de calores específicos. El calendario del MIT 16.50 (CC BY-NC-SA) tiene lecciones sobre el flujo en tobera de gases reaccionantes y sobre calores específicos que dependen de la temperatura, porque un escape real no mantiene un solo gamma. Cambiar gamma en la fórmula de la NASA cambia la velocidad. Esa comparación es una comprobación de sensibilidad, no una solución de flujo con reacción.",
+      "ok": true,
+      "why": "Esto está escrito en la unidad.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "tf",
+      "q": "Ese informe dice que la carcasa de un motor de propergol sólido suele ser un cilindro, que la tensión principal en la pared es la tensión circunferencial, y que las presiones de cámara típicas son de 400 a 1000 psi. OpenStax define la tensión como fuerza sobre área. Un corte diametral de un cilindro iguala la fuerza de presión P × 2 R_c × L a las dos fuerzas de pared 2 × S × t_w × L, de modo que S = P R_c / t_w. Paredes más delgadas necesitan un material más resistente, que es el punto de diseño que afirma ese informe.",
+      "ok": true,
+      "why": "Esto está escrito en la unidad.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "tf",
+      "q": "El mismo informe dice que un revestimiento ablativo (plástico o caucho con fibras refractarias) desprende gases de descomposición y se erosiona, y se usa donde es aceptable el crecimiento de la garganta. Un revestimiento refractario se usa donde el contorno no debe cambiar. El aislamiento entre el grano y la carcasa mantiene el gas caliente alejado de la pared. El control vectorial de empuje significa cambiar la dirección del empuje: los motores de líquidos a menudo articulan el motor; los sólidos mueven la tobera, o usan aletas de chorro, o inyectan fluido a través de la pared de la tobera. Un empuje F girado un ángulo pequeño δ tiene una componente lateral F sin δ.",
+      "ok": true,
+      "why": "Esto está escrito en la unidad.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "¿Qué corresponde a «Grain»?",
+      "opts": [
+        "La carga sólida de combustible y oxidante.",
+        "Arde en la cara extrema.",
+        "Espesor consumido en la normal a la superficie.",
+        "S = P R_c / t_w."
+      ],
+      "ok": 0,
+      "why": "Grano: la carga sólida de combustible y oxidante.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "¿Qué corresponde a «End-burning»?",
+      "opts": [
+        "Espesor consumido en la normal a la superficie.",
+        "S = P R_c / t_w.",
+        "Revestimiento que se descompone y se erosiona.",
+        "Arde en la cara extrema."
+      ],
+      "ok": 3,
+      "why": "Combustión frontal: arde en la cara extrema.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "¿Qué corresponde a «Web»?",
+      "opts": [
+        "S = P R_c / t_w.",
+        "Revestimiento que se descompone y se erosiona.",
+        "Espesor consumido en la normal a la superficie.",
+        "Dirigir girando el empuje."
+      ],
+      "ok": 2,
+      "why": "Web: espesor consumido en la normal a la superficie.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "¿Qué corresponde a «Esfuerzo circunferencial»?",
+      "opts": [
+        "Revestimiento que se descompone y se erosiona.",
+        "S = P R_c / t_w.",
+        "Dirigir girando el empuje.",
+        "La carga sólida de combustible y oxidante."
+      ],
+      "ok": 1,
+      "why": "Esfuerzo circunferencial: S = P R_c / t_w.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "¿Qué corresponde a «Ablative»?",
+      "opts": [
+        "Revestimiento que se descompone y se erosiona.",
+        "Dirigir girando el empuje.",
+        "La carga sólida de combustible y oxidante.",
+        "Arde en la cara extrema."
+      ],
+      "ok": 0,
+      "why": "Ablativo: revestimiento que se descompone y se erosiona.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "¿Qué corresponde a «TVC»?",
+      "opts": [
+        "La carga sólida de combustible y oxidante.",
+        "Arde en la cara extrema.",
+        "Espesor consumido en la normal a la superficie.",
+        "Dirigir girando el empuje."
+      ],
+      "ok": 3,
+      "why": "CVE: dirigir girando el empuje.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "¿Qué término corresponde a «The solid fuel-oxidizer charge.»?",
+      "opts": [
+        "Combustión frontal",
+        "Grano",
+        "Web",
+        "Esfuerzo circunferencial"
+      ],
+      "ok": 1,
+      "why": "Grano: la carga sólida de combustible y oxidante.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    },
+    {
+      "type": "mc",
+      "q": "¿Qué término corresponde a «Burns on the end face.»?",
+      "opts": [
+        "Combustión frontal",
+        "Web",
+        "Esfuerzo circunferencial",
+        "Ablativo"
+      ],
+      "ok": 0,
+      "why": "Combustión frontal: arde en la cara extrema.",
+      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Grano",
+      "b": "La carga sólida de combustible y oxidante."
+    },
+    {
+      "f": "Combustión frontal",
+      "b": "Arde en la cara extrema."
+    },
+    {
+      "f": "Web",
+      "b": "Espesor consumido en la normal a la superficie."
+    },
+    {
+      "f": "Esfuerzo circunferencial",
+      "b": "S = P R_c / t_w."
+    },
+    {
+      "f": "Ablativo",
+      "b": "Revestimiento que se descompone y se erosiona."
+    },
+    {
+      "f": "TVC",
+      "b": "Dirigir girando el empuje."
+    },
+    {
+      "f": "El exponente de la velocidad de combustión es universal.",
+      "b": "Ese informe dice que es una propiedad del propergol, típicamente de 0,4 a casi 1."
+    },
+    {
+      "f": "Una pared de carcasa más delgada baja la tensión circunferencial.",
+      "b": "La tensión es la presión por el radio entre el espesor, así que una pared más delgada sube la tensión."
+    },
+    {
+      "f": "La ablación significa que el revestimiento no cambia.",
+      "b": "Ese informe dice que el material ablativo se descompone y se erosiona."
+    },
+    {
+      "f": "La ley de velocidad de combustión es…",
+      "b": "r = a P^n"
+    },
+    {
+      "f": "Una pared más delgada…",
+      "b": "sube la tensión circunferencial"
+    },
+    {
+      "f": "Un revestimiento ablativo…",
+      "b": "se descompone y se erosiona"
+    },
+    {
+      "f": "El control vectorial de empuje…",
+      "b": "cambia la dirección del empuje"
+    },
+    {
+      "f": "Coeficientes de ejemplo, no un propergol concreto: a = 0,05 y n = 0,4, con P = 1000 psi (el extremo alto del intervalo típico de 400 a 1000 psi de ese informe). Halla la velocidad de combustión.",
+      "b": "r = 0.792 in/s."
+    },
+    {
+      "f": "Carcasa de ejemplo: P = 1000 psi, R_c = 60 in, t_w = 0,5 in. Halla la tensión circunferencial.",
+      "b": "S = 120,000 psi."
+    },
+    {
+      "f": "Un empuje de ejemplo de 1,000,000 lbf se gira 5°. Halla la componente lateral.",
+      "b": "Unos 87,200 lbf."
+    },
+    {
+      "f": "¿Velocidad de combustión si n = 0 y a = 0,05, a cualquier presión?",
+      "b": "0,05 in/s. El término de presión desaparece."
+    },
+    {
+      "f": "¿Sobre qué arde un grano de combustión frontal?",
+      "b": "La cara extrema, no un conducto interno. La clasificación del informe."
+    },
+    {
+      "f": "¿Por qué no basta un solo gamma para una tobera con reacción?",
+      "b": "La composición y la temperatura cambian los calores específicos, así que gamma no es un solo número. El calendario del MIT lo enumera como lecciones propias."
+    },
+    {
+      "f": "¿Cuándo dice ese informe de la NASA que un revestimiento ablativo de tobera es aceptable?",
+      "b": "Cuando el rendimiento no se ve gravemente afectado por un cambio en el contorno de la tobera o en el área de la garganta."
+    }
+  ]
+}

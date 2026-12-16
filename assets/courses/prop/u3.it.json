@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "In una gola bloccata M = …",
+   "opts": [
+    "1",
+    "0",
+    "2",
+    "0.5"
+   ],
+   "ok": 0,
+   "why": "Sonico.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Il flusso supersonico accelera in un…",
+   "opts": [
+    "condotto convergente",
+    "condotto a sezione costante",
+    "nessuna",
+    "condotto divergente"
+   ],
+   "ok": 3,
+   "why": "Area–Mach.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "p*/p₀ per l’aria…",
+   "opts": [
+    "1",
+    "0.1",
+    "0.528",
+    "0.833"
+   ],
+   "ok": 2,
+   "why": "γ = 1.4.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "T₀/T a M = 0.8…",
+   "opts": [
+    "0.8",
+    "1.128",
+    "1.8",
+    "1"
+   ],
+   "ok": 1,
+   "why": "Formula.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Gli ugelli sono sempre convergenti.",
+   "ok": false,
+   "why": "Le uscite supersoniche richiedono un tratto divergente.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Valori statici e di ristagno sono uguali.",
+   "ok": false,
+   "why": "Differiscono ad alta velocità.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Il blocco ferma tutto il flusso.",
+   "ok": false,
+   "why": "Limita la portata per date condizioni a monte.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Temperatura di ristagno T₀ = T(1 + (γ − 1)M²/2); la pressione di ristagno segue con l’esponente isentropico γ/(γ − 1).",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Nella gola di un ugello bloccato M = 1, con T*/T₀ = 0.833 e p*/p₀ = 0.528 per l’aria.",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Il flusso subsonico accelera in un condotto convergente; quello supersonico in uno divergente. A/A* dà l’area necessaria per ogni numero di Mach.",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Velocità ideale di uscita: V_e = √(2c_pT₀(1 − (p_e/p₀)^((γ−1)/γ))).",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Le prese d’aria rallentano l’aria a velocità subsonica per il compressore; le perdite di pressione di ristagno riducono spinta e rendimento.",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Temperatura di ristagno»?",
+   "opts": [
+    "T(1 + 0.2M²) per l’aria.",
+    "M = 1 nella gola.",
+    "Area per un numero di Mach.",
+    "0.528."
+   ],
+   "ok": 0,
+   "why": "Temperatura di ristagno: T(1 + 0.2M²) per l’aria.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Bloccato»?",
+   "opts": [
+    "Area per un numero di Mach.",
+    "0.528.",
+    "Per uscite supersoniche.",
+    "M = 1 nella gola."
+   ],
+   "ok": 3,
+   "why": "Bloccato: M = 1 nella gola.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «A/A*»?",
+   "opts": [
+    "0.528.",
+    "Per uscite supersoniche.",
+    "Area per un numero di Mach.",
+    "p₀ conservata nella presa."
+   ],
+   "ok": 2,
+   "why": "A/A*: Area per un numero di Mach.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «p*/p₀»?",
+   "opts": [
+    "Per uscite supersoniche.",
+    "0.528.",
+    "p₀ conservata nella presa.",
+    "T(1 + 0.2M²) per l’aria."
+   ],
+   "ok": 1,
+   "why": "p*/p₀: 0.528.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Convergente–divergente»?",
+   "opts": [
+    "Per uscite supersoniche.",
+    "p₀ conservata nella presa.",
+    "T(1 + 0.2M²) per l’aria.",
+    "M = 1 nella gola."
+   ],
+   "ok": 0,
+   "why": "Convergente–divergente: Per uscite supersoniche.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Recupero di pressione»?",
+   "opts": [
+    "T(1 + 0.2M²) per l’aria.",
+    "M = 1 nella gola.",
+    "Area per un numero di Mach.",
+    "p₀ conservata nella presa."
+   ],
+   "ok": 3,
+   "why": "Recupero di pressione: p₀ conservata nella presa.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Quale termine corrisponde a «T(1 + 0.2M²) per l’aria.»?",
+   "opts": [
+    "Bloccato",
+    "Temperatura di ristagno",
+    "A/A*",
+    "p*/p₀"
+   ],
+   "ok": 1,
+   "why": "Temperatura di ristagno: T(1 + 0.2M²) per l’aria.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Quale termine corrisponde a «M = 1 nella gola.»?",
+   "opts": [
+    "Bloccato",
+    "A/A*",
+    "p*/p₀",
+    "Convergente–divergente"
+   ],
+   "ok": 0,
+   "why": "Bloccato: M = 1 nella gola.",
+   "topic": "Flusso comprimibile: prese d’aria e ugelli",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Temperatura di ristagno",
+   "b": "T(1 + 0.2M²) per l’aria."
+  },
+  {
+   "f": "Bloccato",
+   "b": "M = 1 nella gola."
+  },
+  {
+   "f": "A/A*",
+   "b": "Area per un numero di Mach."
+  },
+  {
+   "f": "p*/p₀",
+   "b": "0.528."
+  },
+  {
+   "f": "Convergente–divergente",
+   "b": "Per uscite supersoniche."
+  },
+  {
+   "f": "Recupero di pressione",
+   "b": "p₀ conservata nella presa."
+  },
+  {
+   "f": "Gli ugelli sono sempre convergenti.",
+   "b": "Le uscite supersoniche richiedono un tratto divergente."
+  },
+  {
+   "f": "Valori statici e di ristagno sono uguali.",
+   "b": "Differiscono ad alta velocità."
+  },
+  {
+   "f": "Il blocco ferma tutto il flusso.",
+   "b": "Limita la portata per date condizioni a monte."
+  },
+  {
+   "f": "In una gola bloccata M = …",
+   "b": "1"
+  },
+  {
+   "f": "Il flusso supersonico accelera in un…",
+   "b": "condotto divergente"
+  },
+  {
+   "f": "p*/p₀ per l’aria…",
+   "b": "0.528"
+  },
+  {
+   "f": "T₀/T a M = 0.8…",
+   "b": "1.128"
+  },
+  {
+   "f": "Trova T₀/T e p₀/p a Mach 0.8.",
+   "b": "T₀/T = 1.128; p₀/p = 1.524."
+  },
+  {
+   "f": "Trova A/A* per Mach 2.",
+   "b": "A/A* = 1.6875."
+  },
+  {
+   "f": "Un gas a T₀ = 1000 K si espande fino a metà della sua pressione di ristagno (valori d’esempio). Trova V_e.",
+   "b": "V_e = 601 m/s."
+  },
+  {
+   "f": "Rapporto di pressione critico per l’aria?",
+   "b": "p*/p₀ = 0.528."
+  },
+  {
+   "f": "T*/T₀?",
+   "b": "0.833."
+  },
+  {
+   "f": "A/A* a Mach 1.5?",
+   "b": "1.176."
+  },
+  {
+   "f": "A/A* a Mach 3?",
+   "b": "4.235."
+  }
+ ]
+}

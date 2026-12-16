@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "bpr = …",
+   "opts": [
+    "ṁ_f/ṁ_c",
+    "ṁ_c/ṁ_f",
+    "V_f/V_e",
+    "F/ṁ"
+   ],
+   "ok": 0,
+   "why": "Definition.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "High-bypass fans…",
+   "opts": [
+    "are supersonic",
+    "add no thrust",
+    "burn fuel",
+    "move lots of air slowly"
+   ],
+   "ok": 3,
+   "why": "Efficiency.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "Turboprops suit…",
+   "opts": [
+    "rockets",
+    "space",
+    "low speeds",
+    "Mach 2"
+   ],
+   "ok": 2,
+   "why": "Prop limits.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "Same core, add a fan: thrust…",
+   "opts": [
+    "zero",
+    "rises",
+    "falls",
+    "same"
+   ],
+   "ok": 1,
+   "why": "More air.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "The fan makes little thrust.",
+   "ok": false,
+   "why": "In high-bypass engines it makes most of it.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "Higher bypass is always better.",
+   "ok": false,
+   "why": "Weight and drag grow with fan size.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "Turbofans burn more fuel than turbojets.",
+   "ok": false,
+   "why": "They burn less for the same thrust.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "Bypass ratio bpr = ṁ_fan/ṁ_core; total flow ṁ₀ = ṁ_fan + ṁ_core.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "NASA Glenn’s turbofan thrust: F = (ṁV)_e + bpr·ṁ_c·V_f − ṁ₀V₀.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "The fan accelerates lots of air a little, so its stream has high propulsive efficiency.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "Turboprops and open rotors push bypass even higher, efficient at lower speeds.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "Bigger fans add weight, drag and noise and need slower fan speeds, often with a gearbox.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Bypass ratio”?",
+   "opts": [
+    "Fan flow/core flow.",
+    "Core + fan − inlet momentum.",
+    "High η_p.",
+    "Very high bypass via propeller."
+   ],
+   "ok": 0,
+   "why": "Bypass ratio: Fan flow/core flow.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Turbofan thrust”?",
+   "opts": [
+    "High η_p.",
+    "Very high bypass via propeller.",
+    "Slower fan, faster turbine.",
+    "Core + fan − inlet momentum."
+   ],
+   "ok": 3,
+   "why": "Turbofan thrust: Core + fan − inlet momentum.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Fan stream”?",
+   "opts": [
+    "Very high bypass via propeller.",
+    "Slower fan, faster turbine.",
+    "High η_p.",
+    "Unducted fan."
+   ],
+   "ok": 2,
+   "why": "Fan stream: High η_p.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Turboprop”?",
+   "opts": [
+    "Slower fan, faster turbine.",
+    "Very high bypass via propeller.",
+    "Unducted fan.",
+    "Fan flow/core flow."
+   ],
+   "ok": 1,
+   "why": "Turboprop: Very high bypass via propeller.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Geared fan”?",
+   "opts": [
+    "Slower fan, faster turbine.",
+    "Unducted fan.",
+    "Fan flow/core flow.",
+    "Core + fan − inlet momentum."
+   ],
+   "ok": 0,
+   "why": "Geared fan: Slower fan, faster turbine.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Open rotor”?",
+   "opts": [
+    "Fan flow/core flow.",
+    "Core + fan − inlet momentum.",
+    "High η_p.",
+    "Unducted fan."
+   ],
+   "ok": 3,
+   "why": "Open rotor: Unducted fan.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "Which term matches “Fan flow/core flow.”?",
+   "opts": [
+    "Turbofan thrust",
+    "Bypass ratio",
+    "Fan stream",
+    "Turboprop"
+   ],
+   "ok": 1,
+   "why": "Bypass ratio: Fan flow/core flow.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "Which term matches “Core + fan − inlet momentum.”?",
+   "opts": [
+    "Turbofan thrust",
+    "Fan stream",
+    "Turboprop",
+    "Geared fan"
+   ],
+   "ok": 0,
+   "why": "Turbofan thrust: Core + fan − inlet momentum.",
+   "topic": "Turbofans and Turboprops",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Bypass ratio",
+   "b": "Fan flow/core flow."
+  },
+  {
+   "f": "Turbofan thrust",
+   "b": "Core + fan − inlet momentum."
+  },
+  {
+   "f": "Fan stream",
+   "b": "High η_p."
+  },
+  {
+   "f": "Turboprop",
+   "b": "Very high bypass via propeller."
+  },
+  {
+   "f": "Geared fan",
+   "b": "Slower fan, faster turbine."
+  },
+  {
+   "f": "Open rotor",
+   "b": "Unducted fan."
+  },
+  {
+   "f": "The fan makes little thrust.",
+   "b": "In high-bypass engines it makes most of it."
+  },
+  {
+   "f": "Higher bypass is always better.",
+   "b": "Weight and drag grow with fan size."
+  },
+  {
+   "f": "Turbofans burn more fuel than turbojets.",
+   "b": "They burn less for the same thrust."
+  },
+  {
+   "f": "bpr = …",
+   "b": "ṁ_f/ṁ_c"
+  },
+  {
+   "f": "High-bypass fans…",
+   "b": "move lots of air slowly"
+  },
+  {
+   "f": "Turboprops suit…",
+   "b": "low speeds"
+  },
+  {
+   "f": "Same core, add a fan: thrust…",
+   "b": "rises"
+  },
+  {
+   "f": "A turbofan has core flow 100 kg/s and bpr = 10, with V_e = 450 m/s, V_f = 300 m/s and V₀ = 250 m/s (sample values). Find the total flow and thrust.",
+   "b": "F = 70 kN."
+  },
+  {
+   "f": "Core-stream η_p (450 at 250 m/s)?",
+   "b": "0.714."
+  },
+  {
+   "f": "Why gear the fan?",
+   "b": "So the fan turns slower than the low-pressure turbine."
+  },
+  {
+   "f": "Why are props used on slow aircraft?",
+   "b": "Efficient at low speed; tips go supersonic at high speed."
+  },
+  {
+   "f": "A turbofan has core flow 100 kg/s and bpr = 10, with V_e = 450 m/s, V_f = 300 m/s and V₀ = 250 m/s (sample values). Find the total flow and thrust. Compare with a turbojet using the same core flow and exit speed.",
+   "b": "20 kN: the fan multiplies thrust by 3.5."
+  },
+  {
+   "f": "A turbofan has core flow 100 kg/s and bpr = 10, with V_e = 450 m/s, V_f = 300 m/s and V₀ = 250 m/s (sample values). Find the total flow and thrust. Find the fan stream’s propulsive efficiency.",
+   "b": "η_p = 0.909."
+  },
+  {
+   "f": "NASA Glenn’s turbofan thrust",
+   "b": "F = (ṁV)_e + bpr·ṁ_c·V_f − ṁ₀V₀."
+  }
+ ]
+}

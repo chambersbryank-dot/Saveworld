@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "Δv = …",
+   "opts": [
+    "V_e ln(m₀/m_f)",
+    "V_e m₀",
+    "F/m",
+    "Isp"
+   ],
+   "ok": 0,
+   "why": "تسيولكوفسكي.",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "F المحدود بالقدرة = …",
+   "opts": [
+    "PV_e",
+    "P/η",
+    "ṁg",
+    "2ηP/V_e"
+   ],
+   "ok": 3,
+   "why": "الطاقة.",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "V_e لدافع هول عند 1800 s…",
+   "opts": [
+    "300 m/s",
+    "100 km/s",
+    "17.65 km/s",
+    "1.8 km/s"
+   ],
+   "ok": 2,
+   "why": "اضرب.",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "تفيد المراحل عبر…",
+   "opts": [
+    "لا شيء",
+    "بالتخلص من الكتلة الفارغة",
+    "إضافة الوقود",
+    "برفع g"
+   ],
+   "ok": 1,
+   "why": "نسبة الكتلة.",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Isp العالي يعني دفعًا عاليًا.",
+   "ok": false,
+   "why": "القدرة تحدّ الدفع.",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Δv خطي في الوقود الدافع.",
+   "ok": false,
+   "why": "إنه لوغاريتمي.",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "المحركات الكهربائية لا تحتاج وقودًا دافعًا.",
+   "ok": false,
+   "why": "إنها تطرد كتلة رغم ذلك.",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "تسيولكوفسكي: Δv = V_e ln(m₀/m_f).",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "تتخلص المراحل من الكتلة الفارغة لتحظى المراحل اللاحقة بنسب كتلة أفضل.",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "تبلغ الدافعات الكهربائية (الأيونية ودافعات هول) قيم Isp عالية جدًا لكنها محدودة بالقدرة.",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "قدرة النفث ½ṁV_e² = ηP، لذا الدفع F = 2ηP/V_e: V_e الأعلى تعني دفعًا أقل للقدرة نفسها.",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "يناسب الدفع الكهربائي البعثات الطويلة الصبورة؛ وتناسب الصواريخ الكيميائية الإطلاق والمناورات السريعة.",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «معادلة الصاروخ»؟",
+   "opts": [
+    "Δv = V_e ln(m₀/m_f).",
+    "m₀/m_f.",
+    "تخلّص من الخزانات الفارغة.",
+    "كهربائي، Isp عالٍ."
+   ],
+   "ok": 0,
+   "why": "معادلة الصاروخ: Δv = V_e ln(m₀/m_f).",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «نسبة الكتلة»؟",
+   "opts": [
+    "تخلّص من الخزانات الفارغة.",
+    "كهربائي، Isp عالٍ.",
+    "F = 2ηP/V_e.",
+    "m₀/m_f."
+   ],
+   "ok": 3,
+   "why": "نسبة الكتلة: m₀/m_f.",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «التقسيم إلى مراحل»؟",
+   "opts": [
+    "كهربائي، Isp عالٍ.",
+    "F = 2ηP/V_e.",
+    "تخلّص من الخزانات الفارغة.",
+    "ميزانية تغير السرعة."
+   ],
+   "ok": 2,
+   "why": "التقسيم إلى مراحل: تخلّص من الخزانات الفارغة.",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «دافع هول»؟",
+   "opts": [
+    "F = 2ηP/V_e.",
+    "كهربائي، Isp عالٍ.",
+    "ميزانية تغير السرعة.",
+    "Δv = V_e ln(m₀/m_f)."
+   ],
+   "ok": 1,
+   "why": "دافع هول: كهربائي، Isp عالٍ.",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «محدود بالقدرة»؟",
+   "opts": [
+    "F = 2ηP/V_e.",
+    "ميزانية تغير السرعة.",
+    "Δv = V_e ln(m₀/m_f).",
+    "m₀/m_f."
+   ],
+   "ok": 0,
+   "why": "محدود بالقدرة: F = 2ηP/V_e.",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «Δv»؟",
+   "opts": [
+    "Δv = V_e ln(m₀/m_f).",
+    "m₀/m_f.",
+    "تخلّص من الخزانات الفارغة.",
+    "ميزانية تغير السرعة."
+   ],
+   "ok": 3,
+   "why": "Δv: ميزانية تغير السرعة.",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "أي مصطلح يطابق «Δv = V_e ln(m₀/m_f).»؟",
+   "opts": [
+    "نسبة الكتلة",
+    "معادلة الصاروخ",
+    "التقسيم إلى مراحل",
+    "دافع هول"
+   ],
+   "ok": 1,
+   "why": "معادلة الصاروخ: Δv = V_e ln(m₀/m_f).",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "أي مصطلح يطابق «m₀/m_f.»؟",
+   "opts": [
+    "نسبة الكتلة",
+    "التقسيم إلى مراحل",
+    "دافع هول",
+    "محدود بالقدرة"
+   ],
+   "ok": 0,
+   "why": "نسبة الكتلة: m₀/m_f.",
+   "topic": "معادلة الصاروخ والدفع الكهربائي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  }
+ ],
+ "cards": [
+  {
+   "f": "معادلة الصاروخ",
+   "b": "Δv = V_e ln(m₀/m_f)."
+  },
+  {
+   "f": "نسبة الكتلة",
+   "b": "m₀/m_f."
+  },
+  {
+   "f": "التقسيم إلى مراحل",
+   "b": "تخلّص من الخزانات الفارغة."
+  },
+  {
+   "f": "دافع هول",
+   "b": "كهربائي، Isp عالٍ."
+  },
+  {
+   "f": "محدود بالقدرة",
+   "b": "F = 2ηP/V_e."
+  },
+  {
+   "f": "Δv",
+   "b": "ميزانية تغير السرعة."
+  },
+  {
+   "f": "Isp العالي يعني دفعًا عاليًا.",
+   "b": "القدرة تحدّ الدفع."
+  },
+  {
+   "f": "Δv خطي في الوقود الدافع.",
+   "b": "إنه لوغاريتمي."
+  },
+  {
+   "f": "المحركات الكهربائية لا تحتاج وقودًا دافعًا.",
+   "b": "إنها تطرد كتلة رغم ذلك."
+  },
+  {
+   "f": "Δv = …",
+   "b": "V_e ln(m₀/m_f)"
+  },
+  {
+   "f": "F المحدود بالقدرة = …",
+   "b": "2ηP/V_e"
+  },
+  {
+   "f": "V_e لدافع هول عند 1800 s…",
+   "b": "17.65 km/s"
+  },
+  {
+   "f": "تفيد المراحل عبر…",
+   "b": "بالتخلص من الكتلة الفارغة"
+  },
+  {
+   "f": "لدافع هول Isp قدره 1800 s (قيمة نموذجية). أوجد V_e.",
+   "b": "V_e = 17,652 m/s."
+  },
+  {
+   "f": "نسبة الكتلة لـ Δv = V_e؟",
+   "b": "e = 2.718."
+  },
+  {
+   "f": "لماذا لا نطلق بدافعات هول؟",
+   "b": "الدفع أقل بكثير من الوزن."
+  },
+  {
+   "f": "لماذا المراحل؟",
+   "b": "للتخلص من الكتلة الميتة."
+  },
+  {
+   "f": "لدافع هول Isp قدره 1800 s (قيمة نموذجية). أوجد V_e. مع 4.5 kW وكفاءة 0.5 (قيم نموذجية)، أوجد الدفع.",
+   "b": "F = 0.255 N."
+  },
+  {
+   "f": "لدافع هول Isp قدره 1800 s (قيمة نموذجية). أوجد V_e. مركبة كتلتها 1000 kg تستخدم 100 kg من الوقود الدافع. قارن Δv مع هذا الدافع ومع محرك كيميائي بـ 300 s.",
+   "b": "نحو 1860 m/s مقابل 310 m/s."
+  },
+  {
+   "f": "قدرة النفث ½ṁV_e² = ηP، لذا الدفع F = 2ηP/V_e",
+   "b": "V_e الأعلى تعني دفعًا أقل للقدرة نفسها."
+  }
+ ]
+}

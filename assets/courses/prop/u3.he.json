@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "בצוואר חנוק M = …",
+   "opts": [
+    "1",
+    "0",
+    "2",
+    "0.5"
+   ],
+   "ok": 0,
+   "why": "קולי.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "זרימה על־קולית מואצת ב…",
+   "opts": [
+    "תעלה מתכנסת",
+    "תעלה בחתך קבוע",
+    "אף אחת",
+    "תעלה מתבדרת"
+   ],
+   "ok": 3,
+   "why": "שטח–מאך.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "p*/p₀ לאוויר…",
+   "opts": [
+    "1",
+    "0.1",
+    "0.528",
+    "0.833"
+   ],
+   "ok": 2,
+   "why": "γ = 1.4.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "T₀/T ב־M = 0.8…",
+   "opts": [
+    "0.8",
+    "1.128",
+    "1.8",
+    "1"
+   ],
+   "ok": 1,
+   "why": "נוסחה.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "נחירים תמיד מתכנסים.",
+   "ok": false,
+   "why": "יציאות על־קוליות דורשות חלק מתבדר.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "ערכים סטטיים וערכי עצירה זהים.",
+   "ok": false,
+   "why": "הם שונים במהירות גבוהה.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "חנק עוצר כל זרימה.",
+   "ok": false,
+   "why": "הוא מגביל את ספיקת המסה לתנאי כניסה נתונים.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "טמפרטורת עצירה T₀ = T(1 + (γ − 1)M²/2); לחץ העצירה נגזר בחזקה האיזנטרופית γ/(γ − 1).",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "בצוואר של נחיר חנוק M = 1, עם T*/T₀ = 0.833 ו־p*/p₀ = 0.528 לאוויר.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "זרימה תת־קולית מואצת בתעלה מתכנסת; זרימה על־קולית מואצת בתעלה מתבדרת. A/A* נותן את השטח הנדרש לכל מספר מאך.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "מהירות יציאה אידיאלית: V_e = √(2c_pT₀(1 − (p_e/p₀)^((γ−1)/γ))).",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "כונסים מאטים את האוויר למהירות תת־קולית עבור המדחס; הפסדי לחץ עצירה מקטינים דחף ונצילות.",
+   "ok": true,
+   "why": "זה כתוב ביחידה.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„טמפרטורת עצירה”?",
+   "opts": [
+    "T(1 + 0.2M²) לאוויר.",
+    "M = 1 בצוואר.",
+    "שטח למספר מאך.",
+    "0.528."
+   ],
+   "ok": 0,
+   "why": "טמפרטורת עצירה: T(1 + 0.2M²) לאוויר.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„חנוק”?",
+   "opts": [
+    "שטח למספר מאך.",
+    "0.528.",
+    "ליציאות על־קוליות.",
+    "M = 1 בצוואר."
+   ],
+   "ok": 3,
+   "why": "חנוק: M = 1 בצוואר.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„A/A*”?",
+   "opts": [
+    "0.528.",
+    "ליציאות על־קוליות.",
+    "שטח למספר מאך.",
+    "p₀ נשמר בכונס."
+   ],
+   "ok": 2,
+   "why": "A/A*: שטח למספר מאך.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„p*/p₀”?",
+   "opts": [
+    "ליציאות על־קוליות.",
+    "0.528.",
+    "p₀ נשמר בכונס.",
+    "T(1 + 0.2M²) לאוויר."
+   ],
+   "ok": 1,
+   "why": "p*/p₀: 0.528.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„מתכנס–מתבדר”?",
+   "opts": [
+    "ליציאות על־קוליות.",
+    "p₀ נשמר בכונס.",
+    "T(1 + 0.2M²) לאוויר.",
+    "M = 1 בצוואר."
+   ],
+   "ok": 0,
+   "why": "מתכנס–מתבדר: ליציאות על־קוליות.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "מה מתאים ל„השבת לחץ”?",
+   "opts": [
+    "T(1 + 0.2M²) לאוויר.",
+    "M = 1 בצוואר.",
+    "שטח למספר מאך.",
+    "p₀ נשמר בכונס."
+   ],
+   "ok": 3,
+   "why": "השבת לחץ: p₀ נשמר בכונס.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "איזה מונח מתאים ל„T(1 + 0.2M²) לאוויר.”?",
+   "opts": [
+    "חנוק",
+    "טמפרטורת עצירה",
+    "A/A*",
+    "p*/p₀"
+   ],
+   "ok": 1,
+   "why": "טמפרטורת עצירה: T(1 + 0.2M²) לאוויר.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "איזה מונח מתאים ל„M = 1 בצוואר.”?",
+   "opts": [
+    "חנוק",
+    "A/A*",
+    "p*/p₀",
+    "מתכנס–מתבדר"
+   ],
+   "ok": 0,
+   "why": "חנוק: M = 1 בצוואר.",
+   "topic": "זרימה דחיסה: כונסים ונחירים",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  }
+ ],
+ "cards": [
+  {
+   "f": "טמפרטורת עצירה",
+   "b": "T(1 + 0.2M²) לאוויר."
+  },
+  {
+   "f": "חנוק",
+   "b": "M = 1 בצוואר."
+  },
+  {
+   "f": "A/A*",
+   "b": "שטח למספר מאך."
+  },
+  {
+   "f": "p*/p₀",
+   "b": "0.528."
+  },
+  {
+   "f": "מתכנס–מתבדר",
+   "b": "ליציאות על־קוליות."
+  },
+  {
+   "f": "השבת לחץ",
+   "b": "p₀ נשמר בכונס."
+  },
+  {
+   "f": "נחירים תמיד מתכנסים.",
+   "b": "יציאות על־קוליות דורשות חלק מתבדר."
+  },
+  {
+   "f": "ערכים סטטיים וערכי עצירה זהים.",
+   "b": "הם שונים במהירות גבוהה."
+  },
+  {
+   "f": "חנק עוצר כל זרימה.",
+   "b": "הוא מגביל את ספיקת המסה לתנאי כניסה נתונים."
+  },
+  {
+   "f": "בצוואר חנוק M = …",
+   "b": "1"
+  },
+  {
+   "f": "זרימה על־קולית מואצת ב…",
+   "b": "תעלה מתבדרת"
+  },
+  {
+   "f": "p*/p₀ לאוויר…",
+   "b": "0.528"
+  },
+  {
+   "f": "T₀/T ב־M = 0.8…",
+   "b": "1.128"
+  },
+  {
+   "f": "מצאו T₀/T ו־p₀/p במאך 0.8.",
+   "b": "T₀/T = 1.128; p₀/p = 1.524."
+  },
+  {
+   "f": "מצאו A/A* למאך 2.",
+   "b": "A/A* = 1.6875."
+  },
+  {
+   "f": "גז ב־T₀ = 1000 K מתפשט למחצית מלחץ העצירה שלו (ערכי דוגמה). מצאו V_e.",
+   "b": "V_e = 601 m/s."
+  },
+  {
+   "f": "יחס הלחצים הקריטי לאוויר?",
+   "b": "p*/p₀ = 0.528."
+  },
+  {
+   "f": "T*/T₀?",
+   "b": "0.833."
+  },
+  {
+   "f": "A/A* במאך 1.5?",
+   "b": "1.176."
+  },
+  {
+   "f": "A/A* במאך 3?",
+   "b": "4.235."
+  }
+ ]
+}

@@ -9,7 +9,7 @@ TITLE = 'General Chemistry I + Lab'
 YEAR = 1
 STATUS = 'live'
 TAGLINE = 'Atoms, reactions, bonds, gases and energy, with three hands-on labs. Free, self-paced, and tied to real planet-saving work.'
-DESC = 'Free self-study General Chemistry I course with lab: 5 units, worked examples, practice with answers, quizzes, flashcards, labs, exam prep and a study guide.'
+DESC = 'General Chemistry I with lab: free self-study course, 5 units, worked examples, practice with answers, quizzes, flashcards, labs, exam prep, study guide.'
 BANNER = ['images/Chem_Lab_KSC-20210707-PH-FMX01_0146.jpg', 'images/Chem_GCMS_KSC-20210707-PH-FMX01_0262.jpg',
           'images/SLS_Green_Run_Hot_Fire_MAF20210116_GR0006.jpg', 'images/North_Atlantic_Bloom_MODIS.jpg']
 CREDITS = {'images/Chem_Lab_KSC-20210707-PH-FMX01_0146.jpg': 'NASA/Frank Michaux (KSC-20210707-PH-FMX01_0146)',
@@ -421,7 +421,7 @@ dict(id='labC', title='Lab C: Spectrophotometric analysis of a dye solution', we
  home=['PhET Beer’s Law Lab: change concentration, path length and wavelength, and record absorbance to build your own calibration curve.', 'Kitchen version: make a series of food-coloring dilutions in identical clear glasses and rank them by eye against a white card. This shows the idea but does not give real absorbance numbers.'],
  sims=[('PhET: Beer’s Law Lab', 'https://phet.colorado.edu/en/simulations/beers-law-lab'), ('PhET: Concentration', 'https://phet.colorado.edu/en/simulations/concentration')],
  planet='The same idea helps satellites judge ocean and lake health. NASA’s ocean color missions measure the colors of light leaving the water to estimate chlorophyll, a sign of plankton.',
- planet_src=[('NASA Ocean Color', 'https://oceancolor.gsfc.nasa.gov/')]),
+ planet_src=[('NASA Ocean Biology DAAC', 'https://www.earthdata.nasa.gov/centers/ob-daac')]),
 ]
 EXAMS = [
  ('Midterm practice set (Units 1–3)', [

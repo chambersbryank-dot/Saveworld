@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "η_p = …",
+   "opts": [
+    "2/(1 + V_e/V₀)",
+    "V_e/V₀",
+    "1 − V₀/V_e",
+    "FV_e"
+   ],
+   "ok": 0,
+   "why": "Froude.",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Unità della spinta specifica…",
+   "opts": [
+    "N",
+    "kg/s",
+    "s",
+    "N·s/kg"
+   ],
+   "ok": 3,
+   "why": "F/ṁ.",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "I motori efficienti muovono…",
+   "opts": [
+    "niente aria",
+    "solo carburante",
+    "molta aria lentamente",
+    "poca aria velocemente"
+   ],
+   "ok": 2,
+   "why": "Low V_e/V₀.",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "La potenza di spinta è…",
+   "opts": [
+    "F/ṁ",
+    "FV₀",
+    "FV_e",
+    "ṁV_e²"
+   ],
+   "ok": 1,
+   "why": "Potenza utile.",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Una velocità di scarico maggiore significa sempre più rendimento.",
+   "ok": false,
+   "why": "Il rendimento propulsivo cala al crescere di V_e/V₀.",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "La spinta spinge contro l’aria dietro.",
+   "ok": false,
+   "why": "È la reazione all’accelerazione del flusso.",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "La spinta di pressione è sempre nulla.",
+   "ok": false,
+   "why": "Solo per un ugello perfettamente adattato.",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "La spinta è il flusso netto di quantità di moto uscente dal motore più un termine di pressione: F = ṁ_eV_e − ṁ_0V_0 + (p_e − p_0)A_e.",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Per un motore aerobico con piccola portata di carburante e ugello adattato, F ≈ ṁ(V_e − V_0).",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "La spinta specifica F/ṁ (N·s/kg) dice quanta spinta dà ogni chilogrammo al secondo d’aria.",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Il rendimento propulsivo η_p = 2/(1 + V_e/V_0) è la quota della potenza cinetica del getto che diventa potenza di spinta utile F·V_0.",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Accelerare molta aria di poco (V_e vicino a V_0) è efficiente ma richiede un motore grande: è il compromesso del turbofan.",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Spinta»?",
+   "opts": [
+    "Flusso netto di quantità di moto + termine di pressione.",
+    "F/ṁ.",
+    "2/(1 + V_e/V₀).",
+    "F·V₀."
+   ],
+   "ok": 0,
+   "why": "Spinta: Flusso netto di quantità di moto + termine di pressione.",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Spinta specifica»?",
+   "opts": [
+    "2/(1 + V_e/V₀).",
+    "F·V₀.",
+    "½ṁ(V_e² − V₀²).",
+    "F/ṁ."
+   ],
+   "ok": 3,
+   "why": "Spinta specifica: F/ṁ.",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «η_p»?",
+   "opts": [
+    "F·V₀.",
+    "½ṁ(V_e² − V₀²).",
+    "2/(1 + V_e/V₀).",
+    "p_e = p₀."
+   ],
+   "ok": 2,
+   "why": "η_p: 2/(1 + V_e/V₀).",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Potenza di spinta»?",
+   "opts": [
+    "½ṁ(V_e² − V₀²).",
+    "F·V₀.",
+    "p_e = p₀.",
+    "Flusso netto di quantità di moto + termine di pressione."
+   ],
+   "ok": 1,
+   "why": "Potenza di spinta: F·V₀.",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Potenza del getto»?",
+   "opts": [
+    "½ṁ(V_e² − V₀²).",
+    "p_e = p₀.",
+    "Flusso netto di quantità di moto + termine di pressione.",
+    "F/ṁ."
+   ],
+   "ok": 0,
+   "why": "Potenza del getto: ½ṁ(V_e² − V₀²).",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Ugello adattato»?",
+   "opts": [
+    "Flusso netto di quantità di moto + termine di pressione.",
+    "F/ṁ.",
+    "2/(1 + V_e/V₀).",
+    "p_e = p₀."
+   ],
+   "ok": 3,
+   "why": "Ugello adattato: p_e = p₀.",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Quale termine corrisponde a «Flusso netto di quantità di moto + termine di pressione.»?",
+   "opts": [
+    "Spinta specifica",
+    "Spinta",
+    "η_p",
+    "Potenza di spinta"
+   ],
+   "ok": 1,
+   "why": "Spinta: Flusso netto di quantità di moto + termine di pressione.",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "Quale termine corrisponde a «F/ṁ.»?",
+   "opts": [
+    "Spinta specifica",
+    "η_p",
+    "Potenza di spinta",
+    "Potenza del getto"
+   ],
+   "ok": 0,
+   "why": "Spinta specifica: F/ṁ.",
+   "topic": "Spinta, quantità di moto e rendimento propulsivo",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Spinta",
+   "b": "Flusso netto di quantità di moto + termine di pressione."
+  },
+  {
+   "f": "Spinta specifica",
+   "b": "F/ṁ."
+  },
+  {
+   "f": "η_p",
+   "b": "2/(1 + V_e/V₀)."
+  },
+  {
+   "f": "Potenza di spinta",
+   "b": "F·V₀."
+  },
+  {
+   "f": "Potenza del getto",
+   "b": "½ṁ(V_e² − V₀²)."
+  },
+  {
+   "f": "Ugello adattato",
+   "b": "p_e = p₀."
+  },
+  {
+   "f": "Una velocità di scarico maggiore significa sempre più rendimento.",
+   "b": "Il rendimento propulsivo cala al crescere di V_e/V₀."
+  },
+  {
+   "f": "La spinta spinge contro l’aria dietro.",
+   "b": "È la reazione all’accelerazione del flusso."
+  },
+  {
+   "f": "La spinta di pressione è sempre nulla.",
+   "b": "Solo per un ugello perfettamente adattato."
+  },
+  {
+   "f": "η_p = …",
+   "b": "2/(1 + V_e/V₀)"
+  },
+  {
+   "f": "Unità della spinta specifica…",
+   "b": "N·s/kg"
+  },
+  {
+   "f": "I motori efficienti muovono…",
+   "b": "molta aria lentamente"
+  },
+  {
+   "f": "La potenza di spinta è…",
+   "b": "FV₀"
+  },
+  {
+   "f": "Un motore porta 100 kg/s d’aria da 250 m/s a 600 m/s (valori d’esempio). Trova la spinta.",
+   "b": "F = 35 kN."
+  },
+  {
+   "f": "η_p se V_e = 300 m/s a V₀ = 250 m/s?",
+   "b": "0.909."
+  },
+  {
+   "f": "Perché i caccia usano getti piccoli e veloci?",
+   "b": "Alta spinta specifica a scapito del rendimento."
+  },
+  {
+   "f": "Quando conta la spinta di pressione?",
+   "b": "Quando la pressione all’uscita dell’ugello differisce da quella ambiente, come in molti razzi."
+  },
+  {
+   "f": "Un motore porta 100 kg/s d’aria da 250 m/s a 600 m/s (valori d’esempio). Trova la spinta. Trova il suo rendimento propulsivo.",
+   "b": "η_p = 0.588."
+  },
+  {
+   "f": "Un motore porta 100 kg/s d’aria da 250 m/s a 600 m/s (valori d’esempio). Trova la spinta. Verifica quel rendimento con le potenze.",
+   "b": "8.75/14.875 = 0.588."
+  },
+  {
+   "f": "La spinta è il flusso netto di quantità di moto uscente dal motore più un termine di pressione",
+   "b": "F = ṁ_eV_e − ṁ_0V_0 + (p_e − p_0)A_e."
+  }
+ ]
+}

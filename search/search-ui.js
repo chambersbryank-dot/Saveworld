@@ -88,7 +88,7 @@ window.SP_SEARCH_STARTED = true;
   'cómo como los las del una uno es son para por con que qué quién cuál cuáles sus nuestro nuestra mi mis este esta estos fin semana puede puedo hacer y o se el la de en al desde más dos formas forma sencilla explica compara'.split(' ').forEach(w => STOP.add(w));
   'كيف ما ماذا من في على إلى عن مع هل التي الذي وكيف وما يمكن أن أو و بين نهاية الأسبوع عطلة اشرح ببساطة قارن طريقتين'.split(' ').forEach(w => STOP.add(w));
   // general/directory pages sink below solution & hub pages in keyword lists (they mention everything)
-  const GENERAL = /\/(index|Solutions|About|Amazing_Facts|Myth_vs_Fact|Community|Contact|Press|Ways_to_Help|Find_a_Cleanup|Rawanes_Mission_Log)\.html$/;
+  const GENERAL = /\/(index|Solutions|About|Amazing_Facts|Myth_vs_Fact|Community|Contact|Press|Ways_to_Help|Find_a_Cleanup)\.html$/;
   const keyTerms = q => [...new Set(q.toLowerCase().replace(/[^\p{L}\p{N}\s-]/gu, ' ').split(/\s+/).filter(w => w.length > 2 && !STOP.has(w) && !/^\d+$/.test(w)))].slice(0, 8);
 
   async function keyword(q) {
@@ -238,10 +238,12 @@ function placeArc() {
   const n = chips.length;
   chips.forEach((c, i) => {
     if (narrow || !n) return;
-    const u = n === 1 ? 0.5 : i / (n - 1);
-    const t = rtl ? 1 - u : u;
-    const x = (0.14 + t * 0.72) * 100;
-    const y = (0.78 - Math.sin(t * Math.PI) * 0.66) * 100;
+    // Ring around the search bar (AERO 101 template): spread evenly, first chip at the top for odd counts.
+    const a0 = n % 2 ? -Math.PI / 2 : -Math.PI / 4;
+    const a = a0 + i * 2 * Math.PI / n;
+    const cx = Math.cos(a) * (rtl ? -1 : 1);
+    const x = 50 + cx * 38;
+    const y = 50 + Math.sin(a) * 40;
     c.style.setProperty('--x', x.toFixed(1) + '%');
     c.style.setProperty('--y', y.toFixed(1) + '%');
   });
@@ -259,7 +261,7 @@ function showFollowUps(qs) {
   const topic = document.documentElement.getAttribute('data-sp-topic') || 'all';
   const pre = topic === 'all' ? '' : 'topic=' + encodeURIComponent(topic) + '&';
   box.classList.add('is-live');
-  box.innerHTML = qs.map((q, i) => '<a class="sp-q sp-crystal" data-t="' + topic + '" href="?' + pre + 'q=' + encodeURIComponent(q) + '" style="--i:' + i + '">' + esc(q) + '</a>').join('');
+  box.innerHTML = qs.map((q, i) => '<a class="sp-q sp-crystal" data-t="' + esc(topic) + '" href="?' + pre + 'q=' + encodeURIComponent(q) + '" style="--i:' + i + '">' + esc(q) + '</a>').join('');
   placeArc();
 }
 function dominantHub(items) {

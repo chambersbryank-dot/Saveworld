@@ -1,0 +1,70 @@
+/* Search page in the AERO 101 template (Dec 13 2026, owner request): light page with the Earth watermark and the site formula
+   field behind it (assets/scatter-formulas.js), white liquid-glass buttons as on the homepage and AERO 101, and the SI questions floating around the
+   search bar (search/search-ui.js places them on a ring). Loaded after the page's own inline styles, so it wins on order. */
+html:has(body.sp-search-page){background:#ebebeb}
+html body.pranjay.af-earth.sp-search-page{background:#ebebeb !important;color:#171717 !important}
+html body.pranjay.af-earth.sp-search-page nav#topnav,html body.pranjay.af-earth.sp-search-page nav#topnav.spn-solid{
+  background:rgba(235,235,235,.86) !important;background-color:rgba(235,235,235,.86) !important;border-bottom:1px solid rgba(23,23,23,.08) !important;
+  -webkit-backdrop-filter:blur(10px) saturate(140%);backdrop-filter:blur(10px) saturate(140%)}
+html body.pranjay.af-earth.sp-search-page .sp-scroll>main{position:relative;z-index:0;isolation:isolate}
+/* Earth, as on AERO 101 (assets/hero/earth-watermark.webp, multiply on the light page) */
+html body.pranjay.af-earth.sp-search-page .sp-scroll>main::before{content:"";position:absolute;z-index:-2;pointer-events:none;
+  width:min(92vw,900px);aspect-ratio:1;inset-inline-end:-6%;top:-2rem;opacity:.26;mix-blend-mode:multiply;
+  background:url("/assets/hero/earth-watermark.webp?v=20261129a") center/contain no-repeat}
+html body.pranjay.af-earth.sp-search-page .sp-stage{background:none !important}
+
+/* one white liquid-glass look for every control */
+html body.pranjay.af-earth.sp-search-page :is(.sp-crystal,.sp-tab,.sp-more,.sp-examples a){
+  color:#171717 !important;text-shadow:none !important;text-decoration:none !important;
+  background:rgba(255,255,255,.34) !important;background-image:none !important;
+  border:1.5px solid rgba(255,255,255,.95) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)}
+html body.pranjay.af-earth.sp-search-page :is(.sp-crystal,.sp-tab,.sp-more,.sp-examples a):hover{background:rgba(255,255,255,.55) !important;color:#171717 !important}
+html body.pranjay.af-earth.sp-search-page :is(.sp-crystal,.sp-tab,.sp-more,.sp-examples a,.sp-search-form input):focus-visible{outline:3px solid #0a66c2 !important;outline-offset:3px}
+html body.pranjay.af-earth.sp-search-page .sp-tab[aria-selected=true]{background:rgba(255,255,255,.9) !important;font-weight:800 !important;
+  box-shadow:inset 0 1px 0 #fff,0 0 0 2px #fff,0 10px 24px rgba(16,24,40,.14) !important}
+html body.pranjay.af-earth.sp-search-page .sp-act{font-weight:600 !important}
+html body.pranjay.af-earth.sp-search-page .sp-tlink{color:#0a4f78;border-color:#0a4f78}
+/* search box */
+html body.pranjay.af-earth.sp-search-page .sp-stage .sp-search-form input{background:rgba(255,255,255,.78) !important;color:#171717 !important;
+  border:1.5px solid rgba(255,255,255,.98) !important;box-shadow:inset 0 1px 0 #fff,0 12px 30px rgba(16,24,40,.14) !important;
+  -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+html body.pranjay.af-earth.sp-search-page .sp-stage .sp-search-form input::placeholder{color:#5b6573}
+html body.pranjay.af-earth.sp-search-page .sp-stage .sp-search-form input:focus{border-color:#fff !important;box-shadow:0 0 0 3px rgba(10,102,194,.35),0 12px 30px rgba(16,24,40,.16) !important}
+html body.pranjay.af-earth.sp-search-page .sp-stage button.sp-search-btn[type=submit]{font-weight:700 !important}
+html body.pranjay.af-earth.sp-search-page .sp-sugg{background:rgba(255,255,255,.96);border:1.5px solid #fff;box-shadow:0 16px 36px rgba(16,24,40,.18)}
+html body.pranjay.af-earth.sp-search-page .sp-sugg li{color:#171717}
+html body.pranjay.af-earth.sp-search-page .sp-sugg li[aria-selected=true],html body.pranjay.af-earth.sp-search-page .sp-sugg li:hover{background:rgba(10,102,194,.1)}
+/* text on the light page */
+html body.pranjay.af-earth.sp-search-page .sp-si{color:#3d4652 !important;font-weight:800 !important;letter-spacing:.08em;text-transform:uppercase}
+html body.pranjay.af-earth.sp-search-page .sp-status,html body.pranjay.af-earth.sp-search-page .sp-empty-title{color:#171717 !important}
+html body.pranjay.af-earth.sp-search-page :is(.search-mode,.sp-refine){color:#4b5563 !important}
+html body.pranjay.af-earth.sp-search-page .sp-stage .sp-results .sp-gh-t{color:#0a4f78 !important}
+/* result cards: white glass */
+html body.pranjay.af-earth.sp-search-page .sp-card a{background:rgba(255,255,255,.62) !important;color:#171717 !important;border:1.5px solid #fff !important;
+  box-shadow:inset 0 1px 0 #fff,0 10px 24px rgba(16,24,40,.08) !important;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+html body.pranjay.af-earth.sp-search-page .sp-card a:hover,html body.pranjay.af-earth.sp-search-page .sp-card a:focus-visible{background:rgba(255,255,255,.86) !important}
+html body.pranjay.af-earth.sp-search-page .sp-title{color:#0a4f78 !important}
+html body.pranjay.af-earth.sp-search-page .sp-hub{color:#0a7a5a !important}
+html body.pranjay.af-earth.sp-search-page .sp-excerpt{color:#2a2f37 !important}
+html body.pranjay.af-earth.sp-search-page .sp-excerpt mark,html body.pranjay.af-earth.sp-search-page #results .match mark{background:rgba(10,102,194,.16)}
+html body.pranjay.af-earth.sp-search-page :is(.sp-credits,.sp-mini-foot){color:#3d4652}
+
+/* the SI questions float around the search bar (desktop); search-ui.js puts them on a ring */
+@media (min-width:761px){
+  html body.pranjay.af-earth.sp-search-page .sp-orbit{width:min(1100px,100%);height:480px;padding:0 !important;justify-content:center}
+  html body.pranjay.af-earth.sp-search-page .sp-orbit .sp-search-form{width:min(560px,52%) !important;position:relative;z-index:2}
+  html body.pranjay.af-earth.sp-search-page .sp-arc{inset:0 !important;height:auto !important}
+  html body.pranjay.af-earth.sp-search-page .sp-si{top:calc(50% - 58px) !important}
+  html body.pranjay.af-earth.sp-search-page .sp-arc .sp-q{width:min(200px,22vw) !important;max-width:200px !important;border-radius:22px !important;
+    font-weight:600 !important;font-size:.82rem !important;padding:.65rem .8rem !important}
+  html body.pranjay.af-earth.sp-search-page .sp-stage:has(#results li) .sp-orbit{height:420px}
+}
+@media (prefers-reduced-transparency:reduce){
+  html body.pranjay.af-earth.sp-search-page :is(.sp-crystal,.sp-tab,.sp-more,.sp-card a,.sp-search-form input){background:#fff !important;-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+@media (forced-colors:active){html body.pranjay.af-earth.sp-search-page .sp-scroll>main::before{display:none}}
+/* the tab row keeps a fixed min-height for layout stability; centre its rows instead of stretching the pills */
+html body.pranjay.af-earth.sp-search-page .sp-tabs{align-items:center;align-content:center}
+html body.pranjay.af-earth.sp-search-page .sp-tab{height:auto;min-height:44px}

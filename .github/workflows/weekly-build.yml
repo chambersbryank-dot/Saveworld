@@ -41,8 +41,13 @@ jobs:
         if: vars.OG_AT_BUILD == 'true'
         run: python3 scripts/build-og.py
       - uses: actions/configure-pages@v6
+      - name: Collect site files (build-only files stay out of the live site)
+        run: |
+          mkdir -p _site
+          rsync -a --exclude-from=.github/site-exclude.txt --exclude=_site/ ./ _site/
+          du -sh _site
       - uses: actions/upload-pages-artifact@v5
-        with: { path: "." }
+        with: { path: "_site" }
   deploy:
     needs: build
     runs-on: ubuntu-latest

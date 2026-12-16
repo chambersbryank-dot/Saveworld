@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "Le travail de la turbine égale…",
+   "opts": [
+    "le travail du compresseur",
+    "à la poussée",
+    "l’énergie du carburant",
+    "zéro"
+   ],
+   "ok": 0,
+   "why": "Arbre commun.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "T₄ est limitée par…",
+   "opts": [
+    "du Mach",
+    "la couleur du carburant",
+    "l’altitude",
+    "les matériaux"
+   ],
+   "ok": 3,
+   "why": "Les aubes.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "η_c < 1 signifie…",
+   "opts": [
+    "aucun changement",
+    "du travail gratuit",
+    "plus de travail nécessaire",
+    "moins de travail"
+   ],
+   "ok": 2,
+   "why": "Pertes.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "La postcombustion augmente…",
+   "opts": [
+    "la dilution",
+    "à la poussée",
+    "le rendement",
+    "l’étendue"
+   ],
+   "ok": 1,
+   "why": "Chaleur supplémentaire.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "La turbine produit la poussée.",
+   "ok": false,
+   "why": "Elle entraîne surtout le compresseur ; la tuyère produit la poussée.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "On peut toujours aller plus chaud.",
+   "ok": false,
+   "why": "Les matériaux limitent T₄.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "La postcombustion est efficace.",
+   "ok": false,
+   "why": "Elle brûle du carburant à basse pression.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Stations : écoulement libre, entrée d’air, sortie compresseur, sortie chambre (entrée turbine), sortie turbine et sortie tuyère.",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "La turbine entraîne le compresseur sur un arbre commun : c_p(T₄ − T₅) = c_p(T₃ − T₂) pour un écoulement idéal à c_p égal.",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Une température d’entrée turbine plus élevée donne plus de poussée spécifique et de rendement, dans la limite des matériaux des aubes et du refroidissement.",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "Les compresseurs et turbines réels ont des rendements isentropiques inférieurs à 1 : il faut donc plus de travail et on en récupère moins.",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "tf",
+   "q": "La postcombustion ajoute du carburant après la turbine pour une poussée supplémentaire à un coût en carburant élevé.",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « Turboréacteur » ?",
+   "opts": [
+    "Compresseur–chambre–turbine–tuyère.",
+    "Température d’entrée turbine.",
+    "Turbine = compresseur.",
+    "ΔT idéal/réel."
+   ],
+   "ok": 0,
+   "why": "Turboréacteur: Compresseur–chambre–turbine–tuyère.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « T₄ » ?",
+   "opts": [
+    "Turbine = compresseur.",
+    "ΔT idéal/réel.",
+    "Combustion après la turbine.",
+    "Température d’entrée turbine."
+   ],
+   "ok": 3,
+   "why": "T₄: Température d’entrée turbine.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « Équilibre des travaux » ?",
+   "opts": [
+    "ΔT idéal/réel.",
+    "Combustion après la turbine.",
+    "Turbine = compresseur.",
+    "0 écoulement libre à 9 sortie tuyère."
+   ],
+   "ok": 2,
+   "why": "Équilibre des travaux: Turbine = compresseur.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « η_c » ?",
+   "opts": [
+    "Combustion après la turbine.",
+    "ΔT idéal/réel.",
+    "0 écoulement libre à 9 sortie tuyère.",
+    "Compresseur–chambre–turbine–tuyère."
+   ],
+   "ok": 1,
+   "why": "η_c: ΔT idéal/réel.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « Postcombustion » ?",
+   "opts": [
+    "Combustion après la turbine.",
+    "0 écoulement libre à 9 sortie tuyère.",
+    "Compresseur–chambre–turbine–tuyère.",
+    "Température d’entrée turbine."
+   ],
+   "ok": 0,
+   "why": "Postcombustion: Combustion après la turbine.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « Numéros de station » ?",
+   "opts": [
+    "Compresseur–chambre–turbine–tuyère.",
+    "Température d’entrée turbine.",
+    "Turbine = compresseur.",
+    "0 écoulement libre à 9 sortie tuyère."
+   ],
+   "ok": 3,
+   "why": "Numéros de station: 0 écoulement libre à 9 sortie tuyère.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Quel terme correspond à « Compresseur–chambre–turbine–tuyère. » ?",
+   "opts": [
+    "T₄",
+    "Turboréacteur",
+    "Équilibre des travaux",
+    "η_c"
+   ],
+   "ok": 1,
+   "why": "Turboréacteur: Compresseur–chambre–turbine–tuyère.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  },
+  {
+   "type": "mc",
+   "q": "Quel terme correspond à « Température d’entrée turbine. » ?",
+   "opts": [
+    "T₄",
+    "Équilibre des travaux",
+    "η_c",
+    "Postcombustion"
+   ],
+   "ok": 0,
+   "why": "T₄: Température d’entrée turbine.",
+   "topic": "Turboréacteurs : composants et analyse du cycle",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Turboréacteur",
+   "b": "Compresseur–chambre–turbine–tuyère."
+  },
+  {
+   "f": "T₄",
+   "b": "Température d’entrée turbine."
+  },
+  {
+   "f": "Équilibre des travaux",
+   "b": "Turbine = compresseur."
+  },
+  {
+   "f": "η_c",
+   "b": "ΔT idéal/réel."
+  },
+  {
+   "f": "Postcombustion",
+   "b": "Combustion après la turbine."
+  },
+  {
+   "f": "Numéros de station",
+   "b": "0 écoulement libre à 9 sortie tuyère."
+  },
+  {
+   "f": "La turbine produit la poussée.",
+   "b": "Elle entraîne surtout le compresseur ; la tuyère produit la poussée."
+  },
+  {
+   "f": "On peut toujours aller plus chaud.",
+   "b": "Les matériaux limitent T₄."
+  },
+  {
+   "f": "La postcombustion est efficace.",
+   "b": "Elle brûle du carburant à basse pression."
+  },
+  {
+   "f": "Le travail de la turbine égale…",
+   "b": "le travail du compresseur"
+  },
+  {
+   "f": "T₄ est limitée par…",
+   "b": "les matériaux"
+  },
+  {
+   "f": "η_c < 1 signifie…",
+   "b": "plus de travail nécessaire"
+  },
+  {
+   "f": "La postcombustion augmente…",
+   "b": "à la poussée"
+  },
+  {
+   "f": "Avec un compresseur de 475 kJ/kg (module 2) et une entrée turbine à 1600 K (valeur d’exemple), trouvez la température de sortie turbine.",
+   "b": "T₅ = 1127 K."
+  },
+  {
+   "f": "Trouvez la poussée d’un turboréacteur faisant passer 100 kg/s de 250 à 450 m/s.",
+   "b": "20 kN."
+  },
+  {
+   "f": "Pourquoi refroidir les aubes de turbine ?",
+   "b": "Le gaz est plus chaud que ce que le métal peut supporter."
+  },
+  {
+   "f": "Qu’augmente la postcombustion ?",
+   "b": "V_e et la poussée."
+  },
+  {
+   "f": "Avec un compresseur de 475 kJ/kg (module 2) et une entrée turbine à 1600 K (valeur d’exemple), trouvez la température de sortie turbine. Un compresseur réel avec η_c = 0.85 demande combien de travail pour le même taux de compression ?",
+   "b": "559 kJ/kg."
+  },
+  {
+   "f": "La turbine entraîne le compresseur sur un arbre commun",
+   "b": "c_p(T₄ − T₅) = c_p(T₃ − T₂) pour un écoulement idéal à c_p égal."
+  },
+  {
+   "f": "Les compresseurs et turbines réels ont des rendements isentropiques inférieurs à 1",
+   "b": "il faut donc plus de travail et on en récupère moins."
+  }
+ ]
+}

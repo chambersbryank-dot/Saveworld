@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "V_e scales with…",
+   "opts": [
+    "√(T₀/M)",
+    "M",
+    "T₀²",
+    "1/T₀"
+   ],
+   "ok": 0,
+   "why": "Formula.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Highest chemical Isp…",
+   "opts": [
+    "gunpowder",
+    "water",
+    "kerosene only",
+    "H₂/O₂"
+   ],
+   "ok": 3,
+   "why": "Light exhaust.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Lower p_e/p₀ gives…",
+   "opts": [
+    "same",
+    "zero",
+    "higher V_e",
+    "lower V_e"
+   ],
+   "ok": 2,
+   "why": "More expansion.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "RS-25 tests reached…",
+   "opts": [
+    "200%",
+    "113%",
+    "50%",
+    "150%"
+   ],
+   "ok": 1,
+   "why": "NASA.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Heavier exhaust is better.",
+   "ok": false,
+   "why": "Lighter exhaust gives higher V_e.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Bigger nozzles always help.",
+   "ok": false,
+   "why": "Not at sea level.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Throttle only changes flow.",
+   "ok": false,
+   "why": "Chamber pressure changes too.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Ideal exit velocity: V_e = √(2γRT₀/(γ − 1) × (1 − (p_e/p₀)^((γ−1)/γ))), with R the gas constant per kg of exhaust.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Hot, light exhaust (high T₀/M) gives high V_e: hydrogen–oxygen engines lead chemical Isp.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Bigger expansion ratios lower p_e and raise V_e, but a nozzle sized for vacuum overexpands at sea level.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Thrust coefficient and chamber pressure link nozzle size to thrust.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Throttling varies propellant flow and chamber pressure; NASA quotes RS-25 power levels as percent of rated thrust.",
+   "ok": true,
+   "why": "This is stated in the unit.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Expansion ratio”?",
+   "opts": [
+    "A_e/A*.",
+    "p_e < p_a.",
+    "p_e > p_a.",
+    "Lighter exhaust, faster jet."
+   ],
+   "ok": 0,
+   "why": "Expansion ratio: A_e/A*.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Overexpanded”?",
+   "opts": [
+    "p_e > p_a.",
+    "Lighter exhaust, faster jet.",
+    "Percent of rated thrust.",
+    "p_e < p_a."
+   ],
+   "ok": 3,
+   "why": "Overexpanded: p_e < p_a.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Underexpanded”?",
+   "opts": [
+    "Lighter exhaust, faster jet.",
+    "Percent of rated thrust.",
+    "p_e > p_a.",
+    "Sets thrust for a nozzle size."
+   ],
+   "ok": 2,
+   "why": "Underexpanded: p_e > p_a.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Molar mass”?",
+   "opts": [
+    "Percent of rated thrust.",
+    "Lighter exhaust, faster jet.",
+    "Sets thrust for a nozzle size.",
+    "A_e/A*."
+   ],
+   "ok": 1,
+   "why": "Molar mass: Lighter exhaust, faster jet.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Power level”?",
+   "opts": [
+    "Percent of rated thrust.",
+    "Sets thrust for a nozzle size.",
+    "A_e/A*.",
+    "p_e < p_a."
+   ],
+   "ok": 0,
+   "why": "Power level: Percent of rated thrust.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Which matches “Chamber pressure”?",
+   "opts": [
+    "A_e/A*.",
+    "p_e < p_a.",
+    "p_e > p_a.",
+    "Sets thrust for a nozzle size."
+   ],
+   "ok": 3,
+   "why": "Chamber pressure: Sets thrust for a nozzle size.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Which term matches “A_e/A*.”?",
+   "opts": [
+    "Overexpanded",
+    "Expansion ratio",
+    "Underexpanded",
+    "Molar mass"
+   ],
+   "ok": 1,
+   "why": "Expansion ratio: A_e/A*.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Which term matches “p_e < p_a.”?",
+   "opts": [
+    "Overexpanded",
+    "Underexpanded",
+    "Molar mass",
+    "Power level"
+   ],
+   "ok": 0,
+   "why": "Overexpanded: p_e < p_a.",
+   "topic": "Rocket Nozzles, Propellants and Throttling",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Expansion ratio",
+   "b": "A_e/A*."
+  },
+  {
+   "f": "Overexpanded",
+   "b": "p_e < p_a."
+  },
+  {
+   "f": "Underexpanded",
+   "b": "p_e > p_a."
+  },
+  {
+   "f": "Molar mass",
+   "b": "Lighter exhaust, faster jet."
+  },
+  {
+   "f": "Power level",
+   "b": "Percent of rated thrust."
+  },
+  {
+   "f": "Chamber pressure",
+   "b": "Sets thrust for a nozzle size."
+  },
+  {
+   "f": "Heavier exhaust is better.",
+   "b": "Lighter exhaust gives higher V_e."
+  },
+  {
+   "f": "Bigger nozzles always help.",
+   "b": "Not at sea level."
+  },
+  {
+   "f": "Throttle only changes flow.",
+   "b": "Chamber pressure changes too."
+  },
+  {
+   "f": "V_e scales with…",
+   "b": "√(T₀/M)"
+  },
+  {
+   "f": "Highest chemical Isp…",
+   "b": "H₂/O₂"
+  },
+  {
+   "f": "Lower p_e/p₀ gives…",
+   "b": "higher V_e"
+  },
+  {
+   "f": "RS-25 tests reached…",
+   "b": "113%"
+  },
+  {
+   "f": "Exhaust with γ = 1.2, molar mass 13 g/mol and T₀ = 3500 K (sample values) expands to p_e/p₀ = 0.001. Find V_e and Isp.",
+   "b": "V_e = 4286 m/s; Isp = 437 s."
+  },
+  {
+   "f": "NASA says new RS-25s run at 111% and were tested up to 113%. Find 113% in lbf from 469,856 lbf rated.",
+   "b": "530,937 lbf."
+  },
+  {
+   "f": "Why does T₀/M matter?",
+   "b": "V_e scales with √(T₀/M)."
+  },
+  {
+   "f": "What happens to a vacuum nozzle at sea level?",
+   "b": "Overexpansion; lower thrust and flow separation risk."
+  },
+  {
+   "f": "Exhaust with γ = 1.2, molar mass 13 g/mol and T₀ = 3500 K (sample values) expands to p_e/p₀ = 0.001. Find V_e and Isp. Repeat for p_e/p₀ = 0.01.",
+   "b": "V_e = 3794 m/s."
+  },
+  {
+   "f": "Ideal exit velocity",
+   "b": "V_e = √(2γRT₀/(γ − 1) × (1 − (p_e/p₀)^((γ−1)/γ))), with R the gas constant per kg of exhaust."
+  },
+  {
+   "f": "Hot, light exhaust (high T₀/M) gives high V_e",
+   "b": "hydrogen–oxygen engines lead chemical Isp."
+  }
+ ]
+}

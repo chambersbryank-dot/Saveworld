@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "bpr = …",
+   "opts": [
+    "ṁ_f/ṁ_c",
+    "ṁ_c/ṁ_f",
+    "V_f/V_e",
+    "F/ṁ"
+   ],
+   "ok": 0,
+   "why": "Definición.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "Los fanes de alta derivación…",
+   "opts": [
+    "son supersónicos",
+    "no añaden empuje",
+    "queman combustible",
+    "mueven mucho aire despacio"
+   ],
+   "ok": 3,
+   "why": "Eficiencia.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "Los turbohélices son adecuados para…",
+   "opts": [
+    "cohetes",
+    "el espacio",
+    "bajas velocidades",
+    "Mach 2"
+   ],
+   "ok": 2,
+   "why": "Límites de la hélice.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "Mismo núcleo, añade un fan: el empuje…",
+   "opts": [
+    "cero",
+    "sube",
+    "baja",
+    "igual"
+   ],
+   "ok": 1,
+   "why": "Más aire.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "El fan produce poco empuje.",
+   "ok": false,
+   "why": "En motores de alta derivación produce la mayor parte.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "Más derivación siempre es mejor.",
+   "ok": false,
+   "why": "El peso y la resistencia crecen con el tamaño del fan.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "Los turbofanes queman más combustible que los turborreactores.",
+   "ok": false,
+   "why": "Queman menos para el mismo empuje.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "Índice de derivación bpr = ṁ_fan/ṁ_core; flujo total ṁ₀ = ṁ_fan + ṁ_core.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "Empuje del turbofán según NASA Glenn: F = (ṁV)_e + bpr·ṁ_c·V_f − ṁ₀V₀.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "El fan acelera un poco mucho aire, así que su flujo tiene alta eficiencia propulsiva.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "Los turbohélices y rotores abiertos llevan la derivación aún más alto, eficientes a velocidades menores.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "tf",
+   "q": "Fanes más grandes añaden peso, resistencia y ruido y requieren velocidades de fan más lentas, a menudo con caja reductora.",
+   "ok": true,
+   "why": "Esto está escrito en la unidad.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Índice de derivación»?",
+   "opts": [
+    "Flujo del fan/flujo primario.",
+    "Primario + fan − cantidad de movimiento de entrada.",
+    "η_p alta.",
+    "Derivación muy alta mediante una hélice."
+   ],
+   "ok": 0,
+   "why": "Índice de derivación: Flujo del fan/flujo primario.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Empuje del turbofán»?",
+   "opts": [
+    "η_p alta.",
+    "Derivación muy alta mediante una hélice.",
+    "Fan más lento, turbina más rápida.",
+    "Primario + fan − cantidad de movimiento de entrada."
+   ],
+   "ok": 3,
+   "why": "Empuje del turbofán: Primario + fan − cantidad de movimiento de entrada.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Flujo del fan»?",
+   "opts": [
+    "Derivación muy alta mediante una hélice.",
+    "Fan más lento, turbina más rápida.",
+    "η_p alta.",
+    "Fan sin carenar."
+   ],
+   "ok": 2,
+   "why": "Flujo del fan: η_p alta.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Turbohélice»?",
+   "opts": [
+    "Fan más lento, turbina más rápida.",
+    "Derivación muy alta mediante una hélice.",
+    "Fan sin carenar.",
+    "Flujo del fan/flujo primario."
+   ],
+   "ok": 1,
+   "why": "Turbohélice: Derivación muy alta mediante una hélice.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Fan con reductora»?",
+   "opts": [
+    "Fan más lento, turbina más rápida.",
+    "Fan sin carenar.",
+    "Flujo del fan/flujo primario.",
+    "Primario + fan − cantidad de movimiento de entrada."
+   ],
+   "ok": 0,
+   "why": "Fan con reductora: Fan más lento, turbina más rápida.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué corresponde a «Rotor abierto»?",
+   "opts": [
+    "Flujo del fan/flujo primario.",
+    "Primario + fan − cantidad de movimiento de entrada.",
+    "η_p alta.",
+    "Fan sin carenar."
+   ],
+   "ok": 3,
+   "why": "Rotor abierto: Fan sin carenar.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué término corresponde a «Flujo del fan/flujo primario.»?",
+   "opts": [
+    "Empuje del turbofán",
+    "Índice de derivación",
+    "Flujo del fan",
+    "Turbohélice"
+   ],
+   "ok": 1,
+   "why": "Índice de derivación: Flujo del fan/flujo primario.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  },
+  {
+   "type": "mc",
+   "q": "¿Qué término corresponde a «Primario + fan − cantidad de movimiento de entrada.»?",
+   "opts": [
+    "Empuje del turbofán",
+    "Flujo del fan",
+    "Turbohélice",
+    "Fan con reductora"
+   ],
+   "ok": 0,
+   "why": "Empuje del turbofán: Primario + fan − cantidad de movimiento de entrada.",
+   "topic": "Turbofanes y turbohélices",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Índice de derivación",
+   "b": "Flujo del fan/flujo primario."
+  },
+  {
+   "f": "Empuje del turbofán",
+   "b": "Primario + fan − cantidad de movimiento de entrada."
+  },
+  {
+   "f": "Flujo del fan",
+   "b": "η_p alta."
+  },
+  {
+   "f": "Turbohélice",
+   "b": "Derivación muy alta mediante una hélice."
+  },
+  {
+   "f": "Fan con reductora",
+   "b": "Fan más lento, turbina más rápida."
+  },
+  {
+   "f": "Rotor abierto",
+   "b": "Fan sin carenar."
+  },
+  {
+   "f": "El fan produce poco empuje.",
+   "b": "En motores de alta derivación produce la mayor parte."
+  },
+  {
+   "f": "Más derivación siempre es mejor.",
+   "b": "El peso y la resistencia crecen con el tamaño del fan."
+  },
+  {
+   "f": "Los turbofanes queman más combustible que los turborreactores.",
+   "b": "Queman menos para el mismo empuje."
+  },
+  {
+   "f": "bpr = …",
+   "b": "ṁ_f/ṁ_c"
+  },
+  {
+   "f": "Los fanes de alta derivación…",
+   "b": "mueven mucho aire despacio"
+  },
+  {
+   "f": "Los turbohélices son adecuados para…",
+   "b": "bajas velocidades"
+  },
+  {
+   "f": "Mismo núcleo, añade un fan: el empuje…",
+   "b": "sube"
+  },
+  {
+   "f": "Un turbofán tiene flujo primario de 100 kg/s y bpr = 10, con V_e = 450 m/s, V_f = 300 m/s y V₀ = 250 m/s (valores de ejemplo). Halla el flujo total y el empuje.",
+   "b": "F = 70 kN."
+  },
+  {
+   "f": "¿η_p del flujo primario (450 a 250 m/s)?",
+   "b": "0.714."
+  },
+  {
+   "f": "¿Por qué poner reductora al fan?",
+   "b": "Para que el fan gire más lento que la turbina de baja presión."
+  },
+  {
+   "f": "¿Por qué se usan hélices en aviones lentos?",
+   "b": "Son eficientes a baja velocidad; las puntas se vuelven supersónicas a alta velocidad."
+  },
+  {
+   "f": "Un turbofán tiene flujo primario de 100 kg/s y bpr = 10, con V_e = 450 m/s, V_f = 300 m/s y V₀ = 250 m/s (valores de ejemplo). Halla el flujo total y el empuje. Compara con un turborreactor con el mismo flujo primario y velocidad de salida.",
+   "b": "20 kN: el fan multiplica el empuje por 3.5."
+  },
+  {
+   "f": "Un turbofán tiene flujo primario de 100 kg/s y bpr = 10, con V_e = 450 m/s, V_f = 300 m/s y V₀ = 250 m/s (valores de ejemplo). Halla el flujo total y el empuje. Halla la eficiencia propulsiva del flujo del fan.",
+   "b": "η_p = 0.909."
+  },
+  {
+   "f": "Empuje del turbofán según NASA Glenn",
+   "b": "F = (ṁV)_e + bpr·ṁ_c·V_f − ṁ₀V₀."
+  }
+ ]
+}

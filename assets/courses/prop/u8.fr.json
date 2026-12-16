@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "V_e varie comme…",
+   "opts": [
+    "√(T₀/M)",
+    "M",
+    "T₀²",
+    "1/T₀"
+   ],
+   "ok": 0,
+   "why": "Formule.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Meilleur Isp chimique…",
+   "opts": [
+    "la poudre noire",
+    "l’eau",
+    "le kérosène seul",
+    "H₂/O₂"
+   ],
+   "ok": 3,
+   "why": "Gaz d’échappement légers.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Un p_e/p₀ plus faible donne…",
+   "opts": [
+    "reste la même",
+    "zéro",
+    "un V_e plus élevé",
+    "un V_e plus faible"
+   ],
+   "ok": 2,
+   "why": "Plus de détente.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Les essais du RS-25 ont atteint…",
+   "opts": [
+    "200%",
+    "113%",
+    "50%",
+    "150%"
+   ],
+   "ok": 1,
+   "why": "NASA.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Des gaz d’échappement plus lourds sont meilleurs.",
+   "ok": false,
+   "why": "Des gaz plus légers donnent un V_e plus élevé.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Des tuyères plus grandes aident toujours.",
+   "ok": false,
+   "why": "Pas au niveau de la mer.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "La régulation ne change que le débit.",
+   "ok": false,
+   "why": "La pression de chambre change aussi.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Vitesse d’éjection idéale : V_e = √(2γRT₀/(γ − 1) × (1 − (p_e/p₀)^((γ−1)/γ))), avec R la constante du gaz par kg de gaz d’échappement.",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Des gaz chauds et légers (T₀/M élevé) donnent un V_e élevé : les moteurs hydrogène–oxygène ont le meilleur Isp chimique.",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Des rapports de détente plus grands abaissent p_e et augmentent V_e, mais une tuyère dimensionnée pour le vide est en surdétente au niveau de la mer.",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Le coefficient de poussée et la pression de chambre relient la taille de la tuyère à la poussée.",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "La régulation fait varier le débit d’ergols et la pression de chambre ; la NASA exprime les niveaux de puissance du RS-25 en pourcentage de la poussée nominale.",
+   "ok": true,
+   "why": "C’est écrit dans l’unité.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « Rapport de détente » ?",
+   "opts": [
+    "A_e/A*.",
+    "p_e < p_a.",
+    "p_e > p_a.",
+    "Gaz plus légers, jet plus rapide."
+   ],
+   "ok": 0,
+   "why": "Rapport de détente: A_e/A*.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « En surdétente » ?",
+   "opts": [
+    "p_e > p_a.",
+    "Gaz plus légers, jet plus rapide.",
+    "Pourcentage de la poussée nominale.",
+    "p_e < p_a."
+   ],
+   "ok": 3,
+   "why": "En surdétente: p_e < p_a.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « En sous-détente » ?",
+   "opts": [
+    "Gaz plus légers, jet plus rapide.",
+    "Pourcentage de la poussée nominale.",
+    "p_e > p_a.",
+    "Fixe la poussée pour une taille de tuyère."
+   ],
+   "ok": 2,
+   "why": "En sous-détente: p_e > p_a.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « Masse molaire » ?",
+   "opts": [
+    "Pourcentage de la poussée nominale.",
+    "Gaz plus légers, jet plus rapide.",
+    "Fixe la poussée pour une taille de tuyère.",
+    "A_e/A*."
+   ],
+   "ok": 1,
+   "why": "Masse molaire: Gaz plus légers, jet plus rapide.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « Niveau de puissance » ?",
+   "opts": [
+    "Pourcentage de la poussée nominale.",
+    "Fixe la poussée pour une taille de tuyère.",
+    "A_e/A*.",
+    "p_e < p_a."
+   ],
+   "ok": 0,
+   "why": "Niveau de puissance: Pourcentage de la poussée nominale.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Qu’est-ce qui correspond à « Pression de chambre » ?",
+   "opts": [
+    "A_e/A*.",
+    "p_e < p_a.",
+    "p_e > p_a.",
+    "Fixe la poussée pour une taille de tuyère."
+   ],
+   "ok": 3,
+   "why": "Pression de chambre: Fixe la poussée pour une taille de tuyère.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Quel terme correspond à « A_e/A*. » ?",
+   "opts": [
+    "En surdétente",
+    "Rapport de détente",
+    "En sous-détente",
+    "Masse molaire"
+   ],
+   "ok": 1,
+   "why": "Rapport de détente: A_e/A*.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Quel terme correspond à « p_e < p_a. » ?",
+   "opts": [
+    "En surdétente",
+    "En sous-détente",
+    "Masse molaire",
+    "Niveau de puissance"
+   ],
+   "ok": 0,
+   "why": "En surdétente: p_e < p_a.",
+   "topic": "Tuyères de fusée, ergols et régulation de poussée",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Rapport de détente",
+   "b": "A_e/A*."
+  },
+  {
+   "f": "En surdétente",
+   "b": "p_e < p_a."
+  },
+  {
+   "f": "En sous-détente",
+   "b": "p_e > p_a."
+  },
+  {
+   "f": "Masse molaire",
+   "b": "Gaz plus légers, jet plus rapide."
+  },
+  {
+   "f": "Niveau de puissance",
+   "b": "Pourcentage de la poussée nominale."
+  },
+  {
+   "f": "Pression de chambre",
+   "b": "Fixe la poussée pour une taille de tuyère."
+  },
+  {
+   "f": "Des gaz d’échappement plus lourds sont meilleurs.",
+   "b": "Des gaz plus légers donnent un V_e plus élevé."
+  },
+  {
+   "f": "Des tuyères plus grandes aident toujours.",
+   "b": "Pas au niveau de la mer."
+  },
+  {
+   "f": "La régulation ne change que le débit.",
+   "b": "La pression de chambre change aussi."
+  },
+  {
+   "f": "V_e varie comme…",
+   "b": "√(T₀/M)"
+  },
+  {
+   "f": "Meilleur Isp chimique…",
+   "b": "H₂/O₂"
+  },
+  {
+   "f": "Un p_e/p₀ plus faible donne…",
+   "b": "un V_e plus élevé"
+  },
+  {
+   "f": "Les essais du RS-25 ont atteint…",
+   "b": "113%"
+  },
+  {
+   "f": "Des gaz avec γ = 1.2, une masse molaire de 13 g/mol et T₀ = 3500 K (valeurs d’exemple) se détendent jusqu’à p_e/p₀ = 0.001. Trouvez V_e et l’Isp.",
+   "b": "V_e = 4286 m/s; Isp = 437 s."
+  },
+  {
+   "f": "La NASA indique que les nouveaux RS-25 fonctionnent à 111% et ont été testés jusqu’à 113%. Trouvez 113% en lbf à partir de 469856 lbf nominales.",
+   "b": "530937 lbf."
+  },
+  {
+   "f": "Pourquoi T₀/M compte-t-il ?",
+   "b": "V_e varie comme √(T₀/M)."
+  },
+  {
+   "f": "Que devient une tuyère pour le vide au niveau de la mer ?",
+   "b": "Surdétente ; poussée réduite et risque de décollement."
+  },
+  {
+   "f": "Des gaz avec γ = 1.2, une masse molaire de 13 g/mol et T₀ = 3500 K (valeurs d’exemple) se détendent jusqu’à p_e/p₀ = 0.001. Trouvez V_e et l’Isp. Recommencez pour p_e/p₀ = 0.01.",
+   "b": "V_e = 3794 m/s."
+  },
+  {
+   "f": "Vitesse d’éjection idéale",
+   "b": "V_e = √(2γRT₀/(γ − 1) × (1 − (p_e/p₀)^((γ−1)/γ))), avec R la constante du gaz par kg de gaz d’échappement."
+  },
+  {
+   "f": "Des gaz chauds et légers (T₀/M élevé) donnent un V_e élevé",
+   "b": "les moteurs hydrogène–oxygène ont le meilleur Isp chimique."
+  }
+ ]
+}

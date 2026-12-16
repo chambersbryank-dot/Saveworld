@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "Isp = …",
+   "opts": [
+    "F/(ṁg₀)",
+    "ṁ/F",
+    "Fg₀",
+    "V/F"
+   ],
+   "ok": 0,
+   "why": "Glenn.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "V_eq لـ Isp قدره 452 s…",
+   "opts": [
+    "452 m/s",
+    "9.8 km/s",
+    "300 m/s",
+    "4433 m/s"
+   ],
+   "ok": 3,
+   "why": "اضرب.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "وحدات الدفع الكلي…",
+   "opts": [
+    "s",
+    "kg",
+    "N·s",
+    "N"
+   ],
+   "ok": 2,
+   "why": "F × t.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "مستوى RS-25 في المكوك…",
+   "opts": [
+    "10%",
+    "104.5%",
+    "50%",
+    "200%"
+   ],
+   "ok": 1,
+   "why": "NASA.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Isp هو زمن تشغيل المحرك.",
+   "ok": false,
+   "why": "إنه الدفع لكل تدفق وزني للوقود الدافع.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "تحتاج الصواريخ إلى هواء تدفع عليه.",
+   "ok": false,
+   "why": "تعمل على أفضل وجه في الفراغ.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "الدفع فوق 100 بالمئة مستحيل.",
+   "ok": false,
+   "why": "إنه نسبي إلى مستوى اسمي تاريخي.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "يحمل الصاروخ كل وقوده الدافع، لذا فالدفع F = ṁV_e + (p_e − p₀)A_e = ṁV_eq.",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "تعرّف NASA Glenn الدفع النوعي Isp = F/(ṁg₀) بالثواني؛ وV_eq = Isp × g₀.",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "الدفع الكلي I = F × Δt يقيس ما يقدمه المحرك إجمالًا.",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "Isp الأعلى يعني وقودًا دافعًا أقل للدفع الكلي نفسه.",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "tf",
+   "q": "كثيرًا ما يُذكر الدفع كنسبة مئوية من مستوى اسمي، كما في RS-25.",
+   "ok": true,
+   "why": "هذا مذكور في الوحدة.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «Isp»؟",
+   "opts": [
+    "F/(ṁg₀)، بالثواني.",
+    "Isp × g₀.",
+    "F × Δt.",
+    "محرك المرحلة المركزية لـ SLS."
+   ],
+   "ok": 0,
+   "why": "Isp: F/(ṁg₀)، بالثواني.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «V_eq»؟",
+   "opts": [
+    "F × Δt.",
+    "محرك المرحلة المركزية لـ SLS.",
+    "المستوى المرجعي 100%.",
+    "Isp × g₀."
+   ],
+   "ok": 3,
+   "why": "V_eq: Isp × g₀.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «الدفع الكلي»؟",
+   "opts": [
+    "محرك المرحلة المركزية لـ SLS.",
+    "المستوى المرجعي 100%.",
+    "F × Δt.",
+    "9.80665 m/s²."
+   ],
+   "ok": 2,
+   "why": "الدفع الكلي: F × Δt.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «RS-25»؟",
+   "opts": [
+    "المستوى المرجعي 100%.",
+    "محرك المرحلة المركزية لـ SLS.",
+    "9.80665 m/s².",
+    "F/(ṁg₀)، بالثواني."
+   ],
+   "ok": 1,
+   "why": "RS-25: محرك المرحلة المركزية لـ SLS.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «الدفع الاسمي»؟",
+   "opts": [
+    "المستوى المرجعي 100%.",
+    "9.80665 m/s².",
+    "F/(ṁg₀)، بالثواني.",
+    "Isp × g₀."
+   ],
+   "ok": 0,
+   "why": "الدفع الاسمي: المستوى المرجعي 100%.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "ما الذي يطابق «g₀»؟",
+   "opts": [
+    "F/(ṁg₀)، بالثواني.",
+    "Isp × g₀.",
+    "F × Δt.",
+    "9.80665 m/s²."
+   ],
+   "ok": 3,
+   "why": "g₀: 9.80665 m/s².",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "أي مصطلح يطابق «F/(ṁg₀)، بالثواني.»؟",
+   "opts": [
+    "V_eq",
+    "Isp",
+    "الدفع الكلي",
+    "RS-25"
+   ],
+   "ok": 1,
+   "why": "Isp: F/(ṁg₀)، بالثواني.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  },
+  {
+   "type": "mc",
+   "q": "أي مصطلح يطابق «Isp × g₀.»؟",
+   "opts": [
+    "V_eq",
+    "الدفع الكلي",
+    "RS-25",
+    "الدفع الاسمي"
+   ],
+   "ok": 0,
+   "why": "V_eq: Isp × g₀.",
+   "topic": "أساسيات الصواريخ والدفع النوعي",
+   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Isp",
+   "b": "F/(ṁg₀)، بالثواني."
+  },
+  {
+   "f": "V_eq",
+   "b": "Isp × g₀."
+  },
+  {
+   "f": "الدفع الكلي",
+   "b": "F × Δt."
+  },
+  {
+   "f": "RS-25",
+   "b": "محرك المرحلة المركزية لـ SLS."
+  },
+  {
+   "f": "الدفع الاسمي",
+   "b": "المستوى المرجعي 100%."
+  },
+  {
+   "f": "g₀",
+   "b": "9.80665 m/s²."
+  },
+  {
+   "f": "Isp هو زمن تشغيل المحرك.",
+   "b": "إنه الدفع لكل تدفق وزني للوقود الدافع."
+  },
+  {
+   "f": "تحتاج الصواريخ إلى هواء تدفع عليه.",
+   "b": "تعمل على أفضل وجه في الفراغ."
+  },
+  {
+   "f": "الدفع فوق 100 بالمئة مستحيل.",
+   "b": "إنه نسبي إلى مستوى اسمي تاريخي."
+  },
+  {
+   "f": "Isp = …",
+   "b": "F/(ṁg₀)"
+  },
+  {
+   "f": "V_eq لـ Isp قدره 452 s…",
+   "b": "4433 m/s"
+  },
+  {
+   "f": "وحدات الدفع الكلي…",
+   "b": "N·s"
+  },
+  {
+   "f": "مستوى RS-25 في المكوك…",
+   "b": "104.5%"
+  },
+  {
+   "f": "تقول NASA إن محركات RS-25 في المكوك عملت عند 104.5% من الدفع الاسمي، نحو 491000 lbf. حوّل إلى نيوتن وأوجد الدفع عند 100%.",
+   "b": "2.184 MN؛ نحو 469856 lbf."
+  },
+  {
+   "f": "باستخدام Isp مرجعي في الفراغ قدره 452 s، أوجد V_eq.",
+   "b": "V_eq = 4433 m/s."
+  },
+  {
+   "f": "أربعة محركات عند 491000 lbf؟",
+   "b": "1.964 مليون lbf."
+  },
+  {
+   "f": "الدفع الكلي لمحرك قدره 1000 N لمدة 20 s؟",
+   "b": "20,000 N·s."
+  },
+  {
+   "f": "V_eq لـ Isp قدره 300 s؟",
+   "b": "2942 m/s."
+  },
+  {
+   "f": "تقول NASA إن محركات RS-25 في المكوك عملت عند 104.5% من الدفع الاسمي، نحو 491000 lbf. حوّل إلى نيوتن وأوجد الدفع عند 100%. أوجد تدفق الوقود الدافع عند 2.184 MN.",
+   "b": "ṁ = 492.7 kg/s (استنادًا إلى قيم مرجعية)."
+  },
+  {
+   "f": "F/(ṁg₀)، بالثواني.",
+   "b": "Isp"
+  }
+ ]
+}

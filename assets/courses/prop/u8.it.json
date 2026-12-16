@@ -1,0 +1,338 @@
+{
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "V_e scala con…",
+   "opts": [
+    "√(T₀/M)",
+    "M",
+    "T₀²",
+    "1/T₀"
+   ],
+   "ok": 0,
+   "why": "Formula.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Il più alto Isp chimico…",
+   "opts": [
+    "polvere da sparo",
+    "acqua",
+    "solo cherosene",
+    "H₂/O₂"
+   ],
+   "ok": 3,
+   "why": "Gas leggeri.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Un p_e/p₀ più basso dà…",
+   "opts": [
+    "uguale",
+    "zero",
+    "V_e più alta",
+    "V_e più bassa"
+   ],
+   "ok": 2,
+   "why": "Più espansione.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Le prove dell’RS-25 hanno raggiunto…",
+   "opts": [
+    "200%",
+    "113%",
+    "50%",
+    "150%"
+   ],
+   "ok": 1,
+   "why": "NASA.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Gas di scarico più pesanti sono migliori.",
+   "ok": false,
+   "why": "Gas più leggeri danno V_e più alta.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Ugelli più grandi aiutano sempre.",
+   "ok": false,
+   "why": "Non al livello del mare.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "La manetta cambia solo la portata.",
+   "ok": false,
+   "why": "Cambia anche la pressione in camera.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Velocità ideale di uscita: V_e = √(2γRT₀/(γ − 1) × (1 − (p_e/p₀)^((γ−1)/γ))), con R la costante del gas per kg di gas di scarico.",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Gas di scarico caldi e leggeri (T₀/M alto) danno V_e elevata: i motori idrogeno–ossigeno hanno il miglior Isp chimico.",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Rapporti di espansione maggiori abbassano p_e e alzano V_e, ma un ugello dimensionato per il vuoto è sovraespanso al livello del mare.",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "Coefficiente di spinta e pressione in camera legano le dimensioni dell’ugello alla spinta.",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "tf",
+   "q": "La regolazione varia portata di propellente e pressione in camera; la NASA indica i livelli di potenza dell’RS-25 come percentuale della spinta nominale.",
+   "ok": true,
+   "why": "È scritto nell’unità.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Rapporto di espansione»?",
+   "opts": [
+    "A_e/A*.",
+    "p_e < p_a.",
+    "p_e > p_a.",
+    "Gas più leggeri, getto più veloce."
+   ],
+   "ok": 0,
+   "why": "Rapporto di espansione: A_e/A*.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Sovraespanso»?",
+   "opts": [
+    "p_e > p_a.",
+    "Gas più leggeri, getto più veloce.",
+    "Percentuale della spinta nominale.",
+    "p_e < p_a."
+   ],
+   "ok": 3,
+   "why": "Sovraespanso: p_e < p_a.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Sottoespanso»?",
+   "opts": [
+    "Gas più leggeri, getto più veloce.",
+    "Percentuale della spinta nominale.",
+    "p_e > p_a.",
+    "Fissa la spinta per una data dimensione dell’ugello."
+   ],
+   "ok": 2,
+   "why": "Sottoespanso: p_e > p_a.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Massa molare»?",
+   "opts": [
+    "Percentuale della spinta nominale.",
+    "Gas più leggeri, getto più veloce.",
+    "Fissa la spinta per una data dimensione dell’ugello.",
+    "A_e/A*."
+   ],
+   "ok": 1,
+   "why": "Massa molare: Gas più leggeri, getto più veloce.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Livello di potenza»?",
+   "opts": [
+    "Percentuale della spinta nominale.",
+    "Fissa la spinta per una data dimensione dell’ugello.",
+    "A_e/A*.",
+    "p_e < p_a."
+   ],
+   "ok": 0,
+   "why": "Livello di potenza: Percentuale della spinta nominale.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Che cosa corrisponde a «Pressione in camera»?",
+   "opts": [
+    "A_e/A*.",
+    "p_e < p_a.",
+    "p_e > p_a.",
+    "Fissa la spinta per una data dimensione dell’ugello."
+   ],
+   "ok": 3,
+   "why": "Pressione in camera: Fissa la spinta per una data dimensione dell’ugello.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Quale termine corrisponde a «A_e/A*.»?",
+   "opts": [
+    "Sovraespanso",
+    "Rapporto di espansione",
+    "Sottoespanso",
+    "Massa molare"
+   ],
+   "ok": 1,
+   "why": "Rapporto di espansione: A_e/A*.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  },
+  {
+   "type": "mc",
+   "q": "Quale termine corrisponde a «p_e < p_a.»?",
+   "opts": [
+    "Sovraespanso",
+    "Sottoespanso",
+    "Massa molare",
+    "Livello di potenza"
+   ],
+   "ok": 0,
+   "why": "Sovraespanso: p_e < p_a.",
+   "topic": "Ugelli dei razzi, propellenti e regolazione della spinta",
+   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Rapporto di espansione",
+   "b": "A_e/A*."
+  },
+  {
+   "f": "Sovraespanso",
+   "b": "p_e < p_a."
+  },
+  {
+   "f": "Sottoespanso",
+   "b": "p_e > p_a."
+  },
+  {
+   "f": "Massa molare",
+   "b": "Gas più leggeri, getto più veloce."
+  },
+  {
+   "f": "Livello di potenza",
+   "b": "Percentuale della spinta nominale."
+  },
+  {
+   "f": "Pressione in camera",
+   "b": "Fissa la spinta per una data dimensione dell’ugello."
+  },
+  {
+   "f": "Gas di scarico più pesanti sono migliori.",
+   "b": "Gas più leggeri danno V_e più alta."
+  },
+  {
+   "f": "Ugelli più grandi aiutano sempre.",
+   "b": "Non al livello del mare."
+  },
+  {
+   "f": "La manetta cambia solo la portata.",
+   "b": "Cambia anche la pressione in camera."
+  },
+  {
+   "f": "V_e scala con…",
+   "b": "√(T₀/M)"
+  },
+  {
+   "f": "Il più alto Isp chimico…",
+   "b": "H₂/O₂"
+  },
+  {
+   "f": "Un p_e/p₀ più basso dà…",
+   "b": "V_e più alta"
+  },
+  {
+   "f": "Le prove dell’RS-25 hanno raggiunto…",
+   "b": "113%"
+  },
+  {
+   "f": "Gas con γ = 1.2, massa molare 13 g/mol e T₀ = 3500 K (valori d’esempio) si espandono fino a p_e/p₀ = 0.001. Trova V_e e Isp.",
+   "b": "V_e = 4286 m/s; Isp = 437 s."
+  },
+  {
+   "f": "La NASA afferma che i nuovi RS-25 funzionano al 111% e sono stati provati fino al 113%. Trova il 113% in lbf a partire da 469856 lbf nominali.",
+   "b": "530937 lbf."
+  },
+  {
+   "f": "Perché conta T₀/M?",
+   "b": "V_e scala con √(T₀/M)."
+  },
+  {
+   "f": "Cosa succede a un ugello per il vuoto al livello del mare?",
+   "b": "Sovraespansione; spinta minore e rischio di distacco del flusso."
+  },
+  {
+   "f": "Gas con γ = 1.2, massa molare 13 g/mol e T₀ = 3500 K (valori d’esempio) si espandono fino a p_e/p₀ = 0.001. Trova V_e e Isp. Ripeti per p_e/p₀ = 0.01.",
+   "b": "V_e = 3794 m/s."
+  },
+  {
+   "f": "Velocità ideale di uscita",
+   "b": "V_e = √(2γRT₀/(γ − 1) × (1 − (p_e/p₀)^((γ−1)/γ))), con R la costante del gas per kg di gas di scarico."
+  },
+  {
+   "f": "Gas di scarico caldi e leggeri (T₀/M alto) danno V_e elevata",
+   "b": "i motori idrogeno–ossigeno hanno il miglior Isp chimico."
+  }
+ ]
+}
