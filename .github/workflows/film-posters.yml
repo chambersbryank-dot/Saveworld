@@ -2,8 +2,8 @@ name: Film posters and facts
 
 # Dec 15 2026 (owner OK): course-film posters and facts without anyone saving thumbnails by hand.
 # Run by hand from the Actions tab (or `gh workflow run film-posters.yml -f ids="ID1 ID2" -f branch=claude/...`):
-#   1. scripts/film-posters.py reads each video's title, length and upload date as YouTube shows them, and turns the
-#      video's own thumbnail into a 480x360 WebP;
+#   1. scripts/film-posters.py reads each video's title (oEmbed) and, with the repo secret YOUTUBE_API_KEY, its length and
+#      upload date (YouTube Data API v3); it turns the video's own thumbnail into a 480x360 WebP;
 #   2. each poster is uploaded to R2: savingplanets-media/courses/posters/<ID>.webp (served at media.savingplanets.com);
 #      the size in R2 is checked against the file;
 #   3. assets/data/media-manifest.json and scripts/courses/film_meta.json are committed to the branch you name.
@@ -36,6 +36,7 @@ jobs:
       AWS_REQUEST_CHECKSUM_CALCULATION: WHEN_REQUIRED
       AWS_RESPONSE_CHECKSUM_VALIDATION: WHEN_REQUIRED
       R2_ENDPOINT: https://017fd98a43b32e5e68de9983a419fedf.r2.cloudflarestorage.com
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       IDS: ${{ github.event.inputs.ids }}
       BRANCH: ${{ github.event.inputs.branch }}
     steps:
@@ -55,11 +56,13 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
 
-      - name: Install yt-dlp and Pillow
-        run: pip install --quiet yt-dlp pillow
+      - name: Install Pillow
+        run: pip install --quiet pillow
 
       - name: Read the facts and make the posters
-        run: python3 scripts/film-posters.py $IDS | tee -a "$GITHUB_STEP_SUMMARY"
+        run: |
+          set -o pipefail
+          python3 scripts/film-posters.py $IDS | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Upload the posters to R2
         run: |
