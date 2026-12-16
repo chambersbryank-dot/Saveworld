@@ -723,7 +723,9 @@ class Course:
 
     def run(self, write=True):
         pages, allbanks = {}, {}
-        for lang in LANGS:
+        # English first (owner, Dec 16 2026): TPLUS_LANGS=en builds only the English page; the other pages are left as they are
+        langs = [x for x in os.environ.get('TPLUS_LANGS', ' '.join(LANGS)).split() if x in LANGS]
+        for lang in langs:
             s, banks, nsrc, ncit = self.build(lang)
             pages[lang] = s
             allbanks[lang] = banks
