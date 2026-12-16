@@ -425,7 +425,8 @@ def apply(s, lang, O, H, UNITS, EXMAP, bidi):
     import json, os
     man = json.load(open(os.path.join(os.path.dirname(__file__), '../../../assets/data/media-manifest.json')))
     key = 'courses/Calculus_I_Study_Guide%s.pdf' % ('' if lang == 'en' else '_' + lang)
-    s = re.sub(r'https://media\.savingplanets\.com/courses/Calculus_I_Study_Guide[^"]*\.pdf', man[key]['url'], s)
+    if key in man:  # guide PDFs deleted Dec 16 2026 (owner); only an on-request rebuild adds one back
+        s = re.sub(r'https://media\.savingplanets\.com/courses/Calculus_I_Study_Guide[^"]*\.pdf', man[key]['url'], s)
     # Readings: the companion Solving Guide PDF (scripts/calc1-solving-guide.py builds it from this page)
     sg = ('' if lang == 'en' else '../') + 'assets/courses/Calculus_I_Solving_Guide' + ('' if lang == 'en' else '_' + lang) + '.pdf'
     sgp = sg.replace('../', '')
