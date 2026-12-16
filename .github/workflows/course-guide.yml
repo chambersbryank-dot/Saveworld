@@ -86,6 +86,15 @@ jobs:
             [ "$code" = "200" ] || echo "::warning::$u answered $code (the public URL can take a moment)"
           done
 
+      - name: Rebuild the course pages (ENGR 130)
+        if: steps.cid.outputs.cid == 'prog101'
+        run: |
+          # the page is rebuilt from its Stage A snapshot (CFG base in scripts/courses/prog101_plus/course.py)
+          git fetch -q --depth 1 origin ca5885ce84830369b333672195777242db4e48d2
+          pip install --quiet numpy matplotlib
+          python3 scripts/courses/prog101_plus/check.py
+          python3 scripts/tplus.py prog101
+
       - name: Rebuild the course pages (AERO 101)
         if: steps.cid.outputs.cid == 'aero101'
         run: NODE_PATH="$PWD/node_modules" python3 scripts/aero101-toolkit.py

@@ -53,12 +53,15 @@ CAPTIONS = {
 }
 
 
-CODE_STYLE = 'direction:ltr;text-align:left;overflow-x:auto;padding:.75em;border-radius:6px;background:rgba(127,127,127,.12);font-size:.9em'
+# Code and output boxes are styled by assets/courses.css (Dec 15 2026: no inline styles, Calc I card look)
+
+
+TICK = re.compile(r'`([^`]+)`')  # inline code in unit text: `x = 1`
 
 
 def code_html(code, cls='crs-code'):
     """A code listing or its output, in the markup the course pages already use (ENGR 130, Dec 15 2026)."""
-    return f'<pre class="{cls}" dir="ltr" style="{CODE_STYLE}"><code>{html.escape(code)}</code></pre>'
+    return f'<pre class="{cls}" dir="ltr"><code>{html.escape(code)}</code></pre>'
 
 
 def T(en, fr, es, ar, it, he):
@@ -260,7 +263,7 @@ class Course:
         H['fc'] = re.search(r'<h3>([^<]*)</h3><div class="crs-fc"', u).group(1)
         H['quiz'] = re.search(r'<h3>([^<]*)</h3><form class="crs-quiz"', u).group(1)
         H['back'] = re.search(r'<a class="sol-top-a" href="#top">(.*?)</a>', s).group(1)
-        m = re.search(r'<p><strong>([^<]*)</strong></p><pre class="crs-out"', s)
+        m = re.search(r'<p(?: class="crs-out-lab")?><strong>([^<:]*):?</strong></p><pre class="crs-out"', s)
         H['out'] = m.group(1) if m else ''  # "Output", on courses with code (ENGR 130)
         return H
 
@@ -311,7 +314,7 @@ class Course:
 
     # ---------- one unit ----------
     def unit(self, lang, n, u, s, H):
-        t = lambda x: E(L(x, lang))  # noqa: E731
+        t = lambda x: TICK.sub(r'<bdi dir="ltr">\1</bdi>', E(L(x, lang)))  # noqa: E731  `code` stays left to right, untouched by French spacing
         a = s.index(f'<section class="crs-unit" id="u{n}"')
         b = s.index('</section></details>', a)
         x = s[a:b]
@@ -330,9 +333,13 @@ class Course:
         j = i + len(elem(x, i)) - len('</ul>')
         x = x[:j] + ''.join(f'<li>{t(o)}</li>' for o in u.get('obj_add', [])) + x[j:]
         # 3. roadmap + algebra before the worked examples
+        def alg(a):  # a code line, a multi-line listing, or a tuple mixing code (str, kept left to right) with words (L dict)
+            if isinstance(a, tuple):
+                return ' '.join(f'<bdi dir="ltr">{E(p)}</bdi>' if isinstance(p, str) else t(p) for p in a)
+            return code_html(a) if '\n' in a else f'<bdi dir="ltr">{E(a)}</bdi>'
         i = x.index(f'<h3>{H["worked"]}</h3>')
         road = (f'<h3>{t(LAB["roadmap"])}</h3><p>{t(LAB["roadmap_lead"])}</p><ol class="crs-how">' + ''.join(f'<li>{t(r)}</li>' for r in u['roadmap']) +
-                f'</ol><h3>{t(self.lab("algebra"))}</h3><ul class="crs-how">' + ''.join(f'<li>{code_html(a)}</li>' if '\n' in a else f'<li><bdi dir="ltr">{E(a)}</bdi></li>' for a in u['algebra']) + '</ul>')
+                f'</ol><h3>{t(self.lab("algebra"))}</h3><ul class="crs-how">' + ''.join(f'<li>{alg(a)}</li>' for a in u['algebra']) + '</ul>')
         x = x[:i] + road + x[i:]
         # 4. extra worked examples + Try it, after the last worked card
         cards = [m.start() for m in re.finditer(r'<div class="crs-card crs-worked">', x)]
@@ -343,7 +350,7 @@ class Course:
             add.append(f'<div class="crs-card crs-worked"><p class="crs-q"><strong>{H["ex"]}{n}.{kk}</strong> {t(w["q"])}</p>'
                        + (code_html(w['code']) if w.get('code') else '') +
                        f'<details><summary class="btn">{H["steps"]}</summary><ol>' + ''.join(f'<li>{t(st)}</li>' for st in w['steps']) + '</ol>'
-                       + (f'<p><strong>{H["out"]}</strong></p>' + code_html(w['out'], 'crs-out') if w.get('out') else '') +
+                       + (f'<div class="crs-ans crs-outbox"><p class="crs-out-lab"><strong>{H["out"]}:</strong></p>' + code_html(w['out'], 'crs-out') + '</div>' if w.get('out') else '') +
                        f'<p class="crs-ans"><strong>{H["ans"]}</strong> {t(w["a"])}</p></details></div>')
         ti = u['tryit']
         add.append(f'<h3>{t(LAB["tryit"])}</h3><div class="crs-card crs-worked crs-tryit"><p class="crs-q">{t(ti["q"])}</p>'
@@ -353,7 +360,7 @@ class Course:
                    f'<details><summary class="btn">{t(LAB["hint"])}</summary><p>{t(ti["hint"])}</p></details>'
                    f'<details><summary class="btn">{t(LAB["full"])}</summary><ol>' + ''.join(f'<li>{t(st)}</li>' for st in ti['sol']) + '</ol>'
                    + (code_html(ti['sol_code']) if ti.get('sol_code') else '')
-                   + (f'<p><strong>{H["out"]}</strong></p>' + code_html(ti['out'], 'crs-out') if ti.get('out') else '') +
+                   + (f'<div class="crs-ans crs-outbox"><p class="crs-out-lab"><strong>{H["out"]}:</strong></p>' + code_html(ti['out'], 'crs-out') + '</div>' if ti.get('out') else '') +
                    f'<p class="crs-ans"><strong>{H["ans"]}</strong> {t(ti["a"])}</p></details></div>')
         x = x[:last] + ''.join(add) + x[last:]
         # 5. practice: a hint on every existing problem, then the new problems
@@ -446,7 +453,7 @@ class Course:
 
     # ---------- course level ----------
     def toolkit(self, lang, H):
-        t = lambda x: E(L(x, lang))  # noqa: E731
+        t = lambda x: TICK.sub(r'<bdi dir="ltr">\1</bdi>', E(L(x, lang)))  # noqa: E731  `code` stays left to right, untouched by French spacing
         C = self.CFG['toolkit']
         tid = C['id']
         out = [f'<div class="sp-fold sp-hub sp-stick" data-stick="calc"><details class="crs-fold" id="{tid}"><summary class="btn">'
@@ -461,7 +468,7 @@ class Course:
                 b.append(f'<div class="crs-card crs-worked"><p class="crs-q"><strong>{t(LAB["ex"])} <bdi dir="ltr">{k}</bdi></strong> {t(e["q"])}</p>'
                          + (code_html(e['code']) if e.get('code') else '') +
                          f'<details><summary class="btn">{H["steps"]}</summary><ol>' + ''.join(f'<li>{t(st)}</li>' for st in e['steps']) + '</ol>'
-                         + (f'<p><strong>{H["out"]}</strong></p>' + code_html(e['out'], 'crs-out') if e.get('out') else '') +
+                         + (f'<div class="crs-ans crs-outbox"><p class="crs-out-lab"><strong>{H["out"]}:</strong></p>' + code_html(e['out'], 'crs-out') + '</div>' if e.get('out') else '') +
                          f'<p class="crs-ans"><strong>{H["ans"]}</strong> {t(e["a"])}</p></details></div>')
             b.append(f'<h4>{H["prac"]}</h4><p>{H["work"]}</p><ol class="crs-prac">')
             for q, hnt, ans in p['practice']:
@@ -489,7 +496,7 @@ class Course:
         return self.osx(ref)
 
     def how(self, lang, H):
-        t = lambda x: E(L(x, lang))  # noqa: E731
+        t = lambda x: TICK.sub(r'<bdi dir="ltr">\1</bdi>', E(L(x, lang)))  # noqa: E731  `code` stays left to right, untouched by French spacing
         C = self.CFG['how']
         body = f'<p>{t(C["lead"])}</p><ol class="crs-how">' + ''.join(f'<li>{t(x)}</li>' for x in C['steps']) + '</ol>'
         body += f'<p>{t(C["after"])}</p>'
@@ -542,7 +549,7 @@ class Course:
             assert url in WEB, 'no Sources entry for ' + url
             who, yr, title, desc, lic = WEB[url]
             def ent():
-                bib = f'{who}. ({yr}). <i>{html.escape(title)}</i>{" " + desc if desc else ""}. {FN.A(url)}'
+                bib = f'{who.rstrip(".")}. ({yr}). <i>{html.escape(title)}</i>{" " + desc if desc else ""}. {FN.A(url)}'
                 ln = f' {tr["lic"]}: <a href="{CC}" rel="noopener license"><bdi dir="ltr">CC BY-NC-SA 4.0</bdi></a>.' if lic == 'ccncsa' else ''
                 if lic == 'ccncsa3':
                     ln = f' {tr["lic"]}: <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/us/" rel="noopener license"><bdi dir="ltr">CC BY-NC-SA 3.0</bdi></a>.'
@@ -555,7 +562,7 @@ class Course:
                 url = f'https://www.youtube.com/watch?v={vid}'
                 series = re.sub(r', MIT OpenCourseWare$', '', source)
                 who, plat = self.CFG['film_who'](source)
-                bib = f'{who} ({FN.short_date(date)}). <i>{html.escape(title)}</i> [Video]. {plat}. {FN.A(url)}'
+                bib = f'{who.rstrip(".")}. ({FN.short_date(date)}). <i>{html.escape(title)}</i> [Video]. {plat}. {FN.A(url)}'
                 fm = next((m for k, m in self.CFG.get('film_meta', {}).items() if k in source), None)
                 if fm:  # a series with its own license and terms (for example Open Yale Courses)
                     return (f'<span class="crs-bib">{FN.ltr(bib)}</span> '

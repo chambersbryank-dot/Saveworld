@@ -33,11 +33,13 @@ M06 = 'MIT 18.03 Differential Equations (Spring 2006), MIT OpenCourseWare'
 # out here, and scripts/tplus.py stops and names it rather than guess.
 SERIES = {'RvRKT-jXvko': F16, 'lTgLOuaQsvk': F22, 'qT3_7FMuv-U': F22, 'Jov7G7IpuLo': F22,
           '9H6muyZjms0': F16, '6LOwPhPDwVc': F16, 'o9nW0uBqvEo': F16, 'LbKKzMag5Rc': M06}
+# Display titles where the raw YouTube title is not useful on the page (Chief of Staff review, Dec 15 2026)
+DISPLAY = {'LbKKzMag5Rc': 'MIT 18.03 Lec 2: Euler’s Numerical Method'}
 _meta = json.load(open(os.path.join(_here, '..', 'film_meta.json'), encoding='utf8'))
 for _fid, _series in SERIES.items():
     _m = _meta.get(_fid, {})
     if _m.get('seconds') and _m.get('upload_date'):
-        FILMS[_fid] = (_m['title'], _series, _m['seconds'], _m['upload_date'])
+        FILMS[_fid] = (DISPLAY.get(_fid, _m['title']), _series, _m['seconds'], _m['upload_date'])
 
 OCW = 'https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/'
 TUT = 'https://docs.python.org/3/tutorial/'

@@ -991,3 +991,9 @@ html[dir=rtl] .crs-return>span{display:inline-block;transform:scaleX(-1)}
 @keyframes crsflash{0%,45%{background:#ffd54a;box-shadow:0 0 0 .3em #ffd54a;border-radius:4px}100%{background:transparent;box-shadow:0 0 0 .3em transparent}}
 @media (prefers-reduced-motion:reduce){.crs-flash{animation:none;background:#ffd54a;box-shadow:0 0 0 .3em #ffd54a;border-radius:4px}}
 @media print{.crs-return{display:none!important}.crs-flash{animation:none!important;background:none!important;box-shadow:none!important}}
+/* Code and output boxes for programming courses (ENGR 130 first), Calc I card look; Dec 15 2026. Built by scripts/tplus.py code_html() */
+.crs pre.crs-code,.crs pre.crs-out{direction:ltr;text-align:left;unicode-bidi:isolate;overflow-x:auto;margin:.65rem 0;padding:.8rem 1rem;border:1px solid rgba(15,23,42,.12);border-radius:10px;background:rgba(248,250,252,.92);color:#1e293b;font:400 .9375rem/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;white-space:pre;tab-size:4;-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
+.crs pre.crs-code code,.crs pre.crs-out code{font:inherit;color:inherit;background:none;padding:0;border:0}
+.crs pre.crs-out{background:rgba(236,253,245,.9);border-color:rgba(5,150,105,.25)}
+.crs .crs-outbox{margin-top:.6rem}.crs .crs-outbox .crs-out-lab{margin:0 0 .35rem}
+.crs .crs-how li pre.crs-code{margin:.3rem 0}
