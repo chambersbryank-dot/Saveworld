@@ -4,7 +4,7 @@ from .common import L, Q, TF, C
 OCW = 'https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/'
 U = {
 'title': L('Getting Started: Variables, Types & Expressions ¦ Premiers pas : variables, types et expressions ¦ Primeros pasos: variables, tipos y expresiones ¦ البداية: المتغيرات والأنواع والتعابير ¦ Primi passi: variabili, tipi ed espressioni ¦ צעדים ראשונים: משתנים, טיפוסים וביטויים'),
-'sec': 'T3',
+'sec': 'Python tutorial §3',
 'refresh': ['tk-expr'],
 'films': [
  ('nykOeWgQcHM', 'start', L('What a computer does, how Python stores values as objects with types, and how expressions and variables work. ¦ Ce que fait un ordinateur, comment Python range les valeurs comme des objets typés, et comment fonctionnent expressions et variables. ¦ Qué hace una computadora, cómo guarda Python los valores como objetos con tipo y cómo funcionan las expresiones y las variables. ¦ ما الذي يفعله الحاسوب، وكيف تخزّن بايثون القيم ككائنات لها أنواع، وكيف تعمل التعابير والمتغيرات. ¦ Che cosa fa un computer, come Python memorizza i valori come oggetti con un tipo, e come funzionano espressioni e variabili. ¦ מה מחשב עושה, איך Python שומרת ערכים כאובייקטים עם טיפוס, ואיך פועלים ביטויים ומשתנים.')),

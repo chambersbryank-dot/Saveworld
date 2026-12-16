@@ -266,6 +266,9 @@ class Course:
 
     # ---------- films ----------
     def vid(self, fid, tier, why):
+        if fid not in self.CFG['films']:  # never guess a film's length or date (ENGR 130 reads them from film_meta.json)
+            raise SystemExit(f'film {fid}: no title/length/upload date yet; run .github/workflows/film-posters.yml '
+                             f'(needs the YOUTUBE_API_KEY secret) or fill scripts/courses/film_meta.json')
         title, source, secs, date = self.CFG['films'][fid]
         return {'tier': tier, 'id': fid, 'length': f'{secs // 60}:{secs % 60:02d}' if secs < 3600 else f'{secs // 3600}:{secs % 3600 // 60:02d}:{secs % 60:02d}',
                 'kind': 'mit', 'title': title, 'page': 'https://www.youtube.com/watch?v=' + fid, 'source': source, 'why': why, 'date': date}
@@ -329,7 +332,7 @@ class Course:
         # 3. roadmap + algebra before the worked examples
         i = x.index(f'<h3>{H["worked"]}</h3>')
         road = (f'<h3>{t(LAB["roadmap"])}</h3><p>{t(LAB["roadmap_lead"])}</p><ol class="crs-how">' + ''.join(f'<li>{t(r)}</li>' for r in u['roadmap']) +
-                f'</ol><h3>{t(self.lab("algebra"))}</h3><ul class="crs-how">' + ''.join(f'<li><bdi dir="ltr">{E(a)}</bdi></li>' for a in u['algebra']) + '</ul>')
+                f'</ol><h3>{t(self.lab("algebra"))}</h3><ul class="crs-how">' + ''.join(f'<li>{code_html(a)}</li>' if '\n' in a else f'<li><bdi dir="ltr">{E(a)}</bdi></li>' for a in u['algebra']) + '</ul>')
         x = x[:i] + road + x[i:]
         # 4. extra worked examples + Try it, after the last worked card
         cards = [m.start() for m in re.finditer(r'<div class="crs-card crs-worked">', x)]
