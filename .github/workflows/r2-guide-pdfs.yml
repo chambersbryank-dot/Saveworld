@@ -19,7 +19,7 @@ jobs:
       AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       AWS_DEFAULT_REGION: auto
       EP: https://017fd98a43b32e5e68de9983a419fedf.r2.cloudflarestorage.com
-      PATTERN: '^courses/(Calculus_I|Calculus_II|Intro_to_Programming)_(Study|Solving)_Guide(_(fr|es|ar|it|he))?(\.[0-9a-f]{8,16})?\.pdf$'
+      PATTERN: '^courses/(Calculus_I|Calculus_II|Intro_to_Programming|Physics_II|Dynamics|Circuits)_(Study|Solving)_Guide(_(fr|es|ar|it|he))?(\.[0-9a-f]{8,16})?\.pdf$'
     steps:
       - name: List (and delete only on DELETE)
         run: |
