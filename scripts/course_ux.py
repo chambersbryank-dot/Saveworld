@@ -214,10 +214,28 @@ def sources_only(s, lang, titles, extra):
     return s, len(reg.order), sum(reg.cites.values())
 
 
+# Owner decision, Dec 15 2026: no Study Guide or Solving Guide PDFs on courses marked 'no_guide_pdfs' in
+# scripts/courses/ux_courses.py (first Calculus I, Calculus II, ENGR 130). The PDF files stay on the media server and can
+# still be built on request (study-guide.yml / course-guide.yml); the page carries no link or mention of them. Canvas and
+# Google Classroom downloads stay. Other courses follow when Template+ is updated or on March 15, 2027, whichever is first.
+GUIDE_PDF_LINK = re.compile(r'<a\b[^>]*href="[^"]*_Study_Guide[^"]*\.pdf"[^>]*>.*?</a>', re.S)
+GUIDE_CARD = re.compile(r'<div class="crs-book" id="solving-guide">.*?</div>', re.S)
+
+
+def drop_guide_pdfs(s):
+    """remove the Study Guide link (Download menu) and the Solving Guide card; idempotent"""
+    s = GUIDE_PDF_LINK.sub('', s)
+    s = GUIDE_CARD.sub('', s)
+    assert not re.search(r'_(?:Study|Solving)_Guide[^"]*\.pdf', s), 'a guide PDF link is still on the page'
+    return s
+
+
 def apply(s, lang, cfg, titles=None):
     """One page (one language) of a Template+ course, before this step -> the page with the course design."""
     assert ' cux' not in s[s.index('<body'):s.index('<body') + 200] and 'c1ux' not in s, 'page already has the course design'
     titles = {} if titles is None else titles
+    if cfg.get('no_guide_pdfs'):
+        s = drop_guide_pdfs(s)
     pre = '' if lang == 'en' else '../'
     L = {k: v[lang] for k, v in S.items()}
     colon = L['colon']
