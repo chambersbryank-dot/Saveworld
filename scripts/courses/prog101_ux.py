@@ -97,6 +97,44 @@ TITLE = {
 }
 
 
+# Equation labels with words (review item 11, Dec 15 2026); code inside stays left to right
+EQ_TR = {
+    'rate = slope of np.polyfit(year, ppm, 1)': {
+        'fr': 'taux = pente de np.polyfit(year, ppm, 1)', 'es': 'tasa = pendiente de np.polyfit(year, ppm, 1)',
+        'ar': 'المعدّل = ميل <bdi dir="ltr">np.polyfit(year, ppm, 1)</bdi>', 'it': 'tasso = pendenza di np.polyfit(year, ppm, 1)',
+        'he': 'קצב = השיפוע של <bdi dir="ltr">np.polyfit(year, ppm, 1)</bdi>'},
+    'ΔT per decade = 10 × slope': {
+        'fr': 'ΔT par décennie = 10 × pente', 'es': 'ΔT por década = 10 × pendiente', 'ar': 'ΔT لكل عقد = 10 × الميل',
+        'it': 'ΔT per decennio = 10 × pendenza', 'he': 'ΔT לעשור = 10 × שיפוע'},
+}
+_B = '<bdi dir="ltr">'
+def _T(en, fr, es, ar, it, he): return dict(en=en, fr=fr, es=es, ar=ar, it=it, he=he)
+# Fixes to the base page text from Chief of Staff's live review (Dec 15 2026): (regex, replacement or per-language replacement)
+FIXES = [
+    # U1 quiz: ":=only" was a broken option; ":=" is itself an assignment operator in Python, so the wrong option is "<-" (R style)
+    (r'(?<=value="2"> ):(?:<bdi dir="ltr">)?=only(?:</bdi>)?', '<bdi dir="ltr">&lt;-</bdi>'),
+    # U2 practice answer: no stray colon after the code
+    (r'<p>(?:<bdi dir="ltr">)?count = sum\(1 for n in range\(20\) if n % 2\)(?:</bdi>)?(?:&nbsp;|\s)*:\s*(?:\u200f)?10(?:</bdi>)?\.?</p>',
+     '<p><bdi dir="ltr">count = sum(1 for n in range(20) if n % 2)</bdi> → 10.</p>'),
+    # U8 Example 8.3: the ceiling of log2 n is only about the step count; the worst case is floor(log2 n) + 1
+    (r'<li>(?:<bdi dir="ltr">)?math\.ceil\(math\.log2\(n\)\)(?:</bdi>)?[^<]*</li>', _T(
+        '<li>math.ceil(math.log2(n)) is about the number of binary-search steps; the worst case is floor(log2 n) + 1.</li>',
+        '<li>math.ceil(math.log2(n)) donne à peu près le nombre d’étapes de la recherche dichotomique ; dans le pire cas, il en faut floor(log2 n) + 1.</li>',
+        '<li>math.ceil(math.log2(n)) es aproximadamente el número de pasos de la búsqueda binaria; en el peor caso son floor(log2 n) + 1.</li>',
+        '<li><bdi dir="ltr">math.ceil(math.log2(n))</bdi> هو تقريبًا عدد خطوات البحث الثنائي؛ وفي أسوأ حالة يكون <bdi dir="ltr">floor(log2 n) + 1</bdi>.</li>',
+        '<li>math.ceil(math.log2(n)) è all’incirca il numero di passi della ricerca binaria; nel caso peggiore sono floor(log2 n) + 1.</li>',
+        '<li><bdi dir="ltr">math.ceil(math.log2(n))</bdi> הוא בערך מספר הצעדים של חיפוש בינארי; במקרה הגרוע הם <bdi dir="ltr">floor(log2 n) + 1</bdi>.</li>')),
+    # U9 flashcard 2: say which Euler (plain Euler uses the old speed; the Try it uses Euler-Cromer)
+    (r'(<p class="crs-fc-f">(?:Euler method|Méthode d’Euler|Método de Euler|طريقة أويلر|Metodo di Eulero|Metodo di Euler|שיטת אוילר)</p><p class="crs-fc-b">)(?:<bdi dir="ltr">)?x \+= v·dt(?:</bdi>)?\.(</p>)',
+     _T('\\1Plain Euler: x += v·dt with the old speed, then update v. Euler-Cromer (the Try it) updates v first.\\2',
+        '\\1Euler simple : x += v·dt avec l’ancienne vitesse, puis mise à jour de v. Euler-Cromer (l’exercice « À vous ») met d’abord v à jour.\\2',
+        '\\1Euler simple: x += v·dt con la velocidad anterior y luego se actualiza v. Euler-Cromer (el «Inténtalo») actualiza v primero.\\2',
+        '\\1أويلر البسيط: <bdi dir="ltr">x += v·dt</bdi> بالسرعة القديمة، ثم تحديث v. أما أويلر-كرومر («جرّب بنفسك») فيحدّث v أولًا.\\2',
+        '\\1Eulero semplice: x += v·dt con la velocità vecchia, poi si aggiorna v. Eulero-Cromer (il «Prova tu») aggiorna prima v.\\2',
+        '\\1אוילר פשוט: <bdi dir="ltr">x += v·dt</bdi> עם המהירות הישנה, ואז מעדכנים את v. אוילר-קרומר („נסו בעצמכם”) מעדכן קודם את v.\\2')),
+]
+
+
 def pre(s, lang, root, sources=True):  # sources=False: scripts/tplus.py builds the Sources list itself
     t = TITLE[lang]
     s, k = re.subn(r'<h1><span class="crs-t-line crs-t-line1">[^<]*</span>\s*<span class="crs-t-line crs-t-line2">.*?</span></h1>',
@@ -107,9 +145,16 @@ def pre(s, lang, root, sources=True):  # sources=False: scripts/tplus.py builds 
     def eq(m):
         tex = html.unescape(m.group(1))
         n[0] += 1
-        return m.group(0)[:m.start(3) - m.start(0)] + EQ[tex] + m.group(0)[m.end(3) - m.start(0):]
+        lab = EQ_TR.get(EQ[tex], {}).get(lang, EQ[tex])
+        g = m.group(0)[:m.start(3) - m.start(0)] + lab + m.group(0)[m.end(3) - m.start(0):]
+        if lang in ('ar', 'he') and EQ[tex] in EQ_TR:  # words read right to left; the code stays left to right
+            g = g.replace('<p class="crs-eqtext" dir="ltr">', '<p class="crs-eqtext">')
+        return g
     s = re.sub(r'<annotation encoding="application/x-tex">(.*?)</annotation>(.*?)<p class="crs-eqtext" dir="ltr">(.*?)</p>', eq, s, flags=re.S)
     assert n[0] == 22, n[0]
+    for old, new in FIXES:  # Chief of Staff's live review, Dec 15 2026
+        s, k = re.subn(old, (lambda m, new=new: m.expand(new[lang] if isinstance(new, dict) else new)), s)
+        assert k >= 1, (lang, old)
     # the lecture's credit line: its facts, licence and terms link go to its Sources entry
     s, k = re.subn(r'<p class="crs-src"><span lang="en">(?:<bdi dir="ltr">)?MIT 6\.0001 .*?</p>', '', s, count=1, flags=re.S)
     assert k == 1
@@ -155,8 +200,30 @@ def post(s, lang, root):
     n = s.count(',[data-course="calc1"])')
     s = s.replace(',[data-course="calc1"])', ',[data-course="calc1"],[data-course="prog101"])')
     assert n > 10, n
-    # assets/courses.css and mobile-fix.css list prog101 from Dec 14 2026 (PR "ENGR 130 Earth"): fetch the new copies
-    for css in ('courses.css', 'mobile-fix.css'):
-        s, k = re.subn(rf'(assets/{re.escape(css)})\?v=\w+', r'\1?v=20261214p', s)
+    # assets/courses.css and mobile-fix.css list prog101 from Dec 14 2026 (PR "ENGR 130 Earth"); courses.css carries the code-box
+    # look from Dec 15 2026 (pre.crs-code / pre.crs-out, Calc I card style): fetch the new copies
+    for css, ver in (('courses.css', CSS_VER), ('mobile-fix.css', '20261214p')):
+        s, k = re.subn(rf'(assets/{re.escape(css)})\?v=\w+', rf'\g<1>?v={ver}', s)
         assert k >= 2, (css, k)
+    # code boxes from the original page: drop the old inline style, and give "Output" the Calc I "Answer:" form
+    s = re.sub(r'(<pre class="crs-(?:code|out)" dir="ltr") style="[^"]*"', r'\1', s)
+    s = re.sub(r'<p><strong>([^<:]+)</strong></p>(<pre class="crs-out" dir="ltr"><code>.*?</code></pre>)',
+               r'<div class="crs-ans crs-outbox"><p class="crs-out-lab"><strong>\1:</strong></p>\2</div>', s, flags=re.S)
+    assert 'style="direction:ltr;text-align:left;overflow-x:auto' not in s
+    # this page is rebuilt from an old snapshot, so later sitewide edits would be lost: keep the footer newsletter line and the
+    # shared script/stylesheet versions of Calculus I (same language), whichever version is newer (Dec 15 2026)
+    calc = open(f'{root}/' + ('' if lang == 'en' else lang + '/') + 'Calculus_I.html', encoding='utf8').read()
+    gu = re.search(r'<!-- GROWNUPS:START -->.*?<!-- GROWNUPS:END -->', calc, re.S)
+    if gu:
+        s, k = re.subn(r'<!-- GROWNUPS:START -->.*?<!-- GROWNUPS:END -->', lambda m: gu.group(0), s, count=1, flags=re.S)
+        assert k == 1, lang
+    cv = dict(re.findall(r'(?:src|href)="(?:\.\./)?/?([^"?]+\.(?:js|css))\?v=([^"]+)"', calc))
+    def ver(m):
+        path, v = m.group(2), m.group(3)
+        c = cv.get(path)
+        return m.group(0) if not c or c <= v or path in ('assets/courses.css', 'assets/mobile-fix.css') else f'{m.group(1)}{path}?v={c}"'
+    s = re.sub(r'((?:src|href)="(?:\.\./)?/?)([^"?]+\.(?:js|css))\?v=([^"]+)"', ver, s)
     return s
+
+
+CSS_VER = '20261215c'
