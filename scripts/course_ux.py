@@ -75,6 +75,7 @@ S = {
 }
 DATES = {  # localized review dates set by a course's 'review' entry
     '2026-12-14': T('December 14, 2026', '14 décembre 2026', '14 de diciembre de 2026', '14 ديسمبر 2026', '14 dicembre 2026', '14 בדצמבר 2026'),
+    '2026-12-16': T('December 16, 2026', '16 décembre 2026', '16 de diciembre de 2026', '16 ديسمبر 2026', '16 dicembre 2026', '16 בדצמבר 2026'),
 }
 FOLD_EN = [('>Expand Sections<', '>Expand sections<'), ('>Collapse Sections<', '>Collapse sections<')]
 SUP = re.compile(r'<sup class="crs-cite"><a href="#src-(\d+)" id="ref-[\d-]+" role="doc-noteref" aria-label="[^"]*">\d+</a></sup>')
@@ -107,7 +108,10 @@ def label_of(s, id_):
 def fold_ids(s, before):
     """Section ids of the course's top-level folds, in page order, before or after the units."""
     u = s.index('id="units"')
-    part = s[:u] if before else s[u:s.index('id="sources"')]
+    end = s.find('id="sources"')
+    if end < 0:  # no numbered Sources yet (Sophomore design pass, Dec 16 2026): the folds end at the related courses
+        end = s.find('<!-- CRSREL:START -->', u)
+    part = s[:u] if before else s[u:end]
     ids = []
     for m in re.finditer(r'<details class="crs-fold"(?: id="([^"]+)")?[^>]*>\s*<summary[^>]*>\s*<h2(?: id="([^"]+)")?', part):
         if 'crs-urow' in m.group(0):
@@ -280,11 +284,21 @@ def add_print_unit(s, lang):
 KIDS_KW = re.compile(r'<meta\b(?=[^>]*\bname="keywords")(?=[^>]*\bcontent="Kids Planet Map, playful, Oceans, Forests, Lakes, Rivers, Space, solutions")[^>]*>\n?')
 
 
+LEVEL2 = T('Free self-study, second-year university level. Not for credit or a degree.',
+           'Autoformation gratuite, niveau deuxième année d’université. Ne donne ni crédits ni diplôme.',
+           'Autoestudio gratuito, nivel de segundo año universitario. No otorga créditos ni título.',
+           'تعلّم ذاتي مجاني بمستوى السنة الجامعية الثانية. لا يمنح ساعات معتمدة ولا شهادة.',
+           'Autoapprendimento gratuito, livello secondo anno di università. Non dà crediti né titoli.',
+           'לימוד עצמי חינמי ברמת שנה שנייה באוניברסיטה. לא מקנה נקודות זכות או תואר.')
+
 def apply(s, lang, cfg, titles=None):
     """One page (one language) of a Template+ course, before this step -> the page with the course design."""
     assert ' cux' not in s[s.index('<body'):s.index('<body') + 200] and 'c1ux' not in s, 'page already has the course design'
     titles = {} if titles is None else titles
     s = KIDS_KW.sub('', s)
+    if '<dl class="crs-gl">' in s:  # glossary in the AERO 101 letter-grouped form (Sophomore design pass, Dec 16 2026)
+        from glossary_dl import regroup
+        s = regroup(s)
     if cfg.get('no_guide_pdfs'):
         s = drop_guide_pdfs(s)
     pre = '' if lang == 'en' else '../'
@@ -351,7 +365,8 @@ def apply(s, lang, cfg, titles=None):
     has_f = bool(m)
     # 3. course at a glance
     t = re.search(r'\(CAO\)(?:&nbsp;| )?:\s*<time datetime="([^"]+)">(.*?)</time>', s)
-    rows = (f'<dt>{L["level"]}</dt><dd>{L["level_v"]}</dd>'
+    lv = LEVEL2[lang] if cfg.get('year') == 2 else L['level_v']  # Sophomore courses (Dec 16 2026)
+    rows = (f'<dt>{L["level"]}</dt><dd>{lv}</dd>'
             f'<dt>{L["length"]}</dt><dd>{L["length_v"].format(u=len(ranges), w=weeks_total)}</dd>')
     if cfg.get('book'):
         name, url = cfg['book']
@@ -371,7 +386,8 @@ def apply(s, lang, cfg, titles=None):
     items += [f'<li class="cux-toc-u"><a class="cux-go" href="#u{u}">{titles_u[u]}</a></li>' for u in range(1, nunits + 1)]
     items.append('</ol></li>')
     items += [f'<li><a class="cux-go" href="#{i_}">{html.escape(label_of(s, i_))}</a></li>' for i_ in fold_ids(s, False)]
-    items.append(f'<li><a href="#sources">{html.escape(label_of(s, "sources-h"))}</a></li>')
+    if 'id="sources-h"' in s:  # not yet on Sophomore pages in the design pass
+        items.append(f'<li><a href="#sources">{html.escape(label_of(s, "sources-h"))}</a></li>')
     toc = (f'<nav class="cux-toc" id="cux-toc" aria-labelledby="cux-toc-h"><h2 id="cux-toc-h">{L["toc"]}</h2><ol>' + ''.join(items) + '</ol></nav>'
            f'<button type="button" class="cux-toc-btn" aria-controls="cux-toc" aria-expanded="false">{L["toc_btn"]}</button>')
     k = s.index('<div class="crs" data-course=')
@@ -386,7 +402,10 @@ def apply(s, lang, cfg, titles=None):
         nx = (f'<a class="cux-go cux-next" href="#u{u + 1}"><small>{L["next"]}</small><span>{titles_u[u + 1]}</span></a>' if u < nunits else '')
         s = s[:b_] + f'<nav class="cux-pn" aria-label="{L["prev"]} / {L["next"]}">{pv}{nx}</nav>' + s[b_:]
     # 7. off-site links only through the numbered sources
-    s, nsrc, ncit = sources_only(s, lang, titles, cfg.get('extra_sources', {}))
+    if 'id="sources"' in s:
+        s, nsrc, ncit = sources_only(s, lang, titles, cfg.get('extra_sources', {}))
+    else:  # Sophomore design pass (Dec 16 2026): numbered Sources come with the course's content phase; links stay as they are
+        nsrc, ncit = 0, 0
     if lang == 'fr':
         s = french_colons(s)
     if cfg.get('print_unit'):
