@@ -5,7 +5,7 @@ from .common import L, Q, TF, C
 OCW = 'https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/'
 U = {
 'title': L('Control Flow: Conditions & Loops ¦ Contrôle du flux : conditions et boucles ¦ Control de flujo: condiciones y bucles ¦ التحكم في التدفق: الشروط والحلقات ¦ Controllo del flusso: condizioni e cicli ¦ בקרת זרימה: תנאים ולולאות'),
-'sec': 'T4',
+'sec': 'Python tutorial §4',
 'refresh': ['tk-bool', 'tk-trace'],
 'films': [
  ('0jljZRnHwOI', 'start', L('Strings, indentation, if/elif/else branching, and for and while loops, with worked examples in Python. ¦ Les chaînes, l’indentation, les branchements if/elif/else, et les boucles for et while, avec des exemples en Python. ¦ Cadenas, sangría, bifurcaciones if/elif/else y bucles for y while, con ejemplos resueltos en Python. ¦ السلاسل النصية، والإزاحة، والتفرّع بـ if/elif/else، وحلقات for وwhile، مع أمثلة محلولة بلغة بايثون. ¦ Stringhe, indentazione, diramazioni if/elif/else, e cicli for e while, con esempi svolti in Python. ¦ מחרוזות, הזחה, הסתעפות if/elif/else ולולאות for ו-while, עם דוגמאות פתורות ב-Python.')),
