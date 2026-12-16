@@ -448,6 +448,8 @@ def apply(s, lang, O, H, UNITS, EXMAP, bidi):
             'מפת הדרכים לפתרון, חזרה באלגברה, דוגמאות פתורות, „נסו בעצמכם”, סדרת תרגול וטעויות נפוצות של כל יחידה בקובץ אחד להדפסה, כל יחידה מקושרת לסעיפים המדויקים שלה ב־OpenStax Calculus Volume 1, עם מפתח תשובות בסוף. יצירה מקורית וחינמית של Saving Planets; אינה מאושרת על ידי OpenStax.')
     meta = ' (' + L(SGM, lang).replace('{n}', str(npages)) + ')' if npages else ''
     block = (f'<div class="crs-book" id="solving-guide"><h3>{L(SGH, lang)}</h3><p><a href="{sg}" type="application/pdf">{html.escape(L(SGT, lang))}</a>{meta}. {L(SGD, lang)}</p></div>')
-    s = re.sub(r'<div class="crs-book" id="solving-guide">.*?</div>', '', s)
-    s = re.sub(r'(<section id="readings"><div class="crs-book">.*?</div>)', lambda m: m.group(1) + block, s, count=1, flags=re.S)
-    return s
+    # Dec 15 2026 (owner): no guide PDFs on Calculus I; the strings above stay for an on-request rebuild
+    import sys as _sys
+    _sys.path.insert(0, os.path.join(os.path.dirname(__file__), '../..'))
+    from course_ux import drop_guide_pdfs
+    return drop_guide_pdfs(s)
