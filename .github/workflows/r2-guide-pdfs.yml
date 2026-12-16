@@ -1,8 +1,11 @@
 name: Guide PDFs on R2 (list, or delete with owner OK)
-# Owner request Dec 16 2026: delete the Study Guide and Solving Guide PDFs of Calculus I, Calculus II and ENGR 130
+# Owner request Dec 16 2026 (list run on push to its branch; DELETE only by hand): delete the Study Guide and Solving Guide PDFs of Calculus I, Calculus II and ENGR 130
 # (all languages, every dated copy). Default is LIST ONLY. Deletes only when started with confirm = DELETE, and only
 # objects matching the pattern below; Canvas / Google Classroom files and other courses' PDFs never match.
 on:
+  push:  # list only (inputs.confirm is empty on push)
+    branches: ['claude/guide-pdf-delete']
+    paths: ['.github/workflows/r2-guide-pdfs.yml']
   workflow_dispatch:
     inputs:
       confirm:
