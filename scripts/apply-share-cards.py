@@ -213,9 +213,8 @@ PAGES = {
     'Thermodynamics.html': 'artemis',
     'Spacecraft_Design.html': 'artemis',
     'Orbital_Mechanics.html': 'artemis',
-    'Calculus_I.html': 'artemis',
-    'Calculus_II.html': 'artemis',
-    'Calculus_III.html': 'artemis',
+    # 'Calculus_I.html', 'Calculus_II.html', 'Calculus_III.html': Dec 17 2026, now their own per-language course cards
+    # (scripts/course-og.py), kept below on rerun
     'Differential_Equations.html': 'artemis',
     'Avionics_Systems_Engineering.html': 'cockpit',
     'Flight_Dynamics_Controls.html': 'cockpit',
@@ -295,6 +294,12 @@ def main():
         'images': {k: {kk: vv for kk, vv in spec.items() if kk != 'alt'} | {'alt': spec['alt']} for k, spec in IMAGES.items()},
         'pages': {page: {'image': key, 'file': IMAGES[key]['file']} for page, key in PAGES.items()},
     }
+    # Dec 17 2026: keep course cards made by their own scripts (entries with per-language 'files', e.g. Calculus III).
+    old = Path('assets/og/share/credits.json')
+    if old.exists():
+        for page, spec in json.loads(old.read_text(encoding='utf-8')).get('pages', {}).items():
+            if 'files' in spec and page not in record['pages']:
+                record['pages'][page] = spec
     Path('assets/og/share/credits.json').write_text(json.dumps(record, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     # Remember the new photo so a later card build does not keep the beach as the source.
     man_path = Path('assets/og/manifest.json')

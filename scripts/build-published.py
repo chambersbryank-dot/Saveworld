@@ -219,7 +219,7 @@ OUT = {
 REGIONS = {
  'uk': {'en': ('United Kingdom', 'the UK'), 'fr': ('Royaume-Uni', 'au Royaume-Uni'), 'es': ('Reino Unido', 'en el Reino Unido'),
         'it': ('Regno Unito', 'nel Regno Unito'), 'ar': ('المملكة المتحدة', 'المملكة المتحدة'), 'he': ('בריטניה', 'בבריטניה')},
- 'us': {'en': ('United States', 'US'), 'fr': ('États-Unis', 'aux États-Unis'), 'es': ('Estados Unidos', 'en Estados Unidos'),
+ 'us': {'en': ('United States', 'the US'), 'fr': ('États-Unis', 'aux États-Unis'), 'es': ('Estados Unidos', 'en Estados Unidos'),
         'it': ('Stati Uniti', 'negli Stati Uniti'), 'ar': ('الولايات المتحدة', 'الولايات المتحدة'), 'he': ('ארצות הברית', 'בארצות הברית')},
  'europe': {'en': ('Europe', 'Europe'), 'fr': ('Europe', 'en Europe'), 'es': ('Europa', 'en Europa'),
             'it': ('Europa', 'in Europa'), 'ar': ('أوروبا', 'أوروبا'), 'he': ('אירופה', 'באירופה')},
