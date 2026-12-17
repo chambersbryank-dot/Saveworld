@@ -68,7 +68,7 @@ U = {
  C(T('Static friction'), 'F_s ≤ μ_s N'),
  C(T('Angle of repose'), 'tan θ = μ_s'),
  C(T('Block on an incline (sliding down)'), 'a = g(sin θ − μ_k cos θ)'),
- C(T('Atwood machine'), 'a = (m₁ − m₂)g / (m₁ + m₂)'),
+ C(T('Light rope over a smooth, light pulley'), T('The tension is the same on both sides')),
  C(T('Elevator floor force'), 'N = m(g + a), a positive upward'),
  C(T('Top of a hill'), 'mg − N = mv²/r'),
  C(T('Ideal bank angle'), 'tan θ = v²/(rg)'),

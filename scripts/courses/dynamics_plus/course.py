@@ -19,6 +19,8 @@ MIT8 = 'MIT 8.01SC Classical Mechanics (Fall 2016), MIT OpenCourseWare'  # Unit 
 YT = ['ZNVvYg1FOPk', 'd00XI_UTKQo', '63sIgMvBuEQ', 'jROTMB142T0', 'NHedXxUO-Bg', 'GUvoVvXwoOQ', 'Fo-Y6kEMURk', 'YZ9y4zcfCPs',
       'wERH7LtoUuE', 'mB_rrEN_Ltc', '9_d8CQrCYUw', 'wzEqF_UQkks', '7Mv5hT1nugQ']
 SRC = {'7Mv5hT1nugQ': MIT8}
+# length and upload date still to come from Chief of Staff (asked Dec 16 2026): Unit 6 is built without its film until then
+FILMS_PENDING = [fid for fid in YT if not (fid in _fm and _fm[fid].get('seconds') and _fm[fid].get('upload_date'))]
 FILMS = {fid: (_fm[fid]['title'], SRC.get(fid, MIT), _fm[fid]['seconds'], _fm[fid]['upload_date'])
          for fid in YT if fid in _fm and _fm[fid].get('seconds') and _fm[fid].get('upload_date')}
 
@@ -69,6 +71,7 @@ CFG = {
              'title': 'University physics volume 1', 'authors': 'Ling, S. J., Sanny, J., Moebs, W., et al.', 'yr': '2016', 'secs': UP1, 'slug': UP1_SLUG},
     'other_books': dict(_P1['other_books']),
     'films': FILMS,
+    'films_pending': FILMS_PENDING,
     'film_who': film_who,
     'film_meta': FILM_META,
     'posters': {fid: _man[f'courses/posters/{fid}.webp']['url'] for fid in FILMS if f'courses/posters/{fid}.webp' in _man},
@@ -106,9 +109,14 @@ CFG = {
 CFG['ux'] = __import__('ux_courses').UX['dynamics']
 
 # the same fixes as Physics II after Chief of Staff's design review (Dec 16 2026)
-CFG['css_v'] = '20261216e'   # dynamics added to the Calc I course-id lists in assets/courses.css and assets/mobile-fix.css
+CFG['css_v'] = {'courses.css': '20261216g', 'mobile-fix.css': '20261216g'}   # dynamics added to the Calc I course-id lists; same versions as Calc I and Physics II
 CFG['spread_ok'] = True      # right answers spread over the option positions
 CFG['subs'] = True           # v_G in visible text becomes v<sub>G</sub>, in the page and in the quiz and card banks
 # banner ribbon (Chief of Staff's Physics II review, fix 2): the ribbon font has no combining dot (U+0307), and an attribute cannot hold <sub>
-CFG['fix_text'] = [('aₜ = v̇', 'aₜ = dv/dt'), ('V_g = mgh', 'T = ½mv²')]
+CFG['fix_text'] = [('aₜ = v̇', 'aₜ = dv/dt'), ('V_g = mgh', 'T = ½mv²'),
+                   # hero title in mixed case, as Calc I (pre-review checklist)
+                   ('crs-t-line2">DYNAMICS (ENGR&nbsp;212)', 'crs-t-line2">Dynamics (ENGR&nbsp;212)'),
+                   ('crs-t-line2">DYNAMIQUE (ENGR&nbsp;212)', 'crs-t-line2">Dynamique (ENGR&nbsp;212)'),
+                   ('crs-t-line2">DINÁMICA (ENGR&nbsp;212)', 'crs-t-line2">Dinámica (ENGR&nbsp;212)'),
+                   ('crs-t-line2">DINAMICA (ENGR&nbsp;212)', 'crs-t-line2">Dinamica (ENGR&nbsp;212)')]
 
