@@ -104,7 +104,7 @@ CFG = {
 CFG['ux'] = __import__('ux_courses').UX['circuits']
 
 # the same fixes as Physics II and Dynamics after Chief of Staff's design review (Dec 16 2026)
-CFG['css_v'] = {'courses.css': '20261216i', 'mobile-fix.css': '20261216i'}   # circuits added to the Calc I course-id lists
+CFG['css_v'] = {'courses.css': '20261217a', 'mobile-fix.css': '20261217a'}   # circuits added to the Calc I course-id lists
 CFG['spread_ok'] = 'balance'  # right answers spread over the option positions; Dec 17: balanced with the original questions (pre-review checklist)
 CFG['subs'] = True           # V_th in visible text becomes V<sub>th</sub>, in the page and in the quiz and card banks
 CFG['fix_text'] = [  # hero title in mixed case, as Calc I (pre-review checklist)

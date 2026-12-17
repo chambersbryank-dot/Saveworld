@@ -116,7 +116,7 @@ CFG = {
 CFG['ux'] = __import__('ux_courses').UX['statics']
 
 # the same fixes as Physics II, Dynamics and Circuits after Chief of Staff's design review (Dec 16 2026)
-CFG['css_v'] = {'courses.css': '20261216i', 'mobile-fix.css': '20261216i'}   # statics added to the Calc I course-id lists
+CFG['css_v'] = {'courses.css': '20261217a', 'mobile-fix.css': '20261217a'}   # statics added to the Calc I course-id lists
 CFG['spread_ok'] = True      # right answers spread over the option positions
 CFG['subs'] = True           # F_x in visible text becomes F<sub>x</sub>, in the page and in the quiz and card banks
 CFG['fix_text'] = [  # hero title in mixed case, as Calc I (pre-review checklist)
