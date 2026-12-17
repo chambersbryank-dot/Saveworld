@@ -65,7 +65,7 @@ U = {
 'cards_add': [
  C(T('Linearity'), T('Outputs scale with the inputs; superposition follows')),
  C(T('Switching off sources'), T('Voltage source → short; current source → open')),
- C(T('Source transformation'), 'V in series with R ⇔ V/R in parallel with R'),
+ C(T('Source transformation rule'), 'V in series with R ⇔ V/R in parallel with R'),
  C(T('Finding V_Th'), T('The open-circuit voltage at the terminals')),
  C(T('Finding R_Th, two ways'), T('Sources off, look in; or v_oc/i_sc')),
  C(T('Norton current'), 'I_N = i_sc = V_Th/R_Th'),
