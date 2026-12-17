@@ -103,8 +103,10 @@ def share_map():
     data = json.load(open(p, encoding='utf8'))
     out = {}
     for page, spec in data.get('pages', {}).items():
-        out[page] = spec['file']
+        out[page] = spec.get('files') or spec['file']  # Dec 17 2026: 'files' = {lang: path} for a per-language card
     return out
+def sfile(v, l):
+    return v.get(l, v['en']) if isinstance(v, dict) else v
 def main():
     mf = 'assets/og/manifest.json'; man = json.load(open(mf)) if os.path.exists(mf) else {}
     nimg = npg = 0; srcs = {}; share = share_map()
@@ -117,9 +119,9 @@ def main():
             if SKIP.match(b): continue
             s = open(p, encoding='utf8').read()
             if 'http-equiv="refresh"' in s or '<meta property="og:image"' not in s: continue
-            if b in share and os.path.exists(share[b]):
-                srcs[b] = share[b]
-                url = MEDIA + share[b]
+            if b in share and os.path.exists(sfile(share[b], l)):
+                srcs[b] = sfile(share[b], 'en')
+                url = MEDIA + sfile(share[b], l)
                 n = setmeta(s, url)
                 if n != s: open(p, 'w', encoding='utf8').write(n); npg += 1
                 continue
@@ -135,10 +137,10 @@ def main():
     # Oct 24: he/ has no cards of its own; i18n-built he pages could carry another page's card (he/Kids_Map showed en/Contact.jpg). Use the page's English card.
     for p in sorted(glob.glob('he/*.html')):
         b = os.path.basename(p); k = f'assets/og/en/{b[:-5]}.jpg'
-        if b in share and os.path.exists(share[b]):
+        if b in share and os.path.exists(sfile(share[b], 'he')):
             s = open(p, encoding='utf8').read()
             if '<meta property="og:image"' not in s: continue
-            n = setmeta(s, MEDIA + share[b])
+            n = setmeta(s, MEDIA + sfile(share[b], 'he'))
             if n != s: open(p, 'w', encoding='utf8').write(n); npg += 1
             continue
         if SKIP.match(b) or k not in man: continue
