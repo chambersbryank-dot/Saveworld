@@ -7,7 +7,9 @@ U = {
 'title': T('Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress'),
 'sec': L7,
 'refresh': ['tk-fbd', 'tk-det', 'tk-units'],
-'films': [],
+'films': [
+ ('nZ-H5URsHUA', 'start', T('Compatibility equations for a statically indeterminate composite member.')),
+],
 'roadmap': [
  T('Draw the free-body diagram and find the internal axial force in each segment (cut each one and use equilibrium).'),
  T('For each segment use δ = PL/(AE), with tension positive; add the segments for the total change in length.'),

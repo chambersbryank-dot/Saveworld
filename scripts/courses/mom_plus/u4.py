@@ -8,7 +8,9 @@ U = {
 'title': T('Torsion of Circular Shafts and Power Transmission'),
 'sec': L22,
 'refresh': ['tk-units', 'tk-prop', 'tk-fbd'],
-'films': [],
+'films': [
+ ('HTW0PxHw_00', 'start', T('Shear stress from torsion and the polar moment of inertia J.')),
+],
 'roadmap': [
  T('Find the internal torque in each segment: cut the shaft and balance the torques on one side (use P = Tω first if you are given power and speed).'),
  T('Find J for the cross-section: πd⁴/32 for a solid shaft, π(d_o⁴ − d_i⁴)/32 for a hollow one.'),

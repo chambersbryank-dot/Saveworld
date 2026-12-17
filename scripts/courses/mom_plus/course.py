@@ -8,7 +8,7 @@ CC BY-NC-SA 4.0; chapter titles read from its table of contents, Dec 17 2026).""
 import json
 import os
 from calc2_plus.course import CFG as _C2
-from phys1_plus.course import UP1, UP1_SLUG, FILM_META, film_who
+from phys1_plus.course import UP1, UP1_SLUG, FILM_META as _FILM_META, film_who as _film_who
 from dynamics_plus.course import WEB as _WD
 from statics_plus.course import WEB as _WS
 from .common import T
@@ -17,12 +17,34 @@ _here = os.path.dirname(os.path.abspath(__file__))
 _man = json.load(open(os.path.join(_here, '..', '..', '..', 'assets', 'data', 'media-manifest.json'), encoding='utf8'))
 _fm = json.load(open(os.path.join(_here, '..', 'film_meta.json'), encoding='utf8'))
 
-# Films: MIT has no mechanics-of-materials lecture series on YouTube. Chief of Staff picks public videos and supplies their
-# title, length and upload date (owner, Dec 17 2026: build now, films later). A film without them is not built (never guessed).
-YT = []
+# Films: MIT has no mechanics-of-materials lecture series on YouTube. One film per unit from Jeff Hanson's public YouTube
+# channel, picked and checked live (public, embeddable) by Chief of Staff, Dec 17 2026 09:46 HST; titles read by oEmbed, length and
+# upload date from that note (scripts/courses/film_meta.json). A film without them is not built (never guessed).
+HANSON = 'Jeff Hanson'  # the YouTube channel's name; also the author in the film's own citation box
+YT = ['_muJSo9l18A', 'P38xMOqvytU', 'nZ-H5URsHUA', 'HTW0PxHw_00', 'eQvCvbse20M', 'Vs9tSeZPoZk', 'q3xpMLFnGeY', '0AbW_guBj5Y', 'vd5tpO3eRdg', 'ai4nS1t7LeY']
 FILMS_PENDING = [fid for fid in YT if not (fid in _fm and _fm[fid].get('seconds') and _fm[fid].get('upload_date'))]
-FILMS = {fid: (_fm[fid]['title'], _fm[fid].get('source', ''), _fm[fid]['seconds'], _fm[fid]['upload_date'])
+FILMS = {fid: (_fm[fid]['title'], HANSON, _fm[fid]['seconds'], _fm[fid]['upload_date'])
          for fid in YT if fid in _fm and _fm[fid].get('seconds') and _fm[fid].get('upload_date')}
+
+
+def film_who(source):
+    if 'Jeff Hanson' in source:
+        return 'Hanson, J.', 'YouTube'
+    return _film_who(source)
+
+
+# The license of these videos is not stated in Chief of Staff's note, so the note names YouTube's terms (true either way), not a license.
+_YT_TERMS = 'https://www.youtube.com/t/terms'
+FILM_META = dict(_FILM_META)
+FILM_META['Jeff Hanson'] = dict(
+    lic='not stated', lic_url=_YT_TERMS, terms_url=_YT_TERMS,
+    terms=T('YouTube Terms of Service', 'Conditions d’utilisation de YouTube', 'Términos del servicio de YouTube', 'شروط خدمة YouTube', 'Termini di servizio di YouTube', 'תנאי השימוש של YouTube'),
+    vidnote=T('Embedded from the creator’s public YouTube channel for free study; Saving Planets is not affiliated with or endorsed by the creator.',
+              'Vidéo intégrée depuis la chaîne YouTube publique de son auteur, pour l’étude gratuite ; Saving Planets n’est ni affilié à l’auteur ni approuvé par lui.',
+              'Video insertado desde el canal público de YouTube de su autor, para estudio gratuito; Saving Planets no está afiliado al autor ni cuenta con su respaldo.',
+              'فيديو مضمّن من قناة YouTube العامة لصاحبه للدراسة المجانية؛ لا ترتبط Saving Planets بصاحب الفيديو ولا تحظى بتأييده.',
+              'Video incorporato dal canale YouTube pubblico dell’autore, per lo studio gratuito; Saving Planets non è affiliato all’autore né da lui approvato.',
+              'סרטון משובץ מערוץ YouTube הציבורי של יוצרו ללימוד חינמי; Saving Planets אינה קשורה ליוצר ואינה זוכה לתמיכתו.'))
 
 # MIT 2.001 lecture notes: the resource pages run one number behind the lecture numbers from lecture 12 on (as on OCW).
 _M = 'https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/'

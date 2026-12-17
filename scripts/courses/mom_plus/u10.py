@@ -6,7 +6,9 @@ U = {
 'title': T('Buckling of Columns'),
 'sec': SB15,
 'refresh': ['tk-prop', 'tk-units'],
-'films': [],
+'films': [
+ ('ai4nS1t7LeY', 'start', T('Euler’s buckling load and how end supports change it.')),
+],
 'roadmap': [
  T('Identify the end conditions in each bending direction and pick K: pinned–pinned 1, fixed–free 2, fixed–pinned 0.7, fixed–fixed 0.5.'),
  T('Find I and r = √(I/A) for each axis; the column buckles about the axis with the larger KL/r (usually the smaller I).'),

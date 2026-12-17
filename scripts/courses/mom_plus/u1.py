@@ -7,7 +7,9 @@ U = {
 'title': T('Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety'),
 'sec': '12.3',
 'refresh': ['tk-units', 'tk-fbd', 'tk-trig'],
-'films': [],
+'films': [
+ ('_muJSo9l18A', 'start', T('Normal stress from the free-body diagram, with a careful review of units.')),
+],
 'roadmap': [
  T('Sketch the member and the connection, and mark every load with its size and direction.'),
  T('Cut through the part you care about and draw a free-body diagram of one piece: equilibrium gives the internal force (axial P or shear V) on the cut.'),

@@ -6,7 +6,9 @@ U = {
 'title': T('Deflection of Beams'),
 'sec': L20,
 'refresh': ['tk-antideriv', 'tk-prop', 'tk-units'],
-'films': [],
+'films': [
+ ('vd5tpO3eRdg', 'start', T('From the moment to the slope and deflection of a bent beam.')),
+],
 'roadmap': [
  T('Write the bending moment M(x) for the beam (from a free-body diagram of a cut at x).'),
  T('Integrate the elastic curve EI v″ = M(x) twice: once for the slope θ = v′, once for the deflection v, each with a constant.'),
