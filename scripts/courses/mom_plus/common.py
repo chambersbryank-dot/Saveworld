@@ -23,6 +23,7 @@ def table():
                 continue
             for en, rest in m.TR.items():
                 assert len(rest) == 5 and all(rest), (name, en)
+                assert 'same' not in rest, ('write the formula out, not "same"', name, en)  # Dec 17: "same" reached the live page
                 _TR[en] = rest
     return _TR
 

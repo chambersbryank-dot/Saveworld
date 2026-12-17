@@ -41,7 +41,7 @@ TR = {
 'R comes from the half-difference 50 MPa and the shear 30 MPa, like a right triangle.': (
  'R vient de la demi-différence 50 MPa et du cisaillement 30 MPa, comme dans un triangle rectangle.', 'R sale de la semidiferencia 50 MPa y la cortante 30 MPa, como en un triángulo rectángulo.',
  'يأتي R من نصف الفرق 50 MPa والقص 30 MPa، كما في مثلث قائم.', 'R viene dalla semidifferenza 50 MPa e dal taglio 30 MPa, come in un triangolo rettangolo.', 'R מתקבל מחצי ההפרש 50 MPa ומהגזירה 30 MPa, כמו במשולש ישר זווית.'),
-'σ₁ = 88.3 MPa, σ₂ = −28.3 MPa at θ_p = 15.5°; σ_vm = 105.4 MPa': ('same',) * 5,
+'σ₁ = 88.3 MPa, σ₂ = −28.3 MPa at θ_p = 15.5°; σ_vm = 105.4 MPa': ('σ₁ = 88,3 MPa, σ₂ = −28,3 MPa pour θ_p = 15,5° ; σ_vm = 105,4 MPa', 'σ₁ = 88,3 MPa, σ₂ = −28,3 MPa con θ_p = 15,5°; σ_vm = 105,4 MPa', 'σ₁ = 88.3 MPa وσ₂ = −28.3 MPa عند θ_p = 15.5°؛ σ_vm = 105.4 MPa', 'σ₁ = 88,3 MPa, σ₂ = −28,3 MPa per θ_p = 15,5°; σ_vm = 105,4 MPa', 'σ₁ = 88.3 MPa, ‏σ₂ = −28.3 MPa ב-θ_p = 15.5°; ‏σ_vm = 105.4 MPa'),
 'Pure shear plots as a circle centered at the origin with radius τ.': (
  'Le cisaillement pur donne un cercle centré à l’origine, de rayon τ.', 'La cortante pura da un círculo centrado en el origen con radio τ.', 'القص الخالص يُرسم دائرةً مركزها نقطة الأصل ونصف قطرها τ.',
  'Il taglio puro dà un cerchio centrato nell’origine con raggio τ.', 'גזירה טהורה משורטטת כמעגל שמרכזו בראשית ורדיוסו τ.'),
