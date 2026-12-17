@@ -15,6 +15,7 @@ quiz (20 questions) and flashcards (20 cards) as JSON banks, Go Deeper, and a "N
 Course level: Additional Studies toolkit, How to solve it, the Solving Guide card, and the numbered APA 7 Sources list with
 in-body superscripts (in-body textbook references are plain text; the link lives only in Sources).
 """
+import collections
 import html
 import importlib
 import importlib.util
@@ -470,6 +471,11 @@ class Course:
                     # the positions so a printed quiz does not give it away. Same rotation in every language.
                     k = len(item['opts'])
                     pos = (j + n) % k
+                    if self.CFG['spread_ok'] == 'balance':
+                        # Dec 17 2026 (pre-review checklist): count the unit's original questions too and give each new one
+                        # the least-used position (ties in the rotation order above), so the unit as a whole is spread.
+                        used = collections.Counter(q['ok'] for q in quiz if q['type'] == 'mc' and len(q['opts']) == k)
+                        pos = min(((pos + t) % k for t in range(k)), key=lambda x: used[x])
                     sh = (pos - item['ok']) % k
                     item['opts'] = item['opts'][-sh:] + item['opts'][:-sh] if sh else item['opts']
                     item['ok'] = (item['ok'] + sh) % k

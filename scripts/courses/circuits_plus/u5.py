@@ -70,7 +70,7 @@ U = {
  C(T('Non-inverting gain'), '1 + R_f/R₁'),
  C(T('Summing amplifier'), 'v_o = −R_f Σ vₖ/Rₖ'),
  C(T('Difference amplifier (matched)'), 'v_o = (R₂/R₁)(v₂ − v₁)'),
- C(T('Integrator'), 'v_o = −(1/RC)∫v_in dt'),
+ C(T('Op-amp integrator: feedback part'), T('A capacitor takes R_f’s place, so its current C dv/dt matches v_in/R.')),  # Dec 17: was a second "Integrator" card (Unit 6 has it)
  C(T('Differentiator'), 'v_o = −RC dv_in/dt'),
  C(T('Cascaded stages'), T('Multiply the gains (with ideal op amps)')),
  C(T('Buffer'), T('A follower that isolates a source from its load')),
