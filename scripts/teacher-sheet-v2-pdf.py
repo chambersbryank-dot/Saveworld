@@ -123,7 +123,7 @@ def check(page, d, src, required_ext):
     else:
         u = x['url']; host = urlparse(u).hostname or ''
         if not u.startswith('https://'): probs.append('E21: extension link must be https')
-        if 'savingplanets.com' in host: probs.append('E21: extension link must not be savingplanets.com')
+        if host == 'savingplanets.com' or host.endswith('.savingplanets.com'): probs.append('E21: extension link must not be savingplanets.com')
         if host.endswith(BLOCKED_TLDS): probs.append(f'E21: extension host {host} is from a blocked country')
         meta = ' '.join([d['title'], d['lead'], ' '.join(keywords(d))])
         if u in meta or host in meta: probs.append('E21: extension link in the title, description or keywords')
