@@ -1,5 +1,5 @@
 """Unit 2: Gauss's Law. English first (Dec 16 2026); every answer worked by hand."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -17,7 +17,7 @@ U = {
  T('Write ∮E·dA as E times the area that the field crosses, set it equal to Q_enc/ε₀, and solve for E.'),
  T('Check the limits: outside any spherical charge E = kQ/r², and inside a conductor in equilibrium E = 0.'),
 ],
-'algebra': ['ε₀ = 8.85 × 10⁻¹² C²/(N·m²)', 'A = 4πr² (sphere)', 'A = 2πrL (side of a cylinder)', 'E·A = Q_enc/ε₀'],
+'algebra': ['ε₀ = 8.85 × 10⁻¹² C²/(N·m²)', ('A = 4πr²', T('(sphere)')), ('A = 2πrL', T('(side of a cylinder)')), 'E·A = Q_enc/ε₀'],
 'tryit': dict(q=T('A thin spherical shell of radius 0.20 m holds 5.0 nC spread evenly over it. Find E at r = 0.10 m and at r = 0.50 m.'),
   given=['Q = 5.0 × 10⁻⁹ C on the shell, R = 0.20 m', 'Gauss’s law: E·4πr² = Q_enc/ε₀'],
   hint=T('Draw a Gaussian sphere at each radius. The one inside the shell encloses no charge.'),
@@ -89,3 +89,5 @@ U = {
   T('MIT’s course notes, problem sets and solutions for electricity and magnetism.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (Dec 16 2026)

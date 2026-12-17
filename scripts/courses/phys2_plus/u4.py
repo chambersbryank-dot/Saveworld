@@ -1,5 +1,5 @@
 """Unit 4: Current, Resistance and DC Circuits. English first (Dec 16 2026); every answer worked by hand."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -86,3 +86,5 @@ U = {
  ('PhET: Resistance in a Wire', PH + 'resistance-in-a-wire', T('Change a wire’s resistivity, length and area and see R = ρL/A.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (Dec 16 2026)

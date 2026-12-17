@@ -1,5 +1,5 @@
 """Unit 7: Electromagnetic Induction: Faraday and Lenz. English first (Dec 16 2026); every answer worked by hand."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -89,3 +89,5 @@ U = {
  ('Open Yale Courses: PHYS 201, Lecture 11', 'https://oyc.yale.edu/physics/phys-201/lecture-11', T('Lenz’s and Faraday’s laws, with a transcript.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (Dec 16 2026)

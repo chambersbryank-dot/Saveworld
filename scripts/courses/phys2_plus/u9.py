@@ -1,5 +1,5 @@
 """Unit 9: AC Circuits, Transformers and the Power Grid. English first (Dec 16 2026); every answer worked by hand."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -88,3 +88,5 @@ U = {
   T('How much electricity is lost on the way from power plants to users.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (Dec 16 2026)

@@ -1,5 +1,5 @@
 """Unit 6: Sources of Magnetic Fields: Biot–Savart and Ampère. English first (Dec 16 2026); every answer worked by hand."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -17,7 +17,7 @@ U = {
  T('Find the direction with the right-hand rule: thumb along the current, fingers curling along B.'),
  T('For the force between two currents, find B from one wire at the other, then use F = ILB.'),
 ],
-'algebra': ['μ₀ = 4π × 10⁻⁷ T·m/A', 'B = μ₀I/(2πr) (long wire)', 'B = μ₀nI (solenoid)', 'F/L = μ₀I₁I₂/(2πd)'],
+'algebra': ['μ₀ = 4π × 10⁻⁷ T·m/A', ('B = μ₀I/(2πr)', T('(long wire)')), ('B = μ₀nI', T('(solenoid)')), 'F/L = μ₀I₁I₂/(2πd)'],
 'tryit': dict(q=T('A solenoid 0.40 m long has 800 turns and carries 1.5 A. Find the field inside it.'),
   given=['N = 800, l = 0.40 m, I = 1.5 A', T('B = μ₀nI, with n = N/l the number of turns per meter')],
   hint=T('Find the turns per meter first.'),
@@ -90,3 +90,5 @@ U = {
   T('MIT’s course notes, problem sets and solutions for electricity and magnetism.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (Dec 16 2026)

@@ -1,5 +1,5 @@
 """Unit 10: Maxwell's Equations, Electromagnetic Waves and Optics. English first (Dec 16 2026); every answer worked by hand."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -91,3 +91,5 @@ U = {
  ('Open Yale Courses: PHYS 201, Lecture 14', 'https://oyc.yale.edu/physics/phys-201/lecture-14', T('Maxwell’s equations and electromagnetic waves I, with a transcript.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (Dec 16 2026)
