@@ -1113,7 +1113,7 @@ html body.pranjay.myth-page main::before{
   border:0 solid transparent;
   border-image:url("hero/earth-watermark.webp?v=20261129a") 0 fill / 1 / 0 stretch
 }
-html body.pranjay.help-page main::before{top:22rem}html body.pranjay.help-page main::after,
+html body.pranjay.help-page main::before{top:22rem;opacity:.24}html body.pranjay.help-page main::after,
 html body.pranjay.checks-page main::after,
 html body.pranjay.about-page main::after,
 html body.pranjay.bq-page main::after,
@@ -1167,7 +1167,7 @@ html body.pranjay.about-page main::before,
 html body.pranjay.bq-page main::before,
 html body.pranjay.ul-page main::before,
 html body.pranjay.edu-page main::before{width:min(88vh,720px);right:-22%;top:2rem;opacity:.12}
-  html body.pranjay.help-page main::before{top:16rem}
+  html body.pranjay.help-page main::before{top:16rem;opacity:.24}
 }
 html body.pranjay.checks-page main{
   max-width:1200px;margin:0 auto;
