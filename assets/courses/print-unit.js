@@ -18,7 +18,7 @@
     var cur = e, stk = [];
     String(t).split(/(<\/?su[bp]>)/).forEach(function (p) {
       var m = /^<(\/?)(su[bp])>$/.exec(p);
-      if (m) { if (m[1]) { if (stk.length) cur = stk.pop(); } else { var x = document.createElement(m[2]); cur.appendChild(x); stk.push(cur); cur = x; } }
+      if (m) { if (m[1]) { if (stk.length) cur = stk.pop(); } else { var x = document.createElement(m[2] === 'sub' ? 'sub' : 'sup'); cur.appendChild(x); stk.push(cur); cur = x; } }
       else if (p) cur.appendChild(document.createTextNode(p));
     });
     return e;

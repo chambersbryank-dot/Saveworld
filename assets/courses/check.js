@@ -100,7 +100,7 @@
       var m = /^<(\/?)(su[bp])>$/.exec(p);
       if (m) {
         if (m[1]) { if (stk.length) cur = stk.pop(); }
-        else { var e = document.createElement(m[2]); cur.appendChild(e); stk.push(cur); cur = e; }
+        else { var e = document.createElement(m[2] === 'sub' ? 'sub' : 'sup'); cur.appendChild(e); stk.push(cur); cur = e; }
       } else if (p) cur.appendChild(document.createTextNode(p));
     });
     return n;
