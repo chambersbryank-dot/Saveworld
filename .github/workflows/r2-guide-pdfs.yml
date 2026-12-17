@@ -1,4 +1,5 @@
 name: Guide PDFs on R2 (list, or delete with owner OK)
+# Dec 17 2026: Physics I added (Bryan's standing OK, Dec 16: delete a course's guide PDFs when it moves to the new Template+).
 # Owner request and OK Dec 16 2026 (08:20 HST): delete the Study Guide and Solving Guide PDFs of Calculus I, Calculus II and ENGR 130
 # (all languages, every dated copy). Default is LIST ONLY. Deletes only when started with confirm = DELETE, and only
 # objects matching the pattern below; Canvas / Google Classroom files and other courses' PDFs never match.
@@ -19,7 +20,7 @@ jobs:
       AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       AWS_DEFAULT_REGION: auto
       EP: https://017fd98a43b32e5e68de9983a419fedf.r2.cloudflarestorage.com
-      PATTERN: '^courses/(Calculus_I|Calculus_II|Intro_to_Programming|Physics_II|Dynamics|Circuits|Statics|Mechanics_of_Materials|Differential_Equations|Linear_Algebra|Calculus_III)_(Study|Solving)_Guide(_(fr|es|ar|it|he))?(\.[0-9a-f]{8,16})?\.pdf$'
+      PATTERN: '^courses/(Physics_I|Calculus_I|Calculus_II|Intro_to_Programming|Physics_II|Dynamics|Circuits|Statics|Mechanics_of_Materials|Differential_Equations|Linear_Algebra|Calculus_III)_(Study|Solving)_Guide(_(fr|es|ar|it|he))?(\.[0-9a-f]{8,16})?\.pdf$'
     steps:
       - name: List (and delete only on DELETE)
         run: |

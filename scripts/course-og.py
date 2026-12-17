@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Course share cards (og:image and listing image), one per language. The owner approved this style on Dec 17, 2026
-(Calc III 07:39 HST, Calc I and II 07:45) and asked that new courses use it going forward.
+(Calc III 07:39 HST, Calc I and II 07:45, Physics I 08:33) and asked that new courses use it going forward.
 
 Each card is drawn entirely in code (no photo, so no credit): a math visual for the course on the right, on the site's
 deep space blue, with a kicker, the course name, code and subtitle, four topic lines, the logo and savingplanets.com.
@@ -32,6 +32,20 @@ CALC3 = {
         ['المتجهات والفضاء ثلاثي الأبعاد', 'المشتقات الجزئية والتدرجات', 'التكاملات المتعددة', 'غرين وستوكس والتباعد']),
  'he': ('חשבון אינפיניטסימלי 3', 'MATH 210 · חשבון בכמה משתנים',
         ['וקטורים ומרחב תלת־ממדי', 'נגזרות חלקיות וגרדיאנטים', 'אינטגרלים מרובים', 'גרין, סטוקס ודיברגנץ']),
+}
+PHYS1 = {
+ 'en': ('Physics I + Lab', 'PHYS 110/110L · Mechanics',
+        ['Vectors and motion', 'Newton’s laws', 'Energy and momentum', 'Rotation, gravity and oscillations']),
+ 'fr': ('Physique I + TP', 'PHYS 110/110L · Mécanique',
+        ['Vecteurs et mouvement', 'Lois de Newton', 'Énergie et quantité de mouvement', 'Rotation, gravitation et oscillations']),
+ 'es': ('Física I + Laboratorio', 'PHYS 110/110L · Mecánica',
+        ['Vectores y movimiento', 'Leyes de Newton', 'Energía y momento lineal', 'Rotación, gravitación y oscilaciones']),
+ 'it': ('Fisica I + Laboratorio', 'PHYS 110/110L · Meccanica',
+        ['Vettori e moto', 'Leggi di Newton', 'Energia e quantità di moto', 'Rotazione, gravitazione e oscillazioni']),
+ 'ar': ('الفيزياء 1 + المختبر', 'PHYS 110/110L · الميكانيكا',
+        ['المتجهات والحركة', 'قوانين نيوتن', 'الطاقة وكمية الحركة', 'الدوران والجاذبية والاهتزازات']),
+ 'he': ('פיזיקה 1 + מעבדה', 'PHYS 110/110L · מכניקה',
+        ['וקטורים ותנועה', 'חוקי ניוטון', 'אנרגיה ותנע', 'סיבוב, כבידה ותנודות']),
 }
 CALC1 = {
  'en': ('Calculus I', 'MATH 110 · Single-variable calculus',
@@ -81,6 +95,24 @@ def axes2d():
         sp.set_visible(False)
     ax.set_xticks([]); ax.set_yticks([])
     return fig, ax
+
+
+def phys1_visual(path):
+    """Projectile with its velocity: v_x (blue) stays the same, v_y (green) shrinks, flips and grows, v (dashed) along the path. g = 9.8 m/s^2."""
+    fig, ax = axes2d(); cm = plt.get_cmap('viridis')
+    v0, th, g = 20.0, np.radians(55), 9.8; vx, vy = v0 * np.cos(th), v0 * np.sin(th); T = 2 * vy / g
+    t = np.linspace(0, T, 300); x, y = vx * t, vy * t - g * t ** 2 / 2
+    ax.plot(x, y, color='#fde047', linewidth=10, alpha=0.15); ax.plot(x, y, color='#fde047', linewidth=4.5)
+    k = 0.5
+    for ti in np.linspace(0, T, 7):
+        xi, yi, vyi = vx * ti, vy * ti - g * ti ** 2 / 2, vy - g * ti
+        ax.annotate('', (xi + k * vx, yi), (xi, yi), arrowprops=dict(arrowstyle='-|>', color='#7dd3fc', lw=3))
+        ax.annotate('', (xi, yi + k * vyi), (xi, yi), arrowprops=dict(arrowstyle='-|>', color=cm(0.75), lw=3))
+        ax.annotate('', (xi + k * vx, yi + k * vyi), (xi, yi), arrowprops=dict(arrowstyle='-|>', color=(1, 1, 1, 0.55), lw=2, linestyle='--'))
+        ax.plot([xi], [yi], 'o', color='white', markersize=8, zorder=5)
+    ax.axhline(0, color=(1, 1, 1, 0.5), linewidth=1.2)
+    ax.set_xlim(-2, vx * T + 8); ax.set_ylim(-10, vy ** 2 / (2 * g) + 10)
+    fig.savefig(path, transparent=True); plt.close(fig)
 
 
 def calc1_visual(path):
@@ -178,6 +210,7 @@ def card(lang, surf, txt, out):
 
 
 COURSES = {  # key: (visual, text per language, date in the file name)
+    'physics-i': (phys1_visual, PHYS1, '20261217'),
     'calculus-i': (calc1_visual, CALC1, '20261217'),
     'calculus-ii': (calc2_visual, CALC2, '20261217'),
     'calculus-iii': (calc3_visual, CALC3, '20261217'),

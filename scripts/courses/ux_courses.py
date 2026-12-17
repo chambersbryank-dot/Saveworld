@@ -17,7 +17,8 @@ UX.update({
               'book': ('OpenStax Calculus Volume 2', 'https://openstax.org/details/books/calculus-volume-2')},
     'chem1': {'review': '2026-12-14', 'page': 'General_Chemistry_I.html', 'base': '286e3532e422c2c25eb87eb7a847fe9aa2478e7f',
               'book': ('OpenStax Chemistry 2e', 'https://openstax.org/details/books/chemistry-2e')},
-    'phys1': {'review': '2026-12-14', 'page': 'Physics_I.html', 'base': '286e3532e422c2c25eb87eb7a847fe9aa2478e7f',
+    # phys1, Dec 17 2026: Calc standard (no guide PDFs, Print this unit), applied to the live pages, not rebuilt from base
+    'phys1': {'no_guide_pdfs': True, 'print_unit': True, 'review': '2026-12-14', 'page': 'Physics_I.html', 'base': '286e3532e422c2c25eb87eb7a847fe9aa2478e7f',
               'book': ('OpenStax University Physics Volume 1', 'https://openstax.org/details/books/university-physics-volume-1')},
     'cad': {'review': '2026-12-14', 'page': 'Engineering_Graphics_CAD.html', 'base': '286e3532e422c2c25eb87eb7a847fe9aa2478e7f', 'book': None},
 })
