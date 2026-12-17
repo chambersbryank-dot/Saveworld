@@ -7,7 +7,9 @@ U = {
 'title': T('Strain and Material Behavior: Hooke’s Law, Poisson’s Ratio and the Stress–Strain Curve'),
 'sec': '12.3',
 'refresh': ['tk-units', 'tk-prop'],
-'films': [],
+'films': [
+ ('P38xMOqvytU', 'start', T('Reading the stress–strain diagram: elastic range, yield, ultimate and fracture.')),
+],
 'roadmap': [
  T('Find the stress first (σ = P/A or τ = V/A) and check it is below the yield stress, so the material is still elastic.'),
  T('Use Hooke’s law for the strain: ε = σ/E along the load, γ = τ/G in shear.'),

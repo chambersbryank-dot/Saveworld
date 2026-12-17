@@ -7,7 +7,9 @@ U = {
 'title': T('Transverse Shear in Beams, Shear Flow and Composite Sections'),
 'sec': SB10,
 'refresh': ['tk-fbd', 'tk-prop', 'tk-units'],
-'films': [],
+'films': [
+ ('Vs9tSeZPoZk', 'start', T('What transverse shear is, and why it peaks at the neutral axis.')),
+],
 'roadmap': [
  T('Find the shear force V at the section from the shear diagram (Unit 5).'),
  T('Find I of the whole section about the neutral axis.'),

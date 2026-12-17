@@ -7,7 +7,9 @@ U = {
 'title': T('Shear and Moment Diagrams and Bending Stress'),
 'sec': L18,
 'refresh': ['tk-fbd', 'tk-antideriv', 'tk-prop'],
-'films': [],
+'films': [
+ ('eQvCvbse20M', 'start', T('The flexure formula applied to a beam, starting from its shear and moment diagram.')),
+],
 'roadmap': [
  T('Find the support reactions from equilibrium of the whole beam.'),
  T('Draw the shear diagram from left to right: jump with each point load, slope −w under a distributed load (dV/dx = −w).'),

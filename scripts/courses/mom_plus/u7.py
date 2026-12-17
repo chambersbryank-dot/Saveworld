@@ -7,7 +7,9 @@ U = {
 'title': T('Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue'),
 'sec': L15,
 'refresh': ['tk-trig', 'tk-units', 'tk-prop'],
-'films': [],
+'films': [
+ ('q3xpMLFnGeY', 'start', T('Mohr’s circle step by step: principal stresses and the largest in-plane shear.')),
+],
 'roadmap': [
  T('Find σ_x, σ_y and τ_xy at the point from the loads (axial, bending, torsion, pressure), with their signs.'),
  T('Plot Mohr’s circle: center C = (σ_x + σ_y)/2, radius R = √[((σ_x − σ_y)/2)² + τ_xy²].'),

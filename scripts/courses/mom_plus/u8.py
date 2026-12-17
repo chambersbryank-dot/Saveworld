@@ -7,7 +7,9 @@ U = {
 'title': T('Thin-Walled Pressure Vessels and Combined Loading'),
 'sec': L14,
 'refresh': ['tk-units', 'tk-fbd', 'tk-prop'],
-'films': [],
+'films': [
+ ('0AbW_guBj5Y', 'start', T('Hoop and axial stress in thin-walled pressure vessels.')),
+],
 'roadmap': [
  T('Check that the wall is thin: r/t of about 10 or more. Use the inner radius r.'),
  T('Cylinder: hoop stress σ_h = pr/t and axial stress σ_a = pr/(2t). Sphere: σ = pr/(2t) in every direction.'),
