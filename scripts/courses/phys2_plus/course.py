@@ -155,3 +155,11 @@ CFG = {
 
 # the Calculus I master design (scripts/course_ux.py), Dec 16 2026
 CFG['ux'] = __import__('ux_courses').UX['phys2']
+
+# Chief of Staff review, Dec 16 2026 (fixes 2–4; fix 1 is the shared course-id lists in assets/courses.css and assets/mobile-fix.css)
+CFG['css_v'] = '20261216d'   # stylesheet versions once phys2 is in the course-id lists
+CFG['spread_ok'] = True      # right answers spread over the option positions in the quiz banks
+CFG['subs'] = True           # X_L in visible text becomes X<sub>L</sub>; the banks get the same, shown by check.js and print-unit.js
+# banner ribbon: U+20D7 (combining arrow) is not in the ribbon font, and an attribute cannot hold <sub>
+CFG['fix_text'] = [('F⃗ = qE⃗', 'F = qE'), ('X_L = ω L', 'V₂/V₁ = N₂/N₁')]
+

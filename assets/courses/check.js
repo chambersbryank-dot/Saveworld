@@ -92,10 +92,24 @@
     for (var k in o) s = s.split('{' + k + '}').join(o[k]);
     return s;
   }
+  // Dec 16 2026: quiz and card text may hold <sub>/<sup> (e.g. X<sub>L</sub>); only those two tags are turned into elements, everything else stays text
+  function rich(n, s) {
+    n.textContent = '';
+    var cur = n, stk = [];
+    String(s).split(/(<\/?su[bp]>)/).forEach(function (p) {
+      var m = /^<(\/?)(su[bp])>$/.exec(p);
+      if (m) {
+        if (m[1]) { if (stk.length) cur = stk.pop(); }
+        else { var e = document.createElement(m[2]); cur.appendChild(e); stk.push(cur); cur = e; }
+      } else if (p) cur.appendChild(document.createTextNode(p));
+    });
+    return n;
+  }
+  function plain(s) { return String(s).replace(/<\/?su[bp]>/g, ''); }
   function el(tag, cls, text) {
     var n = document.createElement(tag);
     if (cls) n.className = cls;
-    if (text != null) n.textContent = text;
+    if (text != null) rich(n, text);
     return n;
   }
   function btn(label, fn) {
@@ -197,7 +211,7 @@
       var fs = document.createElement('fieldset');
       fs.className = 'crs-q';
       var lg = document.createElement('legend');
-      lg.textContent = q.q;
+      rich(lg, q.q);
       lg.dir = 'auto';
       fs.appendChild(lg);
       if (q.type === 'num') {
@@ -224,7 +238,7 @@
           input.value = o.t;
           input.dataset.ok = o.v ? '1' : '0';
           lab.appendChild(input);
-          lab.appendChild(document.createTextNode(' ' + o.t));
+          lab.appendChild(rich(document.createDocumentFragment(), ' ' + o.t));
           fs.appendChild(lab);
         });
         fs.appendChild(btn(T.check, function () {
@@ -273,7 +287,7 @@
       var fb = stage.querySelector('.crs-fb');
       fb.className = 'crs-fb ' + (ok ? 'ok' : 'no');
       var line = ok ? T.correct : fill(T.wrong, { x: expected(q) });
-      fb.textContent = line + ' ' + q.why;
+      rich(fb, line + ' ' + q.why);
       stage.querySelectorAll('input, button').forEach(function (n) { n.disabled = true; });
       var next = btn(T.next, function () { go(); });
       stage.appendChild(next);
@@ -335,7 +349,7 @@
       actions.appendChild(btn(T.save, function () {
         var lines = [sum.textContent, ''];
         missed.forEach(function (m) {
-          lines.push(m.q.q, T.yours + ': ' + m.yours, T.right + ': ' + m.expect, m.q.why, m.q.src || '', '');
+          lines.push(plain(m.q.q), plain(T.yours + ': ' + m.yours), plain(T.right + ': ' + m.expect), plain(m.q.why), m.q.src || '', '');
         });
         saveText(course + '-' + (box.dataset.unit || 'quiz') + '.txt', lines.join('\n'));
         window.print();
@@ -368,7 +382,7 @@
       mark.hidden = true;
       function flip() {
         flipped = !flipped;
-        card.textContent = flipped ? items[i].b : items[i].f;
+        rich(card, flipped ? items[i].b : items[i].f);
         card.classList.toggle('is-back', flipped);
         mark.hidden = !flipped;
         live.textContent = card.textContent;
