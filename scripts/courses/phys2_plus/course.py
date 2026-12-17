@@ -161,5 +161,10 @@ CFG['css_v'] = '20261216d'   # stylesheet versions once phys2 is in the course-i
 CFG['spread_ok'] = True      # right answers spread over the option positions in the quiz banks
 CFG['subs'] = True           # X_L in visible text becomes X<sub>L</sub>; the banks get the same, shown by check.js and print-unit.js
 # banner ribbon: U+20D7 (combining arrow) is not in the ribbon font, and an attribute cannot hold <sub>
-CFG['fix_text'] = [('F⃗ = qE⃗', 'F = qE'), ('X_L = ω L', 'V₂/V₁ = N₂/N₁')]
+CFG['fix_text'] = [('F⃗ = qE⃗', 'F = qE'), ('X_L = ω L', 'V₂/V₁ = N₂/N₁'),
+                   # hero title in mixed case, as Calc I (Chief of Staff review, fix 1)
+                   ('crs-t-line2">PHYSICS II + LAB (PHYS&nbsp;210)', 'crs-t-line2">Physics II + Lab (PHYS&nbsp;210)'),
+                   ('crs-t-line2">PHYSIQUE II + TP (PHYS&nbsp;210)', 'crs-t-line2">Physique II + TP (PHYS&nbsp;210)'),
+                   ('crs-t-line2">FÍSICA II + LABORATORIO (PHYS&nbsp;210)', 'crs-t-line2">Física II + Laboratorio (PHYS&nbsp;210)'),
+                   ('crs-t-line2">FISICA II + LABORATORIO (PHYS&nbsp;210)', 'crs-t-line2">Fisica II + Laboratorio (PHYS&nbsp;210)')]
 
