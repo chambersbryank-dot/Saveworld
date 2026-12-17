@@ -1,6 +1,6 @@
 """Unit 5: Shear and Moment Diagrams and Bending Stress. English first (Dec 17 2026); every numeric answer worked by hand and
 re-computed in Python before it went in."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 from .course import L5, L18
 
 U = {
@@ -69,3 +69,5 @@ U = {
  ('MIT OpenCourseWare: 2.001, Lecture 20', L18, T('Pure bending and the flexure formula.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (owner OK on the English, Dec 17 2026 10:17 HST)

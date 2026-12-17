@@ -1,6 +1,6 @@
 """Unit 6: Transverse Shear in Beams, Shear Flow and Composite Sections. English first (Dec 17 2026); every numeric answer worked by hand
 and re-computed in Python before it went in."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 from .course import SB10, L18
 
 U = {
@@ -72,3 +72,5 @@ U = {
  ('MIT OpenCourseWare: 2.002 Mechanics and Materials II', 'https://ocw.mit.edu/courses/2-002-mechanics-and-materials-ii-spring-2004/', T('The next course: materials, fracture and fatigue.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (owner OK on the English, Dec 17 2026 10:17 HST)

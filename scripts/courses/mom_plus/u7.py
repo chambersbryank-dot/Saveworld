@@ -1,6 +1,6 @@
 """Unit 7: Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue. English first (Dec 17 2026); every numeric answer worked
 by hand and re-computed in Python before it went in."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 from .course import L15, L17
 
 U = {
@@ -71,3 +71,5 @@ U = {
  ('MIT OpenCourseWare: 2.001, Lecture 18', L17, T('Failure of materials, with examples.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (owner OK on the English, Dec 17 2026 10:17 HST)

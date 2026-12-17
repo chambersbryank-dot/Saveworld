@@ -1,5 +1,5 @@
 """Unit 9: Deflection of Beams. English first (Dec 17 2026); every numeric answer worked by hand and re-computed in Python before it went in."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 from .course import L20, L21
 
 U = {
@@ -74,3 +74,5 @@ U = {
  ('MIT OpenCourseWare: 2.001, Lecture 23', L21, T('Symmetry, superposition and statically indeterminate beams.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (owner OK on the English, Dec 17 2026 10:17 HST)
