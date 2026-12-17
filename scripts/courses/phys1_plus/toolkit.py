@@ -238,9 +238,11 @@ dict(id='tk-fbd', read='5.7',
  textx='F∥ = mg sin θ, F⊥ = mg cos θ, N = mg cos θ, ΣF = ma',
  examples=[
   dict(q=T('A 2.0 kg block slides on a frictionless 30° slope. Find its acceleration down the slope.', 'Un bloc de 2,0 kg glisse sur un plan incliné à 30° sans frottement. Trouvez son accélération le long de la pente.', 'Un bloque de 2,0 kg se desliza por una pendiente de 30° sin rozamiento. Halla su aceleración pendiente abajo.', 'كتلة 2.0 kg تنزلق على منحدر 30° بلا احتكاك. أوجد تسارعها إلى أسفل المنحدر.', 'Un blocco da 2,0 kg scivola su un piano inclinato a 30° senza attrito. Trova la sua accelerazione lungo il piano.', 'גוש של 2.0 kg מחליק על מדרון של 30° ללא חיכוך. מצאו את תאוצתו במורד המדרון.'),
-       steps=['mg sin θ = ma along the slope', 'a = g sin 30° = 9.81 × 0.50'], a='a = 4.9 m/s²'),
+       steps=[T('mg sin θ = ma along the slope', 'mg sin θ = ma le long de la pente', 'mg sin θ = ma a lo largo de la pendiente', 'على امتداد المنحدر: mg sin θ = ma', 'mg sin θ = ma lungo il piano', 'לאורך המדרון: mg sin θ = ma'),  # Dec 17 2026: was English only in every language
+              'a = g sin 30° = 9.81 × 0.50'], a='a = 4.9 m/s²'),
   dict(q=T('Find the normal force on a 5.0 kg block resting on a 30° slope.', 'Trouvez la force normale sur un bloc de 5,0 kg posé sur un plan incliné à 30°.', 'Halla la fuerza normal sobre un bloque de 5,0 kg en reposo sobre una pendiente de 30°.', 'أوجد القوة العمودية على كتلة 5.0 kg ساكنة على منحدر 30°.', 'Trova la forza normale su un blocco da 5,0 kg fermo su un piano inclinato a 30°.', 'מצאו את הכוח הנורמלי על גוש של 5.0 kg במנוחה על מדרון של 30°.'),
-       steps=['Perpendicular to the slope: N = mg cos θ', '= 5.0 × 9.81 × 0.866'], a='N = 42.5 N')],
+       steps=[T('Perpendicular to the slope: N = mg cos θ', 'Perpendiculairement à la pente : N = mg cos θ', 'Perpendicular a la pendiente: N = mg cos θ', 'عموديًا على المنحدر: N = mg cos θ', 'Perpendicolare al piano: N = mg cos θ', 'בניצב למדרון: N = mg cos θ'),
+              '= 5.0 × 9.81 × 0.866'], a='N = 42.5 N')],
  practice=[
   (T('List the forces on a book at rest on a table.', 'Listez les forces sur un livre au repos sur une table.', 'Enumera las fuerzas sobre un libro en reposo sobre una mesa.', 'اذكر القوى المؤثرة في كتاب ساكن على طاولة.', 'Elenca le forze su un libro fermo su un tavolo.', 'פרטו את הכוחות על ספר במנוחה על שולחן.'),
    T('Two forces, and no others.', 'Deux forces, et aucune autre.', 'Dos fuerzas, y ninguna más.', 'قوتان فقط.', 'Due forze, e nessun’altra.', 'שני כוחות, ואין אחרים.'),

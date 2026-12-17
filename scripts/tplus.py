@@ -775,6 +775,10 @@ class Course:
                 s = s[:a] + re.sub(r'<div class="crs-lec">.*?</div>', '', s[a:b], flags=re.S) + s[b:]
                 continue
             s, quiz, cards = self.unit(lang, n, u, s, H)
+            # Dec 17 2026: exact fixes to flashcards that come from the base page (a front repeated in another card or unit):
+            # CFG['fix_cards'] = {(unit, lang): {card index: (new front, new back or None)}}
+            for k_, (f_, b_) in self.CFG.get('fix_cards', {}).get((n, lang), {}).items():
+                cards[k_] = {'f': f_, 'b': b_ if b_ is not None else cards[k_]['b']}
             banks[n] = (quiz, cards)
         # toolkit before the course tools bar, How to solve it after Readings, guide card in Readings
         tk = self.toolkit(lang, H)
