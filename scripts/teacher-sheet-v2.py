@@ -15,23 +15,94 @@ import json, re, sys, os, html, glob
 E = lambda s: html.escape(str(s), quote=True)
 _CITE = re.compile(r'\s*((?:\[\d+\])+)')
 _SEEN = {}   # citation number -> times cited so far in this render (ids ts-r<n>-<k>, for the back links in Sources)
+# Dec 16, 2026: right-to-left editions (Arabic teacher sheets for the Jordan Teachers Library). render() sets the language
+# from data["lang"]; every fixed label goes through tl(), which returns the English text unchanged for English sheets.
+# In a right-to-left sheet, runs of Latin letters, numbers, formulas, units and URLs are kept left-to-right in <bdi dir="ltr">.
+_LANG = ['en']
+RTL = ('ar',)
+LBL = {'ar': {
+    'Source {0}': 'المصدر {0}',
+    'Name:': 'الاسم:', 'Date:': 'التاريخ:',
+    'How this sheet was made and checked': 'كيف أُعدّت هذه الورقة وكيف رُوجعت',
+    'Written and structured by Saving Planets, with SI support for research and first drafts. Every fact is traced to a numbered source in Sources and further reading. ':
+        'كتبت Saving Planets هذه الورقة ونظّمتها، بدعم من أدوات الذكاء الاصطناعي في البحث والمسودات الأولى. كل معلومة مردودة إلى مصدر مرقّم في قسم «المصادر وقراءات إضافية». ',
+    'Version {0}. Sources checked {1}. {2}': 'الإصدار {0}. رُوجعت المصادر في {1}. {2}',
+    'Last reviewed': 'آخر مراجعة',
+    'Sources last checked {0}. {1}': 'آخر مراجعة للمصادر: {0}. {1}',
+    'At a glance': 'نظرة سريعة', 'Item': 'البند', 'Details': 'التفاصيل',
+    'Big question and learning goals': 'السؤال الكبير وأهداف التعلّم', 'Big question:': 'السؤال الكبير:',
+    'By the end of the lesson, students will be able to:': 'في نهاية الدرس، سيكون الطلاب قادرين على:',
+    'Success criteria, in student words:': 'معايير النجاح، بكلمات الطلاب:',
+    'Teacher background': 'خلفية للمعلّم', 'Words to teach': 'مفردات للتدريس',
+    'Word': 'المفردة', 'Student-friendly meaning': 'المعنى بلغة يفهمها الطالب', 'Source': 'المصدر',
+    'Common mistakes and how to fix them': 'أخطاء شائعة وكيف نصحّحها',
+    'Skills students should already have:': 'مهارات يُفترض أن يمتلكها الطلاب:',
+    'Lesson plan: {0} minutes': 'خطة الدرس: {0} دقيقة',
+    'Stage': 'المرحلة', 'Minutes': 'الدقائق', 'What the teacher does': 'ما يفعله المعلّم', 'What students do and what you see': 'ما يفعله الطلاب وما تلاحظه',
+    'Before class': 'قبل الحصة', 'If you have less time': 'إذا كان الوقت أقصر',
+    'Optional hands-on extension': 'نشاط تطبيقي إضافي (اختياري)', 'Optional hands-on extension:': 'نشاط تطبيقي إضافي (اختياري):',
+    'Support, challenge and access': 'الدعم والتحدّي وإتاحة الوصول', 'Need': 'الاحتياج', 'What to offer': 'ما يمكن تقديمه',
+    'How to assess it': 'كيف نقيّم التعلّم',
+    'How this helps save planets': 'كيف يساعد هذا في إنقاذ الكواكب', 'For people:': 'للناس:', 'For nature:': 'للطبيعة:',
+    'How this lesson fits the standards': 'كيف يتوافق هذا الدرس مع المعايير',
+    'Standard': 'المعيار', 'Official wording': 'النص الرسمي', 'How well it fits': 'درجة التوافق', 'What is and is not covered': 'ما يغطّيه الدرس وما لا يغطّيه',
+    'The three dimensions of NGSS learning': 'الأبعاد الثلاثة للتعلّم في معايير NGSS',
+    'Sources and further reading': 'المصادر وقراءات إضافية',
+    'Each source was opened and checked on {0}. Source numbers match the superscript numbers on this sheet: select a number to jump here, and the arrow beside a source to return to the text. ':
+        'فُتح كل مصدر وروجع في {0}. أرقام المصادر تطابق الأرقام المرتفعة في هذه الورقة: اختر رقمًا للانتقال إلى هنا، والسهم بجانب المصدر للعودة إلى النص. ',
+    'Back to where source {0} is cited': 'العودة إلى موضع ذكر المصدر {0}', 'Back to the text': 'العودة إلى النص',
+    '&ldquo;': '«', ',&rdquo;': '»،',
+    'How this sheet is designed': 'كيف صُمّمت هذه الورقة', 'License and credits': 'الترخيص والإشادة',
+    'On savingplanets.com': 'على موقع savingplanets.com',
+    'Curriculum review': 'مراجعة المنهج', 'Review log': 'سجلّ المراجعة',
+    'Step': 'الخطوة', 'Who': 'من قام بها', 'Notes': 'ملاحظات',
+    'Draft and source check': 'المسودة ومراجعة المصادر', 'SI tools': 'أدوات الذكاء الاصطناعي',
+    'Figures traced to the numbered sources.': 'الأرقام مردودة إلى المصادر المرقّمة.', ' Not yet checked by a person.': ' لم يراجعها شخص بعد.',
+    'Fact check by a person': 'تدقيق المعلومات على يد شخص', 'Founder approval': 'موافقة المؤسس', 'Classroom trial': 'تجربة في الصف',
+    'Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist)': 'فريق المناهج في Saving Planets (المؤسس المشارك؛ اختصاصي مناهج العلوم والتقنية والهندسة والرياضيات)',
+    'Classroom use and curriculum fit.': 'الاستخدام في الصف والتوافق مع المنهج.', 'Not yet trialed.': 'لم يُجرَّب بعد.',
+    'fact check': 'تدقيق المعلومات', 'curriculum review': 'مراجعة المنهج',
+    'Reviewed by a person: {0} completed {1}.': 'روجعت على يد شخص: اكتمل {0} في {1}.',
+    'Review by a person: pending.': 'المراجعة على يد شخص: قيد الانتظار.',
+    'Reviewed by a person: {0}. In progress: {1}.': 'روجعت على يد شخص: {0}. قيد التنفيذ: {1}.',
+    ', ': '، ', ' and ': ' و', '; ': '؛ ',
+    'Tried this in class? Tell us how it went, or what to fix, through the Teachers and Schools section of the Contact page. Corrections are credited.':
+        'هل جرّبت هذا الدرس في صفّك؟ أخبرنا كيف سار، أو ما الذي يحتاج إلى تصحيح، عبر قسم المعلمين والمدارس في صفحة التواصل. ننسب كل تصحيح إلى صاحبه.',
+}}
+LBL['ar']['Before release, the sheet is reviewed for classroom use and curriculum fit by Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist). They review and assist with curriculum buildout. They are not the authors of the science.'] = (
+    'قبل النشر، يراجع فريق المناهج في Saving Planets (المؤسس المشارك؛ اختصاصي مناهج العلوم والتقنية والهندسة والرياضيات) هذه الورقة من حيث ملاءمتها للصف وتوافقها مع المنهج. '
+    'يراجعون المنهج ويساعدون في بنائه، وليسوا مؤلفي المادة العلمية.')
+LBL['ar']['Before release, every fact is checked by a person against its numbered source, and the sheet is approved by the Founder.'] = (
+    'قبل النشر، يدقّق شخص كل معلومة مقابل مصدرها المرقّم، ويوافق المؤسس على الورقة.')
+def tl(s):
+    return LBL.get(_LANG[0], {}).get(s, s)
+_LTR = re.compile(r"(?<![\w\[&#;/.\-])([A-Za-z0-9][A-Za-z0-9 .,:/×÷=+\-−–_%°²³⁻¹·~≈≤≥()|^]*[A-Za-z0-9%°²³¹)])|(?<![\w\[&#;])([A-Za-z0-9])(?![\w])")
+def ltr(t):
+    """In a right-to-left sheet, isolate already-escaped Latin, number, formula and URL runs as left-to-right."""
+    if _LANG[0] not in RTL: return t
+    def wrap(m):
+        x = m.group(0); tail = ''
+        while x.endswith(')') and x.count(')') > x.count('('): x, tail = x[:-1], ')' + tail   # a closing bracket of the Arabic sentence stays outside
+        x = x.rstrip(' .,:'); rest = m.group(0)[len(x):len(m.group(0)) - len(tail)] + tail
+        return f'<bdi dir="ltr">{x}</bdi>{rest}' if x else m.group(0)
+    return _LTR.sub(wrap, t)
 def _cite_links(group, sep):
     out = []
     for n in re.findall(r'\d+', group):
         k = _SEEN[n] = _SEEN.get(n, 0) + 1
-        out.append(f'<a class="ts-ref" id="ts-r{n}-{k}" href="#ts-src-{n}" aria-label="Source {n}">{n}</a>')
+        out.append(f'<a class="ts-ref" id="ts-r{n}-{k}" href="#ts-src-{n}" aria-label="{tl('Source {0}').format(n)}">{n}</a>')
     return sep.join(out)
 def refs(s):
     """Bracketed source numbers [n] become superscript links down to the numbered entry in Sources (Dec 6, 2026).
     A cell that holds only source numbers shows them as plain linked numbers."""
-    t = E(s)
+    t = ltr(E(s))
     if re.fullmatch(r'\s*(?:\[\d+\])+\s*', t):
         return '<span class="ts-cite-cell">' + _cite_links(t, ', ') + '</span>'
     return _CITE.sub(lambda m: '<sup class="ts-cite">' + _cite_links(m.group(1), '<span class="ts-comma">,</span>') + '</sup>', t)
 def table(head, rows, cls='ts-table', caption=None):
     o = [f'<div class="ts-table-wrap"><table class="{cls}">']
     if caption: o.append(f'<caption>{refs(caption)}</caption>')
-    o.append('<thead><tr>' + ''.join(f'<th scope="col">{E(h)}</th>' for h in head) + '</tr></thead><tbody>')
+    o.append('<thead><tr>' + ''.join(f'<th scope="col">{ltr(E(h))}</th>' for h in head) + '</tr></thead><tbody>')
     for r in rows:
         o.append('<tr>' + f'<th scope="row">{refs(r[0])}</th>' + ''.join(f'<td data-label="{E(head[i + 1]) if i + 1 < len(head) else ""}">{refs(c)}</td>' for i, c in enumerate(r[1:])) + '</tr>')
     o.append('</tbody></table></div>')
@@ -58,7 +129,7 @@ def blocks(items, img_base=''):
         elif k == 'ul': o.append(ul(v))
         elif k == 'table': o.append(table(v['head'], v['rows'], v.get('cls', 'ts-table'), v.get('caption')))
         elif k == 'fig': o.append(fig(v['src'], v['alt'], v.get('w'), img_base))
-        elif k == 'namedate': o.append('<p class="ts-namedate">Name: ______________________________ &nbsp; Date: ______________</p>')
+        elif k == 'namedate': o.append(f'<p class="ts-namedate">{tl("Name:")} ______________________________ &nbsp; {tl("Date:")} ______________</p>')
         elif k == 'writing': o.append('<div class="ts-lines" aria-hidden="true">' + '<p>&nbsp;</p>' * int(v) + '</div>')
         else: raise ValueError('unknown block ' + k)
     return ''.join(o)
@@ -121,74 +192,78 @@ def curriculum_review(d): return 'curriculum' in required(d)
 REVIEW_TEXT_STAFF = ('Before release, the sheet is reviewed for classroom use and curriculum fit by Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist). '
                      'They review and assist with curriculum buildout. They are not the authors of the science.')
 REVIEW_TEXT_FOUNDER = 'Before release, every fact is checked by a person against its numbered source, and the sheet is approved by the Founder.'
-def review_text(d): return REVIEW_TEXT_STAFF if curriculum_review(d) else REVIEW_TEXT_FOUNDER
+def review_text(d): return tl(REVIEW_TEXT_STAFF if curriculum_review(d) else REVIEW_TEXT_FOUNDER)
 REVIEW_NAMES = {'fact_check': 'fact check', 'curriculum': 'curriculum review', 'founder': 'Founder approval'}
 def review_status(d):
     r = d.get('review') or {}
     req = required(d)
     done = [k for k in req if (r.get(k) or {}).get('date')]
     if len(done) == len(req):
-        names = [REVIEW_NAMES[k] for k in req]
-        names = ', '.join(names[:-1]) + ' and ' + names[-1] if len(names) > 1 else names[0]
-        return f"Reviewed by a person: {names} completed {r['founder']['date']}."
+        names = [tl(REVIEW_NAMES[k]) for k in req]
+        names = tl(', ').join(names[:-1]) + tl(' and ') + names[-1] if len(names) > 1 else names[0]
+        return tl('Reviewed by a person: {0} completed {1}.').format(names, r['founder']['date'])
     if not done:
-        return 'Review by a person: pending.'
-    left = [REVIEW_NAMES[k] for k in req if k not in done]
-    parts = '; '.join(f"{REVIEW_NAMES[k]} {r[k]['date']}" for k in done)
-    return f"Reviewed by a person: {parts}. In progress: {' and '.join(left)}."
+        return tl('Review by a person: pending.')
+    left = [tl(REVIEW_NAMES[k]) for k in req if k not in done]
+    parts = tl('; ').join(f"{tl(REVIEW_NAMES[k])} {r[k]['date']}" for k in done)
+    return tl('Reviewed by a person: {0}. In progress: {1}.').format(parts, tl(' and ').join(left))
 def review_rows(d):
     r = d.get('review') or {}
     checked = bool(r.get('fact_check', {}).get('date'))
-    rows = [['Draft and source check', 'SI tools', d['sources_checked'],
-             'Figures traced to the numbered sources.' + ('' if checked else ' Not yet checked by a person.')]]
+    rows = [[tl('Draft and source check'), tl('SI tools'), d['sources_checked'],
+             tl('Figures traced to the numbered sources.') + ('' if checked else tl(' Not yet checked by a person.'))]]
     for k, step, who, notes in REVIEW_STEPS:
         e = r.get(k) or {}
-        rows.append([step, e.get('who') or who, e.get('date', ''), e.get('notes') or notes])
+        rows.append([tl(step), e.get('who') or tl(who), e.get('date', ''), e.get('notes') or tl(notes)])
     return rows
 
 def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', page='', img_base='', pdf_mode=False, variant='web'):
     _SEEN.clear()
+    _LANG[0] = sheet_lang(page, d)
     o = [head_html]
     if not pdf_mode: o.append(f'<p class="ts-kicker">Teacher sheet</p><p class="ts-title"><strong>{E(d["title"])}</strong></p>')
     o.append(f'<p class="ts-lead">{refs(d["lead"])}</p>')
     o.append(actions_html)
     if pdf_href:
         o.append(f'<p class="ts-download"><a href="{E(pdf_href)}" download>Download the teacher sheet (PDF): {E(d["title"])}</a></p>')
-    o.append('<div class="ts-made" role="note"><h3>How this sheet was made and checked</h3>'
-             '<p>Written and structured by Saving Planets, with SI support for research and first drafts. Every fact is traced to a numbered source in Sources and further reading. '
+    o.append('<div class="ts-made" role="note"><h3>' + tl('How this sheet was made and checked') + '</h3>'
+             '<p>' + tl('Written and structured by Saving Planets, with SI support for research and first drafts. Every fact is traced to a numbered source in Sources and further reading. ')
              + review_text(d) + '</p>'
-             f'<p class="ts-meta">Version {E(d["version"])}. Sources checked {E(d["sources_checked"])}. {E(review_status(d))}</p></div>')
-    glance = [[k, (f"Sources last checked {d['sources_checked']}. {review_status(d)}" if k == 'Last reviewed' else v)] for k, v in d['glance']]
-    o.append('<h3>At a glance</h3>' + table(['Item', 'Details'], glance, 'ts-table ts-glance'))
-    o.append('<h3>Big question and learning goals</h3>')
-    o.append(f'<p class="ts-bigq"><strong>Big question:</strong> {refs(d["big_question"])}</p>')
-    o.append('<p>By the end of the lesson, students will be able to:</p>' + ul(d['goals'], 'ol'))
-    o.append('<p>Success criteria, in student words:</p>' + ul(d['success']))
-    o.append('<h3>Teacher background</h3>')
+             '<p class="ts-meta">' + tl('Version {0}. Sources checked {1}. {2}').format(ltr(E(d["version"])), ltr(E(d["sources_checked"])), ltr(E(review_status(d)))) + '</p></div>')
+    glance = [[k, (tl('Sources last checked {0}. {1}').format(d['sources_checked'], review_status(d)) if k in ('Last reviewed', tl('Last reviewed')) else v)] for k, v in d['glance']]
+    o.append('<h3>' + tl('At a glance') + '</h3>' + table([tl('Item'), tl('Details')], glance, 'ts-table ts-glance'))
+    o.append('<h3>' + tl('Big question and learning goals') + '</h3>')
+    o.append(f'<p class="ts-bigq"><strong>{tl("Big question:")}</strong> {refs(d["big_question"])}</p>')
+    o.append('<p>' + tl('By the end of the lesson, students will be able to:') + '</p>' + ul(d['goals'], 'ol'))
+    o.append('<p>' + tl('Success criteria, in student words:') + '</p>' + ul(d['success']))
+    o.append('<h3>' + tl('Teacher background') + '</h3>')
     for h, p in d['background']:
-        o.append(f'<h4>{E(h)}</h4>' + (ul(p) if isinstance(p, list) else f'<p>{refs(p)}</p>'))
-    o.append('<h4>Words to teach</h4>' + table(['Word', 'Student-friendly meaning', 'Source'], d['words']))
-    o.append('<h4>Common mistakes and how to fix them</h4>' + ul(d['mistakes']))
-    o.append(f'<p class="ts-prereq"><strong>Skills students should already have:</strong> {refs(d["prereq"])}</p>')
-    o.append(f'<h3>Lesson plan: {d["plan_minutes"]} minutes</h3>')
-    o.append(table(['Stage', 'Minutes', 'What the teacher does', 'What students do and what you see'], d['plan'], 'ts-table ts-plan'))
-    o.append('<h4>Before class</h4>' + ul(d['prep']))
-    o.append(f'<h4>If you have less time</h4><p>{refs(d["short"])}</p>')
+        o.append(f'<h4>{ltr(E(h))}</h4>' + (ul(p) if isinstance(p, list) else f'<p>{refs(p)}</p>'))
+    o.append('<h4>' + tl('Words to teach') + '</h4>' + table([tl('Word'), tl('Student-friendly meaning'), tl('Source')], d['words']))
+    o.append('<h4>' + tl('Common mistakes and how to fix them') + '</h4>' + ul(d['mistakes']))
+    o.append(f'<p class="ts-prereq"><strong>{tl("Skills students should already have:")}</strong> {refs(d["prereq"])}</p>')
+    o.append('<h3>' + tl('Lesson plan: {0} minutes').format(ltr(str(d["plan_minutes"]))) + '</h3>')
+    o.append(table([tl('Stage'), tl('Minutes'), tl('What the teacher does'), tl('What students do and what you see')], d['plan'], 'ts-table ts-plan'))
+    o.append('<h4>' + tl('Before class') + '</h4>' + ul(d['prep']))
+    o.append(f'<h4>{tl("If you have less time")}</h4><p>{refs(d["short"])}</p>')
+    x = d.get('extension')
+    if x:  # Rule E21 (Dec 16, 2026): optional hands-on extension, in the teacher notes and on its own line in Sources
+        o.append(f'<h4 class="ts-ext-h">{tl("Optional hands-on extension")}</h4><p class="ts-ext">{refs(x["notes"])} <bdi dir="ltr"><a href="{E(x["url"])}">{E(x["url"])}</a></bdi></p>')
     if d.get('student_pages'):
         o.append(TS_FIG_CSS)
         # Approved-template layout: separate student pages, image cards, support, rubric, then the Answer Key on a new page.
         for sp in d['student_pages']:
-            o.append(f'<div class="ts-student"><h3>{E(sp["title"])}</h3>' + blocks(sp['blocks'], img_base) + '</div>')
+            o.append(f'<div class="ts-student"><h3>{ltr(E(sp["title"]))}</h3>' + blocks(sp['blocks'], img_base) + '</div>')
         if d.get('image_cards'):
             ic = d['image_cards']
-            o.append(f'<div class="ts-cards"><h3>{E(ic["title"])}</h3><p>{refs(ic["intro"])}</p>')
+            o.append(f'<div class="ts-cards"><h3>{ltr(E(ic["title"]))}</h3><p>{refs(ic["intro"])}</p>')
             for c in ic['cards']:
-                o.append(f'<figure class="ts-card"><figcaption class="ts-card-h"><strong>{E(c["title"])}</strong></figcaption>'
+                o.append(f'<figure class="ts-card"><figcaption class="ts-card-h"><strong>{ltr(E(c["title"]))}</strong></figcaption>'
                          f'<img src="{E(img_base + c["src"])}" alt="{E(c["alt"])}" loading="lazy">'
                          f'<p>{refs(c["caption"])}</p><p class="ts-credit">{refs(c["credit"])}</p></figure>')
             o.append('</div>')
-        o.append('<h3>Support, challenge and access</h3>' + table(['Need', 'What to offer'], d['support']))
-        o.append('<h3>How to assess it</h3>' + (f'<p>{refs(d["rubric_intro"])}</p>' if d.get('rubric_intro') else '') + table(d['rubric']['head'], d['rubric']['rows'], 'ts-table ts-rubric'))
+        o.append('<h3>' + tl('Support, challenge and access') + '</h3>' + table([tl('Need'), tl('What to offer')], d['support']))
+        o.append('<h3>' + tl('How to assess it') + '</h3>' + (f'<p>{refs(d["rubric_intro"])}</p>' if d.get('rubric_intro') else '') + table(d['rubric']['head'], d['rubric']['rows'], 'ts-table ts-rubric'))
         o.append(TS_PRINT_CSS)
         o.append(f'<div class="ts-key"><h3>{E(answer_key_label(page, d))}</h3>' + blocks(d['answers_blocks'], img_base) + '</div>')
     else:
@@ -210,31 +285,35 @@ def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', p
         o.append('</div>')
         o.append('<h3>Support, challenge and access</h3>' + table(['Need', 'What to offer'], d['support']))
         o.append('<h3>How to assess it</h3>' + table(d['rubric']['head'], d['rubric']['rows'], 'ts-table ts-rubric'))
-    o.append('<h3>How this helps save planets</h3><div class="ts-planet">'
-             f'<p><strong>For people:</strong> {refs(d["planet"]["people"])}</p>'
-             f'<p><strong>For nature:</strong> {refs(d["planet"]["nature"])}</p></div>')
-    o.append('<h3>How this lesson fits the standards</h3>')
-    o.append(table(['Standard', 'Official wording', 'How well it fits', 'What is and is not covered'], d['alignment'], 'ts-table ts-align'))
+    o.append('<h3>' + tl('How this helps save planets') + '</h3><div class="ts-planet">'
+             f'<p><strong>{tl("For people:")}</strong> {refs(d["planet"]["people"])}</p>'
+             f'<p><strong>{tl("For nature:")}</strong> {refs(d["planet"]["nature"])}</p></div>')
+    o.append('<h3>' + tl('How this lesson fits the standards') + '</h3>')
+    o.append(table([tl('Standard'), tl('Official wording'), tl('How well it fits'), tl('What is and is not covered')], d['alignment'], 'ts-table ts-align'))
     if d.get('dimensions'):
-        o.append('<h4>The three dimensions of NGSS learning</h4>' + table(d['dimensions']['head'], d['dimensions']['rows'], 'ts-table ts-dims'))
+        o.append('<h4>' + tl('The three dimensions of NGSS learning') + '</h4>' + table(d['dimensions']['head'], d['dimensions']['rows'], 'ts-table ts-dims'))
     o.append(f'<p class="ts-align-note">{refs(d["alignment_note"])}</p>')
     o.append(standards_html + '<!-- STD-SLOT -->')
-    o.append('<h3 id="ts-sources">Sources and further reading</h3>')
-    o.append(f'<p>Each source was opened and checked on {E(d["sources_checked"])}. Source numbers match the superscript numbers on this sheet: select a number to jump here, and the arrow beside a source to return to the text. ' + refs(d.get('endorse_note', 'This sheet was not reviewed or endorsed by NOAA, NASA, or the NGSS or Common Core organizations.')) + '</p><ol class="ts-sources">')
+    o.append('<h3 id="ts-sources">' + tl('Sources and further reading') + '</h3>')
+    o.append('<p>' + tl('Each source was opened and checked on {0}. Source numbers match the superscript numbers on this sheet: select a number to jump here, and the arrow beside a source to return to the text. ').format(ltr(E(d["sources_checked"]))) + refs(d.get('endorse_note', 'This sheet was not reviewed or endorsed by NOAA, NASA, or the NGSS or Common Core organizations.')) + '</p><ol class="ts-sources">')
     for i, (t, c, u, lic) in enumerate(d['sources'], 1):
-        o.append(f'<li id="ts-src-{i}">&ldquo;{E(t)},&rdquo; {E(c)}. <a href="{E(u)}" target="_blank" rel="noopener">{E(u)}</a>.' + (f' {E(lic)}.' if lic else '')
-                 + (f' <a class="ts-back" href="#ts-r{i}-1" aria-label="Back to where source {i} is cited" title="Back to the text">&#8593;</a>' if _SEEN.get(str(i)) else '') + '</li>')
+        tt = f'<bdi>{E(t)}</bdi>' if _LANG[0] in RTL else E(t)
+        uu = f'<bdi dir="ltr"><a href="{E(u)}" target="_blank" rel="noopener">{E(u)}</a></bdi>' if _LANG[0] in RTL else f'<a href="{E(u)}" target="_blank" rel="noopener">{E(u)}</a>'
+        o.append(f'<li id="ts-src-{i}">{tl("&ldquo;")}{tt}{tl(",&rdquo;")} {ltr(E(c))}. {uu}.' + (f' {ltr(E(lic))}.' if lic else '')
+                 + (f' <a class="ts-back" href="#ts-r{i}-1" aria-label="{E(tl("Back to where source {0} is cited").format(i))}" title="{E(tl("Back to the text"))}">&#8593;</a>' if _SEEN.get(str(i)) else '') + '</li>')
     o.append('</ol>')
+    if x:
+        o.append(f'<p class="ts-ext-line"><strong>{tl("Optional hands-on extension:")}</strong> {refs(x["line"])} <bdi dir="ltr"><a href="{E(x["url"])}">{E(x["url"])}</a></bdi></p>')
     teach_start = len(o)
     if d.get('source_extra'):
         for t_ in d['source_extra']: o.append(f'<p>{refs(t_)}</p>')
     if d.get('design'):
-        o.append(f'<h4>How this sheet is designed</h4><p>{E(d["design"])}</p>')
+        o.append(f'<h4>{tl("How this sheet is designed")}</h4><p>{ltr(E(d["design"]))}</p>')
     if d.get('credits'):
-        o.append(f'<h4>License and credits</h4><p>{E(d["credits"])}</p>')
+        o.append(f'<h4>{tl("License and credits")}</h4><p>{ltr(E(d["credits"]))}</p>')
     if d.get('site_links') and not d.get('teach_it_intro'):
         # Ocean sheets (Dec 6): short "On savingplanets.com" list.
-        o.append('<h4>On savingplanets.com</h4>' + '<ul class="ts-site-links">' + ''.join(f'<li><a href="{E(base + u)}">{E(t)}{(" (" + E(base + u) + ")") if base else ""}</a></li>' for t, u, *_ in d['site_links']) + '</ul>')
+        o.append('<h4>' + ltr(tl('On savingplanets.com')) + '</h4>' + '<ul class="ts-site-links">' + ''.join(f'<li><a href="{E(base + u)}">{ltr(E(t))}{(" (" + ltr(E(base + u)) + ")") if base else ""}</a></li>' for t, u, *_ in d['site_links']) + '</ul>')
     elif d.get('site_links'):
         teach_start = len(o)
         # Approved-template "Teach it with savingplanets.com" section (Webb, Dec 6): blurbs; QR codes in the PDF only.
@@ -255,11 +334,12 @@ def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', p
     if teach_html: del o[teach_start:]
     if d.get('further'):
         o.append(f'<p>{refs(d["further"])}</p>')
-    o.append('<div class="ts-review" role="note"><h3>' + ('Curriculum review' if curriculum_review(d) else 'Review log') + '</h3>'
+    o.append('<div class="ts-review" role="note"><h3>' + tl('Curriculum review' if curriculum_review(d) else 'Review log') + '</h3>'
              '<p>' + review_text(d) + '</p>'
-             + table(['Step', 'Who', 'Date', 'Notes'], review_rows(d), 'ts-table ts-log')
-             + ('<p>Tried this in class? Tell us how it went, or what to fix, through the Teachers and Schools section of the Contact page. Corrections are credited.</p>' if variant == 'tes' else '<p>Tried this in class? Tell us how it went, or what to fix, through the <a href="' + base + 'Contact.html#dept-teachers">Teachers and Schools section of the Contact page</a>' + (' (' + base + 'Contact.html#dept-teachers)' if base else '') + '. Corrections are credited.</p>') + '</div>')
+             + table([tl('Step'), tl('Who'), tl('Date:').rstrip(':'), tl('Notes')], review_rows(d), 'ts-table ts-log')
+             + ('<p>' + tl('Tried this in class? Tell us how it went, or what to fix, through the Teachers and Schools section of the Contact page. Corrections are credited.') + '</p>' if variant == 'tes' else '<p>Tried this in class? Tell us how it went, or what to fix, through the <a href="' + base + 'Contact.html#dept-teachers">Teachers and Schools section of the Contact page</a>' + (' (' + base + 'Contact.html#dept-teachers)' if base else '') + '. Corrections are credited.</p>') + '</div>')
     o.append(teach_html)
+    _LANG[0] = 'en'
     return ''.join(o)
 
 def standards_block(page):

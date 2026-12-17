@@ -32,6 +32,7 @@ Read this before changing anything. It applies to every assistant that edits thi
 
 ## Publishing
 - Teacher sheets go to Tes. Course study guides go to OER Commons.
+- Rule E21: every teacher sheet includes an optional hands-on extension link taken from its solution page's "Get Involved" section. It appears only inside the PDF/Word, in the teacher notes and on its own described line on the Sources page, never in titles, descriptions, covers or preview pages. The link must need no login, be directly relevant and non-commercial, and not come from Russia, China, North Korea or Iran. It doesn't count toward the one-savingplanets.com-link limit. (`scripts/teacher-sheet-v2-pdf.py` checks this, and the one-link limit, on every Tes and Arabic build.)
 - Nothing is published until it meets the platform's standard, then the STEM reviewer checks it, then the owner gives final approval.
 - Outreach emails are drafts only. The owner sends them.
 

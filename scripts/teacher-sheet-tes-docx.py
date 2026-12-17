@@ -3,7 +3,10 @@
 `teacher-sheet-v2-pdf.py --tes` writes next to the PDF in docs/tes/.
 Needs pandoc and python-docx. Usage: python3 scripts/teacher-sheet-tes-docx.py docs/tes/<slug>.html
 Letter page, Arial 11 pt, full-width tables with a repeating header row, and the student pages,
-image cards and Answer Key each starting on a new page (Tes checklist E9a)."""
+image cards and Answer Key each starting on a new page (Tes checklist E9a).
+Dec 16, 2026: Arabic editions (docs/tes/ar/<slug>.html, html lang="ar"): right-to-left paragraphs, tables and
+section, Arabic runs marked right-to-left in Noto Naskh Arabic (Arial for Latin letters and numbers), and the
+left-to-right runs the PDF isolates with <bdi dir="ltr"> kept left-to-right with Unicode LRE/PDF marks."""
 import os, re, subprocess, sys, tempfile
 import docx
 from docx.shared import Pt, Inches, RGBColor
@@ -13,6 +16,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = sys.argv[1]; out = src[:-5] + '.docx'
 html = open(src, encoding='utf8').read().replace('file://' + ROOT + '/', ROOT + '/')
 title = re.search(r'<h1>(.*?)</h1>', html, re.S).group(1)
+AR = bool(re.search(r'<html lang="ar"', html))
+m = re.search(r'<meta name="ts-breaks" content="([^"]*)">', html)
+BREAKS = [__import__('html').unescape(x) for x in m.group(1).split('|')] if m else []
+if AR:
+    # A plain number (digits, commas, a decimal point) already reads left to right; marking it can break it across lines.
+    html = re.sub(r'<bdi[^>]*>(.*?)</bdi>', lambda m: m.group(1) if re.fullmatch(r'[\d.,]+', m.group(1)) else '\u202a' + m.group(1) + '\u202c', html, flags=re.S)
 html = re.sub(r'<title>.*?</title>', '', html, flags=re.S)
 with tempfile.NamedTemporaryFile('w', suffix='.html', delete=False, encoding='utf8') as f: f.write(html); tmp = f.name
 raw = tmp[:-5] + '.docx'
@@ -34,7 +43,7 @@ for name, size in (('Heading 1', 20), ('Heading 2', 16), ('Heading 3', 14), ('He
         st.font.name = 'Arial'; st.font.size = Pt(size); st.font.bold = True; st.font.italic = False
         st.font.color.rgb = RGBColor(0x0B, 0x3D, 0x5C); st.paragraph_format.keep_with_next = True
 for p in D.paragraphs:
-    if p.style.name.startswith('Heading') and re.match(r'(Student page [A-Z]|Image cards|Answer Key)', p.text.strip()):
+    if p.style.name.startswith('Heading') and (re.match(r'(Student page [A-Z]|Image cards|Answer Key)', p.text.strip()) or p.text.strip().strip('\u202a\u202c') in BREAKS):
         p.paragraph_format.page_break_before = True
 TOTAL, MIN = 10080, 1150
 for t in D.tables:
@@ -62,9 +71,52 @@ for t in D.tables:
                 sh = OxmlElement('w:shd'); sh.set(qn('w:val'), 'clear'); sh.set(qn('w:color'), 'auto'); sh.set(qn('w:fill'), 'E8EEF2'); c._tc.get_or_add_tcPr().append(sh)
                 for p in c.paragraphs:
                     for run in p.runs: run.bold = True
+ARABIC = re.compile('[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]')
+def _set(parent, tag, **attrs):
+    for el in parent.findall(qn(tag)): parent.remove(el)
+    e = OxmlElement(tag)
+    for k, v in attrs.items(): e.set(qn('w:' + k), v)
+    parent.append(e); return e
+if AR:
+    # Right-to-left: styles get the Arabic font for complex script, every paragraph and table runs right to left.
+    for st in D.styles:
+        if st.type != 1: continue
+        rpr = st.element.get_or_add_rPr()
+        rf = rpr.find(qn('w:rFonts'))
+        if rf is None: rf = OxmlElement('w:rFonts'); rpr.insert(0, rf)
+        rf.set(qn('w:cs'), 'Noto Naskh Arabic')
+        if st.font.size: _set(rpr, 'w:szCs', val=str(int(st.font.size.pt * 2)))
+    body = D.element.body
+    for ppr_parent in body.iter(qn('w:p')):
+        ppr = ppr_parent.find(qn('w:pPr'))
+        if ppr is None: ppr = OxmlElement('w:pPr'); ppr_parent.insert(0, ppr)
+        if ppr.find(qn('w:bidi')) is None:
+            b = OxmlElement('w:bidi'); ppr.insert(1 if ppr.find(qn('w:pStyle')) is not None else 0, b)
+    for r in body.iter(qn('w:r')):
+        t = ''.join(x.text or '' for x in r.iter(qn('w:t')))
+        if not ARABIC.search(t): continue
+        rpr = r.find(qn('w:rPr'))
+        if rpr is None: rpr = OxmlElement('w:rPr'); r.insert(0, rpr)
+        if rpr.find(qn('w:rtl')) is None: rpr.append(OxmlElement('w:rtl'))
+        lang = rpr.find(qn('w:lang'))
+        if lang is None: lang = OxmlElement('w:lang'); rpr.append(lang)
+        lang.set(qn('w:bidi'), 'ar-JO')
+    for tbl in body.iter(qn('w:tbl')):
+        pr = tbl.find(qn('w:tblPr'))
+        if pr.find(qn('w:bidiVisual')) is None: pr.insert(1 if pr.find(qn('w:tblStyle')) is not None else 0, OxmlElement('w:bidiVisual'))
+    for sp in body.iter(qn('w:sectPr')):
+        if sp.find(qn('w:bidi')) is None: sp.append(OxmlElement('w:bidi'))
+    st = D.styles.element
+    dflt = st.find(qn('w:docDefaults'))
+    if dflt is not None:
+        rpr = dflt.find(qn('w:rPrDefault') + '/' + qn('w:rPr'))
+        if rpr is not None:
+            lang = rpr.find(qn('w:lang'))
+            if lang is None: lang = OxmlElement('w:lang'); rpr.append(lang)
+            lang.set(qn('w:bidi'), 'ar-JO')
 cp = D.core_properties
-cp.title = re.sub('<[^>]+>', '', title) + ': teacher sheet'; cp.author = 'Saving Planets'; cp.language = 'en-US'
-cp.comments = 'Saving Planets teacher sheet. CC BY-SA 4.0.'
+cp.title = re.sub('<[^>]+>', '', title).strip('\u202a\u202c') + (': ورقة المعلّم' if AR else ': teacher sheet'); cp.author = 'Saving Planets'; cp.language = 'ar' if AR else 'en-US'
+cp.comments = 'ورقة المعلّم من Saving Planets. CC BY-SA 4.0.' if AR else 'Saving Planets teacher sheet. CC BY-SA 4.0.'
 D.save(out); os.unlink(tmp); os.unlink(raw)
 # Tidy the saved file with the standard library (no zip tool needed): drop directory entries, and replace the
 # picture-file path pandoc leaves in each picture's inner description (pic:cNvPr) with the real alt text (wp:docPr).
