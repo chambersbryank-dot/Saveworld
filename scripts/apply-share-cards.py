@@ -199,7 +199,7 @@ PAGES = {
     'Intro_to_Aerospace_Engineering.html': 'f15',
     'Aircraft_Performance.html': 'x59',
     'Sustainable_Aviation.html': 'x59',
-    'Physics_I.html': 'f15',
+    # 'Physics_I.html': Dec 17 2026, now its own per-language course card (scripts/course-og.py), kept on rerun
     'Dynamics.html': 'f15',
     'Aerospace_Structures.html': 'wing',
     'Mechanics_of_Materials.html': 'wing',
