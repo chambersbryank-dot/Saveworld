@@ -58,7 +58,7 @@ jobs:
           [[ "$page" =~ ^[A-Za-z0-9_]+\.html$ ]] && [ -f "$page" ] || { echo "::error::Bad page '$page'"; exit 1; }
           echo "page=$page" >> "$GITHUB_OUTPUT"
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with: { python-version: '3.12' }
       - name: Python packages and fonts
         run: |
