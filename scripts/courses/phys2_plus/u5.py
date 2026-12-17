@@ -1,5 +1,5 @@
 """Unit 5: Magnetic Fields and Forces. English first (Dec 16 2026); every answer worked by hand."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -88,3 +88,5 @@ U = {
   T('MIT’s course notes, problem sets and solutions for electricity and magnetism.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (Dec 16 2026)

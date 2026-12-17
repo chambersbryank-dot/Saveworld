@@ -1,5 +1,5 @@
 """Unit 1: Charge, Coulomb's Law and Electric Fields. English first (Dec 16 2026); every answer worked by hand."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -88,3 +88,5 @@ U = {
  ('Open Yale Courses: PHYS 201', 'https://oyc.yale.edu/physics/phys-201', T('The full course, with lecture videos, transcripts and problem sets.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (Dec 16 2026)
