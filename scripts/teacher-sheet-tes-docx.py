@@ -44,6 +44,15 @@ for name, size in (('Heading 1', 20), ('Heading 2', 16), ('Heading 3', 14), ('He
     if st is not None:
         st.font.name = 'Arial'; st.font.size = Pt(size); st.font.bold = True; st.font.italic = False
         st.font.color.rgb = RGBColor(0x0B, 0x3D, 0x5C); st.paragraph_format.keep_with_next = True
+if AR:
+    # Dec 16 2026 (review of #772): blank writing lines just before a page break can spill onto a page of their own and leave
+    # it blank (Copernicus page 5, Coral page 6). Drop the empty paragraphs right before each new student page, answer key or card page.
+    ps = D.paragraphs
+    for i, p in enumerate(ps):
+        if p.style.name.startswith('Heading') and p.text.strip().strip('\u202a\u202c') in BREAKS:
+            k = i - 1
+            while k >= 0 and not ps[k].text.replace('\xa0', '').strip() and not ps[k]._p.xpath('.//w:drawing'):
+                ps[k]._p.getparent().remove(ps[k]._p); k -= 1
 for p in D.paragraphs:
     if p.style.name.startswith('Heading') and (re.match(r'(Student page [A-Z]|Image cards|Answer Key)', p.text.strip()) or p.text.strip().strip('\u202a\u202c') in BREAKS):
         p.paragraph_format.page_break_before = True

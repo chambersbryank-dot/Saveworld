@@ -66,7 +66,7 @@ U = {
  C(T('Voltage source to ground'), T('Fixes that node voltage; no KCL equation needed there')),
  C(T('Supernode equation'), T('KCL around the pair, plus v_a − v_b = V of the source')),
  C(T('Current source on the outside edge'), T('Fixes that mesh current')),
- C(T('Supermesh'), T('KVL around two meshes that share a current source, plus i_a − i_b = I')),
+ C(T('Supermesh: the equations'), T('KVL around two meshes that share a current source, plus i_a − i_b = I')),
  C(T('Conductance matrix diagonal'), T('Sum of conductances at the node')),
  C(T('Conductance matrix off-diagonal'), T('Minus the conductance between the two nodes')),
  C(T('Cramer’s rule'), 'xₖ = det(Aₖ)/det(A)'),
