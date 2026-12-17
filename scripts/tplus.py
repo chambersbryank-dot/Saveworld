@@ -177,11 +177,12 @@ def tex_slot(tex):
 
 # Dec 16 2026 (Chief of Staff review of Physics II): raw "X_L" subscripts in visible text become X<sub>L</sub>.
 # Only text nodes in <body> outside script/style/title/template/annotation/svg are touched, and never a word holding a URL.
-SUB_RE = re.compile(r'(?<=[A-Za-zΑ-Ωα-ωϕεθΦΔμ₀₁₂])_((?:rms|enc|max|min|eq|total|final|photon|net|avg|ext|in|out)(?![a-z])|[A-Za-z0-9](?![a-z0-9]))')
+# a subscript is one capital with its lower-case/digit tail (v_A1, a_Gx) or a lower-case/digit run that stops at a capital (A_yB_y, nqv_dA)
+SUB_RE = re.compile(r'(?<=[A-Za-zΑ-Ωα-ωϕεθΦΔμ₀₁₂])_([A-Z]/[A-Z](?![A-Za-z])|[A-Z][a-z0-9]*|[a-z0-9]+)')  # r_B/A: B relative to A
 
 
 def sub_text(t):
-    return re.sub(r'\S+', lambda w: w.group(0) if re.search(r'https?:|www\.|v=|youtu|\.json|\.webp', w.group(0)) else SUB_RE.sub(r'<sub>\1</sub>', w.group(0)), t)
+    return re.sub(r'\S+', lambda w: w.group(0) if re.search(r'https?:|www\.|[?&]v=|youtu|\.json|\.webp', w.group(0)) else SUB_RE.sub(r'<sub>\1</sub>', w.group(0)), t)
 
 
 def sub_html(s):
@@ -347,6 +348,8 @@ class Course:
 
     def films_html(self, lang, n, vids):
         Lb = AW.LABELS[lang]
+        if not vids:
+            return ''
         v = vids[0]
         out = [f'<div class="crs-film-feature" id="u{n}-watch">{self.player(lang, v)}<h4>{E(Lb[v["tier"]])}</h4>'
                f'<p><a href="{EA(v["page"])}" rel="noopener" lang="en">{E(v["title"])}</a> ({E(AW._shared(lang, "in English"))})</p>'
@@ -376,7 +379,8 @@ class Course:
             links = [f'<a href="#{pid}">{t(self.panel(pid)["short"])}</a>' for pid in u['refresh']]
             joined = links[0] if len(links) == 1 else (', '.join(links[:-1]) + L(self.CFG['and'], lang) + links[-1])
             ref = f'<p class="crs-refresh">{L(self.CFG["refresh"], lang).format(links=joined)}</p>'
-        vids = [self.vid(f, tier, why) for f, tier, why in u['films']]
+        # Dec 16 2026 (owner: keep building): a film whose length and date are not in yet is left out until they arrive, never guessed
+        vids = [self.vid(f, tier, why) for f, tier, why in u['films'] if f not in self.CFG.get('films_pending', ())]
         x = x[:k] + ref + self.films_html(lang, n, vids) + x[k:]
         # 2. objectives
         i = x.index('<ul class="crs-obj">')
