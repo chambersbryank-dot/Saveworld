@@ -1,6 +1,6 @@
 """Unit 8: Thin-Walled Pressure Vessels and Combined Loading. English first (Dec 17 2026); every numeric answer worked by hand and
 re-computed in Python before it went in."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 from .course import L14, SB14
 
 U = {
@@ -73,3 +73,5 @@ U = {
  ('Strength of Materials, Chapter 14: Combined Loads', SB14, T('Combined normal and shear stresses, with worked examples (free open textbook).')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (owner OK on the English, Dec 17 2026 10:17 HST)

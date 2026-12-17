@@ -158,4 +158,14 @@ CFG['fix_text'] = [  # hero title in mixed case, as Calc I (pre-review checklist
     ('crs-t-line2">SCIENZA DELLE COSTRUZIONI (ENGR&nbsp;213)', 'crs-t-line2">Scienza delle costruzioni (ENGR&nbsp;213)')]
 
 # exact fixes to cards that come from the base page: Units 8 and 9 both had a "Superposition" card (pre-review checklist, Dec 17 2026)
-CFG['fix_cards'] = {(8, 'en'): {4: ('Superposition of stresses', None)}}
+CFG['fix_cards'] = {(8, 'en'): {4: ('Superposition of stresses', None)},
+                    (8, 'fr'): {4: ('Superposition des contraintes', None)},
+                    (8, 'es'): {4: ('Superposición de tensiones', None)},
+                    (8, 'ar'): {4: ('تراكب الإجهادات', None)},
+                    (8, 'it'): {4: ('Sovrapposizione delle tensioni', None)},
+                    (8, 'he'): {4: ('סופרפוזיציה של מאמצים', None)}}
+
+# translation pass (owner OK on the English, Dec 17 10:17 HST): the five other languages come from tr_course.py and tr_u1.py … tr_u10.py
+from .common import tr as _tr  # noqa: E402
+for _k in ('refresh', 'toolkit', 'how'):
+    CFG[_k] = _tr(CFG[_k])

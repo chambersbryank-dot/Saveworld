@@ -1,6 +1,6 @@
 """Unit 4: Torsion of Circular Shafts and Power Transmission. English first (Dec 17 2026); every numeric answer worked by hand and
 re-computed in Python before it went in."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 from .course import L22
 
 PH = 'https://phet.colorado.edu/en/simulations/'
@@ -72,3 +72,5 @@ U = {
  ('PhET: Torque', PH + 'torque', T('Turn a platform and see how force and lever arm make torque.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (owner OK on the English, Dec 17 2026 10:17 HST)

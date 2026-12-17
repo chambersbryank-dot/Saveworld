@@ -1,6 +1,6 @@
 """Unit 1: Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety. English first (Dec 17 2026); every numeric answer
 worked by hand and re-computed in Python before it went in."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -71,3 +71,5 @@ U = {
  ('PhET: Balancing Act', PH + 'balancing-act', T('Practice the equilibrium that gives every internal force.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (owner OK on the English, Dec 17 2026 10:17 HST)

@@ -1,6 +1,6 @@
 """Unit 3: Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress. English first (Dec 17 2026); every numeric answer
 worked by hand and re-computed in Python before it went in."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 from .course import L7
 
 U = {
@@ -78,3 +78,5 @@ U = {
  ('OpenStax University Physics 2: Thermal Expansion', 'https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion', T('Expansion coefficients and thermal stress.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (owner OK on the English, Dec 17 2026 10:17 HST)
