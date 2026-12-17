@@ -445,7 +445,7 @@ class Course:
         i2 = x.index('<form class="crs-quiz"')
         form = elem(x, i2)
         sec = u['sec']
-        src, srcname = self.osx(sec)[1], f'{self.CFG["book"]["name"]}, {sec}'
+        src, srcname = self.sec_src(sec)
         quiz = []
         for f in re.finditer(r'<fieldset data-ok="(\d+)">(.*?)</fieldset>', form, re.S):
             body = f.group(2)
@@ -516,6 +516,9 @@ class Course:
         if isinstance(sec, tuple):
             B = self.CFG['other_books'][sec[0]]
             return self.osx_any(sec)[1], f'{B.get("name", B["short"])}, {sec[1]}'
+        if sec.startswith('https://'):  # Dec 16 2026 (Circuits): a topic the course book does not cover cites a free lecture in CFG['web']
+            W = self.CFG['web'][sec]
+            return sec, f'{W[3].split("]. ", 1)[-1]}, {W[2]}'
         return self.osx(sec)[1], f'{self.CFG["book"]["name"]}, {sec}'
 
     def lab(self, k):

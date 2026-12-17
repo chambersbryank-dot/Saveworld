@@ -109,7 +109,7 @@ CFG = {
 CFG['ux'] = __import__('ux_courses').UX['dynamics']
 
 # the same fixes as Physics II after Chief of Staff's design review (Dec 16 2026)
-CFG['css_v'] = {'courses.css': '20261216g', 'mobile-fix.css': '20261216g'}   # dynamics added to the Calc I course-id lists; same versions as Calc I and Physics II
+CFG['css_v'] = {'courses.css': '20261216h', 'mobile-fix.css': '20261216h'}   # dynamics added to the Calc I course-id lists; same versions as Calc I and Physics II
 CFG['spread_ok'] = True      # right answers spread over the option positions
 CFG['subs'] = True           # v_G in visible text becomes v<sub>G</sub>, in the page and in the quiz and card banks
 # banner ribbon (Chief of Staff's Physics II review, fix 2): the ribbon font has no combining dot (U+0307), and an attribute cannot hold <sub>
