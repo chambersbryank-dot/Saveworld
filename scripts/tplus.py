@@ -177,11 +177,12 @@ def tex_slot(tex):
 
 # Dec 16 2026 (Chief of Staff review of Physics II): raw "X_L" subscripts in visible text become X<sub>L</sub>.
 # Only text nodes in <body> outside script/style/title/template/annotation/svg are touched, and never a word holding a URL.
-SUB_RE = re.compile(r'(?<=[A-Za-zΑ-Ωα-ωϕεθΦΔμ₀₁₂])_((?:rms|enc|max|min|eq|total|final|photon|net|avg|ext|in|out)(?![a-z])|[A-Za-z0-9](?![a-z0-9]))')
+# a subscript is one capital with its lower-case/digit tail (v_A1, a_Gx) or a lower-case/digit run that stops at a capital (A_yB_y, nqv_dA)
+SUB_RE = re.compile(r'(?<=[A-Za-zΑ-Ωα-ωϕεθΦΔμ₀₁₂])_([A-Z]/[A-Z](?![A-Za-z])|[A-Z][a-z0-9]*|[a-z0-9]+)')  # r_B/A: B relative to A
 
 
 def sub_text(t):
-    return re.sub(r'\S+', lambda w: w.group(0) if re.search(r'https?:|www\.|v=|youtu|\.json|\.webp', w.group(0)) else SUB_RE.sub(r'<sub>\1</sub>', w.group(0)), t)
+    return re.sub(r'\S+', lambda w: w.group(0) if re.search(r'https?:|www\.|[?&]v=|youtu|\.json|\.webp', w.group(0)) else SUB_RE.sub(r'<sub>\1</sub>', w.group(0)), t)
 
 
 def sub_html(s):

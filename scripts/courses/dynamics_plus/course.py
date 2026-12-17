@@ -104,3 +104,11 @@ CFG = {
 
 # the Calculus I master design (scripts/course_ux.py), Dec 16 2026
 CFG['ux'] = __import__('ux_courses').UX['dynamics']
+
+# the same fixes as Physics II after Chief of Staff's design review (Dec 16 2026)
+CFG['css_v'] = '20261216e'   # dynamics added to the Calc I course-id lists in assets/courses.css and assets/mobile-fix.css
+CFG['spread_ok'] = True      # right answers spread over the option positions
+CFG['subs'] = True           # v_G in visible text becomes v<sub>G</sub>, in the page and in the quiz and card banks
+# banner ribbon (Chief of Staff's Physics II review, fix 2): the ribbon font has no combining dot (U+0307), and an attribute cannot hold <sub>
+CFG['fix_text'] = [('aₜ = v̇', 'aₜ = dv/dt'), ('V_g = mgh', 'T = ½mv²')]
+
