@@ -1,0 +1,240 @@
+{
+ "slug": "copernicus-marine-ocean-forecast-grid-lesson",
+ "drop": [
+  "tasks",
+  "answers",
+  "data_table",
+  "tasks_intro"
+ ],
+ "replace": [
+  [
+   "Print Tasks 1 to 3, or project them.",
+   "Print Student pages A and B for each student, or project them. Keep the Answer Key pages back until students have finished."
+  ]
+ ],
+ "set": {
+  "extension_required": true,
+  "glance": [
+   [
+    "Subject",
+    "Earth and space science (ocean observation and forecasting), with math (multiplying and dividing large numbers, rates and unit conversion)"
+   ],
+   [
+    "Age and grade",
+    "Ages 11 to 14, grades 6 to 8"
+   ],
+   [
+    "Time",
+    "60 minutes in class, about 15 minutes to prepare"
+   ],
+   [
+    "What is included",
+    "Teacher guide, timed plan, two student pages with a table of real numbers, support options, rubric, Answer Key, standards and sources. PDF and editable Word versions."
+   ],
+   [
+    "Materials",
+    "Printed or projected student tasks, pencils, calculators"
+   ],
+   [
+    "Safety",
+    "Classroom only. No special safety needs."
+   ],
+   [
+    "Classroom trial",
+    "Not yet trialed in a classroom."
+   ]
+  ],
+  "student_pages": [
+   {
+    "title": "Student page A: the service in numbers",
+    "blocks": [
+     {
+      "namedate": 1
+     },
+     {
+      "p": "All numbers in the table come from the sources in brackets. Task 3 uses made-up practice statements, labeled as such."
+     },
+     {
+      "table": {
+       "head": [
+        "Fact",
+        "Number",
+        "Source"
+       ],
+       "rows": [
+        [
+         "Website visits in 2025",
+         "over 1.6 million",
+         "[1]"
+        ],
+        [
+         "Data downloaded in 2025",
+         "almost 15,000 terabytes",
+         "[1]"
+        ],
+        [
+         "Data requests in 2025",
+         "more than 11 billion",
+         "[1]"
+        ],
+        [
+         "Grid steps per degree, global forecast",
+         "12 (1/12 degree)",
+         "[3][4]"
+        ],
+        [
+         "Native grid size (columns × rows)",
+         "4,320 × 2,041",
+         "[4]"
+        ],
+        [
+         "Depth levels",
+         "50, from 0 to 5,500 m",
+         "[3]"
+        ],
+        [
+         "Forecast length",
+         "10 days, updated daily",
+         "[3][4]"
+        ]
+       ],
+       "cls": "ts-table ts-data"
+      }
+     },
+     {
+      "h": "Task 1: how big is an average download?"
+     },
+     {
+      "ol": [
+       "Change 15,000 terabytes to megabytes (1 terabyte = 1,000,000 megabytes). Then divide by 11 billion requests to find the average download per request.",
+       "The report says \"almost\" 15,000 terabytes and \"more than\" 11 billion requests. Is the true average a little more or a little less than your answer? Explain.",
+       "Divide 11 billion requests by 1.6 million visits. Why should you not say \"each visit made this many requests\"?"
+      ]
+     },
+     {
+      "writing": 3
+     },
+     {
+      "h": "Task 2: the forecast grid"
+     },
+     {
+      "ol": [
+       "There are 360 degrees around the globe and 12 grid steps per degree. How many grid columns is that? Does it match the table?",
+       "Multiply columns by rows (4,320 × 2,041) to find the number of grid points in one level.",
+       "Multiply by the 50 levels. How many values does one 3D variable, such as temperature, hold at one moment? Write the answer in words.",
+       "The levels go from 0 to 5,500 m. What is the average spacing between levels? The sources do not say whether the spacing is even, so say what your answer does and does not tell you."
+      ]
+     },
+     {
+      "writing": 3
+     }
+    ]
+   },
+   {
+    "title": "Student page B: measured or calculated, and the big question",
+    "blocks": [
+     {
+      "namedate": 1
+     },
+     {
+      "h": "Task 3: measured or calculated?"
+     },
+     {
+      "ol": [
+       "Practice statements (made up for this lesson). Write M for measured or C for calculated by a model: (A) \"A float read 4.5 °C at 1,000 m.\" (B) \"The forecast shows the surface current at 0.5 m/s in five days.\" (C) \"A satellite measured the sea surface temperature this morning.\" (D) \"The forecast sea level for tomorrow at one grid point.\"",
+       "The product page lists sea level, sea surface temperature and in-situ profiles as observations fed into the model [3]. Why would feeding in measurements help a forecast?",
+       "A fisher asks whether the 10-day forecast is as trustworthy as tomorrow's. What would you say, and what information would you want before deciding?"
+      ]
+     },
+     {
+      "writing": 3
+     },
+     {
+      "h": "Exit task: answer the big question"
+     },
+     {
+      "ol": [
+       "Write a claim about whether a forecast from this service is a measurement or a calculation. Include two numbers with source numbers, one limit, and one sentence of reasoning."
+      ]
+     },
+     {
+      "writing": 5
+     }
+    ]
+   }
+  ],
+  "answers_blocks": [
+   {
+    "p": "Teacher only. Keep the answer key pages back when you hand out the student pages."
+   },
+   {
+    "h": "Task 1"
+   },
+   {
+    "ol": [
+     "15,000 × 1,000,000 = 15,000,000,000 megabytes. 15,000,000,000 ÷ 11,000,000,000 ≈ 1.36 megabytes per request.",
+     "A little less. The report says \"almost\" 15,000 terabytes, so the true total is slightly smaller, and \"more than\" 11 billion requests, so the true count is slightly larger [1]. A smaller total divided by a larger count gives a smaller answer.",
+     "11,000,000,000 ÷ 1,600,000 ≈ 6,875. The report lists visits and requests as separate counts and does not say every request came from a website visit [1], so the division does not describe one visit."
+    ]
+   },
+   {
+    "h": "Task 2"
+   },
+   {
+    "ol": [
+     "360 × 12 = 4,320 columns, which matches the table [4].",
+     "4,320 × 2,041 = 8,817,120, about 8.8 million points per level.",
+     "8,817,120 × 50 = 440,856,000, about 441 million values (four hundred forty-one million).",
+     "5,500 ÷ 50 = 110 m on average. It is only an average: the sources do not say the levels are evenly spaced, so it does not tell you the spacing at any one depth."
+    ]
+   },
+   {
+    "h": "Task 3"
+   },
+   {
+    "ol": [
+     "A: M. B: C. C: M. D: C.",
+     "Measurements keep the calculation close to what is really happening, so errors do not grow unchecked. The sources list the inputs but do not give accuracy numbers, so the lesson does not say how much better.",
+     "A strong answer says forecasts are usually less certain further ahead, that these sources do not give accuracy figures for day 10 versus day 1, and that the fisher should look at the service's quality documents or at how past forecasts compared with measurements."
+    ]
+   },
+   {
+    "h": "Exit task (strong answer)"
+   },
+   {
+    "p": "A forecast from this service is mostly a calculation that is kept close to real measurements. The product page lists its source as numerical models and lists observations fed into it, such as sea surface temperature and in-situ profiles [3], and the grid holds about 441 million values for one 3D variable, far more than anyone could measure directly. One limit is that these sources do not say how accurate the forecast is at 10 days, so a user should check the quality documents before relying on it."
+   }
+  ],
+  "rubric_intro": "Score each row 1 to 3. Use the rows as a conversation guide, not a grade for the whole lesson.",
+  "design": "Planned backward from the goals (Understanding by Design). Taught in five stages (5E model). Support and challenge follow the CAST Universal Design for Learning Guidelines. Text contrast meets WCAG 2.2 level AA.",
+  "endorse_note": "This sheet was not reviewed or endorsed by Copernicus Marine Service, Mercator Ocean International, the European Union, or the NGSS or Common Core organizations.",
+  "site_links": [
+   [
+    "Copernicus Marine Service: the lesson page, with its Five W's and sources",
+    "Copernicus_Marine.html"
+   ]
+  ],
+  "extension": {
+   "notes": "Optional, after the exit task: let students open one of the free data viewers listed on the Copernicus Marine home page and find a map of sea surface temperature or ocean currents. Ask: is this map a measurement or a forecast, and how can you tell?",
+   "line": "Copernicus Marine Service home page, with its free data viewers for beginners and experts. For the optional extension in the lesson plan.",
+   "url": "https://marine.copernicus.eu/"
+  },
+  "review_required": [
+   "fact_check",
+   "founder"
+  ],
+  "review": {
+   "fact_check": {
+    "who": "Founder",
+    "date": "December 16, 2026",
+    "notes": "Fact check: Founder approved Dec 16, 2026, after a check of every fact against its numbered source."
+   },
+   "founder": {
+    "who": "Founder",
+    "date": "December 16, 2026",
+    "notes": "Approved for Tes (English and Arabic editions)."
+   }
+  },
+  "version": "2.1"
+ }
+}
