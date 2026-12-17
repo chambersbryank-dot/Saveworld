@@ -12,7 +12,17 @@
   var root = document.documentElement, banks = {}, ours = false;
 
   function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
-  function txt(tag, cls, t) { var e = document.createElement(tag); if (cls) e.className = cls; e.textContent = t; return e; }
+  // Dec 16 2026: quiz and card text may hold <sub>/<sup>; only those two tags become elements
+  function txt(tag, cls, t) {
+    var e = document.createElement(tag); if (cls) e.className = cls;
+    var cur = e, stk = [];
+    String(t).split(/(<\/?su[bp]>)/).forEach(function (p) {
+      var m = /^<(\/?)(su[bp])>$/.exec(p);
+      if (m) { if (m[1]) { if (stk.length) cur = stk.pop(); } else { var x = document.createElement(m[2] === 'sub' ? 'sub' : 'sup'); cur.appendChild(x); stk.push(cur); cur = x; } }
+      else if (p) cur.appendChild(document.createTextNode(p));
+    });
+    return e;
+  }
   function bdi(t) { var b = document.createElement('bdi'); b.dir = 'ltr'; b.textContent = t; return b; }
 
   function bank(unit) {  // the unit's quiz + flashcard file (prefetched so the print dialog opens straight from the tap)

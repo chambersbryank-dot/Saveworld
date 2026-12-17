@@ -76,7 +76,7 @@ U = {
  C(T('LC frequency in hertz'), 'f = 1/(2π√(LC))'),
  C(T('Mechanical twin of an LC circuit'), T('A mass on a spring: L plays the mass and 1/C the spring constant.')),
  C(T('RLC circuit with no source'), T('Oscillates with an amplitude that dies away as the resistor turns energy into heat')),
- C(T('Mutual inductance'), T('M links two coils: ε₂ = −M dI₁/dt')),
+ C(T('Inductors in series (no shared flux)'), T('L = L₁ + L₂, like resistors in series')),
  C(T('What inductance depends on'), T('The coil’s shape and the material inside it, not the current')),
  C(T('Why switching off can spark'), T('A sudden drop in current makes a large L dI/dt.')),
 ],

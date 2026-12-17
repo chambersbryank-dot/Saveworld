@@ -79,7 +79,7 @@ U = {
  C(T('Handy photon formula'), 'E (eV) ≈ 1,240 / λ (nm)'),
  C(T('The spectrum, longest to shortest'), T('Radio, microwave, infrared, visible, ultraviolet, X-rays, gamma rays')),
  C(T('Visible light'), T('About 400 nm (violet) to 700 nm (red)')),
- C(T('Speed of light'), T('c = 3.00 × 10⁸ m/s in a vacuum')),
+ C(T('Law of reflection'), T('The angle of reflection equals the angle of incidence, both measured from the normal')),
  C(T('Index of refraction'), 'n = c/v'),
  C(T('Polarized light'), T('Light whose E field oscillates along a single direction')),
  C(T('Unpolarized light through one polarizer'), T('Half the intensity gets through.')),

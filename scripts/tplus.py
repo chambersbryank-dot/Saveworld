@@ -174,6 +174,48 @@ def tex_slot(tex):
     return f'\x01EQ{len(TEX) - 1}\x01'
 
 
+
+# Dec 16 2026 (Chief of Staff review of Physics II): raw "X_L" subscripts in visible text become X<sub>L</sub>.
+# Only text nodes in <body> outside script/style/title/template/annotation/svg are touched, and never a word holding a URL.
+SUB_RE = re.compile(r'(?<=[A-Za-zΑ-Ωα-ωϕεθΦΔμ₀₁₂])_((?:rms|enc|max|min|eq|total|final|photon|net|avg|ext|in|out)(?![a-z])|[A-Za-z0-9](?![a-z0-9]))')
+
+
+def sub_text(t):
+    return re.sub(r'\S+', lambda w: w.group(0) if re.search(r'https?:|www\.|v=|youtu|\.json|\.webp', w.group(0)) else SUB_RE.sub(r'<sub>\1</sub>', w.group(0)), t)
+
+
+def sub_html(s):
+    b = s.find('<body')
+    out, i, skip = [s[:b]], b, []
+    for m in re.finditer(r'<(/?)(script|style|title|template|annotation|svg|textarea)\b[^>]*>|<[^>]*>', s[b:]):
+        j = b + m.start()
+        if not skip:
+            out.append(sub_text(s[i:j]))
+        else:
+            out.append(s[i:j])
+        out.append(m.group(0))
+        i = b + m.end()
+        if m.group(2):
+            if m.group(1):
+                if skip and skip[-1] == m.group(2):
+                    skip.pop()
+            elif not m.group(0).endswith('/>'):
+                skip.append(m.group(2))
+    out.append(sub_text(s[i:]) if not skip else s[i:])
+    return ''.join(out)
+
+
+def sub_banks(banks):
+    for n, (quiz, cards) in banks.items():
+        for q in quiz:
+            for k in ('q', 'why'):
+                q[k] = sub_text(q[k])
+            if 'opts' in q:
+                q['opts'] = [sub_text(o) for o in q['opts']]
+        for c in cards:
+            c['f'], c['b'] = sub_text(c['f']), sub_text(c['b'])
+    return banks
+
 def render_tex(pages):
     if not TEX:
         return pages
@@ -215,7 +257,7 @@ def course_scripts(s, lang):
     pre = '' if lang == 'en' else '../'
     m = re.search(r'assets/courses\.js\?v=[^"]+" defer></script>', s)
     add = (f'<script src="{pre}assets/courses/nasa-film.js?v=20261209a" defer></script>'
-           f'<script src="{pre}assets/courses/check.js?v=20261204a" defer></script>')
+           f'<script src="{pre}assets/courses/check.js?v=20261216d" defer></script>')
     return s[:m.end()] + add + s[m.end():]
 
 
@@ -412,13 +454,21 @@ class Course:
             why_t = L(u['quiz_why'][k1], lang) if k1 in u.get('quiz_why', {}) else h2t(why, lang)
             quiz.append({'type': 'mc', 'topic': L(u['title'], lang), 'q': h2t(q, lang), 'opts': [h2t(o, lang) for o in opts],
                          'ok': int(f.group(1)), 'why': why_t, 'src': q_src, 'srcName': q_name})
-        for qq in u['quiz_add']:
+        for j, qq in enumerate(u['quiz_add']):
             s2 = qq.get('sec') or sec
             q_src, q_name = self.sec_src(s2)
             item = {'type': qq['type'], 'topic': L(u['title'], lang), 'q': iso(L(qq['q'], lang), lang), 'ok': qq['ok'],
                     'why': iso(L(qq['why'], lang), lang), 'src': q_src, 'srcName': q_name}
             if qq['type'] == 'mc':
                 item['opts'] = [iso(L(o, lang), lang) for o in qq['opts']]
+                if self.CFG.get('spread_ok'):
+                    # Dec 16 2026 (Chief of Staff review): the unit files list the right answer first; spread it over
+                    # the positions so a printed quiz does not give it away. Same rotation in every language.
+                    k = len(item['opts'])
+                    pos = (j + n) % k
+                    sh = (pos - item['ok']) % k
+                    item['opts'] = item['opts'][-sh:] + item['opts'][:-sh] if sh else item['opts']
+                    item['ok'] = (item['ok'] + sh) % k
             quiz.append(item)
         for q in quiz:
             if q['type'] == 'mc':
@@ -739,6 +789,10 @@ class Course:
             nsrc, ncit = st['sources'], st['citations']
         if hook and hasattr(hook, 'post'):
             s = hook.post(s, lang, ROOT)
+        for a_, b_ in self.CFG.get('fix_text', []):  # Dec 16 2026: exact fixes to text that comes from the base page (e.g. banner formulas)
+            s = s.replace(a_, b_)
+        if self.CFG.get('subs'):
+            s, banks = sub_html(s), sub_banks(banks)
         return s, banks, nsrc, ncit
 
     def run(self, write=True):
@@ -759,6 +813,9 @@ class Course:
         os.makedirs(f'assets/courses/{self.cid}', exist_ok=True)
         for lang, s in pages.items():
             p = self.page if lang == 'en' else f'{lang}/{self.page}'
+            if self.CFG.get('css_v'):
+                # Dec 16 2026: a course added to the shared course-id lists needs the new stylesheet versions
+                s = re.sub(r'(assets/(?:courses|mobile-fix)\.css\?v=)\w+', r'\g<1>' + self.CFG['css_v'], s)
             open(p, 'w', encoding='utf8').write(s)
             for n, (quiz, cards) in allbanks[lang].items():
                 with open(f'assets/courses/{self.cid}/u{n}.{lang}.json', 'w', encoding='utf8') as f:

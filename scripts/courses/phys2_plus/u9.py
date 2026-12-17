@@ -78,7 +78,7 @@ U = {
  C(T('Why the grid uses high voltage'), T('For the same power, a higher V means a lower I and a much lower I²R loss.')),
  C(T('Why the grid uses AC'), T('Transformers need a changing current to change the voltage.')),
  C(T('Reactance'), T('The opposition of an inductor or capacitor to AC, in ohms')),
- C(T('Impedance'), T('The total opposition to AC: Z = √(R² + (X_L − X_C)²)')),
+ C(T('Power in an ideal inductor or capacitor on AC'), T('Zero on average: energy flows in and comes back out each cycle')),
 ],
 'deeper': [
  ('PhET: Circuit Construction Kit: AC', PH + 'circuit-construction-kit-ac', T('Build AC circuits with resistors, inductors and capacitors and watch the phase between current and voltage.')),
