@@ -74,9 +74,17 @@ LBL['ar']['Before release, the sheet is reviewed for classroom use and curriculu
     'يراجعون المنهج ويساعدون في بنائه، وليسوا مؤلفي المادة العلمية.')
 LBL['ar']['Before release, every fact is checked by a person against its numbered source, and the sheet is approved by the Founder.'] = (
     'قبل النشر، يدقّق شخص كل معلومة مقابل مصدرها المرقّم، ويوافق المؤسس على الورقة.')
+def url_vis(u):
+    """Line-break hints after "/" and "-" in a URL, but not inside "://" or after its last character."""
+    return re.sub(r'(?<!:)(?<!:/)([/-])(?!/)(?=.)', r'\1<wbr>', u)
+def url_rtl(u, href=None):
+    """Dec 16, 2026 (Chief of Staff review of #772): in a right-to-left sheet a URL goes on its own line, as one left-to-right
+    run that wraps only after "/" or "-" and never mixes with the Arabic around it."""
+    vis = url_vis(E(u))
+    return f'<br><span class="ts-url" dir="ltr"><a href="{E(href or u)}" target="_blank" rel="noopener">{vis}</a></span>'
 def tl(s):
     return LBL.get(_LANG[0], {}).get(s, s)
-_LTR = re.compile(r"(?<![\w\[&#;/.\-])([A-Za-z0-9][A-Za-z0-9 .,:/×÷=+\-−–_%°²³⁻¹·~≈≤≥()|^]*[A-Za-z0-9%°²³¹)])|(?<![\w\[&#;])([A-Za-z0-9])(?![\w])")
+_LTR = re.compile(r"(?<![\w\[&#;/.\-])([A-Za-z0-9][A-Za-z0-9 .,:/×÷=+\-−–_%°²³⁻¹·~≈≤≥()|^]*[A-Za-z0-9%°²³¹)/])|(?<![\w\[&#;])([A-Za-z0-9])(?![\w])")
 def ltr(t):
     """In a right-to-left sheet, isolate already-escaped Latin, number, formula and URL runs as left-to-right."""
     if _LANG[0] not in RTL: return t
@@ -84,6 +92,10 @@ def ltr(t):
         x = m.group(0); tail = ''
         while x.endswith(')') and x.count(')') > x.count('('): x, tail = x[:-1], ')' + tail   # a closing bracket of the Arabic sentence stays outside
         x = x.rstrip(' .,:'); rest = m.group(0)[len(x):len(m.group(0)) - len(tail)] + tail
+        mu = re.search(r'(?:https?://)?[A-Za-z0-9.-]+\.[a-z]{2,}/\S*', x) if x else None
+        if mu:   # a web address in a sentence goes on a line of its own; any words before it stay in the sentence
+            pre = x[:mu.start()].rstrip()
+            return ((f'<bdi dir="ltr">{pre}</bdi> ' if pre else '') + '<br><span class="ts-url" dir="ltr">' + url_vis(mu.group(0)) + '</span><br>' + rest.lstrip())
         return f'<bdi dir="ltr">{x}</bdi>{rest}' if x else m.group(0)
     return _LTR.sub(wrap, t)
 def _cite_links(group, sep):
@@ -248,7 +260,7 @@ def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', p
     o.append(f'<h4>{tl("If you have less time")}</h4><p>{refs(d["short"])}</p>')
     x = d.get('extension')
     if x:  # Rule E21 (Dec 16, 2026): optional hands-on extension, in the teacher notes and on its own line in Sources
-        o.append(f'<h4 class="ts-ext-h">{tl("Optional hands-on extension")}</h4><p class="ts-ext">{refs(x["notes"])} <bdi dir="ltr"><a href="{E(x["url"])}">{E(x["url"])}</a></bdi></p>')
+        o.append(f'<h4 class="ts-ext-h">{tl("Optional hands-on extension")}</h4><p class="ts-ext">{refs(x["notes"])} ' + (url_rtl(x["url"]) if _LANG[0] in RTL else f'<bdi dir="ltr"><a href="{E(x["url"])}">{E(x["url"])}</a></bdi>') + '</p>')
     if d.get('student_pages'):
         o.append(TS_FIG_CSS)
         # Approved-template layout: separate student pages, image cards, support, rubric, then the Answer Key on a new page.
@@ -299,11 +311,16 @@ def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', p
     for i, (t, c, u, lic) in enumerate(d['sources'], 1):
         tt = f'<bdi>{E(t)}</bdi>' if _LANG[0] in RTL else E(t)
         uu = f'<bdi dir="ltr"><a href="{E(u)}" target="_blank" rel="noopener">{E(u)}</a></bdi>' if _LANG[0] in RTL else f'<a href="{E(u)}" target="_blank" rel="noopener">{E(u)}</a>'
+        if _LANG[0] in RTL:  # URL last, on its own line
+            o.append(f'<li id="ts-src-{i}">{tl("&ldquo;")}{tt}{tl(",&rdquo;")} {ltr(E(c))}.' + (f' {ltr(E(lic))}.' if lic else '')
+                     + (f' <a class="ts-back" href="#ts-r{i}-1" aria-label="{E(tl("Back to where source {0} is cited").format(i))}" title="{E(tl("Back to the text"))}">&#8593;</a>' if _SEEN.get(str(i)) else '')
+                     + url_rtl(u) + '</li>')
+            continue
         o.append(f'<li id="ts-src-{i}">{tl("&ldquo;")}{tt}{tl(",&rdquo;")} {ltr(E(c))}. {uu}.' + (f' {ltr(E(lic))}.' if lic else '')
                  + (f' <a class="ts-back" href="#ts-r{i}-1" aria-label="{E(tl("Back to where source {0} is cited").format(i))}" title="{E(tl("Back to the text"))}">&#8593;</a>' if _SEEN.get(str(i)) else '') + '</li>')
     o.append('</ol>')
     if x:
-        o.append(f'<p class="ts-ext-line"><strong>{tl("Optional hands-on extension:")}</strong> {refs(x["line"])} <bdi dir="ltr"><a href="{E(x["url"])}">{E(x["url"])}</a></bdi></p>')
+        o.append(f'<p class="ts-ext-line"><strong>{tl("Optional hands-on extension:")}</strong> {refs(x["line"])} ' + (url_rtl(x["url"]) if _LANG[0] in RTL else f'<bdi dir="ltr"><a href="{E(x["url"])}">{E(x["url"])}</a></bdi>') + '</p>')
     teach_start = len(o)
     if d.get('source_extra'):
         for t_ in d['source_extra']: o.append(f'<p>{refs(t_)}</p>')
@@ -313,7 +330,10 @@ def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', p
         o.append(f'<h4>{tl("License and credits")}</h4><p>{ltr(E(d["credits"]))}</p>')
     if d.get('site_links') and not d.get('teach_it_intro'):
         # Ocean sheets (Dec 6): short "On savingplanets.com" list.
-        o.append('<h4>' + ltr(tl('On savingplanets.com')) + '</h4>' + '<ul class="ts-site-links">' + ''.join(f'<li><a href="{E(base + u)}">{ltr(E(t))}{(" (" + ltr(E(base + u)) + ")") if base else ""}</a></li>' for t, u, *_ in d['site_links']) + '</ul>')
+        if _LANG[0] in RTL and base:
+            o.append('<h4>' + ltr(tl('On savingplanets.com')) + '</h4>' + '<ul class="ts-site-links">' + ''.join(f'<li><a href="{E(base + u)}">{ltr(E(t))}</a>{url_rtl(base + u)}</li>' for t, u, *_ in d['site_links']) + '</ul>')
+        else:
+            o.append('<h4>' + ltr(tl('On savingplanets.com')) + '</h4>' + '<ul class="ts-site-links">' + ''.join(f'<li><a href="{E(base + u)}">{ltr(E(t))}{(" (" + ltr(E(base + u)) + ")") if base else ""}</a></li>' for t, u, *_ in d['site_links']) + '</ul>')
     elif d.get('site_links'):
         teach_start = len(o)
         # Approved-template "Teach it with savingplanets.com" section (Webb, Dec 6): blurbs; QR codes in the PDF only.

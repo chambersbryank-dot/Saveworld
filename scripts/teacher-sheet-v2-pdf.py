@@ -2,7 +2,7 @@
 """Build the downloadable teacher PDF for each v2 teacher sheet (Dec 6, 2026), from the same data file as the
 website block: data/teacher-sheets/en/<Page>.json -> assets/teacher-sheets/<Page>-teacher-sheet.pdf.
 Run this first, then scripts/teacher-sheet-v2.py (which links the PDF only if it exists).
-Needs Python Playwright and Chrome (or Playwright's Chromium); for --ar, also Noto Naskh Arabic installed for Chrome (the page footer uses system fonts: copy assets/fonts/noto-naskh-arabic/*.ttf to ~/.local/share/fonts, then fc-cache). Usage: python3 scripts/teacher-sheet-v2-pdf.py [--tes|--ar] [Page.html ...]  (--tes: Tes version into docs/tes/; --ar: Arabic edition from data/teacher-sheets/ar/ into docs/tes/ar/)"""
+Needs Python Playwright and Chrome (or Playwright's Chromium); --ar also needs pdffonts and pdftotext (poppler-utils) for the font and footer check. Usage: python3 scripts/teacher-sheet-v2-pdf.py [--tes|--ar] [Page.html ...]  (--tes: Tes version into docs/tes/; --ar: Arabic edition from data/teacher-sheets/ar/ into docs/tes/ar/)"""
 import importlib.util, json, os, sys, glob, asyncio, html, tempfile
 spec = importlib.util.spec_from_file_location('tsv2', os.path.join(os.path.dirname(__file__), 'teacher-sheet-v2.py'))
 T = importlib.util.module_from_spec(spec); spec.loader.exec_module(T)
@@ -27,11 +27,14 @@ h3,h4{break-after:avoid} tr{break-inside:avoid}
 CSS_AR = """
 @font-face{font-family:SPNaskh;font-style:normal;font-weight:400;src:url("@F@NotoNaskhArabic-Regular.ttf") format("truetype");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
 @font-face{font-family:SPNaskh;font-style:normal;font-weight:500 800;src:url("@F@NotoNaskhArabic-Bold.ttf") format("truetype");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
-html body.pranjay.soln-page .teacher-box,html body.pranjay.soln-page .teacher-box *{font-family:SPMont,SPNaskh,serif !important}
+@font-face{font-family:SPMath;src:url("@K@KaTeX_Main-Regular.woff2") format("woff2");unicode-range:U+2200-22FF}
+html body.pranjay.soln-page .teacher-box,html body.pranjay.soln-page .teacher-box *{font-family:SPMont,SPNaskh,SPMath,serif !important}
 html body.pranjay.soln-page .teacher-box{line-height:1.65 !important}
 html body.pranjay.soln-page .teacher-box :is(h1,h3,h4){line-height:1.45 !important}
 bdi[dir=ltr]{unicode-bidi:isolate}
-""".replace('@F@', FONT + 'noto-naskh-arabic/')
+.ts-url{display:inline-block;max-width:100%;direction:ltr;unicode-bidi:isolate;text-align:left;overflow-wrap:normal;word-break:normal}
+.ts-u{display:inline-block;white-space:nowrap}
+""".replace('@F@', FONT + 'noto-naskh-arabic/').replace('@K@', 'file://' + os.getcwd() + '/assets/vendor/katex/fonts/')
 # Fixed text around the sheet body (kicker, licence, footer, PDF title), per language. English is unchanged.
 DOC_LBL = {'en': {'kicker': 'Saving Planets &middot; Teacher sheet', 'title_suffix': ' | Saving Planets teacher sheet',
                   'imgs_yes': ' The photographs on the Image cards keep their own licenses, credited on each card.', 'imgs_no': ' No third-party images are used.',
@@ -40,10 +43,36 @@ DOC_LBL = {'en': {'kicker': 'Saving Planets &middot; Teacher sheet', 'title_suff
                   'pdf_title': '{title}: teacher sheet (grades 6-8, 60-minute lesson)', 'pdf_lang': 'en-US', 'dir': ''},
            'ar': {'kicker': 'Saving Planets &middot; ورقة المعلّم', 'title_suffix': ' | ورقة المعلّم من Saving Planets',
                   'imgs_yes': ' تحتفظ الصور في بطاقات الصور بتراخيصها الخاصة، وهي منسوبة إلى أصحابها على كل بطاقة.', 'imgs_no': ' لا تُستخدم صور من جهات أخرى.',
-                  'tes_lic': 'النص الأصلي: &copy; Saving Planets، مرخّص بموجب <bdi dir="ltr">CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</bdi>. المعلومات ملك لمصادرها، وهي منسوبة إليها أعلاه.{imgs}',
+                  'tes_lic': 'النص الأصلي: &copy; Saving Planets، مرخّص بموجب <bdi dir="ltr">CC BY-SA 4.0</bdi>. المعلومات ملك لمصادرها، وهي منسوبة إليها أعلاه.{imgs}'
+                             '<br><span class="ts-url" dir="ltr">https://creativecommons.org/<wbr>licenses/<wbr>by-<wbr>sa/<wbr>4.0/</span>',
                   'footer': '<span dir="rtl">ورقة المعلّم من Saving Planets &middot; {title} &middot; صفحة <span class="pageNumber"></span> من <span class="totalPages"></span></span>',
                   'pdf_title': '{title}: ورقة المعلّم (الصفوف 6-8، درس مدته 60 دقيقة)', 'pdf_lang': 'ar', 'dir': ' dir="rtl"'}}
 def lang_of(d): return 'ar' if d.get('lang') == 'ar' else 'en'
+def check_pdf(out, d):
+    """Dec 16, 2026: every font in an Arabic PDF must be Noto Naskh Arabic, Montserrat or (for math signs such as ≈) KaTeX Main: no fallback, and every footer must
+    read "… من …" and "صفحة N من M"."""
+    import re, subprocess
+    if lang_of(d) != 'ar': return
+    fonts = subprocess.run(['pdffonts', out], capture_output=True, text=True, check=True).stdout.splitlines()[2:]
+    bad = [f.split()[0] for f in fonts if f.strip() and not re.search(r'\+(NotoNaskhArabic|Montserrat|KaTeX_Main)', f.split()[0])]
+    if bad: raise SystemExit(f'{out}: fallback fonts in the PDF: {sorted(set(bad))}')
+    from pypdf import PdfReader
+    n = len(PdfReader(out).pages)
+    for k in range(1, n + 1):
+        t = subprocess.run(['pdftotext', '-f', str(k), '-l', str(k), '-y', '745', '-H', '47', '-x', '0', '-W', '612', out, '-'],
+                           capture_output=True, text=True, check=True).stdout
+        t = re.sub(r'[\s\u0651\u200e\u200f\u202a-\u202e\u2066-\u2069]', '', t)   # pdftotext splits words and moves the shadda
+        if 'ورقةالمعلممن' not in t or f'صفحة{k}من{n}' not in t:
+            raise SystemExit(f'{out}: footer of page {k} does not read "… من …" and "صفحة {k} من {n}": {t!r}')
+    # and every page above the footer must still show its content (the footer layer is laid over the page)
+    import tempfile as _tf, glob as _g
+    with _tf.TemporaryDirectory() as td:
+        subprocess.run(['pdftoppm', '-r', '20', '-gray', '-y', '0', '-H', '190', '-W', '170', out, td + '/p'], check=True)
+        from PIL import Image
+        for f in sorted(_g.glob(td + '/p*')):
+            im = Image.open(f); dark = sum(1 for v in im.tobytes() if v < 160)
+            if dark < 40: raise SystemExit(f'{out}: {os.path.basename(f)} looks blank above the footer')
+    print('pdf check ok', out, f'({n} pages; footer "صفحة N من {n}" on every page; no fallback fonts)')
 def doc(page, d, variant='web'):
     L = DOC_LBL[lang_of(d)]
     body = T.render(d, f'<p class="ts-kicker">{L["kicker"]}</p><h1>{T.E(d["title"])}</h1>', '', '', None, 'https://www.savingplanets.com/', page=page, img_base=IMG_BASE, pdf_mode=True, variant=variant)
@@ -114,6 +143,7 @@ def check(page, d, src, required_ext):
     import re
     from urllib.parse import urlparse
     probs = []
+    src = src.replace('<wbr>', '')   # line-break hints inside right-to-left URLs
     lg = lang_of(d); want = 'savingplanets.com/' + ('ar/' if lg == 'ar' else '') + page
     found = {re.sub(r'^(https?://)?(www\.)?', '', m.rstrip('.,')) for m in re.findall(r'(?:https?://)?(?:www\.)?savingplanets\.com/[^\s"<>)]*', src)}
     if found != {want}: probs.append(f'one-link rule: expected only {want}, found {sorted(found)}')
@@ -134,6 +164,35 @@ def check(page, d, src, required_ext):
         if len(line) != 1 or u not in line[0]: probs.append('E21: extension missing its own line in Sources')
     if probs: raise SystemExit(f'{page} ({lg}): ' + '; '.join(probs))
     print('check ok', page, lg, '(E21 extension: ' + (x['url'] if x else 'none, older English Tes edition') + ')')
+
+async def stamp_footer(pg, out, d):
+    """Dec 16, 2026 (review of #772): Chrome's own footer cannot use the page's fonts, so in an Arabic PDF the footer
+    ("ورقة المعلّم من Saving Planets · title · صفحة N من M") is printed as a page of its own, in Noto Naskh Arabic and
+    Montserrat, and laid over each page with pypdf. check_pdf() then fails the build if any other font appears."""
+    from pypdf import PdfReader, PdfWriter
+    n = len(PdfReader(out).pages)
+    L = DOC_LBL['ar']['footer']
+    t = html.escape(d['title'])
+    pages = ''.join(f'<div class="pg"><div class="ft">{L.replace("<span class=\"pageNumber\"></span>", str(k)).replace("<span class=\"totalPages\"></span>", str(n)).format(title=t)}</div></div>'
+                    for k in range(1, n + 1))
+    src = (f'<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>{CSS}{CSS_AR}@page{{size:Letter;margin:0}}html,body{{margin:0;background:transparent !important}}'
+           '.pg{position:relative;width:215.9mm;height:279.4mm;break-after:page;overflow:hidden}'
+           '.ft{position:absolute;left:15mm;right:15mm;bottom:7mm;text-align:center;font-family:SPMont,SPNaskh;font-size:8px;color:#555}</style></head>'
+           f'<body>{pages}</body></html>')
+    with tempfile.NamedTemporaryFile('w', suffix='.html', delete=False, encoding='utf8') as f:
+        f.write(src); tmp = f.name
+    await pg.goto('file://' + tmp); await pg.wait_for_timeout(200)
+    fpdf = tmp[:-5] + '.pdf'
+    await pg.pdf(path=fpdf, format='Letter', print_background=False, margin=dict(top='0', bottom='0', left='0', right='0'))
+    body, foot = PdfReader(out), PdfReader(fpdf)
+    assert len(foot.pages) == n, (len(foot.pages), n)
+    w = PdfWriter(clone_from=body)
+    for k in range(n):
+        w.pages[k].merge_page(foot.pages[k])
+    # the footer layer must not hide the page: it may hold only the footer line
+    if any(len((foot.pages[k].extract_text() or '').strip()) > 400 for k in range(n)): raise SystemExit('footer layer holds more than the footer')
+    with open(out, 'wb') as f2: w.write(f2)
+    os.unlink(tmp); os.unlink(fpdf)
 
 async def build(pages, variant='web'):
     from playwright.async_api import async_playwright
@@ -159,13 +218,16 @@ async def build(pages, variant='web'):
             with tempfile.NamedTemporaryFile('w', suffix='.html', delete=False, encoding='utf8') as f:
                 f.write(src); tmp = f.name
             await pg.goto('file://' + tmp); await pg.wait_for_timeout(200)
-            kw = dict(path=out, format='Letter', print_background=True, display_header_footer=True,
+            ar = lang_of(d) == 'ar'
+            kw = dict(path=out, format='Letter', print_background=True, display_header_footer=not ar,
                       header_template='<span></span>',
-                      footer_template='<div style="font-size:8px;width:100%;text-align:center;color:#555' + (';font-family:\'Noto Naskh Arabic\',serif' if lang_of(d) == 'ar' else '') + '">' + DOC_LBL[lang_of(d)]['footer'].format(title=html.escape(d["title"])) + '</div>',
+                      footer_template='<div style="font-size:8px;width:100%;text-align:center;color:#555">' + DOC_LBL[lang_of(d)]['footer'].format(title=html.escape(d["title"])) + '</div>',
                       margin=dict(top='16mm', bottom='18mm', left='15mm', right='15mm'))
             try: await pg.pdf(tagged=True, outline=True, **kw)
             except TypeError: await pg.pdf(**kw)
-            os.unlink(tmp); stamp(out, d); print('pdf', out)
+            if ar:
+                await stamp_footer(pg, out, d)
+            os.unlink(tmp); stamp(out, d); check_pdf(out, d); print('pdf', out)
         await b.close()
 if __name__ == '__main__':
     args = sys.argv[1:]

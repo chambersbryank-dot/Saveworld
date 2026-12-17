@@ -21,6 +21,8 @@ m = re.search(r'<meta name="ts-breaks" content="([^"]*)">', html)
 BREAKS = [__import__('html').unescape(x) for x in m.group(1).split('|')] if m else []
 if AR:
     # A plain number (digits, commas, a decimal point) already reads left to right; marking it can break it across lines.
+    # a URL (on its own line in the PDF) becomes one left-to-right run that may break only after "/" or "-" (zero-width space)
+    html = re.sub(r'<span class="ts-url" dir="ltr">(.*?)</span>', lambda m: '\u202a' + m.group(1).replace('<wbr>', '\u200b') + '\u202c', html, flags=re.S)
     html = re.sub(r'<bdi[^>]*>(.*?)</bdi>', lambda m: m.group(1) if re.fullmatch(r'[\d.,]+', m.group(1)) else '\u202a' + m.group(1) + '\u202c', html, flags=re.S)
 html = re.sub(r'<title>.*?</title>', '', html, flags=re.S)
 with tempfile.NamedTemporaryFile('w', suffix='.html', delete=False, encoding='utf8') as f: f.write(html); tmp = f.name
