@@ -4,6 +4,7 @@ keywords = course name, course code, "free self-study course" (in the language),
 its first comma or colon). Used Dec 17 to replace the old localized Kids Planet Map tag on 26 courses (fr, es, ar, it, he)
 and add the English tag. kw(page, lang) returns (content, unit phrases).
 """
+import re, html, sys
 L=['en','fr','es','ar','it','he']
 FREE={'en':'free self-study course','fr':'cours gratuit en autonomie','es':'curso gratuito de autoestudio','ar':'مقرر مجاني للتعلم الذاتي','it':'corso gratuito in autoapprendimento','he':'קורס חינמי ללימוד עצמי'}
 KIDS=('Carte de la planète pour les enfants','Mapa del planeta para niños','Mappa del pianeta per bambini','خريطة الكوكب للأطفال','מפת כוכב הלכת לילדים')
