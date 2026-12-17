@@ -130,3 +130,17 @@ CFG['fix_text'] = [  # hero title in mixed case, as Calc I (pre-review checklist
 from .common import tr as _tr  # noqa: E402
 for _k in ('refresh', 'toolkit', 'how'):
     CFG[_k] = _tr(CFG[_k])
+
+# Dec 17 2026 follow-up (owner OK): two original cards repeated a front. Unit 5 card 4 ("Moment about an axis", û·(r × F))
+# repeated Unit 3 and Unit 5's own "Moment about an axis: formula" card, so it now gives the sign rule instead; the Italian
+# Unit 8 card 2 (center of gravity) was a second "Baricentro" and is now "Centro di gravità".
+_LRI, _PDI = '\u2066', '\u2069'
+CFG['fix_cards'] = {
+    (5, 'en'): {3: ('Moment about an axis: sign', 'M_a > 0: with your right thumb along û, your fingers curl the way the force turns the body.')},
+    (5, 'fr'): {3: ('Moment par rapport à un axe : signe', 'M_a > 0 : pouce droit le long de û, les doigts s’enroulent dans le sens où la force fait tourner le corps.')},
+    (5, 'es'): {3: ('Momento respecto a un eje: signo', 'M_a > 0: con el pulgar derecho a lo largo de û, los dedos se curvan en el sentido en que la fuerza gira el cuerpo.')},
+    (5, 'ar'): {3: ('العزم حول محور: الإشارة', f'{_LRI}M_a > 0{_PDI}: إذا وُضع إبهام اليد اليمنى على امتداد {_LRI}û{_PDI} التفّت الأصابع في الاتجاه الذي تدير فيه القوة الجسم.')},
+    (5, 'it'): {3: ('Momento rispetto a un asse: segno', 'M_a > 0: con il pollice destro lungo û, le dita si piegano nel verso in cui la forza fa ruotare il corpo.')},
+    (5, 'he'): {3: ('מומנט סביב ציר: סימן', f'{_LRI}M_a > 0{_PDI}: כשאגודל יד ימין לאורך {_LRI}û{_PDI}, האצבעות מתעקלות בכיוון שבו הכוח מסובב את הגוף.')},
+    (8, 'it'): {1: ('Centro di gravità', None)},
+}
