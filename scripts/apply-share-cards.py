@@ -213,9 +213,8 @@ PAGES = {
     'Thermodynamics.html': 'artemis',
     'Spacecraft_Design.html': 'artemis',
     'Orbital_Mechanics.html': 'artemis',
-    'Calculus_I.html': 'artemis',
-    'Calculus_II.html': 'artemis',
-    # 'Calculus_III.html': Dec 17 2026, now its own per-language course card (scripts/calc3-og.py), kept below on rerun
+    # 'Calculus_I.html', 'Calculus_II.html', 'Calculus_III.html': Dec 17 2026, now their own per-language course cards
+    # (scripts/course-og.py), kept below on rerun
     'Differential_Equations.html': 'artemis',
     'Avionics_Systems_Engineering.html': 'cockpit',
     'Flight_Dynamics_Controls.html': 'cockpit',
