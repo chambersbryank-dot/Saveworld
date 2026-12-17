@@ -120,4 +120,13 @@ CFG['css_v'] = {'courses.css': '20261216i', 'mobile-fix.css': '20261216i'}   # s
 CFG['spread_ok'] = True      # right answers spread over the option positions
 CFG['subs'] = True           # F_x in visible text becomes F<sub>x</sub>, in the page and in the quiz and card banks
 CFG['fix_text'] = [  # hero title in mixed case, as Calc I (pre-review checklist)
-    ('crs-t-line2">STATICS (ENGR&nbsp;211)', 'crs-t-line2">Statics (ENGR&nbsp;211)')]
+    ('crs-t-line2">STATICS (ENGR&nbsp;211)', 'crs-t-line2">Statics (ENGR&nbsp;211)'),
+    ('crs-t-line2">STATIQUE (ENGR&nbsp;211)', 'crs-t-line2">Statique (ENGR&nbsp;211)'),
+    ('crs-t-line2">ESTÁTICA (ENGR&nbsp;211)', 'crs-t-line2">Estática (ENGR&nbsp;211)'),
+    ('crs-t-line2">STATICA (ENGR&nbsp;211)', 'crs-t-line2">Statica (ENGR&nbsp;211)')]
+
+
+# translation pass (owner OK on the English, Dec 17 00:13 HST): the five other languages come from tr_course.py
+from .common import tr as _tr  # noqa: E402
+for _k in ('refresh', 'toolkit', 'how'):
+    CFG[_k] = _tr(CFG[_k])

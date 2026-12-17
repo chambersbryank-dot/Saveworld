@@ -1,5 +1,5 @@
 """Unit 7: Frames and Machines. English first (Dec 16 2026); every numeric answer worked by hand and re-computed in Python before it went in."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -71,3 +71,5 @@ U = {
  ('PhET: Balancing Act', PH + 'balancing-act', T('Explore lever balance by placing masses at different distances.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (Dec 17 2026)
