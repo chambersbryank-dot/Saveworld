@@ -1,5 +1,5 @@
 """Unit 4: Rigid-Body Equilibrium in 2D. English first (Dec 16 2026); every numeric answer worked by hand and re-computed in Python before it went in."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -74,3 +74,5 @@ U = {
  ('Engineering Statics, Ch. 5: Rigid Body Equilibrium', 'https://engineeringstatics.org/Chapter_05.html', T('The free textbook chapter, with worked examples.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (Dec 17 2026)

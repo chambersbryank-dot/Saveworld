@@ -1,5 +1,5 @@
 """Unit 6: Trusses, Method of Joints and Method of Sections. English first (Dec 16 2026); every numeric answer worked by hand and re-computed in Python before it went in."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -71,3 +71,5 @@ U = {
  ('Engineering Statics, 6.5: Method of Sections', 'https://engineeringstatics.org/method-of-sections.html', T('Cutting a truss to find one member force.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (Dec 17 2026)

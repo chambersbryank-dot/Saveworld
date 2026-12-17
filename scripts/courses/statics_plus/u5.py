@@ -1,5 +1,5 @@
 """Unit 5: Rigid-Body Equilibrium in 3D. English first (Dec 16 2026); every numeric answer worked by hand and re-computed in Python before it went in."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -57,7 +57,7 @@ U = {
 ],
 'cards_add': [
  C(T('3D equilibrium equations'), 'ΣF_x = ΣF_y = ΣF_z = 0,  ΣM_x = ΣM_y = ΣM_z = 0'),
- C(T('Ball-and-socket'), T('Three forces, no couples')),
+ C(T('Ball-and-socket joint: reactions'), T('Three forces, no couples')),
  C(T('Journal bearing'), T('Two forces perpendicular to the shaft (couples only if it is the only bearing)')),
  C(T('Thrust bearing'), T('Three forces: it also stops sliding along the shaft')),
  C(T('Hinge'), T('Forces in three directions and couples about the two axes across the pin')),
@@ -67,7 +67,7 @@ U = {
  C(T('Flat plate, vertical loads'), T('Use ΣF_z, ΣM_x and ΣM_y')),
  C(T('Partially constrained'), T('Too few or badly placed reactions for some loads')),
  C(T('Redundant support'), T('More reactions than equations: statically indeterminate')),
- C(T('Unit vector along a cable'), T('Write the tension as T·û, one unknown T')),
+ C(T('Cable force in 3D'), T('Write the tension as T·û, one unknown T')),
  C(T('Scalar triple product'), T('û · (r × F) as a 3 × 3 determinant')),
  C(T('Check in 3D'), T('Vertical reactions add up to vertical loads')),
 ],
@@ -76,3 +76,5 @@ U = {
  ('MIT OpenCourseWare: 2.001 Mechanics and Materials I', 'https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/', T('Equilibrium problem sets that lead into Mechanics of Materials.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (Dec 17 2026)

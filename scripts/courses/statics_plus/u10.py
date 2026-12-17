@@ -1,5 +1,5 @@
 """Unit 10: Friction. English first (Dec 16 2026); every numeric answer worked by hand and re-computed in Python before it went in."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -73,3 +73,5 @@ U = {
  ('Engineering Statics, Ch. 9: Friction', 'https://engineeringstatics.org/Chapter_09.html', T('Dry friction, slipping vs tipping, wedges and belts.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (Dec 17 2026)
