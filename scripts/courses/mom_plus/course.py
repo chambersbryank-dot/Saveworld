@@ -33,11 +33,11 @@ def film_who(source):
     return _film_who(source)
 
 
-# The license of these videos is not stated in Chief of Staff's note, so the note names YouTube's terms (true either way), not a license.
+# License: Chief of Staff checked all 10 videos live on YouTube, Dec 17 2026 10:07 HST: none use Creative Commons; all are under the Standard YouTube License.
 _YT_TERMS = 'https://www.youtube.com/t/terms'
 FILM_META = dict(_FILM_META)
 FILM_META['Jeff Hanson'] = dict(
-    lic='not stated', lic_url=_YT_TERMS, terms_url=_YT_TERMS,
+    lic='Standard YouTube License', lic_url=_YT_TERMS, terms_url=_YT_TERMS,
     terms=T('YouTube Terms of Service', 'Conditions d’utilisation de YouTube', 'Términos del servicio de YouTube', 'شروط خدمة YouTube', 'Termini di servizio di YouTube', 'תנאי השימוש של YouTube'),
     vidnote=T('Embedded from the creator’s public YouTube channel for free study; Saving Planets is not affiliated with or endorsed by the creator.',
               'Vidéo intégrée depuis la chaîne YouTube publique de son auteur, pour l’étude gratuite ; Saving Planets n’est ni affilié à l’auteur ni approuvé par lui.',
