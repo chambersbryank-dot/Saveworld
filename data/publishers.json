@@ -16,7 +16,7 @@
         "courses"
       ],
       "first_verified": "2026-11-19",
-      "last_verified": "2026-12-14"
+      "last_verified": "2026-12-17"
     },
     {
       "organization": "MERLOT",
@@ -52,6 +52,40 @@
       ],
       "first_verified": "2026-12-15",
       "last_verified": "2026-12-15"
+    },
+    {
+      "organization": "Tes",
+      "description": {
+        "en": "Teaching resources for the world’s teachers",
+        "fr": "Ressources pour les enseignants du monde",
+        "es": "Recursos para docentes de todo el mundo",
+        "ar": "موارد تعليمية لمعلمي العالم",
+        "it": "Risorse per gli insegnanti di tutto il mondo",
+        "he": "משאבי הוראה למורים בכל העולם"
+      },
+      "url": "https://www.tes.com/",
+      "kinds": [
+        "teacher_sheets"
+      ],
+      "first_verified": "2026-12-16",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "organization": "QUBES",
+      "description": {
+        "en": "Biology and math educators’ community hub",
+        "fr": "Communauté d’enseignants en biologie et maths",
+        "es": "Comunidad docente de biología y matemáticas",
+        "ar": "مجتمع لمعلمي الأحياء والرياضيات",
+        "it": "Comunità di docenti di biologia e matematica",
+        "he": "קהילת מורים לביולוגיה ולמתמטיקה"
+      },
+      "url": "https://qubeshub.org/",
+      "kinds": [
+        "teacher_sheets"
+      ],
+      "first_verified": "2026-12-16",
+      "last_verified": "2026-12-17"
     }
   ],
   "_doc_listed": "Listed (not published): platforms that list Saving Planets itself. Shown as one plain line under the cards on About. Fields: organization, url, note (six languages, what is listed), last_verified.",
@@ -72,19 +106,6 @@
   ],
   "_doc_outreach": "Outreach underway (owner rule Dec 15 2026): organizations we have submitted to and are waiting on. Never shown as published. Move an organization to publishers only after Chief of Staff verifies its live public listing. Fields: organization, region (uk, us, europe, canada; add others to REGIONS in scripts/build-published.py), status (optional, six languages; default \"Submitted, awaiting review\"), url (optional, the organization's site, add only once checked), last_checked (YYYY-MM-DD; the build warns after 30 days). Not on the public page until submitted: Teach Earth, Teachers Pay Teachers, NAAEE eePRO.",
   "outreach": [
-    {
-      "organization": "Tes",
-      "region": "uk",
-      "last_checked": "2026-12-15",
-      "status": {
-        "en": "Teacher sheets submitted, awaiting Tes review",
-        "fr": "Fiches enseignants soumises, en attente d’examen par Tes",
-        "es": "Fichas para docentes enviadas, en espera de revisión de Tes",
-        "ar": "أُرسلت أوراق المعلمين، بانتظار مراجعة Tes",
-        "it": "Schede per insegnanti inviate, in attesa di revisione da parte di Tes",
-        "he": "דפים למורים נשלחו, ממתינים לבדיקה של Tes"
-      }
-    },
     {
       "organization": "ComPADRE",
       "region": "us",
