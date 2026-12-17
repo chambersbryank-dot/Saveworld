@@ -131,7 +131,8 @@ TR = {
 'As in 2D, a negative sign flips the assumed direction (a cable, though, cannot push).': (
  'Comme en 2D, un signe négatif inverse le sens supposé (un câble, lui, ne peut pas pousser).', 'Como en 2D, un signo negativo invierte el sentido supuesto (aunque un cable no puede empujar).', 'كما في 2D، الإشارة السالبة تقلب الاتجاه المفترض (لكن الكابل لا يستطيع الدفع).', 'Come in 2D, un segno negativo inverte il verso assunto (un cavo, però, non può spingere).', 'כמו ב-2D, סימן שלילי הופך את הכיוון שהונח (אבל כבל אינו יכול לדחוף).'),
 '3D equilibrium equations': ('Équations d’équilibre en 3D', 'Ecuaciones de equilibrio en 3D', 'معادلات الاتزان في 3D', 'Equazioni di equilibrio in 3D', 'משוואות שיווי משקל ב-3D'),
-'Ball-and-socket': ('Rotule', 'Rótula', 'المفصل الكروي', 'Cerniera sferica', 'מפרק כדורי'),
+'Ball-and-socket joint: reactions': ('Rotule : réactions', 'Rótula: reacciones', 'المفصل الكروي: ردود الأفعال', 'Cerniera sferica: reazioni', 'מפרק כדורי: ריאקציות'),
+'Cable force in 3D': ('Force d’un câble en 3D', 'Fuerza de un cable en 3D', 'قوة الكابل في 3D', 'Forza di un cavo in 3D', 'כוח בכבל ב-3D'),
 'Three forces, no couples': ('Trois forces, aucun couple', 'Tres fuerzas, ningún par', 'ثلاث قوى، بلا مزدوجات', 'Tre forze, nessuna coppia', 'שלושה כוחות, ללא זוגות כוחות'),
 'Journal bearing': ('Palier', 'Cojinete', 'المحمل الدوّار', 'Cuscinetto', 'מיסב'),
 'Two forces perpendicular to the shaft (couples only if it is the only bearing)': (
