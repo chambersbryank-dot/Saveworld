@@ -814,8 +814,11 @@ class Course:
         for lang, s in pages.items():
             p = self.page if lang == 'en' else f'{lang}/{self.page}'
             if self.CFG.get('css_v'):
-                # Dec 16 2026: a course added to the shared course-id lists needs the new stylesheet versions
-                s = re.sub(r'(assets/(?:courses|mobile-fix)\.css\?v=)\w+', r'\g<1>' + self.CFG['css_v'], s)
+                # Dec 16 2026: a course added to the shared course-id lists needs the new stylesheet versions;
+                # css_v is one version for both stylesheets, or a dict {file: version} to match Calc I exactly
+                cv = self.CFG['css_v'] if isinstance(self.CFG['css_v'], dict) else {'courses.css': self.CFG['css_v'], 'mobile-fix.css': self.CFG['css_v']}
+                for f_, v_ in cv.items():
+                    s = re.sub(r'(assets/' + re.escape(f_) + r'\?v=)\w+', r'\g<1>' + v_, s)
             open(p, 'w', encoding='utf8').write(s)
             for n, (quiz, cards) in allbanks[lang].items():
                 with open(f'assets/courses/{self.cid}/u{n}.{lang}.json', 'w', encoding='utf8') as f:
