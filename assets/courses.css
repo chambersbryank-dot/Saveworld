@@ -1094,3 +1094,5 @@ html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="pro
   display:block !important;
   filter:none !important;
 }
+/* Dec 16 2026 (Chief of Staff review, fix 7): banner formulas read left to right in Arabic and Hebrew. Calculus I first; other courses after the owner checks it. */
+html[dir=rtl] body:has(.crs[data-course="calc1"]) a.sp-stick-link>span[data-eq]{direction:ltr;unicode-bidi:isolate}
