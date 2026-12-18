@@ -18,7 +18,7 @@ Prepared Dec 18, 2026 (HST). **Not uploaded.** Spanish edition of the approved E
 
 ## Checklist (Dec 18, 2026)
 
-- [x] CC BY-SA 4.0 on the sheet (Italian license line) and in the Word file properties
+- [x] CC BY-SA 4.0 on the sheet (Spanish license line) and in the Word file properties
 - [x] No URLs in the title, description, tags or cover
 - [x] One savingplanets.com link only: savingplanets.com/es/<page>, on the Sources page ("En savingplanets.com"); build check passed
 - [x] Rule E21 extension link: teacher notes and its own described line on the Sources page only (build check passed)

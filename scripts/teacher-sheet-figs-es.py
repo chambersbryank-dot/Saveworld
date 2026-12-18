@@ -58,13 +58,16 @@ def hotspot():  # 1600 x 720
 def grid(x, y, n, cell, fill, stroke):
     return ''.join(f'<rect x="{x+c*cell}" y="{y+r*cell}" width="{cell}" height="{cell}" fill="{fill}" stroke="{stroke}" stroke-width="1.5"/>' for r in range(n) for c in range(n))
 
-def brightbig():  # 1156 x 502
-    W, H = 578, 251
-    o = [t(289, 22, 'Solo un modelo: números inventados. Cada cuadrado recibe 10 unidades de luz solar.', 14, italic=False)]
-    o.append(t(470, 80, 'Roca A', 15, weight=700) + grid(442, 90, 2, 28, '#ffffff', '#222'))
-    o.append(t(470, 172, 'Clara: 4 cuadrados', 13) + t(470, 189, 'cada cuadrado refleja 4 unidades', 13) + t(470, 206, 'y emite 6 unidades de calor', 13))
-    o.append(t(180, 60, 'Roca B', 15, weight=700) + grid(124, 70, 4, 28, '#555555', '#222'))
-    o.append(t(180, 202, 'Oscura: 16 cuadrados', 13) + t(180, 219, 'cada cuadrado refleja 1 unidad', 13) + t(180, 236, 'y emite 9 unidades de calor', 13))
+def brightbig():  # wider than the Italian/English 578px canvas: the Spanish caption is longer and was clipped at both edges
+    W, H = 620, 251
+    pad = 21                                     # (620 - 578) / 2; the rocks keep the same arrangement, with air at both edges
+    def X(x): return x + pad
+    # 13 px (the rock-label size). At 14 px the line is wider than the English/Italian canvas and the S and the final r were cut off.
+    o = [t(W / 2, 22, 'Solo un modelo: números inventados. Cada cuadrado recibe 10 unidades de luz solar.', 13)]
+    o.append(t(X(470), 80, 'Roca A', 15, weight=700) + grid(X(442), 90, 2, 28, '#ffffff', '#222'))
+    o.append(t(X(470), 172, 'Clara: 4 cuadrados', 13) + t(X(470), 189, 'cada cuadrado refleja 4 unidades', 13) + t(X(470), 206, 'y emite 6 unidades de calor', 13))
+    o.append(t(X(180), 60, 'Roca B', 15, weight=700) + grid(X(124), 70, 4, 28, '#555555', '#222'))
+    o.append(t(X(180), 202, 'Oscura: 16 cuadrados', 13) + t(X(180), 219, 'cada cuadrado refleja 1 unidad', 13) + t(X(180), 236, 'y emite 9 unidades de calor', 13))
     return W, H, ''.join(o)
 
 def mirrors():  # 830 x 502

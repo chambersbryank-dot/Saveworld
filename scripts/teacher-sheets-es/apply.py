@@ -48,6 +48,13 @@ if __name__ == '__main__':
     for f in ('fig-pixels.png', 'fig-hotspot-weeks.png', 'fig-brightbig.png', 'fig-mirrors.png', 'fig-tape-blank.png', 'fig-tape-answer.png'):
         js = js.replace(f'/{page}/{f}', f'/{page}/es/{f}')
     d = json.loads(js)
+    # The Spanish rock-model caption is longer than the English one. The figure is wider (scripts/teacher-sheet-figs-es.py)
+    # and the sheet shows it a little larger so the caption keeps the same size on the page and is not clipped.
+    if page == 'Webb_2024_YR4':
+        for sp in d.get('student_pages', []):
+            for b in sp.get('blocks', []):
+                fig = b.get('fig') or {}
+                if str(fig.get('src', '')).endswith('fig-brightbig.png'): fig['w'] = 67
     # Spanish layout trims (same as the Italian edition) (Dec 18, 2026): Webb's prep line about calculators repeats the Materials row; dropped so the
     # optional extension stays on the plan page instead of spilling onto a page of its own.
     if page == 'Webb_2024_YR4': d['prep'] = [p for p in d['prep'] if not p.startswith('Comprobad que cada alumno')]
