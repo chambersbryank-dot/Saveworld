@@ -2,7 +2,7 @@
 """Dec 18, 2026: English 800x600 Tes listing covers for new Tes editions (Phytoplankton, Argo), in the house cover style
 (see scripts/tes-covers-ar.py): navy-to-teal background, yellow kicker, white bold title, yellow subtitle, dark footer band
 with a yellow rule. Text on the left, the drawing on the right. Own artwork drawn in code; no photos, no web addresses, no QR codes.
-Output: docs/tes/covers/<name>-tes-cover-800x600.png. Needs Python Playwright and Chrome.
+Covers: Phytoplankton, Argo, Global Fishing Watch (Dec 18). Output: docs/tes/covers/<name>-tes-cover-800x600.png. Needs Python Playwright and Chrome.
 Usage: python3 scripts/tes-covers-en.py"""
 import asyncio, math, os, random
 
@@ -60,11 +60,29 @@ def argo():
     o += '<ellipse cx="640" cy="140" rx="20" ry="6" fill="#c58a3a" opacity=".85"/>'
     return o
 
+def gfw():
+    random.seed(5)
+    o = stripes() + satellite(560, 36)
+    o += '<polygon points="640,53 500,300 790,300" fill="#9fd3c7" opacity=".18"/>'
+    o += '<path d="M380 300 Q440 290 500 300 T620 300 T740 300 T860 300 L860 500 L380 500Z" fill="#0f6b7d" opacity=".55"/>'
+    o += '<path d="M380 300 Q440 290 500 300 T620 300 T740 300 T860 300" stroke="#bfe6ea" stroke-width="2" fill="none"/>'
+    def boat(x, y, lit):
+        b = f'<path d="M{x-26} {y} L{x+26} {y} L{x+18} {y+14} L{x-18} {y+14}Z" fill="{"#e9eef5" if lit else "#3d5566"}"/>'
+        b += f'<rect x="{x-8}" y="{y-14}" width="16" height="14" fill="{"#e9eef5" if lit else "#3d5566"}"/><line x1="{x+12}" y1="{y-28}" x2="{x+12}" y2="{y}" stroke="{"#e9eef5" if lit else "#3d5566"}" stroke-width="2"/>'
+        if lit: b += ''.join(f'<path d="M{x+12-r} {y-30-r*.3} Q{x+12} {y-30-r} {x+12+r} {y-30-r*.3}" stroke="#f2cf63" stroke-width="2" fill="none"/>' for r in (8, 15))
+        else: b += f'<circle cx="{x}" cy="{y+4}" r="34" fill="none" stroke="#f2cf63" stroke-width="2" stroke-dasharray="5 5"/>'
+        return b
+    for x, y, lit in ((520, 300, True), (610, 340, False), (720, 310, False), (560, 410, False), (690, 420, True), (775, 380, False)):
+        o += boat(x, y, lit)
+    return o
+
 COVERS = [
     ('phytoplankton', phyto, '#0a2a4a', '#0d5c70', ['Phytoplankton:', 'Who Makes the Oxygen?'],
      'Fact-check ocean oxygen claims', 'with NOAA and NASA numbers', 'Made, or left over? Estimate, or fact?'),
     ('argo', argo, '#0a2a4a', '#0b5168', ['Argo Floats:', 'Reading the Ocean', 'With Robots'],
      'Read a temperature profile', 'and work out rates', 'How much should we trust the numbers?'),
+    ('global-fishing-watch', gfw, '#0a2a4a', '#0d5c70', ['Global Fishing Watch:', 'What Does "75 Percent', 'Hidden" Mean?'],
+     'Percents, ranges and ratios', 'from a real Nature study', 'Rewrite the headline so it says only what was found'),
 ]
 
 def page(name, art, c1, c2, title, sub1, sub2, small):
