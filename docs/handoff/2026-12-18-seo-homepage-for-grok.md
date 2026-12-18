@@ -80,4 +80,4 @@ Post the list of failures in the PR; fix them in batches by page type (hubs, sol
 - #791 English Tes sheets (Phytoplankton, Argo, Global Fishing Watch approved; GLOBE and ISS fixed, waiting for the owner's re-check).
 - #792 Italian sheets and #793 Spanish sheets (eduki), waiting for the owner's review. Merge order: #791 → #792 → #793; NOTES.md may need a quick merge each time.
 - Circuits (ENGR 214): pre-review checklist sent to the owner on Dec 18; the translation pass waits for his OK on the English.
-- Owner rule (Dec 18): every new teacher sheet gets an Italian edition alongside English (steps in NOTES.md, Work in progress).
+- Owner rule (Dec 18, 09:31 and 09:54 HST): every new teacher sheet gets **Italian and Spanish editions alongside the English one**, for eduki Italy and eduki Spain. Build steps are in the Work in progress table in NOTES.md. The scripts are `scripts/teacher-sheets-it/`, `--it` and `scripts/teacher-sheets-es/`, `--es`; the Spanish scripts are on #793.
