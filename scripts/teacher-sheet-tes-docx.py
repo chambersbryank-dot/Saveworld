@@ -17,6 +17,7 @@ src = sys.argv[1]; out = src[:-5] + '.docx'
 html = open(src, encoding='utf8').read().replace('file://' + ROOT + '/', ROOT + '/')
 title = re.search(r'<h1>(.*?)</h1>', html, re.S).group(1)
 AR = bool(re.search(r'<html lang="ar"', html))
+IT = bool(re.search(r'<html lang="it"', html))   # Dec 18, 2026: Italian editions, A4 paper
 m = re.search(r'<meta name="ts-breaks" content="([^"]*)">', html)
 BREAKS = [__import__('html').unescape(x) for x in m.group(1).split('|')] if m else []
 if AR:
@@ -35,7 +36,7 @@ subprocess.run(['pandoc', tmp, '-f', 'html', '-t', 'docx', '-o', raw, '--resourc
 D = docx.Document(raw)
 for p in [p for p in D.paragraphs if p.style.name in ('Title', 'Author', 'Subtitle', 'Date')]: p._p.getparent().remove(p._p)
 for s in D.sections:
-    s.page_width, s.page_height = Inches(8.5), Inches(11)
+    s.page_width, s.page_height = (Inches(8.27), Inches(11.69)) if IT else (Inches(8.5), Inches(11))
     s.left_margin = s.right_margin = s.top_margin = s.bottom_margin = Inches(0.75)
 def style(name):
     try: return D.styles[name]
@@ -60,7 +61,7 @@ if AR:
 for p in D.paragraphs:
     if p.style.name.startswith('Heading') and (re.match(r'(Student page [A-Z]|Image cards|Answer Key)', p.text.strip()) or p.text.strip().strip('\u202a\u202c') in BREAKS):
         p.paragraph_format.page_break_before = True
-TOTAL, MIN = 10080, 1150
+TOTAL, MIN = (9746 if IT else 10080), 1150
 for t in D.tables:
     rows = t.rows; n = len(t.columns)
     lens = [max(8, min(60, max((len(r.cells[i].text) for r in rows if i < len(r.cells)), default=8))) for i in range(n)]
@@ -105,7 +106,7 @@ for t in D.tables:
     if prev is not None and prev.tag == qn('w:p'):
         ppr = prev.get_or_add_pPr()
         if ppr.find(qn('w:keepNext')) is None: ppr.append(OxmlElement('w:keepNext'))
-WIDTH = 10080   # text width in twips (8.5 in page, 0.75 in margins)
+WIDTH = TOTAL   # text width in twips (page width less 0.75 in margins)
 def _tab_stop(p, pos):
     ppr = p._p.get_or_add_pPr(); tabs = ppr.find(qn('w:tabs'))
     if tabs is None: tabs = OxmlElement('w:tabs'); ppr.append(tabs)
@@ -170,9 +171,15 @@ if AR:
             lang = rpr.find(qn('w:lang'))
             if lang is None: lang = OxmlElement('w:lang'); rpr.append(lang)
             lang.set(qn('w:bidi'), 'ar-JO')
+if IT:   # Word spelling and grammar checks in Italian
+    rpr = D.styles.element.find(qn('w:docDefaults') + '/' + qn('w:rPrDefault') + '/' + qn('w:rPr'))
+    if rpr is not None:
+        lang = rpr.find(qn('w:lang'))
+        if lang is None: lang = OxmlElement('w:lang'); rpr.append(lang)
+        lang.set(qn('w:val'), 'it-IT')
 cp = D.core_properties
-cp.title = re.sub('<[^>]+>', '', title).strip('\u202a\u202c') + (': ورقة المعلّم' if AR else ': teacher sheet'); cp.author = 'Saving Planets'; cp.language = 'ar' if AR else 'en-US'
-cp.comments = 'ورقة المعلّم من Saving Planets. CC BY-SA 4.0.' if AR else 'Saving Planets teacher sheet. CC BY-SA 4.0.'
+cp.title = re.sub('<[^>]+>', '', title).strip('\u202a\u202c') + (': ورقة المعلّم' if AR else ': scheda per l\u2019insegnante' if IT else ': teacher sheet'); cp.author = 'Saving Planets'; cp.language = 'ar' if AR else 'it-IT' if IT else 'en-US'
+cp.comments = 'ورقة المعلّم من Saving Planets. CC BY-SA 4.0.' if AR else 'Scheda per l\u2019insegnante di Saving Planets. CC BY-SA 4.0.' if IT else 'Saving Planets teacher sheet. CC BY-SA 4.0.'
 D.save(out); os.unlink(tmp); os.unlink(raw)
 # Tidy the saved file with the standard library (no zip tool needed): drop directory entries, and replace the
 # picture-file path pandoc leaves in each picture's inner description (pic:cNvPr) with the real alt text (wp:docPr).

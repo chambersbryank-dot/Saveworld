@@ -1,0 +1,590 @@
+{
+ "page": "Coral_Reef_Watch.html",
+ "title": "Coral Reef Watch: leggere un allarme di calore dal satellite",
+ "version": "2.1",
+ "sources_checked": "13 dicembre 2026",
+ "lead": "Una lezione di 60 minuti per la scuola secondaria di primo grado (11-14 anni; grades 6-8 negli Stati Uniti). Gli studenti usano il metodo della NOAA per sommare lo stress termico dell'oceano, settimana dopo settimana, e decidere quando una barriera corallina ha bisogno di un allarme.",
+ "glance": [
+  [
+   "Materia",
+   "Scienze della Terra e dello spazio, con matematica (numeri decimali ed espressioni)"
+  ],
+  [
+   "Età e classe",
+   "11-14 anni (grades 6-8 negli Stati Uniti)"
+  ],
+  [
+   "Tempo",
+   "60 minuti in classe, circa 15 minuti di preparazione"
+  ],
+  [
+   "Cosa è incluso",
+   "Guida per l'insegnante, piano con i tempi, due pagine per gli studenti con un grafico, una tabella dei livelli di allerta, opzioni di supporto, rubrica, chiave delle risposte, standard e fonti. Versioni PDF e Word modificabile."
+  ],
+  [
+   "Materiali",
+   "Compiti per gli studenti stampati o proiettati, matite, calcolatrici (facoltative)"
+  ],
+  [
+   "Sicurezza",
+   "Solo in classe. Nessuna esigenza particolare di sicurezza."
+  ],
+  [
+   "Prova in classe",
+   "Non ancora provata in classe."
+  ]
+ ],
+ "big_question": "Come può un satellite avvertire che una barriera corallina è in pericolo prima che i coralli diventino bianchi?",
+ "goals": [
+  "Spiegare che cos'è lo sbiancamento dei coralli e perché il calore dell'oceano lo provoca.",
+  "Calcolare un valore di Degree Heating Week da una tabella di letture settimanali dello stress termico.",
+  "Usare la tabella dei livelli di allerta della NOAA per decidere quale allarme deve ricevere una barriera, e motivare la scelta con prove."
+ ],
+ "success": [
+  "So dire in una frase perché i coralli diventano bianchi quando l'acqua è troppo calda.",
+  "So sommare solo le letture che contano e ottenere il numero giusto di degree heating week.",
+  "So indicare il livello di allerta e la riga della tabella che lo dimostra."
+ ],
+ "background": [
+  [
+   "Che cos'è lo sbiancamento",
+   "Quando l'acqua è troppo calda, i coralli espellono le minuscole alghe che vivono nei loro tessuti e diventano completamente bianchi [3]. Un corallo sbiancato non è morto. Può riprendersi se lo stress non dura, ma è sotto uno stress maggiore e può morire se il caldo continua [3]. L'aumento della temperatura dell'oceano causato dal cambiamento climatico è la causa principale dello sbiancamento; possono provocarlo anche il dilavamento dalla terraferma, l'inquinamento, la luce solare intensa e le basse maree estreme [3]. Non tutto lo sbiancamento è dovuto al caldo: nel gennaio 2010 l'acqua fredda ha sbiancato i coralli delle Florida Keys [3]."
+  ],
+  [
+   "Che cosa misura Coral Reef Watch",
+   "NOAA Coral Reef Watch produce ogni giorno mappe satellitari con risoluzione di 5 km, con dati dal 1985 a oggi [2]. Questi prodotti permettono di monitorare direttamente il 95% delle barriere coralline del mondo [2]. Per questa lezione contano due misure. L'HotSpot indica quanto la superficie del mare è oggi più calda del solito mese più caldo in quel luogo (HotSpot = SST − MMM, dove SST è la temperatura superficiale del mare e MMM è la Maximum Monthly Mean, la media mensile massima) [1]. La Degree Heating Week (DHW) somma gli HotSpot di 1 °C o più nelle ultime 12 settimane, quindi misura sia quanto fa caldo sia per quanto tempo [1]."
+  ],
+  [
+   "Perché conta il totale di 12 settimane",
+   "I coralli reagiscono al calore che si accumula nel tempo, non a un solo giorno caldo [1]. La NOAA riferisce che valori di DHW superiori a 4 °C-settimane hanno causato uno sbiancamento significativo dei coralli, e che valori superiori a 8 °C-settimane hanno causato uno sbiancamento grave e una mortalità significativa [1]. Nella sua tabella dei livelli di allerta, aggiornata a dicembre 2023, la NOAA indica i livelli di allerta 3, 4 e 5 a 12, 16 e 20 °C-settimane [1]. L'esempio della NOAA: HotSpot giornalieri di 1,0, 2,0, 0,8 e 1,2 °C danno 0,6 °C-settimane, perché lo 0,8 è sotto 1 °C e non conta, e ogni valore giornaliero si divide per 7 [1]."
+  ],
+  [
+   "Perché conta per le persone",
+   "Le barriere coralline coprono solo l'1% dell'oceano ma offrono un habitat ad almeno il 25% della vita marina del mondo [4]. Proteggono le coste da onde, tempeste e inondazioni, e portano miliardi di dollari alle economie locali attraverso il turismo e la pesca [4]. Nel 2005 gli Stati Uniti hanno perso in un solo anno metà delle loro barriere coralline dei Caraibi per un enorme evento di sbiancamento [3]."
+  ]
+ ],
+ "words": [
+  [
+   "sbiancamento dei coralli",
+   "Quando i coralli sotto stress espellono le alghe che vivono al loro interno e diventano bianchi.",
+   "[3]"
+  ],
+  [
+   "temperatura superficiale del mare (SST)",
+   "Quanto è calda la parte più superficiale dell'oceano.",
+   "[1]"
+  ],
+  [
+   "Maximum Monthly Mean (MMM)",
+   "La temperatura abituale del mese più caldo in un luogo, come media di molti anni.",
+   "[1]"
+  ],
+  [
+   "HotSpot",
+   "Di quanti gradi oggi è più caldo rispetto alla MMM.",
+   "[1]"
+  ],
+  [
+   "Degree Heating Week (DHW)",
+   "Un totale su 12 settimane dello stress termico che conta (HotSpot di 1 °C o più). Unità: °C-settimane.",
+   "[1]"
+  ]
+ ],
+ "mistakes": [
+  "Sommare tutti i numeri della tabella. Per la DHW contano solo gli HotSpot di 1 °C o più [1]. Fate cerchiare agli studenti le letture che contano prima di sommare.",
+  "Pensare che un corallo sbiancato sia morto. È vivo ma sotto stress, e può riprendersi se il caldo finisce [3].",
+  "Leggere solo la DHW. I livelli di allerta richiedono anche che l'HotSpot di oggi sia almeno 1 °C [1]. Una barriera può avere una DHW alta e risultare comunque \"Nessuno stress\" oggi (vedi Compito 3)."
+ ],
+ "prereq": "Sommare numeri con una cifra decimale, leggere una tabella, e l'idea che gli esseri viventi hanno bisogno di condizioni entro un certo intervallo.",
+ "plan_minutes": 60,
+ "plan": [
+  [
+   "Coinvolgere",
+   "8",
+   "Leggete ad alta voce: nel 2005 gli Stati Uniti hanno perso in un anno metà delle loro barriere coralline dei Caraibi [3]. Ponete la grande domanda. Non spiegate ancora.",
+   "Gli studenti scrivono una previsione di una riga: \"Un satellite potrebbe avvertirci...\"."
+  ],
+  [
+   "Esplorare",
+   "12",
+   "Distribuite la Pagina studente A e guardate la tabella di esercizio (Compito 1). Chiedete: quali settimane sono state più calde del solito? Quali molto più calde?",
+   "Le coppie cerchiano ogni settimana con un HotSpot di 1,0 o più. Evidenza: cerchi nei posti giusti."
+  ],
+  [
+   "Spiegare",
+   "12",
+   "Presentate HotSpot, DHW e la regola di 1 °C con le parole da insegnare. Svolgete alla lavagna l'esempio della NOAA (1,0, 2,0, 0,8, 1,2 dà 0,6) [1].",
+   "Gli studenti spiegano con parole loro perché lo 0,8 viene escluso."
+  ],
+  [
+   "Approfondire",
+   "16",
+   "Mostrate la tabella dei livelli di allerta della NOAA (Pagina studente B). Chiedete l'allarme alla settimana 9, poi alla settimana 12.",
+   "Gli studenti calcolano la DHW, scelgono il livello e scrivono la riga che lo dimostra."
+  ],
+  [
+   "Valutare",
+   "12",
+   "Assegnate il compito finale. Riconsegnate le previsioni.",
+   "Gli studenti rispondono alla grande domanda in tre frasi usando due numeri e un numero di fonte, poi rivedono la loro previsione."
+  ]
+ ],
+ "prep": [
+  "Stampate le Pagine studente A e B per ogni studente, oppure proiettatele. Tenete da parte le pagine della chiave delle risposte finché gli studenti non hanno finito.",
+  "Aprite una volta la pagina della NOAA sul metodo a 5 km, così potete mostrare la tabella ufficiale dei livelli di allerta [1]."
+ ],
+ "short": "Per 30 minuti: saltate Coinvolgere e svolgete solo i Compiti 1 e 2. Su due giorni: fermatevi dopo Spiegare e ripartite dal Compito 2.",
+ "support": [
+  [
+   "Ha bisogno di più supporto",
+   "Fornite la tabella con le settimane che contano già colorate. Date l'inizio di frase: \"La settimana 8 non conta perché...\". Permettete la calcolatrice."
+  ],
+  [
+   "Pronto per una sfida in più",
+   "Usa l'esempio giornaliero della NOAA (1,0, 2,0, 0,8, 1,2) e mostra perché dividendo per 7 si ottengono 0,6 °C-settimane [1]. Poi chiedi: perché la NOAA userebbe valori giornalieri invece che settimanali?"
+  ],
+  [
+   "Studenti plurilingui",
+   "Insegnate in anticipo sbiancamento, calore e allarme con un'immagine di un corallo sano e di uno sbiancato. Accettate tabelle con etichette e frasi brevi."
+  ],
+  [
+   "Modi per mostrare l'apprendimento",
+   "Risposta scritta, spiegazione orale di un minuto, o una tabella colorata che mostri il livello di allerta di ogni settimana. Tutti usano la stessa rubrica."
+  ]
+ ],
+ "rubric": {
+  "head": [
+   "Criterio",
+   "Avanzato (3)",
+   "Sicuro (2)",
+   "In via di sviluppo (1)"
+  ],
+  "rows": [
+   [
+    "Calcolo",
+    "DHW corretta di 9,0 sommando solo le settimane che contano.",
+    "Piccolo errore, ma la regola di 1 °C è usata.",
+    "Somma tutti i valori, o nessun totale."
+   ],
+   [
+    "Uso della tabella",
+    "Livello corretto alle settimane 9 e 12, con la riga indicata.",
+    "Un livello corretto.",
+    "Livello indovinato senza la tabella."
+   ],
+   [
+    "Spiegazione",
+    "Spiega il calore che si accumula nel tempo e cita due numeri con le fonti.",
+    "Spiega l'idea, un numero citato.",
+    "Ripete la domanda o non dà prove."
+   ]
+  ]
+ },
+ "planet": {
+  "people": "Le comunità costiere dipendono dalle barriere coralline per la protezione da onde, tempeste e inondazioni, e per i redditi del turismo e della pesca [4]. Gli allarmi precoci aiutano chi gestisce le barriere ad agire prima che il danno sia fatto.",
+  "nature": "Le barriere coralline offrono un habitat ad almeno il 25% della vita marina del mondo [4]. Un sistema di allarme che osserva ogni giorno il 95% delle barriere del mondo [2] aiuta a proteggere quella vita, che fa parte del mantenere sano il nostro intero pianeta."
+ },
+ "alignment": [
+  [
+   "NGSS MS-ESS3-3",
+   "Apply scientific principles to design a method for monitoring and minimizing a human impact on the environment.",
+   "Parziale",
+   "Coperto: come funziona un metodo reale di monitoraggio, usando il riscaldamento dell'oceano, la causa principale dello sbiancamento [3]. Non coperto: gli studenti che progettano o provano un proprio metodo."
+  ],
+  [
+   "CCSS RST.6-8.7",
+   "Integrate quantitative or technical information expressed in words in a text with a version of that information expressed visually (e.g., in a flowchart, diagram, model, graph, or table).",
+   "Forte",
+   "Gli studenti passano dalle regole scritte ai dati e alle tabelle dei livelli di allerta."
+  ],
+  [
+   "CCSS RST.6-8.1",
+   "Cite specific textual evidence to support analysis of science and technical texts.",
+   "Forte",
+   "Il compito finale richiede due numeri citati."
+  ],
+  [
+   "CCSS 6.EE.B.6",
+   "Use variables to represent numbers and write expressions when solving a real-world or mathematical problem.",
+   "Parziale",
+   "Coperto: leggere HotSpot = SST − MMM e un totale progressivo. Non coperto: gli studenti che scrivono proprie espressioni."
+  ]
+ ],
+ "alignment_note": "Forte significa un obiettivo principale della lezione. Parziale significa che è trattata solo una parte dello standard, e la tabella dice quale. Il testo degli standard è citato in inglese da nextgenscience.org, compresi i collegamenti Common Core indicati lì [5][6].",
+ "sources": [
+  [
+   "NOAA Coral Reef Watch 5km Methodology Page",
+   "NOAA Coral Reef Watch",
+   "https://coralreefwatch.noaa.gov/product/5km/methodology.php",
+   "Opera del governo degli Stati Uniti, di pubblico dominio"
+  ],
+  [
+   "NOAA Coral Reef Watch Daily 5km Satellite Coral Bleaching Heat Stress Monitoring Products (Version 3.1)",
+   "NOAA Coral Reef Watch",
+   "https://coralreefwatch.noaa.gov/product/5km/",
+   "Opera del governo degli Stati Uniti, di pubblico dominio"
+  ],
+  [
+   "What is coral bleaching?",
+   "NOAA National Ocean Service (page updated September 23, 2026)",
+   "https://oceanservice.noaa.gov/facts/coral_bleach.html",
+   "Opera del governo degli Stati Uniti, di pubblico dominio"
+  ],
+  [
+   "Corals Tutorial: Why are coral reefs important?",
+   "NOAA National Ocean Service",
+   "https://oceanservice.noaa.gov/education/tutorial_corals/coral07_importance.html",
+   "Opera del governo degli Stati Uniti, di pubblico dominio"
+  ],
+  [
+   "MS-ESS3-3 Earth and Human Activity",
+   "NGSS Lead States, nextgenscience.org",
+   "https://www.nextgenscience.org/pe/ms-ess3-3-earth-and-human-activity",
+   "Testo dello standard citato per l'allineamento"
+  ],
+  [
+   "MS-ESS3-2 Earth and Human Activity (lists the Common Core connections RST.6-8.1, RST.6-8.7 and 6.EE.B.6)",
+   "NGSS Lead States, nextgenscience.org",
+   "https://www.nextgenscience.org/pe/ms-ess3-2-earth-and-human-activity",
+   "Testo dello standard citato per l'allineamento"
+  ]
+ ],
+ "site_links": [
+  [
+   "Coral Reef Watch (NOAA): la pagina della lezione, con le sue cinque W e le fonti",
+   "it/Coral_Reef_Watch.html"
+  ]
+ ],
+ "further": "Per gli insegnanti: la fonte [1] contiene la spiegazione completa della NOAA su HotSpot e DHW, con il suo esempio svolto. La fonte [3] è una spiegazione breve e leggibile che gli studenti possono usare.",
+ "review_required": [
+  "fact_check",
+  "founder"
+ ],
+ "student_pages": [
+  {
+   "title": "Pagina studente A: quali settimane contano?",
+   "blocks": [
+    {
+     "namedate": 1
+    },
+    {
+     "p": "Dati di esercizio: i dodici numeri settimanali sono valori di esercizio inventati per una barriera immaginaria. Non sono letture reali. Le regole e la tabella dei livelli di allerta sono della NOAA [1]. Per rendere i calcoli brevi, ogni numero è l'HotSpot di una settimana e si sommano direttamente le settimane che contano. Il metodo della NOAA usa HotSpot giornalieri, ciascuno diviso per 7 [1]."
+    },
+    {
+     "fig": {
+      "src": "assets/teacher-sheets/img/Coral_Reef_Watch/it/fig-hotspot-weeks.png",
+      "w": 80,
+      "alt": "Grafico a barre dell'HotSpot settimanale di una barriera immaginaria, settimane da 1 a 12. Le barre valgono 0, 0,5, 1,0, 1,5, 2,0, 2,0, 1,5, 0,8, 1,0, 0, 0 e 0 gradi Celsius. Una linea rossa tratteggiata segna 1 grado Celsius. Il titolo del grafico dice che i valori sono inventati."
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "Settimana",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9",
+       "10",
+       "11",
+       "12"
+      ],
+      "rows": [
+       [
+        "HotSpot (°C)",
+        "0",
+        "0,5",
+        "1,0",
+        "1,5",
+        "2,0",
+        "2,0",
+        "1,5",
+        "0,8",
+        "1,0",
+        "0",
+        "0",
+        "0"
+       ]
+      ],
+      "cls": "ts-table ts-data"
+     }
+    },
+    {
+     "h": "Compito 1: quali settimane contano?"
+    },
+    {
+     "ol": [
+      "Cerchia ogni settimana con un HotSpot di 1,0 °C o più.",
+      "Quante settimane hai cerchiato? ______",
+      "Perché la settimana 8 (0,8 °C) non conta? Usa la regola di 1 °C."
+     ]
+    },
+    {
+     "writing": 2
+    },
+    {
+     "h": "Compito 2: somma lo stress termico"
+    },
+    {
+     "ol": [
+      "Somma gli HotSpot che hai cerchiato dalla settimana 1 alla settimana 9. Questo totale è la DHW alla fine della settimana 9, in °C-settimane. DHW = ______ °C-settimane",
+      "L'HotSpot della settimana 9 è 1,0 °C. Usa la tabella dei livelli di allerta nella Pagina studente B per indicare il livello di allerta alla settimana 9: ______________________",
+      "Che cosa dice la NOAA che quel livello significa per i coralli?"
+     ]
+    },
+    {
+     "writing": 2
+    }
+   ]
+  },
+  {
+   "title": "Pagina studente B: la tabella dei livelli di allerta e le settimane tranquille",
+   "blocks": [
+    {
+     "namedate": 1
+    },
+    {
+     "h": "La tabella dei livelli di allerta della NOAA"
+    },
+    {
+     "table": {
+      "head": [
+       "Livello di stress",
+       "Regola (HotSpot e DHW)",
+       "Che cosa significa secondo la NOAA"
+      ],
+      "rows": [
+       [
+        "Nessuno stress",
+        "HotSpot 0 o meno",
+        "Nessuno stress termico oggi"
+       ],
+       [
+        "Osservazione sbiancamento",
+        "HotSpot sopra 0 ma sotto 1",
+        "Più caldo del solito"
+       ],
+       [
+        "Avviso sbiancamento",
+        "HotSpot 1 o più e DHW sopra 0, sotto 4",
+        "Rischio di possibile sbiancamento"
+       ],
+       [
+        "Livello di allerta 1",
+        "HotSpot 1 o più e DHW da 4 a meno di 8",
+        "Rischio di sbiancamento dell'intera barriera"
+       ],
+       [
+        "Livello di allerta 2",
+        "HotSpot 1 o più e DHW da 8 a meno di 12",
+        "Rischio di sbiancamento dell'intera barriera con mortalità dei coralli sensibili al calore"
+       ],
+       [
+        "Livello di allerta 3",
+        "HotSpot 1 o più e DHW da 12 a meno di 16",
+        "Rischio di mortalità di più specie"
+       ],
+       [
+        "Livello di allerta 4",
+        "HotSpot 1 o più e DHW da 16 a meno di 20",
+        "Rischio di mortalità grave di più specie (oltre il 50% dei coralli)"
+       ],
+       [
+        "Livello di allerta 5",
+        "HotSpot 1 o più e DHW 20 o più",
+        "Rischio di mortalità quasi totale (oltre l'80% dei coralli)"
+       ]
+      ],
+      "cls": "ts-table ts-ref-table",
+      "caption": "Livelli di stress termico per lo sbiancamento dei coralli, come aggiornati da NOAA Coral Reef Watch nel dicembre 2023 [1]. Testo abbreviato e tradotto; i nomi ufficiali dei livelli sono in inglese (No Stress, Bleaching Watch, Bleaching Warning, Alert Level 1-5)."
+     }
+    },
+    {
+     "h": "Compito 3: le settimane tranquille"
+    },
+    {
+     "ol": [
+      "Alla settimana 12 l'HotSpot è 0. La finestra di 12 settimane copre ancora le settimane da 1 a 12. Qual è la DHW alla settimana 12? ______ °C-settimane",
+      "Quale livello di allerta riceve la barriera alla settimana 12, e perché è diverso dalla settimana 9?",
+      "Chi gestisce la barriera dovrebbe smettere di preoccuparsi alla settimana 12? Dai un motivo."
+     ]
+    },
+    {
+     "writing": 3
+    },
+    {
+     "h": "Compito finale: rispondi alla grande domanda"
+    },
+    {
+     "p": "In tre frasi, spiega come un satellite può avvertire che una barriera è in pericolo prima che i coralli diventino bianchi. Usa due numeri e scrivi il numero della fonte dopo ciascuno, così: [1]."
+    },
+    {
+     "writing": 5
+    }
+   ]
+  }
+ ],
+ "answers_blocks": [
+  {
+   "p": "Solo per l'insegnante. Tenete da parte le pagine della chiave delle risposte quando distribuite le pagine per gli studenti."
+  },
+  {
+   "h": "Compito 1"
+  },
+  {
+   "ol": [
+    "Settimane 3, 4, 5, 6, 7 e 9. La settimana 8 non conta perché 0,8 è sotto la soglia di 1 °C [1].",
+    "Sei settimane.",
+    "La settimana 8 vale 0,8 °C. La NOAA esclude gli HotSpot sotto 1 °C, quindi non si somma [1]."
+   ]
+  },
+  {
+   "h": "Compito 2"
+  },
+  {
+   "ol": [
+    "1,0 + 1,5 + 2,0 + 2,0 + 1,5 + 1,0 = 9,0 °C-settimane. (Semplificazione: la NOAA somma HotSpot giornalieri divisi per 7; usare qui valori settimanali dà la stessa idea in meno passaggi [1].)",
+    "L'HotSpot è 1,0 e la DHW è 9,0, cioè tra 8 e 12, quindi la barriera è al livello di allerta 2 [1].",
+    "NOAA: rischio di sbiancamento dell'intera barriera con mortalità dei coralli sensibili al calore [1]."
+   ]
+  },
+  {
+   "h": "Compito 3"
+  },
+  {
+   "ol": [
+    "9,0 °C-settimane. Il calore delle settimane da 3 a 9 è ancora dentro la finestra di 12 settimane.",
+    "Nessuno stress. L'HotSpot di oggi è 0, e ogni livello di allerta richiede un HotSpot di 1 o più [1]. Alla settimana 9 l'HotSpot era 1,0 e la DHW era 9,0.",
+    "Chi gestisce la barriera dovrebbe continuare a osservare. La NOAA nota che lo stress termico degli ultimi tre mesi potrebbe aver comunque danneggiato i coralli, anche se la ripresa può essere in corso [1]."
+   ]
+  },
+  {
+   "h": "Compito finale (risposta forte)"
+  },
+  {
+   "p": "Un satellite misura ogni giorno la temperatura superficiale del mare e la confronta con il solito mese più caldo [1]. Coral Reef Watch somma il calore in più su 12 settimane, e la NOAA riferisce che totali superiori a 4 °C-settimane hanno causato uno sbiancamento significativo dei coralli [1]. Poiché il totale cresce settimana dopo settimana, chi gestisce le barriere può essere avvertito prima che i coralli diventino bianchi."
+  },
+  {
+   "h": "Tabella settimana per settimana (per l'opzione della tabella colorata)"
+  },
+  {
+   "p": "Valori di esercizio settimanali, con il totale di 12 settimane fino a quel momento (le settimane da 1 a 12 stanno tutte in un'unica finestra). I livelli di allerta seguono la tabella della Pagina studente B [1]."
+  },
+  {
+   "table": {
+    "head": [
+     "Settimana",
+     "HotSpot (°C)",
+     "DHW fino a quel momento (°C-settimane)",
+     "Livello di allerta quella settimana"
+    ],
+    "rows": [
+     [
+      "1",
+      "0,0",
+      "0,0",
+      "Nessuno stress"
+     ],
+     [
+      "2",
+      "0,5",
+      "0,0",
+      "Osservazione sbiancamento"
+     ],
+     [
+      "3",
+      "1,0",
+      "1,0",
+      "Avviso sbiancamento"
+     ],
+     [
+      "4",
+      "1,5",
+      "2,5",
+      "Avviso sbiancamento"
+     ],
+     [
+      "5",
+      "2,0",
+      "4,5",
+      "Livello di allerta 1"
+     ],
+     [
+      "6",
+      "2,0",
+      "6,5",
+      "Livello di allerta 1"
+     ],
+     [
+      "7",
+      "1,5",
+      "8,0",
+      "Livello di allerta 2"
+     ],
+     [
+      "8",
+      "0,8",
+      "8,0",
+      "Osservazione sbiancamento"
+     ],
+     [
+      "9",
+      "1,0",
+      "9,0",
+      "Livello di allerta 2"
+     ],
+     [
+      "10",
+      "0,0",
+      "9,0",
+      "Nessuno stress"
+     ],
+     [
+      "11",
+      "0,0",
+      "9,0",
+      "Nessuno stress"
+     ],
+     [
+      "12",
+      "0,0",
+      "9,0",
+      "Nessuno stress"
+     ]
+    ],
+    "cls": "ts-table ts-data"
+   }
+  }
+ ],
+ "rubric_intro": "Assegnate a ogni riga un punteggio da 1 a 3. Usate le righe come guida per la conversazione, non come voto dell'intera lezione.",
+ "design": "Progettata a ritroso partendo dagli obiettivi (Understanding by Design). Insegnata in cinque fasi (modello 5E). Supporto e sfida seguono le CAST Universal Design for Learning Guidelines. Il contrasto del testo rispetta WCAG 2.2 livello AA.",
+ "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "extension": {
+  "notes": "Facoltativo: sulle mappe gratuite a 5 km di NOAA Coral Reef Watch, gli studenti trovano il livello di allerta attuale di una barriera. Quante settimane di stress termico mostra?",
+  "line": "Prodotti giornalieri dello stress termico a 5 km di NOAA Coral Reef Watch, mappe gratuite senza bisogno di un account. Per l'estensione facoltativa nel piano della lezione.",
+  "url": "https://coralreefwatch.noaa.gov/product/5km/"
+ },
+ "extension_required": true,
+ "lang": "it",
+ "slug": "coral-reef-watch-satellite-heat-stress-lesson-it",
+ "keywords": [
+  "scheda per l’insegnante",
+  "piano di lezione",
+  "scuola secondaria di primo grado",
+  "11-14 anni",
+  "lezione di 60 minuti",
+  "Coral Reef Watch",
+  "sbiancamento dei coralli",
+  "barriere coralline",
+  "satelliti",
+  "numeri decimali",
+  "NGSS",
+  "Common Core"
+ ],
+ "endorse_note": "Questa scheda non è stata rivista né approvata da NOAA, NASA o dalle organizzazioni NGSS e Common Core."
+}
