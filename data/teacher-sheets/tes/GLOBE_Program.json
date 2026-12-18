@@ -1,0 +1,230 @@
+{
+ "slug": "globe-program-clouds-satellite-match-lesson",
+ "drop": [
+  "tasks",
+  "answers",
+  "data_table",
+  "tasks_intro"
+ ],
+ "replace": [
+  [
+   "Print Tasks 1 to 3, or project them.",
+   "Print Student pages A and B for each student, or project them. Keep the Answer Key pages back until students have finished."
+  ],
+  [
+   "Hand out Task 1.",
+   "Hand out Student page A, Task 1."
+  ]
+ ],
+ "set": {
+  "extension_required": true,
+  "glance": [
+   [
+    "Subject",
+    "Earth and space science (weather and Earth observation), with math (percents, averages and area)"
+   ],
+   [
+    "Age and grade",
+    "Ages 11 to 14, grades 6 to 8"
+   ],
+   [
+    "Time",
+    "60 minutes in class, about 15 minutes to prepare"
+   ],
+   [
+    "What is included",
+    "Teacher guide, timed plan, two student pages with GLOBE's real counts and practice cloud reports, support options, rubric, Answer Key, standards and sources. PDF and editable Word versions."
+   ],
+   [
+    "Materials",
+    "Printed or projected student tasks, pencils, calculators"
+   ],
+   [
+    "Safety",
+    "Classroom only. No special safety needs."
+   ],
+   [
+    "Classroom trial",
+    "Not yet trialed in a classroom."
+   ]
+  ],
+  "student_pages": [
+   {
+    "title": "Student page A: GLOBE in numbers, and pixels",
+    "blocks": [
+     {
+      "namedate": 1
+     },
+     {
+      "p": "The counts come from GLOBE's home page on December 18, 2026, and the pixel sizes from GLOBE's Satellite Match page [1][2]. Task 3 uses made-up practice reports, labeled as such."
+     },
+     {
+      "table": {
+       "head": [
+        "Fact",
+        "Number",
+        "Source"
+       ],
+       "rows": [
+        [
+         "Total measurements",
+         "295,781,213",
+         "[2]"
+        ],
+        [
+         "GLOBE citizen scientists",
+         "1,298,466",
+         "[2]"
+        ],
+        [
+         "of whom: educators, students, GLOBE Observers",
+         "55,904; 919,390; 323,172",
+         "[2]"
+        ],
+        [
+         "Schools and non-school organizations",
+         "43,355",
+         "[2]"
+        ],
+        [
+         "Countries",
+         "127",
+         "[2]"
+        ],
+        [
+         "Landsat 8 and 9 pixel size",
+         "30 m",
+         "[1]"
+        ],
+        [
+         "Sentinel-2 pixel size",
+         "10 m",
+         "[1]"
+        ]
+       ],
+       "cls": "ts-table ts-data"
+      }
+     },
+     {
+      "h": "Task 1: GLOBE in numbers"
+     },
+     {
+      "ol": [
+       "Add the educators, students and GLOBE Observers. Does your total match the number of citizen scientists?",
+       "What percent of GLOBE citizen scientists are students? Round to the nearest whole percent.",
+       "Divide the total measurements by the number of citizen scientists. About how many measurements is that per person? Why might this average not describe a typical person?"
+      ]
+     },
+     {
+      "writing": 4
+     },
+     {
+      "h": "Task 2: how much ground is one pixel?"
+     },
+     {
+      "ol": [
+       "A Landsat pixel is a square 30 m on a side. What area does it cover? What area does a 10 m Sentinel-2 pixel cover? How many Sentinel-2 pixels fit in one Landsat pixel?",
+       "A school field is 90 m long and 60 m wide. How many Landsat pixels cover it? How many Sentinel-2 pixels?",
+       "Name one thing on the field that a 10 m pixel would still be too coarse to show."
+      ]
+     },
+     {
+      "writing": 4
+     }
+    ]
+   },
+   {
+    "title": "Student page B: ground versus satellite, and the big question",
+    "blocks": [
+     {
+      "namedate": 1
+     },
+     {
+      "h": "Task 3: ground versus satellite (practice reports)"
+     },
+     {
+      "ol": [
+       "Practice reports, made up for this lesson. Cloud cover in percent, ground observer then satellite: (A) thin, wispy high clouds: 25 and 0. (B) clouds over snowy ground: 75 and 30. (C) thick low clouds: 100 and 100. (D) clear sky: 0 and 0. (E) scattered puffy clouds: 50 and 45. Which reports differ by more than 20 percentage points?",
+       "Use the Satellite Match page [1] to give a reason for each big difference.",
+       "Why does GLOBE match a ground report to a satellite image taken at the same time and place [1]?"
+      ]
+     },
+     {
+      "writing": 6
+     },
+     {
+      "h": "Exit task: answer the big question"
+     },
+     {
+      "ol": [
+       "Write a claim about why NASA wants ground cloud reports when it has satellites. Include two facts with source numbers, one limit, and one sentence of reasoning."
+      ]
+     },
+     {
+      "writing": 5
+     }
+    ]
+   }
+  ],
+  "answers_blocks": [
+   {
+    "p": "Teacher only. Keep the answer key pages back when you hand out the student pages."
+   },
+   {
+    "h": "Task 1"
+   },
+   {
+    "ol": [
+     "55,904 + 919,390 + 323,172 = 1,298,466, which matches [2].",
+     "919,390 ÷ 1,298,466 ≈ 0.708, about 71 percent.",
+     "295,781,213 ÷ 1,298,466 ≈ 227.8, about 228 measurements per person. An average can hide a few people or schools who made very many measurements and many who made only a few, so it may not describe a typical person."
+    ]
+   },
+   {
+    "h": "Task 2"
+   },
+   {
+    "ol": [
+     "30 × 30 = 900 square meters; 10 × 10 = 100 square meters; 900 ÷ 100 = 9 Sentinel-2 pixels in one Landsat pixel.",
+     "Landsat: 90 ÷ 30 = 3 and 60 ÷ 30 = 2, so 3 × 2 = 6 pixels. Sentinel-2: 90 ÷ 10 = 9 and 60 ÷ 10 = 6, so 9 × 6 = 54 pixels.",
+     "Any feature smaller than about 10 m, such as a bench, a goal post or a single small tree. GLOBE says satellites can miss fine-scale surface details [1]."
+    ]
+   },
+   {
+    "h": "Task 3"
+   },
+   {
+    "ol": [
+     "A (25 points) and B (45 points). C, D and E differ by 0, 0 and 5 points.",
+     "A: thin cirrus clouds are hard for satellites to resolve [1]. B: white clouds over snow are hard to tell apart from the snow below [1].",
+     "Clouds move and change, so a ground report only helps check the satellite if both describe the same place at the same moment [1]."
+    ]
+   },
+   {
+    "h": "Exit task (strong answer)"
+   },
+   {
+    "p": "NASA wants ground reports because satellites can struggle with thin cirrus clouds and white clouds over snow, and ground observations fill those gaps [1]. GLOBE has 1,298,466 citizen scientists in 127 countries [2], so many people can add reports. One limit is that one ground report shows only one spot, while a satellite sees a wide area, so the two views work best together."
+   }
+  ],
+  "rubric_intro": "Score each row 1 to 3. Use the rows as a conversation guide, not a grade for the whole lesson.",
+  "design": "Planned backward from the goals (Understanding by Design). Taught in five stages (5E model). Support and challenge follow the CAST Universal Design for Learning Guidelines. Text contrast meets WCAG 2.2 level AA.",
+  "endorse_note": "This sheet was not reviewed or endorsed by The GLOBE Program, NASA, or the NGSS or Common Core organizations.",
+  "site_links": [
+   [
+    "The GLOBE Program: the lesson page, with its Five W's and sources",
+    "GLOBE_Program.html"
+   ]
+  ],
+  "extension": {
+   "notes": "Optional: students browse NASA's free list of citizen science projects, find GLOBE and one online project open to anyone, and say what data each collects.",
+   "line": "NASA Science: Citizen Science, a free list of NASA projects anyone can join, including GLOBE. For the optional extension in the lesson plan.",
+   "url": "https://science.nasa.gov/citizen-science/"
+  },
+  "review_required": [
+   "fact_check",
+   "founder"
+  ],
+  "version": "2.1"
+ }
+}

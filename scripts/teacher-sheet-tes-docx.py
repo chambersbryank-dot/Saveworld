@@ -17,6 +17,7 @@ src = sys.argv[1]; out = src[:-5] + '.docx'
 html = open(src, encoding='utf8').read().replace('file://' + ROOT + '/', ROOT + '/')
 title = re.search(r'<h1>(.*?)</h1>', html, re.S).group(1)
 AR = bool(re.search(r'<html lang="ar"', html))
+IT = bool(re.search(r'<html lang="it"', html))   # Dec 18, 2026: Italian editions, A4 paper
 m = re.search(r'<meta name="ts-breaks" content="([^"]*)">', html)
 BREAKS = [__import__('html').unescape(x) for x in m.group(1).split('|')] if m else []
 if AR:
@@ -25,13 +26,17 @@ if AR:
     html = re.sub(r'<span class="ts-url" dir="ltr">(.*?)</span>', lambda m: '\u202a' + m.group(1).replace('<wbr>', '\u200b') + '\u202c', html, flags=re.S)
     html = re.sub(r'<bdi[^>]*>(.*?)</bdi>', lambda m: m.group(1) if re.fullmatch(r'[\d.,]+', m.group(1)) else '\u202a' + m.group(1) + '\u202c', html, flags=re.S)
 html = re.sub(r'<title>.*?</title>', '', html, flags=re.S)
+# Dec 18, 2026 (owner review of the Phytoplankton and Argo Word files): student writing lines and the Name/Date line
+# become underlined tabs in Word, so every line prints and stays editable (CSS borders and runs of "_" do not carry over well).
+html = re.sub(r'<div class="ts-lines"[^>]*>(.*?)</div>', lambda m: '<p>\u27e6LINE\u27e7</p>' * m.group(1).count('<p>'), html, flags=re.S)
+html = re.sub(r'<p class="ts-namedate">\s*(.*?)\s*_+\s*(?:&nbsp;|\s)*(.*?)\s*_+\s*</p>', lambda m: f'<p>\u27e6ND\u27e7{m.group(1)}\u27e6TAB\u27e7{m.group(2)}\u27e6TAB\u27e7</p>', html, flags=re.S)
 with tempfile.NamedTemporaryFile('w', suffix='.html', delete=False, encoding='utf8') as f: f.write(html); tmp = f.name
 raw = tmp[:-5] + '.docx'
 subprocess.run(['pandoc', tmp, '-f', 'html', '-t', 'docx', '-o', raw, '--resource-path=' + ROOT], check=True)
 D = docx.Document(raw)
 for p in [p for p in D.paragraphs if p.style.name in ('Title', 'Author', 'Subtitle', 'Date')]: p._p.getparent().remove(p._p)
 for s in D.sections:
-    s.page_width, s.page_height = Inches(8.5), Inches(11)
+    s.page_width, s.page_height = (Inches(8.27), Inches(11.69)) if IT else (Inches(8.5), Inches(11))
     s.left_margin = s.right_margin = s.top_margin = s.bottom_margin = Inches(0.75)
 def style(name):
     try: return D.styles[name]
@@ -51,18 +56,21 @@ if AR:
     for i, p in enumerate(ps):
         if p.style.name.startswith('Heading') and p.text.strip().strip('\u202a\u202c') in BREAKS:
             k = i - 1
-            while k >= 0 and not ps[k].text.replace('\xa0', '').strip() and not ps[k]._p.xpath('.//w:drawing'):
+            while k >= 0 and not ps[k].text.replace('\xa0', '').replace('\u27e6LINE\u27e7', '').strip() and not ps[k]._p.xpath('.//w:drawing'):
                 ps[k]._p.getparent().remove(ps[k]._p); k -= 1
 for p in D.paragraphs:
     if p.style.name.startswith('Heading') and (re.match(r'(Student page [A-Z]|Image cards|Answer Key)', p.text.strip()) or p.text.strip().strip('\u202a\u202c') in BREAKS):
         p.paragraph_format.page_break_before = True
-TOTAL, MIN = 10080, 1150
+TOTAL, MIN = (9746 if IT else 10080), 1150
 for t in D.tables:
     rows = t.rows; n = len(t.columns)
     lens = [max(8, min(60, max((len(r.cells[i].text) for r in rows if i < len(r.cells)), default=8))) for i in range(n)]
-    w = [max(MIN, int(TOTAL * l / sum(lens))) for l in lens]
-    extra = sum(w) - TOTAL; big = [i for i, x in enumerate(w) if x > MIN]; bs = sum(w[i] for i in big) or 1
-    for i in big: w[i] -= int(extra * w[i] / bs)
+    # Dec 18, 2026: a column is never narrower than its longest word (bold 11 pt Arial is about 130 twips a letter), so "Elaborate" no longer breaks
+    words = [max((len(wd) for r in rows if i < len(r.cells) for wd in r.cells[i].text.split()), default=4) for i in range(n)]
+    mins = [max(MIN, min(2600, 130 * wl + 260)) for wl in words]
+    w = [max(mins[i], int(TOTAL * l / sum(lens))) for i, l in enumerate(lens)]
+    extra = sum(w) - TOTAL; big = [i for i, x in enumerate(w) if x > mins[i]]; bs = sum(w[i] - mins[i] for i in big) or 1
+    for i in big: w[i] -= int(extra * (w[i] - mins[i]) / bs)
     pr = t._tbl.tblPr
     for tag in ('w:tblW', 'w:tblBorders', 'w:tblLayout'):
         for el in pr.findall(qn(tag)): pr.remove(el)
@@ -82,6 +90,44 @@ for t in D.tables:
                 sh = OxmlElement('w:shd'); sh.set(qn('w:val'), 'clear'); sh.set(qn('w:color'), 'auto'); sh.set(qn('w:fill'), 'E8EEF2'); c._tc.get_or_add_tcPr().append(sh)
                 for p in c.paragraphs:
                     for run in p.runs: run.bold = True
+# Dec 18, 2026 (owner review): a table no longer splits from its header or across pages. Rows cannot break, every row
+# but the last keeps with the next, and the paragraph just before the table (its intro line) keeps with the table.
+for t in D.tables:
+    trs = t._tbl.findall(qn('w:tr'))
+    for k, tr in enumerate(trs):
+        trpr = tr.get_or_add_trPr()
+        if trpr.find(qn('w:cantSplit')) is None: trpr.append(OxmlElement('w:cantSplit'))
+        if k < len(trs) - 1:
+            for p in tr.iter(qn('w:p')):
+                ppr = p.get_or_add_pPr()
+                if ppr.find(qn('w:keepNext')) is None: ppr.append(OxmlElement('w:keepNext'))
+    prev = t._tbl.getprevious()
+    while prev is not None and prev.tag == qn('w:bookmarkEnd'): prev = prev.getprevious()
+    if prev is not None and prev.tag == qn('w:p'):
+        ppr = prev.get_or_add_pPr()
+        if ppr.find(qn('w:keepNext')) is None: ppr.append(OxmlElement('w:keepNext'))
+WIDTH = TOTAL   # text width in twips (page width less 0.75 in margins)
+def _tab_stop(p, pos):
+    ppr = p._p.get_or_add_pPr(); tabs = ppr.find(qn('w:tabs'))
+    if tabs is None: tabs = OxmlElement('w:tabs'); ppr.append(tabs)
+    t = OxmlElement('w:tab'); t.set(qn('w:val'), 'right' if not AR else 'left'); t.set(qn('w:pos'), str(pos)); tabs.append(t)
+def _uline_tab(p):
+    r = p.add_run(); r.font.underline = True; r.font.name = 'Arial'; r._r.append(OxmlElement('w:tab')); return r
+for p in D.paragraphs:
+    txt = p.text
+    if txt.strip() == '\u27e6LINE\u27e7':
+        for r in list(p.runs): r._r.getparent().remove(r._r)
+        p.paragraph_format.space_before = Pt(12); p.paragraph_format.space_after = Pt(0)
+        p.paragraph_format.left_indent = p.paragraph_format.right_indent = p.paragraph_format.first_line_indent = Pt(0)
+        p.paragraph_format.keep_together = True
+        _tab_stop(p, WIDTH - 20); _uline_tab(p)
+    elif txt.startswith('\u27e6ND\u27e7'):
+        parts = txt[len('\u27e6ND\u27e7'):].split('\u27e6TAB\u27e7')
+        for r in list(p.runs): r._r.getparent().remove(r._r)
+        _tab_stop(p, 6200); _tab_stop(p, WIDTH)
+        p.add_run(parts[0].strip() + ' '); _uline_tab(p); p.add_run('   ' + parts[1].strip() + ' '); _uline_tab(p)
+leftover = [p.text for p in D.paragraphs if '\u27e6' in p.text]
+if leftover: raise SystemExit(f'writing-line markers left in the Word file: {leftover[:3]}')
 ARABIC = re.compile('[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]')
 def _set(parent, tag, **attrs):
     for el in parent.findall(qn(tag)): parent.remove(el)
@@ -125,9 +171,15 @@ if AR:
             lang = rpr.find(qn('w:lang'))
             if lang is None: lang = OxmlElement('w:lang'); rpr.append(lang)
             lang.set(qn('w:bidi'), 'ar-JO')
+if IT:   # Word spelling and grammar checks in Italian
+    rpr = D.styles.element.find(qn('w:docDefaults') + '/' + qn('w:rPrDefault') + '/' + qn('w:rPr'))
+    if rpr is not None:
+        lang = rpr.find(qn('w:lang'))
+        if lang is None: lang = OxmlElement('w:lang'); rpr.append(lang)
+        lang.set(qn('w:val'), 'it-IT')
 cp = D.core_properties
-cp.title = re.sub('<[^>]+>', '', title).strip('\u202a\u202c') + (': ورقة المعلّم' if AR else ': teacher sheet'); cp.author = 'Saving Planets'; cp.language = 'ar' if AR else 'en-US'
-cp.comments = 'ورقة المعلّم من Saving Planets. CC BY-SA 4.0.' if AR else 'Saving Planets teacher sheet. CC BY-SA 4.0.'
+cp.title = re.sub('<[^>]+>', '', title).strip('\u202a\u202c') + (': ورقة المعلّم' if AR else ': scheda per l\u2019insegnante' if IT else ': teacher sheet'); cp.author = 'Saving Planets'; cp.language = 'ar' if AR else 'it-IT' if IT else 'en-US'
+cp.comments = 'ورقة المعلّم من Saving Planets. CC BY-SA 4.0.' if AR else 'Scheda per l\u2019insegnante di Saving Planets. CC BY-SA 4.0.' if IT else 'Saving Planets teacher sheet. CC BY-SA 4.0.'
 D.save(out); os.unlink(tmp); os.unlink(raw)
 # Tidy the saved file with the standard library (no zip tool needed): drop directory entries, and replace the
 # picture-file path pandoc leaves in each picture's inner description (pic:cNvPr) with the real alt text (wp:docPr).
