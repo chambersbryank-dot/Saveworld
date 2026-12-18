@@ -52,10 +52,16 @@ DOC_LBL['it'] = {'kicker': 'Saving Planets &middot; Scheda per l’insegnante', 
                  'tes_lic': 'Testo originale: &copy; Saving Planets, con licenza CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.it). I fatti appartengono alle loro fonti e sono citati sopra.{imgs}',
                  'footer': 'Scheda per l’insegnante di Saving Planets &middot; {title} &middot; pagina <span class="pageNumber"></span> di <span class="totalPages"></span>',
                  'pdf_title': '{title}: scheda per l’insegnante (11-14 anni, lezione di 60 minuti)', 'pdf_lang': 'it-IT', 'dir': ''}
+DOC_LBL['es'] = {'kicker': 'Saving Planets &middot; Ficha docente', 'title_suffix': ' | Ficha docente de Saving Planets',
+                 'imgs_yes': ' Las fotografías de las tarjetas de imagen conservan sus propias licencias, indicadas en cada tarjeta.', 'imgs_no': ' No se usan imágenes de terceros.',
+                 'tes_lic': 'Texto original: &copy; Saving Planets, con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Los datos pertenecen a sus fuentes y se citan arriba.{imgs}',
+                 'footer': 'Ficha docente de Saving Planets &middot; {title} &middot; página <span class="pageNumber"></span> de <span class="totalPages"></span>',
+                 'pdf_title': '{title}: ficha docente (11-14 años, clase de 60 minutos)', 'pdf_lang': 'es-ES', 'dir': ''}
+# Dec 18, 2026: Spanish editions (eduki Spain), from data/teacher-sheets/es/<Page>.json into docs/tes/es/, on A4 like the Italian ones.
 # Dec 18, 2026: Italian editions (eduki), from data/teacher-sheets/it/<Page>.json into docs/tes/it/. Left to right; Montserrat covers the accents.
-def lang_of(d): return d.get('lang') if d.get('lang') in ('ar', 'it') else 'en'
+def lang_of(d): return d.get('lang') if d.get('lang') in ('ar', 'it', 'es') else 'en'
 # Italian editions print on A4 (the paper Italian schools use); the others stay on US Letter.
-def paper(d): return ('A4', 210, 297, 595, 842) if lang_of(d) == 'it' else ('Letter', 215.9, 279.4, 612, 792)
+def paper(d): return ('A4', 210, 297, 595, 842) if lang_of(d) in ('it', 'es') else ('Letter', 215.9, 279.4, 612, 792)
 # Dec 16, 2026 (owner, 23:25 HST): English Tes editions use only the sheet's own fonts too, so rebuilds match on any machine.
 CSS_TES_EN = ("""
 @font-face{font-family:SPMath;src:url("@K@KaTeX_Main-Regular.woff2") format("woff2");unicode-range:U+2190-21FF,U+2200-22FF,U+2300-23FF,U+25A0-25FF}
@@ -66,7 +72,7 @@ html body.pranjay.soln-page .teacher-box .ts-sources li{margin:.08rem 0;padding:
 html body.pranjay.soln-page .teacher-box .ts-review{break-inside:avoid}
 html body.pranjay.soln-page .teacher-box .ts-review td,html body.pranjay.soln-page .teacher-box .ts-review th{padding-top:.18rem;padding-bottom:.18rem;line-height:1.3}
 """).replace('@K@', 'file://' + os.getcwd() + '/assets/vendor/katex/fonts/')
-FOOT_OK = {'ar': r'\+(NotoNaskhArabic|Montserrat|KaTeX_Main)', 'en': r'\+(Montserrat|KaTeX_Main)', 'it': r'\+(Montserrat|KaTeX_Main)'}
+FOOT_OK = {'ar': r'\+(NotoNaskhArabic|Montserrat|KaTeX_Main)', 'en': r'\+(Montserrat|KaTeX_Main)', 'it': r'\+(Montserrat|KaTeX_Main)', 'es': r'\+(Montserrat|KaTeX_Main)'}
 def check_pdf(out, d, variant='tes'):
     """Dec 16, 2026: Arabic and English Tes PDFs use only the sheet's own fonts (Noto Naskh Arabic for Arabic, Montserrat,
     and KaTeX Main for math signs such as ≈): any fallback font fails the build. Every footer must read "… من …" and
@@ -87,6 +93,7 @@ def check_pdf(out, d, variant='tes'):
         t = re.sub(r"['’]", '', t)
         ok = (('ورقةالمعلممن' in t and f'صفحة{k}من{n}' in t) if lg == 'ar' else
               ('SchedaperlinsegnantediSavingPlanets' in t and f'pagina{k}di{n}' in t) if lg == 'it' else
+              ('FichadocentedeSavingPlanets' in t and f'página{k}de{n}' in t) if lg == 'es' else
               ('SavingPlanetsteachersheet' in t and f'page{k}of{n}' in t))
         if not ok:
             raise SystemExit(f'{out}: footer of page {k} does not read as it should (page {k} of {n}): {t!r}')
@@ -114,8 +121,8 @@ def doc(page, d, variant='web'):
     breaks = [sp['title'] for sp in d.get('student_pages', [])] + ([d['image_cards']['title']] if d.get('image_cards') else []) + [T.answer_key_label(page, d)]
     return (f'<!doctype html><html lang="{lg}"{L["dir"]}><head><meta charset="utf-8"><title>{T.E(d["title"])}{L["title_suffix"]}</title>'
             + (f'<meta name="ts-breaks" content="{T.E("|".join(breaks))}">' if lg != 'en' else '')
-            + f'<meta name="author" content="Saving Planets"><style>{T.sheet_css()}{CSS}{CSS_AR if lg == "ar" else (CSS_TES_EN if variant == "tes" or lg == "it" else "")}</style></head>'
-            + ('<style>@page{size:A4}</style>' if lg == 'it' else '') + f'<body class="pranjay soln-page"><section class="sp-hub teacher-box">{body}{lic}</section></body></html>')
+            + f'<meta name="author" content="Saving Planets"><style>{T.sheet_css()}{CSS}{CSS_AR if lg == "ar" else (CSS_TES_EN if variant == "tes" or lg in ("it", "es") else "")}</style></head>'
+            + ('<style>@page{size:A4}</style>' if lg in ('it', 'es') else '') + f'<body class="pranjay soln-page"><section class="sp-hub teacher-box">{body}{lic}</section></body></html>')
 
 # Dec 13, 2026: Tes version. Tes allows only CC BY, CC BY-SA or CC BY-ND for free resources, and no links that send
 # users to our own site (no Teach it page, no Contact link). data/teacher-sheets/tes/<Page>.json holds the Tes text:
@@ -228,7 +235,7 @@ async def build(pages, variant='web'):
         pg = await b.new_page()
         os.makedirs('assets/teacher-sheets', exist_ok=True); os.makedirs('docs/tes', exist_ok=True)
         for page in pages:
-            if variant in ('ar', 'it'):
+            if variant in ('ar', 'it', 'es'):
                 d = json.load(open(f'data/teacher-sheets/{variant}/{page.replace(".html", "")}.json', encoding='utf8'))
                 slug = d['slug']; out = f'docs/tes/{variant}/{slug}.pdf'; os.makedirs(f'docs/tes/{variant}', exist_ok=True)
             else:
@@ -237,14 +244,14 @@ async def build(pages, variant='web'):
                 d, slug = tes_data(page, d); out = f'docs/tes/{slug}.pdf'
             elif variant == 'web':
                 out = T.pdf_path(page)
-            src = doc(page, d, 'tes' if variant in ('ar', 'it') else variant)
-            if variant in ('tes', 'ar', 'it'):
-                check(page, d, src, required_ext=(variant in ('ar', 'it') or bool(d.get('extension_required'))))
+            src = doc(page, d, 'tes' if variant in ('ar', 'it', 'es') else variant)
+            if variant in ('tes', 'ar', 'it', 'es'):
+                check(page, d, src, required_ext=(variant in ('ar', 'it', 'es') or bool(d.get('extension_required'))))
                 open(out[:-4] + '.html', 'w', encoding='utf8').write(src)  # source for the Word version
             with tempfile.NamedTemporaryFile('w', suffix='.html', delete=False, encoding='utf8') as f:
                 f.write(src); tmp = f.name
             await pg.goto('file://' + tmp); await pg.wait_for_timeout(200)
-            layer = lang_of(d) in ('ar', 'it') or variant == 'tes'   # footer printed in the sheet's own fonts and laid over each page
+            layer = lang_of(d) in ('ar', 'it', 'es') or variant == 'tes'   # footer printed in the sheet's own fonts and laid over each page
             kw = dict(path=out, format=paper(d)[0], print_background=True, display_header_footer=not layer,
                       header_template='<span></span>',
                       footer_template='<div style="font-size:8px;width:100%;text-align:center;color:#555">' + DOC_LBL[lang_of(d)]['footer'].format(title=html.escape(d["title"])) + '</div>',
@@ -253,11 +260,11 @@ async def build(pages, variant='web'):
             except TypeError: await pg.pdf(**kw)
             if layer:
                 await stamp_footer(pg, out, d)
-            os.unlink(tmp); stamp(out, d); check_pdf(out, d, 'tes' if variant in ('tes', 'ar', 'it') else variant); print('pdf', out)
+            os.unlink(tmp); stamp(out, d); check_pdf(out, d, 'tes' if variant in ('tes', 'ar', 'it', 'es') else variant); print('pdf', out)
         await b.close()
 if __name__ == '__main__':
     args = sys.argv[1:]
-    variant = 'ar' if '--ar' in args else 'it' if '--it' in args else 'tes' if '--tes' in args else 'web'   # --ar / --it: Arabic / Italian editions into docs/tes/ar/, docs/tes/it/
-    args = [a for a in args if a not in ('--tes', '--ar', '--it')]
+    variant = 'ar' if '--ar' in args else 'it' if '--it' in args else 'es' if '--es' in args else 'tes' if '--tes' in args else 'web'   # --ar / --it: Arabic / Italian editions into docs/tes/ar/, docs/tes/it/
+    args = [a for a in args if a not in ('--tes', '--ar', '--it', '--es')]
     pages = args or [os.path.basename(p).replace('.json', '.html') for p in sorted(glob.glob('data/teacher-sheets/en/*.json'))]
     asyncio.run(build(pages, variant))

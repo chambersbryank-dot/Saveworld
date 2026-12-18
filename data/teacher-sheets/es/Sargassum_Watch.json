@@ -1,0 +1,553 @@
+{
+ "title": "Sargazo: seguir desde el espacio un cinturón de algas",
+ "lead": "Una clase de 60 minutos para alumnado de 11 a 14 años (de 6.º de Primaria a 2.º de ESO; grades 6-8 en EE. UU.). El alumnado detecta algas en datos de satélite de práctica, pone a prueba una afirmación sobre el crecimiento con números reales y separa lo que los científicos saben de lo que todavía están comprobando.",
+ "glance": [
+  [
+   "Materia",
+   "Ciencias de la vida (ecosistemas oceánicos) y ciencias de la Tierra (observación por satélite), con matemáticas (porcentajes y crecimiento)"
+  ],
+  [
+   "Edad y curso",
+   "11 a 14 años (de 6.º de Primaria a 2.º de ESO; grades 6-8 en EE. UU.)"
+  ],
+  [
+   "Tiempo",
+   "60 minutos en clase, unos 15 minutos de preparación"
+  ],
+  [
+   "Qué incluye",
+   "Guía docente, plan con tiempos, dos páginas para el alumnado con una imagen de práctica, una tabla de números reales, opciones de apoyo, rúbrica, clave de respuestas, estándares y fuentes. Versiones en PDF y en Word editable."
+  ],
+  [
+   "Materiales",
+   "Tareas del alumnado impresas o proyectadas, lápices, calculadoras, lápices de colores"
+  ],
+  [
+   "Seguridad",
+   "Solo en el aula. Sin necesidades especiales de seguridad."
+  ],
+  [
+   "Prueba en el aula",
+   "Aún no probada en el aula."
+  ]
+ ],
+ "big_question": "¿Cómo puede un satélite encontrar un cinturón de algas que cruza un océano, y hasta qué punto están seguros los científicos de por qué sigue creciendo?",
+ "goals": [
+  "Explicar cómo distinguen los satélites las algas flotantes del agua de mar.",
+  "Usar números de informes reales para poner a prueba una afirmación sobre el crecimiento, y decir qué pueden mostrar dos números y qué no.",
+  "Clasificar afirmaciones en datos medidos, juicios razonados y posibilidades que todavía se están comprobando."
+ ],
+ "success": [
+  "Sé decir en una frase cómo detecta un satélite el sargazo.",
+  "Sé explicar por qué dos números solos no pueden demostrar un ritmo de crecimiento.",
+  "Sé distinguir un dato medido de una posible explicación."
+ ],
+ "background": [
+  [
+   "Qué es el sargazo y por qué importa",
+   "El sargazo es un alga parda flotante, que suele llamarse alga marina [1]. En cantidades moderadas en mar abierto da hábitat a tortugas, invertebrados, peces y aves, y aporta oxígeno al agua mediante la fotosíntesis [1]. Demasiado sargazo cerca de la costa puede enredar y asfixiar a la vida marina, y las masas que se hunden pueden asfixiar corales y praderas marinas [1]. En las playas, el sargazo en descomposición libera sulfuro de hidrógeno, un gas que huele a huevo podrido y que puede ser un problema para los ecosistemas y el turismo [1][2]."
+  ],
+  [
+   "El gran cinturón de sargazo del Atlántico",
+   "Antes de 2011, la mayor parte del sargazo de mar abierto flotaba en manchas alrededor del golfo de México y del mar de los Sargazos [2]. Un informe de 2019 halló que un enorme cinturón, que a menudo se extiende desde África occidental hasta el golfo de México, apareció en 2011 y se formó todos los años hasta 2018 salvo en 2013 [2]. La NASA dice que el sargazo ha ido disminuyendo en el mar de los Sargazos mientras crecía en el Atlántico tropical, una tendencia en marcha desde 2011 que continuó en 2026 [1]. Las corrientes oceánicas y los vientos dan forma al cinturón [1][2]. Aunque en el mapa el cinturón parece continuo, está formado por masas separadas dispersas por la superficie [1]."
+  ],
+  [
+   "Cómo lo ven los satélites",
+   "El sargazo tiene estructura vegetal y clorofila, así que refleja más luz del infrarrojo cercano que el agua de mar [1]. Los científicos marcan los píxeles en los que la reflectancia da un salto por encima de lo que produce el agua de mar, y luego usan el tamaño del salto para estimar la densidad, la fracción de la superficie del océano cubierta en cada píxel [1]. La densidad puede convertirse en biomasa, el peso total de sargazo [1]. El satélite PACE de la NASA, lanzado en febrero de 2024, alimenta ahora el Sargassum Watch System con mapas diarios y semanales [1]."
+  ],
+  [
+   "Lo que se sabe: las cantidades",
+   "Un informe de 2019 decía que la mayor floración, en 2018, tenía más de 20 millones de toneladas (tons) de sargazo [2]. El pronóstico de la University of South Florida (USF) para julio de 2025, publicado por el centro científico de la NOAA, estimaba 38 millones de toneladas métricas para todo el océano Atlántico, incluidos el mar Caribe y el golfo de América [3], y el gráfico de la NASA muestra julio de 2025 como el máximo histórico [1]. La NASA dice que junio de 2026 fue el segundo valor más alto del registro por satélite, ligeramente por detrás de 2025, con el mar Caribe y el Golfo ambos en máximos históricos; el Caribe occidental y el oriental tenían 3,6 y 9 millones de toneladas métricas y el Golfo 5 millones [1]. Las cantidades suben y bajan con las estaciones: el gráfico de la NASA muestra descensos en invierno y picos en primavera y verano [1]. El boletín de la USF del 30 de noviembre de 2026 informaba de que en noviembre el total siguió bajando en todas las regiones, que el Golfo estaba casi libre de sargazo y (en su gráfico) de unos 1,1 millones de toneladas métricas en sus cinco regiones cartografiadas [4]."
+  ],
+  [
+   "Lo que todavía se está comprobando: por qué sigue creciendo",
+   "En 2019 los investigadores calificaban de preliminares sus pruebas sobre causas relacionadas con los nutrientes, y decían que las floraciones no se producían por el aumento de la temperatura del agua, aunque también decían que las floraciones están, en último término, relacionadas con el cambio climático, porque este afecta a las lluvias, la circulación oceánica y las actividades humanas [2]. En 2026, un científico de la USF dijo que el mecanismo exacto todavía se está investigando y que posiblemente está relacionado con el calentamiento del océano, con varias fuentes de nutrientes y con la forma en que las grandes masas atraen a otros organismos, como bacterias fijadoras de nitrógeno, que pueden aportar más nutrientes [1]."
+  ]
+ ],
+ "words": [
+  [
+   "sargazo",
+   "Un alga parda flotante que forma masas en la superficie del océano.",
+   "[1]"
+  ],
+  [
+   "reflectancia",
+   "Cuánta de la luz que llega a una superficie rebota hacia el sensor.",
+   "[1]"
+  ],
+  [
+   "píxel",
+   "Un cuadradito de una imagen de satélite. Cada píxel tiene su propia medición.",
+   "[1]"
+  ],
+  [
+   "biomasa",
+   "El peso total de materia viva en una zona.",
+   "[1]"
+  ],
+  [
+   "hipótesis",
+   "Una posible explicación que todavía se está comprobando.",
+   "[1][2]"
+  ]
+ ],
+ "mistakes": [
+  "Pensar que el cinturón es una sola alfombra compacta. Está formado por masas separadas dispersas por el océano, aunque el mapa parezca continuo [1].",
+  "Tratar «posiblemente relacionado con el calentamiento del océano» como una causa demostrada. Los científicos dicen que el mecanismo todavía se está investigando [1].",
+  "Comparar «tons» y «toneladas métricas» sin comprobarlo. Una tonelada métrica son 1.000 kilogramos. El informe de 2019 dice «tons» y el de 2025 dice «toneladas métricas» [2][3].",
+  "Comparar un número de un mes o zona con el de otro como si midieran lo mismo. El cinturón crece en primavera y verano y se reduce en invierno, y los informes abarcan zonas distintas [1][3][4]."
+ ],
+ "prereq": "Hallar fracciones y porcentajes de un conjunto, multiplicar y dividir con calculadora y leer un texto informativo corto.",
+ "plan": [
+  [
+   "Implicar",
+   "7",
+   "Plantead la gran pregunta. Leed en voz alta la frase sobre el olor a huevo podrido en las playas y la frase sobre delfines y peces que usan las masas en mar abierto [1][2].",
+   "El alumnado dice por qué la misma alga puede ser útil y dañina."
+  ],
+  [
+   "Explorar",
+   "15",
+   "Repartid la página A del alumnado. El alumnado marca los píxeles de práctica (tarea 1) y calcula la fracción marcada.",
+   "Las parejas se ponen de acuerdo en los píxeles marcados. Evidencia: tabla completada."
+  ],
+  [
+   "Explicar",
+   "10",
+   "Presentad el cinturón y el vocabulario clave [1][2]. Mostrad cómo la reflectancia y la densidad se relacionan con la biomasa.",
+   "El alumnado explica con sus palabras por qué un satélite necesita el agua de mar como comparación."
+  ],
+  [
+   "Profundizar",
+   "16",
+   "El alumnado vuelve a la página A para la tarea 2 (¿qué se sabe y qué se está comprobando?), y después repartís la página B para la tarea 3 (números reales a lo largo del tiempo, incluidas las estaciones).",
+   "El alumnado pone a prueba una afirmación sobre el crecimiento y clasifica afirmaciones."
+  ],
+  [
+   "Evaluar",
+   "12",
+   "Asignad la tarea final al final de la página B. Volved a la gran pregunta.",
+   "El alumnado escribe una afirmación con dos números citados y un límite."
+  ]
+ ],
+ "prep": [
+  "Imprimid las páginas A y B para cada alumno, o proyectadlas. Guardad las páginas de la clave de respuestas hasta que el alumnado haya terminado.",
+  "Abrid una vez el artículo de la NASA de julio de 2026 [1]; tiene los mapas y el gráfico que podéis mostrar en pantalla. Opcional: abrid el último boletín mensual de la USF desde la página del Sargassum Watch System (ver Fuentes y lecturas complementarias) para mostrar un mapa actual."
+ ],
+ "short": "Para una versión de 30 minutos, haced la tarea 1 y la tarea final. Para alargarla a dos clases, añadid un día en que el alumnado lea los mapas y el gráfico del artículo de la NASA y describa el patrón estacional.",
+ "support": [
+  [
+   "Necesita más apoyo",
+   "Dad la tabla con el intervalo del agua de mar sombreado y los píxeles marcados ya empezados. Dad el inicio de frase: «Un píxel se marca cuando su reflectancia está por encima de ___ porque...». Permitid la calculadora."
+  ],
+  [
+   "Preparado para un reto mayor",
+   "El gráfico de la NASA usa el registro de MODIS desde marzo de 2000 [1]. Describe en dos frases qué muestra el gráfico sobre las estaciones y sobre 2011, y di qué puede concluir un lector de un solo gráfico y qué no."
+  ],
+  [
+   "Alumnado plurilingüe",
+   "Enseñad de antemano alga, playa, satélite, mapa, crecer y olor con imágenes. Aceptad dibujos rotulados y respuestas cortas."
+  ],
+  [
+   "Formas de mostrar lo aprendido",
+   "Respuesta escrita, explicación oral de un minuto o un mapa rotulado con pie. Todas usan la misma rúbrica."
+  ]
+ ],
+ "rubric": {
+  "head": [
+   "Criterio",
+   "Destacado (3)",
+   "Seguro (2)",
+   "En desarrollo (1)"
+  ],
+  "rows": [
+   [
+    "Encontrar las algas",
+    "Píxeles, fracción y porcentaje correctos, y explica por qué el agua de mar es la comparación.",
+    "Píxeles correctos pero sin explicación.",
+    "Faltan los píxeles o el método."
+   ],
+   [
+    "Usar los números",
+    "Razón y duplicación correctas, dos motivos por los que los dos números no demuestran un ritmo, y explica por qué junio y noviembre son distintos.",
+    "Cálculos correctos, un motivo.",
+    "Faltan el método o los motivos."
+   ],
+   [
+    "Dato o posibilidad",
+    "Clasifica bien todas las afirmaciones y explica por qué cambian las explicaciones.",
+    "Dos de tres bien clasificadas.",
+    "Clasificación poco clara."
+   ]
+  ]
+ },
+ "planet": {
+  "people": "Un científico de la USF dice que el seguimiento por satélite ayuda a las comunidades a conocer la extensión actual del sargazo y a prepararse para lo que viene [1]. Demasiado sargazo en las playas puede afectar a la salud de las personas y al turismo [1][2].",
+  "nature": "En mar abierto, el sargazo es hábitat para tortugas, peces y aves [1]. Demasiado sargazo cerca de la costa puede asfixiar a la vida marina y cubrir corales y praderas marinas [1]. Vigilar el cinturón ayuda a los científicos a entender un gran cambio en el Atlántico."
+ },
+ "alignment": [
+  [
+   "CCSS RST.6-8.8",
+   "Distinguish among facts, reasoned judgment based on research findings, and speculation in a text.",
+   "Fuerte",
+   "Tarea 2 (dato, juicio razonado y posibilidad)."
+  ],
+  [
+   "CCSS RST.6-8.1",
+   "Cite specific textual evidence to support analysis of science and technical texts.",
+   "Fuerte",
+   "La tarea final pide dos datos citados."
+  ],
+  [
+   "NGSS MS-LS2-4",
+   "Construct an argument supported by empirical evidence that changes to physical or biological components of an ecosystem affect populations.",
+   "Parcial",
+   "Cubierto: usar pruebas de informes reales para hablar de cómo los cambios en el océano (más nutrientes, masas cerca de la costa) afectan a la vida marina y a las costas. No cubierto: el alumnado analiza por sí mismo datos de poblaciones."
+  ],
+  [
+   "CCSS 6.RP.A.3",
+   "Use ratio and rate reasoning to solve real-world and mathematical problems, e.g., by reasoning about tables of equivalent ratios, tape diagrams, double number line diagrams, or equations.",
+   "Parcial",
+   "Cubierto: fracciones, porcentajes y crecimiento por duplicaciones sucesivas en las tareas 1 y 3. No cubierto: tablas de razones con valores unitarios."
+  ]
+ ],
+ "alignment_note": "Fuerte significa un objetivo principal de la clase. Parcial significa que solo se trata una parte del estándar, y la tabla dice cuál. El texto de los estándares se cita en inglés de nextgenscience.org y thecorestandards.org [5][6][7].",
+ "sources": [
+  [
+   "Sizing Up the Sargassum Belt (July 29, 2026)",
+   "NASA Earth Observatory",
+   "https://science.nasa.gov/earth/earth-observatory/sizing-up-the-sargassum-belt/",
+   "Contenido de la NASA; crédito: NASA Earth Observatory"
+  ],
+  [
+   "Scientists Discover the Biggest Seaweed Bloom in the World (July 4, 2019)",
+   "University of South Florida College of Marine Science",
+   "https://www.usf.edu/marine-science/news/2019/scientists-discover-the-biggest-seaweed-bloom-in-the-world.aspx",
+   "Nota de prensa universitaria; datos citados fielmente"
+  ],
+  [
+   "The USF Sargassum Outlook for the month of July estimates 38 million metric tons (August 12, 2025)",
+   "NOAA National Centers for Coastal Ocean Science",
+   "https://coastalscience.noaa.gov/multimedia/the-usf-sargassum-outlook-for-the-month-of-july-estimates-38-million-metric-tons/",
+   "Obra del Gobierno de EE. UU., de dominio público"
+  ],
+  [
+   "Outlook of 2026 Sargassum blooms: a perspective for the Caribbean Sea and Gulf of America (bulletin dated November 30, 2026)",
+   "University of South Florida College of Marine Science, Optical Oceanography Laboratory",
+   "https://optics.marine.usf.edu/projects/SaWS/pdf/Sargassum_outlook_2026_bulletin11_USF.pdf",
+   "Boletín universitario; cifras citadas fielmente, crédito: USF Optical Oceanography Lab"
+  ],
+  [
+   "MS-LS2-4 Ecosystems: Interactions, Energy, and Dynamics",
+   "NGSS Lead States, nextgenscience.org",
+   "https://www.nextgenscience.org/pe/ms-ls2-4-ecosystems-interactions-energy-and-dynamics",
+   "Texto del estándar citado para la alineación"
+  ],
+  [
+   "Common Core State Standards: English Language Arts, Science and Technical Subjects, Grades 6-8 (RST.6-8.1, RST.6-8.7, RST.6-8.8)",
+   "Common Core State Standards Initiative",
+   "https://www.thecorestandards.org/ELA-Literacy/RST/6-8/",
+   "Texto del estándar citado para la alineación"
+  ],
+  [
+   "Common Core State Standards: Mathematics, Grade 6, Ratios and Proportional Relationships (6.RP.A.3)",
+   "Common Core State Standards Initiative",
+   "https://www.thecorestandards.org/Math/Content/6/RP/A/3/",
+   "Texto del estándar citado para la alineación"
+  ]
+ ],
+ "site_links": [
+  [
+   "Sargassum Watch System (USF): la página de la clase, con sus cinco W y sus fuentes",
+   "es/Sargassum_Watch.html"
+  ]
+ ],
+ "further": "Para las condiciones actuales, el Optical Oceanography Lab de la University of South Florida gestiona el Sargassum Watch System (SaWS), que usa datos de satélite para detectar y seguir el sargazo flotante casi en tiempo real, en optics.marine.usf.edu/projects/saws.html. Allí se enumeran los boletines mensuales del laboratorio; la fuente [4] es el de noviembre de 2026. La página del SaWS se abrió el 14 de diciembre de 2026.",
+ "page": "Sargassum_Watch.html",
+ "version": "2.1",
+ "sources_checked": "14 de diciembre de 2026",
+ "plan_minutes": 60,
+ "student_pages": [
+  {
+   "title": "Página A del alumnado: encuentra los píxeles de algas, y lo que se sabe",
+   "blocks": [
+    {
+     "namedate": 1
+    },
+    {
+     "p": "Datos de práctica: los diez valores de reflectancia son valores de práctica inventados, no mediciones reales de satélite. El método que practican es el de la NASA: los científicos marcan los píxeles en los que la reflectancia da un salto por encima de los niveles del agua de mar [1]."
+    },
+    {
+     "fig": {
+      "src": "assets/teacher-sheets/img/Sargassum_Watch/es/fig-pixels.png",
+      "w": 66,
+      "alt": "Una imagen de satélite de práctica formada por diez píxeles cuadrados, marcados de la A a la J, sombreados del azul claro para la reflectancia baja al marrón oscuro para la alta. Los valores son A 2, B 3, C 2, D 9, E 12, F 11, G 3, H 2, I 8 y J 2. El título dice que los valores son inventados."
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "Píxel",
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F",
+       "G",
+       "H",
+       "I",
+       "J"
+      ],
+      "rows": [
+       [
+        "Reflectancia (unidades de práctica)",
+        "2",
+        "3",
+        "2",
+        "9",
+        "12",
+        "11",
+        "3",
+        "2",
+        "8",
+        "2"
+       ]
+      ],
+      "cls": "ts-table ts-data"
+     }
+    },
+    {
+     "h": "Tarea 1: encuentra los píxeles de algas"
+    },
+    {
+     "ol": [
+      "En este conjunto de práctica, el agua de mar da entre 2 y 3. Marca cada píxel con una reflectancia mayor que 5. ¿Qué píxeles marcas?",
+      "¿Qué fracción y qué porcentaje de los diez píxeles has marcado?",
+      "¿Por qué necesitan los científicos saber cuánto da el agua de mar antes de marcar un píxel?",
+      "La NASA dice que el cinturón parece continuo en el mapa pero está formado por masas separadas [1]. Explica cómo un mapa de píxeles marcados podría parecer continuo aunque las masas estén dispersas."
+     ]
+    },
+    {
+     "writing": 3
+    },
+    {
+     "h": "Tarea 2: ¿qué se sabe y qué se está comprobando todavía?"
+    },
+    {
+     "ol": [
+      "Clasifica cada afirmación como dato medido, juicio razonado o posibilidad que todavía se está comprobando: (a) El cinturón se formó todos los años de 2011 a 2018 salvo en 2013. (b) Las pruebas sobre los nutrientes son preliminares y se basan en pocos datos de campo. (c) El mecanismo podría estar relacionado con el calentamiento del océano, las fuentes de nutrientes y las masas que atraen bacterias fijadoras de nitrógeno.",
+      "En 2019 un científico de la USF dijo que las floraciones «no se producen por el aumento de la temperatura del agua» [2]. En 2026 un científico de la USF dijo que el mecanismo exacto todavía se está investigando [1]. ¿Qué tienen en común las dos afirmaciones? ¿Por qué es normal en ciencia?"
+     ]
+    },
+    {
+     "writing": 2
+    }
+   ]
+  },
+  {
+   "title": "Página B del alumnado: números reales y la gran pregunta",
+   "blocks": [
+    {
+     "namedate": 1
+    },
+    {
+     "h": "Números reales de los informes"
+    },
+    {
+     "p": "Estos números son reales, de informes, meses y zonas distintos. Lee la última columna antes de compararlos."
+    },
+    {
+     "table": {
+      "head": [
+       "Informe",
+       "Cuándo",
+       "Cantidad",
+       "Zona que abarca el informe"
+      ],
+      "rows": [
+       [
+        "Nota de prensa de la USF [2]",
+        "La floración de 2018",
+        "Más de 20 millones de toneladas (tons)",
+        "El gran cinturón de sargazo del Atlántico"
+       ],
+       [
+        "Centro científico de la NOAA, sobre el pronóstico de la USF [3]",
+        "Julio de 2025",
+        "38 millones de toneladas métricas",
+        "Todo el Atlántico, incluidos el Caribe y el Golfo"
+       ],
+       [
+        "NASA, sobre el pronóstico de la USF [1]",
+        "Junio de 2026",
+        "Golfo: 5 millones de toneladas métricas. Caribe oriental: 9 millones. Caribe occidental: 3,6 millones.",
+        "Cada región por separado"
+       ],
+       [
+        "Boletín mensual de la USF [4]",
+        "Noviembre de 2026",
+        "Golfo: unos 0,01 millones de toneladas métricas. Las cinco regiones juntas: unos 1,1 millones.",
+        "Cinco regiones: Golfo, dos del Caribe, dos del Atlántico"
+       ]
+      ],
+      "cls": "ts-table ts-data"
+     }
+    },
+    {
+     "h": "Tarea 3: los números a lo largo del tiempo"
+    },
+    {
+     "ol": [
+      "¿Aproximadamente cuántas veces mayor es 38 millones que 20 millones? ______",
+      "Un científico de la USF dice que la cantidad total «se ha más que duplicado cada cinco años» desde 2011 [1]. Si una cantidad se duplica cada 5 años, ¿cuántas veces mayor es al cabo de 10 años? ¿Y de 15 años?",
+      "¿Demuestran por sí solos los números de 2018 y 2025 que «se ha más que duplicado cada cinco años»? Da dos motivos.",
+      "El Golfo tenía 5 millones de toneladas métricas en junio de 2026 y unos 0,01 millones en noviembre de 2026. ¿Cuántas veces mayor era junio? ______ ¿Ha desaparecido para siempre el sargazo del Golfo? Explícalo usando la tabla y las fuentes."
+     ]
+    },
+    {
+     "writing": 4
+    },
+    {
+     "h": "Tarea final: responde a la gran pregunta"
+    },
+    {
+     "p": "Escribe una afirmación sobre hasta qué punto los satélites ayudan a los pueblos costeros a prepararse para el sargazo. Incluye dos números o datos con su número de fuente, así: [1]. Añade un límite y una frase de razonamiento."
+    },
+    {
+     "writing": 4
+    }
+   ]
+  }
+ ],
+ "answers_blocks": [
+  {
+   "p": "Solo para el docente. Guardad las páginas de la clave de respuestas al repartir las páginas del alumnado."
+  },
+  {
+   "h": "Tarea 1"
+  },
+  {
+   "ol": [
+    "Los píxeles D (9), E (12), F (11) e I (8) están por encima de 5, así que se marcan esos cuatro.",
+    "4 de 10 píxeles, es decir, 4/10 = 40%.",
+    "La señal de las algas es un salto por encima de lo que produce el agua de mar, así que sin el valor del agua de mar no hay con qué comparar [1].",
+    "Si los píxeles vecinos contienen cada uno algunas masas, se marcan todos, de modo que los píxeles marcados se tocan y parecen un cinturón compacto aunque cada píxel solo esté cubierto en parte [1]."
+   ]
+  },
+  {
+   "table": {
+    "head": [
+     "Píxel",
+     "Reflectancia (unidades de práctica)",
+     "¿Marcado (mayor que 5)?"
+    ],
+    "rows": [
+     [
+      "A",
+      "2",
+      "No"
+     ],
+     [
+      "B",
+      "3",
+      "No"
+     ],
+     [
+      "C",
+      "2",
+      "No"
+     ],
+     [
+      "D",
+      "9",
+      "Sí"
+     ],
+     [
+      "E",
+      "12",
+      "Sí"
+     ],
+     [
+      "F",
+      "11",
+      "Sí"
+     ],
+     [
+      "G",
+      "3",
+      "No"
+     ],
+     [
+      "H",
+      "2",
+      "No"
+     ],
+     [
+      "I",
+      "8",
+      "Sí"
+     ],
+     [
+      "J",
+      "2",
+      "No"
+     ]
+    ],
+    "cls": "ts-table ts-data"
+   }
+  },
+  {
+   "h": "Tarea 2"
+  },
+  {
+   "ol": [
+    "(a) Dato medido: viene de la observación por satélite [2]. (b) Juicio razonado: los investigadores dicen que las pruebas son preliminares y que hace falta más investigación [2]. (c) Una posibilidad que todavía se está comprobando: el científico dice que el mecanismo exacto todavía se está investigando [1].",
+    "Las dos afirmaciones son prudentes. En 2019 el científico calificaba de preliminares las pruebas sobre los nutrientes y decía que hacía falta más investigación [2]; en 2026 el científico dijo que el mecanismo exacto todavía se está investigando [1]. Además tratan preguntas algo distintas: en 2019, qué desencadenó las floraciones (no la temperatura más alta del agua por sí sola, aunque el científico también decía que las floraciones están, en último término, relacionadas con el cambio climático) [2]; en 2026, qué puede hacer que el cinturón siga creciendo (posiblemente el calentamiento del océano, varias fuentes de nutrientes y masas que atraen bacterias fijadoras de nitrógeno) [1]. Decir «todavía se está investigando» es normal: los científicos ponen a prueba las explicaciones a medida que llegan más datos, y dicen con claridad qué partes no están resueltas."
+   ]
+  },
+  {
+   "h": "Tarea 3"
+  },
+  {
+   "ol": [
+    "38 ÷ 20 = 1,9, así que unas 1,9 veces, y como mucho eso, porque el número de 2019 es «más de 20 millones» [2][3].",
+    "Al cabo de 10 años: 2 × 2 = 4 veces. Al cabo de 15 años: 2 × 2 × 2 = 8 veces.",
+    "Motivos (dos cualesquiera): los dos números están separados por siete años, así que 1,9 veces es un ritmo más lento que duplicarse cada cinco años (que daría unas 2,6 veces en siete años); un ritmo necesita toda una serie de mediciones, no dos puntos; la cifra de 2018 dice «tons» y la de 2025 «toneladas métricas»; las cifras vienen de informes y zonas distintos y puede que no midan exactamente lo mismo [1][2][3]. La afirmación sobre la duplicación viene de un registro de satélite más largo, y por eso importa el gráfico de la NASA [1].",
+    "5 ÷ 0,01 = 500, así que junio era unas 500 veces mayor. No: la cantidad sube y baja con las estaciones. El gráfico de la NASA muestra descensos en invierno y picos en primavera y verano [1], y el boletín de noviembre dice que en noviembre las cantidades siguieron bajando, con el Golfo casi libre de sargazo, mientras que el Atlántico tropical suele mantenerse estable o aumentar de noviembre a diciembre [4]. Los dos números son del mismo lugar en estaciones distintas, así que muestran una oscilación estacional, no el fin del problema. (El lector también debe recordar que «unos 0,01 millones» es una etiqueta redondeada leída de un gráfico.)"
+   ]
+  },
+  {
+   "h": "Tarea final (respuesta sólida)"
+  },
+  {
+   "p": "Los satélites ayudan a los pueblos costeros a prepararse porque pueden ver cada día todo el cinturón y las playas locales: un científico de la USF dice que las observaciones por satélite son el único método que capta ambas escalas a diario [1]. El cinturón llegó a unos 38 millones de toneladas métricas en julio de 2025, el máximo histórico en el gráfico de la NASA [1][3]. Un límite es que un satélite muestra cuánto sargazo hay mar adentro, pero el boletín de la USF dice que no debe usarse para predecir las condiciones de floración en una playa concreta [4]. Los mapas diarios dan a los pueblos tiempo para prepararse."
+  }
+ ],
+ "rubric_intro": "Puntuad cada fila de 1 a 3. Usad las filas como guía para la conversación, no como nota de toda la clase.",
+ "endorse_note": "Esta ficha no ha sido revisada ni respaldada por la NASA, la NOAA, la University of South Florida ni las organizaciones NGSS y Common Core.",
+ "design": "Planificada hacia atrás a partir de los objetivos (Understanding by Design). Impartida en cinco fases (modelo 5E). El apoyo y el reto siguen las CAST Universal Design for Learning Guidelines. El contraste del texto cumple WCAG 2.2 nivel AA.",
+ "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "extension": {
+  "notes": "Opcional, después de la tarea final: el alumnado abre la página del Sargassum Watch System de la University of South Florida y mira un mapa o un boletín reciente sobre el sargazo en el Atlántico. Preguntad: ¿qué muestra el mapa, y qué no puede deciros sobre las playas de mañana?",
+  "line": "Sargassum Watch System de la University of South Florida, con mapas y boletines gratuitos sobre el sargazo. Para la extensión opcional del plan de la clase.",
+  "url": "https://optics.marine.usf.edu/projects/saws.html"
+ },
+ "extension_required": true,
+ "lang": "es",
+ "slug": "sargassum-seaweed-belt-satellite-tracking-lesson-es",
+ "keywords": [
+  "ficha docente",
+  "plan de clase",
+  "ESO",
+  "11-14 años",
+  "clase de 60 minutos",
+  "sargazo",
+  "algas",
+  "observación por satélite",
+  "ecosistemas marinos",
+  "porcentajes",
+  "NGSS",
+  "Common Core"
+ ]
+}

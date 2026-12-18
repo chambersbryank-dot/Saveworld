@@ -1,0 +1,456 @@
+{
+ "title": "Copernicus Marine: ¿cómo se lee un pronóstico oceánico gratuito?",
+ "lead": "Una clase de 60 minutos para alumnado de 11 a 14 años (de 6.º de Primaria a 2.º de ESO; grades 6-8 en EE. UU.). El alumnado usa los números reales de un pronóstico oceánico mundial gratuito para calcular tamaños de cuadrícula y tamaños medios de descarga, y aprende a distinguir lo que los científicos midieron de lo que calculó un modelo informático.",
+ "glance": [
+  [
+   "Materia",
+   "Ciencias de la Tierra y del espacio (observación y pronóstico del océano), con matemáticas (multiplicar y dividir números grandes, razones y cambio de unidades)"
+  ],
+  [
+   "Edad y curso",
+   "11 a 14 años (de 6.º de Primaria a 2.º de ESO; grades 6-8 en EE. UU.)"
+  ],
+  [
+   "Tiempo",
+   "60 minutos en clase, unos 15 minutos de preparación"
+  ],
+  [
+   "Qué incluye",
+   "Guía docente, plan con tiempos, dos páginas para el alumnado con una tabla de números reales, opciones de apoyo, rúbrica, clave de respuestas, estándares y fuentes. Versiones en PDF y en Word editable."
+  ],
+  [
+   "Materiales",
+   "Tareas del alumnado impresas o proyectadas, lápices, calculadoras"
+  ],
+  [
+   "Seguridad",
+   "Solo en el aula. Sin necesidades especiales de seguridad."
+  ],
+  [
+   "Prueba en el aula",
+   "Aún no probada en el aula."
+  ]
+ ],
+ "big_question": "Un pronóstico oceánico gratuito dice que el próximo martes el agua estará cálida a 100 metros de profundidad. ¿Lo midió alguien o lo calculó un ordenador? ¿Importa la diferencia?",
+ "goals": [
+  "Explicar qué ofrece el Copernicus Marine Service, quién lo financia y quién lo gestiona.",
+  "Usar los números de la cuadrícula y los de uso para calcular tamaños y medias, con unidades.",
+  "Distinguir lo que se mide de lo que calcula un modelo, y decir por qué importa al fiarse de un pronóstico."
+ ],
+ "success": [
+  "Sé decir qué ofrece gratis el servicio y por qué es útil.",
+  "Sé calcular cuántos números contiene una cuadrícula mundial del océano.",
+  "Sé clasificar afirmaciones en «medido» y «calculado por un modelo»."
+ ],
+ "background": [
+  [
+   "Qué es el servicio",
+   "El Copernicus Marine Service es la parte marina del programa Copernicus de la Unión Europea. Ofrece información gratuita, de acceso abierto y basada en la ciencia sobre el océano físico, el hielo marino y la biogeoquímica del océano, a escala mundial y regional [2]. Lo financia la Comisión Europea y lo gestiona Mercator Ocean International [2]."
+  ],
+  [
+   "Cuánto se usa",
+   "Un informe del 28 de abril de 2026 dice que en 2025 el sitio web tuvo más de 1,6 millones de visitas, y que los usuarios descargaron casi 15.000 terabytes de datos e hicieron más de 11.000 millones de solicitudes [1]. El informe recoge visitas, descargas y solicitudes como recuentos separados [1]."
+  ],
+  [
+   "Un producto: el pronóstico mundial del océano",
+   "Un producto, el Global Ocean Physics Analysis and Forecast, ofrece un pronóstico a 10 días de la temperatura, la salinidad y las corrientes del océano en 3D, además del nivel del mar, la profundidad de la capa de mezcla y el hielo marino, actualizado cada día [3][4]. Sus pasos de cuadrícula son de 1/12 de grado, que las fuentes describen como unos 8 km, y tiene 50 niveles de profundidad, desde la superficie hasta 5.500 m según la página del producto [3][4]. Hay un archivo móvil de dos años [4]."
+  ],
+  [
+   "Medido o calculado",
+   "La página del producto indica como fuente los modelos numéricos y enumera las observaciones que se introducen en el modelo (asimilación de datos): nivel del mar, temperatura superficial del mar, perfiles de temperatura y salinidad in situ, y concentración o espesor del hielo marino [3]. Así que el pronóstico es un cálculo que parte de mediciones reales y se mantiene cerca de ellas. Preguntad siempre qué parte de un número se midió y qué parte se calculó."
+  ]
+ ],
+ "words": [
+  [
+   "pronóstico",
+   "Una estimación hecha por ordenador de cómo serán las condiciones del océano en el futuro.",
+   "[3]"
+  ],
+  [
+   "modelo numérico",
+   "Un programa informático que calcula el estado del océano en los puntos de una cuadrícula.",
+   "[3]"
+  ],
+  [
+   "asimilación de datos",
+   "Introducir mediciones reales en un modelo para que se mantenga cerca de lo observado.",
+   "[3]"
+  ],
+  [
+   "cuadrícula",
+   "Puntos a la misma distancia donde un modelo da un valor. Aquí, cada 1/12 de grado.",
+   "[3][4]"
+  ],
+  [
+   "terabyte",
+   "Una unidad de cantidad de datos. 1 terabyte son 1.000 gigabytes, o 1.000.000 de megabytes.",
+   ""
+  ]
+ ],
+ "mistakes": [
+  "Tratar un pronóstico como una medición. La página del producto indica los modelos numéricos como tipo de fuente [3].",
+  "Dividir las solicitudes entre las visitas como si cada solicitud viniera de una visita al sitio web. El informe las cuenta por separado y no dice cómo se relacionan [1].",
+  "Leer 1/12° como «1/12 de kilómetro». La unidad es un grado de latitud o longitud, que las fuentes describen como unos 8 km [3][4].",
+  "Pensar que el tamaño medio de descarga indica lo que descarga una solicitud típica. Una media puede ocultar unas pocas descargas muy grandes."
+ ],
+ "prereq": "Multiplicar y dividir números enteros y decimales, cambiar de unidades y leer una tabla corta.",
+ "plan": [
+  [
+   "Implicar",
+   "7",
+   "Plantead la gran pregunta. Mostrad los números de uso de 2025 y preguntad qué podría ser un «terabyte».",
+   "El alumnado adivina quién usa un pronóstico oceánico gratuito y para qué."
+  ],
+  [
+   "Explorar",
+   "15",
+   "Repartid la página A del alumnado, tarea 1. El alumnado calcula la descarga media por solicitud y por visita.",
+   "Las parejas comparan respuestas. Evidencia: cálculos completados."
+  ],
+  [
+   "Explicar",
+   "10",
+   "Presentad el servicio y el producto de pronóstico [1][2][3]. Dibujad una cuadrícula en la pizarra: 12 pasos por grado.",
+   "El alumnado explica con sus palabras qué es una cuadrícula y qué significa «asimilación»."
+  ],
+  [
+   "Profundizar",
+   "16",
+   "Asignad la tarea 2 (cálculos de la cuadrícula) y la tarea 3 (¿medido o calculado?).",
+   "El alumnado calcula tamaños de cuadrícula, luego clasifica afirmaciones y justifica cada una."
+  ],
+  [
+   "Evaluar",
+   "12",
+   "Asignad la tarea final. Volved a la gran pregunta.",
+   "El alumnado escribe una afirmación con dos números citados y un límite."
+  ]
+ ],
+ "prep": [
+  "Imprimid las páginas A y B para cada alumno, o proyectadlas. Guardad las páginas de la clave de respuestas hasta que el alumnado haya terminado.",
+  "Abrid una vez la página del producto [3]: enumera la cuadrícula, los niveles y las observaciones."
+ ],
+ "short": "Para 30 minutos: tarea 1 y tarea final. Para dos clases: añadid un día para un póster de cómo una medición se convierte en pronóstico.",
+ "support": [
+  [
+   "Necesita más apoyo",
+   "Dad la multiplicación planteada con los números ya puestos y permitid la calculadora. Dad el inicio de frase: «Un modelo es distinto de una medición porque...»."
+  ],
+  [
+   "Preparado para un reto mayor",
+   "Comprueba tú la cuadrícula: (2.041 − 1) ÷ 12 = 170 grados de latitud, y la página del producto da un rango de latitud de −80° a 90°, también 170 grados [3][4]. Explica por qué una cuadrícula con 2.041 filas abarca 2.040 pasos, como una valla con 2.041 postes y 2.040 huecos."
+  ],
+  [
+   "Alumnado plurilingüe",
+   "Enseñad de antemano pronóstico, océano, cuadrícula, medir y modelo con imágenes. Aceptad diagramas rotulados y respuestas cortas."
+  ],
+  [
+   "Formas de mostrar lo aprendido",
+   "Respuesta escrita, explicación oral de un minuto o un dibujo rotulado con pie. Todas usan la misma rúbrica."
+  ]
+ ],
+ "rubric": {
+  "head": [
+   "Criterio",
+   "Destacado (3)",
+   "Seguro (2)",
+   "En desarrollo (1)"
+  ],
+  "rows": [
+   [
+    "Cálculos con razones y unidades",
+    "Cambio de unidades, media y razonamiento de «un poco menos» correctos, con unidades.",
+    "Un fallo en los pasos.",
+    "Falta el método."
+   ],
+   [
+    "Cálculos de la cuadrícula",
+    "Columnas, puntos por nivel y valores totales correctos, y el límite de la separación media indicado.",
+    "Un fallo.",
+    "Falta el método."
+   ],
+   [
+    "Medido o calculado",
+    "Clasifica las cuatro afirmaciones y explica por qué ayudan las mediciones.",
+    "Clasifica tres o cuatro sin explicar.",
+    "Falta la clasificación."
+   ]
+  ]
+ },
+ "planet": {
+  "people": "El servicio apoya la seguridad marítima y el desarrollo de la energía oceánica renovable, y sus datos y pronósticos son gratuitos para todo el mundo [2]. Marineros, pescadores y gestores de costas pueden usar la misma información abierta que los científicos.",
+  "nature": "La información del servicio apoya la protección marina, el seguimiento del clima y el rastreo de la contaminación [2]. Un océano que podemos ver y pronosticar es un océano que podemos cuidar."
+ },
+ "alignment": [
+  [
+   "CCSS 6.RP.A.3",
+   "Use ratio and rate reasoning to solve real-world and mathematical problems, e.g., by reasoning about tables of equivalent ratios, tape diagrams, double number line diagrams, or equations.",
+   "Fuerte",
+   "Tarea 1 (razones, cambio de unidades y medias)."
+  ],
+  [
+   "CCSS RST.6-8.7",
+   "Integrate quantitative or technical information expressed in words in a text with a version of that information expressed visually (e.g., in a flowchart, diagram, model, graph, or table).",
+   "Fuerte",
+   "Tareas 1 y 2 (leer la tabla y convertirla en números)."
+  ],
+  [
+   "CCSS RST.6-8.1",
+   "Cite specific textual evidence to support analysis of science and technical texts.",
+   "Fuerte",
+   "La tarea final pide dos datos citados."
+  ],
+  [
+   "NGSS MS-ESS3-3",
+   "Apply scientific principles to design a method for monitoring and minimizing a human impact on the environment.",
+   "Parcial",
+   "Cubierto: cómo un servicio real vigila el océano y comparte lo que encuentra. No cubierto: el alumnado diseña y prueba su propio método de vigilancia."
+  ]
+ ],
+ "alignment_note": "Fuerte significa un objetivo principal de la clase. Parcial significa que solo se trata una parte del estándar, y la tabla dice cuál. El texto de los estándares se cita en inglés de nextgenscience.org y thecorestandards.org [5][6][7].",
+ "sources": [
+  [
+   "Copernicus Marine User Uptake in 2025: Growth, Reach and Real-World Impact (28 April 2026)",
+   "Copernicus Marine Service, Mercator Ocean International",
+   "https://marine.copernicus.eu/news/copernicus-marine-user-uptake-2025",
+   "Datos del servicio citados fielmente"
+  ],
+  [
+   "About",
+   "Copernicus Marine Service",
+   "https://marine.copernicus.eu/about",
+   "Datos del servicio citados fielmente"
+  ],
+  [
+   "Global Ocean Physics Analysis and Forecast (product GLOBAL_ANALYSISFORECAST_PHY_001_024)",
+   "Copernicus Marine Service",
+   "https://data.marine.copernicus.eu/product/GLOBAL_ANALYSISFORECAST_PHY_001_024/description",
+   "Datos del producto citados fielmente"
+  ],
+  [
+   "Product User Manual for GLOBAL_ANALYSISFORECAST_PHY_001_024, Issue 2.4 (July 2026)",
+   "Copernicus Marine Service",
+   "https://documentation.marine.copernicus.eu/PUM/CMEMS-GLO-PUM-001-024.pdf",
+   "Datos del producto citados fielmente"
+  ],
+  [
+   "MS-ESS3-3 Earth and Human Activity",
+   "NGSS Lead States, nextgenscience.org",
+   "https://www.nextgenscience.org/pe/ms-ess3-3-earth-and-human-activity",
+   "Texto del estándar citado para la alineación"
+  ],
+  [
+   "Common Core State Standards: English Language Arts, Science and Technical Subjects, Grades 6-8 (RST.6-8.1, RST.6-8.7, RST.6-8.8)",
+   "Common Core State Standards Initiative",
+   "https://www.thecorestandards.org/ELA-Literacy/RST/6-8/",
+   "Texto del estándar citado para la alineación"
+  ],
+  [
+   "Common Core State Standards: Mathematics, Grade 6, Ratios and Proportional Relationships (6.RP.A.3)",
+   "Common Core State Standards Initiative",
+   "https://www.thecorestandards.org/Math/Content/6/RP/",
+   "Texto del estándar citado para la alineación"
+  ]
+ ],
+ "site_links": [
+  [
+   "Copernicus Marine Service: la página de la clase, con sus cinco W y sus fuentes",
+   "es/Copernicus_Marine.html"
+  ]
+ ],
+ "further": "Para el docente: la página del producto y el manual [3][4] enumeran cada variable y conjunto de datos. Dos detalles difieren un poco entre páginas: la página del producto da un rango de latitud de −80° a 90°, mientras que la tabla resumen del manual dice de 89°S a 90°N, y la página del producto da un rango de profundidad de 0 a 5.500 m mientras que un extracto de búsqueda del documento de calidad del servicio describe de 0 a 5.000 m. Esta ficha usa la página del producto y el tamaño de cuadrícula del manual, y no usa las cifras del documento de calidad, que esta ficha no abrió. El servicio publica también un Quality Information Document; leedlo antes de decir al alumnado lo preciso que es un pronóstico.",
+ "page": "Copernicus_Marine.html",
+ "version": "2.1",
+ "sources_checked": "6 de diciembre de 2026",
+ "plan_minutes": 60,
+ "extension_required": true,
+ "student_pages": [
+  {
+   "title": "Página A del alumnado: el servicio en números",
+   "blocks": [
+    {
+     "namedate": 1
+    },
+    {
+     "p": "Todos los números de la tabla vienen de las fuentes entre corchetes. La tarea 3 usa afirmaciones de práctica inventadas, señaladas como tales."
+    },
+    {
+     "table": {
+      "head": [
+       "Dato",
+       "Número",
+       "Fuente"
+      ],
+      "rows": [
+       [
+        "Visitas al sitio web en 2025",
+        "más de 1,6 millones",
+        "[1]"
+       ],
+       [
+        "Datos descargados en 2025",
+        "casi 15.000 terabytes",
+        "[1]"
+       ],
+       [
+        "Solicitudes de datos en 2025",
+        "más de 11.000 millones",
+        "[1]"
+       ],
+       [
+        "Pasos de cuadrícula por grado, pronóstico mundial",
+        "12 (1/12 de grado)",
+        "[3][4]"
+       ],
+       [
+        "Tamaño nativo de la cuadrícula (columnas × filas)",
+        "4.320 × 2.041",
+        "[4]"
+       ],
+       [
+        "Niveles de profundidad",
+        "50, de 0 a 5.500 m",
+        "[3]"
+       ],
+       [
+        "Duración del pronóstico",
+        "10 días, actualizado cada día",
+        "[3][4]"
+       ]
+      ],
+      "cls": "ts-table ts-data"
+     }
+    },
+    {
+     "h": "Tarea 1: ¿de qué tamaño es una descarga media?"
+    },
+    {
+     "ol": [
+      "Pasa 15.000 terabytes a megabytes (1 terabyte = 1.000.000 de megabytes). Después divide entre 11.000 millones de solicitudes para hallar la descarga media por solicitud.",
+      "El informe dice «casi» 15.000 terabytes y «más de» 11.000 millones de solicitudes. ¿La media real es un poco mayor o un poco menor que tu respuesta? Explica por qué.",
+      "Divide 11.000 millones de solicitudes entre 1,6 millones de visitas. ¿Por qué no deberías decir «cada visita hizo este número de solicitudes»?"
+     ]
+    },
+    {
+     "writing": 3
+    },
+    {
+     "h": "Tarea 2: la cuadrícula del pronóstico"
+    },
+    {
+     "ol": [
+      "Alrededor del globo hay 360 grados y 12 pasos de cuadrícula por grado. ¿Cuántas columnas de cuadrícula son? ¿Coincide con la tabla?",
+      "Multiplica las columnas por las filas (4.320 × 2.041) para hallar el número de puntos de la cuadrícula en un nivel.",
+      "Multiplica por los 50 niveles. ¿Cuántos valores contiene en un instante una variable 3D, como la temperatura? Escribe la respuesta en letras.",
+      "Los niveles van de 0 a 5.500 m. ¿Cuál es la separación media entre niveles? Las fuentes no dicen si la separación es uniforme, así que di qué te dice tu respuesta y qué no."
+     ]
+    },
+    {
+     "writing": 3
+    }
+   ]
+  },
+  {
+   "title": "Página B del alumnado: medido o calculado, y la gran pregunta",
+   "blocks": [
+    {
+     "namedate": 1
+    },
+    {
+     "h": "Tarea 3: ¿medido o calculado?"
+    },
+    {
+     "ol": [
+      "Afirmaciones de práctica (inventadas para esta clase). Escribe M si es medido o C si lo calcula un modelo: (A) «Un flotador marcó 4,5 °C a 1.000 m.» (B) «El pronóstico muestra la corriente en superficie a 0,5 m/s dentro de cinco días.» (C) «Un satélite midió esta mañana la temperatura superficial del mar.» (D) «El nivel del mar pronosticado para mañana en un punto de la cuadrícula.»",
+      "La página del producto enumera el nivel del mar, la temperatura superficial del mar y los perfiles in situ como observaciones que se introducen en el modelo [3]. ¿Por qué ayuda a un pronóstico introducir mediciones?",
+      "Un pescador pregunta si el pronóstico a 10 días es tan fiable como el de mañana. ¿Qué le dirías, y qué información querrías tener antes de decidir?"
+     ]
+    },
+    {
+     "writing": 3
+    },
+    {
+     "h": "Tarea final: responde a la gran pregunta"
+    },
+    {
+     "ol": [
+      "Escribe una afirmación sobre si un pronóstico de este servicio es una medición o un cálculo. Incluye dos números con su número de fuente, un límite y una frase de razonamiento."
+     ]
+    },
+    {
+     "writing": 5
+    }
+   ]
+  }
+ ],
+ "answers_blocks": [
+  {
+   "p": "Solo para el docente. Guardad las páginas de la clave de respuestas al repartir las páginas del alumnado."
+  },
+  {
+   "h": "Tarea 1"
+  },
+  {
+   "ol": [
+    "15.000 × 1.000.000 = 15.000.000.000 megabytes. 15.000.000.000 ÷ 11.000.000.000 ≈ 1,36 megabytes por solicitud.",
+    "Un poco menor. El informe dice «casi» 15.000 terabytes, así que el total real es algo menor, y «más de» 11.000 millones de solicitudes, así que el recuento real es algo mayor [1]. Un total menor dividido entre un recuento mayor da un resultado menor.",
+    "11.000.000.000 ÷ 1.600.000 ≈ 6.875. El informe recoge visitas y solicitudes como recuentos separados y no dice que cada solicitud venga de una visita al sitio web [1], así que la división no describe una visita."
+   ]
+  },
+  {
+   "h": "Tarea 2"
+  },
+  {
+   "ol": [
+    "360 × 12 = 4.320 columnas, que coincide con la tabla [4].",
+    "4.320 × 2.041 = 8.817.120, unos 8,8 millones de puntos por nivel.",
+    "8.817.120 × 50 = 440.856.000, unos 441 millones de valores (cuatrocientos cuarenta y un millones).",
+    "5.500 ÷ 50 = 110 m de media. Es solo una media: las fuentes no dicen que los niveles estén a la misma distancia, así que no te dice la separación a una profundidad concreta."
+   ]
+  },
+  {
+   "h": "Tarea 3"
+  },
+  {
+   "ol": [
+    "A: M. B: C. C: M. D: C.",
+    "Las mediciones mantienen el cálculo cerca de lo que ocurre de verdad, para que los errores no crezcan sin control. Las fuentes enumeran los datos de entrada pero no dan cifras de precisión, así que la clase no dice cuánto mejora.",
+    "Una respuesta sólida dice que los pronósticos suelen ser menos seguros cuanto más lejos en el tiempo, que estas fuentes no dan cifras de precisión para el día 10 frente al día 1, y que el pescador debería consultar los documentos de calidad del servicio o cómo se compararon los pronósticos pasados con las mediciones."
+   ]
+  },
+  {
+   "h": "Tarea final (respuesta sólida)"
+  },
+  {
+   "p": "Un pronóstico de este servicio es sobre todo un cálculo que se mantiene cerca de mediciones reales. La página del producto indica como fuente los modelos numéricos y enumera las observaciones que se introducen, como la temperatura superficial del mar y los perfiles in situ [3], y la cuadrícula contiene unos 441 millones de valores para una variable 3D, muchos más de los que nadie podría medir directamente. Un límite es que estas fuentes no dicen lo preciso que es el pronóstico a 10 días, así que quien lo use debería consultar los documentos de calidad antes de fiarse."
+  }
+ ],
+ "rubric_intro": "Puntuad cada fila de 1 a 3. Usad las filas como guía para la conversación, no como nota de toda la clase.",
+ "design": "Planificada hacia atrás a partir de los objetivos (Understanding by Design). Impartida en cinco fases (modelo 5E). El apoyo y el reto siguen las CAST Universal Design for Learning Guidelines. El contraste del texto cumple WCAG 2.2 nivel AA.",
+ "endorse_note": "Esta ficha no ha sido revisada ni respaldada por el Copernicus Marine Service, Mercator Ocean International, la Unión Europea ni las organizaciones NGSS y Common Core.",
+ "extension": {
+  "notes": "Opcional: en los visores gratuitos de Copernicus Marine, el alumnado busca un mapa de temperatura del mar o de corrientes. ¿Medición o pronóstico?",
+  "line": "Página de inicio del Copernicus Marine Service, con sus visores de datos gratuitos para principiantes y expertos. Para la extensión opcional del plan de la clase.",
+  "url": "https://marine.copernicus.eu/"
+ },
+ "review_required": [
+  "fact_check",
+  "founder"
+ ],
+ "lang": "es",
+ "slug": "copernicus-marine-ocean-forecast-grid-lesson-es",
+ "keywords": [
+  "ficha docente",
+  "plan de clase",
+  "ESO",
+  "11-14 años",
+  "clase de 60 minutos",
+  "Copernicus Marine",
+  "pronóstico oceánico",
+  "modelos numéricos",
+  "oceanografía",
+  "números grandes",
+  "NGSS",
+  "Common Core"
+ ]
+}
