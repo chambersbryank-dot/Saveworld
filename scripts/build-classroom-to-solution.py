@@ -656,7 +656,8 @@ def sync_nav_labels():
                 raise SystemExit(f'label drift {lang} {key}')
     menu = [lab for href, lab in dict(mod.MENUS)['courses']]
     # Dec 13 2026: "Why Self-Study" (From Classroom to Solution) is the last menu item.
-    expect = ['aeros', 'envsci', 'marine', 'geo', 'conserve', 'water', 'why']
+    # Dec 18 2026: the five Coming Soon rows are one Future_Programs.html link.
+    expect = ['aeros', 'future', 'why']
     if menu != expect:
         raise SystemExit(f'menu order {menu}')
 
