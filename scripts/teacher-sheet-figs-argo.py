@@ -10,7 +10,7 @@ plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 11, 'axes.edgeco
                      'xtick.color': '#0b3d5c', 'ytick.color': '#0b3d5c'})
 D = [0, 100, 200, 400, 800, 1000, 2000]; Tm = [28.0, 27.0, 22.0, 10.0, 6.0, 4.5, 2.2]
 def axes(ax):
-    ax.set_xlim(0, 30); ax.set_ylim(2000, 0)
+    ax.set_xlim(0, 32); ax.set_ylim(2000, 0)   # Dec 18: room on the right for the 27.0 °C label
     ax.xaxis.tick_top(); ax.xaxis.set_label_position('top')
     ax.set_xticks(range(0, 31, 5)); ax.set_xticks(range(0, 31, 1), minor=True)
     ax.set_yticks(range(0, 2001, 200)); ax.set_yticks(range(0, 2001, 100), minor=True)
@@ -27,6 +27,6 @@ POS = {0: (-10, -5, 'right', 'top'), 100: (6, -6, 'left', 'top'), 200: (-8, 6, '
 for t, d in zip(Tm, D):
     dx, dy, ha, va = POS.get(d, (9, -4, 'left', 'center'))
     ax.annotate(f'{t:.1f} °C', (t, d), textcoords='offset points', xytext=(dx, dy), ha=ha, va=va, fontsize=9.5, color='#0b3d5c')
-ax.text(29.4, 640, 'Fastest cooling:\n200 to 400 m,\n6.0 °C per 100 m', ha='right', va='center', fontsize=10, bbox=dict(boxstyle='round,pad=.4', fc='#fbefc4', ec='#d9b64a'), fontweight='bold', color='#0b3d5c')
+ax.text(31.4, 640, 'Fastest cooling:\n200 to 400 m,\n6.0 °C per 100 m', ha='right', va='center', fontsize=10, bbox=dict(boxstyle='round,pad=.4', fc='#fbefc4', ec='#d9b64a'), fontweight='bold', color='#0b3d5c')
 fig.tight_layout(); fig.savefig(OUT + 'fig-profile-answer.png', facecolor='white'); plt.close(fig)
 print('ok')

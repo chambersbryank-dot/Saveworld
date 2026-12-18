@@ -2,7 +2,7 @@
 """Dec 18, 2026: English 800x600 Tes listing covers for new Tes editions (Phytoplankton, Argo), in the house cover style
 (see scripts/tes-covers-ar.py): navy-to-teal background, yellow kicker, white bold title, yellow subtitle, dark footer band
 with a yellow rule. Text on the left, the drawing on the right. Own artwork drawn in code; no photos, no web addresses, no QR codes.
-Covers: Phytoplankton, Argo, Global Fishing Watch (Dec 18). Output: docs/tes/covers/<name>-tes-cover-800x600.png. Needs Python Playwright and Chrome.
+Covers: Phytoplankton, Argo, Global Fishing Watch, GLOBE Program, ISS Water Recovery (Dec 18). Output: docs/tes/covers/<name>-tes-cover-800x600.png. Needs Python Playwright and Chrome.
 Usage: python3 scripts/tes-covers-en.py"""
 import asyncio, math, os, random
 
@@ -76,6 +76,34 @@ def gfw():
         o += boat(x, y, lit)
     return o
 
+def globe():
+    o = stripes() + satellite(560, 36)
+    o += '<polygon points="640,53 470,330 800,330" fill="#9fd3c7" opacity=".16"/>'
+    o += ''.join(f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" fill="#e9eef5" opacity="{op}"/>' for x, y, rx, ry, op in
+                 ((520, 190, 55, 20, .85), (560, 175, 40, 22, .85), (700, 210, 60, 18, .7), (740, 195, 34, 18, .7)))
+    o += ''.join(f'<path d="M{x} {y} q30 -8 60 0" stroke="#e9eef5" stroke-width="2" fill="none" opacity=".7"/>' for x, y in ((600, 120), (650, 140), (720, 110)))
+    o += '<path d="M380 400 Q500 380 620 395 T860 390 L860 500 L380 500Z" fill="#2f6b4f"/>'
+    # a student with a phone pointed at the sky
+    o += '<circle cx="600" cy="330" r="14" fill="#f0c9a0"/><rect x="588" y="346" width="24" height="44" rx="8" fill="#f2cf63"/>'
+    o += '<line x1="592" y1="390" x2="588" y2="420" stroke="#0b2d4a" stroke-width="7"/><line x1="608" y1="390" x2="612" y2="420" stroke="#0b2d4a" stroke-width="7"/>'
+    o += '<line x1="610" y1="352" x2="636" y2="318" stroke="#f0c9a0" stroke-width="6"/><rect x="630" y="300" width="14" height="22" rx="3" fill="#0b2d4a" stroke="#e9eef5"/>'
+    o += '<path d="M640 300 L700 220" stroke="#f2cf63" stroke-width="2" stroke-dasharray="5 5"/>'
+    return o
+
+def iss():
+    o = stripes() + '<g transform="translate(150,0) scale(.8)">'
+    o += ''.join(f'<rect x="{x}" y="70" width="44" height="90" fill="#2f5fa8" stroke="#8fb4e8"/>' for x in (470, 520, 700, 750))
+    o += '<rect x="566" y="104" width="132" height="22" rx="8" fill="#e9eef5"/><rect x="616" y="92" width="32" height="46" rx="6" fill="#cfd8e0"/></g>'
+    # water loop: four nodes around a circle with arrows
+    cx, cy, r = 632, 330, 105
+    o += f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#6fd6b3" stroke-width="5" stroke-dasharray="14 10"/>'
+    for a in (0, 90, 180, 270):
+        x = cx + r * math.cos(math.radians(a)); y = cy + r * math.sin(math.radians(a))
+        o += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="22" fill="#0b3d5c" stroke="#6fd6b3" stroke-width="3"/>'
+        o += f'<path d="M{x:.0f} {y-11:.0f} C{x+9:.0f} {y+2:.0f} {x+8:.0f} {y+11:.0f} {x:.0f} {y+11:.0f} C{x-8:.0f} {y+11:.0f} {x-9:.0f} {y+2:.0f} {x:.0f} {y-11:.0f}Z" fill="#9fd3f0"/>'
+    o += f'<text x="{cx}" y="{cy+14}" text-anchor="middle" font-family="Liberation Sans,Arial" font-weight="700" font-size="46" fill="#f2cf63">98%</text>'
+    return o
+
 COVERS = [
     ('phytoplankton', phyto, '#0a2a4a', '#0d5c70', ['Phytoplankton:', 'Who Makes the Oxygen?'],
      'Fact-check ocean oxygen claims', 'with NOAA and NASA numbers', 'Made, or left over? Estimate, or fact?'),
@@ -83,6 +111,10 @@ COVERS = [
      'Read a temperature profile', 'and work out rates', 'How much should we trust the numbers?'),
     ('global-fishing-watch', gfw, '#0a2a4a', '#0d5c70', ['Global Fishing Watch:', 'What Does "75 Percent', 'Hidden" Mean?'],
      'Percents, ranges and ratios', 'from a real Nature study', 'Rewrite the headline so it says only what was found'),
+    ('globe-program', globe, '#0a2a4a', '#0d5c70', ['The GLOBE Program:', 'Why Does NASA Want', 'Your Cloud Photos?'],
+     'Percents, averages and pixel area', 'with GLOBE\'s real numbers', 'What can the ground see that a satellite misses?'),
+    ('iss-water-recovery', iss, '#0a1f3a', '#0b4a66', ['ISS Water Recovery:', 'How Does the Station', 'Reach 98 Percent?'],
+     'Percents and water budgets', 'with NASA\'s real numbers', 'Measured fact, or an expert\'s judgment?'),
 ]
 
 def page(name, art, c1, c2, title, sub1, sub2, small):
