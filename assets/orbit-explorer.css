@@ -130,3 +130,41 @@ html body.pranjay .oe.oe-failed .oe-stage,html body.pranjay .oe.oe-failed .oe-ca
 @media (prefers-reduced-transparency:reduce){
   html body.pranjay .oe :is(.oe-chip,.oe-pill,.oe-ltab,.oe-scale-btn,.oe-play,.oe-card,.oe-lesson,.oe-search input){background:#fff !important;-webkit-backdrop-filter:none;backdrop-filter:none}
 }
+
+/* Guided mission: inherit the explorer's existing cards, pill controls and glass tokens. */
+html body.pranjay .oe .oe-main,
+html body.pranjay .oe .oe-stage,
+html body.pranjay .oe{scroll-margin-block-start:8rem}
+html body.pranjay .oe .oe-guide-nav,
+html body.pranjay .oe .oe-guide-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.45rem;margin-block:.65rem}
+html body.pranjay .oe .oe-guide-model{margin:.3rem 0 .55rem;font-size:.82rem;color:var(--oe-ink);background:var(--oe-line);border-radius:.6rem;padding:.22rem .65rem;width:fit-content}
+html body.pranjay .oe .oe-guide-pane{min-inline-size:0;overflow-wrap:anywhere}
+html body.pranjay .oe .oe-guide-pane[hidden],
+html body.pranjay .oe .oe-guide-pane [hidden],
+html body.pranjay .oe.oe-guided :is(.oe-find,.oe-main > aside,.oe-views,.oe-lessons,.oe-table){display:none}
+html body.pranjay .oe .oe-guide-steps{display:flex;flex-wrap:wrap;list-style:none;padding:0;gap:.2rem .55rem;margin:.25rem 0;font-size:.84rem}
+html body.pranjay .oe .oe-guide-steps [aria-current=step]{font-weight:750;text-decoration:underline}
+html body.pranjay .oe .oe-guide-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin-block:.45rem}
+html body.pranjay .oe .oe-guide-cell{padding:.55rem;background:var(--oe-glass);border:1px solid var(--oe-line);border-radius:.65rem}
+html body.pranjay .oe .oe-guide-pane h4,
+html body.pranjay .oe .oe-guide-pane p{margin-block:.25rem;font-size:.94rem;line-height:1.4}
+html body.pranjay .oe .oe-guide-job{display:grid;gap:.35rem;font-size:.92rem}
+html body.pranjay .oe .oe-guide-job select{font:inherit;background:var(--oe-line);color:var(--oe-ink);width:100%;min-height:2.25rem;border-radius:.5rem}
+html body.pranjay .oe .oe-guide-answers{border:1px solid var(--oe-line);border-radius:.65rem;min-inline-size:0}
+html body.pranjay .oe .oe-guide-answers label{display:block;margin-block:.45rem}
+html body.pranjay .oe .oe-guide-image{margin:.45rem auto;text-align:center}
+html body.pranjay .oe .oe-guide-image img{display:block;margin:auto;max-inline-size:min(100%,13rem);block-size:auto}
+html body.pranjay .oe .oe-guide-image figcaption{font-size:.82rem}
+html body.pranjay .oe .oe-guide-status:empty{display:none}
+html body.pranjay .oe .oe-guide-nav [aria-pressed=true],
+html body.pranjay .oe .oe-guide-pane [aria-pressed=true]{font-weight:750!important;background:var(--oe-line)!important}
+html body.pranjay .oe.oe-guided .oe-stage .oe-note{display:none}
+@media(max-width:599px){
+  html body.pranjay .oe.oe-guided .oe-main{gap:.6rem}
+  html body.pranjay .oe.oe-guided .oe-stage{padding:.45rem}
+  html body.pranjay .oe.oe-guided .oe-key{display:none}
+  html body.pranjay .oe .oe-guide-pane{padding:.65rem;font-size:.94rem}
+  html body.pranjay .oe .oe-guide-pane .oe-pill,
+  html body.pranjay .oe .oe-guide-nav .oe-pill{font-size:.88rem!important;padding:.46em .7em!important}
+  html body.pranjay .oe .oe-guide-pane .oe-facts{grid-template-columns:1fr}
+}

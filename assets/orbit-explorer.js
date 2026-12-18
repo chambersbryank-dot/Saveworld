@@ -28,6 +28,169 @@
   function km(x) { return nf1.format(x) + ' ' + UI.km; }
   function norm(s) { return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
 
+  // Guided mission: local state only. The free explorer and its data table are unchanged.
+  function initGuided(G) {
+    var L = G.strings, ids = G.missionIds, evidence = G.evidence, choice = {}, step = -1, result = null;
+    var link = new URL(location.href), share = 'satmap-lesson', prior = null;
+    var stage = root.querySelector('.oe-stage'), head = root.querySelector('.oe-head');
+    var nav = document.createElement('div'), pane = document.createElement('div');
+    var canvasLabel = canvas.getAttribute('aria-label');
+    var units = function (unit, x, digits) {
+      return new Intl.NumberFormat(lang, {style:'unit', unit:unit, unitDisplay:'short', maximumFractionDigits:digits}).format(x);
+    };
+    var values = {
+      geoAltitude: units('kilometer', G.facts.geoAltitudeKm, 0), paceAltitude: units('kilometer', G.facts.paceAltitudeKm, 1),
+      pacePeriod: units('minute', G.facts.paceOrbitMinutes, 1), cloudCover: new Intl.NumberFormat(lang, {style:'percent', maximumFractionDigits:2}).format(evidence.matchedAreaCloudCoverPercent/100),
+      observationDate: new Intl.DateTimeFormat(lang, {dateStyle:'long', timeZone:'UTC', calendar:'gregory'}).format(new Date(evidence.groundObservationUtc)),
+      groundTime: evidence.groundObservationUtc.slice(11,16), satMatchTime: evidence.satelliteMatchUtc.slice(11,16),
+      imageTime: evidence.visibleImageStampUtc.slice(11,16), matchOffset: units('minute', evidence.matchOffsetMinutes, 0),
+      imageOffset: units('minute', evidence.imageOffsetMinutes, 0)
+    };
+    var x = function (key) {
+      return esc(L[key]).replace(/\{(\w+)\}/g, function (m,k) {
+        return Object.prototype.hasOwnProperty.call(values,k) ? '<bdi>' + esc(values[k]) + '</bdi>' : m;
+      }).replace(/GOES-(?:16|19)|\bPACE\b|\bUTC\b/g, '<bdi dir="ltr">$&</bdi>');
+    };
+    var button = function (id, key, extra) {
+      return '<button type="button" class="oe-pill" data-guided="' + id + '"' + (extra || '') + '>' + x(key) + '</button>';
+    };
+    var para = function (k) { return '<p>' + x(k) + '</p>'; };
+    var status = '<p class="oe-guide-status" role="status"></p>';
+    var stepNames = ['stepPredict','stepCompare','stepEvidence','stepExplain'];
+    nav.className = 'oe-guide-nav';
+    nav.innerHTML = button('start','start') + button('explore','explore');
+    pane.className = 'oe-guide-pane oe-card';
+    pane.hidden = true;
+    pane.setAttribute('aria-labelledby','oe-guide-heading');
+    pane.setAttribute('role','region');
+    card.after(pane);
+    head.append(nav);
+    var model = document.createElement('p');
+    model.className = 'oe-guide-model';
+    model.textContent = L.modelBadge;
+    stage.prepend(model);
+
+    function statusText(key) {
+      var e = pane.querySelector('[role=status]');
+      if (e) e.innerHTML = key ? x(key) : '';
+    }
+    function putUrl(active) {
+      link = new URL(location.href);
+      if (active) link.searchParams.set(share,G.id);
+      else link.searchParams.delete(share);
+      link.hash = 'satmap';
+      history.replaceState(history.state,'',link);
+    }
+    function moveFocus() {
+      var h = pane.querySelector('h3');
+      if (!h) return;
+      h.focus({preventScroll:true});
+      var navTop = (document.getElementById('topnav') || document.querySelector('nav'));
+      var n = navTop ? Math.max(0,navTop.getBoundingClientRect().bottom) : 0;
+      if (h.getBoundingClientRect().top < n || h.getBoundingClientRect().bottom + 90 > window.innerHeight) {
+        root.querySelector('.oe-main').scrollIntoView({block:'start',behavior:'auto'});
+      }
+    }
+    function syncStage() {
+      root.classList.toggle('oe-guided',step>=0);
+      root.classList.toggle('oe-blind',step===0);
+      pane.hidden = step<0; card.hidden = step>=0;
+      nav.querySelector('[data-guided=start]').setAttribute('aria-pressed',step>=0?'true':'false');
+      nav.querySelector('[data-guided=explore]').setAttribute('aria-pressed',step<0?'true':'false');
+      if (step>=0) {
+        canvas.setAttribute('aria-label', L.modelBadge + '. ' + (step === 0 ? L.predictIntro : L.comparePrompt));
+        st.hover = null;
+        if (step===0) st.sel = null;
+        else if (st.sel!==ids.orbitA && st.sel!==ids.orbitB) st.sel = ids.orbitA;
+        setView('near',true);
+        showLesson(st.sel===ids.orbitA?'geo':st.sel===ids.orbitB?'sso':'leo');
+      } else {
+        canvas.setAttribute('aria-label',canvasLabel);
+        if (prior) { st.sel=prior.sel; setView(prior.view,true); setCat(prior.cat); setScale(prior.scale); setPlay(prior.play); showLesson(prior.lesson); prior=null; }
+        renderCard();
+      }
+      resize(); kick();
+    }
+    function choices(job) {
+      return '<label class="oe-guide-job"><span>' + x(job) + '</span><select data-job="' + job + '">' +
+        '<option value="">' + x('choose') + '</option>' + ['orbitA','orbitB'].map(function (k) {
+          return '<option value="' + k + '"' + (choice[job] === k ? ' selected' : '') + '>' + x(k) + '</option>';
+        }).join('') + '</select></label>';
+    }
+    function revealCard(k, name, why) {
+      var s = byId[ids[k]];
+      var alt = s.reg === 'geo' ? G.facts.geoAltitudeKm : G.facts.paceAltitudeKm;
+      return '<article class="oe-guide-cell"><h4>' + x(k) + ' · ' + x(name) + '</h4>' + para(why) +
+        '<dl class="oe-facts">' + row(UI.fAlt,km(alt)) + row(UI.fPeriod,fmtPeriod(periodMin(s))) + '</dl>' +
+        button(k,name,' aria-pressed="' + (st.sel===ids[k]?'true':'false') + '"') + '</article>';
+    }
+    function render(focus) {
+      syncStage();
+      if (step<0) return;
+      var h = '<h3 id="oe-guide-heading" class="oe-card-title" tabindex="-1">' + x('title') + '</h3><ol class="oe-guide-steps" aria-label="' + esc(L.stepsLabel) + '">' +
+        stepNames.map(function (k,i) { return '<li' + (step===i?' aria-current="step"':'') + '>' + x(k) + '</li>'; }).join('') + '</ol>';
+      if (step===0) {
+        h += para('predictIntro') + '<div class="oe-guide-pair"><article class="oe-guide-cell"><h4>' + x('orbitA') + '</h4>' + para('orbitACue') +
+          '</article><article class="oe-guide-cell"><h4>' + x('orbitB') + '</h4>' + para('orbitBCue') + '</article></div>' +
+          '<div class="oe-guide-pair">' + choices('stormJob') + choices('oceanJob') + '</div>' + status;
+      } else if (step===1) {
+        h += para('comparePrompt') + '<ul class="oe-guide-choices"><li>' + x('stormJob') + ' <strong>' + x(choice.stormJob) + '</strong></li><li>' + x('oceanJob') + ' <strong>' + x(choice.oceanJob) + '</strong></li></ul><div class="oe-guide-pair">' + revealCard('orbitA','goesName','goesWhy') +
+          revealCard('orbitB','paceName','paceWhy') + '</div>' + para('scalePrompt') + para('periodRevisit');
+      } else if (step===2) {
+        h += '<h4>' + x('evidenceTitle') + '</h4>' + para('evidenceIntro') +
+          '<div class="oe-guide-pair"><article class="oe-guide-cell"><h4>' + x('groundLabel') + '</h4>' + para('groundResult') +
+          '</article><article class="oe-guide-cell"><h4>' + x('satLabel') + '</h4>' + para('satResult') + '</article></div>' +
+          '<figure class="oe-guide-image"><img width="400" height="400" decoding="async" referrerpolicy="no-referrer" src="' + esc(evidence.satelliteImageUrl) + '" alt="' + esc(L.imageAlt) +
+          '"><figcaption>' + x('satCredit') + '</figcaption></figure>' + para('offsetNote') + para('groundCredit') +
+          '<p><a href="' + esc(evidence.matchRecordUrl) + '">' + x('matchLink') + '</a></p>';
+      } else {
+        h += '<fieldset class="oe-guide-answers"><legend>' + x('explainPrompt') + '</legend>' + ['choiceA','choiceB','choiceC'].map(function (k) {
+          return '<label><input type="radio" name="oe-evidence-answer" value="' + k + '"' + (result===k?' checked':'') + '> ' + x(k) + '</label>';
+        }).join('') + '</fieldset>' + status + '<div data-guided-finish hidden><h4>' + x('done') + '</h4>' + para('reflection') +
+          '<p><a class="oe-pill" href="' + esc(G.links.orbitLabPath) + '">' + x('nextLab') + '</a></p></div>';
+      }
+      h += '<div class="oe-guide-actions">' + (step>0?button('back','back'):'') +
+        (step===0?button('commit','commit'):step<3?button('next','next'):button('check','checkAnswer')+button('restart','restart')) + '</div>';
+      pane.innerHTML = h;
+      if (focus) moveFocus();
+    }
+    function start() {
+      var active = root.querySelector('.oe-ltab[aria-selected=true]');
+      if (step<0) prior = {view:st.view,sel:st.sel,cat:st.cat,scale:st.scale,play:st.play,lesson:active ? active.dataset.lesson : 'leo'};
+      st.cat = 'all'; step = 0; choice = {}; result = null;
+      setScale('read'); setPlay(!reduce); putUrl(true); render(true);
+    }
+    function handle(e) {
+      var b = e.target.closest('button[data-guided]');
+      if (!b) return;
+      var act = b.dataset.guided;
+      if (act==='start' || act==='restart') start();
+      else if (act==='explore') { step=-1; putUrl(false); render(false); nav.querySelector('[data-guided=start]').focus(); }
+      else if (act==='commit' && step===0) {
+        if (!choice.stormJob || !choice.oceanJob) { statusText('selectBoth'); return; }
+        step=1; render(true);
+      } else if (act==='back' || act==='next') { step += act==='back'?-1:1; render(true); }
+      else if (act==='orbitA' || act==='orbitB') {
+        st.sel=ids[act]; showLesson(act==='orbitA'?'geo':'sso'); draw();
+        pane.querySelectorAll('[data-guided=orbitA],[data-guided=orbitB]').forEach(function (p) {
+          p.setAttribute('aria-pressed',p===b?'true':'false');
+        });
+      } else if (act==='check') {
+        var answer=pane.querySelector('[name=oe-evidence-answer]:checked');
+        if (!answer) { pane.querySelector('[name=oe-evidence-answer]').focus(); return; }
+        result=answer.value;
+        pane.querySelector('[data-guided-finish]').hidden=result!==G.correctEvidenceChoice;
+        statusText(result===G.correctEvidenceChoice?'correct':result==='choiceA'?'retryA':'retryC');
+      }
+    }
+    nav.addEventListener('click',handle); pane.addEventListener('click',handle);
+    pane.addEventListener('change',function (e) {
+      if(e.target.dataset.job) choice[e.target.dataset.job]=e.target.value;
+      if(e.target.name==='oe-evidence-answer') { statusText(''); pane.querySelector('[data-guided-finish]').hidden=true; }
+    });
+    if (link.searchParams.get(share)===G.id) start();
+  }
+
   // ---------- orbit maths ----------
   function semi(s) {
     if (s.reg === 'geo') return RE + GEO_ALT;
@@ -82,6 +245,7 @@
     setPlay(st.play);
     applyHash();
     renderCard();
+    if (D.guidedLesson) initGuided(D.guidedLesson);
     kick();
   }
 
@@ -189,7 +353,7 @@
     if (!inCat(s, st.cat)) setCat('all');
     st.sel = id;
     var v = viewOf(s);
-    if (v) setView(v, true); else showLesson('beyond');
+    if (v) { setView(v, true); showLesson(v === 'sun' ? 'lp' : family(s)); } else showLesson('beyond');
     renderCard();
     kick();
     if (scroll) {
@@ -254,7 +418,7 @@
   // ---------- canvas ----------
   function resize() {
     var w = canvas.parentNode.clientWidth || 600;
-    S = Math.max(280, Math.min(w, 820)); H = Math.round(S * (S < 520 ? 0.95 : 0.8));
+    S = Math.max(280, Math.min(w, 820)); H = Math.round(S * (S < 520 ? (root.classList.contains('oe-guided') ? 0.58 : 0.95) : 0.8));
     dpr = Math.min(window.devicePixelRatio || 1, 2);
     canvas.style.width = S + 'px'; canvas.style.height = H + 'px';
     canvas.width = Math.round(S * dpr); canvas.height = Math.round(H * dpr);
@@ -378,7 +542,9 @@
       else if (b[1] === 'MEO') label(b[1], cx, cy + r * SE + 10, b[2], 'center', 11, 700);
       else label(b[1], cx + r + 6, cy - 9, b[2], 'left', 11, 700);
     });
-    var vis = sats.filter(function (s) { return viewOf(s) === 'near'; });
+    var guided = root.classList.contains('oe-guided') && D.guidedLesson;
+    var blind = root.classList.contains('oe-blind');
+    var vis = sats.filter(function (s) { return viewOf(s) === 'near' && (!guided || s.id === guided.missionIds.orbitA || s.id === guided.missionIds.orbitB); });
     var paths = vis.map(function (s) { return orbit3d(s, rad, rot); });
     // back halves, then Earth, then front halves and satellites
     paths.forEach(function (p) { strokePath(p, false); });
@@ -386,11 +552,11 @@
     paths.forEach(function (p) { strokePath(p, true); });
     paths.slice().sort(function (a, b) { return a.sat.depth - b.sat.depth; }).forEach(function (p) {
       var s = p.s, on = st.sel === s.id || st.hover === s.id, dim = !inCat(s, st.cat);
-      if (p.sat.hidden) return;
+      if (p.sat.hidden || blind) return;
       ctx.globalAlpha = dim ? 0.25 : 1;
       satDot(p.sat.x, p.sat.y, COL[family(s)], on);
       ctx.globalAlpha = 1;
-      if (!dim) hits.push({ id: s.id, x: p.sat.x, y: p.sat.y });
+      if (!dim && !guided) hits.push({ id: s.id, x: p.sat.x, y: p.sat.y });
       if (on) label(short(s.name), p.sat.x, p.sat.y - 18, '#fff', 'center', 13, 700);
     });
     if (st.sel && viewOf(byId[st.sel]) === 'near' && byId[st.sel].reg === 'geo') {
