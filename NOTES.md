@@ -33,6 +33,9 @@ Plan the owner approved (Dec 14): give every course the Calc I design first, the
 - Glossaries come out in the AERO 101 form from `scripts/glossary_dl.py` (used by build-courses.py, tplus.py and course builds).
 
 ### Work in progress
+
+- Dec 18, 2026 · Dot (Bryan launch approval): Space / Orbit Lab, all six locales. Guided GOES-19 vs. PACE lesson, archived GOES-16 / GLOBE data-only comparison, keyboard/text path, and contextual Orbit Lab links. Source: `scripts/orbit-explorer-guided.json`; regenerate with `python3 scripts/build-orbit-explorer.py`. No citizen photo, no R2/DNS changes. Launch via scoped PR and the existing Pages CI.
+
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
 | Chief of Staff (Grok) | grok/seo-step3-future-programs-and-anchors | **SEO step 3: Future Programs page, Coming Soon menu, Click here anchors** (owner yes, Dec 18 2026; pages: Future_Programs.html in en, fr, es, ar, it, he, plus the Undergraduate Studies menu on the pages that already have it). One link, “More programs coming soon”, replaces the five Coming Soon labels. The seven “Click here” anchors on the homepage, Space, and Voyages are descriptive in all six languages. Not live-checked until this PR is merged. | 2026-12-18 |

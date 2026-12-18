@@ -22,7 +22,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
-V = '20261213a'
+V = '20261218-guided1'
 E = lambda s: html.escape(s, quote=False)
 EA = lambda s: html.escape(s, quote=True)
 
@@ -285,7 +285,9 @@ def build_data(lang):
     ui = {k: v[lang] for k, v in UI.items()}
     for k in ('all', 'weather', 'land', 'ocean', 'ice', 'fire', 'defense', 'science', 'beyond', 'lagrange', 'does'):
         ui['c_' + k] = sv['ui'][k]
-    return dict(lang=lang, ui=ui, bands=sv['bands'], sats=sats)
+    with open(os.path.join(os.path.dirname(__file__), 'orbit-explorer-guided.json'), encoding='utf8') as source:
+        guided = json.load(source)[lang]
+    return dict(lang=lang, ui=ui, bands=sv['bands'], sats=sats, guidedLesson=guided)
 
 
 def fmt_num(lang, x, nd=0):
@@ -435,11 +437,27 @@ def patch_page(lang, data):
         s = s[:p0] + s[p0:s.find('>', p0) + 1] + E(UI['hero'][lang]) + s[p1:]
     s = re.sub(r'<script src="[^"]*assets/sat-view\.js\?v=[^"]*" defer></script>',
                f'<script src="{pre}assets/orbit-explorer.js?v={V}" defer></script>', s)
+    s = re.sub(r'(assets/orbit-explorer\.js)\?v=[^"]+', rf'\1?v={V}', s)
     css = f'<link rel="stylesheet" href="{pre}assets/orbit-explorer.css?v={V}">'
-    s = re.sub(r'<link rel="stylesheet" href="[^"]*assets/orbit-explorer\.css\?v=[^"]*">', '', s)
-    s = s.replace('</head>', css + '\n</head>', 1)
+    s, css_count = re.subn(r'<link rel="stylesheet" href="[^"]*assets/orbit-explorer\.css\?v=[^"]*">', css, s)
+    if not css_count:
+        s = s.replace('</head>', css + '\n</head>', 1)
     assert 'orbit-explorer.js' in s, f
     return f, s
+
+
+def patch_orbit_lab(lang, lesson):
+    f = page_path(lang, 'Orbit_Lab.html')
+    s = open(f, encoding='utf8').read()
+    start = s.index('<!-- OE-GUIDED-RETURN:START -->') if '<!-- OE-GUIDED-RETURN:START -->' in s else -1
+    if start != -1:
+        end = s.index('<!-- OE-GUIDED-RETURN:END -->', start) + len('<!-- OE-GUIDED-RETURN:END -->')
+        s = s[:start] + s[end:]
+    hero = s.index('class="page-hero-content"')
+    at = s.index('</div></section>', hero)
+    link = EA(lesson['links']['explorerPath'])
+    label = E(lesson['strings']['returnExplorer'])
+    return f, s[:at] + f'<!-- OE-GUIDED-RETURN:START --><p><a class="btn" href="{link}">{label}</a></p><!-- OE-GUIDED-RETURN:END -->' + s[at:]
 
 
 def main():
@@ -447,6 +465,7 @@ def main():
     for lang in LANGS:
         data = build_data(lang)
         f, s = patch_page(lang, data)
+        lab_path, lab = patch_orbit_lab(lang, data['guidedLesson'])
         out = f'assets/data/orbit-explorer.{lang}.json'
         js = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
         if check:
@@ -454,6 +473,7 @@ def main():
             continue
         open(out, 'w', encoding='utf8').write(js)
         open(f, 'w', encoding='utf8').write(s)
+        open(lab_path, 'w', encoding='utf8').write(lab)
         print('wrote', f, out)
 
 
