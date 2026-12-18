@@ -1,0 +1,206 @@
+{
+ "slug": "phytoplankton-ocean-oxygen-claims-lesson",
+ "drop": [
+  "tasks",
+  "answers",
+  "data_table",
+  "tasks_intro"
+ ],
+ "replace": [
+  [
+   "Print Tasks 1 to 3, or project them.",
+   "Print Student pages A and B for each student, or project them. Keep the Answer Key pages back until students have finished."
+  ],
+  [
+   "Hand out Task 1. Students run the toy oxygen budget.",
+   "Hand out Student page A. Students run the toy oxygen budget in Task 1."
+  ]
+ ],
+ "set": {
+  "extension_required": true,
+  "glance": [
+   [
+    "Subject",
+    "Life science (photosynthesis and food webs) and Earth science (ocean observation), with math (ratios and rates)"
+   ],
+   [
+    "Age and grade",
+    "Ages 11 to 14, grades 6 to 8"
+   ],
+   [
+    "Time",
+    "60 minutes in class, about 15 minutes to prepare"
+   ],
+   [
+    "What is included",
+    "Teacher guide, timed plan, two student pages with a practice data table and real NOAA and NASA numbers, support options, rubric, Answer Key, standards and sources. PDF and editable Word versions."
+   ],
+   [
+    "Materials",
+    "Printed or projected student tasks, pencils, calculators, colored pencils"
+   ],
+   [
+    "Safety",
+    "Classroom only. No special safety needs."
+   ],
+   [
+    "Classroom trial",
+    "Not yet trialed in a classroom."
+   ]
+  ],
+  "student_pages": [
+   {
+    "title": "Student page A: the toy oxygen budget and real numbers",
+    "blocks": [
+     {
+      "namedate": 1
+     },
+     {
+      "p": "Practice data: the toy planet in Task 1 uses made-up numbers to show an idea. It is not real data. All other numbers come from NOAA and NASA [1][2]."
+     },
+     {
+      "table": {
+       "head": [
+        "Toy planet, one year (made-up units)",
+        "Oxygen units"
+       ],
+       "rows": [
+        [
+         "Oxygen made by ocean plankton",
+         "50"
+        ],
+        [
+         "Oxygen used by marine life and decay in the ocean",
+         "50"
+        ],
+        [
+         "Oxygen made on land",
+         "50"
+        ],
+        [
+         "Oxygen used on land",
+         "50"
+        ]
+       ],
+       "cls": "ts-table ts-data"
+      }
+     },
+     {
+      "h": "Task 1: the toy oxygen budget"
+     },
+     {
+      "ol": [
+       "On the toy planet, how many oxygen units does the ocean make? How many does ocean life and decay use? How many units does the ocean add to the air in a year?",
+       "The toy planet makes 100 units in all and half comes from the ocean. Show the ocean share as a fraction and a percent.",
+       "In your own words: why can the ocean make half of the oxygen and still add almost nothing to the air?"
+      ]
+     },
+     {
+      "writing": 4
+     },
+     {
+      "h": "Task 2: ratios and rates with real numbers"
+     },
+     {
+      "ol": [
+       "NOAA says Prochlorococcus makes up to 20% of the oxygen in the biosphere [1], and the ocean makes roughly 50% [1]. What share of the ocean's oxygen could that one species make?",
+       "PACE takes about 98.3 minutes per orbit [2]. How many orbits is that in one day (1,440 minutes)? Round to one decimal place.",
+       "PACE travels 44,321 km each orbit in about 98.3 minutes [2]. About how many kilometers per minute is that? Compare it with the 451 km per minute NASA gives [2]."
+      ]
+     },
+     {
+      "writing": 4
+     }
+    ]
+   },
+   {
+    "title": "Student page B: fact-check the claims, and the big question",
+    "blocks": [
+     {
+      "namedate": 1
+     },
+     {
+      "h": "Task 3: fact-check three claims"
+     },
+     {
+      "ol": [
+       "Claim A: \"Every second breath you take comes from the ocean.\" Claim B: \"The ocean makes at least half of Earth's oxygen.\" Claim C: \"One tiny species makes up to 20% of the oxygen in the biosphere.\"",
+       "For each claim, say whether NOAA's page supports it as written, supports it only with a limit, or does not support it [1]. Quote the part of the page that decides it."
+      ]
+     },
+     {
+      "writing": 6
+     },
+     {
+      "h": "Exit task: answer the big question"
+     },
+     {
+      "ol": [
+       "Write three sentences: how phytoplankton add oxygen, why that does not simply add up to the air we breathe, and one way a satellite helps scientists watch them. Include two cited facts."
+      ]
+     },
+     {
+      "writing": 5
+     }
+    ]
+   }
+  ],
+  "answers_blocks": [
+   {
+    "p": "Teacher only. Keep the answer key pages back when you hand out the student pages."
+   },
+   {
+    "h": "Task 1"
+   },
+   {
+    "ol": [
+     "The ocean makes 50 units and ocean life and decay use 50 units, so the ocean adds 50 − 50 = 0 units to the air.",
+     "50 ÷ 100 = 1/2 = 50%.",
+     "Oxygen made is only part of the story: ocean life and decaying plants and animals use about as much oxygen as phytoplankton make, so little is left over [1]. The toy numbers show the idea; NOAA says the amounts are \"roughly\" the same, not exactly."
+    ]
+   },
+   {
+    "h": "Task 2"
+   },
+   {
+    "ol": [
+     "20 ÷ 50 = 0.40, so up to about 40% of the ocean's oxygen production, if both estimates hold. It is a ceiling, because the 20% is \"up to\" and the 50% is \"roughly\" [1].",
+     "1,440 ÷ 98.3 ≈ 14.65, about 14.6 or 14.7 orbits per day.",
+     "44,321 ÷ 98.3 ≈ 450.9 km per minute, which matches NASA's 451 km per minute [2]."
+    ]
+   },
+   {
+    "h": "Task 3"
+   },
+   {
+    "p": "Claim A is not supported as written. NOAA says most of the oxygen humans breathe comes from the atmosphere, built up over hundreds of millions of years, and marine life consumes roughly the same amount that the ocean produces [1]. Claim B is supported as an estimate: NOAA says the ocean produces at least 50% and roughly half, but calls the exact percentage hard to calculate [1]. Claim C is supported with a limit: NOAA says Prochlorococcus produces up to 20%, which is a ceiling and an estimate [1]."
+   },
+   {
+    "h": "Exit task (strong answer)"
+   },
+   {
+    "p": "Phytoplankton use sunlight and carbon dioxide to make food and release oxygen [2], and roughly half of Earth's oxygen production comes from the ocean [1]. It does not simply add up to the air we breathe, because marine life uses about as much oxygen as is produced, and most of the oxygen humans breathe comes from the atmosphere's long-built supply [1]. A satellite such as PACE circles Earth about every 98 minutes and studies ocean ecology, so scientists can track phytoplankton over the whole ocean [2]."
+   }
+  ],
+  "rubric_intro": "Score each row 1 to 3. Use the rows as a conversation guide, not a grade for the whole lesson.",
+  "design": "Planned backward from the goals (Understanding by Design). Taught in five stages (5E model). Support and challenge follow the CAST Universal Design for Learning Guidelines. Text contrast meets WCAG 2.2 level AA.",
+  "endorse_note": "This sheet was not reviewed or endorsed by NOAA, NASA, or the NGSS or Common Core organizations.",
+  "site_links": [
+   [
+    "Phytoplankton, the Ocean's Oxygen Engine: the lesson page, with its Five W's and sources",
+    "Phytoplankton.html"
+   ]
+  ],
+  "extension": {
+   "notes": "Optional, after the exit task: let students open NASA's PACE mission site and look through its free image gallery or interactive stories for a picture of a phytoplankton bloom seen from space. Ask: what can a satellite picture show about phytoplankton, and what can it not tell you on its own [1]?",
+   "line": "NASA PACE mission site, with free images and interactive stories about ocean color and phytoplankton. For the optional extension in the lesson plan.",
+   "url": "https://pace.gsfc.nasa.gov/"
+  },
+  "review_required": [
+   "fact_check",
+   "founder"
+  ],
+  "sources_checked": "December 18, 2026",
+  "version": "2.1"
+ }
+}

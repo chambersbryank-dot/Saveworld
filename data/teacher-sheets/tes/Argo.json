@@ -1,0 +1,243 @@
+{
+ "slug": "argo-ocean-floats-temperature-profile-lesson",
+ "drop": [
+  "tasks",
+  "answers",
+  "data_table",
+  "tasks_intro"
+ ],
+ "replace": [
+  [
+   "Print Tasks 1 to 3 for each student, or project them.",
+   "Print Student pages A and B for each student, or project them. Keep the Answer Key pages back until students have finished."
+  ],
+  [
+   "Hand out Task 1. Students read the practice temperature profile, work out the cooling rate for three depth ranges and sketch the graph.",
+   "Hand out Student page A. Students read the practice temperature profile in Task 1, work out the cooling rate for three depth ranges and plot the graph on the blank axes."
+  ],
+  [
+   "Salinity sent in real time can drift, so experts correct it later, and 75% of eligible profiles have had that correction [1][2].",
+   "Salinity sent in real time can drift, so experts check and correct the data later [1]. The Argo status page says 75% of all eligible profiles have been through this delayed-mode expert check [2]."
+  ]
+ ],
+ "set": {
+  "extension_required": true,
+  "glance": [
+   [
+    "Subject",
+    "Earth and space science (ocean observation), with math (rates and decimals)"
+   ],
+   [
+    "Age and grade",
+    "Ages 11 to 14, grades 6 to 8"
+   ],
+   [
+    "Time",
+    "60 minutes in class, about 15 minutes to prepare"
+   ],
+   [
+    "What is included",
+    "Teacher guide, timed plan, two student pages with a practice float profile, blank graph axes and real Argo numbers, support options, rubric, Answer Key, standards and sources. PDF and editable Word versions."
+   ],
+   [
+    "Materials",
+    "Printed or projected student tasks, pencils, calculators, graph paper or lined paper, rulers"
+   ],
+   [
+    "Safety",
+    "Classroom only. No special safety needs."
+   ],
+   [
+    "Classroom trial",
+    "Not yet trialed in a classroom."
+   ]
+  ],
+  "student_pages": [
+   {
+    "title": "Student page A: read a float profile",
+    "blocks": [
+     {
+      "namedate": 1
+     },
+     {
+      "p": "Practice data: the temperatures below are made-up practice values for one imaginary float. They are not real Argo measurements. All program numbers in Tasks 2 and 3 come from the Argo FAQ, the Argo status page and NOAA's article [1][2][3]."
+     },
+     {
+      "table": {
+       "head": [
+        "Depth (meters)",
+        "Temperature (°C), practice values"
+       ],
+       "rows": [
+        [
+         "0",
+         "28.0"
+        ],
+        [
+         "100",
+         "27.0"
+        ],
+        [
+         "200",
+         "22.0"
+        ],
+        [
+         "400",
+         "10.0"
+        ],
+        [
+         "800",
+         "6.0"
+        ],
+        [
+         "1,000",
+         "4.5"
+        ],
+        [
+         "2,000",
+         "2.2"
+        ]
+       ],
+       "cls": "ts-table ts-data"
+      }
+     },
+     {
+      "h": "Task 1: read a float profile"
+     },
+     {
+      "ol": [
+       "What is the temperature at the surface (0 m)? At 1,000 m? How many degrees colder is the water at 1,000 m?",
+       "Work out how many degrees the water cools for every 100 m between 100 m and 200 m, between 200 m and 400 m, and between 400 m and 800 m. Which range cools fastest?",
+       "Plot the seven points on the blank axes below, with temperature along the top and depth going down the side, and join them. Label the range that cools fastest."
+      ]
+     },
+     {
+      "writing": 2
+     },
+     {
+      "fig": {
+       "src": "assets/teacher-sheets/img/Argo/fig-profile-blank.png",
+       "alt": "Blank graph axes for plotting the practice profile: temperature from 0 to 30 degrees Celsius along the top, and depth from 0 meters at the top to 2,000 meters at the bottom, with light grid lines.",
+       "w": 74
+      }
+     }
+    ]
+   },
+   {
+    "title": "Student page B: rate math, evidence and the big question",
+    "blocks": [
+     {
+      "namedate": 1
+     },
+     {
+      "h": "Task 2: rate math with real numbers"
+     },
+     {
+      "ol": [
+       "A float comes to the surface every 10 days. About how many profiles is that in one year (365 days)?",
+       "The Argo FAQ says the array has roughly 3,800 floats, each giving a profile every 10 days. About how many profiles a year is that? How close is it to the FAQ's \"about 140,000\" [1]?",
+       "Floats are designed to do about 150 cycles [1]. How many days is that, and about how many years? Does your answer fit the FAQ's \"3 to 5 years\" [1]?",
+       "The FAQ says each profile costs around $200 [1]. About how much does the 140,000-profile year cost in dollars? Say why this is an estimate."
+      ]
+     },
+     {
+      "writing": 4
+     },
+     {
+      "h": "Task 3: how strong is the evidence?"
+     },
+     {
+      "ol": [
+       "The Argo FAQ says 28 countries have contributed floats [1]. NOAA says 26 countries take part [3]. Give one reason two good sources might differ, and say which source is more recent.",
+       "NOAA says Argo's 3 million profiles are four times the information from all other ocean observing tools combined [3]. Rewrite that in your own words. What does it not tell you?",
+       "Real-time salinity can drift, so experts correct it later [1]. Why might a scientist wait for the corrected data?"
+      ]
+     },
+     {
+      "writing": 4
+     },
+     {
+      "h": "Exit task: answer the big question"
+     },
+     {
+      "ol": [
+       "Write a claim about whether Argo is a good way to watch the ocean. Include two numbers with source numbers, one limit, and one sentence of reasoning."
+      ]
+     },
+     {
+      "writing": 4
+     }
+    ]
+   }
+  ],
+  "rubric_intro": "Score each row 1 to 3. Use the rows as a conversation guide, not a grade for the whole lesson.",
+  "design": "Planned backward from the goals (Understanding by Design). Taught in five stages (5E model). Support and challenge follow the CAST Universal Design for Learning Guidelines. Text contrast meets WCAG 2.2 level AA.",
+  "endorse_note": "This sheet was not reviewed or endorsed by the Argo Program, the University of California San Diego, NOAA, or the NGSS or Common Core organizations.",
+  "site_links": [
+   [
+    "Argo Ocean Float Array: the lesson page, with its Five W's and sources",
+    "Argo.html"
+   ]
+  ],
+  "extension": {
+   "notes": "Optional, after the exit task: students open the Argo home page, follow its free data links to one real float profile, and compare its shape with the practice profile. Where does the real water cool fastest?",
+   "line": "Argo Program home page, with free links to real float data and data viewers. For the optional extension in the lesson plan.",
+   "url": "https://argo.ucsd.edu/"
+  },
+  "review_required": [
+   "fact_check",
+   "founder"
+  ],
+  "sources_checked": "December 18, 2026",
+  "version": "2.1",
+  "answers_blocks": [
+   {
+    "p": "Teacher only. Keep the answer key pages back when you hand out the student pages."
+   },
+   {
+    "h": "Task 1"
+   },
+   {
+    "ol": [
+     "28.0 °C at the surface and 4.5 °C at 1,000 m, so the water is 23.5 °C colder.",
+     "100 to 200 m: 27.0 − 22.0 = 5.0 °C over 100 m, so 5.0 °C per 100 m. 200 to 400 m: 22.0 − 10.0 = 12.0 °C over 200 m, so 6.0 °C per 100 m. 400 to 800 m: 10.0 − 6.0 = 4.0 °C over 400 m, so 1.0 °C per 100 m. The fastest cooling is between 200 m and 400 m.",
+     "The graph slopes steeply between 200 m and 400 m and flattens below 800 m. Accept any clear, labeled graph with depth increasing downward."
+    ]
+   },
+   {
+    "fig": {
+     "src": "assets/teacher-sheets/img/Argo/fig-profile-answer.png",
+     "alt": "Answer graph of the practice profile: temperature falls from 28 degrees Celsius at the surface to 2.2 degrees at 2,000 meters. The steepest cooling, between 200 and 400 meters, is shaded and labeled.",
+     "w": 62
+    }
+   },
+   {
+    "h": "Task 2"
+   },
+   {
+    "ol": [
+     "365 ÷ 10 = 36.5, about 36 or 37 profiles per float per year.",
+     "3,800 × 36.5 = 138,700, about 139,000. That is very close to the FAQ's about 140,000 [1].",
+     "150 cycles × 10 days = 1,500 days. 1,500 ÷ 365 ≈ 4.1 years, which fits \"3 to 5 years\" [1].",
+     "140,000 × $200 = $28,000,000, about $28 million a year. It is an estimate because $200 is \"around\" the cost per profile and 140,000 is \"about\" the number of profiles [1]."
+    ]
+   },
+   {
+    "h": "Task 3"
+   },
+   {
+    "ol": [
+     "The two counts may be measuring different things (countries that have contributed floats, versus countries that take part) or be from different dates. The FAQ page shows no date, and NOAA's article is dated December 11, 2024 [1][3].",
+     "Argo has gathered about four times as much ocean information as all other ocean observing tools combined, such as ships and moored buoys [3]. It does not say Argo replaces those tools, and it does not compare the number of floats.",
+     "Real-time salinity can be affected by sensor drift, and experts correct it later by comparison with other floats and ship data, so the corrected data are better for detecting small changes [1]."
+    ]
+   },
+   {
+    "h": "Exit task (strong answer)"
+   },
+   {
+    "p": "Argo is a good way to watch the ocean. About 4,000 floats each make about 36 profiles a year [1][2], and each profile costs only around $200 [1], so many measurements are affordable. One limit is that real-time salinity can drift until experts correct it [1]. Many cheap, repeated measurements over the whole ocean give a better picture than a few ship visits."
+   }
+  ]
+ }
+}
