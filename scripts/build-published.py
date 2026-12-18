@@ -215,7 +215,7 @@ OUT = {
  'he': dict(listed='רשומים גם:', out_h='פניות בתהליך', status='נשלח, ממתין לבדיקה',
             out_lead='אנחנו פונים לארגוני חינוך ברחבי העולם. הארגונים האלה קיבלו את החומרים שלנו ובודקים אותם.'),
 }
-# region: (name on About, "in ..." form for the strip)
+# region: (name on About, "in ..." form for the strip). mena, latam and africa added Dec 18 2026.
 REGIONS = {
  'uk': {'en': ('United Kingdom', 'the UK'), 'fr': ('Royaume-Uni', 'au Royaume-Uni'), 'es': ('Reino Unido', 'en el Reino Unido'),
         'it': ('Regno Unito', 'nel Regno Unito'), 'ar': ('المملكة المتحدة', 'المملكة المتحدة'), 'he': ('בריטניה', 'בבריטניה')},
@@ -225,6 +225,17 @@ REGIONS = {
             'it': ('Europa', 'in Europa'), 'ar': ('أوروبا', 'أوروبا'), 'he': ('אירופה', 'באירופה')},
  'canada': {'en': ('Canada', 'Canada'), 'fr': ('Canada', 'au Canada'), 'es': ('Canadá', 'en Canadá'),
             'it': ('Canada', 'in Canada'), 'ar': ('كندا', 'كندا'), 'he': ('קנדה', 'בקנדה')},
+ 'mena': {'en': ('Middle East and North Africa', 'the Middle East and North Africa'),
+          'fr': ('Moyen-Orient et Afrique du Nord', 'au Moyen-Orient et en Afrique du Nord'),
+          'es': ('Oriente Medio y Norte de África', 'en Oriente Medio y el Norte de África'),
+          'it': ('Medio Oriente e Nord Africa', 'in Medio Oriente e Nord Africa'),
+          'ar': ('الشرق الأوسط وشمال أفريقيا', 'الشرق الأوسط وشمال أفريقيا'),
+          'he': ('המזרח התיכון וצפון אפריקה', 'במזרח התיכון ובצפון אפריקה')},
+ 'latam': {'en': ('Latin America', 'Latin America'), 'fr': ('Amérique latine', 'en Amérique latine'),
+           'es': ('América Latina', 'en América Latina'), 'it': ('America Latina', 'in America Latina'),
+           'ar': ('أمريكا اللاتينية', 'أمريكا اللاتينية'), 'he': ('אמריקה הלטינית', 'באמריקה הלטינית')},
+ 'africa': {'en': ('Africa', 'Africa'), 'fr': ('Afrique', 'en Afrique'), 'es': ('África', 'en África'),
+            'it': ('Africa', 'in Africa'), 'ar': ('أفريقيا', 'أفريقيا'), 'he': ('אפריקה', 'באפריקה')},
 }
 STRIP = {
  'en': ('Our free courses and teacher sheets are published on {pubs} · listed on the {listed} · outreach underway with {n} education organizations in {regions}.',
