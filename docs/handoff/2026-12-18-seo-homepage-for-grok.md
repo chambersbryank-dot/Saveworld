@@ -2,6 +2,11 @@
 
 Written by Claude on Dec 18, 2026, 09:50 HST, because Claude's usage runs out until tomorrow. The owner (Bryan) asked for these four items. Read `AGENTS.md` first. All house rules apply: one PR per change, branch `grok/<topic>`, squash-merge after CI, never push to `main`, every change in all six languages (en, fr, es, ar, it, he), and a live check of all six after deploy (~25 min). Log every PR in `NOTES.md` (Done log: PR, date HST, pages) and keep the Work in progress table current.
 
+**Owner decisions, Dec 18, 2026, 09:51 HST (Bryan): build these now.**
+- Item 1: **option A** (title, description and H1 exactly as drafted under A; trim the description to 155 characters or fewer).
+- Item 3: **yes**. Replace the five "Coming Soon" B.S. menu items with one "More programs coming soon" page.
+- Item 4b: **yes**. Add Course schema to the approved course pages. Dataset schema still needs a proposal first.
+
 **Two owner rules decide what can be shipped without asking:**
 - The owner wants to choose the homepage title himself. Items 1 and 4b are **proposals**: post the options to Bryan, build only the one he picks.
 - New features (new schema types, a new overview page) are proposed first and built after Bryan approves.
