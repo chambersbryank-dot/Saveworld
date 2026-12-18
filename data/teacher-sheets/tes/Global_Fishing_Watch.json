@@ -1,0 +1,225 @@
+{
+ "slug": "global-fishing-watch-satellite-fishing-vessels-lesson",
+ "drop": [
+  "tasks",
+  "answers",
+  "data_table",
+  "tasks_intro"
+ ],
+ "replace": [
+  [
+   "Print Tasks 1 to 3, or project them.",
+   "Print Student pages A and B for each student, or project them. Keep the Answer Key pages back until students have finished."
+  ],
+  [
+   "Open the paper's abstract and the press release once [1][2]. Both are short.",
+   "Open the paper's abstract and the press release once [1][2]."
+  ],
+  [
+   "Hand out Task 1. Students turn a range of percents into a range of boats and convert the data volume.",
+   "Hand out Student page A. In Task 1, students turn a range of percents into a range of boats and convert the data volume."
+  ]
+ ],
+ "set": {
+  "extension_required": true,
+  "glance": [
+   [
+    "Subject",
+    "Earth and space science (human impact on the ocean, monitoring from space), with math (percents, ranges and ratios)"
+   ],
+   [
+    "Age and grade",
+    "Ages 11 to 14, grades 6 to 8"
+   ],
+   [
+    "Time",
+    "60 minutes in class, about 15 minutes to prepare"
+   ],
+   [
+    "What is included",
+    "Teacher guide, timed plan, two student pages with a table of the study's real numbers, support options, rubric, Answer Key, standards and sources. PDF and editable Word versions."
+   ],
+   [
+    "Materials",
+    "Printed or projected student tasks, pencils, calculators"
+   ],
+   [
+    "Safety",
+    "Classroom only. No special safety needs."
+   ],
+   [
+    "Classroom trial",
+    "Not yet trialed in a classroom."
+   ]
+  ],
+  "student_pages": [
+   {
+    "title": "Student page A: the study in numbers",
+    "blocks": [
+     {
+      "namedate": 1
+     },
+     {
+      "p": "Numbers come from the sources in brackets. Where a task says \"practice\", the number is made up for this lesson."
+     },
+     {
+      "table": {
+       "head": [
+        "Finding (2017 to 2021 study)",
+        "Number",
+        "Source"
+       ],
+       "rows": [
+        [
+         "Industrial fishing vessels not publicly tracked",
+         "72 to 76 percent (about 75)",
+         "[1][2]"
+        ],
+        [
+         "Transport and energy vessel activity missing from public tracking",
+         "21 to 30 percent",
+         "[1]"
+        ],
+        [
+         "Drop in fishing at the start of the pandemic, 2020",
+         "12 ± 1 percent (China 8, elsewhere 14)",
+         "[1][2]"
+        ],
+        [
+         "Fishing vessels found: Asia and Europe, per 10",
+         "7 in Asia, 1 in Europe",
+         "[2]"
+        ],
+        [
+         "Satellite imagery analyzed",
+         "2 million gigabytes",
+         "[2]"
+        ]
+       ],
+       "cls": "ts-table ts-data"
+      }
+     },
+     {
+      "h": "Task 1: percents and ranges"
+     },
+     {
+      "ol": [
+       "Practice: a port region has 200 industrial fishing vessels. Using 72 to 76 percent, how many are not publicly tracked? How many are tracked?",
+       "Why does the paper give a range while the press release says \"about 75 percent\"? Which is better for a scientist, and which for a headline?",
+       "Change 2 million gigabytes to terabytes (1 terabyte = 1,000 gigabytes). What does that tell you about why a computer was needed?"
+      ]
+     },
+     {
+      "writing": 4
+     },
+     {
+      "h": "Task 2: ratios and change"
+     },
+     {
+      "ol": [
+       "For every 10 fishing vessels found, 7 were in Asia and 1 was in Europe. If a practice survey found 500 vessels, how many would you expect in each? How many times as many are in Asia?",
+       "Practice: fishing was 100 units before the pandemic and fell 12 percent. What was it after? If it had recovered only to 94 by 2021, how far below the old level was it, as a percent?",
+       "China fell 8 percent and elsewhere fell 14 percent. Why is it reasonable that the world fell 12 percent? Could the world have fallen 22 percent?"
+      ]
+     },
+     {
+      "writing": 4
+     }
+    ]
+   },
+   {
+    "title": "Student page B: rewrite the headline, and the big question",
+    "blocks": [
+     {
+      "namedate": 1
+     },
+     {
+      "h": "Task 3: rewrite the headline"
+     },
+     {
+      "ol": [
+       "The headline says \"75 percent of the world's industrial fishing vessels are hidden.\" Underline the words that need checking: hidden, industrial, world's, 75.",
+       "Who counted, where, and when? Use the sources.",
+       "Rewrite the headline so every part is supported. Then say who made the press release and who published the paper [1][2]."
+      ]
+     },
+     {
+      "writing": 6
+     },
+     {
+      "h": "Exit task: answer the big question"
+     },
+     {
+      "ol": [
+       "Write a corrected headline and one sentence of reasoning. Include two numbers with source numbers and one limit."
+      ]
+     },
+     {
+      "writing": 5
+     }
+    ]
+   }
+  ],
+  "answers_blocks": [
+   {
+    "p": "Teacher only. Keep the answer key pages back when you hand out the student pages."
+   },
+   {
+    "h": "Task 1"
+   },
+   {
+    "ol": [
+     "200 × 0.72 = 144 and 200 × 0.76 = 152, so 144 to 152 are not publicly tracked. Tracked: 200 − 152 = 48 up to 200 − 144 = 56, so 48 to 56.",
+     "The paper reports the uncertainty as a range, 72 to 76 percent [1], which is better for scientists. A press release rounds to \"about 75 percent\" [2], which is easier to say and remember, but loses the range.",
+     "2,000,000 ÷ 1,000 = 2,000 terabytes. That is far too much for people to look through by hand, so the researchers used machine learning to find vessels [2]."
+    ]
+   },
+   {
+    "h": "Task 2"
+   },
+   {
+    "ol": [
+     "500 × 0.7 = 350 in Asia and 500 × 0.1 = 50 in Europe. Asia has 7 times as many as Europe.",
+     "100 × (1 − 0.12) = 88. 100 − 94 = 6, so 6 percent below the old level [1].",
+     "A world figure is a mix of the two regions, so it must lie between 8 and 14 percent, and 12 does [2]. It could not be 22, because that is larger than both, and percent changes from different groups do not add."
+    ]
+   },
+   {
+    "h": "Task 3"
+   },
+   {
+    "ol": [
+     "All four need checking.",
+     "The study was led by Global Fishing Watch with university partners, used satellite imagery, GPS data and deep learning, covered coastal waters across six continents where more than three-quarters of industrial activity is concentrated, and covers 2017 to 2021 [1][2].",
+     "For example: \"A Nature study of coastal waters from 2017 to 2021 found that 72 to 76 percent of industrial fishing vessels were not publicly tracked.\" The press release was written by Global Fishing Watch [2]. The paper was published in the peer-reviewed journal Nature [1]."
+    ]
+   },
+   {
+    "h": "Exit task (strong answer)"
+   },
+   {
+    "p": "A study of coastal waters from 2017 to 2021 found that 72 to 76 percent of industrial fishing vessels were not publicly tracked [1]. The researchers analyzed 2 million gigabytes of satellite imagery [2]. One limit is that \"not publicly tracked\" does not mean illegal, because not all boats are required to broadcast their position [2]."
+   }
+  ],
+  "rubric_intro": "Score each row 1 to 3. Use the rows as a conversation guide, not a grade for the whole lesson.",
+  "design": "Planned backward from the goals (Understanding by Design). Taught in five stages (5E model). Support and challenge follow the CAST Universal Design for Learning Guidelines. Text contrast meets WCAG 2.2 level AA.",
+  "endorse_note": "This sheet was not reviewed or endorsed by Global Fishing Watch, the study authors, Nature, or the NGSS or Common Core organizations.",
+  "site_links": [
+   [
+    "Global Fishing Watch: the lesson page, with its Five W's and sources",
+    "Global_Fishing_Watch.html"
+   ]
+  ],
+  "extension": {
+   "notes": "Optional: students view the apparent fishing layer near one coast on Global Fishing Watch's free public map (no account needed). What can it not tell you?",
+   "line": "Global Fishing Watch public map: a free, open-access map of apparent fishing and vessel activity at sea, viewable without an account. For the optional extension in the lesson plan.",
+   "url": "https://globalfishingwatch.org/map"
+  },
+  "review_required": [
+   "fact_check",
+   "founder"
+  ],
+  "sources_checked": "December 18, 2026",
+  "version": "2.1"
+ }
+}

@@ -74,6 +74,110 @@ LBL['ar']['Before release, the sheet is reviewed for classroom use and curriculu
     'يراجعون المنهج ويساعدون في بنائه، وليسوا مؤلفي المادة العلمية.')
 LBL['ar']['Before release, every fact is checked by a person against its numbered source, and the sheet is approved by the Founder.'] = (
     'قبل النشر، يدقّق شخص كل معلومة مقابل مصدرها المرقّم، ويوافق المؤسس على الورقة.')
+# Dec 18, 2026: Italian editions (eduki). Left to right, like English; only the fixed labels change.
+LBL['it'] = {
+    'Source {0}': 'Fonte {0}', 'Name:': 'Nome:', 'Date:': 'Data:',
+    'How this sheet was made and checked': 'Come è stata preparata e controllata questa scheda',
+    'Written and structured by Saving Planets, with SI support for research and first drafts. Every fact is traced to a numbered source in Sources and further reading. ':
+        'Scritta e strutturata da Saving Planets, con il supporto di strumenti di intelligenza artificiale per la ricerca e le prime bozze. Ogni fatto rimanda a una fonte numerata in «Fonti e letture di approfondimento». ',
+    'Version {0}. Sources checked {1}. {2}': 'Versione {0}. Fonti controllate il {1}. {2}',
+    'Last reviewed': 'Ultima revisione', 'Sources last checked {0}. {1}': 'Fonti controllate l\u2019ultima volta il {0}. {1}',
+    'At a glance': 'In breve', 'Item': 'Voce', 'Details': 'Dettagli',
+    'Big question and learning goals': 'Grande domanda e obiettivi di apprendimento', 'Big question:': 'Grande domanda:',
+    'By the end of the lesson, students will be able to:': 'Alla fine della lezione, gli studenti sapranno:',
+    'Success criteria, in student words:': 'Criteri di successo, con le parole degli studenti:',
+    'Teacher background': 'Informazioni per l\u2019insegnante', 'Words to teach': 'Parole da insegnare',
+    'Word': 'Parola', 'Student-friendly meaning': 'Significato per gli studenti', 'Source': 'Fonte',
+    'Common mistakes and how to fix them': 'Errori comuni e come correggerli',
+    'Skills students should already have:': 'Competenze che gli studenti dovrebbero già avere:',
+    'Lesson plan: {0} minutes': 'Piano della lezione: {0} minuti',
+    'Stage': 'Fase', 'Minutes': 'Minuti', 'What the teacher does': 'Che cosa fa l\u2019insegnante', 'What students do and what you see': 'Che cosa fanno gli studenti e che cosa osservate',
+    'Before class': 'Prima della lezione', 'If you have less time': 'Se avete meno tempo',
+    'Optional hands-on extension': 'Attività pratica facoltativa', 'Optional hands-on extension:': 'Attività pratica facoltativa:',
+    'Support, challenge and access': 'Supporto, sfida e accessibilità', 'Need': 'Esigenza', 'What to offer': 'Che cosa offrire',
+    'How to assess it': 'Come valutare',
+    'How this helps save planets': 'Come questo aiuta a salvare i pianeti', 'For people:': 'Per le persone:', 'For nature:': 'Per la natura:',
+    'How this lesson fits the standards': 'Come questa lezione si collega agli standard',
+    'Standard': 'Standard', 'Official wording': 'Testo ufficiale (in inglese)', 'How well it fits': 'Grado di corrispondenza', 'What is and is not covered': 'Che cosa è coperto e che cosa no',
+    'The three dimensions of NGSS learning': 'Le tre dimensioni dell\u2019apprendimento NGSS',
+    'Sources and further reading': 'Fonti e letture di approfondimento',
+    'Each source was opened and checked on {0}. Source numbers match the superscript numbers on this sheet: select a number to jump here, and the arrow beside a source to return to the text. ':
+        'Ogni fonte è stata aperta e controllata il {0}. I numeri delle fonti corrispondono ai numeri in apice di questa scheda: selezionate un numero per arrivare qui, e la freccia accanto a una fonte per tornare al testo. ',
+    'Back to where source {0} is cited': 'Torna al punto in cui è citata la fonte {0}', 'Back to the text': 'Torna al testo',
+    '&ldquo;': '«', ',&rdquo;': '»,',
+    'How this sheet is designed': 'Come è progettata questa scheda', 'License and credits': 'Licenza e crediti',
+    'On savingplanets.com': 'Su savingplanets.com',
+    'Curriculum review': 'Revisione didattica', 'Review log': 'Registro delle revisioni',
+    'Step': 'Passaggio', 'Who': 'Chi', 'Notes': 'Note',
+    'Draft and source check': 'Bozza e controllo delle fonti', 'SI tools': 'Strumenti di IA',
+    'Figures traced to the numbered sources.': 'Cifre ricondotte alle fonti numerate.', ' Not yet checked by a person.': ' Non ancora controllate da una persona.',
+    'Fact check by a person': 'Verifica dei fatti da parte di una persona', 'Founder approval': 'Approvazione del fondatore', 'Classroom trial': 'Prova in classe',
+    'Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist)': 'Team didattico di Saving Planets (cofondatore; specialista di curricoli STEM)',
+    'Classroom use and curriculum fit.': 'Uso in classe e coerenza con il curricolo.', 'Not yet trialed.': 'Non ancora provata.',
+    'fact check': 'verifica dei fatti', 'curriculum review': 'revisione didattica',
+    'Reviewed by a person: {0} completed {1}.': 'Rivista da una persona: {0} completata il {1}.',
+    'Review by a person: pending.': 'Revisione da parte di una persona: in attesa.',
+    'Reviewed by a person: {0}. In progress: {1}.': 'Rivista da una persona: {0}. In corso: {1}.',
+    ', ': ', ', ' and ': ' e ', '; ': '; ',
+    'Tried this in class? Tell us how it went, or what to fix, through the Teachers and Schools section of the Contact page. Corrections are credited.':
+        'L\u2019avete provata in classe? Diteci com\u2019è andata, o che cosa correggere, tramite la sezione Insegnanti e scuole della pagina Contatti. Ogni correzione viene riconosciuta.',
+    'Before release, the sheet is reviewed for classroom use and curriculum fit by Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist). They review and assist with curriculum buildout. They are not the authors of the science.':
+        'Prima della pubblicazione, il team didattico di Saving Planets (cofondatore; specialista di curricoli STEM) rivede la scheda per l\u2019uso in classe e la coerenza con il curricolo. Rivede e aiuta a costruire il curricolo; non è l\u2019autore dei contenuti scientifici.',
+    'Before release, every fact is checked by a person against its numbered source, and the sheet is approved by the Founder.':
+        'Prima della pubblicazione, una persona controlla ogni fatto con la sua fonte numerata, e il fondatore approva la scheda.',
+}
+# Dec 18, 2026: Spanish editions (eduki Spain). Left to right; only the fixed labels change.
+LBL['es'] = {
+    'Source {0}': 'Fuente {0}', 'Name:': 'Nombre:', 'Date:': 'Fecha:',
+    'How this sheet was made and checked': 'Cómo se elaboró y revisó esta ficha',
+    'Written and structured by Saving Planets, with SI support for research and first drafts. Every fact is traced to a numbered source in Sources and further reading. ':
+        'Redactada y estructurada por Saving Planets, con apoyo de herramientas de inteligencia artificial para la investigación y los primeros borradores. Cada dato remite a una fuente numerada en «Fuentes y lecturas complementarias». ',
+    'Version {0}. Sources checked {1}. {2}': 'Versión {0}. Fuentes revisadas el {1}. {2}',
+    'Last reviewed': 'Última revisión', 'Sources last checked {0}. {1}': 'Fuentes revisadas por última vez el {0}. {1}',
+    'At a glance': 'De un vistazo', 'Item': 'Elemento', 'Details': 'Detalles',
+    'Big question and learning goals': 'Gran pregunta y objetivos de aprendizaje', 'Big question:': 'Gran pregunta:',
+    'By the end of the lesson, students will be able to:': 'Al final de la clase, el alumnado será capaz de:',
+    'Success criteria, in student words:': 'Criterios de logro, con palabras del alumnado:',
+    'Teacher background': 'Información para el docente', 'Words to teach': 'Vocabulario clave',
+    'Word': 'Palabra', 'Student-friendly meaning': 'Significado para el alumnado', 'Source': 'Fuente',
+    'Common mistakes and how to fix them': 'Errores frecuentes y cómo corregirlos',
+    'Skills students should already have:': 'Destrezas que el alumnado debería tener ya:',
+    'Lesson plan: {0} minutes': 'Plan de la clase: {0} minutos',
+    'Stage': 'Fase', 'Minutes': 'Minutos', 'What the teacher does': 'Qué hace el docente', 'What students do and what you see': 'Qué hace el alumnado y qué observáis',
+    'Before class': 'Antes de la clase', 'If you have less time': 'Si tenéis menos tiempo',
+    'Optional hands-on extension': 'Actividad práctica opcional', 'Optional hands-on extension:': 'Actividad práctica opcional:',
+    'Support, challenge and access': 'Apoyo, reto y accesibilidad', 'Need': 'Necesidad', 'What to offer': 'Qué ofrecer',
+    'How to assess it': 'Cómo evaluar',
+    'How this helps save planets': 'Cómo ayuda esto a salvar planetas', 'For people:': 'Para las personas:', 'For nature:': 'Para la naturaleza:',
+    'How this lesson fits the standards': 'Cómo encaja esta clase en los estándares',
+    'Standard': 'Estándar', 'Official wording': 'Texto oficial (en inglés)', 'How well it fits': 'Grado de ajuste', 'What is and is not covered': 'Qué se cubre y qué no',
+    'The three dimensions of NGSS learning': 'Las tres dimensiones del aprendizaje NGSS',
+    'Sources and further reading': 'Fuentes y lecturas complementarias',
+    'Each source was opened and checked on {0}. Source numbers match the superscript numbers on this sheet: select a number to jump here, and the arrow beside a source to return to the text. ':
+        'Cada fuente se abrió y se revisó el {0}. Los números de las fuentes coinciden con los números en superíndice de esta ficha: seleccionad un número para llegar aquí, y la flecha junto a una fuente para volver al texto. ',
+    'Back to where source {0} is cited': 'Volver al lugar donde se cita la fuente {0}', 'Back to the text': 'Volver al texto',
+    '&ldquo;': '«', ',&rdquo;': '»,',
+    'How this sheet is designed': 'Cómo está diseñada esta ficha', 'License and credits': 'Licencia y créditos',
+    'On savingplanets.com': 'En savingplanets.com',
+    'Curriculum review': 'Revisión curricular', 'Review log': 'Registro de revisiones',
+    'Step': 'Paso', 'Who': 'Quién', 'Notes': 'Notas',
+    'Draft and source check': 'Borrador y revisión de fuentes', 'SI tools': 'Herramientas de IA',
+    'Figures traced to the numbered sources.': 'Cifras remitidas a las fuentes numeradas.', ' Not yet checked by a person.': ' Aún no revisadas por una persona.',
+    'Fact check by a person': 'Verificación de datos por una persona', 'Founder approval': 'Aprobación del fundador', 'Classroom trial': 'Prueba en el aula',
+    'Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist)': 'Equipo curricular de Saving Planets (cofundador; especialista en currículo STEM)',
+    'Classroom use and curriculum fit.': 'Uso en el aula y ajuste al currículo.', 'Not yet trialed.': 'Aún no probada.',
+    'fact check': 'verificación de datos', 'curriculum review': 'revisión curricular',
+    'Reviewed by a person: {0} completed {1}.': 'Revisada por una persona: {0} completada el {1}.',
+    'Review by a person: pending.': 'Revisión por una persona: pendiente.',
+    'Reviewed by a person: {0}. In progress: {1}.': 'Revisada por una persona: {0}. En curso: {1}.',
+    ', ': ', ', ' and ': ' y ', '; ': '; ',
+    'Tried this in class? Tell us how it went, or what to fix, through the Teachers and Schools section of the Contact page. Corrections are credited.':
+        '¿La habéis probado en clase? Contadnos cómo fue, o qué corregir, en la sección Docentes y centros de la página de Contacto. Cada corrección se reconoce.',
+    'Before release, the sheet is reviewed for classroom use and curriculum fit by Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist). They review and assist with curriculum buildout. They are not the authors of the science.':
+        'Antes de publicarla, el equipo curricular de Saving Planets (cofundador; especialista en currículo STEM) revisa la ficha para su uso en el aula y su ajuste al currículo. Revisa y ayuda a construir el currículo; no es autor de los contenidos científicos.',
+    'Before release, every fact is checked by a person against its numbered source, and the sheet is approved by the Founder.':
+        'Antes de publicarla, una persona comprueba cada dato con su fuente numerada y el fundador aprueba la ficha.',
+}
 def url_vis(u):
     """Line-break hints after "/" and "-" in a URL, but not inside "://" or after its last character."""
     return re.sub(r'(?<!:)(?<!:/)([/-])(?!/)(?=.)', r'\1<wbr>', u)
