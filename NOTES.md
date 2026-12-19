@@ -34,6 +34,8 @@ Plan the owner approved (Dec 14): give every course the Calc I design first, the
 
 ### Work in progress
 
+- Dec 19, 2026 · Cursor: E21 hands-on Get Involved links on Global Fishing Watch and International Coastal Cleanup solution pages, all six languages (`Global_Fishing_Watch.html` and `International_Coastal_Cleanup.html` in en, fr, es, ar, it, he). Global Fishing Watch: `https://globalfishingwatch.org/map`. International Coastal Cleanup: Ocean Conservancy volunteer data card from PR #815. PR open, not merged, not checked live.
+
 - Dec 19, 2026 · Cursor: EN/IT/ES Tes and open-hub packs for Global Fishing Watch, International Coastal Cleanup, and Billion Oyster Project. Files only: `data/teacher-sheets/{tes,it,es}/`, `docs/tes/` PDF, Word, covers, URL-free student previews, and listing copy. Website solution pages and the live English teacher-sheet JSON files are unchanged. PR open, not merged, not uploaded.
 
 - Dec 19, 2026 · Cursor: English Template+ content for Dynamics (`Dynamics.html`), Mechanics of Materials (`Mechanics_of_Materials.html`), and Thermodynamics (`Thermodynamics.html`). English pages, English banks, KaTeX cache for Thermodynamics, and the review builders only. Other languages left unchanged for the later translation pass. Added `thermo` to the Calc I course-id lists and brought the English Thermodynamics page onto the Calculus I shell and design. PR open, not merged, not checked live.
