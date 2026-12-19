@@ -20,7 +20,7 @@ d['ui'] = {k: t(v) for k, v in d['ui'].items()}
 d['ui'].update({
     'allcat': 'הכל', 'rivers': 'נהרות', 'lakes': 'אגמים', 'oceans': 'אוקיינוסים', 'land': 'יבשה',
     'polar': 'הקטבים', 'defense': 'הגנה פלנטרית', 'observe': 'תצפית על כדור הארץ', 'weather': 'מזג אוויר בחלל',
-    'disposal': 'סילוק פסולת חלל', 'rawane': 'Project Rawane', 'space': 'חלל',
+    'disposal': 'סילוק פסולת חלל', 'space': 'חלל',
     'byline': 'נוצר על ידי המייסד ו-SI.',
     'zoomIn': 'הגדלה', 'zoomOut': 'הקטנה', 'zoomFit': 'התאמה לכוכב',
     'smallerMap': 'מפה קטנה יותר', 'largerMap': 'מפה גדולה יותר', 'mapControls': 'גודל המפה',
@@ -34,7 +34,9 @@ for s in d['sols']:
 for site in d['sites']: site['name'] = t(site['name'])
 json.dump(d, open('assets/data/map.he.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
 f = 'he/World_Map.html'; h = open(f, encoding='utf8').read()
-h2 = re.sub(r'data-src="(?:\.\./)?assets/data/map\.[a-z]+\.json', 'data-src="../assets/data/map.he.json', h)
+h2 = re.sub(r'data-src="(?:\.\./)?assets/data/map\.[a-z]+\.json(?:\?v=[^"]*)?', 'data-src="../assets/data/map.he.json?v=20261219rw', h)
+h2 = re.sub(r'map\.css\?v=[^"\']+', 'map.css?v=20261219rw', h2)
+h2 = re.sub(r'map\.js\?v=[^"\']+', 'map.js?v=20261219rw', h2)
 # Oct 20 (daily numbers check): the h1 + JSON-LD name came from i18n-build of the English page, i.e. the previous sync's count and,
 # with no exact TM entry, in English ('Our 212 solutions around the world' while the site had 231). Live count + the he template.
 n_sol = len(re.findall(r'<article class="card sol-card"', open('Solutions.html', encoding='utf8').read()))

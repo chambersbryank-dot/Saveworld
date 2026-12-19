@@ -22,7 +22,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
-V = '20261218-guided1-1'
+V = '20261219-map1'
 E = lambda s: html.escape(s, quote=False)
 EA = lambda s: html.escape(s, quote=True)
 

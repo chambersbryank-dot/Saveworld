@@ -32,8 +32,8 @@
   function initGuided(G) {
     var L = G.strings, ids = G.missionIds, evidence = G.evidence, choice = {}, step = -1, result = null;
     var link = new URL(location.href), share = 'satmap-lesson', prior = null;
-    var stage = root.querySelector('.oe-stage'), head = root.querySelector('.oe-head');
-    var nav = document.createElement('div'), pane = document.createElement('div');
+    var stage = root.querySelector('.oe-stage');
+    var pane = document.createElement('div');
     var canvasLabel = canvas.getAttribute('aria-label');
     var units = function (unit, x, digits) {
       // Match the Arabic free explorer's minute unit, retaining locale digit formatting.
@@ -61,17 +61,15 @@
     var para = function (k) { return '<p>' + x(k) + '</p>'; };
     var status = '<p class="oe-guide-status" role="status"></p>';
     var stepNames = ['stepPredict','stepCompare','stepEvidence','stepExplain'];
-    nav.className = 'oe-guide-nav';
-    nav.innerHTML = button('start','start') + button('explore','explore');
     pane.className = 'oe-guide-pane oe-card';
     pane.hidden = true;
     pane.setAttribute('aria-labelledby','oe-guide-heading');
     pane.setAttribute('role','region');
     card.after(pane);
-    head.append(nav);
     var model = document.createElement('p');
     model.className = 'oe-guide-model';
     model.textContent = L.modelBadge;
+    model.hidden = true;
     stage.prepend(model);
 
     function statusText(key) {
@@ -99,8 +97,7 @@
       root.classList.toggle('oe-guided',step>=0);
       root.classList.toggle('oe-blind',step===0);
       pane.hidden = step<0; card.hidden = step>=0;
-      nav.querySelector('[data-guided=start]').setAttribute('aria-pressed',step>=0?'true':'false');
-      nav.querySelector('[data-guided=explore]').setAttribute('aria-pressed',step<0?'true':'false');
+      model.hidden = step<0;
       if (step>=0) {
         canvas.setAttribute('aria-label', L.modelBadge + '. ' + (step === 0 ? L.predictIntro : L.comparePrompt));
         st.hover = null;
@@ -153,7 +150,7 @@
         }).join('') + '</fieldset>' + status + '<div data-guided-finish hidden><h4>' + x('done') + '</h4>' + para('reflection') +
           '<p><a class="oe-pill" href="' + esc(G.links.orbitLabPath) + '">' + x('nextLab') + '</a></p></div>';
       }
-      h += '<div class="oe-guide-actions">' + (step>0?button('back','back'):'') +
+      h += '<div class="oe-guide-actions">' + button('back','back') +
         (step===0?button('commit','commit'):step<3?button('next','next'):button('check','checkAnswer')+button('restart','restart')) + '</div>';
       pane.innerHTML = h;
       if (focus) moveFocus();
@@ -169,7 +166,7 @@
       if (!b) return;
       var act = b.dataset.guided;
       if (act==='start' || act==='restart') start();
-      else if (act==='explore') { step=-1; putUrl(false); render(false); nav.querySelector('[data-guided=start]').focus(); }
+      else if (act==='explore' || (act==='back' && step===0)) { step=-1; putUrl(false); render(false); input.focus(); }
       else if (act==='commit' && step===0) {
         if (!choice.stormJob || !choice.oceanJob) { statusText('selectBoth'); return; }
         step=1; render(true);
@@ -187,7 +184,7 @@
         statusText(result===G.correctEvidenceChoice?'correct':result==='choiceA'?'retryA':'retryC');
       }
     }
-    nav.addEventListener('click',handle); pane.addEventListener('click',handle);
+    pane.addEventListener('click',handle);
     pane.addEventListener('change',function (e) {
       if(e.target.dataset.job) choice[e.target.dataset.job]=e.target.value;
       if(e.target.name==='oe-evidence-answer') { statusText(''); pane.querySelector('[data-guided-finish]').hidden=true; }
