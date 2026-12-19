@@ -1,0 +1,65 @@
+/* Saving Planets visitor feedback (Dec 19 2026). Shared by hub cards, course-unit strips, and the Course contents trigger.
+   Light Pranjay pages: dark text on a white card. Full RTL for Arabic and Hebrew. Hidden when printing. */
+
+.sp-fb{box-sizing:border-box;max-width:44rem;margin:1.4rem auto 1.6rem;padding:1.15rem 1.2rem 1.25rem;
+  background:#fff;color:#171717;border:1.5px solid rgba(10,79,120,.28);border-radius:18px;
+  box-shadow:0 8px 24px rgba(16,24,40,.08);text-align:start}
+.sp-fb *,.sp-fb *::before,.sp-fb *::after{box-sizing:border-box}
+.sp-fb h2,.sp-fb .sp-fb-h{margin:0 0 .55rem;font-size:1.12rem;line-height:1.35;font-weight:700;color:#0a4f78;text-align:start}
+.sp-fb-note{margin:0 0 .9rem;font-size:.92rem;line-height:1.45;color:#243040}
+.sp-fb label{display:block;margin:.7rem 0 .28rem;font-weight:700;color:#171717}
+.sp-fb .sp-fb-opt{font-weight:500;color:#243040}
+.sp-fb textarea,.sp-fb input[type=email]{display:block;width:100%;max-width:100%;margin:0;padding:.7rem .8rem;
+  font:inherit;font-size:1rem;line-height:1.4;color:#171717;background:#f4f6f8;border:1.5px solid #3d4c59;border-radius:12px}
+.sp-fb textarea{min-height:8.5rem;resize:vertical}
+.sp-fb textarea:focus-visible,.sp-fb input[type=email]:focus-visible,.sp-fb button:focus-visible,.sp-fb-toggle:focus-visible{
+  outline:3px solid #0a4f78;outline-offset:2px}
+.sp-fb-guarantee{margin:.4rem 0 0;font-size:.86rem;line-height:1.45;color:#243040}
+.sp-fb-actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem}
+html body .sp-fb button[type=submit],
+html body .sp-fb-toggle,
+html body .sp-fb-toc-btn,
+html body .sp-fb-close{
+  display:inline-flex !important;align-items:center;justify-content:center;min-height:44px !important;min-width:44px;
+  padding:.55rem 1.15rem !important;border-radius:999px !important;font:inherit;font-weight:700 !important;cursor:pointer;
+  color:#0a2540 !important;background:#fff !important;background-image:none !important;
+  border:2px solid #0a4f78 !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 6px 16px rgba(16,24,40,.08) !important;
+  text-shadow:none !important}
+html body .sp-fb button[type=submit]:hover,
+html body .sp-fb-toggle:hover,
+html body .sp-fb-toc-btn:hover,
+html body .sp-fb-close:hover{background:#e8f4fb !important;color:#062033 !important}
+html body .sp-fb button[type=submit]:disabled{opacity:.65;cursor:wait}
+.sp-fb-status{min-height:1.4em;margin:.75rem 0 0;font-weight:650;line-height:1.4}
+.sp-fb-status.sp-fb-ok{color:#0b5d32}
+.sp-fb-status.sp-fb-err{color:#8a1c13}
+.sp-fb-ts{min-height:0}
+
+.sp-fb-strip{max-width:44rem;margin:1rem auto .4rem}
+.sp-fb-toggle{width:100%;justify-content:flex-start;text-align:start;border-radius:14px}
+.sp-fb-panel{margin-top:.65rem}
+.sp-fb-panel[hidden]{display:none !important}
+.sp-fb-strip .sp-fb{margin:0;max-width:none}
+
+.sp-fb-toc{margin:.7rem 0 0;padding:.55rem 0 0;border-top:1px solid rgba(17,24,39,.12)}
+html body .sp-fb-toc-btn{width:100%;border-radius:12px !important;font-size:.86rem;padding:.45rem .7rem !important}
+.sp-fb-toc-host{max-width:44rem;margin:1.2rem auto 1.6rem}
+.sp-fb-toc-host[hidden]{display:none !important}
+.sp-fb-toc-host .sp-fb{margin:0}
+.sp-fb-close{margin-inline-start:auto}
+
+html[dir=rtl] .sp-fb,html[dir=rtl] .sp-fb-strip,html[dir=rtl] .sp-fb-toc{text-align:start}
+html[dir=rtl] .sp-fb input[type=email]{direction:ltr;text-align:left}
+
+@media (max-width:640px){
+  .sp-fb{margin-inline:.15rem;padding:1rem .9rem 1.1rem}
+  .sp-fb-strip{margin-inline:.1rem}
+}
+@media (max-width:1239px){
+  html body.pranjay.crs-page.cux .sp-fb-strip,
+  html body.pranjay.crs-page.cux .sp-fb-toc-host{padding-bottom:4.6rem}
+}
+@media print{
+  .sp-fb,.sp-fb-strip,.sp-fb-toc,.sp-fb-hub{display:none !important}
+}

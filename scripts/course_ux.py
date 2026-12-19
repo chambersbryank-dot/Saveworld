@@ -38,6 +38,7 @@ _spec.loader.exec_module(FN)
 
 LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
 VER = '20261214d'
+FB_VER = '20261219b'  # visitor feedback form (assets/sp-feedback.js); Template+ courses inherit it
 
 
 def T(en, fr, es, ar, it, he):
@@ -314,6 +315,14 @@ def apply(s, lang, cfg, titles=None):
     s, k = re.subn(r'<body class="pranjay crs-page', '<body class="pranjay crs-page cux', s, count=1)
     assert k == 1
     s = s.replace('</body>', f'<script src="{pre}assets/courses/course-ux.js?v={VER}" defer></script></body>', 1)
+    # Visitor feedback: collapsed unit strips + Course contents trigger, injected by sp-feedback.js
+    if 'data-sp-feedback="course"' not in s:
+        s, k = re.subn(r'<body\b([^>]*)>', r'<body\1 data-sp-feedback="course">', s, count=1)
+        assert k == 1
+    if 'assets/sp-feedback.css' not in s:
+        s = s.replace('</head>', f'<!-- SPFB:START --><link rel="stylesheet" href="{pre}assets/sp-feedback.css?v={FB_VER}"><!-- SPFB:END --></head>', 1)
+    if 'assets/sp-feedback.js' not in s:
+        s = s.replace('</body>', f'<!-- SPFB-JS:START --><script src="{pre}assets/sp-feedback.js?v={FB_VER}" defer></script><!-- SPFB-JS:END --></body>', 1)
     # 6a. unit cards: "Unit N · Week(s) a–b"; lab kickers the same (week -> unit from the units' own ranges)
     word = re.search(r'<p class="crs-kicker">([^<\d]+?)\s*\d+</p>', s).group(1)
     ranges = re.findall(r'<span class="crs-wk-lab">[^<]*<bdi dir="ltr">([\d–-]+)</bdi>:</span>', s)
