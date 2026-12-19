@@ -34,6 +34,8 @@ Plan the owner approved (Dec 14): give every course the Calc I design first, the
 
 ### Work in progress
 
+- Dec 19, 2026 · Cursor: English Template+ content for Dynamics (`Dynamics.html`), Mechanics of Materials (`Mechanics_of_Materials.html`), and Thermodynamics (`Thermodynamics.html`). English pages, English banks, KaTeX cache for Thermodynamics, and the review builders only. Other languages left unchanged for the later translation pass. Added `thermo` to the Calc I course-id lists and brought the English Thermodynamics page onto the Calculus I shell and design. PR open, not merged, not checked live.
+
 - Dec 19, 2026 · Cursor: Year 2 English Template+ content for Linear Algebra (`Linear_Algebra.html`, 10 units), Differential Equations (`Differential_Equations.html`, 9 units), and Statics (`Statics.html`, 10 units). English pages, English banks, KaTeX caches, and `scripts/courses/{linalg,diffeq,statics}_plus` only. Other languages left unchanged for the later translation pass. Added `linalg` and `diffeq` to the Calc I course-id lists in `assets/courses.css` and `assets/mobile-fix.css`. PR open, not merged, not checked live.
 
 - Dec 18, 2026 HST · Dot (Bryan asked for About polish): reorganize the six About pages around the mission, three visitor paths, people, evidence, and collaboration. Preserve Grok’s merged #811 publishing and outreach blocks. PR #812: Bryan approved launch at 21:57 HST and requested matching heading typography and “Publishing Milestones” capitalization; verify the six production pages after merge.

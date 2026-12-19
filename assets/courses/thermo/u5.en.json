@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "A steady mixing chamber has inlet flows of 0.35 and 0.65 kg/s. It has no leaks and only one outlet. What is the outlet flow?",
+      "opts": [
+        "0.35 kg/s",
+        "0.65 kg/s",
+        "1.00 kg/s",
+        "0.30 kg/s"
+      ],
+      "ok": 2,
+      "why": "At steady state, the outlet mass flow equals the sum of the inlet mass flows.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "A pipe inlet has area 0.010 m², mean normal speed 2.0 m/s, and uniform fluid density 1,000 kg/m³. What mass enters per second?",
+      "opts": [
+        "0.020 kg/s",
+        "200 kg/s",
+        "20 kg/s",
+        "2 kg/s"
+      ],
+      "ok": 2,
+      "why": "Mass flow is ρAV = 1,000 × 0.010 × 2.0 = 20 kg/s.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "A device’s flow and power readings are constant in time, but fluid enters hotter than it leaves. Is this consistent with steady flow?",
+      "opts": [
+        "Yes; conditions may differ between locations without changing with time.",
+        "No; cooling means mass always accumulates.",
+        "No; all fluid properties must be uniform throughout a steady device.",
+        "Only if the device has no heat or work transfer."
+      ],
+      "ok": 0,
+      "why": "Steady flow means no time dependence at a fixed location, not uniform conditions throughout a device.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "A stream crosses a control surface. Which property combines its internal energy per unit mass and its flow work per unit mass?",
+      "opts": [
+        "Specific kinetic energy",
+        "Specific heat at constant pressure",
+        "Specific volume",
+        "Specific enthalpy"
+      ],
+      "ok": 3,
+      "why": "The combination is h = u + pv, with pv accounting for flow work at the port.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "In the steady-flow balance, which unit matches a heat transfer rate?",
+      "opts": [
+        "kg/s",
+        "kJ",
+        "kW",
+        "kJ/kg"
+      ],
+      "ok": 2,
+      "why": "Heat transfer rate is energy per time; 1 kW = 1 kJ/s.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "What goes wrong if you add port flow work separately to an energy balance that already uses stream enthalpies?",
+      "opts": [
+        "You remove the pressure contribution from the balance.",
+        "You count the flow work twice.",
+        "Nothing; shaft work and flow work are the same transfer.",
+        "You omit the stream’s internal energy."
+      ],
+      "ok": 1,
+      "why": "Enthalpy already includes pv. Shaft work, unlike port flow work, is counted separately.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "An adiabatic ventilation nozzle delivers faster air with negligible elevation change and no shaft work. What happens to the air’s static enthalpy?",
+      "opts": [
+        "It increases as kinetic energy increases.",
+        "It remains constant because heat transfer is zero.",
+        "It cannot change unless there is shaft work.",
+        "It decreases as kinetic energy increases."
+      ],
+      "ok": 3,
+      "why": "With h + V²/2 conserved, an increase in stream kinetic energy requires a decrease in static enthalpy.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "Air enters a steady adiabatic duct nozzle at 20 m/s. With no shaft work or elevation change, a static enthalpy drop of 4.8 kJ/kg raises the speed to what value?",
+      "opts": [
+        "100 m/s",
+        "98 m/s",
+        "69 m/s",
+        "220 m/s"
+      ],
+      "ok": 0,
+      "why": "Use V₂² = 20² + 2 × 4,800 = 10,000 m²/s², so V₂ = 100 m/s.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "Air slows through an adiabatic duct diffuser. Shaft work and changes in height are negligible. Which change follows from the first law?",
+      "opts": [
+        "Static enthalpy must decrease.",
+        "Static enthalpy increases.",
+        "Static enthalpy stays constant because there is no heat transfer.",
+        "Mass flow at the outlet decreases below that at the inlet."
+      ],
+      "ok": 1,
+      "why": "The decrease in kinetic energy per unit mass is balanced by a rise in static enthalpy.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "A steady adiabatic turbine passes 1.5 kg/s with an inlet-to-outlet enthalpy drop of 180 kJ/kg. Neglect velocity and height changes. What shaft power is produced?",
+      "opts": [
+        "180 kW",
+        "270 kW",
+        "120 kW",
+        "−270 kW"
+      ],
+      "ok": 1,
+      "why": "With no heat transfer, multiply the enthalpy drop by mass flow: 1.5 × 180 = 270 kW out.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "A turbine’s stream loses enthalpy at 50 kW while the casing loses 6 kW of heat. Neglect kinetic and potential energy changes and assume steady flow. What is the shaft output?",
+      "opts": [
+        "50 kW",
+        "44 kW",
+        "56 kW",
+        "6 kW"
+      ],
+      "ok": 1,
+      "why": "Of the 50 kW released by the stream, 6 kW leaves as heat; 44 kW remains for shaft work.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "A steady adiabatic air compressor increases enthalpy by 40 kJ/kg at 0.40 kg/s. Neglect KE and PE changes. What shaft power is required?",
+      "opts": [
+        "16 kW output",
+        "100 kW input",
+        "16 kW input",
+        "40 kW input"
+      ],
+      "ok": 2,
+      "why": "With no heat transfer, shaft input is ṁ(h₂ − h₁) = 0.40 × 40 = 16 kW.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "An insulated expansion valve has no shaft work, and inlet-to-outlet changes in speed and height are negligible. What stays approximately constant?",
+      "opts": [
+        "Specific entropy",
+        "Pressure",
+        "Temperature for every fluid",
+        "Specific enthalpy"
+      ],
+      "ok": 3,
+      "why": "Throttling under these assumptions makes h₁ ≈ h₂, not p₁ ≈ p₂ or s₁ ≈ s₂.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "An ideal gas passes steadily through a throttle with inlet and outlet speeds and heights effectively equal, no shaft work, and negligible heat transfer. How do inlet and outlet temperatures compare?",
+      "opts": [
+        "They are equal under these assumptions.",
+        "The temperature ratio must equal the pressure ratio.",
+        "The outlet is always hotter.",
+        "The outlet is always colder."
+      ],
+      "ok": 0,
+      "why": "The throttle is isenthalpic under the stated assumptions. Ideal-gas enthalpy depends only on temperature.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "In an externally insulated heat exchanger with no shaft work, which statement describes the two flowing streams if KE and PE changes are negligible?",
+      "opts": [
+        "The hot stream’s enthalpy loss rate equals the cold stream’s enthalpy gain rate.",
+        "The streams must mix at the outlet.",
+        "Each individual stream’s enthalpy remains constant.",
+        "The two streams must have equal mass flow rates."
+      ],
+      "ok": 0,
+      "why": "A boundary enclosing both streams has no net heat to the surroundings, but energy passes internally from one stream to the other.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "An externally insulated heat exchanger’s hot stream loses 24 kW. The cold stream flows at 0.80 kg/s. With no shaft work and negligible KE and PE changes, what is the cold stream’s specific enthalpy increase?",
+      "opts": [
+        "30 kJ/kg",
+        "0 kJ/kg",
+        "19.2 kJ/kg",
+        "24 kJ/kg"
+      ],
+      "ok": 0,
+      "why": "The cold stream gains energy at 24 kJ/s; divide by 0.80 kg/s to get 30 kJ/kg.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "Two water streams mix steadily and adiabatically with no work or significant KE or PE change. The streams have the same constant heat capacity: 0.25 kg/s at 20 °C and 0.75 kg/s at 40 °C. What is the outlet temperature?",
+      "opts": [
+        "60 °C",
+        "30 °C",
+        "25 °C",
+        "35 °C"
+      ],
+      "ok": 3,
+      "why": "Use the mass-flow-weighted mean: (0.25 × 20 + 0.75 × 40)/1.0 = 35 °C.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "Which device term should usually be retained when a steady stream’s speed changes greatly even if its elevation change is negligible?",
+      "opts": [
+        "Change in specific gravitational potential energy",
+        "Change in specific kinetic energy",
+        "Change in the fluid’s molar mass",
+        "Energy accumulation inside the control volume"
+      ],
+      "ok": 1,
+      "why": "The term Δ(V²/2) can be substantial when speed changes, independently of any change in height.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "Water rises 25 m in a steady-flow device. What is the change in specific gravitational potential energy using g = 9.81 m/s²?",
+      "opts": [
+        "245 kJ/kg",
+        "24.5 kJ/kg",
+        "2.45 kJ/kg",
+        "0.245 kJ/kg"
+      ],
+      "ok": 3,
+      "why": "gΔz = 9.81 × 25 = 245.25 J/kg ≈ 0.245 kJ/kg.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Control Volumes: Steady-Flow Devices",
+      "q": "The mass in a tank is rising because inflow exceeds outflow. Which steady-flow simplification fails?",
+      "opts": [
+        "Using conservation of mass",
+        "Reporting flows in kg/s",
+        "Setting mass accumulation inside the control volume to zero",
+        "Including inlet enthalpy in the energy carried by entering mass"
+      ],
+      "ok": 2,
+      "why": "The general mass balance remains valid; the difference in mass flow is a nonzero accumulation rate.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Control surfaces at ports",
+      "b": "Place the boundary where inlet/outlet states and flow rates can be specified without counting the same stream twice."
+    },
+    {
+      "f": "How do steady conditions differ from spatially uniform conditions?",
+      "b": "At steady state local values do not change in time, but they can differ from one port to another."
+    },
+    {
+      "f": "Steady control-volume mass balance",
+      "b": "The sum of inlet mass flow rates equals the sum of outlet mass flow rates."
+    },
+    {
+      "f": "Mass flow for uniform density and normal speed",
+      "b": "ṁ = ρAV, with units kg/s."
+    },
+    {
+      "f": "What is flow work per unit mass at a port?",
+      "b": "pv, where p is pressure and v is specific volume."
+    },
+    {
+      "f": "How are h and u related?",
+      "b": "h = u + pv, combining internal energy with flow work per unit mass."
+    },
+    {
+      "f": "What specific energy does a stream carry in the control-volume balance?",
+      "b": "h + V²/2 + gz, with all terms expressed in consistent energy-per-mass units."
+    },
+    {
+      "f": "Which term records shaft work rather than flow work?",
+      "b": "The separate work-transfer rate; flow work is already included in each stream’s h."
+    },
+    {
+      "f": "What does positive shaft work mean with heat in and work out positive?",
+      "b": "The control volume delivers shaft power to its surroundings."
+    },
+    {
+      "f": "How do you convert a specific energy change into a steady power term?",
+      "b": "Multiply by its stream mass flow rate. For example, (kg/s)(kJ/kg) gives kW."
+    },
+    {
+      "f": "What does a nozzle do to the speed of a fluid?",
+      "b": "It accelerates the stream; in the usual adiabatic model with no shaft work or elevation change, static enthalpy falls."
+    },
+    {
+      "f": "What does a diffuser do to the speed of a fluid?",
+      "b": "It slows the stream; in the adiabatic model without shaft work or elevation change, static enthalpy rises."
+    },
+    {
+      "f": "What tells you whether V²/2 is negligible?",
+      "b": "Compare its change in consistent units with the other energy terms rather than assuming it vanishes."
+    },
+    {
+      "f": "What energy transfer distinguishes a turbine from a compressor?",
+      "b": "A turbine supplies shaft work; a compressor consumes it."
+    },
+    {
+      "f": "Which invariant characterizes the standard steady throttling model?",
+      "b": "Inlet and outlet specific enthalpies are approximately equal when heat, shaft work, KE and PE changes are negligible."
+    },
+    {
+      "f": "Why can throttle temperature change even at constant h?",
+      "b": "The enthalpy of a real fluid need not depend on temperature alone; the downstream state also reflects the pressure change."
+    },
+    {
+      "f": "What happens to heat exchange between streams in a balance around an insulated exchanger as a whole?",
+      "b": "It is internal and does not enter the balance as heat crossing the outer control surface."
+    },
+    {
+      "f": "How is the outlet enthalpy of an adiabatic steady mixer with negligible work, KE and PE found?",
+      "b": "Use the inlet mass-flow-weighted average of specific enthalpies."
+    },
+    {
+      "f": "Which pressure-work bookkeeping error can happen at a port?",
+      "b": "Adding pv as a separate contribution after including h would count flow work twice."
+    },
+    {
+      "f": "What makes a filling tank unsteady?",
+      "b": "Mass accumulates inside it, so a steady-flow mass balance does not apply."
+    }
+  ]
+}

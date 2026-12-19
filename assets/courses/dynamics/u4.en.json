@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Work, Energy and Power","q":"The SI unit of work is the…","opts":["watt","joule","newton","pascal"],"ok":1,"why":"N·m = J.","src":"https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem","srcName":"OpenStax University Physics Volume 1, 7.3"},{"type":"mc","topic":"Work, Energy and Power","q":"Doubling speed multiplies kinetic energy by…","opts":["2","4","8","√2"],"ok":1,"why":"½mv².","src":"https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem","srcName":"OpenStax University Physics Volume 1, 7.3"},{"type":"mc","topic":"Work, Energy and Power","q":"Mechanical energy is conserved when…","opts":["friction acts","only conservative forces do work","speed is constant","always"],"ok":1,"why":"Definition.","src":"https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem","srcName":"OpenStax University Physics Volume 1, 7.3"},{"type":"mc","topic":"Work, Energy and Power","q":"Power equals…","opts":["F·v","F/v","mv","mgh"],"ok":0,"why":"Rate of work.","src":"https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem","srcName":"OpenStax University Physics Volume 1, 7.3"},{"type":"mc","topic":"Work, Energy and Power","q":"A 10 N force pulls a box 5.0 m at 60° above the direction of motion. The work done is…","ok":0,"why":"U = Fd cos θ = 10 × 5.0 × 0.5 = 25 J","src":"https://openstax.org/books/university-physics-volume-1/pages/7-1-work","srcName":"OpenStax University Physics Volume 1, 7.1","opts":["25 J","50 J","43.3 J","2.5 J"]},{"type":"mc","topic":"Work, Energy and Power","q":"A 1,500 kg car moving at 20 m/s has a kinetic energy of…","ok":1,"why":"T = ½ × 1,500 × 20² = 300,000 J","src":"https://openstax.org/books/university-physics-volume-1/pages/7-2-kinetic-energy","srcName":"OpenStax University Physics Volume 1, 7.2","opts":["15 kJ","300 kJ","30 kJ","600 kJ"]},{"type":"mc","topic":"Work, Energy and Power","q":"How much work do the brakes do to stop that car?","ok":2,"why":"U = ΔT = 0 − 300 kJ; the brakes take the energy out.","src":"https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem","srcName":"OpenStax University Physics Volume 1, 7.3","opts":["0","−600 kJ","−300 kJ","+300 kJ"]},{"type":"mc","topic":"Work, Energy and Power","q":"A spring with k = 400 N/m is squeezed 0.10 m. It stores…","ok":3,"why":"V<sub>e</sub> = ½kx² = ½ × 400 × 0.01 = 2.0 J","src":"https://openstax.org/books/university-physics-volume-1/pages/8-1-potential-energy-of-a-system","srcName":"OpenStax University Physics Volume 1, 8.1","opts":["4.0 J","20 J","40 J","2.0 J"]},{"type":"mc","topic":"Work, Energy and Power","q":"That spring launches a 0.10 kg ball on a smooth level surface. The ball’s speed is…","ok":0,"why":"½mv² = 2.0 J: v = √(40) = 6.32 m/s","src":"https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy","srcName":"OpenStax University Physics Volume 1, 8.3","opts":["6.32 m/s","20 m/s","4.47 m/s","2.0 m/s"]},{"type":"tf","topic":"Work, Energy and Power","q":"The normal force on a block sliding along a level floor does no work.","ok":true,"why":"It is at right angles to the motion, so cos 90° = 0.","src":"https://openstax.org/books/university-physics-volume-1/pages/7-1-work","srcName":"OpenStax University Physics Volume 1, 7.1"},{"type":"mc","topic":"Work, Energy and Power","q":"A roller coaster starts from rest 30 m above the bottom of a dip (no friction). Its speed at the bottom is…","ok":2,"why":"v = √(2gh) = √(2 × 9.81 × 30) = 24.3 m/s","src":"https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy","srcName":"OpenStax University Physics Volume 1, 8.3","opts":["30 m/s","588 m/s","24.3 m/s","17.1 m/s"]},{"type":"mc","topic":"Work, Energy and Power","q":"A 60 kg person climbs 3.0 m of stairs in 4.0 s. Their average power is about…","ok":3,"why":"P = mgh/t = 60 × 9.81 × 3.0/4.0 = 441 W","src":"https://openstax.org/books/university-physics-volume-1/pages/7-4-power","srcName":"OpenStax University Physics Volume 1, 7.4","opts":["1,766 W","45 W","180 W","441 W"]},{"type":"mc","topic":"Work, Energy and Power","q":"A car’s engine pushes with 2,000 N at a steady 25 m/s. The power delivered is…","ok":0,"why":"P = Fv = 2,000 × 25 = 50,000 W","src":"https://openstax.org/books/university-physics-volume-1/pages/7-4-power","srcName":"OpenStax University Physics Volume 1, 7.4","opts":["50 kW","80 W","2 kW","5 kW"]},{"type":"tf","topic":"Work, Energy and Power","q":"Kinetic energy can be negative when a body moves in the negative direction.","ok":false,"why":"T = ½mv² uses v², so it is never negative.","src":"https://openstax.org/books/university-physics-volume-1/pages/7-2-kinetic-energy","srcName":"OpenStax University Physics Volume 1, 7.2"},{"type":"mc","topic":"Work, Energy and Power","q":"The work done by gravity on a 3.0 kg ball that falls 2.0 m and then rises 2.0 m back to its start is…","ok":2,"why":"Gravity is conservative: its work around any closed path is zero.","src":"https://openstax.org/books/university-physics-volume-1/pages/8-2-conservative-and-non-conservative-forces","srcName":"OpenStax University Physics Volume 1, 8.2","opts":["−58.9 J","117.7 J","0 J","58.9 J"]},{"type":"mc","topic":"Work, Energy and Power","q":"A force F = 3x² N (x in m) moves a particle from x = 0 to x = 2 m. The work is…","ok":3,"why":"U = ∫₀² 3x² dx = x³ from 0 to 2 = 8 J","src":"https://openstax.org/books/university-physics-volume-1/pages/7-1-work","srcName":"OpenStax University Physics Volume 1, 7.1","opts":["12 J","24 J","6 J","8 J"]},{"type":"mc","topic":"Work, Energy and Power","q":"A motor draws 4.0 kW and lifts a 200 kg load at 1.5 m/s. Its efficiency is about…","ok":0,"why":"P<sub>out</sub> = mgv = 200 × 9.81 × 1.5 = 2,943 W; η = 2,943/4,000 = 73.6%","src":"https://openstax.org/books/university-physics-volume-1/pages/7-4-power","srcName":"OpenStax University Physics Volume 1, 7.4","opts":["73.6%","100%","30%","7.4%"]},{"type":"tf","topic":"Work, Energy and Power","q":"Friction always does negative work on a sliding block, taking mechanical energy out as heat.","ok":true,"why":"Kinetic friction points against the sliding, so F · dr < 0.","src":"https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy","srcName":"OpenStax University Physics Volume 1, 8.3"},{"type":"mc","topic":"Work, Energy and Power","q":"Kilowatt-hours measure…","ok":2,"why":"1 kWh = 1,000 W × 3,600 s = 3.6 × 10⁶ J, an energy.","src":"https://openstax.org/books/university-physics-volume-1/pages/7-4-power","srcName":"OpenStax University Physics Volume 1, 7.4","opts":["force","speed","energy","power"]},{"type":"mc","topic":"Work, Energy and Power","q":"A pendulum bob passes its lowest point at 3.0 m/s. It swings up to a height of…","ok":3,"why":"h = v²/(2g) = 9.0/19.62 = 0.459 m","src":"https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy","srcName":"OpenStax University Physics Volume 1, 8.3","opts":["0.306 m","0.918 m","3.0 m","0.459 m"]}],"cards":[{"f":"Work","b":"U = ∫F·dr."},{"f":"Kinetic energy","b":"T = ½mv²."},{"f":"Work–energy","b":"T₁ + ΣU = T₂."},{"f":"Potential energy","b":"mgh; ½kx²."},{"f":"Power","b":"P = F·v."},{"f":"Efficiency","b":"P<sub>out</sub>/P<sub>in</sub>."},{"f":"Work of a constant force","b":"U = Fd cos θ"},{"f":"Work of a variable force","b":"U = ∫ F · dr"},{"f":"Work done by gravity","b":"U = −mgΔh: negative going up, positive coming down"},{"f":"Gravitational potential energy","b":"V<sub>g</sub> = mgh, h measured up from any level you choose"},{"f":"Elastic potential energy","b":"V<sub>e</sub> = ½kx², x measured from the unstretched length"},{"f":"Conservative force","b":"Its work depends only on the end points, not on the path: gravity, springs"},{"f":"Non-conservative force","b":"Its work depends on the path, such as friction"},{"f":"Energy equation with friction","b":"T₁ + V₁ + U<sub>nc</sub> = T₂ + V₂"},{"f":"Speed after a drop (no friction)","b":"v = √(2gh)"},{"f":"Average power","b":"P<sub>avg</sub> = ΔU/Δt"},{"f":"Watt","b":"1 W = 1 J/s"},{"f":"Kilowatt-hour","b":"1 kWh = 3.6 × 10⁶ J"},{"f":"Forces that do no work","b":"Normal force on a fixed surface, a pin reaction, the string tension on a pendulum"},{"f":"Joule","b":"1 J = 1 N·m"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "The SI unit of work is the…",
+      "opts": [
+        "pascal",
+        "watt",
+        "newton",
+        "joule"
+      ],
+      "ok": 3,
+      "why": "N·m = J.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem",
+      "srcName": "OpenStax University Physics Volume 1, 7.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "Doubling speed multiplies kinetic energy by…",
+      "opts": [
+        "2",
+        "4",
+        "√2",
+        "8"
+      ],
+      "ok": 1,
+      "why": "½mv².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem",
+      "srcName": "OpenStax University Physics Volume 1, 7.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "Mechanical energy is conserved when…",
+      "opts": [
+        "only conservative forces do work",
+        "always",
+        "friction acts",
+        "speed is constant"
+      ],
+      "ok": 0,
+      "why": "Definition.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem",
+      "srcName": "OpenStax University Physics Volume 1, 7.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "Power equals…",
+      "opts": [
+        "mgh",
+        "F·v",
+        "F/v",
+        "mv"
+      ],
+      "ok": 1,
+      "why": "Rate of work.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem",
+      "srcName": "OpenStax University Physics Volume 1, 7.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "A 10 N force pulls a box 5.0 m at 60° above the direction of motion. The work done is…",
+      "ok": 3,
+      "why": "U = Fd cos θ = 10 × 5.0 × 0.5 = 25 J",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-1-work",
+      "srcName": "OpenStax University Physics Volume 1, 7.1",
+      "opts": [
+        "43.3 J",
+        "50 J",
+        "2.5 J",
+        "25 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "A 1,500 kg car moving at 20 m/s has a kinetic energy of…",
+      "ok": 2,
+      "why": "T = ½ × 1,500 × 20² = 300,000 J",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-2-kinetic-energy",
+      "srcName": "OpenStax University Physics Volume 1, 7.2",
+      "opts": [
+        "600 kJ",
+        "30 kJ",
+        "300 kJ",
+        "15 kJ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "How much work do the brakes do to stop that car?",
+      "ok": 0,
+      "why": "U = ΔT = 0 − 300 kJ; the brakes take the energy out.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem",
+      "srcName": "OpenStax University Physics Volume 1, 7.3",
+      "opts": [
+        "−300 kJ",
+        "0",
+        "−600 kJ",
+        "+300 kJ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "A spring with k = 400 N/m is squeezed 0.10 m. It stores…",
+      "ok": 2,
+      "why": "V<sub>e</sub> = ½kx² = ½ × 400 × 0.01 = 2.0 J",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/8-1-potential-energy-of-a-system",
+      "srcName": "OpenStax University Physics Volume 1, 8.1",
+      "opts": [
+        "20 J",
+        "4.0 J",
+        "2.0 J",
+        "40 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "That spring launches a 0.10 kg ball on a smooth level surface. The ball’s speed is…",
+      "ok": 1,
+      "why": "½mv² = 2.0 J: v = √(40) = 6.32 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+      "srcName": "OpenStax University Physics Volume 1, 8.3",
+      "opts": [
+        "4.47 m/s",
+        "6.32 m/s",
+        "20 m/s",
+        "2.0 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "A crate slides across a stationary horizontal floor. How much work does the normal reaction do?",
+      "ok": 3,
+      "why": "The normal is perpendicular to the displacement.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-1-work",
+      "srcName": "OpenStax University Physics Volume 1, 7.1",
+      "opts": [
+        "Negative work proportional to distance",
+        "Equal to the work done by friction",
+        "Positive work proportional to distance",
+        "Zero"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "A roller coaster starts from rest 30 m above the bottom of a dip (no friction). Its speed at the bottom is…",
+      "ok": 2,
+      "why": "v = √(2gh) = √(2 × 9.81 × 30) = 24.3 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+      "srcName": "OpenStax University Physics Volume 1, 8.3",
+      "opts": [
+        "17.1 m/s",
+        "588 m/s",
+        "24.3 m/s",
+        "30 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "A 60 kg person climbs 3.0 m of stairs in 4.0 s. Their average power is about…",
+      "ok": 0,
+      "why": "P = mgh/t = 60 × 9.81 × 3.0/4.0 = 441 W",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power",
+      "srcName": "OpenStax University Physics Volume 1, 7.4",
+      "opts": [
+        "441 W",
+        "180 W",
+        "1,766 W",
+        "45 W"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "A car’s engine pushes with 2,000 N at a steady 25 m/s. The power delivered is…",
+      "ok": 1,
+      "why": "P = Fv = 2,000 × 25 = 50,000 W",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power",
+      "srcName": "OpenStax University Physics Volume 1, 7.4",
+      "opts": [
+        "2 kW",
+        "50 kW",
+        "5 kW",
+        "80 W"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "A 4 kg cart has a velocity of −3 m/s. What is its kinetic energy?",
+      "ok": 0,
+      "why": "½mv² = ½×4×9 = 18 J; direction does not make kinetic energy negative.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-2-kinetic-energy",
+      "srcName": "OpenStax University Physics Volume 1, 7.2",
+      "opts": [
+        "18 J",
+        "−18 J",
+        "6 J",
+        "−6 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "The work done by gravity on a 3.0 kg ball that falls 2.0 m and then rises 2.0 m back to its start is…",
+      "ok": 0,
+      "why": "Gravity is conservative: its work around any closed path is zero.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/8-2-conservative-and-non-conservative-forces",
+      "srcName": "OpenStax University Physics Volume 1, 8.2",
+      "opts": [
+        "0 J",
+        "−58.9 J",
+        "58.9 J",
+        "117.7 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "A force F = 3x² N (x in m) moves a particle from x = 0 to x = 2 m. The work is…",
+      "ok": 3,
+      "why": "U = ∫₀² 3x² dx = x³ from 0 to 2 = 8 J",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-1-work",
+      "srcName": "OpenStax University Physics Volume 1, 7.1",
+      "opts": [
+        "6 J",
+        "24 J",
+        "12 J",
+        "8 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "A motor draws 4.0 kW and lifts a 200 kg load at 1.5 m/s. Its efficiency is about…",
+      "ok": 1,
+      "why": "P<sub>out</sub> = mgv = 200 × 9.81 × 1.5 = 2,943 W; η = 2,943/4,000 = 73.6%",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power",
+      "srcName": "OpenStax University Physics Volume 1, 7.4",
+      "opts": [
+        "30%",
+        "73.6%",
+        "7.4%",
+        "100%"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "A crate slides right across a stationary floor. What is the sign of the work done by kinetic friction on the crate?",
+      "ok": 2,
+      "why": "Kinetic friction acts left, opposite the crate’s displacement. The stationary floor assumption matters.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+      "srcName": "OpenStax University Physics Volume 1, 8.3",
+      "opts": [
+        "Not determined without the crate mass",
+        "Positive",
+        "Negative",
+        "Zero"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "Kilowatt-hours measure…",
+      "ok": 2,
+      "why": "1 kWh = 1,000 W × 3,600 s = 3.6 × 10⁶ J, an energy.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power",
+      "srcName": "OpenStax University Physics Volume 1, 7.4",
+      "opts": [
+        "force",
+        "power",
+        "energy",
+        "speed"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Work, Energy and Power",
+      "q": "A pendulum bob passes its lowest point at 3.0 m/s. It swings up to a height of…",
+      "ok": 3,
+      "why": "h = v²/(2g) = 9.0/19.62 = 0.459 m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+      "srcName": "OpenStax University Physics Volume 1, 8.3",
+      "opts": [
+        "0.306 m",
+        "0.918 m",
+        "3.0 m",
+        "0.459 m"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Perpendicular work test",
+      "b": "A force component perpendicular to the local velocity contributes zero instantaneous power."
+    },
+    {
+      "f": "Kinetic energy and velocity sign",
+      "b": "Reversing velocity without changing speed does not change ½mv²."
+    },
+    {
+      "f": "Work–energy",
+      "b": "T₁ + ΣU = T₂."
+    },
+    {
+      "f": "Choice of potential energy zero",
+      "b": "Adding a constant to a potential energy function does not change its differences."
+    },
+    {
+      "f": "Instantaneous power",
+      "b": "Take the dot product of the force and the velocity of its point of application."
+    },
+    {
+      "f": "Efficiency",
+      "b": "P<sub>out</sub>/P<sub>in</sub>."
+    },
+    {
+      "f": "Work of a constant force",
+      "b": "U = Fd cos θ"
+    },
+    {
+      "f": "Work of a variable force",
+      "b": "U = ∫ F · dr"
+    },
+    {
+      "f": "Negative work by gravity",
+      "b": "For upward displacement gravity does negative work; gravitational potential energy increases."
+    },
+    {
+      "f": "Height change and gravity work",
+      "b": "Near Earth the gravitational work is the negative of mg times the signed upward height change."
+    },
+    {
+      "f": "Elastic potential energy",
+      "b": "V<sub>e</sub> = ½kx², x measured from the unstretched length"
+    },
+    {
+      "f": "Conservative force",
+      "b": "Its work depends only on the end points, not on the path: gravity, springs"
+    },
+    {
+      "f": "Non-conservative force",
+      "b": "Its work depends on the path, such as friction"
+    },
+    {
+      "f": "Energy equation with friction",
+      "b": "T₁ + V₁ + U<sub>nc</sub> = T₂ + V₂"
+    },
+    {
+      "f": "Speed after a drop (no friction)",
+      "b": "v = √(2gh)"
+    },
+    {
+      "f": "Average power",
+      "b": "P<sub>avg</sub> = ΔU/Δt"
+    },
+    {
+      "f": "Watt",
+      "b": "1 W = 1 J/s"
+    },
+    {
+      "f": "Kilowatt-hour",
+      "b": "1 kWh = 3.6 × 10⁶ J"
+    },
+    {
+      "f": "Kilowatt-hour conversion",
+      "b": "One kilowatt-hour equals 3.6 megajoules."
+    },
+    {
+      "f": "Energy dimensions",
+      "b": "The joule is the newton metre; watts are joules per second."
+    }
+  ]
+}

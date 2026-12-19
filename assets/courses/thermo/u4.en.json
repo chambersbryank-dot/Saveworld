@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "A sealed gas chamber gains 150 kJ of heat and delivers 45 kJ of net work. Its speed and elevation do not change. What is ΔU?",
+      "opts": [
+        "−195 kJ",
+        "105 kJ",
+        "195 kJ",
+        "−105 kJ"
+      ],
+      "ok": 1,
+      "why": "With heat in and work out positive, ΔU = 150 − 45 = 105 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "A stationary sealed chamber rejects 30 kJ of heat while a paddle wheel does 95 kJ of work on its contents. What is ΔU?",
+      "opts": [
+        "65 kJ",
+        "−125 kJ",
+        "125 kJ",
+        "−65 kJ"
+      ],
+      "ok": 0,
+      "why": "The heat is Q = −30 kJ and the work is W = −95 kJ, so Q − W = 65 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "A stationary rigid vessel receives 12 kJ of heat and 28 kJ of electrical work. What is ΔU?",
+      "opts": [
+        "12 kJ",
+        "40 kJ",
+        "−16 kJ",
+        "16 kJ"
+      ],
+      "ok": 1,
+      "why": "Rigidity eliminates moving-boundary work, not electrical work. Both transfers add energy.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "An isolated closed system contains a spinning flywheel that slows through internal friction. What can happen?",
+      "opts": [
+        "Internal and total energy both rise.",
+        "Internal energy must stay constant because Q = 0.",
+        "Internal energy rises while total energy stays constant.",
+        "Total energy falls by the lost flywheel energy."
+      ],
+      "ok": 2,
+      "why": "Friction converts mechanical energy to internal energy within the boundary; no energy crosses it.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "Which quantity can differ for two closed-system processes with the same initial and final states?",
+      "opts": [
+        "Change in total energy",
+        "Change in gravitational potential energy",
+        "Change in internal energy",
+        "Net heat transfer"
+      ],
+      "ok": 3,
+      "why": "Heat and work depend on the path, while stored energy changes depend on the endpoints.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "A stationary closed system returns to its initial state after supplying 90 kJ of net work. What is its net heat transfer?",
+      "opts": [
+        "180 kJ into the system",
+        "90 kJ into the system",
+        "90 kJ out of the system",
+        "Zero"
+      ],
+      "ok": 1,
+      "why": "Energy storage has no net change over a cycle, so Qnet = Wnet.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "An ideal gas is compressed isothermally in a closed piston–cylinder. What must occur if bulk KE and PE are unchanged?",
+      "opts": [
+        "The gas rejects heat equal in magnitude to the work input.",
+        "The gas stores the work as an increase in U.",
+        "There can be no work transfer.",
+        "The gas absorbs heat equal to the work input."
+      ],
+      "ok": 0,
+      "why": "For an ideal gas ΔT = 0 gives ΔU = 0, and compression has W < 0, so Q = W < 0.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "A stationary ideal gas of mass 2.0 kg warms from 290 to 340 K. If cᵥ = 0.72 kJ/(kg·K), what is ΔU?",
+      "opts": [
+        "680 kJ",
+        "72 kJ",
+        "36 kJ",
+        "−72 kJ"
+      ],
+      "ok": 1,
+      "why": "For constant cᵥ, ΔU = m cᵥ ΔT = 2.0 × 0.72 × 50 = 72 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "Which expression gives ΔU for a fixed mass of ideal gas when specific heat varies appreciably over the temperature interval?",
+      "opts": [
+        "m R (T₂ − T₁) for every ideal gas",
+        "m times the integral of cₚ(T) from T₁ to T₂",
+        "m times the integral of cᵥ(T) from T₁ to T₂",
+        "m cᵥ(T₂) T₂ with no initial term"
+      ],
+      "ok": 2,
+      "why": "For an ideal gas, du = cᵥ(T) dT, regardless of the mechanical path.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "A closed ideal-gas system is warmed at constant pressure. Which property change is m cₚ ΔT, assuming constant cₚ?",
+      "opts": [
+        "Change in enthalpy",
+        "Change in internal energy",
+        "Change in kinetic energy",
+        "Change in gravitational potential energy"
+      ],
+      "ok": 0,
+      "why": "For an ideal gas, cₚ relates temperature to enthalpy, while cᵥ relates temperature to internal energy.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "A quasi-static constant-pressure expansion goes from 0.08 to 0.13 m³ at 200 kPa. What is the work done by the gas?",
+      "opts": [
+        "1 kJ",
+        "26 kJ",
+        "−10 kJ",
+        "10 kJ"
+      ],
+      "ok": 3,
+      "why": "W = pΔV = 200 × 0.05 = 10 kPa·m³ = 10 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "Why can two quasi-static expansions between the same equilibrium states produce different boundary work?",
+      "opts": [
+        "Internal energy becomes path dependent during expansion.",
+        "Their pressure–volume paths can have different areas under the curve.",
+        "Work is set only by the initial pressure.",
+        "Work is set only by the final volume."
+      ],
+      "ok": 1,
+      "why": "Boundary work in a simple quasi-static process is the integral of pressure with respect to volume.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "An ideal gas expands adiabatically and does 32 kJ of work with no change in bulk KE or PE. What is ΔU?",
+      "opts": [
+        "32 kJ",
+        "64 kJ",
+        "0 kJ",
+        "−32 kJ"
+      ],
+      "ok": 3,
+      "why": "Adiabatic means Q = 0, not W = 0. ΔU = 0 − 32 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "A slowly heated piston–cylinder contains 3.0 kg of liquid water that stays liquid. Use c = 4.18 kJ/(kg·K), negligible volume change and no other work. How much heat raises its temperature 10 K?",
+      "opts": [
+        "41.8 kJ",
+        "−125.4 kJ",
+        "125.4 kJ",
+        "12.54 kJ"
+      ],
+      "ok": 2,
+      "why": "With negligible work, Q ≈ m c ΔT = 3.0 × 4.18 × 10.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "A sealed piston–cylinder melts 0.50 kg of ice at constant pressure at its melting point. With only boundary work and negligible bulk KE and PE changes, use a latent heat of fusion of 334 kJ/kg. How much heat enters?",
+      "opts": [
+        "0 kJ",
+        "334 kJ",
+        "167 kJ",
+        "668 kJ"
+      ],
+      "ok": 2,
+      "why": "At constant pressure with only boundary work, Q = ΔH = m times the latent heat of fusion; temperature does not rise during melting.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "A 10 kg closed system speeds up from 2 to 6 m/s without changing elevation. What is ΔKE?",
+      "opts": [
+        "40 J",
+        "180 J",
+        "80 J",
+        "160 J"
+      ],
+      "ok": 3,
+      "why": "ΔKE = ½ × 10 × (6² − 2²) = 160 J; subtract squared speeds, not the square of their difference.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "A 50 kg closed system is raised 4.0 m. What is ΔPE using g = 9.81 m/s²?",
+      "opts": [
+        "1.962 kJ",
+        "19.62 kJ",
+        "0.1962 kJ",
+        "−1.962 kJ"
+      ],
+      "ok": 0,
+      "why": "ΔPE = 50 × 9.81 × 4.0 = 1,962 J, or 1.962 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "A closed system receives 8 kJ of heat and delivers 3 kJ of work. Its kinetic energy increases by 1 kJ and its elevation does not change. What is ΔU?",
+      "opts": [
+        "5 kJ",
+        "10 kJ",
+        "4 kJ",
+        "6 kJ"
+      ],
+      "ok": 2,
+      "why": "Total stored energy rises 5 kJ. Subtract the 1 kJ rise in kinetic energy to find the rise in internal energy.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "A cycle absorbs 210 kJ of heat on one leg and rejects 160 kJ on another. What is its net work output?",
+      "opts": [
+        "50 kJ",
+        "−50 kJ",
+        "370 kJ",
+        "0 kJ"
+      ],
+      "ok": 0,
+      "why": "The net heat input is 210 − 160 = 50 kJ. The net change in energy storage is zero over a cycle.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The First Law for Closed Systems",
+      "q": "Some water evaporates inside a sealed rigid tank and stays inside it. Which statement correctly classifies the tank contents?",
+      "opts": [
+        "They gain mass when the vapor phase grows.",
+        "They are a control volume with net mass inflow because vapor forms.",
+        "They are isolated solely because the container is rigid.",
+        "They are a closed system even though some water changes phase."
+      ],
+      "ok": 3,
+      "why": "The mass of each phase can change, but no mass crosses the outer boundary.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Zero mass flow does not mean zero heat",
+      "b": "A sealed cylinder can exchange energy through its wall while holding the same material."
+    },
+    {
+      "f": "Adiabatic versus isolated",
+      "b": "An insulated system can still exchange work; an isolated system exchanges neither work nor heat."
+    },
+    {
+      "f": "Closed-system first law with heat in and work out positive",
+      "b": "Q − W = ΔU + ΔKE + ΔPE."
+    },
+    {
+      "f": "Energy direction from the finished balance",
+      "b": "A negative energy change means storage fell; individual signed transfers can still have different directions."
+    },
+    {
+      "f": "Work input in cycle accounting",
+      "b": "Compression work counts against expansion work in the net output, even if the cycle rejects heat overall."
+    },
+    {
+      "f": "Why draw the boundary before classifying energy transfers?",
+      "b": "The boundary tells you which processes are inside and which transfers cross between the system and surroundings."
+    },
+    {
+      "f": "Why internal energy can rise while heat leaves",
+      "b": "Work input can exceed the heat loss, giving positive ΔU when KE and PE are unchanged."
+    },
+    {
+      "f": "What is the distinction between total energy E and internal energy U in this unit?",
+      "b": "E also includes bulk kinetic and gravitational potential energy."
+    },
+    {
+      "f": "Which terms can vanish in a stationary closed-system balance?",
+      "b": "ΔKE and ΔPE vanish if the bulk speed and elevation are unchanged."
+    },
+    {
+      "f": "What does a rigid boundary eliminate?",
+      "b": "It eliminates moving-boundary work, but other work modes or heat transfer can still occur."
+    },
+    {
+      "f": "What does an adiabatic boundary eliminate?",
+      "b": "Heat transfer, but not necessarily work or energy storage changes."
+    },
+    {
+      "f": "What can cause internal energy to increase in an isolated system?",
+      "b": "Converting another stored form of energy, such as bulk mechanical energy, into internal energy."
+    },
+    {
+      "f": "Using tabulated volumes with pressure work",
+      "b": "Convert or track kPa·m³ as kJ, and include a negative sign for decreasing volume."
+    },
+    {
+      "f": "Comparing endpoint energy balances",
+      "b": "Two closed-system paths with the same endpoints give the same ΔE and therefore the same Q − W, not necessarily the same Q or W."
+    },
+    {
+      "f": "Which specific heat is used for ideal-gas Δu?",
+      "b": "Use cᵥ, even if the actual process is not at constant volume."
+    },
+    {
+      "f": "Which specific heat is used for ideal-gas Δh?",
+      "b": "Use cₚ, even if the actual process is not at constant pressure."
+    },
+    {
+      "f": "What is a common sensible-heating approximation for liquids and solids?",
+      "b": "For a modest temperature range with no phase change, ΔU ≈ m c ΔT."
+    },
+    {
+      "f": "What is latent heat at a phase transition?",
+      "b": "Energy transferred per unit mass during the phase change under the stated conditions; the temperature can remain constant."
+    },
+    {
+      "f": "What closes the first-law balance over a full closed-system cycle?",
+      "b": "The initial and final states match, so the net heat equals the net work."
+    },
+    {
+      "f": "Net cycle input instead of output",
+      "b": "When Wnet is negative under the work-out convention, the complete cycle requires net work input and has net heat rejection."
+    }
+  ]
+}
