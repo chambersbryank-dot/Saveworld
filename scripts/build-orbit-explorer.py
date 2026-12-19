@@ -22,7 +22,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
-V = '20261218-guided1'
+V = '20261218-guided1-1'
 E = lambda s: html.escape(s, quote=False)
 EA = lambda s: html.escape(s, quote=True)
 
@@ -244,6 +244,18 @@ def page_path(lang, page):
     return page if lang == 'en' else f'{lang}/{page}'
 
 
+# Orbit Explorer-specific mission summaries. Keep the weather mission distinct from its solar instrument.
+# The shared satellite-view catalogue has a separate mission-page-derived summary.
+GOES19_EXPLORER = {
+    'en': ('GOES-19 (NOAA)', 'NOAA’s GOES-19 monitors Earth’s weather from geostationary orbit, including storms and cloud systems. Its separate CCOR-1 coronagraph observes the Sun’s corona to support space-weather monitoring.'),
+    'fr': ('GOES-19 (NOAA)', 'GOES-19 de la NOAA surveille la météo terrestre depuis une orbite géostationnaire, notamment les tempêtes et les systèmes nuageux. Son coronographe CCOR-1 observe séparément la couronne solaire pour contribuer à la surveillance de la météo spatiale.'),
+    'es': ('GOES-19 (NOAA)', 'GOES-19 de la NOAA vigila el tiempo terrestre desde una órbita geoestacionaria, incluidas las tormentas y los sistemas nubosos. Su coronógrafo CCOR-1 observa por separado la corona solar para contribuir a la vigilancia del clima espacial.'),
+    'ar': ('GOES-19 (NOAA)', 'يرصد القمر GOES-19 التابع للإدارة الوطنية للمحيطات والغلاف الجوي طقس الأرض من مدار ثابت بالنسبة إلى الأرض، بما في ذلك العواصف والأنظمة السحابية. ويرصد جهاز تصوير الإكليل الشمسي CCOR-1 إكليل الشمس بصورة منفصلة للمساعدة في مراقبة طقس الفضاء.'),
+    'it': ('GOES-19 (NOAA)', 'GOES-19 della NOAA monitora il meteo terrestre da un’orbita geostazionaria, comprese le tempeste e i sistemi nuvolosi. Il suo coronografo CCOR-1 osserva separatamente la corona solare per contribuire al monitoraggio della meteorologia spaziale.'),
+    'he': ('GOES-19 (NOAA)', 'הלוויין GOES-19 של NOAA מנטר את מזג האוויר בכדור הארץ ממסלול גאוסטציונרי, כולל סערות ומערכות עננים. מכשיר הקורונוגרף CCOR-1 שעליו צופה בנפרד בעטרת השמש כדי לסייע בניטור מזג האוויר בחלל.'),
+}
+
+
 def build_data(lang):
     sv = json.load(open(f'assets/data/sat-view.{lang}.json', encoding='utf8'))
     sats = []
@@ -256,6 +268,8 @@ def build_data(lang):
             reg = 'leo'
         rec = dict(id=s['id'], name=s['name'], fn=s['fn'], page=s['page'], agency=s.get('agency', ''), does=s['does'],
                    when=s.get('when', ''), reg=reg)
+        if s['id'] == 'goes19':
+            rec['name'], rec['does'] = GOES19_EXPLORER[lang]
         if reg in ('leo', 'meo'):
             assert 'alt' in o, s['id']
             rec['alt'] = o['alt']
