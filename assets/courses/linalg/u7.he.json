@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "באיזה גורם מוכפלת הדטרמיננטה כשמחליפים בין שתי שורות?",
+      "opts": [
+        "⁦0⁩",
+        "⁦1⁩",
+        "⁦−1⁩",
+        "⁦2⁩"
+      ],
+      "ok": 2,
+      "why": "הסימן מתהפך.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "אם ⁦det A = 0,⁩ מה אפשר לומר על ⁦A?⁩",
+      "opts": [
+        "אורתוגונלית",
+        "סינגולרית",
+        "סימטרית",
+        "מטריצת היחידה"
+      ],
+      "ok": 1,
+      "why": "המטריצה אינה הפיכה.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "למה שווה הדטרמיננטה של מטריצה משולשית?",
+      "opts": [
+        "העקבה",
+        "מכפלת איברי האלכסון",
+        "אפס",
+        "סכום איברי האלכסון"
+      ],
+      "ok": 1,
+      "why": "מפתחים את הדטרמיננטה לאורך האלכסון.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "פי כמה משנה העתקה בעלת ⁦det = 3⁩ את השטחים?",
+      "opts": [
+        "⁦1/3⁩",
+        "⁦3⁩",
+        "⁦9⁩",
+        "⁦√3⁩"
+      ],
+      "ok": 1,
+      "why": "⁦|det A|.⁩",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "מהי הדטרמיננטה של ⁦[[2, 5], [1, 3]]?⁩",
+      "ok": 3,
+      "why": "המכפלות האלכסוניות הן ⁦6⁩ ו־⁦5,⁩ ולכן ההפרש הוא ⁦1.⁩",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "⁦11⁩",
+        "⁦−1⁩",
+        "⁦6⁩",
+        "⁦1⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "מהי הדטרמיננטה של ⁦[[3, 1], [0, −2]]?⁩",
+      "ok": 0,
+      "why": "הדטרמיננטה של מטריצה משולשית היא מכפלת איבריה האלכסוניים.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "⁦−6⁩",
+        "⁦6⁩",
+        "⁦1⁩",
+        "⁦−5⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "מחליפים שתי שורות במטריצה שהדטרמיננטה שלה היא ⁦7.⁩ מהי הדטרמיננטה החדשה?",
+      "ok": 2,
+      "why": "החלפה אחת של זוג שורות הופכת את הסימן.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "⁦0⁩",
+        "⁦1/7⁩",
+        "⁦−7⁩",
+        "⁦7⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "אם ⁦det A = 3⁩ ומכפילים שורה אחת ב־⁦4,⁩ מהי הדטרמיננטה החדשה?",
+      "ok": 3,
+      "why": "כפל שורה בסקלר מכפיל גם את הדטרמיננטה באותו סקלר.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "⁦3⁩",
+        "⁦7⁩",
+        "⁦48⁩",
+        "⁦12⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "כיצד משתנה הדטרמיננטה כשמוסיפים לשורה אחת את השורה האחרת כפול שלוש?",
+      "ok": 0,
+      "why": "הוספת כפולה של שורה לשורה אחרת אינה משנה את הדטרמיננטה.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "היא אינה משתנה",
+        "היא מוכפלת ב־⁦3⁩",
+        "הסימן שלה מתהפך",
+        "היא מתאפסת"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "למטריצה בגודל ⁦2 × 2⁩ יש דטרמיננטה ⁦−2.⁩ למה שווה ⁦det(3A)?⁩",
+      "ok": 0,
+      "why": "כפל שתי השורות מכפיל את הדטרמיננטה ב־⁦3².⁩",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "⁦−18⁩",
+        "⁦−6⁩",
+        "⁦18⁩",
+        "⁦−9⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "אם ⁦det A = 5⁩ ו־⁦det B = −2,⁩ למה שווה ⁦det(AB)?⁩",
+      "ok": 2,
+      "why": "הדטרמיננטה של מכפלת מטריצות ריבועיות היא מכפלת הדטרמיננטות שלהן.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "⁦10⁩",
+        "⁦−3⁩",
+        "⁦−10⁩",
+        "⁦3⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "אם ⁦det A = −3,⁩ למה שווה ⁦det(Aᵀ)?⁩",
+      "ok": 3,
+      "why": "שחלוף אינו משנה את הדטרמיננטה.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "⁦3⁩",
+        "⁦0⁩",
+        "⁦1/3⁩",
+        "⁦−3⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "אם ⁦det A = −1/2,⁩ למה שווה ⁦det(A⁻¹)?⁩",
+      "ok": 3,
+      "why": "מכפלת ⁦det A⁩ ב־⁦det(A⁻¹)⁩ שווה ל־⁦1.⁩",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "⁦2⁩",
+        "⁦−1/2⁩",
+        "⁦1/2⁩",
+        "⁦−2⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "מהו סימן הקופקטור בשורה ⁦2,⁩ בעמודה ⁦3?⁩",
+      "ok": 0,
+      "why": "גורם הסימן הוא ⁦(−1)⁩ בחזקת ⁦2 + 3,⁩ שהיא חזקה אי־זוגית.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "שלילי",
+        "חיובי",
+        "אפס",
+        "תלוי באיברי המטריצה"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "מדוע כדאי לפתח את הדטרמיננטה לפי שורה שיש בה אפסים רבים?",
+      "ok": 1,
+      "why": "כל איבר בשורת הפיתוח מוכפל בקופקטור המתאים לו.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "סדר השורות מפסיק להשפיע",
+        "כל מקדם אפס מבטל איבר בסכום",
+        "סימני הקופקטורים נעלמים",
+        "המינורים הופכים להופכיים"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "להעתקה במישור יש דטרמיננטה ⁦−4.⁩ מה קורה לשטח של תחום ששטחו ⁦3⁩ יחידות ריבועיות?",
+      "ok": 2,
+      "why": "מכפילים את השטח ב־⁦4;⁩ הסימן השלילי מציין רק את היפוך האוריינטציה.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "מתקבל שטח של ⁦3/4⁩ יחידות ריבועיות",
+        "השטח והאוריינטציה נשמרים",
+        "מתקבל שטח של ⁦12⁩ יחידות ריבועיות והאוריינטציה מתהפכת",
+        "מתקבל שטח של ⁦−12⁩ יחידות ריבועיות"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "מה נובע מכך ש־⁦det A = 0⁩ כש־⁦A⁩ מטריצה ריבועית?",
+      "ok": 3,
+      "why": "דרגת מטריצה ריבועית שאינה הפיכה קטנה מהממד שלה.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "יש לה מטריצה הופכית",
+        "כל איבריה אפס",
+        "השחלוף שלה הופך את סימן הדטרמיננטה",
+        "ההעתקה הליניארית שלה מאבדת לפחות ממד קלט אחד"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "לפי כלל קרמר למציאת ⁦x₂,⁩ איזו עמודה מחליפים ב־⁦b?⁩",
+      "ok": 0,
+      "why": "במונה מחליפים את העמודה המתאימה למקדם שמחפשים.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "עמודת המקדמים השנייה",
+        "עמודת המקדמים הראשונה",
+        "השורה השנייה",
+        "העמודה האחרונה בלי קשר למשתנה"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "מהו נפח המקבילון הנפרש על ידי ⁦(1, 0, 0), (0, 4, 0)⁩ ו־⁦(0, 0, −2)?⁩",
+      "ok": 1,
+      "why": "הנפח הוא הערך המוחלט של הדטרמיננטה ⁦1 × 4 × (−2).⁩",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "⁦2⁩ יחידות מעוקבות",
+        "⁦8⁩ יחידות מעוקבות",
+        "⁦−8⁩ יחידות מעוקבות",
+        "⁦7⁩ יחידות מעוקבות"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "דטרמיננטות: תכונות, קופקטורים, כלל קרמר ונפח",
+      "q": "אם ⁦det A⁩ אינו אפס, כמה פתרונות יש ל־⁦Ax = b⁩ לכל ⁦b?⁩",
+      "ok": 2,
+      "why": "⁦A⁩ הפיכה, ולכן ⁦x = A⁻¹b.⁩",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "אפס או אינסוף",
+        "שניים בדיוק",
+        "אחד בדיוק",
+        "אפס"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "דטרמיננטה של מטריצה בגודל ⁦2 × 2⁩",
+      "b": "⁦ad − bc.⁩"
+    },
+    {
+      "f": "הפיכות",
+      "b": "⁦det A ≠ 0.⁩"
+    },
+    {
+      "f": "כלל המכפלה לדטרמיננטה",
+      "b": "⁦det(AB) = det A det B.⁩"
+    },
+    {
+      "f": "החלפת שתי שורות",
+      "b": "הופכת את סימן הדטרמיננטה."
+    },
+    {
+      "f": "כלל קרמר",
+      "b": "⁦xᵢ = det Bᵢ/det A.⁩"
+    },
+    {
+      "f": "מקדם שינוי שטח",
+      "b": "⁦|det A|.⁩"
+    },
+    {
+      "f": "תחום ההגדרה של הדטרמיננטה",
+      "b": "בקורס זה הדטרמיננטה מוגדרת למטריצות ריבועיות."
+    },
+    {
+      "f": "מינור",
+      "b": "הדטרמיננטה של תת־המטריצה הנותרת לאחר מחיקת שורה אחת ועמודה אחת."
+    },
+    {
+      "f": "קו־פקטור",
+      "b": "מינור כפול ⁦(−1)⁩ בחזקה השווה לסכום של מספר השורה ומספר העמודה."
+    },
+    {
+      "f": "פיתוח לפי קו־פקטורים",
+      "b": "סכום המכפלות של האיברים בשורה או בעמודה שנבחרה בקופקטורים המתאימים להם."
+    },
+    {
+      "f": "היפוך אוריינטציה",
+      "b": "העתקה ליניארית הפיכה הופכת אוריינטציה כאשר הדטרמיננטה שלה שלילית."
+    },
+    {
+      "f": "שימור אוריינטציה",
+      "b": "העתקה ליניארית הפיכה שומרת על האוריינטציה כשהדטרמיננטה שלה חיובית."
+    },
+    {
+      "f": "מקדם שינוי נפח",
+      "b": "הערך המוחלט של הדטרמיננטה הוא הגורם המשנה את הנפח ה־⁦n⁩־ממדי בהעתקה המתוארת במטריצה ריבועית."
+    },
+    {
+      "f": "תמונה בנפח אפס",
+      "b": "מטריצה שאינה הפיכה מעבירה תחומים בממד מלא למרחב מממד נמוך יותר."
+    },
+    {
+      "f": "דטרמיננטה של מטריצה משולשת",
+      "b": "מכפלת איברי האלכסון של מטריצה משולשית ריבועית."
+    },
+    {
+      "f": "השפעת כפל שורה בסקלר",
+      "b": "כפל שורה בסקלר מכפיל את הדטרמיננטה באותו גורם."
+    },
+    {
+      "f": "השפעת הוספת כפולה של שורה",
+      "b": "הוספת כפולה של שורה אחרת אינה משנה את הדטרמיננטה."
+    },
+    {
+      "f": "דטרמיננטה של מטריצה משוחלפת",
+      "b": "למטריצה ולמטריצה המשוחלפת שלה אותה דטרמיננטה."
+    },
+    {
+      "f": "דטרמיננטה של מטריצה הופכית",
+      "b": "כאשר ⁦A⁩ הפיכה⁦, det(A⁻¹)⁩ הוא ההופכי הכפלי של ⁦det A.⁩"
+    },
+    {
+      "f": "כפל המטריצה כולה בסקלר",
+      "b": "עבור מטריצה בגודל ⁦n × n⁩ מתקיים ⁦det(cA) = cⁿ det A.⁩"
+    }
+  ]
+}

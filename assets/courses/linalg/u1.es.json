@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "‖(3, 4)‖ es igual a…",
+      "opts": [
+        "7",
+        "5",
+        "25",
+        "12"
+      ],
+      "ok": 1,
+      "why": "√(9 + 16) = 5.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "v·w = 0 significa que los vectores son…",
+      "opts": [
+        "paralelos",
+        "ortogonales",
+        "iguales",
+        "unitarios"
+      ],
+      "ok": 1,
+      "why": "cos θ = 0, por lo que θ = 90°.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "El espacio generado por dos vectores no paralelos en ℝ³ es…",
+      "opts": [
+        "un punto",
+        "una recta",
+        "un plano",
+        "todo ℝ³"
+      ],
+      "ok": 2,
+      "why": "Dos direcciones independientes generan un plano.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "Al duplicar v, su norma ‖v‖ se multiplica por…",
+      "opts": [
+        "1",
+        "2",
+        "4",
+        "√2"
+      ],
+      "ok": 1,
+      "why": "‖cv‖ = |c|‖v‖.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "Un técnico de mareógrafos se desplaza (4, −1) m y luego (−6, 5) m en el mismo sistema de coordenadas. ¿Cuál es el desplazamiento neto?",
+      "ok": 3,
+      "why": "Suma por separado las componentes hacia el este y hacia el norte.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "(10, −6) m",
+        "(−2, −4) m",
+        "(2, 4) m",
+        "(−2, 4) m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "¿Cuánto vale 3(−2, 4) − (1, 5)?",
+      "ok": 0,
+      "why": "Primero multiplica por el escalar para obtener (−6, 12); luego resta componente a componente.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "(−7, 7)",
+        "(−5, 17)",
+        "(−7, 17)",
+        "(−6, 7)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "Las componentes de un desplazamiento son (−4, 3, 12) m. ¿A qué distancia están sus puntos inicial y final?",
+      "ok": 3,
+      "why": "La longitud es √(16 + 9 + 144) = 13 m.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "11 m",
+        "19 m",
+        "169 m",
+        "13 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "Si v ≠ 0, ¿qué propiedad puede tener en común v/‖v‖ con v?",
+      "ok": 0,
+      "why": "Dividir por una longitud positiva cambia la escala sin alterar la dirección.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "Su dirección",
+        "Su módulo en todos los casos",
+        "La dirección opuesta",
+        "Una longitud nula"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "¿Qué vector del plano es perpendicular a (5, 2)?",
+      "ok": 2,
+      "why": "El producto escalar es −10 + 10 = 0.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "(5, −2)",
+        "(−5, −2)",
+        "(−2, 5)",
+        "(2, 5)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "Si a y b son no nulos y a·b < 0, ¿cómo están orientados?",
+      "ok": 2,
+      "why": "El coseno del menor ángulo entre ellos es negativo.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "Deben ser perpendiculares",
+        "Deben apuntar en el mismo sentido",
+        "El menor ángulo entre ellos es obtuso",
+        "El menor ángulo entre ellos es agudo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "¿Puede (4, 3) pertenecer al espacio generado solo por (2, 1)?",
+      "ok": 3,
+      "why": "El doble de (2, 1) es (4, 2), y la primera componente exige que el multiplicador sea 2.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "Sí, al multiplicar por 2",
+        "Sí, al multiplicar por 3",
+        "Sí, al sumar otra copia de (2, 1) a (4, 3)",
+        "No"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "¿Qué dos vectores generan todo el plano?",
+      "ok": 0,
+      "why": "Solo el primer par no es colineal.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "(1, 2) y (2, 1)",
+        "(1, 2) y (2, 4)",
+        "(0, 1) y (0, −3)",
+        "(1, 0) y (−2, 0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "¿Cuál es el producto escalar de (3, −1) y (2, 4)?",
+      "ok": 1,
+      "why": "Multiplica las entradas correspondientes y suma los productos: 6 − 4 = 2.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "6",
+        "2",
+        "10",
+        "−2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "Si a·b = 7, ¿cuánto vale (−2a)·b?",
+      "ok": 2,
+      "why": "Un factor escalar en cualquiera de los vectores puede salir del producto escalar.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "7",
+        "14",
+        "−14",
+        "−7"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "Dados dos vectores no nulos de longitudes 2 y 3, ¿qué valor no puede tomar su producto escalar?",
+      "ok": 3,
+      "why": "Por Cauchy–Schwarz, el valor absoluto del producto escalar no supera 2 × 3.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "0",
+        "−6",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "Si v = (0, 0), ¿cuánto vale v/‖v‖?",
+      "ok": 0,
+      "why": "El denominador es cero, por lo que el vector cero no se puede normalizar.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "No está definido",
+        "(0, 0)",
+        "(1, 0)",
+        "(1, 1)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "¿Qué operación siempre da un escalar?",
+      "ok": 1,
+      "why": "Un producto escalar reúne los productos de las componentes correspondientes en un único número.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "Restar un vector de otro",
+        "Producto escalar",
+        "Sumar vectores de igual longitud",
+        "Multiplicar un vector por un escalar"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "¿Qué conjunto genera una lista vacía de vectores?",
+      "ok": 2,
+      "why": "La combinación lineal vacía tiene valor cero.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "El conjunto vacío",
+        "Una recta que pasa por el origen",
+        "Solo el vector cero",
+        "Todos los vectores del espacio ambiente"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "Un mapa usa el este y el norte como ejes de coordenadas. ¿Qué cambia si ambas componentes se convierten de m a km?",
+      "ok": 3,
+      "why": "El cambio de unidad multiplica ambas componentes por el mismo factor positivo.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "La dirección gira",
+        "La longitud se duplica",
+        "Solo cambia la componente hacia el este",
+        "Se dividen ambas componentes y el valor numérico de la longitud entre 1000; la dirección no cambia"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vectores: combinaciones lineales, longitudes y productos escalares",
+      "q": "Dos desplazamientos de igual longitud apuntan en sentidos opuestos. ¿Cuál es su suma vectorial?",
+      "ok": 0,
+      "why": "Las componentes opuestas se cancelan exactamente.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "El vector cero",
+        "Un vector del doble de longitud",
+        "Un vector unitario",
+        "Un desplazamiento perpendicular"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Combinación lineal",
+      "b": "c₁v₁ + c₂v₂ + …"
+    },
+    {
+      "f": "Espacio generado",
+      "b": "Todas las combinaciones lineales de un conjunto de vectores."
+    },
+    {
+      "f": "Longitud",
+      "b": "‖v‖ = √(v·v)."
+    },
+    {
+      "f": "Producto escalar",
+      "b": "v·w = Σ vᵢwᵢ = ‖v‖‖w‖cos θ."
+    },
+    {
+      "f": "Ortogonal",
+      "b": "v·w = 0."
+    },
+    {
+      "f": "Vector unitario",
+      "b": "v/‖v‖."
+    },
+    {
+      "f": "Componente",
+      "b": "El valor escalar del vector a lo largo de un eje de coordenadas dado."
+    },
+    {
+      "f": "Sistema de coordenadas",
+      "b": "Un origen y unas direcciones ordenadas que permiten expresar posiciones o componentes de desplazamiento."
+    },
+    {
+      "f": "Resta de vectores",
+      "b": "Se suma el vector opuesto: u − v = u + (−v)."
+    },
+    {
+      "f": "Desplazamiento neto",
+      "b": "La posición final menos la inicial, no la longitud del trayecto recorrido."
+    },
+    {
+      "f": "Módulo tras multiplicar por un escalar",
+      "b": "‖cv‖ es el valor absoluto de c por ‖v‖."
+    },
+    {
+      "f": "Vector cero",
+      "b": "Elemento neutro de la suma: todas sus componentes valen cero."
+    },
+    {
+      "f": "Vectores colineales",
+      "b": "Vectores de una misma recta que pasa por el origen; si uno no es nulo, el otro es un múltiplo escalar suyo."
+    },
+    {
+      "f": "Signo del producto escalar",
+      "b": "Si los vectores no son nulos, el signo permite distinguir entre ángulos agudos, rectos y obtusos."
+    },
+    {
+      "f": "Desigualdad triangular",
+      "b": "‖u + v‖ ≤ ‖u‖ + ‖v‖."
+    },
+    {
+      "f": "Cota de Cauchy–Schwarz",
+      "b": "El valor absoluto de u·v no puede superar ‖u‖‖v‖."
+    },
+    {
+      "f": "Unidades de las componentes",
+      "b": "Las componentes comparables deben expresarse en unidades compatibles. En el producto escalar se multiplican sus unidades."
+    },
+    {
+      "f": "Combinación lineal vacía",
+      "b": "Suma que no tiene términos y equivale al vector cero."
+    },
+    {
+      "f": "Vector coordenado eᵢ",
+      "b": "Vector con 1 en la posición i y 0 en todas las demás."
+    },
+    {
+      "f": "Norma y cuadrado de la norma",
+      "b": "El cuadrado de la norma de v es v·v; la norma es su raíz cuadrada no negativa."
+    }
+  ]
+}

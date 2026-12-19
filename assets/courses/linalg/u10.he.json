@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "מהם ערכים סינגולריים?",
+      "opts": [
+        "מספרים ממשיים כלשהם",
+        "אי־שליליים",
+        "תמיד מספרים שלמים",
+        "הערכים העצמיים של ⁦A⁩"
+      ],
+      "ok": 1,
+      "why": "אלה השורשים הריבועיים של הערכים העצמיים של ⁦AᵀA.⁩ כל הערכים העצמיים הללו מקיימים ⁦λ ≥ 0.⁩",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition"
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "מה נשמר בקירוב הטוב ביותר מדרגה ⁦k?⁩",
+      "opts": [
+        "⁦k⁩ השורות הראשונות",
+        "⁦k⁩ האיברים הסינגולריים הגדולים ביותר",
+        "⁦k⁩ עמודות אקראיות",
+        "⁦k⁩ הערכים הקטנים ביותר של ⁦σ⁩"
+      ],
+      "ok": 1,
+      "why": "זהו משפט אקרט–יאנג.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition"
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "על מה מעיד מספר התניה גדול?",
+      "opts": [
+        "המערכת יציבה מבחינה נומרית",
+        "שגיאות עלולות להתעצם",
+        "⁦A⁩ אורתוגונלית",
+        "⁦det A = 1⁩"
+      ],
+      "ok": 1,
+      "why": "המטריצה קרובה למטריצה שאינה הפיכה.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition"
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "בניתוח רכיבים עיקריים ⁦(PCA),⁩ מהו הכיוון העיקרי הראשון?",
+      "opts": [
+        "הממוצע",
+        "הווקטור הסינגולרי הימני המוביל של הנתונים הממורכזים",
+        "מרחב האפס",
+        "השורה הראשונה"
+      ],
+      "ok": 1,
+      "why": "זהו הכיוון שבו השונות מרבית.",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science"
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "עבור ⁦A = diag(−6, 2),⁩ מהם הערכים הסינגולריים שלה, מהגדול לקטן?",
+      "ok": 2,
+      "why": "ערכיה הסינגולריים של מטריצה אלכסונית ממשית הם הערכים המוחלטים של איברי האלכסון שלה, בסדר יורד.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "⁦36, 4⁩",
+        "⁦2, 6⁩",
+        "⁦6, 2⁩",
+        "⁦−6, 2⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "מהו הקשר המגדיר בין הווקטורים הסינגולריים הימניים לבין ⁦AᵀA?⁩",
+      "ok": 3,
+      "why": "⁦AᵀAvᵢ = σᵢ²vᵢ.⁩",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "כולם שייכים ל־⁦N(A)⁩",
+        "אלה השורות של ⁦AᵀA⁩",
+        "הם חייבים להיות שווים לעמודות של ⁦A⁩",
+        "הם וקטורים עצמיים של ⁦AᵀA⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "איזו תכונה יש לכל ערך סינגולרי של מטריצה ממשית?",
+      "ok": 0,
+      "why": "ערכים סינגולריים הם השורשים הריבועיים האי־שליליים של הערכים העצמיים של ⁦AᵀA.⁩",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "הוא אי־שלילי",
+        "הוא חיובי ממש",
+        "הוא שונה מאפס אם ורק אם ⁦A⁩ ריבועית",
+        "הוא חייב להיות מספר שלם"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "אם ⁦A⁩ בגודל ⁦5 × 3,⁩ מהו הגודל של ⁦AᵀA?⁩",
+      "ok": 2,
+      "why": "⁦Aᵀ⁩ מעבירה וקטור בן חמש קואורדינטות לווקטור בן שלוש⁦; AᵀA⁩ פועלת על שלוש קואורדינטות הקלט.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "⁦3 × 5⁩",
+        "⁦5 × 3⁩",
+        "⁦3 × 3⁩",
+        "⁦5 × 5⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "אם הערכים הסינגולריים של ⁦A⁩ הם ⁦7, 5, 0⁩ ו־⁦0,⁩ מהי דרגתה?",
+      "ok": 3,
+      "why": "הדרגה שווה למספר הערכים הסינגולריים החיוביים.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "⁦0⁩",
+        "⁦3⁩",
+        "⁦4⁩",
+        "⁦2⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "למטריצה ריבועית הפיכה יש ערכים סינגולריים ⁦12, 3⁩ ו־⁦2.⁩ מהו מספר ההתניה שלה בנורמת ⁦2?⁩",
+      "ok": 0,
+      "why": "מחלקים את הערך הגדול ביותר בקטן ביותר⁦: 12/2 = 6.⁩",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "⁦6⁩",
+        "⁦4⁩",
+        "⁦9⁩",
+        "⁦24⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "מה המשמעות של ערך סינגולרי קטן מאוד, אך שונה מאפס, לפתרון מערכות משוואות?",
+      "ok": 0,
+      "why": "פתרון בכיוון הסינגולרי הזה כרוך בחלוקה במספר קטן.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "המטריצה ההופכית עלולה להעצים חלק מההפרעות במידה ניכרת",
+        "המטריצה ההופכית מקטינה כל הפרעה",
+        "הוא מבטיח שקל לפתור את המערכת נומרית",
+        "הוא מבטיח דטרמיננטה גדולה יותר"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "למטריצה סימטרית יש ערכים עצמיים ⁦8⁩ ו־⁦1.⁩ האם היא חיובית לחלוטין?",
+      "ok": 2,
+      "why": "מטריצה סימטרית ממשית חיובית לחלוטין אם ורק אם כל ערכיה העצמיים חיוביים ממש.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-25-symmetric-matrices-and-positive-definiteness/",
+      "srcName": "MIT OpenCourseWare, Lecture 25: Symmetric matrices and positive definiteness",
+      "opts": [
+        "לא, אחד הערכים העצמיים חייב להיות אפס",
+        "לא, שניהם חייבים להיות שווים ל־⁦1⁩",
+        "כן, שניהם חיוביים",
+        "לא, הם אינם שווים"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "למטריצה סימטרית יש ערכים עצמיים ⁦4⁩ ו־⁦0.⁩ מה אפשר להסיק?",
+      "ok": 3,
+      "why": "אין ערכים עצמיים שליליים, אך הערך העצמי אפס מונע חיוביות ממש.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-25-symmetric-matrices-and-positive-definiteness/",
+      "srcName": "MIT OpenCourseWare, Lecture 25: Symmetric matrices and positive definiteness",
+      "opts": [
+        "היא חיובית לחלוטין",
+        "היא אינה מוגדרת מבחינת סימן",
+        "היא שלילית לחלוטין",
+        "היא חיובית למחצה אך אינה חיובית לחלוטין"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "למטריצת השונות המשותפת של מערך נתונים ממורכז יש ערכים עצמיים ⁦8⁩ ו־⁦2.⁩ איזה חלק מן השונות מיוחס לרכיב המוביל?",
+      "ok": 3,
+      "why": "מחלקים את הערך העצמי המוביל בשונות הכוללת⁦: 8/(8 + 2).⁩",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science",
+      "opts": [
+        "⁦20%⁩",
+        "⁦50%⁩",
+        "⁦100%⁩",
+        "⁦80%⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "ב־⁦PCA⁩ המבוסס על מטריצת השונות המשותפת, איזה קבוע מחסרים בדרך כלל מכל משתנה לפני חישוב הכיוונים?",
+      "ok": 0,
+      "why": "המרכוז מאפשר למדוד שונות משותפת סביב הממוצע של כל משתנה.",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science",
+      "opts": [
+        "ממוצע המדגם של אותו משתנה",
+        "המקסימום הגלובלי",
+        "שונות המדגם שלה",
+        "ממוצע הערכים העצמיים"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "מדוע שינוי קנה המידה של המשתנים עשוי לשנות את תוצאת ה־⁦PCA?⁩",
+      "ok": 2,
+      "why": "שינוי קנה המידה משנה את היחס בין השונויות, ולכן הוא עשוי לסובב את כיווני ההתאמה.",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science",
+      "opts": [
+        "שינוי קנה המידה תמיד שומר על השונות המשותפת",
+        "⁦PCA⁩ חל רק על משתנים ללא יחידות",
+        "השונות תלויה ביחידות המדידה של משתני הקלט",
+        "סימן הווקטור העצמי נקבע לפי יחידות המדידה שלו"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "מהם הערכים הסינגולריים של מטריצה אורתוגונלית בגודל ⁦3 × 3?⁩",
+      "ok": 2,
+      "why": "ל־⁦AᵀA = I⁩ יש שלושה ערכים עצמיים שווים ל־⁦1.⁩",
+      "src": "https://textbooks.math.gatech.edu/ila/orthogonal-sets.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.4",
+      "opts": [
+        "⁦1, 0, 0⁩",
+        "⁦3, 0, 0⁩",
+        "⁦1, 1, 1⁩",
+        "⁦3, 2, 1⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "אם ⁦σᵢ > 0,⁩ כיצד אפשר למצוא את ⁦uᵢ⁩ מתוך הווקטור הסינגולרי הימני ⁦vᵢ?⁩",
+      "ok": 3,
+      "why": "מסדרים מחדש את ⁦Avᵢ = σᵢuᵢ;⁩ חלוקה מותרת רק כאשר ⁦σᵢ⁩ אינו אפס.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "⁦uᵢ = Aᵀvᵢ × σᵢ⁩",
+        "⁦uᵢ = vᵢ/σᵢ²⁩",
+        "⁦uᵢ = σᵢvᵢ⁩ לכל מטריצה",
+        "⁦uᵢ = Avᵢ/σᵢ⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "אם קירוב מדרגה שתיים שומר על שני הערכים הסינגולריים הגדולים ביותר, איזה מידע מושמט במכוון?",
+      "ok": 0,
+      "why": "ב־⁦SVD⁩ קטום שומרים על האיברים הסינגולריים המובילים ומשמיטים את היתר.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "הרכיבים המתאימים לכל הערכים הסינגולריים הקטנים יותר",
+        "הממוצע של כל וקטור באופן אוטומטי",
+        "שני הכיוונים הסינגולריים המובילים",
+        "כל כיוון סינגולרי שאינו אפס"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "פירוק לערכים סינגולריים, ניתוח רכיבים עיקריים ומטריצות חיוביות לחלוטין",
+      "q": "איזו קביעה נכונה לגבי וקטור המשקלים של הרכיב העיקרי הראשון ב־⁦PCA?⁩",
+      "ok": 1,
+      "why": "ציר חד־ממדי נשאר אותו ציר כשמחליפים את כיוונו לכיוון הנגדי.",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science",
+      "opts": [
+        "הרכיב הגדול ביותר מוכיח סיבתיות",
+        "אפשר להפוך את סימנו בלי לשנות את הציר שבמודל",
+        "הוא תמיד וקטור שכל רכיביו יחידות",
+        "הוא תמיד פונה מזרחה במערך נתוני כדור הארץ"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "פירוק לערכים סינגולריים ⁦(SVD)⁩",
+      "b": "⁦A = UΣVᵀ.⁩"
+    },
+    {
+      "f": "ערך סינגולרי",
+      "b": "⁦σᵢ = √λᵢ(AᵀA).⁩"
+    },
+    {
+      "f": "חיוביות מוגדרת",
+      "b": "⁦xᵀAx > 0, all λ > 0.⁩"
+    },
+    {
+      "f": "משפט אקרט–יאנג",
+      "b": "פירוק ⁦SVD⁩ קטום נותן את הקירוב הטוב ביותר מדרגה ⁦k.⁩"
+    },
+    {
+      "f": "מספר התניה",
+      "b": "⁦σ₁/σₙ.⁩"
+    },
+    {
+      "f": "ניתוח רכיבים עיקריים ⁦(PCA)⁩",
+      "b": "פירוק ⁦SVD⁩ של נתונים ממורכזים."
+    },
+    {
+      "f": "וקטור סינגולרי שמאלי",
+      "b": "כיוון ⁦uᵢ⁩ במרחב הפלט. כאשר ⁦σᵢ⁩ חיובי⁦, uᵢ⁩ שווה ל־⁦Avᵢ/σᵢ.⁩"
+    },
+    {
+      "f": "וקטור סינגולרי ימני",
+      "b": "כיוון ⁦vᵢ⁩ במרחב הקלט שהוא וקטור עצמי של ⁦AᵀA.⁩"
+    },
+    {
+      "f": "מבחן דרגה לפי ערכים סינגולריים",
+      "b": "סופרים את הערכים הסינגולריים החיוביים כדי למצוא את דרגת המטריצה."
+    },
+    {
+      "f": "אנרגיית פרובניוס",
+      "b": "סכום ריבועי האיברים של ⁦A,⁩ השווה גם לסכום ריבועי הערכים הסינגולריים."
+    },
+    {
+      "f": "שגיאה בנורמת פרובניוס לאחר קיצוץ ⁦SVD⁩",
+      "b": "השורש הריבועי של סכום ריבועי הערכים הסינגולריים שהושמטו."
+    },
+    {
+      "f": "מטריצה חיובית חצי־מוגדרת",
+      "b": "ביחידה זו: מטריצה סימטרית ממשית המקיימת ⁦xᵀAx ≥ 0⁩ לכל ⁦x.⁩"
+    },
+    {
+      "f": "תבנית ריבועית לא־מוגדרת",
+      "b": "תבנית שמקבלת ערכים חיוביים ושליליים עבור וקטורים שונים מאפס."
+    },
+    {
+      "f": "מטריצת שונות משותפת",
+      "b": "מטריצה סימטרית שעל אלכסונה השונויות, ומחוץ לאלכסון מופיעות השונויות המשותפות של זוגות משתנים."
+    },
+    {
+      "f": "מרכוז הנתונים",
+      "b": "מחסרים את ממוצע כל משתנה מכל תצפית של אותו משתנה."
+    },
+    {
+      "f": "שיעור השונות המוסברת",
+      "b": "הערך העצמי של מטריצת השונות המשותפת המתאים לרכיב, חלקי השונות הכוללת כשהיא אינה אפס."
+    },
+    {
+      "f": "ציון ברכיב עיקרי",
+      "b": "הקואורדינטה של תצפית ממורכזת לאחר הטלתה על כיוון עיקרי."
+    },
+    {
+      "f": "כיוון משקלי הרכיב העיקרי",
+      "b": "וקטור יחידה עצמי של מטריצת השונות המשותפת, המגדיר ציר במרחב המשתנים."
+    },
+    {
+      "f": "רגישות לאורך כיוון סינגולרי",
+      "b": "היפוך מתיחה קטנה שאינה אפס מגביר שגיאות בכיוון הסינגולרי המתאים."
+    },
+    {
+      "f": "כלל הפסאודו־הופכית",
+      "b": "מחליפים כל ערך סינגולרי חיובי בהופכי הכפלי שלו, משאירים את ערכי האפס ללא שינוי ומפעילים את הגורמים האורתוגונליים בסדר ההפוך."
+    }
+  ]
+}

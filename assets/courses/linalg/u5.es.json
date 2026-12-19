@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "Por el teorema de rango y nulidad, r + dim N(A) es igual a…",
+      "opts": [
+        "m",
+        "n",
+        "m + n",
+        "r"
+      ],
+      "ok": 1,
+      "why": "El número de columnas.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "Ax = b tiene solución si y solo si b pertenece a…",
+      "opts": [
+        "N(A)",
+        "C(A)",
+        "N(Aᵀ)",
+        "C(Aᵀ)"
+      ],
+      "ok": 1,
+      "why": "b tiene que ser una combinación de las columnas.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "El espacio nulo es ortogonal a…",
+      "opts": [
+        "espacio columna",
+        "el espacio fila",
+        "b",
+        "el espacio nulo izquierdo"
+      ],
+      "ok": 1,
+      "why": "El producto escalar de cada fila por x vale 0.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "¿Cuántos vectores tiene una base de ℝ³?",
+      "opts": [
+        "2",
+        "3",
+        "4",
+        "cualquier número"
+      ],
+      "ok": 1,
+      "why": "La dimensión es 3.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "¿Qué conjunto es un subespacio de ℝ²?",
+      "ok": 2,
+      "why": "El eje x contiene al vector cero y es cerrado respecto de la suma y la multiplicación por escalares.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "{(x, y) : x² + y² = 1}",
+        "{(x, y) : x > 0}",
+        "{(x, 0) : x es real}",
+        "{(x, 1) : x es real}"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "¿Qué condición basta para demostrar que un conjunto no es un subespacio vectorial?",
+      "ok": 3,
+      "why": "Todo subespacio vectorial contiene el elemento neutro de la suma.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "Contiene únicamente el vector cero",
+        "Contiene más de un vector",
+        "Contiene algún vector con una coordenada negativa",
+        "No contiene el vector cero"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "Una matriz 3 × 5 tiene rango 2. ¿Cuál es la dimensión de su espacio fila?",
+      "ok": 0,
+      "why": "El espacio fila y el espacio columna tienen ambos dimensión igual al rango.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "2",
+        "3",
+        "5",
+        "1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "Una matriz 3 × 5 tiene rango 2. ¿Cuál es la dimensión de su espacio nulo izquierdo?",
+      "ok": 0,
+      "why": "El dominio de Aᵀ es ℝ³ y su rango es 2.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "¿En qué espacio está contenido el espacio nulo de una matriz 2 × 7?",
+      "ok": 2,
+      "why": "Los vectores del espacio nulo pertenecen al espacio de entrada y tienen una componente por cada columna.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "ℝ⁹",
+        "ℝ⁵",
+        "ℝ⁷",
+        "ℝ²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "Una matriz 2 × 4 tiene rango fila completo. ¿Cuál es su nulidad?",
+      "ok": 3,
+      "why": "El rango es 2, de modo que la nulidad es 4 − 2.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "0",
+        "4",
+        "6",
+        "2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "¿Qué lista de vectores es una base de ℝ²?",
+      "ok": 3,
+      "why": "La primera lista genera el plano y es linealmente independiente.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "(1, 0), (2, 0)",
+        "(1, 1) por sí solo",
+        "(1, 0), (0, 1), (1, 1)",
+        "(1, 0), (1, 1)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "¿Qué vectores son linealmente independientes?",
+      "ok": 0,
+      "why": "Ninguno de los vectores del primer par es múltiplo escalar del otro.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "(1, 1, 0) y (1, 0, 1)",
+        "(1, 2, 3) y (−2, −4, −6)",
+        "(0, 0, 0) y (0, 1, 0)",
+        "(1, 0, 0) y (1, 0, 0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "¿Cuál es el rango de una matriz cuyas filas son todas múltiplos de una misma fila no nula?",
+      "ok": 2,
+      "why": "El espacio fila es la recta generada por esa fila.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "Su número de columnas",
+        "Su número de filas",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "¿Cómo se obtiene una base del espacio columna después de reducir por filas?",
+      "ok": 2,
+      "why": "Las operaciones por filas localizan las columnas independientes, pero pueden cambiar el espacio columna original.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "Tomar las filas nulas de la forma reducida",
+        "Elegir las columnas sin pivote de la matriz original",
+        "Elegir en la matriz original las columnas que corresponden a pivotes",
+        "Tomar todas las columnas de la forma reducida"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "Dos soluciones x e y cumplen Ax = Ay = b. ¿A qué espacio pertenece necesariamente x − y?",
+      "ok": 3,
+      "why": "A(x − y) = b − b = 0.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "En C(A)",
+        "Solo en C(Aᵀ)",
+        "Fuera de N(A)",
+        "En N(A)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "¿Cuál es el espacio nulo de la matriz fila [1, 0, 1]?",
+      "ok": 0,
+      "why": "La ecuación que define el espacio es x + z = 0; y es libre.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "Todos los (−t, s, t) con s, t reales",
+        "Solo (1, 0, 1)",
+        "Todo ℝ³",
+        "Todos los (t, s, t) con s, t reales"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "Si C(A) = ℝᵐ, ¿qué puedes afirmar sobre Ax = b?",
+      "ok": 1,
+      "why": "C(A) contiene exactamente los vectores que pueden aparecer en el miembro derecho.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "La nulidad es necesariamente uno",
+        "Tiene solución para todo b en ℝᵐ",
+        "La solución siempre es única",
+        "El sistema es incompatible si b no es nulo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "¿Cuántos grados de libertad tiene una recta que pasa por el origen?",
+      "ok": 2,
+      "why": "Un solo parámetro escalar determina un punto de la recta.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "Dos",
+        "Tres",
+        "Uno",
+        "Cero"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "¿Cuánto vale dim N(A) si A tiene 4 columnas y 4 pivotes?",
+      "ok": 3,
+      "why": "El rango y la nulidad suman 4, así que no quedan direcciones libres.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "1",
+        "4",
+        "8",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espacios vectoriales, subespacios, independencia, base, rango y los cuatro subespacios fundamentales",
+      "q": "¿Cuál es el complemento ortogonal de C(A) en el espacio de llegada?",
+      "ok": 0,
+      "why": "La ortogonalidad respecto de todas las columnas de A exige Aᵀy = 0.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "N(Aᵀ)",
+        "N(A)",
+        "C(Aᵀ)",
+        "C(A)"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Subespacio",
+      "b": "Contiene 0; cerrado bajo + y escalado."
+    },
+    {
+      "f": "Espacio columna",
+      "b": "Todos los vectores Ax."
+    },
+    {
+      "f": "Espacio nulo",
+      "b": "Todos los vectores x que cumplen Ax = 0."
+    },
+    {
+      "f": "Base",
+      "b": "Conjunto generador independiente."
+    },
+    {
+      "f": "Rango",
+      "b": "Número de pivotes."
+    },
+    {
+      "f": "Teorema del rango",
+      "b": "r + dim N(A) = n."
+    },
+    {
+      "f": "Espacio fila",
+      "b": "Espacio generado por las filas de A, considerado como subespacio del espacio de coordenadas de entrada."
+    },
+    {
+      "f": "Espacio nulo izquierdo",
+      "b": "Vectores y que satisfacen Aᵀy = 0 y son perpendiculares a todas las columnas de A."
+    },
+    {
+      "f": "Espacio ambiente",
+      "b": "Espacio vectorial más amplio al que pertenecen los vectores de los que se habla."
+    },
+    {
+      "f": "Coordenadas respecto de una base",
+      "b": "Escalares que multiplican los vectores de la base para formar un vector dado; son únicos para una base fija."
+    },
+    {
+      "f": "Solución particular",
+      "b": "Un vector xₚ que satisface Axₚ = b cuando el sistema es compatible."
+    },
+    {
+      "f": "Conjunto de soluciones de un sistema compatible",
+      "b": "Se obtiene al sumar a una solución particular cada vector del espacio nulo."
+    },
+    {
+      "f": "Obtención de una base del espacio columna",
+      "b": "Identifica los índices de los pivotes tras reducir la matriz y elige las columnas correspondientes en la matriz original."
+    },
+    {
+      "f": "Construcción de una base del espacio nulo",
+      "b": "Asigna el valor 1 a una variable libre y 0 a las demás para resolver las variables pivote. Repite el proceso para cada variable libre."
+    },
+    {
+      "f": "Rango columna completo",
+      "b": "Todas las columnas tienen pivote; por tanto, el espacio nulo solo contiene el vector cero."
+    },
+    {
+      "f": "Rango fila completo",
+      "b": "El número de pivotes coincide con el de filas, así que se puede obtener todo vector del espacio de llegada."
+    },
+    {
+      "f": "Complemento ortogonal del espacio fila",
+      "b": "El espacio nulo de A en su espacio de coordenadas de entrada."
+    },
+    {
+      "f": "Vector redundante",
+      "b": "Vector que se puede retirar de una lista generadora sin cambiar el espacio generado."
+    },
+    {
+      "f": "Dimensión de un conjunto afín de soluciones",
+      "b": "Número de direcciones libres independientes. Trasladar el subespacio no cambia ese número."
+    },
+    {
+      "f": "Igualdad entre el rango fila y el rango columna",
+      "b": "A y Aᵀ tienen el mismo rango, aunque los espacios asociados pueden pertenecer a espacios de distintas dimensiones."
+    }
+  ]
+}

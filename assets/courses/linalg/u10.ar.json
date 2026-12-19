@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "ما القيم المفردة؟",
+      "opts": [
+        "أيّ أعداد حقيقية",
+        "غير سالبة",
+        "أعداد صحيحة دائمًا",
+        "القيم الذاتية لـ ⁦A⁩"
+      ],
+      "ok": 1,
+      "why": "هي الجذور التربيعية للقيم الذاتية غير السالبة لـ ⁦AᵀA ≥ 0.⁩",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "ما الذي يحتفظ به أفضل تقريب من الرتبة ⁦k⁩؟",
+      "opts": [
+        "أول ⁦k⁩ من الصفوف",
+        "الحدود الموافقة لأكبر ⁦k⁩ من القيم المفردة",
+        "عدد ⁦k⁩ من الأعمدة العشوائية",
+        "أصغر ⁦k⁩ من قيم ⁦σ⁩"
+      ],
+      "ok": 1,
+      "why": "مبرهنة إيكارت–يونغ.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "ما الذي يدلّ عليه عدد شرط كبير؟",
+      "opts": [
+        "أن النظام مستقرّ عدديًا",
+        "أن الأخطاء يمكن أن تتضخّم",
+        "أن ⁦A⁩ متعامدة",
+        "⁦det A = 1⁩"
+      ],
+      "ok": 1,
+      "why": "المصفوفة قريبة من عدم قابلية العكس.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "في ⁦PCA⁩، ما الاتجاه الرئيسي الأول؟",
+      "opts": [
+        "المتوسط",
+        "المتجه المفرد الأيمن الأول للبيانات المتمركزة",
+        "الفضاء الصفري",
+        "الصف الأول"
+      ],
+      "ok": 1,
+      "why": "الاتجاه الذي يبلغ فيه التباين أقصاه.",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "إذا كانت ⁦A = diag(−6, 2)⁩، فما قيمها المفردة مرتّبة من الأكبر إلى الأصغر؟",
+      "ok": 2,
+      "why": "القيم المفردة للمصفوفة القطرية الحقيقية هي القيم المطلقة لعناصر قطرها مرتّبةً تنازليًا.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "⁦36, 4⁩",
+        "⁦2, 6⁩",
+        "⁦6, 2⁩",
+        "⁦−6, 2⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "ما العلاقة المعرِّفة التي تربط المتجهات المفردة اليمنى بـ ⁦AᵀA⁩؟",
+      "ok": 3,
+      "why": "⁦AᵀAvᵢ = σᵢ²vᵢ.⁩",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "تقع كلّها في ⁦N(A)⁩",
+        "هي صفوف ⁦AᵀA⁩",
+        "يجب أن تساوي أعمدة ⁦A⁩",
+        "هي متجهات ذاتية للمصفوفة ⁦AᵀA⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "ما الخاصية التي تتحقّق لكل قيمة مفردة لمصفوفة حقيقية؟",
+      "ok": 0,
+      "why": "القيم المفردة هي الجذور التربيعية غير السالبة للقيم الذاتية لـ ⁦AᵀA.⁩",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "هي غير سالبة",
+        "هي موجبة قطعًا",
+        "تكون غير صفرية إذا وفقط إذا كانت ⁦A⁩ مربّعة",
+        "يجب أن تكون عددًا صحيحًا"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "إذا كانت أبعاد ⁦A⁩ هي ⁦5 × 3⁩، فما أبعاد ⁦AᵀA⁩؟",
+      "ok": 2,
+      "why": "يحوّل ⁦Aᵀ⁩ خمسة إحداثيات إلى ثلاثة، ويعمل ⁦AᵀA⁩ على إحداثيات المدخل الثلاثة.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "⁦3 × 5⁩",
+        "⁦5 × 3⁩",
+        "⁦3 × 3⁩",
+        "⁦5 × 5⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "إذا كانت قيم ⁦A⁩ المفردة هي ⁦7⁩ و⁦5⁩ و⁦0⁩ و⁦0⁩، فما رتبتها؟",
+      "ok": 3,
+      "why": "تساوي الرتبة عدد القيم المفردة الموجبة.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "⁦0⁩",
+        "⁦3⁩",
+        "⁦4⁩",
+        "⁦2⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "لمصفوفة مربّعة قابلة للعكس قيم مفردة ⁦12⁩ و⁦3⁩ و⁦2.⁩ ما عدد شرطها بحسب المعيار ⁦2⁩؟",
+      "ok": 0,
+      "why": "اقسم أكبر قيمة على أصغرها⁦: 12/2 = 6.⁩",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "⁦6⁩",
+        "⁦4⁩",
+        "⁦9⁩",
+        "⁦24⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "ما أثر وجود قيمة مفردة غير صفرية صغيرة جدًا عند حل الأنظمة؟",
+      "ok": 0,
+      "why": "الحل في ذلك الاتجاه المفرد يتضمّن القسمة على عدد صغير.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "يمكن أن يضخّم المعكوس بعض الاضطرابات بدرجة كبيرة",
+        "يخفّض المعكوس جميع الاضطرابات",
+        "يضمن ذلك سهولة حلّ النظام عدديًا",
+        "يضمن ذلك محدِّدًا أكبر"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "لمصفوفة متماثلة قيمتان ذاتيتان ⁦8⁩ و⁦1.⁩ هل هي موجبة التحديد؟",
+      "ok": 2,
+      "why": "المصفوفة المتماثلة الحقيقية موجبة التحديد إذا وفقط إذا كانت كل قيمها الذاتية موجبة قطعًا.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-25-symmetric-matrices-and-positive-definiteness/",
+      "srcName": "MIT OpenCourseWare, Lecture 25: Symmetric matrices and positive definiteness",
+      "opts": [
+        "لا، يجب أن تكون إحدى القيم الذاتية صفرًا",
+        "لا، يجب أن تساوي كلتا القيمتين ⁦1⁩",
+        "نعم، كلتا القيمتين موجبة",
+        "لا، القيمتان غير متساويتين"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "لمصفوفة متماثلة قيمتان ذاتيتان ⁦4⁩ و⁦0.⁩ ماذا يمكنك أن تستنتج؟",
+      "ok": 3,
+      "why": "لا توجد قيمة ذاتية سالبة؛ لكن القيمة الذاتية الصفرية تمنع الإيجابية الصارمة.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-25-symmetric-matrices-and-positive-definiteness/",
+      "srcName": "MIT OpenCourseWare, Lecture 25: Symmetric matrices and positive definiteness",
+      "opts": [
+        "المصفوفة موجبة التحديد",
+        "إشارة الشكل التربيعي للمصفوفة غير محدّدة",
+        "المصفوفة سالبة التحديد",
+        "المصفوفة شبه موجبة التحديد، ولكنّها ليست موجبة التحديد"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "إذا كانت قيمتا التغاير الذاتيتان لبيانات متمركزة هما ⁦8⁩ و⁦2⁩، فما نصيب المكوّن الرئيس الأول من التباين؟",
+      "ok": 3,
+      "why": "اقسم القيمة الذاتية الكبرى على التباين الكلّي⁦: 8/(8 + 2).⁩",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science",
+      "opts": [
+        "⁦20%⁩",
+        "⁦50%⁩",
+        "⁦100%⁩",
+        "⁦80%⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "ما الثابت الذي يُطرح عادةً من كل متغيّر قبل حساب الاتجاهات في ⁦PCA⁩ المبني على التغاير العادي؟",
+      "ok": 0,
+      "why": "يقيس التمركز التغاير حول متوسّط كل متغيّر.",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science",
+      "opts": [
+        "متوسط العيّنة لذلك المتغيّر",
+        "القيمة القصوى المطلقة",
+        "تباين عيّنة ذلك المتغيّر",
+        "المتوسط الحسابي للقيم الذاتية"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "لماذا يمكن أن يغيّر تعديل مقاييس المتغيّرات نتائج ⁦PCA⁩؟",
+      "ok": 2,
+      "why": "يغيّر تعديل المقياس التباينات النسبية، ومن ثمّ قد يدير الاتجاهات الناتجة عن الملاءمة.",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science",
+      "opts": [
+        "تغيير المقياس يحفظ التغاير في كل الحالات",
+        "لا يُطبّق ⁦PCA⁩ إلا على المدخلات التي لا وحدة لها",
+        "يعتمد التباين على وحدات قياس متغيّرات المدخلات",
+        "تحدّد وحدات المتجه الذاتي إشارته"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "ما القيم المفردة لمصفوفة متعامدة ⁦3 × 3⁩؟",
+      "ok": 2,
+      "why": "للمصفوفة ⁦AᵀA = I⁩ ثلاث قيم ذاتية تساوي ⁦1.⁩",
+      "src": "https://textbooks.math.gatech.edu/ila/orthogonal-sets.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.4",
+      "opts": [
+        "⁦1, 0, 0⁩",
+        "⁦3, 0, 0⁩",
+        "⁦1, 1, 1⁩",
+        "⁦3, 2, 1⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "إذا كانت ⁦σᵢ > 0⁩، فكيف نستخرج ⁦uᵢ⁩ من المتجه المفرد الأيمن ⁦vᵢ⁩؟",
+      "ok": 3,
+      "why": "أعد ترتيب ⁦Avᵢ = σᵢuᵢ⁩، ولا تقسّم على ⁦σᵢ⁩ إلا إذا كانت غير صفرية.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "⁦uᵢ = Aᵀvᵢ × σᵢ⁩",
+        "⁦uᵢ = vᵢ/σᵢ²⁩",
+        "⁦uᵢ = σᵢvᵢ⁩ لكل مصفوفة",
+        "⁦uᵢ = Avᵢ/σᵢ⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "إذا احتفظ تقريب من الرتبة الثانية بأكبر قيمتين مفردتين، فما المعلومات التي يتخلّى عنها عمدًا؟",
+      "ok": 0,
+      "why": "يحتفظ تحليل ⁦SVD⁩ المقتطع بحدود القيم المفردة الكبرى ويحذف سائر الحدود.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "المكوّنات الموافقة لجميع القيم المفردة الأصغر",
+        "متوسط كل متجه تلقائيًا",
+        "الاتجاهان المفردان الرئيسيان",
+        "كل اتجاه مفرد غير صفري"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل القيم المفردة وتحليل المكوّنات الرئيسية والمصفوفات الموجبة التحديد",
+      "q": "أيّ العبارات صحيحة عن متجه التحميل الأول في ⁦PCA⁩؟",
+      "ok": 1,
+      "why": "يبقى المحور الأحادي البُعد نفسه إذا عُكس اتجاهه.",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science",
+      "opts": [
+        "أكبر مركّبة تثبت السبب",
+        "يمكن عكس إشارته دون تغيير المحور الذي يمثّله",
+        "هو دائمًا المتجه الذي كل مركّباته واحدات",
+        "يشير دائمًا إلى الشرق في أي مجموعة بيانات أرضية"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "التحليل إلى قيم مفردة ⁦(SVD)⁩",
+      "b": "⁦A = UΣVᵀ.⁩"
+    },
+    {
+      "f": "قيمة مفردة",
+      "b": "⁦σᵢ = √λᵢ(AᵀA).⁩"
+    },
+    {
+      "f": "التحديد الموجب",
+      "b": "⁦xᵀAx > 0⁩، وكل ⁦λ > 0.⁩"
+    },
+    {
+      "f": "مبرهنة إيكارت–يونغ",
+      "b": "تحليل القيم المفردة ⁦SVD⁩ المقتطع يعطي أفضل تقريب من الرتبة ⁦k.⁩"
+    },
+    {
+      "f": "عدد الشرط",
+      "b": "⁦σ₁/σₙ.⁩"
+    },
+    {
+      "f": "تحليل المكونات الرئيسية ⁦(PCA)⁩",
+      "b": "تحليل القيم المفردة ⁦SVD⁩ للبيانات المتمركزة."
+    },
+    {
+      "f": "متجه مفرد أيسر",
+      "b": "اتجاه ⁦uᵢ⁩ في فضاء المخرجات، يساوي ⁦Avᵢ/σᵢ⁩ عندما تكون ⁦σᵢ⁩ موجبة."
+    },
+    {
+      "f": "متجه مفرد أيمن",
+      "b": "اتجاه ⁦vᵢ⁩ في فضاء المدخلات يمثّل متجهًا ذاتيًا للمصفوفة ⁦AᵀA.⁩"
+    },
+    {
+      "f": "اختبار الرتبة بالقيم المفردة",
+      "b": "عدّ القيم المفردة الموجبة لتحصل على رتبة المصفوفة."
+    },
+    {
+      "f": "طاقة فروبينيوس",
+      "b": "مجموع مربّعات عناصر ⁦A⁩، وهو أيضًا مجموع مربّعات قيمها المفردة."
+    },
+    {
+      "f": "خطأ معيار فروبينيوس بعد اقتطاع ⁦SVD⁩",
+      "b": "الجذر التربيعي لمجموع مربّعات القيم المفردة التي حُذفت."
+    },
+    {
+      "f": "مصفوفة شبه موجبة التحديد",
+      "b": "في هذه الوحدة، مصفوفة حقيقية متماثلة تحقّق ⁦xᵀAx ≥ 0⁩ لكل ⁦x.⁩"
+    },
+    {
+      "f": "شكل تربيعي غير محدّد الإشارة",
+      "b": "شكل تربيعي يتّخذ قيمًا موجبة وسالبة عند تقييمه على متجهات غير صفرية."
+    },
+    {
+      "f": "مصفوفة التغاير",
+      "b": "مصفوفة متماثلة، عناصر قطرها تباينات وعناصرها خارج القطر تغايرات بين أزواج المتغيّرات."
+    },
+    {
+      "f": "تمركز البيانات",
+      "b": "اطرح متوسط كل متغيّر من كل مشاهدة لذلك المتغيّر."
+    },
+    {
+      "f": "نسبة التباين المفسَّر",
+      "b": "القيمة الذاتية للتغاير الموافقة للمكوّن مقسومةً على التباين الكلّي متى كان التباين الكلّي غير صفري."
+    },
+    {
+      "f": "درجة المكوّن الرئيسي",
+      "b": "إحداثي مشاهدة متمركزة بعد إسقاطها على اتجاه رئيسي."
+    },
+    {
+      "f": "اتجاه معاملات المكوّن الرئيسي",
+      "b": "متجه ذاتي معياري لمصفوفة التغاير، يحدّد محورًا في فضاء إحداثيات المتغيّرات."
+    },
+    {
+      "f": "الحساسية في اتجاه مفرد",
+      "b": "عكس تمدّد مفرد صغير غير صفري يضخّم الأخطاء في ذلك الاتجاه."
+    },
+    {
+      "f": "قاعدة المعكوس المعمَّم",
+      "b": "اقلب كل قيمة مفردة موجبة، وأبقِ القيم المفردة الصفرية صفرًا، ثم طبّق العوامل المتعامدة في الترتيب المعاكس."
+    }
+  ]
+}

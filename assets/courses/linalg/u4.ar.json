@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "ما حلّ نموذج ليونتيف؟",
+      "opts": [
+        "⁦x = Ad⁩",
+        "⁦x = (I − A)⁻¹d⁩",
+        "⁦x = A⁻¹d⁩",
+        "⁦x = d − A⁩"
+      ],
+      "ok": 1,
+      "why": "نبدأ من ⁦x = Ax + d.⁩",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models"
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "ماذا يصف العمود ⁦j⁩ من ⁦A⁩؟",
+      "opts": [
+        "ما يبيعه القطاع ⁦j⁩",
+        "ما يشتريه القطاع ⁦j⁩ لكل دولار من الناتج",
+        "الطلب النهائي",
+        "الانبعاثات"
+      ],
+      "ok": 1,
+      "why": "المدخلات اللازمة لكل وحدة من الناتج.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models"
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "ما البصمة في نموذج موسَّع؟",
+      "opts": [
+        "⁦e·x⁩",
+        "⁦e + x⁩",
+        "⁦det A⁩",
+        "⁦x/e⁩"
+      ],
+      "ok": 0,
+      "why": "مجموع حاصل ضرب الشدّة في الناتج لكل قطاع.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models"
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "إلى أيّ نوع من المسائل تنتمي موازنة معادلة كيميائية؟",
+      "opts": [
+        "مسألة غير خطية",
+        "نظام خطي متجانس",
+        "محدِّد",
+        "مسألة قيم ذاتية"
+      ],
+      "ok": 1,
+      "why": "عدّ الذرّات يعطي ⁦Ax = 0.⁩",
+      "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+      "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations"
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "في نموذج قطاعين، لدينا ⁦a₂₁ = 0.3.⁩ ماذا يقيس هذا المعامل؟",
+      "ok": 2,
+      "why": "يمثّل الصف القطاع المورِّد، ويمثّل العمود القطاع المنتِج.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "مدخلات القطاع ⁦1⁩ لكل وحدة من ناتج القطاع ⁦2⁩",
+        "إجمالي ناتج القطاع ⁦1⁩",
+        "مدخلات القطاع ⁦2⁩ لكل وحدة من ناتج القطاع ⁦1⁩",
+        "الطلب النهائي على إنتاج القطاع ⁦2⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "أيّ متجه يمثّل الطلب من خارج القطاعات الممثَّلة في النموذج ⁦x = Ax + d⁩؟",
+      "ok": 3,
+      "why": "يمثّل ⁦d⁩ الطلب النهائي، ويمثّل ⁦Ax⁩ الاستخدام الداخلي.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "⁦x⁩",
+        "⁦Ax⁩",
+        "⁦x − d⁩",
+        "⁦d⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "إذا كانت ⁦A = 0⁩ في النموذج، فما الناتج الإجمالي ⁦x⁩؟",
+      "ok": 2,
+      "why": "لا يوجد طلب وسيط نضيفه.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "⁦2d⁩",
+        "⁦−d⁩",
+        "⁦d⁩",
+        "⁦0⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "يستهلك قطاع ⁦1/5⁩ من ناتجه لإنتاج ذلك الناتج. إذا كان الطلب النهائي ⁦40⁩ وحدة، فما الناتج الإجمالي؟",
+      "ok": 3,
+      "why": "حلّ المعادلة ⁦(1 − 1/5)x = 40.⁩",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "⁦32⁩ وحدة",
+        "⁦40⁩ وحدة",
+        "⁦48⁩ وحدة",
+        "⁦50⁩ وحدة"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "ينتج قطاع ⁦80⁩ وحدة ويستهلك منها ⁦25%⁩ داخليًا. كم يبقى للطلب النهائي؟",
+      "ok": 0,
+      "why": "الاستخدام الداخلي ⁦20⁩ وحدة؛ فيتبقّى ⁦60⁩ وحدة.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "⁦60⁩ وحدة",
+        "⁦20⁩ وحدة",
+        "⁦80⁩ وحدة",
+        "⁦100⁩ وحدة"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "إذا كان متجه الناتج النموذجي ⁦(10, 30)⁩ طنًا وشدّتا البصمة المناظرتان ⁦(1, 2) kg⁩ لكل طن، فما البصمة؟",
+      "ok": 2,
+      "why": "اضرب ناتج كل قطاع في وزنه ثم اجمع⁦: 10 × 1 + 30 × 2 = 70.⁩",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "⁦80 kg⁩",
+        "⁦50 kg⁩",
+        "⁦70 kg⁩",
+        "⁦40 kg⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "أيّ عملية تحوّل متجه الناتج في النموذج إلى بصمة عددية عندما تختلف الشدّة من قطاع إلى آخر؟",
+      "ok": 3,
+      "why": "تُضرب كمية كلّ قطاع في الشدّة الخاصّة به.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "اجمع المتجهين",
+        "اقسم على إجمالي الناتج",
+        "احسب محدِّد متجه الناتج",
+        "احسب حاصل ضربه القياسي في متجه الشدّات"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "تستقبل عقدة تدفّقين قدرهما ⁦12⁩ و⁦8 L/s⁩، ويخرج منها تدفّقان معروفان قدرهما ⁦5⁩ و⁦7 L/s.⁩ مع عدم التراكم، ما تدفّق المخرج الثالث؟",
+      "ok": 0,
+      "why": "مجموع التدفقات الداخلة ⁦20⁩، ومجموع المخارج المعروفة ⁦12.⁩",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-12-graphs-networks-incidence-matrices/",
+      "srcName": "MIT OpenCourseWare, Lecture 12: Graphs, networks, incidence matrices",
+      "opts": [
+        "⁦8 L/s⁩",
+        "⁦12 L/s⁩",
+        "⁦20 L/s⁩",
+        "⁦32 L/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "تستقبل عقدة ⁦10 L/s⁩ ويخرج منها ⁦11 L/s.⁩ بإهمال الفواقد، ما معدّل تغيّر المخزون اللحظي؟",
+      "ok": 0,
+      "why": "يساوي تغيّر المخزون التدفق الداخل مطروحًا منه التدفق الخارج.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-12-graphs-networks-incidence-matrices/",
+      "srcName": "MIT OpenCourseWare, Lecture 12: Graphs, networks, incidence matrices",
+      "opts": [
+        "⁦−1 L/s⁩",
+        "⁦+1 L/s⁩",
+        "⁦0 L/s⁩",
+        "⁦21 L/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "كم ذرّة أكسجين في ⁦3CO₂⁩؟",
+      "ok": 1,
+      "why": "لدينا ثلاثة جزيئات، في كل منها ذرّتا أكسجين.",
+      "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+      "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations",
+      "opts": [
+        "⁦9⁩",
+        "⁦6⁩",
+        "⁦2⁩",
+        "⁦3⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "أيّ قائمة معاملات صحيحة توازن ⁦N₂ + H₂ → NH₃⁩ بالترتيب المذكور؟",
+      "ok": 2,
+      "why": "تتطلّب ذرّتا النيتروجين ⁦2NH₃⁩، ويحتويان على ستّ ذرّات هيدروجين.",
+      "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+      "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations",
+      "opts": [
+        "⁦2, 1, 3⁩",
+        "⁦1, 1, 1⁩",
+        "⁦1, 3, 2⁩",
+        "⁦1, 2, 3⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "ما الذي يمكن تغييره عند موازنة تفاعل كيميائي؟",
+      "ok": 3,
+      "why": "تغيّر المعاملات الكميات، لا الصيغة الكيميائية لأي نوع.",
+      "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+      "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations",
+      "opts": [
+        "الأرقام السفلية للذرّات في الصيغة الكيميائية",
+        "هويّات العناصر الكيميائية",
+        "عدد الذرّات الذي يمثّله رقم سفلي",
+        "المعاملات التي تسبق صيغ الأنواع الكيميائية"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "في شبكة مغلقة ذات حواف داخلية موجَّهة، لماذا يكون مجموع معادلات توازن العقد صفرًا؟",
+      "ok": 0,
+      "why": "تلغي الانتقالات الداخلية بعضها بعضًا عند جمعها على امتداد النظام.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-12-graphs-networks-incidence-matrices/",
+      "srcName": "MIT OpenCourseWare, Lecture 12: Graphs, networks, incidence matrices",
+      "opts": [
+        "تظهر كل حافة مرةً كتدفّق داخل ومرةً كتدفّق خارج",
+        "كل التدفّقات تساوي صفرًا منفردةً",
+        "تُحسب كل حافة مرتين ضمن التدفقات الداخلة",
+        "لا يمكن صياغة معادلة لشبكة"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "إذا كان مجموع كل عمود في مصفوفة استهلاك غير سالبة أقل من ⁦1⁩، فما الذي نستنتجه؟",
+      "ok": 1,
+      "why": "أكبر مجموع عمودي يضع حدًا أعلى لنصف القطر الطيفي.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "⁦A = I⁩",
+        "نصف قطرها الطيفي أقلّ من ⁦1⁩",
+        "محدِّدها سالب",
+        "يجب أن تكون متماثلة"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "إذا بقيت المعاملات المباشرة ثابتة وكان ⁦x⁩ حلّ ⁦(I − A)x = d⁩، فما الناتج الإجمالي الملائم للطلب ⁦2d⁩؟",
+      "ok": 2,
+      "why": "معادلات التوازن خطية في الناتج والطلب.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "⁦x/2⁩",
+        "احسب ⁦x²⁩ لكل عنصر على حدة",
+        "⁦2x⁩",
+        "⁦x + d⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "نماذج خطية: اقتصاد المدخلات والمخرجات (ليونتيف) والشبكات والموازنة",
+      "q": "أيّ ملاحظة تقلّل موثوقية نموذج المعاملات الثابتة عند مستويات إنتاج مرتفعة؟",
+      "ok": 3,
+      "why": "يفترض النموذج ثبات المدخلات لكل وحدة على امتداد مجال الاستخدام.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "الطلب والناتج مُقاسان بالوحدات نفسها",
+        "تبقى النِّسب المقيسة ثابتة",
+        "تتوازن مجاميع المدخلات والمخرجات",
+        "تتغيّر نسب المدخلات بحدّة عند بلوغ الطاقة الإنتاجية القصوى"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "مصفوفة الاستهلاك",
+      "b": "المدخلات اللازمة لكل دولار من الناتج."
+    },
+    {
+      "f": "نموذج ليونتيف",
+      "b": "⁦x = Ax + d.⁩"
+    },
+    {
+      "f": "معكوس ليونتيف",
+      "b": "⁦(I − A)⁻¹⁩، إجمالي المتطلّبات."
+    },
+    {
+      "f": "النموذج الموسّع",
+      "b": "البصمة ⁦= e·x.⁩"
+    },
+    {
+      "f": "اتزان التدفق",
+      "b": "عند كل عقدة يتساوى التدفق الداخل والتدفق الخارج."
+    },
+    {
+      "f": "نظام متجانس",
+      "b": "⁦Ax = 0.⁩"
+    },
+    {
+      "f": "الطلب النهائي",
+      "b": "الطلب من خارج قطاعات الإنتاج الممثَّلة في النموذج، ويرمز له بـ ⁦d.⁩"
+    },
+    {
+      "f": "الإنتاج الإجمالي",
+      "b": "الإنتاج اللازم لتلبية الطلب النهائي والاستخدام الوسيط في النموذج."
+    },
+    {
+      "f": "الطلب الوسيط",
+      "b": "المدخلات التي تستهلكها عمليات الإنتاج داخل النظام المُمثَّل بالنموذج، ويعبّر عنها ⁦Ax.⁩"
+    },
+    {
+      "f": "قائمة المدخلات المادية للإنتاج",
+      "b": "قائمة بكميات المدخلات المباشرة اللازمة لإنتاج كمية محدّدة من الناتج."
+    },
+    {
+      "f": "دليل القطاع المورِّد",
+      "b": "فهرس صفّ المعامل ⁦aᵢⱼ.⁩"
+    },
+    {
+      "f": "دليل القطاع المنتِج",
+      "b": "فهرس عمود المعامل ⁦aᵢⱼ.⁩"
+    },
+    {
+      "f": "كثافة البصمة البيئية",
+      "b": "الأثر المقدَّر بالنموذج لكل وحدة من إنتاج قطاع ما؛ مثل ⁦kg CO₂⁩ لكل دولار."
+    },
+    {
+      "f": "المتطلبات المباشرة مقابل الإجمالية",
+      "b": "المتطلّبات المباشرة تحصي المدخلات الفورية؛ والمتطلّبات الإجمالية تشمل كذلك المدخلات من المراحل السابقة."
+    },
+    {
+      "f": "الحفظ في وجود تخزين",
+      "b": "يساوي التدفق الداخل مطروحًا منه الخارج معدّل التراكم عند غياب أي مكاسب أو خسائر أخرى."
+    },
+    {
+      "f": "مصفوفة الوقوع",
+      "b": "مصفوفة بعناصر ذات إشارات تبيّن الحواف الموجَّهة التي تدخل كل عقدة أو تخرج منها."
+    },
+    {
+      "f": "التدفق عبر الحدود",
+      "b": "نقل عبر حدود النظام الممثَّل في النموذج، لا بين عقدتين داخليتين."
+    },
+    {
+      "f": "معاملات الموازنة",
+      "b": "أعداد تُضرب بها الصيغ الكيميائية للأنواع من دون تغييرها، لحفظ عدد الذرّات من كل عنصر."
+    },
+    {
+      "f": "فرض ثبات المعاملات",
+      "b": "تُعامل نسب المدخلات على أنها ثابتة في مجال التشغيل المدروس."
+    },
+    {
+      "f": "الإنتاج الإجمالي الممكن",
+      "b": "حلّ يحقّق القيود الممثَّلة في النموذج، مثل الإنتاج غير السالب وحدود الطاقة الإنتاجية."
+    }
+  ]
+}

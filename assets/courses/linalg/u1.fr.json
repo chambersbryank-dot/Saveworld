@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "‖ (3, 4) ‖ est égal...",
+      "opts": [
+        "7",
+        "5",
+        "25",
+        "12"
+      ],
+      "ok": 1,
+      "why": "√(9 + 16) = 5.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "v·w = 0 signifie que les vecteurs sont...",
+      "opts": [
+        "parallèles",
+        "orthogonaux",
+        "égaux",
+        "des vecteurs unitaires"
+      ],
+      "ok": 1,
+      "why": "cos θ = 0, donc θ = 90°.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "Le sous-espace engendré par deux vecteurs non parallèles de ℝ³ est…",
+      "opts": [
+        "un point",
+        "une ligne",
+        "un plan",
+        "tous les ℝ³"
+      ],
+      "ok": 2,
+      "why": "Deux directions linéairement indépendantes engendrent un plan.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "Par quel facteur la norme ‖v‖ est-elle multipliée lorsque l’on double v ?",
+      "opts": [
+        "1",
+        "2",
+        "4",
+        "√2"
+      ],
+      "ok": 1,
+      "why": "‖cv‖ = |c|‖v‖.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "Un technicien de marégraphe se déplace de (4, −1) m puis de (−6, 5) m dans un repère de coordonnées. Quel est son déplacement total ?",
+      "ok": 3,
+      "why": "Ajouter séparément les composantes est et nord.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "(10, −6) m",
+        "(−2, −4) m",
+        "(2, 4) m",
+        "(−2, 4) m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "Que vaut 3(−2, 4) − (1, 5) ?",
+      "ok": 0,
+      "why": "Calculez d’abord le multiple (−6, 12), puis soustrayez composante par composante.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "(−7, 7)",
+        "(−5, 17)",
+        "(−7, 17)",
+        "(−6, 7)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "Un déplacement a pour composantes (−4, 3, 12) m. Quelle distance sépare ses extrémités ?",
+      "ok": 3,
+      "why": "La longueur est √ (16 + 9 + 144) = 13 m.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "11 m",
+        "19 m",
+        "169 m",
+        "13 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "Si v ≠ 0, quel point commun v/‖v‖ a-t-il avec v ?",
+      "ok": 0,
+      "why": "Diviser par une norme positive modifie la longueur sans changer la direction.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "Sa direction",
+        "Son ampleur dans tous les cas",
+        "La direction opposée",
+        "A longueur zéro"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "Quel vecteur dans le plan est perpendiculaire à (5, 2) ?",
+      "ok": 2,
+      "why": "Le produit scalaire vaut −10 + 10 = 0.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "(5, −2)",
+        "(−5, −2)",
+        "(−2, 5)",
+        "(2, 5)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "Si a et b ne sont pas zéro et a·b < 0, comment sont-ils orientés?",
+      "ok": 2,
+      "why": "Le cosinus de leur plus petit angle est négatif.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "Ils doivent être perpendiculaires",
+        "Ils doivent indiquer dans la même direction",
+        "Leur plus petit angle est obtus",
+        "Leur plus petit angle est aigu"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "Le vecteur (4, 3) appartient-il à la droite engendrée par (2, 1) seul ?",
+      "ok": 3,
+      "why": "Deux fois (2, 1) est (4, 2), et le premier élément oblige le multiplicateur à être 2.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "Oui, multiplier par 2",
+        "Oui, multiplier par 3",
+        "Oui, ajouter une deuxième copie de (2, 1) à (4, 3)",
+        "Non"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "Quels sont les deux vecteurs qui couvrent tout le plan ?",
+      "ok": 0,
+      "why": "Seule la première paire n'est pas collinéaire.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "(1, 2) et (2, 1)",
+        "(1, 2) et (2, 4)",
+        "(0, 1) et (0, −3)",
+        "(1, 0) et (−2, 0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "Quel est le produit scalaire de (3, −1) et (2, 4) ?",
+      "ok": 1,
+      "why": "Multipliez les composantes correspondantes et additionnez les produits : 6 − 4 = 2.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "6",
+        "2",
+        "10",
+        "−2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "Si a·b = 7, que vaut (−2a)·b ?",
+      "ok": 2,
+      "why": "Un facteur scalaire appliqué à l’un des deux vecteurs peut être mis en facteur dans le produit scalaire.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "7",
+        "14",
+        "−14",
+        "−7"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "Pour deux vecteurs non nuls de normes 2 et 3, quelle valeur du produit scalaire est impossible ?",
+      "ok": 3,
+      "why": "D’après l’inégalité de Cauchy–Schwarz, la valeur absolue du produit scalaire est au plus 2 × 3.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "0",
+        "−6",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "Si v = (0, 0), que vaut v/‖v‖ ?",
+      "ok": 0,
+      "why": "Son dénominateur est zéro, de sorte que le vecteur zéro ne peut pas être normalisé.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "Indéfini",
+        "(0, 0)",
+        "(1, 0)",
+        "(1, 1)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "Quelle opération produit toujours un scalaire ?",
+      "ok": 1,
+      "why": "On obtient un seul nombre en additionnant les produits des composantes correspondantes.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "Soustraire un vecteur d'un autre",
+        "Produit scalaire",
+        "Ajout de vecteurs de longueur égale",
+        "Étalonnage d'un vecteur"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "Quel ensemble est engendré par une famille vide de vecteurs ?",
+      "ok": 2,
+      "why": "La combinaison linéaire vide a une valeur zéro.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "Le jeu vide",
+        "Ligne A à travers l'origine",
+        "Seul le vecteur zéro",
+        "Chaque vecteur dans l'espace ambiant"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "Sur une carte, les axes de coordonnées sont orientés vers l’est et le nord. Que se passe-t-il si l’on convertit les deux composantes de m en km ?",
+      "ok": 3,
+      "why": "Le changement d’unité applique le même facteur positif aux deux axes.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "La direction tourne",
+        "La longueur double",
+        "Seuls les changements de la composante est",
+        "Les deux composantes et la valeur numérique de la norme sont divisées par 1000 ; la direction ne change pas"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
+      "q": "Deux déplacements de longueur égale pointent dans des directions opposées. Quelle est leur somme vectorielle?",
+      "ok": 0,
+      "why": "Les composantes opposées se compensent exactement.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "Le vecteur zéro",
+        "A vecteur de longueur double",
+        "vecteur unitaire A",
+        "Déplacement perpendiculaire A"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Combinaison linéaire",
+      "b": "c₁v₁ + c₂v₂ + …"
+    },
+    {
+      "f": "Sous-espace engendré",
+      "b": "Toutes les combinaisons linéaires d’une famille de vecteurs."
+    },
+    {
+      "f": "Norme",
+      "b": "‖v‖ = √(v·v)."
+    },
+    {
+      "f": "Produit scalaire",
+      "b": "v·w = Σ vᵢwᵢ = ‖ v ‖ ‖ w ‖ cos θ."
+    },
+    {
+      "f": "Orthogonal",
+      "b": "v·w = 0."
+    },
+    {
+      "f": "Vecteur unitaire",
+      "b": "v/‖v‖."
+    },
+    {
+      "f": "Composante",
+      "b": "La valeur scalaire d'un vecteur le long d'un axe de coordonnées choisi."
+    },
+    {
+      "f": "Repère de coordonnées",
+      "b": "Une origine et des directions organisées utilisées pour exprimer les positions ou les éléments de déplacement."
+    },
+    {
+      "f": "Soustraction de vecteurs",
+      "b": "Ajout de la négation: u − v = u + ( − v)"
+    },
+    {
+      "f": "Déplacement résultant",
+      "b": "Position finale moins position initiale, pas la longueur du chemin suivi."
+    },
+    {
+      "f": "Norme après multiplication par un scalaire",
+      "b": "‖ cv ‖ est égal à la valeur absolue de c fois ‖ v ‖."
+    },
+    {
+      "f": "Vecteur nul",
+      "b": "L'identité additive ayant chaque composant égal à zéro."
+    },
+    {
+      "f": "Vecteurs colinéaires",
+      "b": "Vecteurs sur une ligne à travers l'origine; si l'un n'est pas zéro, l'autre est son multiple scalaire."
+    },
+    {
+      "f": "Signe du produit scalaire",
+      "b": "Pour les vecteurs non nuls, son signe distingue les angles aigus, droits et obtus."
+    },
+    {
+      "f": "Inégalité triangulaire",
+      "b": "‖u + v‖ ≤ ‖u‖ + ‖v‖."
+    },
+    {
+      "f": "Borne de Cauchy–Schwarz",
+      "b": "La valeur absolue de u·v ne peut excéder ‖ u ‖ ‖ v ‖."
+    },
+    {
+      "f": "Unités des composantes",
+      "b": "Les composants vectoriels comparables doivent utiliser des unités compatibles; le produit point multiplie leurs unités."
+    },
+    {
+      "f": "Combinaison linéaire vide",
+      "b": "La somme sans termes, égale au vecteur zéro."
+    },
+    {
+      "f": "Vecteur de coordonnées eᵢ",
+      "b": "vecteur A avec 1 en position i et 0 dans toutes les autres positions."
+    },
+    {
+      "f": "Norme et carré de la norme",
+      "b": "Pour v, la norme carrée est v·v ; la norme est sa racine carrée non négative."
+    }
+  ]
+}

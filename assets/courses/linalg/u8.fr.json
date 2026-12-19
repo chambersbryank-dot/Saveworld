@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "Les valeurs propres d'une matrice triangulaire sont...",
+      "opts": [
+        "ses pivots après échanges",
+        "ses coefficients diagonaux",
+        "tous les 1",
+        "ses sommes de ligne"
+      ],
+      "ok": 1,
+      "why": "det(A − λI) est un produit de termes diagonaux.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "La somme des valeurs propres est égale...",
+      "opts": [
+        "le déterminant",
+        "la trace",
+        "le grade",
+        "n"
+      ],
+      "ok": 1,
+      "why": "Vérification de la trace.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "Si une valeur propre simple a un module strictement plus grand que les autres et que le vecteur initial est bien choisi, quelle valeur estime-t-on par la méthode de la puissance ?",
+      "opts": [
+        "la plus petite valeur propre",
+        "la valeur propre dominante",
+        "le déterminant",
+        "l'inverse"
+      ],
+      "ok": 1,
+      "why": "Les multiplications successives font croître plus vite, ou décroître plus lentement, le mode dominant que les autres modes.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "Les matrices symétriques ont...",
+      "opts": [
+        "valeurs propres complexes",
+        "Valeurs propres réelles et vecteurs propres orthogonaux",
+        "zéro déterminant",
+        "Pas de vecteurs propres"
+      ],
+      "ok": 1,
+      "why": "Théorème spectral.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "Si Av = 3v et que v est non nul, quelle est la valeur propre ?",
+      "ok": 0,
+      "why": "λ est le scalaire qui multiplie v.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "3",
+        "0",
+        "v",
+        "9"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "Pour A = diag (−3, 6), quelles sont les valeurs propres?",
+      "ok": 2,
+      "why": "Les valeurs propres d’une matrice diagonale sont ses coefficients diagonaux.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "0 et 3",
+        "− 18 et 3",
+        "− 3 et 6",
+        "3 et −6"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "Quel vecteur ne peut jamais être un vecteur propre, bien qu’il vérifie Av = λv ?",
+      "ok": 3,
+      "why": "Le vecteur nul vérifie cette égalité de manière triviale ; par définition, un vecteur propre doit être non nul.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "Vecteur A avec un composant zéro",
+        "A vecteur de longueur 2",
+        "vecteur A avec entrées négatives",
+        "Le vecteur zéro"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "Si Av = 0 et que v est non nul, que vaut λ ?",
+      "ok": 3,
+      "why": "Zéro est une valeur propre d'une matrice singulière.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "1",
+        "−1",
+        "Indéfini",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "Si Av = −2v, que devient le vecteur v ?",
+      "ok": 0,
+      "why": "Multiplier par un nombre négatif inverse le sens du vecteur ; ici, la valeur absolue du facteur est 2.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "Son sens est inversé et sa norme est doublée",
+        "Ça prend la moitié du temps sans retourner en arrière",
+        "Il n'est pas modifié",
+        "Ça va à zéro."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "Quelle équation permet de déterminer les valeurs propres de A ?",
+      "ok": 2,
+      "why": "A − λI est alors singulière ; son noyau contient un vecteur non nul.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "Ax = 0 pour tous les x",
+        "Aᵀ = A",
+        "det(A − λI) = 0",
+        "det( A − λ I) = 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "La trace d'une matrice 2 × 2 est 7. Une valeur propre est 2. Qu'est-ce que l'autre?",
+      "ok": 2,
+      "why": "La somme des valeurs propres, comptées avec leur multiplicité, est égale à la trace.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "9",
+        "14",
+        "5",
+        "3.5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "Le déterminant d'une matrice 2 × 2 est 12. Une valeur propre est 3. Quelle est l'autre?",
+      "ok": 3,
+      "why": "Le produit des valeurs propres, comptées avec leur multiplicité, est égal au déterminant.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "9",
+        "15",
+        "36",
+        "4"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "Si Av = − 2v, qu'est-ce que A³v?",
+      "ok": 0,
+      "why": "Trois applications successives multiplient le vecteur par (−2)³.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "−8v",
+        "8v",
+        "−6v",
+        "6v"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "Pour A = [[3, 2], [0, 5] ], qui est un vecteur propre pour λ = 3 ?",
+      "ok": 2,
+      "why": "A(1, 0) = (3, 0) = 3(1, 0).",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "(1, 1)",
+        "(0, 0)",
+        "(1, 0)",
+        "(0, 1)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "Pour A = [[3, 2], [0, 5] ], qui est un vecteur propre pour λ = 5 ?",
+      "ok": 3,
+      "why": "A (1, 1) = (5, 5), exactement cinq fois (1, 1).",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "(1, 0)",
+        "(1, 2)",
+        "(1, −1)",
+        "(1, 1)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "Quel polynôme donne det(A − λI) pour A = [[2, 1], [1, 2]] ?",
+      "ok": 0,
+      "why": "Le déterminant est (2 − λ)² − 1.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "λ² − 4λ + 3",
+        "λ² − 4λ + 4",
+        "λ² + 4λ + 3",
+        "λ² − 3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "Comment trouve-t-on les vecteurs propres associés à un λ donné ?",
+      "ok": 0,
+      "why": "En réécrivant l’équation de définition, on obtient un système homogène.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "Ce sont les vecteurs non nuls de N(A − λI)",
+        "Les colonnes de A − λ I",
+        "La première ligne de A uniquement",
+        "L'espace vide de I"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "Si v est un vecteur propre, 7v est-il aussi un vecteur propre associé à cette valeur propre ?",
+      "ok": 1,
+      "why": "La linéarité donne A (7v) = 7Av = λ (7v).",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "Seulement si λ = 7",
+        "Oui",
+        "Non, les porteurs doivent avoir une longueur 1",
+        "Non, un changement scalaire positif λ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "Quelle propriété est nécessaire pour poser le problème usuel des valeurs propres Av = λv ?",
+      "ok": 2,
+      "why": "L'entrée et la sortie doivent se trouver dans le même espace de coordonnées pour les comparer.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "A doit être inversé",
+        "A doit être symétrique",
+        "A doit être carrée",
+        "A doit être diagonale"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valeurs propres et vecteurs propres",
+      "q": "La réflexion d’axe horizontal envoie (x, y) sur (x, −y). Quelle est la valeur propre associée à la direction verticale ?",
+      "ok": 3,
+      "why": "Le vecteur de base vertical est envoyé sur son opposé.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "0",
+        "1",
+        "2",
+        "−1"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Vecteur propre",
+      "b": "Av = λ v, v ≠ 0."
+    },
+    {
+      "f": "Équation caractéristique",
+      "b": "det( A − λ I) = 0."
+    },
+    {
+      "f": "Vérification par la trace",
+      "b": "Σ λ = trace."
+    },
+    {
+      "f": "Vérification par le déterminant",
+      "b": "Π λ = det A."
+    },
+    {
+      "f": "Méthode de la puissance",
+      "b": "Les itérations normalisées se rapprochent de la droite propre dominante si une valeur propre simple a un module strictement supérieur à tous les autres et que le vecteur initial a une composante dans ce mode."
+    },
+    {
+      "f": "Modes propres de vibration",
+      "b": "Kv = ω²Mv."
+    },
+    {
+      "f": "Sous-espace propre",
+      "b": "N ( A − λ I); comprend zéro et tous les vecteurs propres à cette valeur propre."
+    },
+    {
+      "f": "Multiplicité algébrique",
+      "b": "La multiplicité d'une valeur propre comme racine du polynôme caractéristique."
+    },
+    {
+      "f": "Multiplicité géométrique",
+      "b": "La dimension de l'espace propre correspondant."
+    },
+    {
+      "f": "Test de la valeur propre nulle",
+      "b": "Une matrice carrée admet zéro comme valeur propre si et seulement si elle n’est pas inversible."
+    },
+    {
+      "f": "Vérification d’un vecteur propre",
+      "b": "Calculez Av et confirmez que le résultat complet est un multiple scalaire d'un v non zéro."
+    },
+    {
+      "f": "Signe de la valeur propre et sens du vecteur",
+      "b": "Une valeur propre réelle négative inverse le sens de son vecteur propre ; une valeur propre positive le conserve."
+    },
+    {
+      "f": "Module d’une valeur propre et changement d’échelle",
+      "b": "La valeur absolue est le facteur par lequel les longueurs s'échellent le long de sa valeur propre."
+    },
+    {
+      "f": "Valeurs propres d’une matrice triangulaire",
+      "b": "Les valeurs propres d'une matrice triangulaire sont ses entrées diagonales, comptant des multiplicités."
+    },
+    {
+      "f": "Éléments propres réels d’une rotation",
+      "b": "A la rotation du plan générique n'a pas de vrais vecteurs non nuls; 0° et 180° sont des exceptions."
+    },
+    {
+      "f": "Paire de complexes conjugués",
+      "b": "Pour une matrice réelle, si un λ non réel est une racine de son polynôme caractéristique, son conjugué est aussi."
+    },
+    {
+      "f": "Décalage des valeurs propres par ajout d’un multiple de l’identité",
+      "b": "A + cI conserve chaque vecteur propre de A et remplace la valeur propre λ qui lui est associée par λ + c."
+    },
+    {
+      "f": "Multiple scalaire d’un vecteur propre",
+      "b": "Tout multiple non nul de v reste sur la même droite propre et conserve la même valeur propre."
+    },
+    {
+      "f": "Mode de croissance dominant non dégénéré",
+      "b": "La méthode de la puissance peut révéler l’unique droite propre associée à la valeur propre de plus grand module si le vecteur initial a une composante dans ce mode et que les autres modes ont des modules inférieurs."
+    },
+    {
+      "f": "Vérification de la base de vecteurs propres",
+      "b": "Pour obtenir une base de vecteurs propres, les colonnes de la matrice de passage doivent être des vecteurs propres linéairement indépendants."
+    }
+  ]
+}

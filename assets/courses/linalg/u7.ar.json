@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "في أيّ عدد يُضرب ⁦det⁩ عند تبديل صفّين؟",
+      "opts": [
+        "⁦0⁩",
+        "⁦1⁩",
+        "⁦−1⁩",
+        "⁦2⁩"
+      ],
+      "ok": 2,
+      "why": "تنعكس الإشارة.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "إذا كان ⁦det A = 0⁩، فماذا نستنتج عن ⁦A⁩؟",
+      "opts": [
+        "متعامدة",
+        "غير قابلة للعكس",
+        "متماثلة",
+        "مصفوفة الوحدة"
+      ],
+      "ok": 1,
+      "why": "ليست قابلة للعكس.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "ما محدِّد المصفوفة المثلثية؟",
+      "opts": [
+        "الأثر",
+        "حاصل ضرب عناصر القطر",
+        "صفر",
+        "مجموع عناصر القطر"
+      ],
+      "ok": 1,
+      "why": "يتبقّى حاصل ضرب عناصر القطر عند التوسّع.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "إذا كان ⁦det = 3⁩ لتحويل، فبأيّ معامل تتغيّر المساحة؟",
+      "opts": [
+        "⁦1/3⁩",
+        "⁦3⁩",
+        "⁦9⁩",
+        "⁦√3⁩"
+      ],
+      "ok": 1,
+      "why": "⁦|det A|.⁩",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "ما محدِّد المصفوفة ⁦[[2, 5], [1, 3]]⁩؟",
+      "ok": 3,
+      "why": "حاصلا ضرب عناصر القطرين هما ⁦6⁩ و⁦5⁩، والفرق ⁦1.⁩",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "⁦11⁩",
+        "⁦−1⁩",
+        "⁦6⁩",
+        "⁦1⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "ما محدِّد المصفوفة ⁦[[3, 1], [0, −2]]⁩؟",
+      "ok": 0,
+      "why": "محدِّد المصفوفة المثلثية حاصل ضرب عناصر قطرها.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "⁦−6⁩",
+        "⁦6⁩",
+        "⁦1⁩",
+        "⁦−5⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "مصفوفة محدِّدها ⁦7.⁩ ما محدِّدها بعد تبديل صفّين؟",
+      "ok": 2,
+      "why": "يؤدّي تبديل صفّين مرةً واحدة إلى عكس الإشارة.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "⁦0⁩",
+        "⁦1/7⁩",
+        "⁦−7⁩",
+        "⁦7⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "إذا كان ⁦det A = 3⁩ وضُرب أحد الصفوف في ⁦4⁩، فما المحدِّد الجديد؟",
+      "ok": 3,
+      "why": "ضرب صفّ واحد في عدد يضرب المحدِّد في العدد نفسه.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "⁦3⁩",
+        "⁦7⁩",
+        "⁦48⁩",
+        "⁦12⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "كيف يتأثّر المحدِّد بإضافة ثلاثة أمثال أحد الصفوف إلى صفّ آخر؟",
+      "ok": 0,
+      "why": "إضافة مضاعف صفّ إلى صفّ آخر لا تغيّر المحدِّد.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "لا يغيّره",
+        "يضربه في ⁦3⁩",
+        "يعكس إشارته",
+        "يجعله صفرًا"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "مصفوفة ⁦A⁩ أبعادها ⁦2 × 2⁩ ومحدِّدها ⁦−2.⁩ ما ⁦det(3A)⁩؟",
+      "ok": 0,
+      "why": "عند ضرب كلا الصفّين في المعامل نفسه يُضرب المحدِّد في ⁦3².⁩",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "⁦−18⁩",
+        "⁦−6⁩",
+        "⁦18⁩",
+        "⁦−9⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "إذا كان ⁦det A = 5⁩ و⁦det B = −2⁩، فما قيمة ⁦det(AB)⁩؟",
+      "ok": 2,
+      "why": "محدِّد حاصل ضرب مصفوفتين مربّعتين هو حاصل ضرب محدِّديهما.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "⁦10⁩",
+        "⁦−3⁩",
+        "⁦−10⁩",
+        "⁦3⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "ما قيمة ⁦det(Aᵀ)⁩ إذا كان ⁦det A = −3⁩؟",
+      "ok": 3,
+      "why": "لا يغيّر نقل المصفوفة محدِّدها.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "⁦3⁩",
+        "⁦0⁩",
+        "⁦1/3⁩",
+        "⁦−3⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "إذا كان ⁦det A = −1/2⁩، فما قيمة ⁦det(A⁻¹)⁩؟",
+      "ok": 3,
+      "why": "نضرب ⁦det A⁩ في ⁦det(A⁻¹)⁩ لنحصل على ⁦1.⁩",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "⁦2⁩",
+        "⁦−1/2⁩",
+        "⁦1/2⁩",
+        "⁦−2⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "ما إشارة العامل المرافق في الصف ⁦2⁩ والعمود ⁦3⁩؟",
+      "ok": 0,
+      "why": "معامل الإشارة هو ⁦(−1)⁩ مرفوعًا للأسّ ⁦2 + 3⁩، وهو عدد فردي.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "سالبة",
+        "موجبة",
+        "صفر",
+        "تحدّدها عناصر المصفوفة"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "لماذا نختار صفًا فيه أصفار كثيرة عند التوسّع؟",
+      "ok": 1,
+      "why": "تُضرب عناصر صفّ التوسّع في عواملها المرافقة، فتختفي الحدود الموافقة للأصفار.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "لا يعود ترتيب الصفوف مهمًّا",
+        "كل عنصر صفري يحذف الحدّ الموافق من التوسّع",
+        "تختفي إشارات العوامل المرافقة",
+        "تصبح المحدِّدات الصغيرة معكوسات"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "محدِّد تحويل مستوٍ هو ⁦−4.⁩ كيف تتغيّر مساحة منطقة مساحتها ⁦3⁩ وحدات مربّعة؟",
+      "ok": 2,
+      "why": "اضرب المساحة في ⁦4⁩، واستخدم الإشارة السالبة للدلالة على عكس التوجيه فقط.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "تصبح المساحة ⁦3/4⁩ وحدة مربّعة",
+        "يحفظ كلًا من المساحة والتوجيه",
+        "تصبح المساحة ⁦12⁩ وحدة مربّعة وينعكس التوجيه",
+        "تصبح المساحة ⁦−12⁩ وحدة مربّعة"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "ماذا يعني ⁦det A = 0⁩ لمصفوفة مربّعة؟",
+      "ok": 3,
+      "why": "رتبة المصفوفة المربّعة غير القابلة للعكس أصغر من بُعدها.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "للمصفوفة معكوس",
+        "عناصرها جميعًا صفرية",
+        "يغيّر منقولها إشارة محدِّدها",
+        "يفقد التحويل الخطي بُعدًا واحدًا على الأقل من فضاء المدخلات"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "بموجب قاعدة كرامر لإيجاد ⁦x₂⁩، أيّ عمود يُستبدل بـ ⁦b⁩؟",
+      "ok": 0,
+      "why": "في بسط الصيغة نستبدل العمود الموافق للمعامل المطلوب.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "العمود الثاني من مصفوفة المعاملات",
+        "العمود الأول من مصفوفة المعاملات",
+        "الصف الثاني",
+        "العمود الأخير بصرف النظر عن المتغيّر"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "ما حجم متوازي السطوح الذي تولّده ⁦(1, 0, 0)⁩ و⁦(0, 4, 0)⁩ و⁦(0, 0, −2)⁩؟",
+      "ok": 1,
+      "why": "الحجم هو القيمة المطلقة للمحدِّد ⁦1 × 4 × (−2).⁩",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "⁦2⁩ وحدتان مكعّبتان",
+        "⁦8⁩ وحدات مكعّبة",
+        "⁦−8⁩ وحدات مكعّبة",
+        "⁦7⁩ وحدات مكعّبة"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "المحدِّدات: الخواص والعوامل المرافقة وقاعدة كرامر والحجم",
+      "q": "إذا كان ⁦det A⁩ غير صفري، فكم حلًا لـ ⁦Ax = b⁩ لكل ⁦b⁩؟",
+      "ok": 2,
+      "why": "المصفوفة ⁦A⁩ قابلة للعكس و⁦x = A⁻¹b.⁩",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "لا حلّ أو عدد لا نهائي من الحلول",
+        "حلّان بالضبط",
+        "حلّ واحد بالضبط",
+        "صفر"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "محدد مصفوفة ⁦2 × 2⁩",
+      "b": "⁦ad − bc.⁩"
+    },
+    {
+      "f": "قابلية العكس",
+      "b": "⁦det A ≠ 0.⁩"
+    },
+    {
+      "f": "قاعدة محدد حاصل الضرب",
+      "b": "⁦det(AB) = det A det B.⁩"
+    },
+    {
+      "f": "تبديل صفين",
+      "b": "يعكس الإشارة."
+    },
+    {
+      "f": "قاعدة كرامر",
+      "b": "⁦xᵢ = det Bᵢ/det A.⁩"
+    },
+    {
+      "f": "معامل تغيّر المساحة",
+      "b": "⁦|det A|.⁩"
+    },
+    {
+      "f": "مجال تعريف المحدد",
+      "b": "المحدِّد في هذا المقرّر معرَّف للمصفوفات المربّعة."
+    },
+    {
+      "f": "محدد جزئي",
+      "b": "محدِّد المصفوفة الجزئية الباقية بعد حذف صفّ واحد وعمود واحد."
+    },
+    {
+      "f": "المتمّم الجبري",
+      "b": "المحدِّد الصغير مضروبًا في ⁦(−1)⁩ مرفوعًا إلى مجموع فهرسي الصف والعمود."
+    },
+    {
+      "f": "التوسع بالمتمّمات الجبرية",
+      "b": "اجمع نواتج ضرب عناصر الصف أو العمود المختار في عواملها المرافقة المقابلة."
+    },
+    {
+      "f": "عكس التوجيه",
+      "b": "التحويل الخطي القابل للعكس يعكس التوجيه إذا كان محدِّده سالبًا."
+    },
+    {
+      "f": "حفظ التوجيه",
+      "b": "التحويل الخطي القابل للعكس يحفظ التوجيه إذا كان محدِّده موجبًا."
+    },
+    {
+      "f": "معامل تغيّر الحجم",
+      "b": "القيمة المطلقة للمحدِّد هي معامل تغيّر الحجم في ⁦n⁩ أبعاد تحت التحويل الذي تمثّله مصفوفة مربّعة."
+    },
+    {
+      "f": "صورة حجمها صفر",
+      "b": "تحوّل المصفوفة غير القابلة للعكس المناطق كاملة البُعد إلى بُعد أدنى."
+    },
+    {
+      "f": "محدد مصفوفة مثلثية",
+      "b": "حاصل ضرب عناصر قطر مصفوفة مربّعة مثلثية."
+    },
+    {
+      "f": "أثر ضرب صف في عدد",
+      "b": "ضرب صفّ واحد في عدد يضرب المحدِّد في العدد نفسه."
+    },
+    {
+      "f": "أثر إضافة مضاعف صف",
+      "b": "إضافة مضاعف صفّ آخر لا تغيّر المحدِّد."
+    },
+    {
+      "f": "محدد المنقول",
+      "b": "للمصفوفة ومنقولها المحدِّد نفسه."
+    },
+    {
+      "f": "محدد المعكوس",
+      "b": "إذا كانت ⁦A⁩ قابلة للعكس، كان ⁦det(A⁻¹)⁩ مقلوب ⁦det A.⁩"
+    },
+    {
+      "f": "ضرب المصفوفة كلها في عدد",
+      "b": "لمصفوفة أبعادها ⁦n × n⁩، لدينا ⁦det(cA) = cⁿ det A.⁩"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "מהו הפתרון במודל לאונטיף?",
+      "opts": [
+        "⁦x = Ad⁩",
+        "⁦x = (I − A)⁻¹d⁩",
+        "⁦x = A⁻¹d⁩",
+        "⁦x = d − A⁩"
+      ],
+      "ok": 1,
+      "why": "מבודדים את ⁦x⁩ במשוואה ⁦x = Ax + d.⁩",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models"
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "מה מתארת עמודה ⁦j⁩ של ⁦A?⁩",
+      "opts": [
+        "מה מגזר ⁦j⁩ מוכר",
+        "מה מגזר ⁦j⁩ קונה לכל דולר של תפוקה",
+        "ביקוש סופי",
+        "פליטות"
+      ],
+      "ok": 1,
+      "why": "אלו התשומות ליחידת תפוקה.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models"
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "מהי טביעת רגל סביבתית במודל מורחב?",
+      "opts": [
+        "⁦e·x⁩",
+        "⁦e + x⁩",
+        "⁦det A⁩",
+        "⁦x/e⁩"
+      ],
+      "ok": 0,
+      "why": "כופלים כל מקדם בטביעת הרגל בתפוקה המתאימה ומחברים.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models"
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "לאיזה סוג של בעיה שקול איזון משוואה כימית?",
+      "opts": [
+        "בעיה לא ליניארית",
+        "מערכת משוואות ליניאריות הומוגנית",
+        "דטרמיננטה",
+        "בעיית ערכים עצמיים"
+      ],
+      "ok": 1,
+      "why": "מאזן האטומים נותן ⁦Ax = 0.⁩",
+      "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+      "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations"
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "במודל של שני מגזרים⁦, a₂₁ = 0.3.⁩ מה מודד מקדם זה?",
+      "ok": 2,
+      "why": "השורה מייצגת את המגזר המספק, והעמודה את המגזר המייצר.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "תשומה ממגזר ⁦1⁩ ליחידת תפוקה של מגזר ⁦2⁩",
+        "התפוקה הכוללת של מגזר ⁦1⁩",
+        "תשומה ממגזר ⁦2⁩ ליחידת תפוקה של מגזר ⁦1⁩",
+        "הביקוש הסופי למוצרי מגזר ⁦2⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "איזה וקטור מייצג את הביקוש שמחוץ לענפים שבמודל ⁦x = Ax + d?⁩",
+      "ok": 3,
+      "why": "⁦d⁩ מייצג ביקוש סופי⁦; Ax⁩ מייצג שימוש פנימי.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "⁦x⁩",
+        "⁦Ax⁩",
+        "⁦x − d⁩",
+        "⁦d⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "אם ⁦A = 0⁩ במודל, למה שווה התפוקה הכוללת ⁦x?⁩",
+      "ok": 2,
+      "why": "אין ביקוש לתשומות ביניים שצריך להוסיף.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "⁦2d⁩",
+        "⁦−d⁩",
+        "⁦d⁩",
+        "⁦0⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "מגזר משתמש ב־⁦1/5⁩ מתפוקתו כדי לייצר אותה. אם הביקוש הסופי הוא ⁦40⁩ יחידות, מהי התפוקה הכוללת?",
+      "ok": 3,
+      "why": "פתרו את המשוואה ⁦(1 − 1/5)x = 40.⁩",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "⁦32⁩ יחידות",
+        "⁦40⁩ יחידות",
+        "⁦48⁩ יחידות",
+        "⁦50⁩ יחידות"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "מגזר מייצר ⁦80⁩ יחידות ומשתמש ב־⁦25%⁩ מהן לצרכיו הפנימיים. כמה נותר לביקוש הסופי?",
+      "ok": 0,
+      "why": "השימוש הפנימי הוא ⁦20⁩ יחידות, ולכן נותרות ⁦60.⁩",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "⁦60⁩ יחידות",
+        "⁦20⁩ יחידות",
+        "⁦80⁩ יחידות",
+        "⁦100⁩ יחידות"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "וקטור תפוקה לדוגמה הוא ⁦(10, 30)⁩ בטונות, והמקדמים המתאימים לטביעת הרגל הם ⁦(1, 2)⁩ בקילוגרמים לטונה. מהי טביעת הרגל?",
+      "ok": 2,
+      "why": "משקללים את תפוקות המגזרים⁦: 10 × 1 + 30 × 2 = 70.⁩",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "⁦80 kg⁩",
+        "⁦50 kg⁩",
+        "⁦70 kg⁩",
+        "⁦40 kg⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "איזו פעולה ממירה וקטור תפוקה במודל לטביעת רגל סקלרית לפי שני מקדמים ענפיים שונים?",
+      "ok": 3,
+      "why": "כופלים את התפוקה של כל מגזר במקדם טביעת הרגל שלו.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "חיבור שני הווקטורים",
+        "חלוקה בסך התפוקה",
+        "חישוב הדטרמיננטה של וקטור התפוקה",
+        "מכפלה סקלרית עם וקטור מקדמי טביעת הרגל"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "לצומת נכנסות ספיקות של ⁦12⁩ ושל ⁦8 L/s.⁩ דרך שני מוצאים יוצאות ספיקות ידועות של ⁦5⁩ ושל ⁦7 L/s.⁩ אם אין הצטברות, מהי הספיקה במוצא השלישי?",
+      "ok": 0,
+      "why": "סכום הספיקות הנכנסות הוא ⁦20,⁩ וסכום הספיקות דרך המוצאים הידועים הוא ⁦12.⁩",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-12-graphs-networks-incidence-matrices/",
+      "srcName": "MIT OpenCourseWare, Lecture 12: Graphs, networks, incidence matrices",
+      "opts": [
+        "⁦8 L/s⁩",
+        "⁦12 L/s⁩",
+        "⁦20 L/s⁩",
+        "⁦32 L/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "לצומת נכנסת ספיקה של ⁦10 L/s⁩ ויוצאת ספיקה של ⁦11 L/s.⁩ בהנחה שאין אובדן, מהו קצב ההצטברות הרגעי?",
+      "ok": 0,
+      "why": "קצב ההצטברות הוא הספיקה הנכנסת פחות הספיקה היוצאת.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-12-graphs-networks-incidence-matrices/",
+      "srcName": "MIT OpenCourseWare, Lecture 12: Graphs, networks, incidence matrices",
+      "opts": [
+        "⁦−1 L/s⁩",
+        "⁦+1 L/s⁩",
+        "⁦0 L/s⁩",
+        "⁦21 L/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "כמה אטומי חמצן יש ב־⁦3CO₂?⁩",
+      "ok": 1,
+      "why": "בכל אחת משלוש המולקולות יש שני אטומי חמצן.",
+      "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+      "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations",
+      "opts": [
+        "⁦9⁩",
+        "⁦6⁩",
+        "⁦2⁩",
+        "⁦3⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "איזו רשימת מקדמים שלמים מאזנת את ⁦N₂ + H₂ → NH₃⁩ לפי הסדר הנתון?",
+      "ok": 2,
+      "why": "כדי לאזן שני אטומי חנקן נדרשות ⁦2NH₃,⁩ ובהן שישה אטומי מימן.",
+      "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+      "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations",
+      "opts": [
+        "⁦2, 1, 3⁩",
+        "⁦1, 1, 1⁩",
+        "⁦1, 3, 2⁩",
+        "⁦1, 2, 3⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "מה מותר לשנות כשמאזנים משוואה כימית?",
+      "ok": 3,
+      "why": "המקדמים משנים את הכמויות, לא את הנוסחה הכימית של כל חומר.",
+      "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+      "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations",
+      "opts": [
+        "המספרים התחתיים בנוסחת החומר",
+        "זהות היסודות",
+        "מספר האטומים שמציין המספר התחתון",
+        "המקדמים שלפני הנוסחאות הכימיות"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "מדוע סכום משוואות מאזן הזרימה בצמתים של רשת סגורה בעלת קשתות פנימיות מכוונות הוא אפס?",
+      "ok": 0,
+      "why": "העברות פנימיות מתבטלות כשמחברים את המאזנים בכל המערכת.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-12-graphs-networks-incidence-matrices/",
+      "srcName": "MIT OpenCourseWare, Lecture 12: Graphs, networks, incidence matrices",
+      "opts": [
+        "כל קשת נספרת פעם אחת כזרימה נכנסת ופעם אחת כזרימה יוצאת",
+        "כל ספיקה בנפרד שווה לאפס",
+        "כל קשת נספרת פעמיים כזרימה נכנסת",
+        "אי אפשר לנסח משוואה לרשת"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "אם כל איברי מטריצת הצריכה אי־שליליים וסכום כל עמודה קטן מ־⁦1,⁩ מה אפשר להסיק?",
+      "ok": 1,
+      "why": "סכום העמודה המרבי הוא חסם עליון לרדיוס הספקטרלי.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "⁦A = I⁩",
+        "הרדיוס הספקטרלי שלה קטן מ־⁦1⁩",
+        "הדטרמיננטה שלה שלילית",
+        "היא בהכרח סימטרית"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "אם המקדמים הישירים נשארים קבועים ו־⁦x⁩ פותר את ⁦(I − A)x = d,⁩ מהי התפוקה הכוללת הדרושה לביקוש ⁦2d?⁩",
+      "ok": 2,
+      "why": "משוואות המאזן ליניאריות בתפוקה ובביקוש.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "⁦x/2⁩",
+        "ריבוע כל רכיב של ⁦x,⁩ כלומר ⁦x²⁩ רכיב־רכיב",
+        "⁦2x⁩",
+        "⁦x + d⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מודלים ליניאריים: כלכלת תשומה–תפוקה (לאונטייף), רשתות ואיזון",
+      "q": "איזו תצפית תערער על מהימנותו של מודל עם מקדמים קבועים בהיקפי ייצור גדולים?",
+      "ok": 3,
+      "why": "המודל מניח אותן תשומות ליחידה בכל הטווח שבו משתמשים בו.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "התפוקה והביקוש נמדדים באותן יחידות",
+        "היחסים שנמדדו נותרים יציבים",
+        "סך התשומות וסך התפוקות מתאזנים",
+        "יחסי התשומות משתנים בחדות כשמגיעים לסף הקיבולת"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "מטריצת תשומות",
+      "b": "תשומות לכל דולר של תפוקה."
+    },
+    {
+      "f": "מודל לאונטיף",
+      "b": "⁦x = Ax + d.⁩"
+    },
+    {
+      "f": "הופכית לאונטיף",
+      "b": "⁦(I − A)⁻¹,⁩ המייצגת את סך דרישות התשומה."
+    },
+    {
+      "f": "מודל מורחב",
+      "b": "טביעת רגל ⁦= e·x.⁩"
+    },
+    {
+      "f": "מאזן זרימה",
+      "b": "הספיקה הנכנסת שווה לספיקה היוצאת בכל צומת."
+    },
+    {
+      "f": "מערכת הומוגנית",
+      "b": "⁦Ax = 0.⁩"
+    },
+    {
+      "f": "ביקוש סופי",
+      "b": "ביקוש מחוץ למגזרי הייצור שבמודל, המיוצג על ידי ⁦d.⁩"
+    },
+    {
+      "f": "תפוקה גולמית",
+      "b": "הייצור הדרוש למילוי הביקוש הסופי ולשימוש הביניים הכלול במודל."
+    },
+    {
+      "f": "ביקוש ביניים",
+      "b": "תשומות המשמשות לייצור בתוך המערכת שבמודל, המיוצגות על ידי ⁦Ax.⁩"
+    },
+    {
+      "f": "רשימת תשומות פיזיות לייצור",
+      "b": "רשימת כמויות התשומות הישירות הדרושות להפקת כמות נתונה של תפוקה."
+    },
+    {
+      "f": "אינדקס הענף המספק",
+      "b": "אינדקס השורה של המקדם ⁦aᵢⱼ.⁩"
+    },
+    {
+      "f": "אינדקס הענף המייצר",
+      "b": "אינדקס העמודה של המקדם ⁦aᵢⱼ.⁩"
+    },
+    {
+      "f": "עוצמת טביעת הרגל הסביבתית",
+      "b": "ההשפעה המחושבת ליחידת תפוקה של מגזר, למשל קילוגרם ⁦CO₂⁩ לדולר."
+    },
+    {
+      "f": "תשומות ישירות לעומת סך התשומות",
+      "b": "דרישות ישירות מונות תשומות מיידיות; הדרישות הכוללות כוללות גם תשומות משלבים קודמים בשרשרת הייצור."
+    },
+    {
+      "f": "שימור בנוכחות אגירה",
+      "b": "בהיעדר תוספות ואובדנים אחרים, הספיקה הנכנסת פחות הספיקה היוצאת שווה לקצב ההצטברות."
+    },
+    {
+      "f": "מטריצת היארעות",
+      "b": "מטריצה עם סימנים המתעדת אילו קשתות מכוונות נכנסות לכל צומת או יוצאות ממנו."
+    },
+    {
+      "f": "זרימה דרך הגבול",
+      "b": "מעבר דרך גבול המערכת שבמודל ולא בין שני צמתים פנימיים."
+    },
+    {
+      "f": "מקדמי איזון",
+      "b": "מספרים המכפילים נוסחאות כימיות שאינן משתנות, כדי לשמר את מספר האטומים מכל סוג."
+    },
+    {
+      "f": "הנחת המקדמים הקבועים",
+      "b": "יחסי התשומות נחשבים לקבועים בטווח הפעולה הנבדק."
+    },
+    {
+      "f": "תפוקה גולמית אפשרית",
+      "b": "פתרון התואם לאילוצים, כגון ייצור בכמויות אי־שליליות ומגבלות קיבולת כשהן נכללות במודל."
+    }
+  ]
+}
