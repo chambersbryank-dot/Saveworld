@@ -135,9 +135,9 @@ html body.pranjay .oe.oe-failed .oe-stage,html body.pranjay .oe.oe-failed .oe-ca
 html body.pranjay .oe .oe-main,
 html body.pranjay .oe .oe-stage,
 html body.pranjay .oe{scroll-margin-block-start:8rem}
-html body.pranjay .oe .oe-guide-nav,
 html body.pranjay .oe .oe-guide-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.45rem;margin-block:.65rem}
 html body.pranjay .oe .oe-guide-model{margin:.3rem 0 .55rem;font-size:.82rem;color:var(--oe-ink);background:var(--oe-line);border-radius:.6rem;padding:.22rem .65rem;width:fit-content}
+html body.pranjay .oe .oe-guide-model[hidden]{display:none}
 html body.pranjay .oe .oe-guide-pane{min-inline-size:0;overflow-wrap:anywhere}
 html body.pranjay .oe .oe-guide-pane[hidden],
 html body.pranjay .oe .oe-guide-pane [hidden],
@@ -156,7 +156,6 @@ html body.pranjay .oe .oe-guide-image{margin:.45rem auto;text-align:center}
 html body.pranjay .oe .oe-guide-image img{display:block;margin:auto;max-inline-size:min(100%,13rem);block-size:auto}
 html body.pranjay .oe .oe-guide-image figcaption{font-size:.82rem}
 html body.pranjay .oe .oe-guide-status:empty{display:none}
-html body.pranjay .oe .oe-guide-nav [aria-pressed=true],
 html body.pranjay .oe .oe-guide-pane [aria-pressed=true]{font-weight:750!important;background:var(--oe-line)!important}
 /* Mission names must remain intact, even when their translated descriptions wrap. */
 html body.pranjay .oe .oe-guide-cell .oe-pill{display:block;max-inline-size:100%;white-space:normal;overflow-wrap:normal;word-break:normal}
@@ -167,8 +166,7 @@ html body.pranjay .oe.oe-guided .oe-stage .oe-note{display:none}
   html body.pranjay .oe.oe-guided .oe-stage{padding:.45rem}
   html body.pranjay .oe.oe-guided .oe-key{display:none}
   html body.pranjay .oe .oe-guide-pane{padding:.65rem;font-size:.94rem}
-  html body.pranjay .oe .oe-guide-pane .oe-pill,
-  html body.pranjay .oe .oe-guide-nav .oe-pill{font-size:.88rem!important;padding:.46em .7em!important}
+  html body.pranjay .oe .oe-guide-pane .oe-pill{font-size:.88rem!important;padding:.46em .7em!important}
   html body.pranjay .oe .oe-guide-pair{grid-template-columns:repeat(auto-fit,minmax(min(100%,8.5rem),1fr))}
   html body.pranjay .oe .oe-guide-pane .oe-facts{grid-template-columns:1fr}
 }
