@@ -1,0 +1,435 @@
+{
+ "title": "Global Fishing Watch: ¿qué significa «75 % oculto»?",
+ "lead": "En 60 minutos, estudiantes de 11 a 14 años usan datos reales de un estudio revisado por pares en Nature para trabajar porcentajes, intervalos y razones. Luego reescriben un titular para no ir más allá de los resultados.",
+ "glance": [
+  [
+   "Materia",
+   "Ciencias de la Tierra y del espacio (impacto humano en el océano, observación desde el espacio), con matemáticas (porcentajes, intervalos y razones)"
+  ],
+  [
+   "Edad y curso",
+   "De 11 a 14 años, de 6.º de Primaria a 2.º de ESO (cursos 6 a 8 en Estados Unidos)"
+  ],
+  [
+   "Tiempo",
+   "60 minutos en clase, unos 15 minutos de preparación"
+  ],
+  [
+   "Qué incluye",
+   "Guía docente, plan con tiempos, dos páginas del alumnado con una tabla de datos reales, opciones de apoyo, rúbrica, clave de respuestas, estándares y fuentes. PDF y Word editable."
+  ],
+  [
+   "Materiales",
+   "Tareas del alumnado impresas o proyectadas, lápices, calculadoras"
+  ],
+  [
+   "Seguridad",
+   "Solo en el aula. Sin necesidades especiales de seguridad."
+  ],
+  [
+   "Prueba en el aula",
+   "Aún no probada en el aula."
+  ]
+ ],
+ "big_question": "Un titular afirma: «El 75 % de los buques pesqueros industriales del mundo están ocultos». ¿Ocultos para quién? ¿Cómo lo sabemos? ¿Podemos fiarnos de esa cifra?",
+ "goals": [
+  "Explicar cómo se combinaron los satélites, las señales GPS de los buques y el aprendizaje automático para detectar barcos que no aparecen en mapas públicos.",
+  "Trabajar con porcentajes, intervalos y razones a partir de los datos reales del estudio.",
+  "Reescribir un titular para que refleje lo que midió el estudio, indicando quién hizo el recuento, dónde y cuándo."
+ ],
+ "success": [
+  "Sé explicar qué significa «sin seguimiento público» y qué no significa.",
+  "Sé calcular un intervalo de buques a partir de un intervalo de porcentajes.",
+  "Sé reescribir un titular con una cifra, un lugar y una limitación."
+ ],
+ "background": [
+  [
+   "La organización y su objetivo",
+   "Oceana, SkyTruth y Google fundaron Global Fishing Watch en 2015. En junio de 2017 se convirtió en una organización internacional independiente sin ánimo de lucro [3]. Según la organización, el océano sigue siendo la parte menos observada del planeta. Genera información sobre la actividad humana en el mar y la comparte de forma pública y gratuita [3]."
+  ],
+  [
+   "Qué hizo el estudio",
+   "Global Fishing Watch dirigió el estudio con investigadores de la University of Wisconsin-Madison, Duke University, UC Santa Barbara y SkyTruth. Combinaron imágenes de satélite, datos GPS de buques y modelos de aprendizaje profundo para cartografiar buques industriales e instalaciones energéticas mar adentro en aguas costeras entre 2017 y 2021 [1][2]. Analizaron 2 millones de gigabytes de imágenes de aguas de seis continentes donde se concentra más de tres cuartas partes de la actividad industrial [2]."
+  ],
+  [
+   "Qué encontró el estudio",
+   "El artículo indica que entre el 72 y el 76 % de los buques pesqueros industriales del mundo no aparecen en los sistemas públicos de seguimiento. Estos tampoco registran entre el 21 y el 30 % de la actividad de los buques de transporte y del sector energético [1]. La pesca cayó un 12 ± 1 % al inicio de la pandemia de COVID-19, en 2020, y en 2021 aún no había recuperado el nivel anterior [1]. En 2021, los aerogeneradores superaron en número a las instalaciones petroleras [1]. Según la nota de prensa, de cada 10 buques pesqueros detectados, siete estaban en Asia y uno en Europa [2]."
+  ],
+  [
+   "Qué significa «sin seguimiento público» y qué no",
+   "No todos los barcos deben transmitir su posición por ley. Los que no aparecen en los sistemas públicos se conocen como «flota oscura» [2]. El equipo detectó muchos de esos pesqueros en áreas marinas protegidas [2]. El estudio muestra actividad, no qué barcos infringieron normas. El grupo que dirigió el estudio redactó la nota de prensa; el artículo es la fuente revisada por pares [1][2]."
+  ]
+ ],
+ "words": [
+  [
+   "buque pesquero industrial",
+   "Un barco de pesca grande, a diferencia de una embarcación local pequeña.",
+   "[1]"
+  ],
+  [
+   "seguimiento público",
+   "Su posición puede consultarse en sistemas de seguimiento abiertos a todo el mundo.",
+   "[1][2]"
+  ],
+  [
+   "flota oscura",
+   "Buques que no aparecen en los sistemas públicos de seguimiento.",
+   "[2]"
+  ],
+  [
+   "aprendizaje automático",
+   "Enseñar a un ordenador a encontrar patrones con muchos ejemplos.",
+   "[2]"
+  ],
+  [
+   "intervalo",
+   "Valores inferior y superior que expresan incertidumbre, como del 72 al 76 %.",
+   "[1]"
+  ]
+ ],
+ "mistakes": [
+  "«Sin seguimiento público» no equivale a «ilegal». No todos los barcos deben transmitir su posición por ley [2].",
+  "No es el 75 % de todos los barcos: son los pesqueros industriales de las aguas costeras estudiadas de 2017 a 2021 [1][2].",
+  "El 75 % no es exacto: el artículo da un intervalo del 72 al 76 %; la nota dice «alrededor del 75 %» [1][2].",
+  "No suméis variaciones de grupos distintos. El descenso mundial está entre el 8 % de China y el 14 % del resto del mundo, no es del 22 % [2]."
+ ],
+ "prereq": "Calcular el porcentaje de una cantidad, trabajar con intervalos y comparar razones.",
+ "plan": [
+  [
+   "Implicar",
+   "7",
+   "Escribid el titular en la pizarra. ¿Quién se «oculta»? ¿Por qué cuesta medir ese 75?",
+   "El alumnado propone ideas y las justifica."
+  ],
+  [
+   "Explorar",
+   "15",
+   "Repartid la página A. En la tarea 1 convierten porcentajes en un intervalo de buques y cambian las unidades del volumen de datos.",
+   "Las parejas comparan los cálculos completados."
+  ],
+  [
+   "Explicar",
+   "10",
+   "Presentad el grupo y el estudio [1][2][3]. Distinguid señales GPS e imágenes de satélite.",
+   "Explican con sus palabras cómo detectar un barco sin GPS."
+  ],
+  [
+   "Profundizar",
+   "16",
+   "Asignad las tareas 2 (razones y variaciones) y 3 (reescribir el titular).",
+   "Calculan los recuentos esperados y contrastan el titular con las fuentes."
+  ],
+  [
+   "Evaluar",
+   "12",
+   "Asignad la tarea final y volved a la gran pregunta.",
+   "Redactan un titular corregido con dos cifras citadas y una limitación."
+  ]
+ ],
+ "prep": [
+  "Imprimid las páginas A y B para cada estudiante o proyectadlas. Guardad las respuestas hasta que terminen.",
+  "Abrid una vez el resumen del artículo y la nota de prensa [1][2]."
+ ],
+ "short": "En 30 minutos: tarea 1 y tarea final. En dos clases: en la segunda, preparan un cartel sobre cómo un satélite puede detectar un barco sin señal GPS.",
+ "support": [
+  [
+   "Necesita más apoyo",
+   "Dad las operaciones ya planteadas con las cifras colocadas. Proponed este inicio: «El estudio encontró… en… desde… hasta…». Permitid la calculadora."
+  ],
+  [
+   "Preparado para un reto mayor",
+   "Si la pesca cayó un 8 % en China, un 14 % fuera de China y un 12 % en todo el mundo, ¿qué proporción de la pesca inicial correspondía a China? Probad distintos valores y comprobadlos. Después, ved qué ocurre con el «12 ± 1» del artículo [1]."
+  ],
+  [
+   "Alumnado plurilingüe",
+   "Enseñad antes, con imágenes, las palabras barco, satélite, mapa, ocultar y océano. Aceptad esquemas rotulados y respuestas cortas."
+  ],
+  [
+   "Formas de mostrar lo aprendido",
+   "Respuesta escrita, explicación oral de un minuto o titular corregido con un boceto de mapa rotulado. Usad la misma rúbrica en todos los casos."
+  ]
+ ],
+ "rubric": {
+  "head": [
+   "Criterio",
+   "Destacado (3)",
+   "Seguro (2)",
+   "En desarrollo (1)"
+  ],
+  "rows": [
+   [
+    "Porcentajes e intervalos",
+    "Calcula bien ambos extremos de los intervalos de buques con y sin seguimiento, e incluye las unidades.",
+    "Hay un error.",
+    "Falta el método."
+   ],
+   [
+    "Razones y variaciones",
+    "Son correctos los recuentos previstos, el cálculo de 88 y del 6 % y el razonamiento «entre el 8 y el 14 %».",
+    "Hay un error.",
+    "Falta el método."
+   ],
+   [
+    "Reescribir el titular",
+    "Indica quién hizo el recuento, dónde, cuándo y una limitación, y no dice «ilegal».",
+    "Falta un elemento.",
+    "El titular no cambia."
+   ]
+  ]
+ },
+ "planet": {
+  "people": "Los datos abiertos pueden ayudar a gobiernos, equipos de investigación y comunidades a ver dónde podrían estar entrando los buques industriales en las zonas de pesca artesanal [2], y así proteger el sustento de quienes viven de esa pesca.",
+  "nature": "El equipo detectó muchos pesqueros sin seguimiento público dentro de áreas marinas protegidas [2]. Global Fishing Watch considera que observar la actividad humana en el mar es un paso hacia un uso justo y sostenible del océano [3]. Una mayor transparencia y equidad beneficia tanto a las familias pesqueras como a la vida marina."
+ },
+ "alignment": [
+  [
+   "CCSS 6.RP.A.3",
+   "Use ratio and rate reasoning to solve real-world and mathematical problems, e.g., by reasoning about tables of equivalent ratios, tape diagrams, double number line diagrams, or equations.",
+   "Fuerte",
+   "Tareas 1 y 2 (porcentajes, intervalos y razones)."
+  ],
+  [
+   "CCSS RST.6-8.8",
+   "Distinguish among facts, reasoned judgment based on research findings, and speculation in a text.",
+   "Fuerte",
+   "Tarea 3 (distinguir lo que se midió de lo que afirma el titular)."
+  ],
+  [
+   "CCSS RST.6-8.1",
+   "Cite specific textual evidence to support analysis of science and technical texts.",
+   "Fuerte",
+   "La tarea final pide dos datos citados."
+  ],
+  [
+   "NGSS MS-ESS3-3",
+   "Apply scientific principles to design a method for monitoring and minimizing a human impact on the environment.",
+   "Parcial",
+   "Se trata un método real para vigilar un impacto humano en el océano. No se diseña ni se prueba un método propio."
+  ]
+ ],
+ "alignment_note": "Fuerte significa un objetivo principal de la clase. Parcial significa que solo se trata una parte del estándar, y la tabla dice cuál. El texto de los estándares se cita en inglés de nextgenscience.org y thecorestandards.org [4][5][6].",
+ "sources": [
+  [
+   "Satellite mapping reveals extensive industrial activity at sea (Nature, 2024)",
+   "Paolo y colaboradores",
+   "https://doi.org/10.1038/s41586-023-06825-8",
+   "Resumen consultado en Europe PMC; cifras citadas fielmente."
+  ],
+  [
+   "New research harnesses AI and satellite imagery to reveal the expanding footprint of human activity at sea (January 3, 2024)",
+   "Global Fishing Watch",
+   "https://globalfishingwatch.org/press-release/new-research-harnesses-ai-and-satellite-imagery-to-reveal-the-expanding-footprint-of-human-activity-at-sea/",
+   "Nota de prensa del grupo que dirigió el estudio; datos citados fielmente."
+  ],
+  [
+   "A Vision for Our Global Ocean (About us)",
+   "Global Fishing Watch",
+   "https://globalfishingwatch.org/about-us/",
+   "Datos de la organización citados fielmente."
+  ],
+  [
+   "MS-ESS3-3 Earth and Human Activity",
+   "NGSS Lead States, nextgenscience.org",
+   "https://www.nextgenscience.org/pe/ms-ess3-3-earth-and-human-activity",
+   "Texto del estándar citado para la alineación"
+  ],
+  [
+   "Common Core State Standards: English Language Arts, Science and Technical Subjects, Grades 6-8 (RST.6-8.1, RST.6-8.7, RST.6-8.8)",
+   "Common Core State Standards Initiative",
+   "https://www.thecorestandards.org/ELA-Literacy/RST/6-8/",
+   "Texto del estándar citado para la alineación"
+  ],
+  [
+   "Common Core State Standards: Mathematics, Grade 6, Ratios and Proportional Relationships (6.RP.A.3)",
+   "Common Core State Standards Initiative",
+   "https://www.thecorestandards.org/Math/Content/6/RP/",
+   "Texto del estándar citado para la alineación"
+  ]
+ ],
+ "site_links": [
+  [
+   "Global Fishing Watch: la página de la clase, con sus cinco W y sus fuentes",
+   "es/Global_Fishing_Watch.html"
+  ]
+ ],
+ "further": "La ficha solo usa el resumen del artículo [1]. La nota [2] es del grupo que dirigió el estudio: comparad sus redondeos con los intervalos, como en la tarea 1. Del 72 al 76 % concuerda con «alrededor del 75 %». Para la actividad de transporte y energía que no se registra, la nota dice «más del 25 %» y el artículo, del 21 al 30 %. Usamos las cifras del artículo.",
+ "page": "Global_Fishing_Watch.html",
+ "version": "2.1",
+ "sources_checked": "18 de diciembre de 2026",
+ "plan_minutes": 60,
+ "student_pages": [
+  {
+   "title": "Página A del alumnado: el estudio en cifras",
+   "blocks": [
+    {
+     "namedate": 1
+    },
+    {
+     "p": "Las cifras proceden de las fuentes entre corchetes. Cuando una tarea dice «de práctica», la cifra se ha inventado para esta clase."
+    },
+    {
+     "table": {
+      "head": [
+       "Hallazgo (estudio de 2017 a 2021)",
+       "Cifra",
+       "Fuente"
+      ],
+      "rows": [
+       [
+        "Buques pesqueros industriales sin seguimiento público",
+        "Del 72 al 76 % (alrededor del 75 %)",
+        "[1][2]"
+       ],
+       [
+        "Actividad de los buques de transporte y del sector energético sin seguimiento público",
+        "Del 21 al 30 %",
+        "[1]"
+       ],
+       [
+        "Caída de la pesca al inicio de la pandemia, en 2020",
+        "12 ± 1 % (China: 8 %; resto: 14 %)",
+        "[1][2]"
+       ],
+       [
+        "Buques pesqueros detectados en Asia y Europa, de cada 10",
+        "7 en Asia, 1 en Europa",
+        "[2]"
+       ],
+       [
+        "Imágenes de satélite analizadas",
+        "2 millones de gigabytes",
+        "[2]"
+       ]
+      ],
+      "cls": "ts-table ts-data"
+     }
+    },
+    {
+     "h": "Tarea 1: porcentajes e intervalos"
+    },
+    {
+     "ol": [
+      "Datos de práctica: en una zona portuaria hay 200 buques pesqueros industriales. Si entre el 72 y el 76 % no tienen seguimiento público, ¿cuántos quedan sin seguimiento? ¿Cuántos sí tienen seguimiento?",
+      "¿Por qué el artículo da un intervalo y la nota de prensa dice «alrededor del 75 %»? ¿Qué conviene más para un científico? ¿Y para un titular?",
+      "Convierte 2 millones de gigabytes en terabytes (1 terabyte = 1.000 gigabytes). ¿Qué te dice el resultado sobre por qué hizo falta un ordenador?"
+     ]
+    },
+    {
+     "writing": 4
+    },
+    {
+     "h": "Tarea 2: razones y variaciones"
+    },
+    {
+     "ol": [
+      "De cada 10 buques pesqueros detectados, 7 estaban en Asia y 1 en Europa. Si un recuento de práctica detectara 500 buques, ¿cuántos esperarías en cada región? ¿Cuántas veces mayor es la cantidad en Asia?",
+      "Datos de práctica: antes de la pandemia, la pesca era de 100 unidades y cayó un 12 %. ¿En qué valor quedó? Si en 2021 solo hubiera subido hasta 94, ¿en qué porcentaje seguiría por debajo del nivel anterior?",
+      "En China, la pesca cayó un 8 %, y en el resto del mundo, un 14 %. ¿Por qué tiene sentido que la caída mundial fuera del 12 %? ¿Podría haber sido del 22 %?"
+     ]
+    },
+    {
+     "writing": 4
+    }
+   ]
+  },
+  {
+   "title": "Página B del alumnado: reescribe el titular y responde a la gran pregunta",
+   "blocks": [
+    {
+     "namedate": 1
+    },
+    {
+     "h": "Tarea 3: reescribe el titular"
+    },
+    {
+     "ol": [
+      "El titular dice: «El 75 % de los buques pesqueros industriales del mundo están ocultos». Subraya lo que hay que comprobar: «ocultos», «industriales», «del mundo» y «75 %».",
+      "¿Quién hizo el recuento, dónde y cuándo? Usa las fuentes.",
+      "Reescribe el titular para que las fuentes respalden cada parte. Después, indica quién redactó la nota de prensa y quién publicó el artículo [1][2]."
+     ]
+    },
+    {
+     "writing": 6
+    },
+    {
+     "h": "Tarea final: responde a la gran pregunta"
+    },
+    {
+     "ol": [
+      "Escribe un titular corregido y una frase que lo justifique. Incluye dos cifras con sus números de fuente y una limitación."
+     ]
+    },
+    {
+     "writing": 5
+    }
+   ]
+  }
+ ],
+ "answers_blocks": [
+  {
+   "p": "Solo para el profesorado. Guardad la clave de respuestas al repartir las páginas del alumnado."
+  },
+  {
+   "h": "Tarea 1"
+  },
+  {
+   "ol": [
+    "200 × 0,72 = 144 y 200 × 0,76 = 152. Así, entre 144 y 152 no tienen seguimiento público. Con seguimiento: de 200 − 152 = 48 a 200 − 144 = 56, es decir, entre 48 y 56.",
+    "El artículo expresa la incertidumbre con un intervalo, del 72 al 76 % [1], más útil en ciencia. La nota lo redondea a «alrededor del 75 %» [2], más fácil de decir y recordar, pero pierde el intervalo.",
+    "2.000.000 ÷ 1.000 = 2.000 terabytes. Son demasiados datos para examinarlos a mano, por lo que el equipo usó aprendizaje automático para detectar los buques [2]."
+   ]
+  },
+  {
+   "h": "Tarea 2"
+  },
+  {
+   "ol": [
+    "500 × 0,7 = 350 en Asia y 500 × 0,1 = 50 en Europa. La cifra de Asia es 7 veces la de Europa.",
+    "100 × (1 − 0,12) = 88. 100 − 94 = 6: un 6 % por debajo del nivel anterior [1].",
+    "La cifra mundial combina las dos regiones: debe quedar entre el 8 y el 14 %, como ocurre con el 12 % [2]. No podría ser el 22 %, que supera ambas cifras. Las variaciones porcentuales de grupos distintos no se suman."
+   ]
+  },
+  {
+   "h": "Tarea 3"
+  },
+  {
+   "ol": [
+    "Hay que comprobar los cuatro elementos.",
+    "Global Fishing Watch dirigió el estudio con socios universitarios. Se usaron imágenes de satélite, datos GPS y aprendizaje profundo. Abarcó las aguas costeras de seis continentes, donde se concentra más de tres cuartas partes de la actividad industrial, entre 2017 y 2021 [1][2].",
+    "Por ejemplo: «Un estudio en Nature sobre aguas costeras de 2017 a 2021 halló que entre el 72 y el 76 % de los buques pesqueros industriales no tenían seguimiento público». Global Fishing Watch redactó la nota de prensa [2]. El artículo se publicó en Nature, una revista con revisión por pares [1]."
+   ]
+  },
+  {
+   "h": "Tarea final (respuesta sólida)"
+  },
+  {
+   "p": "Un estudio de aguas costeras entre 2017 y 2021 halló que entre el 72 y el 76 % de los buques pesqueros industriales no tenían seguimiento público [1]. El equipo analizó 2 millones de gigabytes de imágenes de satélite [2]. Una limitación: «sin seguimiento público» no significa «ilegal», porque no todos los barcos tienen la obligación de transmitir su posición [2]."
+  }
+ ],
+ "rubric_intro": "Puntuad cada fila de 1 a 3. Usad las filas como guía para la conversación, no como nota de toda la clase.",
+ "endorse_note": "Esta ficha no ha sido revisada ni respaldada por Global Fishing Watch, los autores del estudio, Nature ni las organizaciones NGSS y Common Core.",
+ "design": "Planificada hacia atrás a partir de los objetivos (Understanding by Design). Impartida en cinco fases (modelo 5E). El apoyo y el reto siguen las CAST Universal Design for Learning Guidelines. El contraste del texto cumple WCAG 2.2 nivel AA.",
+ "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "extension": {
+  "notes": "Opcional: el alumnado abre el mapa gratuito de Global Fishing Watch (sin cuenta) y mira la capa de pesca aparente cerca de una costa. ¿Qué no puede mostrar el mapa?",
+  "line": "Mapa público de Global Fishing Watch: actividad pesquera aparente y actividad de los buques en el mar. Gratis y sin cuenta. Para la ampliación opcional.",
+  "url": "https://globalfishingwatch.org/map"
+ },
+ "extension_required": true,
+ "lang": "es",
+ "slug": "global-fishing-watch-satellite-fishing-vessels-lesson-es",
+ "keywords": [
+  "ficha docente",
+  "plan de clase",
+  "ESO",
+  "11-14 años",
+  "clase de 60 minutos",
+  "Global Fishing Watch",
+  "pesca industrial",
+  "observación por satélite",
+  "porcentajes",
+  "razones",
+  "NGSS",
+  "Common Core"
+ ]
+}
