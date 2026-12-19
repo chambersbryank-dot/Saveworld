@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""SEO step 3 (Dec 18, 2026): Future Programs page and the seven "Click here" anchors.
+"""Future Programs page (SEO step 3, then the Dec 19 polish) and the seven "Click here" anchors.
 
 The Undergraduate menu on each page has five "Coming Soon" labels. This replaces
 only that block, inside <ul id="spn-courses">, with one link to Future_Programs.html.
@@ -7,12 +7,18 @@ It does not rebuild the nav, and it does not edit the language switch row.
 
 Re-running rebuilds the six Future_Programs.html pages from Editorial_Policy.html,
 then applies the same menu splice again. Do not run scripts/build-home-nav.py.
+
+Dec 19 polish: Earth watermark opacity 0.24, professional preview layout, Aerospace
+B.S. course cards for the eight approved Template+ STEM courses, clickable Formula
+Help links, and a contrast fix on the page buttons. Use --pages-only to rebuild
+just the six Future_Programs.html pages and their current-page menu mark.
 """
 import glob
 import html
 import json
 import os
 import re
+import sys
 import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -20,7 +26,9 @@ os.chdir(ROOT)
 
 LANGS = ('en', 'fr', 'es', 'ar', 'it', 'he')
 SITE = 'https://www.savingplanets.com/'
-TODAY = '2026-12-18'
+TODAY = '2026-12-19'
+PUBLISHED = '2026-12-18'
+COURSES_CSS = '20261208a'
 OG = 'https://media.savingplanets.com/assets/og/share/x59-sunrise-20261129.jpg'
 E = lambda s: html.escape(s, quote=False)
 EQ = lambda s: html.escape(s, quote=True)
@@ -44,20 +52,28 @@ STUDIES = {
     'he': 'לימודים',
 }
 DESC = {
-    'en': 'Five free self-study paths are planned: environmental science, marine biology, geospatial science, conservation biology, and water resources.',
-    'fr': 'Cinq parcours gratuits d’autoformation sont prévus : environnement, biologie marine, science géospatiale, conservation et ressources en eau.',
-    'es': 'Cinco rutas gratuitas de autoestudio previstas: ciencias ambientales, biología marina, ciencia geoespacial, conservación y recursos hídricos.',
-    'ar': 'خمسة مسارات تعلّم ذاتي مجانية قيد الإعداد: علوم البيئة، والأحياء البحرية، والجغرافيا المكانية، والحفظ، والموارد المائية.',
-    'it': 'Cinque percorsi gratuiti di autoapprendimento previsti: scienze ambientali, biologia marina, scienza geospaziale, conservazione e risorse idriche.',
-    'he': 'חמישה מסלולי לימוד עצמי בחינם בדרך: מדעי הסביבה, ביולוגיה ימית, מדע גאו-מרחבי, שימור ומשאבי מים.',
+    'en': 'Start learning today. Eight free STEM courses are open now, and five new self-study paths are on the way.',
+    'fr': 'Commencez dès aujourd’hui. Huit cours STEM gratuits sont ouverts, et cinq nouveaux parcours arrivent.',
+    'es': 'Empiece a aprender hoy. Ocho cursos STEM gratuitos ya están abiertos, y llegan cinco rutas nuevas.',
+    'ar': 'ابدؤوا التعلّم اليوم. ثمانية مقررات مجانية مفتوحة الآن، وخمسة مسارات جديدة في الطريق.',
+    'it': 'Iniziate a imparare oggi. Otto corsi STEM gratuiti sono aperti, e arrivano cinque nuovi percorsi.',
+    'he': 'התחילו ללמוד היום. שמונה קורסי STEM בחינם פתוחים עכשיו, וחמישה מסלולים חדשים בדרך.',
 }
 LEAD = {
-    'en': 'Five free self-study paths are on the way. None of them is open yet. The aerospace engineering path is open now.',
-    'fr': 'Cinq parcours d’autoformation gratuits arrivent. Aucun n’est ouvert pour le moment. Le parcours de génie aérospatial est ouvert.',
-    'es': 'Van en camino cinco rutas gratuitas de autoestudio. Ninguna está abierta todavía. La ruta de ingeniería aeroespacial ya está abierta.',
-    'ar': 'خمسة مسارات تعلّم ذاتي مجانية في الطريق. لا شيء منها مفتوح بعد. مسار هندسة الطيران والفضاء مفتوح الآن.',
-    'it': 'Sono in arrivo cinque percorsi gratuiti di autoapprendimento. Nessuno è ancora aperto. Il percorso di ingegneria aerospaziale è aperto.',
-    'he': 'חמישה מסלולי לימוד עצמי בחינם בדרך. אף אחד מהם עוד לא פתוח. מסלול הנדסת האווירונאוטיקה והחלל פתוח עכשיו.',
+    'en': 'Come learn with us. Five free self-study paths are on the way, and you can start today with the aerospace engineering path and the STEM courses below. Each one is written to help you understand the science, try the ideas, and see how they serve a living planet.',
+    'fr': 'Venez apprendre avec nous. Cinq parcours d’autoformation gratuits arrivent, et vous pouvez commencer dès aujourd’hui avec le parcours de génie aérospatial et les cours ci-dessous. Chacun est écrit pour vous aider à comprendre les sciences, à essayer les idées, et à voir comment elles servent une planète vivante.',
+    'es': 'Venga a aprender con nosotros. Van en camino cinco rutas gratuitas de autoestudio, y puede empezar hoy con la ruta de ingeniería aeroespacial y los cursos de abajo. Cada uno está escrito para ayudarle a entender la ciencia, probar las ideas y ver cómo sirven a un planeta vivo.',
+    'ar': 'تعالوا نتعلّم معًا. خمسة مسارات تعلّم ذاتي مجانية في الطريق، ويمكنكم البدء اليوم بمسار هندسة الطيران والفضاء وبالمقررات أدناه. كُتب كلٌّ منها ليساعدكم على فهم العلم، وتجربة الأفكار، ورؤية كيف تخدم كوكبًا حيًّا.',
+    'it': 'Venite a imparare con noi. Sono in arrivo cinque percorsi gratuiti di autoapprendimento, e potete iniziare oggi con il percorso di ingegneria aerospaziale e con i corsi qui sotto. Ognuno è scritto per aiutarvi a capire la scienza, a provare le idee e a vedere come servono un pianeta vivo.',
+    'he': 'בואו ללמוד איתנו. חמישה מסלולי לימוד עצמי בחינם בדרך, ואפשר להתחיל כבר היום במסלול הנדסת האווירונאוטיקה והחלל ובקורסים שלהלן. כל אחד מהם נכתב כדי לעזור להבין את המדע, לנסות את הרעיונות, ולראות איך הם משרתים כוכב לכת חי.',
+}
+KEYWORDS = {
+    'en': 'future programs, free self-study, STEM courses, environmental science, marine biology',
+    'fr': 'programmes à venir, autoformation gratuite, cours STEM, sciences de l’environnement, biologie marine',
+    'es': 'programas futuros, autoestudio gratuito, cursos STEM, ciencias ambientales, biología marina',
+    'ar': 'برامج قادمة، تعلّم ذاتي مجاني، مقررات علمية، علوم البيئة، الأحياء البحرية',
+    'it': 'programmi in arrivo, autoapprendimento gratuito, corsi STEM, scienze ambientali, biologia marina',
+    'he': 'תוכניות עתידיות, לימוד עצמי בחינם, קורסי STEM, מדעי הסביבה, ביולוגיה ימית',
 }
 H2_PLANNED = {
     'en': 'Planned self-study paths',
@@ -68,12 +84,12 @@ H2_PLANNED = {
     'he': 'מסלולי לימוד עצמי מתוכננים',
 }
 PLANNED = {
-    'en': 'These five paths are not open yet. Each one will be free self-study, with no login and no fee, written with the same care as the rest of Saving Planets.',
-    'fr': 'Ces cinq parcours ne sont pas encore ouverts. Chacun sera une autoformation gratuite, sans compte et sans frais, écrite avec le même soin que le reste de Saving Planets.',
-    'es': 'Estas cinco rutas aún no están abiertas. Cada una será autoestudio gratuito, sin cuenta y sin costo, escrita con el mismo cuidado que el resto de Saving Planets.',
-    'ar': 'هذه المسارات الخمسة ليست مفتوحة بعد. سيكون كل منها تعلّمًا ذاتيًا مجانيًا، بلا حساب وبلا رسوم، مكتوبًا بالعناية نفسها التي في بقية Saving Planets.',
-    'it': 'Questi cinque percorsi non sono ancora aperti. Ognuno sarà autoapprendimento gratuito, senza account e senza costi, scritto con la stessa cura del resto di Saving Planets.',
-    'he': 'חמשת המסלולים האלה עדיין לא פתוחים. כל אחד יהיה לימוד עצמי בחינם, בלי חשבון ובלי תשלום, ובאותה הקפדה כמו שאר Saving Planets.',
+    'en': 'These five paths are still being written. When they open, each will be free self-study, with no login and no fee. Until then, the courses below are ready, and they show the care that will go into every new path.',
+    'fr': 'Ces cinq parcours sont encore en préparation. Lorsqu’ils ouvriront, chacun sera une autoformation gratuite, sans compte et sans frais. D’ici là, les cours ci-dessous sont prêts, et ils montrent le soin qui ira dans chaque nouveau parcours.',
+    'es': 'Estas cinco rutas aún se están escribiendo. Cuando se abran, cada una será autoestudio gratuito, sin cuenta y sin costo. Mientras tanto, los cursos de abajo ya están listos, y muestran el cuidado que irá en cada ruta nueva.',
+    'ar': 'ما زالت هذه المسارات الخمسة قيد الكتابة. وعندما تُفتح، سيكون كلٌّ منها تعلّمًا ذاتيًا مجانيًا، بلا حساب وبلا رسوم. وإلى ذلك الحين، المقررات أدناه جاهزة، وهي تبيّن العناية التي ستُبذل في كل مسار جديد.',
+    'it': 'Questi cinque percorsi sono ancora in scrittura. Quando si apriranno, ognuno sarà autoapprendimento gratuito, senza account e senza costi. Nel frattempo i corsi qui sotto sono pronti, e mostrano la cura che andrà in ogni nuovo percorso.',
+    'he': 'חמשת המסלולים האלה עדיין בכתיבה. כשייפתחו, כל אחד יהיה לימוד עצמי בחינם, בלי חשבון ובלי תשלום. עד אז הקורסים שלהלן מוכנים, והם מראים את ההקפדה שתיכנס לכל מסלול חדש.',
 }
 H2_OPEN = {
     'en': 'Open now',
@@ -84,13 +100,122 @@ H2_OPEN = {
     'he': 'פתוח עכשיו',
 }
 OPEN = {
-    'en': 'The aerospace engineering self-study path is open. You can start there today, while these five paths are still being written.',
-    'fr': 'Le parcours d’autoformation en génie aérospatial est ouvert. Vous pouvez le commencer aujourd’hui, pendant que ces cinq parcours sont encore en préparation.',
-    'es': 'La ruta de autoestudio en ingeniería aeroespacial está abierta. Puede empezarla hoy, mientras se escriben estas cinco rutas.',
-    'ar': 'مسار التعلّم الذاتي في هندسة الطيران والفضاء مفتوح. يمكنكم البدء به اليوم، بينما تُكتب هذه المسارات الخمسة.',
-    'it': 'Il percorso di autoapprendimento in ingegneria aerospaziale è aperto. Si può iniziare oggi, mentre questi cinque percorsi vengono scritti.',
-    'he': 'מסלול הלימוד העצמי בהנדסת אווירונאוטיקה וחלל פתוח. אפשר להתחיל בו היום, בזמן שחמשת המסלולים האלה נכתבים.',
+    'en': 'You do not have to wait. The aerospace engineering self-study path is open now, and these STEM courses are ready whenever you are.',
+    'fr': 'Vous n’avez pas à attendre. Le parcours d’autoformation en génie aérospatial est ouvert, et ces cours STEM sont prêts dès que vous l’êtes.',
+    'es': 'No hace falta esperar. La ruta de autoestudio en ingeniería aeroespacial ya está abierta, y estos cursos STEM están listos cuando usted lo esté.',
+    'ar': 'لا حاجة إلى الانتظار. مسار التعلّم الذاتي في هندسة الطيران والفضاء مفتوح الآن، وهذه المقررات جاهزة متى كنتم مستعدين.',
+    'it': 'Non serve aspettare. Il percorso di autoapprendimento in ingegneria aerospaziale è aperto, e questi corsi STEM sono pronti quando lo siete voi.',
+    'he': 'אין צורך לחכות. מסלול הלימוד העצמי בהנדסת אווירונאוטיקה וחלל פתוח עכשיו, והקורסים האלה מוכנים כשתהיו מוכנים.',
 }
+H2_STEM = {
+    'en': 'STEM courses open now',
+    'fr': 'Cours STEM déjà ouverts',
+    'es': 'Cursos STEM ya abiertos',
+    'ar': 'مقررات العلوم والتقنية والهندسة والرياضيات المفتوحة الآن',
+    'it': 'Corsi STEM già aperti',
+    'he': 'קורסי STEM פתוחים עכשיו',
+}
+STEM_LEAD = {
+    'en': 'Below are exceptional STEM courses you can start today. They are free, university-level, and written so you can learn at your own pace in six languages. Open a course and you will find interactive study guides, quizzes, flashcards, and Try-it problems that help the ideas stick. Click a formula on this page, or inside a course, to learn how to solve it on the fly. Watch lectures from MIT and other leading universities built right into the courses, and see how the science connects to real-world planetary solutions. Start with one course, keep going, and you will already be practicing the kind of work the new paths will invite you to do.',
+    'fr': 'Ci-dessous figurent des cours STEM exceptionnels, à commencer dès aujourd’hui. Ils sont gratuits, de niveau universitaire, et écrits pour que vous appreniez à votre rythme en six langues. Ouvrez un cours : vous y trouverez des guides d’étude interactifs, des quiz, des cartes mémoire et des problèmes « À vous de jouer » qui aident les idées à rester. Cliquez sur une formule de cette page, ou dans un cours, pour apprendre à la résoudre sur-le-champ. Regardez des cours filmés du MIT et d’autres grandes universités, intégrés aux cours, et voyez comment les sciences rejoignent des solutions planétaires concrètes. Commencez par un cours, continuez, et vous pratiquerez déjà le travail auquel les nouveaux parcours vous inviteront.',
+    'es': 'A continuación figuran cursos STEM excepcionales, listos para empezar hoy. Son gratuitos, de nivel universitario y están escritos para que aprenda a su ritmo en seis idiomas. Abra un curso y encontrará guías de estudio interactivas, cuestionarios, tarjetas de memoria y problemas para intentarlo, pensados para que las ideas se queden. Pulse una fórmula de esta página, o dentro de un curso, para aprender a resolverla al momento. Vea clases del MIT y de otras universidades de primer nivel, integradas en los cursos, y descubra cómo la ciencia se une a soluciones planetarias reales. Empiece por un curso, siga adelante, y ya estará practicando el trabajo al que le invitarán las nuevas rutas.',
+    'ar': 'فيما يلي مقررات استثنائية في العلوم والتقنية والهندسة والرياضيات يمكنكم البدء بها اليوم. وهي مجانية، بمستوى جامعي، ومكتوبة لتتعلّموا على مهلكم بست لغات. افتحوا مقررًا وستجدون أدلة دراسة تفاعلية، واختبارات، وبطاقات تعليمية، ومسائل للتجربة تساعد الأفكار على الثبات. انقروا على صيغة في هذه الصفحة، أو داخل المقرر، لتتعلّموا حلّها فورًا. وشاهدوا محاضرات من معهد ماساتشوستس للتكنولوجيا ومن جامعات رائدة أخرى مدمجة في المقررات، وانظروا كيف يتصل العلم بحلول كوكبية واقعية. ابدؤوا بمقرر واحد، وواصلوا، وستكونون قد بدأتم ممارسة العمل الذي ستدعوكم إليه المسارات الجديدة.',
+    'it': 'Di seguito trovate corsi STEM eccezionali, da iniziare oggi. Sono gratuiti, di livello universitario e scritti perché possiate imparare con i vostri tempi in sei lingue. Aprite un corso e troverete guide di studio interattive, quiz, flashcard e problemi da provare, pensati perché le idee restino. Fate clic su una formula di questa pagina, o dentro un corso, per imparare a risolverla sul momento. Guardate le lezioni del MIT e di altre università di primo piano, integrate nei corsi, e vedete come la scienza si collega a soluzioni planetarie concrete. Iniziate da un corso, andate avanti, e starete già praticando il lavoro a cui i nuovi percorsi vi inviteranno.',
+    'he': 'להלן קורסי STEM יוצאי דופן שאפשר להתחיל בהם כבר היום. הם בחינם, ברמה אוניברסיטאית, וכתובים כדי שתוכלו ללמוד בקצב שלכם בשש שפות. פתחו קורס ותמצאו מדריכי לימוד אינטראקטיביים, בחנים, כרטיסיות ובעיות לניסיון שעוזרים לרעיונות להישאר. לחצו על נוסחה בדף הזה, או בתוך קורס, כדי ללמוד לפתור אותה מיד. צפו בהרצאות מ-MIT ומאוניברסיטאות מובילות אחרות המשולבות בקורסים, וראו איך המדע מתחבר לפתרונות פלנטריים מעשיים. התחילו בקורס אחד, המשיכו, וכבר תתרגלו את העבודה שהמסלולים החדשים יזמינו אתכם אליה.',
+}
+HONESTY = {
+    'en': 'These courses are free self-study guides modeled on university programs. They carry no academic credit, and they are here so anyone can learn.',
+    'fr': 'Ces cours sont des guides d’autoformation gratuits, conçus sur le modèle de programmes universitaires. Ils ne donnent aucun crédit académique, et ils sont là pour que chacun puisse apprendre.',
+    'es': 'Estos cursos son guías gratuitas de autoestudio, modeladas según programas universitarios. No otorgan créditos académicos, y están aquí para que cualquiera pueda aprender.',
+    'ar': 'هذه المقررات أدلة تعلّم ذاتي مجانية، على غرار البرامج الجامعية. وهي لا تمنح ساعات دراسية جامعية، وُضعت هنا ليتمكّن أي شخص من التعلّم.',
+    'it': 'Questi corsi sono guide gratuite di autoapprendimento, modellate su programmi universitari. Non danno crediti accademici, e sono qui perché chiunque possa imparare.',
+    'he': 'הקורסים האלה הם מדריכי לימוד עצמי בחינם, במתכונת של תוכניות אוניברסיטאיות. הם אינם מעניקים נקודות זכות, והם כאן כדי שכל אחד יוכל ללמוד.',
+}
+H2_FORMULA = {
+    'en': 'Click a formula',
+    'fr': 'Cliquez sur une formule',
+    'es': 'Pulse una fórmula',
+    'ar': 'انقروا على صيغة',
+    'it': 'Fate clic su una formula',
+    'he': 'לחצו על נוסחה',
+}
+FORMULA_LEAD = {
+    'en': 'Try one now. Each formula opens a short Formula Help note: the plain meaning, the symbols, and a worked example you can follow.',
+    'fr': 'Essayez-en une maintenant. Chaque formule ouvre une courte note d’aide : le sens simple, les symboles, et un exemple résolu à suivre.',
+    'es': 'Pruebe una ahora. Cada fórmula abre una nota breve de ayuda: el sentido llano, los símbolos y un ejemplo resuelto que puede seguir.',
+    'ar': 'جرّبوا واحدة الآن. تفتح كل صيغة ملاحظة قصيرة في مساعدة الصيغ: المعنى الواضح، والرموز، ومثال محلول يمكنكم تتبّعه.',
+    'it': 'Provatevene una ora. Ogni formula apre una breve nota di aiuto: il significato semplice, i simboli e un esempio svolto da seguire.',
+    'he': 'נסו אחת עכשיו. כל נוסחה פותחת רשימת עזרה קצרה: המשמעות הפשוטה, הסמלים, ודוגמה פתורה שאפשר לעקוב אחריה.',
+}
+FORMULA_HELP = {
+    'en': 'Formula Help',
+    'fr': 'Aide aux formules',
+    'es': 'Ayuda con fórmulas',
+    'ar': 'مساعدة الصيغ',
+    'it': 'Aiuto sulle formule',
+    'he': 'עזרה בנוסחאות',
+}
+FORMULA_ARIA = {
+    'en': 'Formula Help links',
+    'fr': 'Liens d’aide aux formules',
+    'es': 'Enlaces de ayuda con fórmulas',
+    'ar': 'روابط مساعدة الصيغ',
+    'it': 'Collegamenti di aiuto sulle formule',
+    'he': 'קישורי עזרה בנוסחאות',
+}
+FORMULAS = (
+    ('calc-power', 'd/dx xⁿ = n xⁿ⁻¹', '-6deg', {
+        'en': 'Power rule', 'fr': 'Règle de la puissance', 'es': 'Regla de la potencia',
+        'ar': 'قاعدة القوة', 'it': 'Regola della potenza', 'he': 'כלל החזקה',
+    }),
+    ('phys-newton2', 'ΣF = ma', '5deg', {
+        'en': 'Newton’s second law', 'fr': 'Deuxième loi de Newton', 'es': 'Segunda ley de Newton',
+        'ar': 'قانون نيوتن الثاني', 'it': 'Seconda legge di Newton', 'he': 'החוק השני של ניוטון',
+    }),
+    ('chem-ideal-gas', 'PV = nRT', '-4deg', {
+        'en': 'Ideal gas law', 'fr': 'Loi des gaz parfaits', 'es': 'Ley de los gases ideales',
+        'ar': 'قانون الغاز المثالي', 'it': 'Legge dei gas ideali', 'he': 'חוק הגז האידיאלי',
+    }),
+    ('lift', 'L = ½ ρ V² S C_L', '6deg', {
+        'en': 'Lift equation', 'fr': 'Équation de portance', 'es': 'Ecuación de sustentación',
+        'ar': 'معادلة الرفع', 'it': 'Equazione della portanza', 'he': 'משוואת העילוי',
+    }),
+)
+APPROVED = (
+    'General_Chemistry_I.html',
+    'Physics_I.html',
+    'Calculus_I.html',
+    'Calculus_II.html',
+    'Intro_to_Aerospace_Engineering.html',
+    'Engineering_Graphics_CAD.html',
+    'Intro_to_Programming.html',
+    'Calculus_III.html',
+)
+PAGE_CSS = '''<style id="future-programs-css">
+html body.pranjay.pol-page.future-page main::before{opacity:.24 !important}
+@media (max-width:700px){html body.pranjay.pol-page.future-page main::before{opacity:.24 !important}}
+html body.pranjay.pol-page.future-page .page-hero .page-hero-content p{max-width:46rem;margin:.55rem auto 0;font-size:1.08rem;line-height:1.55;color:#171717 !important}
+html body.pranjay.pol-page.future-page main .five-ws{max-width:1150px;padding:1.15rem 1.25rem 1.4rem}
+html body.pranjay.pol-page.future-page main .five-ws>p{max-width:48rem;line-height:1.6;margin:.35rem 0 1rem}
+html body.pranjay.pol-page.future-page .crs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;list-style:none;padding:0;margin:1.15rem 0 0;align-items:stretch}
+html body.pranjay.pol-page.future-page .crs-c{padding:1rem 1.1rem;border:1px solid rgba(23,23,23,.14);border-radius:20px;background:#f1f1f1;color:#171717;box-sizing:border-box}
+html body.pranjay.pol-page.future-page .crs-c h3{margin:.15rem 0 .35rem;font-size:1.15rem;line-height:1.35;font-weight:800;color:#0a4f78 !important}
+html body.pranjay.pol-page.future-page .crs-c h3 a{font-weight:800;color:#0a4f78 !important;text-decoration:none}
+html body.pranjay.pol-page.future-page .crs-c h3 a:hover,html body.pranjay.pol-page.future-page .crs-c h3 a:focus-visible{text-decoration:underline}
+html body.pranjay.pol-page.future-page .crs-c p,html body.pranjay.pol-page.future-page .crs-c .crs-kicker{margin:.15rem 0;font-weight:400;color:#171717 !important;line-height:1.5}
+html body.pranjay.pol-page.future-page .crs-kicker{font-size:.85rem;letter-spacing:.04em;text-transform:uppercase}
+html body.pranjay.pol-page.future-page .fp-note{max-width:48rem;margin:1.15rem 0 0;line-height:1.55;color:#171717}
+html body.pranjay.pol-page.future-page .cux-ribbon{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 2.2rem;width:100%;margin:1.2rem auto 0;padding:0;max-width:72rem}
+html body.pranjay.pol-page.future-page a.sp-stick-link>span[data-eq]::before{content:attr(data-eq)}
+html body.pranjay.pol-page.future-page .cux-ribbon a.sp-stick-link{position:static !important;transform:rotate(var(--a,-6deg));opacity:1 !important;color:#171717 !important;text-decoration:none;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:1.02rem;padding:.35rem .55rem;border-radius:8px;min-height:44px;display:inline-flex;align-items:center;background:rgba(255,255,255,.72);border:1px solid rgba(23,23,23,.14)}
+html body.pranjay.pol-page.future-page .cux-ribbon a.sp-stick-link:hover,html body.pranjay.pol-page.future-page .cux-ribbon a.sp-stick-link:focus-visible{background:#fff;outline:3px solid #0a4f78;outline-offset:2px}
+html[dir="rtl"] body.pranjay.pol-page.future-page .cux-ribbon a.sp-stick-link>span[data-eq]{direction:ltr;unicode-bidi:isolate}
+html body.pranjay.pol-page.future-page main a.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin:.35rem .3rem;padding:.7em 1.15em !important;border-radius:999px !important;color:#171717 !important;background:rgba(255,255,255,.72) !important;background-image:none !important;border:1.5px solid rgba(255,255,255,.95) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 8px 18px rgba(16,24,40,.08) !important;font-weight:600 !important;text-decoration:none !important}
+html body.pranjay.pol-page.future-page main a.btn:hover{background:#fff !important;color:#171717 !important}
+html body.pranjay.pol-page.future-page main a.btn:focus-visible{outline:3px solid #0a4f78 !important;outline-offset:3px}
+html body.pranjay.pol-page.future-page .help-actions{padding-bottom:2.4rem}
+@media (max-width:640px){html body.pranjay.pol-page.future-page .cux-ribbon{gap:.35rem 1rem}html body.pranjay.pol-page.future-page .crs-grid{gap:1rem}}
+</style>'''
 CRUMB = {
     'en': 'Breadcrumb',
     'fr': 'Fil d’Ariane',
@@ -286,14 +411,28 @@ def check_lengths():
             raise SystemExit(f'title {lang} {len(title)} > 60: {title}')
         if len(desc) > 155:
             raise SystemExit(f'description {lang} {len(desc)} > 155: {desc}')
-        if BANNED.search(title + desc + LEAD[lang] + PLANNED[lang] + OPEN[lang] + NAV[lang]):
+        blob = ''.join((
+            title, desc, LEAD[lang], PLANNED[lang], OPEN[lang], NAV[lang],
+            STEM_LEAD[lang], HONESTY[lang], FORMULA_LEAD[lang], H2_STEM[lang],
+            H2_FORMULA[lang], KEYWORDS[lang],
+        ))
+        if BANNED.search(blob):
             raise SystemExit(f'banned wording in {lang} copy')
+        if not STEM_LEAD[lang].startswith({
+            'en': 'Below are exceptional STEM courses',
+            'fr': 'Ci-dessous figurent des cours STEM exceptionnels',
+            'es': 'A continuación figuran cursos STEM excepcionales',
+            'ar': 'فيما يلي مقررات استثنائية',
+            'it': 'Di seguito trovate corsi STEM eccezionali',
+            'he': 'להלן קורסי STEM יוצאי דופן',
+        }[lang]):
+            raise SystemExit(f'{lang} STEM lead does not start with the required line')
         for name, blurb in TRACKS[lang]:
             if BANNED.search(name + blurb):
                 raise SystemExit(f'banned wording in {lang} track {name}')
 
 
-def set_meta(head, key, value):
+def set_meta(head, key, value, allow_many=False):
     esc = EQ(value)
     found = 0
 
@@ -308,7 +447,7 @@ def set_meta(head, key, value):
         return re.sub(r'content="[^"]*"', f'content="{esc}"', tag, count=1)
 
     head = META.sub(repl, head)
-    if found != 1:
+    if found < 1 or (found != 1 and not allow_many):
         raise SystemExit(f'meta {key} replaced {found} times')
     return head
 
@@ -328,7 +467,7 @@ def update_jsonld(head, lang, home_name):
             data['description'] = DESC[lang]
             data['url'] = page_url(lang)
             data['dateModified'] = TODAY
-            data['datePublished'] = TODAY
+            data['datePublished'] = PUBLISHED
         raw = json.dumps(data, ensure_ascii=False, separators=(', ', ': '))
         return m.group(1) + raw + m.group(3)
 
@@ -338,8 +477,40 @@ def update_jsonld(head, lang, home_name):
     return head
 
 
+def approved_cards(lang):
+    raw = open(path_of(lang, 'Undergraduate_Studies.html'), encoding='utf-8').read()
+    cards = []
+    for href in APPROVED:
+        m = re.search(
+            rf'<li class="crs-c live"[^>]*>\s*<h3><a href="{re.escape(href)}">.*?</li>',
+            raw, re.S)
+        if not m:
+            raise SystemExit(f'{lang} missing approved card {href}')
+        cards.append(m.group(0))
+        if not os.path.exists(path_of(lang, href)):
+            raise SystemExit(f'{lang} missing course page {href}')
+    return ''.join(cards)
+
+
+def formula_ribbon(lang):
+    links = []
+    for fid, eq, angle, titles in FORMULAS:
+        href = f'Formula_Help.html?return=Future_Programs.html%23top#{fid}'
+        label = f'{titles[lang]}, {FORMULA_HELP[lang]}'
+        links.append(
+            f'<a class="sp-stick-link" href="{href}" aria-label="{EQ(label)}" style="--a:{angle}">'
+            f'<span aria-hidden="true" data-eq="{EQ(eq)}"></span></a>'
+        )
+    return (
+        f'<div class="cux-ribbon cux-ribbon-bottom" role="group" aria-label="{EQ(FORMULA_ARIA[lang])}">'
+        + ''.join(links) + '</div>'
+    )
+
+
 def build_main(lang, home_name):
-    tracks = ''.join(f'<h3>{E(name)}</h3><p>{E(blurb)}</p>' for name, blurb in TRACKS[lang])
+    tracks = ''.join(
+        f'<li class="crs-c"><h3>{E(name)}</h3><p>{E(blurb)}</p></li>'
+        for name, blurb in TRACKS[lang])
     buttons = ' '.join(f'<a class="btn" href="{href}">{E(label)}</a>' for label, href in BUTTONS[lang])
     crumb = (
         f'<nav aria-label="{EQ(CRUMB[lang])}" class="breadcrumb" hidden><ol>'
@@ -354,12 +525,54 @@ def build_main(lang, home_name):
         f'<h1>{E(H1[lang])}</h1><p>{E(LEAD[lang])}</p></div></section>\n'
         f'{crumb}\n'
         f'<section class="sp-hub five-ws" id="planned"><h2>{E(H2_PLANNED[lang])}</h2>'
-        f'<p>{E(PLANNED[lang])}</p>{tracks}</section>\n'
+        f'<p>{E(PLANNED[lang])}</p><ul class="crs-grid">{tracks}</ul></section>\n'
+        f'<section class="sp-hub five-ws" id="stem-courses"><h2>{E(H2_STEM[lang])}</h2>'
+        f'<p>{E(STEM_LEAD[lang])}</p>'
+        f'<ul class="crs-grid">{approved_cards(lang)}</ul>'
+        f'<p class="fp-note">{E(HONESTY[lang])}</p></section>\n'
+        f'<section class="sp-hub five-ws" id="formulas"><h2>{E(H2_FORMULA[lang])}</h2>'
+        f'<p>{E(FORMULA_LEAD[lang])}</p>{formula_ribbon(lang)}</section>\n'
         f'<section class="sp-hub five-ws" id="open-now"><h2>{E(H2_OPEN[lang])}</h2>'
         f'<p>{E(OPEN[lang])}</p></section>\n'
         f'<section class="help-actions" id="more"><p>{buttons}</p></section>\n'
         '</main>'
     )
+
+
+def polish_shell(head, body, lang):
+    prefix = '' if lang == 'en' else '../'
+    head = head.replace(
+        'opacity:0.12;mix-blend-mode:multiply',
+        'opacity:0.24;mix-blend-mode:multiply',
+        1)
+    head = head.replace(
+        'html body.pranjay.pol-page main::before{width:min(88vh,720px);right:-22%;top:16rem;opacity:0.12}',
+        'html body.pranjay.pol-page main::before{width:min(88vh,720px);right:-22%;top:16rem;opacity:0.24}',
+        1)
+    if 'opacity:0.24;mix-blend-mode:multiply' not in head:
+        raise SystemExit(f'{lang} watermark opacity was not raised')
+    css = (
+        f'<link rel="preload" as="style" href="{prefix}assets/courses.css?v={COURSES_CSS}" '
+        f'onload="this.onload=null;this.rel=\'stylesheet\'">'
+        f'<noscript class="crit-ns"><link rel="stylesheet" href="{prefix}assets/courses.css?v={COURSES_CSS}"></noscript>'
+    )
+    if 'assets/courses.css' not in head:
+        marker = '<!-- PWA:START -->'
+        if marker not in head:
+            raise SystemExit(f'{lang} missing PWA marker')
+        head = head.replace(marker, css + PAGE_CSS + marker, 1)
+    elif 'id="future-programs-css"' not in head:
+        head = head.replace('<!-- PWA:START -->', PAGE_CSS + '<!-- PWA:START -->', 1)
+    head = re.sub(
+        r'<link rel="preload" as="image" href="https://media\.savingplanets\.com/images/EMIT_Methane_Plumes[^"]+"[^>]*>',
+        '', head, count=1)
+    body = body.replace(
+        '<body class="pranjay pol-page toc-sub"',
+        '<body class="pranjay pol-page toc-sub future-page"',
+        1)
+    if 'future-page' not in body:
+        raise SystemExit(f'{lang} missing future-page class')
+    return head, body
 
 
 def build_pages():
@@ -380,15 +593,17 @@ def build_pages():
         head, n = re.subn(r'<title>.*?</title>', f'<title>{E(TITLE[lang])}</title>', head, count=1, flags=re.S)
         if n != 1:
             raise SystemExit(f'{lang} title')
-        for key, value in (
+        for item in (
             ('description', DESC[lang]),
+            ('keywords', KEYWORDS[lang], True),
             ('og:title', TITLE[lang]),
             ('og:description', DESC[lang]),
             ('twitter:title', TITLE[lang]),
             ('twitter:description', DESC[lang]),
             ('og:image:alt', TITLE[lang]),
         ):
-            head = set_meta(head, key, value)
+            key, value = item[0], item[1]
+            head = set_meta(head, key, value, allow_many=len(item) > 2)
         head = update_jsonld(head, lang, home_name)
         head, n = re.subn(
             r'https://media\.savingplanets\.com/assets/og/[^"\']+Editorial_Policy\.jpg[^"\']*',
@@ -419,6 +634,7 @@ def build_pages():
         body, n = re.subn(r'<!-- SHARE:START -->.*?<!-- SHARE:END -->', share, body, count=1, flags=re.S)
         if n != 1:
             raise SystemExit(f'{lang} share block')
+        head, body = polish_shell(head, body, lang)
         page = head + '</head>' + body
         if page.count('href="Editorial_Policy.html"') < 1:
             raise SystemExit(f'{lang} lost the Editorial Policy link')
@@ -452,12 +668,13 @@ def splice_nav():
                 continue
             inner = m.group(2)
             new_li = f'<li><a href="Future_Programs.html">{E(NAV[lang])}</a></li>'
+            current_li = f'<li><a href="Future_Programs.html" aria-current="page">{E(NAV[lang])}</a></li>'
             if SOON_BLOCK.fullmatch(inner.strip()) or SOON_BLOCK.search(inner):
                 hits = SOON_BLOCK.findall(inner)
                 if len(hits) != 1:
                     raise SystemExit(f'{path} soon blocks {len(hits)}')
                 new_inner = SOON_BLOCK.sub(new_li, inner, count=1)
-            elif new_li in inner and '<li><span class="spn-soon">' not in inner:
+            elif (new_li in inner or current_li in inner) and '<li><span class="spn-soon">' not in inner:
                 already += 1
                 new_inner = inner
             else:
@@ -476,6 +693,9 @@ def splice_nav():
                 if trig not in page:
                     raise SystemExit(f'{path} missing courses trigger')
                 page = page.replace(trig, trig.replace('class="spn-dd"', 'class="spn-dd is-current"', 1), 1)
+                crumb = f'<li><span>{E(H1[lang])}</span></li>'
+                if crumb in page:
+                    page = page.replace(crumb, f'<li><span aria-current="page">{E(H1[lang])}</span></li>', 1)
             if page != raw:
                 # Language switch bytes stay put on every page except the new ones,
                 # where current-page markup moves from About to this page.
@@ -545,6 +765,12 @@ def add_sitemap():
         raw = open(name, encoding='utf-8').read()
         loc = page_url(lang)
         if f'<loc>{loc}</loc>' in raw:
+            raw2, n = re.subn(
+                rf'(<loc>{re.escape(loc)}</loc>.*?<lastmod>)[^<]+(</lastmod>)',
+                rf'\g<1>{TODAY}\2', raw, count=1, flags=re.S)
+            if n == 1 and raw2 != raw:
+                open(name, 'w', encoding='utf-8').write(raw2)
+                print('sitemap lastmod', name)
             continue
         marker = f'<loc>{SITE + ("" if lang == "en" else lang + "/")}From_Classroom_to_Solution.html</loc>'
         line_at = raw.find(marker)
@@ -571,8 +797,9 @@ def main():
     check_lengths()
     build_pages()
     splice_nav()
-    fix_anchors()
-    add_sitemap()
+    if '--pages-only' not in sys.argv:
+        fix_anchors()
+        add_sitemap()
 
 
 if __name__ == '__main__':
