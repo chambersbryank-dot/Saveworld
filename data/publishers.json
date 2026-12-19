@@ -1,5 +1,5 @@
 {
-  "_doc": "Organizations that publish Saving Planets materials, shown on the About page (Publishing milestones, #milestones). Owner rule Dec 15 2026: add an organization only after Chief of Staff has verified a live public listing there. Fields: organization, description (a one-line BLUF about the organization, about 35-45 characters so it fits one line on a card, from its own site; all six languages en, fr, es, ar, it, he), url (the organization's site), kinds (\"courses\" = Courses (Study Guides), \"teacher_sheets\" = Teacher Sheets), first_verified and last_verified (YYYY-MM-DD). After editing, run python3 scripts/build-published.py (the weekly build also runs it).",
+  "_doc": "Organizations that publish Saving Planets materials, shown on the About page (Publishing milestones, #milestones). Owner rule Dec 15 2026: add an organization only after Chief of Staff has verified a live public listing there. Fields: organization, description (a one-line BLUF about the organization, about 35-45 characters so it fits one line on a card, from its own site; all six languages en, fr, es, ar, it, he), url (the organization's site), kinds (\"courses\" = Courses (Study Guides), \"teacher_sheets\" = Teacher Sheets), languages (verified live language codes only: en, fr, es, ar, it, he), first_verified and last_verified (YYYY-MM-DD). After editing, run python3 scripts/build-published.py (the weekly build also runs it).",
   "publishers": [
     {
       "organization": "OER Commons",
@@ -14,6 +14,9 @@
       "url": "https://oercommons.org/",
       "kinds": [
         "courses"
+      ],
+      "languages": [
+        "en"
       ],
       "first_verified": "2026-11-19",
       "last_verified": "2026-12-18"
@@ -33,6 +36,9 @@
         "courses",
         "teacher_sheets"
       ],
+      "languages": [
+        "en"
+      ],
       "first_verified": "2026-12-15",
       "last_verified": "2026-12-18"
     },
@@ -51,6 +57,9 @@
         "courses",
         "teacher_sheets"
       ],
+      "languages": [
+        "en"
+      ],
       "first_verified": "2026-12-15",
       "last_verified": "2026-12-18"
     },
@@ -67,6 +76,9 @@
       "url": "https://www.tes.com/",
       "kinds": [
         "teacher_sheets"
+      ],
+      "languages": [
+        "en"
       ],
       "first_verified": "2026-12-16",
       "last_verified": "2026-12-18"
@@ -85,6 +97,9 @@
       "kinds": [
         "teacher_sheets"
       ],
+      "languages": [
+        "en"
+      ],
       "first_verified": "2026-12-16",
       "last_verified": "2026-12-18"
     },
@@ -101,6 +116,9 @@
       "url": "https://eepro.naaee.org/",
       "kinds": [
         "teacher_sheets"
+      ],
+      "languages": [
+        "en"
       ],
       "first_verified": "2026-12-14",
       "last_verified": "2026-12-18"
@@ -119,6 +137,9 @@
       "kinds": [
         "teacher_sheets"
       ],
+      "languages": [
+        "en"
+      ],
       "first_verified": "2026-12-18",
       "last_verified": "2026-12-18"
     },
@@ -135,6 +156,9 @@
       "url": "https://arabeducators.com/",
       "kinds": [
         "teacher_sheets"
+      ],
+      "languages": [
+        "ar"
       ],
       "first_verified": "2026-12-16",
       "last_verified": "2026-12-18"
@@ -154,7 +178,51 @@
         "courses",
         "teacher_sheets"
       ],
+      "languages": [
+        "en"
+      ],
       "first_verified": "2026-12-18",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "organization": "eduki",
+      "description": {
+        "en": "European teacher resource marketplace",
+        "fr": "Marché européen de ressources pédagogiques",
+        "es": "Mercado europeo de recursos docentes",
+        "ar": "سوق أوروبي لموارد المعلمين",
+        "it": "Mercato europeo di risorse didattiche",
+        "he": "שוק אירופי למשאבי הוראה"
+      },
+      "url": "https://eduki.com/",
+      "kinds": [
+        "teacher_sheets"
+      ],
+      "languages": [
+        "it",
+        "es"
+      ],
+      "first_verified": "2026-12-19",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "organization": "Didactalia",
+      "description": {
+        "en": "Spanish-speaking open learning community",
+        "fr": "Communauté d’apprentissage hispanophone",
+        "es": "Comunidad abierta de aprendizaje en español",
+        "ar": "مجتمع تعلّم مفتوح للناطقين بالإسبانية",
+        "it": "Comunità aperta di studio in spagnolo",
+        "he": "קהילת למידה פתוחה לדוברי ספרדית"
+      },
+      "url": "https://didactalia.net/en/community/materialeducativo/",
+      "kinds": [
+        "courses"
+      ],
+      "languages": [
+        "es"
+      ],
+      "first_verified": "2026-12-19",
       "last_verified": "2026-12-19"
     }
   ],
@@ -187,6 +255,11 @@
       "last_checked": "2026-12-18"
     },
     {
+      "organization": "CLEAN",
+      "region": "us",
+      "last_checked": "2026-12-19"
+    },
+    {
       "organization": "ComPADRE",
       "region": "us",
       "last_checked": "2026-12-18"
@@ -199,16 +272,6 @@
     {
       "organization": "eCampusOntario Open Library",
       "region": "canada",
-      "last_checked": "2026-12-18"
-    },
-    {
-      "organization": "eduki Italy",
-      "region": "europe",
-      "last_checked": "2026-12-18"
-    },
-    {
-      "organization": "eduki Spain",
-      "region": "europe",
       "last_checked": "2026-12-18"
     },
     {
@@ -310,6 +373,11 @@
       "organization": "UC Santa Cruz Climate Teaching Resource Library",
       "region": "us",
       "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "UNESCO-IOC Ocean Literacy Portal",
+      "region": "global",
+      "last_checked": "2026-12-19"
     }
   ]
 }
