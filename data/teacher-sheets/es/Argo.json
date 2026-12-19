@@ -1,0 +1,452 @@
+{
+ "title": "Flotadores Argo: leer el océano con robots",
+ "lead": "Clase de 60 minutos para alumnado de 11 a 14 años (cursos 6 a 8 en EE. UU.). Leen un perfil de temperatura, calculan tasas con cifras de Argo y valoran la solidez de una afirmación.",
+ "glance": [
+  [
+   "Materia",
+   "Ciencias de la Tierra y del espacio (observación del océano) y matemáticas (tasas y números decimales)"
+  ],
+  [
+   "Edad y curso",
+   "De 11 a 14 años, de 6.º de Primaria a 2.º de ESO (cursos 6 a 8 en Estados Unidos)"
+  ],
+  [
+   "Tiempo",
+   "60 minutos de clase y unos 15 minutos de preparación"
+  ],
+  [
+   "Qué incluye",
+   "Guía y plan con tiempos, dos fichas con un perfil de práctica, ejes y cifras reales de Argo, apoyo, rúbrica, soluciones, estándares y fuentes. PDF y Word editable."
+  ],
+  [
+   "Materiales",
+   "Actividades impresas o proyectadas, lápices, calculadoras, papel cuadriculado o pautado y reglas"
+  ],
+  [
+   "Seguridad",
+   "Solo en el aula. No requiere medidas especiales de seguridad."
+  ],
+  [
+   "Prueba en el aula",
+   "Aún no se ha probado en el aula."
+  ]
+ ],
+ "big_question": "¿Cómo puede un robot que pasa casi toda su vida a gran profundidad darnos información sobre todo el océano? ¿Hasta qué punto podemos fiarnos de sus datos?",
+ "goals": [
+  "Explicar cómo se mueve un flotador Argo durante su ciclo de 10 días y qué mide.",
+  "Leer una tabla de temperatura por profundidad, localizar el tramo en el que más rápido baja la temperatura y dibujar el gráfico.",
+  "Calcular tasas con cifras reales del programa y comparar dos fuentes que dan recuentos algo distintos."
+ ],
+ "success": [
+  "Puedo describir en orden el recorrido de un flotador Argo.",
+  "Puedo calcular cuántos grados baja la temperatura del agua por cada 100 metros de profundidad.",
+  "Puedo explicar por qué dos fuentes pueden dar cifras distintas y seguir siendo útiles."
+ ],
+ "background": [
+  [
+   "Qué es un flotador Argo",
+   "Un flotador Argo es un robot con carcasa de aluminio de unos 1,3 m de largo y 20 cm de ancho. Pesa unos 40 kg [1] y pasa casi toda su vida a la deriva bajo la superficie. Al ascender mide temperatura, salinidad y presión; envía los datos por satélite y vuelve a hundirse [1]."
+  ],
+  [
+   "Un recorrido de 10 días",
+   "Tras unos 10 días a profundidad, se bombea aceite del interior a una bolsa externa. El flotador se vuelve menos denso que el agua y asciende [1]. En superficie localiza su posición y transmite el perfil por satélite; el aceite regresa y el flotador se hunde y repite el ciclo [1]. Los flotadores estándar alcanzan 2.000 m (unas 1,2 millas); los Deep Argo, 6.000 m [1][3]."
+  ],
+  [
+   "Escala y costes",
+   "Los primeros flotadores Argo se desplegaron en 2000. El programa alcanzó 1 millón de perfiles en noviembre de 2012, 2 millones en noviembre de 2018 y 3 millones en julio de 2024 [2]. Hay cerca de 4.000 flotadores activos [2]. Cada uno cuesta unos 20.000 dólares. El coste casi se duplica si se cuentan el despliegue, el tratamiento de datos y la gestión del proyecto [1]. Según el programa, se recogen unos 140.000 perfiles al año a unos 200 dólares por perfil. Los datos son gratuitos para todo el mundo [1]."
+  ],
+  [
+   "Por qué importa y qué límites tiene",
+   "Los datos de Argo ayudan a predecir episodios de El Niño y a entender el clima [1]. La NOAA los usa en casi 600 de sus productos [3]. Según la NOAA, los 3 millones de perfiles reunidos en 25 años aportan cuatro veces la información oceánica recogida por todos los demás sistemas de observación juntos [3]. Las temperaturas de Argo tienen una precisión de ±0,002 °C [1]. Las mediciones de salinidad transmitidas en tiempo real pueden desviarse con el tiempo, por lo que el personal experto las revisa y corrige [1]. La página de estado de Argo indica que el 75 % de los perfiles que podían someterse a este control ya han pasado la revisión posterior [2]. Las cifras varían: las preguntas frecuentes de Argo indican que 28 países han aportado flotadores, mientras que la NOAA dice que participan 26 [1][3]."
+  ]
+ ],
+ "words": [
+  [
+   "flotador",
+   "Robot que va a la deriva bajo el mar y sube a la superficie para enviar sus mediciones.",
+   "[1]"
+  ],
+  [
+   "perfil",
+   "Conjunto de mediciones que registra un flotador desde las profundidades hasta la superficie en un solo ascenso.",
+   "[1]"
+  ],
+  [
+   "salinidad",
+   "Cantidad de sal disuelta en el agua.",
+   "[1]"
+  ],
+  [
+   "red",
+   "Conjunto de instrumentos distribuidos por una zona extensa, en este caso todo el océano.",
+   "[2]"
+  ],
+  [
+   "densidad",
+   "Cuánta masa hay en un volumen dado. El flotador sube cuando es menos denso que el agua que lo rodea.",
+   "[1]"
+  ]
+ ],
+ "mistakes": [
+  "Creer que los flotadores se dirigen a distancia o se quedan en superficie. Van a la deriva con las corrientes y suben cada 10 días aproximadamente [1][3].",
+  "Confundir flotadores con perfiles. Unos 4.000 flotadores, con unos 36 perfiles anuales cada uno, superan los 100.000 perfiles al año [1][2].",
+  "Leer «cuatro veces la información» como «cuatro veces los flotadores». La NOAA compara la información de Argo con la de todos los demás instrumentos oceánicos juntos [3]."
+ ],
+ "prereq": "Dividir y multiplicar números decimales, leer una tabla y dibujar un gráfico sencillo.",
+ "plan": [
+  [
+   "Implicar",
+   "7",
+   "Plantead la gran pregunta. Mostrad con el texto cómo se hunde y asciende el flotador [1].",
+   "Predicen cómo un robot podría medir el océano sin un barco."
+  ],
+  [
+   "Explorar",
+   "15",
+   "Repartid la página A: leen el perfil de práctica, calculan la tasa de enfriamiento en tres tramos y dibujan el gráfico en los ejes (Tarea 1).",
+   "Por parejas localizan el tramo de mayor enfriamiento. Revisad el gráfico rotulado."
+  ],
+  [
+   "Explicar",
+   "10",
+   "Presentad Argo y el vocabulario [1][2]. Relacionad el perfil de práctica con las mediciones de la subida.",
+   "Explican con sus palabras por qué solo se registra un perfil cada 10 días."
+  ],
+  [
+   "Profundizar",
+   "16",
+   "Proponed la Tarea 2 (tasas) y la Tarea 3 (solidez de las pruebas).",
+   "Calculan perfiles al año, vida útil y coste; comparan dos fuentes."
+  ],
+  [
+   "Evaluar",
+   "12",
+   "Asignad la tarea final y retomad la gran pregunta.",
+   "Formulan una afirmación con dos cifras citadas y una limitación."
+  ]
+ ],
+ "prep": [
+  "Imprimid para cada estudiante las páginas A y B o proyectadlas. Reservad las soluciones hasta que terminen.",
+  "Abrid una vez las preguntas frecuentes de Argo [1] y el artículo de la NOAA [3] para mostrar de dónde salen las cifras."
+ ],
+ "short": "En 30 minutos: Tarea 1 y tarea final. En dos clases: usad la ampliación opcional en la segunda sesión.",
+ "support": [
+  [
+   "Necesita más apoyo",
+   "Dad la tabla de las tres tasas de enfriamiento con el cálculo del primer tramo ya empezado. Ofreced este inicio de frase: «El agua se enfría más rápido entre ___ m y ___ m porque…». Permitid el uso de la calculadora."
+  ],
+  [
+   "Preparado para un reto mayor",
+   "La NOAA indica que toda la red Argo usa unos 120 vatios, alrededor del 60 % de la potencia que consume una PlayStation 5 en uso [3]. Calcula la potencia de la consola a partir de esas dos cifras y explica cómo influye el redondeo."
+  ],
+  [
+   "Alumnado plurilingüe",
+   "Presentad con imágenes estas palabras: flotador, profundo, caliente, frío, hundirse y subir. Aceptad gráficos rotulados y respuestas breves."
+  ],
+  [
+   "Formas de mostrar lo aprendido",
+   "Respuesta escrita, explicación oral de un minuto o gráfico rotulado con pie explicativo. Aplicad la misma rúbrica en todos los casos."
+  ]
+ ],
+ "rubric": {
+  "head": [
+   "Criterio",
+   "Destacado (3)",
+   "Seguro (2)",
+   "En desarrollo (1)"
+  ],
+  "rows": [
+   [
+    "Lectura del perfil",
+    "Las tres tasas son correctas, identifica el tramo donde más rápido baja la temperatura y presenta un gráfico claro y rotulado.",
+    "Dos tasas correctas o gráfico sin rotular.",
+    "Faltan las tasas o el gráfico."
+   ],
+   [
+    "Cálculo de tasas",
+    "Número de perfiles al año, vida útil y coste correctos, con unidades y expresiones como «aproximadamente».",
+    "Un error en el procedimiento.",
+    "No se muestra el procedimiento."
+   ],
+   [
+    "Valoración de las pruebas",
+    "Explica por qué difieren las dos fuentes y qué significa y qué no significa «cuatro veces».",
+    "Indica una limitación sin explicarla.",
+    "No indica ninguna limitación."
+   ]
+  ]
+ },
+ "planet": {
+  "people": "Los datos de Argo alimentan casi 600 productos de la NOAA y mejoran las previsiones climáticas y meteorológicas, lo que ayuda a prepararse para cambios ambientales [3]. Los flotadores pueden desplegarse donde sería peligroso ir, como en un huracán [3].",
+  "nature": "Los flotadores biogeoquímicos miden oxígeno y pH, útiles para seguir la salud de la vida marina [3]. Según las preguntas frecuentes, no hacen ruido ni contienen materiales ausentes en otras partes del océano [1]. Para saber si el océano está sano, hay que observarlo de cerca."
+ },
+ "alignment": [
+  [
+   "CCSS RST.6-8.7",
+   "Integrate quantitative or technical information expressed in words in a text with a version of that information expressed visually (e.g., in a flowchart, diagram, model, graph, or table).",
+   "Fuerte",
+   "Tarea 1 (lectura de la tabla y trazado del gráfico)."
+  ],
+  [
+   "CCSS 6.RP.A.3",
+   "Use ratio and rate reasoning to solve real-world and mathematical problems, e.g., by reasoning about tables of equivalent ratios, tape diagrams, double number line diagrams, or equations.",
+   "Fuerte",
+   "Tarea 2 (tasas, conversión de unidades y totales)."
+  ],
+  [
+   "CCSS RST.6-8.1",
+   "Cite specific textual evidence to support analysis of science and technical texts.",
+   "Fuerte",
+   "La tarea final exige dos datos citados."
+  ],
+  [
+   "NGSS MS-ESS3-3",
+   "Apply scientific principles to design a method for monitoring and minimizing a human impact on the environment.",
+   "Parcial",
+   "Se aborda el funcionamiento y coste de la observación mundial. No se aborda que el alumnado diseñe y pruebe su propio método (ampliación a dos días)."
+  ]
+ ],
+ "alignment_note": "Fuerte significa un objetivo principal de la clase. Parcial significa que solo se trata una parte del estándar, y la tabla dice cuál. El texto de los estándares se cita en inglés de nextgenscience.org y thecorestandards.org [4][5][6].",
+ "sources": [
+  [
+   "Argo: Frequently Asked Questions",
+   "Argo Program, University of California San Diego",
+   "https://argo.ucsd.edu/faq/",
+   "Datos del programa citados fielmente; la página no indica fecha"
+  ],
+  [
+   "Argo: Implementation status",
+   "Argo Program, University of California San Diego",
+   "https://argo.ucsd.edu/about/status/",
+   "Datos del programa citados fielmente"
+  ],
+  [
+   "Argo, the 'crown jewel' of ocean observing systems, turns 25 (December 11, 2024)",
+   "NOAA",
+   "https://www.noaa.gov/news/argo-crown-jewel-of-ocean-observing-systems-turns-25",
+   "Obra del Gobierno de Estados Unidos, de dominio público"
+  ],
+  [
+   "MS-ESS3-3 Earth and Human Activity",
+   "NGSS Lead States, nextgenscience.org",
+   "https://www.nextgenscience.org/pe/ms-ess3-3-earth-and-human-activity",
+   "Texto del estándar citado para mostrar la correspondencia curricular"
+  ],
+  [
+   "Common Core State Standards: English Language Arts, Science and Technical Subjects, Grades 6-8 (RST.6-8.1, RST.6-8.7, RST.6-8.8)",
+   "Common Core State Standards Initiative",
+   "https://www.thecorestandards.org/ELA-Literacy/RST/6-8/",
+   "Texto del estándar citado para mostrar la correspondencia curricular"
+  ],
+  [
+   "Common Core State Standards: Mathematics, Grade 6, Ratios and Proportional Relationships (6.RP.A.3)",
+   "Common Core State Standards Initiative",
+   "https://www.thecorestandards.org/Math/Content/6/RP/",
+   "Texto del estándar citado para mostrar la correspondencia curricular"
+  ]
+ ],
+ "site_links": [
+  [
+   "Argo, la red de flotadores oceánicos: la página de la clase, con sus cinco W y sus fuentes",
+   "es/Argo.html"
+  ]
+ ],
+ "further": "Para docentes: [1] explica los flotadores y el acceso a los datos gratuitos; [3] resume los primeros 25 años de Argo según la NOAA.",
+ "page": "Argo.html",
+ "version": "2.1",
+ "sources_checked": "18 de diciembre de 2026",
+ "plan_minutes": 60,
+ "student_pages": [
+  {
+   "title": "Página A del alumnado: lee el perfil de un flotador",
+   "blocks": [
+    {
+     "namedate": 1
+    },
+    {
+     "p": "Datos de práctica: las temperaturas que figuran abajo son valores inventados para un flotador imaginario. No son mediciones reales de Argo. Todas las cifras del programa de las tareas 2 y 3 proceden de las preguntas frecuentes y la página de estado de Argo y del artículo de la NOAA [1][2][3]."
+    },
+    {
+     "table": {
+      "head": [
+       "Profundidad (metros)",
+       "Temperatura (°C), valores de práctica"
+      ],
+      "rows": [
+       [
+        "0",
+        "28,0"
+       ],
+       [
+        "100",
+        "27,0"
+       ],
+       [
+        "200",
+        "22,0"
+       ],
+       [
+        "400",
+        "10,0"
+       ],
+       [
+        "800",
+        "6,0"
+       ],
+       [
+        "1.000",
+        "4,5"
+       ],
+       [
+        "2.000",
+        "2,2"
+       ]
+      ],
+      "cls": "ts-table ts-data"
+     }
+    },
+    {
+     "h": "Tarea 1: lee el perfil de un flotador"
+    },
+    {
+     "ol": [
+      "¿Qué temperatura hay en la superficie (0 m)? ¿Y a 1.000 m? ¿Cuántos grados más fría está el agua a 1.000 m?",
+      "Calcula cuántos grados baja la temperatura por cada 100 m entre 100 m y 200 m, entre 200 m y 400 m y entre 400 m y 800 m. ¿En qué tramo baja más rápido?",
+      "Marca los siete puntos en los ejes en blanco de abajo y únelos. Pon la temperatura en el eje de arriba y la profundidad en el lateral, de arriba abajo. Señala el tramo donde más rápido baja la temperatura."
+     ]
+    },
+    {
+     "fig": {
+      "src": "assets/teacher-sheets/img/Argo/es/fig-profile-blank.png",
+      "alt": "Ejes en blanco para dibujar el perfil de práctica, con líneas de cuadrícula tenues. Arriba, temperatura de 0 a 30 grados Celsius; en el lateral, profundidad de 0 metros arriba a 2.000 metros abajo.",
+      "w": 74
+     }
+    },
+    {
+     "writing": 2
+    }
+   ]
+  },
+  {
+   "title": "Página B del alumnado: cálculo de tasas, pruebas y la gran pregunta",
+   "blocks": [
+    {
+     "namedate": 1
+    },
+    {
+     "h": "Tarea 2: calcula tasas con cifras reales"
+    },
+    {
+     "ol": [
+      "Un flotador sale a la superficie cada 10 días. ¿Cuántos perfiles registra aproximadamente en un año (365 días)?",
+      "Según las preguntas frecuentes de Argo, la red tiene unos 3.800 flotadores y cada uno registra un perfil cada 10 días. ¿Cuántos perfiles registra la red en un año, aproximadamente? ¿Se acerca el resultado a los «unos 140.000» que indica la fuente [1]?",
+      "Los flotadores están diseñados para realizar unos 150 ciclos [1]. ¿Cuántos días son? ¿Y cuántos años, aproximadamente? ¿Encaja tu respuesta en el intervalo de «3 a 5 años» indicado en la fuente [1]?",
+      "Las preguntas frecuentes indican que cada perfil cuesta unos 200 dólares [1]. ¿Cuánto cuesta aproximadamente, en dólares, un año en el que se registran 140.000 perfiles? Explica por qué es una estimación."
+     ]
+    },
+    {
+     "writing": 4
+    },
+    {
+     "h": "Tarea 3: ¿qué solidez tienen las pruebas?"
+    },
+    {
+     "ol": [
+      "Según las preguntas frecuentes de Argo, 28 países han aportado flotadores [1]. La NOAA dice que participan 26 [3]. Da un motivo por el que dos buenas fuentes pueden dar cifras distintas e indica cuál es más reciente.",
+      "Según la NOAA, los 3 millones de perfiles de Argo aportan cuatro veces la información de todos los demás instrumentos de observación oceánica juntos [3]. Explícalo con tus palabras. ¿Qué no te dice esa afirmación?",
+      "Las mediciones de salinidad en tiempo real pueden desviarse, por eso el personal experto las corrige después [1]. ¿Por qué podría un científico esperar a que se corrijan los datos?"
+     ]
+    },
+    {
+     "writing": 4
+    },
+    {
+     "h": "Tarea final: responde a la gran pregunta"
+    },
+    {
+     "ol": [
+      "Escribe una afirmación sobre si Argo es una buena forma de observar el océano. Incluye dos cifras e indica el número de cada fuente, señala una limitación y justifica tu opinión en una frase."
+     ]
+    },
+    {
+     "writing": 4
+    }
+   ]
+  }
+ ],
+ "answers_blocks": [
+  {
+   "p": "Solo para docentes: reservad la clave al repartir las fichas del alumnado."
+  },
+  {
+   "h": "Tarea 1"
+  },
+  {
+   "ol": [
+    "28,0 °C en la superficie y 4,5 °C a 1.000 m: el agua está 23,5 °C más fría.",
+    "De 100 a 200 m: 27,0 − 22,0 = 5,0 °C en 100 m, es decir, 5,0 °C por cada 100 m. De 200 a 400 m: 22,0 − 10,0 = 12,0 °C en 200 m, es decir, 6,0 °C por cada 100 m. De 400 a 800 m: 10,0 − 6,0 = 4,0 °C en 400 m, es decir, 1,0 °C por cada 100 m. La temperatura baja más rápido entre 200 m y 400 m.",
+    "El perfil cae con más pendiente entre 200 m y 400 m y se aplana por debajo de 800 m. Aceptad un gráfico claro y rotulado, con la profundidad hacia abajo."
+   ]
+  },
+  {
+   "fig": {
+    "src": "assets/teacher-sheets/img/Argo/es/fig-profile-answer.png",
+    "alt": "Gráfico de la clave de respuestas del perfil de práctica. La temperatura baja de 28 grados Celsius en la superficie a 2,2 grados a 2.000 metros. El tramo donde más rápido baja, entre 200 y 400 metros, está sombreado y rotulado.",
+    "w": 46
+   }
+  },
+  {
+   "h": "Tarea 2"
+  },
+  {
+   "ol": [
+    "365 ÷ 10 = 36,5: unos 36 o 37 perfiles al año por flotador.",
+    "3.800 × 36,5 = 138.700, unos 139.000 perfiles: muy cerca de los aproximadamente 140.000 de las preguntas frecuentes [1].",
+    "150 ciclos × 10 días = 1.500 días. 1.500 ÷ 365 ≈ 4,1 años, dentro del intervalo de «3 a 5 años» [1].",
+    "140.000 × $200 = $28.000.000, unos 28 millones de dólares al año. Es una estimación: tanto el coste de 200 dólares por perfil como el total de 140.000 perfiles son aproximados [1]."
+   ]
+  },
+  {
+   "h": "Tarea 3"
+  },
+  {
+   "ol": [
+    "Pueden contar cosas distintas (países que han aportado flotadores frente a los que participan) o corresponder a fechas distintas. Las preguntas frecuentes no tienen fecha; el artículo de la NOAA es del 11 de diciembre de 2024 [1][3].",
+    "Argo ha reunido cerca de cuatro veces la información de todos los demás instrumentos oceánicos juntos, como barcos y boyas fondeadas [3]. No implica que los sustituya ni compara cantidades de flotadores.",
+    "La deriva del sensor puede afectar a la salinidad en tiempo real. El personal experto la corrige con datos de otros flotadores y barcos; así es más fácil detectar cambios pequeños [1]."
+   ]
+  },
+  {
+   "h": "Tarea final (respuesta destacada)"
+  },
+  {
+   "p": "Argo permite observar bien el océano. Unos 4.000 flotadores hacen cerca de 36 perfiles al año cada uno [1][2], a unos 200 dólares por perfil [1]: se pueden hacer muchas mediciones a un coste asumible. Un límite es la deriva de la salinidad en tiempo real hasta que se corrige [1]. Muchas mediciones repetidas y baratas en todo el océano dan una visión más completa que unas pocas visitas en barco."
+  }
+ ],
+ "rubric_intro": "Puntuad cada fila de 1 a 3. Usad las filas como guía para la conversación, no como nota de toda la clase.",
+ "endorse_note": "Esta ficha no ha sido revisada ni respaldada por el programa Argo, la University of California San Diego, la NOAA ni las organizaciones NGSS y Common Core.",
+ "design": "Diseñada a partir de los objetivos (Understanding by Design), en cinco fases (modelo 5E). El apoyo y el reto siguen las pautas de diseño universal del aprendizaje de CAST. El contraste cumple WCAG 2.2 nivel AA.",
+ "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "extension": {
+  "notes": "Opcional: el alumnado abre la web de Argo, busca un perfil real en los datos gratuitos y compara su forma con la del perfil de práctica.",
+  "line": "Página de inicio del programa Argo, con enlaces gratuitos a datos reales de los flotadores. Para la ampliación opcional.",
+  "url": "https://argo.ucsd.edu/"
+ },
+ "extension_required": true,
+ "lang": "es",
+ "slug": "argo-ocean-floats-temperature-profile-lesson-es",
+ "keywords": [
+  "ficha docente",
+  "plan de clase",
+  "ESO",
+  "11-14 años",
+  "clase de 60 minutos",
+  "Argo",
+  "flotadores oceánicos",
+  "perfiles de temperatura",
+  "observación del océano",
+  "tasas",
+  "NGSS",
+  "Common Core"
+ ]
+}

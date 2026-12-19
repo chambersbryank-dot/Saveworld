@@ -1,0 +1,452 @@
+{
+ "title": "I galleggianti Argo: leggere l’oceano con i robot",
+ "lead": "Una lezione di 60 minuti per la scuola secondaria di primo grado (11-14 anni; classi 6-8 negli Stati Uniti). La classe legge il profilo di temperatura di un galleggiante, calcola tassi con dati di Argo e valuta quanto sia fondata un’affermazione.",
+ "glance": [
+  [
+   "Materia",
+   "Scienze della Terra e dello spazio (osservazione dell’oceano), con matematica (tassi e numeri decimali)"
+  ],
+  [
+   "Età e classe",
+   "11-14 anni (classi 6-8 negli Stati Uniti)"
+  ],
+  [
+   "Tempo",
+   "60 minuti in classe, circa 15 minuti di preparazione"
+  ],
+  [
+   "Cosa è incluso",
+   "Guida, piano con i tempi, due schede con un profilo di esercitazione, assi per il grafico e dati reali di Argo, supporto, rubrica, soluzioni, standard e fonti. PDF e Word modificabile."
+  ],
+  [
+   "Materiali",
+   "Schede stampate o proiettate, matite, calcolatrici, carta millimetrata o a righe e righelli"
+  ],
+  [
+   "Sicurezza",
+   "Solo in classe. Nessuna esigenza particolare di sicurezza."
+  ],
+  [
+   "Prova in classe",
+   "Non ancora provata in classe."
+  ]
+ ],
+ "big_question": "Come può un robot che passa gran parte del tempo in profondità raccontarci che cosa succede in tutto l’oceano? Quanto possiamo fidarci dei suoi dati?",
+ "goals": [
+  "Spiegare come si muove un galleggiante Argo durante un ciclo di 10 giorni e che cosa misura.",
+  "Leggere una tabella di temperatura e profondità, individuare dove la temperatura scende più rapidamente e tracciare il grafico.",
+  "Calcolare tassi con dati reali del programma e confrontare due fonti che riportano conteggi leggermente diversi."
+ ],
+ "success": [
+  "So descrivere in ordine le fasi di un ciclo di un galleggiante Argo.",
+  "So calcolare di quanti gradi scende la temperatura ogni 100 metri di profondità.",
+  "So spiegare perché due fonti possono dare numeri diversi ed essere entrambe utili."
+ ],
+ "background": [
+  [
+   "Che cos’è un galleggiante Argo",
+   "Un galleggiante Argo è un robot con un involucro di alluminio lungo circa 1,3 m e largo circa 20 cm. Pesa circa 40 kg [1]. Passa gran parte del tempo alla deriva sotto la superficie. Mentre risale misura temperatura, salinità e pressione; invia i dati ai satelliti e poi si immerge di nuovo [1]."
+  ],
+  [
+   "Il ciclo di 10 giorni",
+   "Dopo circa 10 giorni in profondità, l’olio viene pompato dall’interno del galleggiante in una sacca esterna. Il galleggiante diventa meno denso dell’acqua circostante e risale [1]. In superficie rileva la posizione e trasmette il profilo via satellite. L’olio rientra e il galleggiante si immerge per ricominciare il ciclo [1]. I galleggianti standard arrivano a 2.000 m (circa 1,2 miglia); quelli di Deep Argo raggiungono i 6.000 m [1][3]."
+  ],
+  [
+   "Dimensioni della rete e costi",
+   "I primi galleggianti Argo sono stati messi in mare nel 2000. Il milionesimo profilo è arrivato nel novembre 2012, il duemilionesimo nel novembre 2018 e il tremilionesimo nel luglio 2024 [2]. Sono attivi quasi 4.000 galleggianti [2]. Ciascuno costa circa 20.000 dollari; includendo la messa in mare, la gestione dei dati e il funzionamento del programma, il costo all’incirca raddoppia [1]. Il programma dichiara circa 140.000 profili all’anno, a circa 200 dollari per profilo. I dati sono gratuiti e accessibili a tutti [1]."
+  ],
+  [
+   "A che cosa serve e quali limiti ha",
+   "I dati Argo aiutano a prevedere gli eventi di El Niño e a capire il clima [1]. La NOAA li usa in quasi 600 prodotti [3] e riporta che 3 milioni di profili in 25 anni equivalgono a quattro volte le informazioni raccolte da tutti gli altri strumenti oceanografici messi insieme [3]. Le temperature Argo sono accurate a ±0,002 °C [1]. Le misure di salinità trasmesse in tempo reale possono risentire della deriva del sensore; gli esperti le controllano e correggono in seguito [1]. Secondo la pagina sullo stato del programma, il 75% dei profili idonei è stato sottoposto a questo controllo differito [2]. Le fonti usano conteggi diversi: secondo le domande frequenti di Argo, 28 paesi hanno fornito galleggianti; la NOAA indica 26 paesi partecipanti [1][3]."
+  ]
+ ],
+ "words": [
+  [
+   "galleggiante",
+   "Robot che va alla deriva sott’acqua e risale per inviare le misure.",
+   "[1]"
+  ],
+  [
+   "profilo",
+   "Insieme delle misure registrate durante una risalita, dalla profondità alla superficie.",
+   "[1]"
+  ],
+  [
+   "salinità",
+   "Misura di quanto è salata l’acqua.",
+   "[1]"
+  ],
+  [
+   "rete",
+   "Insieme di strumenti distribuiti su una vasta area, in questo caso l’intero oceano.",
+   "[2]"
+  ],
+  [
+   "densità",
+   "Massa per unità di volume. Un galleggiante risale quando diventa meno denso dell’acqua circostante.",
+   "[1]"
+  ]
+ ],
+ "mistakes": [
+  "Pensare che i galleggianti siano pilotati o restino in superficie. Seguono le correnti e risalgono circa ogni 10 giorni [1][3].",
+  "Confondere galleggianti e profili. Circa 4.000 galleggianti producono circa 36 profili ciascuno all’anno: in totale, ben oltre 100.000 profili all’anno [1][2].",
+  "Leggere «quattro volte le informazioni» come «quattro volte i galleggianti». La NOAA confronta le informazioni raccolte da Argo con quelle di tutti gli altri strumenti oceanografici messi insieme [3]."
+ ],
+ "prereq": "Moltiplicare e dividere numeri decimali, leggere una tabella e tracciare un grafico semplice.",
+ "plan": [
+  [
+   "Coinvolgere",
+   "7",
+   "Ponete la domanda guida. Usate il testo per mostrare come il galleggiante si immerge e risale [1].",
+   "La classe ipotizza come un robot possa misurare il mare senza una nave."
+  ],
+  [
+   "Esplorare",
+   "15",
+   "Distribuite la scheda A. Nell’Attività 1 la classe legge il profilo di esercitazione, calcola il calo termico in tre intervalli e traccia il grafico sugli assi forniti.",
+   "A coppie, individuano l’intervallo di raffreddamento più rapido. Controllate il grafico con le etichette."
+  ],
+  [
+   "Spiegare",
+   "10",
+   "Presentate Argo e il lessico [1][2]. Collegate il profilo di esercitazione alle misure che un galleggiante registra durante la risalita.",
+   "Spiegano a parole proprie perché si registra un profilo solo ogni 10 giorni."
+  ],
+  [
+   "Approfondire",
+   "16",
+   "Assegnate l’Attività 2 (tassi) e l’Attività 3 (valutare le prove).",
+   "Calcolano profili annui, durata e costo, poi confrontano due fonti."
+  ],
+  [
+   "Valutare",
+   "12",
+   "Assegnate l’attività finale e riprendete la domanda guida.",
+   "Formulano un’affermazione con due dati citati e un limite."
+  ]
+ ],
+ "prep": [
+  "Stampate le schede A e B per ciascuno o proiettatele. Tenete da parte le soluzioni finché la classe non ha finito.",
+  "Aprite una volta le domande frequenti di Argo [1] e l’articolo della NOAA [3] per mostrare da dove vengono i dati."
+ ],
+ "short": "In 30 minuti: Attività 1 e attività finale. In due lezioni: usate l’attività facoltativa qui sotto per la seconda lezione.",
+ "support": [
+  [
+   "Ha bisogno di più supporto",
+   "Date la tabella con i tre tassi di raffreddamento e avviate il calcolo del primo intervallo. Proponete: «La temperatura scende più rapidamente fra ___ m e ___ m perché…». Consentite la calcolatrice."
+  ],
+  [
+   "Pronto per una sfida in più",
+   "Secondo la NOAA, l’intera rete Argo usa circa 120 watt, circa il 60% della potenza assorbita da una PlayStation 5 durante il gioco [3]. Calcolate la potenza della console e spiegate l’effetto degli arrotondamenti."
+  ],
+  [
+   "Studenti plurilingui",
+   "Presentate con immagini galleggiante, profondo, caldo, freddo, immergersi e risalire. Accettate grafici con etichette e risposte brevi."
+  ],
+  [
+   "Modi per mostrare l'apprendimento",
+   "Risposta scritta, spiegazione orale di un minuto o grafico con etichette e didascalia. Usate la stessa rubrica."
+  ]
+ ],
+ "rubric": {
+  "head": [
+   "Criterio",
+   "Avanzato (3)",
+   "Sicuro (2)",
+   "In via di sviluppo (1)"
+  ],
+  "rows": [
+   [
+    "Leggere il profilo",
+    "Calcola tutti e tre i tassi, individua l’intervallo più rapido e traccia un grafico chiaro con etichette.",
+    "Calcola due tassi corretti o non mette le etichette.",
+    "Mancano i tassi o il grafico."
+   ],
+   [
+    "Calcolare i tassi",
+    "Calcola profili annui, durata e costo con unità e indica che sono stime.",
+    "Un errore in un passaggio.",
+    "Manca il procedimento."
+   ],
+   [
+    "Valutare le prove",
+    "Spiega perché le fonti differiscono e che cosa significa, e non significa, «quattro volte».",
+    "Indica un limite senza spiegarlo.",
+    "Non indica limiti."
+   ]
+  ]
+ },
+ "planet": {
+  "people": "I dati Argo alimentano quasi 600 prodotti della NOAA e migliorano le previsioni climatiche e meteorologiche, aiutando le comunità a prepararsi ai cambiamenti ambientali [3]. I galleggianti possono essere messi in mare dove per le persone è troppo pericoloso andare, per esempio durante un uragano [3].",
+  "nature": "I galleggianti biogeochimici Argo misurano l’ossigeno e il pH, utili per seguire lo stato di salute di molti organismi marini [3]. Secondo le domande frequenti di Argo, i galleggianti non producono rumore nell’oceano e non contengono materiali assenti altrove negli oceani [1]. Per capire se l’oceano è in salute, occorre osservarlo da vicino."
+ },
+ "alignment": [
+  [
+   "CCSS RST.6-8.7",
+   "Integrate quantitative or technical information expressed in words in a text with a version of that information expressed visually (e.g., in a flowchart, diagram, model, graph, or table).",
+   "Forte",
+   "Attività 1 (lettura della tabella e costruzione del grafico)."
+  ],
+  [
+   "CCSS 6.RP.A.3",
+   "Use ratio and rate reasoning to solve real-world and mathematical problems, e.g., by reasoning about tables of equivalent ratios, tape diagrams, double number line diagrams, or equations.",
+   "Forte",
+   "Attività 2 (tassi, conversioni di unità e totali)."
+  ],
+  [
+   "CCSS RST.6-8.1",
+   "Cite specific textual evidence to support analysis of science and technical texts.",
+   "Forte",
+   "L’attività finale richiede due dati con le relative fonti."
+  ],
+  [
+   "NGSS MS-ESS3-3",
+   "Apply scientific principles to design a method for monitoring and minimizing a human impact on the environment.",
+   "Parziale",
+   "Coperto: funzionamento e costi di un sistema di monitoraggio globale. Non coperto: progettare e testare un proprio metodo di monitoraggio (estensione a due lezioni)."
+  ]
+ ],
+ "alignment_note": "Forte significa un obiettivo principale della lezione. Parziale significa che è trattata solo una parte dello standard, e la tabella dice quale. Il testo degli standard è citato in inglese da nextgenscience.org e thecorestandards.org [4][5][6].",
+ "sources": [
+  [
+   "Argo: Frequently Asked Questions",
+   "Argo Program, University of California San Diego",
+   "https://argo.ucsd.edu/faq/",
+   "Dati riportati dal programma; pagina senza data"
+  ],
+  [
+   "Argo: Implementation status",
+   "Argo Program, University of California San Diego",
+   "https://argo.ucsd.edu/about/status/",
+   "Dati riportati dal programma"
+  ],
+  [
+   "Argo, the 'crown jewel' of ocean observing systems, turns 25 (December 11, 2024)",
+   "NOAA",
+   "https://www.noaa.gov/news/argo-crown-jewel-of-ocean-observing-systems-turns-25",
+   "Opera del governo degli Stati Uniti, di pubblico dominio"
+  ],
+  [
+   "MS-ESS3-3 Earth and Human Activity",
+   "NGSS Lead States, nextgenscience.org",
+   "https://www.nextgenscience.org/pe/ms-ess3-3-earth-and-human-activity",
+   "Testo dello standard citato per l'allineamento"
+  ],
+  [
+   "Common Core State Standards: English Language Arts, Science and Technical Subjects, Grades 6-8 (RST.6-8.1, RST.6-8.7, RST.6-8.8)",
+   "Common Core State Standards Initiative",
+   "https://www.thecorestandards.org/ELA-Literacy/RST/6-8/",
+   "Testo dello standard citato per l'allineamento"
+  ],
+  [
+   "Common Core State Standards: Mathematics, Grade 6, Ratios and Proportional Relationships (6.RP.A.3)",
+   "Common Core State Standards Initiative",
+   "https://www.thecorestandards.org/Math/Content/6/RP/",
+   "Testo dello standard citato per l'allineamento"
+  ]
+ ],
+ "site_links": [
+  [
+   "Rete di galleggianti Argo: la pagina della lezione, con le sue cinque W e le fonti",
+   "it/Argo.html"
+  ]
+ ],
+ "further": "Per l’insegnante: la fonte [1] spiega come funzionano i galleggianti e come accedere ai dati gratuiti. La fonte [3] è il resoconto della NOAA sui primi 25 anni di Argo.",
+ "page": "Argo.html",
+ "version": "2.1",
+ "sources_checked": "18 dicembre 2026",
+ "plan_minutes": 60,
+ "student_pages": [
+  {
+   "title": "Scheda A: leggere il profilo di un galleggiante",
+   "blocks": [
+    {
+     "namedate": 1
+    },
+    {
+     "p": "Le temperature della tabella sono inventate per esercitarsi con un galleggiante immaginario: non sono misure di Argo. Tutti i dati del programma nelle Attività 2 e 3 provengono dalle domande frequenti e dalla pagina di stato di Argo e dall’articolo della NOAA [1][2][3]."
+    },
+    {
+     "table": {
+      "head": [
+       "Profondità (metri)",
+       "Temperatura (°C), valori di esercitazione"
+      ],
+      "rows": [
+       [
+        "0",
+        "28,0"
+       ],
+       [
+        "100",
+        "27,0"
+       ],
+       [
+        "200",
+        "22,0"
+       ],
+       [
+        "400",
+        "10,0"
+       ],
+       [
+        "800",
+        "6,0"
+       ],
+       [
+        "1.000",
+        "4,5"
+       ],
+       [
+        "2.000",
+        "2,2"
+       ]
+      ],
+      "cls": "ts-table ts-data"
+     }
+    },
+    {
+     "h": "Attività 1: leggere il profilo di un galleggiante"
+    },
+    {
+     "ol": [
+      "Qual è la temperatura in superficie (0 m)? E a 1.000 m? Quanti gradi in meno ci sono a 1.000 m?",
+      "Calcola di quanti gradi scende la temperatura ogni 100 m tra 100 m e 200 m, tra 200 m e 400 m e tra 400 m e 800 m. In quale intervallo cala più rapidamente?",
+      "Riporta i sette punti sugli assi qui sotto, con la temperatura in alto e la profondità che aumenta verso il basso, poi uniscili. Indica l’intervallo in cui la temperatura scende più rapidamente."
+     ]
+    },
+    {
+     "fig": {
+      "src": "assets/teacher-sheets/img/Argo/it/fig-profile-blank.png",
+      "alt": "Assi per il grafico di esercitazione, con griglia leggera: temperatura da 0 a 30 gradi Celsius in alto; profondità da 0 a 2.000 metri dall’alto verso il basso.",
+      "w": 74
+     }
+    },
+    {
+     "writing": 2
+    }
+   ]
+  },
+  {
+   "title": "Scheda B: calcolare tassi, valutare prove e rispondere alla domanda guida",
+   "blocks": [
+    {
+     "namedate": 1
+    },
+    {
+     "h": "Attività 2: tassi con dati reali"
+    },
+    {
+     "ol": [
+      "Un galleggiante risale in superficie ogni 10 giorni. Quanti profili registra all’incirca in un anno (365 giorni)?",
+      "Secondo le domande frequenti di Argo, la rete ha circa 3.800 galleggianti, ciascuno dei quali registra un profilo ogni 10 giorni. Quanti profili si ottengono circa in un anno? Quanto è vicino il totale ai «circa 140.000» della fonte [1]?",
+      "I galleggianti sono progettati per compiere circa 150 cicli [1]. A quanti giorni corrispondono? E all’incirca a quanti anni? Il risultato rientra nei «3-5 anni» citati nelle domande frequenti [1]?",
+      "Secondo le domande frequenti ogni profilo costa circa 200 dollari [1]. Quanto costa all’incirca, in dollari, un anno da 140.000 profili? Spiega perché è una stima."
+     ]
+    },
+    {
+     "writing": 4
+    },
+    {
+     "h": "Attività 3: quanto sono solide le prove?"
+    },
+    {
+     "ol": [
+      "Secondo le domande frequenti di Argo, 28 paesi hanno fornito galleggianti [1]. Secondo la NOAA, partecipano 26 paesi [3]. Indica un motivo per cui due fonti affidabili possono dare numeri diversi e spiega quale fonte è più recente.",
+      "Secondo la NOAA, i 3 milioni di profili di Argo equivalgono a quattro volte le informazioni raccolte da tutti gli altri strumenti di osservazione oceanica messi insieme [3]. Riscrivilo con parole tue. Che cosa non ci dice l’affermazione?",
+      "Le misure di salinità in tempo reale possono risentire della deriva del sensore e vengono corrette in seguito [1]. Perché uno scienziato potrebbe aspettare i dati corretti?"
+     ]
+    },
+    {
+     "writing": 4
+    },
+    {
+     "h": "Attività finale: rispondi alla domanda guida"
+    },
+    {
+     "ol": [
+      "Prendi posizione: Argo è un buon modo per osservare l’oceano? Includi due dati numerici con i riferimenti alle fonti, un limite e una frase che motivi la tua risposta."
+     ]
+    },
+    {
+     "writing": 4
+    }
+   ]
+  }
+ ],
+ "answers_blocks": [
+  {
+   "p": "Solo per l’insegnante. Tenete da parte le soluzioni quando distribuite le schede alla classe."
+  },
+  {
+   "h": "Attività 1"
+  },
+  {
+   "ol": [
+    "28,0 °C in superficie e 4,5 °C a 1.000 m: l’acqua è più fredda di 23,5 °C.",
+    "Da 100 a 200 m: 27,0 − 22,0 = 5,0 °C in 100 m, cioè 5,0 °C ogni 100 m. Da 200 a 400 m: 22,0 − 10,0 = 12,0 °C in 200 m, cioè 6,0 °C ogni 100 m. Da 400 a 800 m: 10,0 − 6,0 = 4,0 °C in 400 m, cioè 1,0 °C ogni 100 m. Il raffreddamento è più rapido tra 200 m e 400 m.",
+    "La curva è più ripida tra 200 m e 400 m e si appiattisce oltre gli 800 m di profondità. Accettate qualsiasi grafico chiaro e con etichette, in cui la profondità aumenti verso il basso."
+   ]
+  },
+  {
+   "fig": {
+    "src": "assets/teacher-sheets/img/Argo/it/fig-profile-answer.png",
+    "alt": "Grafico della soluzione: la temperatura scende da 28 gradi Celsius in superficie a 2,2 gradi a 2.000 metri. Il calo più rapido, fra 200 e 400 metri, è evidenziato e indicato nel grafico.",
+    "w": 46
+   }
+  },
+  {
+   "h": "Attività 2"
+  },
+  {
+   "ol": [
+    "365 ÷ 10 = 36,5, cioè circa 36 o 37 profili per galleggiante all’anno.",
+    "3.800 × 36,5 = 138.700, cioè circa 139.000: un valore molto vicino ai circa 140.000 delle domande frequenti [1].",
+    "150 cicli × 10 giorni = 1.500 giorni. 1.500 ÷ 365 ≈ 4,1 anni, un valore che rientra nell’intervallo «3-5 anni» [1].",
+    "140.000 × $200 = $28.000.000, cioè circa 28 milioni di dollari all’anno. È una stima perché sia il costo di 200 dollari per profilo sia il totale di 140.000 profili sono approssimativi [1]."
+   ]
+  },
+  {
+   "h": "Attività 3"
+  },
+  {
+   "ol": [
+    "I due conteggi potrebbero riferirsi a cose diverse (paesi che hanno fornito galleggianti e paesi che partecipano) o a date diverse. La pagina delle domande frequenti non riporta una data; l’articolo della NOAA è dell’11 dicembre 2024 [1][3].",
+    "Argo ha raccolto circa quattro volte le informazioni oceanografiche di tutti gli altri strumenti messi insieme, tra cui navi e boe ancorate [3]. Questo non significa che Argo sostituisca questi strumenti e non è un confronto tra il numero di galleggianti.",
+    "Le misure di salinità in tempo reale possono risentire della deriva del sensore. In seguito gli esperti le correggono confrontandole con le misure di altri galleggianti e delle navi: così si rilevano meglio i piccoli cambiamenti [1]."
+   ]
+  },
+  {
+   "h": "Attività finale (esempio di risposta completa)"
+  },
+  {
+   "p": "Argo è un buon modo per osservare l’oceano. Circa 4.000 galleggianti registrano circa 36 profili ciascuno all’anno [1][2] e ogni profilo costa solo circa 200 dollari [1]: si possono quindi raccogliere molte misure a costi contenuti. Un limite è che la salinità rilevata in tempo reale può risentire della deriva del sensore finché gli esperti non la correggono [1]. Misure frequenti e poco costose in tutto l’oceano danno un quadro migliore di poche campagne in nave."
+  }
+ ],
+ "rubric_intro": "Assegnate a ogni riga un punteggio da 1 a 3. Usate le righe come guida per la conversazione, non come voto dell'intera lezione.",
+ "endorse_note": "Questa scheda non è stata rivista né approvata dal programma Argo, dalla University of California San Diego, dalla NOAA o dalle organizzazioni NGSS e Common Core.",
+ "design": "Progettata a ritroso partendo dagli obiettivi (Understanding by Design). Insegnata in cinque fasi (modello 5E). Le attività di supporto e approfondimento seguono le linee guida CAST per la progettazione universale per l’apprendimento. Il contrasto del testo rispetta WCAG 2.2 livello AA.",
+ "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "extension": {
+  "notes": "Facoltativa: gli studenti aprono il sito di Argo, usano i collegamenti ai dati gratuiti per trovare un profilo reale e ne confrontano la forma con quello di esercitazione.",
+  "line": "Pagina del programma Argo, con collegamenti gratuiti a profili reali. Per l’attività facoltativa.",
+  "url": "https://argo.ucsd.edu/"
+ },
+ "extension_required": true,
+ "lang": "it",
+ "slug": "argo-ocean-floats-temperature-profile-lesson-it",
+ "keywords": [
+  "galleggianti Argo",
+  "osservazione dell’oceano",
+  "oceanografia",
+  "temperatura dell’acqua",
+  "salinità",
+  "lettura di grafici",
+  "profondità",
+  "rapporti e tassi",
+  "analisi dei dati",
+  "scienze della Terra",
+  "scuola secondaria di primo grado",
+  "scheda didattica"
+ ]
+}
