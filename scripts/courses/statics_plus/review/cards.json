@@ -1,0 +1,330 @@
+{
+  "1": {
+    "1": [
+      "Component sign",
+      "A component is negative when its projection points opposite the positive axis."
+    ],
+    "4": [
+      "Dot product in components",
+      "Multiply corresponding components and sum the products."
+    ],
+    "13": [
+      "Opposite parallel forces at one point",
+      "The resultant is the difference in magnitudes and points along the larger force."
+    ],
+    "15": [
+      "Projection vs. component vector",
+      "F·û gives a signed scalar; multiplying it by û gives the projected vector."
+    ],
+    "16": [
+      "Cross product of parallel vectors",
+      "It is zero because the angle has zero sine."
+    ]
+  },
+  "2": {
+    "3": [
+      "Cable tension model",
+      "A massless cable pulls along its tangent; never model it as pushing."
+    ],
+    "4": [
+      "Pulley idealizations",
+      "A massless rope and frictionless pulley give equal tension on both sides."
+    ],
+    "5": [
+      "Spring preload",
+      "An initial spring force can exist before the incremental displacement being studied."
+    ],
+    "8": [
+      "Unknowns in particle equilibrium",
+      "Independent equations are limited to one force sum per spatial dimension."
+    ],
+    "9": [
+      "Ideal cable attachments",
+      "At the attachment the force points away from the body, along the taut cable."
+    ],
+    "14": [
+      "Pulley axle load",
+      "Find the resultant of the rope forces on the pulley; the balancing reaction is its negative when other loads are neglected."
+    ],
+    "19": [
+      "Overconstrained particle",
+      "More unknown force magnitudes than independent equations generally requires additional compatibility or constitutive information."
+    ],
+    "7": [
+      "Horizontal particle equilibrium",
+      "Choose axes so one balance isolates the unknown with a known direction."
+    ]
+  },
+  "3": {
+    "0": [
+      "Zero moment about a point",
+      "Occurs when the line of action goes through the point or the force is zero."
+    ],
+    "2": [
+      "Zero moment about an axis",
+      "Any force whose line intersects or runs parallel to the axis contributes zero axial moment."
+    ],
+    "3": [
+      "Couple force resultant",
+      "A couple has zero net force, independent of the separation of its two forces."
+    ],
+    "4": [
+      "Equivalent-system test at one point",
+      "Match the force resultant and moment about any one common reference point."
+    ],
+    "5": [
+      "Equivalent replacement of a single force",
+      "Translate the force to the new point and add its original moment about that point."
+    ],
+    "6": [
+      "Positive planar moment",
+      "Counterclockwise when +z points toward the viewer."
+    ],
+    "8": [
+      "Moment reversal",
+      "Interchanging the operands of r × F flips the sign of the moment vector."
+    ],
+    "14": [
+      "Pure couple cannot be a single force",
+      "A nonzero couple has zero force resultant, unlike an isolated nonzero force."
+    ]
+  },
+  "4": {
+    "0": [
+      "Roller on an incline",
+      "Its reaction is perpendicular to the incline, not necessarily vertical."
+    ],
+    "1": [
+      "Moment about a pin",
+      "Both pin force components pass through the pin and contribute zero moment about it."
+    ],
+    "2": [
+      "Fixed-end rotation",
+      "A clamp can prevent rotation by supplying a reaction couple."
+    ],
+    "3": [
+      "Two-force member: identifying it",
+      "Check whether only two force resultants act and no couple is applied before assuming axial action."
+    ],
+    "4": [
+      "Redundant planar reaction",
+      "A reaction whose value cannot be determined by planar equilibrium alone."
+    ],
+    "10": [
+      "Support force direction assumption",
+      "A signed result can reverse an assumed bilateral reaction; a unilateral contact cannot pull."
+    ],
+    "15": [
+      "Moment check at the other support",
+      "After solving reactions about one support, balance moments about the other as an independent arithmetic check."
+    ],
+    "17": [
+      "Determinacy vs stability",
+      "Counting three planar reaction components is insufficient if their arrangement permits a rigid-body motion."
+    ]
+  },
+  "5": {
+    "0": [
+      "Moment components in 3D",
+      "Moment balance can be enforced about three independent axes, in addition to the three force balances."
+    ],
+    "1": [
+      "Ball-and-socket: rotation",
+      "The ideal joint permits rotation about any axis, so it transmits no couple."
+    ],
+    "2": [
+      "Fixed support: spatial couple",
+      "Its reaction moment can have three independent Cartesian components."
+    ],
+    "12": [
+      "Moment sign about a chosen axis",
+      "Compare the axial component of r × F against the declared positive axis direction."
+    ],
+    "13": [
+      "Axis projection for a spatial couple",
+      "Project the couple vector onto the selected moment axis; its application point is irrelevant."
+    ],
+    "14": [
+      "Support on a three-point footprint",
+      "For vertical loads, a weight resultant inside the support triangle permits all compressive reactions."
+    ],
+    "18": [
+      "Triple-product check",
+      "The axis unit vector makes the scalar result a physical moment in N·m, not a scaled quantity."
+    ],
+    "11": [
+      "Allowed journal-bearing motion",
+      "An ideal radial-only bearing does not resist translation along the shaft."
+    ],
+    "15": [
+      "Stable vertical plate constraint",
+      "Three noncollinear vertical supports fix the plate’s vertical translation and rotations about two horizontal axes."
+    ]
+  },
+  "6": {
+    "0": [
+      "External truss reactions first",
+      "Use the whole-truss free-body diagram to solve reactions before individual joint or section equations when needed."
+    ],
+    "3": [
+      "Zero-force member under another load",
+      "A bar unloaded in one load case may carry force in another or provide stability."
+    ],
+    "4": [
+      "Planar truss count notation",
+      "m counts bars, r reaction components and j joints. A count alone does not prove stability."
+    ],
+    "5": [
+      "Compression sign under a tension assumption",
+      "A negative solved axial result means the member pushes the joint."
+    ],
+    "6": [
+      "Ideal truss pin idealization",
+      "Frictionless joints do not transmit bending couples between bars."
+    ]
+  },
+  "7": {
+    "0": [
+      "Frame stability",
+      "A frame supplies load paths through connected members and remains stationary under its design loads."
+    ],
+    "1": [
+      "Machine static idealization",
+      "Neglect inertia only when the modeled configuration is held fixed or motion is slow enough."
+    ],
+    "2": [
+      "Multiforce member rotation check",
+      "The free-body diagram needs moment balance in addition to force balance."
+    ],
+    "3": [
+      "Pin force on an assembled frame",
+      "Internal pin-force pairs cancel on the whole-frame diagram but belong on separated parts."
+    ],
+    "4": [
+      "Mechanical advantage with losses",
+      "At a given movement ratio, friction reduces actual force advantage compared with the ideal value."
+    ],
+    "5": [
+      "Fixed pulley direction change",
+      "A single ideal fixed pulley can change the direction of effort without multiplying its magnitude."
+    ],
+    "9": [
+      "Frame with an internal hinge",
+      "The hinge carries force but no couple; taking moments about it simplifies a separated-member diagram."
+    ],
+    "10": [
+      "Pin-force components",
+      "Use equal-and-opposite components on the two separated diagrams, tied to the same axes."
+    ],
+    "13": [
+      "Movable pulley force count",
+      "Count only rope segments supporting the moving block, not every visible piece of rope."
+    ]
+  },
+  "8": {
+    "5": [
+      "Parallel-axis term",
+      "Ad² accounts for translating the reference axis away from a part’s own centroidal axis."
+    ],
+    "10": [
+      "Centroid by integration",
+      "Divide a first area moment by the total area."
+    ],
+    "14": [
+      "Center of pressure vs. centroid",
+      "They coincide for uniform pressure, but increasing pressure with depth shifts the resultant deeper."
+    ],
+    "17": [
+      "Net area moment of a section with a hole",
+      "Use the same target axis for the solid and hole contributions before subtracting the hole term."
+    ],
+    "6": [
+      "Composite centroid via first moments",
+      "For each component, multiply its signed area by its centroid coordinate, sum the products, and divide by total signed area."
+    ]
+  },
+  "9": {
+    "0": [
+      "Section resultants",
+      "Axial force, transverse shear and bending moment represent the internal actions on a planar cut."
+    ],
+    "1": [
+      "Unloaded span: shear shape",
+      "With w = 0 over a span, shear is constant there even if its value is nonzero."
+    ],
+    "2": [
+      "Constant nonzero shear: moment shape",
+      "Moment is linear with nonzero slope."
+    ],
+    "3": [
+      "Interior moment extrema",
+      "Check zero or sign changes of shear and also inspect discontinuities and endpoints."
+    ],
+    "4": [
+      "Simple beam: symmetric uniform load",
+      "The largest moment occurs at the midpoint when the full span carries a uniform load."
+    ],
+    "6": [
+      "Opposing faces of a beam cut",
+      "Section forces and moments on the two free bodies are equal and opposite."
+    ],
+    "5": [
+      "Parabolic-cable assumption",
+      "A flexible cable is parabolic under a uniform vertical load per horizontal metre, not under self-weight alone."
+    ]
+  },
+  "10": {
+    "0": [
+      "Static friction before the limit",
+      "Its actual value follows from equilibrium; it can be zero despite a nonzero friction coefficient."
+    ],
+    "1": [
+      "Kinetic friction direction",
+      "It opposes the relative sliding velocity of the two contact surfaces."
+    ],
+    "2": [
+      "Horizontal contact under a vertical load",
+      "With no tendency to move sideways, the tangential friction force required is zero."
+    ],
+    "3": [
+      "Tipping moment equation",
+      "Balance the push moment against the weight moment about the prospective pivot edge."
+    ],
+    "4": [
+      "Capstan no-slip inequality",
+      "The ratio of tight-side to slack-side tension cannot exceed exp(μβ) for the ideal model."
+    ],
+    "5": [
+      "Impending tip line of action",
+      "Just as a body begins to rock, the contact resultant passes through the pivot edge."
+    ],
+    "6": [
+      "Static friction limit",
+      "Maximum available static friction rises in proportion to normal load in the Coulomb model."
+    ],
+    "7": [
+      "Sliding contact at fixed normal load",
+      "The ideal kinetic friction magnitude is μₖN while sliding continues."
+    ],
+    "8": [
+      "Slip check after equilibrium",
+      "If the required tangential force exceeds μₛN the assumed no-slip equilibrium is impossible."
+    ],
+    "9": [
+      "Angle of repose from slope data",
+      "At threshold on an isolated incline, μₛ = tan θ."
+    ],
+    "12": [
+      "Simultaneous slip and tip",
+      "Both can be impending if the two critical push values coincide."
+    ],
+    "13": [
+      "Belt tension direction around a pulley",
+      "Identify the tight side from the tendency for relative sliding before using the capstan limit."
+    ],
+    "11": [
+      "No-slip check for a loaded incline",
+      "Check the sum of all tangential forces; gravity alone is not enough when an outside force acts."
+    ]
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "1": {
+    "9": [
+      "Which information fixes the external effect of a single force on a rigid body?",
+      "Magnitude, direction and line of action",
+      "Magnitude and material stiffness only",
+      "Direction and object mass only",
+      "Magnitude and direction, regardless of line of action",
+      "Shifting a force to a parallel line changes its moment, so the line of action matters."
+    ],
+    "14": [
+      "What type of quantity is A · B?",
+      "A scalar",
+      "A vector perpendicular to A and B",
+      "A vector parallel to A",
+      "A vector parallel to B",
+      "The dot product adds the component products to give one number."
+    ],
+    "18": [
+      "A cable tension is 1.8 kN. What is that in newtons?",
+      "1,800 N",
+      "18 N",
+      "180 N",
+      "18,000 N",
+      "Kilo means 10³, so 1.8 × 1,000 = 1,800 N."
+    ]
+  },
+  "2": {
+    "8": [
+      "Which motion is compatible with particle equilibrium?",
+      "Constant velocity in a straight line",
+      "Constant speed around a circle",
+      "Increasing speed in a straight line",
+      "Decreasing speed in a straight line",
+      "Zero resultant force means zero acceleration; velocity can be constant and nonzero."
+    ],
+    "12": [
+      "A massless cable is modeled as pulling, but equilibrium requires T = −200 N. What does this imply?",
+      "A taut cable in that geometry cannot supply the required force",
+      "The cable supplies 200 N of compression",
+      "Reverse the cable arrow without changing the physical model",
+      "The cable is taut at 200 N regardless of sign",
+      "The negative result is opposite the only physically possible cable force. Recheck the model or the support geometry."
+    ],
+    "17": [
+      "Why is a separate moment equation unnecessary for particle equilibrium?",
+      "All applied forces pass through the particle",
+      "Every force is vertical",
+      "All applied forces are equal",
+      "The force balance requires a nonzero couple",
+      "Each force has zero lever arm about the particle, so moments there vanish identically."
+    ]
+  },
+  "3": {
+    "6": [
+      "A 75 N force acts on a line passing through O. What is its moment about O?",
+      "0 N·m",
+      "75 N·m",
+      "It depends on the distance from O to the point of application",
+      "It depends on the force angle from the x-axis",
+      "The perpendicular distance from O to the line is zero."
+    ],
+    "11": [
+      "A couple is moved to another location on the same rigid body with its moment vector unchanged. What happens to the external effect?",
+      "Neither net force nor net moment changes",
+      "The net force doubles",
+      "The net moment becomes zero",
+      "A new moment must be added about the old point",
+      "A couple has zero resultant force and the same moment about every reference point."
+    ],
+    "16": [
+      "A force perpendicular to a door provides a fixed hinge moment. If its lever arm is halved, what force is needed?",
+      "Twice the original force",
+      "Half the original force",
+      "The original force",
+      "Four times the original force",
+      "Holding M = Fd fixed while halving d requires doubling F."
+    ]
+  },
+  "4": {
+    "7": [
+      "A planar rigid body has zero resultant force but a nonzero resultant moment. Which statement is correct?",
+      "It is not in equilibrium",
+      "It is in equilibrium if the moment is clockwise",
+      "It is in equilibrium if the moment is taken about a pin",
+      "It is in equilibrium whenever both force sums vanish",
+      "Planar rigid-body equilibrium requires the moment sum to vanish as well."
+    ],
+    "11": [
+      "How do the two end forces act on a straight two-force member in equilibrium?",
+      "Equal, opposite and along the line between the ends",
+      "Equal, parallel and in the same direction",
+      "Equal and opposite but on separate parallel lines",
+      "Perpendicular to the member, with different magnitudes",
+      "Force balance requires equal and opposite forces; moment balance requires one common line of action."
+    ],
+    "14": [
+      "A bilateral pin reaction assumed to point right solves to −2 kN. How should it be reported?",
+      "2 kN to the left",
+      "2 kN to the right",
+      "Zero because reactions cannot be negative",
+      "2 kN upward",
+      "A negative sign reverses the assumed direction; it does not change the specified axis."
+    ]
+  },
+  "5": {
+    "7": [
+      "A support force has a line of action that intersects the chosen moment axis. What is its moment component about that axis?",
+      "Zero",
+      "The magnitude of the force",
+      "The full magnitude of its moment about any point",
+      "Nonzero unless the force is perpendicular to the axis",
+      "Choose the intersection as the moment reference; the line then has zero lever arm there."
+    ],
+    "11": [
+      "What can be true of a partially constrained rigid body in 3D?",
+      "It can balance some loads but not arbitrary loads",
+      "It cannot satisfy equilibrium for any load",
+      "It always resists all possible load directions",
+      "It must have six independent reaction components",
+      "The available constraints can balance certain loads despite leaving a possible rigid-body motion."
+    ],
+    "15": [
+      "A plate has only vertical (z-directed) forces and no applied couples. Which three equations can contain nonzero terms?",
+      "ΣF in z and ΣM about x and y",
+      "ΣF in x and y and ΣM about z",
+      "ΣF in z and ΣM about y and z",
+      "ΣF in all three directions",
+      "A vertical force has no horizontal component and creates no moment component about a vertical axis."
+    ]
+  },
+  "6": {
+    "6": [
+      "Which assumption makes each member in an ideal pin-jointed truss a two-force member?",
+      "It is pinned at both ends and loaded only through the joints",
+      "Every joint is fixed against rotation",
+      "Loads are uniformly distributed along the bars",
+      "All bars have the same length",
+      "With only two end forces, force and moment balance require equal, opposite, collinear forces."
+    ],
+    "12": [
+      "A member force was assumed to pull away from a truss joint. The solution is positive. What is the member carrying?",
+      "Tension",
+      "Compression",
+      "Pure shear",
+      "A pure bending couple",
+      "With the assumed outward arrow, the bar pulls the joint; a positive result confirms tension."
+    ],
+    "16": [
+      "A truss member carries zero axial force for one loading case. What can you conclude?",
+      "It may carry force for a different loading case",
+      "It is redundant for every possible load and can be removed",
+      "It always carries the maximum compressive force",
+      "Its ends must be fixed rather than pinned",
+      "Zero force depends on load and support conditions; it is not a general statement about the member’s structural role."
+    ],
+    "1": [
+      "How many independent equilibrium equations are available when one portion of a planar truss is isolated by a section?",
+      "Three",
+      "One",
+      "Two",
+      "Six",
+      "A planar free body supplies two force sums and one moment sum."
+    ]
+  },
+  "7": {
+    "5": [
+      "What distinguishes a machine from a stationary frame in this course?",
+      "A machine has moving parts that transmit or modify forces",
+      "A machine always uses only two-force members",
+      "A frame can never include pins",
+      "A machine cannot be analyzed with equilibrium",
+      "Machines can have moving parts and can be analyzed by statics when held or moved slowly enough to neglect inertia."
+    ],
+    "10": [
+      "How should a pin-connected frame with multiforce members be analyzed?",
+      "Draw an isolated free-body diagram for each needed member",
+      "Assume every member carries only axial force",
+      "Assume every pin transmits a reaction couple",
+      "Use the method of joints as if the frame were an ideal truss",
+      "Loads at multiple points mean a member’s force directions cannot all be assumed axial."
+    ],
+    "14": [
+      "An ideal machine has a force advantage of 4. How does input travel compare with output travel for constant forces?",
+      "Input travels four times as far",
+      "Input travels one-fourth as far",
+      "Both travel the same distance",
+      "Input travel is zero",
+      "Equal input and output work require a proportional increase in distance when input force is reduced."
+    ],
+    "18": [
+      "An ideal lever has a force advantage of 3 and an input force of 40 N. What is the output force?",
+      "120 N",
+      "13.3 N",
+      "40 N",
+      "43 N",
+      "Mechanical advantage is output force divided by input force, so output is 3 × 40 N."
+    ]
+  },
+  "8": {
+    "11": [
+      "Where does the centroid of a uniform circular ring lie?",
+      "At the center, which is outside the ring material",
+      "On the inner edge at an arbitrary point",
+      "On the outer edge at an arbitrary point",
+      "At a point halfway through one side of the ring wall",
+      "Symmetry about both diameters places the centroid at their intersection, in the opening."
+    ],
+    "13": [
+      "Which moment must be used as the starting value in I = I꜀ + Ad²?",
+      "The second moment about the parallel centroidal axis",
+      "The second moment about any axis intersecting the area",
+      "The first moment about the destination axis",
+      "The polar moment about any point",
+      "The centroidal starting axis makes the first-moment cross term vanish."
+    ],
+    "17": [
+      "Two open containers of different shapes hold still water. How does gauge pressure compare at the same depth below their surfaces?",
+      "It is the same",
+      "It is larger in the wider container",
+      "It is larger in the narrower container",
+      "It is higher only if one container is cylindrical",
+      "For the same fluid at the same depth, p = ρgh; the calculation does not involve container shape."
+    ]
+  },
+  "9": {
+    "8": [
+      "On a smooth part of a bending-moment diagram, shear changes from positive to negative at x = a. What occurs there?",
+      "A local maximum of bending moment",
+      "A local minimum of bending moment",
+      "An automatic jump in bending moment",
+      "A point where the bending moment must be zero",
+      "The slope dM/dx equals V. A positive-to-negative slope change produces a local maximum."
+    ],
+    "12": [
+      "Under the usual sagging-positive convention, which fibers are in compression in pure bending with positive moment?",
+      "Top fibers",
+      "Bottom fibers",
+      "Only fibers on the neutral axis",
+      "All fibers equally",
+      "A positive sagging moment curves the beam into a smile; the top fibers shorten."
+    ],
+    "13": [
+      "If no concentrated couple lies between two section cuts, what equals the signed change in their bending moments?",
+      "The signed area under the shear diagram between them",
+      "The shear value at the second cut",
+      "The total area under the moment diagram",
+      "The total applied force at the second cut",
+      "Integrate dM/dx = V over the interval. Excluding applied couples means there is no moment jump to add."
+    ],
+    "16": [
+      "After cutting a loaded beam, how are the internal forces on one exposed section found?",
+      "Apply equilibrium to the isolated piece, with section resultants included",
+      "Apply equilibrium only to the complete uncut beam",
+      "Set all section resultants to zero at every cut",
+      "Compute the section resultants using only the section’s area",
+      "The exposed forces and moment act as external loads on that free-body diagram; balance them with the other loads and reactions."
+    ],
+    "17": [
+      "A simply supported beam has a 14 kN upward left reaction. With no intervening loads, a 20 kN downward point load is crossed from left to right. What is the shear immediately to the right?",
+      "−6 kN",
+      "−20 kN",
+      "0 kN",
+      "14 kN",
+      "The downward point force changes the shear by −20 kN: 14 − 20 = −6 kN."
+    ],
+    "18": [
+      "At a pin or roller at the end of a simple span, with no applied end couple, what is the end bending moment?",
+      "Zero",
+      "Equal to the support reaction",
+      "Necessarily the largest in the span",
+      "Undefined",
+      "There is no end couple, so the end moment vanishes. The shear there need not vanish."
+    ]
+  },
+  "10": {
+    "7": [
+      "How is the magnitude of static friction determined before slipping?",
+      "It adjusts to satisfy tangential equilibrium up to μₛN",
+      "It always equals μₛN",
+      "It always equals μₖN",
+      "It is zero for every stationary object",
+      "The coefficient gives a bound, not the actual friction force unless the surface is at impending slip."
+    ],
+    "10": [
+      "An idealized contact has μₛ = 0.45, μₖ = 0.30 and N = 200 N. What are the limiting static and sliding friction magnitudes?",
+      "90 N and 60 N",
+      "60 N and 90 N",
+      "200 N and 90 N",
+      "90 N and 90 N",
+      "Use μₛN for impending slip and μₖN once sliding."
+    ],
+    "13": [
+      "What happens to the horizontal push needed to start tipping a block when the push is moved lower, with the same footprint and weight?",
+      "It increases",
+      "It decreases",
+      "It stays fixed",
+      "It becomes equal to the weight",
+      "A lower line of action has a shorter lever arm about the leading edge; the resisting weight moment stays fixed."
+    ],
+    "18": [
+      "At impending belt slip with the same friction coefficient on two pulleys, which pulley reaches its tension-ratio limit first?",
+      "The pulley with the smaller wrap angle",
+      "The pulley with the larger wrap angle",
+      "The pulley with the larger diameter, regardless of wrap",
+      "Neither; wrap angle has no effect",
+      "The capstan limit is exp(μβ). With equal μ, the smaller contact angle gives the lower limit."
+    ],
+    "3": [
+      "For an upright crate on a level floor, which change favors tipping before sliding if the footprint and friction stay fixed?",
+      "Apply the horizontal push higher",
+      "Apply the horizontal push lower",
+      "Move the push line to floor level",
+      "Apply the same push at the same height from the opposite side of a symmetric crate",
+      "Greater height increases the overturning moment for a given horizontal force; the sliding limit does not depend on height in this model."
+    ]
+  }
+}
