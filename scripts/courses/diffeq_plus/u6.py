@@ -32,7 +32,7 @@ U = make(
  ("3.4","For A=[[−2,1],[1,−2]], what are the eigenvalues along (1,1) and (1,−1), respectively?","−1 and −3|−3 and −1|−2 and −2|1 and 3","Multiplication gives A(1,1)=−(1,1) and A(1,−1)=−3(1,−1)."),
  ("3.4","At t=0, 3(1,0)+C(1,1)=(5,2). What is C?","2|3|5|−2","The second component gives C=2, which also satisfies the first component."),
  ("3.4","A real matrix has eigenvalue 2+3i. Which number controls growth of the oscillatory envelope?","2|3|√13|−3","The real part sets the exponential factor e²ᵗ; the imaginary part sets angular frequency."),
- ("3.4","Which matrix has a repeated eigenvalue but only one independent eigenvector?","[[2,1],[0,2]]|[[2,0],[0,2]]|[[2,0],[0,3]]|[[1,0],[0,3]]","For the first matrix A−2I has a one-dimensional nullspace."),
+ ("3.4","Which matrix has a repeated eigenvalue but only one independent eigenvector?","[[2,1],[0,2]]|[[2,0],[0,2]]|[[2,0],[0,3]]|[[1,0],[0,3]]","For [[2,1],[0,2]], the eigenvalue 2 is repeated, and A−2I has a one-dimensional nullspace."),
  ("3.5","What is the determinant of A=[[−3,2],[1,−4]]?","10|14|−7|−10","Compute (−3)(−4)−2(1)=12−2=10."),
  ("3.5","If tr(A)=−4 and det(A)=5, what are the eigenvalues?","−2 ± i|2 ± i|−1 and −5|−2 ± 3i","The polynomial is λ²+4λ+5; completing the square gives (λ+2)²=−1."),
  ("3.5","A planar linear system has det(A)<0 and tr(A)=0. What does that imply?","One positive and one negative real eigenvalue|A purely imaginary pair|Two real negative eigenvalues|Two zero eigenvalues","For a real conjugate nonreal pair the product is positive. A negative product therefore requires real oppositely signed roots."),
