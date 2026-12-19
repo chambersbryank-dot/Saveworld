@@ -138,6 +138,24 @@
       ],
       "first_verified": "2026-12-16",
       "last_verified": "2026-12-18"
+    },
+    {
+      "organization": "Internet Archive",
+      "description": {
+        "en": "Non-profit digital library of free educational texts",
+        "fr": "Bibliothèque numérique à but non lucratif de textes éducatifs gratuits",
+        "es": "Biblioteca digital sin fines de lucro de textos educativos gratuitos",
+        "ar": "مكتبة رقمية غير ربحية للنصوص التعليمية المجانية",
+        "it": "Biblioteca digitale senza scopo di lucro di testi educativi gratuiti",
+        "he": "ספרייה דיגיטלית ללא מטרות רווח של טקסטים חינוכיים חינמיים"
+      },
+      "url": "https://archive.org/details/@savingplanets",
+      "kinds": [
+        "courses",
+        "teacher_sheets"
+      ],
+      "first_verified": "2026-12-18",
+      "last_verified": "2026-12-19"
     }
   ],
   "_doc_listed": "Listed (not published): platforms that list Saving Planets itself. Shown as one plain line under the cards on About. Fields: organization, url, note (six languages, what is listed), last_verified.",
@@ -156,15 +174,10 @@
       "last_verified": "2026-12-18"
     }
   ],
-  "_doc_outreach": "Outreach underway (owner rule Dec 15 2026): organizations we have submitted to and are waiting on. Never shown as published. Never include private contact names or emails. Move an organization to publishers only after Chief of Staff verifies its live public listing. Fields: organization, region (uk, us, europe, canada, mena, latam, africa; add others to REGIONS in scripts/build-published.py), status (optional, six languages; default \"Submitted, awaiting review\"), url (optional, the organization's site, add only once checked), last_checked (YYYY-MM-DD; the build warns after 30 days). Not on the public page until submitted: Teach Earth, Teachers Pay Teachers, OpenLearn Create.",
+  "_doc_outreach": "Outreach Underway (owner rule Dec 15 2026): organizations we have submitted to and are waiting on. Never shown as published. Never include private contact names or emails. Move an organization to publishers only after Chief of Staff verifies its live public listing. The About list is shown A–Z by organization name (case-insensitive); scripts/build-published.py sorts it on every rebuild. Fields: organization, region (uk, us, europe, canada, mena, latam, africa; add others to REGIONS in scripts/build-published.py), status (optional, six languages; default \"Submitted, awaiting review\"), url (optional, the organization's site, add only once checked), last_checked (YYYY-MM-DD; the build warns after 30 days). Not on the public page until submitted: Teach Earth, Teachers Pay Teachers, OpenLearn Create.",
   "outreach": [
     {
-      "organization": "ComPADRE",
-      "region": "us",
-      "last_checked": "2026-12-18"
-    },
-    {
-      "organization": "UC Santa Cruz Climate Teaching Resource Library",
+      "organization": "AMSER",
       "region": "us",
       "last_checked": "2026-12-18"
     },
@@ -174,53 +187,18 @@
       "last_checked": "2026-12-18"
     },
     {
-      "organization": "AMSER",
+      "organization": "ComPADRE",
       "region": "us",
       "last_checked": "2026-12-18"
     },
     {
-      "organization": "NCGE",
-      "region": "us",
-      "last_checked": "2026-12-18"
-    },
-    {
-      "organization": "Infiniscope (ASU)",
-      "region": "us",
-      "last_checked": "2026-12-18"
-    },
-    {
-      "organization": "ESA EcoEdDL",
-      "region": "us",
-      "last_checked": "2026-12-18"
-    },
-    {
-      "organization": "SERC Teach the Earth",
-      "region": "us",
-      "last_checked": "2026-12-18"
-    },
-    {
-      "organization": "OER.Directory",
-      "region": "us",
+      "organization": "Comparte Idea (Universidad Iberoamericana, Mexico)",
+      "region": "latam",
       "last_checked": "2026-12-18"
     },
     {
       "organization": "eCampusOntario Open Library",
       "region": "canada",
-      "last_checked": "2026-12-18"
-    },
-    {
-      "organization": "Pavillon REN (Québec)",
-      "region": "canada",
-      "last_checked": "2026-12-18"
-    },
-    {
-      "organization": "Resources for Rethinking",
-      "region": "canada",
-      "last_checked": "2026-12-18"
-    },
-    {
-      "organization": "EGU Educational Resources",
-      "region": "europe",
       "last_checked": "2026-12-18"
     },
     {
@@ -234,33 +212,33 @@
       "last_checked": "2026-12-18"
     },
     {
-      "organization": "jenseigne.fr (France)",
+      "organization": "EGU Educational Resources",
       "region": "europe",
       "last_checked": "2026-12-18"
     },
     {
-      "organization": "Pagestec (France)",
-      "region": "europe",
+      "organization": "ESA EcoEdDL",
+      "region": "us",
       "last_checked": "2026-12-18"
     },
     {
-      "organization": "Reboot Education",
-      "region": "uk",
+      "organization": "FRELIP (Nigeria)",
+      "region": "africa",
       "last_checked": "2026-12-18"
     },
     {
-      "organization": "OpenStuff (Israel)",
-      "region": "mena",
-      "last_checked": "2026-12-18"
-    },
-    {
-      "organization": "National Library of Israel",
-      "region": "mena",
+      "organization": "Infiniscope (ASU)",
+      "region": "us",
       "last_checked": "2026-12-18"
     },
     {
       "organization": "Israeli university & science-teaching centers (13 institutions)",
       "region": "mena",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "jenseigne.fr (France)",
+      "region": "europe",
       "last_checked": "2026-12-18"
     },
     {
@@ -274,18 +252,63 @@
       "last_checked": "2026-12-18"
     },
     {
+      "organization": "National Library of Israel",
+      "region": "mena",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "NCGE",
+      "region": "us",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "OER.Directory",
+      "region": "us",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "OpenStuff (Israel)",
+      "region": "mena",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "Pagestec (France)",
+      "region": "europe",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "Pavillon REN (Québec)",
+      "region": "canada",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "Reboot Education",
+      "region": "uk",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "Resources for Rethinking",
+      "region": "canada",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "SERC Teach the Earth",
+      "region": "us",
+      "last_checked": "2026-12-18"
+    },
+    {
       "organization": "SIREC (Convenio Andrés Bello)",
       "region": "latam",
       "last_checked": "2026-12-18"
     },
     {
-      "organization": "Comparte Idea (Universidad Iberoamericana, Mexico)",
-      "region": "latam",
+      "organization": "Smithsonian Learning Lab",
+      "region": "us",
       "last_checked": "2026-12-18"
     },
     {
-      "organization": "FRELIP (Nigeria)",
-      "region": "africa",
+      "organization": "UC Santa Cruz Climate Teaching Resource Library",
+      "region": "us",
       "last_checked": "2026-12-18"
     }
   ]

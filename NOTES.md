@@ -34,6 +34,8 @@ Plan the owner approved (Dec 14): give every course the Calc I design first, the
 
 ### Work in progress
 
+- Dec 19, 2026 · Chief of Staff (Grok): About.html Outreach Underway heading and alphabetical outreach list, all six languages. Internet Archive added as a publisher (9 cards) and Smithsonian Learning Lab added to outreach (27). Rebuild from `data/publishers.json` and `scripts/build-published.py`. PR open, not merged, not checked live.
+
 - Dec 19, 2026 · Chief of Staff (Grok): native six-language visitor feedback form (never a chat popup) on the eight approved Template+ courses, the homepage, and the hub pages Solutions, Topics, Learn, Undergraduate Studies, and Future Programs. Shared `assets/sp-feedback.js` posts to the live `sp-feedback` Worker. Template+ builds inherit the unit and Course contents forms. PR open, not merged, not checked live.
 
 - Dec 19, 2026 · Cursor: World_Map.html and Space.html `#satmap`, all six locales. Remove the unused Project Rawane map filter and the Orbit Explorer “5-minute mission” / “Explore freely” switcher. Rebuild from the existing generators. PR open, not merged, not checked live.
@@ -46,6 +48,7 @@ Plan the owner approved (Dec 14): give every course the Calc I design first, the
 
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
+| Chief of Staff (Grok) | cursor/about-outreach-underway-abd8 | **About outreach heading, list order, Internet Archive, Smithsonian Learning Lab** (pages: About.html in en, fr, es, ar, it, he, plus the publishing strip on Solutions and the 10 solution hubs). English heading “Outreach Underway”; outreach organizations A–Z by name. Internet Archive publisher card; Smithsonian Learning Lab in outreach. Rebuild with `python3 scripts/build-published.py`. PR open, not merged, not checked live. | 2026-12-19 |
 | Chief of Staff (Grok) | cursor/visitor-feedback-form-b9fe | **Visitor feedback form** (pages: Calculus_I, Calculus_II, Calculus_III, Engineering_Graphics_CAD, General_Chemistry_I, Intro_to_Aerospace_Engineering, Intro_to_Programming, Physics_I, index, Solutions, Topics, Learn, Undergraduate_Studies, Future_Programs, each in en, fr, es, ar, it, he). Native form, six languages, Cloudflare Turnstile loaded on open/focus. Not live-checked until this PR is merged. | 2026-12-19 |
 | Chief of Staff (Grok) | cursor/future-programs-polish-560a | **Future Programs polish** (pages: Future_Programs.html and Formula_Help.html in en, fr, es, ar, it, he). Earth watermark opacity 0.24, warm preview copy, Aerospace B.S. course-card showcase of the eight approved Template+ STEM courses, clickable Formula Help links, button contrast fix, and a repair so Formula Help can return to Future Programs. Rebuild with `python3 scripts/seo-step3-future-programs.py --pages-only`. PR open, not merged, not checked live. | 2026-12-19 |
 | Cursor | cursor/remove-rawane-orbit-mission-3fa0 | **World Map and Orbit Explorer cleanup** (pages: World_Map.html and Space.html in en, fr, es, ar, it, he). Remove the unused Project Rawane filter from the Earth & Space Map, and remove the “5-minute mission” / “Explore freely” switcher from Space.html `#satmap`. Rebuild from `scripts/build-map.py`, `scripts/build-map-he.py`, and `scripts/build-orbit-explorer.py`. PR open, not merged, not checked live. | 2026-12-19 |
