@@ -38,7 +38,8 @@ with sync_playwright() as p:
    page.locator('#oe-sugg [data-sat=goes19]').wait_for()
    page.locator('#oe-q').press('Enter')
    assert 'CCOR-1' in page.locator('.oe-does').inner_text()
-   assert 'CCOR-1' not in page.locator('.oe-card-title').inner_text()
+   # Guided pane also uses .oe-card-title; scope to the free-explore satellite card.
+   assert 'CCOR-1' not in page.locator('aside.oe-card .oe-card-title').inner_text()
    assert not errors,(lang,errors)
    print(width,lang,'PASS',stats,flush=True)
    page.close()
