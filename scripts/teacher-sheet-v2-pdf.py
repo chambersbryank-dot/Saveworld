@@ -109,6 +109,9 @@ def check_pdf(out, d, variant='tes'):
 def doc(page, d, variant='web'):
     L = DOC_LBL[lang_of(d)]
     body = T.render(d, f'<p class="ts-kicker">{L["kicker"]}</p><h1>{T.E(d["title"])}</h1>', '', '', None, 'https://www.savingplanets.com/', page=page, img_base=IMG_BASE, pdf_mode=True, variant=variant)
+    # Printing must load every figure, including answer keys below the initial viewport.
+    # The site renderer still uses lazy loading for its interactive web page.
+    body = body.replace(' loading="lazy"', ' loading="eager"')
     url = 'https://www.savingplanets.com/' + page
     imgs = (L['imgs_yes'] if d.get('image_cards') else L['imgs_no'])
     if variant == 'tes':
@@ -268,3 +271,4 @@ if __name__ == '__main__':
     args = [a for a in args if a not in ('--tes', '--ar', '--it', '--es')]
     pages = args or [os.path.basename(p).replace('.json', '.html') for p in sorted(glob.glob('data/teacher-sheets/en/*.json'))]
     asyncio.run(build(pages, variant))
+
