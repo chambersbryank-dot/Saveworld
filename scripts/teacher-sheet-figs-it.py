@@ -2,8 +2,9 @@
 """Dec 18, 2026: Italian versions of the labelled teacher-sheet figures, for the Italian editions (eduki;
 scripts/teacher-sheet-v2-pdf.py --it). Same drawings, sizes and numbers as scripts/teacher-sheet-figs-ar.py, with the
 labels in Italian (decimal comma) and read left to right; output in assets/teacher-sheets/img/<Page>/it/.
-Needs Python Playwright and Chrome. Usage: python3 scripts/teacher-sheet-figs-it.py"""
-import asyncio, math, os
+Needs Matplotlib, Python Playwright and Chrome. Use --argo-only to rebuild only the Argo pair. Usage: python3 scripts/teacher-sheet-figs-it.py"""
+import argparse, asyncio, math, os, subprocess, sys
+from pathlib import Path
 IMG = 'assets/teacher-sheets/img/'
 FONT = "font-family:'DejaVu Sans','Noto Naskh Arabic',sans-serif"
 AR = "font-family:'Noto Naskh Arabic','DejaVu Sans',serif"
@@ -130,4 +131,12 @@ async def main():
         await b.close()
 
 if __name__ == '__main__':
-    asyncio.run(main())
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--argo-only', action='store_true', help='Rebuild only the two localized Argo graphs.')
+    args = parser.parse_args()
+    if not args.argo_only:
+        asyncio.run(main())
+    # Share the original axes and temperature/depth data with the English sheet.
+    argo = Path(__file__).with_name('teacher-sheet-figs-argo.py')
+    subprocess.run([sys.executable, str(argo), '--lang', 'it'], check=True)
+
