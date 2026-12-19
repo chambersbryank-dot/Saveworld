@@ -34,6 +34,8 @@ Plan the owner approved (Dec 14): give every course the Calc I design first, the
 
 ### Work in progress
 
+- Dec 18, 2026 · ChatGPT (Bryan approval; Grok V1 audit; Claude unavailable): Orbit Explorer V1.1 polish, all six locales. Scoped to map and guide: responsive mission labels, NOAA GOES-19 Earth-weather summary and CCOR-1 distinction, Italian grammar, Arabic minute units, French formal register, displayed evidence wording. Rebuild with the existing generator, CI/SEO and mobile checks before squash-merge; live six-language verification after deployment.
+
 - Dec 18, 2026 · Dot (Bryan launch approval): Space / Orbit Lab, all six locales. Guided GOES-19 vs. PACE lesson, archived GOES-16 / GLOBE data-only comparison, keyboard/text path, and contextual Orbit Lab links. Source: `scripts/orbit-explorer-guided.json`; regenerate with `python3 scripts/build-orbit-explorer.py`. No citizen photo, no R2/DNS changes. Launch via scoped PR and the existing Pages CI.
 
 | Who | Branch | Area / files | Started |

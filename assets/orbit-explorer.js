@@ -36,6 +36,10 @@
     var nav = document.createElement('div'), pane = document.createElement('div');
     var canvasLabel = canvas.getAttribute('aria-label');
     var units = function (unit, x, digits) {
+      // Match the Arabic free explorer's minute unit, retaining locale digit formatting.
+      if (lang === 'ar' && unit === 'minute') {
+        return new Intl.NumberFormat(lang, {maximumFractionDigits:digits}).format(x) + '\u00a0' + UI.min;
+      }
       return new Intl.NumberFormat(lang, {style:'unit', unit:unit, unitDisplay:'short', maximumFractionDigits:digits}).format(x);
     };
     var values = {
