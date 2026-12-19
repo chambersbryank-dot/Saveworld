@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Moments, Couples and Equivalent Systems","q":"Moving a force along its own line changes its moment about O by…","opts":["doubling it","nothing","reversing it","making it zero"],"ok":1,"why":"The perpendicular distance is unchanged.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1"},{"type":"mc","topic":"Moments, Couples and Equivalent Systems","q":"The moment of a couple about different points is…","opts":["different","the same","zero","undefined"],"ok":1,"why":"A couple is a free vector.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1"},{"type":"mc","topic":"Moments, Couples and Equivalent Systems","q":"A uniform load w over length L has a resultant of…","opts":["w","wL at L/2","wL at L","wL²/2"],"ok":1,"why":"Area at the centroid.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1"},{"type":"mc","topic":"Moments, Couples and Equivalent Systems","q":"The unit of moment in SI is…","opts":["N","N·m","N/m","Pa"],"ok":1,"why":"Force × distance.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1"},{"type":"mc","topic":"Moments, Couples and Equivalent Systems","q":"A 50 N force acts with a perpendicular lever arm of 0.3 m. The moment is…","ok":3,"why":"M = F·d = 50 × 0.3","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1","opts":["166.7 N·m","50.3 N·m","0.006 N·m","15 N·m"]},{"type":"mc","topic":"Moments, Couples and Equivalent Systems","q":"A 200 N force pushes at 60° to a 1.5 m wrench handle, at its end. The moment about the bolt is…","ok":0,"why":"Only the perpendicular part turns it: 200 sin 60° × 1.5 = 259.8 N·m","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1","opts":["259.8 N·m","300 N·m","150 N·m","173.2 N·m"]},{"type":"tf","topic":"Moments, Couples and Equivalent Systems","q":"A force whose line of action passes through O has zero moment about O.","ok":true,"why":"Its lever arm d is zero.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1"},{"type":"mc","topic":"Moments, Couples and Equivalent Systems","q":"Two forces of 120 N, opposite and parallel, are 0.4 m apart. The couple moment is…","ok":2,"why":"M = F·d = 120 × 0.4","src":"https://engineeringstatics.org/Chapter_04-couples.html","srcName":"Engineering Statics: Open and Interactive, 4.5","opts":["0 N·m","300 N·m","48 N·m","96 N·m"]},{"type":"mc","topic":"Moments, Couples and Equivalent Systems","q":"In the Try it, the size of M<sub>O</sub> is about…","ok":3,"why":"√(100 + 1,225 + 400) = √1,725 = 41.5 N·m","src":"https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html","srcName":"Engineering Statics: Open and Interactive, 4.4","opts":["65 N·m","35 N·m","25 N·m","41.5 N·m"]},{"type":"mc","topic":"Moments, Couples and Equivalent Systems","q":"Varignon’s theorem says the moment of a force equals…","ok":0,"why":"Split F into components and add their moments; often easier than finding d.","src":"https://engineeringstatics.org/varignons-theorem.html","srcName":"Engineering Statics: Open and Interactive, 4.3","opts":["the sum of the moments of its components","the force times its length","zero for any point","the moment of the largest component only"]},{"type":"mc","topic":"Moments, Couples and Equivalent Systems","q":"Downward loads of 10 kN at x = 2 m and 5 kN at x = 4 m are replaced by one force. It acts at…","ok":1,"why":"x̄ = (10 × 2 + 5 × 4)/15 = 40/15 = 2.67 m","src":"https://engineeringstatics.org/statically-equivalent-systems.html","srcName":"Engineering Statics: Open and Interactive, 4.7","opts":["x = 2 m","x = 2.67 m","x = 3 m","x = 6 m"]},{"type":"tf","topic":"Moments, Couples and Equivalent Systems","q":"A couple can be moved anywhere in its plane without changing its effect on a rigid body.","ok":true,"why":"Its moment is the same about every point: it is a free vector.","src":"https://engineeringstatics.org/Chapter_04-couples.html","srcName":"Engineering Statics: Open and Interactive, 4.5"},{"type":"mc","topic":"Moments, Couples and Equivalent Systems","q":"The moment direction in 2D for a positive M<sub>z</sub> (right-hand rule) is…","ok":3,"why":"Curl your right fingers counterclockwise; your thumb points out of the page (+z).","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1","opts":["clockwise, into the page","along +x","along the force","counterclockwise, out of the page"]},{"type":"mc","topic":"Moments, Couples and Equivalent Systems","q":"A force F at point A is moved to point B. To keep the system equivalent you must add…","ok":0,"why":"Moving a force off its line changes its moment, so a couple makes up the difference.","src":"https://engineeringstatics.org/equivalent-tranformations.html","srcName":"Engineering Statics: Open and Interactive, 4.6","opts":["a couple equal to the moment of F about B","nothing","a second force F","a force −F at A"]},{"type":"mc","topic":"Moments, Couples and Equivalent Systems","q":"r × F and F × r are…","ok":1,"why":"The cross product changes sign when the order is swapped.","src":"https://engineeringstatics.org/cross-product-math.html","srcName":"Engineering Statics: Open and Interactive, 2.8","opts":["perpendicular to each other","equal in size and opposite in direction","equal","both zero"]},{"type":"mc","topic":"Moments, Couples and Equivalent Systems","q":"A door handle is pushed with 20 N at 0.8 m from the hinge, perpendicular to the door. The moment is…","ok":2,"why":"20 × 0.8 = 16 N·m","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1","opts":["20.8 N·m","0 N·m","16 N·m","25 N·m"]},{"type":"tf","topic":"Moments, Couples and Equivalent Systems","q":"Pushing a door near its hinge needs a larger force for the same moment.","ok":true,"why":"M = F·d: a smaller d needs a larger F.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1"},{"type":"mc","topic":"Moments, Couples and Equivalent Systems","q":"F = (0, 0, 100) N acts at (2, 0, 0) m. M<sub>O</sub> is…","ok":0,"why":"M<sub>y</sub> = r<sub>z</sub>F<sub>x</sub> − r<sub>x</sub>F<sub>z</sub> = 0 − 2 × 100 = −200 N·m","src":"https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html","srcName":"Engineering Statics: Open and Interactive, 4.4","opts":["(0, −200, 0) N·m","(0, 200, 0) N·m","(200, 0, 0) N·m","(0, 0, 200) N·m"]},{"type":"mc","topic":"Moments, Couples and Equivalent Systems","q":"A force system that reduces to a single force and a couple parallel to it is called a…","ok":1,"why":"The most general system reduces to a wrench: a force plus a parallel couple, like a screwdriver.","src":"https://engineeringstatics.org/statically-equivalent-systems.html","srcName":"Engineering Statics: Open and Interactive, 4.7","opts":["free body","wrench","couple","resultant"]},{"type":"mc","topic":"Moments, Couples and Equivalent Systems","q":"A 400 kN wind load at a hub 100 m up gives an overturning moment of 40 MN·m. Doubling the hub height at the same load gives…","ok":2,"why":"M = F·d is proportional to the height (sample values).","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1","opts":["160 MN·m","20 MN·m","80 MN·m","40 MN·m"]}],"cards":[{"f":"Moment","b":"M<sub>O</sub> = r × F; size Fd."},{"f":"Varignon","b":"Moment of a force = sum of the moments of its components."},{"f":"Moment about an axis","b":"M<sub>a</sub> = û·(r × F)."},{"f":"Couple","b":"Equal, opposite, parallel forces; moment Fd everywhere."},{"f":"Equivalent system","b":"One force plus one couple at any point."},{"f":"Distributed load","b":"Resultant = area, acting at the centroid."},{"f":"Moment in 2D","b":"M = F·d, d perpendicular to the line of action"},{"f":"Moment by components","b":"M<sub>O</sub> = xF<sub>y</sub> − yF<sub>x</sub>"},{"f":"Moment in 3D","b":"M<sub>O</sub> = r × F"},{"f":"Right-hand rule","b":"Fingers curl with the rotation; the thumb gives the moment direction"},{"f":"Lever arm","b":"The perpendicular distance from the point to the force’s line"},{"f":"Principle of transmissibility","b":"A force can slide along its own line without changing its external effect"},{"f":"Couple moment","b":"M = F·d, the same about every point"},{"f":"Force–couple system","b":"A force at a new point plus the couple that keeps the moment"},{"f":"Equivalent system test","b":"Same resultant force and same resultant moment about any point"},{"f":"Resultant position","b":"x̄ = ΣF<sub>i</sub> x<sub>i</sub>/ΣF<sub>i</sub>"},{"f":"Wrench","b":"A force and a couple along the same line"},{"f":"Cross product determinant","b":"Rows: î ĵ k̂; r<sub>x</sub> r<sub>y</sub> r<sub>z</sub>; F<sub>x</sub> F<sub>y</sub> F<sub>z</sub>"},{"f":"Sign convention in 2D","b":"Counterclockwise positive (out of the page)"},{"f":"Units of moment","b":"N·m (or kN·m); not joules, which are for energy"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "Moving a force along its own line changes its moment about O by…",
+      "opts": [
+        "making it zero",
+        "nothing",
+        "reversing it",
+        "doubling it"
+      ],
+      "ok": 1,
+      "why": "The perpendicular distance is unchanged.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "The moment of a couple about different points is…",
+      "opts": [
+        "zero",
+        "different",
+        "undefined",
+        "the same"
+      ],
+      "ok": 3,
+      "why": "A couple is a free vector.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "A uniform load w over length L has a resultant of…",
+      "opts": [
+        "wL at L/2",
+        "wL²/2",
+        "w",
+        "wL at L"
+      ],
+      "ok": 0,
+      "why": "Area at the centroid.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "The unit of moment in SI is…",
+      "opts": [
+        "N·m",
+        "N",
+        "N/m",
+        "Pa"
+      ],
+      "ok": 0,
+      "why": "Force × distance.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "A 50 N force has a perpendicular lever arm of 0.3 m. What is the magnitude of its moment?",
+      "ok": 1,
+      "why": "M = F·d = 50 × 0.3",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "50.3 N·m",
+        "15 N·m",
+        "166.7 N·m",
+        "0.006 N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "A 200 N force acts at the end of a 1.5 m wrench, at 60° to the handle. What is the magnitude of the moment about the bolt?",
+      "ok": 0,
+      "why": "Only the perpendicular part turns it: 200 sin 60° × 1.5 = 259.8 N·m",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "259.8 N·m",
+        "300 N·m",
+        "173.2 N·m",
+        "150 N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "A 75 N force acts on a line passing through O. What is its moment about O?",
+      "ok": 2,
+      "why": "The perpendicular distance from O to the line is zero.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "75 N·m",
+        "It depends on the distance from O to the point of application",
+        "0 N·m",
+        "It depends on the force angle from the x-axis"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "Two forces of 120 N, opposite and parallel, are 0.4 m apart. The couple moment is…",
+      "ok": 0,
+      "why": "M = F·d = 120 × 0.4",
+      "src": "https://engineeringstatics.org/Chapter_04-couples.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.5",
+      "opts": [
+        "48 N·m",
+        "0 N·m",
+        "96 N·m",
+        "300 N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "A force F = (10, 0, −5) N acts at position r = (1, 2, 3) m relative to O. What is the magnitude of its moment about O?",
+      "ok": 3,
+      "why": "√(100 + 1,225 + 400) = √1,725 = 41.5 N·m",
+      "src": "https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.4",
+      "opts": [
+        "25 N·m",
+        "35 N·m",
+        "65 N·m",
+        "41.5 N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "Varignon’s theorem says the moment of a force equals…",
+      "ok": 2,
+      "why": "Split F into components and add their moments; often easier than finding d.",
+      "src": "https://engineeringstatics.org/varignons-theorem.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.3",
+      "opts": [
+        "the force times its length",
+        "the moment of the largest component only",
+        "the sum of the moments of its components",
+        "zero for any point"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "Downward loads of 10 kN at x = 2 m and 5 kN at x = 4 m are replaced by one force. It acts at…",
+      "ok": 3,
+      "why": "x̄ = (10 × 2 + 5 × 4)/15 = 40/15 = 2.67 m",
+      "src": "https://engineeringstatics.org/statically-equivalent-systems.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.7",
+      "opts": [
+        "x = 6 m",
+        "x = 3 m",
+        "x = 2 m",
+        "x = 2.67 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "A couple is moved to another location on the same rigid body with its moment vector unchanged. What happens to the external effect?",
+      "ok": 1,
+      "why": "A couple has zero resultant force and the same moment about every reference point.",
+      "src": "https://engineeringstatics.org/Chapter_04-couples.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.5",
+      "opts": [
+        "A new moment must be added about the old point",
+        "Neither net force nor net moment changes",
+        "The net moment becomes zero",
+        "The net force doubles"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "The moment direction in 2D for a positive M<sub>z</sub> (right-hand rule) is…",
+      "ok": 0,
+      "why": "Curl your right fingers counterclockwise; your thumb points out of the page (+z).",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "counterclockwise, out of the page",
+        "clockwise, into the page",
+        "along the force",
+        "along +x"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "A force F at point A is moved to point B. To keep the system equivalent you must add…",
+      "ok": 1,
+      "why": "Moving a force off its line changes its moment, so a couple makes up the difference.",
+      "src": "https://engineeringstatics.org/equivalent-tranformations.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.6",
+      "opts": [
+        "a force −F at A",
+        "a couple equal to the moment of F about B",
+        "a second force F",
+        "nothing"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "r × F and F × r are…",
+      "ok": 3,
+      "why": "The cross product changes sign when the order is swapped.",
+      "src": "https://engineeringstatics.org/cross-product-math.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.8",
+      "opts": [
+        "equal",
+        "perpendicular to each other",
+        "both zero",
+        "equal in size and opposite in direction"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "A door handle is pushed with 20 N at 0.8 m from the hinge, perpendicular to the door. The moment is…",
+      "ok": 3,
+      "why": "20 × 0.8 = 16 N·m",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "0 N·m",
+        "25 N·m",
+        "20.8 N·m",
+        "16 N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "A force perpendicular to a door provides a fixed hinge moment. If its lever arm is halved, what force is needed?",
+      "ok": 2,
+      "why": "Holding M = Fd fixed while halving d requires doubling F.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "The original force",
+        "Four times the original force",
+        "Twice the original force",
+        "Half the original force"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "F = (0, 0, 100) N acts at (2, 0, 0) m. M<sub>O</sub> is…",
+      "ok": 2,
+      "why": "M<sub>y</sub> = r<sub>z</sub>F<sub>x</sub> − r<sub>x</sub>F<sub>z</sub> = 0 − 2 × 100 = −200 N·m",
+      "src": "https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.4",
+      "opts": [
+        "(0, 0, 200) N·m",
+        "(200, 0, 0) N·m",
+        "(0, −200, 0) N·m",
+        "(0, 200, 0) N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "A force system that reduces to a single force and a couple parallel to it is called a…",
+      "ok": 1,
+      "why": "A wrench is a nonzero resultant force and a parallel couple.",
+      "src": "https://engineeringstatics.org/statically-equivalent-systems.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.7",
+      "opts": [
+        "free body",
+        "wrench",
+        "resultant",
+        "couple"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moments, Couples and Equivalent Systems",
+      "q": "A 400 kN wind load at a hub 100 m up gives an overturning moment of 40 MN·m. Doubling the hub height at the same load gives…",
+      "ok": 2,
+      "why": "M = F·d is proportional to the height (sample values).",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "160 MN·m",
+        "20 MN·m",
+        "80 MN·m",
+        "40 MN·m"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Zero moment about a point",
+      "b": "Occurs when the line of action goes through the point or the force is zero."
+    },
+    {
+      "f": "Varignon",
+      "b": "Moment of a force = sum of the moments of its components."
+    },
+    {
+      "f": "Zero moment about an axis",
+      "b": "Any force whose line intersects or runs parallel to the axis contributes zero axial moment."
+    },
+    {
+      "f": "Couple force resultant",
+      "b": "A couple has zero net force, independent of the separation of its two forces."
+    },
+    {
+      "f": "Equivalent-system test at one point",
+      "b": "Match the force resultant and moment about any one common reference point."
+    },
+    {
+      "f": "Equivalent replacement of a single force",
+      "b": "Translate the force to the new point and add its original moment about that point."
+    },
+    {
+      "f": "Positive planar moment",
+      "b": "Counterclockwise when +z points toward the viewer."
+    },
+    {
+      "f": "Moment by components",
+      "b": "M<sub>O</sub> = xF<sub>y</sub> − yF<sub>x</sub>"
+    },
+    {
+      "f": "Moment reversal",
+      "b": "Interchanging the operands of r × F flips the sign of the moment vector."
+    },
+    {
+      "f": "Right-hand rule",
+      "b": "Fingers curl with the rotation; the thumb gives the moment direction"
+    },
+    {
+      "f": "Lever arm",
+      "b": "The perpendicular distance from the point to the force’s line"
+    },
+    {
+      "f": "Principle of transmissibility",
+      "b": "A force can slide along its own line without changing its external effect"
+    },
+    {
+      "f": "Couple moment",
+      "b": "M = F·d, the same about every point"
+    },
+    {
+      "f": "Force–couple system",
+      "b": "A force at a new point plus the couple that keeps the moment"
+    },
+    {
+      "f": "Pure couple cannot be a single force",
+      "b": "A nonzero couple has zero force resultant, unlike an isolated nonzero force."
+    },
+    {
+      "f": "Resultant position",
+      "b": "x̄ = ΣF<sub>i</sub> x<sub>i</sub>/ΣF<sub>i</sub>"
+    },
+    {
+      "f": "Wrench",
+      "b": "A force and a couple along the same line"
+    },
+    {
+      "f": "Cross product determinant",
+      "b": "Rows: î ĵ k̂; r<sub>x</sub> r<sub>y</sub> r<sub>z</sub>; F<sub>x</sub> F<sub>y</sub> F<sub>z</sub>"
+    },
+    {
+      "f": "Sign convention in 2D",
+      "b": "Counterclockwise positive (out of the page)"
+    },
+    {
+      "f": "Units of moment",
+      "b": "N·m (or kN·m); not joules, which are for energy"
+    }
+  ]
+}
