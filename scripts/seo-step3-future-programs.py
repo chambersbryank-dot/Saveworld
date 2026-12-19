@@ -535,6 +535,8 @@ def build_main(lang, home_name):
         f'<section class="sp-hub five-ws" id="open-now"><h2>{E(H2_OPEN[lang])}</h2>'
         f'<p>{E(OPEN[lang])}</p></section>\n'
         f'<section class="help-actions" id="more"><p>{buttons}</p></section>\n'
+        '<!-- SPFB-HUB:START --><div class="sp-fb-hub" data-sp-feedback="hub" data-unit="hub" '
+        'data-pagefind-ignore="all"></div><!-- SPFB-HUB:END -->\n'
         '</main>'
     )
 
@@ -635,6 +637,11 @@ def build_pages():
         if n != 1:
             raise SystemExit(f'{lang} share block')
         head, body = polish_shell(head, body, lang)
+        prefix = '' if lang == 'en' else '../'
+        if 'assets/sp-feedback.css' not in head:
+            head += f'<!-- SPFB:START --><link rel="stylesheet" href="{prefix}assets/sp-feedback.css?v=20261219b"><!-- SPFB:END -->'
+        if 'assets/sp-feedback.js' not in body:
+            body = body.replace('</body>', f'<!-- SPFB-JS:START --><script src="{prefix}assets/sp-feedback.js?v=20261219b" defer></script><!-- SPFB-JS:END --></body>', 1)
         page = head + '</head>' + body
         if page.count('href="Editorial_Policy.html"') < 1:
             raise SystemExit(f'{lang} lost the Editorial Policy link')
