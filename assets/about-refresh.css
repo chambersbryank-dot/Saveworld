@@ -81,3 +81,14 @@ html body.pranjay.about-page .about-formulas .af-field .af-eq {
   .about-jumps ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
   .about-refreshed .about-jumps a { inline-size: 100%; line-height: 1.25; }
 }
+
+/* These two sections use the same display typography, with semantic h2/h3 intact. */
+html body.pranjay.about-page .about-refreshed #milestones :is(#ms-h, #outreach) {
+  font-size: clamp(1.4rem, 2.8vw, 1.9rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: normal;
+}
+html[lang="en"] body.about-page .about-refreshed #milestones #ms-h {
+  text-transform: capitalize;
+}

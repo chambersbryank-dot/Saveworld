@@ -34,7 +34,7 @@ Plan the owner approved (Dec 14): give every course the Calc I design first, the
 
 ### Work in progress
 
-- Dec 18, 2026 HST · Dot (Bryan asked for About polish): reorganize the six About pages around the mission, three visitor paths, people, evidence, and collaboration. Preserve Grok’s merged #811 publishing and outreach blocks. Draft for Bryan’s review; not merged or deployed.
+- Dec 18, 2026 HST · Dot (Bryan asked for About polish): reorganize the six About pages around the mission, three visitor paths, people, evidence, and collaboration. Preserve Grok’s merged #811 publishing and outreach blocks. PR #812: Bryan approved launch at 21:57 HST and requested matching heading typography and “Publishing Milestones” capitalization; verify the six production pages after merge.
 
 - Dec 19, 2026 · Chief of Staff (Grok): About.html Outreach Underway heading and alphabetical outreach list, all six languages. Internet Archive added as a publisher (9 cards) and Smithsonian Learning Lab added to outreach (27). Rebuild from `data/publishers.json` and `scripts/build-published.py`. PR open, not merged, not checked live.
 
