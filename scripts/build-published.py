@@ -10,7 +10,7 @@ platforms are added only once their public listing URL is confirmed):
 Writes, in all six languages:
   index.html                         nothing: the home strip was removed Dec 14 2026 (owner); home_block() is kept for reference only
   About.html                         <!-- MILESTONES --> Publishing milestones: one card per organization in data/publishers.json (Dec 15 2026),
-                                     then an "Also listed" line and "Outreach underway" (listed / outreach in the same file)
+                                     then an "Also listed" line and "Outreach Underway" (listed / outreach in the same file)
   Solutions.html + 10 solution hubs  <!-- PMSTRIP --> one-line strip above the share bar, linking to About#milestones (Dec 15 2026)
   Intro_to_Aerospace_Engineering.html, Propulsion.html, Calculus_I.html <!-- OERPUB --> small link in the license line
 
@@ -195,14 +195,15 @@ def ms_block(lang, orgs, extra=''):
             + f'<ul class="pm-orgs">{cards}</ul>{extra}</section><!-- MILESTONES:END -->')
 
 
-# ---------- Listed + Outreach underway (owner approved Dec 15 2026) ----------
-# About: a plain "Also listed" line and an "Outreach underway" list under the cards (never styled or worded as published).
+# ---------- Listed + Outreach Underway (owner approved Dec 15 2026) ----------
+# About: a plain "Also listed" line and an "Outreach Underway" list under the cards (never styled or worded as published).
+# The outreach list is A–Z by organization name (case-insensitive), independent of JSON order.
 # Solutions.html and the 10 solution hubs: one slim strip above the share bar, linking to About#milestones.
 HUBS = ['Solutions', 'Earth_Observation', 'Deforestation', 'Lakes', 'Oceans', 'Planetary_Defense', 'Polar', 'Rivers', 'Space',
         'Space_Disposal', 'Space_Weather']
 STALE_DAYS = 30
 OUT = {
- 'en': dict(listed='Also listed:', out_h='Outreach underway', status='Submitted, awaiting review',
+ 'en': dict(listed='Also listed:', out_h='Outreach Underway', status='Submitted, awaiting review',
             out_lead='We’re reaching out to education organizations worldwide. These have our materials and are reviewing them.'),
  'fr': dict(listed='Également référencé :', out_h='Démarches en cours', status='Soumis, en attente d’examen',
             out_lead='Nous allons à la rencontre d’organisations éducatives dans le monde entier. Celles-ci ont reçu nos ressources et les examinent.'),
@@ -252,6 +253,8 @@ STRIP = {
         'לאבני הדרך בפרסום ←'),
 }
 AND = {'en': ' and ', 'fr': ' et ', 'es': ' y ', 'it': ' e ', 'ar': ' و', 'he': ' ו'}
+# Current public hub-strip order (first-seen before the Dec 19 2026 A–Z outreach sort).
+STRIP_REGION_ORDER = ('us', 'canada', 'europe', 'uk', 'mena', 'latam', 'africa')
 
 
 def join(items, lang):
@@ -291,6 +294,7 @@ def load_extra():
         age = (today - datetime.date.fromisoformat(o['last_checked'])).days
         if age > STALE_DAYS:
             print(f'WARNING build-published: {o["organization"]} (outreach) last checked {age} days ago; Chief of Staff to recheck')
+    outreach = sorted(outreach, key=lambda o: o['organization'].casefold())
     return listed, outreach
 
 
@@ -337,10 +341,13 @@ def extra_block(lang, listed, outreach):
 def strip_block(lang, orgs, listed, outreach, prefix):
     pubs = join([f'<strong>{bdi(esc(o["organization"]))}</strong>' for o in orgs], lang)
     lst = join([f'<strong>{bdi(esc(o["organization"]))}</strong>' for o in listed], lang)
-    regs = []
+    # Keep the hub-strip region order stable when the About outreach list is sorted A–Z.
+    present = []
     for o in outreach:
-        if o['region'] not in regs:
-            regs.append(o['region'])
+        if o['region'] not in present:
+            present.append(o['region'])
+    regs = [r for r in STRIP_REGION_ORDER if r in present]
+    regs += [r for r in present if r not in regs]
     regions = join([REGIONS[r][lang][1] for r in regs], lang)
     body, more = STRIP[lang]
     line = body.format(pubs=pubs, listed=lst, n=f'<bdi>{len(outreach)}</bdi>', regions=regions)
