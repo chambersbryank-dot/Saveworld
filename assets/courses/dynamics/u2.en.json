@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"For a projectile without drag, a<sub>x</sub> is…","opts":["g","0","−g","v²/r"],"ok":1,"why":"Only gravity acts, vertically.","src":"https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion","srcName":"OpenStax University Physics Volume 1, 4.3"},{"type":"mc","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"Normal acceleration on a curve is…","opts":["dv/dt","v²/ρ","rθ̈","0"],"ok":1,"why":"Changes direction.","src":"https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion","srcName":"OpenStax University Physics Volume 1, 4.3"},{"type":"mc","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"The term 2ṙθ̇ in polar coordinates is the…","opts":["centripetal term","Coriolis term","drag term","tangential term"],"ok":1,"why":"Coriolis.","src":"https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion","srcName":"OpenStax University Physics Volume 1, 4.3"},{"type":"mc","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"Doubling speed on the same curve multiplies a<sub>n</sub> by…","opts":["2","4","½","1"],"ok":1,"why":"v².","src":"https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion","srcName":"OpenStax University Physics Volume 1, 4.3"},{"type":"mc","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"A ball rolls off a 1.25 m high table at 3.0 m/s. It hits the floor after about…","ok":2,"why":"It starts with no vertical speed: t = √(2h/g) = √(2.5/9.81) = 0.505 s","src":"https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion","srcName":"OpenStax University Physics Volume 1, 4.3","opts":["0.417 s","1.01 s","0.505 s","0.255 s"]},{"type":"mc","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"How far from the table does that ball land?","ok":3,"why":"x = vₓ t = 3.0 × 0.505 = 1.51 m","src":"https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion","srcName":"OpenStax University Physics Volume 1, 4.3","opts":["3.0 m","0.76 m","1.25 m","1.51 m"]},{"type":"mc","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"A projectile launched at 15° and one launched at 75° with the same speed on level ground have…","ok":0,"why":"sin 30° = sin 150°: complementary angles give the same range (no drag).","src":"https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion","srcName":"OpenStax University Physics Volume 1, 4.3","opts":["the same range","ranges in the ratio 1 : 5","the same flight time","the same highest point"]},{"type":"tf","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"At the top of its path, a projectile’s velocity is zero.","ok":false,"why":"Only the vertical part is zero. The horizontal part, v₀ cos θ, is unchanged.","src":"https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion","srcName":"OpenStax University Physics Volume 1, 4.3"},{"type":"mc","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"A car takes a curve of radius 80 m at a steady 20 m/s. Its acceleration is…","ok":2,"why":"Steady speed means a<sub>t</sub> = 0; a<sub>n</sub> = v²/ρ = 400/80 = 5.0 m/s², toward the center.","src":"https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion","srcName":"OpenStax University Physics Volume 1, 4.4","opts":["0.25 m/s² along the path","5.0 m/s² away from the center","5.0 m/s² toward the center","zero"]},{"type":"mc","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"The same car now also speeds up at 2.0 m/s² on that curve. The size of its acceleration is…","ok":3,"why":"|a| = √(2.0² + 5.0²) = √29 = 5.39 m/s²","src":"https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion","srcName":"OpenStax University Physics Volume 1, 4.4","opts":["7.0 m/s²","3.0 m/s²","5.0 m/s²","5.39 m/s²"]},{"type":"mc","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"In normal–tangential coordinates, the tangential acceleration changes the…","ok":0,"why":"a<sub>t</sub> = dv/dt: it speeds the particle up or slows it down.","src":"https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion","srcName":"OpenStax University Physics Volume 1, 4.4","opts":["speed","direction only","radius of curvature","mass"]},{"type":"mc","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"A point on a 0.30 m radius wheel turns at 10 rad/s. Its speed is…","ok":1,"why":"v = ωr = 10 × 0.30 = 3.0 m/s","src":"https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion","srcName":"OpenStax University Physics Volume 1, 4.4","opts":["0.03 m/s","3.0 m/s","33 m/s","30 m/s"]},{"type":"mc","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"…and its normal acceleration is…","ok":2,"why":"a<sub>n</sub> = ω²r = 100 × 0.30 = 30 m/s²","src":"https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion","srcName":"OpenStax University Physics Volume 1, 4.4","opts":["300 m/s²","9.0 m/s²","30 m/s²","3.0 m/s²"]},{"type":"mc","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"In polar coordinates, the term −rθ̇² in a<sub>r</sub> is the…","ok":3,"why":"It points toward the origin and is there even when r stays the same.","src":"https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion","srcName":"OpenStax University Physics Volume 1, 4.3","opts":["Coriolis acceleration","tangential acceleration","angular acceleration","centripetal acceleration"]},{"type":"mc","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"A bead slides out along a rod at ṙ = 0.5 m/s while the rod turns at θ̇ = 2 rad/s, with θ̈ = 0. a_θ is…","ok":0,"why":"a_θ = rθ̈ + 2ṙθ̇ = 0 + 2 × 0.5 × 2 = 2.0 m/s²","src":"https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion","srcName":"OpenStax University Physics Volume 1, 4.3","opts":["2.0 m/s²","1.0 m/s²","0.5 m/s²","4.0 m/s²"]},{"type":"mc","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"A plane flies at 60 m/s north in a 20 m/s wind blowing east. Its ground speed is about…","ok":1,"why":"√(60² + 20²) = √4,000 = 63.2 m/s","src":"https://openstax.org/books/university-physics-volume-1/pages/4-5-relative-motion-in-one-and-two-dimensions","srcName":"OpenStax University Physics Volume 1, 4.5","opts":["56.6 m/s","63.2 m/s","80 m/s","40 m/s"]},{"type":"tf","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"For a projectile without drag, the horizontal velocity stays the same during the flight.","ok":true,"why":"No horizontal force acts, so aₓ = 0.","src":"https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion","srcName":"OpenStax University Physics Volume 1, 4.3"},{"type":"mc","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"A projectile reaches 5.10 m at its highest point. Its launch vertical speed was about…","ok":3,"why":"v<sub>y0</sub> = √(2gh) = √(2 × 9.81 × 5.10) = 10.0 m/s","src":"https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion","srcName":"OpenStax University Physics Volume 1, 4.3","opts":["5.10 m/s","50.0 m/s","7.1 m/s","10.0 m/s"]},{"type":"tf","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"A body moving at constant speed on a curve has zero acceleration.","ok":false,"why":"Its direction changes, so a<sub>n</sub> = v²/ρ is not zero.","src":"https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion","srcName":"OpenStax University Physics Volume 1, 4.4"},{"type":"mc","topic":"Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates","q":"Doubling the launch speed of a projectile (same angle, no drag) multiplies its range by…","ok":1,"why":"R = v₀² sin 2θ/g, so R ∝ v₀².","src":"https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion","srcName":"OpenStax University Physics Volume 1, 4.3","opts":["8","4","2","√2"]}],"cards":[{"f":"Projectile","b":"a<sub>x</sub> = 0, a<sub>y</sub> = −g."},{"f":"Range","b":"R = v₀² sin 2θ/g."},{"f":"Tangential","b":"a<sub>t</sub> = dv/dt."},{"f":"Normal","b":"a<sub>n</sub> = v²/ρ."},{"f":"Polar","b":"a<sub>r</sub> = r̈ − rθ̇², a_θ = rθ̈ + 2ṙθ̇."},{"f":"Relative velocity","b":"v<sub>A</sub> = v<sub>B</sub> + v<sub>A/B</sub>."},{"f":"Projectile, horizontal","b":"x = v₀ cos θ · t,  aₓ = 0"},{"f":"Projectile, vertical","b":"y = v₀ sin θ · t − ½gt²"},{"f":"Flight time on level ground","b":"t = 2v₀ sin θ / g"},{"f":"Highest point","b":"h = (v₀ sin θ)² / (2g)"},{"f":"Range on level ground","b":"R = v₀² sin 2θ / g, largest at 45° with no drag"},{"f":"Path of a projectile","b":"A parabola (with no drag)"},{"f":"Tangential acceleration","b":"a<sub>t</sub> = dv/dt"},{"f":"Normal acceleration","b":"a<sub>n</sub> = v²/ρ, toward the center of curvature"},{"f":"Total acceleration (n–t)","b":"|a| = √(a<sub>t</sub>² + a<sub>n</sub>²)"},{"f":"Radial acceleration (polar)","b":"a<sub>r</sub> = r̈ − rθ̇²"},{"f":"Transverse acceleration (polar)","b":"a_θ = rθ̈ + 2ṙθ̇"},{"f":"Coriolis term","b":"2ṙθ̇: appears when r and θ both change"},{"f":"Speed on a circle","b":"v = ωr"},{"f":"Relative motion","b":"v<sub>A</sub> = v<sub>B</sub> + v<sub>A/B</sub>"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "For a projectile without drag, a<sub>x</sub> is…",
+      "opts": [
+        "0",
+        "v²/r",
+        "−g",
+        "g"
+      ],
+      "ok": 0,
+      "why": "Only gravity acts, vertically.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "Normal acceleration on a curve is…",
+      "opts": [
+        "0",
+        "v²/ρ",
+        "rθ̈",
+        "dv/dt"
+      ],
+      "ok": 1,
+      "why": "Changes direction.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "The term 2ṙθ̇ in polar coordinates is the…",
+      "opts": [
+        "Coriolis term",
+        "tangential term",
+        "centripetal term",
+        "drag term"
+      ],
+      "ok": 0,
+      "why": "Coriolis.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "Doubling speed on the same curve multiplies a<sub>n</sub> by…",
+      "opts": [
+        "2",
+        "½",
+        "4",
+        "1"
+      ],
+      "ok": 2,
+      "why": "v².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "A ball rolls off a 1.25 m high table at 3.0 m/s. It hits the floor after about…",
+      "ok": 1,
+      "why": "It starts with no vertical speed: t = √(2h/g) = √(2.5/9.81) = 0.505 s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "0.255 s",
+        "0.505 s",
+        "0.417 s",
+        "1.01 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "How far from the table does that ball land?",
+      "ok": 0,
+      "why": "x = vₓ t = 3.0 × 0.505 = 1.51 m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "1.51 m",
+        "3.0 m",
+        "1.25 m",
+        "0.76 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "A projectile launched at 15° and one launched at 75° with the same speed on level ground have…",
+      "ok": 0,
+      "why": "sin 30° = sin 150°: complementary angles give the same range (no drag).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "the same range",
+        "ranges in the ratio 1 : 5",
+        "the same highest point",
+        "the same flight time"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "At the highest point of a ball’s curved flight in still air with negligible drag, what motion remains if it was launched obliquely with nonzero horizontal speed?",
+      "ok": 1,
+      "why": "The vertical velocity vanishes at the peak; the horizontal component remains and gravity still acts downward.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "Zero velocity and zero acceleration",
+        "Nonzero horizontal velocity and downward acceleration",
+        "Only vertical velocity",
+        "Zero velocity but horizontal acceleration"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "A car takes a curve of radius 80 m at a steady 20 m/s. Its acceleration is…",
+      "ok": 2,
+      "why": "Steady speed means a<sub>t</sub> = 0; a<sub>n</sub> = v²/ρ = 400/80 = 5.0 m/s², toward the center.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "zero",
+        "5.0 m/s² away from the center",
+        "5.0 m/s² toward the center",
+        "0.25 m/s² along the path"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "The same car now also speeds up at 2.0 m/s² on that curve. The size of its acceleration is…",
+      "ok": 3,
+      "why": "|a| = √(2.0² + 5.0²) = √29 = 5.39 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "7.0 m/s²",
+        "3.0 m/s²",
+        "5.0 m/s²",
+        "5.39 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "In normal–tangential coordinates, the tangential acceleration changes the…",
+      "ok": 1,
+      "why": "a<sub>t</sub> = dv/dt: it speeds the particle up or slows it down.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "direction only",
+        "speed",
+        "radius of curvature",
+        "mass"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "A point on a 0.30 m radius wheel turns at 10 rad/s. Its speed is…",
+      "ok": 3,
+      "why": "v = ωr = 10 × 0.30 = 3.0 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "0.03 m/s",
+        "30 m/s",
+        "33 m/s",
+        "3.0 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "A point 0.30 m from a wheel axis turns at 10 rad/s. What is its inward normal acceleration?",
+      "ok": 3,
+      "why": "a<sub>n</sub> = ω²r = 100 × 0.30 = 30 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "3.0 m/s²",
+        "300 m/s²",
+        "9.0 m/s²",
+        "30 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "In polar coordinates, the term −rθ̇² in a<sub>r</sub> is the…",
+      "ok": 2,
+      "why": "It points toward the origin and is there even when r stays the same.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "tangential acceleration",
+        "Coriolis acceleration",
+        "centripetal acceleration",
+        "angular acceleration"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "A bead slides out along a rod at ṙ = 0.5 m/s while the rod turns at θ̇ = 2 rad/s, with θ̈ = 0. a_θ is…",
+      "ok": 3,
+      "why": "a_θ = rθ̈ + 2ṙθ̇ = 0 + 2 × 0.5 × 2 = 2.0 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "0.5 m/s²",
+        "1.0 m/s²",
+        "4.0 m/s²",
+        "2.0 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "A plane flies at 60 m/s north in a 20 m/s wind blowing east. Its ground speed is about…",
+      "ok": 3,
+      "why": "√(60² + 20²) = √4,000 = 63.2 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-5-relative-motion-in-one-and-two-dimensions",
+      "srcName": "OpenStax University Physics Volume 1, 4.5",
+      "opts": [
+        "40 m/s",
+        "56.6 m/s",
+        "80 m/s",
+        "63.2 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "In ideal projectile motion near Earth with negligible drag, which component of velocity stays constant?",
+      "ok": 1,
+      "why": "Gravity produces vertical acceleration, not horizontal acceleration.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "Normal to the path",
+        "Horizontal",
+        "Neither component",
+        "Vertical"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "A projectile reaches 5.10 m at its highest point. Its launch vertical speed was about…",
+      "ok": 2,
+      "why": "v<sub>y0</sub> = √(2gh) = √(2 × 9.81 × 5.10) = 10.0 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "50.0 m/s",
+        "7.1 m/s",
+        "10.0 m/s",
+        "5.10 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "A cart rounds a circular track at constant speed v. Which acceleration components are present?",
+      "ok": 0,
+      "why": "The direction of velocity changes even when its magnitude does not.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "Inward normal acceleration v²/r only",
+        "Tangential acceleration only",
+        "Both components, because speed is constant",
+        "Neither component"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Curvilinear Motion: Projectiles, Normal–Tangential and Polar Coordinates",
+      "q": "Doubling the launch speed of a projectile (same angle, no drag) multiplies its range by…",
+      "ok": 2,
+      "why": "R = v₀² sin 2θ/g, so R ∝ v₀².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "√2",
+        "8",
+        "4",
+        "2"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Horizontal launch",
+      "b": "Initial vertical speed is zero; vertical drop sets the flight time when drag is neglected."
+    },
+    {
+      "f": "Equal-speed launch-angle pair on level ground",
+      "b": "Complementary angles produce the same ideal horizontal range."
+    },
+    {
+      "f": "Tangential component sign",
+      "b": "Negative tangential acceleration means speed is decreasing."
+    },
+    {
+      "f": "Constant speed on a straight path",
+      "b": "Both tangential and normal acceleration vanish."
+    },
+    {
+      "f": "Polar",
+      "b": "a<sub>r</sub> = r̈ − rθ̇², a_θ = rθ̈ + 2ṙθ̇."
+    },
+    {
+      "f": "Relative velocity frame rule",
+      "b": "Use vectors expressed in the same axes before subtracting observer velocity."
+    },
+    {
+      "f": "Projectile, horizontal",
+      "b": "x = v₀ cos θ · t,  aₓ = 0"
+    },
+    {
+      "f": "Projectile, vertical",
+      "b": "y = v₀ sin θ · t − ½gt²"
+    },
+    {
+      "f": "Return to release elevation",
+      "b": "In a drag-free flight returning to its initial height, ascent and descent take equal time."
+    },
+    {
+      "f": "Highest point",
+      "b": "h = (v₀ sin θ)² / (2g)"
+    },
+    {
+      "f": "Range on level ground",
+      "b": "R = v₀² sin 2θ / g, largest at 45° with no drag"
+    },
+    {
+      "f": "Projectile path shape",
+      "b": "Under uniform downward gravity with nonzero horizontal velocity, the path is a parabola."
+    },
+    {
+      "f": "Tangential acceleration",
+      "b": "a<sub>t</sub> = dv/dt"
+    },
+    {
+      "f": "Normal acceleration",
+      "b": "a<sub>n</sub> = v²/ρ, toward the center of curvature"
+    },
+    {
+      "f": "Total acceleration (n–t)",
+      "b": "|a| = √(a<sub>t</sub>² + a<sub>n</sub>²)"
+    },
+    {
+      "f": "Radial acceleration (polar)",
+      "b": "a<sub>r</sub> = r̈ − rθ̇²"
+    },
+    {
+      "f": "Transverse acceleration (polar)",
+      "b": "a_θ = rθ̈ + 2ṙθ̇"
+    },
+    {
+      "f": "Coriolis term",
+      "b": "2ṙθ̇: appears when r and θ both change"
+    },
+    {
+      "f": "Speed on a circle",
+      "b": "v = ωr"
+    },
+    {
+      "f": "Moving reference translating at constant velocity",
+      "b": "Accelerations agree in the two frames; positions and velocities generally do not."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "6": {
+    "tryits": [
+      [
+        "A rectangular beam section is 60 mm wide and 120 mm deep and carries transverse shear of magnitude 18 kN. Use the elastic beam shear formula to find the shear stress magnitude 30 mm above the neutral axis. What fraction of the neutral-axis stress is it?",
+        "For Q at that height, use the 30 mm cap above the cut, but measure the cap centroid’s distance from the neutral axis. Use the full section for I.",
+        "The full second moment of area is I = 60(120³)/12 = 8.64 × 10⁶ mm⁴. The cap area is 60(30) = 1,800 mm², centered 45 mm above the neutral axis, so Q = 1,800(45) = 81,000 mm³. With local width 60 mm, the shear magnitude is 18,000(81,000)/(8,640,000 × 60) = 2.8125 N/mm² ≈ 2.81 MPa. At the neutral axis it is 1.5(18,000)/(60 × 120) = 3.75 MPa; the point at 30 mm carries 2.8125/3.75 = 75% of that value."
+      ],
+      [
+        "An ideal laminated classroom model uses three identical 50 mm wide by 30 mm high strips bonded face to face to form a 90 mm deep solid rectangle. The section carries 2.70 kN of transverse shear, constant across a short span. Find the shear flow at the upper bond line and the longitudinal force transferred there over 25 mm. Also find the mean shear stress across the 50 mm width of that interface in this model.",
+        "For the upper bond, isolate only the upper strip to compute Q. Shear flow is force per unit beam length; convert it to interface stress by dividing by interface width.",
+        "The neutral axis is at middepth. The top strip has area 50 × 30 = 1,500 mm² and its centroid is 30 mm above that axis, so Q = 45,000 mm³. For all three perfectly bonded strips, I = 50(90³)/12 = 3,037,500 mm⁴. Thus q = 2,700(45,000)/3,037,500 = 40 N/mm. Across 25 mm with the same q, the longitudinal force is 40(25) = 1,000 N. The mean stress across the bond width is 40/50 = 0.80 N/mm² = 0.80 MPa. This ideal calculation does not predict local bond peaks or strength."
+      ],
+      [
+        "A solid circular section and a rectangular section both have cross-sectional area 4,800 mm². Each carries transverse shear of magnitude 2.40 kN. Using the course’s elementary shear formulas, compare the average and maximum shear stresses and find by what percentage the rectangular maximum exceeds the circular maximum.",
+        "The two average stresses are equal because the loads and areas match. Apply each shape’s factor to the common average, then use the circular maximum as the percentage baseline.",
+        "The common average is V/A = 2,400/4,800 = 0.500 MPa. The rectangle’s maximum is (3/2)(0.500) = 0.750 MPa; the solid circle’s elementary maximum is (4/3)(0.500) ≈ 0.667 MPa. The ratio is (3/2)/(4/3) = 9/8 = 1.125, so the rectangular maximum is 12.5% higher in this comparison. Equal area and equal average shear do not force equal peak stress."
+      ]
+    ],
+    "glossary": [
+      ["Transverse shear force", "The internal force across a beam section perpendicular to the beam axis."],
+      ["First moment of the cut-off area", "The area on one side of the depth where stress is being evaluated, multiplied by the signed distance from that part’s centroid to the neutral axis."],
+      ["Local section width", "The cross-section width at the point’s depth, used in the denominator of the elementary VQ/(It) beam shear formula."],
+      ["Rectangular shear profile", "The elementary parabolic distribution in a solid rectangle, zero at the top and bottom surfaces and greatest at the neutral axis."],
+      ["Average shear stress", "Transverse shear divided by the full section area. In a nonuniform distribution it is not the peak."],
+      ["Shear flow", "The rate of longitudinal shear transfer per unit length in the beam direction, given by VQ/I in the elementary model."],
+      ["Composite action in a bonded beam", "Layers transfer interfacial forces and deform together rather than sliding freely as separate beams."],
+      ["Interface force over a length", "The integral of shear flow over the beam length in question; if the flow is constant, it is flow times length."],
+      ["Interface-average stress", "The shear flow divided by the bonded width of an interface in the simplified beam model."]
+    ]
+  },
+  "7": {
+    "tryits": [
+      [
+        "At a point in plane stress, the normal stresses on the x and y faces are 60 MPa and 20 MPa, respectively. The shear on the positive x face acts in the +y direction and is 20 MPa. Find the normal and signed shear stress on the positive x′ face when the axes rotate 45° counterclockwise. Then find the two in-plane principal stresses and the angle of the major principal normal measured from +x.",
+        "Use center C = (σx + σy)/2 and half-difference d = (σx − σy)/2. The stress transformation on the rotated face uses twice the physical angle.",
+        "C = 40 MPa, d = 20 MPa, and the signed original shear is +20 MPa. For θ = 45°, cos 2θ = 0 and sin 2θ = 1. Thus σx′ = C + d cos 2θ + τ sin 2θ = 60 MPa, and τx′y′ = −d sin 2θ + τ cos 2θ = −20 MPa, acting opposite +y′ on that face. The circle radius is √(20² + 20²) ≈ 28.28 MPa, giving principal stresses 68.28 MPa and 11.72 MPa. To reach the largest normal stress, choose cos 2θ and sin 2θ both positive and equal here, so 2θ = 45° and the major principal normal is at +22.5°."
+      ],
+      [
+        "An idealized ductile test coupon has plane-stress principal values of 90 MPa and 30 MPa in its plane. Its uniaxial yield stress in the classroom model is 180 MPa. Assume proportional loading. Compute the factor against first yield by both Tresca and von Mises.",
+        "Include the zero thickness-direction principal stress in Tresca. Compare the largest principal difference, not the largest in-plane difference alone, with the uniaxial yield stress.",
+        "The three principal stresses are 90, 30, and 0 MPa. The largest gap is 90 − 0 = 90 MPa, so maximum shear is 45 MPa and the Tresca factor is 180/90 = 2.00. The von Mises equivalent stress is √(90² − 90 × 30 + 30²) = √6,300 ≈ 79.37 MPa, giving 180/79.37 ≈ 2.27. The simpler Tresca criterion predicts first yield at the smaller proportional load factor for this stress state."
+      ],
+      [
+        "Use a fictional teaching dataset for fully reversed fatigue in one smooth test coupon. On the straight segment of its log–log S–N graph, stress amplitude 200 MPa corresponds to 10,000 cycles and 50 MPa corresponds to 1,000,000 cycles. If a stress cycle ranges from −100 MPa to +100 MPa, find its mean, stress range, and amplitude. Estimate its cycles on this illustrative line, without extrapolating.",
+        "Stress amplitude is half the range. On a log axis the midpoint of two positive values is their geometric mean, not their arithmetic mean.",
+        "The mean is (100 − 100)/2 = 0 MPa. The range is 100 − (−100) = 200 MPa, giving amplitude 100 MPa. Since √(200 × 50) = 100 MPa, that amplitude is midway between the two given amplitudes on the log scale. The corresponding log cycles are halfway between 4 and 6, so the estimate is 10⁵ = 100,000 cycles. This is an interpolation of synthetic figures, not a lifetime prediction for a physical part."
+      ]
+    ],
+    "glossary": [
+      ["Plane stress", "A stress idealization in which the normal and shear components acting through the thickness are taken as zero."],
+      ["Principal normal direction", "The direction perpendicular to a plane with zero shear stress, corresponding to a principal normal stress."],
+      ["Stress transformation", "Calculation of the normal and shear traction components on an inclined plane from the known components in another orientation."],
+      ["Mohr-circle center", "The average of the two in-plane normal stresses. In-plane stress points on Mohr’s circle are plotted relative to this center."],
+      ["Mohr-circle angular doubling", "A physical rotation of the plane normal through an angle θ corresponds to a change of magnitude 2θ on Mohr’s circle; the plotted sense depends on the shear convention."],
+      ["Tresca equivalent stress", "The difference between the greatest and least of the three principal stresses; yielding initiates at the uniaxial yield stress in this criterion."],
+      ["Von Mises equivalent stress", "A scalar measure of distortion-producing stress used to compare a multiaxial state with uniaxial yield for many ductile metals."],
+      ["Stress amplitude", "Half the difference between the largest and smallest stress in one cycle, distinct from both stress range and mean stress."],
+      ["S–N curve", "A relationship between cyclic stress amplitude and cycles to a specified fatigue outcome under stated test conditions."],
+      ["Fully reversed loading", "Cyclic loading with equal tensile and compressive peaks, hence zero mean stress."]
+    ]
+  },
+  "8": {
+    "tryits": [
+      [
+        "In a virtual thin-shell sketch, a closed cylindrical membrane and a spherical membrane each have radius-to-thickness ratio 25. In each case the inner pressure is 3 kPa above a shared datum and the outer pressure is 1 kPa above the same datum. Using the elementary membrane approximation, find the cylinder’s hoop and axial stresses and the sphere’s two tangent normal stresses.",
+        "Use the pressure difference across the membrane, not the inner reading by itself. The cylindrical hoop force and closed-end axial force come from different equilibrium cuts.",
+        "The inside-minus-outside pressure difference is 3 − 1 = 2 kPa and radius/thickness = 25. Thus the cylinder has hoop stress (2)(25) = 50 kPa in tension, and axial stress 50/2 = 25 kPa in tension. In the sphere, curvature is the same in both tangent directions and the elementary membrane solution gives 25 kPa tension in each. These statements are for the uniform membrane model, away from joints, attachments, or edges."
+      ],
+      [
+        "A purely symbolic membrane exercise allows a tangent normal stress no greater than 60 times a positive pressure difference Δp. Write the greatest radius-to-thickness ratio allowed by the elementary hoop-stress inequality for a closed cylinder, and by the tangent-stress inequality for a sphere. Does an assumed ratio of 80 pass either calculation under those rules?",
+        "Normalize both membrane stresses by the same Δp. The virtual limit is therefore 60 in both cases; only the coefficients of the radius-to-thickness ratio differ.",
+        "With R = radius/thickness, the cylinder’s normalized hoop stress is R, so R ≤ 60. Its closed-end axial stress is only R/2, so the hoop equation governs this comparison. The sphere’s normalized tangent stress is R/2, so R ≤ 120. At R = 80, the normalized cylinder hoop stress is 80 and exceeds 60; the sphere’s tangent stress is 40 and is below 60. This checks two simplified equations only, not the safety or allowable proportions of any real shell."
+      ],
+      [
+        "A linear elastic shell simulation reports 40 MPa hoop tension and 20 MPa axial tension from pressure. A separate axial load adds 5 MPa of axial tension, bending adds −15 MPa axial stress at the selected point, and twisting adds +20 MPa of in-plane shear. Treat through-thickness stress as zero. Find the two in-plane principal stresses and the von Mises equivalent stress at that point.",
+        "Superpose signed stress components in the same axial–hoop basis first. Then compute the stress-circle center and radius.",
+        "The net axial stress is 20 + 5 − 15 = 10 MPa, hoop stress is 40 MPa, and shear is +20 MPa. The center is (10 + 40)/2 = 25 MPa, while the radius is √[((10 − 40)/2)² + 20²] = √(15² + 20²) = 25 MPa. The in-plane principal stresses are 50 MPa and 0 MPa. The third principal stress is also zero under the model, so the von Mises stress is √(50² − 50 × 0 + 0²) = 50 MPa. The signed tensor components, rather than individual equivalent stresses, are what add."
+      ]
+    ],
+    "glossary": [
+      ["Pressure difference across a wall", "Internal pressure minus external pressure, using the same reference for both values."],
+      ["Hoop direction", "The circumferential tangent direction around a cylindrical shell, perpendicular to its longitudinal axis."],
+      ["Closed-end axial pressure stress", "The tensile stress that balances the net pressure force on an end closure in the elementary closed-cylinder model."],
+      ["Thin-wall ratio", "Radius divided by wall thickness; a large ratio supports a membrane approximation away from local details."],
+      ["Membrane stress", "An in-surface stress idealized as nearly uniform through the thickness; the elementary model omits local bending through the wall."],
+      ["Equibiaxial tangent stress", "Equal normal stress in two orthogonal surface directions, as in the ideal uniformly pressurized spherical membrane."],
+      ["Stress component superposition", "Signed stresses from independent loads can be added at the same point in the same basis when the response is linear."],
+      ["Through-thickness stress", "Stress normal to the shell surface. It need not be exactly zero; the thin-wall plane-stress calculation neglects it relative to in-surface stresses."],
+      ["Absolute maximum shear", "Half the difference between the greatest and least of all three principal stresses, including the through-thickness principal value in a plane-stress model."]
+    ]
+  },
+  "9": {
+    "tryits": [
+      [
+        "A small-deflection cantilever model has constant flexural rigidity EI = 80,000 N·m² and length 2.0 m. A force of 600 N acts downward at the free end. Measure x from the fixed end, take upward deflection and sagging moment as positive, and use EI v″ = M. Find the signed deflection and slope at x = 1.0 m and check the tip deflection.",
+        "On a section at x, the tip load gives a hogging moment. Integrate its expression twice and use both fixed-end boundary conditions.",
+        "The moment is M = −600(2 − x). Let P = 600 N and L = 2.0 m. With v(0) = 0 and v′(0) = 0, integration gives v′(x) = −P(Lx − x²/2)/(EI) and v(x) = −P(Lx²/2 − x³/6)/(EI). At x = 1.0 m, v′ = −0.01125 rad and v = −0.00625 m (6.25 mm down). At x = L, v = −PL³/(3EI) = −0.0200 m, or 20.0 mm down."
+      ],
+      [
+        "A simply supported virtual beam spans 4.0 m with constant EI = 2.00 × 10⁶ N·m². A 2.00 kN/m load acts downward across the full span and an independent 1.00 kN force acts upward at midspan. Find the net midspan deflection by superposition. Does it satisfy the example’s 3.00 mm limit on the magnitude at that point?",
+        "Compute each standard midspan deflection separately. The two loads produce deflections with opposite signs.",
+        "Take downward as positive for the two formula values. The uniform load gives 5wL⁴/(384EI) = 5(2,000)(4⁴)/(384 × 2.00 × 10⁶) = 0.003333 m down. The center force gives PL³/(48EI) = 1,000(4³)/(48 × 2.00 × 10⁶) = 0.0006667 m up. Net deflection is 3.333 − 0.6667 ≈ 2.67 mm down, below the 3.00 mm midpoint limit. This does not check other positions or any strength limit."
+      ],
+      [
+        "A virtual propped cantilever is fixed at A and has an ideal roller prop at the opposite end B, 3.0 m away. It carries 160 N/m downward over the whole span, with constant EI = 90,000 N·m² and no support settlement. Find the upward prop reaction, the vertical wall reaction, and the sign and magnitude of the wall reaction moment.",
+        "Remove the prop. At B, the downward deflection of the released cantilever due to the uniform load must be canceled by the upward deflection from the unknown redundant reaction.",
+        "For the released beam, the uniform load produces tip deflection wL⁴/(8EI) = 160(3⁴)/(8 × 90,000) = 0.018 m downward. The prop force R at the free tip would produce upward deflection RL³/(3EI). Setting these equal gives R = 3wL/8 = 180 N upward. Vertical equilibrium then gives Aᵧ = 160(3) − 180 = 300 N upward. Taking counterclockwise positive about A, the wall reaction moment solves M + 180(3) − [160(3)](1.5) = 0, so M = +180 N·m, counterclockwise."
+      ]
+    ],
+    "glossary": [
+      ["Elastic curve", "The deflected shape of the beam’s reference axis in the small-deflection model."],
+      ["Small-slope curvature approximation", "For small beam rotations, curvature is approximated by the second derivative of transverse deflection with respect to span position."],
+      ["Flexural rigidity", "The product EI of the elastic modulus and the section’s second moment of area about the bending axis."],
+      ["Deflection boundary condition", "A specified transverse displacement or rotation used to determine constants when integrating the beam equation."],
+      ["Fixed-end kinematic conditions", "At an immovable ideal clamp, both transverse displacement and slope are zero."],
+      ["Deflection superposition", "Deflections from separate loads add with sign when the supports are unchanged and the response is linear."],
+      ["Serviceability limit", "A specified limit on how much a structural component may deflect in use, distinct from its strength or collapse limit."],
+      ["Redundant reaction", "A support reaction not determined by equilibrium alone and found using an additional compatibility condition."],
+      ["Compatibility at a prop", "The displacement in the supported direction must match the prop’s prescribed movement; it is zero for an immovable prop."]
+    ]
+  },
+  "10": {
+    "tryits": [
+      [
+        "A virtual straight model column has length 200 mm, elastic modulus 3,000 MPa, and a solid rectangular section 4 mm by 10 mm. Assume pinned ends in both bending planes, centroidal compression, and an elastic idealization. Find the Euler critical loads for bending about the two centroidal axes and identify the first ideal buckling mode.",
+        "For each axis, cube the dimension perpendicular to it. Since the effective lengths and modulus agree, the load ratio will be the ratio of the two second moments.",
+        "The axis parallel to the 10 mm side has I = 10(4³)/12 ≈ 53.33 mm⁴. The other axis has I = 4(10³)/12 ≈ 333.33 mm⁴. With K = 1 and L = 200 mm, P = π²EI/L². The first axis gives P = 4π² ≈ 39.48 N, and the second gives P = 25π² ≈ 246.74 N. The ideal column first bends about the axis parallel to the longer side, which is the smaller-I axis. Its lower critical load is governed by bending in the thin dimension."
+      ],
+      [
+        "Two abstract columns share elastic modulus 70,000 MPa and ideal uniaxial yield stress 200 MPa. Their effective slenderness ratios KL/r are 100 and 35. Compare each Euler critical stress to the yield stress. Which Euler prediction is not self-consistent with linear elastic material behavior all the way to buckling?",
+        "Calculate π²E divided by the squared slenderness. If the answer exceeds the modeled material yield stress, elastic Euler theory cannot describe the entire loading path up to that stress.",
+        "For slenderness 100, the Euler stress is π²(70,000)/100² ≈ 69.1 MPa, below the 200 MPa yield stress; elastic global buckling can precede yield under these ideal assumptions. For slenderness 35, the Euler calculation gives π²(70,000)/35² ≈ 564 MPa, above 200 MPa, so that elastic result is not self-consistent. Yielding or inelastic buckling needs a different model. The ideal equality occurs at KL/r = π√(70,000/200) ≈ 58.8; it is not a universal design cutoff."
+      ],
+      [
+        "In a normalized classroom simulation of elastic stability, an ideal smooth shell buckles at a dimensionless load of 1.00. Three hypothetical imperfect versions buckle at 0.72, 0.64, and 0.81 on the same scale. Compute the smallest observed knockdown factor. At a modeled load of 0.70, explain why the ideal result and the imperfect simulations lead to different conclusions.",
+        "Normalize each imperfect onset by the ideal onset. Compare 0.70 with every observed threshold, not just with their mean.",
+        "Here the ideal threshold is 1.00, so the three simulated factors equal 0.72, 0.64, and 0.81. The smallest observed factor is 0.64, a 36% reduction from ideal. A load of 0.70 is below the perfect-shell threshold and two imperfect thresholds, but above 0.64; one simulated imperfect shell has already buckled. This shows sensitivity in the fictional comparison. The smallest of three simulations is not a verified general lower bound or safety factor."
+      ]
+    ],
+    "glossary": [
+      ["Stable equilibrium", "An equilibrium in which a sufficiently small disturbance produces a restoring tendency near the original state."],
+      ["Neutral equilibrium", "An ideal limiting case where a small displacement gives no first-order restoring or destabilizing tendency in the selected mode."],
+      ["Unstable equilibrium", "An equilibrium from which a small disturbance tends to grow rather than return to the original state."],
+      ["Euler critical load", "The first elastic buckling threshold of a slender, initially straight ideal column under concentric compression with stated restraint conditions."],
+      ["Effective column length", "The length KL used to represent ideal end rotation and translation restraints in a chosen bending plane."],
+      ["Section radius of gyration", "The length √(I/A) for a cross section and a stated bending axis."],
+      ["Effective slenderness", "The ratio of effective column length to the section radius of gyration for the bending mode under consideration."],
+      ["Inelastic buckling", "Loss of stability in a regime where material response is no longer fully linear elastic, outside basic elastic Euler theory."],
+      ["Geometric imperfection", "A deviation from ideal shape or alignment such as initial crookedness or shell waviness, which can change observed stability."],
+      ["Knockdown factor", "A dimensionless multiplier below or equal to one used to reduce an ideal prediction for specified effects absent from its idealization."]
+    ]
+  }
+}
