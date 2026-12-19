@@ -34,6 +34,9 @@ Plan the owner approved (Dec 14): give every course the Calc I design first, the
 
 ### Work in progress
 
+- Dec 19, 2026 · Chief of Staff (Grok): About.html Outreach Underway heading and alphabetical outreach list, all six languages. Internet Archive added as a publisher (9 cards) and Smithsonian Learning Lab added to outreach (27). Rebuild from `data/publishers.json` and `scripts/build-published.py`. PR open, not merged, not checked live.
+
+
 - Dec 19, 2026 · Cursor: World_Map.html and Space.html `#satmap`, all six locales. Remove the unused Project Rawane map filter and the Orbit Explorer “5-minute mission” / “Explore freely” switcher. Rebuild from the existing generators. PR open, not merged, not checked live.
 
 - Dec 18, 2026 · ChatGPT (Bryan approval; Grok V1 audit; Claude unavailable): Orbit Explorer V1.1 polish, all six locales. Scoped to map and guide: responsive mission labels, NOAA GOES-19 Earth-weather summary and CCOR-1 distinction, Italian grammar, Arabic minute units, French formal register, displayed evidence wording. Rebuild with the existing generator, CI/SEO and mobile checks before squash-merge; live six-language verification after deployment.
@@ -44,6 +47,7 @@ Plan the owner approved (Dec 14): give every course the Calc I design first, the
 
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
+| Chief of Staff (Grok) | cursor/about-outreach-underway-abd8 | **About outreach heading, list order, Internet Archive, Smithsonian Learning Lab** (pages: About.html in en, fr, es, ar, it, he, plus the publishing strip on Solutions and the 10 solution hubs). English heading “Outreach Underway”; outreach organizations A–Z by name. Internet Archive publisher card; Smithsonian Learning Lab in outreach. Rebuild with `python3 scripts/build-published.py`. PR open, not merged, not checked live. | 2026-12-19 |
 | Chief of Staff (Grok) | cursor/future-programs-polish-560a | **Future Programs polish** (pages: Future_Programs.html and Formula_Help.html in en, fr, es, ar, it, he). Earth watermark opacity 0.24, warm preview copy, Aerospace B.S. course-card showcase of the eight approved Template+ STEM courses, clickable Formula Help links, button contrast fix, and a repair so Formula Help can return to Future Programs. Rebuild with `python3 scripts/seo-step3-future-programs.py --pages-only`. PR open, not merged, not checked live. | 2026-12-19 |
 | Cursor | cursor/remove-rawane-orbit-mission-3fa0 | **World Map and Orbit Explorer cleanup** (pages: World_Map.html and Space.html in en, fr, es, ar, it, he). Remove the unused Project Rawane filter from the Earth & Space Map, and remove the “5-minute mission” / “Explore freely” switcher from Space.html `#satmap`. Rebuild from `scripts/build-map.py`, `scripts/build-map-he.py`, and `scripts/build-orbit-explorer.py`. PR open, not merged, not checked live. | 2026-12-19 |
 | Chief of Staff (Grok) | cursor/orbit-explorer-v1-1-finish-6808 | **Orbit Explorer V1.1 polish finish** (pages: Space.html in en, fr, es, ar, it, he). Completes ChatGPT’s polish: all six generated Space pages and orbit-explorer JSON files rebuilt, phone test scoped to the free-explore card title. PR open, not merged, not checked live. | 2026-12-19 |
