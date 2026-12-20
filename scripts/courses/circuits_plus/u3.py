@@ -1,5 +1,5 @@
 """Unit 3: Node-Voltage and Mesh-Current Methods. English first (Dec 16 2026); every numeric answer worked by hand and re-computed in Python before it went in."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -79,3 +79,5 @@ U = {
  ('Interactive Linear Algebra (Georgia Tech)', 'https://textbooks.math.gatech.edu/ila/', T('Solving the linear systems that node and mesh analysis produce.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (owner OK on the English, Dec 20 2026 10:13 HST)
