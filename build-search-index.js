@@ -17,7 +17,7 @@ const sitemap = readEnglishSitemap();
 const files = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].filter(m => !/\/(fr|es|ar|it|he)\//.test(m[1])) // translations (i18n) are not re-collected
    
   .map(m => path.basename(m[1].trim()))
-  .filter(f => f.endsWith('.html') && !/^google[0-9a-f]+.html$/.test(f))
+  .filter(f => f.endsWith('.html') && !/^(?:google|yandex_)[0-9a-f]+.html$/.test(f))
   .filter(f => !['Search.html', '404.html', 'Project-R.html'].includes(f)); // never index these
 
 let search = fs.readFileSync('Search.html', 'utf8');
