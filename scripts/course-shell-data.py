@@ -48,6 +48,13 @@ CREDIT_ORGS = {
     'sealevel.nasa.gov': 'NASA',
     'earth.jpl.nasa.gov': 'NASA Jet Propulsion Laboratory',
     'textbooks.math.gatech.edu': 'Georgia Institute of Technology',
+    'oceanservice.noaa.gov': 'NOAA National Ocean Service',
+    'science.nasa.gov': 'NASA',
+    'eyes.nasa.gov': 'NASA Jet Propulsion Laboratory',
+    'nesdis.noaa.gov': 'NOAA NESDIS',
+    'orbitaldebris.jsc.nasa.gov': 'NASA Orbital Debris Program Office',
+    'fcc.gov': 'U.S. Federal Communications Commission',
+    'osha.gov': 'U.S. Occupational Safety and Health Administration',
 }
 
 
@@ -955,3 +962,21 @@ COURSES['thermo'] = _y2('Thermodynamics.html', 'ENGR 320',
     T('Thermal Engineering', 'Génie thermique', 'Ingeniería térmica', 'الهندسة الحرارية', 'Ingegneria termica', 'הנדסה תרמית'),
     T('thermodynamics', 'en thermodynamique', 'por la termodinámica', 'في الديناميكا الحرارية', 'nella termodinamica', 'בתרמודינמיקה'),
     phys2_book)
+
+# ---------------------------------------------------------------------------------------------
+# Junior Year, Phase 1 design pass, batch 1 (owner go Dec 20 2026 10:13 HST; Calculus I master; design only).
+# Same builder as the Sophomore pages: title lines, prerequisites and formula sticks from each page's own text.
+# Book: OpenStax University Physics Volume 1, which all three pages already cite (fluids ch. 14, gravitation ch. 13).
+# ---------------------------------------------------------------------------------------------
+COURSES['aero1'] = _y2('Aerodynamics_I.html', 'AERO 310',
+    T('Aerospace Engineering', 'Génie aérospatial', 'Ingeniería aeroespacial', 'هندسة الطيران والفضاء', 'Ingegneria aerospaziale', 'הנדסת אווירונאוטיקה וחלל'),
+    T('aerodynamics', 'en aérodynamique', 'por la aerodinámica', 'في الديناميكا الهوائية', 'nell’aerodinamica', 'באווירודינמיקה'),
+    phys1_book)
+COURSES['fluids'] = _y2('Fluid_Mechanics.html', 'ENGR 330',
+    T('Thermal and Fluid Engineering', 'Génie thermique et des fluides', 'Ingeniería térmica y de fluidos', 'هندسة الحرارة والموائع', 'Ingegneria termica e dei fluidi', 'הנדסת חום וזורמים'),
+    T('fluid mechanics', 'en mécanique des fluides', 'por la mecánica de fluidos', 'في ميكانيكا الموائع', 'nella meccanica dei fluidi', 'במכניקת זורמים'),
+    phys1_book)
+COURSES['orbit'] = _y2('Orbital_Mechanics.html', 'AERO 340',
+    T('Astronautics', 'Astronautique', 'Astronáutica', 'الملاحة الفضائية', 'Astronautica', 'אסטרונאוטיקה'),
+    T('orbital mechanics', 'en mécanique orbitale', 'por la mecánica orbital', 'في الميكانيكا المدارية', 'nella meccanica orbitale', 'במכניקה מסלולית'),
+    phys1_book)
