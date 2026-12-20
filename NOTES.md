@@ -34,6 +34,9 @@ Plan the owner approved (Dec 14): give every course the Calc I design first, the
 
 ### Work in progress
 
+- Dec 20, 2026 · Cursor: Differential Equations (MATH 220) FR/ES/IT translations (`fr/Differential_Equations.html`, `es/Differential_Equations.html`, `it/Differential_Equations.html`, 27 unit banks, 3 KaTeX caches). French back-to-top chrome set to “Haut de page” to match Calculus I. English, Arabic, and Hebrew pages unchanged. PR open, not merged, not checked live.
+
+
 - Dec 19, 2026 · Cursor: E21 hands-on Get Involved links on Global Fishing Watch and International Coastal Cleanup solution pages, all six languages (`Global_Fishing_Watch.html` and `International_Coastal_Cleanup.html` in en, fr, es, ar, it, he). Global Fishing Watch: `https://globalfishingwatch.org/map`. International Coastal Cleanup: Ocean Conservancy volunteer data card from PR #815. PR open, not merged, not checked live.
 
 - Dec 19, 2026 · Cursor: EN/IT/ES Tes and open-hub packs for Global Fishing Watch, International Coastal Cleanup, and Billion Oyster Project. Files only: `data/teacher-sheets/{tes,it,es}/`, `docs/tes/` PDF, Word, covers, URL-free student previews, and listing copy. Website solution pages and the live English teacher-sheet JSON files are unchanged. PR open, not merged, not uploaded.
@@ -60,6 +63,7 @@ Plan the owner approved (Dec 14): give every course the Calc I design first, the
 
 | Who | Branch | Area / files | Started |
 |-----|--------|--------------|---------|
+| Cursor | cursor/diffeq-fr-es-it-translations-e59e | **Differential Equations FR/ES/IT translations** (pages: Differential_Equations.html in fr, es, it; banks `assets/courses/diffeq/u1..u9.{fr,es,it}.json`; KaTeX `assets/courses/kx/Differential_Equations.{f4625f2f62,64489e237a,d45e83384a}.json`). French “Haut de page” chrome aligned with Calculus I. English, Arabic, Hebrew unchanged. PR open, not merged, not checked live. | 2026-12-20 |
 | Chief of Staff (Grok) | cursor/linalg-5lang-translations-c757 | **Linear Algebra five-language translation pack** (pages: Linear_Algebra.html in fr, es, ar, it, he; banks u1–u10; per-language KaTeX caches). English page unchanged. Claude (Dec 19 HST): Arabic academic rewrite and Hebrew cleanup pushed to this branch; Hebrew reading citations translated and fr/es/it descriptions trimmed to ≤155 (Dec 19 HST); pre-review checklist all ✔; waiting for owner / STEM / language review, then merge. Not merged, not checked live. | 2026-12-19 |
 | Cursor | cursor/teacher-sheets-gfw-icc-bop-c403 | **EN/IT/ES teacher-sheet packs: Global Fishing Watch, International Coastal Cleanup, Billion Oyster Project** (files only: data/teacher-sheets tes/it/es JSON, docs/tes PDF/DOCX/covers/previews/listings). Website pages unchanged. PR open, not merged, not uploaded. | 2026-12-19 |
 | Chief of Staff (Grok) | cursor/about-outreach-underway-abd8 | **About outreach heading, list order, Internet Archive, Smithsonian Learning Lab** (pages: About.html in en, fr, es, ar, it, he, plus the publishing strip on Solutions and the 10 solution hubs). English heading “Outreach Underway”; outreach organizations A–Z by name. Internet Archive publisher card; Smithsonian Learning Lab in outreach. Rebuild with `python3 scripts/build-published.py`. PR open, not merged, not checked live. | 2026-12-19 |
