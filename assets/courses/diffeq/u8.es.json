@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "¿A qué es proporcional el error global del método de Euler?",
+      "opts": [
+        "h",
+        "h²",
+        "h⁴",
+        "1/h"
+      ],
+      "ok": 0,
+      "why": "El método es de primer orden.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "¿De qué orden es RK4?",
+      "opts": [
+        "1",
+        "2",
+        "4",
+        "8"
+      ],
+      "ok": 2,
+      "why": "Error ∝ h⁴.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems"
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "¿Qué temperatura media aproximada tendría la Tierra sin efecto invernadero?",
+      "opts": [
+        "288 K",
+        "255 K",
+        "273 K",
+        "300 K"
+      ],
+      "ok": 1,
+      "why": "σT⁴ = 241 W/m².",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "Al reducir h a la mitad en RK4, ¿por qué factor se reduce aproximadamente el error?",
+      "opts": [
+        "2",
+        "4",
+        "16",
+        "32"
+      ],
+      "ok": 2,
+      "why": "2⁴.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems"
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "Para y′ = t+y, y(0)=2 y h=0.25, ¿cuál es el primer valor que se obtiene con Euler explícito?",
+      "ok": 3,
+      "why": "La pendiente inicial es 2, así que el incremento es 0.25·2 = 0.5.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "2.25",
+        "2.5625",
+        "3",
+        "2.5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "Para y′ = −2y, y(0)=5 y h=0.2, ¿qué valor da Euler explícito en t=0.4?",
+      "ok": 1,
+      "why": "Cada paso multiplica el valor actual por 1−2(0.2)=0.6; tras dos pasos, 5(0.6)²=1.8.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "3",
+        "1.8",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "De t=1 a t=2.5, con una malla uniforme y h=0.25, ¿cuántas actualizaciones hacen falta?",
+      "ok": 3,
+      "why": "El tiempo transcurrido es 1.5 y cada uno de los seis pasos añade 0.25.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "5",
+        "7",
+        "10",
+        "6"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "Para y′ = 3, y(0)=−2, ¿qué valores de Euler en la malla son exactos si se prescinde del redondeo?",
+      "ok": 0,
+      "why": "Una derivada constante da una variación lineal exacta en cada intervalo.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "Todos los valores de la malla",
+        "Solo el valor inicial",
+        "Solo la primera actualización",
+        "Solo las actualizaciones de índice par"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "Para y′ = t con t₀ = 2, ¿qué pendiente usa Euler explícito en el primer paso?",
+      "ok": 0,
+      "why": "Euler explícito evalúa f al inicio del paso.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "2",
+        "2+h",
+        "2+h/2",
+        "h"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "Si se aplica el método de Euler mejorado a y′ = y, y(0)=1 y h=0.2, ¿cuánto vale y₁?",
+      "ok": 1,
+      "why": "Las pendientes son 1 y 1.2. Multiplica su media, 1.1, por 0.2 y suma 1.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems",
+      "opts": [
+        "1.40",
+        "1.22",
+        "1.20",
+        "1.24"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "¿Qué estado se usa para evaluar la segunda pendiente en el método de Euler mejorado?",
+      "ok": 2,
+      "why": "El predictor explícito calcula un estado en el extremo final antes de aplicar la corrección.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems",
+      "opts": [
+        "De nuevo el estado inicial, con el tiempo del extremo final",
+        "La solución exacta en el punto medio",
+        "El estado predicho en el extremo final",
+        "El estado corregido en el extremo final"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "En el RK4 clásico, ¿qué etapas llevan peso 2 al aplicar el factor global h/6?",
+      "ok": 3,
+      "why": "Los cuatro pesos son 1, 2, 2 y 1.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems",
+      "opts": [
+        "La primera y la segunda",
+        "La tercera y la cuarta",
+        "La primera y la cuarta",
+        "La segunda y la tercera"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "¿Por qué suelen ser distintas las dos pendientes del punto medio en RK4 clásico?",
+      "ok": 0,
+      "why": "El tiempo del punto medio es el mismo, pero los estados de ensayo se calculan con pendientes previas distintas.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems",
+      "opts": [
+        "Los estados de ensayo difieren.",
+        "Usan instantes distintos.",
+        "Usan dos ecuaciones que no están relacionadas.",
+        "El segundo punto medio queda siempre fuera del intervalo."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "¿Cuál es el error global en valor absoluto para un instante dado de la malla?",
+      "ok": 1,
+      "why": "El error global mide el efecto acumulado de las aproximaciones comparándolo con la solución exacta.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "El cambio del segundo miembro desde el último paso",
+        "La distancia entre la solución exacta y la aproximación numérica acumulada",
+        "La diferencia entre los dos últimos valores numéricos",
+        "Solo el error de la primera actualización"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "En el régimen asintótico regular, ¿cómo cambia el error global de segundo orden al dividir h por tres?",
+      "ok": 2,
+      "why": "El término dominante del error es proporcional a h² y (1/3)²=1/9.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems",
+      "opts": [
+        "Queda en aproximadamente una veintisieteava parte.",
+        "Se hace unas tres veces mayor.",
+        "Queda en aproximadamente una novena parte.",
+        "Queda en aproximadamente una tercera parte."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "¿Qué tamaño de paso da un factor de decaimiento no negativo y estrictamente menor que uno al aplicar Euler explícito a y′ = −4y?",
+      "ok": 3,
+      "why": "El factor de actualización es 1−4h. De los valores dados, solo h=0.2 lo sitúa en [0,1).",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "h=0.3",
+        "h=0.5",
+        "h=1",
+        "h=0.2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "Para y′ = −2y con h=0.75, ¿qué produce Euler explícito a partir de un valor inicial positivo?",
+      "ok": 0,
+      "why": "El factor de actualización es 1−2(0.75)=−0.5: negativo y de módulo menor que uno.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "Signos alternos con magnitudes decrecientes",
+        "Valores positivos con magnitudes decrecientes",
+        "Signos alternos con magnitudes crecientes",
+        "Una sucesión constante"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "Para estudiar el efecto de refinar el paso al comparar dos temperaturas finales calculadas, ¿qué comparación tiene sentido?",
+      "ok": 1,
+      "why": "Para aislar el efecto del tamaño de paso, mantén fijos el modelo, los datos iniciales y el tiempo final.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "Parámetros del modelo distintos con el mismo tamaño de paso",
+        "El mismo modelo y tiempo final con tamaños de paso distintos",
+        "El mismo número de pasos con tiempos finales distintos",
+        "Temperaturas iniciales distintas con el mismo método"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "En θ′ = −θ/(4 horas), ¿qué unidades deben tener las pendientes si θ es una anomalía de temperatura en °C?",
+      "ok": 2,
+      "why": "La derivada temporal de una anomalía térmica se mide en temperatura por unidad de tiempo.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "°C² por hora",
+        "Sin unidades",
+        "°C por hora",
+        "Horas por °C"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Métodos numéricos",
+      "q": "Dos tamaños de paso dan valores casi iguales en un modelo simplificado de temperatura. ¿Qué demuestra eso por sí solo?",
+      "ok": 3,
+      "why": "La coincidencia sirve para comprobar la discretización. No demuestra que la ecuación diferencial o sus datos de entrada sean realistas.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "El modelo reproduce exactamente la realidad.",
+        "Todos los parámetros de entrada se conocen con precisión.",
+        "El error numérico es nulo en todos los puntos intermedios.",
+        "Hay concordancia al refinar el paso, no necesariamente con las observaciones."
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Método de Euler explícito",
+      "b": "y + h f."
+    },
+    {
+      "f": "Método de Euler mejorado",
+      "b": "Promedia dos pendientes; es de orden 2."
+    },
+    {
+      "f": "Runge–Kutta clásico de orden cuatro (RK4)",
+      "b": "Usa cuatro pendientes; es de orden 4."
+    },
+    {
+      "f": "Tamaño de paso",
+      "b": "Es h; comprueba la convergencia reduciéndolo a la mitad."
+    },
+    {
+      "f": "Modelo de balance energético",
+      "b": "C T′ = S(1 − α) − εσT⁴."
+    },
+    {
+      "f": "Escala temporal climática",
+      "b": "τ = C/λ."
+    },
+    {
+      "f": "Índice de un nodo de la malla",
+      "b": "El entero n identifica el tiempo tₙ y el estado aproximado yₙ asociado."
+    },
+    {
+      "f": "Producto de la pendiente por h",
+      "b": "Una derivada multiplicada por un paso temporal tiene las unidades de la variación del estado."
+    },
+    {
+      "f": "Predicción en el método de Euler mejorado",
+      "b": "Estado final de ensayo calculado con Euler explícito para evaluar la segunda pendiente."
+    },
+    {
+      "f": "Corrección en el método de Euler mejorado",
+      "b": "Actualización a partir del estado inicial del paso con la media de la pendiente inicial y la del estado final de ensayo."
+    },
+    {
+      "f": "Evaluaciones del punto medio en RK4",
+      "b": "Las dos pendientes interiores se evalúan en el mismo instante, pero generalmente en estados de ensayo distintos."
+    },
+    {
+      "f": "Comparación en el tiempo final al refinar la malla",
+      "b": "Compara aproximaciones en el mismo instante físico, con el mismo estado inicial y el mismo modelo."
+    },
+    {
+      "f": "Error local de truncamiento",
+      "b": "Diferencia que resulta de dar un solo paso con aritmética exacta empezando en el valor exacto."
+    },
+    {
+      "f": "Error numérico global",
+      "b": "Diferencia entre el estado aproximado acumulado del método y la solución exacta en un instante de la malla."
+    },
+    {
+      "f": "Orden asintótico del método",
+      "b": "Con pasos suficientemente pequeños y regularidad suficiente, el error global dominante es proporcional a h elevada al orden indicado."
+    },
+    {
+      "f": "Multiplicador de decaimiento de Euler",
+      "b": "Para y′ = −ay con a constante, un paso de Euler explícito multiplica el estado por 1−ah."
+    },
+    {
+      "f": "Decaimiento numérico alternante",
+      "b": "Un multiplicador negativo de módulo menor que uno produce signos alternos y magnitudes decrecientes."
+    },
+    {
+      "f": "Error de modelo frente a error de discretización",
+      "b": "Ni siquiera integrar exactamente corrige un modelo que omite procesos físicos relevantes."
+    },
+    {
+      "f": "Prevención del redondeo prematuro",
+      "b": "Conserva cifras adicionales durante el cálculo para que el redondeo no oculte la convergencia al refinar el paso."
+    },
+    {
+      "f": "Comprobación del equilibrio en un balance energético",
+      "b": "Una temperatura estacionaria exige que las tasas netas de entrada y salida de energía se compensen."
+    }
+  ]
+}

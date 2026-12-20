@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "Dans l’équation de la chaleur, comment les modes d’ordre élevé décroissent-ils ?",
+      "opts": [
+        "Plus lentement",
+        "Plus vite",
+        "Ils ne décroissent pas",
+        "Linéairement"
+      ],
+      "ok": 1,
+      "why": "La constante de décroissance est proportionnelle à n².",
+      "src": "https://www.jirka.org/diffyqs/html/heateq_section.html",
+      "srcName": "Notes on Diffy Qs, 4.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "La série de Fourier d’une fonction impaire ne contient que des…",
+      "opts": [
+        "cosinus",
+        "sinus",
+        "constantes",
+        "exponentielles"
+      ],
+      "ok": 1,
+      "why": "Le produit d’une fonction impaire par une fonction paire s’intègre à zéro sur un intervalle symétrique.",
+      "src": "https://www.jirka.org/diffyqs/html/ts_section.html",
+      "srcName": "Notes on Diffy Qs, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "Par quel facteur la profondeur de pénétration thermique est-elle modifiée si l’on double la période d’un cycle de température en surface ?",
+      "opts": [
+        "2",
+        "√2",
+        "1/2",
+        "4"
+      ],
+      "ok": 1,
+      "why": "d ∝ 1/√ω.",
+      "src": "https://www.jirka.org/diffyqs/html/heateq_section.html",
+      "srcName": "Notes on Diffy Qs, 4.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "Quelle est la valeur de b₁ pour un signal carré ?",
+      "opts": [
+        "1",
+        "4/π",
+        "2/π",
+        "π/4"
+      ],
+      "ok": 1,
+      "why": "4/(1·π).",
+      "src": "https://www.jirka.org/diffyqs/html/ts_section.html",
+      "srcName": "Notes on Diffy Qs, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "Si y(x)=Σₙ aₙxⁿ, quel est le terme constant de y″ ?",
+      "ok": 2,
+      "why": "En dérivant deux fois a₂x², on obtient la constante 2a₂ ; les puissances supérieures restent non constantes.",
+      "src": "https://www.jirka.org/diffyqs/html/powerseries_section.html",
+      "srcName": "Notes on Diffy Qs, 7.1",
+      "opts": [
+        "a₀",
+        "2a₁",
+        "2a₂",
+        "a₂"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "En substituant y=Σₙ aₙxⁿ dans y″=y, quelle relation de récurrence obtient-on pour n≥0 ?",
+      "ok": 3,
+      "why": "À gauche, le coefficient de xⁿ est (n+2)(n+1)aₙ₊₂.",
+      "src": "https://www.jirka.org/diffyqs/html/seriessols_section.html",
+      "srcName": "Notes on Diffy Qs, 7.2",
+      "opts": [
+        "aₙ₊₁ = aₙ/(n+1)",
+        "aₙ₊₂ = (n+2)aₙ",
+        "aₙ₊₂ = −aₙ/(n+1)",
+        "aₙ₊₂ = aₙ/[(n+2)(n+1)]"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "Pour y″=−y avec y(0)=1 et y′(0)=0, quel est le coefficient de x⁴ ?",
+      "ok": 0,
+      "why": "La récurrence donne a₂=−1/2 et a₄=−a₂/12=1/24.",
+      "src": "https://www.jirka.org/diffyqs/html/seriessols_section.html",
+      "srcName": "Notes on Diffy Qs, 7.2",
+      "opts": [
+        "1/24",
+        "−1/24",
+        "1/12",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "Pour une solution en série entière centrée en zéro, quels coefficients découlent directement de y(0)=2 et y′(0)=−3 ?",
+      "ok": 0,
+      "why": "En évaluant y et sa dérivée en zéro, on ne conserve respectivement que le terme constant et le coefficient du terme linéaire.",
+      "src": "https://www.jirka.org/diffyqs/html/seriessols_section.html",
+      "srcName": "Notes on Diffy Qs, 7.2",
+      "opts": [
+        "a₀=2 et a₁=−3",
+        "a₁=2 et a₂=−3",
+        "a₀=−3 et a₁=2",
+        "a₀=2 et a₂=−3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "Quel changement d’indice réécrit correctement Σ de n=1 à l’infini de n aₙxⁿ⁻¹ en une série commençant à n=0 ?",
+      "ok": 2,
+      "why": "L’ancien indice vaut le nouvel indice plus un ; remplacez-le partout.",
+      "src": "https://www.jirka.org/diffyqs/html/powerseries_section.html",
+      "srcName": "Notes on Diffy Qs, 7.1",
+      "opts": [
+        "Σ à partir de n=0 de (n+1)aₙxⁿ",
+        "Σ à partir de n=0 de n aₙ₊₁xⁿ",
+        "Σ à partir de n=0 de (n+1)aₙ₊₁xⁿ",
+        "Σ à partir de n=0 de n aₙxⁿ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "Sur lequel de ces intervalles peut-on dériver terme à terme une série entière de rayon 2 centrée en zéro ?",
+      "ok": 3,
+      "why": "La dérivation terme à terme est valable pour |x| < 2. Parmi les intervalles proposés, seul −1 < x < 1 y est entièrement inclus.",
+      "src": "https://www.jirka.org/diffyqs/html/powerseries_section.html",
+      "srcName": "Notes on Diffy Qs, 7.1",
+      "opts": [
+        "−3 < x < 3",
+        "2 < x < 3",
+        "Tous les réels x",
+        "−1 < x < 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "Sur [−π,π], combien vaut l’intégrale de sin x cos x ?",
+      "ok": 3,
+      "why": "Le produit est impair : les contributions s’annulent exactement sur l’intervalle symétrique.",
+      "src": "https://www.jirka.org/diffyqs/html/ts_section.html",
+      "srcName": "Notes on Diffy Qs, 4.2",
+      "opts": [
+        "π",
+        "π/2",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "Si le profil périodique est f(x)=4 cos(3x)−sin(2x), de période 2π, quel coefficient de sinus est non nul ?",
+      "ok": 0,
+      "why": "Le seul terme en sinus dans cette représentation est −sin(2x).",
+      "src": "https://www.jirka.org/diffyqs/html/ts_section.html",
+      "srcName": "Notes on Diffy Qs, 4.2",
+      "opts": [
+        "b₂=−1",
+        "b₃=4",
+        "b₂=1",
+        "b₁=−1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "Pour un profil constant f(x)=3 de période 2π, que vaut a₀ si le terme constant s’écrit a₀/2 ?",
+      "ok": 2,
+      "why": "La série se réduit au terme constant a₀/2=3.",
+      "src": "https://www.jirka.org/diffyqs/html/ts_section.html",
+      "srcName": "Notes on Diffy Qs, 4.2",
+      "opts": [
+        "0",
+        "3/2",
+        "6",
+        "3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "Pour un profil pair sur une période symétrique, que deviennent les intégrandes des coefficients des sinus ?",
+      "ok": 2,
+      "why": "Le produit d’un profil pair par un sinus impair est impair.",
+      "src": "https://www.jirka.org/diffyqs/html/ts_section.html",
+      "srcName": "Notes on Diffy Qs, 4.2",
+      "opts": [
+        "Ils sont égaux aux intégrandes des coefficients des cosinus",
+        "Ils ne déterminent que a₀",
+        "Ils sont impairs et leurs intégrales sont nulles",
+        "Ils sont pairs et toutes leurs intégrales sont non nulles"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "En un point de saut où les limites à gauche et à droite valent 2 et 6, vers quelle valeur la série de Fourier converge-t-elle sous les hypothèses usuelles de régularité par morceaux ?",
+      "ok": 3,
+      "why": "La limite vaut la moyenne des limites latérales, qui n’est pas nécessairement la valeur attribuée à la fonction au point de saut.",
+      "src": "https://www.jirka.org/diffyqs/html/moreonfourier_section.html",
+      "srcName": "Notes on Diffy Qs, 4.3",
+      "opts": [
+        "2",
+        "6",
+        "0",
+        "4"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "Dans le problème de la chaleur à valeurs nulles aux extrémités, quel profil représente un seul mode sur (0,L) ?",
+      "ok": 0,
+      "why": "Le profil sin(3πx/L) s’annule en x=0 et en x=L et correspond à un indice de mode entier.",
+      "src": "https://www.jirka.org/diffyqs/html/heateq_section.html",
+      "srcName": "Notes on Diffy Qs, 4.6",
+      "opts": [
+        "sin(3πx/L)",
+        "cos(3πx/L)",
+        "1+x/L",
+        "sin(πx/(2L))"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "Pour une barre et une diffusivité fixées, comment la constante de décroissance du quatrième mode sinusoïdal se compare-t-elle à celle du deuxième ?",
+      "ok": 1,
+      "why": "La constante de décroissance est proportionnelle au carré de l’indice du mode, et (4/2)²=4.",
+      "src": "https://www.jirka.org/diffyqs/html/heateq_section.html",
+      "srcName": "Notes on Diffy Qs, 4.6",
+      "opts": [
+        "Les constantes sont égales",
+        "Elle est quatre fois plus grande",
+        "Elle est deux fois plus grande",
+        "Elle est seize fois plus grande"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "Quel effet une augmentation de α a-t-elle sur le temps de demi-décroissance d’un mode sinusoïdal non nul fixé dans la même barre ?",
+      "ok": 2,
+      "why": "La constante de décroissance α(nπ/L)² augmente, et le temps de demi-décroissance lui est inversement proportionnel.",
+      "src": "https://www.jirka.org/diffyqs/html/heateq_section.html",
+      "srcName": "Notes on Diffy Qs, 4.6",
+      "opts": [
+        "Il reste inchangé",
+        "Elle supprime les conditions aux limites",
+        "Elle le raccourcit",
+        "Elle l’allonge"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "Si u(x,0)=2 sin(πx/L) pour le problème de la chaleur à valeurs nulles aux extrémités, quelle est l’amplitude initiale du premier mode ?",
+      "ok": 3,
+      "why": "Le profil initial en sinus est déjà un développement à un seul mode, de coefficient 2.",
+      "src": "https://www.jirka.org/diffyqs/html/heateq_section.html",
+      "srcName": "Notes on Diffy Qs, 4.6",
+      "opts": [
+        "1",
+        "0",
+        "2L",
+        "2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solutions en séries, séries de Fourier et équation de la chaleur",
+      "q": "Quelle propriété de l’équation de la chaleur permet d’additionner deux solutions ayant chacune des valeurs nulles aux bords ?",
+      "ok": 0,
+      "why": "L’addition préserve à la fois l’équation et les conditions aux limites homogènes.",
+      "src": "https://www.jirka.org/diffyqs/html/heateq_section.html",
+      "srcName": "Notes on Diffy Qs, 4.6",
+      "opts": [
+        "La linéarité",
+        "La longueur de la barre se simplifie",
+        "Le profil initial doit être constant",
+        "Le temps est périodique"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Méthode des séries entières",
+      "b": "Substituer Σaₙxⁿ pour obtenir une relation de récurrence."
+    },
+    {
+      "f": "Série de Fourier",
+      "b": "Somme de sinus et de cosinus."
+    },
+    {
+      "f": "Coefficient de Fourier",
+      "b": "bₙ = (2/π)∫₀^π f sin nx dx."
+    },
+    {
+      "f": "Équation de la chaleur",
+      "b": "u<sub>t</sub> = α u<sub>xx</sub>."
+    },
+    {
+      "f": "Séparation des variables pour l’équation de la chaleur",
+      "b": "u = X(x)T(t)."
+    },
+    {
+      "f": "Profondeur de pénétration thermique",
+      "b": "√(2α/ω)."
+    },
+    {
+      "f": "Centre du développement",
+      "b": "Point autour duquel la série entière est développée ; en zéro, les éléments de base sont 1, x, x², etc."
+    },
+    {
+      "f": "Identification des puissances après dérivation",
+      "b": "Réindexer chaque série pour comparer les coefficients d’une même puissance de part et d’autre."
+    },
+    {
+      "f": "Valeurs initiales et coefficients du développement",
+      "b": "Pour un développement centré en zéro, a₀=y(0) et a₁=y′(0)."
+    },
+    {
+      "f": "Rayon de convergence et examen des extrémités",
+      "b": "Une série entière converge absolument à l’intérieur de son rayon ; il faut examiner séparément les extrémités."
+    },
+    {
+      "f": "Orthogonalité sur une période",
+      "b": "Le produit de modes de base distincts s’intègre à zéro sur une période complète."
+    },
+    {
+      "f": "Convention du terme constant d’une série de cosinus",
+      "b": "Si le terme constant s’écrit a₀/2, alors a₀ vaut deux fois la moyenne sur une période."
+    },
+    {
+      "f": "Convergence d’une série de Fourier en un point de saut",
+      "b": "Sous les hypothèses usuelles de régularité, elle converge vers la moyenne des deux limites latérales."
+    },
+    {
+      "f": "Prolongement périodique",
+      "b": "Il répète une fonction définie sur un intervalle. Des sauts peuvent apparaître aux raccords."
+    },
+    {
+      "f": "Conditions aux limites nulles et profil initial nul",
+      "b": "Les premières s’imposent aux extrémités de la barre en tout temps ; le second décrit toute la barre à l’instant initial."
+    },
+    {
+      "f": "Premier mode sinusoïdal d’une barre à valeurs nulles aux extrémités",
+      "b": "Son profil spatial est sin(πx/L), qui ne possède aucun nœud intérieur."
+    },
+    {
+      "f": "Unité de la diffusivité thermique",
+      "b": "Longueur au carré par unité de temps ; α(nπ/L)² s’exprime donc en unités d’inverse du temps."
+    },
+    {
+      "f": "Temps de demi-décroissance d’un mode exponentiel",
+      "b": "Temps nécessaire pour que la valeur absolue de l’amplitude atteigne la moitié de sa valeur initiale, soit ln(2) divisé par la constante de décroissance."
+    },
+    {
+      "f": "Indice modal et longueur d’onde spatiale",
+      "b": "Un mode d’indice plus élevé présente davantage d’oscillations spatiales sur le même intervalle."
+    },
+    {
+      "f": "Profil de température par superposition",
+      "b": "Somme de modes spatiaux distincts, chacun associé à sa propre amplitude dépendant du temps."
+    }
+  ]
+}
