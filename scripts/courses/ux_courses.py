@@ -52,3 +52,5 @@ UX['orbit'] = dict(Y3, base='241fe4d807aba90ad260c7baef63053ee40f595b', page='Or
 UX['perf'] = dict(Y3, base='f1e5a0860983cb371d0dd138ad0999d015963aea', page='Aircraft_Performance.html', book=('FAA Pilot’s Handbook of Aeronautical Knowledge', 'https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak'))
 UX['struct'] = dict(Y3, base='f1e5a0860983cb371d0dd138ad0999d015963aea', page='Aerospace_Structures.html', book=_UP1)
 UX['numerics'] = dict(Y3, base='f1e5a0860983cb371d0dd138ad0999d015963aea', page='Numerical_Methods.html', book=('OpenStax Calculus Volume 2', 'https://openstax.org/details/books/calculus-volume-2'))
+# batch 3 (owner go Dec 20 2026 10:13 HST)
+UX['probstat'] = dict(Y3, base='56db6a2b404ce33e9d324a8dc3a5bab53595c3e4', page='Probability_Statistics.html', book=('OpenStax Introductory Statistics 2e', 'https://openstax.org/details/books/introductory-statistics-2e'))
