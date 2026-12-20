@@ -77,6 +77,7 @@ S = {
 DATES = {  # localized review dates set by a course's 'review' entry
     '2026-12-14': T('December 14, 2026', '14 décembre 2026', '14 de diciembre de 2026', '14 ديسمبر 2026', '14 dicembre 2026', '14 בדצמבר 2026'),
     '2026-12-16': T('December 16, 2026', '16 décembre 2026', '16 de diciembre de 2026', '16 ديسمبر 2026', '16 dicembre 2026', '16 בדצמבר 2026'),
+    '2026-12-20': T('December 20, 2026', '20 décembre 2026', '20 de diciembre de 2026', '20 ديسمبر 2026', '20 dicembre 2026', '20 בדצמבר 2026'),
 }
 FOLD_EN = [('>Expand Sections<', '>Expand sections<'), ('>Collapse Sections<', '>Collapse sections<')]
 SUP = re.compile(r'<sup class="crs-cite"><a href="#src-(\d+)" id="ref-[\d-]+" role="doc-noteref" aria-label="[^"]*">\d+</a></sup>')

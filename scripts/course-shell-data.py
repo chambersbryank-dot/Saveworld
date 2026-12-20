@@ -48,6 +48,13 @@ CREDIT_ORGS = {
     'sealevel.nasa.gov': 'NASA',
     'earth.jpl.nasa.gov': 'NASA Jet Propulsion Laboratory',
     'textbooks.math.gatech.edu': 'Georgia Institute of Technology',
+    'oceanservice.noaa.gov': 'NOAA National Ocean Service',
+    'science.nasa.gov': 'NASA',
+    'eyes.nasa.gov': 'NASA Jet Propulsion Laboratory',
+    'nesdis.noaa.gov': 'NOAA NESDIS',
+    'orbitaldebris.jsc.nasa.gov': 'NASA Orbital Debris Program Office',
+    'fcc.gov': 'U.S. Federal Communications Commission',
+    'osha.gov': 'U.S. Occupational Safety and Health Administration',
 }
 
 
@@ -96,6 +103,19 @@ FH_SUFFIX = T('Formula Help', 'aide aux formules', 'ayuda con fórmulas', 'مس�
 AND = T('and', 'et', 'y', 'و', 'e', 'ו')
 
 
+# "Published 2016" / "Published 2016, revised 2020" in the page's language (Dec 20 2026: the English words were left on
+# fr/es/ar/it/he pages; Statics fr/es/it/ar/he were fixed by hand first, same wording as here).
+_PUB = T('Published {y}', 'Publié en {y}', 'Publicado en {y}', 'نُشر عام {y}', 'Pubblicato nel {y}', 'פורסם בשנת {y}')
+_REV = T(', revised {y}', ', révisé en {y}', ', revisado en {y}', '، ونُقّح عام {y}', ', rivisto nel {y}', ', עודכן בשנת {y}')
+
+
+def published_text(published, lang):
+    m = re.fullmatch(r'Published (\d{4})(?:, revised (\d{4}))?', published)
+    if not m or lang == 'en':
+        return f'<bdi dir="ltr">{published}</bdi>'
+    return _PUB[lang].format(y=m.group(1)) + (_REV[lang].format(y=m.group(2)) if m.group(2) else '')
+
+
 def book_line(lang, lic_w, free_w, url, title, authors, published, publisher='OpenStax, Rice University', lic=('by-nc-sa', 'CC BY-NC-SA 4.0'), lic_url=None):
     """One textbook line in the AERO 101 style: linked title, authors, publisher, date, licence, 'free open textbook'."""
     names = [f'<bdi dir="ltr">{a}</bdi>' for a in authors]
@@ -107,7 +127,7 @@ def book_line(lang, lic_w, free_w, url, title, authors, published, publisher='Op
         who = ', '.join(names[:-1]) + f' {AND[lang]} {names[-1]}'
     return (f'<p><a href="{url}" rel="noopener" lang="en"><bdi dir="ltr">{title}</bdi></a>. '
             f'{who}. ' + (f'<bdi dir="ltr">{publisher}</bdi>. ' if publisher else '') +
-            f'<bdi dir="ltr">{published}</bdi>. ' + lic_w + f' <a href="{lic_url or f"https://creativecommons.org/licenses/{lic[0]}/4.0/"}" rel="noopener license">{lic[1]}</a>. ' + free_w + '</p>')
+            published_text(published, lang) + '. ' + lic_w + f' <a href="{lic_url or f"https://creativecommons.org/licenses/{lic[0]}/4.0/"}" rel="noopener license">{lic[1]}</a>. ' + free_w + '</p>')
 
 
 def calc1_book(lang, lic_w, free_w):
@@ -955,3 +975,21 @@ COURSES['thermo'] = _y2('Thermodynamics.html', 'ENGR 320',
     T('Thermal Engineering', 'Génie thermique', 'Ingeniería térmica', 'الهندسة الحرارية', 'Ingegneria termica', 'הנדסה תרמית'),
     T('thermodynamics', 'en thermodynamique', 'por la termodinámica', 'في الديناميكا الحرارية', 'nella termodinamica', 'בתרמודינמיקה'),
     phys2_book)
+
+# ---------------------------------------------------------------------------------------------
+# Junior Year, Phase 1 design pass, batch 1 (owner go Dec 20 2026 10:13 HST; Calculus I master; design only).
+# Same builder as the Sophomore pages: title lines, prerequisites and formula sticks from each page's own text.
+# Book: OpenStax University Physics Volume 1, which all three pages already cite (fluids ch. 14, gravitation ch. 13).
+# ---------------------------------------------------------------------------------------------
+COURSES['aero1'] = _y2('Aerodynamics_I.html', 'AERO 310',
+    T('Aerospace Engineering', 'Génie aérospatial', 'Ingeniería aeroespacial', 'هندسة الطيران والفضاء', 'Ingegneria aerospaziale', 'הנדסת אווירונאוטיקה וחלל'),
+    T('aerodynamics', 'en aérodynamique', 'por la aerodinámica', 'في الديناميكا الهوائية', 'nell’aerodinamica', 'באווירודינמיקה'),
+    phys1_book)
+COURSES['fluids'] = _y2('Fluid_Mechanics.html', 'ENGR 330',
+    T('Thermal and Fluid Engineering', 'Génie thermique et des fluides', 'Ingeniería térmica y de fluidos', 'هندسة الحرارة والموائع', 'Ingegneria termica e dei fluidi', 'הנדסת חום וזורמים'),
+    T('fluid mechanics', 'en mécanique des fluides', 'por la mecánica de fluidos', 'في ميكانيكا الموائع', 'nella meccanica dei fluidi', 'במכניקת זורמים'),
+    phys1_book)
+COURSES['orbit'] = _y2('Orbital_Mechanics.html', 'AERO 340',
+    T('Astronautics', 'Astronautique', 'Astronáutica', 'الملاحة الفضائية', 'Astronautica', 'אסטרונאוטיקה'),
+    T('orbital mechanics', 'en mécanique orbitale', 'por la mecánica orbital', 'في الميكانيكا المدارية', 'nella meccanica orbitale', 'במכניקה מסלולית'),
+    phys1_book)
