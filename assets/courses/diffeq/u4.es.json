@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "¿Cuál es la forma de la solución general?",
+      "opts": [
+        "solo y<sub>p</sub>",
+        "y<sub>h</sub> + y<sub>p</sub>",
+        "y<sub>h</sub> × y<sub>p</sub>",
+        "y<sub>h</sub> − y<sub>p</sub>"
+      ],
+      "ok": 1,
+      "why": "Por linealidad.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_nonhom.html",
+      "srcName": "Notes on Diffy Qs, 2.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "La resonancia se produce cuando la frecuencia de excitación se aproxima a…",
+      "opts": [
+        "cero",
+        "la frecuencia natural",
+        "el doble de la frecuencia natural",
+        "infinito"
+      ],
+      "ok": 1,
+      "why": "El denominador se hace pequeño.",
+      "src": "https://www.jirka.org/diffyqs/html/forcedo_section.html",
+      "srcName": "Notes on Diffy Qs, 2.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "Si ζ = 0.01, ¿a cuánto se aproxima el factor máximo de amplificación?",
+      "opts": [
+        "1",
+        "10",
+        "50",
+        "100"
+      ],
+      "ok": 2,
+      "why": "1/(2ζ).",
+      "src": "https://www.jirka.org/diffyqs/html/forcedo_section.html",
+      "srcName": "Notes on Diffy Qs, 2.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "Si la frecuencia de excitación es mucho mayor que ω₀, ¿qué amplificación se obtiene?",
+      "opts": [
+        "Grande",
+        "Menor que 1",
+        "Exactamente 1",
+        "Infinita"
+      ],
+      "ok": 1,
+      "why": "≈ 1/r².",
+      "src": "https://www.jirka.org/diffyqs/html/forcedo_section.html",
+      "srcName": "Notes on Diffy Qs, 2.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "Encuentra una solución particular constante de 2y″ + 7y′ + 3y = 12.",
+      "ok": 0,
+      "why": "Las dos derivadas se anulan y queda 3y = 12.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_nonhom.html",
+      "srcName": "Notes on Diffy Qs, 2.5",
+      "opts": [
+        "4",
+        "12",
+        "−4",
+        "12/7"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "Encuentra una solución particular lineal de y″ + 2y′ + y = 3t + 1.",
+      "ok": 3,
+      "why": "Si y = At + B, el primer miembro es At + B + 2A; A = 3 y B = −5.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_nonhom.html",
+      "srcName": "Notes on Diffy Qs, 2.5",
+      "opts": [
+        "3t + 1",
+        "3t + 5",
+        "t − 5",
+        "3t − 5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "Encuentra una solución particular de y″ + y = 5e²ᵗ.",
+      "ok": 2,
+      "why": "Al aplicar el operador y″ + y a e²ᵗ, resulta (4 + 1)e²ᵗ.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_nonhom.html",
+      "srcName": "Notes on Diffy Qs, 2.5",
+      "opts": [
+        "eᵗ",
+        "t e²ᵗ",
+        "e²ᵗ",
+        "5e²ᵗ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "¿Qué forma de ensayo evita coincidir con una solución homogénea de y″ − 2y′ + y = 3eᵗ?",
+      "ok": 3,
+      "why": "El polinomio característico es (r − 1)², así que la forma de ensayo requiere dos factores t.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_nonhom.html",
+      "srcName": "Notes on Diffy Qs, 2.5",
+      "opts": [
+        "Aeᵗ",
+        "Ateᵗ",
+        "At³eᵗ",
+        "At²eᵗ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "¿Qué forma de ensayo completa conviene usar en y″ + y′ + 4y = 3 sin(2t)?",
+      "ok": 0,
+      "why": "La primera derivada relaciona seno con coseno; ninguno de los dos términos de ensayo es un modo homogéneo.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_nonhom.html",
+      "srcName": "Notes on Diffy Qs, 2.5",
+      "opts": [
+        "A cos(2t) + B sin(2t)",
+        "solo B sin(2t)",
+        "solo At sin(2t)",
+        "A sin(t) + B cos(t)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "Encuentra una solución particular de y″ − y′ = 6.",
+      "ok": 2,
+      "why": "Para y = At, y″ − y′ = −A. Un término constante pertenece a la solución homogénea y no puede generar la excitación.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_nonhom.html",
+      "srcName": "Notes on Diffy Qs, 2.5",
+      "opts": [
+        "6",
+        "−6",
+        "−6t",
+        "6t"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "Si y₁ e y₂ satisfacen L[y] = f para el mismo operador lineal y el mismo término de excitación, ¿qué satisface su diferencia?",
+      "ok": 3,
+      "why": "Por linealidad, L[y₁] − L[y₂] = f − f = 0.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_nonhom.html",
+      "srcName": "Notes on Diffy Qs, 2.5",
+      "opts": [
+        "L[y₁ − y₂] = f",
+        "L[y₁ − y₂] = 2f",
+        "L[y₁ − y₂] = −f",
+        "L[y₁ − y₂] = 0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "Encuentra una solución particular de y″ + 4y = 6 cos(t).",
+      "ok": 0,
+      "why": "El operador multiplica cos(t) por 4 − 1 = 3.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_nonhom.html",
+      "srcName": "Notes on Diffy Qs, 2.5",
+      "opts": [
+        "2 cos(t)",
+        "3 cos(t)",
+        "2 sin(t)",
+        "6 cos(t)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "En m x″ + c x′ + kx = 5 cos(2t), con el tiempo en segundos, ¿cuál es la frecuencia de excitación en hercios?",
+      "ok": 0,
+      "why": "La entrada usa 2 rad/s; en ciclos por segundo, 2/(2π) = 1/π.",
+      "src": "https://www.jirka.org/diffyqs/html/forcedo_section.html",
+      "srcName": "Notes on Diffy Qs, 2.6",
+      "opts": [
+        "1/π Hz",
+        "2 Hz",
+        "π Hz",
+        "4π Hz"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "En un sistema sin amortiguamiento con m = 2 kg, k = 18 N/m y una fuerza de amplitud 10 N a ω = 2 rad/s, ¿cuál es la amplitud de la respuesta particular estacionaria?",
+      "ok": 1,
+      "why": "Fuera de la resonancia, X = F₀/|k − mω²| = 10/|18 − 8|.",
+      "src": "https://www.jirka.org/diffyqs/html/forcedo_section.html",
+      "srcName": "Notes on Diffy Qs, 2.6",
+      "opts": [
+        "10 m",
+        "1 m",
+        "5/9 m",
+        "5/4 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "Para ω = √(k/m) en un sistema amortiguado, ¿qué expresión da la amplitud del desplazamiento en régimen permanente?",
+      "ok": 2,
+      "why": "Los términos de rigidez e inercia se cancelan y queda cω en el denominador.",
+      "src": "https://www.jirka.org/diffyqs/html/forcedo_section.html",
+      "srcName": "Notes on Diffy Qs, 2.6",
+      "opts": [
+        "F₀/(mω² + k)",
+        "F₀/c",
+        "F₀/(cω)",
+        "F₀/k"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "Para x″ + 9x = 6 cos(3t), ¿qué expresión es una solución particular resonante?",
+      "ok": 3,
+      "why": "Al aplicar el operador x″ + 9x a t sin(3t) se obtiene 6 cos(3t).",
+      "src": "https://www.jirka.org/diffyqs/html/forcedo_section.html",
+      "srcName": "Notes on Diffy Qs, 2.6",
+      "opts": [
+        "t cos(3t)",
+        "6 sin(3t)",
+        "sin(3t)/t",
+        "t sin(3t)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "Dos componentes de igual amplitud tienen frecuencias angulares de 11 y 10 rad/s. ¿Cuánto tiempo transcurre entre dos máximos sucesivos de la envolvente en valor absoluto?",
+      "ok": 0,
+      "why": "La frecuencia angular del batido es 1 rad/s. Los máximos consecutivos del valor absoluto de la envolvente se producen cada 2π s.",
+      "src": "https://www.jirka.org/diffyqs/html/forcedo_section.html",
+      "srcName": "Notes on Diffy Qs, 2.6",
+      "opts": [
+        "2π s",
+        "π s",
+        "4π s",
+        "1 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "Una solución en régimen permanente es xₚ = 3 cos(ωt) + 4 sin(ωt). ¿Cuál es su amplitud?",
+      "ok": 1,
+      "why": "La amplitud es √(3² + 4²), no la suma de los coeficientes.",
+      "src": "https://www.jirka.org/diffyqs/html/forcedo_section.html",
+      "srcName": "Notes on Diffy Qs, 2.6",
+      "opts": [
+        "1",
+        "5",
+        "7",
+        "12"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "En un sistema amortiguado con excitación sinusoidal permanente, ¿qué fija la frecuencia de la respuesta en régimen permanente?",
+      "ok": 2,
+      "why": "La respuesta en régimen permanente tiene la frecuencia de la entrada; el transitorio que se atenúa puede tener otra frecuencia.",
+      "src": "https://www.jirka.org/diffyqs/html/forcedo_section.html",
+      "srcName": "Notes on Diffy Qs, 2.6",
+      "opts": [
+        "El desplazamiento inicial",
+        "Solo la razón de amortiguamiento",
+        "La frecuencia de excitación",
+        "La frecuencia de oscilación libre amortiguada"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibración forzada y resonancia",
+      "q": "Dos ensayos tienen el mismo oscilador amortiguado y la misma excitación, pero distintos datos iniciales. ¿Qué cambia una vez atenuado el transitorio?",
+      "ok": 3,
+      "why": "Los datos iniciales afectan a la parte homogénea, que se atenúa, no a la solución forzada en régimen permanente.",
+      "src": "https://www.jirka.org/diffyqs/html/forcedo_section.html",
+      "srcName": "Notes on Diffy Qs, 2.6",
+      "opts": [
+        "Solo la amplitud en régimen permanente",
+        "Solo la fase en régimen permanente",
+        "La frecuencia en régimen permanente",
+        "Ni la amplitud ni la fase en régimen permanente"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Solución particular",
+      "b": "Una solución cualquiera de la ecuación forzada."
+    },
+    {
+      "f": "Método de coeficientes indeterminados",
+      "b": "Propón una forma de ensayo según el término de excitación."
+    },
+    {
+      "f": "Amplitud de la respuesta",
+      "b": "X = F₀/√((k − mω²)² + (cω)²)."
+    },
+    {
+      "f": "Razón de amortiguamiento",
+      "b": "ζ = c/(2√(mk))."
+    },
+    {
+      "f": "Resonancia",
+      "b": "La respuesta es grande cerca de ω₀; el máximo del factor de amplificación se aproxima a 1/(2ζ)."
+    },
+    {
+      "f": "Batidos",
+      "b": "Dos frecuencias próximas producen una envolvente de variación lenta."
+    },
+    {
+      "f": "Respuesta sinusoidal en régimen permanente",
+      "b": "Parte que permanece a la frecuencia de entrada una vez que las soluciones homogéneas decrecientes se vuelven despreciables."
+    },
+    {
+      "f": "Escala de desplazamiento estático",
+      "b": "Para una fuerza constante F₀ sobre un resorte lineal, el desplazamiento de equilibrio es F₀/k."
+    },
+    {
+      "f": "Factor de amplificación de amplitud",
+      "b": "Amplitud del desplazamiento en régimen permanente dividida por la escala de desplazamiento estático F₀/k."
+    },
+    {
+      "f": "Norma del vector de coeficientes armónicos",
+      "b": "Para A cos(ωt) + B sin(ωt), la amplitud es √(A² + B²)."
+    },
+    {
+      "f": "Retraso de fase respecto de una entrada sinusoidal",
+      "b": "Escribe la respuesta como X cos(ωt − φ); φ es su retraso de fase respecto de cos(ωt)."
+    },
+    {
+      "f": "Conversión de frecuencia angular a hercios",
+      "b": "Divide la frecuencia angular en rad/s por 2π para obtener ciclos por segundo."
+    },
+    {
+      "f": "Coincidencia del ensayo con una solución homogénea",
+      "b": "Comprueba si el operador homogéneo aplicado a la forma de ensayo sugerida por la excitación da cero."
+    },
+    {
+      "f": "Ajuste de la forma de ensayo por multiplicidad",
+      "b": "Si el exponente de la excitación coincide con una raíz característica de multiplicidad r, multiplica toda la forma de ensayo por tʳ."
+    },
+    {
+      "f": "Excitación constante sin modo constante",
+      "b": "Si L tiene un coeficiente no nulo para y, al sustituir una constante, L[y] se reduce al producto de ese coeficiente por la constante de ensayo."
+    },
+    {
+      "f": "Suma de términos de excitación",
+      "b": "Para un operador lineal, pueden sumarse las soluciones particulares que corresponden a los distintos términos de entrada."
+    },
+    {
+      "f": "Crecimiento resonante exacto sin amortiguamiento",
+      "b": "La solución particular resonante puede contener un factor t; en ese caso no hay solución sinusoidal acotada en régimen permanente."
+    },
+    {
+      "f": "Separación entre máximos de batido",
+      "b": "Para dos componentes de igual amplitud, el intervalo entre máximos consecutivos de amplitud es 2π dividido por la magnitud de la diferencia de frecuencias angulares."
+    },
+    {
+      "f": "Denominador de rigidez dinámica",
+      "b": "Para un oscilador amortiguado es √((k − mω²)² + (cω)²)."
+    },
+    {
+      "f": "Comportamiento a frecuencias altas",
+      "b": "Con amplitud de fuerza fija y masa no nula, X se aproxima a F₀/(mω²) cuando la frecuencia de excitación aumenta mucho."
+    }
+  ]
+}
