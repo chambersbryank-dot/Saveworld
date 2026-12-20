@@ -55,6 +55,12 @@ CREDIT_ORGS = {
     'orbitaldebris.jsc.nasa.gov': 'NASA Orbital Debris Program Office',
     'fcc.gov': 'U.S. Federal Communications Commission',
     'osha.gov': 'U.S. Occupational Safety and Health Administration',
+    'faa.gov': 'U.S. Federal Aviation Administration',
+    'emc.ncep.noaa.gov': 'NOAA National Centers for Environmental Prediction',
+    'giss.nasa.gov': 'NASA Goddard Institute for Space Studies',
+    'cpc.ncep.noaa.gov': 'NOAA Climate Prediction Center',
+    'itl.nist.gov': 'National Institute of Standards and Technology (NIST)',
+    'nhc.noaa.gov': 'NOAA National Hurricane Center',
 }
 
 
@@ -993,3 +999,34 @@ COURSES['orbit'] = _y2('Orbital_Mechanics.html', 'AERO 340',
     T('Astronautics', 'Astronautique', 'Astronáutica', 'الملاحة الفضائية', 'Astronautica', 'אסטרונאוטיקה'),
     T('orbital mechanics', 'en mécanique orbitale', 'por la mecánica orbital', 'في الميكانيكا المدارية', 'nella meccanica orbitale', 'במכניקה מסלולית'),
     phys1_book)
+
+
+# ---------------------------------------------------------------------------------------------
+# Junior Year, Phase 1 design pass, batch 2 (owner go Dec 20 2026 10:13 HST). Books: the one each page already leans on.
+# Aircraft Performance: FAA Pilot's Handbook of Aeronautical Knowledge, FAA-H-8083-25C (2023), cited throughout the page;
+# a U.S. government work (public domain). Numerical Methods: OpenStax Calculus Volume 2 (numerical integration, 3.6).
+# ---------------------------------------------------------------------------------------------
+_PD = T('Public domain (U.S. government work)', 'Domaine public (œuvre du gouvernement des États-Unis)',
+        'Dominio público (obra del Gobierno de EE. UU.)', 'ملكية عامة (عمل للحكومة الأمريكية)',
+        'Pubblico dominio (opera del governo degli Stati Uniti)', 'נחלת הכלל (יצירה של ממשלת ארה״ב)')
+
+
+def phak_book(lang, lic_w, free_w):
+    return book_line(lang, lic_w, free_w, 'https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak',
+                     'Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25C)', ['Federal Aviation Administration'], 'Published 2023',
+                     publisher='U.S. Department of Transportation', lic=(None, _PD[lang]),
+                     lic_url='https://www.usa.gov/government-copyright')
+
+
+COURSES['perf'] = _y2('Aircraft_Performance.html', 'AERO 320',
+    T('Aerospace Engineering', 'Génie aérospatial', 'Ingeniería aeroespacial', 'هندسة الطيران والفضاء', 'Ingegneria aerospaziale', 'הנדסת אווירונאוטיקה וחלל'),
+    T('aircraft performance', 'en performances des avions', 'por el rendimiento de las aeronaves', 'في أداء الطائرات', 'nelle prestazioni degli aeromobili', 'בביצועי מטוסים'),
+    phak_book)
+COURSES['struct'] = _y2('Aerospace_Structures.html', 'AERO 330',
+    T('Aerospace Engineering', 'Génie aérospatial', 'Ingeniería aeroespacial', 'هندسة الطيران والفضاء', 'Ingegneria aerospaziale', 'הנדסת אווירונאוטיקה וחלל'),
+    T('aerospace structures', 'en structures aérospatiales', 'por las estructuras aeroespaciales', 'في هياكل الطيران والفضاء', 'nelle strutture aerospaziali', 'במבני תעופה וחלל'),
+    phys1_book)
+COURSES['numerics'] = _y2('Numerical_Methods.html', 'MATH 340',
+    T('Applied Mathematics', 'Mathématiques appliquées', 'Matemáticas aplicadas', 'الرياضيات التطبيقية', 'Matematica applicata', 'מתמטיקה שימושית'),
+    T('numerical methods', 'en méthodes numériques', 'por los métodos numéricos', 'في الطرق العددية', 'nei metodi numerici', 'בשיטות נומריות'),
+    _openstax_book('calculus-volume-2', 'Calculus Volume 2', ['Gilbert Strang', 'Edwin “Jed” Herman'], 'Published 2016'))
