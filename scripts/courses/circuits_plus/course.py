@@ -111,3 +111,8 @@ CFG['fix_text'] = [  # hero title in mixed case, as Calc I (pre-review checklist
     ('crs-t-line2">CIRCUITS (ENGR&nbsp;214)', 'crs-t-line2">Circuits (ENGR&nbsp;214)'),
     ('crs-t-line2">CIRCUITOS (ENGR&nbsp;214)', 'crs-t-line2">Circuitos (ENGR&nbsp;214)'),
     ('crs-t-line2">CIRCUITI (ENGR&nbsp;214)', 'crs-t-line2">Circuiti (ENGR&nbsp;214)')]
+
+# translation pass (owner OK on the English, Dec 20 2026 10:13 HST): the five other languages come from tr_course.py and tr_u1.py … tr_u10.py
+from .common import tr as _tr  # noqa: E402
+for _k in ('refresh', 'toolkit', 'how'):
+    CFG[_k] = _tr(CFG[_k])

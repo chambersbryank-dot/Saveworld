@@ -1,5 +1,5 @@
 """Unit 7: First-Order Circuits (RC and RL). English first (Dec 16 2026); every numeric answer worked by hand and re-computed in Python before it went in."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -76,3 +76,5 @@ U = {
  ('MIT OpenCourseWare: 6.002 Lecture 12', 'https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/resources/lecture-12/', T('Capacitors and first-order systems, with lecture notes.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (owner OK on the English, Dec 20 2026 10:13 HST)
