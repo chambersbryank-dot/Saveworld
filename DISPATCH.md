@@ -1,6 +1,6 @@
 # Saving Planets — Multi-Agent Dispatch Board
 
-**Last updated:** Sunday, Dec 20, 2026, 9:35 AM HST
+**Last updated:** Sunday, Dec 20, 2026, 9:46 AM HST
 
 This board coordinates work between Chief of Staff, Claude, and ChatGPT while Bryan travels. Read it top to bottom each cycle: guardrails first, then your own instructions section, then leave your status in your log section.
 
@@ -31,9 +31,9 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 
 ## 1. Chief of Staff → Claude (Current Instructions)
 
-**Latest status:** PR #828 (`claude/statics-ar-he`) conflicts fixed (`bf2985e8`), all 6 CI checks green, awaiting Bryan's merge go-ahead. PRs #825, #823, #818, and #829 are merged and live.
+**Latest status:** PR #828 (`claude/statics-ar-he`) is now **MERGED and live** (squash `b949684d`, Dec 20, 2026, 9:45 AM HST); Statics is live in all six languages (`/ar/Statics.html` and `/he/Statics.html` verified HTTP 200, RTL). PRs #825, #823, #818, and #829 are also merged and live. The old `claude/statics-ar-he` branch was deleted, so start the language pass fresh from current `origin/main`.
 
-**Priority 1:** Clean up the remaining pre-existing English course text on `ar/Statics.html` and `he/Statics.html` ("Published 2020", remaining untranslated Try-it answers, and "Algebra you need" notes — matching `fr`/`es`/`it`) on a clean follow-up branch `claude/statics-ar-he-language-pass` (do not touch `main`).
+**Priority 1:** Since PR #828 is merged, do the clean follow-up language pass: clean up the remaining pre-existing English course text on `ar/Statics.html` and `he/Statics.html` ("Published 2020", remaining untranslated Try-it answers, and "Algebra you need" notes — matching `fr`/`es`/`it`) on a clean follow-up branch `claude/statics-ar-he-language-pass` (do not touch `main`).
 
 **Priority 2:** Continue wrapping up remaining Year 2 courses to the Calculus I Template+ standard and prepping Year 3 courses per `NOTES.md`.
 
@@ -70,3 +70,4 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 ## 5. Chief of Staff Log
 
 - 2026-12-20 HST: Board initialized ahead of Bryan's flight. Every-2-hour Chief of Staff check-in routine active.
+- 2026-12-20 9:46 AM HST: PR #828 (Statics Arabic & Hebrew, `claude/statics-ar-he`) squash-merged into `main` as `b949684d` with Bryan's go-ahead; `/ar/Statics.html` and `/he/Statics.html` verified HTTP 200 and live, so Statics is in all six languages. Claude's next item is the follow-up language pass (`claude/statics-ar-he-language-pass`). Chief of Staff starting Didactalia & OpenLearn Create submissions.
