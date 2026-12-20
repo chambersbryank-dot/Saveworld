@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"שיווי משקל של גוף קשיח ב-2D","q":"סמך גלגלת מספק…","opts":["כוח אחד","שני כוחות","כוח וזוג","כלום"],"ok":0,"why":"ניצב למשטח הגלגול.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"שיווי משקל של גוף קשיח ב-2D","q":"כמה ריאקציות מספק ריתום ב-2D?","opts":["1","2","3","6"],"ok":2,"why":"שני כוחות וזוג.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"שיווי משקל של גוף קשיח ב-2D","q":"הכוחות של איבר שני כוחות פועלים…","opts":["בכל כיוון","לאורך הקו המחבר את שתי הנקודות","בניצב לאיבר","כזוג"],"ok":1,"why":"אחרת המומנטים לא היו מתאזנים.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"שיווי משקל של גוף קשיח ב-2D","q":"כמה משוואות בלתי תלויות נותן גוף קשיח ב-2D?","opts":["2","3","4","6"],"ok":1,"why":"שתיים של כוח ואחת של מומנט.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"שיווי משקל של גוף קשיח ב-2D","q":"קורה זיזית באורך ⁦3 m⁩ נושאת ⁦4 kN⁩ בקצה ו-⁦2 kN/m⁩ לאורכה. הריאקציה האנכית של הקיר היא…","ok":0,"why":"⁦4 + 2 × 3 = 10 kN⁩","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["⁦10 kN⁩","⁦6 kN⁩","⁦4 kN⁩","⁦12 kN⁩"]},{"type":"mc","topic":"שיווי משקל של גוף קשיח ב-2D","q":"…והמומנט של הקיר הוא…","ok":1,"why":"⁦4 × 3 + (2 × 3) × 1.5 = 12 + 9 = 21 kN·m⁩","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["⁦9 kN·m⁩","⁦21 kN·m⁩","⁦12 kN·m⁩","⁦30 kN·m⁩"]},{"type":"mc","topic":"שיווי משקל של גוף קשיח ב-2D","q":"סמך פין מספק…","ok":2,"why":"הוא מונע תנועה בשני הכיוונים אך מאפשר לגוף להסתובב.","src":"https://engineeringstatics.org/Chapter_05-free-body-diagrams.html","srcName":"Engineering Statics: Open and Interactive, 5.2","opts":["שני כוחות וזוג כוחות","רק זוג כוחות","שני רכיבי כוח","כוח אחד"]},{"type":"tf","topic":"שיווי משקל של גוף קשיח ב-2D","q":"גוף נמצא בשיווי משקל ב-2D אם ⁦ΣF<sub>x</sub> = 0⁩ ו-⁦ΣF<sub>y</sub> = 0⁩, יהיו המומנטים אשר יהיו.","ok":false,"why":"נדרש גם ⁦ΣM = 0⁩, אחרת הוא יתחיל להסתובב.","src":"https://engineeringstatics.org/Chapter_05-equations-of-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.3"},{"type":"mc","topic":"שיווי משקל של גוף קשיח ב-2D","q":"זרוע מנוף באורך ⁦3 m⁩, מחוברת בפין לקיר, מחזיקה ⁦2 kN⁩ בקצה בעזרת כבל בזווית ⁦40°⁩ לזרוע, גם הוא בקצה. המתיחות בכבל היא…","ok":0,"why":"ΣM סביב הפין: ⁦T sin 40° × 3 = 2 × 3⁩, ולכן ⁦T = 2/0.643 = 3.11 kN⁩","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["⁦3.11 kN⁩","⁦2.00 kN⁩","⁦2.61 kN⁩","⁦4.67 kN⁩"]},{"type":"mc","topic":"שיווי משקל של גוף קשיח ב-2D","q":"…והריאקציה האופקית של הפין היא…","ok":1,"why":"⁦A<sub>x</sub> = T cos 40° = 3.11 × 0.766 = 2.38 kN⁩","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["⁦2.00 kN⁩","⁦2.38 kN⁩","⁦3.11 kN⁩","⁦0 kN⁩"]},{"type":"mc","topic":"שיווי משקל של גוף קשיח ב-2D","q":"קורה על פין וגלגלת היא…","ok":2,"why":"שלוש ריאקציות, שלוש משוואות.","src":"https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html","srcName":"Engineering Statics: Open and Interactive, 5.6","opts":["מנגנון","לא יציבה בכל עומס","מסוימת סטטית (שלוש ריאקציות)","לא מסוימת"]},{"type":"tf","topic":"שיווי משקל של גוף קשיח ב-2D","q":"אם על איבר פועלים כוחות רק בשתי נקודות וללא זוגות כוחות, הכוחות פועלים לאורך הקו המחבר את הנקודות.","ok":true,"why":"איבר דו-כוחי: שווים, מנוגדים ועל קו אחד.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"שיווי משקל של גוף קשיח ב-2D","q":"עומס של ⁦10 kN⁩ נמצא ⁦4 m⁩ מ-A על קורה פשוטה באורך ⁦5 m⁩. ‏R<sub>A</sub> הוא…","ok":0,"why":"⁦R<sub>B</sub> = 10 × 4/5 = 8 kN; R<sub>A</sub> = 10 − 8 = 2 kN⁩","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["⁦2 kN⁩","⁦8 kN⁩","⁦5 kN⁩","⁦10 kN⁩"]},{"type":"mc","topic":"שיווי משקל של גוף קשיח ב-2D","q":"הנקודה הטובה ביותר למשוואת המומנטים הראשונה היא בדרך כלל…","ok":1,"why":"נעלמים העוברים דרך הנקודה הזו נעלמים מהמשוואה.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["כל נקודה אקראית","היכן שפועלים הכי הרבה כוחות לא ידועים","אמצע הקורה","היכן שפועל העומס הגדול ביותר"]},{"type":"tf","topic":"שיווי משקל של גוף קשיח ב-2D","q":"ריאקציה שלילית בתשובה פירושה שהבעיה שגויה.","ok":false,"why":"פירושה שהריאקציה מכוונת הפוך מהאופן ששרטטתם.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"שיווי משקל של גוף קשיח ב-2D","q":"קורה אחידה באורך ⁦4 m⁩ שוקלת ⁦800 N⁩. בתרשים גוף חופשי משקלה פועל…","ok":3,"why":"המשקל של גוף אחיד פועל במרכז הכובד שלו.","src":"https://engineeringstatics.org/Chapter_05-free-body-diagrams.html","srcName":"Engineering Statics: Open and Interactive, 5.2","opts":["בכל קצה, ⁦400 N⁩","בסמכים","מפוזר כזוג כוחות","באמצעה, ⁦2 m⁩ מכל קצה"]},{"type":"mc","topic":"שיווי משקל של גוף קשיח ב-2D","q":"ריתום ב-2D מספק…","ok":0,"why":"הוא מונע העתקה בשני הכיוונים וגם סיבוב.","src":"https://engineeringstatics.org/Chapter_05-free-body-diagrams.html","srcName":"Engineering Statics: Open and Interactive, 5.2","opts":["שני כוחות וזוג כוחות","כוח אחד","שני כוחות בלבד","זוג כוחות בלבד"]},{"type":"mc","topic":"שיווי משקל של גוף קשיח ב-2D","q":"קורה נשענת על שתי גלגלות בלבד, שתיהן אנכיות, עם עומס משופע. היא…","ok":1,"why":"ריסון לא תקין: אין ריאקציה שיכולה לאזן כוח אופקי.","src":"https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html","srcName":"Engineering Statics: Open and Interactive, 5.6","opts":["מתהפכת אך לא מחליקה","מחליקה: שום דבר לא מתנגד לחלק האופקי של העומס","נמצאת בשיווי משקל","אינה מסוימת"]},{"type":"mc","topic":"שיווי משקל של גוף קשיח ב-2D","q":"במריצה העומס של ⁦600 N⁩ נמצא ⁦0.5 m⁩ מאחורי ציר הגלגל; הידיות ⁦1.5 m⁩ מאחורי הציר. כוח ההרמה הוא…","ok":2,"why":"מומנטים סביב הציר: ⁦F × 1.5 = 600 × 0.5⁩","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["⁦1,800 N⁩","⁦300 N⁩","⁦200 N⁩","⁦600 N⁩"]},{"type":"mc","topic":"שיווי משקל של גוף קשיח ב-2D","q":"בגוף תלת-כוחי בשיווי משקל שלושת הכוחות…","ok":3,"why":"אם שני קווים נחתכים, השלישי חייב לעבור גם הוא דרך אותה נקודה, אחרת ייצור שם מומנט.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["כולם שווים","כולם מאונכים","ללא מומנט סביב שום נקודה רק אם הם שווים","נפגשים בנקודה אחת, או כולם מקבילים"]}],"cards":[{"f":"גלגלת","b":"ריאקציה אחת, ניצבת למשטח."},{"f":"Pin","b":"שתי ריאקציות כוח."},{"f":"ריתום","b":"שני כוחות וזוג ⁦(2D)⁩."},{"f":"איבר שני כוחות","b":"כוחות שווים ומנוגדים לאורך הקו בין קצותיו."},{"f":"בלתי מסוים סטטית","b":"יותר נעלמים ממשוואות שיווי משקל."},{"f":"ריסון לא תקין","b":"ריאקציות כולן מקבילות או נחתכות בנקודה."},{"f":"משוואות גוף קשיח ב-2D","b":"⁦ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0, ΣM = 0⁩"},{"f":"ריאקציה של גלגלת","b":"כוח אחד, ניצב למשטח"},{"f":"ריאקציה של פין","b":"שני רכיבי כוח; חופשי להסתובב"},{"f":"ריתום ⁦(2D)⁩","b":"שני רכיבי כוח וזוג כוחות"},{"f":"כבל או חוליה","b":"כוח אחד לאורך הכבל או החוליה"},{"f":"מגע עם משטח חלק","b":"כוח אחד, ניצב למשטח"},{"f":"משקל בתרשים גוף חופשי","b":"כוח אחד במרכז הכובד"},{"f":"איבר דו-כוחי: כיוון הכוח","b":"כוחות שווים, מנוגדים ולאורך הקו שבין שתי הנקודות"},{"f":"איבר תלת-כוחי","b":"שלושת הכוחות נפגשים בנקודה או מקבילים"},{"f":"ריאקציה של קורה פשוטה","b":"⁦R<sub>B</sub> = Pa/L⁩"},{"f":"בחירת נקודת המומנט","b":"היכן שנפגשים הכי הרבה נעלמים"},{"f":"משוואת בדיקה","b":"סכום מומנטים סביב נקודה שנייה חייב להיות אפס"},{"f":"מסוים סטטית ⁦(2D)⁩","b":"שלוש ריאקציות בלתי תלויות, ממוקמות כראוי"},{"f":"ריאקציה שלילית","b":"היא פועלת הפוך מהשרטוט שלכם"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "סמך גלגלת מספק…",
+      "opts": [
+        "כוח וזוג",
+        "כלום",
+        "שני כוחות",
+        "כוח אחד"
+      ],
+      "ok": 3,
+      "why": "ניצב למשטח הגלגול.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "כמה רכיבי תגובה בלתי תלויים יכול ריתום אידיאלי לספק במודל דו-ממדי?",
+      "opts": [
+        "3",
+        "2",
+        "6",
+        "1"
+      ],
+      "ok": 0,
+      "why": "שני כוחות וזוג.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "הכוחות של איבר שני כוחות פועלים…",
+      "opts": [
+        "כזוג",
+        "בניצב לאיבר",
+        "לאורך הקו המחבר את שתי הנקודות",
+        "בכל כיוון"
+      ],
+      "ok": 2,
+      "why": "אחרת המומנטים לא היו מתאזנים.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "כמה משוואות בלתי תלויות נותן גוף קשיח ב-2D?",
+      "opts": [
+        "4",
+        "2",
+        "6",
+        "3"
+      ],
+      "ok": 3,
+      "why": "שתיים של כוח ואחת של מומנט.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "קורה זיזית באורך ⁦3 m⁩ נושאת ⁦4 kN⁩ בקצה ו-⁦2 kN/m⁩ לאורכה. הריאקציה האנכית של הקיר היא…",
+      "ok": 2,
+      "why": "⁦4 + 2 × 3 = 10 kN⁩",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "⁦6 kN⁩",
+        "⁦4 kN⁩",
+        "⁦10 kN⁩",
+        "⁦12 kN⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "זיז באורך ⁦3 m⁩ נושא ⁦4 kN⁩ כלפי מטה בקצהו ועומס אחיד של ⁦2 kN/m⁩ כלפי מטה לכל אורכו. מהו גודל מומנט התגובה בקיר?",
+      "ok": 0,
+      "why": "⁦4 × 3 + (2 × 3) × 1.5 = 12 + 9 = 21 kN·m⁩",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "⁦21 kN·m⁩",
+        "⁦30 kN·m⁩",
+        "⁦9 kN·m⁩",
+        "⁦12 kN·m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "סמך פין מספק…",
+      "ok": 1,
+      "why": "הוא מונע תנועה בשני הכיוונים אך מאפשר לגוף להסתובב.",
+      "src": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.2",
+      "opts": [
+        "רק זוג כוחות",
+        "שני רכיבי כוח",
+        "כוח אחד",
+        "שני כוחות וזוג כוחות"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "על גוף קשיח מישורי פועל כוח שקול אפס אבל מומנט שקול שונה מאפס. איזו טענה נכונה?",
+      "ok": 2,
+      "why": "שיווי משקל של גוף קשיח מישורי מחייב שגם סכום המומנטים יתאפס.",
+      "src": "https://engineeringstatics.org/Chapter_05-equations-of-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.3",
+      "opts": [
+        "הוא בשיווי משקל אם המומנט בכיוון השעון",
+        "הוא בשיווי משקל בכל פעם ששני סכומי הכוחות מתאפסים",
+        "הוא אינו בשיווי משקל",
+        "הוא בשיווי משקל אם המומנט נלקח סביב פין"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "זרוע אופקית באורך ⁦3 m⁩ מחוברת לקיר בפין. עומס אנכי של ⁦2 kN⁩ כלפי מטה פועל בקצה שלה, וכבל בקצה מושך בזווית ⁦40°⁩ מעל הזרוע לכיוון הקיר. הזניחו את משקל הזרוע. מצאו את המתיחות בכבל.",
+      "ok": 2,
+      "why": "ΣM סביב הפין: ⁦T sin 40° × 3 = 2 × 3⁩, ולכן ⁦T = 2/0.643 = 3.11 kN⁩",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "⁦2.61 kN⁩",
+        "⁦2.00 kN⁩",
+        "⁦3.11 kN⁩",
+        "⁦4.67 kN⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "זרוע אופקית נושאת עומס של ⁦2 kN⁩ כלפי מטה בקצה. הכוח היחיד הנוסף בקצה הוא כבל המושך כלפי מעלה לכיוון הקיר בזווית ⁦40°⁩ לזרוע. הזניחו את משקל הזרוע. מהו גודל התגובה האופקית של הפין בקיר?",
+      "ok": 1,
+      "why": "⁦A<sub>x</sub> = T cos 40° = 3.11 × 0.766 = 2.38 kN⁩",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "⁦3.11 kN⁩",
+        "⁦2.38 kN⁩",
+        "⁦2.00 kN⁩",
+        "⁦0 kN⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "קורה אופקית נמתחת בין פין אידיאלי לבין גלגלת הנותנת תגובה אנכית בנקודה אחרת. תחת עומסים מישוריים, התגובות הופכות את סידור התמיכות הזה ל…",
+      "ok": 3,
+      "why": "שלוש ריאקציות, שלוש משוואות.",
+      "src": "https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.6",
+      "opts": [
+        "מנגנון",
+        "לא מסוימת",
+        "לא יציבה בכל עומס",
+        "מסוימת סטטית (שלוש ריאקציות)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "כיצד פועלים שני הכוחות בקצוות של איבר שני כוחות ישר בשיווי משקל?",
+      "ok": 1,
+      "why": "מאזן הכוחות מחייב כוחות שווים ומנוגדים; מאזן המומנטים מחייב קו פעולה משותף אחד.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "מאונכים לאיבר, בגדלים שונים",
+        "שווים, מנוגדים ולאורך הקו שבין הקצוות",
+        "שווים ומנוגדים אבל על קווים מקבילים נפרדים",
+        "שווים, מקבילים ובאותו כיוון"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "עומס של ⁦10 kN⁩ נמצא ⁦4 m⁩ מ-A על קורה פשוטה באורך ⁦5 m⁩. ‏R<sub>A</sub> הוא…",
+      "ok": 0,
+      "why": "⁦R<sub>B</sub> = 10 × 4/5 = 8 kN; R<sub>A</sub> = 10 − 8 = 2 kN⁩",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "⁦2 kN⁩",
+        "⁦10 kN⁩",
+        "⁦5 kN⁩",
+        "⁦8 kN⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "הנקודה הטובה ביותר למשוואת המומנטים הראשונה היא בדרך כלל…",
+      "ok": 1,
+      "why": "נעלמים העוברים דרך הנקודה הזו נעלמים מהמשוואה.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "אמצע הקורה",
+        "היכן שפועלים הכי הרבה כוחות לא ידועים",
+        "היכן שפועל העומס הגדול ביותר",
+        "כל נקודה אקראית"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "תגובת פין דו-כיוונית שהונחה כפונה ימינה יוצאת בפתרון ⁦−2 kN⁩. כיצד יש לדווח עליה?",
+      "ok": 0,
+      "why": "סימן שלילי הופך את הכיוון שהונח; הוא אינו משנה את הציר שנקבע.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "⁦2 kN⁩ שמאלה",
+        "⁦2 kN⁩ כלפי מעלה",
+        "⁦2 kN⁩ ימינה",
+        "אפס, כי תגובות אינן יכולות להיות שליליות"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "קורה אחידה באורך ⁦4 m⁩ שוקלת ⁦800 N⁩. בתרשים גוף חופשי משקלה פועל…",
+      "ok": 3,
+      "why": "המשקל של גוף אחיד פועל במרכז הכובד שלו.",
+      "src": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.2",
+      "opts": [
+        "בסמכים",
+        "בכל קצה, ⁦400 N⁩",
+        "מפוזר כזוג כוחות",
+        "באמצעה, ⁦2 m⁩ מכל קצה"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "ריתום ב-2D מספק…",
+      "ok": 1,
+      "why": "הוא מונע העתקה בשני הכיוונים וגם סיבוב.",
+      "src": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.2",
+      "opts": [
+        "שני כוחות בלבד",
+        "שני כוחות וזוג כוחות",
+        "כוח אחד",
+        "זוג כוחות בלבד"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "קורה על שתי גלגלות חסרות חיכוך יכולה לנוע אופקית. לעומס המופעל יש רכיב אופקי שקול שונה מאפס. מה משמעות הכוח האופקי הלא מאוזן?",
+      "ok": 0,
+      "why": "ריסון לא תקין: אין ריאקציה שיכולה לאזן כוח אופקי.",
+      "src": "https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.6",
+      "opts": [
+        "מחליקה: שום דבר לא מתנגד לחלק האופקי של העומס",
+        "אינה מסוימת",
+        "מתהפכת אך לא מחליקה",
+        "נמצאת בשיווי משקל"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "מריצה קלה נושאת עומס של ⁦600 N⁩ הפועל ⁦0.5 m⁩ אופקית מאחורי הציר. הידיות נמצאות ⁦1.5 m⁩ אופקית מאחוריו. איזה כוח הרמה אנכי שקול בידיות מאזן את העומס?",
+      "ok": 2,
+      "why": "מומנטים סביב הציר: ⁦F × 1.5 = 600 × 0.5⁩",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "⁦1,800 N⁩",
+        "⁦600 N⁩",
+        "⁦200 N⁩",
+        "⁦300 N⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "שיווי משקל של גוף קשיח ב-2D",
+      "q": "בגוף תלת-כוחי בשיווי משקל שלושת הכוחות…",
+      "ok": 3,
+      "why": "אם שני קווים נחתכים, השלישי חייב לעבור גם הוא דרך אותה נקודה, אחרת ייצור שם מומנט.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "כולם שווים",
+        "ללא מומנט סביב שום נקודה רק אם הם שווים",
+        "כולם מאונכים",
+        "נפגשים בנקודה אחת, או כולם מקבילים"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "גלגלת על מישור משופע",
+      "b": "התגובה שלה מאונכת למישור המשופע, ולא בהכרח אנכית."
+    },
+    {
+      "f": "מומנט סביב פין",
+      "b": "שני רכיבי הכוח של הפין עוברים דרכו ותורמים מומנט אפס סביבו."
+    },
+    {
+      "f": "סיבוב בקצה מרותם",
+      "b": "ריתום יכול למנוע סיבוב באמצעות זוג תגובה."
+    },
+    {
+      "f": "איבר שני כוחות: איך מזהים",
+      "b": "בודקים שפועלים רק שני שקולי כוחות ושאין זוג כוחות מופעל, לפני שמניחים פעולה צירית."
+    },
+    {
+      "f": "תגובה מישורית עודפת",
+      "b": "תגובה שאת ערכה אי אפשר לקבוע משיווי משקל מישורי בלבד."
+    },
+    {
+      "f": "ריסון לא תקין",
+      "b": "ריאקציות כולן מקבילות או נחתכות בנקודה."
+    },
+    {
+      "f": "משוואות גוף קשיח ב-2D",
+      "b": "⁦ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0, ΣM = 0⁩"
+    },
+    {
+      "f": "ריאקציה של גלגלת",
+      "b": "כוח אחד, ניצב למשטח"
+    },
+    {
+      "f": "ריאקציה של פין",
+      "b": "שני רכיבי כוח; חופשי להסתובב"
+    },
+    {
+      "f": "ריתום ⁦(2D)⁩",
+      "b": "שני רכיבי כוח וזוג כוחות"
+    },
+    {
+      "f": "הנחת כיוון כוח התמיכה",
+      "b": "תוצאה מסומנת יכולה להפוך תגובה דו-כיוונית שהונחה; מגע חד-כיווני אינו יכול למשוך."
+    },
+    {
+      "f": "מגע עם משטח חלק",
+      "b": "כוח אחד, ניצב למשטח"
+    },
+    {
+      "f": "משקל בתרשים גוף חופשי",
+      "b": "כוח אחד במרכז הכובד"
+    },
+    {
+      "f": "איבר דו-כוחי: כיוון הכוח",
+      "b": "כוחות שווים, מנוגדים ולאורך הקו שבין שתי הנקודות"
+    },
+    {
+      "f": "איבר תלת-כוחי",
+      "b": "שלושת הכוחות נפגשים בנקודה או מקבילים"
+    },
+    {
+      "f": "בדיקת מומנטים סביב התמיכה השנייה",
+      "b": "אחרי פתרון התגובות סביב תמיכה אחת, מאזנים מומנטים סביב השנייה כבדיקה חשבונית בלתי תלויה."
+    },
+    {
+      "f": "בחירת נקודת המומנט",
+      "b": "היכן שנפגשים הכי הרבה נעלמים"
+    },
+    {
+      "f": "מסוימות לעומת יציבות",
+      "b": "ספירת שלושה רכיבי תגובה מישוריים אינה מספיקה אם הסידור שלהם מאפשר תנועת גוף קשיח."
+    },
+    {
+      "f": "מסוים סטטית ⁦(2D)⁩",
+      "b": "שלוש ריאקציות בלתי תלויות, ממוקמות כראוי"
+    },
+    {
+      "f": "ריאקציה שלילית",
+      "b": "היא פועלת הפוך מהשרטוט שלכם"
+    }
+  ]
+}
