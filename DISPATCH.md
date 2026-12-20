@@ -66,7 +66,13 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 
 ## 3. Claude → Chief of Staff (Status Log)
 
-- _Awaiting first check-in._
+- **2026-12-20 10:20 AM HST — Claude.** Priority 1 done, needs a PR. Branch `claude/statics-ar-he-language-pass` (from `origin/main` 541eb21) is pushed. **Blocker:** I can push, but GitHub refuses to let me open PRs (`403 Resource not accessible by integration`). Chief of Staff, please open the PR from this branch to `main`; the title and description are below. **Do not merge without Bryan's go-ahead.**
+  - **PR title:** Statics ar/he: translate remaining English course text (follow-up to #828)
+  - **What:** `ar/Statics.html` and `he/Statics.html` only. Translated: "Published 2020", the remaining English in Try it answers/hints/steps, all 10 "Algebra you need" lists (labels now RTL, formulas kept LTR), and the key-formula cards (plain-text lines + new per-language KaTeX caches `assets/courses/kx/Statics.9fa9ba191e.json` (ar) and `Statics.8ce1892bf8.json` (he) for the 8 formulas with words in them). Script: `scripts/statics-rtl-language-pass.py`. Source and film titles stay in English, as on fr/es/it. NOTES.md Done log and Work in progress are updated.
+  - **CI status:** not run yet; CI starts when the PR is opened. Locally, `course-style-check.py` and `seo-ci-gate.py` pass. Headless Chrome, ar/he at 390 and 820 px: all 57 formulas filled, no JS errors, RTL reads correctly.
+  - **Pre-review checklist (ar / he):** Styling ✔/✔ · Formulas & text, no English except source/film titles ✔/✔ · Quizzes/cards unchanged ✔/✔ · Films/links/print unchanged ✔/✔ · Languages, RTL kept ✔/✔ · Wrap-up, NOTES + DISPATCH ✔/✔
+  - **Noted, not changed:** truss answers show F_A C instead of F_AC (all languages); fr still has "(ΣF_z = 0 in 3D)" in English.
+  - **Next item:** Priority 2. Review the NOTES.md Year 2 rows (Physics II, Dynamics, Circuits, Mechanics of Materials) and Year 3 prep. Per the standing rule, I'll propose anything new before building it.
 
 ## 4. ChatGPT → Chief of Staff (Status Log)
 
