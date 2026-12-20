@@ -1030,3 +1030,18 @@ COURSES['numerics'] = _y2('Numerical_Methods.html', 'MATH 340',
     T('Applied Mathematics', 'Mathématiques appliquées', 'Matemáticas aplicadas', 'الرياضيات التطبيقية', 'Matematica applicata', 'מתמטיקה שימושית'),
     T('numerical methods', 'en méthodes numériques', 'por los métodos numéricos', 'في الطرق العددية', 'nei metodi numerici', 'בשיטות נומריות'),
     _openstax_book('calculus-volume-2', 'Calculus Volume 2', ['Gilbert Strang', 'Edwin “Jed” Herman'], 'Published 2016'))
+
+
+# ---------------------------------------------------------------------------------------------
+# Junior Year, Phase 1 design pass, batch 3 (owner go Dec 20 2026 10:13 HST). Probability & Statistics cites
+# OpenStax Introductory Statistics 2e (Barbara Illowsky, Susan Dean; OpenStax, Dec 13 2023; CC BY 4.0, checked Dec 20 2026).
+# ---------------------------------------------------------------------------------------------
+def stats2e_book(lang, lic_w, free_w):
+    return book_line(lang, lic_w, free_w, 'https://openstax.org/details/books/introductory-statistics-2e', 'Introductory Statistics 2e',
+                     ['Barbara Illowsky', 'Susan Dean'], 'Published 2023', lic=('by', 'CC BY 4.0'))
+
+
+COURSES['probstat'] = _y2('Probability_Statistics.html', 'MATH 350',
+    T('Applied Mathematics', 'Mathématiques appliquées', 'Matemáticas aplicadas', 'الرياضيات التطبيقية', 'Matematica applicata', 'מתמטיקה שימושית'),
+    T('probability and statistics', 'en probabilités et statistique', 'por la probabilidad y la estadística', 'في الاحتمالات والإحصاء', 'nella probabilità e nella statistica', 'בהסתברות ובסטטיסטיקה'),
+    stats2e_book)
