@@ -103,6 +103,19 @@ FH_SUFFIX = T('Formula Help', 'aide aux formules', 'ayuda con fórmulas', 'مس�
 AND = T('and', 'et', 'y', 'و', 'e', 'ו')
 
 
+# "Published 2016" / "Published 2016, revised 2020" in the page's language (Dec 20 2026: the English words were left on
+# fr/es/ar/it/he pages; Statics fr/es/it/ar/he were fixed by hand first, same wording as here).
+_PUB = T('Published {y}', 'Publié en {y}', 'Publicado en {y}', 'نُشر عام {y}', 'Pubblicato nel {y}', 'פורסם בשנת {y}')
+_REV = T(', revised {y}', ', révisé en {y}', ', revisado en {y}', '، ونُقّح عام {y}', ', rivisto nel {y}', ', עודכן בשנת {y}')
+
+
+def published_text(published, lang):
+    m = re.fullmatch(r'Published (\d{4})(?:, revised (\d{4}))?', published)
+    if not m or lang == 'en':
+        return f'<bdi dir="ltr">{published}</bdi>'
+    return _PUB[lang].format(y=m.group(1)) + (_REV[lang].format(y=m.group(2)) if m.group(2) else '')
+
+
 def book_line(lang, lic_w, free_w, url, title, authors, published, publisher='OpenStax, Rice University', lic=('by-nc-sa', 'CC BY-NC-SA 4.0'), lic_url=None):
     """One textbook line in the AERO 101 style: linked title, authors, publisher, date, licence, 'free open textbook'."""
     names = [f'<bdi dir="ltr">{a}</bdi>' for a in authors]
@@ -114,7 +127,7 @@ def book_line(lang, lic_w, free_w, url, title, authors, published, publisher='Op
         who = ', '.join(names[:-1]) + f' {AND[lang]} {names[-1]}'
     return (f'<p><a href="{url}" rel="noopener" lang="en"><bdi dir="ltr">{title}</bdi></a>. '
             f'{who}. ' + (f'<bdi dir="ltr">{publisher}</bdi>. ' if publisher else '') +
-            f'<bdi dir="ltr">{published}</bdi>. ' + lic_w + f' <a href="{lic_url or f"https://creativecommons.org/licenses/{lic[0]}/4.0/"}" rel="noopener license">{lic[1]}</a>. ' + free_w + '</p>')
+            published_text(published, lang) + '. ' + lic_w + f' <a href="{lic_url or f"https://creativecommons.org/licenses/{lic[0]}/4.0/"}" rel="noopener license">{lic[1]}</a>. ' + free_w + '</p>')
 
 
 def calc1_book(lang, lic_w, free_w):
