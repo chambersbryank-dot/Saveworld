@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Bastidores y máquinas","q":"Un marco se diferencia de una armadura en que tiene…","opts":["ningún pasador","elementos multifuerza","solo cables","ningún apoyo"],"ok":1,"why":"Elementos con fuerzas en tres o más puntos.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Bastidores y máquinas","q":"En un pasador compartido, las fuerzas sobre los dos elementos son…","opts":["iguales y opuestas","del mismo sentido","cero","el doble"],"ok":0,"why":"Tercera ley.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Bastidores y máquinas","q":"MA ideal de una palanca con brazo de entrada de 0.8 m y brazo de salida de 0.2 m:","opts":["0.25","4","1.6","0.8"],"ok":1,"why":"0.8/0.2.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Bastidores y máquinas","q":"Esfuerzo ideal con 3 tramos de cuerda portantes y una carga de 900 N:","opts":["900 N","450 N","300 N","2700 N"],"ok":2,"why":"900/3.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Bastidores y máquinas","q":"En «Inténtalo», mover el punto de agarre a 15 mm del pivote da un agarre de…","ok":3,"why":"100 × 90/15 = 600 N","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["450 N","150 N","1 350 N","600 N"]},{"type":"tf","topic":"Bastidores y máquinas","q":"Una máquina es una estructura diseñada para transmitir y cambiar fuerzas, y tiene partes móviles.","ok":true,"why":"Los alicates, los gatos y las cizallas son máquinas.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Bastidores y máquinas","q":"Un elemento de bastidor con fuerzas en tres puntos y un par es un…","ok":1,"why":"Sus fuerzas no van a lo largo de su eje, así que se analiza como cuerpo rígido.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["elemento de fuerza nula","elemento de varias fuerzas","elemento de dos fuerzas","cable"]},{"type":"mc","topic":"Bastidores y máquinas","q":"Al separar dos elementos en un pasador compartido, las fuerzas del pasador sobre ellos son…","ok":2,"why":"Tercera ley de Newton.","src":"https://engineeringstatics.org/Chapter_06-interactions-between-members.html","srcName":"Engineering Statics: Open and Interactive, 6.2","opts":["cero","el doble en el elemento mayor","iguales y opuestas","iguales y en el mismo sentido"]},{"type":"mc","topic":"Bastidores y máquinas","q":"Una palanca tiene su fulcro a 0,3 m de una carga de 900 N y a 1,2 m del esfuerzo. El esfuerzo es…","ok":3,"why":"F × 1,2 = 900 × 0,3","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["3 600 N","900 N","300 N","225 N"]},{"type":"mc","topic":"Bastidores y máquinas","q":"La ventaja mecánica ideal de esa palanca es…","ok":0,"why":"1,2/0,3 = 4","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["4","0,25","1,5","3,6"]},{"type":"tf","topic":"Bastidores y máquinas","q":"El método de los nodos sirve para bastidores si tienes cuidado.","ok":false,"why":"Los elementos de un bastidor no son de dos fuerzas, así que sus fuerzas no van a lo largo de ellos; usa diagramas de cuerpo libre de cada elemento.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Bastidores y máquinas","q":"Un gato de coche levanta 8 000 N con un empuje de 50 N en su palanca (ideal). Su ventaja mecánica es…","ok":2,"why":"8 000/50 = 160","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["400","0,006","160","8 050"]},{"type":"mc","topic":"Bastidores y máquinas","q":"Un sistema de poleas ideal con 4 tramos de cuerda que sostienen levanta 1 000 N con un esfuerzo de…","ok":3,"why":"W/n = 1 000/4","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["1 000 N","4 000 N","500 N","250 N"]},{"type":"mc","topic":"Bastidores y máquinas","q":"Para subir la carga 1 m con ese sistema de poleas tiras de la cuerda…","ok":0,"why":"Trabajo de entrada = trabajo de salida (ideal): 250 × 4 = 1 000 × 1","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["4 m","1 m","0,25 m","2 m"]},{"type":"tf","topic":"Bastidores y máquinas","q":"Una ventaja mecánica mayor significa que haces menos trabajo.","ok":false,"why":"Empujas con menos fuerza a lo largo de una distancia mayor; el trabajo es el mismo en una máquina ideal.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Bastidores y máquinas","q":"¿Por qué dibujar primero los elementos de dos fuerzas al desarmar un bastidor?","ok":2,"why":"Cada uno convierte dos componentes desconocidas del pasador en una.","src":"https://engineeringstatics.org/Chapter_06-interactions-between-members.html","srcName":"Engineering Statics: Open and Interactive, 6.2","opts":["no tienen fuerzas","siempre están a tracción","la dirección de su fuerza se conoce y solo queda el módulo","soportan la mayor carga"]},{"type":"mc","topic":"Bastidores y máquinas","q":"Los apoyos de un bastidor dan cuatro reacciones desconocidas. Para hallarlas también necesitas…","ok":3,"why":"El bastidor completo da tres ecuaciones; un elemento da la cuarta.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["nada: tres ecuaciones bastan","una computadora","las propiedades del material","diagramas de cuerpo libre de elementos separados"]},{"type":"mc","topic":"Bastidores y máquinas","q":"Una carretilla, un cascanueces y un abrebotellas son todos…","ok":0,"why":"Cada uno convierte un esfuerzo pequeño lejos del pivote en una fuerza mayor cerca de él.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["palancas","armaduras","poleas","cables"]},{"type":"tf","topic":"Bastidores y máquinas","q":"En una máquina las fuerzas de entrada y salida tienen el mismo módulo.","ok":false,"why":"Una máquina cambia fuerza por distancia; las fuerzas difieren según la ventaja mecánica.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Bastidores y máquinas","q":"En estática, el brazo de una excavadora se analiza como…","ok":2,"why":"Los cilindros empujan a lo largo de sus ejes; los brazos llevan fuerzas en varios pasadores.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["una sola partícula","cable","un bastidor o máquina de elementos articulados de varias fuerzas y cilindros hidráulicos de dos fuerzas","una armadura"]}],"cards":[{"f":"Marco","b":"Estructura fija con un elemento multifuerza."},{"f":"Máquina","b":"Piezas móviles que transforman una fuerza."},{"f":"Elemento multifuerza","b":"Fuerzas en tres o más puntos, o fuerzas más momentos."},{"f":"Pasador compartido","b":"Fuerzas iguales y opuestas sobre cada elemento."},{"f":"Ventaja mecánica","b":"F<sub>out</sub>/F<sub>in</sub>."},{"f":"Sistema de poleas ideal","b":"Esfuerzo = carga/n."},{"f":"Bastidor frente a armadura","b":"Una estructura con al menos un elemento de varias fuerzas, hecha para soportar cargas"},{"f":"Máquina frente a bastidor","b":"Un bastidor con partes móviles, hecho para transmitir y cambiar fuerzas"},{"f":"Elemento de varias fuerzas: cómo analizarlo","b":"Tres o más fuerzas, o fuerzas y pares: no a lo largo del eje"},{"f":"Desarmar un bastidor","b":"Dibuja cada elemento por separado con fuerzas de pasador iguales y opuestas"},{"f":"Pasador compartido por elementos","b":"Componentes iguales y opuestas a cada lado"},{"f":"Equilibrio de una palanca","b":"F<sub>in</sub>·d<sub>in</sub> = F<sub>out</sub>·d<sub>out</sub>"},{"f":"Fórmula de la ventaja mecánica","b":"VM = F<sub>out</sub>/F<sub>in</sub>"},{"f":"Esfuerzo en un sistema de poleas (ideal)","b":"W/n, n = tramos que sostienen"},{"f":"Trabajo en una máquina ideal","b":"Trabajo de entrada = trabajo de salida: fuerza a cambio de distancia"},{"f":"Alicates","b":"Dos palancas que comparten un pasador"},{"f":"Máquina compuesta","b":"Etapas en serie: multiplica las ventajas mecánicas"},{"f":"Cilindro hidráulico","b":"Un elemento de dos fuerzas que empuja a lo largo de su eje"},{"f":"Ecuaciones del bastidor completo","b":"Tres ecuaciones en 2D, sea cual sea el número de elementos"},{"f":"Comprobación de un bastidor","b":"Cada elemento y el bastidor completo deben estar en equilibrio"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "Un marco se diferencia de una armadura en que tiene…",
+      "opts": [
+        "ningún apoyo",
+        "solo cables",
+        "elementos multifuerza",
+        "ningún pasador"
+      ],
+      "ok": 2,
+      "why": "Algunos elementos de un bastidor reciben fuerzas en tres o más puntos.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "En un pasador compartido, las fuerzas sobre los dos elementos son…",
+      "opts": [
+        "del mismo sentido",
+        "iguales y opuestas",
+        "el doble",
+        "cero"
+      ],
+      "ok": 1,
+      "why": "Tercera ley.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "¿Cuál es la ventaja mecánica ideal de una palanca con brazo de entrada de 0,8 m y brazo de salida de 0,2 m?",
+      "opts": [
+        "4",
+        "1,6",
+        "0,8",
+        "0,25"
+      ],
+      "ok": 0,
+      "why": "0,8/0,2.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "Esfuerzo ideal con 3 tramos de cuerda portantes y una carga de 900 N:",
+      "opts": [
+        "2700 N",
+        "300 N",
+        "900 N",
+        "450 N"
+      ],
+      "ok": 1,
+      "why": "900/3.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "En una mitad de unos alicates ideales, los brazos perpendiculares del esfuerzo y del agarre son de 90 mm y 15 mm. Si sobre el mango actúan 100 N, ¿qué fuerza de agarre ejerce esa mordaza?",
+      "ok": 3,
+      "why": "100 × 90/15 = 600 N",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "450 N",
+        "150 N",
+        "1 350 N",
+        "600 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "En este curso, ¿qué distingue una máquina de un bastidor fijo?",
+      "ok": 3,
+      "why": "Las máquinas pueden tener partes móviles y se pueden analizar por estática cuando están inmóviles o se mueven lo bastante despacio para despreciar la inercia.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "Un bastidor nunca puede incluir articulaciones",
+        "Una máquina siempre consta solo de elementos de dos fuerzas",
+        "Una máquina no se puede analizar mediante el equilibrio",
+        "Una máquina tiene partes móviles que transmiten o modifican fuerzas"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "Un elemento de bastidor con fuerzas en tres puntos y un par es un…",
+      "ok": 2,
+      "why": "Si hay fuerzas en más de dos puntos o un par aplicado, no se puede suponer que el elemento sea axial y de dos fuerzas.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "elemento de dos fuerzas",
+        "elemento de fuerza nula",
+        "elemento de varias fuerzas",
+        "cable"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "Al separar dos elementos en un pasador compartido, las fuerzas del pasador sobre ellos son…",
+      "ok": 3,
+      "why": "Tercera ley de Newton.",
+      "src": "https://engineeringstatics.org/Chapter_06-interactions-between-members.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.2",
+      "opts": [
+        "cero",
+        "el doble en el elemento mayor",
+        "iguales y en el mismo sentido",
+        "iguales y opuestas"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "Una palanca tiene brazos perpendiculares de 0,3 m para una carga de 900 N y de 1,2 m para el esfuerzo. ¿Qué esfuerzo equilibra la carga?",
+      "ok": 1,
+      "why": "F × 1,2 = 900 × 0,3",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "3 600 N",
+        "225 N",
+        "300 N",
+        "900 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "Una palanca tiene un brazo de entrada de 1,2 m y uno de salida de 0,3 m, con fuerzas perpendiculares a la palanca. ¿Cuál es su ventaja mecánica ideal?",
+      "ok": 0,
+      "why": "1,2/0,3 = 4",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "4",
+        "3,6",
+        "0,25",
+        "1,5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "¿Cómo se analiza un bastidor articulado con elementos sometidos a varias fuerzas?",
+      "ok": 2,
+      "why": "Si hay cargas en varios puntos, no se puede suponer que todas las fuerzas del elemento sean axiales.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "Aplica el método de los nudos como si el bastidor fuera una armadura ideal",
+        "Supón que cada articulación transmite un par de reacción",
+        "Dibuja el diagrama de cuerpo libre de cada elemento que necesites analizar",
+        "Supón que todos los elementos soportan solo fuerza axial"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "Un gato de coche levanta 8 000 N con un empuje de 50 N en su palanca (ideal). Su ventaja mecánica es…",
+      "ok": 3,
+      "why": "8 000/50 = 160",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "8 050",
+        "400",
+        "0,006",
+        "160"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "Un sistema de poleas ideal con 4 tramos de cuerda que sostienen levanta 1 000 N con un esfuerzo de…",
+      "ok": 0,
+      "why": "W/n = 1 000/4",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "250 N",
+        "4 000 N",
+        "1 000 N",
+        "500 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "Un polipasto ideal tiene cuatro tramos de cuerda que sostienen la carga. ¿Cuánta cuerda hay que tirar para elevar el bloque 1 m?",
+      "ok": 3,
+      "why": "Cada uno de los cuatro ramales que sostienen el bloque móvil se acorta 1 m. Por tanto, hay que tirar de 4 m de cuerda.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "1 m",
+        "0,25 m",
+        "2 m",
+        "4 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "Una máquina ideal tiene una ventaja mecánica de 4. Con fuerzas constantes, ¿cómo se compara el desplazamiento de entrada con el de salida?",
+      "ok": 0,
+      "why": "Para que el trabajo de entrada y el de salida sean iguales, reducir la fuerza de entrada exige aumentar proporcionalmente la distancia que recorre.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "La entrada recorre cuatro veces la distancia de salida",
+        "La entrada no se desplaza",
+        "La entrada recorre una cuarta parte de la distancia de salida",
+        "La entrada y la salida recorren la misma distancia"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "¿Por qué dibujar primero los elementos de dos fuerzas al desarmar un bastidor?",
+      "ok": 2,
+      "why": "Cada uno convierte dos componentes desconocidas del pasador en una.",
+      "src": "https://engineeringstatics.org/Chapter_06-interactions-between-members.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.2",
+      "opts": [
+        "no tienen fuerzas",
+        "siempre están a tracción",
+        "la dirección de su fuerza se conoce y solo queda el módulo",
+        "soportan la mayor carga"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "Los apoyos de un bastidor dan cuatro reacciones desconocidas. Para hallarlas también necesitas…",
+      "ok": 1,
+      "why": "El diagrama de un elemento aislado adecuado puede aportar una ecuación de equilibrio independiente, además de las del bastidor completo.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "las propiedades del material",
+        "diagramas de cuerpo libre de elementos separados",
+        "nada: tres ecuaciones bastan",
+        "una computadora"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "Una carretilla, un cascanueces y un abrebotellas son todos…",
+      "ok": 1,
+      "why": "Cada uno convierte un esfuerzo pequeño lejos del pivote en una fuerza mayor cerca de él.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "cables",
+        "palancas",
+        "armaduras",
+        "poleas"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "Una palanca ideal tiene una ventaja mecánica de 3 y una fuerza de entrada de 40 N. ¿Cuál es la fuerza de salida?",
+      "ok": 2,
+      "why": "La ventaja mecánica es el cociente entre la fuerza de salida y la de entrada. Por tanto, la salida es 3 × 40 N.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "43 N",
+        "13,3 N",
+        "120 N",
+        "40 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Bastidores y máquinas",
+      "q": "En estática, el brazo de una excavadora se analiza como…",
+      "ok": 0,
+      "why": "Los cilindros empujan a lo largo de sus ejes; los brazos llevan fuerzas en varios pasadores.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "un bastidor o máquina de elementos articulados de varias fuerzas y cilindros hidráulicos de dos fuerzas",
+        "cable",
+        "una sola partícula",
+        "una armadura"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Estabilidad de un bastidor",
+      "b": "Los elementos conectados proporcionan trayectorias para transmitir las cargas; el bastidor permanece inmóvil bajo las cargas de diseño."
+    },
+    {
+      "f": "Idealización estática de una máquina",
+      "b": "Desprecia la inercia solo si la configuración se mantiene fija o el movimiento es lo bastante lento."
+    },
+    {
+      "f": "Equilibrio de momentos de un elemento de varias fuerzas",
+      "b": "El diagrama de cuerpo libre requiere el equilibrio de momentos además del de fuerzas."
+    },
+    {
+      "f": "Fuerzas de articulación en un bastidor ensamblado",
+      "b": "Las fuerzas internas de cada articulación se anulan en el diagrama del bastidor completo, pero se muestran al aislar los elementos."
+    },
+    {
+      "f": "Ventaja mecánica con pérdidas",
+      "b": "Para una misma razón de desplazamientos, el rozamiento reduce la ventaja mecánica real frente a la ideal."
+    },
+    {
+      "f": "Cambio de dirección con una polea fija",
+      "b": "Una polea fija ideal puede cambiar la dirección del esfuerzo sin multiplicar su módulo."
+    },
+    {
+      "f": "Bastidor frente a armadura",
+      "b": "Una estructura con al menos un elemento de varias fuerzas, hecha para soportar cargas"
+    },
+    {
+      "f": "Máquina frente a bastidor",
+      "b": "Un bastidor con partes móviles, hecho para transmitir y cambiar fuerzas"
+    },
+    {
+      "f": "Elemento de varias fuerzas: cómo analizarlo",
+      "b": "Tres o más fuerzas, o fuerzas y pares: no a lo largo del eje"
+    },
+    {
+      "f": "Bastidor con articulación interna",
+      "b": "La articulación transmite fuerza, pero no un par. Tomar momentos respecto a ella simplifica el análisis del elemento aislado."
+    },
+    {
+      "f": "Componentes de la fuerza de una articulación",
+      "b": "Usa componentes iguales y opuestas en los dos diagramas por separado, con los mismos ejes."
+    },
+    {
+      "f": "Equilibrio de una palanca",
+      "b": "F<sub>in</sub>·d<sub>in</sub> = F<sub>out</sub>·d<sub>out</sub>"
+    },
+    {
+      "f": "Fórmula de la ventaja mecánica",
+      "b": "VM = F<sub>out</sub>/F<sub>in</sub>"
+    },
+    {
+      "f": "Recuento de tramos en un aparejo de polea móvil",
+      "b": "Cuenta solo los tramos de cuerda que sostienen el bloque móvil, no todos los que se ven."
+    },
+    {
+      "f": "Trabajo en una máquina ideal",
+      "b": "Trabajo de entrada = trabajo de salida: fuerza a cambio de distancia"
+    },
+    {
+      "f": "Alicates",
+      "b": "Dos palancas que comparten un pasador"
+    },
+    {
+      "f": "Máquina compuesta",
+      "b": "Etapas en serie: multiplica las ventajas mecánicas"
+    },
+    {
+      "f": "Cilindro hidráulico",
+      "b": "Un elemento de dos fuerzas que empuja a lo largo de su eje"
+    },
+    {
+      "f": "Ecuaciones del bastidor completo",
+      "b": "Tres ecuaciones en 2D, sea cual sea el número de elementos"
+    },
+    {
+      "f": "Comprobación de un bastidor",
+      "b": "Cada elemento y el bastidor completo deben estar en equilibrio"
+    }
+  ]
+}

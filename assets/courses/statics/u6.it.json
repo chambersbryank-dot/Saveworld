@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"Ogni asta di una travatura ideale è…","opts":["una trave","una membratura a due forze","un cavo","una coppia"],"ok":1,"why":"Carichi solo nei nodi incernierati.","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4"},{"type":"mc","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"Quante aste con sforzi incogniti può tagliare al massimo il metodo delle sezioni?","opts":["1","2","3","6"],"ok":2,"why":"Tre equazioni per un corpo piano.","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4"},{"type":"mc","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"Per una travatura piana, la determinatezza richiede…","opts":["m = j","m + r = 2j","m = 3j","r = 3"],"ok":1,"why":"Due equazioni per nodo.","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4"},{"type":"mc","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"Un’asta tirata dai suoi nodi è in…","opts":["compressione","trazione","taglio","torsione"],"ok":1,"why":"Tirarla la allunga.","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4"},{"type":"mc","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"In «Prova tu», il corrente inferiore AB porta…","ok":2,"why":"F<sub>A</sub>B = 10 × 4/5 = 8 kN, che tira: trazione","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4","opts":["10 kN di trazione","6 kN di trazione","8 kN di trazione","8 kN di compressione"]},{"type":"mc","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"…e ogni asta inclinata porta…","ok":3,"why":"F<sub>A</sub>C × 3/5 = 6 kN","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4","opts":["10 kN di trazione","6 kN di compressione","12 kN di compressione","10 kN di compressione"]},{"type":"tf","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"In una travatura ideale ogni asta è un’asta a due forze.","ok":true,"why":"Le aste sono incernierate alle estremità e caricate solo nei nodi.","src":"https://engineeringstatics.org/Chapter_06-trusses.html","srcName":"Engineering Statics: Open and Interactive, 6.3"},{"type":"mc","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"Una travatura piana ha 13 aste, 8 nodi e 3 reazioni. È…","ok":1,"why":"13 + 3 = 16 = 2 × 8","src":"https://engineeringstatics.org/Chapter_06-trusses.html","srcName":"Engineering Statics: Open and Interactive, 6.3","opts":["impossibile da analizzare","isostatica se stabile (m + r = 16 = 2j)","iperstatica","un meccanismo"]},{"type":"mc","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"In un nodo non caricato con solo due aste non allineate, le aste portano…","ok":2,"why":"Nessuna può bilanciare la parte laterale dell’altra, quindi entrambe sono nulle.","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4","opts":["uguale compressione","tutto il carico","sforzo nullo","uguale trazione"]},{"type":"mc","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"In un nodo non caricato dove due aste sono allineate e una terza arriva inclinata, la terza porta…","ok":3,"why":"In direzione trasversale alla retta delle due, solo la terza ha una componente, quindi deve essere nulla.","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4","opts":["quanto le altre","il doppio delle altre","tutto il carico","sforzo nullo"]},{"type":"mc","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"Il metodo delle sezioni è il migliore quando ti serve…","ok":0,"why":"Un taglio e un’equazione dei momenti possono dare l’asta direttamente.","src":"https://engineeringstatics.org/method-of-sections.html","srcName":"Engineering Statics: Open and Interactive, 6.5","opts":["lo sforzo in un’asta vicino al centro di una grande travatura","tutti gli sforzi nelle aste","solo le reazioni","il peso della travatura"]},{"type":"mc","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"Una sezione non deve tagliare più di…","ok":1,"why":"Una sezione rigida dà solo tre equazioni.","src":"https://engineeringstatics.org/method-of-sections.html","srcName":"Engineering Statics: Open and Interactive, 6.5","opts":["due nodi","tre aste con sforzi incogniti","un’asta","cinque aste"]},{"type":"tf","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"Uno sforzo positivo in un’asta (trazione assunta) significa che l’asta viene allungata.","ok":true,"why":"La trazione tira i nodi; la compressione spinge.","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4"},{"type":"mc","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"In una sezione, per trovare lo sforzo nel corrente inferiore, prendi i momenti rispetto a…","ok":3,"why":"Le altre due forze incognite passano per quel nodo e spariscono.","src":"https://engineeringstatics.org/method-of-sections.html","srcName":"Engineering Statics: Open and Interactive, 6.5","opts":["un vincolo","il carico","il centro del corrente tagliato","il nodo in cui si incontrano le altre due aste tagliate"]},{"type":"mc","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"I triangoli sono l’unità base di una travatura perché…","ok":0,"why":"Un rettangolo incernierato può piegarsi in un parallelogramma; un triangolo resta rigido.","src":"https://engineeringstatics.org/Chapter_06-trusses.html","srcName":"Engineering Statics: Open and Interactive, 6.3","opts":["un triangolo di aste incernierate non può cambiare forma","usano meno acciaio","sono belli da vedere","non hanno sforzi"]},{"type":"mc","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"Un’asta a 30° dall’orizzontale porta 20 kN. La sua componente verticale è…","ok":1,"why":"20 sin 30° = 10 kN","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4","opts":["11,5 kN","10 kN","17,3 kN","20 kN"]},{"type":"tf","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"Le aste scariche si possono togliere da un ponte reale senza alcun effetto.","ok":false,"why":"Controventano le aste compresse contro l’instabilità e portano carico quando il carico si sposta.","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4"},{"type":"mc","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"Una travatura semplicemente appoggiata sotto carichi verso il basso ha di solito il corrente superiore in…","ok":3,"why":"Come la parte alta di una trave inflessa, il corrente superiore è compresso.","src":"https://engineeringstatics.org/method-of-sections.html","srcName":"Engineering Statics: Open and Interactive, 6.5","opts":["trazione","sforzo nullo","flessione","compressione"]},{"type":"mc","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"La NASA indica una lunghezza di 94 m per la travatura integrata della ISS. Di quanto una stazione lunga 109 m da un capo all’altro è più lunga della sua travatura?","ok":0,"why":"109 − 94 = 15 m (dati NASA citati nell’unità)","src":"https://engineeringstatics.org/Chapter_06-trusses.html","srcName":"Engineering Statics: Open and Interactive, 6.3","opts":["15 m","94 m","203 m","86 m"]},{"type":"mc","topic":"Travature reticolari: metodo dei nodi e metodo delle sezioni","q":"Per una travatura spaziale (3D) il conteggio di isostaticità è…","ok":1,"why":"Ogni nodo in 3D dà tre equazioni.","src":"https://engineeringstatics.org/Chapter_06-trusses.html","srcName":"Engineering Statics: Open and Interactive, 6.3","opts":["m + r = 6j","m + r = 3j","m + r = 2j","m = j"]}],"cards":[{"f":"Travatura ideale","b":"Nodi incernierati, carichi nei nodi, aste rettilinee."},{"f":"Metodo dei nodi","b":"ΣF = 0 in ogni nodo."},{"f":"Metodo delle sezioni","b":"Tagliare ≤ 3 aste; usare le equazioni del corpo rigido."},{"f":"Asta scarica","b":"Non porta carico nella condizione data."},{"f":"m + r = 2j","b":"Determinatezza della travatura piana."},{"f":"T e C","b":"La trazione tira i nodi; la compressione li spinge."},{"f":"Ipotesi della travatura ideale","b":"Nodi incernierati, carichi solo nei nodi, aste senza peso"},{"f":"Segno della trazione","b":"Supponi trazione; una risposta negativa è compressione"},{"f":"Equazioni di un nodo","b":"ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0"},{"f":"Iniziare l’analisi dei nodi","b":"In un nodo con non più di due aste incognite"},{"f":"Regola delle aste scariche 1","b":"Due aste non allineate in un nodo non caricato: entrambe nulle"},{"f":"Regola delle aste scariche 2","b":"Due aste allineate più una: quella diversa è nulla"},{"f":"Limite di una sezione","b":"Taglia al massimo tre aste incognite"},{"f":"Polo dei momenti di una sezione","b":"Dove si incontrano due delle aste tagliate"},{"f":"Isostaticità di una travatura piana","b":"m + r = 2j"},{"f":"Isostaticità di una travatura spaziale","b":"m + r = 3j"},{"f":"Travatura semplice","b":"Costruita aggiungendo due aste e un nodo a un triangolo"},{"f":"Correnti superiore e inferiore","b":"Sotto carichi gravitazionali: il superiore compresso, l’inferiore teso"},{"f":"Instabilità a carico di punta","b":"Le aste snelle compresse possono inflettersi lateralmente: i controventi lo impediscono"},{"f":"Triangolo 3–4–5","b":"sin = 3/5, cos = 4/5: comodo per la geometria delle travature"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "Ogni asta di una travatura ideale è…",
+      "opts": [
+        "una membratura a due forze",
+        "una coppia",
+        "un cavo",
+        "una trave"
+      ],
+      "ok": 0,
+      "why": "Carichi solo nei nodi incernierati.",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "Quante equazioni di equilibrio indipendenti si possono scrivere per la porzione isolata di una travatura piana tagliata con una sezione?",
+      "opts": [
+        "1",
+        "6",
+        "2",
+        "3"
+      ],
+      "ok": 3,
+      "why": "Per un corpo libero piano si scrivono due equazioni delle forze e una dei momenti.",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "Per una reticolare piana stabile e isostatica, quale relazione necessaria lega il numero di aste m, le reazioni r e i nodi j?",
+      "opts": [
+        "m = 3j",
+        "m = j",
+        "m + r = 2j",
+        "r = 3"
+      ],
+      "ok": 2,
+      "why": "Due equazioni per nodo.",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "Un’asta tirata dai suoi nodi è in…",
+      "opts": [
+        "trazione",
+        "taglio",
+        "compressione",
+        "torsione"
+      ],
+      "ok": 0,
+      "why": "Tirarla la allunga.",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "Una reticolare triangolare ha campata di 8 m, cerniera in A e carrello in B. Il vertice C è a 3 m sopra il punto medio e riceve un carico verticale di 12 kN verso il basso. Quanto vale lo sforzo nell’asta orizzontale AB?",
+      "ok": 3,
+      "why": "F<sub>AB</sub> = 10 × 4/5 = 8 kN; l’asta tira il nodo ed è quindi in trazione.",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4",
+      "opts": [
+        "8 kN di compressione",
+        "6 kN di trazione",
+        "10 kN di trazione",
+        "8 kN di trazione"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "Una reticolare triangolare simmetrica a nodi incernierati ha corrente inferiore di 8 m e il vertice a 3 m sopra la mezzeria. Sul vertice agisce un carico di 12 kN verso il basso. Alle estremità del corrente si trovano una cerniera e un carrello su superficie orizzontale. Quanto vale lo sforzo in ciascuna asta inclinata?",
+      "ok": 0,
+      "why": "F<sub>AC</sub> × 3/5 = 6 kN.",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4",
+      "opts": [
+        "10 kN di compressione",
+        "10 kN di trazione",
+        "12 kN di compressione",
+        "6 kN di compressione"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "Quale ipotesi rende ogni asta di una reticolare ideale a nodi incernierati un elemento soggetto a due sole forze?",
+      "ok": 3,
+      "why": "Con due sole forze alle estremità, per l’equilibrio delle forze e dei momenti esse devono essere collineari, di uguale modulo e di verso opposto.",
+      "src": "https://engineeringstatics.org/Chapter_06-trusses.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.3",
+      "opts": [
+        "I carichi sono distribuiti uniformemente lungo le aste",
+        "Ogni nodo è bloccato alla rotazione",
+        "Tutte le aste hanno la stessa lunghezza",
+        "L’asta è incernierata alle due estremità e caricata solo tramite i nodi"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "Una travatura piana ha 13 aste, 8 nodi e 3 reazioni. È…",
+      "ok": 1,
+      "why": "13 + 3 = 16 = 2 × 8",
+      "src": "https://engineeringstatics.org/Chapter_06-trusses.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.3",
+      "opts": [
+        "impossibile da analizzare",
+        "isostatica se stabile (m + r = 16 = 2j)",
+        "iperstatica",
+        "un meccanismo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "In un nodo non caricato con solo due aste non allineate, le aste portano…",
+      "ok": 1,
+      "why": "Nessuna può bilanciare la parte laterale dell’altra, quindi entrambe sono nulle.",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4",
+      "opts": [
+        "tutto il carico",
+        "sforzo nullo",
+        "uguale compressione",
+        "uguale trazione"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "In un nodo non caricato dove due aste sono allineate e una terza arriva inclinata, la terza porta…",
+      "ok": 1,
+      "why": "In direzione trasversale alla retta delle due, solo la terza ha una componente, quindi deve essere nulla.",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4",
+      "opts": [
+        "tutto il carico",
+        "sforzo nullo",
+        "quanto le altre",
+        "il doppio delle altre"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "Il metodo delle sezioni è il migliore quando ti serve…",
+      "ok": 0,
+      "why": "Un taglio e un’equazione dei momenti possono dare l’asta direttamente.",
+      "src": "https://engineeringstatics.org/method-of-sections.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.5",
+      "opts": [
+        "lo sforzo in un’asta vicino al centro di una grande travatura",
+        "solo le reazioni",
+        "tutti gli sforzi nelle aste",
+        "il peso della travatura"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "Per determinare tutte le incognite assiali intercettate usando le tre equazioni di equilibrio piano per un unico taglio, quante incognite si possono intercettare al massimo?",
+      "ok": 2,
+      "why": "Una sezione rigida dà solo tre equazioni.",
+      "src": "https://engineeringstatics.org/method-of-sections.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.5",
+      "opts": [
+        "un’asta",
+        "cinque aste",
+        "tre aste con sforzi incogniti",
+        "due nodi"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "La forza di un’asta è stata disegnata uscente dal nodo di una reticolare. Il valore calcolato è positivo. A quale sollecitazione è soggetta l’asta?",
+      "ok": 2,
+      "why": "Con la freccia assunta uscente, l’asta tira il nodo; il valore positivo conferma la trazione.",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4",
+      "opts": [
+        "Una coppia flettente pura",
+        "Taglio puro",
+        "Trazione",
+        "Compressione"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "Un taglio di una reticolare attraversa il corrente inferiore orizzontale e altre due aste le cui rette d’azione si incontrano in un punto esterno al corrente. Rispetto a quale punto conviene calcolare i momenti per isolare lo sforzo nel corrente?",
+      "ok": 2,
+      "why": "Le rette d’azione delle altre due forze passano per quel punto, quindi entrambe hanno momento nullo rispetto a esso, anche se le aste non condividono un nodo.",
+      "src": "https://engineeringstatics.org/method-of-sections.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.5",
+      "opts": [
+        "Il punto di applicazione del carico",
+        "Il punto medio del corrente tagliato",
+        "Il punto d’intersezione delle rette d’azione delle altre due aste tagliate",
+        "Un vincolo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "I triangoli sono l’unità base di una travatura perché…",
+      "ok": 1,
+      "why": "Un rettangolo incernierato può piegarsi in un parallelogramma; un triangolo resta rigido.",
+      "src": "https://engineeringstatics.org/Chapter_06-trusses.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.3",
+      "opts": [
+        "non hanno sforzi",
+        "un triangolo di aste incernierate non può cambiare forma",
+        "sono belli da vedere",
+        "usano meno acciaio"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "Un’asta a 30° dall’orizzontale porta 20 kN. La sua componente verticale è…",
+      "ok": 0,
+      "why": "20 sin 30° = 10 kN",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4",
+      "opts": [
+        "10 kN",
+        "11,5 kN",
+        "20 kN",
+        "17,3 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "In un caso di carico, un’asta di una reticolare è soggetta a sforzo normale nullo. Che cosa si può concludere?",
+      "ok": 3,
+      "why": "Lo sforzo nullo dipende dai carichi e dai vincoli; non è una proprietà generale dell’asta.",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4",
+      "opts": [
+        "Porta sempre lo sforzo massimo di compressione",
+        "È superflua per ogni carico e si può rimuovere",
+        "Le sue estremità devono essere incastrate anziché incernierate",
+        "Può sviluppare uno sforzo in un altro caso di carico"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "Una travatura semplicemente appoggiata sotto carichi verso il basso ha di solito il corrente superiore in…",
+      "ok": 3,
+      "why": "Come la parte alta di una trave inflessa, il corrente superiore è compresso.",
+      "src": "https://engineeringstatics.org/method-of-sections.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.5",
+      "opts": [
+        "trazione",
+        "flessione",
+        "sforzo nullo",
+        "compressione"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "La NASA indica una lunghezza di 94 m per la travatura integrata della ISS. Di quanto una stazione lunga 109 m da un capo all’altro è più lunga della sua travatura?",
+      "ok": 1,
+      "why": "109 − 94 = 15 m (dati NASA citati nell’unità)",
+      "src": "https://engineeringstatics.org/Chapter_06-trusses.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.3",
+      "opts": [
+        "203 m",
+        "15 m",
+        "94 m",
+        "86 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travature reticolari: metodo dei nodi e metodo delle sezioni",
+      "q": "Per una travatura spaziale (3D) il conteggio di isostaticità è…",
+      "ok": 2,
+      "why": "Ogni nodo di una travatura spaziale fornisce tre equazioni. Il conteggio m + r = 3j è una condizione necessaria, non una prova di stabilità.",
+      "src": "https://engineeringstatics.org/Chapter_06-trusses.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.3",
+      "opts": [
+        "m + r = 2j",
+        "m + r = 6j",
+        "m + r = 3j",
+        "m = j"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Calcolo preliminare delle reazioni esterne di una reticolare",
+      "b": "Quando serve, usa il diagramma di corpo libero della reticolare intera per ricavare le reazioni prima di scrivere le equazioni dei singoli nodi o delle sezioni."
+    },
+    {
+      "f": "Metodo dei nodi",
+      "b": "ΣF = 0 in ogni nodo."
+    },
+    {
+      "f": "Metodo delle sezioni",
+      "b": "Tagliare ≤ 3 aste; usare le equazioni del corpo rigido."
+    },
+    {
+      "f": "Asta scarica in un caso di carico",
+      "b": "Un’asta scarica in un caso può portare sforzo in un altro o contribuire alla stabilità."
+    },
+    {
+      "f": "Notazione nel conteggio della reticolare piana",
+      "b": "m indica le aste, r le componenti di reazione e j i nodi. Il conteggio non dimostra da solo la stabilità."
+    },
+    {
+      "f": "Segno della compressione assumendo trazione",
+      "b": "Un valore assiale negativo indica che l’asta spinge sul nodo."
+    },
+    {
+      "f": "Idealizzazione delle cerniere in una reticolare",
+      "b": "I nodi senza attrito non trasmettono coppie flettenti tra le aste."
+    },
+    {
+      "f": "Segno della trazione",
+      "b": "Supponi trazione; una risposta negativa è compressione"
+    },
+    {
+      "f": "Equazioni di un nodo",
+      "b": "ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0"
+    },
+    {
+      "f": "Iniziare l’analisi dei nodi",
+      "b": "In un nodo con non più di due aste incognite"
+    },
+    {
+      "f": "Regola delle aste scariche 1",
+      "b": "Due aste non allineate in un nodo non caricato: entrambe nulle"
+    },
+    {
+      "f": "Regola delle aste scariche 2",
+      "b": "Due aste allineate più una: quella diversa è nulla"
+    },
+    {
+      "f": "Limite di una sezione",
+      "b": "Taglia al massimo tre aste incognite"
+    },
+    {
+      "f": "Polo dei momenti di una sezione",
+      "b": "Dove si incontrano due delle aste tagliate"
+    },
+    {
+      "f": "Isostaticità di una travatura piana",
+      "b": "m + r = 2j"
+    },
+    {
+      "f": "Isostaticità di una travatura spaziale",
+      "b": "m + r = 3j"
+    },
+    {
+      "f": "Travatura semplice",
+      "b": "Costruita aggiungendo due aste e un nodo a un triangolo"
+    },
+    {
+      "f": "Correnti superiore e inferiore",
+      "b": "Sotto carichi gravitazionali: il superiore compresso, l’inferiore teso"
+    },
+    {
+      "f": "Instabilità a carico di punta",
+      "b": "Le aste snelle compresse possono inflettersi lateralmente: i controventi lo impediscono"
+    },
+    {
+      "f": "Triangolo 3–4–5",
+      "b": "sin = 3/5, cos = 4/5: comodo per la geometria delle travature"
+    }
+  ]
+}

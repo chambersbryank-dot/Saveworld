@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Equilibrio del corpo rigido in 2D","q":"Un appoggio a carrello fornisce…","opts":["una forza","due forze","una forza e una coppia","niente"],"ok":0,"why":"Normale alla superficie di rotolamento.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Equilibrio del corpo rigido in 2D","q":"Quante reazioni fornisce un incastro in 2D?","opts":["1","2","3","6"],"ok":2,"why":"Due forze e una coppia.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Equilibrio del corpo rigido in 2D","q":"Le forze di una membratura a due forze agiscono…","opts":["in qualsiasi direzione","lungo la retta che unisce i due punti","perpendicolarmente alla membratura","come una coppia"],"ok":1,"why":"Altrimenti i momenti non sarebbero in equilibrio.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Equilibrio del corpo rigido in 2D","q":"Quante equazioni indipendenti dà un corpo rigido in 2D?","opts":["2","3","4","6"],"ok":1,"why":"Due di forza e una di momento.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Equilibrio del corpo rigido in 2D","q":"Una mensola di 3 m porta 4 kN all’estremità e 2 kN/m lungo la sua lunghezza. La reazione verticale del muro è…","ok":0,"why":"4 + 2 × 3 = 10 kN","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["10 kN","6 kN","4 kN","12 kN"]},{"type":"mc","topic":"Equilibrio del corpo rigido in 2D","q":"…e il momento del muro è…","ok":1,"why":"4 × 3 + (2 × 3) × 1,5 = 12 + 9 = 21 kN·m","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["9 kN·m","21 kN·m","12 kN·m","30 kN·m"]},{"type":"mc","topic":"Equilibrio del corpo rigido in 2D","q":"Una cerniera fornisce…","ok":2,"why":"Impedisce lo spostamento in entrambe le direzioni ma lascia ruotare il corpo.","src":"https://engineeringstatics.org/Chapter_05-free-body-diagrams.html","srcName":"Engineering Statics: Open and Interactive, 5.2","opts":["due forze e una coppia","solo una coppia","due componenti di forza","una forza"]},{"type":"tf","topic":"Equilibrio del corpo rigido in 2D","q":"Un corpo è in equilibrio in 2D se ΣF<sub>x</sub> = 0 e ΣF<sub>y</sub> = 0, qualunque siano i momenti.","ok":false,"why":"Serve anche ΣM = 0, altrimenti inizierebbe a ruotare.","src":"https://engineeringstatics.org/Chapter_05-equations-of-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.3"},{"type":"mc","topic":"Equilibrio del corpo rigido in 2D","q":"Un braccio di 3 m, incernierato a un muro, regge 2 kN all’estremità tramite un cavo a 40° rispetto al braccio, anch’esso all’estremità. La tensione del cavo è…","ok":0,"why":"ΣM<sub>cerniera</sub>: T sin 40° × 3 = 2 × 3, quindi T = 2/0,643 = 3,11 kN","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["3,11 kN","2,00 kN","2,61 kN","4,67 kN"]},{"type":"mc","topic":"Equilibrio del corpo rigido in 2D","q":"…e la reazione orizzontale della cerniera è…","ok":1,"why":"A<sub>x</sub> = T cos 40° = 3,11 × 0,766 = 2,38 kN","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["2,00 kN","2,38 kN","3,11 kN","0 kN"]},{"type":"mc","topic":"Equilibrio del corpo rigido in 2D","q":"Una trave su una cerniera e un carrello è…","ok":2,"why":"Tre reazioni, tre equazioni.","src":"https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html","srcName":"Engineering Statics: Open and Interactive, 5.6","opts":["un meccanismo","instabile qualunque sia il carico","isostatica (tre reazioni)","iperstatica"]},{"type":"tf","topic":"Equilibrio del corpo rigido in 2D","q":"Se un’asta riceve forze solo in due punti e nessuna coppia, quelle forze agiscono lungo la retta che unisce i punti.","ok":true,"why":"Un’asta a due forze: uguali, opposte e collineari.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Equilibrio del corpo rigido in 2D","q":"Un carico di 10 kN si trova a 4 m da A su una trave semplice di 5 m. R<sub>A</sub> è…","ok":0,"why":"R<sub>B</sub> = 10 × 4/5 = 8 kN; R<sub>A</sub> = 10 − 8 = 2 kN","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["2 kN","8 kN","5 kN","10 kN"]},{"type":"mc","topic":"Equilibrio del corpo rigido in 2D","q":"Il punto migliore per la prima equazione dei momenti è di solito…","ok":1,"why":"Le incognite che passano per quel punto spariscono dall’equazione.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["un punto qualsiasi a caso","dove agiscono più forze incognite","il centro della trave","dove agisce il carico maggiore"]},{"type":"tf","topic":"Equilibrio del corpo rigido in 2D","q":"Una reazione negativa nella tua risposta significa che il problema è sbagliato.","ok":false,"why":"Significa che la reazione punta al contrario di come l’hai disegnata.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Equilibrio del corpo rigido in 2D","q":"Una trave uniforme di 4 m pesa 800 N. In un diagramma di corpo libero il suo peso agisce…","ok":3,"why":"Il peso di un corpo uniforme agisce nel suo baricentro.","src":"https://engineeringstatics.org/Chapter_05-free-body-diagrams.html","srcName":"Engineering Statics: Open and Interactive, 5.2","opts":["a ogni estremità, 400 N","sui vincoli","distribuito come una coppia","nel suo punto medio, a 2 m da ciascuna estremità"]},{"type":"mc","topic":"Equilibrio del corpo rigido in 2D","q":"Un incastro in 2D fornisce…","ok":0,"why":"Impedisce la traslazione in entrambe le direzioni e la rotazione.","src":"https://engineeringstatics.org/Chapter_05-free-body-diagrams.html","srcName":"Engineering Statics: Open and Interactive, 5.2","opts":["due forze e una coppia","una forza","solo due forze","solo una coppia"]},{"type":"mc","topic":"Equilibrio del corpo rigido in 2D","q":"Una trave poggia solo su due carrelli, entrambi verticali, con un carico inclinato. La trave…","ok":1,"why":"Vincolo improprio: nessuna reazione può bilanciare una forza orizzontale.","src":"https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html","srcName":"Engineering Statics: Open and Interactive, 5.6","opts":["si ribalta ma non scivola","scivola: nulla si oppone alla parte orizzontale del carico","è in equilibrio","è iperstatica"]},{"type":"mc","topic":"Equilibrio del corpo rigido in 2D","q":"Una carriola ha il suo carico di 600 N a 0,5 m dietro l’asse della ruota; le maniglie sono a 1,5 m dietro l’asse. La forza di sollevamento è…","ok":2,"why":"Momenti rispetto all’asse: F × 1,5 = 600 × 0,5","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["1.800 N","300 N","200 N","600 N"]},{"type":"mc","topic":"Equilibrio del corpo rigido in 2D","q":"Un corpo a tre forze in equilibrio ha le sue tre forze…","ok":3,"why":"Se due rette si incrociano, anche la terza deve passare per quel punto, altrimenti vi creerebbe un momento.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["tutte uguali","tutte perpendicolari","senza momento rispetto a un punto solo se uguali","concorrenti in un punto, o tutte parallele"]}],"cards":[{"f":"Carrello","b":"Una reazione, normale alla superficie."},{"f":"Pin","b":"Due reazioni di forza."},{"f":"Incastro","b":"Due forze e una coppia (2D)."},{"f":"Membratura a due forze","b":"Forze uguali e opposte lungo la retta tra le estremità."},{"f":"Iperstatico","b":"Più incognite che equazioni di equilibrio."},{"f":"Vincolo improprio","b":"Reazioni tutte parallele o concorrenti."},{"f":"Equazioni del corpo rigido in 2D","b":"ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0, ΣM = 0"},{"f":"Reazione di un carrello","b":"Una forza, perpendicolare alla superficie"},{"f":"Reazione di una cerniera","b":"Due componenti di forza; rotazione libera"},{"f":"Incastro (2D)","b":"Due componenti di forza e una coppia"},{"f":"Cavo o biella","b":"Una forza lungo il cavo o la biella"},{"f":"Contatto con una superficie liscia","b":"Una forza, perpendicolare alla superficie"},{"f":"Il peso in un diagramma di corpo libero","b":"Una forza nel baricentro"},{"f":"Asta a due forze: direzione della forza","b":"Forze uguali, opposte e lungo la retta tra i due punti"},{"f":"Asta a tre forze","b":"Le tre forze concorrono in un punto o sono parallele"},{"f":"Reazione di una trave semplice","b":"R<sub>B</sub> = Pa/L"},{"f":"Scelta del polo dei momenti","b":"Dove si incontrano più incognite"},{"f":"Equazione di verifica","b":"Una somma dei momenti rispetto a un secondo punto deve essere zero"},{"f":"Isostatico (2D)","b":"Tre reazioni indipendenti, ben disposte"},{"f":"Reazione negativa","b":"Agisce al contrario del tuo disegno"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Un appoggio a carrello fornisce…",
+      "opts": [
+        "una forza e una coppia",
+        "niente",
+        "due forze",
+        "una forza"
+      ],
+      "ok": 3,
+      "why": "Normale alla superficie di rotolamento.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Quante componenti indipendenti di reazione fornisce un incastro ideale in un modello piano?",
+      "opts": [
+        "3",
+        "2",
+        "6",
+        "1"
+      ],
+      "ok": 0,
+      "why": "Due forze e una coppia.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Le forze di una membratura a due forze agiscono…",
+      "opts": [
+        "come una coppia",
+        "perpendicolarmente alla membratura",
+        "lungo la retta che unisce i due punti",
+        "in qualsiasi direzione"
+      ],
+      "ok": 2,
+      "why": "Altrimenti i momenti non sarebbero in equilibrio.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Quante equazioni indipendenti dà un corpo rigido in 2D?",
+      "opts": [
+        "4",
+        "2",
+        "6",
+        "3"
+      ],
+      "ok": 3,
+      "why": "Due di forza e una di momento.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Una mensola di 3 m porta 4 kN all’estremità e 2 kN/m lungo la sua lunghezza. La reazione verticale del muro è…",
+      "ok": 2,
+      "why": "4 + 2 × 3 = 10 kN",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "6 kN",
+        "4 kN",
+        "10 kN",
+        "12 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Una mensola lunga 3 m porta un carico di 4 kN verso il basso all’estremità e un carico uniforme di 2 kN/m, anch’esso verso il basso, per tutta la lunghezza. Quanto vale il modulo del momento di reazione all’incastro?",
+      "ok": 0,
+      "why": "4 × 3 + (2 × 3) × 1,5 = 12 + 9 = 21 kN·m",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "21 kN·m",
+        "30 kN·m",
+        "9 kN·m",
+        "12 kN·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Una cerniera fornisce…",
+      "ok": 1,
+      "why": "Impedisce lo spostamento in entrambe le direzioni ma lascia ruotare il corpo.",
+      "src": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.2",
+      "opts": [
+        "solo una coppia",
+        "due componenti di forza",
+        "una forza",
+        "due forze e una coppia"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Un corpo rigido piano ha risultante delle forze nulla ma momento risultante non nullo. Quale affermazione è corretta?",
+      "ok": 2,
+      "why": "Per l’equilibrio di un corpo rigido piano deve annullarsi anche la somma dei momenti.",
+      "src": "https://engineeringstatics.org/Chapter_05-equations-of-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.3",
+      "opts": [
+        "È in equilibrio se il momento è orario",
+        "È in equilibrio ogni volta che entrambe le somme delle forze sono nulle",
+        "Non è in equilibrio",
+        "È in equilibrio se il momento è calcolato rispetto a una cerniera"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Un braccio orizzontale lungo 3 m è incernierato alla parete. All’estremità agisce un carico di 2 kN verticale verso il basso; nello stesso punto un cavo tira verso la parete, a 40° sopra il braccio. Trascurando il peso del braccio, quanto vale la tensione del cavo?",
+      "ok": 2,
+      "why": "ΣM<sub>cerniera</sub>: T sin 40° × 3 = 2 × 3, quindi T = 2/0,643 = 3,11 kN",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "2,61 kN",
+        "2,00 kN",
+        "3,11 kN",
+        "4,67 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "All’estremità di un braccio orizzontale agiscono un carico di 2 kN verso il basso e la trazione di un cavo inclinato di 40° verso l’alto e verso la parete. Trascurando il peso del braccio, quanto vale il modulo della reazione orizzontale della cerniera alla parete?",
+      "ok": 1,
+      "why": "A<sub>x</sub> = T cos 40° = 3,11 × 0,766 = 2,38 kN",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "3,11 kN",
+        "2,38 kN",
+        "2,00 kN",
+        "0 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Una trave orizzontale poggia su una cerniera ideale e, in un altro punto, su un carrello con reazione verticale. Per carichi nel piano, com’è classificato questo schema di vincolo?",
+      "ok": 3,
+      "why": "Tre reazioni, tre equazioni.",
+      "src": "https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.6",
+      "opts": [
+        "un meccanismo",
+        "iperstatica",
+        "instabile qualunque sia il carico",
+        "isostatica (tre reazioni)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Come agiscono le forze alle due estremità di un’asta rettilinea soggetta a due sole forze e in equilibrio?",
+      "ok": 1,
+      "why": "L’equilibrio delle forze impone stesso modulo e verso opposto; l’equilibrio dei momenti impone una retta d’azione comune.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "Perpendicolari all’asta e di modulo diverso",
+        "Di uguale modulo, opposte e lungo la retta che congiunge le estremità",
+        "Di uguale modulo e opposte, ma applicate su rette parallele distinte",
+        "Di uguale modulo, parallele e con lo stesso verso"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Un carico di 10 kN si trova a 4 m da A su una trave semplice di 5 m. R<sub>A</sub> è…",
+      "ok": 0,
+      "why": "R<sub>B</sub> = 10 × 4/5 = 8 kN; R<sub>A</sub> = 10 − 8 = 2 kN",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "2 kN",
+        "10 kN",
+        "5 kN",
+        "8 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Il punto migliore per la prima equazione dei momenti è di solito…",
+      "ok": 1,
+      "why": "Le incognite che passano per quel punto spariscono dall’equazione.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "il centro della trave",
+        "dove agiscono più forze incognite",
+        "dove agisce il carico maggiore",
+        "un punto qualsiasi a caso"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Una componente di reazione di una cerniera bilaterale, assunta positiva verso destra, risulta pari a −2 kN. Come si esprime il risultato?",
+      "ok": 0,
+      "why": "Il segno negativo inverte il verso assunto, ma non cambia l’asse della componente.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "2 kN verso sinistra",
+        "2 kN verso l’alto",
+        "2 kN verso destra",
+        "Zero, perché le reazioni non possono essere negative"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Una trave uniforme di 4 m pesa 800 N. In un diagramma di corpo libero il suo peso agisce…",
+      "ok": 3,
+      "why": "Il peso di un corpo uniforme agisce nel suo baricentro.",
+      "src": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.2",
+      "opts": [
+        "sui vincoli",
+        "a ogni estremità, 400 N",
+        "distribuito come una coppia",
+        "nel suo punto medio, a 2 m da ciascuna estremità"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Un incastro in 2D fornisce…",
+      "ok": 1,
+      "why": "Impedisce la traslazione in entrambe le direzioni e la rotazione.",
+      "src": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.2",
+      "opts": [
+        "solo due forze",
+        "due forze e una coppia",
+        "una forza",
+        "solo una coppia"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Una trave su due carrelli senza attrito può traslare orizzontalmente. Il carico applicato ha componente orizzontale risultante non nulla. Che cosa implica tale forza non equilibrata?",
+      "ok": 0,
+      "why": "Vincolo improprio: nessuna reazione può bilanciare una forza orizzontale.",
+      "src": "https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.6",
+      "opts": [
+        "scivola: nulla si oppone alla parte orizzontale del carico",
+        "è iperstatica",
+        "si ribalta ma non scivola",
+        "è in equilibrio"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Una carriola di peso trascurabile porta un carico di 600 N a 0,5 m in orizzontale dietro l’asse della ruota. Le maniglie si trovano a 1,5 m in orizzontale dietro l’asse. Quale forza di sollevamento verticale complessiva alle maniglie equilibra il carico?",
+      "ok": 2,
+      "why": "Momenti rispetto all’asse: F × 1,5 = 600 × 0,5",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "1.800 N",
+        "600 N",
+        "200 N",
+        "300 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 2D",
+      "q": "Un corpo a tre forze in equilibrio ha le sue tre forze…",
+      "ok": 3,
+      "why": "Se due rette si incrociano, anche la terza deve passare per quel punto, altrimenti vi creerebbe un momento.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "tutte uguali",
+        "senza momento rispetto a un punto solo se uguali",
+        "tutte perpendicolari",
+        "concorrenti in un punto, o tutte parallele"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Carrello su un piano inclinato",
+      "b": "La reazione è perpendicolare al piano di appoggio; non è necessariamente verticale."
+    },
+    {
+      "f": "Momento rispetto a una cerniera",
+      "b": "Entrambe le componenti della reazione passano per la cerniera, quindi il loro momento rispetto a essa è nullo."
+    },
+    {
+      "f": "Rotazione a un’estremità incastrata",
+      "b": "Un incastro può impedire la rotazione esercitando una coppia di reazione."
+    },
+    {
+      "f": "Riconoscere un elemento soggetto a due forze",
+      "b": "Prima di supporre uno sforzo assiale, verifica che agiscano solo due risultanti di forza e che non siano applicate coppie."
+    },
+    {
+      "f": "Reazione sovrabbondante nel piano",
+      "b": "Reazione che non si può determinare mediante il solo equilibrio nel piano."
+    },
+    {
+      "f": "Vincolo improprio",
+      "b": "Reazioni tutte parallele o concorrenti."
+    },
+    {
+      "f": "Equazioni del corpo rigido in 2D",
+      "b": "ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0, ΣM = 0"
+    },
+    {
+      "f": "Reazione di un carrello",
+      "b": "Una forza, perpendicolare alla superficie"
+    },
+    {
+      "f": "Reazione di una cerniera",
+      "b": "Due componenti di forza; rotazione libera"
+    },
+    {
+      "f": "Incastro (2D)",
+      "b": "Due componenti di forza e una coppia"
+    },
+    {
+      "f": "Verso assunto per una reazione vincolare",
+      "b": "Un risultato negativo può invertire il verso assunto per una reazione bilaterale; un contatto unilaterale non può tirare."
+    },
+    {
+      "f": "Contatto con una superficie liscia",
+      "b": "Una forza, perpendicolare alla superficie"
+    },
+    {
+      "f": "Il peso in un diagramma di corpo libero",
+      "b": "Una forza nel baricentro"
+    },
+    {
+      "f": "Asta a due forze: direzione della forza",
+      "b": "Forze uguali, opposte e lungo la retta tra i due punti"
+    },
+    {
+      "f": "Asta a tre forze",
+      "b": "Le tre forze concorrono in un punto o sono parallele"
+    },
+    {
+      "f": "Verifica del momento rispetto all’altro appoggio",
+      "b": "Dopo aver calcolato le reazioni usando un appoggio come polo, verifica l’equilibrio dei momenti rispetto all’altro appoggio come controllo indipendente del calcolo."
+    },
+    {
+      "f": "Scelta del polo dei momenti",
+      "b": "Dove si incontrano più incognite"
+    },
+    {
+      "f": "Isostaticità e stabilità",
+      "b": "Contare tre componenti di reazione nel piano non basta se la loro disposizione permette un movimento rigido."
+    },
+    {
+      "f": "Isostatico (2D)",
+      "b": "Tre reazioni indipendenti, ben disposte"
+    },
+    {
+      "f": "Reazione negativa",
+      "b": "Agisce al contrario del tuo disegno"
+    }
+  ]
+}
