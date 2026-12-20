@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "¿Cuál es el factor integrante de y′ + 3y = x?",
+      "opts": [
+        "e^(3x)",
+        "e^x",
+        "3x",
+        "e^(−3x)"
+      ],
+      "ok": 0,
+      "why": "e^(∫3 dx).",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "¿Cuándo es exacta la ecuación M dx + N dy = 0?",
+      "opts": [
+        "M = N",
+        "M<sub>y</sub> = N<sub>x</sub>",
+        "M<sub>x</sub> = N<sub>y</sub>",
+        "MN = 1"
+      ],
+      "ok": 1,
+      "why": "Las derivadas parciales mixtas de F coinciden.",
+      "src": "https://www.jirka.org/diffyqs/html/exact_section.html",
+      "srcName": "Notes on Diffy Qs, 1.8"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "¿Cuál es la solución de y′ = ky?",
+      "opts": [
+        "y₀ + kt",
+        "y₀e^(kt)",
+        "kt²",
+        "sin kt"
+      ],
+      "ok": 1,
+      "why": "La ecuación es de variables separables.",
+      "src": "https://www.jirka.org/diffyqs/html/separable_section.html",
+      "srcName": "Notes on Diffy Qs, 1.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "¿Cuándo puede fallar la unicidad?",
+      "opts": [
+        "f es lineal",
+        "∂f/∂y es discontinua",
+        "y₀ = 1",
+        "la ecuación es de variables separables"
+      ],
+      "ok": 1,
+      "why": "Por ejemplo, en y′ = √y con valor inicial 0.",
+      "src": "https://www.jirka.org/diffyqs/html/slopefields_section.html",
+      "srcName": "Notes on Diffy Qs, 1.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "¿En qué punto es horizontal un segmento del campo de pendientes de y′ = t − y?",
+      "ok": 2,
+      "why": "Un segmento horizontal implica t − y = 0; solo (2, 2) está en la recta y = t.",
+      "src": "https://www.jirka.org/diffyqs/html/slopefields_section.html",
+      "srcName": "Notes on Diffy Qs, 1.2",
+      "opts": [
+        "(0, 2)",
+        "(1, 2)",
+        "(2, 2)",
+        "(2, 0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "¿Qué pendiente asigna y′ = 2t + y al punto (1, 3)?",
+      "ok": 3,
+      "why": "Al sustituir, 2(1) + 3 = 5.",
+      "src": "https://www.jirka.org/diffyqs/html/slopefields_section.html",
+      "srcName": "Notes on Diffy Qs, 1.2",
+      "opts": [
+        "7",
+        "−1",
+        "2",
+        "5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "¿Qué solución constante hay que comprobar antes de dividir y′ = ty por y?",
+      "ok": 3,
+      "why": "Al sustituir se obtiene 0 = t·0 para todo t.",
+      "src": "https://www.jirka.org/diffyqs/html/separable_section.html",
+      "srcName": "Notes on Diffy Qs, 1.3",
+      "opts": [
+        "y = t",
+        "y = 1",
+        "y = −1",
+        "y = 0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "Al separar variables en y′ = 2ty para una solución no nula, ¿qué igualdad se obtiene al integrar?",
+      "ok": 0,
+      "why": "Integra 1/y con respecto a y y 2t con respecto a t.",
+      "src": "https://www.jirka.org/diffyqs/html/separable_section.html",
+      "srcName": "Notes on Diffy Qs, 1.3",
+      "opts": [
+        "ln∣y∣ = t² + C",
+        "ln∣y∣ = 2t + C",
+        "1/y = t² + C",
+        "y = t² + C"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "¿Qué solución satisface y′ = t/y e y(0) = −2 cerca de t = 0?",
+      "ok": 2,
+      "why": "Al integrar se obtiene y² = t² + 4. La condición inicial determina la rama negativa.",
+      "src": "https://www.jirka.org/diffyqs/html/separable_section.html",
+      "srcName": "Notes on Diffy Qs, 1.3",
+      "opts": [
+        "y = −√(t² − 4)",
+        "y = −2 − t",
+        "y = −√(t² + 4)",
+        "y = √(t² + 4)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "Para y′ = y² con y(0) = −1, ¿cuál es el intervalo máximo que contiene el instante inicial?",
+      "ok": 2,
+      "why": "La solución −1/(1+t) tiene un polo en −1, y t = 0 queda a su derecha.",
+      "src": "https://www.jirka.org/diffyqs/html/separable_section.html",
+      "srcName": "Notes on Diffy Qs, 1.3",
+      "opts": [
+        "(−∞, 1)",
+        "(0, ∞)",
+        "(−1, ∞)",
+        "(−∞, −1)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "Si t > 0, ¿cuál es el coeficiente de y al normalizar ty′ + 4y = t²?",
+      "ok": 3,
+      "why": "Divide toda la ecuación por t.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "4t",
+        "t²",
+        "4",
+        "4/t"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "Al multiplicar y′ − 2y = t por e⁻²ᵗ, ¿qué resulta en el primer miembro?",
+      "ok": 0,
+      "why": "La derivada de e⁻²ᵗ es −2e⁻²ᵗ, así que se obtiene la derivada de un producto.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "(e⁻²ᵗy)′",
+        "(e²ᵗy)′",
+        "e⁻²ᵗy′",
+        "e⁻²ᵗ(y′ + 2y)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "¿Cuál es la solución general de y′ + 2y = 6?",
+      "ok": 1,
+      "why": "La solución particular constante es 3; la solución homogénea decrece exponencialmente con tasa 2.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "y = 6t + C",
+        "y = 3 + Ce⁻²ᵗ",
+        "y = 6 + Ce⁻²ᵗ",
+        "y = 3 + Ce²ᵗ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "¿En qué intervalo se aplica el teorema usual de existencia para ecuaciones lineales a y′ + y/(t−2) = 1, dado y(0)?",
+      "ok": 2,
+      "why": "Los coeficientes son continuos en (−∞, 2), el mayor intervalo con esa propiedad que contiene 0.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "(−∞, ∞)",
+        "(0, 2)",
+        "(−∞, 2)",
+        "(2, ∞)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "¿Qué forma diferencial es exacta en todo el plano?",
+      "ok": 3,
+      "why": "Para (2x + y) dx + (x + 4y) dy, Mᵧ = Nₓ = 1; por tanto, la forma es exacta en el plano.",
+      "src": "https://www.jirka.org/diffyqs/html/exact_section.html",
+      "srcName": "Notes on Diffy Qs, 1.8",
+      "opts": [
+        "(2x + y) dx + 4y dy",
+        "y dx − x dy",
+        "x dy",
+        "(2x + y) dx + (x + 4y) dy"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "¿Qué potencial cumple dF = (3x² + y) dx + (x + 2y) dy?",
+      "ok": 0,
+      "why": "Las derivadas parciales de F = x³ + xy + y² dan los coeficientes indicados.",
+      "src": "https://www.jirka.org/diffyqs/html/exact_section.html",
+      "srcName": "Notes on Diffy Qs, 1.8",
+      "opts": [
+        "F = x³ + xy + y²",
+        "F = x³ + y²",
+        "F = x³ + xy + 2y",
+        "F = 3x² + x + y"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "Después de integrar M respecto de x y obtener F(x,y) = x²y + g(y), ¿cuánto vale Fᵧ?",
+      "ok": 1,
+      "why": "Al derivar respecto de y se mantiene x constante.",
+      "src": "https://www.jirka.org/diffyqs/html/exact_section.html",
+      "srcName": "Notes on Diffy Qs, 1.8",
+      "opts": [
+        "g′(y)",
+        "x² + g′(y)",
+        "2xy + g′(y)",
+        "x²y + g(y)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "¿Qué información aporta un segmento del campo de pendientes?",
+      "ok": 2,
+      "why": "Indica la dirección local, no una curva integral completa.",
+      "src": "https://www.jirka.org/diffyqs/html/slopefields_section.html",
+      "srcName": "Notes on Diffy Qs, 1.2",
+      "opts": [
+        "El intervalo máximo de cada solución",
+        "El valor de todas las condiciones iniciales",
+        "La derivada en el punto marcado",
+        "Una solución exacta en todo el dominio"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "¿Qué expresión satisface tanto y′ = 4t como y(1) = 5?",
+      "ok": 3,
+      "why": "Integra y′ y luego impón 2 + C = 5.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "2t² + 5",
+        "4t + 1",
+        "4t² + 1",
+        "2t² + 3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones de primer orden",
+      "q": "¿Qué modificación de un factor integrante conserva el método de la regla del producto?",
+      "ok": 0,
+      "why": "Cualquier múltiplo escalar no nulo sigue cumpliendo μ′ = pμ.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "Multiplicarlo por una constante no nula",
+        "Sumarle cualquier constante",
+        "Sustituirlo siempre por su recíproco",
+        "Hacerlo igual a cero"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Ecuación de variables separables",
+      "b": "dy/dx = g(x)h(y)."
+    },
+    {
+      "f": "Ecuación lineal de primer orden",
+      "b": "y′ + p y = q."
+    },
+    {
+      "f": "Factor integrante",
+      "b": "μ = e^(∫p dx)."
+    },
+    {
+      "f": "Forma diferencial exacta",
+      "b": "M<sub>y</sub> = N<sub>x</sub>; F = C."
+    },
+    {
+      "f": "Problema de valor inicial",
+      "b": "Una EDO junto con y(x₀) = y₀."
+    },
+    {
+      "f": "Existencia y unicidad local",
+      "b": "Si f y f<sub>y</sub> son continuas, existe una única solución local."
+    },
+    {
+      "f": "Orden de una EDO escalar",
+      "b": "El orden de la derivada de mayor orden que aparece en la ecuación."
+    },
+    {
+      "f": "Normalización de una ecuación lineal",
+      "b": "Divide por el coeficiente de la derivada de mayor orden en un intervalo donde dicho coeficiente no se anule."
+    },
+    {
+      "f": "Pendiente en un punto",
+      "b": "Si y′ = f(t,y), evalúa f(t,y) en el punto dado."
+    },
+    {
+      "f": "Isoclina",
+      "b": "Conjunto de puntos del campo de pendientes donde la pendiente tiene el mismo valor."
+    },
+    {
+      "f": "Equilibrios antes de separar variables",
+      "b": "Busca las raíces del factor que depende de y antes de dividir por él."
+    },
+    {
+      "f": "Elección del signo tras integrar 1/y",
+      "b": "La integral de 1/y da ln|y|; el valor inicial fija el signo localmente."
+    },
+    {
+      "f": "Término faltante de un potencial",
+      "b": "Tras integrar M respecto de x, deriva con respecto a y y compara con N para determinar g′(y)."
+    },
+    {
+      "f": "Comprobación de una solución de un PVI",
+      "b": "Sustituye su derivada en la ecuación y evalúa la solución en el instante inicial."
+    },
+    {
+      "f": "Intervalo máximo de solución",
+      "b": "El mayor intervalo conexo que contiene el punto inicial y en el que está definida la solución."
+    },
+    {
+      "f": "Solución homogénea asociada",
+      "b": "Si restas a una solución de una ecuación lineal una solución particular, obtienes una solución de la ecuación homogénea asociada."
+    },
+    {
+      "f": "Singularidad de un coeficiente",
+      "b": "Punto donde los coeficientes normalizados no están definidos; no supongas que la solución de un PVI puede atravesarlo."
+    },
+    {
+      "f": "Unicidad local frente a existencia global",
+      "b": "La unicidad local no garantiza que la solución exista para todo tiempo."
+    },
+    {
+      "f": "Constante de una integral implícita",
+      "b": "Sustituye el par inicial en F(t,y) = C para determinar C."
+    },
+    {
+      "f": "Separabilidad frente a linealidad",
+      "b": "En una ecuación separable aparecen factores que dependen solo de t y solo de y; una lineal de primer orden tiene la forma y′ + p(t)y = q(t). Hay ecuaciones de ambos tipos."
+    }
+  ]
+}

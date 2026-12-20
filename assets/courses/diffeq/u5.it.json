@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Quanto vale L{y′}?",
+      "opts": [
+        "sY",
+        "sY − y(0)",
+        "Y/s",
+        "Y − s"
+      ],
+      "ok": 1,
+      "why": "Si ottiene integrando per parti.",
+      "src": "https://www.jirka.org/diffyqs/html/transformsofders_section.html",
+      "srcName": "Notes on Diffy Qs, 6.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Quanto vale L{e^(−2t)}?",
+      "opts": [
+        "1/(s − 2)",
+        "1/(s + 2)",
+        "s + 2",
+        "−2/s"
+      ],
+      "ok": 1,
+      "why": "a = −2.",
+      "src": "https://www.jirka.org/diffyqs/html/laplace_section.html",
+      "srcName": "Notes on Diffy Qs, 6.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Come si rappresenta un ingresso attivato all’istante t = 5?",
+      "opts": [
+        "δ(t − 5)",
+        "u(t − 5)",
+        "e^(5t)",
+        "t − 5"
+      ],
+      "ok": 1,
+      "why": "Con la funzione gradino unitario.",
+      "src": "https://www.jirka.org/diffyqs/html/transformsofders_section.html",
+      "srcName": "Notes on Diffy Qs, 6.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Quanto vale L{δ(t)}?",
+      "opts": [
+        "0",
+        "1",
+        "s",
+        "1/s"
+      ],
+      "ok": 1,
+      "why": "e^(−0s).",
+      "src": "https://www.jirka.org/diffyqs/html/diracdelta_section.html",
+      "srcName": "Notes on Diffy Qs, 6.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Quanto vale ℒ{3t²}(s) per s > 0?",
+      "ok": 2,
+      "why": "La trasformata di t² è 2!/s³ e il fattore 3 rimane.",
+      "src": "https://www.jirka.org/diffyqs/html/laplace_section.html",
+      "srcName": "Notes on Diffy Qs, 6.1",
+      "opts": [
+        "3/s³",
+        "6/s²",
+        "6/s³",
+        "3/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Quanto vale ℒ{2 cos(3t)}(s) per s > 0?",
+      "ok": 3,
+      "why": "La trasformata del coseno ha s al numeratore e il quadrato della pulsazione nel denominatore.",
+      "src": "https://www.jirka.org/diffyqs/html/laplace_section.html",
+      "srcName": "Notes on Diffy Qs, 6.1",
+      "opts": [
+        "6/(s² + 9)",
+        "2/(s² + 9)",
+        "2s/(s² + 3)",
+        "2s/(s² + 9)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Per quali valori reali di s converge ∫₀∞ e⁻ˢᵗe⁴ᵗ dt?",
+      "ok": 0,
+      "why": "Il prodotto degli esponenziali decade solo se s − 4 è strettamente positivo.",
+      "src": "https://www.jirka.org/diffyqs/html/laplace_section.html",
+      "srcName": "Notes on Diffy Qs, 6.1",
+      "opts": [
+        "s > 4",
+        "s ≥ 4",
+        "s > 0",
+        "s < 4"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Qual è l’antitrasformata di 2/(s + 3)²?",
+      "ok": 0,
+      "why": "Usa la trasformata di t con la traslazione s → s + 3 dovuta al fattore esponenziale.",
+      "src": "https://www.jirka.org/diffyqs/html/laplace_section.html",
+      "srcName": "Notes on Diffy Qs, 6.1",
+      "opts": [
+        "2t e⁻³ᵗ",
+        "2e⁻³ᵗ",
+        "2t e³ᵗ",
+        "t²e⁻³ᵗ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Qual è l’antitrasformata di (s + 1)/((s + 1)² + 4)?",
+      "ok": 2,
+      "why": "Per il coseno traslato il numeratore è s + 1 e la pulsazione vale 2.",
+      "src": "https://www.jirka.org/diffyqs/html/laplace_section.html",
+      "srcName": "Notes on Diffy Qs, 6.1",
+      "opts": [
+        "eᵗ cos(2t)",
+        "cos(4t)",
+        "e⁻ᵗ cos(2t)",
+        "e⁻ᵗ sin(2t)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Se y(0) = 3 e y′(0) = −2, quanto vale ℒ{y″}?",
+      "ok": 3,
+      "why": "Per la derivata seconda si sottraggono sia s y(0) sia y′(0).",
+      "src": "https://www.jirka.org/diffyqs/html/transformsofders_section.html",
+      "srcName": "Notes on Diffy Qs, 6.2",
+      "opts": [
+        "s²Y − 3s − 2",
+        "s²Y + 3s − 2",
+        "s²Y + 3s + 2",
+        "s²Y − 3s + 2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Per y′ + 3y = 0 con y(0)=2, quanto vale Y(s)?",
+      "ok": 3,
+      "why": "L’equazione trasformata è (s + 3)Y − 2 = 0.",
+      "src": "https://www.jirka.org/diffyqs/html/transformsofders_section.html",
+      "srcName": "Notes on Diffy Qs, 6.2",
+      "opts": [
+        "2/(s − 3)",
+        "3/(s + 2)",
+        "2s/(s + 3)",
+        "2/(s + 3)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Quanto vale Y(s) per y″ + 4y = 0, y(0)=3, y′(0)=0?",
+      "ok": 0,
+      "why": "Isolando l’incognita trasformata, lo spostamento iniziale contribuisce con 3s.",
+      "src": "https://www.jirka.org/diffyqs/html/transformsofders_section.html",
+      "srcName": "Notes on Diffy Qs, 6.2",
+      "opts": [
+        "3s/(s² + 4)",
+        "3/(s² + 4)",
+        "3s/(s² − 4)",
+        "4/(s² + 9)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Qual è la trasformata di u(t − 2)(t − 2)?",
+      "ok": 2,
+      "why": "L’intera rampa è ritardata di due unità di tempo; la trasformata della rampa senza ritardo si moltiplica quindi per e⁻²ˢ.",
+      "src": "https://www.jirka.org/diffyqs/html/transformsofders_section.html",
+      "srcName": "Notes on Diffy Qs, 6.2",
+      "opts": [
+        "e²ˢ/s²",
+        "1/(s − 2)²",
+        "e⁻²ˢ/s²",
+        "e⁻²ˢ/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Quale ingresso vale 4 per 2 ≤ t < 5 e zero al di fuori dell’intervallo?",
+      "ok": 2,
+      "why": "Il gradino in t = 2 attiva l’ingresso e quello in t = 5 lo annulla.",
+      "src": "https://www.jirka.org/diffyqs/html/transformsofders_section.html",
+      "srcName": "Notes on Diffy Qs, 6.2",
+      "opts": [
+        "4[u(t − 2) + u(t − 5)]",
+        "4[u(t − 5) − u(t − 2)]",
+        "4[u(t − 2) − u(t − 5)]",
+        "4u(t − 2)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Quale espressione del tempo trascorso va moltiplicata per u(t − 3) per rappresentare t u(t − 3)?",
+      "ok": 3,
+      "why": "Con τ=t−3 come tempo trascorso, il tempo originario è τ+3.",
+      "src": "https://www.jirka.org/diffyqs/html/transformsofders_section.html",
+      "srcName": "Notes on Diffy Qs, 6.2",
+      "opts": [
+        "t − 3",
+        "(t − 3) − 3",
+        "t + 3",
+        "(t − 3) + 3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Le trasformate di f e g sono 1/s e 1/(s + 2). Quanto vale ℒ{f ∗ g}?",
+      "ok": 0,
+      "why": "Alla convoluzione nel tempo corrisponde il prodotto delle trasformate.",
+      "src": "https://www.jirka.org/diffyqs/html/convolution_section.html",
+      "srcName": "Notes on Diffy Qs, 6.3",
+      "opts": [
+        "1/[s(s + 2)]",
+        "1/[s + (s + 2)]",
+        "1/s + 1/(s + 2)",
+        "1/(s + 2)²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Se f(t)=1 e g(t)=t, quanto vale (f ∗ g)(t) per t ≥ 0?",
+      "ok": 1,
+      "why": "Integra t−τ da τ=0 a τ=t.",
+      "src": "https://www.jirka.org/diffyqs/html/convolution_section.html",
+      "srcName": "Notes on Diffy Qs, 6.3",
+      "opts": [
+        "t³/3",
+        "t²/2",
+        "t",
+        "t²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Quanto vale ℒ{4δ(t − 2)}(s)?",
+      "ok": 2,
+      "why": "L’impulso seleziona il valore di e⁻ˢᵗ in t=2 e lo moltiplica per il proprio peso.",
+      "src": "https://www.jirka.org/diffyqs/html/diracdelta_section.html",
+      "srcName": "Notes on Diffy Qs, 6.4",
+      "opts": [
+        "4/(s + 2)",
+        "e⁻⁴ˢ",
+        "4e⁻²ˢ",
+        "4e⁻²ˢ/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Per y′ + 2y = 5δ(t − 1), quanto vale il salto y(1⁺) − y(1⁻)?",
+      "ok": 3,
+      "why": "Integra su un intervallo attorno a 1 che si restringe. Se y è limitata, il suo termine non contribuisce al salto.",
+      "src": "https://www.jirka.org/diffyqs/html/diracdelta_section.html",
+      "srcName": "Notes on Diffy Qs, 6.4",
+      "opts": [
+        "10",
+        "5/2",
+        "0",
+        "5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trasformate di Laplace",
+      "q": "Quale operazione nel tempo corrisponde alla moltiplicazione per 1/s nel dominio della trasformata?",
+      "ok": 0,
+      "why": "Moltiplicare per 1/s equivale a convolvere con la funzione costante 1: si ottiene l’integrale cumulativo.",
+      "src": "https://www.jirka.org/diffyqs/html/convolution_section.html",
+      "srcName": "Notes on Diffy Qs, 6.3",
+      "opts": [
+        "Integrare da 0 a t",
+        "Derivare una volta",
+        "Ritardare di un’unità di tempo",
+        "Moltiplicare la funzione per t"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Trasformata di Laplace",
+      "b": "∫₀^∞ e^(−st) f dt."
+    },
+    {
+      "f": "L{y′}",
+      "b": "sY − y(0)."
+    },
+    {
+      "f": "L{eᵃᵗ}",
+      "b": "1/(s − a)."
+    },
+    {
+      "f": "Gradino unitario",
+      "b": "u(t − a): ingresso disattivato prima di a e attivo da a in poi."
+    },
+    {
+      "f": "Delta di Dirac",
+      "b": "δ(t − a): impulso istantaneo; L = e^(−as)."
+    },
+    {
+      "f": "Convoluzione",
+      "b": "L{f * g} = FG."
+    },
+    {
+      "f": "Parametro s della trasformata",
+      "b": "È la variabile del nucleo e⁻ˢᵗ; l’insieme dei valori per cui l’integrale converge va specificato con la trasformata."
+    },
+    {
+      "f": "Trasformata di una potenza",
+      "b": "ℒ{tⁿ}=n!/sⁿ⁺¹ per un intero non negativo n e s reale con s>0."
+    },
+    {
+      "f": "Numeratore della trasformata del seno",
+      "b": "Per sin(ωt), il numeratore è ω in ω/(s²+ω²)."
+    },
+    {
+      "f": "Numeratore della trasformata del coseno",
+      "b": "Per cos(ωt), il numeratore è s in s/(s²+ω²)."
+    },
+    {
+      "f": "Termini iniziali della derivata seconda",
+      "b": "ℒ{y″}=s²Y−s y(0)−y′(0)."
+    },
+    {
+      "f": "Fattore esponenziale nel tempo",
+      "b": "Moltiplicare f(t) per eᵃᵗ sostituisce F(s) con F(s−a)."
+    },
+    {
+      "f": "Ritardo puro nel tempo",
+      "b": "Sostituisci f(t) con u(t−a)f(t−a); la trasformata si moltiplica per e⁻ᵃˢ."
+    },
+    {
+      "f": "Variabile del tempo trascorso",
+      "b": "Per un’attivazione all’istante a, usa t−a all’interno del profilo ritardato."
+    },
+    {
+      "f": "Finestra finita ottenuta da due gradini",
+      "b": "u(t−a)−u(t−b) è attiva tra gli istanti a e b, con a<b."
+    },
+    {
+      "f": "Fratti semplici per l’antitrasformazione",
+      "b": "Scomponi una trasformata razionale propria in termini più semplici che corrispondono a coppie della tabella."
+    },
+    {
+      "f": "Polo reale multiplo e potenze del tempo",
+      "b": "L’antitrasformata di 1/(s+a)² è t e⁻ᵃᵗ."
+    },
+    {
+      "f": "Convoluzione con la costante uno",
+      "b": "Restituisce l’integrale cumulativo ∫₀ᵗf(τ)dτ."
+    },
+    {
+      "f": "Peso di un impulso",
+      "b": "Area totale dell’ingresso idealizzato concentrato all’istante dell’evento."
+    },
+    {
+      "f": "Salto dello stato del primo ordine sotto un impulso",
+      "b": "Con coefficiente unitario di y′, il salto coincide con il peso dell’impulso se gli altri termini non danno contributi singolari all’integrale."
+    }
+  ]
+}

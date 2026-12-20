@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "¿Qué soluciones se obtienen para las raíces 2 ± 3i?",
+      "opts": [
+        "e^(2t), e^(3t)",
+        "e^(2t)cos 3t, e^(2t)sin 3t",
+        "cos 2t",
+        "te^(2t)"
+      ],
+      "ok": 1,
+      "why": "α = 2, β = 3.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "¿Cuál es la frecuencia angular natural de mx″ + kx = 0?",
+      "opts": [
+        "k/m",
+        "√(k/m)",
+        "m/k",
+        "√(mk)"
+      ],
+      "ok": 1,
+      "why": "r² = −k/m.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "¿Cuál es el valor crítico del coeficiente de amortiguamiento c?",
+      "opts": [
+        "√(mk)",
+        "2√(mk)",
+        "mk",
+        "k/m"
+      ],
+      "ok": 1,
+      "why": "El discriminante es cero.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "¿Cómo se clasifica y″ + 2y′ + y = 0?",
+      "opts": [
+        "Subamortiguada",
+        "Críticamente amortiguada",
+        "Sobreamortiguada",
+        "Sin amortiguamiento"
+      ],
+      "ok": 1,
+      "why": "Tiene una raíz doble.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "¿Cuál es el polinomio característico de 2x″ + 3x′ + x = 0?",
+      "ok": 3,
+      "why": "Al sustituir x por eʳᵗ se obtiene x′ = reʳᵗ y x″ = r²eʳᵗ.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2",
+      "opts": [
+        "2r + 3 + r²",
+        "r² + 3r + 2",
+        "2r³ + 3r² + r",
+        "2r² + 3r + 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "¿Cuáles son las raíces de r² + 5r + 6 = 0?",
+      "ok": 0,
+      "why": "Factoriza el polinomio como (r + 2)(r + 3).",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2",
+      "opts": [
+        "−2 y −3",
+        "2 y 3",
+        "−1 y −6",
+        "−5 y −6"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "¿Qué par corresponde a soluciones independientes de y″−4y=0?",
+      "ok": 2,
+      "why": "Las raíces son 2 y −2; usa una exponencial por cada raíz distinta.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2",
+      "opts": [
+        "e²ᵗ y 3e²ᵗ",
+        "1 y 2t",
+        "e²ᵗ y e⁻²ᵗ",
+        "cos 2t y sin 2t"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "¿Qué par de soluciones corresponde a una raíz doble r = 3?",
+      "ok": 2,
+      "why": "Multiplicar por t proporciona una segunda solución independiente para una raíz doble.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2",
+      "opts": [
+        "cos 3t y sin 3t",
+        "3t y t³",
+        "e³ᵗ y te³ᵗ",
+        "e³ᵗ y 2e³ᵗ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "Si las raíces son −3 ± 2i, ¿qué forma tiene la solución real?",
+      "ok": 3,
+      "why": "La parte real va en la exponencial y el valor absoluto de la parte imaginaria se usa en el seno y el coseno.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2",
+      "opts": [
+        "e²ᵗ(A cos 3t + B sin 3t)",
+        "e⁻²ᵗ(A cos 3t + B sin 3t)",
+        "A e⁻³ᵗ + B e²ᵗ",
+        "e⁻³ᵗ(A cos 2t + B sin 2t)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "Si x=e⁻ᵗ(A cos 2t+B sin 2t), ¿cuánto vale x′(0)?",
+      "ok": 0,
+      "why": "La derivada de la exponencial aporta −A; la derivada del seno aporta 2B.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2",
+      "opts": [
+        "−A + 2B",
+        "2A − B",
+        "−A − 2B",
+        "A + 2B"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "¿Por qué hacen falta dos valores iniciales en un PVI típico de segundo orden?",
+      "ok": 2,
+      "why": "Una solución homogénea de segundo orden tiene dos constantes libres en el intervalo considerado.",
+      "src": "https://www.jirka.org/diffyqs/html/solinear_section.html",
+      "srcName": "Notes on Diffy Qs, 2.1",
+      "opts": [
+        "Indican si la ecuación es separable.",
+        "Siempre anulan el transitorio.",
+        "Determinan dos constantes independientes.",
+        "Uno determina el orden y el otro la fuerza."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "En x″+16x=0, con el tiempo medido en segundos, ¿cuánto tiempo separa dos máximos consecutivos de una oscilación libre no nula?",
+      "ok": 3,
+      "why": "La frecuencia angular es 4 rad/s, de modo que el período es 2π/4.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "4 s",
+        "2π s",
+        "π/8 s",
+        "π/2 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "¿Cómo se clasifica x″+2x′+5x=0 si modeliza un sistema con amortiguamiento y un resorte?",
+      "ok": 0,
+      "why": "El discriminante es 4−20 < 0 y el coeficiente de amortiguamiento es positivo.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "Subamortiguado",
+        "Críticamente amortiguado",
+        "Sobreamortiguado",
+        "Sin amortiguamiento"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "Para m=2 y k=8 en unidades coherentes del SI, ¿cuánto debe valer c para obtener amortiguamiento crítico?",
+      "ok": 0,
+      "why": "Usa c=2√(mk)=2√16=8.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "8 N·s/m",
+        "4 N·s/m",
+        "16 N·s/m",
+        "2 N·s/m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "¿Qué condiciones describen un movimiento libre sin pérdida de energía en el modelo ideal de masa y resorte?",
+      "ok": 2,
+      "why": "Un coeficiente positivo de amortiguamiento disipa energía mecánica; c=0 elimina ese término.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "m=0, c>0, k>0",
+        "m>0, c>0, k>0",
+        "m>0, c=0, k>0",
+        "m>0, c>0, k=0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "Para x″+6x′+13x=0, ¿cuál es el factor exponencial de la envolvente?",
+      "ok": 3,
+      "why": "La parte real de −3 ± 2i es −3.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "e⁻²ᵗ",
+        "e⁻⁶ᵗ",
+        "e³ᵗ",
+        "e⁻³ᵗ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "Para y″+y=0 con y(0)=0 e y′(0)=0, ¿qué implica la unicidad?",
+      "ok": 3,
+      "why": "La solución nula cumple ambas condiciones; la unicidad del problema lineal descarta otras soluciones.",
+      "src": "https://www.jirka.org/diffyqs/html/solinear_section.html",
+      "srcName": "Notes on Diffy Qs, 2.1",
+      "opts": [
+        "y=sin t.",
+        "y=cos t.",
+        "Hay infinitas soluciones no nulas.",
+        "y es idénticamente nula."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "La frecuencia angular de un oscilador sin amortiguamiento es √(k/m), con m fija y rigidez k. ¿Qué ocurre al cuadruplicar k?",
+      "ok": 0,
+      "why": "Al tomar la raíz cuadrada, una rigidez cuatro veces mayor da el doble de frecuencia angular.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "Se duplica.",
+        "Se cuadruplica.",
+        "Se reduce a la mitad.",
+        "No cambia."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "En una respuesta libre amortiguada con raíces −1±4i, ¿qué valor da el ritmo de oscilación en rad/s?",
+      "ok": 1,
+      "why": "La magnitud de la parte imaginaria, 4, es la frecuencia angular; 4/(2π) mide, en cambio, ciclos por segundo.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "4/(2π)",
+        "4",
+        "1",
+        "√17"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones lineales de segundo orden y oscilaciones",
+      "q": "Una solución numérica parece crecer sin límite para un oscilador homogéneo con m,c,k>0. ¿Qué deberías comprobar?",
+      "ok": 2,
+      "why": "Con amortiguamiento y rigidez positivos, la respuesta libre física decae. Si crece, revisa el modelo o el método numérico.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "Si el desplazamiento debe ser siempre positivo.",
+        "Si la posición inicial es irrelevante.",
+        "El signo del amortiguamiento y la estabilidad del método numérico.",
+        "Si el período analítico puede ser negativo."
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Ecuación característica",
+      "b": "ar² + br + c = 0."
+    },
+    {
+      "f": "Principio de superposición",
+      "b": "La suma de soluciones de una ecuación lineal homogénea también es una solución."
+    },
+    {
+      "f": "Raíz doble",
+      "b": "(c₁ + c₂t)e^(rt)."
+    },
+    {
+      "f": "Frecuencia angular natural",
+      "b": "ω₀ = √(k/m)."
+    },
+    {
+      "f": "Sistema subamortiguado",
+      "b": "Oscila con amplitud decreciente."
+    },
+    {
+      "f": "Amortiguamiento crítico",
+      "b": "c = 2√(mk)."
+    },
+    {
+      "f": "Respuesta libre",
+      "b": "Movimiento causado por un desplazamiento o una velocidad inicial sin excitación externa."
+    },
+    {
+      "f": "Estado de un oscilador de segundo orden",
+      "b": "El desplazamiento y la velocidad determinan juntos el movimiento libre posterior en el modelo lineal."
+    },
+    {
+      "f": "Envolvente de la oscilación",
+      "b": "Factor exponencial que multiplica al seno y al coseno para raíces complejas."
+    },
+    {
+      "f": "Discriminante característico del sistema masa–resorte",
+      "b": "Es c²−4mk; su signo distingue los tipos de solución libre amortiguada."
+    },
+    {
+      "f": "Amortiguamiento positivo en un sistema subamortiguado",
+      "b": "La envolvente de amplitud disminuye, aunque la trayectoria sigue oscilando en el modelo ideal."
+    },
+    {
+      "f": "Respuesta libre sobreamortiguada",
+      "b": "Suma de dos exponenciales decrecientes asociadas a raíces negativas distintas; no hay oscilación."
+    },
+    {
+      "f": "Frecuencia angular sin amortiguamiento",
+      "b": "Es √(k/m) para el resorte lineal ideal sin resistencia."
+    },
+    {
+      "f": "Frecuencia angular de la oscilación amortiguada",
+      "b": "Magnitud de la parte imaginaria de una raíz característica compleja."
+    },
+    {
+      "f": "Período y frecuencia angular",
+      "b": "En una sinusoide, el producto del período por la frecuencia angular es 2π."
+    },
+    {
+      "f": "Condición de velocidad para la respuesta libre",
+      "b": "Deriva la expresión completa del desplazamiento; no omitas la derivada de la envolvente."
+    },
+    {
+      "f": "Independencia de un par de soluciones",
+      "b": "Comprueba que ninguna de las soluciones sea múltiplo constante de la otra."
+    },
+    {
+      "f": "Unidades de la constante elástica",
+      "b": "Fuerza dividida por desplazamiento, normalmente N/m."
+    },
+    {
+      "f": "Unidades del amortiguamiento viscoso",
+      "b": "Fuerza dividida por velocidad, normalmente N·s/m."
+    },
+    {
+      "f": "Estabilidad según raíces características distintas",
+      "b": "Si ambas raíces tienen parte real estrictamente negativa, toda respuesta libre tiende a cero."
+    }
+  ]
+}
