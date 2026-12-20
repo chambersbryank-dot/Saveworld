@@ -38,6 +38,7 @@ _spec.loader.exec_module(FN)
 
 LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
 VER = '20261214d'
+FB_VER = '20261219b'  # visitor feedback form (assets/sp-feedback.js); Template+ courses inherit it
 
 
 def T(en, fr, es, ar, it, he):
@@ -290,6 +291,12 @@ LEVEL2 = T('Free self-study, second-year university level. Not for credit or a d
            'تعلّم ذاتي مجاني بمستوى السنة الجامعية الثانية. لا يمنح ساعات معتمدة ولا شهادة.',
            'Autoapprendimento gratuito, livello secondo anno di università. Non dà crediti né titoli.',
            'לימוד עצמי חינמי ברמת שנה שנייה באוניברסיטה. לא מקנה נקודות זכות או תואר.')
+LEVEL3 = T('Free self-study, third-year university level. Not for credit or a degree.',
+           'Autoformation gratuite, niveau troisième année d’université. Ne donne ni crédits ni diplôme.',
+           'Autoestudio gratuito, nivel de tercer año universitario. No otorga créditos ni título.',
+           'تعلّم ذاتي مجاني بمستوى السنة الجامعية الثالثة. لا يمنح ساعات معتمدة ولا شهادة.',
+           'Autoapprendimento gratuito, livello terzo anno di università. Non dà crediti né titoli.',
+           'לימוד עצמי חינמי ברמת שנה שלישית באוניברסיטה. לא מקנה נקודות זכות או תואר.')
 
 def apply(s, lang, cfg, titles=None):
     """One page (one language) of a Template+ course, before this step -> the page with the course design."""
@@ -314,6 +321,14 @@ def apply(s, lang, cfg, titles=None):
     s, k = re.subn(r'<body class="pranjay crs-page', '<body class="pranjay crs-page cux', s, count=1)
     assert k == 1
     s = s.replace('</body>', f'<script src="{pre}assets/courses/course-ux.js?v={VER}" defer></script></body>', 1)
+    # Visitor feedback: collapsed unit strips + Course contents trigger, injected by sp-feedback.js
+    if 'data-sp-feedback="course"' not in s:
+        s, k = re.subn(r'<body\b([^>]*)>', r'<body\1 data-sp-feedback="course">', s, count=1)
+        assert k == 1
+    if 'assets/sp-feedback.css' not in s:
+        s = s.replace('</head>', f'<!-- SPFB:START --><link rel="stylesheet" href="{pre}assets/sp-feedback.css?v={FB_VER}"><!-- SPFB:END --></head>', 1)
+    if 'assets/sp-feedback.js' not in s:
+        s = s.replace('</body>', f'<!-- SPFB-JS:START --><script src="{pre}assets/sp-feedback.js?v={FB_VER}" defer></script><!-- SPFB-JS:END --></body>', 1)
     # 6a. unit cards: "Unit N · Week(s) a–b"; lab kickers the same (week -> unit from the units' own ranges)
     word = re.search(r'<p class="crs-kicker">([^<\d]+?)\s*\d+</p>', s).group(1)
     ranges = re.findall(r'<span class="crs-wk-lab">[^<]*<bdi dir="ltr">([\d–-]+)</bdi>:</span>', s)
@@ -338,7 +353,7 @@ def apply(s, lang, cfg, titles=None):
     # 6b. one title style: the page title in normal case; the first line, if it adds something, as a small label above
     m = re.search(r'<h1><span class="crs-t-line crs-t-line1">([^<]*)</span>\s*<span class="crs-t-line crs-t-line2">(.*?)</span></h1>', s)
     l1, l2 = m.group(1), m.group(2)
-    if lang in ('en', 'fr', 'es', 'it') and l2 == l2.upper():
+    if lang in ('en', 'fr', 'es', 'it') and html.unescape(l2).replace('\xa0', ' ').upper() == html.unescape(l2).replace('\xa0', ' '):
         l2 = html.escape(html.unescape(re.search(r'<title>([^<|]*)', s).group(1)).strip(), quote=False)
     if lang == 'en':
         l1 = sentence_en(l1)
@@ -365,7 +380,7 @@ def apply(s, lang, cfg, titles=None):
     has_f = bool(m)
     # 3. course at a glance
     t = re.search(r'\(CAO\)(?:&nbsp;| )?:\s*<time datetime="([^"]+)">(.*?)</time>', s)
-    lv = LEVEL2[lang] if cfg.get('year') == 2 else L['level_v']  # Sophomore courses (Dec 16 2026)
+    lv = LEVEL3[lang] if cfg.get('year') == 3 else LEVEL2[lang] if cfg.get('year') == 2 else L['level_v']  # Sophomore courses (Dec 16 2026); junior when year is 3
     rows = (f'<dt>{L["level"]}</dt><dd>{lv}</dd>'
             f'<dt>{L["length"]}</dt><dd>{L["length_v"].format(u=len(ranges), w=weeks_total)}</dd>')
     if cfg.get('book'):

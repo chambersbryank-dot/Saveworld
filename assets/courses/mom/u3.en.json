@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"Doubling the length of a bar (same load and area) makes δ…","opts":["half","the same","double","four times"],"ok":2,"why":"δ ∝ L.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy"},{"type":"mc","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"A restrained bar that is heated is in…","opts":["tension","compression","no stress","shear only"],"ok":1,"why":"The supports push back.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy"},{"type":"mc","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"Statically indeterminate problems need…","opts":["only equilibrium","compatibility of deformations","dynamics","no free-body diagram"],"ok":1,"why":"More unknowns than equilibrium equations.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy"},{"type":"mc","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"Thermal stress in a fully restrained bar does not depend on…","opts":["E","α","ΔT","its length"],"ok":3,"why":"σ = −EαΔT.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy"},{"type":"mc","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"A 25 mm steel bar, 1.5 m long, carries 60 kN (E = 200 GPa). It stretches about…","ok":0,"why":"60,000 × 1500/(490.9 × 200,000)","src":"https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus","srcName":"OpenStax University Physics Volume 1, 12.3","opts":["0.92 mm","9.2 mm","0.09 mm","1.84 mm"]},{"type":"mc","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"An aluminum segment (A = 400 mm², L = 1 m, E = 70 GPa) and a steel segment (A = 200 mm², L = 0.5 m, E = 200 GPa) carry 20 kN in series. The total stretch is about…","ok":0,"why":"0.714 + 0.250 = 0.964 mm","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy","opts":["0.96 mm","0.71 mm","0.25 mm","1.21 mm"]},{"type":"mc","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"A fully restrained steel bar (E = 200 GPa, α = 12 × 10⁻⁶ /°C) warms by 40 °C. Its stress is…","ok":2,"why":"σ = EαΔT = 200,000 × 12 × 10⁻⁶ × 40","src":"https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion","srcName":"OpenStax University Physics 2, 1.3","opts":["480 MPa compression","0","96 MPa compression","96 MPa tension"]},{"type":"mc","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"A restrained aluminum bar (E = 70 GPa, α = 23 × 10⁻⁶ /°C) warms by 30 °C. Its stress is about…","ok":3,"why":"70,000 × 23 × 10⁻⁶ × 30 = 48.3 MPa","src":"https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion","srcName":"OpenStax University Physics 2, 1.3","opts":["48 MPa tension","21 MPa compression","161 MPa compression","48 MPa compression"]},{"type":"mc","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"A bar fixed at both ends takes 30 kN at one third of its length from the left end. The left wall takes…","ok":3,"why":"R<sub>L</sub> = P(L − a)/L = 30 × 2/3: the shorter, stiffer piece takes more.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy","opts":["10 kN","15 kN","30 kN","20 kN"]},{"type":"mc","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"A 2 m steel rail has a 1 mm gap at its end. The temperature rise that closes the gap is about…","ok":0,"why":"ΔT = δ/(αL) = 1/(12 × 10⁻⁶ × 2000) = 41.7 °C","src":"https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion","srcName":"OpenStax University Physics 2, 1.3","opts":["42 °C","83 °C","21 °C","12 °C"]},{"type":"tf","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"A statically indeterminate bar can be solved with equilibrium alone.","ok":false,"why":"It needs compatibility and the force–deformation law as well.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy"},{"type":"tf","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"Free thermal expansion causes no stress.","ok":true,"why":"Stress appears only when something stops the bar from moving.","src":"https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion","srcName":"OpenStax University Physics 2, 1.3"},{"type":"mc","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"The axial stiffness of a bar is…","ok":1,"why":"k = P/δ = AE/L","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy","opts":["A/(EL)","AE/L","PL/(AE)","EL/A"]},{"type":"mc","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"Doubling a bar’s diameter (same load) changes δ by a factor of…","ok":2,"why":"Area grows as d², so δ = PL/(AE) falls to a quarter.","src":"https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis","srcName":"OpenStax University Physics 1, 1.4","opts":["2","4","1/4","1/2"]},{"type":"mc","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"In a stepped bar the internal force in each segment is found by…","ok":1,"why":"Cut through the segment and balance the free-body diagram of one side.","src":"https://openstax.org/books/university-physics-volume-1/pages/5-7-drawing-free-body-diagrams","srcName":"OpenStax University Physics 1, 5.7","opts":["compatibility alone","cutting each segment and using equilibrium","dividing the load by the number of segments","the largest area"]},{"type":"mc","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"A stress concentration factor K means the peak stress at a hole or notch is…","ok":2,"why":"σ<sub>max</sub> = K σ<sub>avg</sub>; K near 3 is typical for a small round hole in a wide plate.","src":"https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus","srcName":"OpenStax University Physics Volume 1, 12.3","opts":["unchanged","zero","K times the average","the average divided by K"]},{"type":"tf","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"A copper bar and a steel bar bonded side by side and heated together end up with stress in both.","ok":true,"why":"Copper wants to grow more than steel; each holds the other back, so one is in compression and the other in tension.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy"},{"type":"mc","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"Compatibility for a bar fixed at both ends says…","ok":0,"why":"Neither end can move, so the stretches of the pieces must add to zero.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy","opts":["the total change in length is zero","the reactions are equal","the stress is zero","the strain is constant"]},{"type":"mc","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"The strain from a temperature change alone is…","ok":3,"why":"ε<sub>T</sub> = αΔT, with no stress if the bar is free.","src":"https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion","srcName":"OpenStax University Physics 2, 1.3","opts":["σ/E","PL/(AE)","νε","αΔT"]},{"type":"mc","topic":"Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress","q":"A bar shortens 0.5 mm under load and lengthens 0.3 mm from heating. Its net change is…","ok":2,"why":"Add with signs: −0.5 + 0.3 = −0.2 mm.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy","opts":["0.2 mm longer","0.8 mm longer","0.2 mm shorter","0.8 mm shorter"]}],"cards":[{"f":"Axial deformation","b":"δ = PL/(AE)."},{"f":"Stepped bar","b":"Add PL/(AE) for each segment."},{"f":"Compatibility","b":"Deformations must fit together."},{"f":"Thermal strain","b":"αΔT."},{"f":"Thermal stress","b":"σ = −EαΔT if fully held."},{"f":"Stress concentration","b":"σ<sub>max</sub> = Kσ<sub>avg</sub>."},{"f":"Flexibility","b":"f = L/(AE): the stretch per newton"},{"f":"Axial stiffness","b":"k = AE/L"},{"f":"Statically indeterminate","b":"More unknown reactions than equilibrium equations"},{"f":"Force–deformation law","b":"Links each member’s force to its stretch: δ = PL/(AE)"},{"f":"Fixed–fixed bar with a load","b":"R<sub>L</sub> = P(L − a)/L,  R<sub>R</sub> = Pa/L"},{"f":"Expansion joints","b":"Gaps that let bridges and rails grow without stress"},{"f":"Partly restrained heating","b":"A gap or a flexible support lowers the stress below EαΔT"},{"f":"Closing a gap","b":"Free expansion until the gap closes; stress only after that"},{"f":"Superposition for axial loads","b":"Add the stretches from each load (and from temperature) acting alone"},{"f":"Sign convention","b":"Tension and lengthening positive; compression and shortening negative"},{"f":"Steel α","b":"About 12 × 10⁻⁶ per °C"},{"f":"Aluminum α","b":"About 23 × 10⁻⁶ per °C"},{"f":"Hole in a wide plate","b":"Peak stress about 3 times the average"},{"f":"Bimetal members","b":"Different α: heating puts one material in tension and the other in compression"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "Doubling the length of a bar (same load and area) makes δ…",
+      "opts": [
+        "half",
+        "the same",
+        "four times",
+        "double"
+      ],
+      "ok": 3,
+      "why": "δ ∝ L.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy"
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "A restrained bar that is heated is in…",
+      "opts": [
+        "tension",
+        "compression",
+        "no stress",
+        "shear only"
+      ],
+      "ok": 1,
+      "why": "The supports push back.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy"
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "Statically indeterminate problems need…",
+      "opts": [
+        "no free-body diagram",
+        "only equilibrium",
+        "dynamics",
+        "compatibility of deformations"
+      ],
+      "ok": 3,
+      "why": "More unknowns than equilibrium equations.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy"
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "Thermal stress in a fully restrained bar does not depend on…",
+      "opts": [
+        "its length",
+        "ΔT",
+        "α",
+        "E"
+      ],
+      "ok": 0,
+      "why": "σ = −EαΔT.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy"
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "A 25 mm steel bar, 1.5 m long, carries 60 kN (E = 200 GPa). It stretches about…",
+      "ok": 3,
+      "why": "60,000 × 1500/(490.9 × 200,000)",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3",
+      "opts": [
+        "0.09 mm",
+        "9.2 mm",
+        "1.84 mm",
+        "0.92 mm"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "An aluminum segment (A = 400 mm², L = 1 m, E = 70 GPa) and a steel segment (A = 200 mm², L = 0.5 m, E = 200 GPa) carry 20 kN in series. The total stretch is about…",
+      "ok": 1,
+      "why": "0.714 + 0.250 = 0.964 mm",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy",
+      "opts": [
+        "0.71 mm",
+        "0.96 mm",
+        "1.21 mm",
+        "0.25 mm"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "A fully restrained steel bar (E = 200 GPa, α = 12 × 10⁻⁶ /°C) warms by 40 °C. Its stress is…",
+      "ok": 0,
+      "why": "σ = EαΔT = 200,000 × 12 × 10⁻⁶ × 40",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion",
+      "srcName": "OpenStax University Physics 2, 1.3",
+      "opts": [
+        "96 MPa compression",
+        "480 MPa compression",
+        "96 MPa tension",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "A restrained aluminum bar (E = 70 GPa, α = 23 × 10⁻⁶ /°C) warms by 30 °C. Its stress is about…",
+      "ok": 2,
+      "why": "70,000 × 23 × 10⁻⁶ × 30 = 48.3 MPa",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion",
+      "srcName": "OpenStax University Physics 2, 1.3",
+      "opts": [
+        "21 MPa compression",
+        "48 MPa tension",
+        "48 MPa compression",
+        "161 MPa compression"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "A bar fixed at both ends takes 30 kN at one third of its length from the left end. The left wall takes…",
+      "ok": 1,
+      "why": "R<sub>L</sub> = P(L − a)/L = 30 × 2/3: the shorter, stiffer piece takes more.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy",
+      "opts": [
+        "10 kN",
+        "20 kN",
+        "30 kN",
+        "15 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "A 2 m steel rail has a 1 mm gap at its end. The temperature rise that closes the gap is about…",
+      "ok": 2,
+      "why": "ΔT = δ/(αL) = 1/(12 × 10⁻⁶ × 2000) = 41.7 °C",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion",
+      "srcName": "OpenStax University Physics 2, 1.3",
+      "opts": [
+        "83 °C",
+        "12 °C",
+        "42 °C",
+        "21 °C"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "What additional relation is needed to solve a statically indeterminate axial-bar problem?",
+      "ok": 0,
+      "why": "The extra relations describe the material response and how the connected parts move together.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy",
+      "opts": [
+        "Deformation compatibility, together with a force–deformation law",
+        "An assumption that every reaction vanishes",
+        "Only a new equilibrium equation about the same axis",
+        "Only an additional units conversion"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "A homogeneous bar is heated uniformly and is free to expand. What thermal stress develops in this ideal model?",
+      "ok": 2,
+      "why": "The bar can undergo its free thermal strain without an opposing reaction.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion",
+      "srcName": "OpenStax University Physics 2, 1.3",
+      "opts": [
+        "Tensile stress EαΔT",
+        "Compressive stress of magnitude EαΔT",
+        "Zero",
+        "Alternating tension and compression along its length"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "The axial stiffness of a bar is…",
+      "ok": 1,
+      "why": "k = P/δ = AE/L",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy",
+      "opts": [
+        "EL/A",
+        "AE/L",
+        "PL/(AE)",
+        "A/(EL)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "Doubling a bar’s diameter (same load) changes δ by a factor of…",
+      "ok": 0,
+      "why": "Area grows as d², so δ = PL/(AE) falls to a quarter.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis",
+      "srcName": "OpenStax University Physics 1, 1.4",
+      "opts": [
+        "1/4",
+        "2",
+        "4",
+        "1/2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "In a stepped bar the internal force in each segment is found by…",
+      "ok": 2,
+      "why": "Cut through the segment and balance the free-body diagram of one side.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/5-7-drawing-free-body-diagrams",
+      "srcName": "OpenStax University Physics 1, 5.7",
+      "opts": [
+        "compatibility alone",
+        "the largest area",
+        "cutting each segment and using equilibrium",
+        "dividing the load by the number of segments"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "A stress concentration factor K means the peak stress at a hole or notch is…",
+      "ok": 2,
+      "why": "σ<sub>max</sub> = K σ<sub>avg</sub>; K near 3 is typical for a small round hole in a wide plate.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3",
+      "opts": [
+        "zero",
+        "unchanged",
+        "K times the average",
+        "the average divided by K"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "Two straight bars of different thermal expansion coefficients are joined between common rigid plates that can translate but not rotate. Uniform heating is applied with no external net axial load. What happens?",
+      "ok": 3,
+      "why": "Compatibility enforces a common extension. Free-expansion mismatch produces equal and opposite internal forces with no external axial load.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy",
+      "opts": [
+        "Both bars are in compression",
+        "Both are stress-free despite unequal free expansion",
+        "Both bars are in tension",
+        "The bar with larger free expansion is compressed and the other is in tension"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "Compatibility for a bar fixed at both ends says…",
+      "ok": 3,
+      "why": "Neither end can move, so the stretches of the pieces must add to zero.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy",
+      "opts": [
+        "the stress is zero",
+        "the strain is constant",
+        "the reactions are equal",
+        "the total change in length is zero"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "The strain from a temperature change alone is…",
+      "ok": 0,
+      "why": "ε<sub>T</sub> = αΔT, with no stress if the bar is free.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion",
+      "srcName": "OpenStax University Physics 2, 1.3",
+      "opts": [
+        "αΔT",
+        "PL/(AE)",
+        "σ/E",
+        "νε"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Axially Loaded Members: Deformation, Indeterminate Bars and Thermal Stress",
+      "q": "A bar shortens 0.5 mm under load and lengthens 0.3 mm from heating. Its net change is…",
+      "ok": 1,
+      "why": "Add with signs: −0.5 + 0.3 = −0.2 mm.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec7/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 7: Force-deformation relationships and static indeterminacy",
+      "opts": [
+        "0.2 mm longer",
+        "0.2 mm shorter",
+        "0.8 mm longer",
+        "0.8 mm shorter"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Series bar compatibility",
+      "b": "Changes in length of collinear segments add algebraically between their end points."
+    },
+    {
+      "f": "Stepped bar",
+      "b": "Add PL/(AE) for each segment."
+    },
+    {
+      "f": "Compatibility",
+      "b": "Deformations must fit together."
+    },
+    {
+      "f": "Thermal strain",
+      "b": "αΔT."
+    },
+    {
+      "f": "Thermal stress",
+      "b": "σ = −EαΔT if fully held."
+    },
+    {
+      "f": "Stress concentration",
+      "b": "σ<sub>max</sub> = Kσ<sub>avg</sub>."
+    },
+    {
+      "f": "Flexibility of a prismatic axial bar",
+      "b": "L/(EA), with units displacement per unit force."
+    },
+    {
+      "f": "Axial stiffness",
+      "b": "k = AE/L"
+    },
+    {
+      "f": "Statically indeterminate",
+      "b": "More unknown reactions than equilibrium equations"
+    },
+    {
+      "f": "Force sign in axial deformation",
+      "b": "A negative axial force produces a shortening in the linear tensile-positive convention."
+    },
+    {
+      "f": "Redundant axial end reaction",
+      "b": "Introduce it as an unknown and enforce the prescribed total change in length."
+    },
+    {
+      "f": "Expansion joints",
+      "b": "Gaps that let bridges and rails grow without stress"
+    },
+    {
+      "f": "Direction of a restraint force during heating",
+      "b": "A passive axial restraint resisting free expansion generally pushes back in compression."
+    },
+    {
+      "f": "Closing a gap",
+      "b": "Free expansion until the gap closes; stress only after that"
+    },
+    {
+      "f": "Superposition for axial loads",
+      "b": "Add the stretches from each load (and from temperature) acting alone"
+    },
+    {
+      "f": "Sign convention",
+      "b": "Tension and lengthening positive; compression and shortening negative"
+    },
+    {
+      "f": "Steel α",
+      "b": "About 12 × 10⁻⁶ per °C"
+    },
+    {
+      "f": "Aluminum α",
+      "b": "About 23 × 10⁻⁶ per °C"
+    },
+    {
+      "f": "Stress concentration factor",
+      "b": "Elastic local peak stress divided by the stated nominal reference stress."
+    },
+    {
+      "f": "Bimetal members",
+      "b": "Different α: heating puts one material in tension and the other in compression"
+    }
+  ]
+}

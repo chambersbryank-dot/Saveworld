@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"dM/dx equals…","opts":["w","V","N","0"],"ok":1,"why":"Moment–shear relation.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4"},{"type":"mc","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"A point load causes a jump in…","opts":["M","V","both","neither"],"ok":1,"why":"Shear jumps by the load.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4"},{"type":"mc","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"M<sub>max</sub> for a simply supported beam with uniform w over L:","opts":["wL/2","wL²/2","wL²/8","wL³/12"],"ok":2,"why":"Classic result.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4"},{"type":"mc","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"Halving a cable’s sag makes H…","opts":["half","the same","double","four times"],"ok":2,"why":"H ∝ 1/s.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4"},{"type":"mc","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"A 6 m simple beam carries 4 kN/m along its length. Each reaction is…","ok":1,"why":"wL/2 = 4 × 6/2","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["4 kN","12 kN","24 kN","6 kN"]},{"type":"mc","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"…and its largest moment is…","ok":2,"why":"wL²/8 = 4 × 36/8","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["12 kN·m","72 kN·m","18 kN·m","36 kN·m"]},{"type":"mc","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"An 8 m simple beam has 10 kN at mid-span. M<sub>max</sub> is…","ok":3,"why":"PL/4 = 10 × 8/4","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["40 kN·m","10 kN·m","80 kN·m","20 kN·m"]},{"type":"mc","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"A 4 m cantilever carries 2 kN/m along its length. The moment at the wall has size…","ok":0,"why":"wL²/2 = 2 × 16/2 = 16 kN·m","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["16 kN·m","8 kN·m","32 kN·m","4 kN·m"]},{"type":"tf","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"The bending moment is largest where the shear force crosses zero.","ok":true,"why":"dM/dx = V, so M has a peak (or valley) where V = 0.","src":"https://engineeringstatics.org/VM_relations.html","srcName":"Engineering Statics: Open and Interactive, 8.5"},{"type":"mc","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"A couple applied at a point on a beam causes a jump in…","ok":2,"why":"A couple changes M suddenly but not V.","src":"https://engineeringstatics.org/VM_relations.html","srcName":"Engineering Statics: Open and Interactive, 8.5","opts":["the load","neither diagram","the moment diagram","the shear diagram"]},{"type":"mc","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"Under a uniform load, the moment diagram is…","ok":3,"why":"V is linear, so its integral M is quadratic.","src":"https://engineeringstatics.org/VM_relations.html","srcName":"Engineering Statics: Open and Interactive, 8.5","opts":["a straight line","constant","a cubic","a parabola"]},{"type":"mc","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"With no load between two points, the shear diagram there is…","ok":0,"why":"dV/dx = −w = 0","src":"https://engineeringstatics.org/VM_relations.html","srcName":"Engineering Statics: Open and Interactive, 8.5","opts":["constant (flat)","linear","a parabola","zero always"]},{"type":"tf","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"Under the usual sign convention, positive bending moment makes a beam sag into a “smile”.","ok":true,"why":"Top fibers squeezed, bottom fibers stretched.","src":"https://engineeringstatics.org/VM_sign_convention.html","srcName":"Engineering Statics: Open and Interactive, 8.2"},{"type":"mc","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"The change in moment between two points equals…","ok":2,"why":"ΔM = ∫V dx","src":"https://engineeringstatics.org/VM_relations.html","srcName":"Engineering Statics: Open and Interactive, 8.5","opts":["the shear at the second point","zero","the area under the shear diagram between them","the load at the second point"]},{"type":"mc","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"A cable spans 100 m with a 10 m sag and carries 10 kN/m along the span. Its horizontal tension is…","ok":3,"why":"H = wL²/(8h) = 10 × 10,000/80 = 1,250 kN","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["125 kN","12,500 kN","500 kN","1,250 kN"]},{"type":"mc","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"A cable’s largest tension is at…","ok":0,"why":"The horizontal part H is constant; the vertical part grows toward the supports.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["the supports, where it is steepest","the lowest point","mid-span always","anywhere: it is constant"]},{"type":"tf","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"Internal forces are found with the same equilibrium equations as reactions.","ok":true,"why":"Cut the member; the cut piece is a free body in equilibrium.","src":"https://engineeringstatics.org/Chapter_08-internal-forces.html","srcName":"Engineering Statics: Open and Interactive, 8.1"},{"type":"mc","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"In the Try it, the shear just to the right of the 20 kN load is…","ok":2,"why":"14 − 20 = −6 kN, matching the right reaction","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["−20 kN","0 kN","−6 kN","14 kN"]},{"type":"mc","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"At a simple support with no applied couple, the bending moment is…","ok":3,"why":"A pin or roller cannot resist a moment.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["the largest","equal to the reaction","undefined","zero"]},{"type":"mc","topic":"Internal Forces: Shear and Bending-Moment Diagrams, and Cables","q":"Engineers draw shear and moment diagrams mainly to…","ok":0,"why":"The largest V and M set the beam size and its weakest points.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["find where and how much a beam must resist, to size it","find the support reactions only","measure deflection directly","replace the free-body diagram"]}],"cards":[{"f":"Internal forces","b":"N, V and M at a cut."},{"f":"dV/dx = −w","b":"Load sets the slope of shear."},{"f":"dM/dx = V","b":"Shear sets the slope of moment."},{"f":"M<sub>max</sub>","b":"Where V = 0 or jumps."},{"f":"wL²/8","b":"Maximum moment, uniform load, simple span."},{"f":"Parabolic cable","b":"H = wL²/(8s)."},{"f":"Internal forces in a beam","b":"Axial force N, shear V and bending moment M at a cut"},{"f":"Load–shear relation","b":"dV/dx = −w"},{"f":"Shear–moment relation","b":"dM/dx = V"},{"f":"Point load effect","b":"A jump in V equal to the load"},{"f":"Applied couple effect","b":"A jump in M equal to the couple"},{"f":"Uniform load shapes","b":"V linear, M parabolic"},{"f":"Simple beam, central point load","b":"M<sub>max</sub> = PL/4"},{"f":"Cantilever, tip load","b":"M<sub>max</sub> = PL at the wall"},{"f":"Cantilever, uniform load","b":"M<sub>max</sub> = wL²/2 at the wall"},{"f":"Sign convention for M","b":"Positive bends the beam into a smile"},{"f":"Ends of a simple beam","b":"M = 0 at pins and rollers"},{"f":"Cable horizontal tension","b":"H = wL²/(8h)"},{"f":"Cable maximum tension","b":"At the supports, where the slope is steepest"},{"f":"Section-cut method","b":"Cut at x, keep one side, solve for V(x) and M(x)"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "dM/dx equals…",
+      "opts": [
+        "N",
+        "V",
+        "w",
+        "0"
+      ],
+      "ok": 1,
+      "why": "Moment–shear relation.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "A point load causes a jump in…",
+      "opts": [
+        "both",
+        "V",
+        "neither",
+        "M"
+      ],
+      "ok": 1,
+      "why": "Shear jumps by the load.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "What is the maximum bending moment for a simple span of length L with uniform downward load w per unit length over the whole span?",
+      "opts": [
+        "wL²/8",
+        "wL³/12",
+        "wL/2",
+        "wL²/2"
+      ],
+      "ok": 0,
+      "why": "Classic result.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "For a cable with level supports and uniform vertical load per horizontal metre, what happens to H if its sag is halved but span and load intensity are unchanged?",
+      "opts": [
+        "double",
+        "half",
+        "the same",
+        "four times"
+      ],
+      "ok": 0,
+      "why": "H ∝ 1/s.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "A 6 m simple beam carries 4 kN/m along its length. Each reaction is…",
+      "ok": 2,
+      "why": "wL/2 = 4 × 6/2",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "6 kN",
+        "24 kN",
+        "12 kN",
+        "4 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "A 6 m simple beam carries a 4 kN/m uniform downward load over its entire span. What is its maximum bending moment?",
+      "ok": 2,
+      "why": "wL²/8 = 4 × 36/8",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "12 kN·m",
+        "36 kN·m",
+        "18 kN·m",
+        "72 kN·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "An 8 m simple beam has 10 kN at mid-span. M<sub>max</sub> is…",
+      "ok": 3,
+      "why": "PL/4 = 10 × 8/4",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "10 kN·m",
+        "80 kN·m",
+        "40 kN·m",
+        "20 kN·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "A 4 m cantilever carries 2 kN/m downward over its whole length. What is the magnitude of the wall moment?",
+      "ok": 2,
+      "why": "wL²/2 = 2 × 16/2 = 16 kN·m",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "32 kN·m",
+        "4 kN·m",
+        "16 kN·m",
+        "8 kN·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "On a smooth part of a bending-moment diagram, shear changes from positive to negative at x = a. What occurs there?",
+      "ok": 0,
+      "why": "The slope dM/dx equals V. A positive-to-negative slope change produces a local maximum.",
+      "src": "https://engineeringstatics.org/VM_relations.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.5",
+      "opts": [
+        "A local maximum of bending moment",
+        "An automatic jump in bending moment",
+        "A point where the bending moment must be zero",
+        "A local minimum of bending moment"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "A couple applied at a point on a beam causes a jump in…",
+      "ok": 3,
+      "why": "A couple changes M suddenly but not V.",
+      "src": "https://engineeringstatics.org/VM_relations.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.5",
+      "opts": [
+        "the shear diagram",
+        "the load",
+        "neither diagram",
+        "the moment diagram"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "Under a uniform load, the moment diagram is…",
+      "ok": 3,
+      "why": "V is linear, so its integral M is quadratic.",
+      "src": "https://engineeringstatics.org/VM_relations.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.5",
+      "opts": [
+        "constant",
+        "a cubic",
+        "a straight line",
+        "a parabola"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "With no load between two points, the shear diagram there is…",
+      "ok": 3,
+      "why": "dV/dx = −w = 0",
+      "src": "https://engineeringstatics.org/VM_relations.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.5",
+      "opts": [
+        "a parabola",
+        "zero always",
+        "linear",
+        "constant (flat)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "Under the usual sagging-positive convention, which fibers are in compression in pure bending with positive moment?",
+      "ok": 1,
+      "why": "A positive sagging moment curves the beam into a smile; the top fibers shorten.",
+      "src": "https://engineeringstatics.org/VM_sign_convention.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.2",
+      "opts": [
+        "Bottom fibers",
+        "Top fibers",
+        "Only fibers on the neutral axis",
+        "All fibers equally"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "If no concentrated couple lies between two section cuts, what equals the signed change in their bending moments?",
+      "ok": 2,
+      "why": "Integrate dM/dx = V over the interval. Excluding applied couples means there is no moment jump to add.",
+      "src": "https://engineeringstatics.org/VM_relations.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.5",
+      "opts": [
+        "The total applied force at the second cut",
+        "The shear value at the second cut",
+        "The signed area under the shear diagram between them",
+        "The total area under the moment diagram"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "A cable between level supports spans 100 m with 10 m of sag. It carries a uniform downward load of 10 kN per horizontal metre. Find the horizontal tension component.",
+      "ok": 0,
+      "why": "H = wL²/(8h) = 10 × 10,000/80 = 1,250 kN",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "1,250 kN",
+        "125 kN",
+        "12,500 kN",
+        "500 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "For a cable between level supports under uniform vertical load per horizontal metre, where is the tension largest?",
+      "ok": 1,
+      "why": "The horizontal part H is constant; the vertical part grows toward the supports.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "anywhere: it is constant",
+        "the supports, where it is steepest",
+        "the lowest point",
+        "mid-span always"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "After cutting a loaded beam, how are the internal forces on one exposed section found?",
+      "ok": 2,
+      "why": "The exposed forces and moment act as external loads on that free-body diagram; balance them with the other loads and reactions.",
+      "src": "https://engineeringstatics.org/Chapter_08-internal-forces.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.1",
+      "opts": [
+        "Apply equilibrium only to the complete uncut beam",
+        "Set all section resultants to zero at every cut",
+        "Apply equilibrium to the isolated piece, with section resultants included",
+        "Compute the section resultants using only the section’s area"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "A simply supported beam has a 14 kN upward left reaction. With no intervening loads, a 20 kN downward point load is crossed from left to right. What is the shear immediately to the right?",
+      "ok": 0,
+      "why": "The downward point force changes the shear by −20 kN: 14 − 20 = −6 kN.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "−6 kN",
+        "14 kN",
+        "−20 kN",
+        "0 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "At a pin or roller at the end of a simple span, with no applied end couple, what is the end bending moment?",
+      "ok": 1,
+      "why": "There is no end couple, so the end moment vanishes. The shear there need not vanish.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "Equal to the support reaction",
+        "Zero",
+        "Necessarily the largest in the span",
+        "Undefined"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Forces: Shear and Bending-Moment Diagrams, and Cables",
+      "q": "Engineers draw shear and moment diagrams mainly to…",
+      "ok": 3,
+      "why": "The diagrams identify internal force and moment demand. Capacity also depends on the section, material and failure mode.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "measure deflection directly",
+        "replace the free-body diagram",
+        "find the support reactions only",
+        "find where and how much a beam must resist, to size it"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Section resultants",
+      "b": "Axial force, transverse shear and bending moment represent the internal actions on a planar cut."
+    },
+    {
+      "f": "Unloaded span: shear shape",
+      "b": "With w = 0 over a span, shear is constant there even if its value is nonzero."
+    },
+    {
+      "f": "Constant nonzero shear: moment shape",
+      "b": "Moment is linear with nonzero slope."
+    },
+    {
+      "f": "Interior moment extrema",
+      "b": "Check zero or sign changes of shear and also inspect discontinuities and endpoints."
+    },
+    {
+      "f": "Simple beam: symmetric uniform load",
+      "b": "The largest moment occurs at the midpoint when the full span carries a uniform load."
+    },
+    {
+      "f": "Parabolic-cable assumption",
+      "b": "A flexible cable is parabolic under a uniform vertical load per horizontal metre, not under self-weight alone."
+    },
+    {
+      "f": "Opposing faces of a beam cut",
+      "b": "Section forces and moments on the two free bodies are equal and opposite."
+    },
+    {
+      "f": "Load–shear relation",
+      "b": "dV/dx = −w"
+    },
+    {
+      "f": "Shear–moment relation",
+      "b": "dM/dx = V"
+    },
+    {
+      "f": "Point load effect",
+      "b": "A jump in V equal to the load"
+    },
+    {
+      "f": "Applied couple effect",
+      "b": "A jump in M equal to the couple"
+    },
+    {
+      "f": "Uniform load shapes",
+      "b": "V linear, M parabolic"
+    },
+    {
+      "f": "Simple beam, central point load",
+      "b": "M<sub>max</sub> = PL/4"
+    },
+    {
+      "f": "Cantilever, tip load",
+      "b": "M<sub>max</sub> = PL at the wall"
+    },
+    {
+      "f": "Cantilever, uniform load",
+      "b": "M<sub>max</sub> = wL²/2 at the wall"
+    },
+    {
+      "f": "Sign convention for M",
+      "b": "Positive bends the beam into a smile"
+    },
+    {
+      "f": "Ends of a simple beam",
+      "b": "M = 0 at pins and rollers"
+    },
+    {
+      "f": "Cable horizontal tension",
+      "b": "H = wL²/(8h)"
+    },
+    {
+      "f": "Cable maximum tension",
+      "b": "At the supports, where the slope is steepest"
+    },
+    {
+      "f": "Section-cut method",
+      "b": "Cut at x, keep one side, solve for V(x) and M(x)"
+    }
+  ]
+}

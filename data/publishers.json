@@ -1,5 +1,5 @@
 {
-  "_doc": "Organizations that publish Saving Planets materials, shown on the About page (Publishing milestones, #milestones). Owner rule Dec 15 2026: add an organization only after Chief of Staff has verified a live public listing there. Fields: organization, description (a one-line BLUF about the organization, about 35-45 characters so it fits one line on a card, from its own site; all six languages en, fr, es, ar, it, he), url (the organization's site), kinds (\"courses\" = Courses (Study Guides), \"teacher_sheets\" = Teacher Sheets), first_verified and last_verified (YYYY-MM-DD). After editing, run python3 scripts/build-published.py (the weekly build also runs it).",
+  "_doc": "Organizations that publish Saving Planets materials, shown on the About page (Publishing milestones, #milestones). Owner rule Dec 15 2026: add an organization only after Chief of Staff has verified a live public listing there. Fields: organization, description (a one-line BLUF about the organization, about 35-45 characters so it fits one line on a card, from its own site; all six languages en, fr, es, ar, it, he), url (the organization's site), kinds (\"courses\" = Courses (Study Guides), \"teacher_sheets\" = Teacher Sheets), languages (verified live language codes only: en, fr, es, ar, it, he), first_verified and last_verified (YYYY-MM-DD). After editing, run python3 scripts/build-published.py (the weekly build also runs it).",
   "publishers": [
     {
       "organization": "OER Commons",
@@ -15,8 +15,11 @@
       "kinds": [
         "courses"
       ],
+      "languages": [
+        "en"
+      ],
       "first_verified": "2026-11-19",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-18"
     },
     {
       "organization": "MERLOT",
@@ -30,10 +33,14 @@
       },
       "url": "https://www.merlot.org/",
       "kinds": [
+        "courses",
         "teacher_sheets"
       ],
+      "languages": [
+        "en"
+      ],
       "first_verified": "2026-12-15",
-      "last_verified": "2026-12-15"
+      "last_verified": "2026-12-18"
     },
     {
       "organization": "NCASE",
@@ -50,11 +57,14 @@
         "courses",
         "teacher_sheets"
       ],
+      "languages": [
+        "en"
+      ],
       "first_verified": "2026-12-15",
-      "last_verified": "2026-12-15"
+      "last_verified": "2026-12-18"
     },
     {
-      "organization": "Tes",
+      "organization": "TES",
       "description": {
         "en": "Teaching resources for the world’s teachers",
         "fr": "Ressources pour les enseignants du monde",
@@ -67,8 +77,11 @@
       "kinds": [
         "teacher_sheets"
       ],
+      "languages": [
+        "en"
+      ],
       "first_verified": "2026-12-16",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-18"
     },
     {
       "organization": "QUBES",
@@ -84,8 +97,133 @@
       "kinds": [
         "teacher_sheets"
       ],
+      "languages": [
+        "en"
+      ],
       "first_verified": "2026-12-16",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-18"
+    },
+    {
+      "organization": "NAAEE eePRO",
+      "description": {
+        "en": "Environmental education educators’ network",
+        "fr": "Réseau des éducateurs à l’environnement",
+        "es": "Red de educadores para la educación ambiental",
+        "ar": "شبكة المعلمين في مجال التربية البيئية",
+        "it": "Rete di educatori dell’educazione ambientale",
+        "he": "רשת מקצועית של מחנכים לחינוך סביבתי"
+      },
+      "url": "https://eepro.naaee.org/",
+      "kinds": [
+        "teacher_sheets"
+      ],
+      "languages": [
+        "en"
+      ],
+      "first_verified": "2026-12-14",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "organization": "Zenodo",
+      "description": {
+        "en": "CERN’s open research and lesson repository",
+        "fr": "Dépôt ouvert de recherche et de cours du CERN",
+        "es": "Repositorio CERN de investigación y lecciones",
+        "ar": "مستودع الأبحاث والدروس المفتوح من CERN",
+        "it": "Archivio aperto del CERN di ricerca e lezioni",
+        "he": "המאגר הפתוח של CERN למחקר ולשיעורים"
+      },
+      "url": "https://zenodo.org/",
+      "kinds": [
+        "teacher_sheets"
+      ],
+      "languages": [
+        "en"
+      ],
+      "first_verified": "2026-12-18",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "organization": "Arab Educators",
+      "description": {
+        "en": "Arabic teachers’ open resource network",
+        "fr": "Ressources ouvertes pour enseignants arabes",
+        "es": "Red abierta de recursos para docentes árabes",
+        "ar": "شبكة المعلمين العرب للموارد المفتوحة",
+        "it": "Rete aperta di risorse per docenti arabi",
+        "he": "רשת המורים הערבים למשאבי הוראה פתוחים"
+      },
+      "url": "https://arabeducators.com/",
+      "kinds": [
+        "teacher_sheets"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "first_verified": "2026-12-16",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "organization": "Internet Archive",
+      "description": {
+        "en": "Non-profit digital library of free educational texts",
+        "fr": "Bibliothèque numérique à but non lucratif de textes éducatifs gratuits",
+        "es": "Biblioteca digital sin fines de lucro de textos educativos gratuitos",
+        "ar": "مكتبة رقمية غير ربحية للنصوص التعليمية المجانية",
+        "it": "Biblioteca digitale senza scopo di lucro di testi educativi gratuiti",
+        "he": "ספרייה דיגיטלית ללא מטרות רווח של טקסטים חינוכיים חינמיים"
+      },
+      "url": "https://archive.org/details/@savingplanets",
+      "kinds": [
+        "courses",
+        "teacher_sheets"
+      ],
+      "languages": [
+        "en"
+      ],
+      "first_verified": "2026-12-18",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "organization": "eduki",
+      "description": {
+        "en": "European teacher resource marketplace",
+        "fr": "Marché européen de ressources pédagogiques",
+        "es": "Mercado europeo de recursos docentes",
+        "ar": "سوق أوروبي لموارد المعلمين",
+        "it": "Mercato europeo di risorse didattiche",
+        "he": "שוק אירופי למשאבי הוראה"
+      },
+      "url": "https://eduki.com/",
+      "kinds": [
+        "teacher_sheets"
+      ],
+      "languages": [
+        "it",
+        "es"
+      ],
+      "first_verified": "2026-12-19",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "organization": "Didactalia",
+      "description": {
+        "en": "Spanish-speaking open learning community",
+        "fr": "Communauté d’apprentissage hispanophone",
+        "es": "Comunidad abierta de aprendizaje en español",
+        "ar": "مجتمع تعلّم مفتوح للناطقين بالإسبانية",
+        "it": "Comunità aperta di studio in spagnolo",
+        "he": "קהילת למידה פתוחה לדוברי ספרדית"
+      },
+      "url": "https://didactalia.net/en/community/materialeducativo/",
+      "kinds": [
+        "courses"
+      ],
+      "languages": [
+        "es"
+      ],
+      "first_verified": "2026-12-19",
+      "last_verified": "2026-12-19"
     }
   ],
   "_doc_listed": "Listed (not published): platforms that list Saving Planets itself. Shown as one plain line under the cards on About. Fields: organization, url, note (six languages, what is listed), last_verified.",
@@ -101,35 +239,145 @@
         "it": "elenca Saving Planets come servizio",
         "he": "מציגה את Saving Planets כשירות"
       },
-      "last_verified": "2026-12-15"
+      "last_verified": "2026-12-18"
     }
   ],
-  "_doc_outreach": "Outreach underway (owner rule Dec 15 2026): organizations we have submitted to and are waiting on. Never shown as published. Move an organization to publishers only after Chief of Staff verifies its live public listing. Fields: organization, region (uk, us, europe, canada; add others to REGIONS in scripts/build-published.py), status (optional, six languages; default \"Submitted, awaiting review\"), url (optional, the organization's site, add only once checked), last_checked (YYYY-MM-DD; the build warns after 30 days). Not on the public page until submitted: Teach Earth, Teachers Pay Teachers, NAAEE eePRO.",
+  "_doc_outreach": "Outreach Underway (owner rule Dec 15 2026): organizations we have submitted to and are waiting on. Never shown as published. Never include private contact names or emails. Move an organization to publishers only after Chief of Staff verifies its live public listing. The About list is shown A–Z by organization name (case-insensitive); scripts/build-published.py sorts it on every rebuild. Fields: organization, region (uk, us, europe, canada, mena, latam, africa; add others to REGIONS in scripts/build-published.py), status (optional, six languages; default \"Submitted, awaiting review\"), url (optional, the organization's site, add only once checked), last_checked (YYYY-MM-DD; the build warns after 30 days). Not on the public page until submitted: Teach Earth, Teachers Pay Teachers, OpenLearn Create.",
   "outreach": [
+    {
+      "organization": "AMSER",
+      "region": "us",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "ASU ClimateEd Hub",
+      "region": "us",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "CLEAN",
+      "region": "us",
+      "last_checked": "2026-12-19"
+    },
     {
       "organization": "ComPADRE",
       "region": "us",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-18"
     },
     {
-      "organization": "UC Santa Cruz Climate Teaching Resource Library",
-      "region": "us",
-      "last_checked": "2026-12-15"
+      "organization": "Comparte Idea (Universidad Iberoamericana, Mexico)",
+      "region": "latam",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "eCampusOntario Open Library",
+      "region": "canada",
+      "last_checked": "2026-12-18"
     },
     {
       "organization": "EGU Educational Resources",
       "region": "europe",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "ESA EcoEdDL",
+      "region": "us",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "FRELIP (Nigeria)",
+      "region": "africa",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "Infiniscope (ASU)",
+      "region": "us",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "Israeli university & science-teaching centers (13 institutions)",
+      "region": "mena",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "jenseigne.fr (France)",
+      "region": "europe",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "Jordan Teachers Library",
+      "region": "mena",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "Morocco university & STEM partners (CNDE/UM6P, Al Akhawayn Univ., AUF North Africa, Université Cadi Ayyad)",
+      "region": "mena",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "National Library of Israel",
+      "region": "mena",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "NCGE",
+      "region": "us",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "OER.Directory",
+      "region": "us",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "OpenStuff (Israel)",
+      "region": "mena",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "Pagestec (France)",
+      "region": "europe",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "Pavillon REN (Québec)",
+      "region": "canada",
+      "last_checked": "2026-12-18"
     },
     {
       "organization": "Reboot Education",
       "region": "uk",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-18"
     },
     {
       "organization": "Resources for Rethinking",
       "region": "canada",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "SERC Teach the Earth",
+      "region": "us",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "SIREC (Convenio Andrés Bello)",
+      "region": "latam",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "Smithsonian Learning Lab",
+      "region": "us",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "UC Santa Cruz Climate Teaching Resource Library",
+      "region": "us",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "organization": "UNESCO-IOC Ocean Literacy Portal",
+      "region": "global",
+      "last_checked": "2026-12-19"
     }
   ]
 }

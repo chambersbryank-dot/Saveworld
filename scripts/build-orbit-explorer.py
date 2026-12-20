@@ -22,7 +22,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
-V = '20261213a'
+V = '20261219-map1'
 E = lambda s: html.escape(s, quote=False)
 EA = lambda s: html.escape(s, quote=True)
 
@@ -244,6 +244,18 @@ def page_path(lang, page):
     return page if lang == 'en' else f'{lang}/{page}'
 
 
+# Orbit Explorer-specific mission summaries. Keep the weather mission distinct from its solar instrument.
+# The shared satellite-view catalogue has a separate mission-page-derived summary.
+GOES19_EXPLORER = {
+    'en': ('GOES-19 (NOAA)', 'NOAA’s GOES-19 monitors Earth’s weather from geostationary orbit, including storms and cloud systems. Its separate CCOR-1 coronagraph observes the Sun’s corona to support space-weather monitoring.'),
+    'fr': ('GOES-19 (NOAA)', 'GOES-19 de la NOAA surveille la météo terrestre depuis une orbite géostationnaire, notamment les tempêtes et les systèmes nuageux. Son coronographe CCOR-1 observe séparément la couronne solaire pour contribuer à la surveillance de la météo spatiale.'),
+    'es': ('GOES-19 (NOAA)', 'GOES-19 de la NOAA vigila el tiempo terrestre desde una órbita geoestacionaria, incluidas las tormentas y los sistemas nubosos. Su coronógrafo CCOR-1 observa por separado la corona solar para contribuir a la vigilancia del clima espacial.'),
+    'ar': ('GOES-19 (NOAA)', 'يرصد القمر GOES-19 التابع للإدارة الوطنية للمحيطات والغلاف الجوي طقس الأرض من مدار ثابت بالنسبة إلى الأرض، بما في ذلك العواصف والأنظمة السحابية. ويرصد جهاز تصوير الإكليل الشمسي CCOR-1 إكليل الشمس بصورة منفصلة للمساعدة في مراقبة طقس الفضاء.'),
+    'it': ('GOES-19 (NOAA)', 'GOES-19 della NOAA monitora il meteo terrestre da un’orbita geostazionaria, comprese le tempeste e i sistemi nuvolosi. Il suo coronografo CCOR-1 osserva separatamente la corona solare per contribuire al monitoraggio della meteorologia spaziale.'),
+    'he': ('GOES-19 (NOAA)', 'הלוויין GOES-19 של NOAA מנטר את מזג האוויר בכדור הארץ ממסלול גאוסטציונרי, כולל סערות ומערכות עננים. מכשיר הקורונוגרף CCOR-1 שעליו צופה בנפרד בעטרת השמש כדי לסייע בניטור מזג האוויר בחלל.'),
+}
+
+
 def build_data(lang):
     sv = json.load(open(f'assets/data/sat-view.{lang}.json', encoding='utf8'))
     sats = []
@@ -256,6 +268,8 @@ def build_data(lang):
             reg = 'leo'
         rec = dict(id=s['id'], name=s['name'], fn=s['fn'], page=s['page'], agency=s.get('agency', ''), does=s['does'],
                    when=s.get('when', ''), reg=reg)
+        if s['id'] == 'goes19':
+            rec['name'], rec['does'] = GOES19_EXPLORER[lang]
         if reg in ('leo', 'meo'):
             assert 'alt' in o, s['id']
             rec['alt'] = o['alt']
@@ -285,7 +299,9 @@ def build_data(lang):
     ui = {k: v[lang] for k, v in UI.items()}
     for k in ('all', 'weather', 'land', 'ocean', 'ice', 'fire', 'defense', 'science', 'beyond', 'lagrange', 'does'):
         ui['c_' + k] = sv['ui'][k]
-    return dict(lang=lang, ui=ui, bands=sv['bands'], sats=sats)
+    with open(os.path.join(os.path.dirname(__file__), 'orbit-explorer-guided.json'), encoding='utf8') as source:
+        guided = json.load(source)[lang]
+    return dict(lang=lang, ui=ui, bands=sv['bands'], sats=sats, guidedLesson=guided)
 
 
 def fmt_num(lang, x, nd=0):
@@ -435,11 +451,27 @@ def patch_page(lang, data):
         s = s[:p0] + s[p0:s.find('>', p0) + 1] + E(UI['hero'][lang]) + s[p1:]
     s = re.sub(r'<script src="[^"]*assets/sat-view\.js\?v=[^"]*" defer></script>',
                f'<script src="{pre}assets/orbit-explorer.js?v={V}" defer></script>', s)
+    s = re.sub(r'(assets/orbit-explorer\.js)\?v=[^"]+', rf'\1?v={V}', s)
     css = f'<link rel="stylesheet" href="{pre}assets/orbit-explorer.css?v={V}">'
-    s = re.sub(r'<link rel="stylesheet" href="[^"]*assets/orbit-explorer\.css\?v=[^"]*">', '', s)
-    s = s.replace('</head>', css + '\n</head>', 1)
+    s, css_count = re.subn(r'<link rel="stylesheet" href="[^"]*assets/orbit-explorer\.css\?v=[^"]*">', css, s)
+    if not css_count:
+        s = s.replace('</head>', css + '\n</head>', 1)
     assert 'orbit-explorer.js' in s, f
     return f, s
+
+
+def patch_orbit_lab(lang, lesson):
+    f = page_path(lang, 'Orbit_Lab.html')
+    s = open(f, encoding='utf8').read()
+    start = s.index('<!-- OE-GUIDED-RETURN:START -->') if '<!-- OE-GUIDED-RETURN:START -->' in s else -1
+    if start != -1:
+        end = s.index('<!-- OE-GUIDED-RETURN:END -->', start) + len('<!-- OE-GUIDED-RETURN:END -->')
+        s = s[:start] + s[end:]
+    hero = s.index('class="page-hero-content"')
+    at = s.index('</div></section>', hero)
+    link = EA(lesson['links']['explorerPath'])
+    label = E(lesson['strings']['returnExplorer'])
+    return f, s[:at] + f'<!-- OE-GUIDED-RETURN:START --><p><a class="btn" href="{link}">{label}</a></p><!-- OE-GUIDED-RETURN:END -->' + s[at:]
 
 
 def main():
@@ -447,6 +479,7 @@ def main():
     for lang in LANGS:
         data = build_data(lang)
         f, s = patch_page(lang, data)
+        lab_path, lab = patch_orbit_lab(lang, data['guidedLesson'])
         out = f'assets/data/orbit-explorer.{lang}.json'
         js = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
         if check:
@@ -454,6 +487,7 @@ def main():
             continue
         open(out, 'w', encoding='utf8').write(js)
         open(f, 'w', encoding='utf8').write(s)
+        open(lab_path, 'w', encoding='utf8').write(lab)
         print('wrote', f, out)
 
 

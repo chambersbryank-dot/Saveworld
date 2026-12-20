@@ -1,0 +1,433 @@
+{
+ "title": "Global Fishing Watch: che cosa vuol dire «75% nascosto»?",
+ "lead": "In 60 minuti, studenti di 11–14 anni usano dati reali di uno studio su Nature, sottoposto a revisione tra pari, per lavorare con percentuali, intervalli e rapporti. Poi riscrivono un titolo senza andare oltre i risultati.",
+ "glance": [
+  [
+   "Materia",
+   "Scienze della Terra e dello spazio (impatto umano sull’oceano, monitoraggio satellitare), con matematica (percentuali, intervalli e rapporti)"
+  ],
+  [
+   "Età e classe",
+   "11–14 anni (classi 6–8 negli Stati Uniti)"
+  ],
+  [
+   "Tempo",
+   "60 minuti in classe, circa 15 minuti di preparazione"
+  ],
+  [
+   "Cosa è incluso",
+   "Guida per l’insegnante, piano con i tempi, due pagine studente con una tabella di dati reali, opzioni di supporto, rubrica, soluzioni, standard e fonti. PDF e Word modificabile."
+  ],
+  [
+   "Materiali",
+   "Attività per gli studenti stampate o proiettate, matite, calcolatrici"
+  ],
+  [
+   "Sicurezza",
+   "Solo in classe. Nessuna esigenza particolare di sicurezza."
+  ],
+  [
+   "Prova in classe",
+   "Non ancora provata in classe."
+  ]
+ ],
+ "big_question": "Un titolo dice: «Il 75% dei pescherecci industriali del mondo è nascosto». Nascosto a chi? Come lo sappiamo? Possiamo fidarci di quel numero?",
+ "goals": [
+  "Spiegare come immagini satellitari, segnali GPS delle imbarcazioni e apprendimento automatico siano stati combinati per individuare imbarcazioni che non compaiono sulle mappe pubbliche.",
+  "Usare i dati reali dello studio per lavorare con percentuali, intervalli e rapporti.",
+  "Riscrivere un titolo in modo che corrisponda a ciò che lo studio ha misurato, precisando chi ha contato, dove e quando."
+ ],
+ "success": [
+  "So spiegare che cosa significa «non monitorato pubblicamente» e che cosa non significa.",
+  "So ricavare un intervallo di imbarcazioni da un intervallo di percentuali.",
+  "So riscrivere un titolo includendo un dato numerico, un luogo e un limite."
+ ],
+ "background": [
+  [
+   "Il gruppo e il suo obiettivo",
+   "Global Fishing Watch è stata fondata nel 2015 da Oceana, SkyTruth e Google. Nel giugno 2017 è diventata un’organizzazione internazionale indipendente senza scopo di lucro [3]. Sostiene che l’oceano sia la parte meno osservata del pianeta e produce e condivide liberamente informazioni sulle attività umane in mare [3]."
+  ],
+  [
+   "Che cosa ha fatto lo studio",
+   "Global Fishing Watch ha guidato lo studio con ricercatori di University of Wisconsin-Madison, Duke University, UC Santa Barbara e SkyTruth. Il gruppo ha unito immagini satellitari, dati GPS delle imbarcazioni e modelli di apprendimento profondo per mappare imbarcazioni industriali e strutture energetiche in mare nelle acque costiere dal 2017 al 2021 [1][2]. Ha analizzato 2 milioni di gigabyte di immagini satellitari nelle acque di sei continenti, dove si concentra oltre tre quarti dell’attività industriale [2]."
+  ],
+  [
+   "I risultati",
+   "Secondo l’articolo, il 72–76% dei pescherecci industriali del mondo non compare nei sistemi pubblici di monitoraggio e manca anche il 21–30% dell’attività delle navi del trasporto e del settore energetico [1]. All’inizio della pandemia di COVID-19 nel 2020, la pesca è calata del 12 ± 1% e nel 2021 non era ancora tornata ai livelli precedenti alla pandemia [1]. Nel 2021 le turbine eoliche hanno superato per numero le strutture petrolifere [1]. Il comunicato aggiunge che, ogni 10 pescherecci individuati, sette erano in Asia e uno in Europa [2]."
+  ],
+  [
+   "Che cosa significa «non monitorato»",
+   "Non tutte le imbarcazioni sono obbligate per legge a trasmettere la propria posizione. Quelle che non compaiono nei sistemi pubblici vengono spesso chiamate «flotte invisibili» [2]. I ricercatori ne hanno individuate molte in aree marine protette [2]. Lo studio mappa le attività, ma non stabilisce quali imbarcazioni abbiano violato una regola. Il comunicato è del gruppo che ha guidato lo studio; l’articolo è la fonte sottoposta a revisione tra pari [1][2]."
+  ]
+ ],
+ "words": [
+  [
+   "peschereccio industriale",
+   "Una grande imbarcazione da pesca, a differenza di una piccola barca locale.",
+   "[1]"
+  ],
+  [
+   "monitorato pubblicamente",
+   "La sua posizione compare in sistemi di monitoraggio che chiunque può consultare.",
+   "[1][2]"
+  ],
+  [
+   "flotta invisibile",
+   "Insieme di imbarcazioni che non compaiono nei sistemi pubblici di monitoraggio.",
+   "[2]"
+  ],
+  [
+   "apprendimento automatico",
+   "Metodo per insegnare a un computer a riconoscere schemi a partire da molti esempi.",
+   "[2]"
+  ],
+  [
+   "intervallo",
+   "Un valore minimo e uno massimo indicano l’incertezza della stima, per esempio 72–76%.",
+   "[1]"
+  ]
+ ],
+ "mistakes": [
+  "«Non monitorato pubblicamente» non vuol dire «illegale»: non tutti devono trasmettere per legge la propria posizione [2].",
+  "Non si tratta del 75% di tutte le imbarcazioni, ma dei pescherecci industriali nelle acque costiere studiate dal 2017 al 2021 [1][2].",
+  "Il «75» non è esatto: l’articolo indica il 72–76%, il comunicato dice «circa il 75%» [1][2].",
+  "Non sommate le variazioni: il calo mondiale è tra l’8% della Cina e il 14% del resto del mondo, non del 22% [2]."
+ ],
+ "prereq": "Calcolare la percentuale di un numero, lavorare con intervalli e confrontare rapporti.",
+ "plan": [
+  [
+   "Coinvolgere",
+   "7",
+   "Scrivete il titolo alla lavagna. Chi potrebbe «nascondersi»? Perché è difficile misurare quel 75?",
+   "Gli studenti formulano e motivano ipotesi."
+  ],
+  [
+   "Esplorare",
+   "15",
+   "Distribuite la pagina A. Nel Compito 1 ricavano un intervallo di imbarcazioni dalle percentuali e convertono il volume dei dati.",
+   "Le coppie confrontano i calcoli completati."
+  ],
+  [
+   "Spiegare",
+   "10",
+   "Presentate gruppo e studio [1][2][3]. Distinguete segnali GPS e immagini satellitari.",
+   "Spiegano con parole loro come vedere una barca senza segnale GPS."
+  ],
+  [
+   "Approfondire",
+   "16",
+   "Assegnate i Compiti 2 (rapporti e variazioni) e 3 (riscrivere il titolo).",
+   "Calcolano i conteggi attesi e verificano il titolo con le fonti."
+  ],
+  [
+   "Valutare",
+   "12",
+   "Assegnate il compito finale e riprendete la grande domanda.",
+   "Scrivono un titolo corretto con due dati citati e un limite."
+  ]
+ ],
+ "prep": [
+  "Stampate le pagine A e B per tutti, o proiettatele. Tenete le soluzioni da parte finché non hanno finito.",
+  "Aprite una volta il riassunto dell’articolo e il comunicato [1][2]."
+ ],
+ "short": "In 30 minuti: Compito 1 e compito finale. In due lezioni: nella seconda, fate preparare un cartellone su come un satellite possa trovare una barca senza segnale GPS.",
+ "support": [
+  [
+   "Ha bisogno di più supporto",
+   "Impostate ogni calcolo inserendo già i numeri. Date questo inizio di frase: «Lo studio ha rilevato… in… dal… al…». Permettete la calcolatrice."
+  ],
+  [
+   "Pronto per una sfida in più",
+   "Se la pesca è calata dell’8% in Cina, del 14% altrove e del 12% nel mondo, quale quota della pesca iniziale era in Cina? Fate ipotesi e verificatele. Poi provate con il «12 ± 1» dell’articolo [1]."
+  ],
+  [
+   "Studenti plurilingui",
+   "Prima della lezione, illustrate con immagini le parole imbarcazione, satellite, mappa, nascondere e oceano. Accettate schemi con etichette e risposte brevi."
+  ],
+  [
+   "Modi per mostrare l'apprendimento",
+   "Risposta scritta, spiegazione orale di un minuto oppure titolo corretto con una mappa schematica con etichette. Usate la stessa rubrica per tutti."
+  ]
+ ],
+ "rubric": {
+  "head": [
+   "Criterio",
+   "Avanzato (3)",
+   "Sicuro (2)",
+   "In via di sviluppo (1)"
+  ],
+  "rows": [
+   [
+    "Percentuali e intervalli",
+    "Entrambi gli estremi dei due intervalli, per le imbarcazioni monitorate e non monitorate, sono corretti e con le unità.",
+    "Un errore.",
+    "Metodo assente."
+   ],
+   [
+    "Rapporti e variazioni",
+    "Sono corretti i conteggi attesi, i passaggi che danno 88 e 6%, e il ragionamento «tra 8 e 14».",
+    "Un errore.",
+    "Metodo assente."
+   ],
+   [
+    "Riscrivere il titolo",
+    "Indica chi, dove, quando e un limite; non usa la parola «illegale».",
+    "Manca un elemento.",
+    "Titolo invariato."
+   ]
+  ]
+ },
+ "planet": {
+  "people": "I dati aperti aiutano governi, ricercatori e comunità a individuare dove i pescherecci industriali potrebbero entrare nelle zone di pesca dei piccoli pescatori [2], contribuendo a proteggerne il sostentamento.",
+  "nature": "I ricercatori hanno trovato molti pescherecci non monitorati pubblicamente in aree marine protette [2]. Secondo Global Fishing Watch, rendere visibili le attività umane in mare è un passo verso un uso equo e sostenibile dell’oceano [3]. Una maggiore trasparenza ed equità giova alle famiglie di pescatori e alla vita marina."
+ },
+ "alignment": [
+  [
+   "CCSS 6.RP.A.3",
+   "Use ratio and rate reasoning to solve real-world and mathematical problems, e.g., by reasoning about tables of equivalent ratios, tape diagrams, double number line diagrams, or equations.",
+   "Forte",
+   "Compiti 1 e 2 (percentuali, intervalli e rapporti)."
+  ],
+  [
+   "CCSS RST.6-8.8",
+   "Distinguish among facts, reasoned judgment based on research findings, and speculation in a text.",
+   "Forte",
+   "Compito 3 (distinguere ciò che è stato misurato da ciò che afferma un titolo)."
+  ],
+  [
+   "CCSS RST.6-8.1",
+   "Cite specific textual evidence to support analysis of science and technical texts.",
+   "Forte",
+   "Il compito finale richiede due dati con le rispettive fonti."
+  ],
+  [
+   "NGSS MS-ESS3-3",
+   "Apply scientific principles to design a method for monitoring and minimizing a human impact on the environment.",
+   "Parziale",
+   "Trattato: come un metodo reale monitora un impatto umano sull’oceano. Non trattato: progettare e mettere alla prova un proprio metodo di monitoraggio."
+  ]
+ ],
+ "alignment_note": "Forte significa un obiettivo principale della lezione. Parziale significa che è trattata solo una parte dello standard, e la tabella dice quale. Il testo degli standard è citato in inglese da nextgenscience.org e thecorestandards.org [4][5][6].",
+ "sources": [
+  [
+   "Satellite mapping reveals extensive industrial activity at sea (Nature, 2024)",
+   "Paolo e colleghi",
+   "https://doi.org/10.1038/s41586-023-06825-8",
+   "Riassunto consultato tramite Europe PMC; dati riportati come fatti."
+  ],
+  [
+   "New research harnesses AI and satellite imagery to reveal the expanding footprint of human activity at sea (January 3, 2024)",
+   "Global Fishing Watch",
+   "https://globalfishingwatch.org/press-release/new-research-harnesses-ai-and-satellite-imagery-to-reveal-the-expanding-footprint-of-human-activity-at-sea/",
+   "Comunicato del gruppo che ha guidato lo studio; dati riportati come fatti."
+  ],
+  [
+   "A Vision for Our Global Ocean (About us)",
+   "Global Fishing Watch",
+   "https://globalfishingwatch.org/about-us/",
+   "Informazioni sull’organizzazione riportate come fatti."
+  ],
+  [
+   "MS-ESS3-3 Earth and Human Activity",
+   "NGSS Lead States, nextgenscience.org",
+   "https://www.nextgenscience.org/pe/ms-ess3-3-earth-and-human-activity",
+   "Testo dello standard citato per l'allineamento"
+  ],
+  [
+   "Common Core State Standards: English Language Arts, Science and Technical Subjects, Grades 6-8 (RST.6-8.1, RST.6-8.7, RST.6-8.8)",
+   "Common Core State Standards Initiative",
+   "https://www.thecorestandards.org/ELA-Literacy/RST/6-8/",
+   "Testo dello standard citato per l'allineamento"
+  ],
+  [
+   "Common Core State Standards: Mathematics, Grade 6, Ratios and Proportional Relationships (6.RP.A.3)",
+   "Common Core State Standards Initiative",
+   "https://www.thecorestandards.org/Math/Content/6/RP/",
+   "Testo dello standard citato per l'allineamento"
+  ]
+ ],
+ "site_links": [
+  [
+   "Global Fishing Watch: la pagina della lezione, con le sue cinque W e le fonti",
+   "it/Global_Fishing_Watch.html"
+  ]
+ ],
+ "further": "Per l’insegnante: la fonte [1] è un articolo scientifico; la scheda ne usa solo il riassunto. La fonte [2] è il comunicato del gruppo che ha guidato lo studio: confrontate i dati arrotondati con gli intervalli dell’articolo, come nel Compito 1. Il «72–76%» dell’articolo e il «circa 75%» del comunicato concordano. Per le attività di trasporto ed energetiche non monitorate, però, il comunicato dice «oltre il 25%» e l’articolo indica il 21–30%. La scheda usa i dati dell’articolo.",
+ "page": "Global_Fishing_Watch.html",
+ "version": "2.1",
+ "sources_checked": "18 dicembre 2026",
+ "plan_minutes": 60,
+ "student_pages": [
+  {
+   "title": "Pagina studente A: lo studio in cifre",
+   "blocks": [
+    {
+     "namedate": 1
+    },
+    {
+     "p": "I dati provengono dalle fonti tra parentesi quadre. Quando leggete «esercizio», il dato è inventato per questa lezione."
+    },
+    {
+     "table": {
+      "head": [
+       "Risultato (studio 2017–2021)",
+       "Dato",
+       "Fonte"
+      ],
+      "rows": [
+       [
+        "Pescherecci industriali non monitorati pubblicamente",
+        "72–76% (circa 75%)",
+        "[1][2]"
+       ],
+       [
+        "Attività delle navi del trasporto e del settore energetico assente dal monitoraggio pubblico",
+        "21–30%",
+        "[1]"
+       ],
+       [
+        "Calo della pesca all’inizio della pandemia, nel 2020",
+        "12 ± 1% (8% in Cina, 14% altrove)",
+        "[1][2]"
+       ],
+       [
+        "Pescherecci individuati in Asia e in Europa, ogni 10",
+        "7 in Asia, 1 in Europa",
+        "[2]"
+       ],
+       [
+        "Immagini satellitari analizzate",
+        "2 milioni di gigabyte",
+        "[2]"
+       ]
+      ],
+      "cls": "ts-table ts-data"
+     }
+    },
+    {
+     "h": "Compito 1: percentuali e intervalli"
+    },
+    {
+     "ol": [
+      "Esercizio: una zona portuale conta 200 pescherecci industriali. Con un intervallo del 72–76%, quanti non sono monitorati pubblicamente? Quanti lo sono?",
+      "Perché l’articolo dà un intervallo e il comunicato dice «circa il 75%»? Quale forma è più utile per chi fa ricerca e quale per un titolo?",
+      "Converti 2 milioni di gigabyte in terabyte (1 terabyte = 1.000 gigabyte). Che cosa ti fa capire sul perché servisse un computer?"
+     ]
+    },
+    {
+     "writing": 4
+    },
+    {
+     "h": "Compito 2: rapporti e variazioni"
+    },
+    {
+     "ol": [
+      "Ogni 10 pescherecci individuati, 7 erano in Asia e 1 in Europa. Se in un’indagine di esercizio ne trovassi 500, quanti ne prevedresti in ciascuna zona? Quante volte sono più numerosi in Asia?",
+      "Esercizio: prima della pandemia la pesca era a 100 unità. Poi è calata del 12%. A quanto è scesa? Se nel 2021 fosse risalita solo a 94, di quale percentuale sarebbe rimasta sotto il livello iniziale?",
+      "Il calo è stato dell’8% in Cina e del 14% altrove. Perché è plausibile un calo mondiale del 12%? Avrebbe potuto essere del 22%?"
+     ]
+    },
+    {
+     "writing": 4
+    }
+   ]
+  },
+  {
+   "title": "Pagina studente B: riscrivi il titolo e rispondi alla grande domanda",
+   "blocks": [
+    {
+     "namedate": 1
+    },
+    {
+     "h": "Compito 3: riscrivi il titolo"
+    },
+    {
+     "ol": [
+      "Il titolo dice: «Il 75% dei pescherecci industriali del mondo è nascosto». Sottolinea le parole o i dati da verificare: nascosto, industriali, del mondo, 75.",
+      "Chi ha contato, dove e quando? Usa le fonti.",
+      "Riscrivi il titolo in modo che ogni parte sia sostenuta dalle fonti. Poi indica chi ha scritto il comunicato e chi ha pubblicato l’articolo [1][2]."
+     ]
+    },
+    {
+     "writing": 6
+    },
+    {
+     "h": "Compito finale: rispondi alla grande domanda"
+    },
+    {
+     "ol": [
+      "Scrivi un titolo corretto e una frase per motivarlo. Includi due dati numerici con i numeri delle fonti e un limite."
+     ]
+    },
+    {
+     "writing": 5
+    }
+   ]
+  }
+ ],
+ "answers_blocks": [
+  {
+   "p": "Solo per l’insegnante. Tenete da parte le soluzioni quando distribuite le pagine studente."
+  },
+  {
+   "h": "Compito 1"
+  },
+  {
+   "ol": [
+    "200 × 0,72 = 144 e 200 × 0,76 = 152: da 144 a 152 non sono monitorati pubblicamente. Quelli monitorati vanno da 200 − 152 = 48 a 200 − 144 = 56, cioè da 48 a 56.",
+    "L’articolo indica l’incertezza con un intervallo, 72–76% [1], più utile per chi fa ricerca. Il comunicato arrotonda a «circa il 75%» [2], più facile da dire e ricordare, ma perde l’intervallo.",
+    "2.000.000 ÷ 1.000 = 2.000 terabyte. Sono troppi per esaminare le immagini a mano. I ricercatori hanno quindi usato l’apprendimento automatico per individuare le imbarcazioni [2]."
+   ]
+  },
+  {
+   "h": "Compito 2"
+  },
+  {
+   "ol": [
+    "500 × 0,7 = 350 in Asia e 500 × 0,1 = 50 in Europa. In Asia sono 7 volte tanti quanti in Europa.",
+    "100 × (1 − 0,12) = 88. 100 − 94 = 6: il 6% sotto il livello iniziale [1].",
+    "Il dato mondiale combina le due aree: deve stare tra l’8% e il 14%, come il 12% [2]. Non può essere il 22%, maggiore di entrambi, perché le variazioni percentuali di gruppi diversi non si sommano."
+   ]
+  },
+  {
+   "h": "Compito 3"
+  },
+  {
+   "ol": [
+    "Vanno verificati tutti e quattro gli elementi.",
+    "Global Fishing Watch ha guidato lo studio con partner universitari. Ha combinato immagini satellitari, dati GPS e apprendimento profondo. Ha esaminato le acque costiere di sei continenti, dove si concentra oltre tre quarti dell’attività industriale, dal 2017 al 2021 [1][2].",
+    "Per esempio: «Uno studio su Nature sulle acque costiere dal 2017 al 2021 ha rilevato che il 72–76% dei pescherecci industriali non era monitorato pubblicamente». Global Fishing Watch ha scritto il comunicato [2]. Nature, rivista con revisione tra pari, ha pubblicato l’articolo [1]."
+   ]
+  },
+  {
+   "h": "Compito finale (esempio di risposta ben motivata)"
+  },
+  {
+   "p": "Uno studio sulle acque costiere dal 2017 al 2021 ha rilevato che il 72–76% dei pescherecci industriali non era monitorato pubblicamente [1]. I ricercatori hanno analizzato 2 milioni di gigabyte di immagini satellitari [2]. Un limite: «non monitorato pubblicamente» non significa «illegale», perché non tutte le imbarcazioni devono trasmettere la propria posizione [2]."
+  }
+ ],
+ "rubric_intro": "Assegnate a ogni riga un punteggio da 1 a 3. Usate le righe come guida per la conversazione, non come voto dell'intera lezione.",
+ "endorse_note": "Questa scheda non è stata rivista né approvata da Global Fishing Watch, dagli autori dello studio, da Nature o dalle organizzazioni responsabili di NGSS e Common Core.",
+ "design": "Progettata a ritroso partendo dagli obiettivi (Understanding by Design). Insegnata in cinque fasi (modello 5E). Supporto e sfida seguono le CAST Universal Design for Learning Guidelines. Il contrasto del testo rispetta WCAG 2.2 livello AA.",
+ "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "extension": {
+  "notes": "Facoltativa: gli studenti aprono la mappa gratuita di Global Fishing Watch (senza account) e osservano l’attività di pesca apparente vicino a una costa. Che cosa non mostra la mappa?",
+  "line": "Mappa pubblica di Global Fishing Watch: mostra l’attività apparente di pesca e quella delle imbarcazioni in mare; accesso gratuito senza account. Per l’attività facoltativa del piano.",
+  "url": "https://globalfishingwatch.org/map"
+ },
+ "extension_required": true,
+ "lang": "it",
+ "slug": "global-fishing-watch-satellite-fishing-vessels-lesson-it",
+ "keywords": [
+  "pesca industriale",
+  "monitoraggio satellitare",
+  "oceano",
+  "percentuali",
+  "intervalli",
+  "rapporti",
+  "lettura critica dei titoli",
+  "apprendimento automatico",
+  "scienze della Terra",
+  "scuola secondaria"
+ ]
+}

@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Fricción","q":"Un bloque se queda en una pendiente si…","opts":["tan θ ≤ μ<sub>s</sub>","sin θ ≤ μ<sub>s</sub>","θ < 45°","N > W"],"ok":0,"why":"Compara mg sin θ con μ<sub>s</sub> mg cos θ.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"Fricción","q":"Antes de deslizar, el rozamiento estático es…","opts":["siempre μ<sub>s</sub>N","lo que el equilibrio necesite, hasta μ<sub>s</sub>N","cero","μ<sub>k</sub>N"],"ok":1,"why":"Se ajusta.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"Fricción","q":"Añadir una vuelta de cuerda alrededor de un poste multiplica la relación de sujeción por…","opts":["μ","2π","e^{2πμ}","1"],"ok":2,"why":"Exponencial en β.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"Fricción","q":"Una caja alta y estrecha empujada por arriba tiende a…","opts":["deslizar primero","volcar primero","no moverse nunca","float"],"ok":1,"why":"Base pequeña, empuje alto.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"Fricción","q":"El ángulo de reposo para μ<sub>s</sub> = 0,6 es…","ok":2,"why":"tan⁻¹ 0,6 = 31,0°","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["53,1°","0,6°","31,0°","36,9°"]},{"type":"mc","topic":"Fricción","q":"Un cajón de 500 N sobre un suelo horizontal tiene μ<sub>s</sub> = 0,4. El empuje horizontal que justo lo pone en movimiento es…","ok":3,"why":"μ<sub>s</sub>N = 0,4 × 500","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["500 N","1 250 N","20 N","200 N"]},{"type":"mc","topic":"Fricción","q":"Una caja de 50 kg desliza sobre un suelo con μ<sub>k</sub> = 0,3. La fuerza de fricción es…","ok":0,"why":"μ<sub>k</sub> mg = 0,3 × 50 × 9,81 = 147 N","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["147 N","15 N","490 N","167 N"]},{"type":"tf","topic":"Fricción","q":"La fricción estática siempre es igual a μ<sub>s</sub>N.","ok":false,"why":"μ<sub>s</sub>N es solo su mayor valor posible, que se alcanza con deslizamiento inminente.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"Fricción","q":"Una cuerda da media vuelta (β = π) alrededor de un poste con μ = 0,3. La relación de sujeción T₂/T₁ es aproximadamente…","ok":2,"why":"e^(0,3π) = e^0,942 = 2,57","src":"https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.5","opts":["0,94","9,4","2,57","1,3"]},{"type":"mc","topic":"Fricción","q":"Un tirón de 100 N sujeta una carga con una vuelta completa (β = 2π) de cuerda con μ = 0,25. La mayor carga que puede sujetar es de unos…","ok":3,"why":"100 × e^(0,25 × 2π) = 100 × e^1,571 = 481 N","src":"https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.5","opts":["157 N","250 N","125 N","481 N"]},{"type":"tf","topic":"Fricción","q":"En la mayoría de superficies secas, μ<sub>k</sub> es algo menor que μ<sub>s</sub>.","ok":true,"why":"Suele hacer falta más fuerza para empezar a deslizar que para seguir deslizando.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"Fricción","q":"Un bloque en una pendiente se queda quieto cuando…","ok":1,"why":"El tirón pendiente abajo W sin θ ≤ μ<sub>s</sub>W cos θ","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["cos θ ≤ μ<sub>s</sub>","tan θ ≤ μ<sub>s</sub>","tan θ > μ<sub>s</sub>","sin θ = μ<sub>k</sub>"]},{"type":"mc","topic":"Fricción","q":"Una caja de 0,6 m de ancho y 1,2 m de alto (μ<sub>s</sub> = 0,5) se empuja por el borde superior. La caja…","ok":2,"why":"Vuelca cuando P × 1,2 = W × 0,3, así que P = 0,25W; desliza con 0,5W","src":"https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html","srcName":"Engineering Statics: Open and Interactive, 9.2","opts":["hace ambas cosas a la vez","nunca se mueve","vuelca primero: 0,25W para volcar, 0,5W para deslizar","desliza primero"]},{"type":"tf","topic":"Fricción","q":"Empujar una caja alta más abajo hace más probable que deslice que vuelque.","ok":true,"why":"Un empuje más bajo tiene menor momento respecto a la arista delantera.","src":"https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html","srcName":"Engineering Statics: Open and Interactive, 9.2"},{"type":"mc","topic":"Fricción","q":"La fricción sobre un cuerpo actúa…","ok":0,"why":"La fuerza normal es perpendicular; la fricción es tangente a la superficie.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["a lo largo de la superficie de contacto, opuesta al movimiento (inminente)","perpendicular a la superficie","siempre hacia abajo","a lo largo de la fuerza aplicada"]},{"type":"mc","topic":"Fricción","q":"Para una cuña introducida bajo una carga, la fricción actúa en…","ok":1,"why":"Dibuja un diagrama de cuerpo libre de cada pieza con fricción en cada contacto.","src":"https://engineeringstatics.org/Chapter_09-block-and-wedge-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.3","opts":["solo el martillo","cada superficie que desliza, cada una opuesta a su propio movimiento relativo","solo la superficie superior","ninguna superficie"]},{"type":"mc","topic":"Fricción","q":"La fuerza de fricción no depende (en el modelo simple de fricción seca) de…","ok":2,"why":"Fricción de Coulomb: F depende de N y μ, no del área.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["los materiales","si está deslizando o no","el tamaño del área de contacto","la fuerza normal"]},{"type":"mc","topic":"Fricción","q":"Un cajón de 200 N sobre una rampa de 20° (μ<sub>s</sub> = 0,3) se deja solo. El cajón…","ok":3,"why":"tan 20° = 0,364 > μ<sub>s</sub> = 0,3, así que la fricción no puede sujetarlo: desliza.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["se queda quieto","vuelca","sube por la rampa","desliza: tan 20° = 0,364 es mayor que μ<sub>s</sub> = 0,3"]},{"type":"tf","topic":"Fricción","q":"Una transmisión por correa desliza primero en la polea menor.","ok":true,"why":"El menor ángulo de abrazamiento β da el menor e^(μβ).","src":"https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.5"},{"type":"mc","topic":"Fricción","q":"Los apoyos de dilatación de puentes y las guías de máquinas se diseñan con μ bajo sobre todo para…","ok":1,"why":"La baja fricción permite que un puente se dilate y se contraiga con la temperatura sin empujar sus apoyos.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["aumentar la fuerza normal","dejar que las piezas se muevan sin grandes fuerzas","aumentar las pérdidas por fricción","mantener quietas las piezas"]}],"cards":[{"f":"Rozamiento estático","b":"F ≤ μ<sub>s</sub>N."},{"f":"Rozamiento cinético","b":"F ≈ μ<sub>k</sub>N, normalmente algo menor."},{"f":"Ángulo de reposo","b":"tan θ = μ<sub>s</sub>."},{"f":"Comprobación de vuelco","b":"Compara momentos respecto a la arista de vuelco."},{"f":"Ecuación del cabrestante","b":"T₂/T₁ = e^{μβ}."},{"f":"Movimiento inminente","b":"Rozamiento en su máximo, opuesto al movimiento a punto de producirse."},{"f":"Límite de la fricción estática","b":"F ≤ μ<sub>s</sub>N"},{"f":"Fuerza de fricción cinética","b":"F = μ<sub>k</sub>N"},{"f":"Movimiento inminente: el valor de la fricción","b":"La fricción estática en su máximo: F = μ<sub>s</sub>N"},{"f":"Fórmula del ángulo de reposo","b":"tan φ = μ<sub>s</sub>"},{"f":"Sentido de la fricción","b":"A lo largo de la superficie, opuesta al movimiento que ocurriría"},{"f":"Comprobar la hipótesis de no deslizamiento","b":"La F hallada debe ser ≤ μ<sub>s</sub>N"},{"f":"Deslizar o volcar","b":"Calcula ambos; gana el empuje menor"},{"f":"Ecuación del cabrestante (correa)","b":"T₂/T₁ = e^(μβ), β en radianes"},{"f":"Una vuelta completa","b":"β = 2π rad"},{"f":"Cuña","b":"Fricción en cada cara que desliza; dibuja cada pieza por separado"},{"f":"Modelo de fricción de Coulomb","b":"Independiente del área de contacto y de la velocidad"},{"f":"Problemas de escaleras","b":"Fricción en el suelo; una pared lisa solo da una fuerza normal"},{"f":"Rodadura frente a deslizamiento","b":"La resistencia a la rodadura suele ser mucho menor que la fricción de deslizamiento"},{"f":"μ<sub>s</sub> vs μ<sub>k</sub>","b":"Normalmente μ<sub>k</sub> < μ<sub>s</sub>"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "Si se desprecia el vuelco, ¿cuándo puede un bloque seguir en reposo por su propio peso sobre un plano inclinado un ángulo θ?",
+      "opts": [
+        "N > W",
+        "θ < 45°",
+        "sin θ ≤ μ<sub>s</sub>",
+        "tan θ ≤ μ<sub>s</sub>"
+      ],
+      "ok": 3,
+      "why": "Compara mg sin θ con μ<sub>s</sub> mg cos θ.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "Antes de deslizar, el rozamiento estático es…",
+      "opts": [
+        "μ<sub>k</sub>N",
+        "siempre μ<sub>s</sub>N",
+        "lo que el equilibrio necesite, hasta μ<sub>s</sub>N",
+        "cero"
+      ],
+      "ok": 2,
+      "why": "Se ajusta.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "Añadir una vuelta de cuerda alrededor de un poste multiplica la relación de sujeción por…",
+      "opts": [
+        "2π",
+        "μ",
+        "1",
+        "e<sup>2πμ</sup>"
+      ],
+      "ok": 3,
+      "why": "Exponencial en β.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "¿Qué cambio favorece que una caja vertical sobre un suelo horizontal vuelque antes de deslizar, si se mantienen su base de apoyo y el rozamiento?",
+      "opts": [
+        "Aplica el mismo empuje a la misma altura por el lado opuesto de una caja simétrica",
+        "Traslada la línea de acción del empuje al nivel del suelo",
+        "Aplica el empuje horizontal más abajo",
+        "Aplica el empuje horizontal más arriba"
+      ],
+      "ok": 3,
+      "why": "A mayor altura aumenta el momento de vuelco para una misma fuerza horizontal. En este modelo, el umbral de deslizamiento no depende de la altura.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "El ángulo de reposo para μ<sub>s</sub> = 0,6 es…",
+      "ok": 1,
+      "why": "tan⁻¹ 0,6 = 31,0°",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "36,9°",
+        "31,0°",
+        "0,6°",
+        "53,1°"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "Una caja de 500 N está sobre un suelo horizontal con μₛ = 0,4. Si se desprecia el vuelco, ¿qué empuje horizontal alcanza el umbral de deslizamiento?",
+      "ok": 3,
+      "why": "μ<sub>s</sub>N = 0,4 × 500",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "20 N",
+        "1 250 N",
+        "500 N",
+        "200 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "Una caja de 50 kg desliza sobre un suelo con μ<sub>k</sub> = 0,3. La fuerza de fricción es…",
+      "ok": 1,
+      "why": "μ<sub>k</sub> mg = 0,3 × 50 × 9,81 = 147 N",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "167 N",
+        "147 N",
+        "490 N",
+        "15 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "¿Cómo se determina el módulo del rozamiento estático antes del deslizamiento?",
+      "ok": 2,
+      "why": "El coeficiente determina un límite, no el valor real del rozamiento salvo cuando el deslizamiento es inminente.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "Es nulo en todo objeto en reposo",
+        "Siempre es igual a μₛN",
+        "Se ajusta para satisfacer el equilibrio tangencial hasta el límite μₛN",
+        "Siempre es igual a μₖN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "Una cuerda da media vuelta (β = π) alrededor de un poste con μ = 0,3. La relación de sujeción T₂/T₁ es aproximadamente…",
+      "ok": 3,
+      "why": "e^(0,3π) = e^0,942 = 2,57",
+      "src": "https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.5",
+      "opts": [
+        "1,3",
+        "9,4",
+        "0,94",
+        "2,57"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "Un tirón de 100 N sujeta una carga con una vuelta completa (β = 2π) de cuerda con μ = 0,25. La mayor carga que puede sujetar es de unos…",
+      "ok": 1,
+      "why": "100 × e^(0,25 × 2π) = 100 × e^1,571 = 481 N",
+      "src": "https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.5",
+      "opts": [
+        "250 N",
+        "481 N",
+        "157 N",
+        "125 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "En un contacto idealizado, μₛ = 0,45, μₖ = 0,30 y N = 200 N. ¿Cuáles son los módulos del rozamiento estático máximo y del rozamiento durante el deslizamiento?",
+      "ok": 0,
+      "why": "Usa μₛN para el inicio del deslizamiento y μₖN una vez que hay deslizamiento.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "90 N y 60 N",
+        "90 N y 90 N",
+        "60 N y 90 N",
+        "200 N y 90 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "Sin otras fuerzas y despreciando el vuelco, ¿qué desigualdad de rozamiento estático permite que un bloque permanezca en reposo en una pendiente?",
+      "ok": 0,
+      "why": "El tirón pendiente abajo W sin θ ≤ μ<sub>s</sub>W cos θ",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "tan θ ≤ μ<sub>s</sub>",
+        "cos θ ≤ μ<sub>s</sub>",
+        "tan θ > μ<sub>s</sub>",
+        "sin θ = μ<sub>k</sub>"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "Un bloque uniforme mide 0,6 m de ancho en la dirección del empuje y 1,2 m de alto. Descansa en un suelo horizontal con μₛ = 0,5. Se aumenta gradualmente el empuje horizontal en la arista superior. ¿Qué ocurre primero?",
+      "ok": 2,
+      "why": "Vuelca cuando P × 1,2 = W × 0,3, así que P = 0,25W; desliza con 0,5W",
+      "src": "https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.2",
+      "opts": [
+        "hace ambas cosas a la vez",
+        "nunca se mueve",
+        "vuelca primero: 0,25W para volcar, 0,5W para deslizar",
+        "desliza primero"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "Con la misma base y el mismo peso, ¿cómo cambia el empuje horizontal necesario para que un bloque empiece a volcar si el empuje se aplica más abajo?",
+      "ok": 1,
+      "why": "Una línea de acción más baja acorta el brazo de palanca respecto a la arista delantera; el momento resistente del peso no cambia.",
+      "src": "https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.2",
+      "opts": [
+        "Disminuye",
+        "Aumenta",
+        "No cambia",
+        "Pasa a ser igual al peso"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "La fricción sobre un cuerpo actúa…",
+      "ok": 0,
+      "why": "La fuerza normal es perpendicular; la fricción es tangente a la superficie.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "a lo largo de la superficie de contacto, opuesta al movimiento (inminente)",
+        "perpendicular a la superficie",
+        "siempre hacia abajo",
+        "a lo largo de la fuerza aplicada"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "Para una cuña introducida bajo una carga, la fricción actúa en…",
+      "ok": 2,
+      "why": "Dibuja un diagrama de cuerpo libre de cada pieza con fricción en cada contacto.",
+      "src": "https://engineeringstatics.org/Chapter_09-block-and-wedge-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.3",
+      "opts": [
+        "solo el martillo",
+        "ninguna superficie",
+        "cada superficie que desliza, cada una opuesta a su propio movimiento relativo",
+        "solo la superficie superior"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "Según el modelo simple de Coulomb, con fuerza normal y coeficiente de rozamiento fijos, ¿de qué no dependen ni el rozamiento estático máximo ni el rozamiento durante el deslizamiento?",
+      "ok": 0,
+      "why": "Fricción de Coulomb: F depende de N y μ, no del área.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "el tamaño del área de contacto",
+        "si está deslizando o no",
+        "los materiales",
+        "la fuerza normal"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "Un cajón de 200 N sobre una rampa de 20° (μ<sub>s</sub> = 0,3) se deja solo. El cajón…",
+      "ok": 0,
+      "why": "tan 20° = 0,364 > μ<sub>s</sub> = 0,3, así que la fricción no puede sujetarlo: desliza.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "desliza: tan 20° = 0,364 es mayor que μ<sub>s</sub> = 0,3",
+        "se queda quieto",
+        "vuelca",
+        "sube por la rampa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "Dos poleas tienen el mismo coeficiente de fricción y se les exige la misma relación de tensiones. Al aumentar esa relación, ¿cuál alcanza primero su límite antes del deslizamiento?",
+      "ok": 1,
+      "why": "La relación límite es exp(μβ). Con el mismo μ y la misma relación exigida, el menor ángulo de abrazamiento da el límite más bajo, que se alcanza primero.",
+      "src": "https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.5",
+      "opts": [
+        "Ninguna; el ángulo de contacto no influye",
+        "La polea con menor ángulo de contacto",
+        "La polea de mayor diámetro, sea cual sea el ángulo de contacto",
+        "La polea con mayor ángulo de contacto"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Fricción",
+      "q": "Los apoyos de dilatación de puentes y las guías de máquinas se diseñan con μ bajo sobre todo para…",
+      "ok": 2,
+      "why": "La baja fricción permite que un puente se dilate y se contraiga con la temperatura sin empujar sus apoyos.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "aumentar las pérdidas por fricción",
+        "aumentar la fuerza normal",
+        "dejar que las piezas se muevan sin grandes fuerzas",
+        "mantener quietas las piezas"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Rozamiento estático por debajo del límite",
+      "b": "Su valor real se obtiene del equilibrio; puede ser cero aunque el coeficiente de rozamiento no sea nulo."
+    },
+    {
+      "f": "Sentido del rozamiento cinético",
+      "b": "Se opone a la velocidad relativa de deslizamiento entre las dos superficies en contacto."
+    },
+    {
+      "f": "Contacto horizontal bajo una carga vertical",
+      "b": "Sin tendencia al movimiento lateral, la fuerza tangencial de rozamiento necesaria es nula."
+    },
+    {
+      "f": "Ecuación de momentos en el umbral de vuelco",
+      "b": "Equilibra el momento del empuje con el del peso respecto a la arista alrededor de la que se iniciaría el vuelco."
+    },
+    {
+      "f": "Desigualdad del cabrestante sin deslizamiento",
+      "b": "En el modelo ideal, la razón entre la tensión del lado más tenso y la del menos tenso no puede superar exp(μβ)."
+    },
+    {
+      "f": "Línea de acción al iniciarse el vuelco",
+      "b": "Justo cuando un cuerpo empieza a volcar, la resultante de contacto pasa por la arista de giro."
+    },
+    {
+      "f": "Límite del rozamiento estático",
+      "b": "En el modelo de Coulomb, el máximo rozamiento estático disponible aumenta en proporción a la carga normal."
+    },
+    {
+      "f": "Contacto deslizante con carga normal fija",
+      "b": "El módulo ideal del rozamiento cinético es μₖN mientras continúa el deslizamiento."
+    },
+    {
+      "f": "Comprobación del deslizamiento tras resolver el equilibrio",
+      "b": "Si la fuerza tangencial necesaria supera μₛN, no es posible el equilibrio supuesto sin deslizamiento."
+    },
+    {
+      "f": "Coeficiente a partir del ángulo de reposo",
+      "b": "En el umbral sobre un plano inclinado sin otras fuerzas, μₛ = tan θ."
+    },
+    {
+      "f": "Sentido de la fricción",
+      "b": "A lo largo de la superficie, opuesta al movimiento que ocurriría"
+    },
+    {
+      "f": "Comprobación de no deslizamiento en una pendiente con cargas",
+      "b": "Comprueba la suma de todas las fuerzas tangenciales. Si actúa una fuerza externa, no basta con considerar el peso."
+    },
+    {
+      "f": "Deslizamiento y vuelco simultáneos",
+      "b": "Ambos pueden ser inminentes si coinciden los dos empujes críticos."
+    },
+    {
+      "f": "Lado más tenso de una correa en una polea",
+      "b": "Identifica el lado más tenso a partir de la tendencia al deslizamiento relativo antes de aplicar el límite del cabrestante."
+    },
+    {
+      "f": "Una vuelta completa",
+      "b": "β = 2π rad"
+    },
+    {
+      "f": "Cuña",
+      "b": "Fricción en cada cara que desliza; dibuja cada pieza por separado"
+    },
+    {
+      "f": "Modelo de fricción de Coulomb",
+      "b": "Independiente del área de contacto y de la velocidad"
+    },
+    {
+      "f": "Problemas de escaleras",
+      "b": "Fricción en el suelo; una pared lisa solo da una fuerza normal"
+    },
+    {
+      "f": "Rodadura frente a deslizamiento",
+      "b": "La resistencia a la rodadura suele ser mucho menor que la fricción de deslizamiento"
+    },
+    {
+      "f": "Comparación de μ<sub>s</sub> y μ<sub>k</sub>",
+      "b": "Normalmente μ<sub>k</sub> < μ<sub>s</sub>."
+    }
+  ]
+}

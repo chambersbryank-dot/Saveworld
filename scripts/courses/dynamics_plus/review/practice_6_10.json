@@ -1,0 +1,155 @@
+{
+  "6": {
+    "tryits": [
+      [
+        "A 140 kg floating platform carries a 60 kg person and a 20 kg storage box. They start at rest. The person moves the box 4.0 m east relative to the deck, then returns to their original mark on the deck. Neglect horizontal external forces. How far and in which direction has the platform shifted, and how far has the box moved relative to the shore?",
+        "Use one system that includes the platform, the person, and the box. Each shore-frame displacement is the platform shift plus that object’s displacement relative to the deck.",
+        "Take east as positive and call the platform’s shore-frame shift d. The person also moves a net d relative to shore; the box moves d + 4.0 m. With zero horizontal external force and zero initial velocity, the center of mass does not move. Its mass-weighted displacement equation is 140d + 60d + 20(d + 4.0) = 0, giving d = −80/220 ≈ −0.364 m. The platform shifts 0.364 m west, and the box moves 4.0 − 0.364 ≈ 3.64 m east relative to the shore."
+      ],
+      [
+        "A fixed shallow guide steadily redirects a stream in a water-table model. A mass flow of 2.0 kg/s arrives at 6.0 m/s east and leaves at 8.0 m/s north. At the inlet and outlet the streams are at atmospheric pressure. Neglect horizontal forces on the water other than the guide. Find the horizontal force of the water on the guide.",
+        "Find the vector momentum rate leaving minus entering. This gives the guide’s force on the water; the asked-for force acts on the guide.",
+        "The inlet momentum rate is (12, 0) N and the outlet rate is (0, 16) N in east–north components. The guide therefore exerts (0, 16) − (12, 0) = (−12, 16) N on the water. By Newton’s third law, the water exerts (12, −16) N on the guide: 12 N east and 16 N south. The magnitude is √(12² + 16²) = 20 N, directed about 53.1° south of east."
+      ],
+      [
+        "A low-friction demonstration cart carrying a collection bin has a combined mass of 12 kg and rolls east at 3.0 m/s. It catches and retains 6.0 kg of granules that initially fall straight down in the room frame. Neglect horizontal external forces. Find the cart’s final horizontal speed. If an external pull instead kept the speed at 3.0 m/s while granules entered steadily at 2.0 kg/s, what average horizontal pull would it need?",
+        "For the first part, conserve horizontal momentum of the fixed collection of cart plus all granules. In the second part, each second’s incoming mass must acquire horizontal momentum even though the cart’s speed stays constant.",
+        "The initial horizontal momentum is 12(3.0) + 6.0(0) = 36 kg·m/s. After capture, 18 kg moves together, so the final speed is 36/18 = 2.0 m/s east. At constant speed instead, the incoming granules gain horizontal momentum at 2.0 kg/s × 3.0 m/s = 6.0 N. With no other horizontal external force, the required average pull is 6.0 N east. The extra force changes the momentum of added mass rather than changing the cart’s speed."
+      ]
+    ],
+    "glossary": [
+      ["Mass-weighted center", "The average location of a fixed collection of particles, using each particle’s mass as its weight in the average."],
+      ["Internal force pair", "Equal and opposite forces that two parts of the selected system exert on each other; their contributions cancel in the system’s net force."],
+      ["Center-of-mass velocity", "The system’s total linear momentum divided by its total mass for a fixed collection of particles."],
+      ["Inertial reference frame", "A nonaccelerating frame in which the net external force equals the time rate of change of momentum for a fixed set of particles."],
+      ["Control volume", "A region selected for analysis that can have mass entering or leaving through its boundary."],
+      ["Steady-flow condition", "The flow variables at each fixed location do not change with time, even though fluid continually moves through the region."],
+      ["Mass flow rate", "Mass crossing a specified section per unit time, measured in kg/s."],
+      ["Momentum flux", "Momentum carried across a flow section per unit time; for a uniform stream, multiply the mass flow rate by its velocity vector."],
+      ["Gauge pressure", "Pressure relative to local atmospheric pressure. A jet section at atmospheric pressure has zero gauge pressure."],
+      ["Mass capture", "Incoming material attaches to a system and gains its velocity; momentum accounting must include the incoming material’s pre-capture velocity."]
+    ]
+  },
+  "7": {
+    "tryits": [
+      [
+        "Look down on a horizontal turntable. A marked point is 0.25 m from the axis and is momentarily on the +x axis. The table spins counterclockwise at 6.0 rad/s and slows with clockwise angular acceleration of 2.0 rad/s². Find the point’s velocity and acceleration in x and y components, taking +y 90° counterclockwise from +x.",
+        "The velocity is tangent in the direction of spin. Separate the inward normal acceleration from the tangential acceleration, which here opposes the motion.",
+        "At the point on +x, the counterclockwise tangent is +y, so v = (0, 0.25 × 6.0) = (0, 1.50) m/s. The inward acceleration is 0.25 × 6.0² = 9.0 m/s² toward −x. The clockwise angular acceleration contributes 0.25 × 2.0 = 0.50 m/s² toward −y. Thus a = (−9.0, −0.50) m/s², with magnitude about 9.01 m/s². Slowing down changes the tangential component, not the inward direction."
+      ],
+      [
+        "A three-gear display uses external gears of the same tooth spacing on parallel axles. A 24-tooth input turns clockwise at 300 rpm and drives a 36-tooth idler, which drives a 60-tooth output. Find both driven speeds and directions. What would change about the output if it meshed directly with the same input gear?",
+        "At each mesh the pitch-line speed is shared, and the two gears turn opposite ways. The pitch radii are proportional to their tooth counts.",
+        "The idler speed is 300(24/36) = 200 rpm counterclockwise. The output speed is 200(36/60) = 120 rpm clockwise, because the idler reverses the rotation a second time. In direct mesh the output speed would still be 300(24/60) = 120 rpm, but counterclockwise. The intermediate gear’s tooth count cancels from the overall speed ratio."
+      ],
+      [
+        "A 5.0 m rigid link connects slider A on the positive x-axis to slider B on the positive y-axis. At one instant A is at x = 3.0 m, moving outward at 2.0 m/s and slowing at 1.0 m/s². Find the vertical velocity and acceleration of B and the link’s instantaneous angular velocity. Take counterclockwise as positive.",
+        "Write x² + y² = 25 and differentiate it twice. Then use the difference between the slider velocities and the relative-position vector to find the link’s angular velocity.",
+        "At this instant y = 4.0 m. First derivative: xẋ + yẏ = 0, so ẏ = −3(2)/4 = −1.50 m/s. Second derivative: ẋ² + xẍ + ẏ² + y ÿ = 0, so ÿ = −[2² + 3(−1) + (−1.5)²]/4 = −0.8125 m/s². The displacement from A to B is (−3, 4) m; its counterclockwise 90° rotation is (−4, −3) m. The relative velocity of B with respect to A is (−2, −1.5) m/s, equal to 0.50(−4, −3), so the link rotates at +0.50 rad/s."
+      ]
+    ],
+    "glossary": [
+      ["General planar motion", "The motion of a rigid body that may translate and rotate in the same plane."],
+      ["Angular displacement", "The signed change in orientation of a body, usually measured in radians for calculations."],
+      ["Angular acceleration", "The time rate of change of angular velocity. It may oppose the current spin."],
+      ["Fixed-axis tangent velocity", "The linear velocity of a material point due to fixed-axis rotation; it is tangent to the point’s circular path and has speed equal to radius times angular speed."],
+      ["Rotational tangential acceleration", "The acceleration component associated with changing spin rate; its magnitude is radius times angular-acceleration magnitude."],
+      ["Rotational normal acceleration", "The inward acceleration from changing velocity direction; its magnitude is radius times the square of angular speed."],
+      ["Instantaneous center of zero velocity", "The point of a planar velocity field whose velocity vanishes at the chosen instant; the same material point need not have zero acceleration."],
+      ["Pitch-line speed", "The tangential speed at a gear’s pitch radius; two mating gears share this speed at their pitch-circle contact."],
+      ["Idler gear", "An intermediate gear that can change the output rotation direction or span the gap without changing the simple train’s overall speed ratio."],
+      ["Rolling constraint", "For a rigid wheel rolling on a fixed straight surface without slip, the center travels one radius times the angular displacement along the surface."]
+    ]
+  },
+  "8": {
+    "tryits": [
+      [
+        "A rigid assembly combines a uniform 4.0 kg disk of radius 0.30 m and a 1.0 kg thin hoop of the same radius, centered on the disk. It turns in a horizontal plane about a fixed vertical axle 0.20 m from that common center. Find its mass moment of inertia about the axle and its angular acceleration under a net torque of 0.94 N·m.",
+        "Add the disk and hoop moments about their common central axis first. Then shift by the total mass times the square of the center-to-axle distance.",
+        "About the central axis, the disk contributes ½(4.0)(0.30²) = 0.180 kg·m², and the hoop contributes (1.0)(0.30²) = 0.090 kg·m². Shift the sum to the parallel axle: I = 0.270 + (5.0)(0.20²) = 0.470 kg·m². For this fixed axle, net torque equals Iα. Thus α = 0.94/0.470 = 2.0 rad/s² in the direction of the net torque."
+      ],
+      [
+        "Masses of 5.0 kg and 2.0 kg hang from opposite sides of a light rope over a fixed pulley of radius 0.20 m and mass moment of inertia 0.12 kg·m². The axle is frictionless and the rope does not slip. Use g = 9.81 m/s². Find the acceleration and the tension on each side of the rope.",
+        "The heavier mass descends and the lighter one rises. Write each mass’s force balance, then use the difference in tensions to produce the torque that accelerates the pulley.",
+        "Call the heavier- and lighter-side tensions Tₕ and Tₗ and let a be the common acceleration magnitude. The hanging-mass equations are 5g − Tₕ = 5a and Tₗ − 2g = 2a. The pulley equation gives (Tₕ − Tₗ)R = I(a/R), so Tₕ − Tₗ = (I/R²)a = 3.0a. Adding the system balances gives (5 − 2)g = (5 + 2 + 3)a, hence a = 2.943 m/s². Then Tₕ = 5(9.81 − 2.943) ≈ 34.3 N and Tₗ = 2(9.81 + 2.943) ≈ 25.5 N. Their difference spins the pulley."
+      ],
+      [
+        "A 3.0 kg solid cylinder of radius 0.20 m starts from rest on a fixed 30° incline. Its only forces are weight and the contact forces, with g = 9.81 m/s². Assuming it initially rolls without slipping, find its acceleration along the incline and the static friction required. Is the assumption valid at μₛ = 0.20? What if μₛ = 0.15?",
+        "Gravity acts through the center, so friction must supply the angular acceleration. Use a = αR and compare required friction with μₛ times the normal force.",
+        "Take downhill as positive for translation, with positive α in the downhill rolling direction. Friction points uphill and satisfies fR = Iα. Since I = ½mR² and α = a/R, f = ½ma. Thus mg sin 30° − f = ma gives a = (2/3)(9.81)(0.50) = 3.27 m/s² downhill; f = ½(3.0)(3.27) ≈ 4.91 N uphill. The normal force is 3.0(9.81) cos 30° ≈ 25.49 N, so the required coefficient is 4.905/25.49 ≈ 0.192. At 0.20, rolling without slip is possible under the model. At 0.15, the assumed rolling constraint is not feasible; the cylinder slips while turning."
+      ]
+    ],
+    "glossary": [
+      ["Mass moment of inertia", "The sum or integral of each mass element times its squared distance from a chosen axis; units are kg·m²."],
+      ["Mass parallel-axis theorem", "Shift from an axis through the center of mass to a parallel axis by adding the total mass times the squared distance between axes."],
+      ["Radius of gyration", "The distance k at which concentrating all the mass would give the same moment of inertia about the chosen axis, I = mk²."],
+      ["Fixed-axis torque balance", "For planar rotation about a fixed axle, the external torque about the axle equals its moment of inertia times angular acceleration."],
+      ["Centroidal moment equation in dynamics", "For planar motion, the sum of external moments about the mass center equals the moment of inertia about that center times angular acceleration."],
+      ["Kinetic diagram", "A sketch showing the mass-times-acceleration vector at the mass center and the inertia-times-angular-acceleration term for rotational motion; it is separate from the force diagram."],
+      ["Pulley effective translational inertia", "A pulley with inertia I and no-slip rope at radius R adds I/R² to the mass resisting the rope’s linear acceleration."],
+      ["Unequal rope tensions", "A pulley with nonzero inertia undergoing angular acceleration can require different tensions on its two sides even with a frictionless axle."],
+      ["No-slip feasibility test", "Compute the static friction required by the assumed rolling motion and check that its magnitude is no larger than μₛN."]
+    ]
+  },
+  "9": {
+    "tryits": [
+      [
+        "A 4.0 kg uniform disk wheel rolls on a fixed, level floor without slipping and starts at 1.0 m/s. A constant horizontal force of 3.0 N pulls the center in the direction of motion over 3.0 m. Neglect rolling resistance. Find the final speed and the translational and rotational portions of its final kinetic energy.",
+        "The pull does work at the center. Ideal static friction on the fixed floor does no work at the instantaneously stationary contact. Express both energy terms with the center speed.",
+        "The disk has I = ½mR² and angular speed v/R, so its total kinetic energy is ½mv² + ¼mv² = ¾mv². The initial energy is ¾(4.0)(1.0²) = 3.0 J. The pull adds 3.0(3.0) = 9.0 J, giving 12.0 J. Then ¾(4.0)v² = 12.0 and v = 2.0 m/s. Translation contributes ½(4.0)(2.0²) = 8.0 J; rotation contributes ¼(4.0)(2.0²) = 4.0 J."
+      ],
+      [
+        "A flywheel has mass moment of inertia 0.80 kg·m² and starts at angular velocity −5.0 rad/s (counterclockwise positive). A net counterclockwise torque rises linearly from zero to 6.0 N·m in 4.0 s. Find when the direction reverses, the final angular velocity, and the net work done during those 4.0 s.",
+        "Use the area under the torque–time graph to find the angular impulse. The reversal occurs when that accumulated area cancels the initial angular momentum. Net work follows from the change in rotational kinetic energy.",
+        "Initial angular momentum is 0.80(−5.0) = −4.0 kg·m²/s. At time t in seconds, torque is 1.5t N·m, so the accumulated triangular area is ½t(1.5t) = 0.75t² N·m·s. The reversal occurs when 0.75t² = 4.0, at t ≈ 2.31 s. At 4.0 s the impulse is 12.0 N·m·s, giving final momentum −4.0 + 12.0 = 8.0 kg·m²/s and final angular velocity +10.0 rad/s. Net work = ½(0.80)(10.0² − 5.0²) = +30 J. The torque first removes energy, then adds more than it removed."
+      ],
+      [
+        "A horizontal science-museum turntable has mass moment of inertia 1.0 kg·m² excluding two small 1.0 kg sliders. Both sliders start 0.50 m from the axle, on opposite sides, and the assembly spins at 3.0 rad/s. They are slowly moved inward to 0.25 m by actuators on the turntable. Neglect external axial torque and assume the sliders no longer move radially at each endpoint. Find the final angular speed and the change in rotational kinetic energy.",
+        "Each slider contributes mr² to the inertia. Check which quantity is conserved by negligible external torque, and compute energy separately at the two endpoints.",
+        "The starting inertia is 1.0 + 2(1.0)(0.50²) = 1.50 kg·m². The final inertia is 1.0 + 2(1.0)(0.25²) = 1.125 kg·m². Conserved angular momentum is 1.50(3.0) = 4.50 kg·m²/s, so the final speed is 4.50/1.125 = 4.0 rad/s. Initial kinetic energy is ½(1.50)(3.0²) = 6.75 J, and final kinetic energy is ½(1.125)(4.0²) = 9.00 J. The rotational kinetic energy rises by 2.25 J, supplied by the actuators. Angular-momentum conservation does not imply rotational kinetic-energy conservation."
+      ]
+    ],
+    "glossary": [
+      ["Translational kinetic energy of a rigid body", "The energy ½mv² computed with the speed v of the mass center."],
+      ["Rotational kinetic energy about the mass center", "The energy ½Iω² of planar rotation about the mass center, in addition to the energy of its center’s translation."],
+      ["Kinetic energy about a fixed pin", "For a body rotating about a fixed pin, use ½Iω² with I about that pin; this already includes translation of the mass center."],
+      ["Couple work", "Torque integrated over signed angular displacement. A constant couple contributes its torque times that displacement in radians."],
+      ["Instantaneous shaft power", "The product of signed axial torque and angular velocity; positive power adds mechanical energy."],
+      ["Angular momentum about the spin axis", "For planar fixed-axis spin, the axial component is the moment of inertia about that axis times angular velocity."],
+      ["Angular impulse", "The integral of the net moment over time; it equals the change in angular momentum about a fixed inertial axis."],
+      ["Zero external axial torque", "The condition for conservation of the system’s angular-momentum component along that axis, even as its inertia changes."],
+      ["Lossless rolling contact", "In the ideal rigid-body model on a fixed surface, the contact point is instantaneously at rest, so static friction does no work on the rolling body there."]
+    ]
+  },
+  "10": {
+    "tryits": [
+      [
+        "A 1.0 kg mass hangs from two ideal massless springs in series, with stiffnesses 100 N/m and 300 N/m. Find the static extension of the pair and the natural frequency of small vertical oscillations in hertz. Compare with the natural frequency if the same springs instead support the mass in parallel. Use g = 9.81 m/s² and neglect damping.",
+        "Series springs carry the same force and their extensions add. Parallel springs share an extension and their forces add. Describe the oscillation relative to the static equilibrium.",
+        "For the series pair, 1/k = 1/100 + 1/300 gives k = 75 N/m. The static extension is 9.81/75 = 0.1308 m. Small free oscillations have angular frequency √(75/1.0) ≈ 8.660 rad/s, or 8.660/(2π) ≈ 1.38 Hz. In parallel, k = 100 + 300 = 400 N/m, giving √400/(2π) ≈ 3.18 Hz. Weight changes the equilibrium position, not the frequency for these ideal linear springs."
+      ],
+      [
+        "An unforced spring–mass oscillator with linear viscous damping has successive positive peak displacements of 9.0 mm, 6.0 mm, and 4.0 mm from equilibrium. Each positive peak is 0.40 s after the previous one. Find the logarithmic decrement, the damping ratio without the light-damping approximation, and the next positive peak amplitude if the model continues to hold.",
+        "Successive same-sign peaks are separated by one damped period. For an underdamped oscillator, the log decrement is δ = 2πζ/√(1 − ζ²); solve that relation for ζ.",
+        "Both amplitude ratios are 1.50, so δ = ln(9.0/6.0) = ln(1.50) ≈ 0.4055. The exact viscous-model relation gives ζ = δ/√(4π² + δ²) ≈ 0.0644, an underdamped value. The measured damped period is 0.40 s; its angular frequency is 2π/0.40 ≈ 15.71 rad/s. Over one more period the amplitude drops by the same factor of 1/1.50, giving 4.0/1.50 ≈ 2.67 mm for the next positive peak."
+      ],
+      [
+        "A 1.0 kg instrument on its mount behaves like a linear spring of stiffness 100 N/m in parallel with a viscous damper of coefficient 4.0 N·s/m. A sinusoidal force has amplitude 2.0 N. Find the steady displacement amplitude for driving angular frequencies of 8.0 rad/s and 10.0 rad/s, and identify which of these equals the undamped natural frequency.",
+        "Compute the natural frequency and damping ratio, then divide the static deflection scale by the dynamic denominator √[(1 − r²)² + (2ζr)²]. Here r is driving angular frequency divided by the undamped natural angular frequency.",
+        "The undamped natural angular frequency is √(100/1.0) = 10.0 rad/s. The damping ratio is 4.0/[2√(100 × 1.0)] = 0.20, and the static deflection scale is 2.0/100 = 0.020 m. At 8.0 rad/s, r = 0.80 and the denominator is √[(1 − 0.64)² + (0.32)²] ≈ 0.4817. The amplitude is 0.020/0.4817 ≈ 0.0415 m. At 10.0 rad/s, r = 1 and the denominator is 2ζ = 0.40, giving 0.050 m. The second drive equals the undamped natural frequency; with damping, the actual displacement-response peak need not be exactly there."
+      ]
+    ],
+    "glossary": [
+      ["Static equilibrium position", "The reference position where constant forces balance; for a vertical linear spring, the weight is balanced by the static stretch."],
+      ["Undamped natural angular frequency", "The angular frequency of an unforced linear oscillator without damping; for mass m and stiffness k, it is √(k/m)."],
+      ["Viscous damping coefficient", "The constant that makes the modeled damping force proportional to and opposite the velocity; its SI units are N·s/m."],
+      ["Damping ratio", "The actual viscous damping coefficient divided by the critical value; it is dimensionless."],
+      ["Critical damping", "The boundary between oscillatory and nonoscillatory free response for a linear viscous oscillator, at damping ratio one."],
+      ["Damped period", "The time between successive same-sign peaks in an underdamped free oscillation."],
+      ["Logarithmic decrement", "The natural logarithm of the ratio of two successive same-sign peak amplitudes, both measured from equilibrium."],
+      ["Driving frequency ratio", "The forcing angular frequency divided by the system’s undamped natural angular frequency."],
+      ["Steady-state displacement amplitude", "The peak displacement of the repeating forced motion after the free transient has decayed."],
+      ["Dynamic magnification", "The steady displacement amplitude divided by the static deflection that the force amplitude would produce."]
+    ]
+  }
+}

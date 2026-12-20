@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"The resultant of water pressure on a vertical wall acts…","opts":["at the surface","at mid-depth","h/3 above the bottom","at the bottom"],"ok":2,"why":"Centroid of the triangular load.","src":"https://engineeringstatics.org/composite-parts.html","srcName":"Engineering Statics: Open and Interactive, 7.5"},{"type":"mc","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"A hole in a composite area is treated as…","opts":["ignored","negative area","double area","a point"],"ok":1,"why":"Subtract it.","src":"https://engineeringstatics.org/composite-parts.html","srcName":"Engineering Statics: Open and Interactive, 7.5"},{"type":"mc","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"Doubling a rectangle’s depth multiplies I<sub>c</sub> by…","opts":["2","4","8","16"],"ok":2,"why":"I ∝ h³.","src":"https://engineeringstatics.org/composite-parts.html","srcName":"Engineering Statics: Open and Interactive, 7.5"},{"type":"mc","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"Water pressure at depth h is…","opts":["ρg/h","ρgh","ρh²","gh/ρ"],"ok":1,"why":"Hydrostatics.","src":"https://engineeringstatics.org/composite-parts.html","srcName":"Engineering Statics: Open and Interactive, 7.5"},{"type":"mc","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"The centroid of a semicircle of radius 0.3 m is how far above its diameter?","ok":0,"why":"4r/(3π) = 1.2/9.42 = 0.127 m","src":"https://engineeringstatics.org/Chapter_07-centroids.html","srcName":"Engineering Statics: Open and Interactive, 7.4","opts":["0.127 m","0.15 m","0.1 m","0.191 m"]},{"type":"mc","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"A 100 mm wide, 200 mm deep rectangle has I about its horizontal centroid axis of…","ok":1,"why":"bh³/12 = 100 × 200³/12 = 6.67 × 10⁷ mm⁴","src":"https://engineeringstatics.org/MOI-common-shapes.html","srcName":"Engineering Statics: Open and Interactive, 10.2","opts":["6.67 × 10⁵ mm⁴","6.67 × 10⁷ mm⁴","1.67 × 10⁷ mm⁴","2.0 × 10⁴ mm⁴"]},{"type":"mc","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"Turning that rectangle on its side (200 wide, 100 deep) makes I…","ok":2,"why":"bh³: 200 × 100³ is a quarter of 100 × 200³. Deep beams are stiffer.","src":"https://engineeringstatics.org/MOI-common-shapes.html","srcName":"Engineering Statics: Open and Interactive, 10.2","opts":["the same","twice as large","4 times smaller","4 times larger"]},{"type":"mc","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"A triangular load rises from 0 to 6 kN/m over 3 m. Its resultant is…","ok":3,"why":"½ × 6 × 3 = 9 kN, acting at the triangle’s centroid, two-thirds of the way toward the large end","src":"https://engineeringstatics.org/distributed-loads.html","srcName":"Engineering Statics: Open and Interactive, 7.8","opts":["18 kN at the middle","9 kN at the middle","6 kN at the large end","9 kN, 2 m from the zero end"]},{"type":"mc","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"Water pressure 10 m below the surface (ρ = 1,000 kg/m³) is about…","ok":0,"why":"ρgh = 1,000 × 9.81 × 10 = 98,100 Pa","src":"https://engineeringstatics.org/Chapter_07-fluid-statics.html","srcName":"Engineering Statics: Open and Interactive, 7.9","opts":["98.1 kPa","9.81 kPa","981 kPa","1 kPa"]},{"type":"mc","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"A vertical wall 1 m wide holds water 4 m deep. The total water force is…","ok":1,"why":"½ρgh² × width = 0.5 × 9,810 × 16 = 78,480 N","src":"https://engineeringstatics.org/Chapter_07-fluid-statics.html","srcName":"Engineering Statics: Open and Interactive, 7.9","opts":["19.6 kN","78.5 kN","39.2 kN","157 kN"]},{"type":"mc","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"…acting at a height above the base of…","ok":2,"why":"The triangular pressure acts at h/3 = 4/3 m above the base.","src":"https://engineeringstatics.org/Chapter_07-fluid-statics.html","srcName":"Engineering Statics: Open and Interactive, 7.9","opts":["1 m","2.67 m","1.33 m","2 m"]},{"type":"tf","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"The centroid of an area must always lie inside the area.","ok":false,"why":"An L-shape or a ring has its centroid in empty space.","src":"https://engineeringstatics.org/Chapter_07-centroids.html","srcName":"Engineering Statics: Open and Interactive, 7.4"},{"type":"mc","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"A 100 × 200 mm rectangle’s centroid is 150 mm from an axis parallel to its own. Its I about that axis is…","ok":0,"why":"I<sub>c</sub> + Ad² = 6.67 × 10⁷ + 20,000 × 150² = 6.67 × 10⁷ + 4.5 × 10⁸ = 5.17 × 10⁸ mm⁴","src":"https://engineeringstatics.org/parallel-axis-theorem-section.html","srcName":"Engineering Statics: Open and Interactive, 10.3","opts":["5.17 × 10⁸ mm⁴","6.67 × 10⁷ mm⁴","4.5 × 10⁸ mm⁴","3.0 × 10⁸ mm⁴"]},{"type":"tf","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"The parallel-axis theorem I = I<sub>c</sub> + Ad² only works from the centroid axis outward.","ok":true,"why":"I<sub>c</sub> must be about the part’s own centroid axis; you cannot start from any other axis.","src":"https://engineeringstatics.org/parallel-axis-theorem-section.html","srcName":"Engineering Statics: Open and Interactive, 10.3"},{"type":"mc","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"For a body in uniform gravity, its center of gravity is at…","ok":2,"why":"With g the same everywhere, weight and mass are spread the same way.","src":"https://engineeringstatics.org/Chapter_07-center-of-gravity.html","srcName":"Engineering Statics: Open and Interactive, 7.2","opts":["its geometric center always","its support","its center of mass","its lowest point"]},{"type":"mc","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"A plate with a hole: in the centroid table the hole is entered with…","ok":3,"why":"Subtract its contribution from the full plate.","src":"https://engineeringstatics.org/composite-parts.html","srcName":"Engineering Statics: Open and Interactive, 7.5","opts":["zero area","twice its area","positive area","negative area"]},{"type":"mc","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"A uniform load of 4 kN/m over 5 m is replaced by…","ok":0,"why":"wL = 20 kN, through the middle of the load.","src":"https://engineeringstatics.org/distributed-loads.html","srcName":"Engineering Statics: Open and Interactive, 7.8","opts":["20 kN at 2.5 m","4 kN at 2.5 m","20 kN at 5 m","9 kN at the middle"]},{"type":"tf","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"Pressure in still water depends on depth, not on the shape of the container.","ok":true,"why":"p = ρgh: a narrow column and a wide lake give the same pressure at the same depth.","src":"https://engineeringstatics.org/Chapter_07-fluid-statics.html","srcName":"Engineering Statics: Open and Interactive, 7.9"},{"type":"mc","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"The units of an area moment of inertia are…","ok":2,"why":"∫y² dA: a length squared times an area.","src":"https://engineeringstatics.org/MOI-common-shapes.html","srcName":"Engineering Statics: Open and Interactive, 10.2","opts":["N·m","m²","length to the fourth power (mm⁴, m⁴)","kg·m²"]},{"type":"mc","topic":"Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia","q":"Reclamation gives Hoover Dam’s maximum water pressure at its base as 45,000 lb/ft². In pascals that is about…","ok":3,"why":"45,000 × 47.88 = 2.15 × 10⁶ Pa (the unit’s sourced figure)","src":"https://engineeringstatics.org/Chapter_07-fluid-statics.html","srcName":"Engineering Statics: Open and Interactive, 7.9","opts":["0.45 MPa","21.5 MPa","45 kPa","2.15 MPa"]}],"cards":[{"f":"Centroid","b":"Area-weighted average position."},{"f":"Center of gravity","b":"Where the total weight acts."},{"f":"Hydrostatic pressure","b":"p = ρgh."},{"f":"Wall force","b":"½ρgh²b at h/3 above the bottom."},{"f":"Area moment of inertia","b":"I = ∫y² dA; bh³/12 for a rectangle."},{"f":"Parallel-axis theorem","b":"I = I<sub>c</sub> + Ad²."},{"f":"Composite centroid","b":"x̄ = ΣA<sub>i</sub> x̄_i/ΣA<sub>i</sub>"},{"f":"Rectangle centroid","b":"At its middle: b/2, h/2"},{"f":"Triangle centroid","b":"A third of the height from the base"},{"f":"Semicircle centroid","b":"ȳ = 4r/(3π) from the diameter"},{"f":"Centroid by integration","b":"x̄ = ∫x dA/∫dA"},{"f":"Distributed-load resultant","b":"The area under the load curve, through its centroid"},{"f":"Uniform load resultant","b":"wL at L/2"},{"f":"Triangular load resultant","b":"½w₀L, L/3 from the large end"},{"f":"Wall force from water","b":"½ρgh² per unit width, at h/3 from the bottom"},{"f":"Rectangle I<sub>c</sub>","b":"bh³/12"},{"f":"Circle I<sub>c</sub>","b":"πr⁴/4"},{"f":"Parallel-axis formula","b":"I = I<sub>c</sub> + Ad²"},{"f":"Radius of gyration","b":"k = √(I/A)"},{"f":"Why I matters","b":"A larger I means a stiffer, stronger beam in bending"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "Water extends from the free surface to the bottom of a vertical rectangular wall of height h. Where does the resultant gauge pressure force act?",
+      "opts": [
+        "at mid-depth",
+        "h/3 above the bottom",
+        "at the surface",
+        "at the bottom"
+      ],
+      "ok": 1,
+      "why": "Centroid of the triangular load.",
+      "src": "https://engineeringstatics.org/composite-parts.html",
+      "srcName": "Engineering Statics: Open and Interactive, 7.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "A hole in a composite area is treated as…",
+      "opts": [
+        "double area",
+        "ignored",
+        "negative area",
+        "a point"
+      ],
+      "ok": 2,
+      "why": "Subtract it.",
+      "src": "https://engineeringstatics.org/composite-parts.html",
+      "srcName": "Engineering Statics: Open and Interactive, 7.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "Doubling a rectangle’s depth multiplies I<sub>c</sub> by…",
+      "opts": [
+        "4",
+        "2",
+        "16",
+        "8"
+      ],
+      "ok": 3,
+      "why": "I ∝ h³.",
+      "src": "https://engineeringstatics.org/composite-parts.html",
+      "srcName": "Engineering Statics: Open and Interactive, 7.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "What is the hydrostatic gauge pressure at depth h below the open surface of still water of uniform density ρ?",
+      "opts": [
+        "gh/ρ",
+        "ρg/h",
+        "ρgh",
+        "ρh²"
+      ],
+      "ok": 2,
+      "why": "Hydrostatics.",
+      "src": "https://engineeringstatics.org/composite-parts.html",
+      "srcName": "Engineering Statics: Open and Interactive, 7.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "The centroid of a semicircle of radius 0.3 m is how far above its diameter?",
+      "ok": 0,
+      "why": "4r/(3π) = 1.2/9.42 = 0.127 m",
+      "src": "https://engineeringstatics.org/Chapter_07-centroids.html",
+      "srcName": "Engineering Statics: Open and Interactive, 7.4",
+      "opts": [
+        "0.127 m",
+        "0.15 m",
+        "0.1 m",
+        "0.191 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "A 100 mm wide, 200 mm deep rectangle has I about its horizontal centroid axis of…",
+      "ok": 3,
+      "why": "bh³/12 = 100 × 200³/12 = 6.67 × 10⁷ mm⁴",
+      "src": "https://engineeringstatics.org/MOI-common-shapes.html",
+      "srcName": "Engineering Statics: Open and Interactive, 10.2",
+      "opts": [
+        "2.0 × 10⁴ mm⁴",
+        "1.67 × 10⁷ mm⁴",
+        "6.67 × 10⁵ mm⁴",
+        "6.67 × 10⁷ mm⁴"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "A rectangle is 100 mm wide and 200 mm deep. After rotating it by 90°, how does its second moment about its horizontal centroidal axis change?",
+      "ok": 2,
+      "why": "bh³: 200 × 100³ is a quarter of 100 × 200³. Deep beams are stiffer.",
+      "src": "https://engineeringstatics.org/MOI-common-shapes.html",
+      "srcName": "Engineering Statics: Open and Interactive, 10.2",
+      "opts": [
+        "twice as large",
+        "the same",
+        "4 times smaller",
+        "4 times larger"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "A triangular load rises from 0 to 6 kN/m over 3 m. Its resultant is…",
+      "ok": 2,
+      "why": "½ × 6 × 3 = 9 kN, acting at the triangle’s centroid, two-thirds of the way toward the large end",
+      "src": "https://engineeringstatics.org/distributed-loads.html",
+      "srcName": "Engineering Statics: Open and Interactive, 7.8",
+      "opts": [
+        "9 kN at the middle",
+        "18 kN at the middle",
+        "9 kN, 2 m from the zero end",
+        "6 kN at the large end"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "What is the gauge pressure 10 m below the surface of water, with density 1,000 kg/m³ and g = 9.81 m/s²?",
+      "ok": 1,
+      "why": "ρgh = 1,000 × 9.81 × 10 = 98,100 Pa",
+      "src": "https://engineeringstatics.org/Chapter_07-fluid-statics.html",
+      "srcName": "Engineering Statics: Open and Interactive, 7.9",
+      "opts": [
+        "981 kPa",
+        "98.1 kPa",
+        "9.81 kPa",
+        "1 kPa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "A vertical wall 1 m wide holds water 4 m deep. The total water force is…",
+      "ok": 0,
+      "why": "½ρgh² × width = 0.5 × 9,810 × 16 = 78,480 N",
+      "src": "https://engineeringstatics.org/Chapter_07-fluid-statics.html",
+      "srcName": "Engineering Statics: Open and Interactive, 7.9",
+      "opts": [
+        "78.5 kN",
+        "157 kN",
+        "39.2 kN",
+        "19.6 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "A vertical rectangular wall 1 m wide retains water to a depth of 4 m. At what height above the base does the resultant hydrostatic force act?",
+      "ok": 3,
+      "why": "The triangular pressure acts at h/3 = 4/3 m above the base.",
+      "src": "https://engineeringstatics.org/Chapter_07-fluid-statics.html",
+      "srcName": "Engineering Statics: Open and Interactive, 7.9",
+      "opts": [
+        "2.67 m",
+        "2 m",
+        "1 m",
+        "1.33 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "Where does the centroid of a uniform circular ring lie?",
+      "ok": 2,
+      "why": "Symmetry about both diameters places the centroid at their intersection, in the opening.",
+      "src": "https://engineeringstatics.org/Chapter_07-centroids.html",
+      "srcName": "Engineering Statics: Open and Interactive, 7.4",
+      "opts": [
+        "On the inner edge at an arbitrary point",
+        "At a point halfway through one side of the ring wall",
+        "At the center, which is outside the ring material",
+        "On the outer edge at an arbitrary point"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "A rectangle is 100 mm wide and 200 mm deep. What is its second moment of area about a horizontal axis 150 mm vertically from the centroid?",
+      "ok": 3,
+      "why": "I<sub>c</sub> + Ad² = 6.67 × 10⁷ + 20,000 × 150² = 6.67 × 10⁷ + 4.5 × 10⁸ = 5.17 × 10⁸ mm⁴",
+      "src": "https://engineeringstatics.org/parallel-axis-theorem-section.html",
+      "srcName": "Engineering Statics: Open and Interactive, 10.3",
+      "opts": [
+        "6.67 × 10⁷ mm⁴",
+        "4.5 × 10⁸ mm⁴",
+        "3.0 × 10⁸ mm⁴",
+        "5.17 × 10⁸ mm⁴"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "Which moment must be used as the starting value in I = I꜀ + Ad²?",
+      "ok": 1,
+      "why": "The centroidal starting axis makes the first-moment cross term vanish.",
+      "src": "https://engineeringstatics.org/parallel-axis-theorem-section.html",
+      "srcName": "Engineering Statics: Open and Interactive, 10.3",
+      "opts": [
+        "The second moment about any axis intersecting the area",
+        "The second moment about the parallel centroidal axis",
+        "The polar moment about any point",
+        "The first moment about the destination axis"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "For a body in uniform gravity, its center of gravity is at…",
+      "ok": 0,
+      "why": "With g the same everywhere, weight and mass are spread the same way.",
+      "src": "https://engineeringstatics.org/Chapter_07-center-of-gravity.html",
+      "srcName": "Engineering Statics: Open and Interactive, 7.2",
+      "opts": [
+        "its center of mass",
+        "its geometric center always",
+        "its support",
+        "its lowest point"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "A plate with a hole: in the centroid table the hole is entered with…",
+      "ok": 3,
+      "why": "Subtract its contribution from the full plate.",
+      "src": "https://engineeringstatics.org/composite-parts.html",
+      "srcName": "Engineering Statics: Open and Interactive, 7.5",
+      "opts": [
+        "zero area",
+        "positive area",
+        "twice its area",
+        "negative area"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "A uniform load of 4 kN/m over 5 m is replaced by…",
+      "ok": 1,
+      "why": "wL = 20 kN, through the middle of the load.",
+      "src": "https://engineeringstatics.org/distributed-loads.html",
+      "srcName": "Engineering Statics: Open and Interactive, 7.8",
+      "opts": [
+        "4 kN at 2.5 m",
+        "20 kN at 2.5 m",
+        "9 kN at the middle",
+        "20 kN at 5 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "Two open containers of different shapes hold still water. How does gauge pressure compare at the same depth below their surfaces?",
+      "ok": 0,
+      "why": "For the same fluid at the same depth, p = ρgh; the calculation does not involve container shape.",
+      "src": "https://engineeringstatics.org/Chapter_07-fluid-statics.html",
+      "srcName": "Engineering Statics: Open and Interactive, 7.9",
+      "opts": [
+        "It is the same",
+        "It is higher only if one container is cylindrical",
+        "It is larger in the wider container",
+        "It is larger in the narrower container"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "The units of an area moment of inertia are…",
+      "ok": 1,
+      "why": "∫y² dA: a length squared times an area.",
+      "src": "https://engineeringstatics.org/MOI-common-shapes.html",
+      "srcName": "Engineering Statics: Open and Interactive, 10.2",
+      "opts": [
+        "kg·m²",
+        "length to the fourth power (mm⁴, m⁴)",
+        "m²",
+        "N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Centroids, Distributed Loads, Fluid Pressure and Area Moments of Inertia",
+      "q": "Reclamation gives Hoover Dam’s maximum water pressure at its base as 45,000 lb/ft². In pascals that is about…",
+      "ok": 0,
+      "why": "45,000 × 47.88 = 2.15 × 10⁶ Pa (the unit’s sourced figure)",
+      "src": "https://engineeringstatics.org/Chapter_07-fluid-statics.html",
+      "srcName": "Engineering Statics: Open and Interactive, 7.9",
+      "opts": [
+        "2.15 MPa",
+        "0.45 MPa",
+        "21.5 MPa",
+        "45 kPa"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Centroid",
+      "b": "Area-weighted average position."
+    },
+    {
+      "f": "Center of gravity",
+      "b": "Where the total weight acts."
+    },
+    {
+      "f": "Hydrostatic pressure",
+      "b": "p = ρgh."
+    },
+    {
+      "f": "Wall force",
+      "b": "½ρgh²b at h/3 above the bottom."
+    },
+    {
+      "f": "Area moment of inertia",
+      "b": "I = ∫y² dA; bh³/12 for a rectangle."
+    },
+    {
+      "f": "Parallel-axis term",
+      "b": "Ad² accounts for translating the reference axis away from a part’s own centroidal axis."
+    },
+    {
+      "f": "Composite centroid via first moments",
+      "b": "For each component, multiply its signed area by its centroid coordinate, sum the products, and divide by total signed area."
+    },
+    {
+      "f": "Rectangle centroid",
+      "b": "At its middle: b/2, h/2"
+    },
+    {
+      "f": "Triangle centroid",
+      "b": "A third of the height from the base"
+    },
+    {
+      "f": "Semicircle centroid",
+      "b": "ȳ = 4r/(3π) from the diameter"
+    },
+    {
+      "f": "Centroid by integration",
+      "b": "Divide a first area moment by the total area."
+    },
+    {
+      "f": "Distributed-load resultant",
+      "b": "The area under the load curve, through its centroid"
+    },
+    {
+      "f": "Uniform load resultant",
+      "b": "wL at L/2"
+    },
+    {
+      "f": "Triangular load resultant",
+      "b": "½w₀L, L/3 from the large end"
+    },
+    {
+      "f": "Center of pressure vs. centroid",
+      "b": "They coincide for uniform pressure, but increasing pressure with depth shifts the resultant deeper."
+    },
+    {
+      "f": "Rectangle I<sub>c</sub>",
+      "b": "bh³/12"
+    },
+    {
+      "f": "Circle I<sub>c</sub>",
+      "b": "πr⁴/4"
+    },
+    {
+      "f": "Net area moment of a section with a hole",
+      "b": "Use the same target axis for the solid and hole contributions before subtracting the hole term."
+    },
+    {
+      "f": "Radius of gyration",
+      "b": "k = √(I/A)"
+    },
+    {
+      "f": "Why I matters",
+      "b": "A larger I means a stiffer, stronger beam in bending"
+    }
+  ]
+}

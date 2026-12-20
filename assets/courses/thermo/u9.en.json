@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "In an air-standard cycle, what replaces the modeled combustion process?",
+      "opts": [
+        "Adiabatic expansion",
+        "Mass leaving through an exhaust valve",
+        "Heat transfer into the working air",
+        "Electrical output"
+      ],
+      "ok": 2,
+      "why": "The idealization supplies external heat to a fixed working fluid instead of modeling fuel chemistry.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "What assumption does the cold-air-standard model add?",
+      "opts": [
+        "Specific heats stay constant at room-temperature values",
+        "Heat is rejected at room temperature",
+        "Every process is adiabatic",
+        "Air pressure stays at ambient pressure"
+      ],
+      "ok": 0,
+      "why": "The extra assumption is about the values of the specific heats, not an isothermal constraint.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "Which ideal cycle adds heat at constant volume?",
+      "opts": [
+        "Brayton",
+        "All three",
+        "Otto",
+        "Diesel"
+      ],
+      "ok": 2,
+      "why": "The Otto model treats heat addition as rapid enough that piston displacement during it is neglected.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "In the ideal Diesel model, which property rises during constant-pressure heat addition?",
+      "opts": [
+        "The compression ratio",
+        "Specific density",
+        "Neither temperature nor volume",
+        "Cylinder volume"
+      ],
+      "ok": 3,
+      "why": "At constant pressure, adding heat to an ideal gas raises its temperature and volume.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "A piston cycle produces 180 J net work over a swept volume of 0.00060 m³. What is its mean effective pressure?",
+      "opts": [
+        "108 kPa",
+        "300 kPa",
+        "30 kPa",
+        "1,080 kPa"
+      ],
+      "ok": 1,
+      "why": "Divide 180 J by 0.00060 m³ to get 300,000 Pa.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "An Otto-cycle cylinder has maximum and minimum volumes of 540 cm³ and 60 cm³. What is its compression ratio?",
+      "opts": [
+        "8",
+        "10",
+        "9",
+        "0.111"
+      ],
+      "ok": 2,
+      "why": "Compression ratio uses maximum volume divided by minimum volume, 540/60.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "For a cold-air-standard Otto cycle with compression ratio 10 and k = 1.4, what is the ideal efficiency to the nearest percent?",
+      "opts": [
+        "90%",
+        "71%",
+        "60%",
+        "40%"
+      ],
+      "ok": 2,
+      "why": "Efficiency is 1 − 10⁻⁰·⁴ ≈ 0.602.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "Compare ideal Otto and Diesel cycles at equal compression ratio and k, with a Diesel cutoff ratio greater than 1. Which has greater thermal efficiency?",
+      "opts": [
+        "The compression ratio cannot help make the comparison",
+        "They always tie",
+        "Diesel",
+        "Otto"
+      ],
+      "ok": 3,
+      "why": "The Diesel correction factor exceeds 1, making the subtracted term larger than in the Otto formula at the same compression ratio.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "In an ideal Diesel cycle, air begins heat addition at 40 cm³ and ends it at 92 cm³. What is the cutoff ratio?",
+      "opts": [
+        "2.30",
+        "1.30",
+        "0.435",
+        "3.30"
+      ],
+      "ok": 0,
+      "why": "Cutoff ratio is the end volume divided by the start volume, 92/40.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "What is the ideal Brayton process sequence starting at the compressor inlet?",
+      "opts": [
+        "Isentropic compression, constant-volume heating, isentropic expansion, constant-volume cooling",
+        "Isentropic compression, constant-pressure heating, isentropic expansion, constant-pressure cooling",
+        "Constant-temperature compression, constant-pressure heating, isentropic expansion, constant-volume cooling",
+        "Constant-pressure compression, isentropic heating, constant-pressure expansion, isentropic cooling"
+      ],
+      "ok": 1,
+      "why": "The compressor and turbine are idealized as isentropic, while the heater and cooler have no pressure drop.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "In a simple Brayton cycle the compressor requires 210 kJ/kg and the turbine supplies 350 kJ/kg. What is the back-work ratio?",
+      "opts": [
+        "0.67",
+        "0.60",
+        "0.40",
+        "1.67"
+      ],
+      "ok": 1,
+      "why": "Back-work ratio is compressor input divided by turbine output, 210/350.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "An ideal Brayton compressor has 105 kPa at its inlet and 840 kPa at its outlet. What pressure ratio enters the ideal efficiency formula?",
+      "opts": [
+        "8",
+        "0.125",
+        "735",
+        "7"
+      ],
+      "ok": 0,
+      "why": "The ratio is outlet absolute pressure divided by inlet absolute pressure, 840/105.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "What does the constant-k, ideal Brayton efficiency formula predict when pressure ratio rises, within feasible states?",
+      "opts": [
+        "Efficiency rises",
+        "Efficiency falls",
+        "Efficiency stays fixed",
+        "Efficiency always reaches 100% at a pressure ratio of 10"
+      ],
+      "ok": 0,
+      "why": "As pressure ratio grows, its inverse raised to the positive exponent (k − 1)/k decreases.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "At fixed compressor-inlet and turbine-inlet temperatures, why can a higher Brayton pressure ratio fail to increase specific net work?",
+      "opts": [
+        "The compressor work stays exactly fixed",
+        "A pressure increase always removes the need for a turbine",
+        "Thermal efficiency and specific net work are the same quantity",
+        "Compressor input and turbine output both change, and their difference can shrink"
+      ],
+      "ok": 3,
+      "why": "Thermal efficiency is a ratio; it can rise while the turbine-minus-compressor work falls.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "A gas turbine’s exhaust enters a proposed regenerator at 550 K, but the compressor discharge is already 600 K. Can the exhaust preheat the discharge passively?",
+      "opts": [
+        "Yes; heat always flows from the lower-pressure stream",
+        "Yes; changing mass flow reverses the required temperature ordering",
+        "Yes; only the pressures matter",
+        "No; heat would naturally flow from the compressed air toward the exhaust"
+      ],
+      "ok": 3,
+      "why": "A passive exchanger cannot transfer heat from the colder exhaust to the hotter compressed air.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "What is the purpose of intercooling between two compressor stages?",
+      "opts": [
+        "Heat the turbine exhaust after expansion",
+        "Eliminate the need for heat rejection from the cycle",
+        "Reduce compression work by cooling the air before the next stage",
+        "Increase compression work to raise pressure more rapidly"
+      ],
+      "ok": 2,
+      "why": "Cooler air takes less specific compression work to reach a given pressure ratio under otherwise comparable assumptions.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "At fixed total pressure ratio, what does reheating the air between ideal turbine stages generally do to turbine work?",
+      "opts": [
+        "Eliminates work in the second stage",
+        "Reduces it because all reheating is heat rejection",
+        "Keeps it fixed because the final pressure is unchanged",
+        "Increases total turbine work compared with expansion without reheating"
+      ],
+      "ok": 3,
+      "why": "At a given second-stage pressure ratio, entering that stage at a higher temperature increases the enthalpy drop.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "Why does reheat alone not guarantee greater thermal efficiency?",
+      "opts": [
+        "Thermal efficiency depends only on the fluid mass",
+        "The added work must be weighed against the extra heat supplied",
+        "Reheat always lowers specific turbine work",
+        "The turbine cannot deliver work after reheat"
+      ],
+      "ok": 1,
+      "why": "Efficiency is net work divided by heat input, so increasing both does not establish how their ratio changes.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "What links the two cycles in a gas–steam combined-cycle plant?",
+      "opts": [
+        "A heat-recovery steam generator transfers gas-turbine exhaust heat to the steam cycle",
+        "Hot steam replaces the compressed air inside the gas compressor",
+        "Both turbines must expand the same working fluid",
+        "The steam condenser supplies all gas-turbine heat input"
+      ],
+      "ok": 0,
+      "why": "Recovering exhaust heat to generate steam enables additional electrical work without requiring the two working fluids to mix.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Gas Power Cycles: Otto, Diesel and Brayton",
+      "q": "A simple Brayton model takes 510 kJ/kg of heat and rejects 315 kJ/kg. What is its specific net work?",
+      "opts": [
+        "510 kJ/kg",
+        "195 kJ/kg",
+        "825 kJ/kg",
+        "315 kJ/kg"
+      ],
+      "ok": 1,
+      "why": "The working fluid returns to its initial state, so net work equals net heat in: 510 − 315 = 195 kJ/kg.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    }
+  ],
+  "cards": [
+    {
+      "f": "What makes the air-standard model a closed cycle?",
+      "b": "A fixed working fluid circulates; external heating and cooling model combustion and exhaust."
+    },
+    {
+      "f": "When is constant-specific-heat modeling least reliable for a gas cycle?",
+      "b": "When the modeled temperature range is wide, because specific heats change with temperature."
+    },
+    {
+      "f": "What exception limits the ideal Otto model as a description of a car engine?",
+      "b": "Real combustion takes time and does not occur entirely at one cylinder volume."
+    },
+    {
+      "f": "Which ideal Diesel step ends at maximum cylinder volume?",
+      "b": "Isentropic expansion, before constant-volume heat rejection."
+    },
+    {
+      "f": "How do you calculate heat input in constant-volume heating of an ideal gas with constant specific heats?",
+      "b": "Use cᵥ times the temperature rise per unit mass."
+    },
+    {
+      "f": "How do you calculate heat input in constant-pressure heating with constant specific heats and no non-flow work?",
+      "b": "Use cₚ times the temperature rise per unit mass for the ideal gas."
+    },
+    {
+      "f": "What does the area inside a clockwise piston-cycle loop on a pressure–volume diagram represent?",
+      "b": "Net boundary work done by the gas in one cycle."
+    },
+    {
+      "f": "Mean effective pressure comparison",
+      "b": "Divide cycle net work by displacement volume to compare unlike engine sizes, without implying the pressure stayed constant."
+    },
+    {
+      "f": "What endpoint temperatures are related by the Otto isentropic-compression formula?",
+      "b": "The compressor stroke temperatures satisfy T₂/T₁ = rᵏ⁻¹ for constant k and absolute temperatures."
+    },
+    {
+      "f": "How does a higher cutoff ratio affect ideal Diesel efficiency at fixed r and k?",
+      "b": "Increasing the cutoff ratio lowers ideal thermal efficiency within the model’s feasible range."
+    },
+    {
+      "f": "Which pressure losses are neglected in the simple ideal Brayton model?",
+      "b": "Pressure losses during heat addition and heat rejection."
+    },
+    {
+      "f": "Why must a fixed turbine-inlet temperature constrain the upper end of feasible Brayton compression?",
+      "b": "The compressor exit must remain below the turbine inlet temperature for a positive heat-addition step."
+    },
+    {
+      "f": "What happens to net shaft output as Brayton back-work ratio approaches 1?",
+      "b": "The compressor absorbs almost all the turbine output; net shaft work approaches zero for fixed turbine output."
+    },
+    {
+      "f": "How can you calculate gas-turbine specific output from a measured ideal-gas temperature drop?",
+      "b": "Multiply the drop by cₚ if cₚ is constant and heat transfer and kinetic and potential energy changes are negligible."
+    },
+    {
+      "f": "How is ideal compressor work related to its inlet and outlet enthalpy?",
+      "b": "For steady adiabatic compression with negligible speed and height changes, input work equals the enthalpy rise."
+    },
+    {
+      "f": "What separate calculation tells you a plant’s power given specific net work?",
+      "b": "Multiply specific net work by working-fluid mass flow rate."
+    },
+    {
+      "f": "Why does an ideal regenerator reduce the external heat input?",
+      "b": "Recovered exhaust heat raises the compressed working fluid’s temperature before external heating."
+    },
+    {
+      "f": "What limits heat recovery in an ideal air regenerator with equal heat-capacity rates and no losses?",
+      "b": "The cold outlet cannot exceed the hot inlet temperature."
+    },
+    {
+      "f": "Can an intercooler eliminate the heat that the power cycle eventually rejects?",
+      "b": "No. It is an additional heat-rejection location, not a way to avoid heat rejection."
+    },
+    {
+      "f": "Which cycle is the bottoming cycle in a conventional gas–steam combined plant?",
+      "b": "The steam Rankine cycle, which uses energy recovered from the topping gas-turbine exhaust."
+    }
+  ]
+}

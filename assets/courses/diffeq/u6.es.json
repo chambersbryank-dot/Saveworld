@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "¿Qué tipo de equilibrio dan los valores propios 2 y −1?",
+      "opts": [
+        "Un nodo",
+        "Un punto de silla",
+        "Un foco",
+        "Un centro"
+      ],
+      "ok": 1,
+      "why": "Sus signos son opuestos.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "¿Qué tipo de equilibrio dan los valores propios −1 ± 3i?",
+      "opts": [
+        "Foco inestable",
+        "Foco estable",
+        "Centro",
+        "Punto de silla"
+      ],
+      "ok": 1,
+      "why": "α < 0.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "Para una matriz A de 2 × 2, ¿cuál es la suma de los valores propios?",
+      "opts": [
+        "det A",
+        "tr A",
+        "0",
+        "1"
+      ],
+      "ok": 1,
+      "why": "λ₁ + λ₂ = tr A.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "¿Qué valores propios corresponden a un centro?",
+      "opts": [
+        "Reales e iguales",
+        "Imaginarios puros",
+        "Nulos",
+        "Positivos"
+      ],
+      "ok": 1,
+      "why": "α = 0.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "Para y″ − 2y′ + 5y = 0, toma x₁=y y x₂=y′. ¿Cuánto vale x₂′?",
+      "ok": 2,
+      "why": "Despeja y″ en la ecuación escalar y luego sustituye x₁ y x₂.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_introtosys.html",
+      "srcName": "Notes on Diffy Qs, 3.1",
+      "opts": [
+        "x₁",
+        "−2x₁ + 5x₂",
+        "−5x₁ + 2x₂",
+        "5x₁ − 2x₂"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "Para A=[[0,1],[−2,−3]], ¿cuál es el vector tangente en el estado (1,0)?",
+      "ok": 3,
+      "why": "El vector tangente es A(1,0), la primera columna.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_introtosys.html",
+      "srcName": "Notes on Diffy Qs, 3.1",
+      "opts": [
+        "(1,−3)",
+        "(−2,0)",
+        "(0,2)",
+        "(0,−2)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "Para u′=v, v′=−3u, ¿qué ecuación escalar satisface u?",
+      "ok": 0,
+      "why": "Deriva u′=v una vez y sustituye v′=−3u.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_introtosys.html",
+      "srcName": "Notes on Diffy Qs, 3.1",
+      "opts": [
+        "u″+3u=0",
+        "u″−3u=0",
+        "u′+3u=0",
+        "u″+3u′=0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "Para el sistema x′=Ax con A=[[2,−2],[1,−1]], ¿qué estado es un equilibrio?",
+      "ok": 2,
+      "why": "Los productos escalares con las filas se anulan cuando las dos componentes del estado son iguales.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_introtosys.html",
+      "srcName": "Notes on Diffy Qs, 3.1",
+      "opts": [
+        "(0,1)",
+        "(1,−1)",
+        "(1,1)",
+        "(1,0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "¿Qué vector propio corresponde a λ=−2 para A=[[−2,1],[0,−3]]?",
+      "ok": 3,
+      "why": "A(1,0)=(−2,0). En cambio, el vector (1,−1) corresponde a λ=−3.",
+      "src": "https://www.jirka.org/diffyqs/html/eigenmethod_section.html",
+      "srcName": "Notes on Diffy Qs, 3.4",
+      "opts": [
+        "(0,1)",
+        "(1,1)",
+        "(1,−1)",
+        "(1,0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "Si A v=−4v, ¿por qué factor ha variado un modo puro en la dirección v al llegar a t=1?",
+      "ok": 0,
+      "why": "Su coeficiente escalar evoluciona como e^(−4t).",
+      "src": "https://www.jirka.org/diffyqs/html/eigenmethod_section.html",
+      "srcName": "Notes on Diffy Qs, 3.4",
+      "opts": [
+        "e⁻⁴",
+        "e⁴",
+        "−4",
+        "1/4"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "Para A=[[−2,1],[1,−2]], ¿cuáles son los valores propios asociados a (1,1) y (1,−1), respectivamente?",
+      "ok": 0,
+      "why": "Al multiplicar, A(1,1)=−(1,1) y A(1,−1)=−3(1,−1).",
+      "src": "https://www.jirka.org/diffyqs/html/eigenmethod_section.html",
+      "srcName": "Notes on Diffy Qs, 3.4",
+      "opts": [
+        "−1 y −3",
+        "−3 y −1",
+        "−2 y −2",
+        "1 y 3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "En t=0 se cumple 3(1,0)+C(1,1)=(5,2). ¿Cuánto vale C?",
+      "ok": 2,
+      "why": "La segunda componente da C=2, que también satisface la primera.",
+      "src": "https://www.jirka.org/diffyqs/html/eigenmethod_section.html",
+      "srcName": "Notes on Diffy Qs, 3.4",
+      "opts": [
+        "5",
+        "−2",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "Una matriz real tiene el valor propio 2+3i. ¿Qué número controla el crecimiento de la envolvente oscilatoria?",
+      "ok": 3,
+      "why": "La parte real determina el factor exponencial e²ᵗ; la parte imaginaria determina la frecuencia angular.",
+      "src": "https://www.jirka.org/diffyqs/html/eigenmethod_section.html",
+      "srcName": "Notes on Diffy Qs, 3.4",
+      "opts": [
+        "3",
+        "√13",
+        "−3",
+        "2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "¿Qué matriz tiene un valor propio doble pero un solo vector propio linealmente independiente?",
+      "ok": 3,
+      "why": "Para A = [[2,1],[0,2]], el núcleo de A − 2I tiene dimensión uno. Por tanto, el valor propio doble 2 aporta un solo vector propio linealmente independiente.",
+      "src": "https://www.jirka.org/diffyqs/html/eigenmethod_section.html",
+      "srcName": "Notes on Diffy Qs, 3.4",
+      "opts": [
+        "[[2,0],[0,2]]",
+        "[[2,0],[0,3]]",
+        "[[1,0],[0,3]]",
+        "[[2,1],[0,2]]"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "¿Cuál es el determinante de A=[[−3,2],[1,−4]]?",
+      "ok": 0,
+      "why": "Calcula (−3)(−4)−2(1)=12−2=10.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5",
+      "opts": [
+        "10",
+        "14",
+        "−7",
+        "−10"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "Si tr(A)=−4 y det(A)=5, ¿cuáles son los valores propios?",
+      "ok": 2,
+      "why": "El polinomio es λ²+4λ+5; al completar el cuadrado resulta (λ+2)²=−1.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5",
+      "opts": [
+        "−1 y −5",
+        "−2 ± 3i",
+        "−2 ± i",
+        "2 ± i"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "En un sistema lineal plano det(A)<0 y tr(A)=0. ¿Qué implica esto?",
+      "ok": 2,
+      "why": "El producto de un par complejo conjugado no real es positivo. Un producto negativo exige dos raíces reales de signos opuestos.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5",
+      "opts": [
+        "Dos valores propios reales negativos",
+        "Dos valores propios nulos",
+        "Dos valores propios reales, uno positivo y otro negativo",
+        "Un par imaginario puro"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "En cualquier punto no nulo del eje x para x′=−x, y′=2y, ¿en qué dirección se mueve el estado?",
+      "ok": 3,
+      "why": "La componente y permanece en 0, mientras que la magnitud de x disminuye.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5",
+      "opts": [
+        "Se aleja del origen por el eje.",
+        "Sube en línea recta y sale del eje.",
+        "Rodea una elipse.",
+        "Se acerca al origen por el eje."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "Para x′=−y, y′=x, ¿en qué dirección se mueve la trayectoria de fase en (1,0)?",
+      "ok": 0,
+      "why": "El vector tangente es (0,1), así que en ese punto de la derecha el movimiento va hacia arriba.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5",
+      "opts": [
+        "Hacia arriba, en sentido antihorario",
+        "Hacia abajo, en sentido horario",
+        "Hacia la derecha, alejándose del origen",
+        "Hacia la izquierda, acercándose al origen"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales, valores propios y planos de fase",
+      "q": "Para A=[[−1,0],[0,−5]], ¿qué componente suele dominar a largo plazo?",
+      "ok": 1,
+      "why": "La primera componente decae como e⁻ᵗ, más lentamente que e⁻⁵ᵗ.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5",
+      "opts": [
+        "Ninguna, porque las soluciones oscilan",
+        "La primera, si su valor inicial no es nulo",
+        "La segunda, aunque su valor inicial sea nulo",
+        "Las dos siempre por igual"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Sistema lineal homogéneo",
+      "b": "x′ = Ax."
+    },
+    {
+      "f": "Método de los valores propios",
+      "b": "x = e^(λt)v."
+    },
+    {
+      "f": "Punto de silla",
+      "b": "Valores propios reales de signos opuestos."
+    },
+    {
+      "f": "Nodo",
+      "b": "Valores propios reales del mismo signo."
+    },
+    {
+      "f": "Foco",
+      "b": "Valores propios complejos con α ≠ 0."
+    },
+    {
+      "f": "Relación traza–determinante",
+      "b": "λ² − tr λ + det = 0."
+    },
+    {
+      "f": "Orden de las coordenadas del estado",
+      "b": "Secuencia fija de variables dependientes con la que se interpretan las filas y las columnas de la matriz."
+    },
+    {
+      "f": "Flecha del campo vectorial en un estado",
+      "b": "Para x′=Ax, la flecha es el producto Ax evaluado en el estado."
+    },
+    {
+      "f": "Órbita en el plano de fases",
+      "b": "Conjunto de estados de una trayectoria; las flechas indican el sentido del movimiento."
+    },
+    {
+      "f": "Subespacio de equilibrio de un sistema homogéneo",
+      "b": "El núcleo de A: todos los vectores x tales que Ax=0."
+    },
+    {
+      "f": "Modo propio puro de un sistema",
+      "b": "Un estado inicial igual a v sigue x(t)=e^(λt)v si Av=λv; para un estado proporcional se conserva el mismo factor de proporcionalidad."
+    },
+    {
+      "f": "Cálculo de coeficientes a partir del estado inicial",
+      "b": "En t=0, cada e^(λt) vale 1; resuelve la combinación lineal de los vectores de la base para obtener los coeficientes."
+    },
+    {
+      "f": "Vectores propios linealmente independientes",
+      "b": "Ninguno de los vectores del conjunto es combinación lineal de los demás."
+    },
+    {
+      "f": "Valor propio doble defectivo",
+      "b": "Raíz repetida con menos vectores propios linealmente independientes que su multiplicidad algebraica."
+    },
+    {
+      "f": "Discriminante característico de un sistema plano",
+      "b": "Es tr(A)²−4det(A); su signo distingue las raíces reales de las no reales."
+    },
+    {
+      "f": "Dirección propia estable",
+      "b": "Dirección de un vector propio real con valor propio negativo; a lo largo de ella los estados se acercan al origen."
+    },
+    {
+      "f": "Dirección propia inestable",
+      "b": "Dirección de un vector propio real con valor propio positivo; a lo largo de ella los estados no nulos se alejan del origen."
+    },
+    {
+      "f": "Tasa de la envolvente de un modo complejo",
+      "b": "La parte real del valor propio determina el crecimiento o el decaimiento exponencial."
+    },
+    {
+      "f": "Sentido de giro en el plano de fases",
+      "b": "Evalúa Ax en un punto conveniente distinto del origen; los valores propios por sí solos no distinguen los sentidos horario y antihorario."
+    },
+    {
+      "f": "Predominio del modo lento",
+      "b": "En un sistema cuyas soluciones decaen, la componente no nula con parte real del exponente menos negativa suele dominar a largo plazo."
+    }
+  ]
+}

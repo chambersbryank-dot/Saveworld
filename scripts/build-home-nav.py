@@ -38,9 +38,9 @@ MENUS = [
   ('Earth_Observation.html', 'observe'), ('Space.html', 'space'), ('Topics.html', 'topics'),
  ]),
  ('courses', [
-  ('Undergraduate_Studies.html', 'aeros'), (None, 'envsci'),
-  (None, 'marine'), (None, 'geo'), (None, 'conserve'), (None, 'water'),
-  # Dec 13 2026 (Bryan): last item, a normal link to the From Classroom to Solution page.
+  ('Undergraduate_Studies.html', 'aeros'),
+  # Dec 18 2026 (Bryan): the five Coming Soon labels are one page, not five menu rows.
+  ('Future_Programs.html', 'future'),
   ('From_Classroom_to_Solution.html', 'why'),
  ]),
  ('map', [
@@ -58,6 +58,7 @@ MENUS = [
 SUB = {
  'en': dict(all='All Solutions', oceans='Oceans', rivers='Rivers', observe='Earth Observation', space='Space', topics='Topics A to Z',
             aeros='B.S. Aerospace Engineering (Self-Study)',
+            future='More programs coming soon',
             envsci='B.S. Environmental Science (Self-Study), Coming Soon',
             why='Why Self-Study',
             marine='B.S. Marine Biology (Self-Study), Coming Soon',
@@ -69,6 +70,7 @@ SUB = {
             editorial='Editorial Policy', privacy='Privacy', contact='Contact', corrections='Corrections'),
  'fr': dict(all='Toutes les solutions', oceans='Océan', rivers='Rivières', observe='Observation de la Terre', space='Espace', topics='Sujets de A à Z',
             aeros='Génie aérospatial, B. Sc. (autoformation)',
+            future='Autres programmes à venir',
             envsci='Sciences de l’environnement, B. Sc. (autoformation), bientôt disponible',
             why='Pourquoi l’autoformation',
             marine='Biologie marine, B. Sc. (autoformation), bientôt disponible',
@@ -80,6 +82,7 @@ SUB = {
             editorial='Politique éditoriale', privacy='Confidentialité', contact='Contact', corrections='Corrections'),
  'es': dict(all='Todas las soluciones', oceans='Océano', rivers='Ríos', observe='Observación de la Tierra', space='Espacio', topics='Temas de la A a la Z',
             aeros='Ingeniería aeroespacial, B.S. (autoestudio)',
+            future='Más programas próximamente',
             envsci='Ciencias ambientales, B.S. (autoestudio), próximamente',
             why='Por qué el autoestudio',
             marine='Biología marina, B.S. (autoestudio), próximamente',
@@ -91,6 +94,7 @@ SUB = {
             editorial='Política editorial', privacy='Privacidad', contact='Contacto', corrections='Correcciones'),
  'ar': dict(all='كل الحلول', oceans='المحيط', rivers='الأنهار', observe='رصد الأرض', space='الفضاء', topics='المواضيع من الألف إلى الياء',
             aeros='بكالوريوس هندسة الطيران والفضاء (تعلّم ذاتي)',
+            future='برامج أخرى قريبًا',
             envsci='بكالوريوس علوم البيئة (تعلّم ذاتي)، قريبًا',
             why='لماذا التعلّم الذاتي',
             marine='بكالوريوس علم الأحياء البحرية (تعلّم ذاتي)، قريبًا',
@@ -102,6 +106,7 @@ SUB = {
             editorial='السياسة التحريرية', privacy='الخصوصية', contact='اتصل بنا', corrections='التصحيحات'),
  'it': dict(all='Tutte le soluzioni', oceans='Oceano', rivers='Fiumi', observe='Osservazione della Terra', space='Spazio', topics='Argomenti dalla A alla Z',
             aeros='Ingegneria aerospaziale, B.S. (autoapprendimento)',
+            future='Altri programmi in arrivo',
             envsci='Scienze ambientali, B.S. (autoapprendimento), prossimamente',
             why='Perché l’autoapprendimento',
             marine='Biologia marina, B.S. (autoapprendimento), prossimamente',
@@ -113,6 +118,7 @@ SUB = {
             editorial='Politica editoriale', privacy='Privacy', contact='Contatti', corrections='Correzioni'),
  'he': dict(all='כל הפתרונות', oceans='אוקיינוס', rivers='נהרות', observe='תצפית על כדור הארץ', space='חלל', topics='נושאים מא׳ עד ת׳',
             aeros='תואר ראשון בהנדסת אווירונאוטיקה וחלל (לימוד עצמי)',
+            future='תוכניות נוספות בקרוב',
             envsci='תואר ראשון במדעי הסביבה (לימוד עצמי), בקרוב',
             why='למה לימוד עצמי',
             marine='תואר ראשון בביולוגיה ימית (לימוד עצמי), בקרוב',
@@ -166,7 +172,7 @@ def language_switch(lang, page, s):
 def nav_href(lang, href):
     # Courses.html lived in each language folder. Its replacement does too.
     # From_Classroom_to_Solution.html also lives in each language folder.
-    if href.split('#')[0] in ('Undergraduate_Studies.html', 'From_Classroom_to_Solution.html'):
+    if href.split('#')[0] in ('Undergraduate_Studies.html', 'From_Classroom_to_Solution.html', 'Future_Programs.html'):
         return href
     return ('' if lang == 'en' else '../') + href
 

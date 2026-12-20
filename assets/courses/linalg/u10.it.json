@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Che cosa sono i valori singolari?",
+      "opts": [
+        "numeri reali qualsiasi",
+        "non negativi",
+        "sempre interi",
+        "gli autovalori di A"
+      ],
+      "ok": 1,
+      "why": "Radici quadrate degli autovalori di AᵀA, ≥ 0.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition"
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Che cosa conserva la migliore approssimazione di rango k?",
+      "opts": [
+        "le prime k righe",
+        "i k termini singolari più grandi",
+        "k colonne a caso",
+        "i k σ più piccoli"
+      ],
+      "ok": 1,
+      "why": "Teorema di Eckart–Young.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition"
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Che cosa indica un numero di condizionamento elevato?",
+      "opts": [
+        "un sistema ben condizionato",
+        "che gli errori possono essere amplificati",
+        "A è ortogonale",
+        "che det A = 1"
+      ],
+      "ok": 1,
+      "why": "Quasi singolare.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition"
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Nella PCA, qual è la prima direzione principale?",
+      "opts": [
+        "la media",
+        "il primo vettore singolare destro dei dati centrati",
+        "al nucleo",
+        "la prima riga"
+      ],
+      "ok": 1,
+      "why": "La direzione di massima varianza.",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science"
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Per A = diag(−6, 2), quali sono i valori singolari in ordine decrescente?",
+      "ok": 2,
+      "why": "I valori singolari di una matrice reale diagonale sono i valori assoluti degli elementi della diagonale, ordinati per grandezza.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "36, 4",
+        "2, 6",
+        "6, 2",
+        "−6, 2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Quale relazione definisce i vettori singolari destri rispetto ad AᵀA?",
+      "ok": 3,
+      "why": "AᵀAvᵢ = σᵢ²vᵢ.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "Appartengono tutti a N(A)",
+        "Sono le righe di AᵀA",
+        "Devono coincidere con le colonne di A",
+        "Sono autovettori di AᵀA"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Quale affermazione vale per ogni valore singolare di una matrice reale?",
+      "ok": 0,
+      "why": "I valori singolari sono le radici quadrate non negative degli autovalori di AᵀA.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "È non negativo",
+        "È strettamente positivo",
+        "È non nullo se e solo se A è quadrata",
+        "È necessariamente un intero"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Se A ha dimensioni 5 × 3, quali sono le dimensioni di AᵀA?",
+      "ok": 2,
+      "why": "Aᵀ manda cinque coordinate in tre; AᵀA agisce sulle tre coordinate del dominio.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "3 × 5",
+        "5 × 3",
+        "3 × 3",
+        "5 × 5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Se i valori singolari di A sono 7, 5, 0 e 0, qual è il suo rango?",
+      "ok": 3,
+      "why": "Il rango è uguale al numero di valori singolari positivi.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "0",
+        "3",
+        "4",
+        "2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Una matrice quadrata invertibile ha valori singolari 12, 3 e 2. Qual è il suo numero di condizionamento in norma 2?",
+      "ok": 0,
+      "why": "Dividi il valore maggiore per il minore: 12/2 = 6.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "6",
+        "4",
+        "9",
+        "24"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Che cosa implica un valore singolare non nullo ma molto piccolo per la risoluzione dei sistemi?",
+      "ok": 0,
+      "why": "Risolvere il sistema lungo quella direzione singolare comporta dividere per un numero piccolo.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "L’inversa può amplificare fortemente alcune perturbazioni",
+        "L’inversa attenua tutte le perturbazioni",
+        "Garantisce che il sistema sia numericamente facile da risolvere",
+        "Garantisce un determinante maggiore"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Una matrice simmetrica ha autovalori 8 e 1. È definita positiva?",
+      "ok": 2,
+      "why": "Una matrice reale simmetrica è definita positiva se e solo se ogni autovalore è strettamente positivo.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-25-symmetric-matrices-and-positive-definiteness/",
+      "srcName": "MIT OpenCourseWare, Lecture 25: Symmetric matrices and positive definiteness",
+      "opts": [
+        "No, un autovalore deve essere nullo",
+        "No, entrambi devono valere 1",
+        "Sì, entrambi sono positivi",
+        "No, sono diversi"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Una matrice simmetrica ha autovalori 4 e 0. Che cosa puoi concludere?",
+      "ok": 3,
+      "why": "Nessun autovalore è negativo, ma l’autovalore nullo esclude che la matrice sia definita positiva.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-25-symmetric-matrices-and-positive-definiteness/",
+      "srcName": "MIT OpenCourseWare, Lecture 25: Symmetric matrices and positive definiteness",
+      "opts": [
+        "È definita positiva",
+        "È indefinita",
+        "È definita negativa",
+        "È semidefinita positiva, ma non definita positiva"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Se un insieme di dati centrati ha autovalori della covarianza 8 e 2, quale quota della sua varianza spiega la prima componente?",
+      "ok": 3,
+      "why": "Dividi l’autovalore maggiore per la varianza totale: 8/(8 + 2).",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science",
+      "opts": [
+        "20%",
+        "50%",
+        "100%",
+        "80%"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Nella PCA ordinaria basata sulla covarianza, quale costante si sottrae di norma a ciascuna variabile prima di calcolare le direzioni principali?",
+      "ok": 0,
+      "why": "Centrando i dati si misura la covarianza rispetto alla media di ciascuna variabile.",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science",
+      "opts": [
+        "La media campionaria di quella variabile",
+        "Il massimo globale",
+        "La sua varianza campionaria",
+        "La media degli autovalori"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Perché il cambiamento di scala delle variabili può modificare il risultato della PCA?",
+      "ok": 2,
+      "why": "Un cambiamento di scala modifica le varianze relative e può quindi ruotare le direzioni stimate.",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science",
+      "opts": [
+        "Cambiare scala conserva in ogni caso la covarianza",
+        "La PCA si applica solo a dati adimensionali",
+        "La varianza dipende dalle unità delle variabili di partenza",
+        "Il segno di un autovettore è stabilito dalle sue unità"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Quali sono i valori singolari di una matrice ortogonale 3 × 3?",
+      "ok": 2,
+      "why": "AᵀA = I ha tre autovalori uguali a 1.",
+      "src": "https://textbooks.math.gatech.edu/ila/orthogonal-sets.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.4",
+      "opts": [
+        "1, 0, 0",
+        "3, 0, 0",
+        "1, 1, 1",
+        "3, 2, 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Per σᵢ > 0, come si ricava uᵢ dal vettore singolare destro vᵢ?",
+      "ok": 3,
+      "why": "Ricava uᵢ da Avᵢ = σᵢuᵢ, dividendo soltanto se σᵢ è non nullo.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "uᵢ = Aᵀvᵢ × σᵢ",
+        "uᵢ = vᵢ/σᵢ²",
+        "uᵢ = σᵢvᵢ per ogni matrice",
+        "uᵢ = Avᵢ/σᵢ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Se un’approssimazione di rango due conserva i due valori singolari maggiori, quale informazione viene scartata intenzionalmente?",
+      "ok": 0,
+      "why": "La SVD troncata conserva i termini singolari principali e scarta gli altri.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "Le componenti associate a tutti i valori singolari minori",
+        "Automaticamente la media di ogni vettore",
+        "Le due direzioni singolari principali",
+        "Ogni direzione singolare non nulla"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "La decomposizione ai valori singolari, l’analisi delle componenti principali e le matrici definite positive",
+      "q": "Quale affermazione sul primo vettore delle direzioni principali della PCA è corretta?",
+      "ok": 1,
+      "why": "Un asse unidimensionale rimane lo stesso se ne inverti il verso.",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science",
+      "opts": [
+        "La componente maggiore dimostra una causa",
+        "Il segno si può invertire senza cambiare l’asse del modello",
+        "È sempre il vettore con tutte le componenti uguali a uno",
+        "In un insieme di dati terrestri punta sempre verso est"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Decomposizione ai valori singolari (SVD)",
+      "b": "A = UΣVᵀ."
+    },
+    {
+      "f": "Valore singolare",
+      "b": "σᵢ = √λᵢ(AᵀA)."
+    },
+    {
+      "f": "Definita positiva",
+      "b": "xᵀAx > 0, tutti i λ > 0."
+    },
+    {
+      "f": "Teorema di Eckart–Young",
+      "b": "La SVD troncata è la migliore approssimazione di rango k."
+    },
+    {
+      "f": "Numero di condizionamento",
+      "b": "σ₁/σₙ."
+    },
+    {
+      "f": "Analisi delle componenti principali (PCA)",
+      "b": "SVD dei dati centrati."
+    },
+    {
+      "f": "Vettore singolare sinistro",
+      "b": "Direzione uᵢ nello spazio di arrivo, uguale a Avᵢ/σᵢ quando σᵢ è positivo."
+    },
+    {
+      "f": "Vettore singolare destro",
+      "b": "Direzione vᵢ nello spazio di partenza, autovettore di AᵀA."
+    },
+    {
+      "f": "Rango dai valori singolari",
+      "b": "Conta i valori singolari positivi per trovare il rango della matrice."
+    },
+    {
+      "f": "Energia in norma di Frobenius",
+      "b": "Somma dei quadrati degli elementi di A, uguale alla somma dei quadrati dei valori singolari."
+    },
+    {
+      "f": "Errore in norma di Frobenius della SVD troncata",
+      "b": "Radice quadrata della somma dei quadrati dei valori singolari scartati."
+    },
+    {
+      "f": "Matrice semidefinita positiva",
+      "b": "In questa unità, matrice reale simmetrica con xᵀAx ≥ 0 per ogni x."
+    },
+    {
+      "f": "Forma quadratica indefinita",
+      "b": "Forma quadratica che assume sia valori positivi sia valori negativi per vettori non nulli."
+    },
+    {
+      "f": "Matrice di covarianza",
+      "b": "Matrice simmetrica con le varianze sulla diagonale e le covarianze a coppie fuori dalla diagonale."
+    },
+    {
+      "f": "Centratura dei dati",
+      "b": "Sottrai la media di ciascuna variabile da tutte le osservazioni di quella variabile."
+    },
+    {
+      "f": "Quota di varianza spiegata",
+      "b": "Autovalore di covarianza della componente diviso per la varianza totale, quando quest’ultima è non nulla."
+    },
+    {
+      "f": "Coordinata sulla componente principale",
+      "b": "Coordinata di un’osservazione centrata dopo la proiezione su una direzione principale."
+    },
+    {
+      "f": "Direzione della componente principale",
+      "b": "Autovettore unitario della matrice di covarianza che definisce un asse nello spazio delle coordinate delle variabili."
+    },
+    {
+      "f": "Sensibilità lungo una direzione singolare",
+      "b": "Invertire una piccola dilatazione singolare non nulla amplifica gli errori in quella direzione."
+    },
+    {
+      "f": "Regola per la pseudoinversa",
+      "b": "Prendi il reciproco di ogni valore singolare positivo, lascia invariati quelli nulli, quindi applica i fattori ortogonali nell’ordine inverso."
+    }
+  ]
+}

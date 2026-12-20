@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Frames and Machines","q":"A frame differs from a truss because it has…","opts":["no pins","multiforce members","only cables","no supports"],"ok":1,"why":"Members with three or more force points.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Frames and Machines","q":"At a shared pin, forces on the two members are…","opts":["equal and opposite","the same direction","zero","doubled"],"ok":0,"why":"Third law.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Frames and Machines","q":"Ideal MA of a lever with input arm 0.8 m and output arm 0.2 m:","opts":["0.25","4","1.6","0.8"],"ok":1,"why":"0.8/0.2.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Frames and Machines","q":"Ideal effort with 3 supporting rope segments and a 900 N load:","opts":["900 N","450 N","300 N","2700 N"],"ok":2,"why":"900/3.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Frames and Machines","q":"In the Try it, moving the grip point to 15 mm from the pivot gives a grip of…","ok":3,"why":"100 × 90/15 = 600 N","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["450 N","150 N","1,350 N","600 N"]},{"type":"tf","topic":"Frames and Machines","q":"A machine is a structure designed to transmit and change forces, and it contains moving parts.","ok":true,"why":"Pliers, jacks and bolt cutters are machines.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Frames and Machines","q":"A frame member with forces at three points and a couple is a…","ok":1,"why":"Its forces are not along its axis, so it is analyzed as a rigid body.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["zero-force member","multiforce member","two-force member","cable"]},{"type":"mc","topic":"Frames and Machines","q":"When you separate two members at a shared pin, the pin forces on them are…","ok":2,"why":"Newton’s third law.","src":"https://engineeringstatics.org/Chapter_06-interactions-between-members.html","srcName":"Engineering Statics: Open and Interactive, 6.2","opts":["zero","double on the larger member","equal and opposite","equal and in the same direction"]},{"type":"mc","topic":"Frames and Machines","q":"A lever has its fulcrum 0.3 m from a 900 N load and 1.2 m from the effort. The effort is…","ok":3,"why":"F × 1.2 = 900 × 0.3","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["3,600 N","900 N","300 N","225 N"]},{"type":"mc","topic":"Frames and Machines","q":"That lever’s ideal mechanical advantage is…","ok":0,"why":"1.2/0.3 = 4","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["4","0.25","1.5","3.6"]},{"type":"tf","topic":"Frames and Machines","q":"The method of joints works for frames as long as you are careful.","ok":false,"why":"Frame members are not two-force members, so their forces do not lie along them; use free-body diagrams of each member.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Frames and Machines","q":"A car jack lifts 8,000 N with a 50 N push on its handle (ideal). Its mechanical advantage is…","ok":2,"why":"8,000/50 = 160","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["400","0.006","160","8,050"]},{"type":"mc","topic":"Frames and Machines","q":"An ideal pulley system with 4 supporting rope segments lifts 1,000 N with an effort of…","ok":3,"why":"W/n = 1,000/4","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["1,000 N","4,000 N","500 N","250 N"]},{"type":"mc","topic":"Frames and Machines","q":"To lift the load 1 m with that pulley system you pull the rope…","ok":0,"why":"Work in = work out (ideal): 250 × 4 = 1,000 × 1","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["4 m","1 m","0.25 m","2 m"]},{"type":"tf","topic":"Frames and Machines","q":"A higher mechanical advantage means you do less work.","ok":false,"why":"You push with less force over a longer distance; the work is the same in an ideal machine.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Frames and Machines","q":"Why draw two-force members first when taking a frame apart?","ok":2,"why":"Each one turns two unknown pin components into one.","src":"https://engineeringstatics.org/Chapter_06-interactions-between-members.html","srcName":"Engineering Statics: Open and Interactive, 6.2","opts":["they have no forces","they are always in tension","their force direction is known, leaving only its size","they carry the most load"]},{"type":"mc","topic":"Frames and Machines","q":"A frame’s supports give four unknown reactions. To find them you also need…","ok":3,"why":"The whole frame gives three equations; a member gives the fourth.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["nothing: three equations are enough","a computer","the material properties","free-body diagrams of separate members"]},{"type":"mc","topic":"Frames and Machines","q":"A wheelbarrow, a nutcracker and a bottle opener are all…","ok":0,"why":"Each turns a small effort far from the pivot into a larger force near it.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["levers","trusses","pulleys","cables"]},{"type":"tf","topic":"Frames and Machines","q":"In a machine the input and output forces have the same size.","ok":false,"why":"A machine trades force for distance; the forces differ by the mechanical advantage.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Frames and Machines","q":"An excavator arm is analyzed in statics as a…","ok":2,"why":"The cylinders push along their axes; the booms carry forces at several pins.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["single particle","cable","frame or machine of pinned multiforce members and hydraulic two-force members","truss"]}],"cards":[{"f":"Frame","b":"Stationary structure with a multiforce member."},{"f":"Machine","b":"Moving parts that change a force."},{"f":"Multiforce member","b":"Forces at three or more points, or forces plus moments."},{"f":"Shared pin","b":"Equal and opposite forces on each member."},{"f":"Mechanical advantage","b":"F<sub>out</sub>/F<sub>in</sub>."},{"f":"Ideal pulley system","b":"Effort = load/n."},{"f":"Frame vs truss","b":"A structure with at least one multiforce member, built to carry loads"},{"f":"Machine vs frame","b":"A frame with moving parts, built to transmit and change forces"},{"f":"Multiforce member: how to analyze it","b":"Three or more forces, or forces and couples: not along the axis"},{"f":"Taking a frame apart","b":"Draw each member separately with equal and opposite pin forces"},{"f":"Pin shared by members","b":"Equal and opposite components on each side"},{"f":"Lever balance","b":"F<sub>in</sub>·d<sub>in</sub> = F<sub>out</sub>·d<sub>out</sub>"},{"f":"Mechanical advantage formula","b":"MA = F<sub>out</sub>/F<sub>in</sub>"},{"f":"Pulley system effort (ideal)","b":"W/n, n = supporting segments"},{"f":"Work in an ideal machine","b":"Work in = work out: force traded for distance"},{"f":"Pliers","b":"Two levers sharing a pin"},{"f":"Compound machine","b":"Stages in series: multiply the mechanical advantages"},{"f":"Hydraulic cylinder","b":"A two-force member pushing along its axis"},{"f":"Whole-frame equations","b":"Three equations in 2D, whatever the number of members"},{"f":"Frame check","b":"Each member and the whole frame must balance"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "A frame differs from a truss because it has…",
+      "opts": [
+        "no supports",
+        "only cables",
+        "multiforce members",
+        "no pins"
+      ],
+      "ok": 2,
+      "why": "Members with three or more force points.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "At a shared pin, forces on the two members are…",
+      "opts": [
+        "the same direction",
+        "equal and opposite",
+        "doubled",
+        "zero"
+      ],
+      "ok": 1,
+      "why": "Third law.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "Ideal MA of a lever with input arm 0.8 m and output arm 0.2 m:",
+      "opts": [
+        "4",
+        "1.6",
+        "0.8",
+        "0.25"
+      ],
+      "ok": 0,
+      "why": "0.8/0.2.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "Ideal effort with 3 supporting rope segments and a 900 N load:",
+      "opts": [
+        "2700 N",
+        "300 N",
+        "900 N",
+        "450 N"
+      ],
+      "ok": 1,
+      "why": "900/3.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "One half of ideal pliers has perpendicular effort and grip arms of 90 mm and 15 mm. A 100 N force acts on that handle. What is the grip force from that jaw?",
+      "ok": 3,
+      "why": "100 × 90/15 = 600 N",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "450 N",
+        "150 N",
+        "1,350 N",
+        "600 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "What distinguishes a machine from a stationary frame in this course?",
+      "ok": 3,
+      "why": "Machines can have moving parts and can be analyzed by statics when held or moved slowly enough to neglect inertia.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "A frame can never include pins",
+        "A machine always uses only two-force members",
+        "A machine cannot be analyzed with equilibrium",
+        "A machine has moving parts that transmit or modify forces"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "A frame member with forces at three points and a couple is a…",
+      "ok": 2,
+      "why": "A member with more than two force application points or a couple must not be assumed to be an axial two-force member.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "two-force member",
+        "zero-force member",
+        "multiforce member",
+        "cable"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "When you separate two members at a shared pin, the pin forces on them are…",
+      "ok": 3,
+      "why": "Newton’s third law.",
+      "src": "https://engineeringstatics.org/Chapter_06-interactions-between-members.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.2",
+      "opts": [
+        "zero",
+        "double on the larger member",
+        "equal and in the same direction",
+        "equal and opposite"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "A lever has perpendicular moment arms of 0.3 m for a 900 N load and 1.2 m for the effort. What effort balances the load?",
+      "ok": 1,
+      "why": "F × 1.2 = 900 × 0.3",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "3,600 N",
+        "225 N",
+        "300 N",
+        "900 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "A lever has an input arm of 1.2 m and an output arm of 0.3 m, with forces perpendicular to the lever. What is its ideal mechanical advantage?",
+      "ok": 0,
+      "why": "1.2/0.3 = 4",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "4",
+        "3.6",
+        "0.25",
+        "1.5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "How should a pin-connected frame with multiforce members be analyzed?",
+      "ok": 2,
+      "why": "Loads at multiple points mean a member’s force directions cannot all be assumed axial.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "Use the method of joints as if the frame were an ideal truss",
+        "Assume every pin transmits a reaction couple",
+        "Draw an isolated free-body diagram for each needed member",
+        "Assume every member carries only axial force"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "A car jack lifts 8,000 N with a 50 N push on its handle (ideal). Its mechanical advantage is…",
+      "ok": 3,
+      "why": "8,000/50 = 160",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "8,050",
+        "400",
+        "0.006",
+        "160"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "An ideal pulley system with 4 supporting rope segments lifts 1,000 N with an effort of…",
+      "ok": 0,
+      "why": "W/n = 1,000/4",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "250 N",
+        "4,000 N",
+        "1,000 N",
+        "500 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "An ideal pulley hoist has four supporting rope segments. How much rope does the user pull to raise the block 1 m?",
+      "ok": 3,
+      "why": "Work in = work out (ideal): 250 × 4 = 1,000 × 1",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "1 m",
+        "0.25 m",
+        "2 m",
+        "4 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "An ideal machine has a force advantage of 4. How does input travel compare with output travel for constant forces?",
+      "ok": 0,
+      "why": "Equal input and output work require a proportional increase in distance when input force is reduced.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "Input travels four times as far",
+        "Input travel is zero",
+        "Input travels one-fourth as far",
+        "Both travel the same distance"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "Why draw two-force members first when taking a frame apart?",
+      "ok": 2,
+      "why": "Each one turns two unknown pin components into one.",
+      "src": "https://engineeringstatics.org/Chapter_06-interactions-between-members.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.2",
+      "opts": [
+        "they have no forces",
+        "they are always in tension",
+        "their force direction is known, leaving only its size",
+        "they carry the most load"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "A frame’s supports give four unknown reactions. To find them you also need…",
+      "ok": 1,
+      "why": "A suitable separated-member diagram can provide an independent equilibrium equation beyond the whole-frame balances.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "the material properties",
+        "free-body diagrams of separate members",
+        "nothing: three equations are enough",
+        "a computer"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "A wheelbarrow, a nutcracker and a bottle opener are all…",
+      "ok": 1,
+      "why": "Each turns a small effort far from the pivot into a larger force near it.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "cables",
+        "levers",
+        "trusses",
+        "pulleys"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "An ideal lever has a force advantage of 3 and an input force of 40 N. What is the output force?",
+      "ok": 2,
+      "why": "Mechanical advantage is output force divided by input force, so output is 3 × 40 N.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "43 N",
+        "13.3 N",
+        "120 N",
+        "40 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Frames and Machines",
+      "q": "An excavator arm is analyzed in statics as a…",
+      "ok": 0,
+      "why": "The cylinders push along their axes; the booms carry forces at several pins.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "frame or machine of pinned multiforce members and hydraulic two-force members",
+        "cable",
+        "single particle",
+        "truss"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Frame stability",
+      "b": "A frame supplies load paths through connected members and remains stationary under its design loads."
+    },
+    {
+      "f": "Machine static idealization",
+      "b": "Neglect inertia only when the modeled configuration is held fixed or motion is slow enough."
+    },
+    {
+      "f": "Multiforce member rotation check",
+      "b": "The free-body diagram needs moment balance in addition to force balance."
+    },
+    {
+      "f": "Pin force on an assembled frame",
+      "b": "Internal pin-force pairs cancel on the whole-frame diagram but belong on separated parts."
+    },
+    {
+      "f": "Mechanical advantage with losses",
+      "b": "At a given movement ratio, friction reduces actual force advantage compared with the ideal value."
+    },
+    {
+      "f": "Fixed pulley direction change",
+      "b": "A single ideal fixed pulley can change the direction of effort without multiplying its magnitude."
+    },
+    {
+      "f": "Frame vs truss",
+      "b": "A structure with at least one multiforce member, built to carry loads"
+    },
+    {
+      "f": "Machine vs frame",
+      "b": "A frame with moving parts, built to transmit and change forces"
+    },
+    {
+      "f": "Multiforce member: how to analyze it",
+      "b": "Three or more forces, or forces and couples: not along the axis"
+    },
+    {
+      "f": "Frame with an internal hinge",
+      "b": "The hinge carries force but no couple; taking moments about it simplifies a separated-member diagram."
+    },
+    {
+      "f": "Pin-force components",
+      "b": "Use equal-and-opposite components on the two separated diagrams, tied to the same axes."
+    },
+    {
+      "f": "Lever balance",
+      "b": "F<sub>in</sub>·d<sub>in</sub> = F<sub>out</sub>·d<sub>out</sub>"
+    },
+    {
+      "f": "Mechanical advantage formula",
+      "b": "MA = F<sub>out</sub>/F<sub>in</sub>"
+    },
+    {
+      "f": "Movable pulley force count",
+      "b": "Count only rope segments supporting the moving block, not every visible piece of rope."
+    },
+    {
+      "f": "Work in an ideal machine",
+      "b": "Work in = work out: force traded for distance"
+    },
+    {
+      "f": "Pliers",
+      "b": "Two levers sharing a pin"
+    },
+    {
+      "f": "Compound machine",
+      "b": "Stages in series: multiply the mechanical advantages"
+    },
+    {
+      "f": "Hydraulic cylinder",
+      "b": "A two-force member pushing along its axis"
+    },
+    {
+      "f": "Whole-frame equations",
+      "b": "Three equations in 2D, whatever the number of members"
+    },
+    {
+      "f": "Frame check",
+      "b": "Each member and the whole frame must balance"
+    }
+  ]
+}

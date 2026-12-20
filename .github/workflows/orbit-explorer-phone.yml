@@ -1,0 +1,32 @@
+name: Orbit Explorer phone regression
+on:
+  pull_request:
+    paths:
+      - 'assets/orbit-explorer.*'
+      - 'assets/data/orbit-explorer.*.json'
+      - 'scripts/*orbit-explorer*'
+      - 'Space.html'
+      - '*/Space.html'
+      - '.github/workflows/orbit-explorer-phone.yml'
+permissions:
+  contents: read
+jobs:
+  phone:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Chromium
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Test all six locales and capture 390 px comparisons
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/oe-http.log 2>&1 &
+          python3 scripts/test-orbit-explorer-phone.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: orbit-explorer-phone-screens
+          path: /tmp/oe-screens/
+          if-no-files-found: warn

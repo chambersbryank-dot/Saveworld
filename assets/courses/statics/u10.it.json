@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Attrito","q":"Un blocco resta su un pendio se…","opts":["tan θ ≤ μ<sub>s</sub>","sin θ ≤ μ<sub>s</sub>","θ < 45°","N > W"],"ok":0,"why":"Confronta mg sin θ con μ<sub>s</sub> mg cos θ.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"Attrito","q":"Prima dello scivolamento, l’attrito statico è…","opts":["sempre μ<sub>s</sub>N","quanto richiede l’equilibrio, fino a μ<sub>s</sub>N","zero","μ<sub>k</sub>N"],"ok":1,"why":"Si adegua.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"Attrito","q":"Aggiungere un giro di fune attorno a un palo moltiplica il rapporto di tenuta per…","opts":["μ","2π","e^{2πμ}","1"],"ok":2,"why":"Esponenziale in β.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"Attrito","q":"Una cassa alta e stretta spinta in alto tende a…","opts":["scivolare prima","ribaltarsi prima","non muoversi mai","float"],"ok":1,"why":"Base piccola, spinta alta.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"Attrito","q":"L’angolo di riposo per μ<sub>s</sub> = 0,6 è…","ok":2,"why":"tan⁻¹ 0,6 = 31,0°","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["53,1°","0,6°","31,0°","36,9°"]},{"type":"mc","topic":"Attrito","q":"Una cassa di 500 N su un pavimento piano ha μ<sub>s</sub> = 0,4. La spinta orizzontale che la mette appena in moto è…","ok":3,"why":"μ<sub>s</sub>N = 0,4 × 500","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["500 N","1.250 N","20 N","200 N"]},{"type":"mc","topic":"Attrito","q":"Una scatola di 50 kg scivola su un pavimento con μ<sub>k</sub> = 0,3. La forza d’attrito è…","ok":0,"why":"μ<sub>k</sub> mg = 0,3 × 50 × 9,81 = 147 N","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["147 N","15 N","490 N","167 N"]},{"type":"tf","topic":"Attrito","q":"L’attrito statico è sempre uguale a μ<sub>s</sub>N.","ok":false,"why":"μ<sub>s</sub>N è solo il suo massimo valore possibile, raggiunto allo scivolamento incipiente.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"Attrito","q":"Una fune fa mezzo giro (β = π) attorno a un palo con μ = 0,3. Il rapporto di tenuta T₂/T₁ è circa…","ok":2,"why":"e^(0,3π) = e^0,942 = 2,57","src":"https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.5","opts":["0,94","9,4","2,57","1,3"]},{"type":"mc","topic":"Attrito","q":"Una trazione di 100 N regge un carico con un giro completo (β = 2π) di fune con μ = 0,25. Il carico massimo che può reggere è circa…","ok":3,"why":"100 × e^(0,25 × 2π) = 100 × e^1,571 = 481 N","src":"https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.5","opts":["157 N","250 N","125 N","481 N"]},{"type":"tf","topic":"Attrito","q":"Per la maggior parte delle superfici asciutte, μ<sub>k</sub> è un po’ minore di μ<sub>s</sub>.","ok":true,"why":"Di solito serve più forza per iniziare a scivolare che per continuare.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"Attrito","q":"Un blocco su un pendio resta fermo quando…","ok":1,"why":"La trazione giù per il pendio W sin θ ≤ μ<sub>s</sub>W cos θ","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["cos θ ≤ μ<sub>s</sub>","tan θ ≤ μ<sub>s</sub>","tan θ > μ<sub>s</sub>","sin θ = μ<sub>k</sub>"]},{"type":"mc","topic":"Attrito","q":"Una scatola larga 0,6 m e alta 1,2 m (μ<sub>s</sub> = 0,5) viene spinta dal bordo superiore. La scatola…","ok":2,"why":"Si ribalta quando P × 1,2 = W × 0,3, quindi P = 0,25W; scivola a 0,5W","src":"https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html","srcName":"Engineering Statics: Open and Interactive, 9.2","opts":["fa entrambe le cose insieme","non si muove mai","si ribalta prima: 0,25W per ribaltarla, 0,5W per farla scivolare","scivola prima"]},{"type":"tf","topic":"Attrito","q":"Spingere una scatola alta più in basso la fa più probabilmente scivolare che ribaltare.","ok":true,"why":"Una spinta più bassa ha un momento minore rispetto allo spigolo anteriore.","src":"https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html","srcName":"Engineering Statics: Open and Interactive, 9.2"},{"type":"mc","topic":"Attrito","q":"L’attrito su un corpo agisce…","ok":0,"why":"La forza normale è perpendicolare; l’attrito è tangente alla superficie.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["lungo la superficie di contatto, opposto al moto (incipiente)","perpendicolarmente alla superficie","sempre verso il basso","lungo la forza applicata"]},{"type":"mc","topic":"Attrito","q":"Per un cuneo infilato sotto un carico, l’attrito agisce su…","ok":1,"why":"Disegna un diagramma di corpo libero di ogni pezzo con l’attrito su ogni contatto.","src":"https://engineeringstatics.org/Chapter_09-block-and-wedge-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.3","opts":["solo il martello","ogni superficie che scivola, ognuna opposta al proprio moto relativo","solo la superficie superiore","nessuna superficie"]},{"type":"mc","topic":"Attrito","q":"La forza d’attrito non dipende (nel modello semplice di attrito secco) da…","ok":2,"why":"Attrito di Coulomb: F dipende da N e μ, non dall’area.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["i materiali","se sta scivolando o no","l’estensione dell’area di contatto","la forza normale"]},{"type":"mc","topic":"Attrito","q":"Una cassa di 200 N su una rampa a 20° (μ<sub>s</sub> = 0,3) viene lasciata a sé. La cassa…","ok":3,"why":"tan 20° = 0,364 > μ<sub>s</sub> = 0,3, quindi l’attrito non può trattenerla: scivola.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["resta ferma","si ribalta","sale lungo la rampa","scivola: tan 20° = 0,364 è maggiore di μ<sub>s</sub> = 0,3"]},{"type":"tf","topic":"Attrito","q":"Una trasmissione a cinghia slitta prima sulla puleggia più piccola.","ok":true,"why":"L’angolo di avvolgimento β minore dà l’e^(μβ) minore.","src":"https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.5"},{"type":"mc","topic":"Attrito","q":"Gli appoggi di dilatazione dei ponti e le guide delle macchine sono progettati con μ basso soprattutto per…","ok":1,"why":"Un attrito basso permette a un ponte di dilatarsi e contrarsi con la temperatura senza spingere sui vincoli.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["aumentare la forza normale","lasciare muovere le parti senza grandi forze","aumentare le perdite per attrito","tenere ferme le parti"]}],"cards":[{"f":"Attrito statico","b":"F ≤ μ<sub>s</sub>N."},{"f":"Attrito dinamico","b":"F ≈ μ<sub>k</sub>N, di solito un po’ minore."},{"f":"Angolo di riposo","b":"tan θ = μ<sub>s</sub>."},{"f":"Verifica al ribaltamento","b":"Confronta i momenti rispetto allo spigolo di ribaltamento."},{"f":"Equazione dell’argano","b":"T₂/T₁ = e^{μβ}."},{"f":"Moto incipiente","b":"Attrito al suo massimo, opposto al moto che sta per avvenire."},{"f":"Limite dell’attrito statico","b":"F ≤ μ<sub>s</sub>N"},{"f":"Forza di attrito dinamico","b":"F = μ<sub>k</sub>N"},{"f":"Moto incipiente: il valore dell’attrito","b":"L’attrito statico al suo massimo: F = μ<sub>s</sub>N"},{"f":"Formula dell’angolo di riposo","b":"tan φ = μ<sub>s</sub>"},{"f":"Verso dell’attrito","b":"Lungo la superficie, opposto al moto che avverrebbe"},{"f":"Verificare l’ipotesi di non scivolamento","b":"La F trovata deve essere ≤ μ<sub>s</sub>N"},{"f":"Scivolare o ribaltarsi","b":"Calcola entrambe; vince la spinta minore"},{"f":"Equazione dell’argano (cinghia)","b":"T₂/T₁ = e^(μβ), β in radianti"},{"f":"Un giro completo","b":"β = 2π rad"},{"f":"Cuneo","b":"Attrito su ogni faccia che scivola; disegna ogni pezzo separatamente"},{"f":"Modello di attrito di Coulomb","b":"Indipendente dall’area di contatto e dalla velocità"},{"f":"Problemi della scala","b":"Attrito al pavimento; un muro liscio dà solo una forza normale"},{"f":"Rotolamento o strisciamento","b":"La resistenza al rotolamento è di solito molto minore dell’attrito radente"},{"f":"μ<sub>s</sub> vs μ<sub>k</sub>","b":"Di solito μ<sub>k</sub> < μ<sub>s</sub>"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "Trascurando il ribaltamento, quando un blocco soggetto al solo peso può restare fermo su un piano inclinato di angolo θ?",
+      "opts": [
+        "N > W",
+        "θ < 45°",
+        "sin θ ≤ μ<sub>s</sub>",
+        "tan θ ≤ μ<sub>s</sub>"
+      ],
+      "ok": 3,
+      "why": "Confronta mg sin θ con μ<sub>s</sub> mg cos θ.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "Prima dello scivolamento, l’attrito statico è…",
+      "opts": [
+        "μ<sub>k</sub>N",
+        "sempre μ<sub>s</sub>N",
+        "quanto richiede l’equilibrio, fino a μ<sub>s</sub>N",
+        "zero"
+      ],
+      "ok": 2,
+      "why": "Si adegua.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "Aggiungere un giro di fune attorno a un palo moltiplica il rapporto di tenuta per…",
+      "opts": [
+        "2π",
+        "μ",
+        "1",
+        "e<sup>2πμ</sup>"
+      ],
+      "ok": 3,
+      "why": "Esponenziale in β.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "Una cassa verticale poggia su un pavimento orizzontale. A parità di impronta alla base e attrito, quale modifica favorisce il ribaltamento prima dello scivolamento?",
+      "opts": [
+        "Applicare la stessa spinta alla stessa altezza dal lato opposto di una cassa simmetrica",
+        "Portare la retta d’azione della spinta a livello del pavimento",
+        "Applicare la spinta orizzontale più in basso",
+        "Applicare la spinta orizzontale più in alto"
+      ],
+      "ok": 3,
+      "why": "A parità di forza orizzontale, una maggiore altezza aumenta il momento ribaltante. In questo modello la soglia di scivolamento non dipende dall’altezza.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "L’angolo di riposo per μ<sub>s</sub> = 0,6 è…",
+      "ok": 1,
+      "why": "tan⁻¹ 0,6 = 31,0°",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "36,9°",
+        "31,0°",
+        "0,6°",
+        "53,1°"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "Una cassa di 500 N poggia su un pavimento orizzontale con μₛ = 0,4. Trascurando il ribaltamento, quale spinta orizzontale porta la cassa alla soglia di scivolamento?",
+      "ok": 3,
+      "why": "μ<sub>s</sub>N = 0,4 × 500",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "20 N",
+        "1.250 N",
+        "500 N",
+        "200 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "Una scatola di 50 kg scivola su un pavimento con μ<sub>k</sub> = 0,3. La forza d’attrito è…",
+      "ok": 1,
+      "why": "μ<sub>k</sub> mg = 0,3 × 50 × 9,81 = 147 N",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "167 N",
+        "147 N",
+        "490 N",
+        "15 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "Come si determina il modulo dell’attrito statico prima dello scivolamento?",
+      "ok": 2,
+      "why": "Il coefficiente definisce il limite, non la forza d’attrito effettiva, salvo che il contatto sia alla soglia di scivolamento.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "È nullo per ogni oggetto fermo",
+        "È sempre uguale a μₛN",
+        "Si adegua al valore necessario per l’equilibrio tangenziale, fino a μₛN",
+        "È sempre uguale a μₖN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "Una fune fa mezzo giro (β = π) attorno a un palo con μ = 0,3. Il rapporto di tenuta T₂/T₁ è circa…",
+      "ok": 3,
+      "why": "e^(0,3π) = e^0,942 = 2,57",
+      "src": "https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.5",
+      "opts": [
+        "1,3",
+        "9,4",
+        "0,94",
+        "2,57"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "Una trazione di 100 N regge un carico con un giro completo (β = 2π) di fune con μ = 0,25. Il carico massimo che può reggere è circa…",
+      "ok": 1,
+      "why": "100 × e^(0,25 × 2π) = 100 × e^1,571 = 481 N",
+      "src": "https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.5",
+      "opts": [
+        "250 N",
+        "481 N",
+        "157 N",
+        "125 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "In un contatto idealizzato si ha μₛ = 0,45, μₖ = 0,30 e N = 200 N. Quali sono il modulo massimo dell’attrito statico e il modulo dell’attrito durante lo scivolamento?",
+      "ok": 0,
+      "why": "Usa μₛN = 90 N alla soglia di scivolamento e μₖN = 60 N quando lo scivolamento è in corso.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "90 N e 60 N",
+        "90 N e 90 N",
+        "60 N e 90 N",
+        "200 N e 90 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "Trascurando il ribaltamento e in assenza di altre forze, quale disuguaglianza per l’attrito statico permette al blocco di restare fermo sul piano inclinato?",
+      "ok": 0,
+      "why": "La componente del peso lungo il piano deve soddisfare W sin θ ≤ μ<sub>s</sub>W cos θ.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "tan θ ≤ μ<sub>s</sub>",
+        "cos θ ≤ μ<sub>s</sub>",
+        "tan θ > μ<sub>s</sub>",
+        "sin θ = μ<sub>k</sub>"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "Un blocco uniforme è largo 0,6 m nella direzione della spinta, è alto 1,2 m e poggia su un pavimento orizzontale con μₛ = 0,5. Si aumenta gradualmente una spinta orizzontale applicata al bordo superiore. Che cosa succede per primo?",
+      "ok": 2,
+      "why": "Si ribalta quando P × 1,2 = W × 0,3, quindi P = 0,25W; scivola a 0,5W",
+      "src": "https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.2",
+      "opts": [
+        "fa entrambe le cose insieme",
+        "non si muove mai",
+        "si ribalta prima: 0,25W per ribaltarla, 0,5W per farla scivolare",
+        "scivola prima"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "Come varia la spinta orizzontale necessaria a far iniziare il ribaltamento se la spinta è applicata più in basso, a parità di impronta alla base e di peso?",
+      "ok": 1,
+      "why": "Una retta d’azione più bassa ha un braccio minore rispetto allo spigolo anteriore, mentre il momento stabilizzante del peso resta invariato.",
+      "src": "https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.2",
+      "opts": [
+        "Diminuisce",
+        "Aumenta",
+        "Resta invariata",
+        "Diventa uguale al peso"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "L’attrito su un corpo agisce…",
+      "ok": 0,
+      "why": "La forza normale è perpendicolare; l’attrito è tangente alla superficie.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "lungo la superficie di contatto, opposto al moto (incipiente)",
+        "perpendicolarmente alla superficie",
+        "sempre verso il basso",
+        "lungo la forza applicata"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "Per un cuneo infilato sotto un carico, l’attrito agisce su…",
+      "ok": 2,
+      "why": "Disegna un diagramma di corpo libero di ogni pezzo con l’attrito su ogni contatto.",
+      "src": "https://engineeringstatics.org/Chapter_09-block-and-wedge-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.3",
+      "opts": [
+        "solo il martello",
+        "nessuna superficie",
+        "ogni superficie che scivola, ognuna opposta al proprio moto relativo",
+        "solo la superficie superiore"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "La forza d’attrito non dipende (nel modello semplice di attrito secco) da…",
+      "ok": 0,
+      "why": "Attrito di Coulomb: F dipende da N e μ, non dall’area.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "l’estensione dell’area di contatto",
+        "se sta scivolando o no",
+        "i materiali",
+        "la forza normale"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "Una cassa di 200 N su una rampa a 20° (μ<sub>s</sub> = 0,3) viene lasciata a sé. La cassa…",
+      "ok": 0,
+      "why": "tan 20° = 0,364 > μ<sub>s</sub> = 0,3, quindi l’attrito non può trattenerla: scivola.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "scivola: tan 20° = 0,364 è maggiore di μ<sub>s</sub> = 0,3",
+        "resta ferma",
+        "si ribalta",
+        "sale lungo la rampa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "Due pulegge hanno lo stesso coefficiente di attrito e sono soggette allo stesso rapporto di tensione richiesto. Aumentando tale rapporto, quale raggiunge per prima il limite di slittamento?",
+      "ok": 1,
+      "why": "Il rapporto limite è exp(μβ). A parità di μ e di rapporto richiesto, l’angolo di avvolgimento minore dà il limite più basso, che viene raggiunto per primo.",
+      "src": "https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.5",
+      "opts": [
+        "Nessuna: l’angolo di avvolgimento non incide",
+        "La puleggia con il minore angolo di avvolgimento",
+        "Quella con il diametro maggiore, a prescindere dall’avvolgimento",
+        "La puleggia con il maggiore angolo di avvolgimento"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Attrito",
+      "q": "Gli appoggi di dilatazione dei ponti e le guide delle macchine sono progettati con μ basso soprattutto per…",
+      "ok": 2,
+      "why": "Un attrito basso permette a un ponte di dilatarsi e contrarsi con la temperatura senza spingere sui vincoli.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "aumentare le perdite per attrito",
+        "aumentare la forza normale",
+        "lasciare muovere le parti senza grandi forze",
+        "tenere ferme le parti"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Attrito statico prima della soglia",
+      "b": "Il valore effettivo si ricava dall’equilibrio; può essere nullo anche con coefficiente d’attrito diverso da zero."
+    },
+    {
+      "f": "Verso dell’attrito dinamico",
+      "b": "Si oppone alla velocità di scivolamento relativo delle superfici di contatto."
+    },
+    {
+      "f": "Contatto orizzontale con carico verticale",
+      "b": "Se non c’è tendenza a muoversi lateralmente, la forza d’attrito tangenziale richiesta è nulla."
+    },
+    {
+      "f": "Equazione dei momenti per l’inizio del ribaltamento",
+      "b": "Equilibra il momento della spinta con quello del peso rispetto al bordo attorno al quale è sul punto di ruotare il corpo."
+    },
+    {
+      "f": "Disuguaglianza di aderenza per una fune avvolta",
+      "b": "Nel modello ideale, il rapporto tra la tensione del ramo teso e quella del ramo lento non può superare exp(μβ)."
+    },
+    {
+      "f": "Retta d’azione all’inizio del ribaltamento",
+      "b": "Nell’istante in cui il corpo inizia a ruotare, la risultante del contatto passa per il bordo di rotazione."
+    },
+    {
+      "f": "Limite dell’attrito statico",
+      "b": "F ≤ μ<sub>s</sub>N"
+    },
+    {
+      "f": "Contatto in scivolamento a reazione normale costante",
+      "b": "Nel modello ideale, la forza di attrito dinamico ha modulo μₖN finché prosegue lo scivolamento."
+    },
+    {
+      "f": "Verifica dello scivolamento dopo il calcolo dell’equilibrio",
+      "b": "Se la forza tangenziale richiesta supera μₛN, l’equilibrio ipotizzato senza scivolamento non è possibile."
+    },
+    {
+      "f": "Angolo di riposo da una misura di inclinazione",
+      "b": "Alla soglia di scivolamento sul piano inclinato, in assenza di azioni esterne, μₛ = tan θ."
+    },
+    {
+      "f": "Verso dell’attrito",
+      "b": "Lungo la superficie, opposto al moto che avverrebbe"
+    },
+    {
+      "f": "Verifica dell’aderenza sul piano inclinato con altre azioni",
+      "b": "Controlla la somma di tutte le forze tangenziali; se agisce una forza esterna, il peso da solo non basta."
+    },
+    {
+      "f": "Scivolamento e ribaltamento simultanei",
+      "b": "Entrambi possono essere incipienti se coincidono le due spinte critiche."
+    },
+    {
+      "f": "Verso delle tensioni di una cinghia su una puleggia",
+      "b": "Prima di usare il limite del rapporto delle tensioni, individua il ramo teso dal verso di scivolamento relativo incipiente."
+    },
+    {
+      "f": "Un giro completo",
+      "b": "β = 2π rad"
+    },
+    {
+      "f": "Cuneo",
+      "b": "Attrito su ogni faccia che scivola; disegna ogni pezzo separatamente"
+    },
+    {
+      "f": "Modello di attrito di Coulomb",
+      "b": "Indipendente dall’area di contatto e dalla velocità"
+    },
+    {
+      "f": "Problemi della scala",
+      "b": "Attrito al pavimento; un muro liscio dà solo una forza normale"
+    },
+    {
+      "f": "Rotolamento o strisciamento",
+      "b": "La resistenza al rotolamento è di solito molto minore dell’attrito radente"
+    },
+    {
+      "f": "μ<sub>s</sub> vs μ<sub>k</sub>",
+      "b": "Di solito μ<sub>k</sub> < μ<sub>s</sub>"
+    }
+  ]
+}

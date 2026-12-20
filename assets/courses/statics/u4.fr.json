@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Équilibre d’un solide en 2D","q":"Un appui à rouleau fournit…","opts":["une force","deux forces","une force et un couple","rien"],"ok":0,"why":"Normale à la surface de roulement.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Équilibre d’un solide en 2D","q":"Combien de réactions fournit un encastrement en 2D ?","opts":["1","2","3","6"],"ok":2,"why":"Deux forces et un couple.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Équilibre d’un solide en 2D","q":"Les forces d’un élément à deux forces agissent…","opts":["dans n’importe quelle direction","selon la droite joignant les deux points","perpendiculairement à l’élément","comme un couple"],"ok":1,"why":"Sinon les moments ne s’équilibreraient pas.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Équilibre d’un solide en 2D","q":"Combien d’équations indépendantes donne un solide en 2D ?","opts":["2","3","4","6"],"ok":1,"why":"Deux forces et un moment.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Équilibre d’un solide en 2D","q":"Une console de 3 m porte 4 kN à son extrémité et 2 kN/m sur sa longueur. La réaction verticale du mur vaut…","ok":0,"why":"4 + 2 × 3 = 10 kN","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["10 kN","6 kN","4 kN","12 kN"]},{"type":"mc","topic":"Équilibre d’un solide en 2D","q":"…et le moment du mur vaut…","ok":1,"why":"4 × 3 + (2 × 3) × 1,5 = 12 + 9 = 21 kN·m","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["9 kN·m","21 kN·m","12 kN·m","30 kN·m"]},{"type":"mc","topic":"Équilibre d’un solide en 2D","q":"Une articulation fournit…","ok":2,"why":"Elle empêche le déplacement dans les deux directions mais laisse le corps tourner.","src":"https://engineeringstatics.org/Chapter_05-free-body-diagrams.html","srcName":"Engineering Statics: Open and Interactive, 5.2","opts":["deux forces et un couple","seulement un couple","deux composantes de force","une force"]},{"type":"tf","topic":"Équilibre d’un solide en 2D","q":"Un corps est en équilibre en 2D si ΣF<sub>x</sub> = 0 et ΣF<sub>y</sub> = 0, quels que soient les moments.","ok":false,"why":"Il faut aussi ΣM = 0, sinon il se mettrait à tourner.","src":"https://engineeringstatics.org/Chapter_05-equations-of-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.3"},{"type":"mc","topic":"Équilibre d’un solide en 2D","q":"Une flèche de 3 m, articulée à un mur, porte 2 kN à son extrémité, tenue par un câble à 40° de la flèche, lui aussi fixé à l’extrémité. La tension du câble vaut…","ok":0,"why":"ΣM<sub>articulation</sub> : T sin 40° × 3 = 2 × 3, donc T = 2/0,643 = 3,11 kN","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["3,11 kN","2,00 kN","2,61 kN","4,67 kN"]},{"type":"mc","topic":"Équilibre d’un solide en 2D","q":"…et la réaction horizontale de l’articulation vaut…","ok":1,"why":"A<sub>x</sub> = T cos 40° = 3,11 × 0,766 = 2,38 kN","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["2,00 kN","2,38 kN","3,11 kN","0 kN"]},{"type":"mc","topic":"Équilibre d’un solide en 2D","q":"Une poutre sur une articulation et un rouleau est…","ok":2,"why":"Trois réactions, trois équations.","src":"https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html","srcName":"Engineering Statics: Open and Interactive, 5.6","opts":["un mécanisme","instable quelle que soit la charge","isostatique (trois réactions)","hyperstatique"]},{"type":"tf","topic":"Équilibre d’un solide en 2D","q":"Si une barre ne reçoit des forces qu’en deux points et aucun couple, ces forces agissent selon la droite qui joint les deux points.","ok":true,"why":"Une barre à deux forces : égales, opposées et colinéaires.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Équilibre d’un solide en 2D","q":"Une charge de 10 kN se trouve à 4 m de A sur une poutre simple de 5 m. R<sub>A</sub> vaut…","ok":0,"why":"R<sub>B</sub> = 10 × 4/5 = 8 kN; R<sub>A</sub> = 10 − 8 = 2 kN","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["2 kN","8 kN","5 kN","10 kN"]},{"type":"mc","topic":"Équilibre d’un solide en 2D","q":"Le meilleur point pour la première équation des moments est généralement…","ok":1,"why":"Les inconnues passant par ce point disparaissent de l’équation.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["n’importe quel point au hasard","là où agissent le plus de forces inconnues","le milieu de la poutre","là où agit la plus grande charge"]},{"type":"tf","topic":"Équilibre d’un solide en 2D","q":"Une réaction négative dans votre réponse signifie que le problème est faux.","ok":false,"why":"Cela signifie que la réaction est orientée à l’inverse de votre dessin.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Équilibre d’un solide en 2D","q":"Une poutre uniforme de 4 m pèse 800 N. Dans un diagramme du corps libre, son poids agit…","ok":3,"why":"Le poids d’un corps uniforme agit en son centre de gravité.","src":"https://engineeringstatics.org/Chapter_05-free-body-diagrams.html","srcName":"Engineering Statics: Open and Interactive, 5.2","opts":["à chaque extrémité, 400 N","aux appuis","réparti comme un couple","en son milieu, à 2 m de chaque extrémité"]},{"type":"mc","topic":"Équilibre d’un solide en 2D","q":"Un encastrement en 2D fournit…","ok":0,"why":"Il empêche la translation dans les deux directions et la rotation.","src":"https://engineeringstatics.org/Chapter_05-free-body-diagrams.html","srcName":"Engineering Statics: Open and Interactive, 5.2","opts":["deux forces et un couple","une force","deux forces seulement","un couple seulement"]},{"type":"mc","topic":"Équilibre d’un solide en 2D","q":"Une poutre repose sur deux rouleaux seulement, tous deux verticaux, avec une charge inclinée. Elle…","ok":1,"why":"Liaison impropre : aucune réaction ne peut équilibrer une force horizontale.","src":"https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html","srcName":"Engineering Statics: Open and Interactive, 5.6","opts":["bascule mais ne glisse pas","glisse : rien ne s’oppose à la partie horizontale de la charge","est en équilibre","est hyperstatique"]},{"type":"mc","topic":"Équilibre d’un solide en 2D","q":"Une brouette porte sa charge de 600 N à 0,5 m derrière l’axe de la roue ; les poignées sont à 1,5 m derrière l’axe. La force de levage vaut…","ok":2,"why":"Moments par rapport à l’axe : F × 1,5 = 600 × 0,5","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["1 800 N","300 N","200 N","600 N"]},{"type":"mc","topic":"Équilibre d’un solide en 2D","q":"Un corps à trois forces en équilibre a ses trois forces…","ok":3,"why":"Si deux lignes se croisent, la troisième doit aussi passer par ce point, sinon elle y créerait un moment.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["toutes égales","toutes perpendiculaires","sans moment par rapport à un point seulement si elles sont égales","concourantes en un point, ou toutes parallèles"]}],"cards":[{"f":"Rouleau","b":"Une réaction, normale à la surface."},{"f":"Pin","b":"Deux réactions en force."},{"f":"Encastrement","b":"Deux forces et un couple (2D)."},{"f":"Élément à deux forces","b":"Forces égales et opposées selon la droite joignant ses extrémités."},{"f":"Hyperstatique","b":"Plus d’inconnues que d’équations d’équilibre."},{"f":"Liaison incorrecte","b":"Réactions toutes parallèles ou concourantes."},{"f":"Équations du solide en 2D","b":"ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0, ΣM = 0"},{"f":"Réaction d’un appui à rouleau","b":"Une force, perpendiculaire à la surface"},{"f":"Réaction d’une articulation","b":"Deux composantes de force ; rotation libre"},{"f":"Encastrement (2D)","b":"Deux composantes de force et un couple"},{"f":"Câble ou biellette","b":"Une force le long du câble ou de la biellette"},{"f":"Contact avec une surface lisse","b":"Une force, perpendiculaire à la surface"},{"f":"Le poids dans un diagramme du corps libre","b":"Une force au centre de gravité"},{"f":"Barre à deux forces : direction de la force","b":"Forces égales, opposées et selon la droite entre les deux points"},{"f":"Barre à trois forces","b":"Les trois forces concourent en un point ou sont parallèles"},{"f":"Réaction d’une poutre simple","b":"R<sub>B</sub> = Pa/L"},{"f":"Choix du point de moment","b":"Là où se rencontrent le plus d’inconnues"},{"f":"Équation de contrôle","b":"Une somme des moments par rapport à un second point doit être nulle"},{"f":"Isostatique (2D)","b":"Trois réactions indépendantes, bien placées"},{"f":"Réaction négative","b":"Elle agit dans le sens inverse de votre dessin"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Un appui à rouleau fournit…",
+      "opts": [
+        "une force et un couple",
+        "aucune réaction",
+        "deux forces",
+        "une force"
+      ],
+      "ok": 3,
+      "why": "Normale à la surface de roulement.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Combien de composantes de réaction indépendantes un encastrement idéal peut-il fournir dans un modèle plan ?",
+      "opts": [
+        "3",
+        "2",
+        "6",
+        "1"
+      ],
+      "ok": 0,
+      "why": "Deux forces et un couple.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Les forces d’un élément à deux forces agissent…",
+      "opts": [
+        "comme un couple",
+        "perpendiculairement à la barre",
+        "selon la droite joignant les deux points",
+        "dans n’importe quelle direction"
+      ],
+      "ok": 2,
+      "why": "Sinon les moments ne s’équilibreraient pas.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Combien d’équations indépendantes donne un solide en 2D ?",
+      "opts": [
+        "4",
+        "2",
+        "6",
+        "3"
+      ],
+      "ok": 3,
+      "why": "Deux forces et un moment.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Une console de 3 m porte 4 kN à son extrémité et 2 kN/m sur sa longueur. La réaction verticale du mur vaut…",
+      "ok": 2,
+      "why": "4 + 2 × 3 = 10 kN",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "6 kN",
+        "4 kN",
+        "10 kN",
+        "12 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Une console de 3 m subit une force verticale descendante de 4 kN à son extrémité et une charge répartie uniforme descendante de 2 kN/m sur toute sa longueur. Quelle est la norme du moment de réaction de l’encastrement ?",
+      "ok": 0,
+      "why": "4 × 3 + (2 × 3) × 1,5 = 12 + 9 = 21 kN·m",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "21 kN·m",
+        "30 kN·m",
+        "9 kN·m",
+        "12 kN·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Une articulation fournit…",
+      "ok": 1,
+      "why": "Elle empêche le déplacement dans les deux directions mais laisse le corps tourner.",
+      "src": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.2",
+      "opts": [
+        "un couple seul",
+        "deux composantes de force",
+        "une force",
+        "deux forces et un couple"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Un solide plan a une résultante nulle, mais un moment résultant non nul. Laquelle de ces affirmations est correcte ?",
+      "ok": 2,
+      "why": "L’équilibre d’un solide dans le plan exige également que la somme des moments soit nulle.",
+      "src": "https://engineeringstatics.org/Chapter_05-equations-of-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.3",
+      "opts": [
+        "Il est en équilibre si le moment est horaire",
+        "Il est en équilibre dès que les deux sommes de forces s’annulent",
+        "Il n’est pas en équilibre",
+        "Il est en équilibre si l’on prend les moments par rapport à une articulation"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Une flèche horizontale de 3 m est articulée au mur. Une charge verticale de 2 kN agit vers le bas à son extrémité. Au même point, un câble tire vers le mur à 40° au-dessus de la flèche. Négligez le poids de la flèche. Calculez la tension du câble.",
+      "ok": 2,
+      "why": "ΣM<sub>articulation</sub> : T sin 40° × 3 = 2 × 3, donc T = 2/0,643 = 3,11 kN",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "2,61 kN",
+        "2,00 kN",
+        "3,11 kN",
+        "4,67 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Une flèche horizontale supporte une charge ponctuelle descendante de 2 kN à son extrémité. La seule autre force à cet endroit est celle d’un câble qui tire vers le haut et vers le mur à 40° de la flèche. Négligez le poids de la flèche. Quelle est la norme de la réaction horizontale à l’articulation murale ?",
+      "ok": 1,
+      "why": "A<sub>x</sub> = T cos 40° = 3,11 × 0,766 = 2,38 kN",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "3,11 kN",
+        "2,38 kN",
+        "2,00 kN",
+        "0 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Une poutre horizontale s’étend entre une articulation idéale et un rouleau qui fournit une réaction verticale à un autre point. Pour des charges planes, ce dispositif est…",
+      "ok": 3,
+      "why": "Trois réactions, trois équations.",
+      "src": "https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.6",
+      "opts": [
+        "un mécanisme",
+        "hyperstatique",
+        "instable quelle que soit la charge",
+        "isostatique (trois réactions)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Comment agissent les deux forces aux extrémités d’une barre droite à deux forces en équilibre ?",
+      "ok": 1,
+      "why": "L’équilibre des forces impose deux forces égales et opposées ; l’équilibre des moments impose une ligne d’action commune.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "Perpendiculairement à la barre et avec des normes différentes",
+        "Avec la même norme, en sens opposés, selon la droite joignant les extrémités",
+        "Avec la même norme, en sens opposés, sur deux droites parallèles distinctes",
+        "Avec la même norme, parallèlement et dans le même sens"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Une charge de 10 kN se trouve à 4 m de A sur une poutre simple de 5 m. R<sub>A</sub> vaut…",
+      "ok": 0,
+      "why": "R<sub>B</sub> = 10 × 4/5 = 8 kN; R<sub>A</sub> = 10 − 8 = 2 kN",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "2 kN",
+        "10 kN",
+        "5 kN",
+        "8 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Le meilleur point pour la première équation des moments est généralement…",
+      "ok": 1,
+      "why": "Les inconnues passant par ce point disparaissent de l’équation.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "le milieu de la poutre",
+        "le point où agit le plus grand nombre de forces inconnues",
+        "le point où agit la charge la plus élevée",
+        "n’importe quel point choisi au hasard"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Une réaction horizontale d’une articulation bilatérale, supposée dirigée vers la droite, vaut −2 kN dans le calcul. Comment faut-il la présenter ?",
+      "ok": 0,
+      "why": "Le signe négatif inverse le sens supposé, mais ne change pas l’axe de la force.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "2 kN vers la gauche",
+        "2 kN vers le haut",
+        "2 kN vers la droite",
+        "Zéro, car les réactions ne peuvent pas être négatives"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Une poutre uniforme de 4 m pèse 800 N. Dans un diagramme du corps libre, son poids agit…",
+      "ok": 3,
+      "why": "Le poids d’un corps uniforme agit en son centre de gravité.",
+      "src": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.2",
+      "opts": [
+        "aux appuis",
+        "à chaque extrémité, avec 400 N",
+        "sous forme de couple réparti",
+        "en son milieu, à 2 m de chaque extrémité"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Un encastrement en 2D fournit…",
+      "ok": 1,
+      "why": "Il empêche la translation dans les deux directions et la rotation.",
+      "src": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.2",
+      "opts": [
+        "deux forces seulement",
+        "deux forces et un couple",
+        "une force",
+        "un couple seulement"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Une poutre sur deux rouleaux sans frottement peut se déplacer horizontalement. La charge appliquée a une composante horizontale nette non nulle. Qu’en déduit-on ?",
+      "ok": 0,
+      "why": "Liaison impropre : aucune réaction ne peut équilibrer une force horizontale.",
+      "src": "https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.6",
+      "opts": [
+        "Elle glisse : aucune réaction ne s’oppose à la composante horizontale",
+        "Elle est hyperstatique",
+        "Elle bascule sans glisser",
+        "Elle est en équilibre"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Une brouette légère porte une charge de 600 N dont la ligne d’action est à 0,5 m derrière l’axe de la roue, mesuré horizontalement. Les poignées sont à 1,5 m derrière l’axe, mesuré horizontalement. Quelle force verticale totale faut-il exercer aux poignées pour l’équilibrer ?",
+      "ok": 2,
+      "why": "Moments par rapport à l’axe : F × 1,5 = 600 × 0,5",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "1 800 N",
+        "600 N",
+        "200 N",
+        "300 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 2D",
+      "q": "Un corps à trois forces en équilibre a ses trois forces…",
+      "ok": 3,
+      "why": "Si deux lignes se croisent, la troisième doit aussi passer par ce point, sinon elle y créerait un moment.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "toutes égales",
+        "de moment nul en tout point seulement si elles sont égales",
+        "toutes perpendiculaires",
+        "concourantes ou toutes parallèles"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Rouleau sur un plan incliné",
+      "b": "Sa réaction est perpendiculaire au plan et n’est donc pas nécessairement verticale."
+    },
+    {
+      "f": "Moment par rapport à une articulation",
+      "b": "Les deux composantes de la réaction passent par l’articulation et y ont un moment nul."
+    },
+    {
+      "f": "Blocage de la rotation par encastrement",
+      "b": "Un encastrement empêche la rotation en transmettant un couple de réaction."
+    },
+    {
+      "f": "Reconnaissance d’une barre à deux forces",
+      "b": "Vérifiez que seules deux forces résultantes s’exercent sur la barre et qu’aucun couple ne lui est appliqué avant de supposer des efforts axiaux."
+    },
+    {
+      "f": "Réaction redondante dans le plan",
+      "b": "Réaction dont la valeur ne se détermine pas par les seules équations d’équilibre plan."
+    },
+    {
+      "f": "Liaison incorrecte",
+      "b": "Réactions toutes parallèles ou concourantes."
+    },
+    {
+      "f": "Équations du solide en 2D",
+      "b": "ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0, ΣM = 0"
+    },
+    {
+      "f": "Réaction d’un appui à rouleau",
+      "b": "Une force, perpendiculaire à la surface"
+    },
+    {
+      "f": "Réaction d’une articulation",
+      "b": "Deux composantes de force ; rotation libre"
+    },
+    {
+      "f": "Encastrement (2D)",
+      "b": "Deux composantes de force et un couple"
+    },
+    {
+      "f": "Sens supposé d’une réaction d’appui",
+      "b": "Un résultat signé peut inverser le sens supposé d’une réaction bilatérale ; un contact unilatéral ne peut pas tirer."
+    },
+    {
+      "f": "Contact avec une surface lisse",
+      "b": "Une force, perpendiculaire à la surface"
+    },
+    {
+      "f": "Le poids dans un diagramme du corps libre",
+      "b": "Une force au centre de gravité"
+    },
+    {
+      "f": "Barre à deux forces : direction de la force",
+      "b": "Forces égales, opposées et selon la droite entre les deux points"
+    },
+    {
+      "f": "Barre à trois forces",
+      "b": "Les trois forces concourent en un point ou sont parallèles"
+    },
+    {
+      "f": "Vérification des moments au deuxième appui",
+      "b": "Après avoir calculé les réactions à partir des moments au premier appui, faites le bilan des moments au second pour vérifier le calcul."
+    },
+    {
+      "f": "Choix du point de moment",
+      "b": "Là où se rencontrent le plus d’inconnues"
+    },
+    {
+      "f": "Isostaticité et stabilité",
+      "b": "Le nombre de composantes de réaction ne suffit pas : trois composantes dans le plan ne garantissent pas la stabilité si la disposition des appuis permet un mouvement de solide."
+    },
+    {
+      "f": "Isostatique (2D)",
+      "b": "Trois réactions indépendantes, bien placées"
+    },
+    {
+      "f": "Réaction négative",
+      "b": "Elle agit dans le sens inverse de votre dessin"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+name: SEO gate
+# Blocking check on every pull request: canonical URLs, six-language hreflang,
+# title and description length on the key pages, JSON-LD syntax, and one solution count.
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Canonical, hreflang, titles, JSON-LD, solution counts
+        run: python3 scripts/seo-ci-gate.py
