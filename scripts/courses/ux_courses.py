@@ -40,3 +40,11 @@ UX['diffeq'] = dict(Y2, base='4e470856', page='Differential_Equations.html', boo
 UX['linalg'] = dict(Y2, base='b719b5dc2dd0b57dc2a7b1a8e96b810250001989', page='Linear_Algebra.html', book=('Interactive Linear Algebra', 'https://textbooks.math.gatech.edu/ila/'))
 UX['thermo'] = dict(no_guide_pdfs=True, print_unit=True, review='2026-12-16', year=3, page='Thermodynamics.html',
                     book=('OpenStax University Physics Volume 2', 'https://openstax.org/details/books/university-physics-volume-2'))
+
+# Junior Year, Phase 1 design pass, batch 1 (owner go Dec 20 2026 10:13 HST; Calculus I master). No guide PDFs; Print this unit.
+# base = the stage A commit (course shell, scripts/apply-course-shell.py)
+Y3 = dict(no_guide_pdfs=True, print_unit=True, review='2026-12-20', year=3)
+_UP1 = ('OpenStax University Physics Volume 1', 'https://openstax.org/details/books/university-physics-volume-1')
+UX['aero1'] = dict(Y3, base='241fe4d807aba90ad260c7baef63053ee40f595b', page='Aerodynamics_I.html', book=_UP1)
+UX['fluids'] = dict(Y3, base='241fe4d807aba90ad260c7baef63053ee40f595b', page='Fluid_Mechanics.html', book=_UP1)
+UX['orbit'] = dict(Y3, base='241fe4d807aba90ad260c7baef63053ee40f595b', page='Orbital_Mechanics.html', book=_UP1)
