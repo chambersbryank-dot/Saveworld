@@ -38,3 +38,5 @@ UX['statics'] = dict(Y2, base='4e470856', page='Statics.html', book=('Engineerin
 UX['mom'] = dict(Y2, base='4e470856', page='Mechanics_of_Materials.html', book=('OpenStax University Physics Volume 1', 'https://openstax.org/details/books/university-physics-volume-1'))
 UX['diffeq'] = dict(Y2, base='4e470856', page='Differential_Equations.html', book=('Notes on Diffy Qs', 'https://www.jirka.org/diffyqs/'))
 UX['linalg'] = dict(Y2, base='b719b5dc2dd0b57dc2a7b1a8e96b810250001989', page='Linear_Algebra.html', book=('Interactive Linear Algebra', 'https://textbooks.math.gatech.edu/ila/'))
+UX['thermo'] = dict(no_guide_pdfs=True, print_unit=True, review='2026-12-16', year=3, page='Thermodynamics.html',
+                    book=('OpenStax University Physics Volume 2', 'https://openstax.org/details/books/university-physics-volume-2'))

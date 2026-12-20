@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Forces and Vectors in 2D and 3D","q":"The resultant of 3 kN east and 4 kN north is…","opts":["7 kN","5 kN","1 kN","12 kN"],"ok":1,"why":"√(3² + 4²) = 5.","src":"https://engineeringstatics.org/vector_algebra_2D.html","srcName":"Engineering Statics: Open and Interactive, 2.6"},{"type":"mc","topic":"Forces and Vectors in 2D and 3D","q":"A unit vector has length…","opts":["0","1","F","depends on units"],"ok":1,"why":"By definition.","src":"https://engineeringstatics.org/vector_algebra_2D.html","srcName":"Engineering Statics: Open and Interactive, 2.6"},{"type":"mc","topic":"Forces and Vectors in 2D and 3D","q":"The dot product of perpendicular vectors is…","opts":["1","0","|A||B|","negative"],"ok":1,"why":"cos 90° = 0.","src":"https://engineeringstatics.org/vector_algebra_2D.html","srcName":"Engineering Statics: Open and Interactive, 2.6"},{"type":"mc","topic":"Forces and Vectors in 2D and 3D","q":"The SI unit of force is the…","opts":["kilogram","newton","pascal","joule"],"ok":1,"why":"1 N = 1 kg·m/s².","src":"https://engineeringstatics.org/vector_algebra_2D.html","srcName":"Engineering Statics: Open and Interactive, 2.6"},{"type":"mc","topic":"Forces and Vectors in 2D and 3D","q":"A 200 N force acts 30° above +x. Its x-component is…","ok":1,"why":"200 cos 30° = 173.2 N","src":"https://engineeringstatics.org/cartesian-coords-2d.html","srcName":"Engineering Statics: Open and Interactive, 2.3","opts":["115.5 N","173.2 N","100.0 N","200.0 N"]},{"type":"mc","topic":"Forces and Vectors in 2D and 3D","q":"…and its y-component is…","ok":2,"why":"200 sin 30° = 100.0 N","src":"https://engineeringstatics.org/cartesian-coords-2d.html","srcName":"Engineering Statics: Open and Interactive, 2.3","opts":["0 N","86.6 N","100.0 N","173.2 N"]},{"type":"mc","topic":"Forces and Vectors in 2D and 3D","q":"The magnitude of r = (2, 3, 6) m is…","ok":3,"why":"√(4 + 9 + 36) = √49 = 7 m","src":"https://engineeringstatics.org/coordinates-3d.html","srcName":"Engineering Statics: Open and Interactive, 2.4","opts":["11 m","49 m","√11 m","7 m"]},{"type":"mc","topic":"Forces and Vectors in 2D and 3D","q":"The unit vector along r = (2, 3, 6) m is…","ok":0,"why":"Divide each component by |r| = 7.","src":"https://engineeringstatics.org/Chapter_02-unit-vectors.html","srcName":"Engineering Statics: Open and Interactive, 2.5","opts":["(0.286, 0.429, 0.857)","(2, 3, 6)","(0.2, 0.3, 0.6)","(1, 1, 1)"]},{"type":"mc","topic":"Forces and Vectors in 2D and 3D","q":"A 700 N force acts along r = (2, 3, 6) m. As a vector it is…","ok":1,"why":"F = 700 × (2, 3, 6)/7","src":"https://engineeringstatics.org/Chapter_02-unit-vectors.html","srcName":"Engineering Statics: Open and Interactive, 2.5","opts":["(100, 150, 300) N","(200, 300, 600) N","(2, 3, 6) N","(700, 700, 700) N"]},{"type":"tf","topic":"Forces and Vectors in 2D and 3D","q":"A force is completely described by its size alone.","ok":false,"why":"A force is a vector: it needs a size, a direction and a point (or line) of action.","src":"https://engineeringstatics.org/cartesian-coords-2d.html","srcName":"Engineering Statics: Open and Interactive, 2.3"},{"type":"mc","topic":"Forces and Vectors in 2D and 3D","q":"(1, 2, 2)·(2, 0, 1) = …","ok":3,"why":"2 + 0 + 2 = 4","src":"https://engineeringstatics.org/dot_products_2D.html","srcName":"Engineering Statics: Open and Interactive, 2.7","opts":["5","0","3","4"]},{"type":"mc","topic":"Forces and Vectors in 2D and 3D","q":"A 10 kg mass weighs about…","ok":0,"why":"W = mg = 10 × 9.81","src":"https://engineeringstatics.org/cartesian-coords-2d.html","srcName":"Engineering Statics: Open and Interactive, 2.3","opts":["98.1 N","10 N","9.81 N","981 N"]},{"type":"mc","topic":"Forces and Vectors in 2D and 3D","q":"A force F = (−30, 40) N points into which quadrant?","ok":1,"why":"Negative x and positive y: up and to the left. Its angle from +x is 126.9°.","src":"https://engineeringstatics.org/cartesian-coords-2d.html","srcName":"Engineering Statics: Open and Interactive, 2.3","opts":["the fourth","the second (x < 0, y > 0)","the first","the third"]},{"type":"mc","topic":"Forces and Vectors in 2D and 3D","q":"The resultant of 6 kN along +x and 8 kN along +y has a size of…","ok":2,"why":"√(36 + 64) = 10 kN","src":"https://engineeringstatics.org/vector_algebra_2D.html","srcName":"Engineering Statics: Open and Interactive, 2.6","opts":["2 kN","48 kN","10 kN","14 kN"]},{"type":"tf","topic":"Forces and Vectors in 2D and 3D","q":"The dot product of two vectors is a vector.","ok":false,"why":"It is a scalar: A·B = |A||B| cos θ.","src":"https://engineeringstatics.org/dot_products_2D.html","srcName":"Engineering Statics: Open and Interactive, 2.7"},{"type":"mc","topic":"Forces and Vectors in 2D and 3D","q":"A force makes direction angles α = 60° and β = 60° with x and y, and points upward. Its angle γ with z is…","ok":0,"why":"cos²α + cos²β + cos²γ = 1: 0.25 + 0.25 + cos²γ = 1, cos γ = 0.707","src":"https://engineeringstatics.org/Chapter_02-unit-vectors.html","srcName":"Engineering Statics: Open and Interactive, 2.5","opts":["45°","60°","90°","30°"]},{"type":"mc","topic":"Forces and Vectors in 2D and 3D","q":"Adding vectors graphically (tip to tail) and by components…","ok":1,"why":"Both are vector addition; components are just easier to compute with.","src":"https://engineeringstatics.org/vector_algebra_2D.html","srcName":"Engineering Statics: Open and Interactive, 2.6","opts":["works only for perpendicular vectors","gives the same resultant","gives different answers","works only in 2D"]},{"type":"mc","topic":"Forces and Vectors in 2D and 3D","q":"The cross product A × B is…","ok":2,"why":"Its direction follows the right-hand rule; its size is |A||B| sin θ.","src":"https://engineeringstatics.org/cross-product-math.html","srcName":"Engineering Statics: Open and Interactive, 2.8","opts":["a scalar","zero for perpendicular vectors","perpendicular to both A and B","parallel to A"]},{"type":"tf","topic":"Forces and Vectors in 2D and 3D","q":"The SI unit kN means 1,000 newtons.","ok":true,"why":"k stands for kilo, a factor of 10³.","src":"https://engineeringstatics.org/cartesian-coords-2d.html","srcName":"Engineering Statics: Open and Interactive, 2.3"},{"type":"mc","topic":"Forces and Vectors in 2D and 3D","q":"The component of F = (100, 200, −50) N along the z-axis is…","ok":0,"why":"F·k̂ = F<sub>z</sub> = −50 N","src":"https://engineeringstatics.org/dot_products_2D.html","srcName":"Engineering Statics: Open and Interactive, 2.7","opts":["−50 N","50 N","200 N","229 N"]}],"cards":[{"f":"Statics","b":"Bodies at rest or constant velocity: ΣF = 0, ΣM = 0."},{"f":"Components","b":"F<sub>x</sub> = F cos θ, F<sub>y</sub> = F sin θ."},{"f":"Unit vector","b":"û = r/|r|, length 1."},{"f":"Force along a line","b":"F = F (r<sub>B</sub> − r<sub>A</sub>)/|r<sub>B</sub> − r<sub>A</sub>|."},{"f":"Dot product","b":"A·B = |A||B| cos θ."},{"f":"Weight","b":"W = mg, 9.81 N per kg."},{"f":"Scalar vs vector","b":"A scalar has size only; a vector has size and direction"},{"f":"Components from an angle","b":"F<sub>x</sub> = F cos θ,  F<sub>y</sub> = F sin θ"},{"f":"Magnitude in 3D","b":"|F| = √(F<sub>x</sub>² + F<sub>y</sub>² + F<sub>z</sub>²)"},{"f":"Direction angle in 2D","b":"θ = tan⁻¹(F<sub>y</sub>/F<sub>x</sub>), quadrant from the signs"},{"f":"Direction cosines","b":"cos α = F<sub>x</sub>/|F|, cos β = F<sub>y</sub>/|F|, cos γ = F<sub>z</sub>/|F|"},{"f":"Direction-cosine identity","b":"cos²α + cos²β + cos²γ = 1"},{"f":"Position vector from A to B","b":"r<sub>A</sub>B = (x<sub>B</sub> − x<sub>A</sub>, y<sub>B</sub> − y<sub>A</sub>, z<sub>B</sub> − z<sub>A</sub>)"},{"f":"Force along a line AB","b":"F = F·r<sub>A</sub>B/|r<sub>A</sub>B|"},{"f":"Angle between vectors","b":"cos θ = A·B/(|A||B|)"},{"f":"Projection on a line","b":"The scalar component F·û"},{"f":"Cross product size","b":"|A × B| = |A||B| sin θ"},{"f":"Resultant","b":"The single force equal to the sum of all the forces"},{"f":"Tip-to-tail rule","b":"Place each vector’s tail at the last one’s tip; the resultant runs from start to finish"},{"f":"kN and MN","b":"1 kN = 10³ N; 1 MN = 10⁶ N"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "The resultant of 3 kN east and 4 kN north is…",
+      "opts": [
+        "1 kN",
+        "5 kN",
+        "7 kN",
+        "12 kN"
+      ],
+      "ok": 1,
+      "why": "√(3² + 4²) = 5.",
+      "src": "https://engineeringstatics.org/vector_algebra_2D.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "A unit vector has length…",
+      "opts": [
+        "1",
+        "depends on units",
+        "0",
+        "F"
+      ],
+      "ok": 0,
+      "why": "By definition.",
+      "src": "https://engineeringstatics.org/vector_algebra_2D.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "The dot product of perpendicular vectors is…",
+      "opts": [
+        "negative",
+        "|A||B|",
+        "1",
+        "0"
+      ],
+      "ok": 3,
+      "why": "cos 90° = 0.",
+      "src": "https://engineeringstatics.org/vector_algebra_2D.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "The SI unit of force is the…",
+      "opts": [
+        "kilogram",
+        "newton",
+        "joule",
+        "pascal"
+      ],
+      "ok": 1,
+      "why": "1 N = 1 kg·m/s².",
+      "src": "https://engineeringstatics.org/vector_algebra_2D.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "A 200 N force acts 30° above +x. Its x-component is…",
+      "ok": 3,
+      "why": "200 cos 30° = 173.2 N",
+      "src": "https://engineeringstatics.org/cartesian-coords-2d.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.3",
+      "opts": [
+        "115.5 N",
+        "200.0 N",
+        "100.0 N",
+        "173.2 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "A 200 N force is directed 30° above +x. What is its y-component?",
+      "ok": 2,
+      "why": "200 sin 30° = 100.0 N",
+      "src": "https://engineeringstatics.org/cartesian-coords-2d.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.3",
+      "opts": [
+        "0 N",
+        "86.6 N",
+        "100.0 N",
+        "173.2 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "The magnitude of r = (2, 3, 6) m is…",
+      "ok": 1,
+      "why": "√(4 + 9 + 36) = √49 = 7 m",
+      "src": "https://engineeringstatics.org/coordinates-3d.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.4",
+      "opts": [
+        "49 m",
+        "7 m",
+        "√11 m",
+        "11 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "The unit vector along r = (2, 3, 6) m is…",
+      "ok": 1,
+      "why": "Divide each component by |r| = 7.",
+      "src": "https://engineeringstatics.org/Chapter_02-unit-vectors.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.5",
+      "opts": [
+        "(1, 1, 1)",
+        "(0.286, 0.429, 0.857)",
+        "(2, 3, 6)",
+        "(0.2, 0.3, 0.6)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "A 700 N force acts along r = (2, 3, 6) m. As a vector it is…",
+      "ok": 2,
+      "why": "F = 700 × (2, 3, 6)/7",
+      "src": "https://engineeringstatics.org/Chapter_02-unit-vectors.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.5",
+      "opts": [
+        "(100, 150, 300) N",
+        "(700, 700, 700) N",
+        "(200, 300, 600) N",
+        "(2, 3, 6) N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "Which information fixes the external effect of a single force on a rigid body?",
+      "ok": 2,
+      "why": "Shifting a force to a parallel line changes its moment, so the line of action matters.",
+      "src": "https://engineeringstatics.org/cartesian-coords-2d.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.3",
+      "opts": [
+        "Magnitude and material stiffness only",
+        "Magnitude and direction, regardless of line of action",
+        "Magnitude, direction and line of action",
+        "Direction and object mass only"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "(1, 2, 2)·(2, 0, 1) = …",
+      "ok": 3,
+      "why": "2 + 0 + 2 = 4",
+      "src": "https://engineeringstatics.org/dot_products_2D.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.7",
+      "opts": [
+        "3",
+        "5",
+        "0",
+        "4"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "A 10 kg mass weighs about…",
+      "ok": 0,
+      "why": "W = mg = 10 × 9.81",
+      "src": "https://engineeringstatics.org/cartesian-coords-2d.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.3",
+      "opts": [
+        "98.1 N",
+        "981 N",
+        "9.81 N",
+        "10 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "A force F = (−30, 40) N points into which quadrant?",
+      "ok": 3,
+      "why": "Negative x and positive y: up and to the left. Its angle from +x is 126.9°.",
+      "src": "https://engineeringstatics.org/cartesian-coords-2d.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.3",
+      "opts": [
+        "the third",
+        "the fourth",
+        "the first",
+        "the second (x < 0, y > 0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "The resultant of 6 kN along +x and 8 kN along +y has a size of…",
+      "ok": 0,
+      "why": "√(36 + 64) = 10 kN",
+      "src": "https://engineeringstatics.org/vector_algebra_2D.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.6",
+      "opts": [
+        "10 kN",
+        "2 kN",
+        "48 kN",
+        "14 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "What type of quantity is A · B?",
+      "ok": 2,
+      "why": "The dot product adds the component products to give one number.",
+      "src": "https://engineeringstatics.org/dot_products_2D.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.7",
+      "opts": [
+        "A vector parallel to B",
+        "A vector parallel to A",
+        "A scalar",
+        "A vector perpendicular to A and B"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "A force makes direction angles α = 60° and β = 60° with x and y, and points upward. Its angle γ with z is…",
+      "ok": 3,
+      "why": "cos²α + cos²β + cos²γ = 1: 0.25 + 0.25 + cos²γ = 1, cos γ = 0.707",
+      "src": "https://engineeringstatics.org/Chapter_02-unit-vectors.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.5",
+      "opts": [
+        "30°",
+        "60°",
+        "90°",
+        "45°"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "Adding vectors graphically (tip to tail) and by components…",
+      "ok": 0,
+      "why": "Both are vector addition; components are just easier to compute with.",
+      "src": "https://engineeringstatics.org/vector_algebra_2D.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.6",
+      "opts": [
+        "gives the same resultant",
+        "gives different answers",
+        "works only in 2D",
+        "works only for perpendicular vectors"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "For nonparallel vectors A and B, the cross product A × B is…",
+      "ok": 0,
+      "why": "Its direction follows the right-hand rule; its size is |A||B| sin θ.",
+      "src": "https://engineeringstatics.org/cross-product-math.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.8",
+      "opts": [
+        "perpendicular to both A and B",
+        "a scalar",
+        "parallel to A",
+        "zero for perpendicular vectors"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "A cable tension is 1.8 kN. What is that in newtons?",
+      "ok": 2,
+      "why": "Kilo means 10³, so 1.8 × 1,000 = 1,800 N.",
+      "src": "https://engineeringstatics.org/cartesian-coords-2d.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.3",
+      "opts": [
+        "180 N",
+        "18,000 N",
+        "1,800 N",
+        "18 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Forces and Vectors in 2D and 3D",
+      "q": "The component of F = (100, 200, −50) N along the z-axis is…",
+      "ok": 1,
+      "why": "F·k̂ = F<sub>z</sub> = −50 N",
+      "src": "https://engineeringstatics.org/dot_products_2D.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.7",
+      "opts": [
+        "229 N",
+        "−50 N",
+        "200 N",
+        "50 N"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Statics",
+      "b": "Bodies at rest or constant velocity: ΣF = 0, ΣM = 0."
+    },
+    {
+      "f": "Component sign",
+      "b": "A component is negative when its projection points opposite the positive axis."
+    },
+    {
+      "f": "Unit vector",
+      "b": "û = r/|r|, length 1."
+    },
+    {
+      "f": "Force along a line",
+      "b": "F = F (r<sub>B</sub> − r<sub>A</sub>)/|r<sub>B</sub> − r<sub>A</sub>|."
+    },
+    {
+      "f": "Dot product in components",
+      "b": "Multiply corresponding components and sum the products."
+    },
+    {
+      "f": "Weight",
+      "b": "W = mg, 9.81 N per kg."
+    },
+    {
+      "f": "Scalar vs vector",
+      "b": "A scalar has size only; a vector has size and direction"
+    },
+    {
+      "f": "Components from an angle",
+      "b": "F<sub>x</sub> = F cos θ,  F<sub>y</sub> = F sin θ"
+    },
+    {
+      "f": "Magnitude in 3D",
+      "b": "|F| = √(F<sub>x</sub>² + F<sub>y</sub>² + F<sub>z</sub>²)"
+    },
+    {
+      "f": "Direction angle in 2D",
+      "b": "θ = tan⁻¹(F<sub>y</sub>/F<sub>x</sub>), quadrant from the signs"
+    },
+    {
+      "f": "Direction cosines",
+      "b": "cos α = F<sub>x</sub>/|F|, cos β = F<sub>y</sub>/|F|, cos γ = F<sub>z</sub>/|F|"
+    },
+    {
+      "f": "Direction-cosine identity",
+      "b": "cos²α + cos²β + cos²γ = 1"
+    },
+    {
+      "f": "Position vector from A to B",
+      "b": "r<sub>A</sub>B = (x<sub>B</sub> − x<sub>A</sub>, y<sub>B</sub> − y<sub>A</sub>, z<sub>B</sub> − z<sub>A</sub>)"
+    },
+    {
+      "f": "Opposite parallel forces at one point",
+      "b": "The resultant is the difference in magnitudes and points along the larger force."
+    },
+    {
+      "f": "Angle between vectors",
+      "b": "cos θ = A·B/(|A||B|)"
+    },
+    {
+      "f": "Projection vs. component vector",
+      "b": "F·û gives a signed scalar; multiplying it by û gives the projected vector."
+    },
+    {
+      "f": "Cross product of parallel vectors",
+      "b": "It is zero because the angle has zero sine."
+    },
+    {
+      "f": "Resultant",
+      "b": "The single force equal to the sum of all the forces"
+    },
+    {
+      "f": "Tip-to-tail rule",
+      "b": "Place each vector’s tail at the last one’s tip; the resultant runs from start to finish"
+    },
+    {
+      "f": "kN and MN",
+      "b": "1 kN = 10³ N; 1 MN = 10⁶ N"
+    }
+  ]
+}

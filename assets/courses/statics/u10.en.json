@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Friction","q":"A block stays on a slope if…","opts":["tan θ ≤ μ<sub>s</sub>","sin θ ≤ μ<sub>s</sub>","θ < 45°","N > W"],"ok":0,"why":"Compare mg sin θ with μ<sub>s</sub> mg cos θ.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"Friction","q":"Before slipping, static friction is…","opts":["always μ<sub>s</sub>N","whatever balance needs, up to μ<sub>s</sub>N","zero","μ<sub>k</sub>N"],"ok":1,"why":"It adjusts.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"Friction","q":"Adding a turn of rope around a post multiplies the holding ratio by…","opts":["μ","2π","e^{2πμ}","1"],"ok":2,"why":"Exponential in β.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"Friction","q":"A tall, narrow box pushed high tends to…","opts":["slide first","tip first","never move","float"],"ok":1,"why":"Small base, high push.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"Friction","q":"The angle of repose for μ<sub>s</sub> = 0.6 is…","ok":2,"why":"tan⁻¹ 0.6 = 31.0°","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["53.1°","0.6°","31.0°","36.9°"]},{"type":"mc","topic":"Friction","q":"A 500 N crate on a level floor has μ<sub>s</sub> = 0.4. The horizontal push that just starts it moving is…","ok":3,"why":"μ<sub>s</sub>N = 0.4 × 500","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["500 N","1,250 N","20 N","200 N"]},{"type":"mc","topic":"Friction","q":"A 50 kg box slides on a floor with μ<sub>k</sub> = 0.3. The friction force is…","ok":0,"why":"μ<sub>k</sub> mg = 0.3 × 50 × 9.81 = 147 N","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["147 N","15 N","490 N","167 N"]},{"type":"tf","topic":"Friction","q":"Static friction is always equal to μ<sub>s</sub>N.","ok":false,"why":"μ<sub>s</sub>N is only its largest possible value, reached at impending slip.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"Friction","q":"A rope wraps half a turn (β = π) around a post with μ = 0.3. The holding ratio T₂/T₁ is about…","ok":2,"why":"e^(0.3π) = e^0.942 = 2.57","src":"https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.5","opts":["0.94","9.4","2.57","1.3"]},{"type":"mc","topic":"Friction","q":"A 100 N pull holds a load through one full turn (β = 2π) of rope with μ = 0.25. The largest load it can hold is about…","ok":3,"why":"100 × e^(0.25 × 2π) = 100 × e^1.571 = 481 N","src":"https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.5","opts":["157 N","250 N","125 N","481 N"]},{"type":"tf","topic":"Friction","q":"For most dry surfaces, μ<sub>k</sub> is a little smaller than μ<sub>s</sub>.","ok":true,"why":"It usually takes more force to start sliding than to keep sliding.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"Friction","q":"A block on a slope stays put when…","ok":1,"why":"Down-slope pull W sin θ ≤ μ<sub>s</sub>W cos θ","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["cos θ ≤ μ<sub>s</sub>","tan θ ≤ μ<sub>s</sub>","tan θ > μ<sub>s</sub>","sin θ = μ<sub>k</sub>"]},{"type":"mc","topic":"Friction","q":"A box 0.6 m wide and 1.2 m tall (μ<sub>s</sub> = 0.5) is pushed at the top edge. It…","ok":2,"why":"Tip when P × 1.2 = W × 0.3, so P = 0.25W; slide at 0.5W","src":"https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html","srcName":"Engineering Statics: Open and Interactive, 9.2","opts":["does both at once","never moves","tips first: 0.25W to tip, 0.5W to slide","slides first"]},{"type":"tf","topic":"Friction","q":"Pushing a tall box lower down makes it more likely to slide than tip.","ok":true,"why":"A lower push has a smaller moment about the front edge.","src":"https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html","srcName":"Engineering Statics: Open and Interactive, 9.2"},{"type":"mc","topic":"Friction","q":"Friction on a body acts…","ok":0,"why":"The normal force is perpendicular; friction is tangent to the surface.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["along the contact surface, opposing the (impending) motion","perpendicular to the surface","always downward","along the applied force"]},{"type":"mc","topic":"Friction","q":"For a wedge driven under a load, friction acts on…","ok":1,"why":"Draw a free-body diagram of each piece with friction on each contact.","src":"https://engineeringstatics.org/Chapter_09-block-and-wedge-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.3","opts":["the hammer only","every sliding surface, each opposing its own relative motion","the top surface only","no surface"]},{"type":"mc","topic":"Friction","q":"The friction force does not depend (in the simple dry-friction model) on…","ok":2,"why":"Coulomb friction: F depends on N and μ, not on the area.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["the materials","whether it is sliding","the size of the contact area","the normal force"]},{"type":"mc","topic":"Friction","q":"A 200 N crate on a 20° ramp (μ<sub>s</sub> = 0.3) is left alone. It…","ok":3,"why":"tan 20° = 0.364 > μ<sub>s</sub> = 0.3, so friction cannot hold it: it slides.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["stays put","tips over","moves up the ramp","slides: tan 20° = 0.364 is more than μ<sub>s</sub> = 0.3"]},{"type":"tf","topic":"Friction","q":"A belt drive slips first on the smaller pulley.","ok":true,"why":"The smaller wrap angle β gives the smaller e^(μβ).","src":"https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.5"},{"type":"mc","topic":"Friction","q":"Bridge expansion bearings and machine slides are designed with low μ mainly to…","ok":1,"why":"Low friction lets a bridge expand and contract with temperature without pushing on its supports.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["raise the normal force","let parts move without large forces","increase friction losses","hold the parts still"]}],"cards":[{"f":"Static friction","b":"F ≤ μ<sub>s</sub>N."},{"f":"Kinetic friction","b":"F ≈ μ<sub>k</sub>N, usually a bit smaller."},{"f":"Angle of repose","b":"tan θ = μ<sub>s</sub>."},{"f":"Tipping check","b":"Compare moments about the tipping edge."},{"f":"Capstan equation","b":"T₂/T₁ = e^{μβ}."},{"f":"Impending motion","b":"Friction at its maximum, opposing the motion about to happen."},{"f":"Static friction limit","b":"F ≤ μ<sub>s</sub>N"},{"f":"Kinetic friction force","b":"F = μ<sub>k</sub>N"},{"f":"Impending motion: the friction value","b":"Static friction at its largest: F = μ<sub>s</sub>N"},{"f":"Angle of repose formula","b":"tan φ = μ<sub>s</sub>"},{"f":"Friction direction","b":"Along the surface, opposing the motion that would happen"},{"f":"Check an assumption of no slip","b":"The F you find must be ≤ μ<sub>s</sub>N"},{"f":"Slide or tip","b":"Compute both; the smaller push wins"},{"f":"Capstan (belt) equation","b":"T₂/T₁ = e^(μβ), β in radians"},{"f":"One full turn","b":"β = 2π rad"},{"f":"Wedge","b":"Friction on every sliding face; draw each piece separately"},{"f":"Coulomb friction model","b":"Independent of contact area and speed"},{"f":"Ladder problems","b":"Friction at the floor, a smooth wall gives only a normal force"},{"f":"Rolling vs sliding","b":"Rolling resistance is usually far smaller than sliding friction"},{"f":"μ<sub>s</sub> vs μ<sub>k</sub>","b":"Usually μ<sub>k</sub> < μ<sub>s</sub>"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "Ignoring tipping, when can a block remain at rest under its own weight on an incline of angle θ?",
+      "opts": [
+        "N > W",
+        "θ < 45°",
+        "sin θ ≤ μ<sub>s</sub>",
+        "tan θ ≤ μ<sub>s</sub>"
+      ],
+      "ok": 3,
+      "why": "Compare mg sin θ with μ<sub>s</sub> mg cos θ.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "Before slipping, static friction is…",
+      "opts": [
+        "μ<sub>k</sub>N",
+        "always μ<sub>s</sub>N",
+        "whatever balance needs, up to μ<sub>s</sub>N",
+        "zero"
+      ],
+      "ok": 2,
+      "why": "It adjusts.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "Adding a turn of rope around a post multiplies the holding ratio by…",
+      "opts": [
+        "2π",
+        "μ",
+        "1",
+        "e^{2πμ}"
+      ],
+      "ok": 3,
+      "why": "Exponential in β.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "For an upright crate on a level floor, which change favors tipping before sliding if the footprint and friction stay fixed?",
+      "opts": [
+        "Apply the same push at the same height from the opposite side of a symmetric crate",
+        "Move the push line to floor level",
+        "Apply the horizontal push lower",
+        "Apply the horizontal push higher"
+      ],
+      "ok": 3,
+      "why": "Greater height increases the overturning moment for a given horizontal force; the sliding limit does not depend on height in this model.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "The angle of repose for μ<sub>s</sub> = 0.6 is…",
+      "ok": 1,
+      "why": "tan⁻¹ 0.6 = 31.0°",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "36.9°",
+        "31.0°",
+        "0.6°",
+        "53.1°"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "A 500 N crate on a level floor has μₛ = 0.4. Ignoring tipping, what horizontal push reaches the sliding threshold?",
+      "ok": 3,
+      "why": "μ<sub>s</sub>N = 0.4 × 500",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "20 N",
+        "1,250 N",
+        "500 N",
+        "200 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "A 50 kg box slides on a floor with μ<sub>k</sub> = 0.3. The friction force is…",
+      "ok": 1,
+      "why": "μ<sub>k</sub> mg = 0.3 × 50 × 9.81 = 147 N",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "167 N",
+        "147 N",
+        "490 N",
+        "15 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "How is the magnitude of static friction determined before slipping?",
+      "ok": 2,
+      "why": "The coefficient gives a bound, not the actual friction force unless the surface is at impending slip.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "It is zero for every stationary object",
+        "It always equals μₛN",
+        "It adjusts to satisfy tangential equilibrium up to μₛN",
+        "It always equals μₖN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "A rope wraps half a turn (β = π) around a post with μ = 0.3. The holding ratio T₂/T₁ is about…",
+      "ok": 3,
+      "why": "e^(0.3π) = e^0.942 = 2.57",
+      "src": "https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.5",
+      "opts": [
+        "1.3",
+        "9.4",
+        "0.94",
+        "2.57"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "A 100 N pull holds a load through one full turn (β = 2π) of rope with μ = 0.25. The largest load it can hold is about…",
+      "ok": 1,
+      "why": "100 × e^(0.25 × 2π) = 100 × e^1.571 = 481 N",
+      "src": "https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.5",
+      "opts": [
+        "250 N",
+        "481 N",
+        "157 N",
+        "125 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "An idealized contact has μₛ = 0.45, μₖ = 0.30 and N = 200 N. What are the limiting static and sliding friction magnitudes?",
+      "ok": 0,
+      "why": "Use μₛN for impending slip and μₖN once sliding.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "90 N and 60 N",
+        "90 N and 90 N",
+        "60 N and 90 N",
+        "200 N and 90 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "In the absence of other forces and ignoring tipping, what static-friction inequality lets a block stay at rest on an incline?",
+      "ok": 0,
+      "why": "Down-slope pull W sin θ ≤ μ<sub>s</sub>W cos θ",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "tan θ ≤ μ<sub>s</sub>",
+        "cos θ ≤ μ<sub>s</sub>",
+        "tan θ > μ<sub>s</sub>",
+        "sin θ = μ<sub>k</sub>"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "A uniform block is 0.6 m wide in the push direction and 1.2 m tall, on a level floor with μₛ = 0.5. A horizontal push is gradually increased at the top edge. What happens first?",
+      "ok": 2,
+      "why": "Tip when P × 1.2 = W × 0.3, so P = 0.25W; slide at 0.5W",
+      "src": "https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.2",
+      "opts": [
+        "does both at once",
+        "never moves",
+        "tips first: 0.25W to tip, 0.5W to slide",
+        "slides first"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "What happens to the horizontal push needed to start tipping a block when the push is moved lower, with the same footprint and weight?",
+      "ok": 1,
+      "why": "A lower line of action has a shorter lever arm about the leading edge; the resisting weight moment stays fixed.",
+      "src": "https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.2",
+      "opts": [
+        "It decreases",
+        "It increases",
+        "It stays fixed",
+        "It becomes equal to the weight"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "Friction on a body acts…",
+      "ok": 0,
+      "why": "The normal force is perpendicular; friction is tangent to the surface.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "along the contact surface, opposing the (impending) motion",
+        "perpendicular to the surface",
+        "always downward",
+        "along the applied force"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "For a wedge driven under a load, friction acts on…",
+      "ok": 2,
+      "why": "Draw a free-body diagram of each piece with friction on each contact.",
+      "src": "https://engineeringstatics.org/Chapter_09-block-and-wedge-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.3",
+      "opts": [
+        "the hammer only",
+        "no surface",
+        "every sliding surface, each opposing its own relative motion",
+        "the top surface only"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "For the simple Coulomb model with fixed normal force and friction coefficient, the limiting static friction and sliding friction do not depend on…",
+      "ok": 0,
+      "why": "Coulomb friction: F depends on N and μ, not on the area.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "the size of the contact area",
+        "whether it is sliding",
+        "the materials",
+        "the normal force"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "A 200 N crate on a 20° ramp (μ<sub>s</sub> = 0.3) is left alone. It…",
+      "ok": 0,
+      "why": "tan 20° = 0.364 > μ<sub>s</sub> = 0.3, so friction cannot hold it: it slides.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "slides: tan 20° = 0.364 is more than μ<sub>s</sub> = 0.3",
+        "stays put",
+        "tips over",
+        "moves up the ramp"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "At impending belt slip with the same friction coefficient on two pulleys, which pulley reaches its tension-ratio limit first?",
+      "ok": 1,
+      "why": "The capstan limit is exp(μβ). With equal μ, the smaller contact angle gives the lower limit.",
+      "src": "https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.5",
+      "opts": [
+        "Neither; wrap angle has no effect",
+        "The pulley with the smaller wrap angle",
+        "The pulley with the larger diameter, regardless of wrap",
+        "The pulley with the larger wrap angle"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Friction",
+      "q": "Bridge expansion bearings and machine slides are designed with low μ mainly to…",
+      "ok": 2,
+      "why": "Low friction lets a bridge expand and contract with temperature without pushing on its supports.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "increase friction losses",
+        "raise the normal force",
+        "let parts move without large forces",
+        "hold the parts still"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Static friction before the limit",
+      "b": "Its actual value follows from equilibrium; it can be zero despite a nonzero friction coefficient."
+    },
+    {
+      "f": "Kinetic friction direction",
+      "b": "It opposes the relative sliding velocity of the two contact surfaces."
+    },
+    {
+      "f": "Horizontal contact under a vertical load",
+      "b": "With no tendency to move sideways, the tangential friction force required is zero."
+    },
+    {
+      "f": "Tipping moment equation",
+      "b": "Balance the push moment against the weight moment about the prospective pivot edge."
+    },
+    {
+      "f": "Capstan no-slip inequality",
+      "b": "The ratio of tight-side to slack-side tension cannot exceed exp(μβ) for the ideal model."
+    },
+    {
+      "f": "Impending tip line of action",
+      "b": "Just as a body begins to rock, the contact resultant passes through the pivot edge."
+    },
+    {
+      "f": "Static friction limit",
+      "b": "Maximum available static friction rises in proportion to normal load in the Coulomb model."
+    },
+    {
+      "f": "Sliding contact at fixed normal load",
+      "b": "The ideal kinetic friction magnitude is μₖN while sliding continues."
+    },
+    {
+      "f": "Slip check after equilibrium",
+      "b": "If the required tangential force exceeds μₛN the assumed no-slip equilibrium is impossible."
+    },
+    {
+      "f": "Angle of repose from slope data",
+      "b": "At threshold on an isolated incline, μₛ = tan θ."
+    },
+    {
+      "f": "Friction direction",
+      "b": "Along the surface, opposing the motion that would happen"
+    },
+    {
+      "f": "No-slip check for a loaded incline",
+      "b": "Check the sum of all tangential forces; gravity alone is not enough when an outside force acts."
+    },
+    {
+      "f": "Simultaneous slip and tip",
+      "b": "Both can be impending if the two critical push values coincide."
+    },
+    {
+      "f": "Belt tension direction around a pulley",
+      "b": "Identify the tight side from the tendency for relative sliding before using the capstan limit."
+    },
+    {
+      "f": "One full turn",
+      "b": "β = 2π rad"
+    },
+    {
+      "f": "Wedge",
+      "b": "Friction on every sliding face; draw each piece separately"
+    },
+    {
+      "f": "Coulomb friction model",
+      "b": "Independent of contact area and speed"
+    },
+    {
+      "f": "Ladder problems",
+      "b": "Friction at the floor, a smooth wall gives only a normal force"
+    },
+    {
+      "f": "Rolling vs sliding",
+      "b": "Rolling resistance is usually far smaller than sliding friction"
+    },
+    {
+      "f": "μ<sub>s</sub> vs μ<sub>k</sub>",
+      "b": "Usually μ<sub>k</sub> < μ<sub>s</sub>"
+    }
+  ]
+}
