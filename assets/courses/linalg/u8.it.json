@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "Quali sono gli autovalori di una matrice triangolare?",
+      "opts": [
+        "i suoi pivot dopo gli scambi",
+        "i suoi elementi diagonali",
+        "tutti 1",
+        "le sue somme per riga"
+      ],
+      "ok": 1,
+      "why": "det(A − λI) è un prodotto di termini diagonali.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "A che cosa è uguale la somma degli autovalori?",
+      "opts": [
+        "al determinante",
+        "la traccia",
+        "al rango",
+        "n"
+      ],
+      "ok": 1,
+      "why": "Verifica con la traccia.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "Se un autovalore semplice è di modulo strettamente maggiore degli altri e il vettore iniziale è adatto, il metodo delle potenze stima…",
+      "opts": [
+        "l’autovalore più piccolo",
+        "l’autovalore dominante",
+        "al determinante",
+        "l’inversa"
+      ],
+      "ok": 1,
+      "why": "Le moltiplicazioni ripetute fanno crescere o decadere il modo dominante meno rapidamente rispetto agli altri modi.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "Quale proprietà hanno le matrici simmetriche?",
+      "opts": [
+        "autovalori complessi",
+        "autovalori reali e autovettori ortogonali",
+        "determinante nullo",
+        "nessun autovettore"
+      ],
+      "ok": 1,
+      "why": "Teorema spettrale.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "Se Av = 3v e v è non nullo, qual è l’autovalore?",
+      "ok": 0,
+      "why": "Il coefficiente che moltiplica v è λ.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "3",
+        "0",
+        "v",
+        "9"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "Quali sono gli autovalori di A = diag(−3, 6)?",
+      "ok": 2,
+      "why": "Gli autovalori di una matrice diagonale sono gli elementi della diagonale.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "0 e 3",
+        "−18 e 3",
+        "−3 e 6",
+        "3 e −6"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "Quale vettore non può essere un autovettore, pur soddisfacendo Av = λv?",
+      "ok": 3,
+      "why": "Per il vettore nullo l’equazione è banale, quindi si richiede che gli autovettori siano non nulli.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "Un vettore con una componente nulla",
+        "Un vettore di norma 2",
+        "Un vettore con componenti negative",
+        "Il vettore nullo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "Se Av = 0 e v non è nullo, quanto vale λ?",
+      "ok": 3,
+      "why": "Zero è un autovalore di una matrice singolare.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "1",
+        "−1",
+        "Non definito",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "Se Av = −2v, che cosa accade al vettore orientato?",
+      "ok": 0,
+      "why": "Moltiplicare per un numero negativo inverte il verso; il valore assoluto del fattore è 2.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "Il verso si inverte e la norma raddoppia",
+        "La norma si dimezza senza invertire il verso",
+        "Rimane invariato",
+        "Diventa il vettore nullo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "Quale equazione permette di trovare gli autovalori di A?",
+      "ok": 2,
+      "why": "Ciò rende A − λI singolare, cosicché il suo nucleo contiene un vettore non nullo.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "Ax = 0 per ogni x",
+        "Aᵀ = A",
+        "det(A − λI) = 0",
+        "det(A − λI) = 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "La traccia di una matrice 2 × 2 è 7. Un autovalore vale 2. Quanto vale l’altro?",
+      "ok": 2,
+      "why": "La somma degli autovalori, contati con le loro molteplicità, è uguale alla traccia.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "9",
+        "14",
+        "5",
+        "3.5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "Il determinante di una matrice 2 × 2 è 12. Un autovalore vale 3. Quanto vale l’altro?",
+      "ok": 3,
+      "why": "Il prodotto degli autovalori, contati con le loro molteplicità, è uguale al determinante.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "9",
+        "15",
+        "36",
+        "4"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "Se Av = −2v, quanto vale A³v?",
+      "ok": 0,
+      "why": "Tre applicazioni moltiplicano per (−2)³.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "−8v",
+        "8v",
+        "−6v",
+        "6v"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "Per A = [[3, 2], [0, 5]], quale vettore è un autovettore per λ = 3?",
+      "ok": 2,
+      "why": "A(1, 0) = (3, 0) = 3(1, 0).",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "(1, 1)",
+        "(0, 0)",
+        "(1, 0)",
+        "(0, 1)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "Per A = [[3, 2], [0, 5]], quale vettore è un autovettore per λ = 5?",
+      "ok": 3,
+      "why": "A(1, 1) = (5, 5), cioè cinque volte (1, 1).",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "(1, 0)",
+        "(1, 2)",
+        "(1, −1)",
+        "(1, 1)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "Quale polinomio è uguale a det(A − λI) per A = [[2, 1], [1, 2]]?",
+      "ok": 0,
+      "why": "Il determinante vale (2 − λ)² − 1.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "λ² − 4λ + 3",
+        "λ² − 4λ + 4",
+        "λ² + 4λ + 3",
+        "λ² − 3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "Dove si trovano gli autovettori per un dato λ?",
+      "ok": 0,
+      "why": "Riordinando l’equazione che li definisce si ottiene un sistema omogeneo.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "I vettori non nulli di N(A − λI)",
+        "Le colonne di A − λI",
+        "Soltanto la prima riga di A",
+        "Il nucleo di I"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "Se v è un autovettore, anche 7v è un autovettore per lo stesso autovalore?",
+      "ok": 1,
+      "why": "Per linearità, A(7v) = 7Av = λ(7v).",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "Solo se λ = 7",
+        "Sì",
+        "No, gli autovettori devono avere norma 1",
+        "No, uno scalare positivo modifica λ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "Quale proprietà è necessaria per il problema agli autovalori usuale Av = λv?",
+      "ok": 2,
+      "why": "Il vettore di partenza e il vettore immagine devono stare nello stesso spazio di coordinate per poterli confrontare.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "A deve essere invertibile",
+        "A deve essere simmetrica",
+        "A deve essere quadrata",
+        "A deve essere diagonale"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Autovalori e autovettori",
+      "q": "Una riflessione rispetto all’asse orizzontale manda (x, y) in (x, −y). Qual è l’autovalore per la direzione verticale?",
+      "ok": 3,
+      "why": "Il versore verticale rivolto verso l’alto viene mandato nel suo opposto.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "0",
+        "1",
+        "2",
+        "−1"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Autovettore",
+      "b": "Av = λv, v ≠ 0."
+    },
+    {
+      "f": "Equazione caratteristica",
+      "b": "det(A − λI) = 0."
+    },
+    {
+      "f": "Verifica con la traccia",
+      "b": "Σλ = traccia."
+    },
+    {
+      "f": "Verifica con il determinante",
+      "b": "Πλ = det A."
+    },
+    {
+      "f": "Metodo delle potenze",
+      "b": "Il metodo delle potenze con normalizzazione si avvicina alla retta dominante se un autovalore semplice ha modulo strettamente maggiore di tutti gli altri e il vettore iniziale ha una componente nel modo corrispondente."
+    },
+    {
+      "f": "Modi propri",
+      "b": "Kv = ω²Mv."
+    },
+    {
+      "f": "Autospazio",
+      "b": "N(A − λI); comprende il vettore nullo e tutti gli autovettori relativi a quell’autovalore."
+    },
+    {
+      "f": "Molteplicità algebrica",
+      "b": "Molteplicità di un autovalore come radice del polinomio caratteristico."
+    },
+    {
+      "f": "Molteplicità geometrica",
+      "b": "Dimensione dell’autospazio corrispondente."
+    },
+    {
+      "f": "Criterio dell’autovalore nullo",
+      "b": "Una matrice quadrata ha autovalore nullo se e solo se è singolare."
+    },
+    {
+      "f": "Verifica di un autovettore",
+      "b": "Calcola Av e verifica che l’intero risultato sia un multiplo scalare di un vettore v non nullo."
+    },
+    {
+      "f": "Segno dell’autovalore e verso",
+      "b": "Un autovalore reale negativo inverte il verso dell’autovettore; uno positivo lo conserva."
+    },
+    {
+      "f": "Modulo dell’autovalore lungo una retta invariante",
+      "b": "Il valore assoluto dell’autovalore è il fattore di scala delle norme lungo la retta di autovettori."
+    },
+    {
+      "f": "Autovalori di una matrice triangolare",
+      "b": "Gli autovalori di una matrice triangolare sono gli elementi della diagonale, contati con le loro molteplicità."
+    },
+    {
+      "f": "Autovalori e autovettori reali di una rotazione",
+      "b": "In generale una rotazione piana non ha autovettori reali non nulli; 0° e 180° sono eccezioni."
+    },
+    {
+      "f": "Coppia di complessi coniugati",
+      "b": "Per una matrice reale, se λ non reale è una radice del polinomio caratteristico, lo è anche il suo coniugato."
+    },
+    {
+      "f": "Traslazione degli autovalori mediante l’identità",
+      "b": "A + cI conserva ogni autovettore di A e sostituisce il suo λ con λ + c."
+    },
+    {
+      "f": "Multiplo di un autovettore",
+      "b": "Ogni multiplo non nullo di v resta sulla stessa retta di autovettori e ha lo stesso autovalore."
+    },
+    {
+      "f": "Modo dominante di crescita non degenere",
+      "b": "Il metodo delle potenze può individuare l’unica retta di autovettori con autovalore di modulo massimo se il vettore iniziale ha una componente lungo tale retta e gli altri modi sono minori."
+    },
+    {
+      "f": "Verifica della coerenza di una base di autovettori",
+      "b": "Le colonne della matrice di una base di autovettori devono essere autovettori indipendenti."
+    }
+  ]
+}

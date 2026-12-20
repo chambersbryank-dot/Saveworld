@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "Los valores propios de una matriz triangular son…",
+      "opts": [
+        "sus pivotes tras los intercambios",
+        "sus entradas diagonales",
+        "todos 1",
+        "sus sumas por filas"
+      ],
+      "ok": 1,
+      "why": "det(A − λI) es el producto de los términos de la diagonal.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "La suma de los valores propios es igual a…",
+      "opts": [
+        "el determinante",
+        "la traza",
+        "el rango",
+        "n"
+      ],
+      "ok": 1,
+      "why": "Se verifica mediante la traza.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "Si hay un valor propio simple de módulo estrictamente mayor que los demás y se elige un vector inicial adecuado, el método de la potencia estima…",
+      "opts": [
+        "el valor propio más pequeño",
+        "el valor propio dominante",
+        "el determinante",
+        "la inversa"
+      ],
+      "ok": 1,
+      "why": "La multiplicación repetida hace que el modo dominante crezca o decaiga más lentamente que los demás.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "Las matrices simétricas tienen…",
+      "opts": [
+        "valores propios complejos",
+        "valores propios reales y vectores propios ortogonales",
+        "determinante cero",
+        "ningún vector propio"
+      ],
+      "ok": 1,
+      "why": "Es una consecuencia del teorema espectral.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "Si Av = 3v y v no es nulo, ¿cuál es el valor propio?",
+      "ok": 0,
+      "why": "El coeficiente que multiplica a v es λ.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "3",
+        "0",
+        "v",
+        "9"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "Para A = diag(−3, 6), ¿cuáles son los valores propios?",
+      "ok": 2,
+      "why": "Los valores propios de una matriz diagonal son sus entradas diagonales.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "0 y 3",
+        "−18 y 3",
+        "−3 y 6",
+        "3 y −6"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "¿Qué vector nunca puede ser un vector propio, aunque cumpla Av = λv?",
+      "ok": 3,
+      "why": "Para el vector cero la ecuación se cumple de forma trivial, por lo que se exige que todo vector propio sea no nulo.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "Un vector con una componente nula",
+        "Un vector de longitud 2",
+        "Un vector con entradas negativas",
+        "El vector cero"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "Si Av = 0 y v no es nulo, ¿cuánto vale λ?",
+      "ok": 3,
+      "why": "Cero es un valor propio de una matriz singular.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "1",
+        "−1",
+        "No está definido",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "Si Av = −2v, ¿cómo cambian el módulo y el sentido del vector?",
+      "ok": 0,
+      "why": "Multiplicar por un número negativo invierte el sentido; el valor absoluto del factor es 2.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "Invierte su sentido y duplica su longitud",
+        "Su longitud se reduce a la mitad y su sentido no cambia",
+        "Permanece igual",
+        "Se convierte en el vector cero"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "¿Qué ecuación permite hallar los valores propios de A?",
+      "ok": 2,
+      "why": "Así A − λI es singular y su espacio nulo contiene un vector no nulo.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "Ax = 0 para todo x",
+        "Aᵀ = A",
+        "det(A − λI) = 0",
+        "det(A − λI) = 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "La traza de una matriz 2 × 2 es 7. Uno de sus valores propios es 2. ¿Cuál es el otro?",
+      "ok": 2,
+      "why": "Los valores propios, contados con su multiplicidad, suman la traza.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "9",
+        "14",
+        "5",
+        "3.5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "El determinante de una matriz 2 × 2 es 12. Uno de sus valores propios es 3. ¿Cuál es el otro?",
+      "ok": 3,
+      "why": "Los valores propios, contados con su multiplicidad, se multiplican para dar el determinante.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "9",
+        "15",
+        "36",
+        "4"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "Si Av = −2v, ¿cuánto vale A³v?",
+      "ok": 0,
+      "why": "Tres aplicaciones equivalen a multiplicar por (−2)³.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "−8v",
+        "8v",
+        "−6v",
+        "6v"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "Para A = [[3, 2], [0, 5]], ¿cuál es un vector propio asociado a λ = 3?",
+      "ok": 2,
+      "why": "A(1, 0) = (3, 0) = 3(1, 0).",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "(1, 1)",
+        "(0, 0)",
+        "(1, 0)",
+        "(0, 1)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "Para A = [[3, 2], [0, 5]], ¿cuál es un vector propio asociado a λ = 5?",
+      "ok": 3,
+      "why": "A(1, 1) = (5, 5), que es exactamente cinco veces (1, 1).",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "(1, 0)",
+        "(1, 2)",
+        "(1, −1)",
+        "(1, 1)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "¿Qué polinomio es igual a det(A − λI) para A = [[2, 1], [1, 2]]?",
+      "ok": 0,
+      "why": "El determinante es (2 − λ)² − 1.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "λ² − 4λ + 3",
+        "λ² − 4λ + 4",
+        "λ² + 4λ + 3",
+        "λ² − 3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "¿De dónde se obtienen los vectores propios asociados a un λ dado?",
+      "ok": 0,
+      "why": "Al reorganizar la ecuación que los define se obtiene un sistema homogéneo.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "Los vectores no nulos en N(A − λI)",
+        "Las columnas de A − λI",
+        "Solo la primera fila de A",
+        "El espacio nulo de I"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "Si v es un vector propio, ¿también lo es 7v para el mismo valor propio?",
+      "ok": 1,
+      "why": "Por linealidad, A(7v) = 7Av = λ(7v).",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "Solo si λ = 7",
+        "Sí",
+        "No, los vectores propios deben tener longitud 1",
+        "No, un escalar positivo cambia λ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "¿Qué propiedad se requiere en el problema habitual de valores propios Av = λv?",
+      "ok": 2,
+      "why": "La entrada y la salida deben estar en el mismo espacio de coordenadas para poder compararlas.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "A debe ser invertible",
+        "A debe ser simétrica",
+        "A debe ser cuadrada",
+        "A debe ser diagonal"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Valores propios y vectores propios",
+      "q": "La reflexión respecto del eje horizontal transforma (x, y) en (x, −y). ¿Cuál es el valor propio asociado a la dirección vertical?",
+      "ok": 3,
+      "why": "Un vector de la base que apunta hacia arriba se transforma en su opuesto.",
+      "src": "https://textbooks.math.gatech.edu/ila/eigenvectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.1",
+      "opts": [
+        "0",
+        "1",
+        "2",
+        "−1"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Vector propio",
+      "b": "Av = λv, v ≠ 0."
+    },
+    {
+      "f": "Ecuación característica",
+      "b": "det(A − λI) = 0."
+    },
+    {
+      "f": "Comprobación con la traza",
+      "b": "Σλ = traza."
+    },
+    {
+      "f": "Comprobación con el determinante",
+      "b": "Πλ = det A."
+    },
+    {
+      "f": "Método de la potencia",
+      "b": "La iteración normalizada se aproxima a la recta propia dominante si un valor propio simple tiene módulo estrictamente mayor que el resto y el vector inicial tiene una componente en ese modo."
+    },
+    {
+      "f": "Modos naturales",
+      "b": "Kv = ω²Mv."
+    },
+    {
+      "f": "Espacio propio",
+      "b": "N(A − λI), que incluye el vector cero y todos los vectores propios asociados a ese valor propio."
+    },
+    {
+      "f": "Multiplicidad algebraica",
+      "b": "Multiplicidad de un valor propio como raíz del polinomio característico."
+    },
+    {
+      "f": "Multiplicidad geométrica",
+      "b": "Dimensión del espacio propio correspondiente."
+    },
+    {
+      "f": "Criterio del valor propio nulo",
+      "b": "Una matriz cuadrada tiene el valor propio cero si y solo si es singular."
+    },
+    {
+      "f": "Comprobación de un vector propio",
+      "b": "Calcula Av y comprueba que el resultado sea un único múltiplo escalar de un v no nulo."
+    },
+    {
+      "f": "Signo del valor propio y sentido del vector",
+      "b": "Un valor propio real negativo invierte el sentido del vector propio; uno positivo lo conserva."
+    },
+    {
+      "f": "Módulo del valor propio en una recta",
+      "b": "El módulo del valor propio es el factor por el que cambia la longitud en su recta propia."
+    },
+    {
+      "f": "Valores propios de una matriz triangular",
+      "b": "Los valores propios de una matriz triangular son las entradas de su diagonal, contadas con sus multiplicidades."
+    },
+    {
+      "f": "Pares propios reales de una rotación",
+      "b": "En general, una rotación del plano no tiene vectores propios reales no nulos; 0° y 180° son excepciones."
+    },
+    {
+      "f": "Par complejo conjugado",
+      "b": "En una matriz real, si un λ no real es raíz del polinomio característico, su conjugado también lo es."
+    },
+    {
+      "f": "Desplazamiento de los valores propios al sumar un múltiplo de la identidad",
+      "b": "A + cI conserva cada vector propio de A y sustituye su valor propio λ por λ + c."
+    },
+    {
+      "f": "Múltiplo escalar de un vector propio",
+      "b": "Todo múltiplo escalar no nulo de v pertenece a la misma recta propia y tiene el mismo valor propio."
+    },
+    {
+      "f": "Modo principal de crecimiento no degenerado",
+      "b": "El método de la potencia puede revelar una recta propia única asociada al valor propio de mayor módulo cuando el vector inicial tiene una componente en ella y los demás modos son menores."
+    },
+    {
+      "f": "Comprobación de una base de vectores propios",
+      "b": "En una base de vectores propios, las columnas de la matriz de la base deben ser vectores propios linealmente independientes."
+    }
+  ]
+}
