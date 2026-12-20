@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Equilibrio del cuerpo rígido en 2D","q":"Un apoyo de rodillo proporciona…","opts":["una fuerza","dos fuerzas","una fuerza y un par","nada"],"ok":0,"why":"Normal a la superficie de rodadura.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 2D","q":"¿Cuántas reacciones proporciona un empotramiento en 2D?","opts":["1","2","3","6"],"ok":2,"why":"Dos fuerzas y un par.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 2D","q":"Las fuerzas de un elemento de dos fuerzas actúan…","opts":["en cualquier dirección","a lo largo de la recta que une los dos puntos","perpendiculares al elemento","como un par"],"ok":1,"why":"Si no, los momentos no se equilibrarían.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 2D","q":"¿Cuántas ecuaciones independientes da un cuerpo rígido en 2D?","opts":["2","3","4","6"],"ok":1,"why":"Dos de fuerza y una de momento.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 2D","q":"Un voladizo de 3 m soporta 4 kN en su extremo y 2 kN/m a lo largo de su longitud. La reacción vertical del muro es…","ok":0,"why":"4 + 2 × 3 = 10 kN","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["10 kN","6 kN","4 kN","12 kN"]},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 2D","q":"…y el momento del muro es…","ok":1,"why":"4 × 3 + (2 × 3) × 1,5 = 12 + 9 = 21 kN·m","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["9 kN·m","21 kN·m","12 kN·m","30 kN·m"]},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 2D","q":"Un apoyo de pasador proporciona…","ok":2,"why":"Impide el movimiento en ambas direcciones pero deja girar el cuerpo.","src":"https://engineeringstatics.org/Chapter_05-free-body-diagrams.html","srcName":"Engineering Statics: Open and Interactive, 5.2","opts":["dos fuerzas y un par","solo un par","dos componentes de fuerza","una fuerza"]},{"type":"tf","topic":"Equilibrio del cuerpo rígido en 2D","q":"Un cuerpo está en equilibrio en 2D si ΣF<sub>x</sub> = 0 y ΣF<sub>y</sub> = 0, sean cuales sean los momentos.","ok":false,"why":"También necesita ΣM = 0, o empezaría a girar.","src":"https://engineeringstatics.org/Chapter_05-equations-of-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.3"},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 2D","q":"Una pluma de 3 m, articulada en un muro, sostiene 2 kN en su extremo mediante un cable a 40° de la pluma, también en el extremo. La tensión del cable es…","ok":0,"why":"ΣM<sub>pasador</sub>: T sin 40° × 3 = 2 × 3, así que T = 2/0,643 = 3,11 kN","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["3,11 kN","2,00 kN","2,61 kN","4,67 kN"]},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 2D","q":"…y la reacción horizontal del pasador es…","ok":1,"why":"A<sub>x</sub> = T cos 40° = 3,11 × 0,766 = 2,38 kN","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["2,00 kN","2,38 kN","3,11 kN","0 kN"]},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 2D","q":"Una viga sobre un pasador y un rodillo es…","ok":2,"why":"Tres reacciones, tres ecuaciones.","src":"https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html","srcName":"Engineering Statics: Open and Interactive, 5.6","opts":["un mecanismo","inestable con cualquier carga","estáticamente determinada (tres reacciones)","indeterminada"]},{"type":"tf","topic":"Equilibrio del cuerpo rígido en 2D","q":"Si un elemento recibe fuerzas solo en dos puntos y ningún par, esas fuerzas actúan a lo largo de la recta que une los puntos.","ok":true,"why":"Un elemento de dos fuerzas: iguales, opuestas y colineales.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 2D","q":"Una carga de 10 kN está a 4 m de A en una viga simple de 5 m. R<sub>A</sub> es…","ok":0,"why":"R<sub>B</sub> = 10 × 4/5 = 8 kN; R<sub>A</sub> = 10 − 8 = 2 kN","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["2 kN","8 kN","5 kN","10 kN"]},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 2D","q":"El mejor punto para la primera ecuación de momentos suele ser…","ok":1,"why":"Las incógnitas que pasan por ese punto desaparecen de la ecuación.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["cualquier punto al azar","donde actúan más fuerzas desconocidas","el centro de la viga","donde actúa la carga mayor"]},{"type":"tf","topic":"Equilibrio del cuerpo rígido en 2D","q":"Una reacción negativa en tu respuesta significa que el problema está mal.","ok":false,"why":"Significa que la reacción apunta al revés de como la dibujaste.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 2D","q":"Una viga uniforme de 4 m pesa 800 N. En un diagrama de cuerpo libre su peso actúa…","ok":3,"why":"El peso de un cuerpo uniforme actúa en su centro de gravedad.","src":"https://engineeringstatics.org/Chapter_05-free-body-diagrams.html","srcName":"Engineering Statics: Open and Interactive, 5.2","opts":["en cada extremo, 400 N","en los apoyos","repartido como un par","en su punto medio, a 2 m de cada extremo"]},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 2D","q":"Un empotramiento en 2D proporciona…","ok":0,"why":"Impide la traslación en ambas direcciones y el giro.","src":"https://engineeringstatics.org/Chapter_05-free-body-diagrams.html","srcName":"Engineering Statics: Open and Interactive, 5.2","opts":["dos fuerzas y un par","una fuerza","solo dos fuerzas","solo un par"]},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 2D","q":"Una viga descansa solo sobre dos rodillos, ambos verticales, con una carga inclinada. La viga…","ok":1,"why":"Vínculo impropio: ninguna reacción puede equilibrar una fuerza horizontal.","src":"https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html","srcName":"Engineering Statics: Open and Interactive, 5.6","opts":["vuelca pero no desliza","desliza: nada resiste la parte horizontal de la carga","está en equilibrio","es indeterminada"]},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 2D","q":"Una carretilla tiene su carga de 600 N a 0,5 m detrás del eje de la rueda; los mangos están a 1,5 m detrás del eje. La fuerza para levantarla es…","ok":2,"why":"Momentos respecto al eje: F × 1,5 = 600 × 0,5","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["1 800 N","300 N","200 N","600 N"]},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 2D","q":"Un cuerpo de tres fuerzas en equilibrio tiene sus tres fuerzas…","ok":3,"why":"Si dos líneas se cruzan, la tercera también debe pasar por ese punto, o crearía un momento allí.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["todas iguales","todas perpendiculares","sin momento respecto a ningún punto solo si son iguales","concurrentes en un punto, o todas paralelas"]}],"cards":[{"f":"Rodillo","b":"Una reacción, normal a la superficie."},{"f":"Pin","b":"Dos reacciones de fuerza."},{"f":"Empotramiento","b":"Dos fuerzas y un par (2D)."},{"f":"Elemento de dos fuerzas","b":"Fuerzas iguales y opuestas a lo largo de la recta entre sus extremos."},{"f":"Estáticamente indeterminado","b":"Más incógnitas que ecuaciones de equilibrio."},{"f":"Vinculación impropia","b":"Reacciones todas paralelas o concurrentes."},{"f":"Ecuaciones del cuerpo rígido en 2D","b":"ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0, ΣM = 0"},{"f":"Reacción de un rodillo","b":"Una fuerza, perpendicular a la superficie"},{"f":"Reacción de un pasador","b":"Dos componentes de fuerza; giro libre"},{"f":"Empotramiento (2D)","b":"Dos componentes de fuerza y un par"},{"f":"Cable o eslabón","b":"Una fuerza a lo largo del cable o del eslabón"},{"f":"Contacto con una superficie lisa","b":"Una fuerza, perpendicular a la superficie"},{"f":"El peso en un diagrama de cuerpo libre","b":"Una fuerza en el centro de gravedad"},{"f":"Elemento de dos fuerzas: dirección de la fuerza","b":"Fuerzas iguales, opuestas y a lo largo de la recta entre los dos puntos"},{"f":"Elemento de tres fuerzas","b":"Las tres fuerzas concurren en un punto o son paralelas"},{"f":"Reacción de una viga simple","b":"R<sub>B</sub> = Pa/L"},{"f":"Elección del punto de momentos","b":"Donde se juntan más incógnitas"},{"f":"Ecuación de comprobación","b":"Una suma de momentos respecto a un segundo punto debe ser cero"},{"f":"Determinado (2D)","b":"Tres reacciones independientes, bien colocadas"},{"f":"Reacción negativa","b":"Actúa al revés de tu dibujo"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "Un apoyo de rodillo proporciona…",
+      "opts": [
+        "una fuerza y un par",
+        "nada",
+        "dos fuerzas",
+        "una fuerza"
+      ],
+      "ok": 3,
+      "why": "Normal a la superficie de rodadura.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "¿Cuántas componentes independientes de reacción puede ejercer un empotramiento ideal en un modelo bidimensional?",
+      "opts": [
+        "3",
+        "2",
+        "6",
+        "1"
+      ],
+      "ok": 0,
+      "why": "Dos fuerzas y un par.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "Las fuerzas de un elemento de dos fuerzas actúan…",
+      "opts": [
+        "como un par",
+        "perpendiculares al elemento",
+        "a lo largo de la recta que une los dos puntos",
+        "en cualquier dirección"
+      ],
+      "ok": 2,
+      "why": "Si no, los momentos no se equilibrarían.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "¿Cuántas ecuaciones independientes da un cuerpo rígido en 2D?",
+      "opts": [
+        "4",
+        "2",
+        "6",
+        "3"
+      ],
+      "ok": 3,
+      "why": "Dos de fuerza y una de momento.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "Un voladizo de 3 m soporta 4 kN en su extremo y 2 kN/m a lo largo de su longitud. La reacción vertical del muro es…",
+      "ok": 2,
+      "why": "4 + 2 × 3 = 10 kN",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "6 kN",
+        "4 kN",
+        "10 kN",
+        "12 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "Un voladizo de 3 m soporta una carga de 4 kN hacia abajo en su extremo y una carga uniforme descendente de 2 kN/m a lo largo de toda la viga. ¿Cuál es el módulo del momento de reacción en el muro?",
+      "ok": 0,
+      "why": "4 × 3 + (2 × 3) × 1,5 = 12 + 9 = 21 kN·m",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "21 kN·m",
+        "30 kN·m",
+        "9 kN·m",
+        "12 kN·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "Un apoyo de pasador proporciona…",
+      "ok": 1,
+      "why": "Impide el movimiento en ambas direcciones pero deja girar el cuerpo.",
+      "src": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.2",
+      "opts": [
+        "solo un par",
+        "dos componentes de fuerza",
+        "una fuerza",
+        "dos fuerzas y un par"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "Un cuerpo rígido en el plano tiene fuerza resultante nula pero momento resultante no nulo. ¿Qué afirmación es correcta?",
+      "ok": 2,
+      "why": "El equilibrio de un cuerpo rígido en el plano exige que se anule también la suma de momentos.",
+      "src": "https://engineeringstatics.org/Chapter_05-equations-of-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.3",
+      "opts": [
+        "Está en equilibrio si el momento es horario",
+        "Está en equilibrio siempre que ambas sumas de fuerzas se anulen",
+        "No está en equilibrio",
+        "Está en equilibrio si se toman momentos respecto a una articulación"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "Una pluma horizontal de 3 m está articulada en el muro. En el extremo actúa una carga vertical de 2 kN hacia abajo y tira un cable a 40° por encima de la pluma, hacia el muro. Desprecia el peso de la pluma. Halla la tensión del cable.",
+      "ok": 2,
+      "why": "ΣM<sub>pasador</sub>: T sin 40° × 3 = 2 × 3, así que T = 2/0,643 = 3,11 kN",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "2,61 kN",
+        "2,00 kN",
+        "3,11 kN",
+        "4,67 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "Una pluma horizontal soporta una carga de 2 kN hacia abajo en el extremo. Allí solo actúa además un cable que tira hacia arriba y hacia el muro a 40° respecto a la pluma. Despreciando el peso de la pluma, ¿cuál es el módulo de la reacción horizontal en la articulación del muro?",
+      "ok": 1,
+      "why": "A<sub>x</sub> = T cos 40° = 3,11 × 0,766 = 2,38 kN",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "3,11 kN",
+        "2,38 kN",
+        "2,00 kN",
+        "0 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "Una viga horizontal descansa sobre una articulación ideal y un rodillo, situado en otro punto, que proporciona una reacción vertical. Para cargas en el plano, este sistema de apoyos es…",
+      "ok": 3,
+      "why": "Tres reacciones, tres ecuaciones.",
+      "src": "https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.6",
+      "opts": [
+        "un mecanismo",
+        "indeterminada",
+        "inestable con cualquier carga",
+        "estáticamente determinada (tres reacciones)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "¿Cómo actúan las dos fuerzas en los extremos de un elemento recto de dos fuerzas en equilibrio?",
+      "ok": 1,
+      "why": "El equilibrio de fuerzas exige módulos iguales y sentidos opuestos; el de momentos exige una misma línea de acción.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "Perpendiculares al elemento y de distinto módulo",
+        "Iguales en módulo, opuestas y sobre la recta que une los extremos",
+        "Iguales y opuestas, pero sobre rectas paralelas distintas",
+        "Iguales en módulo, paralelas y del mismo sentido"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "Una carga de 10 kN está a 4 m de A en una viga simple de 5 m. R<sub>A</sub> es…",
+      "ok": 0,
+      "why": "R<sub>B</sub> = 10 × 4/5 = 8 kN; R<sub>A</sub> = 10 − 8 = 2 kN",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "2 kN",
+        "10 kN",
+        "5 kN",
+        "8 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "El mejor punto para la primera ecuación de momentos suele ser…",
+      "ok": 1,
+      "why": "Las incógnitas que pasan por ese punto desaparecen de la ecuación.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "el centro de la viga",
+        "donde actúan más fuerzas desconocidas",
+        "donde actúa la carga mayor",
+        "cualquier punto al azar"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "Se supone hacia la derecha la reacción de una articulación bilateral y resulta −2 kN. ¿Cómo debe indicarse esa reacción?",
+      "ok": 0,
+      "why": "El signo negativo invierte el sentido supuesto sin cambiar el eje de la reacción.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "2 kN hacia la izquierda",
+        "2 kN hacia arriba",
+        "2 kN hacia la derecha",
+        "Cero, porque las reacciones no pueden ser negativas"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "Una viga uniforme de 4 m pesa 800 N. En un diagrama de cuerpo libre su peso actúa…",
+      "ok": 3,
+      "why": "El peso de un cuerpo uniforme actúa en su centro de gravedad.",
+      "src": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.2",
+      "opts": [
+        "en los apoyos",
+        "en cada extremo, 400 N",
+        "repartido como un par",
+        "en su punto medio, a 2 m de cada extremo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "Un empotramiento en 2D proporciona…",
+      "ok": 1,
+      "why": "Impide la traslación en ambas direcciones y el giro.",
+      "src": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.2",
+      "opts": [
+        "solo dos fuerzas",
+        "dos fuerzas y un par",
+        "una fuerza",
+        "solo un par"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "Una viga apoyada sobre dos rodillos sin rozamiento puede moverse horizontalmente. Una carga aplicada tiene una componente horizontal neta no nula. ¿Qué implica esta fuerza sin equilibrar?",
+      "ok": 0,
+      "why": "El sistema no está adecuadamente restringido: ninguna reacción puede equilibrar una fuerza horizontal.",
+      "src": "https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.6",
+      "opts": [
+        "desliza: nada resiste la parte horizontal de la carga",
+        "es indeterminada",
+        "vuelca pero no desliza",
+        "está en equilibrio"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "Una carretilla ligera lleva una carga de 600 N a una distancia horizontal de 0,5 m por detrás del eje. Los mangos están a 1,5 m horizontalmente por detrás del eje. ¿Qué fuerza vertical neta hacia arriba en los mangos equilibra la carga?",
+      "ok": 2,
+      "why": "Momentos respecto al eje: F × 1,5 = 600 × 0,5",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "1 800 N",
+        "600 N",
+        "200 N",
+        "300 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 2D",
+      "q": "Un cuerpo de tres fuerzas en equilibrio tiene sus tres fuerzas…",
+      "ok": 3,
+      "why": "Si dos líneas se cruzan, la tercera también debe pasar por ese punto, o crearía un momento allí.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "todas iguales",
+        "sin momento respecto a ningún punto solo si son iguales",
+        "todas perpendiculares",
+        "concurrentes en un punto, o todas paralelas"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Rodillo sobre una pendiente",
+      "b": "La reacción es perpendicular a la superficie inclinada, no necesariamente vertical."
+    },
+    {
+      "f": "Momento respecto a una articulación",
+      "b": "Las dos componentes de fuerza pasan por la articulación, así que su momento respecto a ella es nulo."
+    },
+    {
+      "f": "Rotación de un extremo empotrado",
+      "b": "El empotramiento puede impedir la rotación ejerciendo un par de reacción."
+    },
+    {
+      "f": "Identificación de un elemento de dos fuerzas",
+      "b": "Comprueba que actúan solo dos fuerzas resultantes y ningún par antes de suponer una acción axial."
+    },
+    {
+      "f": "Reacción redundante en el plano",
+      "b": "No se puede determinar solo con las ecuaciones de equilibrio plano."
+    },
+    {
+      "f": "Vinculación impropia",
+      "b": "Reacciones todas paralelas o concurrentes."
+    },
+    {
+      "f": "Ecuaciones del cuerpo rígido en 2D",
+      "b": "ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0, ΣM = 0"
+    },
+    {
+      "f": "Reacción de un rodillo",
+      "b": "Una fuerza, perpendicular a la superficie"
+    },
+    {
+      "f": "Reacción de un pasador",
+      "b": "Dos componentes de fuerza; giro libre"
+    },
+    {
+      "f": "Empotramiento (2D)",
+      "b": "Dos componentes de fuerza y un par"
+    },
+    {
+      "f": "Sentido supuesto de una fuerza de apoyo",
+      "b": "El signo del resultado puede invertir una reacción bilateral supuesta. Un contacto unilateral no puede tirar."
+    },
+    {
+      "f": "Contacto con una superficie lisa",
+      "b": "Una fuerza, perpendicular a la superficie"
+    },
+    {
+      "f": "El peso en un diagrama de cuerpo libre",
+      "b": "Una fuerza en el centro de gravedad"
+    },
+    {
+      "f": "Elemento de dos fuerzas: dirección de la fuerza",
+      "b": "Fuerzas iguales, opuestas y a lo largo de la recta entre los dos puntos"
+    },
+    {
+      "f": "Elemento de tres fuerzas",
+      "b": "Las tres fuerzas concurren en un punto o son paralelas"
+    },
+    {
+      "f": "Comprobación de momentos en el otro apoyo",
+      "b": "Después de hallar las reacciones tomando momentos respecto a un apoyo, comprueba el equilibrio de momentos respecto al otro."
+    },
+    {
+      "f": "Elección del punto de momentos",
+      "b": "Donde se juntan más incógnitas"
+    },
+    {
+      "f": "Determinación estática frente a estabilidad",
+      "b": "No basta con contar tres componentes de reacción en el plano si su disposición permite un movimiento de cuerpo rígido."
+    },
+    {
+      "f": "Determinado (2D)",
+      "b": "Tres reacciones independientes, bien colocadas"
+    },
+    {
+      "f": "Reacción negativa",
+      "b": "Actúa al revés de tu dibujo"
+    }
+  ]
+}

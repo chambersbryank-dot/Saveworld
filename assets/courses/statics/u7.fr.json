@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Ossatures et mécanismes","q":"Une ossature diffère d’un treillis parce qu’elle a…","opts":["aucune articulation","des éléments multiforces","uniquement des câbles","aucun appui"],"ok":1,"why":"Des éléments avec trois points d’application de forces ou plus.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Ossatures et mécanismes","q":"À une articulation commune, les forces sur les deux éléments sont…","opts":["égales et opposées","de même sens","zéro","doublées"],"ok":0,"why":"Troisième loi.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Ossatures et mécanismes","q":"MA idéal d’un levier avec un bras d’entrée de 0.8 m et un bras de sortie de 0.2 m :","opts":["0.25","4","1.6","0.8"],"ok":1,"why":"0.8/0.2.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Ossatures et mécanismes","q":"Effort idéal avec 3 brins porteurs et une charge de 900 N :","opts":["900 N","450 N","300 N","2700 N"],"ok":2,"why":"900/3.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Ossatures et mécanismes","q":"Dans « À vous de jouer », placer le point de serrage à 15 mm de l’axe donne un serrage de…","ok":3,"why":"100 × 90/15 = 600 N","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["450 N","150 N","1 350 N","600 N"]},{"type":"tf","topic":"Ossatures et mécanismes","q":"Un mécanisme est une structure conçue pour transmettre et modifier des forces, et il comporte des pièces mobiles.","ok":true,"why":"Les pinces, les crics et les coupe-boulons sont des mécanismes.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Ossatures et mécanismes","q":"Un élément d’ossature avec des forces en trois points et un couple est un…","ok":1,"why":"Ses forces ne suivent pas son axe, on l’analyse donc comme un solide.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["barre à effort nul","élément à plusieurs forces","barre à deux forces","câble"]},{"type":"mc","topic":"Ossatures et mécanismes","q":"Quand on sépare deux éléments à une articulation commune, les forces d’articulation sur eux sont…","ok":2,"why":"Troisième loi de Newton.","src":"https://engineeringstatics.org/Chapter_06-interactions-between-members.html","srcName":"Engineering Statics: Open and Interactive, 6.2","opts":["zéro","doublées sur le plus grand élément","égales et opposées","égales et de même sens"]},{"type":"mc","topic":"Ossatures et mécanismes","q":"Un levier a son point d’appui à 0,3 m d’une charge de 900 N et à 1,2 m de l’effort. L’effort vaut…","ok":3,"why":"F × 1,2 = 900 × 0,3","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["3 600 N","900 N","300 N","225 N"]},{"type":"mc","topic":"Ossatures et mécanismes","q":"L’avantage mécanique idéal de ce levier vaut…","ok":0,"why":"1,2/0,3 = 4","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["4","0,25","1,5","3,6"]},{"type":"tf","topic":"Ossatures et mécanismes","q":"La méthode des nœuds fonctionne pour les ossatures pourvu qu’on soit prudent.","ok":false,"why":"Les éléments d’une ossature ne sont pas des barres à deux forces, leurs forces ne suivent donc pas leur axe ; utilisez le diagramme du corps libre de chaque élément.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Ossatures et mécanismes","q":"Un cric de voiture soulève 8 000 N avec une poussée de 50 N sur sa poignée (idéal). Son avantage mécanique vaut…","ok":2,"why":"8 000/50 = 160","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["400","0,006","160","8 050"]},{"type":"mc","topic":"Ossatures et mécanismes","q":"Un palan idéal à 4 brins porteurs soulève 1 000 N avec un effort de…","ok":3,"why":"W/n = 1 000/4","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["1 000 N","4 000 N","500 N","250 N"]},{"type":"mc","topic":"Ossatures et mécanismes","q":"Pour soulever la charge de 1 m avec ce palan, on tire la corde de…","ok":0,"why":"Travail fourni = travail obtenu (idéal) : 250 × 4 = 1 000 × 1","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["4 m","1 m","0,25 m","2 m"]},{"type":"tf","topic":"Ossatures et mécanismes","q":"Un avantage mécanique plus grand signifie qu’on fournit moins de travail.","ok":false,"why":"On pousse avec moins de force sur une plus grande distance ; le travail est le même dans un mécanisme idéal.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Ossatures et mécanismes","q":"Pourquoi dessiner d’abord les barres à deux forces quand on démonte une ossature ?","ok":2,"why":"Chacune transforme deux composantes inconnues d’articulation en une seule.","src":"https://engineeringstatics.org/Chapter_06-interactions-between-members.html","srcName":"Engineering Statics: Open and Interactive, 6.2","opts":["ils n’ont pas d’efforts","elles sont toujours en traction","la direction de leur force est connue, il ne reste que sa norme","elles portent le plus de charge"]},{"type":"mc","topic":"Ossatures et mécanismes","q":"Les appuis d’une ossature donnent quatre réactions inconnues. Pour les trouver, il faut aussi…","ok":3,"why":"L’ossature entière donne trois équations ; un élément donne la quatrième.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["rien : trois équations suffisent","un ordinateur","les propriétés du matériau","les diagrammes du corps libre des éléments séparés"]},{"type":"mc","topic":"Ossatures et mécanismes","q":"Une brouette, un casse-noix et un décapsuleur sont tous…","ok":0,"why":"Chacun transforme un petit effort loin de l’axe en une force plus grande près de lui.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["des leviers","des treillis","des poulies","des câbles"]},{"type":"tf","topic":"Ossatures et mécanismes","q":"Dans un mécanisme, les forces d’entrée et de sortie ont la même norme.","ok":false,"why":"Un mécanisme échange de la force contre de la distance ; les forces diffèrent de l’avantage mécanique.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6"},{"type":"mc","topic":"Ossatures et mécanismes","q":"En statique, le bras d’une pelleteuse s’analyse comme…","ok":2,"why":"Les vérins poussent selon leur axe ; les bras portent des forces en plusieurs articulations.","src":"https://engineeringstatics.org/frames-and-machines.html","srcName":"Engineering Statics: Open and Interactive, 6.6","opts":["un point matériel unique","câble","une ossature ou un mécanisme fait d’éléments articulés à plusieurs forces et de vérins à deux forces","un treillis"]}],"cards":[{"f":"Ossature","b":"Structure fixe comportant un élément multiforce."},{"f":"Machine","b":"Pièces mobiles qui transforment une force."},{"f":"Élément multiforce","b":"Forces en trois points ou plus, ou forces et moments."},{"f":"Articulation commune","b":"Forces égales et opposées sur chaque élément."},{"f":"Avantage mécanique","b":"F<sub>out</sub>/F<sub>in</sub>."},{"f":"Système de poulies idéal","b":"Effort = charge/n."},{"f":"Ossature ou treillis","b":"Une structure avec au moins un élément à plusieurs forces, conçue pour porter des charges"},{"f":"Mécanisme ou ossature","b":"Une ossature avec des pièces mobiles, conçue pour transmettre et modifier des forces"},{"f":"Élément à plusieurs forces : comment l’analyser","b":"Trois forces ou plus, ou des forces et des couples : pas selon l’axe"},{"f":"Démonter une ossature","b":"Dessinez chaque élément séparément avec des forces d’articulation égales et opposées"},{"f":"Articulation commune à plusieurs éléments","b":"Composantes égales et opposées de chaque côté"},{"f":"Équilibre d’un levier","b":"F<sub>in</sub>·d<sub>in</sub> = F<sub>out</sub>·d<sub>out</sub>"},{"f":"Formule de l’avantage mécanique","b":"AM = F<sub>out</sub>/F<sub>in</sub>"},{"f":"Effort sur un palan (idéal)","b":"W/n, n = brins porteurs"},{"f":"Travail dans un mécanisme idéal","b":"Travail fourni = travail obtenu : force échangée contre distance"},{"f":"Pince","b":"Deux leviers partageant un axe"},{"f":"Mécanisme composé","b":"Étages en série : multipliez les avantages mécaniques"},{"f":"Vérin hydraulique","b":"Une barre à deux forces qui pousse selon son axe"},{"f":"Équations de l’ossature entière","b":"Trois équations en 2D, quel que soit le nombre d’éléments"},{"f":"Vérification d’une ossature","b":"Chaque élément et l’ossature entière doivent être en équilibre"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "Une ossature diffère d’un treillis parce qu’elle a…",
+      "opts": [
+        "aucun appui",
+        "seulement des câbles",
+        "des éléments soumis à plusieurs forces",
+        "aucune articulation"
+      ],
+      "ok": 2,
+      "why": "Des éléments avec trois points d’application de forces ou plus.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "À une articulation commune, les forces sur les deux éléments sont…",
+      "opts": [
+        "de même sens",
+        "égales et opposées",
+        "doublées",
+        "nulles"
+      ],
+      "ok": 1,
+      "why": "Troisième loi.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "Quel est l’avantage mécanique idéal d’un levier dont le bras d’effort mesure 0,8 m et le bras de charge 0,2 m ?",
+      "opts": [
+        "4",
+        "1,6",
+        "0,8",
+        "0,25"
+      ],
+      "ok": 0,
+      "why": "0,8/0,2.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "Quel effort idéal faut-il pour lever une charge de 900 N avec 3 brins porteurs ?",
+      "opts": [
+        "2 700 N",
+        "300 N",
+        "900 N",
+        "450 N"
+      ],
+      "ok": 1,
+      "why": "900/3.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "Une demi-pince idéale a des bras de levier d’effort et de serrage perpendiculaires de 90 mm et 15 mm. Une force de 100 N agit sur cette poignée. Quelle force cette mâchoire exerce-t-elle ?",
+      "ok": 3,
+      "why": "100 × 90/15 = 600 N",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "450 N",
+        "150 N",
+        "1 350 N",
+        "600 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "Qu’est-ce qui distingue ici un mécanisme d’une ossature fixe ?",
+      "ok": 3,
+      "why": "Un mécanisme peut comporter des pièces mobiles ; on peut l’analyser en statique s’il est immobilisé ou déplacé assez lentement pour négliger l’inertie.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "Une ossature ne peut pas comporter d’articulations",
+        "Un mécanisme n’emploie que des barres à deux forces",
+        "Un mécanisme ne peut pas être analysé à l’aide de l’équilibre",
+        "Un mécanisme comporte des pièces mobiles qui transmettent ou modifient les forces"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "Un élément d’ossature avec des forces en trois points et un couple est un…",
+      "ok": 2,
+      "why": "Ses forces ne suivent pas son axe, on l’analyse donc comme un solide.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "une barre à deux forces",
+        "une barre à effort nul",
+        "un élément soumis à plusieurs forces",
+        "un câble"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "Quand on sépare deux éléments à une articulation commune, les forces d’articulation sur eux sont…",
+      "ok": 3,
+      "why": "Troisième loi de Newton.",
+      "src": "https://engineeringstatics.org/Chapter_06-interactions-between-members.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.2",
+      "opts": [
+        "nulles",
+        "deux fois plus grandes sur le plus grand élément",
+        "égales et de même sens",
+        "égales et opposées"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "Un levier a des bras de levier perpendiculaires de 0,3 m pour la charge de 900 N et de 1,2 m pour l’effort. Quel effort équilibre la charge ?",
+      "ok": 1,
+      "why": "F × 1,2 = 900 × 0,3",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "3 600 N",
+        "225 N",
+        "300 N",
+        "900 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "Les bras d’effort et de charge d’un levier mesurent 1,2 m et 0,3 m ; les forces sont perpendiculaires au levier. Quel est son avantage mécanique idéal ?",
+      "ok": 0,
+      "why": "1,2/0,3 = 4",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "4",
+        "3,6",
+        "0,25",
+        "1,5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "Comment analyser une ossature articulée dont les éléments subissent plusieurs forces ?",
+      "ok": 2,
+      "why": "Des charges appliquées à plusieurs points empêchent de supposer que toutes les forces suivent l’axe de l’élément.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "Appliquer la méthode des nœuds comme pour un treillis idéal",
+        "Supposer que toute articulation transmet un couple de réaction",
+        "Tracer un diagramme du corps libre pour chaque élément à étudier",
+        "Supposer que chaque élément ne subit que des efforts axiaux"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "Un cric de voiture soulève 8 000 N avec une poussée de 50 N sur sa poignée (idéal). Son avantage mécanique vaut…",
+      "ok": 3,
+      "why": "8 000/50 = 160",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "8 050",
+        "400",
+        "0,006",
+        "160"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "Un palan idéal à 4 brins porteurs soulève 1 000 N avec un effort de…",
+      "ok": 0,
+      "why": "W/n = 1 000/4",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "250 N",
+        "4 000 N",
+        "1 000 N",
+        "500 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "Un palan idéal comporte quatre brins porteurs. Quelle longueur de corde faut-il tirer pour élever la charge de 1 m ?",
+      "ok": 3,
+      "why": "Les quatre brins qui soutiennent le moufle raccourcissent chacun de 1 m. Il faut donc tirer 4 m de corde.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "1 m",
+        "0,25 m",
+        "2 m",
+        "4 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "Un mécanisme idéal a un avantage mécanique de 4. Comment le déplacement à l’entrée se compare-t-il à celui de sortie, si les forces sont constantes ?",
+      "ok": 0,
+      "why": "L’égalité des travaux d’entrée et de sortie exige une augmentation proportionnelle de la distance si l’effort d’entrée est réduit.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "Le déplacement d’entrée est quatre fois plus grand",
+        "Le déplacement d’entrée est nul",
+        "Le déplacement d’entrée est quatre fois plus petit",
+        "Les deux déplacements sont égaux"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "Pourquoi dessiner d’abord les barres à deux forces quand on démonte une ossature ?",
+      "ok": 2,
+      "why": "Chacune transforme deux composantes inconnues d’articulation en une seule.",
+      "src": "https://engineeringstatics.org/Chapter_06-interactions-between-members.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.2",
+      "opts": [
+        "elles ne subissent aucune force",
+        "elles sont toujours en traction",
+        "la direction de leur force est connue ; seule la norme reste inconnue",
+        "elles supportent la plus grande charge"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "Les appuis d’une ossature donnent quatre réactions inconnues. Pour les trouver, il faut aussi…",
+      "ok": 1,
+      "why": "L’ossature entière donne trois équations ; un élément donne la quatrième.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "les propriétés du matériau",
+        "les diagrammes du corps libre d’éléments isolés",
+        "rien : trois équations suffisent",
+        "un ordinateur"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "Une brouette, un casse-noix et un décapsuleur sont tous…",
+      "ok": 1,
+      "why": "Chacun transforme un petit effort loin de l’axe en une force plus grande près de lui.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "des câbles",
+        "des leviers",
+        "des treillis",
+        "des poulies"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "Un levier idéal a un avantage mécanique de 3 et reçoit une force d’entrée de 40 N. Quelle est sa force de sortie ?",
+      "ok": 2,
+      "why": "L’avantage mécanique est le rapport de la force de sortie à la force d’entrée : la sortie vaut donc 3 × 40 N.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "43 N",
+        "13,3 N",
+        "120 N",
+        "40 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ossatures et mécanismes",
+      "q": "En statique, le bras d’une pelleteuse s’analyse comme…",
+      "ok": 0,
+      "why": "Les vérins poussent selon leur axe ; les bras portent des forces en plusieurs articulations.",
+      "src": "https://engineeringstatics.org/frames-and-machines.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.6",
+      "opts": [
+        "une ossature ou un mécanisme composé d’éléments articulés soumis à plusieurs forces et de vérins hydrauliques à deux forces",
+        "un câble",
+        "un point matériel",
+        "un treillis"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Stabilité d’une ossature",
+      "b": "Une ossature transmet les charges par ses éléments assemblés et demeure immobile sous les charges prévues."
+    },
+    {
+      "f": "Modélisation statique d’un mécanisme",
+      "b": "Ne négligez l’inertie que si la configuration est maintenue fixe ou si le mouvement est suffisamment lent."
+    },
+    {
+      "f": "Équilibre en rotation d’un élément soumis à plusieurs forces",
+      "b": "Le diagramme du corps libre doit servir à vérifier l’équilibre des moments en plus de l’équilibre des forces."
+    },
+    {
+      "f": "Forces d’articulation dans l’ossature entière",
+      "b": "Les paires de forces internes s’annulent sur le diagramme de l’ensemble, mais figurent sur ceux des éléments isolés."
+    },
+    {
+      "f": "Avantage mécanique avec pertes",
+      "b": "À rapport de déplacement fixé, le frottement réduit l’avantage mécanique réel par rapport à sa valeur idéale."
+    },
+    {
+      "f": "Changement de direction par une poulie fixe",
+      "b": "Une seule poulie fixe idéale peut changer la direction de l’effort sans en multiplier la norme."
+    },
+    {
+      "f": "Ossature ou treillis",
+      "b": "Une structure avec au moins un élément à plusieurs forces, conçue pour porter des charges"
+    },
+    {
+      "f": "Mécanisme ou ossature",
+      "b": "Une ossature avec des pièces mobiles, conçue pour transmettre et modifier des forces"
+    },
+    {
+      "f": "Élément à plusieurs forces : comment l’analyser",
+      "b": "Trois forces ou plus, ou des forces et des couples : pas selon l’axe"
+    },
+    {
+      "f": "Ossature à articulation interne",
+      "b": "L’articulation transmet une force mais pas de couple. Prendre les moments autour de cette articulation simplifie le diagramme d’un élément isolé."
+    },
+    {
+      "f": "Composantes des forces d’articulation",
+      "b": "Représentez sur les deux diagrammes séparés des composantes égales et opposées, exprimées dans les mêmes axes."
+    },
+    {
+      "f": "Équilibre d’un levier",
+      "b": "F<sub>in</sub>·d<sub>in</sub> = F<sub>out</sub>·d<sub>out</sub>"
+    },
+    {
+      "f": "Formule de l’avantage mécanique",
+      "b": "AM = F<sub>out</sub>/F<sub>in</sub>"
+    },
+    {
+      "f": "Comptage des brins d’une poulie mobile",
+      "b": "Comptez uniquement les brins qui soutiennent le bloc mobile, et non toutes les portions de corde visibles."
+    },
+    {
+      "f": "Travail dans un mécanisme idéal",
+      "b": "Travail fourni = travail obtenu : force échangée contre distance"
+    },
+    {
+      "f": "Pince",
+      "b": "Deux leviers partageant un axe"
+    },
+    {
+      "f": "Mécanisme composé",
+      "b": "Étages en série : multipliez les avantages mécaniques"
+    },
+    {
+      "f": "Vérin hydraulique",
+      "b": "Une barre à deux forces qui pousse selon son axe"
+    },
+    {
+      "f": "Équations de l’ossature entière",
+      "b": "Trois équations en 2D, quel que soit le nombre d’éléments"
+    },
+    {
+      "f": "Vérification d’une ossature",
+      "b": "Chaque élément et l’ossature entière doivent être en équilibre"
+    }
+  ]
+}
