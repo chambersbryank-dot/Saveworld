@@ -26,7 +26,7 @@ For [[2, 3], [8, 13]], what is the elimination multiplier below the first pivot?
 With A = LU already computed, what saves work if you need to solve with a different right-hand side? | Reuse L and U and do triangular solves | Recompute all elimination multipliers from scratch | Reuse the old solution for the new right-hand side | Transpose b into a row | The factors depend on A, not on b.
 What does a nonzero entry of a matrix inverse tell you by itself? | Not enough to assess the conditioning of the system | The inverse is orthogonal | The matrix has a zero row | Its transpose is its negative | Conditioning depends on how the whole matrix amplifies perturbations.
 If n triples, how does a leading term n³/3 change? | It becomes 27 times as large | It becomes 3 times as large | It becomes 9 times as large | It is unchanged | Cubing the scale factor gives 3³ = 27.
-Which matrix is singular? | [[1, 3], [2, 6]] | [[1, 0], [0, 1]] | [[2, 1], [0, 3]] | [[0, 1], [1, 0]] | The second row of the first matrix is twice the first.
+Which matrix is singular? | [[1, 3], [2, 6]] | [[1, 0], [0, 1]] | [[2, 1], [0, 3]] | [[0, 1], [1, 0]] | In [[1, 3], [2, 6]], the second row is twice the first.
 If P is the permutation matrix in PA = LU, what changes when you solve Ax = b using those factors? | The first triangular right-hand side is Pb | The last unknown becomes Pb | A is automatically diagonal | No row swaps may occur | Multiply both sides of Ax = b by P before the solves.
 For I − 2I, what happens to a vector when multiplied by the result? | Its sign reverses | It is unchanged | It doubles | It becomes zero | I − 2I = −I, so every component is negated.
 ''',

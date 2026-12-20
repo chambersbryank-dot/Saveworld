@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"dM/dx è uguale a…","opts":["w","V","N","0"],"ok":1,"why":"Relazione momento–taglio.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4"},{"type":"mc","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"Un carico concentrato provoca un salto in…","opts":["M","V","entrambi","nessuno dei due"],"ok":1,"why":"Il taglio salta del valore del carico.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4"},{"type":"mc","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"M<sub>max</sub> di una trave semplicemente appoggiata con carico uniforme w su L:","opts":["wL/2","wL²/2","wL²/8","wL³/12"],"ok":2,"why":"Risultato classico.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4"},{"type":"mc","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"Dimezzare la freccia di una fune rende H…","opts":["la metà","uguale","il doppio","quattro volte più grande"],"ok":2,"why":"H ∝ 1/s.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4"},{"type":"mc","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"Una trave semplice di 6 m porta 4 kN/m lungo tutta la lunghezza. Ogni reazione è…","ok":1,"why":"wL/2 = 4 × 6/2","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["4 kN","12 kN","24 kN","6 kN"]},{"type":"mc","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"…e il suo momento massimo è…","ok":2,"why":"wL²/8 = 4 × 36/8","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["12 kN·m","72 kN·m","18 kN·m","36 kN·m"]},{"type":"mc","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"Una trave semplice di 8 m ha 10 kN in mezzeria. M<sub>max</sub> è…","ok":3,"why":"PL/4 = 10 × 8/4","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["40 kN·m","10 kN·m","80 kN·m","20 kN·m"]},{"type":"mc","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"Una mensola di 4 m porta 2 kN/m lungo la sua lunghezza. Il momento all’incastro vale…","ok":0,"why":"wL²/2 = 2 × 16/2 = 16 kN·m","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["16 kN·m","8 kN·m","32 kN·m","4 kN·m"]},{"type":"tf","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"Il momento flettente è massimo dove il taglio passa per lo zero.","ok":true,"why":"dM/dx = V, quindi M ha un massimo (o minimo) dove V = 0.","src":"https://engineeringstatics.org/VM_relations.html","srcName":"Engineering Statics: Open and Interactive, 8.5"},{"type":"mc","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"Una coppia applicata in un punto di una trave provoca un salto nel…","ok":2,"why":"Una coppia cambia M di colpo, ma non V.","src":"https://engineeringstatics.org/VM_relations.html","srcName":"Engineering Statics: Open and Interactive, 8.5","opts":["il carico","nessuno dei due diagrammi","diagramma dei momenti","diagramma del taglio"]},{"type":"mc","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"Sotto un carico uniforme, il diagramma dei momenti è…","ok":3,"why":"V è lineare, quindi il suo integrale M è quadratico.","src":"https://engineeringstatics.org/VM_relations.html","srcName":"Engineering Statics: Open and Interactive, 8.5","opts":["una linea retta","costante","una cubica","una parabola"]},{"type":"mc","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"Senza carichi tra due punti, il diagramma del taglio lì è…","ok":0,"why":"dV/dx = −w = 0","src":"https://engineeringstatics.org/VM_relations.html","srcName":"Engineering Statics: Open and Interactive, 8.5","opts":["costante (piatto)","lineare","una parabola","sempre nullo"]},{"type":"tf","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"Con la convenzione abituale, un momento flettente positivo fa inflettere la trave a «sorriso».","ok":true,"why":"Fibre superiori compresse, fibre inferiori tese.","src":"https://engineeringstatics.org/VM_sign_convention.html","srcName":"Engineering Statics: Open and Interactive, 8.2"},{"type":"mc","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"La variazione del momento tra due punti è uguale a…","ok":2,"why":"ΔM = ∫V dx","src":"https://engineeringstatics.org/VM_relations.html","srcName":"Engineering Statics: Open and Interactive, 8.5","opts":["il taglio nel secondo punto","zero","l’area sotto il diagramma del taglio tra di essi","il carico nel secondo punto"]},{"type":"mc","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"Un cavo copre 100 m con una freccia di 10 m e porta 10 kN/m lungo la campata. La sua tensione orizzontale è…","ok":3,"why":"H = wL²/(8h) = 10 × 10.000/80 = 1.250 kN","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["125 kN","12.500 kN","500 kN","1.250 kN"]},{"type":"mc","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"La tensione massima di un cavo è…","ok":0,"why":"La parte orizzontale H è costante; la parte verticale cresce verso i vincoli.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["ai vincoli, dove è più inclinato","nel punto più basso","sempre in mezzeria","ovunque: è costante"]},{"type":"tf","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"Le sollecitazioni interne si trovano con le stesse equazioni di equilibrio delle reazioni.","ok":true,"why":"Taglia il membro; il pezzo tagliato è un corpo libero in equilibrio.","src":"https://engineeringstatics.org/Chapter_08-internal-forces.html","srcName":"Engineering Statics: Open and Interactive, 8.1"},{"type":"mc","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"In «Prova tu», il taglio subito a destra del carico di 20 kN è…","ok":2,"why":"14 − 20 = −6 kN, in accordo con la reazione destra","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["−20 kN","0 kN","−6 kN","14 kN"]},{"type":"mc","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"In un appoggio semplice senza coppie applicate, il momento flettente è…","ok":3,"why":"Una cerniera o un carrello non può resistere a un momento.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["il massimo","uguale alla reazione","indefinito","zero"]},{"type":"mc","topic":"Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi","q":"Gli ingegneri disegnano i diagrammi di taglio e momento soprattutto per…","ok":0,"why":"I valori massimi di V e M fissano la dimensione della trave e i suoi punti deboli.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["trovare dove e quanto una trave deve resistere, per dimensionarla","trovare solo le reazioni vincolari","misurare direttamente l’abbassamento","sostituire il diagramma di corpo libero"]}],"cards":[{"f":"Azioni interne","b":"N, V e M in una sezione."},{"f":"dV/dx = −w","b":"Il carico determina la pendenza del taglio."},{"f":"dM/dx = V","b":"Il taglio determina la pendenza del momento."},{"f":"M<sub>max</sub>","b":"Dove V = 0 o salta."},{"f":"wL²/8","b":"Momento massimo, carico uniforme, campata semplice."},{"f":"Fune parabolica","b":"H = wL²/(8s)."},{"f":"Sollecitazioni interne in una trave","b":"Sforzo normale N, taglio V e momento flettente M su una sezione"},{"f":"Relazione carico–taglio","b":"dV/dx = −w"},{"f":"Relazione taglio–momento","b":"dM/dx = V"},{"f":"Effetto di un carico concentrato","b":"Un salto di V uguale al carico"},{"f":"Effetto di una coppia applicata","b":"Un salto di M uguale alla coppia"},{"f":"Forme sotto carico uniforme","b":"V lineare, M parabolico"},{"f":"Trave semplice, carico concentrato in mezzeria","b":"M<sub>max</sub> = PL/4"},{"f":"Mensola, carico all’estremità","b":"M<sub>max</sub> = PL all’incastro"},{"f":"Mensola, carico uniforme","b":"M<sub>max</sub> = wL²/2 all’incastro"},{"f":"Convenzione dei segni per M","b":"Positivo incurva la trave a sorriso"},{"f":"Estremità di una trave semplice","b":"M = 0 in cerniere e carrelli"},{"f":"Tensione orizzontale di un cavo","b":"H = wL²/(8h)"},{"f":"Tensione massima di un cavo","b":"Ai vincoli, dove la pendenza è massima"},{"f":"Metodo della sezione","b":"Taglia in x, tieni un lato, trova V(x) e M(x)"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "dM/dx è uguale a…",
+      "opts": [
+        "N",
+        "V",
+        "w",
+        "0"
+      ],
+      "ok": 1,
+      "why": "Relazione momento–taglio.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "Un carico concentrato provoca un salto in…",
+      "opts": [
+        "entrambi",
+        "V",
+        "nessuno dei due",
+        "M"
+      ],
+      "ok": 1,
+      "why": "Il taglio salta del valore del carico.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "Qual è il massimo momento flettente in una trave di luce L semplicemente appoggiata, con un carico uniforme w per unità di lunghezza, diretto verso il basso, sull’intera campata?",
+      "opts": [
+        "wL²/8",
+        "wL³/12",
+        "wL/2",
+        "wL²/2"
+      ],
+      "ok": 0,
+      "why": "Risultato classico.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "Per un cavo con appoggi alla stessa quota e carico verticale uniforme per metro orizzontale, che cosa accade a H se la freccia si dimezza, mantenendo invariati luce e intensità del carico?",
+      "opts": [
+        "il doppio",
+        "la metà",
+        "uguale",
+        "quattro volte più grande"
+      ],
+      "ok": 0,
+      "why": "H ∝ 1/s.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "Una trave semplice di 6 m porta 4 kN/m lungo tutta la lunghezza. Ogni reazione è…",
+      "ok": 2,
+      "why": "wL/2 = 4 × 6/2",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "6 kN",
+        "24 kN",
+        "12 kN",
+        "4 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "Una trave semplicemente appoggiata di 6 m è soggetta a un carico uniforme di 4 kN/m verso il basso lungo l’intera campata. Quanto vale il massimo momento flettente?",
+      "ok": 2,
+      "why": "wL²/8 = 4 × 36/8",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "12 kN·m",
+        "36 kN·m",
+        "18 kN·m",
+        "72 kN·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "Una trave semplice di 8 m ha 10 kN in mezzeria. M<sub>max</sub> è…",
+      "ok": 3,
+      "why": "PL/4 = 10 × 8/4",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "10 kN·m",
+        "80 kN·m",
+        "40 kN·m",
+        "20 kN·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "Una mensola di 4 m è soggetta a un carico di 2 kN/m verso il basso lungo tutta la sua lunghezza. Qual è il modulo del momento all’incastro?",
+      "ok": 2,
+      "why": "wL²/2 = 2 × 16/2 = 16 kN·m",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "32 kN·m",
+        "4 kN·m",
+        "16 kN·m",
+        "8 kN·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "Su un tratto regolare del diagramma del momento flettente, il taglio passa da positivo a negativo in x = a. Che cosa accade in quel punto?",
+      "ok": 0,
+      "why": "La pendenza dM/dx è uguale a V. Il passaggio da pendenza positiva a negativa determina un massimo locale.",
+      "src": "https://engineeringstatics.org/VM_relations.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.5",
+      "opts": [
+        "Un massimo locale del momento flettente",
+        "Un salto automatico del momento flettente",
+        "Un punto in cui il momento flettente deve essere nullo",
+        "Un minimo locale del momento flettente"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "Una coppia applicata in un punto di una trave provoca un salto nel…",
+      "ok": 3,
+      "why": "Una coppia cambia M di colpo, ma non V.",
+      "src": "https://engineeringstatics.org/VM_relations.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.5",
+      "opts": [
+        "diagramma del taglio",
+        "il carico",
+        "nessuno dei due diagrammi",
+        "diagramma dei momenti"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "Sotto un carico uniforme, il diagramma dei momenti è…",
+      "ok": 3,
+      "why": "V è lineare, quindi il suo integrale M è quadratico.",
+      "src": "https://engineeringstatics.org/VM_relations.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.5",
+      "opts": [
+        "costante",
+        "una cubica",
+        "una linea retta",
+        "una parabola"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "Senza carichi tra due punti, il diagramma del taglio lì è…",
+      "ok": 3,
+      "why": "dV/dx = −w = 0",
+      "src": "https://engineeringstatics.org/VM_relations.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.5",
+      "opts": [
+        "una parabola",
+        "sempre nullo",
+        "lineare",
+        "costante (piatto)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "Con la convenzione secondo cui è positivo il momento che incurva la trave a «sorriso», quali fibre sono compresse in flessione pura con momento positivo?",
+      "ok": 1,
+      "why": "Con momento positivo, le fibre superiori si accorciano.",
+      "src": "https://engineeringstatics.org/VM_sign_convention.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.2",
+      "opts": [
+        "Le fibre inferiori",
+        "Le fibre superiori",
+        "Solo le fibre sull’asse neutro",
+        "Tutte le fibre allo stesso modo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "Se fra due sezioni non agiscono coppie concentrate, a che cosa è uguale la variazione con segno dei rispettivi momenti flettenti?",
+      "ok": 2,
+      "why": "Integra dM/dx = V nell’intervallo. Senza coppie applicate non ci sono salti del momento da aggiungere.",
+      "src": "https://engineeringstatics.org/VM_relations.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.5",
+      "opts": [
+        "La risultante delle forze applicate nella seconda sezione",
+        "Il valore del taglio nella seconda sezione",
+        "L’area con segno sottesa dal diagramma del taglio fra le due sezioni",
+        "L’area totale sottesa dal diagramma del momento"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "Un cavo fra appoggi alla stessa quota ha una luce di 100 m e una freccia di 10 m. È soggetto a un carico uniforme verso il basso di 10 kN per metro in orizzontale. Quanto vale la componente orizzontale della tensione?",
+      "ok": 0,
+      "why": "H = wL²/(8h) = 10 × 10.000/80 = 1.250 kN",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "1.250 kN",
+        "125 kN",
+        "12.500 kN",
+        "500 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "Per un cavo fra appoggi alla stessa quota, soggetto a un carico verticale uniforme per metro orizzontale, dove è massima la tensione?",
+      "ok": 1,
+      "why": "La parte orizzontale H è costante; la parte verticale cresce verso i vincoli.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "ovunque: è costante",
+        "ai vincoli, dove è più inclinato",
+        "nel punto più basso",
+        "sempre in mezzeria"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "Dopo aver sezionato una trave caricata, come si determinano le sollecitazioni interne sulla sezione esposta?",
+      "ok": 2,
+      "why": "Le forze e il momento interni si rappresentano come azioni esterne nel diagramma di corpo libero della parte isolata e si equilibrano con gli altri carichi e con le reazioni vincolari.",
+      "src": "https://engineeringstatics.org/Chapter_08-internal-forces.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.1",
+      "opts": [
+        "Imporre l’equilibrio solo alla trave intera senza sezionarla",
+        "Porre a zero tutte le risultanti interne in ogni sezione",
+        "Imporre l’equilibrio alla parte isolata includendo le risultanti di sezione",
+        "Calcolare le risultanti interne usando solo l’area della sezione"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "Una trave semplicemente appoggiata ha una reazione sinistra di 14 kN verso l’alto. Non ci sono altri carichi prima di un carico concentrato di 20 kN verso il basso. Quanto vale il taglio subito alla sua destra?",
+      "ok": 0,
+      "why": "Il carico verso il basso cambia il taglio di −20 kN: 14 − 20 = −6 kN.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "−6 kN",
+        "14 kN",
+        "−20 kN",
+        "0 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "In corrispondenza della cerniera o del carrello all’estremità di una trave semplicemente appoggiata, senza coppia applicata all’estremità, quanto vale il momento flettente?",
+      "ok": 1,
+      "why": "In assenza di coppie all’estremità, il momento flettente terminale è nullo. Il taglio non è necessariamente nullo.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "Una grandezza uguale alla reazione vincolare",
+        "Zero",
+        "Necessariamente il valore massimo sulla campata",
+        "Indefinito"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sollecitazioni interne: diagrammi di taglio e momento flettente, e cavi",
+      "q": "Gli ingegneri disegnano i diagrammi di taglio e momento soprattutto per…",
+      "ok": 3,
+      "why": "I diagrammi indicano le sollecitazioni interne a cui deve resistere la trave. La capacità resistente dipende anche dalla sezione, dal materiale e dal modo di rottura.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "misurare direttamente l’abbassamento",
+        "sostituire il diagramma di corpo libero",
+        "trovare solo le reazioni vincolari",
+        "trovare dove e quanto una trave deve resistere, per dimensionarla"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Azioni interne",
+      "b": "N, V e M in una sezione."
+    },
+    {
+      "f": "Andamento del taglio in un tratto scarico",
+      "b": "Se w = 0 lungo un tratto, il taglio è costante, anche se il suo valore non è nullo."
+    },
+    {
+      "f": "Andamento del momento con taglio costante non nullo",
+      "b": "Il momento varia linearmente, con pendenza non nulla."
+    },
+    {
+      "f": "Estremi interni del momento flettente",
+      "b": "Controlla gli zeri o i cambi di segno del taglio, ma esamina anche le discontinuità e le estremità."
+    },
+    {
+      "f": "Trave semplicemente appoggiata con carico uniforme simmetrico",
+      "b": "Il momento massimo si ha in mezzeria se tutta la campata è soggetta al carico uniforme."
+    },
+    {
+      "f": "Fune parabolica",
+      "b": "H = wL²/(8s)."
+    },
+    {
+      "f": "Facce opposte di una sezione di trave",
+      "b": "Le forze e i momenti di sezione sui due corpi liberi sono uguali e opposti."
+    },
+    {
+      "f": "Relazione carico–taglio",
+      "b": "dV/dx = −w"
+    },
+    {
+      "f": "Relazione taglio–momento",
+      "b": "dM/dx = V"
+    },
+    {
+      "f": "Effetto di un carico concentrato",
+      "b": "Un salto di V uguale al carico"
+    },
+    {
+      "f": "Effetto di una coppia applicata",
+      "b": "Un salto di M uguale alla coppia"
+    },
+    {
+      "f": "Forme sotto carico uniforme",
+      "b": "V lineare, M parabolico"
+    },
+    {
+      "f": "Trave semplice, carico concentrato in mezzeria",
+      "b": "M<sub>max</sub> = PL/4"
+    },
+    {
+      "f": "Mensola, carico all’estremità",
+      "b": "M<sub>max</sub> = PL all’incastro"
+    },
+    {
+      "f": "Mensola, carico uniforme",
+      "b": "M<sub>max</sub> = wL²/2 all’incastro"
+    },
+    {
+      "f": "Convenzione dei segni per M",
+      "b": "Positivo incurva la trave a sorriso"
+    },
+    {
+      "f": "Estremità di una trave semplice",
+      "b": "M = 0 in cerniere e carrelli"
+    },
+    {
+      "f": "Tensione orizzontale di un cavo",
+      "b": "H = wL²/(8h)"
+    },
+    {
+      "f": "Tensione massima di un cavo",
+      "b": "Ai vincoli, dove la pendenza è massima"
+    },
+    {
+      "f": "Metodo della sezione",
+      "b": "Taglia in x, tieni un lato, trova V(x) e M(x)"
+    }
+  ]
+}

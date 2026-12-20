@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Équilibre d’un point matériel","q":"En 3D, un point matériel à l’équilibre donne combien d’équations indépendantes ?","opts":["1","2","3","6"],"ok":2,"why":"ΣF<sub>x</sub> = ΣF<sub>y</sub> = ΣF<sub>z</sub> = 0.","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4"},{"type":"mc","topic":"Équilibre d’un point matériel","q":"Un câble peut…","opts":["pousser","tirer","pousser ou tirer","se tordent"],"ok":1,"why":"Les câbles ne travaillent qu’en traction.","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4"},{"type":"mc","topic":"Équilibre d’un point matériel","q":"Deux câbles retiennent un poids à 30° chacun. Les aplatir à 15° rend la tension…","opts":["plus petite","pareil","plus grande","zéro"],"ok":2,"why":"T = W/(2 sin θ).","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4"},{"type":"mc","topic":"Équilibre d’un point matériel","q":"La première étape de tout problème de statique est…","opts":["remplacer par des nombres","dessiner un diagramme du corps libre","prendre les moments","deviner"],"ok":1,"why":"Le DCL montre ce qu’il faut sommer.","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4"},{"type":"mc","topic":"Équilibre d’un point matériel","q":"Dans « À vous de jouer », le câble le plus incliné (60°) porte…","ok":2,"why":"T<sub>B</sub> = 1,732 × 50,0 = 86,6 N","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["100 N","57,7 N","86,6 N","50,0 N"]},{"type":"mc","topic":"Équilibre d’un point matériel","q":"Une charge de 500 kg est suspendue à deux câbles symétriques, chacun à 45° au-dessus de l’horizontale. Chaque tension vaut…","ok":3,"why":"T = W/(2 sin 45°) = 4 905/1,414 = 3 468 N","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["2 453 N","4 905 N","6 937 N","3 468 N"]},{"type":"mc","topic":"Équilibre d’un point matériel","q":"…et à 30° au-dessus de l’horizontale, chaque tension devient…","ok":0,"why":"T = 4 905/(2 × 0,5) = 4 905 N","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["4 905 N","2 833 N","3 468 N","9 810 N"]},{"type":"mc","topic":"Équilibre d’un point matériel","q":"Une caisse de 20 kg sur une rampe lisse à 30° est retenue par une corde parallèle à la rampe. La tension de la corde vaut…","ok":1,"why":"T = mg sin 30° = 196,2 × 0,5","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["113,3 N","98,1 N","169,9 N","196,2 N"]},{"type":"tf","topic":"Équilibre d’un point matériel","q":"Un point matériel en équilibre peut être en mouvement.","ok":true,"why":"L’équilibre signifie une accélération nulle : au repos, ou à vitesse constante.","src":"https://engineeringstatics.org/ch3-intro.html","srcName":"Engineering Statics: Open and Interactive, 3.1"},{"type":"mc","topic":"Équilibre d’un point matériel","q":"Un ressort de raideur k = 2 000 N/m retient une charge de 400 N. Il s’allonge de…","ok":3,"why":"x = F/k = 400/2 000","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["5 m","800 m","2 m","0,2 m"]},{"type":"mc","topic":"Équilibre d’un point matériel","q":"Dans un diagramme du corps libre, on dessine…","ok":0,"why":"Isolez le corps ; ne montrez que ce qui agit sur lui, connu ou inconnu.","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["seulement les forces qui agissent sur le corps choisi","toutes les forces du problème","les forces que le corps exerce sur les autres","seulement les forces connues"]},{"type":"mc","topic":"Équilibre d’un point matériel","q":"Trois forces en équilibre, dessinées bout à bout, forment…","ok":1,"why":"Leur somme est nulle, donc le chemin revient à son point de départ.","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["toujours un angle droit","un triangle fermé","une ligne droite","un chemin ouvert"]},{"type":"tf","topic":"Équilibre d’un point matériel","q":"Une tension de câble calculée de −200 N signifie que le câble pousse.","ok":false,"why":"Un câble ne peut que tirer. Une réponse négative signifie que le montage ne peut pas être en équilibre tel qu’il est dessiné, ou que le sens a été mal supposé pour une bielle.","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4"},{"type":"mc","topic":"Équilibre d’un point matériel","q":"Une poulie lisse fait tourner une corde de 90°. Si un côté porte 300 N, l’autre porte…","ok":3,"why":"Une poulie idéale (sans frottement) ne change que la direction de la tension.","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["424 N","150 N","0 N","300 N"]},{"type":"mc","topic":"Équilibre d’un point matériel","q":"La force que l’axe de cette poulie doit fournir vaut…","ok":0,"why":"Deux tractions de 300 N à 90° : √2 × 300 = 424 N","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["424 N à 45°","300 N","600 N","0 N"]},{"type":"mc","topic":"Équilibre d’un point matériel","q":"Un problème de point matériel en 3D avec trois tensions de câble inconnues nécessite…","ok":1,"why":"Trois équations pour trois inconnues.","src":"https://engineeringstatics.org/ch3-3d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.5","opts":["quatre équations","ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0 et ΣF<sub>z</sub> = 0","une équation des moments","seulement ΣF<sub>z</sub> = 0"]},{"type":"mc","topic":"Équilibre d’un point matériel","q":"Le câble AB va de A = (0, 0, 0) à B = (3, 0, 4) m. Le vecteur unitaire de A vers B est…","ok":2,"why":"|AB| = 5 m ; divisez chaque composante par 5.","src":"https://engineeringstatics.org/ch3-3d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.5","opts":["(0,75, 0, 1)","(0,43, 0, 0,57)","(0,6, 0, 0,8)","(3, 0, 4)"]},{"type":"tf","topic":"Équilibre d’un point matériel","q":"Pour un point matériel, une équation des moments n’est pas nécessaire.","ok":true,"why":"Toutes les forces passent par un même point, elles ne produisent donc aucun moment autour de lui.","src":"https://engineeringstatics.org/ch3-1d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.2"},{"type":"mc","topic":"Équilibre d’un point matériel","q":"Un panneau de 200 N est suspendu à un câble horizontal et à un câble à 45°. La tension du câble à 45° vaut…","ok":0,"why":"Seul le câble à 45° porte le poids : T sin 45° = 200, T = 283 N (et le câble horizontal porte 200 N).","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["283 N","200 N","141 N","400 N"]},{"type":"mc","topic":"Équilibre d’un point matériel","q":"Les équipes de levage gardent des élingues très inclinées surtout parce que…","ok":1,"why":"T = W/(2 sin θ) augmente vite quand θ devient petit.","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["les élingues plates ne peuvent porter aucune charge","des élingues plus plates subissent des tensions bien plus grandes","les élingues inclinées sont plus légères","le poids change avec l’angle"]}],"cards":[{"f":"Point matériel","b":"Toutes les forces se rencontrent en un point ; seul ΣF = 0."},{"f":"Diagramme des forces","b":"Le corps isolé avec toutes les forces extérieures qui s’exercent sur lui."},{"f":"Câble","b":"Tire uniquement selon sa propre direction."},{"f":"Poulie idéale","b":"Même tension des deux côtés."},{"f":"Ressort","b":"F = kδ."},{"f":"Réponse négative","b":"La direction supposée était fausse."},{"f":"Équilibre d’un point matériel","b":"ΣF = 0"},{"f":"Équations en 2D","b":"ΣF<sub>x</sub> = 0,  ΣF<sub>y</sub> = 0"},{"f":"Équations en 3D","b":"ΣF<sub>x</sub> = ΣF<sub>y</sub> = ΣF<sub>z</sub> = 0"},{"f":"Sens de la tension","b":"Toujours en tirant loin du corps, le long du câble"},{"f":"Plan incliné lisse","b":"N = W cos θ, force le long de la pente W sin θ"},{"f":"Levage symétrique à deux câbles","b":"T = W/(2 sin θ)"},{"f":"Poulie idéale : les tensions","b":"Même tension des deux côtés ; elle ne fait que dévier la corde"},{"f":"Ressort linéaire","b":"F = kx"},{"f":"Polygone des forces","b":"Des forces en équilibre se referment bout à bout"},{"f":"Règle des trois forces","b":"Trois forces en équilibre concourent en un point (ou sont parallèles)"},{"f":"Vecteur unitaire le long d’un câble","b":"û = r/|r|"},{"f":"Théorème de Lami","b":"F₁/sin α = F₂/sin β = F₃/sin γ (angles opposés)"},{"f":"Équilibre et mouvement","b":"Accélération nulle : au repos ou à vitesse constante"},{"f":"Nombre d’inconnues","b":"2 équations en 2D et 3 en 3D pour un point matériel"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "En 3D, un point matériel à l’équilibre donne combien d’équations indépendantes ?",
+      "opts": [
+        "3",
+        "1",
+        "6",
+        "2"
+      ],
+      "ok": 0,
+      "why": "ΣF<sub>x</sub> = ΣF<sub>y</sub> = ΣF<sub>z</sub> = 0.",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "Un câble peut…",
+      "opts": [
+        "se tordre",
+        "pousser",
+        "tirer",
+        "pousser ou tirer"
+      ],
+      "ok": 2,
+      "why": "Les câbles ne travaillent qu’en traction.",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "Deux câbles retiennent un poids à 30° chacun. Les aplatir à 15° rend la tension…",
+      "opts": [
+        "nulle",
+        "plus grande",
+        "identique",
+        "plus faible"
+      ],
+      "ok": 1,
+      "why": "T = W/(2 sin θ).",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "La première étape de tout problème de statique est…",
+      "opts": [
+        "dessiner un diagramme du corps libre",
+        "remplacer les symboles par les valeurs numériques",
+        "calculer les moments",
+        "faire une estimation au hasard"
+      ],
+      "ok": 0,
+      "why": "Le DCL montre ce qu’il faut sommer.",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "Une lampe de 100 N est suspendue à un câble gauche à 30° au-dessus de l’horizontale et à un câble droit à 60°. Quelle est la tension du câble droit ?",
+      "ok": 3,
+      "why": "T<sub>B</sub> = 1,732 × 50,0 = 86,6 N",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "100 N",
+        "57,7 N",
+        "50,0 N",
+        "86,6 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "Une charge de 500 kg est suspendue à deux câbles symétriques, chacun à 45° au-dessus de l’horizontale. Chaque tension vaut…",
+      "ok": 3,
+      "why": "T = W/(2 sin 45°) = 4 905/(2 sin 45°) ≈ 3 468 N.",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "2 453 N",
+        "4 905 N",
+        "6 937 N",
+        "3 468 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "Une charge de 500 kg est suspendue à deux câbles symétriques, chacun à 30° au-dessus de l’horizontale. Quelle est la tension de chaque câble ?",
+      "ok": 1,
+      "why": "T = 4 905/(2 × 0,5) = 4 905 N",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "3 468 N",
+        "4 905 N",
+        "2 833 N",
+        "9 810 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "Une caisse de 20 kg sur une rampe lisse à 30° est retenue par une corde parallèle à la rampe. La tension de la corde vaut…",
+      "ok": 2,
+      "why": "T = mg sin 30° = 196,2 × 0,5",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "196,2 N",
+        "113,3 N",
+        "98,1 N",
+        "169,9 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "Quel mouvement est compatible avec l’équilibre d’un point matériel ?",
+      "ok": 3,
+      "why": "Une résultante nulle implique une accélération nulle ; la vitesse peut être constante et non nulle.",
+      "src": "https://engineeringstatics.org/ch3-intro.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.1",
+      "opts": [
+        "Une vitesse croissante en ligne droite",
+        "Une vitesse décroissante en ligne droite",
+        "Une vitesse de norme constante sur une trajectoire circulaire",
+        "Une vitesse constante en ligne droite"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "Un ressort de raideur k = 2 000 N/m retient une charge de 400 N. Il s’allonge de…",
+      "ok": 1,
+      "why": "x = F/k = 400/2 000",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "2 m",
+        "0,2 m",
+        "800 m",
+        "5 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "Dans un diagramme du corps libre, on dessine…",
+      "ok": 1,
+      "why": "Isolez le corps ; ne montrez que ce qui agit sur lui, connu ou inconnu.",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "toutes les forces du problème",
+        "uniquement les forces agissant sur le corps étudié",
+        "les forces que le corps exerce sur les autres",
+        "uniquement les forces connues"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "Trois forces non colinéaires en équilibre, tracées bout à bout, forment…",
+      "ok": 0,
+      "why": "Leur somme est nulle, donc le chemin revient à son point de départ.",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "un triangle fermé",
+        "toujours un angle droit",
+        "une droite",
+        "une ligne brisée ouverte"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "Un câble de masse négligeable est modélisé en traction, mais l’équilibre exige T = −200 N. Qu’en déduit-on ?",
+      "ok": 1,
+      "why": "La force calculée est de sens opposé à la seule force que le câble puisse exercer. Vérifiez le modèle ou la géométrie des appuis.",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "Le câble est tendu à 200 N quel que soit le signe",
+        "Un câble tendu dans cette configuration ne peut pas fournir la force nécessaire",
+        "Il suffit d’inverser la flèche du câble sans modifier le modèle physique",
+        "Le câble exerce une compression de 200 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "Une poulie lisse fait tourner une corde de 90°. Si un côté porte 300 N, l’autre porte…",
+      "ok": 2,
+      "why": "Une poulie idéale (sans frottement) ne change que la direction de la tension.",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "150 N",
+        "0 N",
+        "300 N",
+        "424 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "Deux brins, l’un horizontal et l’autre vertical, tirent à angle droit sur une poulie lisse, chacun à 300 N. En négligeant le poids de la poulie, donnez la norme de la réaction d’équilibre de l’axe et son angle avec l’horizontale.",
+      "ok": 0,
+      "why": "Deux tractions de 300 N à 90° : √2 × 300 = 424 N",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "424 N à 45°",
+        "600 N",
+        "300 N",
+        "0 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "Si les directions de trois câbles sont linéairement indépendantes, quelles équations déterminent les tensions qui maintiennent un point matériel dans l’espace ?",
+      "ok": 0,
+      "why": "Trois équations pour trois inconnues.",
+      "src": "https://engineeringstatics.org/ch3-3d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.5",
+      "opts": [
+        "ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0 et ΣF<sub>z</sub> = 0",
+        "une équation de moments",
+        "quatre équations",
+        "seulement ΣF<sub>z</sub> = 0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "Le câble AB va de A = (0, 0, 0) à B = (3, 0, 4) m. Le vecteur unitaire de A vers B est…",
+      "ok": 3,
+      "why": "|AB| = 5 m ; divisez chaque composante par 5.",
+      "src": "https://engineeringstatics.org/ch3-3d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.5",
+      "opts": [
+        "(0,43 ; 0 ; 0,57)",
+        "(3, 0, 4)",
+        "(0,75 ; 0 ; 1)",
+        "(0,6 ; 0 ; 0,8)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "Pourquoi est-il inutile d’ajouter une équation de moments pour l’équilibre d’un point matériel ?",
+      "ok": 3,
+      "why": "Toutes les forces passent par un même point, elles ne produisent donc aucun moment autour de lui.",
+      "src": "https://engineeringstatics.org/ch3-1d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.2",
+      "opts": [
+        "Toutes les forces appliquées sont égales",
+        "Toutes les forces sont verticales",
+        "L’équilibre des forces demande un couple non nul",
+        "Toutes les forces appliquées passent par le point matériel"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "Un panneau de 200 N est suspendu à un câble horizontal et à un câble à 45°. La tension du câble à 45° vaut…",
+      "ok": 2,
+      "why": "Seul le câble à 45° porte le poids : T sin 45° = 200, T = 283 N (et le câble horizontal porte 200 N).",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "400 N",
+        "141 N",
+        "283 N",
+        "200 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un point matériel",
+      "q": "Les équipes de levage gardent des élingues très inclinées surtout parce que…",
+      "ok": 2,
+      "why": "T = W/(2 sin θ) augmente vite quand θ devient petit.",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "le poids varie avec l’angle",
+        "des élingues horizontales ne peuvent porter aucune charge",
+        "des élingues moins inclinées subissent des tensions bien plus grandes",
+        "les élingues très inclinées sont plus légères"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Point matériel",
+      "b": "Toutes les forces se rencontrent en un point ; seul ΣF = 0."
+    },
+    {
+      "f": "Diagramme des forces",
+      "b": "Le corps isolé avec toutes les forces extérieures qui s’exercent sur lui."
+    },
+    {
+      "f": "Câble",
+      "b": "Tire uniquement selon sa propre direction."
+    },
+    {
+      "f": "Modèle de tension d’un câble",
+      "b": "Un câble de masse négligeable tire selon sa tangente. Ne le modélisez jamais en compression."
+    },
+    {
+      "f": "Hypothèses d’une poulie idéale",
+      "b": "Une corde de masse négligeable et une poulie sans frottement donnent des tensions égales de part et d’autre."
+    },
+    {
+      "f": "Précharge d’un ressort",
+      "b": "Une force initiale peut exister dans le ressort avant le déplacement supplémentaire étudié."
+    },
+    {
+      "f": "Équilibre d’un point matériel",
+      "b": "ΣF = 0"
+    },
+    {
+      "f": "Équilibre horizontal d’un point matériel",
+      "b": "Choisissez les axes de sorte qu’une équation isole une inconnue de direction connue."
+    },
+    {
+      "f": "Inconnues d’un point matériel à l’équilibre",
+      "b": "On dispose d’une seule équation indépendante de résultante par dimension spatiale."
+    },
+    {
+      "f": "Attache idéale d’un câble",
+      "b": "Au point d’attache, la force est dirigée vers l’extérieur du corps, suivant le câble tendu."
+    },
+    {
+      "f": "Plan incliné lisse",
+      "b": "N = W cos θ, force le long de la pente W sin θ"
+    },
+    {
+      "f": "Levage symétrique à deux câbles",
+      "b": "T = W/(2 sin θ)"
+    },
+    {
+      "f": "Poulie idéale : les tensions",
+      "b": "Même tension des deux côtés ; elle ne fait que dévier la corde"
+    },
+    {
+      "f": "Ressort linéaire",
+      "b": "F = kx"
+    },
+    {
+      "f": "Charge sur l’axe d’une poulie",
+      "b": "Calculez la résultante des forces exercées par la corde sur la poulie. Si l’on néglige les autres charges, la réaction d’équilibre lui est opposée."
+    },
+    {
+      "f": "Règle des trois forces",
+      "b": "Trois forces en équilibre concourent en un point (ou sont parallèles)"
+    },
+    {
+      "f": "Vecteur unitaire le long d’un câble",
+      "b": "û = r/|r|"
+    },
+    {
+      "f": "Théorème de Lami",
+      "b": "F₁/sin α = F₂/sin β = F₃/sin γ (angles opposés)"
+    },
+    {
+      "f": "Équilibre et mouvement",
+      "b": "Accélération nulle : au repos ou à vitesse constante"
+    },
+    {
+      "f": "Point matériel avec réactions surabondantes",
+      "b": "S’il y a plus de normes de force inconnues que d’équations indépendantes, il faut généralement des informations supplémentaires de compatibilité ou une loi de comportement."
+    }
+  ]
+}

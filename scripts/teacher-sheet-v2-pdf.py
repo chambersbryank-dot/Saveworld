@@ -52,6 +52,11 @@ def lang_of(d): return 'ar' if d.get('lang') == 'ar' else 'en'
 CSS_TES_EN = ("""
 @font-face{font-family:SPMath;src:url("@K@KaTeX_Main-Regular.woff2") format("woff2");unicode-range:U+2190-21FF,U+2200-22FF,U+2300-23FF,U+25A0-25FF}
 html body.pranjay.soln-page .teacher-box,html body.pranjay.soln-page .teacher-box *{font-family:SPMont,SPMath,serif !important}
+/* Dec 18, 2026 (owner review): slightly tighter Sources list and review-log table, and the review log is never split across pages */
+html body.pranjay.soln-page .teacher-box .ts-sources{line-height:1.28;margin:.2rem 0 .35rem}
+html body.pranjay.soln-page .teacher-box .ts-sources li{margin:.08rem 0;padding:0 .3rem}
+html body.pranjay.soln-page .teacher-box .ts-review{break-inside:avoid}
+html body.pranjay.soln-page .teacher-box .ts-review td,html body.pranjay.soln-page .teacher-box .ts-review th{padding-top:.18rem;padding-bottom:.18rem;line-height:1.3}
 """).replace('@K@', 'file://' + os.getcwd() + '/assets/vendor/katex/fonts/')
 FOOT_OK = {'ar': r'\+(NotoNaskhArabic|Montserrat|KaTeX_Main)', 'en': r'\+(Montserrat|KaTeX_Main)'}
 def check_pdf(out, d, variant='tes'):

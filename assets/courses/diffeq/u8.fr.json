@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "À quelle quantité l’erreur globale de la méthode d’Euler est-elle proportionnelle ?",
+      "opts": [
+        "h",
+        "h²",
+        "h⁴",
+        "1/h"
+      ],
+      "ok": 0,
+      "why": "La méthode est d’ordre un.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "Quel est l’ordre de RK4 ?",
+      "opts": [
+        "1",
+        "2",
+        "4",
+        "8"
+      ],
+      "ok": 2,
+      "why": "L’erreur est proportionnelle à h⁴.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems"
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "Quelle serait approximativement la température moyenne de la Terre sans effet de serre ?",
+      "opts": [
+        "288 K",
+        "255 K",
+        "273 K",
+        "300 K"
+      ],
+      "ok": 1,
+      "why": "σT⁴ = 241 W/m².",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "Par quel facteur l’erreur de RK4 diminue-t-elle approximativement si l’on divise h par deux ?",
+      "opts": [
+        "2",
+        "4",
+        "16",
+        "32"
+      ],
+      "ok": 2,
+      "why": "2⁴.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems"
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "Avec y′ = t+y, y(0)=2 et h=0.25, quelle est la première valeur obtenue par la méthode d’Euler explicite ?",
+      "ok": 3,
+      "why": "La pente initiale vaut 2, donc l’incrément vaut 0.25·2 = 0.5.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "2.25",
+        "2.5625",
+        "3",
+        "2.5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "Pour y′ = −2y, y(0)=5 et h=0.2, que donne Euler explicite en t=0.4 ?",
+      "ok": 1,
+      "why": "Chaque pas multiplie la valeur courante par 1−2(0.2)=0.6 ; après deux pas, on obtient 5(0.6)²=1.8.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "3",
+        "1.8",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "De t=1 à t=2.5 sur un maillage uniforme de pas h=0.25, combien d’itérations faut-il ?",
+      "ok": 3,
+      "why": "Le temps écoulé est de 1.5 ; chacun des six pas ajoute 0.25.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "5",
+        "7",
+        "10",
+        "6"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "Pour y′ = 3 et y(0)=−2, quelle valeur calculée par Euler est exacte sur le maillage, en négligeant l’arrondi ?",
+      "ok": 0,
+      "why": "Une dérivée constante donne une variation affine exacte sur chaque intervalle.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "Toutes les valeurs du maillage",
+        "Seulement la valeur initiale",
+        "Seulement la première itération",
+        "Seulement les itérations de rang pair"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "Pour y′ = t et t₀ = 2, quelle pente Euler explicite utilise-t-il au premier pas ?",
+      "ok": 0,
+      "why": "Euler explicite évalue f au début du pas.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "2",
+        "2+h",
+        "2+h/2",
+        "h"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "Avec la méthode d’Euler améliorée pour y′ = y, y(0)=1, h=0.2, que vaut y₁ ?",
+      "ok": 1,
+      "why": "Les deux pentes valent 1 et 1.2. Multipliez leur moyenne, 1.1, par 0.2, puis ajoutez 1.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems",
+      "opts": [
+        "1.40",
+        "1.22",
+        "1.20",
+        "1.24"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "Quel état utilise-t-on pour calculer la deuxième pente dans la méthode d’Euler améliorée ?",
+      "ok": 2,
+      "why": "Le prédicteur explicite fournit l’état en fin de pas avant la correction.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems",
+      "opts": [
+        "L’état de départ évalué au temps final du pas",
+        "La solution exacte au milieu du pas",
+        "L’état prédit à la fin du pas",
+        "L’état corrigé à la fin du pas"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "Dans la méthode RK4 classique, à quelles étapes le poids 2 est-il attribué lorsque le facteur commun est h/6 ?",
+      "ok": 3,
+      "why": "Les quatre poids des pentes valent 1, 2, 2 et 1.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems",
+      "opts": [
+        "À la première et à la deuxième",
+        "À la troisième et à la quatrième",
+        "À la première et à la quatrième",
+        "À la deuxième et à la troisième"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "Pourquoi les deux pentes évaluées au milieu du pas dans RK4 sont-elles généralement différentes ?",
+      "ok": 0,
+      "why": "L’instant du milieu du pas est le même, mais l’état estimé est calculé à partir d’une autre pente.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems",
+      "opts": [
+        "Les états d’essai diffèrent",
+        "Les instants d’évaluation diffèrent",
+        "Elles utilisent deux équations sans rapport",
+        "Le deuxième milieu est toujours hors de l’intervalle"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "Quelle est la valeur absolue de l’erreur globale en un instant donné du maillage ?",
+      "ok": 1,
+      "why": "L’erreur globale compare à la solution exacte le résultat de toute la suite des approximations.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "La variation du second membre de l’équation depuis le dernier pas",
+        "La distance entre la solution exacte et l’approximation numérique obtenue après tous les pas",
+        "La différence entre les deux dernières valeurs numériques",
+        "Uniquement l’erreur de la première itération"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "En régime asymptotique et pour une solution suffisamment régulière, que devient une erreur globale d’ordre deux quand on divise h par trois ?",
+      "ok": 2,
+      "why": "Le terme dominant de l’erreur est proportionnel à h², et (1/3)²=1/9.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems",
+      "opts": [
+        "Elle est environ divisée par 27",
+        "Elle est environ multipliée par trois",
+        "Elle est environ divisée par neuf",
+        "Elle est environ divisée par trois"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "Quel pas donne un facteur de décroissance positif ou nul et strictement inférieur à un pour Euler explicite appliqué à y′ = −4y ?",
+      "ok": 3,
+      "why": "Le facteur par pas est 1−4h. Seul h=0.2 donne une valeur dans [0,1).",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "h=0.3",
+        "h=0.5",
+        "h=1",
+        "h=0.2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "Pour y′ = −2y avec h=0.75, que produit Euler explicite à partir d’une valeur initiale positive ?",
+      "ok": 0,
+      "why": "Le facteur par pas vaut 1−2(0.75)=−0.5 : il est négatif et de valeur absolue inférieure à un.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "Des signes alternés et des valeurs absolues décroissantes",
+        "Des valeurs positives et décroissantes",
+        "Des signes alternés et des valeurs absolues croissantes",
+        "Une suite constante"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "Pour étudier l’effet du raffinement du pas à partir de deux températures calculées en fin de simulation, quelle comparaison a un sens ?",
+      "ok": 1,
+      "why": "Pour isoler l’effet du pas, conservez le modèle, les données initiales et le temps final.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "Paramètres du modèle différents et même pas",
+        "Même modèle et même temps final, avec des pas différents",
+        "Même nombre d’itérations et temps finaux différents",
+        "Températures initiales différentes et même méthode"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "Dans θ′ = −θ/(4 heures), quelle est l’unité des pentes si θ est une anomalie de température en °C ?",
+      "ok": 2,
+      "why": "La dérivée temporelle d’une anomalie de température s’exprime en unités de température par unité de temps.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "°C² par heure",
+        "Sans dimension",
+        "°C par heure",
+        "Heures par °C"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Méthodes numériques",
+      "q": "Deux valeurs du pas donnent des résultats presque égaux dans un modèle simplifié de température. Qu’est-ce que cela établit à lui seul ?",
+      "ok": 3,
+      "why": "L’accord numérique est un contrôle de discrétisation. Il ne garantit pas que l’équation différentielle ou ses données soient réalistes.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "Le modèle représente exactement la réalité physique",
+        "Tous les paramètres d’entrée sont connus avec précision",
+        "L’erreur numérique est nulle à chaque point intermédiaire",
+        "Un accord lors de ce raffinement, mais pas un accord avec les observations"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Méthode d’Euler explicite",
+      "b": "y + h f."
+    },
+    {
+      "f": "Méthode d’Euler améliorée",
+      "b": "Moyenne de deux pentes ; ordre 2."
+    },
+    {
+      "f": "Méthode RK4",
+      "b": "Quatre pentes ; ordre 4."
+    },
+    {
+      "f": "Pas de temps",
+      "b": "h ; tester la convergence en divisant le pas par deux."
+    },
+    {
+      "f": "Modèle de bilan énergétique",
+      "b": "C T′ = S(1 − α) − εσT⁴."
+    },
+    {
+      "f": "Échelle de temps climatique",
+      "b": "τ = C/λ."
+    },
+    {
+      "f": "Indice du point de maillage",
+      "b": "L’entier n repère le temps tₙ et l’état approché associé yₙ."
+    },
+    {
+      "f": "Produit de la pente par h",
+      "b": "Une dérivée multipliée par un pas de temps a la même unité que la variation d’état."
+    },
+    {
+      "f": "Prédiction dans la méthode d’Euler améliorée",
+      "b": "Valeur d’essai de fin de pas obtenue par Euler explicite, utilisée pour calculer la deuxième pente."
+    },
+    {
+      "f": "Correction dans la méthode d’Euler améliorée",
+      "b": "Mise à jour à partir de l’état initial du pas en utilisant la moyenne des pentes initiale et prédite en fin de pas."
+    },
+    {
+      "f": "Deux évaluations intermédiaires de RK4",
+      "b": "Les deux pentes intermédiaires sont évaluées au même instant, mais généralement pour des états d’essai différents."
+    },
+    {
+      "f": "Comparaison au temps final lors d’un raffinement",
+      "b": "Comparer les approximations au même instant physique, avec le même état initial et le même modèle."
+    },
+    {
+      "f": "Erreur de troncature locale",
+      "b": "Écart introduit par un pas effectué en arithmétique exacte à partir de la valeur exacte."
+    },
+    {
+      "f": "Erreur numérique globale",
+      "b": "Écart entre l’état approché obtenu après les pas successifs et la solution exacte en un instant donné du maillage."
+    },
+    {
+      "f": "Ordre asymptotique d’une méthode",
+      "b": "Si le pas est assez petit et la solution suffisamment régulière, le terme dominant de l’erreur globale évolue comme h élevé à la puissance correspondant à l’ordre annoncé."
+    },
+    {
+      "f": "Facteur de décroissance d’Euler",
+      "b": "Pour y′ = −ay avec a constant, un pas d’Euler explicite multiplie l’état par 1−ah."
+    },
+    {
+      "f": "Décroissance numérique alternée",
+      "b": "Un facteur de pas négatif de valeur absolue inférieure à un entraîne une alternance des signes et une décroissance des valeurs absolues."
+    },
+    {
+      "f": "Erreur de modèle et erreur de discrétisation",
+      "b": "Même une intégration exacte ne corrige pas un modèle qui omet des phénomènes physiques importants."
+    },
+    {
+      "f": "Prévention des arrondis prématurés",
+      "b": "Conserver des chiffres supplémentaires pendant le calcul afin que les arrondis ne masquent pas la convergence lors du raffinement."
+    },
+    {
+      "f": "Vérification de l’équilibre d’un bilan énergétique",
+      "b": "À température constante, les débits d’énergie entrants et sortants se compensent."
+    }
+  ]
+}

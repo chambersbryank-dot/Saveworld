@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Secondo il teorema del rango e della nullità, a che cosa è uguale r + dim N(A)?",
+      "opts": [
+        "m",
+        "n",
+        "m + n",
+        "r"
+      ],
+      "ok": 1,
+      "why": "Numero di colonne.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Ax = b è risolubile se e solo se b appartiene a…",
+      "opts": [
+        "N(A)",
+        "C(A)",
+        "N(Aᵀ)",
+        "C(Aᵀ)"
+      ],
+      "ok": 1,
+      "why": "b deve essere una combinazione delle colonne.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Il nucleo è ortogonale a…",
+      "opts": [
+        "allo spazio delle colonne",
+        "lo spazio delle righe",
+        "b",
+        "il nucleo sinistro"
+      ],
+      "ok": 1,
+      "why": "Ogni riga per x dà 0.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Quanti vettori contiene una base di ℝ³?",
+      "opts": [
+        "2",
+        "3",
+        "4",
+        "un numero qualsiasi"
+      ],
+      "ok": 1,
+      "why": "Dimensione 3.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Quale insieme è un sottospazio di ℝ²?",
+      "ok": 2,
+      "why": "L’asse x contiene lo zero ed è chiuso rispetto alla somma e alla moltiplicazione per uno scalare.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "{(x, y) : x² + y² = 1}",
+        "{(x, y) : x > 0}",
+        "{(x, 0) : x reale}",
+        "{(x, 1) : x reale}"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Quale condizione basta a dimostrare che un insieme non è un sottospazio vettoriale?",
+      "ok": 3,
+      "why": "Ogni sottospazio vettoriale contiene l’elemento neutro della somma.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "Contiene soltanto il vettore nullo",
+        "Ha più di un vettore",
+        "Contiene un vettore con una coordinata negativa",
+        "Non contiene zero"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Una matrice 3 × 5 ha rango 2. Qual è la dimensione dello spazio delle righe?",
+      "ok": 0,
+      "why": "Lo spazio delle righe e lo spazio delle colonne hanno entrambi dimensione uguale al rango.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "2",
+        "3",
+        "5",
+        "1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Una matrice 3 × 5 ha rango 2. Qual è la dimensione del nucleo della sua trasposta?",
+      "ok": 0,
+      "why": "Aᵀ ha dominio ℝ³ e rango 2.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "In quale spazio è contenuto il nucleo di una matrice 2 × 7?",
+      "ok": 2,
+      "why": "I vettori del nucleo appartengono al dominio e hanno una componente per colonna.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "ℝ⁹",
+        "ℝ⁵",
+        "ℝ⁷",
+        "ℝ²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Una matrice 2 × 4 ha rango pieno per righe. Qual è la sua nullità?",
+      "ok": 3,
+      "why": "Il suo rango è 2, quindi la nullità è 4 − 2.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "0",
+        "4",
+        "6",
+        "2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Quale elenco di vettori è una base di ℝ²?",
+      "ok": 3,
+      "why": "I vettori (1, 0) e (1, 1) sono linearmente indipendenti e quindi generano il piano.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "(1, 0), (2, 0)",
+        "Solo (1, 1)",
+        "(1, 0), (0, 1), (1, 1)",
+        "(1, 0), (1, 1)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Quali vettori sono indipendenti?",
+      "ok": 0,
+      "why": "Né (1, 1, 0) né (1, 0, 1) è multiplo scalare dell’altro.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "(1, 1, 0) e (1, 0, 1)",
+        "(1, 2, 3) e (−2, −4, −6)",
+        "(0, 0, 0) e (0, 1, 0)",
+        "(1, 0, 0) e (1, 0, 0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Qual è il rango di una matrice le cui righe sono tutte multipli di una stessa riga non nulla?",
+      "ok": 2,
+      "why": "Lo spazio delle righe è la retta generata da quella riga.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "Il numero delle sue colonne",
+        "Il numero delle sue righe",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Come si trova una base dello spazio delle colonne dopo la riduzione per righe?",
+      "ok": 2,
+      "why": "Le operazioni di riga individuano le colonne indipendenti, ma possono cambiare lo spazio delle colonne iniziale.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "Prendere le righe nulle della forma ridotta",
+        "Selezionare le colonne senza pivot della matrice iniziale",
+        "Selezionare le colonne della matrice iniziale corrispondenti ai pivot",
+        "Prendere tutte le colonne della forma ridotta"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Due soluzioni x e y soddisfano Ax = Ay = b. A quale spazio deve appartenere x − y?",
+      "ok": 3,
+      "why": "A(x − y) = b − b = 0.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "In C(A)",
+        "Soltanto in C(Aᵀ)",
+        "Al di fuori di N(A)",
+        "In N(A)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Qual è il nucleo della matrice riga [1, 0, 1]?",
+      "ok": 0,
+      "why": "L’equazione che lo definisce è x + z = 0; y è libera.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "Tutti i vettori (−t, s, t) per s e t reali",
+        "Solo (1, 0, 1)",
+        "Tutto ℝ³",
+        "Tutti i vettori (t, s, t) per s e t reali"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Se C(A) = ℝᵐ, che cosa puoi dire di Ax = b?",
+      "ok": 1,
+      "why": "C(A) contiene tutti e soli i possibili secondi membri del sistema.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "La nullità è necessariamente uno",
+        "È risolubile per ogni b in ℝᵐ",
+        "La soluzione è sempre unica",
+        "È incompatibile per b non nullo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Quanti gradi di libertà ha una retta passante per l’origine?",
+      "ok": 2,
+      "why": "Basta un parametro scalare a determinare un punto sulla retta.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "Due",
+        "Tre",
+        "Una",
+        "Zero"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Quanto vale dim N(A) quando A ha 4 colonne e 4 pivot?",
+      "ok": 3,
+      "why": "Rango e nullità sommano a 4, quindi non ci sono direzioni libere.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "1",
+        "4",
+        "8",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Spazi vettoriali, sottospazi, indipendenza, base, rango e i quattro sottospazi fondamentali",
+      "q": "Qual è il complemento ortogonale di C(A) nel codominio?",
+      "ok": 0,
+      "why": "Essere ortogonale a tutte le colonne di A significa soddisfare Aᵀy = 0.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "N(Aᵀ)",
+        "N(A)",
+        "C(Aᵀ)",
+        "C(A)"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Sottospazio",
+      "b": "Contiene 0; chiuso rispetto a + e alla moltiplicazione per scalari."
+    },
+    {
+      "f": "Spazio delle colonne",
+      "b": "Tutti i vettori Ax."
+    },
+    {
+      "f": "Nucleo di una matrice",
+      "b": "Tutti i vettori x per cui Ax = 0."
+    },
+    {
+      "f": "Base",
+      "b": "Insieme generatore indipendente."
+    },
+    {
+      "f": "Rango",
+      "b": "Numero di pivot."
+    },
+    {
+      "f": "Teorema del rango e della nullità",
+      "b": "r + dim N(A) = n."
+    },
+    {
+      "f": "Spazio delle righe",
+      "b": "Il sottospazio generato dalle righe di A, considerato come sottospazio delle coordinate del dominio."
+    },
+    {
+      "f": "Nucleo della trasposta",
+      "b": "I vettori y che soddisfano Aᵀy = 0, perpendicolari a tutte le colonne di A."
+    },
+    {
+      "f": "Spazio ambiente",
+      "b": "Lo spazio vettoriale più ampio a cui appartengono i vettori considerati."
+    },
+    {
+      "f": "Coordinate rispetto a una base",
+      "b": "Gli scalari che moltiplicano i vettori della base per ottenere un vettore dato. Fissata la base, sono univoci."
+    },
+    {
+      "f": "Soluzione particolare",
+      "b": "Un vettore xₚ che soddisfa Axₚ = b quando il sistema è compatibile."
+    },
+    {
+      "f": "Insieme delle soluzioni di un sistema compatibile",
+      "b": "Somma di una soluzione particolare con un vettore qualsiasi del nucleo."
+    },
+    {
+      "f": "Ricavare una base dello spazio delle colonne",
+      "b": "Dopo la riduzione, individua gli indici dei pivot e prendi le colonne con quegli indici nella matrice iniziale."
+    },
+    {
+      "f": "Determinare una base del nucleo",
+      "b": "Poni ogni variabile libera a 1 a turno, fissando le altre variabili libere a 0; poi ricava le variabili con pivot."
+    },
+    {
+      "f": "Rango pieno per colonne",
+      "b": "Ogni colonna contiene un pivot, quindi il nucleo contiene soltanto il vettore nullo."
+    },
+    {
+      "f": "Rango pieno per righe",
+      "b": "Il numero dei pivot è uguale al numero delle righe, quindi si può ottenere qualsiasi vettore del codominio."
+    },
+    {
+      "f": "Complemento ortogonale dello spazio delle righe",
+      "b": "Il nucleo di A, nello spazio delle coordinate del suo dominio."
+    },
+    {
+      "f": "Vettore ridondante",
+      "b": "Un vettore che si può togliere dall’elenco dei generatori senza cambiare il sottospazio generato."
+    },
+    {
+      "f": "Dimensione dell’insieme affine delle soluzioni",
+      "b": "Numero delle direzioni libere indipendenti; traslare un sottospazio non cambia questo numero."
+    },
+    {
+      "f": "Uguaglianza del rango per righe e per colonne",
+      "b": "A e Aᵀ hanno lo stesso rango, anche se gli spazi a esse associati possono avere dimensioni diverse."
+    }
+  ]
+}
