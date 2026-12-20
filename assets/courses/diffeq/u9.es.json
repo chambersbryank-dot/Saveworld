@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "¿Cómo se atenúan los modos de orden superior en la ecuación del calor?",
+      "opts": [
+        "Más despacio",
+        "Más deprisa",
+        "No se atenúan",
+        "Linealmente"
+      ],
+      "ok": 1,
+      "why": "La tasa es proporcional a n².",
+      "src": "https://www.jirka.org/diffyqs/html/heateq_section.html",
+      "srcName": "Notes on Diffy Qs, 4.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "¿Qué términos tiene la serie de Fourier de una función impar?",
+      "opts": [
+        "Solo cosenos",
+        "Solo senos",
+        "Solo constantes",
+        "Solo exponenciales"
+      ],
+      "ok": 1,
+      "why": "La integral del producto de una función impar y una par se anula en un intervalo simétrico.",
+      "src": "https://www.jirka.org/diffyqs/html/ts_section.html",
+      "srcName": "Notes on Diffy Qs, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "¿Por qué factor cambia la profundidad de atenuación al duplicar el período de un ciclo de temperatura superficial?",
+      "opts": [
+        "2",
+        "√2",
+        "1/2",
+        "4"
+      ],
+      "ok": 1,
+      "why": "d ∝ 1/√ω.",
+      "src": "https://www.jirka.org/diffyqs/html/heateq_section.html",
+      "srcName": "Notes on Diffy Qs, 4.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "¿Cuánto vale b₁ para la onda cuadrada?",
+      "opts": [
+        "1",
+        "4/π",
+        "2/π",
+        "π/4"
+      ],
+      "ok": 1,
+      "why": "4/(1·π).",
+      "src": "https://www.jirka.org/diffyqs/html/ts_section.html",
+      "srcName": "Notes on Diffy Qs, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "Si y(x)=Σₙ aₙxⁿ, ¿cuál es el coeficiente constante de y″?",
+      "ok": 2,
+      "why": "Al derivar dos veces a₂x² se obtiene la constante 2a₂; los términos de potencias mayores siguen sin ser constantes.",
+      "src": "https://www.jirka.org/diffyqs/html/powerseries_section.html",
+      "srcName": "Notes on Diffy Qs, 7.1",
+      "opts": [
+        "a₀",
+        "2a₁",
+        "2a₂",
+        "a₂"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "¿Qué recurrencia para n≥0 resulta al sustituir y=Σₙ aₙxⁿ en y″=y?",
+      "ok": 3,
+      "why": "El coeficiente de xⁿ en el primer miembro es (n+2)(n+1)aₙ₊₂.",
+      "src": "https://www.jirka.org/diffyqs/html/seriessols_section.html",
+      "srcName": "Notes on Diffy Qs, 7.2",
+      "opts": [
+        "aₙ₊₁ = aₙ/(n+1)",
+        "aₙ₊₂ = (n+2)aₙ",
+        "aₙ₊₂ = −aₙ/(n+1)",
+        "aₙ₊₂ = aₙ/[(n+2)(n+1)]"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "Para y″=−y, con y(0)=1 e y′(0)=0, ¿cuál es el coeficiente de x⁴?",
+      "ok": 0,
+      "why": "La recurrencia da a₂=−1/2 y a₄=−a₂/12=1/24.",
+      "src": "https://www.jirka.org/diffyqs/html/seriessols_section.html",
+      "srcName": "Notes on Diffy Qs, 7.2",
+      "opts": [
+        "1/24",
+        "−1/24",
+        "1/12",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "Para una solución en serie de potencias centrada en cero, ¿qué coeficientes determinan directamente y(0)=2 e y′(0)=−3?",
+      "ok": 0,
+      "why": "Al evaluar y y su derivada en cero quedan el coeficiente constante y el lineal, respectivamente.",
+      "src": "https://www.jirka.org/diffyqs/html/seriessols_section.html",
+      "srcName": "Notes on Diffy Qs, 7.2",
+      "opts": [
+        "a₀=2 y a₁=−3",
+        "a₁=2 y a₂=−3",
+        "a₀=−3 y a₁=2",
+        "a₀=2 y a₂=−3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "¿Qué expresión reindexa correctamente la suma Σ de n=1 a infinito de n aₙxⁿ⁻¹ como serie que empieza en n=0?",
+      "ok": 2,
+      "why": "El índice anterior es una unidad mayor que el nuevo; sustitúyelo en todos los términos.",
+      "src": "https://www.jirka.org/diffyqs/html/powerseries_section.html",
+      "srcName": "Notes on Diffy Qs, 7.1",
+      "opts": [
+        "Σ desde n=0 de (n+1)aₙxⁿ",
+        "Σ desde n=0 de n aₙ₊₁xⁿ",
+        "Σ desde n=0 de (n+1)aₙ₊₁xⁿ",
+        "Σ desde n=0 de n aₙxⁿ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "¿En cuál de estos intervalos está garantizada la derivación término a término de una serie de potencias centrada en cero y de radio 2?",
+      "ok": 3,
+      "why": "Se puede derivar término a término para |x| < 2. De los intervalos indicados, solo −1 < x < 1 está contenido por completo en él.",
+      "src": "https://www.jirka.org/diffyqs/html/powerseries_section.html",
+      "srcName": "Notes on Diffy Qs, 7.1",
+      "opts": [
+        "−3 < x < 3",
+        "2 < x < 3",
+        "Todos los x reales",
+        "−1 < x < 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "En [−π,π], ¿cuánto vale la integral de sin x cos x?",
+      "ok": 3,
+      "why": "Su producto es impar, así que la integral se anula en el intervalo simétrico.",
+      "src": "https://www.jirka.org/diffyqs/html/ts_section.html",
+      "srcName": "Notes on Diffy Qs, 4.2",
+      "opts": [
+        "π",
+        "π/2",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "Si el perfil periódico es f(x)=4 cos(3x)−sin(2x), con período 2π, ¿qué coeficiente de seno es no nulo?",
+      "ok": 0,
+      "why": "El único término de seno de esta representación es −sin(2x).",
+      "src": "https://www.jirka.org/diffyqs/html/ts_section.html",
+      "srcName": "Notes on Diffy Qs, 4.2",
+      "opts": [
+        "b₂=−1",
+        "b₃=4",
+        "b₂=1",
+        "b₁=−1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "Si el perfil es constante, f(x)=3, en un período 2π, ¿cuánto vale a₀ al escribir el término constante como a₀/2?",
+      "ok": 2,
+      "why": "La serie tiene un único término constante, a₀/2=3.",
+      "src": "https://www.jirka.org/diffyqs/html/ts_section.html",
+      "srcName": "Notes on Diffy Qs, 4.2",
+      "opts": [
+        "0",
+        "3/2",
+        "6",
+        "3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "Para un perfil par en un período simétrico, ¿qué ocurre con los integrandos de los coeficientes de seno?",
+      "ok": 2,
+      "why": "El producto de un perfil par y un seno impar es impar.",
+      "src": "https://www.jirka.org/diffyqs/html/ts_section.html",
+      "srcName": "Notes on Diffy Qs, 4.2",
+      "opts": [
+        "Coinciden con los integrandos de los coeficientes de coseno.",
+        "Solo determinan a₀.",
+        "Son impares y sus integrales se anulan.",
+        "Son pares y todas sus integrales son distintas de cero."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "En un salto con límites laterales 2 y 6, ¿a qué valor converge la serie de Fourier bajo las hipótesis usuales de regularidad a trozos?",
+      "ok": 3,
+      "why": "El límite es la media de los límites laterales, no necesariamente el valor asignado en el salto.",
+      "src": "https://www.jirka.org/diffyqs/html/moreonfourier_section.html",
+      "srcName": "Notes on Diffy Qs, 4.3",
+      "opts": [
+        "2",
+        "6",
+        "0",
+        "4"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "Para el problema del calor con extremos a temperatura nula, ¿qué perfil es un único modo en (0,L)?",
+      "ok": 0,
+      "why": "El perfil sin(3πx/L) se anula en x=0 y en x=L y tiene número de modo entero.",
+      "src": "https://www.jirka.org/diffyqs/html/heateq_section.html",
+      "srcName": "Notes on Diffy Qs, 4.6",
+      "opts": [
+        "sin(3πx/L)",
+        "cos(3πx/L)",
+        "1+x/L",
+        "sin(πx/(2L))"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "En una barra fija y con la misma difusividad, ¿cómo se compara la constante de decaimiento del cuarto modo de seno con la del segundo?",
+      "ok": 1,
+      "why": "La constante de decaimiento es proporcional al cuadrado del número de modo, y (4/2)²=4.",
+      "src": "https://www.jirka.org/diffyqs/html/heateq_section.html",
+      "srcName": "Notes on Diffy Qs, 4.6",
+      "opts": [
+        "Las constantes son iguales.",
+        "Es cuatro veces mayor.",
+        "Es dos veces mayor.",
+        "Es dieciséis veces mayor."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "¿Qué efecto tiene aumentar α en el tiempo de semidecaimiento de un mismo modo de seno no nulo en la misma barra?",
+      "ok": 2,
+      "why": "La constante de decaimiento α(nπ/L)² aumenta y el tiempo de semidecaimiento es inversamente proporcional a ella.",
+      "src": "https://www.jirka.org/diffyqs/html/heateq_section.html",
+      "srcName": "Notes on Diffy Qs, 4.6",
+      "opts": [
+        "El tiempo de semidecaimiento no cambia.",
+        "Elimina las condiciones de contorno.",
+        "Reduce el tiempo de semidecaimiento.",
+        "Aumenta el tiempo de semidecaimiento."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "Si u(x,0)=2 sin(πx/L) en el problema del calor con extremos a temperatura nula, ¿cuál es la amplitud inicial del primer modo?",
+      "ok": 3,
+      "why": "El perfil inicial ya es un solo modo de seno con coeficiente 2.",
+      "src": "https://www.jirka.org/diffyqs/html/heateq_section.html",
+      "srcName": "Notes on Diffy Qs, 4.6",
+      "opts": [
+        "1",
+        "0",
+        "2L",
+        "2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Soluciones en serie, series de Fourier y ecuación del calor",
+      "q": "¿Qué propiedad de la ecuación del calor permite sumar dos soluciones con valores de contorno nulos?",
+      "ok": 0,
+      "why": "Al sumar se conservan tanto la ecuación como las condiciones de contorno homogéneas.",
+      "src": "https://www.jirka.org/diffyqs/html/heateq_section.html",
+      "srcName": "Notes on Diffy Qs, 4.6",
+      "opts": [
+        "Linealidad",
+        "La longitud de la barra se cancela.",
+        "El perfil inicial debe ser constante.",
+        "El tiempo es periódico."
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Método de las series de potencias",
+      "b": "Sustituye Σaₙxⁿ y obtén una recurrencia."
+    },
+    {
+      "f": "Serie de Fourier",
+      "b": "Suma de senos y cosenos."
+    },
+    {
+      "f": "Coeficiente de seno de Fourier",
+      "b": "bₙ = (2/π)∫₀^π f sin nx dx."
+    },
+    {
+      "f": "Ecuación del calor",
+      "b": "u<sub>t</sub> = α u<sub>xx</sub>."
+    },
+    {
+      "f": "Separación de variables",
+      "b": "u = X(x)T(t)."
+    },
+    {
+      "f": "Profundidad de atenuación",
+      "b": "√(2α/ω)."
+    },
+    {
+      "f": "Centro del desarrollo",
+      "b": "Punto alrededor del cual se desarrolla la serie de potencias; en cero la base es 1, x, x², etc."
+    },
+    {
+      "f": "Igualación de potencias tras derivar",
+      "b": "Reindexa cada serie para que la comparación de coeficientes se refiera a la misma potencia en ambos miembros."
+    },
+    {
+      "f": "Valor inicial y coeficientes del desarrollo",
+      "b": "Con centro en cero, a₀=y(0) y a₁=y′(0)."
+    },
+    {
+      "f": "Radio de convergencia y análisis de los extremos",
+      "b": "Una serie de potencias converge absolutamente dentro de su radio; los extremos se comprueban por separado."
+    },
+    {
+      "f": "Ortogonalidad en un período",
+      "b": "Los productos de modos distintos de la base tienen integral nula en un período completo."
+    },
+    {
+      "f": "Convención para el término constante de Fourier",
+      "b": "Si el término constante es a₀/2, entonces a₀ es el doble de la media en un período."
+    },
+    {
+      "f": "Valor de la serie de Fourier en un salto",
+      "b": "Con las hipótesis habituales de regularidad, converge a la media de los dos límites laterales."
+    },
+    {
+      "f": "Prolongación periódica",
+      "b": "Repite una función definida en un intervalo. La prolongación puede presentar saltos en las uniones."
+    },
+    {
+      "f": "Contorno nulo frente a perfil inicial nulo",
+      "b": "Un contorno nulo se impone en los extremos de la barra para todo tiempo; un perfil inicial nulo se fija en toda la barra en el instante inicial."
+    },
+    {
+      "f": "Primer modo de seno de una barra con extremos fijos",
+      "b": "Su perfil espacial es sin(πx/L) y no tiene nodos interiores."
+    },
+    {
+      "f": "Unidades de la difusividad térmica",
+      "b": "Longitud al cuadrado por unidad de tiempo; por tanto, α(nπ/L)² tiene unidades de inverso del tiempo."
+    },
+    {
+      "f": "Tiempo de semidecaimiento de un modo exponencial",
+      "b": "Tiempo en el que el módulo de la amplitud se reduce a la mitad de su valor inicial: ln(2) dividido por su constante de decaimiento."
+    },
+    {
+      "f": "Número de modo y longitud de onda espacial",
+      "b": "Un modo más alto tiene más oscilaciones espaciales en el mismo intervalo."
+    },
+    {
+      "f": "Perfil térmico por superposición",
+      "b": "Suma de modos espaciales separados, cada uno con su amplitud dependiente del tiempo."
+    }
+  ]
+}

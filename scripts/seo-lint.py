@@ -11,7 +11,12 @@ os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 SITE = 'https://www.savingplanets.com/'; LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
 LOCALE = {'en': 'en_US', 'fr': 'fr_FR', 'es': 'es_ES', 'ar': 'ar_AR', 'it': 'it_IT', 'he': 'he_IL'}
 TWITTER_SITE = '@WeSavingPlanets'
-NOINDEX = {'Project-R.html', '404.html', 'offline.html', 'GLOBE_Review.html'}
+# Pages kept on disk but deliberately out of search (noindex, not in the sitemap). Dec 19 2026: added the archived
+# Careers/Cadets (build-paths.py, Nov 11), Project-Rawane (taken down), Challenge (build-competitive.py builds it noindex),
+# Space_Map and Style_Options (internal), and fixed the old 'Project-R.html' typo, so the post-deploy lint stops
+# reporting them as sitemap-missing / robots / og-missing while still checking that each one carries noindex.
+NOINDEX = {'Project-Rawane.html', '404.html', 'offline.html', 'GLOBE_Review.html', 'Careers.html', 'Cadets.html',
+           'Challenge.html', 'Space_Map.html', 'Style_Options.html'}
 ERROR = {'title-missing', 'title-duplicate', 'desc-missing', 'desc-duplicate', 'hreflang-reciprocity', 'jsonld-invalid'}
 MAIN_TYPES = {'Article', 'NewsArticle', 'BlogPosting', 'WebPage', 'CollectionPage', 'AboutPage', 'ContactPage', 'FAQPage',
               'LearningResource', 'Course', 'DefinedTermSet', 'SearchResultsPage', 'ItemList', 'Dataset', 'WebApplication'}

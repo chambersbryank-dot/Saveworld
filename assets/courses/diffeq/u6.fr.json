@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Quel type de point donnent les valeurs propres 2 et −1 ?",
+      "opts": [
+        "Un nœud",
+        "Un point selle",
+        "Un foyer",
+        "Un centre"
+      ],
+      "ok": 1,
+      "why": "Les valeurs propres sont de signes opposés.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Quel type de point donnent les valeurs propres −1 ± 3i ?",
+      "opts": [
+        "Foyer instable",
+        "Foyer stable",
+        "Centre",
+        "Point selle"
+      ],
+      "ok": 1,
+      "why": "α < 0.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Pour une matrice A de taille 2 × 2, à quoi est égale la somme des valeurs propres ?",
+      "opts": [
+        "det A",
+        "tr A",
+        "0",
+        "1"
+      ],
+      "ok": 1,
+      "why": "λ₁ + λ₂ = tr A.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Quelles sont les valeurs propres d’un centre ?",
+      "opts": [
+        "Réelles et égales",
+        "Imaginaires pures",
+        "Nulles",
+        "Positives"
+      ],
+      "ok": 1,
+      "why": "α = 0.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Pour y″ − 2y′ + 5y = 0, posez x₁=y et x₂=y′. Que vaut x₂′ ?",
+      "ok": 2,
+      "why": "Isolez y″ dans l’équation scalaire, puis substituez x₁ et x₂.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_introtosys.html",
+      "srcName": "Notes on Diffy Qs, 3.1",
+      "opts": [
+        "x₁",
+        "−2x₁ + 5x₂",
+        "−5x₁ + 2x₂",
+        "5x₁ − 2x₂"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Pour A=[[0,1],[−2,−3]], quel est le vecteur tangent en l’état (1,0) ?",
+      "ok": 3,
+      "why": "Le vecteur tangent est A(1,0), soit la première colonne.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_introtosys.html",
+      "srcName": "Notes on Diffy Qs, 3.1",
+      "opts": [
+        "(1,−3)",
+        "(−2,0)",
+        "(0,2)",
+        "(0,−2)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Pour u′=v et v′=−3u, quelle équation scalaire u vérifie-t-elle ?",
+      "ok": 0,
+      "why": "Dérivez u′=v une fois, puis substituez v′=−3u.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_introtosys.html",
+      "srcName": "Notes on Diffy Qs, 3.1",
+      "opts": [
+        "u″+3u=0",
+        "u″−3u=0",
+        "u′+3u=0",
+        "u″+3u′=0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Dans le système x′=Ax avec A=[[2,−2],[1,−1]], quel état est un équilibre ?",
+      "ok": 2,
+      "why": "Les produits scalaires avec les lignes de la matrice s’annulent lorsque les deux composantes de l’état sont égales.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_introtosys.html",
+      "srcName": "Notes on Diffy Qs, 3.1",
+      "opts": [
+        "(0,1)",
+        "(1,−1)",
+        "(1,1)",
+        "(1,0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Quel vecteur propre correspond à λ=−2 pour A=[[−2,1],[0,−3]] ?",
+      "ok": 3,
+      "why": "A(1,0)=(−2,0). Le vecteur (1,−1) correspond au contraire à λ=−3.",
+      "src": "https://www.jirka.org/diffyqs/html/eigenmethod_section.html",
+      "srcName": "Notes on Diffy Qs, 3.4",
+      "opts": [
+        "(0,1)",
+        "(1,1)",
+        "(1,−1)",
+        "(1,0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Si A v=−4v, par quel facteur un mode pur selon v est-il multiplié à t=1 ?",
+      "ok": 0,
+      "why": "Son coefficient scalaire évolue comme e^(−4t).",
+      "src": "https://www.jirka.org/diffyqs/html/eigenmethod_section.html",
+      "srcName": "Notes on Diffy Qs, 3.4",
+      "opts": [
+        "e⁻⁴",
+        "e⁴",
+        "−4",
+        "1/4"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Pour A=[[−2,1],[1,−2]], quelles sont les valeurs propres associées respectivement à (1,1) et à (1,−1) ?",
+      "ok": 0,
+      "why": "La multiplication donne A(1,1)=−(1,1) et A(1,−1)=−3(1,−1).",
+      "src": "https://www.jirka.org/diffyqs/html/eigenmethod_section.html",
+      "srcName": "Notes on Diffy Qs, 3.4",
+      "opts": [
+        "−1 et −3",
+        "−3 et −1",
+        "−2 et −2",
+        "1 et 3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "À t=0, on a 3(1,0)+C(1,1)=(5,2). Que vaut C ?",
+      "ok": 2,
+      "why": "La deuxième composante donne C=2, ce qui vérifie aussi la première.",
+      "src": "https://www.jirka.org/diffyqs/html/eigenmethod_section.html",
+      "srcName": "Notes on Diffy Qs, 3.4",
+      "opts": [
+        "5",
+        "−2",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Une matrice réelle a pour valeur propre 2+3i. Quel nombre détermine la croissance de l’enveloppe oscillatoire ?",
+      "ok": 3,
+      "why": "La partie réelle fixe le facteur exponentiel e²ᵗ ; la partie imaginaire fixe la pulsation.",
+      "src": "https://www.jirka.org/diffyqs/html/eigenmethod_section.html",
+      "srcName": "Notes on Diffy Qs, 3.4",
+      "opts": [
+        "3",
+        "√13",
+        "−3",
+        "2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Quelle matrice a une valeur propre multiple, mais un seul vecteur propre à un facteur scalaire près ?",
+      "ok": 3,
+      "why": "Pour A = [[2,1],[0,2]], le noyau de A − 2I est de dimension un. La valeur propre double 2 ne fournit donc qu’une seule direction propre.",
+      "src": "https://www.jirka.org/diffyqs/html/eigenmethod_section.html",
+      "srcName": "Notes on Diffy Qs, 3.4",
+      "opts": [
+        "[[2,0],[0,2]]",
+        "[[2,0],[0,3]]",
+        "[[1,0],[0,3]]",
+        "[[2,1],[0,2]]"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Quel est le déterminant de A=[[−3,2],[1,−4]] ?",
+      "ok": 0,
+      "why": "Calculez (−3)(−4)−2(1)=12−2=10.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5",
+      "opts": [
+        "10",
+        "14",
+        "−7",
+        "−10"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Si tr(A)=−4 et det(A)=5, quelles sont les valeurs propres ?",
+      "ok": 2,
+      "why": "Le polynôme est λ²+4λ+5 ; en complétant le carré, on obtient (λ+2)²=−1.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5",
+      "opts": [
+        "−1 et −5",
+        "−2 ± 3i",
+        "−2 ± i",
+        "2 ± i"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Un système linéaire plan vérifie det(A)<0 et tr(A)=0. Qu’en déduit-on ?",
+      "ok": 2,
+      "why": "Le produit d’une paire de valeurs propres non réelles conjuguées est positif. Un produit négatif impose donc deux racines réelles de signes opposés.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5",
+      "opts": [
+        "Deux valeurs propres réelles négatives",
+        "Deux valeurs propres nulles",
+        "Une valeur propre réelle positive et une négative",
+        "Deux valeurs propres imaginaires pures"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Pour x′=−x et y′=2y, dans quel sens se déplace un état non nul situé sur l’axe des x ?",
+      "ok": 3,
+      "why": "La composante y reste égale à 0 tandis que la valeur absolue de x diminue.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5",
+      "opts": [
+        "En s’éloignant de l’origine le long de l’axe",
+        "Vers le haut, en quittant l’axe",
+        "Le long d’une ellipse",
+        "Vers l’origine le long de l’axe"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Pour x′=−y et y′=x, dans quel sens la trajectoire de phase se déplace-t-elle en (1,0) ?",
+      "ok": 0,
+      "why": "Le vecteur tangent est (0,1) : du côté droit, le mouvement est donc dirigé vers le haut.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5",
+      "opts": [
+        "Vers le haut, dans le sens inverse des aiguilles d’une montre",
+        "Vers le bas, dans le sens des aiguilles d’une montre",
+        "Vers la droite, en s’éloignant de l’origine",
+        "Vers la gauche, vers l’origine"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires, valeurs propres et plans de phase",
+      "q": "Pour A=[[−1,0],[0,−5]], quelle composante domine généralement le mouvement aux temps longs ?",
+      "ok": 1,
+      "why": "La première composante décroît comme e⁻ᵗ, plus lentement que e⁻⁵ᵗ.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5",
+      "opts": [
+        "Aucune, car les solutions oscillent",
+        "La première, si sa valeur initiale est non nulle",
+        "La deuxième, même si sa valeur initiale est nulle",
+        "Toujours les deux à parts égales"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Système linéaire",
+      "b": "x′ = Ax."
+    },
+    {
+      "f": "Méthode des valeurs propres",
+      "b": "x = e^(λt)v."
+    },
+    {
+      "f": "Point selle",
+      "b": "Valeurs propres réelles de signes opposés."
+    },
+    {
+      "f": "Nœud",
+      "b": "Valeurs propres réelles de même signe."
+    },
+    {
+      "f": "Foyer",
+      "b": "Valeurs propres complexes avec α ≠ 0."
+    },
+    {
+      "f": "Trace et déterminant",
+      "b": "λ² − tr λ + det = 0."
+    },
+    {
+      "f": "Ordre des coordonnées d’état",
+      "b": "Ordre fixé des variables dépendantes qui détermine l’interprétation des lignes et colonnes de la matrice."
+    },
+    {
+      "f": "Flèche du champ de vecteurs en un état",
+      "b": "Pour x′=Ax, la flèche représente le produit Ax évalué en cet état."
+    },
+    {
+      "f": "Orbite dans le plan de phase",
+      "b": "Ensemble des états parcourus par une trajectoire ; les flèches en indiquent le sens."
+    },
+    {
+      "f": "Sous-espace des équilibres d’un système homogène",
+      "b": "Noyau de A : ensemble des vecteurs x tels que Ax=0."
+    },
+    {
+      "f": "Mode propre pur d’un système",
+      "b": "Un état initial égal à v évolue selon x(t)=e^(λt)v lorsque Av=λv ; pour un multiple de v, on multiplie la solution par le même scalaire."
+    },
+    {
+      "f": "Détermination des coefficients à partir de l’état initial",
+      "b": "À t=0, chaque facteur e^(λt) vaut 1. Déterminer les coefficients en exprimant l’état initial comme combinaison linéaire des vecteurs de base."
+    },
+    {
+      "f": "Vecteurs propres linéairement indépendants",
+      "b": "Aucun de ces vecteurs ne peut s’écrire comme combinaison linéaire des autres."
+    },
+    {
+      "f": "Valeur propre défective",
+      "b": "Racine multiple dont le nombre de vecteurs propres linéairement indépendants est inférieur à la multiplicité algébrique."
+    },
+    {
+      "f": "Discriminant caractéristique d’un système plan",
+      "b": "tr(A)²−4det(A) ; son signe distingue les racines réelles des racines non réelles."
+    },
+    {
+      "f": "Direction propre stable",
+      "b": "Direction d’un vecteur propre réel associé à une valeur propre négative, le long de laquelle les états se rapprochent de l’origine."
+    },
+    {
+      "f": "Direction propre instable",
+      "b": "Direction d’un vecteur propre réel associé à une valeur propre positive, le long de laquelle les états non nuls s’éloignent de l’origine."
+    },
+    {
+      "f": "Taux d’évolution de l’enveloppe d’un mode complexe",
+      "b": "La partie réelle de sa valeur propre régit sa croissance ou sa décroissance exponentielle."
+    },
+    {
+      "f": "Sens de rotation dans le plan de phase",
+      "b": "Évaluer Ax en un point bien choisi hors de l’origine ; les valeurs propres seules ne distinguent pas les deux sens de rotation."
+    },
+    {
+      "f": "Prédominance du mode lent",
+      "b": "Dans un système dont les modes décroissent, la composante non nulle dont l’exposant réel est le moins négatif tend à dominer aux temps longs."
+    }
+  ]
+}
