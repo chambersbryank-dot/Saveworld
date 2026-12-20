@@ -1,0 +1,614 @@
+{
+  "4": {
+    "quiz": [
+      [
+        "A sealed gas chamber gains 150 kJ of heat and delivers 45 kJ of net work. Its speed and elevation do not change. What is ΔU?",
+        "105 kJ",
+        "195 kJ",
+        "−105 kJ",
+        "−195 kJ",
+        "With heat in and work out positive, ΔU = 150 − 45 = 105 kJ."
+      ],
+      [
+        "A stationary sealed chamber rejects 30 kJ of heat while a paddle wheel does 95 kJ of work on its contents. What is ΔU?",
+        "65 kJ",
+        "−65 kJ",
+        "125 kJ",
+        "−125 kJ",
+        "The heat is Q = −30 kJ and the work is W = −95 kJ, so Q − W = 65 kJ."
+      ],
+      [
+        "A stationary rigid vessel receives 12 kJ of heat and 28 kJ of electrical work. What is ΔU?",
+        "40 kJ",
+        "16 kJ",
+        "−16 kJ",
+        "12 kJ",
+        "Rigidity eliminates moving-boundary work, not electrical work. Both transfers add energy."
+      ],
+      [
+        "An isolated closed system contains a spinning flywheel that slows through internal friction. What can happen?",
+        "Internal energy rises while total energy stays constant.",
+        "Total energy falls by the lost flywheel energy.",
+        "Internal and total energy both rise.",
+        "Internal energy must stay constant because Q = 0.",
+        "Friction converts mechanical energy to internal energy within the boundary; no energy crosses it."
+      ],
+      [
+        "Which quantity can differ for two closed-system processes with the same initial and final states?",
+        "Net heat transfer",
+        "Change in internal energy",
+        "Change in total energy",
+        "Change in gravitational potential energy",
+        "Heat and work depend on the path, while stored energy changes depend on the endpoints."
+      ],
+      [
+        "A stationary closed system returns to its initial state after supplying 90 kJ of net work. What is its net heat transfer?",
+        "90 kJ into the system",
+        "90 kJ out of the system",
+        "Zero",
+        "180 kJ into the system",
+        "Energy storage has no net change over a cycle, so Qnet = Wnet."
+      ],
+      [
+        "An ideal gas is compressed isothermally in a closed piston–cylinder. What must occur if bulk KE and PE are unchanged?",
+        "The gas rejects heat equal in magnitude to the work input.",
+        "The gas absorbs heat equal to the work input.",
+        "The gas stores the work as an increase in U.",
+        "There can be no work transfer.",
+        "For an ideal gas ΔT = 0 gives ΔU = 0, and compression has W < 0, so Q = W < 0."
+      ],
+      [
+        "A stationary ideal gas of mass 2.0 kg warms from 290 to 340 K. If cᵥ = 0.72 kJ/(kg·K), what is ΔU?",
+        "72 kJ",
+        "36 kJ",
+        "680 kJ",
+        "−72 kJ",
+        "For constant cᵥ, ΔU = m cᵥ ΔT = 2.0 × 0.72 × 50 = 72 kJ."
+      ],
+      [
+        "Which expression gives ΔU for a fixed mass of ideal gas when specific heat varies appreciably over the temperature interval?",
+        "m times the integral of cᵥ(T) from T₁ to T₂",
+        "m times the integral of cₚ(T) from T₁ to T₂",
+        "m cᵥ(T₂) T₂ with no initial term",
+        "m R (T₂ − T₁) for every ideal gas",
+        "For an ideal gas, du = cᵥ(T) dT, regardless of the mechanical path."
+      ],
+      [
+        "A closed ideal-gas system is warmed at constant pressure. Which property change is m cₚ ΔT, assuming constant cₚ?",
+        "Change in enthalpy",
+        "Change in internal energy",
+        "Change in kinetic energy",
+        "Change in gravitational potential energy",
+        "For an ideal gas, cₚ relates temperature to enthalpy, while cᵥ relates temperature to internal energy."
+      ],
+      [
+        "A quasi-static constant-pressure expansion goes from 0.08 to 0.13 m³ at 200 kPa. What is the work done by the gas?",
+        "10 kJ",
+        "26 kJ",
+        "−10 kJ",
+        "1 kJ",
+        "W = pΔV = 200 × 0.05 = 10 kPa·m³ = 10 kJ."
+      ],
+      [
+        "Why can two quasi-static expansions between the same equilibrium states produce different boundary work?",
+        "Their pressure–volume paths can have different areas under the curve.",
+        "Work is set only by the initial pressure.",
+        "Work is set only by the final volume.",
+        "Internal energy becomes path dependent during expansion.",
+        "Boundary work in a simple quasi-static process is the integral of pressure with respect to volume."
+      ],
+      [
+        "An ideal gas expands adiabatically and does 32 kJ of work with no change in bulk KE or PE. What is ΔU?",
+        "−32 kJ",
+        "32 kJ",
+        "0 kJ",
+        "64 kJ",
+        "Adiabatic means Q = 0, not W = 0. ΔU = 0 − 32 kJ."
+      ],
+      [
+        "A slowly heated piston–cylinder contains 3.0 kg of liquid water that stays liquid. Use c = 4.18 kJ/(kg·K), negligible volume change and no other work. How much heat raises its temperature 10 K?",
+        "125.4 kJ",
+        "41.8 kJ",
+        "12.54 kJ",
+        "−125.4 kJ",
+        "With negligible work, Q ≈ m c ΔT = 3.0 × 4.18 × 10."
+      ],
+      [
+        "A sealed piston–cylinder melts 0.50 kg of ice at constant pressure at its melting point. With only boundary work and negligible bulk KE and PE changes, use a latent heat of fusion of 334 kJ/kg. How much heat enters?",
+        "167 kJ",
+        "334 kJ",
+        "668 kJ",
+        "0 kJ",
+        "At constant pressure with only boundary work, Q = ΔH = m times the latent heat of fusion; temperature does not rise during melting."
+      ],
+      [
+        "A 10 kg closed system speeds up from 2 to 6 m/s without changing elevation. What is ΔKE?",
+        "160 J",
+        "80 J",
+        "180 J",
+        "40 J",
+        "ΔKE = ½ × 10 × (6² − 2²) = 160 J; subtract squared speeds, not the square of their difference."
+      ],
+      [
+        "A 50 kg closed system is raised 4.0 m. What is ΔPE using g = 9.81 m/s²?",
+        "1.962 kJ",
+        "0.1962 kJ",
+        "19.62 kJ",
+        "−1.962 kJ",
+        "ΔPE = 50 × 9.81 × 4.0 = 1,962 J, or 1.962 kJ."
+      ],
+      [
+        "A closed system receives 8 kJ of heat and delivers 3 kJ of work. Its kinetic energy increases by 1 kJ and its elevation does not change. What is ΔU?",
+        "4 kJ",
+        "5 kJ",
+        "6 kJ",
+        "10 kJ",
+        "Total stored energy rises 5 kJ. Subtract the 1 kJ rise in kinetic energy to find the rise in internal energy."
+      ],
+      [
+        "A cycle absorbs 210 kJ of heat on one leg and rejects 160 kJ on another. What is its net work output?",
+        "50 kJ",
+        "370 kJ",
+        "−50 kJ",
+        "0 kJ",
+        "The net heat input is 210 − 160 = 50 kJ. The net change in energy storage is zero over a cycle."
+      ],
+      [
+        "Some water evaporates inside a sealed rigid tank and stays inside it. Which statement correctly classifies the tank contents?",
+        "They are a closed system even though some water changes phase.",
+        "They are a control volume with net mass inflow because vapor forms.",
+        "They are isolated solely because the container is rigid.",
+        "They gain mass when the vapor phase grows.",
+        "The mass of each phase can change, but no mass crosses the outer boundary."
+      ]
+    ],
+    "cards": [
+      [
+        "Zero mass flow does not mean zero heat",
+        "A sealed cylinder can exchange energy through its wall while holding the same material."
+      ],
+      [
+        "Adiabatic versus isolated",
+        "An insulated system can still exchange work; an isolated system exchanges neither work nor heat."
+      ],
+      [
+        "Closed-system first law with heat in and work out positive",
+        "Q − W = ΔU + ΔKE + ΔPE."
+      ],
+      [
+        "Energy direction from the finished balance",
+        "A negative energy change means storage fell; individual signed transfers can still have different directions."
+      ],
+      [
+        "Work input in cycle accounting",
+        "Compression work counts against expansion work in the net output, even if the cycle rejects heat overall."
+      ],
+      [
+        "Why draw the boundary before classifying energy transfers?",
+        "The boundary tells you which processes are inside and which transfers cross between the system and surroundings."
+      ],
+      [
+        "Why internal energy can rise while heat leaves",
+        "Work input can exceed the heat loss, giving positive ΔU when KE and PE are unchanged."
+      ],
+      [
+        "What is the distinction between total energy E and internal energy U in this unit?",
+        "E also includes bulk kinetic and gravitational potential energy."
+      ],
+      [
+        "Which terms can vanish in a stationary closed-system balance?",
+        "ΔKE and ΔPE vanish if the bulk speed and elevation are unchanged."
+      ],
+      [
+        "What does a rigid boundary eliminate?",
+        "It eliminates moving-boundary work, but other work modes or heat transfer can still occur."
+      ],
+      [
+        "What does an adiabatic boundary eliminate?",
+        "Heat transfer, but not necessarily work or energy storage changes."
+      ],
+      [
+        "What can cause internal energy to increase in an isolated system?",
+        "Converting another stored form of energy, such as bulk mechanical energy, into internal energy."
+      ],
+      [
+        "Using tabulated volumes with pressure work",
+        "Convert or track kPa·m³ as kJ, and include a negative sign for decreasing volume."
+      ],
+      [
+        "Comparing endpoint energy balances",
+        "Two closed-system paths with the same endpoints give the same ΔE and therefore the same Q − W, not necessarily the same Q or W."
+      ],
+      [
+        "Which specific heat is used for ideal-gas Δu?",
+        "Use cᵥ, even if the actual process is not at constant volume."
+      ],
+      [
+        "Which specific heat is used for ideal-gas Δh?",
+        "Use cₚ, even if the actual process is not at constant pressure."
+      ],
+      [
+        "What is a common sensible-heating approximation for liquids and solids?",
+        "For a modest temperature range with no phase change, ΔU ≈ m c ΔT."
+      ],
+      [
+        "What is latent heat at a phase transition?",
+        "Energy transferred per unit mass during the phase change under the stated conditions; the temperature can remain constant."
+      ],
+      [
+        "What closes the first-law balance over a full closed-system cycle?",
+        "The initial and final states match, so the net heat equals the net work."
+      ],
+      [
+        "Net cycle input instead of output",
+        "When Wnet is negative under the work-out convention, the complete cycle requires net work input and has net heat rejection."
+      ]
+    ],
+    "tryits": [
+      [
+        "A sealed rigid 4.0 kg water tank starts at 18 °C. A paddle supplies 24 kJ of work, and 7.3 kJ of heat escapes. The tank is stationary; neglect the tank wall’s energy storage and use c = 4.18 kJ/(kg·K). Estimate the final water temperature.",
+        "The paddle work is inward; rigidity only removes moving-boundary work.",
+        "Use Q = −7.3 kJ and W = −24 kJ. ΔU = Q − W = 16.7 kJ. Then ΔT ≈ 16.7/(4.0 × 4.18) = 1.00 K, so the final temperature is about 19.0 °C."
+      ],
+      [
+        "A closed piston–cylinder supplies 18 kJ of boundary work on one leg of a cycle and absorbs 11 kJ of boundary work on its return leg. The first leg receives 26 kJ of heat. What net work does the system deliver, and how much heat must leave during the return leg, assuming no other transfers?",
+        "Calculate net work with signed transfers, then use zero net change in stored energy.",
+        "Wnet = 18 − 11 = 7 kJ. Because the cylinder completes a cycle, Qnet = 7 kJ. With Q₁ = 26 kJ, Q₂ = 7 − 26 = −19 kJ; 19 kJ leaves during the return leg."
+      ],
+      [
+        "An insulated sealed test capsule of total mass 8.0 kg is lowered 3.0 m at constant speed. Its boundary delivers 15 J of mechanical work during lowering; no other energy crosses. By how much does its internal energy change? Use g = 9.81 m/s².",
+        "The falling elevation reduces stored gravitational energy. Separate that change from the work transferred out.",
+        "Q = 0, W = +15 J, ΔKE = 0 and ΔPE = 8.0 × 9.81 × (−3.0) = −235.44 J. Hence ΔU = 0 − 15 − 0 − (−235.44) ≈ +220 J. Most of the lost gravitational energy stays in the capsule as internal energy."
+      ]
+    ],
+    "glossary": [
+      [
+        "Closed system",
+        "A fixed mass whose boundary allows energy transfer but does not allow mass transfer."
+      ],
+      [
+        "Internal energy",
+        "Microscopic energy stored within matter, distinct from the bulk kinetic or gravitational energy of the system."
+      ],
+      [
+        "State function",
+        "A property determined by the current state, not by the process used to reach it."
+      ],
+      [
+        "Heat",
+        "Energy crossing a system boundary because of a temperature difference."
+      ],
+      [
+        "Work",
+        "Energy transfer across a boundary by a mechanism other than heat or mass flow, such as boundary motion, shaft rotation or electrical input."
+      ],
+      [
+        "Adiabatic",
+        "Describes a process with no heat transfer across the boundary."
+      ],
+      [
+        "Thermodynamic cycle",
+        "A sequence of processes that restores the system to its starting state."
+      ],
+      [
+        "Specific heat at constant volume",
+        "For an ideal gas, cᵥ connects a temperature change to the change in specific internal energy."
+      ],
+      [
+        "Latent heat",
+        "Energy transferred per unit mass during a phase transition under the stated conditions."
+      ]
+    ],
+    "source": [
+      "3.3 First Law of Thermodynamics",
+      "OpenStax, University Physics Volume 2",
+      "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics"
+    ]
+  },
+  "5": {
+    "quiz": [
+      [
+        "A steady mixing chamber has inlet flows of 0.35 and 0.65 kg/s. It has no leaks and only one outlet. What is the outlet flow?",
+        "1.00 kg/s",
+        "0.30 kg/s",
+        "0.65 kg/s",
+        "0.35 kg/s",
+        "At steady state, the outlet mass flow equals the sum of the inlet mass flows."
+      ],
+      [
+        "A pipe inlet has area 0.010 m², mean normal speed 2.0 m/s, and uniform fluid density 1,000 kg/m³. What mass enters per second?",
+        "20 kg/s",
+        "2 kg/s",
+        "0.020 kg/s",
+        "200 kg/s",
+        "Mass flow is ρAV = 1,000 × 0.010 × 2.0 = 20 kg/s."
+      ],
+      [
+        "A device’s flow and power readings are constant in time, but fluid enters hotter than it leaves. Is this consistent with steady flow?",
+        "Yes; conditions may differ between locations without changing with time.",
+        "No; all fluid properties must be uniform throughout a steady device.",
+        "No; cooling means mass always accumulates.",
+        "Only if the device has no heat or work transfer.",
+        "Steady flow means no time dependence at a fixed location, not uniform conditions throughout a device."
+      ],
+      [
+        "A stream crosses a control surface. Which property combines its internal energy per unit mass and its flow work per unit mass?",
+        "Specific enthalpy",
+        "Specific kinetic energy",
+        "Specific volume",
+        "Specific heat at constant pressure",
+        "The combination is h = u + pv, with pv accounting for flow work at the port."
+      ],
+      [
+        "In the steady-flow balance, which unit matches a heat transfer rate?",
+        "kW",
+        "kJ/kg",
+        "kJ",
+        "kg/s",
+        "Heat transfer rate is energy per time; 1 kW = 1 kJ/s."
+      ],
+      [
+        "What goes wrong if you add port flow work separately to an energy balance that already uses stream enthalpies?",
+        "You count the flow work twice.",
+        "You omit the stream’s internal energy.",
+        "You remove the pressure contribution from the balance.",
+        "Nothing; shaft work and flow work are the same transfer.",
+        "Enthalpy already includes pv. Shaft work, unlike port flow work, is counted separately."
+      ],
+      [
+        "An adiabatic ventilation nozzle delivers faster air with negligible elevation change and no shaft work. What happens to the air’s static enthalpy?",
+        "It decreases as kinetic energy increases.",
+        "It increases as kinetic energy increases.",
+        "It remains constant because heat transfer is zero.",
+        "It cannot change unless there is shaft work.",
+        "With h + V²/2 conserved, an increase in stream kinetic energy requires a decrease in static enthalpy."
+      ],
+      [
+        "Air enters a steady adiabatic duct nozzle at 20 m/s. With no shaft work or elevation change, a static enthalpy drop of 4.8 kJ/kg raises the speed to what value?",
+        "100 m/s",
+        "69 m/s",
+        "98 m/s",
+        "220 m/s",
+        "Use V₂² = 20² + 2 × 4,800 = 10,000 m²/s², so V₂ = 100 m/s."
+      ],
+      [
+        "Air slows through an adiabatic duct diffuser. Shaft work and changes in height are negligible. Which change follows from the first law?",
+        "Static enthalpy increases.",
+        "Static enthalpy must decrease.",
+        "Static enthalpy stays constant because there is no heat transfer.",
+        "Mass flow at the outlet decreases below that at the inlet.",
+        "The decrease in kinetic energy per unit mass is balanced by a rise in static enthalpy."
+      ],
+      [
+        "A steady adiabatic turbine passes 1.5 kg/s with an inlet-to-outlet enthalpy drop of 180 kJ/kg. Neglect velocity and height changes. What shaft power is produced?",
+        "270 kW",
+        "120 kW",
+        "180 kW",
+        "−270 kW",
+        "With no heat transfer, multiply the enthalpy drop by mass flow: 1.5 × 180 = 270 kW out."
+      ],
+      [
+        "A turbine’s stream loses enthalpy at 50 kW while the casing loses 6 kW of heat. Neglect kinetic and potential energy changes and assume steady flow. What is the shaft output?",
+        "44 kW",
+        "56 kW",
+        "50 kW",
+        "6 kW",
+        "Of the 50 kW released by the stream, 6 kW leaves as heat; 44 kW remains for shaft work."
+      ],
+      [
+        "A steady adiabatic air compressor increases enthalpy by 40 kJ/kg at 0.40 kg/s. Neglect KE and PE changes. What shaft power is required?",
+        "16 kW input",
+        "16 kW output",
+        "100 kW input",
+        "40 kW input",
+        "With no heat transfer, shaft input is ṁ(h₂ − h₁) = 0.40 × 40 = 16 kW."
+      ],
+      [
+        "An insulated expansion valve has no shaft work, and inlet-to-outlet changes in speed and height are negligible. What stays approximately constant?",
+        "Specific enthalpy",
+        "Pressure",
+        "Temperature for every fluid",
+        "Specific entropy",
+        "Throttling under these assumptions makes h₁ ≈ h₂, not p₁ ≈ p₂ or s₁ ≈ s₂."
+      ],
+      [
+        "An ideal gas passes steadily through a throttle with inlet and outlet speeds and heights effectively equal, no shaft work, and negligible heat transfer. How do inlet and outlet temperatures compare?",
+        "They are equal under these assumptions.",
+        "The outlet is always colder.",
+        "The outlet is always hotter.",
+        "The temperature ratio must equal the pressure ratio.",
+        "The throttle is isenthalpic under the stated assumptions. Ideal-gas enthalpy depends only on temperature."
+      ],
+      [
+        "In an externally insulated heat exchanger with no shaft work, which statement describes the two flowing streams if KE and PE changes are negligible?",
+        "The hot stream’s enthalpy loss rate equals the cold stream’s enthalpy gain rate.",
+        "Each individual stream’s enthalpy remains constant.",
+        "The two streams must have equal mass flow rates.",
+        "The streams must mix at the outlet.",
+        "A boundary enclosing both streams has no net heat to the surroundings, but energy passes internally from one stream to the other."
+      ],
+      [
+        "An externally insulated heat exchanger’s hot stream loses 24 kW. The cold stream flows at 0.80 kg/s. With no shaft work and negligible KE and PE changes, what is the cold stream’s specific enthalpy increase?",
+        "30 kJ/kg",
+        "19.2 kJ/kg",
+        "24 kJ/kg",
+        "0 kJ/kg",
+        "The cold stream gains energy at 24 kJ/s; divide by 0.80 kg/s to get 30 kJ/kg."
+      ],
+      [
+        "Two water streams mix steadily and adiabatically with no work or significant KE or PE change. The streams have the same constant heat capacity: 0.25 kg/s at 20 °C and 0.75 kg/s at 40 °C. What is the outlet temperature?",
+        "35 °C",
+        "30 °C",
+        "25 °C",
+        "60 °C",
+        "Use the mass-flow-weighted mean: (0.25 × 20 + 0.75 × 40)/1.0 = 35 °C."
+      ],
+      [
+        "Which device term should usually be retained when a steady stream’s speed changes greatly even if its elevation change is negligible?",
+        "Change in specific kinetic energy",
+        "Change in specific gravitational potential energy",
+        "Energy accumulation inside the control volume",
+        "Change in the fluid’s molar mass",
+        "The term Δ(V²/2) can be substantial when speed changes, independently of any change in height."
+      ],
+      [
+        "Water rises 25 m in a steady-flow device. What is the change in specific gravitational potential energy using g = 9.81 m/s²?",
+        "0.245 kJ/kg",
+        "2.45 kJ/kg",
+        "24.5 kJ/kg",
+        "245 kJ/kg",
+        "gΔz = 9.81 × 25 = 245.25 J/kg ≈ 0.245 kJ/kg."
+      ],
+      [
+        "The mass in a tank is rising because inflow exceeds outflow. Which steady-flow simplification fails?",
+        "Setting mass accumulation inside the control volume to zero",
+        "Using conservation of mass",
+        "Reporting flows in kg/s",
+        "Including inlet enthalpy in the energy carried by entering mass",
+        "The general mass balance remains valid; the difference in mass flow is a nonzero accumulation rate."
+      ]
+    ],
+    "cards": [
+      [
+        "Control surfaces at ports",
+        "Place the boundary where inlet/outlet states and flow rates can be specified without counting the same stream twice."
+      ],
+      [
+        "How do steady conditions differ from spatially uniform conditions?",
+        "At steady state local values do not change in time, but they can differ from one port to another."
+      ],
+      [
+        "Steady control-volume mass balance",
+        "The sum of inlet mass flow rates equals the sum of outlet mass flow rates."
+      ],
+      [
+        "Mass flow for uniform density and normal speed",
+        "ṁ = ρAV, with units kg/s."
+      ],
+      [
+        "What is flow work per unit mass at a port?",
+        "pv, where p is pressure and v is specific volume."
+      ],
+      [
+        "How are h and u related?",
+        "h = u + pv, combining internal energy with flow work per unit mass."
+      ],
+      [
+        "What specific energy does a stream carry in the control-volume balance?",
+        "h + V²/2 + gz, with all terms expressed in consistent energy-per-mass units."
+      ],
+      [
+        "Which term records shaft work rather than flow work?",
+        "The separate work-transfer rate; flow work is already included in each stream’s h."
+      ],
+      [
+        "What does positive shaft work mean with heat in and work out positive?",
+        "The control volume delivers shaft power to its surroundings."
+      ],
+      [
+        "How do you convert a specific energy change into a steady power term?",
+        "Multiply by its stream mass flow rate. For example, (kg/s)(kJ/kg) gives kW."
+      ],
+      [
+        "What does a nozzle do to the speed of a fluid?",
+        "It accelerates the stream; in the usual adiabatic model with no shaft work or elevation change, static enthalpy falls."
+      ],
+      [
+        "What does a diffuser do to the speed of a fluid?",
+        "It slows the stream; in the adiabatic model without shaft work or elevation change, static enthalpy rises."
+      ],
+      [
+        "What tells you whether V²/2 is negligible?",
+        "Compare its change in consistent units with the other energy terms rather than assuming it vanishes."
+      ],
+      [
+        "What energy transfer distinguishes a turbine from a compressor?",
+        "A turbine supplies shaft work; a compressor consumes it."
+      ],
+      [
+        "Which invariant characterizes the standard steady throttling model?",
+        "Inlet and outlet specific enthalpies are approximately equal when heat, shaft work, KE and PE changes are negligible."
+      ],
+      [
+        "Why can throttle temperature change even at constant h?",
+        "The enthalpy of a real fluid need not depend on temperature alone; the downstream state also reflects the pressure change."
+      ],
+      [
+        "What happens to heat exchange between streams in a balance around an insulated exchanger as a whole?",
+        "It is internal and does not enter the balance as heat crossing the outer control surface."
+      ],
+      [
+        "How is the outlet enthalpy of an adiabatic steady mixer with negligible work, KE and PE found?",
+        "Use the inlet mass-flow-weighted average of specific enthalpies."
+      ],
+      [
+        "Which pressure-work bookkeeping error can happen at a port?",
+        "Adding pv as a separate contribution after including h would count flow work twice."
+      ],
+      [
+        "What makes a filling tank unsteady?",
+        "Mass accumulates inside it, so a steady-flow mass balance does not apply."
+      ]
+    ],
+    "tryits": [
+      [
+        "A steady heat-recovery exchanger cools one water stream from 50 to 38 °C at 1.2 kg/s and preheats a separate stream entering at 16 °C at 0.90 kg/s. The exchanger is externally insulated, with no work and negligible KE and PE changes. Assume constant, equal specific heat for both water streams. Find the warmed stream’s outlet temperature.",
+        "Draw one boundary around both streams. The heat exchange is internal and the equal specific heats cancel.",
+        "Apply 1.2 c (50 − 38) = 0.90 c (T₂ − 16). The cold side gains 16 K, so T₂ = 32 °C. Recovering heat warms the incoming water without adding heat from the surroundings to the exchanger."
+      ],
+      [
+        "A turbine in a geothermal plant has steady mass flow of 3.0 kg/s. Inlet and outlet specific enthalpies are 2,700 and 2,480 kJ/kg. It loses 24 kW of heat and has negligible elevation and KE changes. What shaft power does it deliver?",
+        "The heat term is negative. The drop in stream enthalpy is a positive contribution to shaft output.",
+        "The stream supplies 3.0 × (2,700 − 2,480) = 660 kW. After 24 kW escapes as heat, 636 kW leaves as shaft power."
+      ],
+      [
+        "A steady-flow test section in a water-recycling system raises an incompressible stream’s elevation by 18 m and its speed from 1.0 to 3.0 m/s. The stream’s specific enthalpy rises by 0.12 kJ/kg, heat transfer is negligible, and mass flow is 4.0 kg/s. Find the required shaft power input, using g = 9.81 m/s².",
+        "Compute the KE and PE changes in J/kg, then convert them to kJ/kg before summing with Δh.",
+        "ΔKE per kg = (3.0² − 1.0²)/2 = 4 J/kg = 0.004 kJ/kg; ΔPE per kg = 9.81 × 18 = 176.58 J/kg = 0.17658 kJ/kg. The shaft input is 4.0 × (0.12 + 0.004 + 0.17658) ≈ 1.20 kW."
+      ]
+    ],
+    "glossary": [
+      [
+        "Control volume",
+        "A selected region of space used to track mass and energy crossing its boundary."
+      ],
+      [
+        "Control surface",
+        "The real or imaginary boundary enclosing a control volume."
+      ],
+      [
+        "Steady state",
+        "Conditions at each fixed location are time independent; the control volume has no net accumulation."
+      ],
+      [
+        "Mass flow rate",
+        "Mass crossing a specified surface per unit time."
+      ],
+      [
+        "Flow work",
+        "Pressure work required to move matter across a control surface; equal to pv per unit mass at a uniform port."
+      ],
+      [
+        "Specific enthalpy",
+        "h = u + pv, the stream property that combines internal energy and flow work per unit mass."
+      ],
+      [
+        "Shaft power",
+        "Rate of mechanical energy transfer through a shaft, accounted for separately from flow work."
+      ],
+      [
+        "Throttling",
+        "A pressure drop through a restriction, approximated as isenthalpic if heat, work and KE/PE changes are negligible."
+      ],
+      [
+        "Heat exchanger",
+        "A device that transfers heat between streams, often without mixing them."
+      ]
+    ],
+    "source": [
+      "2.5 Control Volume Form of the Conservation Laws",
+      "MIT Unified Engineering, Thermodynamics and Propulsion",
+      "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html"
+    ]
+  }
+}

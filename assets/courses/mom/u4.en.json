@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Torsion of Circular Shafts and Power Transmission","q":"In a solid shaft, maximum shear stress occurs…","opts":["at the center","at the outer surface","halfway out","everywhere equally"],"ok":1,"why":"τ ∝ ρ.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting"},{"type":"mc","topic":"Torsion of Circular Shafts and Power Transmission","q":"Doubling a solid shaft’s diameter multiplies J by…","opts":["2","4","8","16"],"ok":3,"why":"J ∝ d⁴.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting"},{"type":"mc","topic":"Torsion of Circular Shafts and Power Transmission","q":"Angle of twist is proportional to…","opts":["G","J","L","1/L"],"ok":2,"why":"φ = TL/(GJ).","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting"},{"type":"mc","topic":"Torsion of Circular Shafts and Power Transmission","q":"A gearbox that speeds up a shaft 100 times (no losses) changes torque by a factor of…","opts":["100","1/100","1","10"],"ok":1,"why":"P = Tω is constant.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting"},{"type":"mc","topic":"Torsion of Circular Shafts and Power Transmission","q":"A solid 50 mm shaft carries 1.5 kN·m. τ<sub>max</sub> is about…","ok":0,"why":"16 × 1500/(π × 0.05³) = 61.1 MPa","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting","opts":["61 MPa","31 MPa","122 MPa","6.1 MPa"]},{"type":"mc","topic":"Torsion of Circular Shafts and Power Transmission","q":"…and over 1.2 m (G = 80 GPa) it twists about…","ok":2,"why":"φ = TL/(GJ) = 0.0367 rad = 2.10°","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting","opts":["21°","0.21°","2.1°","0.037°"]},{"type":"mc","topic":"Torsion of Circular Shafts and Power Transmission","q":"A motor delivers 30 kW at 1800 rpm. The shaft torque is about…","ok":3,"why":"ω = 188.5 rad/s; T = 30,000/188.5","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting","opts":["16.7 N·m","955 N·m","54 kN·m","159 N·m"]},{"type":"mc","topic":"Torsion of Circular Shafts and Power Transmission","q":"A solid shaft must carry 159 N·m with τ<sub>allow</sub> = 60 MPa. The smallest diameter is about…","ok":0,"why":"d = (16T/(πτ))^(1/3) = 0.0238 m","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting","opts":["23.8 mm","11.9 mm","47.6 mm","15.0 mm"]},{"type":"mc","topic":"Torsion of Circular Shafts and Power Transmission","q":"A solid 20 mm shaft carries 100 N·m. τ<sub>max</sub> is about…","ok":0,"why":"16 × 100/(π × 0.02³) = 63.7 MPa","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting","opts":["64 MPa","32 MPa","127 MPa","16 MPa"]},{"type":"mc","topic":"Torsion of Circular Shafts and Power Transmission","q":"In a solid shaft, the shear stress halfway out from the center is…","ok":1,"why":"τ = Tρ/J grows linearly with ρ.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting","opts":["twice τ<sub>max</sub>","half of τ<sub>max</sub>","equal to τ<sub>max</sub>","zero"]},{"type":"mc","topic":"Torsion of Circular Shafts and Power Transmission","q":"A 10 kW motor at 1500 rpm delivers a torque of about…","ok":2,"why":"ω = 157.1 rad/s; T = 10,000/157.1","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting","opts":["15 kN·m","400 N·m","63.7 N·m","6.67 N·m"]},{"type":"tf","topic":"Torsion of Circular Shafts and Power Transmission","q":"Plane cross-sections of a circular shaft stay plane and do not warp when it twists.","ok":true,"why":"That is why τ grows linearly from the center; it is not true for square shafts.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting"},{"type":"tf","topic":"Torsion of Circular Shafts and Power Transmission","q":"The angle of twist is proportional to the shaft length.","ok":true,"why":"φ = TL/(GJ): twice as long, twice the twist.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting"},{"type":"mc","topic":"Torsion of Circular Shafts and Power Transmission","q":"Doubling the torque on a shaft changes τ<sub>max</sub> by a factor of…","ok":3,"why":"τ<sub>max</sub> = Tc/J is proportional to T.","src":"https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis","srcName":"OpenStax University Physics 1, 1.4","opts":["4","8","1/2","2"]},{"type":"mc","topic":"Torsion of Circular Shafts and Power Transmission","q":"Halving a solid shaft’s diameter (same torque) changes τ<sub>max</sub> by a factor of…","ok":2,"why":"τ<sub>max</sub> = 16T/(πd³): (1/2)³ in the denominator gives 8.","src":"https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis","srcName":"OpenStax University Physics 1, 1.4","opts":["2","16","8","4"]},{"type":"mc","topic":"Torsion of Circular Shafts and Power Transmission","q":"The product GJ is called the…","ok":3,"why":"It sets how much a shaft twists per unit torque and length.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting","opts":["polar moment","section modulus","shear flow","torsional rigidity"]},{"type":"mc","topic":"Torsion of Circular Shafts and Power Transmission","q":"A shaft carries +400 N·m in one segment and −200 N·m in the next, both with the same L/(GJ) = 0.0005 rad/(N·m). The total twist is…","ok":0,"why":"0.0005 × (400 − 200) = 0.1 rad","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting","opts":["0.1 rad","0.3 rad","0.2 rad","0"]},{"type":"tf","topic":"Torsion of Circular Shafts and Power Transmission","q":"Gears in mesh carry equal torques.","ok":false,"why":"They carry equal tooth forces; the torques are in the ratio of the gear radii.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting"},{"type":"mc","topic":"Torsion of Circular Shafts and Power Transmission","q":"A hollow shaft beats a solid one of the same weight because…","ok":1,"why":"J grows with ρ²: moving material outward raises stiffness and strength per kilogram.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting","opts":["it twists more","material far from the center carries more torque","it has no center to fail","G is larger"]},{"type":"mc","topic":"Torsion of Circular Shafts and Power Transmission","q":"Torque times angular speed gives…","ok":3,"why":"P = Tω, in watts when T is in N·m and ω in rad/s.","src":"https://openstax.org/books/university-physics-volume-1/pages/10-6-torque","srcName":"OpenStax University Physics Volume 1, 10.6","opts":["energy","stress","twist","power"]}],"cards":[{"f":"Torsion formula","b":"τ = Tρ/J."},{"f":"Solid J","b":"πd⁴/32."},{"f":"Hollow J","b":"π(d<sub>o</sub>⁴ − d<sub>i</sub>⁴)/32."},{"f":"Angle of twist","b":"φ = TL/(GJ)."},{"f":"Power","b":"P = Tω."},{"f":"Shaft sizing","b":"d = (16T/(πτ))^(1/3)."},{"f":"Stress at the bore of a hollow shaft","b":"τ<sub>inner</sub> = τ<sub>max</sub> × d<sub>i</sub>/d<sub>o</sub>"},{"f":"Thin-walled tube in torsion","b":"τ ≈ T/(2A<sub>m</sub> t), A<sub>m</sub> inside the mid-wall line"},{"f":"Solid shaft, short form","b":"τ<sub>max</sub> = 16T/(πd³)"},{"f":"Polar moment J","b":"The cross-section’s resistance to twisting, in m⁴"},{"f":"Torsional rigidity","b":"GJ"},{"f":"Twist of a stepped shaft","b":"φ = Σ T<sub>i</sub>L<sub>i</sub>/(G<sub>i</sub>J<sub>i</sub>), with signs"},{"f":"Shaft speed","b":"ω = 2πn/60 rad/s for n in rpm"},{"f":"Gear torques","b":"T₂/T₁ = r₂/r₁: the slower gear carries the larger torque"},{"f":"Plane sections in torsion","b":"A circular section stays plane and rotates as a rigid disc"},{"f":"Pure shear on the surface","b":"Torsion puts the surface in pure shear; brittle shafts break on a 45° helix"},{"f":"Sizing for stiffness","b":"Choose d so that φ = TL/(GJ) stays under the allowed twist"},{"f":"Statically indeterminate shaft","b":"Fixed at both ends: the twists of the two parts must add to zero"},{"f":"Hollow vs solid","b":"Same weight, hollow is stiffer and stronger in torsion"},{"f":"Units for twist","b":"φ comes out in radians: multiply by 180/π for degrees"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "In a solid shaft, maximum shear stress occurs…",
+      "opts": [
+        "halfway out",
+        "at the center",
+        "everywhere equally",
+        "at the outer surface"
+      ],
+      "ok": 3,
+      "why": "τ ∝ ρ.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "Doubling a solid shaft’s diameter multiplies J by…",
+      "opts": [
+        "16",
+        "4",
+        "2",
+        "8"
+      ],
+      "ok": 0,
+      "why": "J ∝ d⁴.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "Angle of twist is proportional to…",
+      "opts": [
+        "J",
+        "G",
+        "1/L",
+        "L"
+      ],
+      "ok": 3,
+      "why": "φ = TL/(GJ).",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "A gearbox that speeds up a shaft 100 times (no losses) changes torque by a factor of…",
+      "opts": [
+        "1/100",
+        "1",
+        "100",
+        "10"
+      ],
+      "ok": 0,
+      "why": "P = Tω is constant.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "A solid 50 mm shaft carries 1.5 kN·m. τ<sub>max</sub> is about…",
+      "ok": 0,
+      "why": "16 × 1500/(π × 0.05³) = 61.1 MPa",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting",
+      "opts": [
+        "61 MPa",
+        "122 MPa",
+        "31 MPa",
+        "6.1 MPa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "A solid circular shaft, diameter 50 mm and length 1.2 m, has G = 80 GPa and constant torque 1.5 kN·m. What is its elastic twist magnitude?",
+      "ok": 1,
+      "why": "φ = TL/(GJ) = 0.0367 rad = 2.10°",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting",
+      "opts": [
+        "21°",
+        "2.1°",
+        "0.037°",
+        "0.21°"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "A motor delivers 30 kW at 1800 rpm. The shaft torque is about…",
+      "ok": 2,
+      "why": "ω = 188.5 rad/s; T = 30,000/188.5",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting",
+      "opts": [
+        "54 kN·m",
+        "955 N·m",
+        "159 N·m",
+        "16.7 N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "A solid shaft must carry 159 N·m with τ<sub>allow</sub> = 60 MPa. The smallest diameter is about…",
+      "ok": 0,
+      "why": "d = (16T/(πτ))^(1/3) = 0.0238 m",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting",
+      "opts": [
+        "23.8 mm",
+        "47.6 mm",
+        "15.0 mm",
+        "11.9 mm"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "A solid 20 mm shaft carries 100 N·m. τ<sub>max</sub> is about…",
+      "ok": 3,
+      "why": "16 × 100/(π × 0.02³) = 63.7 MPa",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting",
+      "opts": [
+        "32 MPa",
+        "127 MPa",
+        "16 MPa",
+        "64 MPa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "In a solid shaft, the shear stress halfway out from the center is…",
+      "ok": 1,
+      "why": "τ = Tρ/J grows linearly with ρ.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting",
+      "opts": [
+        "equal to τ<sub>max</sub>",
+        "half of τ<sub>max</sub>",
+        "zero",
+        "twice τ<sub>max</sub>"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "A 10 kW motor at 1500 rpm delivers a torque of about…",
+      "ok": 0,
+      "why": "ω = 157.1 rad/s; T = 10,000/157.1",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting",
+      "opts": [
+        "63.7 N·m",
+        "6.67 N·m",
+        "15 kN·m",
+        "400 N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "What happens to a plane cross section in elementary torsion of a circular shaft?",
+      "ok": 2,
+      "why": "The elementary linear-elastic circular torsion model assumes plane sections remain plane and rotate relative to one another.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting",
+      "opts": [
+        "It can twist only if the material yields",
+        "It remains unrotated everywhere",
+        "It rotates as a plane without warping",
+        "It must warp into a saddle surface"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "A uniform elastic circular shaft carries constant torque. If only its length doubles, what happens to total twist?",
+      "ok": 3,
+      "why": "Total twist is TL/(GJ), linear in length under the stated conditions.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting",
+      "opts": [
+        "It stays unchanged",
+        "It halves",
+        "It quadruples",
+        "It doubles"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "Doubling the torque on a shaft changes τ<sub>max</sub> by a factor of…",
+      "ok": 2,
+      "why": "τ<sub>max</sub> = Tc/J is proportional to T.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis",
+      "srcName": "OpenStax University Physics 1, 1.4",
+      "opts": [
+        "8",
+        "4",
+        "2",
+        "1/2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "Halving a solid shaft’s diameter (same torque) changes τ<sub>max</sub> by a factor of…",
+      "ok": 2,
+      "why": "τ<sub>max</sub> = 16T/(πd³): (1/2)³ in the denominator gives 8.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis",
+      "srcName": "OpenStax University Physics 1, 1.4",
+      "opts": [
+        "16",
+        "2",
+        "8",
+        "4"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "The product GJ is called the…",
+      "ok": 3,
+      "why": "It sets how much a shaft twists per unit torque and length.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting",
+      "opts": [
+        "polar moment",
+        "shear flow",
+        "section modulus",
+        "torsional rigidity"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "A shaft carries +400 N·m in one segment and −200 N·m in the next, both with the same L/(GJ) = 0.0005 rad/(N·m). The total twist is…",
+      "ok": 1,
+      "why": "0.0005 × (400 − 200) = 0.1 rad",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting",
+      "opts": [
+        "0.2 rad",
+        "0.1 rad",
+        "0",
+        "0.3 rad"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "Two ideal externally meshing gears have pitch radii r and 2r. Neglect losses. What is the larger gear’s mesh-torque magnitude relative to the smaller gear’s?",
+      "ok": 1,
+      "why": "The tangential tooth force magnitudes are equal, so torque scales with pitch radius.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting",
+      "opts": [
+        "Half as large",
+        "Twice as large",
+        "Four times as large",
+        "The same"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "Why can a hollow circular shaft have greater torsional stiffness than a solid shaft of the same material, length and mass?",
+      "ok": 1,
+      "why": "J grows with ρ²: moving material outward raises stiffness and strength per kilogram.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec22/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 24: Torsion and twisting",
+      "opts": [
+        "it twists more",
+        "material far from the center carries more torque",
+        "it has no center to fail",
+        "G is larger"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion of Circular Shafts and Power Transmission",
+      "q": "Torque times angular speed gives…",
+      "ok": 2,
+      "why": "P = Tω, in watts when T is in N·m and ω in rad/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque",
+      "srcName": "OpenStax University Physics Volume 1, 10.6",
+      "opts": [
+        "energy",
+        "twist",
+        "power",
+        "stress"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Torsional shear profile",
+      "b": "In a linear elastic circular section under torque, shear stress grows linearly from the axis."
+    },
+    {
+      "f": "Solid J",
+      "b": "πd⁴/32."
+    },
+    {
+      "f": "Hollow J",
+      "b": "π(d<sub>o</sub>⁴ − d<sub>i</sub>⁴)/32."
+    },
+    {
+      "f": "Angle of twist",
+      "b": "φ = TL/(GJ)."
+    },
+    {
+      "f": "Power",
+      "b": "P = Tω."
+    },
+    {
+      "f": "Different checks for stress and twist",
+      "b": "Stress uses outer-fiber radius and J; twist also depends on shaft length and shear modulus."
+    },
+    {
+      "f": "Stress at the bore of a hollow shaft",
+      "b": "τ<sub>inner</sub> = τ<sub>max</sub> × d<sub>i</sub>/d<sub>o</sub>"
+    },
+    {
+      "f": "Thin-walled tube in torsion",
+      "b": "τ ≈ T/(2A<sub>m</sub> t), A<sub>m</sub> inside the mid-wall line"
+    },
+    {
+      "f": "Diameter dependence of solid-shaft stress",
+      "b": "At fixed torque, outer-fiber stress scales as diameter to the power −3."
+    },
+    {
+      "f": "Polar moment length dimension",
+      "b": "J has fourth-power length units, unlike a mass moment of inertia."
+    },
+    {
+      "f": "Torsional rigidity",
+      "b": "GJ"
+    },
+    {
+      "f": "Opposing segment twists",
+      "b": "Compute each signed torque contribution with its own L/(GJ); opposite signs can cancel."
+    },
+    {
+      "f": "Shaft speed",
+      "b": "ω = 2πn/60 rad/s for n in rpm"
+    },
+    {
+      "f": "Gear torques",
+      "b": "T₂/T₁ = r₂/r₁: the slower gear carries the larger torque"
+    },
+    {
+      "f": "Plane sections in torsion",
+      "b": "A circular section stays plane and rotates as a rigid disc"
+    },
+    {
+      "f": "Opposite surface shear on a circular shaft",
+      "b": "Reversing applied torque reverses the shear directions without changing their magnitudes."
+    },
+    {
+      "f": "Twist per unit length",
+      "b": "For constant circular-section torque, dφ/dx = T/(GJ)."
+    },
+    {
+      "f": "Statically indeterminate shaft",
+      "b": "Fixed at both ends: the twists of the two parts must add to zero"
+    },
+    {
+      "f": "Comparing circular shafts at equal material area",
+      "b": "Moving area outward increases J, but local wall effects may limit a thin tube outside the elementary model."
+    },
+    {
+      "f": "Units for twist",
+      "b": "φ comes out in radians: multiply by 180/π for degrees"
+    }
+  ]
+}

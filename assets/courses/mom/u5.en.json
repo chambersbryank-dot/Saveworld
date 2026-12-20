@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Shear and Moment Diagrams and Bending Stress","q":"dM/dx equals…","opts":["w","V","σ","EI"],"ok":1,"why":"Slope of the moment diagram is the shear.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending"},{"type":"mc","topic":"Shear and Moment Diagrams and Bending Stress","q":"The neutral axis passes through the…","opts":["top fiber","centroid","support","shear center always"],"ok":1,"why":"For pure bending of a linear-elastic beam.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending"},{"type":"mc","topic":"Shear and Moment Diagrams and Bending Stress","q":"Doubling a rectangular beam’s depth multiplies I by…","opts":["2","4","8","16"],"ok":2,"why":"h³.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending"},{"type":"mc","topic":"Shear and Moment Diagrams and Bending Stress","q":"M<sub>max</sub> for a simply supported beam with uniform load w is…","opts":["wL/2","wL²/8","wL²/2","PL/4"],"ok":1,"why":"Standard result.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending"},{"type":"mc","topic":"Shear and Moment Diagrams and Bending Stress","q":"A simply supported 6 m beam carries 4 kN/m. M<sub>max</sub> is…","ok":3,"why":"wL²/8 = 4 × 36/8","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec5/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 5: Shear force and bending moment diagrams","opts":["36 kN·m","12 kN·m","24 kN·m","18 kN·m"]},{"type":"mc","topic":"Shear and Moment Diagrams and Bending Stress","q":"…and the largest shear in that beam is…","ok":0,"why":"V<sub>max</sub> = wL/2 at each support","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec5/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 5: Shear force and bending moment diagrams","opts":["12 kN","24 kN","6 kN","18 kN"]},{"type":"mc","topic":"Shear and Moment Diagrams and Bending Stress","q":"A 100 × 300 mm rectangle on edge has a section modulus of…","ok":3,"why":"bh²/6 = 100 × 300²/6","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending","opts":["2.25 × 10⁸ mm³","5 × 10⁵ mm³","3 × 10⁴ mm³","1.5 × 10⁶ mm³"]},{"type":"mc","topic":"Shear and Moment Diagrams and Bending Stress","q":"That beam with M = 18 kN·m has σ<sub>max</sub> of…","ok":0,"why":"18 × 10⁶/1.5 × 10⁶","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending","opts":["12 MPa","1.2 MPa","120 MPa","24 MPa"]},{"type":"mc","topic":"Shear and Moment Diagrams and Bending Stress","q":"A 3 m cantilever carries 5 kN at its tip. The largest moment is…","ok":2,"why":"M = PL at the wall","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec5/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 5: Shear force and bending moment diagrams","opts":["5 kN·m","45 kN·m","15 kN·m","7.5 kN·m"]},{"type":"mc","topic":"Shear and Moment Diagrams and Bending Stress","q":"A section must carry 15 kN·m with σ<sub>allow</sub> = 165 MPa. The smallest S is about…","ok":2,"why":"S = M/σ = 15 × 10⁶/165","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending","opts":["2.5 × 10⁶ mm³","0.09 mm³","90,900 mm³","9,090 mm³"]},{"type":"mc","topic":"Shear and Moment Diagrams and Bending Stress","q":"A simply supported 4 m beam with 20 kN at midspan has M<sub>max</sub> of…","ok":3,"why":"PL/4 = 20 × 4/4","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec5/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 5: Shear force and bending moment diagrams","opts":["40 kN·m","80 kN·m","10 kN·m","20 kN·m"]},{"type":"tf","topic":"Shear and Moment Diagrams and Bending Stress","q":"Under a uniform load the shear diagram is a sloped straight line.","ok":true,"why":"dV/dx = −w is constant, so V changes linearly.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec5/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 5: Shear force and bending moment diagrams"},{"type":"tf","topic":"Shear and Moment Diagrams and Bending Stress","q":"The bending moment is largest where the shear is largest.","ok":false,"why":"It is largest where the shear crosses zero, since dM/dx = V.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec5/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 5: Shear force and bending moment diagrams"},{"type":"mc","topic":"Shear and Moment Diagrams and Bending Stress","q":"Under a uniform load the moment diagram is a…","ok":0,"why":"V is linear, so M, its integral, is quadratic.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec5/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 5: Shear force and bending moment diagrams","opts":["parabola","straight line","step","circle"]},{"type":"mc","topic":"Shear and Moment Diagrams and Bending Stress","q":"A point load makes the shear diagram…","ok":3,"why":"The shear jumps at each point load; the moment diagram gets a kink.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec5/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 5: Shear force and bending moment diagrams","opts":["curve","drop to zero","stay the same","jump by the size of the load"]},{"type":"mc","topic":"Shear and Moment Diagrams and Bending Stress","q":"In a beam bent so it sags, the bottom fibers are in…","ok":0,"why":"Sagging stretches the bottom and shortens the top.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending","opts":["tension","compression","pure shear","no stress"]},{"type":"mc","topic":"Shear and Moment Diagrams and Bending Stress","q":"Bending stress at the neutral axis is…","ok":1,"why":"σ = My/I with y = 0.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending","opts":["equal to the shear stress","zero","largest","equal to M/A"]},{"type":"tf","topic":"Shear and Moment Diagrams and Bending Stress","q":"Plane sections of a beam stay plane in pure bending.","ok":true,"why":"That is why strain, and so stress, grows linearly with y.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending"},{"type":"mc","topic":"Shear and Moment Diagrams and Bending Stress","q":"Turning a 50 × 200 mm plank from flat to on edge multiplies its S by…","ok":2,"why":"S = bh²/6: (200/50) = 4 times larger for S (16 times for I).","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending","opts":["2","8","4","16"]},{"type":"mc","topic":"Shear and Moment Diagrams and Bending Stress","q":"An I-beam is efficient in bending because…","ok":0,"why":"The flanges, far from the neutral axis, add most of I for little weight.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending","opts":["most material sits far from the neutral axis","its web carries all the moment","it has a large area","it is symmetric"]}],"cards":[{"f":"Shear–moment","b":"dM/dx = V; dV/dx = −w."},{"f":"Flexure formula","b":"σ = My/I."},{"f":"Section modulus","b":"S = I/c; σ = M/S."},{"f":"Rectangle I","b":"bh³/12."},{"f":"Center load","b":"M<sub>max</sub> = PL/4."},{"f":"Uniform load","b":"M<sub>max</sub> = wL²/8."},{"f":"Load–shear relation","b":"dV/dx = −w"},{"f":"Parallel-axis theorem","b":"I = I<sub>c</sub> + Ad²"},{"f":"Neutral axis","b":"The line of zero bending stress, through the centroid"},{"f":"Largest moment","b":"Where the shear diagram crosses zero"},{"f":"Point load on the diagrams","b":"A jump in V and a kink in M"},{"f":"Couple on the diagrams","b":"A jump in M, no change in V"},{"f":"Cantilever moment at the wall","b":"M<sub>max</sub> = PL"},{"f":"Uniform load, simply supported","b":"V<sub>max</sub> = wL/2 at the supports"},{"f":"Sizing a beam","b":"S<sub>needed</sub> = M<sub>max</sub>/σ<sub>allow</sub>"},{"f":"Pure bending","b":"A constant moment with no shear: plane sections stay plane"},{"f":"Sagging vs hogging","b":"Sagging: positive M, tension at the bottom. Hogging: negative M, tension at the top"},{"f":"I-beam","b":"Flanges far from the neutral axis carry the bending; the web carries the shear"},{"f":"Curvature","b":"1/ρ = M/(EI)"},{"f":"Sign convention for shear","b":"Positive V turns the beam segment clockwise"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "dM/dx equals…",
+      "opts": [
+        "EI",
+        "w",
+        "V",
+        "σ"
+      ],
+      "ok": 2,
+      "why": "Slope of the moment diagram is the shear.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "The neutral axis passes through the…",
+      "opts": [
+        "centroid",
+        "top fiber",
+        "support",
+        "shear center always"
+      ],
+      "ok": 0,
+      "why": "For pure bending of a linear-elastic beam.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "Doubling a rectangular beam’s depth multiplies I by…",
+      "opts": [
+        "16",
+        "2",
+        "4",
+        "8"
+      ],
+      "ok": 3,
+      "why": "h³.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "M<sub>max</sub> for a simply supported beam with uniform load w is…",
+      "opts": [
+        "wL²/8",
+        "wL²/2",
+        "wL/2",
+        "PL/4"
+      ],
+      "ok": 0,
+      "why": "Standard result.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "A simply supported 6 m beam carries 4 kN/m. M<sub>max</sub> is…",
+      "ok": 2,
+      "why": "wL²/8 = 4 × 36/8",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec5/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 5: Shear force and bending moment diagrams",
+      "opts": [
+        "24 kN·m",
+        "12 kN·m",
+        "18 kN·m",
+        "36 kN·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "A 6 m simply supported beam carries 4 kN/m downward along its entire span. What is the maximum shear magnitude?",
+      "ok": 0,
+      "why": "V<sub>max</sub> = wL/2 at each support",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec5/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 5: Shear force and bending moment diagrams",
+      "opts": [
+        "12 kN",
+        "24 kN",
+        "6 kN",
+        "18 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "A 100 × 300 mm rectangle on edge has a section modulus of…",
+      "ok": 1,
+      "why": "bh²/6 = 100 × 300²/6",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending",
+      "opts": [
+        "2.25 × 10⁸ mm³",
+        "1.5 × 10⁶ mm³",
+        "5 × 10⁵ mm³",
+        "3 × 10⁴ mm³"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "That beam with M = 18 kN·m has σ<sub>max</sub> of…",
+      "ok": 1,
+      "why": "18 × 10⁶/1.5 × 10⁶",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending",
+      "opts": [
+        "120 MPa",
+        "12 MPa",
+        "1.2 MPa",
+        "24 MPa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "A 3 m cantilever carries 5 kN at its tip. The largest moment is…",
+      "ok": 3,
+      "why": "M = PL at the wall",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec5/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 5: Shear force and bending moment diagrams",
+      "opts": [
+        "7.5 kN·m",
+        "5 kN·m",
+        "45 kN·m",
+        "15 kN·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "A section must carry 15 kN·m with σ<sub>allow</sub> = 165 MPa. The smallest S is about…",
+      "ok": 0,
+      "why": "S = M/σ = 15 × 10⁶/165",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending",
+      "opts": [
+        "90,900 mm³",
+        "9,090 mm³",
+        "0.09 mm³",
+        "2.5 × 10⁶ mm³"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "A simply supported 4 m beam with 20 kN at midspan has M<sub>max</sub> of…",
+      "ok": 3,
+      "why": "PL/4 = 20 × 4/4",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec5/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 5: Shear force and bending moment diagrams",
+      "opts": [
+        "80 kN·m",
+        "10 kN·m",
+        "40 kN·m",
+        "20 kN·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "What is the shape of a shear diagram over an interval with a nonzero uniform transverse line load and no point loads?",
+      "ok": 2,
+      "why": "The shear slope dV/dx is the negative line-load intensity, a nonzero constant.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec5/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 5: Shear force and bending moment diagrams",
+      "opts": [
+        "A quadratic curve",
+        "A step at every point",
+        "A sloped straight line",
+        "A flat line"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "Where does a smooth interior bending-moment diagram have a local maximum?",
+      "ok": 2,
+      "why": "The local moment slope equals shear; a positive-to-negative slope change produces a local maximum.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec5/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 5: Shear force and bending moment diagrams",
+      "opts": [
+        "Where positive shear is largest",
+        "Where shear changes from negative to positive",
+        "Where shear changes from positive to negative",
+        "At every point where the line load is zero"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "Under a uniform load the moment diagram is a…",
+      "ok": 1,
+      "why": "V is linear, so M, its integral, is quadratic.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec5/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 5: Shear force and bending moment diagrams",
+      "opts": [
+        "straight line",
+        "parabola",
+        "step",
+        "circle"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "A point load makes the shear diagram…",
+      "ok": 0,
+      "why": "The shear jumps at each point load; the moment diagram gets a kink.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec5/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 5: Shear force and bending moment diagrams",
+      "opts": [
+        "jump by the size of the load",
+        "drop to zero",
+        "curve",
+        "stay the same"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "In a beam bent so it sags, the bottom fibers are in…",
+      "ok": 2,
+      "why": "Sagging stretches the bottom and shortens the top.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending",
+      "opts": [
+        "compression",
+        "pure shear",
+        "tension",
+        "no stress"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "Bending stress at the neutral axis is…",
+      "ok": 3,
+      "why": "σ = My/I with y = 0.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending",
+      "opts": [
+        "equal to M/A",
+        "equal to the shear stress",
+        "largest",
+        "zero"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "Which modeling assumption underlies the elementary elastic flexure formula for a slender beam?",
+      "ok": 1,
+      "why": "Plane sections imply a linear axial strain profile; linear elasticity then gives a linear stress profile for a homogeneous section.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending",
+      "opts": [
+        "Stress is uniform through the depth of the beam",
+        "Plane cross sections remain plane during bending",
+        "The neutral axis must lie on the top surface",
+        "Every cross section becomes curved across its depth"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "Turning a 50 × 200 mm plank from flat to on edge multiplies its S by…",
+      "ok": 3,
+      "why": "S = bh²/6: (200/50) = 4 times larger for S (16 times for I).",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending",
+      "opts": [
+        "8",
+        "16",
+        "2",
+        "4"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Shear and Moment Diagrams and Bending Stress",
+      "q": "An I-beam is efficient in bending because…",
+      "ok": 1,
+      "why": "The flanges, far from the neutral axis, add most of I for little weight.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec18/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 20: Pure bending",
+      "opts": [
+        "its web carries all the moment",
+        "most material sits far from the neutral axis",
+        "it is symmetric",
+        "it has a large area"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Moment change between sections",
+      "b": "Between applied point couples, the signed area under V(x) gives the change in M."
+    },
+    {
+      "f": "Flexure formula",
+      "b": "σ = My/I."
+    },
+    {
+      "f": "Section modulus",
+      "b": "S = I/c; σ = M/S."
+    },
+    {
+      "f": "Rectangle I",
+      "b": "bh³/12."
+    },
+    {
+      "f": "Center load",
+      "b": "M<sub>max</sub> = PL/4."
+    },
+    {
+      "f": "Beam deflected shape vs moment sign",
+      "b": "Moment sign determines curvature in the stated sign convention, not the absolute elevation of the beam."
+    },
+    {
+      "f": "Load–shear relation",
+      "b": "dV/dx = −w"
+    },
+    {
+      "f": "Parallel-axis theorem",
+      "b": "I = I<sub>c</sub> + Ad²"
+    },
+    {
+      "f": "Neutral axis",
+      "b": "The line of zero bending stress, through the centroid"
+    },
+    {
+      "f": "Peak moment candidate locations",
+      "b": "Inspect boundaries, interior shear sign changes, and both sides of moment jumps."
+    },
+    {
+      "f": "Point load on the diagrams",
+      "b": "A jump in V and a kink in M"
+    },
+    {
+      "f": "Couple on the diagrams",
+      "b": "A jump in M, no change in V"
+    },
+    {
+      "f": "Cantilever moment at the wall",
+      "b": "M<sub>max</sub> = PL"
+    },
+    {
+      "f": "Uniform load, simply supported",
+      "b": "V<sub>max</sub> = wL/2 at the supports"
+    },
+    {
+      "f": "Neutral-axis stress in pure bending",
+      "b": "Longitudinal bending stress from the flexure formula is zero at the neutral axis."
+    },
+    {
+      "f": "Pure bending region",
+      "b": "Its internal bending moment is constant and its transverse shear force is zero."
+    },
+    {
+      "f": "Sagging vs hogging",
+      "b": "Sagging: positive M, tension at the bottom. Hogging: negative M, tension at the top"
+    },
+    {
+      "f": "I-beam",
+      "b": "Flanges far from the neutral axis carry the bending; the web carries the shear"
+    },
+    {
+      "f": "Curvature",
+      "b": "1/ρ = M/(EI)"
+    },
+    {
+      "f": "Whole-beam reaction sign check",
+      "b": "Sum the support reactions and applied forces before using the section sign convention."
+    }
+  ]
+}

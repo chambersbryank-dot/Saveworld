@@ -10,7 +10,7 @@ SITE = 'https://www.savingplanets.com/'
 MEDIA = 'https://media.savingplanets.com/'  # Dec 14: share images are served from R2 (mirror of assets/og/, .github/workflows/r2-og-sync.yml)
 W, H = 1200, 630; LANGS = ['en', 'fr', 'es', 'ar', 'it']
 spec = importlib.util.spec_from_file_location('sic', 'scripts/si-credits.py'); sic = importlib.util.module_from_spec(spec); spec.loader.exec_module(sic)
-SKIP = re.compile(r'^(google[0-9a-f]+|404)\.html$')
+SKIP = re.compile(r'^(?:(?:google|yandex_)[0-9a-f]+|404)\.html$')
 LOGO = 'assets/SavePlanetLogo.jpg'
 def font(l, size):
     f = ImageFont.truetype('assets/fonts/og/' + ('NotoSansArabic.ttf' if l == 'ar' else 'Montserrat.ttf'), size, layout_engine=ImageFont.Layout.RAQM)

@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Deflection of Beams","q":"Tip deflection of a cantilever with an end load:","opts":["PL³/(3EI)","PL³/(48EI)","PL²/(2EI)","5wL⁴/(384EI)"],"ok":0,"why":"Standard result.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection"},{"type":"mc","topic":"Deflection of Beams","q":"EI is called the…","opts":["section modulus","flexural rigidity","polar moment","shear flow"],"ok":1,"why":"Resistance to bending deformation.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection"},{"type":"mc","topic":"Deflection of Beams","q":"At a fixed support…","opts":["v = 0 only","v = 0 and v′ = 0","M = 0","V = 0"],"ok":1,"why":"No deflection and no rotation.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection"},{"type":"mc","topic":"Deflection of Beams","q":"Doubling the span of a simply supported beam with uniform load multiplies δ by…","opts":["4","8","16","2"],"ok":2,"why":"L⁴.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection"},{"type":"mc","topic":"Deflection of Beams","q":"A simply supported 5 m beam with 10 kN/m (E = 200 GPa, I = 4 × 10⁻⁵ m⁴) sags at midspan by about…","ok":3,"why":"5wL⁴/(384EI) = 0.0102 m","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection","opts":["1.02 mm","25.4 mm","5.1 mm","10.2 mm"]},{"type":"mc","topic":"Deflection of Beams","q":"An aluminum cantilever (E = 70 GPa, I = 2 × 10⁻⁶ m⁴), 2 m long, carries 2 kN at its tip. Its tip deflection is about…","ok":2,"why":"PL³/(3EI) = 2000 × 8/(3 × 70 × 10⁹ × 2 × 10⁻⁶)","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection","opts":["57.1 mm","12.7 mm","38.1 mm","3.81 mm"]},{"type":"mc","topic":"Deflection of Beams","q":"…and its tip slope is about…","ok":3,"why":"PL²/(2EI) = 2000 × 4/(2 × 1.4 × 10⁵) = 0.0286 rad (1.64°)","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection","opts":["0.0143 rad","0.286 rad","0.0571 rad","0.0286 rad"]},{"type":"mc","topic":"Deflection of Beams","q":"A simply supported 3 m beam (E = 200 GPa, I = 1 × 10⁻⁵ m⁴) with 10 kN at midspan deflects about…","ok":0,"why":"PL³/(48EI)","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection","opts":["2.81 mm","28.1 mm","0.28 mm","5.63 mm"]},{"type":"mc","topic":"Deflection of Beams","q":"If that beam also carries 2 kN/m along its length, the total midspan deflection is about…","ok":1,"why":"Superposition: 2.81 + 5wL⁴/(384EI) = 2.81 + 1.05","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec21/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 23: Symmetry, superposition, and statically indeterminate beams","opts":["5.63 mm","3.87 mm","2.81 mm","1.05 mm"]},{"type":"mc","topic":"Deflection of Beams","q":"The span/360 limit for a 6 m floor beam is about…","ok":2,"why":"6000/360","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection","opts":["36 mm","60 mm","16.7 mm","6 mm"]},{"type":"mc","topic":"Deflection of Beams","q":"A 2 m aluminum cantilever (EI = 1.4 × 10⁵ N·m²) with a 1 kN·m couple at its tip deflects…","ok":3,"why":"ML²/(2EI) = 1000 × 4/(2.8 × 10⁵)","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection","opts":["7.1 mm","28.6 mm","1.43 mm","14.3 mm"]},{"type":"mc","topic":"Deflection of Beams","q":"A propped cantilever (fixed at one end, roller at the other) with uniform load w = 6 kN/m over 4 m has a roller reaction of…","ok":0,"why":"R = 3wL/8 = 3 × 6 × 4/8: found by setting the deflection at the roller to zero.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec21/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 23: Symmetry, superposition, and statically indeterminate beams","opts":["9 kN","12 kN","24 kN","15 kN"]},{"type":"tf","topic":"Deflection of Beams","q":"At a pin or roller support the slope of the beam is zero.","ok":false,"why":"The deflection is zero there; the slope generally is not. Zero slope is at a fixed end or a point of symmetry.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection"},{"type":"tf","topic":"Deflection of Beams","q":"At midspan of a symmetric, simply supported beam under a symmetric load, the slope is zero.","ok":true,"why":"By symmetry the elastic curve is flat at its lowest point.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec21/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 23: Symmetry, superposition, and statically indeterminate beams"},{"type":"mc","topic":"Deflection of Beams","q":"Doubling I (same load and span) changes the deflection by a factor of…","ok":3,"why":"Deflection is inversely proportional to EI.","src":"https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis","srcName":"OpenStax University Physics 1, 1.4","opts":["2","1/4","1/8","1/2"]},{"type":"mc","topic":"Deflection of Beams","q":"Swapping a steel beam (E = 200 GPa) for an aluminum one (E = 70 GPa) of the same shape makes it deflect about…","ok":0,"why":"200/70 = 2.86","src":"https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis","srcName":"OpenStax University Physics 1, 1.4","opts":["2.9 times more","2.9 times less","the same","8 times more"]},{"type":"mc","topic":"Deflection of Beams","q":"Integrating EI v″ = M(x) twice gives…","ok":1,"why":"One constant for the slope and one for the deflection.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection","opts":["the reactions directly","two constants found from the supports","no constants","one constant"]},{"type":"mc","topic":"Deflection of Beams","q":"A statically indeterminate beam is solved by…","ok":2,"why":"Remove the extra support, find the deflection there, and choose its reaction to bring it back to zero.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec21/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 23: Symmetry, superposition, and statically indeterminate beams","opts":["ignoring a support","doubling the load","adding a deflection condition at the extra support","equilibrium alone"]},{"type":"mc","topic":"Deflection of Beams","q":"The quantity EI is called the beam’s…","ok":3,"why":"It sets how much the beam bends for a given moment.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection","opts":["torsional rigidity","section modulus","axial stiffness","flexural rigidity"]},{"type":"tf","topic":"Deflection of Beams","q":"Deflection limits are about serviceability: cracked plaster, bouncy floors and sagging shelves, not only strength.","ok":true,"why":"A beam can be strong enough and still bend too much to be usable.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection"}],"cards":[{"f":"Elastic curve","b":"EIv″ = M."},{"f":"Cantilever tip load","b":"PL³/(3EI)."},{"f":"Simply supported center load","b":"PL³/(48EI)."},{"f":"Simply supported uniform load","b":"5wL⁴/(384EI)."},{"f":"Superposition","b":"Add deflections from each load."},{"f":"Serviceability","b":"Limit such as L/360."},{"f":"Slope from the elastic curve","b":"θ = dv/dx"},{"f":"Unit check for deflection","b":"N·m³/(Pa·m⁴) = m"},{"f":"Cantilever tip slope, point load","b":"θ = PL²/(2EI)"},{"f":"Cantilever with a uniform load","b":"δ = wL⁴/(8EI)"},{"f":"Cantilever with a tip couple","b":"δ = ML²/(2EI)"},{"f":"Boundary conditions","b":"Pin or roller: v = 0. Fixed end: v = 0 and θ = 0"},{"f":"Symmetry condition","b":"Symmetric beam and load: θ = 0 at midspan"},{"f":"Flexural rigidity","b":"EI"},{"f":"Propped cantilever, uniform load","b":"Roller reaction R = 3wL/8"},{"f":"Indeterminate beam method","b":"Remove a support, then make its deflection zero with its reaction"},{"f":"Span/360","b":"A common limit on live-load deflection for floors"},{"f":"Deflection scales","b":"With load × span³ (point load) or span⁴ (uniform load), over EI"},{"f":"Double integration","b":"Integrate M/(EI) once for slope, twice for deflection"},{"f":"Material swap","b":"Same shape, lower E: more deflection in proportion to 1/E"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "Tip deflection of a cantilever with an end load:",
+      "opts": [
+        "PL³/(48EI)",
+        "PL³/(3EI)",
+        "5wL⁴/(384EI)",
+        "PL²/(2EI)"
+      ],
+      "ok": 1,
+      "why": "Standard result.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection"
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "EI is called the…",
+      "opts": [
+        "shear flow",
+        "flexural rigidity",
+        "polar moment",
+        "section modulus"
+      ],
+      "ok": 1,
+      "why": "Resistance to bending deformation.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection"
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "At a fixed support…",
+      "opts": [
+        "v = 0 and v′ = 0",
+        "M = 0",
+        "v = 0 only",
+        "V = 0"
+      ],
+      "ok": 0,
+      "why": "No deflection and no rotation.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection"
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "At fixed EI and uniform load intensity w, by what factor does doubling a simply supported beam’s span change its maximum small deflection?",
+      "opts": [
+        "4",
+        "2",
+        "8",
+        "16"
+      ],
+      "ok": 3,
+      "why": "L⁴.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection"
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "A simply supported 5 m beam with 10 kN/m (E = 200 GPa, I = 4 × 10⁻⁵ m⁴) sags at midspan by about…",
+      "ok": 1,
+      "why": "5wL⁴/(384EI) = 0.0102 m",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection",
+      "opts": [
+        "5.1 mm",
+        "10.2 mm",
+        "25.4 mm",
+        "1.02 mm"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "An aluminum cantilever (E = 70 GPa, I = 2 × 10⁻⁶ m⁴), 2 m long, carries 2 kN at its tip. Its tip deflection is about…",
+      "ok": 0,
+      "why": "PL³/(3EI) = 2000 × 8/(3 × 70 × 10⁹ × 2 × 10⁻⁶)",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection",
+      "opts": [
+        "38.1 mm",
+        "57.1 mm",
+        "3.81 mm",
+        "12.7 mm"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "A 2 m cantilever with E = 70 GPa and I = 2 × 10⁻⁶ m⁴ carries a 2 kN transverse tip load. What is the magnitude of its tip slope in the small-deflection model?",
+      "ok": 0,
+      "why": "PL²/(2EI) = 2000 × 4/(2 × 1.4 × 10⁵) = 0.0286 rad (1.64°)",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection",
+      "opts": [
+        "0.0286 rad",
+        "0.0571 rad",
+        "0.0143 rad",
+        "0.286 rad"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "A simply supported 3 m beam (E = 200 GPa, I = 1 × 10⁻⁵ m⁴) with 10 kN at midspan deflects about…",
+      "ok": 2,
+      "why": "PL³/(48EI)",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection",
+      "opts": [
+        "28.1 mm",
+        "0.28 mm",
+        "2.81 mm",
+        "5.63 mm"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "If that beam also carries 2 kN/m along its length, the total midspan deflection is about…",
+      "ok": 2,
+      "why": "Superposition: 2.81 + 5wL⁴/(384EI) = 2.81 + 1.05",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec21/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 23: Symmetry, superposition, and statically indeterminate beams",
+      "opts": [
+        "2.81 mm",
+        "1.05 mm",
+        "3.87 mm",
+        "5.63 mm"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "The span/360 limit for a 6 m floor beam is about…",
+      "ok": 2,
+      "why": "6000/360",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection",
+      "opts": [
+        "6 mm",
+        "60 mm",
+        "16.7 mm",
+        "36 mm"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "A 2 m aluminum cantilever (EI = 1.4 × 10⁵ N·m²) with a 1 kN·m couple at its tip deflects…",
+      "ok": 3,
+      "why": "ML²/(2EI) = 1000 × 4/(2.8 × 10⁵)",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection",
+      "opts": [
+        "7.1 mm",
+        "28.6 mm",
+        "1.43 mm",
+        "14.3 mm"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "A propped cantilever (fixed at one end, roller at the other) with uniform load w = 6 kN/m over 4 m has a roller reaction of…",
+      "ok": 3,
+      "why": "R = 3wL/8 = 3 × 6 × 4/8: found by setting the deflection at the roller to zero.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec21/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 23: Symmetry, superposition, and statically indeterminate beams",
+      "opts": [
+        "24 kN",
+        "15 kN",
+        "12 kN",
+        "9 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "An ideal pin supports one end of a conventional beam on a rigid foundation. Which condition does it impose in a vertical-bending model?",
+      "ok": 1,
+      "why": "A pin restrains transverse translation in this model but does not clamp the beam against rotation.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection",
+      "opts": [
+        "Zero slope but vertical motion is free",
+        "Zero vertical displacement but rotation is allowed",
+        "Zero displacement and zero slope",
+        "Neither displacement nor slope is constrained"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "What is the midspan slope for a uniform simply supported beam under a symmetric load in the linear model?",
+      "ok": 1,
+      "why": "The symmetric elastic curve has a horizontal tangent at midspan.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec21/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 23: Symmetry, superposition, and statically indeterminate beams",
+      "opts": [
+        "Equal to the midspan deflection",
+        "Zero",
+        "Always equal to the maximum slope",
+        "It depends only on the applied load’s total magnitude"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "Doubling I (same load and span) changes the deflection by a factor of…",
+      "ok": 3,
+      "why": "Deflection is inversely proportional to EI.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis",
+      "srcName": "OpenStax University Physics 1, 1.4",
+      "opts": [
+        "2",
+        "1/4",
+        "1/8",
+        "1/2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "For beams of the same shape and span under the same loads (neglecting changes in self-weight), how does replacing E = 200 GPa with E = 70 GPa change deflection magnitude?",
+      "ok": 2,
+      "why": "200/70 = 2.86",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis",
+      "srcName": "OpenStax University Physics 1, 1.4",
+      "opts": [
+        "2.9 times less",
+        "8 times more",
+        "2.9 times more",
+        "the same"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "Integrating EI v″ = M(x) twice gives…",
+      "ok": 0,
+      "why": "One constant for the slope and one for the deflection.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection",
+      "opts": [
+        "two constants found from the supports",
+        "the reactions directly",
+        "one constant",
+        "no constants"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "For a beam with one redundant support reaction and no settlement there, what additional relation helps solve for that reaction?",
+      "ok": 3,
+      "why": "Remove the redundant support in the force method, then choose the reaction that makes the net calculated support displacement zero.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec21/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 23: Symmetry, superposition, and statically indeterminate beams",
+      "opts": [
+        "ignoring a support",
+        "equilibrium alone",
+        "doubling the load",
+        "adding a deflection condition at the extra support"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "The quantity EI is called the beam’s…",
+      "ok": 0,
+      "why": "It sets how much the beam bends for a given moment.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection",
+      "opts": [
+        "flexural rigidity",
+        "section modulus",
+        "axial stiffness",
+        "torsional rigidity"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Deflection of Beams",
+      "q": "Which requirement is a serviceability check rather than a basic strength check?",
+      "ok": 2,
+      "why": "A structure can carry the load without failure and still deflect too much for its intended use.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec20/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 22: Beam deflection",
+      "opts": [
+        "Checking the peak stress against yield",
+        "Comparing a slender-column load against a buckling threshold",
+        "Limiting deflection so a floor does not feel excessively flexible",
+        "Checking short-column crushing strength"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Elastic curve",
+      "b": "EIv″ = M."
+    },
+    {
+      "f": "Cantilever displacement anchor",
+      "b": "Both slope and transverse displacement vanish at an ideal clamp."
+    },
+    {
+      "f": "Simply supported center load",
+      "b": "PL³/(48EI)."
+    },
+    {
+      "f": "Simply supported uniform load",
+      "b": "5wL⁴/(384EI)."
+    },
+    {
+      "f": "Deflection superposition conditions",
+      "b": "Use linear elastic response, small deflections and unchanged support conditions."
+    },
+    {
+      "f": "Strength versus serviceability",
+      "b": "A strength pass does not ensure acceptable deflection in service."
+    },
+    {
+      "f": "Slope in the small-deflection model",
+      "b": "The first derivative of transverse displacement, expressed in radians."
+    },
+    {
+      "f": "Deflection units from energy-consistent inputs",
+      "b": "With P in N, E in N/mm², I in mm⁴ and lengths in mm, a PL³/(EI) expression returns mm."
+    },
+    {
+      "f": "Cantilever tip slope, point load",
+      "b": "θ = PL²/(2EI)"
+    },
+    {
+      "f": "Cantilever with a uniform load",
+      "b": "δ = wL⁴/(8EI)"
+    },
+    {
+      "f": "Cantilever with a tip couple",
+      "b": "δ = ML²/(2EI)"
+    },
+    {
+      "f": "Pin support boundary conditions",
+      "b": "Prescribe supported transverse displacement; do not set slope to zero at a pin."
+    },
+    {
+      "f": "Symmetry condition",
+      "b": "Symmetric beam and load: θ = 0 at midspan"
+    },
+    {
+      "f": "Flexural rigidity",
+      "b": "EI"
+    },
+    {
+      "f": "Propped cantilever, uniform load",
+      "b": "Roller reaction R = 3wL/8"
+    },
+    {
+      "f": "Indeterminate beam method",
+      "b": "Remove a support, then make its deflection zero with its reaction"
+    },
+    {
+      "f": "Span/360",
+      "b": "A common limit on live-load deflection for floors"
+    },
+    {
+      "f": "Deflection scales",
+      "b": "With load × span³ (point load) or span⁴ (uniform load), over EI"
+    },
+    {
+      "f": "Integration constants",
+      "b": "Use slope or displacement boundary and continuity conditions; distributed loading alone does not determine the constants."
+    },
+    {
+      "f": "Material swap",
+      "b": "Same shape, lower E: more deflection in proportion to 1/E"
+    }
+  ]
+}

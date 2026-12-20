@@ -25,6 +25,13 @@ CREDIT_ORGS = {
     'bipm.org': 'Bureau International des Poids et Mesures (BIPM)',
     'nist.gov': 'National Institute of Standards and Technology (NIST)',
     'nssdc.gsfc.nasa.gov': 'NASA Space Science Data Coordinated Archive',
+    'webbook.nist.gov': 'NIST Chemistry WebBook',
+    'physics.nist.gov': 'NIST Physical Measurement Laboratory',
+    'nptel.ac.in': 'NPTEL',
+    'eia.gov': 'U.S. Energy Information Administration',
+    'energy.gov': 'U.S. Department of Energy',
+    'nfpa.org': 'National Fire Protection Association',
+    'web.mit.edu': 'Massachusetts Institute of Technology',
     'khanacademy.org': 'Khan Academy',
     'noaa.gov': 'NOAA',
     'ptable.com': 'Michael Dayah',
@@ -794,7 +801,8 @@ _PAGES = {}
 
 # Year 2 pages already in the shell are read from the commit before their shell (so their data still builds)
 PRE_SHELL = {'Physics_II.html': '01acbf84', 'Dynamics.html': '01acbf84', 'Circuits.html': '01acbf84',
-             'Statics.html': 'f9695ec5', 'Mechanics_of_Materials.html': 'f9695ec5', 'Differential_Equations.html': 'f9695ec5'}
+             'Statics.html': 'f9695ec5', 'Mechanics_of_Materials.html': 'f9695ec5', 'Differential_Equations.html': 'f9695ec5',
+             'Linear_Algebra.html': '8319e880a0'}
 
 
 def _page(lang, page):
@@ -813,9 +821,19 @@ def page_prereq(page):
     for l in LANGS:
         s = _page(l, page)
         i = s.find('id="start"')
-        ul = re.search(r'<ul>(.*?)</ul>', s[i:i + 6000], re.S).group(1)
-        items = [re.sub(r'\s+', ' ', x).strip() for x in re.findall(r'<li>(.*?)</li>', ul, re.S)]
-        out[l] = ' '.join(x if x.endswith(('.', '。')) else x + '.' for x in items)
+        chunk = s[i:i + 6000] if i >= 0 else s
+        m = re.search(r'<ul>(.*?)</ul>', chunk, re.S)
+        if not m:
+            m = re.search(r'(?:Prerequisites|Prérequis|Requisitos|المتطلبات|Prerequisiti|דרישות קדם)</h3>\s*<ul>(.*?)</ul>', s, re.S)
+        if m:
+            items = [re.sub(r'\s+', ' ', x).strip() for x in re.findall(r'<li>(.*?)</li>', m.group(1), re.S)]
+            out[l] = ' '.join(x if x.endswith(('.', '。')) else x + '.' for x in items)
+            continue
+        need = re.search(r'<p class="crs-need" id="glance"><b>.*?</b>\s*(.*?)</p>', s, re.S)
+        if not need:
+            raise SystemExit(f'{l}/{page}: prerequisites list not found')
+        text = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', need.group(1))).strip()
+        out[l] = text if text.endswith(('.', '。')) else text + '.'
     return out
 
 
@@ -933,3 +951,7 @@ COURSES['linalg'] = _y2('Linear_Algebra.html', 'MATH 230',
     T('Linear Algebra', 'Algèbre linéaire', 'Álgebra lineal', 'الجبر الخطي', 'Algebra lineare', 'אלגברה לינארית'),
     T('linear algebra', 'en algèbre linéaire', 'por el álgebra lineal', 'في الجبر الخطي', 'nell’algebra lineare', 'באלגברה לינארית'),
     ila_book)
+COURSES['thermo'] = _y2('Thermodynamics.html', 'ENGR 320',
+    T('Thermal Engineering', 'Génie thermique', 'Ingeniería térmica', 'الهندسة الحرارية', 'Ingegneria termica', 'הנדסה תרמית'),
+    T('thermodynamics', 'en thermodynamique', 'por la termodinámica', 'في الديناميكا الحرارية', 'nella termodinamica', 'בתרמודינמיקה'),
+    phys2_book)

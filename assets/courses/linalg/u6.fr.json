@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Les équations normales sont...",
+      "opts": [
+        "Ax = b",
+        "AᵀAx̂ = Aᵀb",
+        "AAᵀx = b",
+        "Aᵀx = b"
+      ],
+      "ok": 1,
+      "why": "Le résidu est orthogonal à C(A).",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Le vecteur d'erreur des moindres carrés est orthogonal à...",
+      "opts": [
+        "b",
+        "l’espace engendré par les colonnes",
+        "le noyau",
+        "x̂"
+      ],
+      "ok": 1,
+      "why": "C’est la condition qui minimise sa norme.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Pour Q avec colonnes orthonormales, QᵀQ =...",
+      "opts": [
+        "0",
+        "Q",
+        "I",
+        "QQᵀ"
+      ],
+      "ok": 2,
+      "why": "Les produits scalaires des colonnes valent 0 ou 1.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Gram–Schmidt produit...",
+      "opts": [
+        "A = LU",
+        "A = QR",
+        "A = PDP⁻¹",
+        "A = UΣVᵀ"
+      ],
+      "ok": 1,
+      "why": "Q est à colonnes orthonormées et R est triangulaire.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Calculez la projection de (4, 2) sur la droite engendrée par (1, 0).",
+      "ok": 3,
+      "why": "Seule la composante horizontale appartient à cette droite.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "(0, 2)",
+        "(4, 2)",
+        "(2, 0)",
+        "(4, 0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Calculez la projection de (4, 0) sur la droite engendrée par (1, 1).",
+      "ok": 0,
+      "why": "Le facteur scalaire est 4/2 = 2.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "(2, 2)",
+        "(4, 4)",
+        "(1, 1)",
+        "(0, 0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Pour p = (2, 2) et b = (4, 0), que vaut le résidu b − p ?",
+      "ok": 0,
+      "why": "Soustrayez les valeurs ajustées des valeurs observées.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "(2, −2)",
+        "(−2, 2)",
+        "(4, 2)",
+        "(0, −2)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Quel est le produit scalaire du résidu (1, −1) avec le vecteur de direction (1, 1) ?",
+      "ok": 2,
+      "why": "Les deux produits signés se compensent, ce qui montre l’orthogonalité.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "−1",
+        "2",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Qu'est-ce que les moindres carrés minimisent?",
+      "ok": 3,
+      "why": "C’est le carré de la norme euclidienne du vecteur résiduel.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "La somme des entrées installées",
+        "Le déterminant de A",
+        "Le nombre de colonnes de A",
+        "La somme des carrés des résidus"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Quelle constante ajuste au mieux les valeurs 6, 8 et 10 au sens des moindres carrés ?",
+      "ok": 3,
+      "why": "La somme des carrés des écarts est minimale pour la moyenne arithmétique.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "6",
+        "10",
+        "24",
+        "8"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Pour ajuster une droite, on utilise y = c + mt. Quelles sont les deux colonnes de la matrice du modèle ?",
+      "ok": 0,
+      "why": "Les deux colonnes multiplient les deux inconnues : l’ordonnée à l’origine et la pente.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Une colonne de uns et une colonne de valeurs temporelles",
+        "Les valeurs temporelles et les valeurs y",
+        "Ones et les valeurs y",
+        "La pente et les valeurs résiduelles"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Pour une droite passant par l’origine, on utilise y = mt. Quelle est l’unique colonne de la matrice du modèle ?",
+      "ok": 2,
+      "why": "Chaque valeur prédite est le t correspondant multiplié par le seul coefficient m.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Les valeurs y",
+        "Tous les zéros",
+        "Les valeurs de t",
+        "Tous"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Lequel est vrai d'un ensemble orthonormal?",
+      "ok": 2,
+      "why": "Les produits scalaires de vecteurs distincts sont nuls, et le produit scalaire de chaque vecteur avec lui-même vaut un.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Les vecteurs n'ont pas besoin d'être linéairement indépendants",
+        "Chaque membre est le vecteur zéro",
+        "Les vecteurs distincts sont orthogonaux et chaque vecteur a la norme 1",
+        "Chaque paire a le produit point 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Pourquoi retranche-t-on la première projection lorsque l’on orthogonalise deux directions indépendantes ?",
+      "ok": 3,
+      "why": "La composante restante est perpendiculaire au premier vecteur.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Doubler la première direction",
+        "Pour rendre les deux directions parallèles",
+        "Éliminer la nécessité de normaliser",
+        "Pour enlever la partie parallèle à la première"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Les vecteurs de la base canonique e₁ et e₂ engendrent un plan dans ℝ³. Quelle est la projection de (1, 4, 7) sur ce plan ?",
+      "ok": 0,
+      "why": "Seules les deux premières directions du repère appartiennent au plan.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "(1, 4, 0)",
+        "(0, 0, 7)",
+        "(1, 0, 7)",
+        "(0, 4, 7)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Qu'est-ce qu'une matrice de projection orthogonale P satisfait?",
+      "ok": 1,
+      "why": "La projection d’un vecteur qui appartient déjà au sous-espace est ce même vecteur.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "P² = I pour chaque sous-espace",
+        "P² = P",
+        "P² = −P",
+        "P = 0 pour chaque sous-espace"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Quelle est la projection sur l’espace du modèle d’un vecteur appartenant à son orthogonal ?",
+      "ok": 2,
+      "why": "Ce vecteur ne possède pas de composante dans l’espace sur lequel on projette.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Elle est doublée",
+        "Il est porté à un vecteur unitaire",
+        "C’est le vecteur nul.",
+        "Il n'est pas modifié"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Si les colonnes de A sont liées, quel énoncé sur les moindres carrés est correct ?",
+      "ok": 3,
+      "why": "La projection orthogonale sur l’espace engendré par les colonnes est unique, mais différentes valeurs de x peuvent donner la même projection.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Il n'existe pas de vecteur équipé le plus proche",
+        "Chaque vecteur b s'adapte exactement",
+        "AᵀA est toujours invertible",
+        "Les coefficients peuvent ne pas être uniques même si le vecteur ajusté l’est"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Si A = QR est de rang colonne maximal, quel système triangulaire donne le vecteur des coefficients des moindres carrés ?",
+      "ok": 0,
+      "why": "Multipliez l’équation d’orthogonalité du résidu par la transposée de la matrice de la base orthonormée.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Rx̂ = Qᵀb",
+        "Qx̂ = Rᵀb",
+        "Rb = Qᵀx̂",
+        "Rx̂ = b pour toute matrice rectangulaire A"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Orthogonalité, projections, moindres carrés et procédé de Gram–Schmidt",
+      "q": "Si les résidus sont mesurés en mm, dans quelle unité s’exprime la somme de leurs carrés ?",
+      "ok": 1,
+      "why": "La somme contient des mesures carrées, de sorte que les unités carrées aussi.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Sans objet",
+        "mm²",
+        "mm",
+        "1/mm"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Projection sur une droite",
+      "b": "p = (a·b/a·a)a."
+    },
+    {
+      "f": "Équations normales",
+      "b": "AᵀAx̂ = Aᵀb."
+    },
+    {
+      "f": "Matrice de projection",
+      "b": "P = A(AᵀA)⁻¹Aᵀ."
+    },
+    {
+      "f": "Orthonormé",
+      "b": "qᵢ·qⱼ = 0, ‖qᵢ‖ = 1."
+    },
+    {
+      "f": "Procédé de Gram–Schmidt",
+      "b": "Soustraire les projections, normaliser."
+    },
+    {
+      "f": "QR",
+      "b": "A = QR."
+    },
+    {
+      "f": "Vecteur résiduel",
+      "b": "Vecteur observé moins vecteur ajusté, e = b − p."
+    },
+    {
+      "f": "Vérification de l’orthogonalité du résidu",
+      "b": "Pour un ajustement orthogonal en C ( A), vérifiez que Aᵀe = 0."
+    },
+    {
+      "f": "Matrice du modèle",
+      "b": "Matrice dont les lignes représentent les observations et dont les colonnes contiennent les valeurs des variables explicatives qui multiplient les coefficients inconnus."
+    },
+    {
+      "f": "Ajustement avec constante",
+      "b": "Inclure une colonne de celles lorsque le modèle équipé a un terme constant inconnu."
+    },
+    {
+      "f": "Ajustement sans constante",
+      "b": "Omettre la colonne de celles où le modèle doit passer par l'origine."
+    },
+    {
+      "f": "Somme des carrés des résidus",
+      "b": "La somme des carrés des valeurs observées moins les valeurs ajustées, égale à ‖ e ‖ ²."
+    },
+    {
+      "f": "Idempotence de la projection",
+      "b": "Une fois qu'un vecteur est projeté, la projection du résultat ne change pas it: P² = P."
+    },
+    {
+      "f": "Vecteurs invariants par projection",
+      "b": "Les vecteurs qu'une projection laisse inchangés sont précisément ceux déjà dans son sous-espace cible."
+    },
+    {
+      "f": "Décomposition orthogonale",
+      "b": "Écrire un vecteur comme sa projection plus un résiduel perpendiculaire."
+    },
+    {
+      "f": "Matrice orthogonale",
+      "b": "A matrice carrée Q satisfaisant QᵀQ = I et donc Q⁻¹ = Qᵀ."
+    },
+    {
+      "f": "Indépendance des colonnes du modèle",
+      "b": "Assurer un vecteur de coefficient unique dans les moindres carrés, et non que les résidus disparaissent."
+    },
+    {
+      "f": "Ajustement lorsque le rang est déficient",
+      "b": "Il existe encore un vecteur A le plus proche, mais les coefficients du modèle peuvent ne pas être uniques."
+    },
+    {
+      "f": "Factorisation QR réduite",
+      "b": "Pour une matrice haute pleine colonne, ne retenir que les colonnes orthonormales nécessaires et un carré R."
+    },
+    {
+      "f": "Moyenne obtenue par projection",
+      "b": "Projeter dans la direction de tous les éléments pour s'adapter à une constante à un vecteur d'observation."
+    }
+  ]
+}

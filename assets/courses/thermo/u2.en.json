@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "Can liquid water and water vapor together count as one pure substance?",
+      "opts": [
+        "No, vapor is a different chemical species",
+        "Only if the two phases occupy equal volumes",
+        "No, purity requires one phase",
+        "Yes, if both are H₂O with no other chemical constituents"
+      ],
+      "ok": 3,
+      "why": "Purity refers to chemical composition, not the number of phases.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "Below the critical point, what does saturation pressure at a specified temperature tell you?",
+      "opts": [
+        "The pressure of every sample at that temperature",
+        "The maximum pressure attainable in a liquid",
+        "The pressure at which liquid and vapor of the pure substance can coexist in equilibrium",
+        "The pressure below which the ideal-gas law is exact"
+      ],
+      "ok": 2,
+      "why": "At liquid–vapor equilibrium, saturation pressure and saturation temperature are linked.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "At a specified pressure, a pure fluid has a saturation temperature of 120 °C. A sample is at 105 °C and in the stable liquid region. How is it classified?",
+      "opts": [
+        "Saturated vapor",
+        "Saturated liquid–vapor mixture",
+        "Compressed liquid",
+        "Superheated vapor"
+      ],
+      "ok": 2,
+      "why": "The liquid is cooler than the saturation temperature at that pressure.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "At a specified pressure, a pure substance boils at 85 °C. What is its stable vapor state at 110 °C called?",
+      "opts": [
+        "Superheated vapor",
+        "Saturated liquid",
+        "Saturated mixture",
+        "Compressed liquid"
+      ],
+      "ok": 0,
+      "why": "At that pressure the vapor temperature exceeds the saturation temperature.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "A rigid vessel contains a pure fluid at a pressure and temperature that match the saturation table. What can those two measurements alone tell you about quality?",
+      "opts": [
+        "Quality must be zero",
+        "Quality must be 0.50",
+        "They cannot determine it",
+        "Quality must be one"
+      ],
+      "ok": 2,
+      "why": "Pressure and temperature are not independent on the saturation curve. A property such as specific volume can distinguish states there.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "A vessel contains 0.30 kg of vapor and 0.90 kg of liquid in equilibrium. What is the quality?",
+      "opts": [
+        "0.33",
+        "0.30",
+        "0.25",
+        "0.75"
+      ],
+      "ok": 2,
+      "why": "Divide vapor mass by the total, 0.30/(0.30 + 0.90).",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "A saturated mixture has a total mass of 8.0 kg and quality 0.125. What is its liquid mass?",
+      "opts": [
+        "7.0 kg",
+        "1.0 kg",
+        "6.0 kg",
+        "0.875 kg"
+      ],
+      "ok": 0,
+      "why": "The liquid fraction is 1 − 0.125 = 0.875, which gives 7.0 kg.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "At a fixed saturation pressure, h of saturated liquid is 300 kJ/kg and h of saturated vapor is 2300 kJ/kg. Find h at quality 0.20.",
+      "opts": [
+        "600 kJ/kg",
+        "700 kJ/kg",
+        "1900 kJ/kg",
+        "460 kJ/kg"
+      ],
+      "ok": 1,
+      "why": "Weight the two endpoints by their mass fractions: 0.80(300) + 0.20(2300) = 700.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "At one saturation pressure, the liquid and vapor specific volumes are 0.002 and 0.502 m³/kg. The mixture specific volume is 0.102 m³/kg. Find its quality.",
+      "opts": [
+        "0.10",
+        "0.20",
+        "0.80",
+        "0.40"
+      ],
+      "ok": 1,
+      "why": "The fraction of the interval from saturated liquid is (0.102 − 0.002)/(0.502 − 0.002).",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "Which liquid–vapor quality value describes saturated vapor at the edge of the mixture region?",
+      "opts": [
+        "0.50",
+        "An arbitrarily large number",
+        "1",
+        "0"
+      ],
+      "ok": 2,
+      "why": "At the saturated-vapor endpoint, all of the mass is vapor.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "How does equilibrium temperature change as a pure liquid boils at a fixed pressure below its critical pressure, before all liquid disappears?",
+      "opts": [
+        "It equals the critical temperature at every pressure",
+        "It falls in proportion to the liquid fraction",
+        "It increases steadily while the quality decreases",
+        "It stays at the saturation temperature"
+      ],
+      "ok": 3,
+      "why": "The boiling temperature is fixed by pressure while both phases coexist; increasing quality tracks the conversion to vapor.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "Within the dome on a standard temperature–specific-volume diagram, what joins the two saturation endpoints at a fixed subcritical temperature?",
+      "opts": [
+        "A horizontal tie line",
+        "A vertical tie line",
+        "A line representing only compressed liquid",
+        "A constant-density curve"
+      ],
+      "ok": 0,
+      "why": "Temperature is the vertical coordinate, so all equilibrium mixture states at the chosen temperature lie on a horizontal segment.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "What happens to the saturated liquid and saturated vapor states as the critical point is approached along the saturation curve?",
+      "opts": [
+        "Their specific volumes approach the same value",
+        "The vapor quality exceeds one",
+        "Their temperature difference increases",
+        "The saturated vapor density approaches zero"
+      ],
+      "ok": 0,
+      "why": "The liquid and vapor endpoints meet at the critical point.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "A single-phase property table at fixed pressure gives y = 320 at 40 °C and y = 380 at 70 °C. What is y at 50 °C by linear interpolation?",
+      "opts": [
+        "350",
+        "400",
+        "360",
+        "340"
+      ],
+      "ok": 3,
+      "why": "The target is one-third of the interval above 40 °C. Add one-third of 60 to 320.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "Which two rows are appropriate for interpolating a superheated-vapor property at a fixed pressure?",
+      "opts": [
+        "Two saturated liquid rows at unrelated pressures",
+        "Superheated rows at that pressure bracketing the target temperature",
+        "The most distant temperature rows in the entire table",
+        "One subcooled row and one vapor row on opposite sides of saturation"
+      ],
+      "ok": 1,
+      "why": "Interpolate between nearby data in the same phase with the other requested coordinate fixed.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "An ideal-gas sample has V = 0.24 m³, R = 0.300 kJ/(kg·K), and T = 320 K. Find its mass at 200 kPa absolute.",
+      "opts": [
+        "0.25 kg",
+        "2.00 kg",
+        "5.00 kg",
+        "0.50 kg"
+      ],
+      "ok": 3,
+      "why": "m = pV/(RT) = (200 × 0.24)/(0.300 × 320) = 0.50 kg.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "A gas has molar mass 28.0 kg/kmol. Use a universal gas constant of 8.314 kJ/(kmol·K). What is the specific gas constant, to three significant figures?",
+      "opts": [
+        "3.37 kJ/(kg·K)",
+        "0.297 kJ/(kg·K)",
+        "8.31 kJ/(kg·K)",
+        "233 kJ/(kg·K)"
+      ],
+      "ok": 1,
+      "why": "Divide the universal molar constant by molar mass: 8.314/28.0 ≈ 0.297.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "An ideal gas in a sealed rigid tank warms from 300 K to 360 K. What happens to its absolute pressure?",
+      "opts": [
+        "It decreases by 20%",
+        "It increases by 20%",
+        "It stays constant",
+        "It increases by 60%"
+      ],
+      "ok": 1,
+      "why": "Fixed mass and volume give p₂/p₁ = T₂/T₁ = 1.20.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "An ideal-gas estimate at a fixed temperature and pressure gives v = 0.80 m³/kg. A table gives an actual v = 0.72 m³/kg. What is Z?",
+      "opts": [
+        "0.90",
+        "0.72",
+        "1.11",
+        "0.08"
+      ],
+      "ok": 0,
+      "why": "Z = pv/(RT) is the actual specific volume divided by the ideal-gas estimate at the same pressure and temperature.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Pure Substances, Phase Change and Property Tables",
+      "q": "Which case most calls for checking a real-fluid table instead of assuming Z ≈ 1?",
+      "opts": [
+        "A gas specifically modeled as ideal",
+        "A very dilute gas far from condensation",
+        "A low-density gas with negligible intermolecular effects",
+        "Dense vapor near saturation"
+      ],
+      "ok": 3,
+      "why": "Near saturation, molecular interactions can make the ideal-gas approximation unreliable.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Pure substance",
+      "b": "Matter with uniform, fixed chemical composition; more than one phase may be present."
+    },
+    {
+      "f": "Phase",
+      "b": "A physically homogeneous form of matter, such as liquid or vapor."
+    },
+    {
+      "f": "Saturation temperature",
+      "b": "Temperature at which liquid and vapor coexist in equilibrium for a specified subcritical pressure."
+    },
+    {
+      "f": "Saturation pressure",
+      "b": "Pressure at which liquid and vapor coexist in equilibrium for a specified subcritical temperature."
+    },
+    {
+      "f": "Subcooled liquid",
+      "b": "Liquid below the saturation temperature at its current pressure; also called compressed liquid."
+    },
+    {
+      "f": "Saturated liquid",
+      "b": "The liquid endpoint of liquid–vapor equilibrium, just before vapor begins to form on heating at fixed pressure."
+    },
+    {
+      "f": "Saturated vapor",
+      "b": "The vapor endpoint of liquid–vapor equilibrium, just before liquid begins to form on cooling at fixed pressure."
+    },
+    {
+      "f": "Superheated vapor",
+      "b": "Vapor above the saturation temperature at its current pressure, when such a saturation temperature exists."
+    },
+    {
+      "f": "Quality",
+      "b": "The vapor mass fraction of a saturated liquid–vapor mixture and its endpoints."
+    },
+    {
+      "f": "Two-phase lever rule",
+      "b": "A mixture property per unit total mass is the liquid endpoint value plus quality times the difference between vapor and liquid endpoint values."
+    },
+    {
+      "f": "Vaporization enthalpy",
+      "b": "At a specified saturation state, saturated-vapor specific enthalpy minus saturated-liquid specific enthalpy."
+    },
+    {
+      "f": "Critical point",
+      "b": "The endpoint of the liquid–vapor coexistence curve, where the two phases cease to be distinct."
+    },
+    {
+      "f": "Saturation dome",
+      "b": "A region bounded by saturated-liquid and saturated-vapor curves on diagrams such as T–v."
+    },
+    {
+      "f": "Tie line",
+      "b": "A segment joining the equilibrium liquid and vapor endpoints at one coexistence temperature and pressure."
+    },
+    {
+      "f": "Linear interpolation",
+      "b": "A local estimate based on assuming the tabulated quantity varies linearly between two bracketing points."
+    },
+    {
+      "f": "Ideal-gas equation of state",
+      "b": "The relation pv = RT using absolute p and T and a mass-specific R."
+    },
+    {
+      "f": "Molar mass",
+      "b": "Mass per amount of substance, often expressed in kg/kmol in engineering calculations."
+    },
+    {
+      "f": "Specific gas constant",
+      "b": "Universal gas constant divided by molar mass in consistent units."
+    },
+    {
+      "f": "Compressibility factor",
+      "b": "Z = pv/(RT), a dimensionless indicator of how a real gas differs from the ideal-gas relation."
+    },
+    {
+      "f": "Saturation table selection",
+      "b": "Use a table indexed by the given pressure or temperature; both locate the same coexistence state when units agree."
+    }
+  ]
+}
