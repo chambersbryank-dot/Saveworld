@@ -20,7 +20,7 @@ A 3 × 5 matrix has rank 2. What is the dimension of the left null space? | 1 | 
 Where does the null space of a 2 × 7 matrix live? | ℝ⁷ | ℝ² | ℝ⁹ | ℝ⁵ | Null vectors are input vectors and have one component per column.
 A 2 × 4 matrix has full row rank. What is its nullity? | 2 | 0 | 4 | 6 | Its rank is 2, so nullity is 4 − 2.
 Which list is a basis of ℝ²? | (1, 0), (1, 1) | (1, 0), (2, 0) | (1, 1) alone | (1, 0), (0, 1), (1, 1) | The first list spans the plane and is independent.
-Which vectors are independent? | (1, 1, 0) and (1, 0, 1) | (1, 2, 3) and (−2, −4, −6) | (0, 0, 0) and (0, 1, 0) | (1, 0, 0) and (1, 0, 0) | Neither of the first pair is a scalar multiple of the other.
+Which vectors are independent? | (1, 1, 0) and (1, 0, 1) | (1, 2, 3) and (−2, −4, −6) | (0, 0, 0) and (0, 1, 0) | (1, 0, 0) and (1, 0, 0) | Neither (1, 1, 0) nor (1, 0, 1) is a scalar multiple of the other.
 What is the rank of a matrix with every row a multiple of one nonzero row? | 1 | 0 | Its column count | Its row count | The row space is a line spanned by that row.
 How do you obtain a column-space basis after row reduction? | Select the pivot columns from the original matrix | Take all columns of the reduced form | Take the zero rows of the reduced form | Select the nonpivot columns of the original matrix | Row operations locate the independent columns but may move the original column space.
 Two solutions x and y satisfy Ax = Ay = b. Where must x − y lie? | In N(A) | In C(A) | In C(Aᵀ) only | Outside N(A) | A(x − y) = b − b = 0.

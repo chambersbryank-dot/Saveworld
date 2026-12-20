@@ -19,7 +19,7 @@ If v ≠ 0, what can v/‖v‖ have in common with v? | Its direction | Its magn
 Which vector in the plane is perpendicular to (5, 2)? | (−2, 5) | (2, 5) | (5, −2) | (−5, −2) | The dot product is −10 + 10 = 0.
 If a and b are nonzero and a·b < 0, how are they oriented? | Their smaller angle is obtuse | Their smaller angle is acute | They must be perpendicular | They must point in the same direction | The cosine of their smaller angle is negative.
 Can (4, 3) lie in the span of (2, 1) alone? | No | Yes, multiply by 2 | Yes, multiply by 3 | Yes, add a second copy of (2, 1) to (4, 3) | Twice (2, 1) is (4, 2), and the first component forces the multiplier to be 2.
-Which two vectors span the entire plane? | (1, 2) and (2, 1) | (1, 2) and (2, 4) | (0, 1) and (0, −3) | (1, 0) and (−2, 0) | Only the first pair is not collinear.
+Which two vectors span the entire plane? | (1, 2) and (2, 1) | (1, 2) and (2, 4) | (0, 1) and (0, −3) | (1, 0) and (−2, 0) | Only (1, 2) and (2, 1) are not collinear.
 What is the dot product of (3, −1) and (2, 4)? | 2 | 10 | −2 | 6 | Multiply matching entries and add: 6 − 4 = 2.
 If a·b = 7, what is (−2a)·b? | −14 | −7 | 7 | 14 | A scalar factor in either vector factors out of the dot product.
 For two nonzero vectors of lengths 2 and 3, which dot product is impossible? | 7 | 0 | −6 | 6 | The absolute dot product is at most 2 × 3 by Cauchy–Schwarz.
