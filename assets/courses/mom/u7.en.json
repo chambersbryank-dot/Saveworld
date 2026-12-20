@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"On principal planes the shear stress is…","opts":["maximum","zero","equal to σ₁","R"],"ok":1,"why":"Definition.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress"},{"type":"mc","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"Maximum in-plane shear planes are at what angle from principal planes?","opts":["30°","45°","60°","90°"],"ok":1,"why":"90° on the circle.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress"},{"type":"mc","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"Von Mises for uniaxial stress σ equals…","opts":["σ/2","σ","√3σ","2σ"],"ok":1,"why":"σ₂ = 0.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress"},{"type":"mc","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"Fatigue failure is driven by…","opts":["one large load","repeated cycles of load","temperature alone","color"],"ok":1,"why":"Cracks grow cycle by cycle.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress"},{"type":"mc","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"σ<sub>x</sub> = 80, σ<sub>y</sub> = −20 and τ<sub>xy</sub> = 30 MPa. The radius of Mohr’s circle is about…","ok":3,"why":"√(50² + 30²)","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress","opts":["50 MPa","30 MPa","80 MPa","58.3 MPa"]},{"type":"mc","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"…so σ₁ is about…","ok":0,"why":"C + R = 30 + 58.3","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress","opts":["88.3 MPa","80 MPa","58.3 MPa","110 MPa"]},{"type":"mc","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"…and σ₂ is about…","ok":2,"why":"C − R = 30 − 58.3","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress","opts":["28.3 MPa","−58.3 MPa","−28.3 MPa","−20 MPa"]},{"type":"mc","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"…and the principal planes are turned from x by about…","ok":2,"why":"tan 2θ<sub>p</sub> = 60/100, 2θ<sub>p</sub> = 31.0°","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress","opts":["45°","59.0°","15.5°","31.0°"]},{"type":"mc","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"For that point the von Mises stress is about…","ok":3,"why":"√(80² + 80 × 20 + 20² + 3 × 900) = 105.4 MPa","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec17/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 18: Failure of materials and examples","opts":["88 MPa","117 MPa","58 MPa","105 MPa"]},{"type":"mc","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"With σ<sub>Y</sub> = 250 MPa, the von Mises factor of safety is about…","ok":0,"why":"250/105.4 = 2.37","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec17/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 18: Failure of materials and examples","opts":["2.4","2.1","2.8","4.3"]},{"type":"mc","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"…and the Tresca factor of safety is about…","ok":2,"why":"250/(88.3 + 28.3) = 2.14: Tresca is the more cautious of the two.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec17/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 18: Failure of materials and examples","opts":["2.8","4.3","2.1","2.4"]},{"type":"mc","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"Rotating the element by 30° from x (same stresses) gives σ<sub>x</sub>′ of about…","ok":3,"why":"30 + 50 cos 60° + 30 sin 60° = 81.0 MPa","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress","opts":["30 MPa","58.3 MPa","−21.0 MPa","81.0 MPa"]},{"type":"tf","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"σ<sub>x</sub> + σ<sub>y</sub> is the same in every orientation.","ok":true,"why":"It is an invariant: the center of Mohr’s circle does not move.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress"},{"type":"tf","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"A rotation θ of the element is a rotation 2θ on Mohr’s circle.","ok":true,"why":"That is why principal and maximum-shear planes, 90° apart on the circle, are 45° apart on the element.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress"},{"type":"mc","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"Equal biaxial stress σ<sub>x</sub> = σ<sub>y</sub> = 100 MPa, τ<sub>xy</sub> = 0, gives a Mohr’s circle that is…","ok":0,"why":"R = 0: every plane carries 100 MPa and no in-plane shear.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress","opts":["a single point","centered at 0","of radius 100 MPa","of radius 50 MPa"]},{"type":"mc","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"σ<sub>x</sub> = 100, σ<sub>y</sub> = −100 MPa, τ<sub>xy</sub> = 0: the von Mises stress is about…","ok":2,"why":"√(100² + 100² + 100²) = 173.2 MPa","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec17/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 18: Failure of materials and examples","opts":["200 MPa","0","173 MPa","100 MPa"]},{"type":"mc","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"A shaft surface has σ = 120 MPa from bending and τ = 50 MPa from torsion. σ<sub>vm</sub> is about…","ok":3,"why":"√(120² + 3 × 50²) = 148.0 MPa","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec17/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 18: Failure of materials and examples","opts":["170 MPa","138 MPa","130 MPa","148 MPa"]},{"type":"mc","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"Brittle materials are usually checked with…","ok":0,"why":"They break when σ₁ reaches the ultimate tensile stress.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec17/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 18: Failure of materials and examples","opts":["the maximum normal stress","von Mises","Tresca","the bearing stress"]},{"type":"tf","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"A part can fail by fatigue at stresses well below its yield stress.","ok":true,"why":"Repeated cycles grow a crack a little each time.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec17/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 18: Failure of materials and examples"},{"type":"mc","topic":"Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue","q":"An S–N curve plots…","ok":2,"why":"Steels show an endurance limit: below it the part survives indefinitely.","src":"https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec17/","srcName":"2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 18: Failure of materials and examples","opts":["shear against normal stress","load against deflection","stress amplitude against cycles to failure","stress against strain"]}],"cards":[{"f":"Principal stresses","b":"Center ± R."},{"f":"Mohr’s circle radius","b":"R = √(((σx − σy)/2)² + τ²)."},{"f":"Max in-plane shear","b":"τ<sub>max</sub> = R, at 45°."},{"f":"Tresca","b":"τ<sub>max</sub> = σ<sub>Y</sub>/2 at yield."},{"f":"Von Mises","b":"√(σ₁² − σ₁σ₂ + σ₂²)."},{"f":"Fatigue","b":"Failure after many cycles below yield."},{"f":"Center of Mohr’s circle","b":"C = (σ<sub>x</sub> + σ<sub>y</sub>)/2"},{"f":"Principal angle","b":"tan 2θ<sub>p</sub> = 2τ<sub>xy</sub>/(σ<sub>x</sub> − σ<sub>y</sub>)"},{"f":"Rotated normal stress","b":"σ<sub>x</sub>′ = C + ((σ<sub>x</sub> − σ<sub>y</sub>)/2) cos 2θ + τ<sub>xy</sub> sin 2θ"},{"f":"Rotated shear stress","b":"τ<sub>x</sub>′y′ = −((σ<sub>x</sub> − σ<sub>y</sub>)/2) sin 2θ + τ<sub>xy</sub> cos 2θ"},{"f":"Stress invariant","b":"σ<sub>x</sub> + σ<sub>y</sub> = σ₁ + σ₂ in every orientation"},{"f":"Angle on Mohr’s circle","b":"2θ on the circle for θ on the element"},{"f":"Plane stress","b":"σ<sub>z</sub> = τ<sub>xz</sub> = τ<sub>yz</sub> = 0: thin plates and free surfaces"},{"f":"Absolute maximum shear","b":"In plane stress with σ₁ and σ₂ the same sign: σ₁/2 (the third principal stress is 0)"},{"f":"Von Mises in plane stress","b":"σ<sub>vm</sub> = √(σ₁² − σ₁σ₂ + σ₂²)"},{"f":"Brittle failure check","b":"Maximum normal stress: σ₁ ≤ σ<sub>ult</sub>"},{"f":"Tresca vs von Mises","b":"Tresca is a little more cautious: it predicts yield at up to 15% lower stress"},{"f":"S–N curve","b":"Stress amplitude against the number of cycles to failure"},{"f":"Endurance limit","b":"For many steels, a stress amplitude below which fatigue does not occur"},{"f":"Fatigue crack start","b":"Usually at a surface notch, hole or scratch, where stress concentrates"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "On principal planes the shear stress is…",
+      "opts": [
+        "zero",
+        "maximum",
+        "equal to σ₁",
+        "R"
+      ],
+      "ok": 0,
+      "why": "Definition.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress"
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "Maximum in-plane shear planes are at what angle from principal planes?",
+      "opts": [
+        "45°",
+        "90°",
+        "60°",
+        "30°"
+      ],
+      "ok": 0,
+      "why": "90° on the circle.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress"
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "What is the von Mises equivalent stress for a signed uniaxial normal stress σ?",
+      "opts": [
+        "|σ|",
+        "Zero",
+        "−|σ|",
+        "√3|σ|"
+      ],
+      "ok": 0,
+      "why": "The equivalent stress is a nonnegative magnitude; in uniaxial loading it equals |σ|.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress"
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "Fatigue failure is driven by…",
+      "opts": [
+        "color",
+        "temperature alone",
+        "repeated cycles of load",
+        "one large load"
+      ],
+      "ok": 2,
+      "why": "Cracks grow cycle by cycle.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress"
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "σ<sub>x</sub> = 80, σ<sub>y</sub> = −20 and τ<sub>xy</sub> = 30 MPa. The radius of Mohr’s circle is about…",
+      "ok": 2,
+      "why": "√(50² + 30²)",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress",
+      "opts": [
+        "30 MPa",
+        "50 MPa",
+        "58.3 MPa",
+        "80 MPa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "A plane-stress state has σₓ = 80 MPa, σᵧ = −20 MPa and τₓᵧ = 30 MPa. What is the larger in-plane principal stress?",
+      "ok": 3,
+      "why": "C + R = 30 + 58.3",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress",
+      "opts": [
+        "58.3 MPa",
+        "80 MPa",
+        "110 MPa",
+        "88.3 MPa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "A plane-stress state has σₓ = 80 MPa, σᵧ = −20 MPa and τₓᵧ = 30 MPa. What is the smaller in-plane principal stress?",
+      "ok": 1,
+      "why": "C − R = 30 − 58.3",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress",
+      "opts": [
+        "28.3 MPa",
+        "−28.3 MPa",
+        "−58.3 MPa",
+        "−20 MPa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "For σₓ = 80 MPa, σᵧ = −20 MPa and τₓᵧ = 30 MPa, what is the magnitude of the counterclockwise rotation from +x to the major principal normal in the standard transformation?",
+      "ok": 1,
+      "why": "tan 2θ<sub>p</sub> = 60/100, 2θ<sub>p</sub> = 31.0°",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress",
+      "opts": [
+        "59.0°",
+        "15.5°",
+        "45°",
+        "31.0°"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "What is the von Mises stress for σₓ = 80 MPa, σᵧ = −20 MPa and τₓᵧ = 30 MPa under plane stress?",
+      "ok": 1,
+      "why": "√(80² + 80 × 20 + 20² + 3 × 900) = 105.4 MPa",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec17/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 18: Failure of materials and examples",
+      "opts": [
+        "58 MPa",
+        "105 MPa",
+        "117 MPa",
+        "88 MPa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "A plane-stress state has von Mises equivalent stress 105.4 MPa and the material yields in uniaxial tension at 250 MPa. What is the von Mises factor of safety?",
+      "ok": 1,
+      "why": "250/105.4 = 2.37",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec17/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 18: Failure of materials and examples",
+      "opts": [
+        "4.3",
+        "2.4",
+        "2.1",
+        "2.8"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "A plane-stress state has principal stresses 88.3 MPa, 0 and −28.3 MPa. What is the Tresca factor of safety using a 250 MPa uniaxial yield stress?",
+      "ok": 3,
+      "why": "250/(88.3 + 28.3) = 2.14: Tresca is the more cautious of the two.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec17/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 18: Failure of materials and examples",
+      "opts": [
+        "4.3",
+        "2.8",
+        "2.4",
+        "2.1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "For σₓ = 80 MPa, σᵧ = −20 MPa and τₓᵧ = 30 MPa, what is the normal stress on the x′ face after rotating the axes 30° counterclockwise using the standard stress transformation?",
+      "ok": 3,
+      "why": "30 + 50 cos 60° + 30 sin 60° = 81.0 MPa",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress",
+      "opts": [
+        "−21.0 MPa",
+        "58.3 MPa",
+        "30 MPa",
+        "81.0 MPa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "Which quantity is invariant when the axes in a plane-stress calculation are rotated in the plane?",
+      "ok": 0,
+      "why": "The stress trace is invariant; both normal components may change while their sum does not.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress",
+      "opts": [
+        "The sum of the two normal stresses",
+        "The value of either normal component separately",
+        "The difference of normal stresses",
+        "The signed shear stress"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "What is the swept angle on Mohr’s circle corresponding in magnitude to a physical element rotation of 20°?",
+      "ok": 1,
+      "why": "Mohr’s circle uses twice the physical rotation angle. The plotted sense depends on the chosen shear sign convention.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress",
+      "opts": [
+        "10°",
+        "40°",
+        "20°",
+        "80°"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "Equal biaxial stress σ<sub>x</sub> = σ<sub>y</sub> = 100 MPa, τ<sub>xy</sub> = 0, gives a Mohr’s circle that is…",
+      "ok": 2,
+      "why": "R = 0: every plane with its normal in the modeled plane carries 100 MPa and zero in-plane shear.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec15/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 16: Stress transformations and principal stress",
+      "opts": [
+        "of radius 100 MPa",
+        "centered at 0",
+        "a single point",
+        "of radius 50 MPa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "σ<sub>x</sub> = 100, σ<sub>y</sub> = −100 MPa, τ<sub>xy</sub> = 0: the von Mises stress is about…",
+      "ok": 2,
+      "why": "√(100² + 100² + 100²) = 173.2 MPa",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec17/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 18: Failure of materials and examples",
+      "opts": [
+        "200 MPa",
+        "0",
+        "173 MPa",
+        "100 MPa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "A shaft surface has σ = 120 MPa from bending and τ = 50 MPa from torsion. σ<sub>vm</sub> is about…",
+      "ok": 2,
+      "why": "√(120² + 3 × 50²) = 148.0 MPa",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec17/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 18: Failure of materials and examples",
+      "opts": [
+        "138 MPa",
+        "170 MPa",
+        "148 MPa",
+        "130 MPa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "In a simplified brittle tensile-failure model, which stress criterion is commonly introduced?",
+      "ok": 3,
+      "why": "This simplified check compares the largest tensile principal stress with a stated tensile limit; other brittle failure modes can require other criteria.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec17/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 18: Failure of materials and examples",
+      "opts": [
+        "the bearing stress",
+        "von Mises",
+        "Tresca",
+        "the maximum normal stress"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "Why can a material fail under cyclic loading even if the peak nominal stress is below yield?",
+      "ok": 3,
+      "why": "Cyclic crack initiation and growth do not require nominal static yielding.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec17/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 18: Failure of materials and examples",
+      "opts": [
+        "Any stress below yield is guaranteed harmless regardless of cycles",
+        "The static yield strength is always exactly the fatigue limit",
+        "Sub-yield stress implies the stress amplitude is zero",
+        "Fatigue damage can accumulate over repeated cycles"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress Transformation, Mohr’s Circle, Failure Theories and Fatigue",
+      "q": "An S–N curve plots…",
+      "ok": 0,
+      "why": "An S–N curve shows stress amplitude versus cycles to failure for specified test conditions. A plateau is not universal and is not an unconditional lifetime guarantee.",
+      "src": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/resources/lec17/",
+      "srcName": "2.001 Mechanics and Materials I, MIT OpenCourseWare, Lecture 18: Failure of materials and examples",
+      "opts": [
+        "stress amplitude against cycles to failure",
+        "load against deflection",
+        "shear against normal stress",
+        "stress against strain"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Principal stresses",
+      "b": "Center ± R."
+    },
+    {
+      "f": "Mohr circle radius from components",
+      "b": "Take the hypotenuse of half the normal-stress difference and the in-plane shear component."
+    },
+    {
+      "f": "Where maximum in-plane shear acts",
+      "b": "At orientations 45° from a principal orientation; the accompanying normal stress is the circle center."
+    },
+    {
+      "f": "Tresca",
+      "b": "τ<sub>max</sub> = σ<sub>Y</sub>/2 at yield."
+    },
+    {
+      "f": "Von Mises interpretation",
+      "b": "The distortion-energy equivalent stress used to compare a ductile multiaxial state with uniaxial yield."
+    },
+    {
+      "f": "Fatigue",
+      "b": "Failure after many cycles below yield."
+    },
+    {
+      "f": "Center of Mohr’s circle",
+      "b": "C = (σ<sub>x</sub> + σ<sub>y</sub>)/2"
+    },
+    {
+      "f": "Principal angle",
+      "b": "tan 2θ<sub>p</sub> = 2τ<sub>xy</sub>/(σ<sub>x</sub> − σ<sub>y</sub>)"
+    },
+    {
+      "f": "Trace check after stress rotation",
+      "b": "The two transformed normal stresses must still sum to the original trace."
+    },
+    {
+      "f": "Shear sign convention on Mohr’s circle",
+      "b": "Choose the plot’s shear sign convention before assigning a direction to the double angle."
+    },
+    {
+      "f": "Principal directions",
+      "b": "A principal stress acts on a plane where resolved shear stress is zero."
+    },
+    {
+      "f": "Angle on Mohr’s circle",
+      "b": "2θ on the circle for θ on the element"
+    },
+    {
+      "f": "Plane stress",
+      "b": "σ<sub>z</sub> = τ<sub>xz</sub> = τ<sub>yz</sub> = 0: thin plates and free surfaces"
+    },
+    {
+      "f": "Absolute maximum shear",
+      "b": "In plane stress with σ₁ and σ₂ the same sign: σ₁/2 (the third principal stress is 0)"
+    },
+    {
+      "f": "Von Mises in plane stress",
+      "b": "σ<sub>vm</sub> = √(σ₁² − σ₁σ₂ + σ₂²)"
+    },
+    {
+      "f": "Brittle failure check",
+      "b": "Maximum normal stress: σ₁ ≤ σ<sub>ult</sub>"
+    },
+    {
+      "f": "Tresca vs von Mises",
+      "b": "Tresca is a little more cautious: it predicts yield at up to 15% lower stress"
+    },
+    {
+      "f": "S–N curve",
+      "b": "Stress amplitude against the number of cycles to failure"
+    },
+    {
+      "f": "Endurance-limit caveat",
+      "b": "Some materials do not exhibit a distinct endurance plateau; state the specified life instead."
+    },
+    {
+      "f": "Fatigue crack start",
+      "b": "Usually at a surface notch, hole or scratch, where stress concentrates"
+    }
+  ]
+}

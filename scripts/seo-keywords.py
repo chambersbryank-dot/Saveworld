@@ -137,7 +137,7 @@ def ensure(raw, path):
     kw = keywords_from(title, heading, desc or title, lang)
     if kw:
         head = upsert_meta(head, 'keywords', kw)
-    if 'application/ld+json' not in head and 'http-equiv="refresh"' not in head and os.path.basename(path) != 'googlea5d3cc0c785fec04.html':
+    if 'application/ld+json' not in head and 'http-equiv="refresh"' not in head and not re.match(r'(?:google|yandex_)[0-9a-f]+\.html$', os.path.basename(path)):
         import json
         name = core_title(title) or title
         ld = {'@context': 'https://schema.org', '@type': 'WebPage', 'name': name,
@@ -149,7 +149,7 @@ def pages():
     out = []
     for l in LANGS:
         out += sorted(glob.glob('*.html' if l == 'en' else f'{l}/*.html'))
-    return [p for p in out if not re.match(r'(?:.*/)?google[0-9a-f]+\.html$', p)]
+    return [p for p in out if not re.match(r'(?:.*/)?(?:google|yandex_)[0-9a-f]+\.html$', p)]
 
 def main():
     n = 0

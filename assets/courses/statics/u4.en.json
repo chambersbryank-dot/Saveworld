@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Rigid-Body Equilibrium in 2D","q":"A roller support provides…","opts":["one force","two forces","a force and a couple","nothing"],"ok":0,"why":"Normal to the rolling surface.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Rigid-Body Equilibrium in 2D","q":"A fixed support in 2D provides how many reactions?","opts":["1","2","3","6"],"ok":2,"why":"Two forces and a couple.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Rigid-Body Equilibrium in 2D","q":"A two-force member’s forces act…","opts":["in any direction","along the line joining the two points","perpendicular to the member","as a couple"],"ok":1,"why":"Otherwise moments would not balance.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Rigid-Body Equilibrium in 2D","q":"How many independent equations does a 2D rigid body give?","opts":["2","3","4","6"],"ok":1,"why":"Two forces and one moment.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Rigid-Body Equilibrium in 2D","q":"A 3 m cantilever carries 4 kN at its tip and 2 kN/m along its length. The wall’s vertical reaction is…","ok":0,"why":"4 + 2 × 3 = 10 kN","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["10 kN","6 kN","4 kN","12 kN"]},{"type":"mc","topic":"Rigid-Body Equilibrium in 2D","q":"…and the wall’s moment is…","ok":1,"why":"4 × 3 + (2 × 3) × 1.5 = 12 + 9 = 21 kN·m","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["9 kN·m","21 kN·m","12 kN·m","30 kN·m"]},{"type":"mc","topic":"Rigid-Body Equilibrium in 2D","q":"A pin support provides…","ok":2,"why":"It stops movement in both directions but lets the body turn.","src":"https://engineeringstatics.org/Chapter_05-free-body-diagrams.html","srcName":"Engineering Statics: Open and Interactive, 5.2","opts":["two forces and a couple","only a couple","two force components","one force"]},{"type":"tf","topic":"Rigid-Body Equilibrium in 2D","q":"A body is in 2D equilibrium if ΣF<sub>x</sub> = 0 and ΣF<sub>y</sub> = 0, whatever the moments.","ok":false,"why":"It also needs ΣM = 0, or it would start to turn.","src":"https://engineeringstatics.org/Chapter_05-equations-of-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.3"},{"type":"mc","topic":"Rigid-Body Equilibrium in 2D","q":"A 3 m boom, pinned at a wall, holds 2 kN at its tip from a cable at 40° to the boom, also at the tip. The cable tension is…","ok":0,"why":"ΣM<sub>pin</sub>: T sin 40° × 3 = 2 × 3, so T = 2/0.643 = 3.11 kN","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["3.11 kN","2.00 kN","2.61 kN","4.67 kN"]},{"type":"mc","topic":"Rigid-Body Equilibrium in 2D","q":"…and the pin’s horizontal reaction is…","ok":1,"why":"A<sub>x</sub> = T cos 40° = 3.11 × 0.766 = 2.38 kN","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["2.00 kN","2.38 kN","3.11 kN","0 kN"]},{"type":"mc","topic":"Rigid-Body Equilibrium in 2D","q":"A beam on a pin and a roller is…","ok":2,"why":"Three reactions, three equations.","src":"https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html","srcName":"Engineering Statics: Open and Interactive, 5.6","opts":["a mechanism","unstable whatever the load","statically determinate (three reactions)","indeterminate"]},{"type":"tf","topic":"Rigid-Body Equilibrium in 2D","q":"If a member has forces at only two points and no couples, those forces act along the line joining the points.","ok":true,"why":"A two-force member: equal, opposite and collinear.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Rigid-Body Equilibrium in 2D","q":"A 10 kN load sits 4 m from A on a 5 m simple beam. R<sub>A</sub> is…","ok":0,"why":"R<sub>B</sub> = 10 × 4/5 = 8 kN; R<sub>A</sub> = 10 − 8 = 2 kN","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["2 kN","8 kN","5 kN","10 kN"]},{"type":"mc","topic":"Rigid-Body Equilibrium in 2D","q":"The best point for the first moment equation is usually…","ok":1,"why":"Unknowns through that point drop out of the equation.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["any point at random","where the most unknown forces act","the middle of the beam","where the largest load acts"]},{"type":"tf","topic":"Rigid-Body Equilibrium in 2D","q":"A negative reaction in your answer means the problem is wrong.","ok":false,"why":"It means the reaction points opposite to the way you drew it.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"Rigid-Body Equilibrium in 2D","q":"A uniform 4 m beam weighs 800 N. In a free-body diagram its weight acts…","ok":3,"why":"The weight of a uniform body acts at its center of gravity.","src":"https://engineeringstatics.org/Chapter_05-free-body-diagrams.html","srcName":"Engineering Statics: Open and Interactive, 5.2","opts":["at each end, 400 N","at the supports","spread as a couple","at its midpoint, 2 m from either end"]},{"type":"mc","topic":"Rigid-Body Equilibrium in 2D","q":"A fixed support in 2D provides…","ok":0,"why":"It stops translation in both directions and rotation.","src":"https://engineeringstatics.org/Chapter_05-free-body-diagrams.html","srcName":"Engineering Statics: Open and Interactive, 5.2","opts":["two forces and a couple","one force","two forces only","a couple only"]},{"type":"mc","topic":"Rigid-Body Equilibrium in 2D","q":"A beam rests on two rollers only, both vertical, with a sloping load. It…","ok":1,"why":"Improper constraint: no reaction can balance a horizontal force.","src":"https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html","srcName":"Engineering Statics: Open and Interactive, 5.6","opts":["tips but does not slide","slides: nothing resists the horizontal part of the load","is in equilibrium","is indeterminate"]},{"type":"mc","topic":"Rigid-Body Equilibrium in 2D","q":"A wheelbarrow has its 600 N load 0.5 m behind the wheel axle; the handles are 1.5 m behind the axle. The lifting force is…","ok":2,"why":"Moments about the axle: F × 1.5 = 600 × 0.5","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["1,800 N","300 N","200 N","600 N"]},{"type":"mc","topic":"Rigid-Body Equilibrium in 2D","q":"A three-force body in equilibrium has its three forces…","ok":3,"why":"If two lines cross, the third must pass through that point too, or it would make a moment there.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["all equal","all perpendicular","with no moment about any point only if equal","meeting at one point, or all parallel"]}],"cards":[{"f":"Roller","b":"One reaction, normal to the surface."},{"f":"Pin","b":"Two force reactions."},{"f":"Fixed support","b":"Two forces and a couple (2D)."},{"f":"Two-force member","b":"Equal, opposite forces along the line between its ends."},{"f":"Statically indeterminate","b":"More unknowns than equilibrium equations."},{"f":"Improper constraint","b":"Reactions all parallel or concurrent."},{"f":"2D rigid-body equations","b":"ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0, ΣM = 0"},{"f":"Roller reaction","b":"One force, perpendicular to the surface"},{"f":"Pin reaction","b":"Two force components; free to rotate"},{"f":"Fixed support (2D)","b":"Two force components and a couple"},{"f":"Cable or link","b":"One force along the cable or link"},{"f":"Smooth surface contact","b":"One force, perpendicular to the surface"},{"f":"Weight on a free-body diagram","b":"One force at the center of gravity"},{"f":"Two-force member: force direction","b":"Forces equal, opposite and along the line between the two points"},{"f":"Three-force member","b":"The three forces meet at a point or are parallel"},{"f":"Simple beam reaction","b":"R<sub>B</sub> = Pa/L"},{"f":"Moment-point choice","b":"Where the most unknowns meet"},{"f":"Check equation","b":"A moment sum about a second point must be zero"},{"f":"Determinate (2D)","b":"Three independent reactions, properly placed"},{"f":"Negative reaction","b":"It acts the other way from your drawing"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "A roller support provides…",
+      "opts": [
+        "a force and a couple",
+        "nothing",
+        "two forces",
+        "one force"
+      ],
+      "ok": 3,
+      "why": "Normal to the rolling surface.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "How many independent reaction components can an ideal fixed support supply in a two-dimensional model?",
+      "opts": [
+        "3",
+        "2",
+        "6",
+        "1"
+      ],
+      "ok": 0,
+      "why": "Two forces and a couple.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "A two-force member’s forces act…",
+      "opts": [
+        "as a couple",
+        "perpendicular to the member",
+        "along the line joining the two points",
+        "in any direction"
+      ],
+      "ok": 2,
+      "why": "Otherwise moments would not balance.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "How many independent equations does a 2D rigid body give?",
+      "opts": [
+        "4",
+        "2",
+        "6",
+        "3"
+      ],
+      "ok": 3,
+      "why": "Two forces and one moment.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "A 3 m cantilever carries 4 kN at its tip and 2 kN/m along its length. The wall’s vertical reaction is…",
+      "ok": 2,
+      "why": "4 + 2 × 3 = 10 kN",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "6 kN",
+        "4 kN",
+        "10 kN",
+        "12 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "A 3 m cantilever carries 4 kN downward at its tip and a uniform 2 kN/m downward load along its whole length. What is the magnitude of the wall reaction moment?",
+      "ok": 0,
+      "why": "4 × 3 + (2 × 3) × 1.5 = 12 + 9 = 21 kN·m",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "21 kN·m",
+        "30 kN·m",
+        "9 kN·m",
+        "12 kN·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "A pin support provides…",
+      "ok": 1,
+      "why": "It stops movement in both directions but lets the body turn.",
+      "src": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.2",
+      "opts": [
+        "only a couple",
+        "two force components",
+        "one force",
+        "two forces and a couple"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "A planar rigid body has zero resultant force but a nonzero resultant moment. Which statement is correct?",
+      "ok": 2,
+      "why": "Planar rigid-body equilibrium requires the moment sum to vanish as well.",
+      "src": "https://engineeringstatics.org/Chapter_05-equations-of-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.3",
+      "opts": [
+        "It is in equilibrium if the moment is clockwise",
+        "It is in equilibrium whenever both force sums vanish",
+        "It is not in equilibrium",
+        "It is in equilibrium if the moment is taken about a pin"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "A horizontal 3 m boom is pinned at the wall. A 2 kN vertical downward load acts at its tip, and a cable at the tip pulls 40° above the boom toward the wall. Neglect boom weight. Find the cable tension.",
+      "ok": 2,
+      "why": "ΣM<sub>pin</sub>: T sin 40° × 3 = 2 × 3, so T = 2/0.643 = 3.11 kN",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "2.61 kN",
+        "2.00 kN",
+        "3.11 kN",
+        "4.67 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "A horizontal boom supports a 2 kN downward tip load. The only other tip force is a cable pulling up toward the wall at 40° to the boom. Neglect boom weight. What is the magnitude of the wall pin’s horizontal reaction?",
+      "ok": 1,
+      "why": "A<sub>x</sub> = T cos 40° = 3.11 × 0.766 = 2.38 kN",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "3.11 kN",
+        "2.38 kN",
+        "2.00 kN",
+        "0 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "A horizontal beam spans between an ideal pin and a roller providing a vertical reaction at a distinct point. For planar loads the reactions make this support arrangement…",
+      "ok": 3,
+      "why": "Three reactions, three equations.",
+      "src": "https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.6",
+      "opts": [
+        "a mechanism",
+        "indeterminate",
+        "unstable whatever the load",
+        "statically determinate (three reactions)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "How do the two end forces act on a straight two-force member in equilibrium?",
+      "ok": 1,
+      "why": "Force balance requires equal and opposite forces; moment balance requires one common line of action.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "Perpendicular to the member, with different magnitudes",
+        "Equal, opposite and along the line between the ends",
+        "Equal and opposite but on separate parallel lines",
+        "Equal, parallel and in the same direction"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "A 10 kN load sits 4 m from A on a 5 m simple beam. R<sub>A</sub> is…",
+      "ok": 0,
+      "why": "R<sub>B</sub> = 10 × 4/5 = 8 kN; R<sub>A</sub> = 10 − 8 = 2 kN",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "2 kN",
+        "10 kN",
+        "5 kN",
+        "8 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "The best point for the first moment equation is usually…",
+      "ok": 1,
+      "why": "Unknowns through that point drop out of the equation.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "the middle of the beam",
+        "where the most unknown forces act",
+        "where the largest load acts",
+        "any point at random"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "A bilateral pin reaction assumed to point right solves to −2 kN. How should it be reported?",
+      "ok": 0,
+      "why": "A negative sign reverses the assumed direction; it does not change the specified axis.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "2 kN to the left",
+        "2 kN upward",
+        "2 kN to the right",
+        "Zero because reactions cannot be negative"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "A uniform 4 m beam weighs 800 N. In a free-body diagram its weight acts…",
+      "ok": 3,
+      "why": "The weight of a uniform body acts at its center of gravity.",
+      "src": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.2",
+      "opts": [
+        "at the supports",
+        "at each end, 400 N",
+        "spread as a couple",
+        "at its midpoint, 2 m from either end"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "A fixed support in 2D provides…",
+      "ok": 1,
+      "why": "It stops translation in both directions and rotation.",
+      "src": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.2",
+      "opts": [
+        "two forces only",
+        "two forces and a couple",
+        "one force",
+        "a couple only"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "A beam on two frictionless rollers can move horizontally. An applied load has a nonzero net horizontal component. What does the unbalanced horizontal force imply?",
+      "ok": 0,
+      "why": "Improper constraint: no reaction can balance a horizontal force.",
+      "src": "https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.6",
+      "opts": [
+        "slides: nothing resists the horizontal part of the load",
+        "is indeterminate",
+        "tips but does not slide",
+        "is in equilibrium"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "A light wheelbarrow carries a 600 N load acting 0.5 m horizontally behind the axle. The handles are 1.5 m horizontally behind it. What net vertical lift at the handles balances the load?",
+      "ok": 2,
+      "why": "Moments about the axle: F × 1.5 = 600 × 0.5",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "1,800 N",
+        "600 N",
+        "200 N",
+        "300 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Rigid-Body Equilibrium in 2D",
+      "q": "A three-force body in equilibrium has its three forces…",
+      "ok": 3,
+      "why": "If two lines cross, the third must pass through that point too, or it would make a moment there.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "all equal",
+        "with no moment about any point only if equal",
+        "all perpendicular",
+        "meeting at one point, or all parallel"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Roller on an incline",
+      "b": "Its reaction is perpendicular to the incline, not necessarily vertical."
+    },
+    {
+      "f": "Moment about a pin",
+      "b": "Both pin force components pass through the pin and contribute zero moment about it."
+    },
+    {
+      "f": "Fixed-end rotation",
+      "b": "A clamp can prevent rotation by supplying a reaction couple."
+    },
+    {
+      "f": "Two-force member: identifying it",
+      "b": "Check whether only two force resultants act and no couple is applied before assuming axial action."
+    },
+    {
+      "f": "Redundant planar reaction",
+      "b": "A reaction whose value cannot be determined by planar equilibrium alone."
+    },
+    {
+      "f": "Improper constraint",
+      "b": "Reactions all parallel or concurrent."
+    },
+    {
+      "f": "2D rigid-body equations",
+      "b": "ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0, ΣM = 0"
+    },
+    {
+      "f": "Roller reaction",
+      "b": "One force, perpendicular to the surface"
+    },
+    {
+      "f": "Pin reaction",
+      "b": "Two force components; free to rotate"
+    },
+    {
+      "f": "Fixed support (2D)",
+      "b": "Two force components and a couple"
+    },
+    {
+      "f": "Support force direction assumption",
+      "b": "A signed result can reverse an assumed bilateral reaction; a unilateral contact cannot pull."
+    },
+    {
+      "f": "Smooth surface contact",
+      "b": "One force, perpendicular to the surface"
+    },
+    {
+      "f": "Weight on a free-body diagram",
+      "b": "One force at the center of gravity"
+    },
+    {
+      "f": "Two-force member: force direction",
+      "b": "Forces equal, opposite and along the line between the two points"
+    },
+    {
+      "f": "Three-force member",
+      "b": "The three forces meet at a point or are parallel"
+    },
+    {
+      "f": "Moment check at the other support",
+      "b": "After solving reactions about one support, balance moments about the other as an independent arithmetic check."
+    },
+    {
+      "f": "Moment-point choice",
+      "b": "Where the most unknowns meet"
+    },
+    {
+      "f": "Determinacy vs stability",
+      "b": "Counting three planar reaction components is insufficient if their arrangement permits a rigid-body motion."
+    },
+    {
+      "f": "Determinate (2D)",
+      "b": "Three independent reactions, properly placed"
+    },
+    {
+      "f": "Negative reaction",
+      "b": "It acts the other way from your drawing"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "An insulated, leak-tight cylinder has a movable piston. How should the gas be classified while the piston moves?",
+      "opts": [
+        "Open because energy can cross",
+        "Isolated because it is insulated",
+        "Open because its volume changes",
+        "Closed, but not necessarily isolated"
+      ],
+      "ok": 3,
+      "why": "No mass crosses the gas boundary, but work can pass through the moving piston.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "For water flowing steadily through a garden nozzle, which boundary choice accounts directly for both inlet and outlet flow?",
+      "opts": [
+        "A boundary following one fixed parcel of water",
+        "An isolated boundary with no crossings",
+        "A boundary lying only on the inlet face",
+        "A fixed control surface around the nozzle"
+      ],
+      "ok": 3,
+      "why": "A control surface surrounding the nozzle includes the two sections where water crosses it.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "A sealed rigid tank is heated through its wall. Which crosses the boundary of its contents?",
+      "opts": [
+        "Mass but no energy",
+        "Energy as heat, but no mass",
+        "Energy as boundary work only",
+        "Neither mass nor energy"
+      ],
+      "ok": 1,
+      "why": "Heating transfers energy through the wall, but sealing prevents mass transfer and rigidity prevents boundary work.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "A uniform sample is split into identical halves without changing its equilibrium state. Which quantity stays the same in each half?",
+      "opts": [
+        "Total internal energy",
+        "Total volume",
+        "Density",
+        "Mass"
+      ],
+      "ok": 2,
+      "why": "Both mass and volume halve, leaving their ratio, density, unchanged.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "A 12 kg water sample occupies 0.012 m³. What is its specific volume?",
+      "opts": [
+        "0.144 m³/kg",
+        "1000 m³/kg",
+        "1 m³/kg",
+        "0.001 m³/kg"
+      ],
+      "ok": 3,
+      "why": "Divide 0.012 m³ by 12 kg. The reciprocal is its density in kg/m³.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "Which pair fixes the state of a single-phase ideal gas when both values are independent?",
+      "opts": [
+        "Temperature and its value converted to Celsius",
+        "Pressure and its value converted to pascals",
+        "Temperature and absolute pressure",
+        "Total mass and twice total mass"
+      ],
+      "ok": 2,
+      "why": "The equation of state gives specific volume once absolute temperature and pressure are known.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "A thermometer separately comes to equilibrium with two samples at the same reading. What follows from the zeroth law?",
+      "opts": [
+        "The samples have equal pressures",
+        "The samples have equal internal energies",
+        "The samples contain equal masses",
+        "The samples are in thermal equilibrium with one another"
+      ],
+      "ok": 3,
+      "why": "The equal readings establish a common temperature; no other equality follows.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "Convert −13.15 °C to kelvin.",
+      "opts": [
+        "−286.30 K",
+        "13.15 K",
+        "260.00 K",
+        "286.30 K"
+      ],
+      "ok": 2,
+      "why": "Add 273.15 to the Celsius reading.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "Air warms from 16 °C to 29 °C. What is the corresponding temperature rise in kelvin?",
+      "opts": [
+        "0.0769 K",
+        "286.15 K",
+        "302.15 K",
+        "13 K"
+      ],
+      "ok": 3,
+      "why": "The 273.15 offset cancels when subtracting readings.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "Two equilibrium temperatures are 27 °C and 127 °C. Which expression correctly gives hotter divided by cooler?",
+      "opts": [
+        "127 ÷ 27",
+        "300.15 ÷ 400.15",
+        "400.15 ÷ 300.15",
+        "100 ÷ 273.15"
+      ],
+      "ok": 2,
+      "why": "Thermodynamic temperature ratios use absolute temperatures, not the arbitrary Celsius zero.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "A tire gauge reads 210 kPa where atmospheric pressure is 98 kPa. What is the absolute pressure?",
+      "opts": [
+        "308 kPa",
+        "98 kPa",
+        "112 kPa",
+        "210 kPa"
+      ],
+      "ok": 0,
+      "why": "Gauge pressure is the amount above ambient pressure; add ambient pressure.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "A force of 900 N is distributed normally over 0.030 m². What mean pressure does it produce?",
+      "opts": [
+        "30 kPa",
+        "0.030 kPa",
+        "300 kPa",
+        "27 kPa"
+      ],
+      "ok": 0,
+      "why": "Pressure is normal force divided by area: 900 ÷ 0.030 = 30,000 Pa.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "Which description best fits a quasi-equilibrium process?",
+      "opts": [
+        "No energy can cross the boundary",
+        "The system passes through states close enough to equilibrium to assign macroscopic properties",
+        "Pressure and temperature must remain constant through the process",
+        "The final state must equal the initial state"
+      ],
+      "ok": 1,
+      "why": "Near-equilibrium states may change gradually; the model does not require a cycle or isolation.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "A system returns to its initial equilibrium state after one cycle. Which change is zero?",
+      "opts": [
+        "The net heat transferred in",
+        "The change in internal energy",
+        "The total work done by the system",
+        "Every individual energy transfer"
+      ],
+      "ok": 1,
+      "why": "Internal energy is a state property, so its final value equals its initial value even if transfers occurred.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "A 20 kg cart moves at 6 m/s. What is its translational kinetic energy?",
+      "opts": [
+        "720 J",
+        "60 J",
+        "360 J",
+        "120 J"
+      ],
+      "ok": 2,
+      "why": "Use one-half of 20 kg times the square of 6 m/s.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "How much gravitational potential energy does a 50 kg object gain when lifted 4.0 m? Use g = 9.8 m/s².",
+      "opts": [
+        "2.00 kJ",
+        "1.96 kJ",
+        "19.6 kJ",
+        "0.196 kJ"
+      ],
+      "ok": 1,
+      "why": "The increase is 50 × 9.8 × 4.0 = 1960 J.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "An energy meter records 0.75 kWh. What is that in kilojoules?",
+      "opts": [
+        "270 kJ",
+        "2700 kJ",
+        "4800 kJ",
+        "2.7 kJ"
+      ],
+      "ok": 1,
+      "why": "Multiply 0.75 by 3600 kJ/kWh.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "A device delivers 240 kJ of useful output from 600 kJ of supplied energy. What is its efficiency?",
+      "opts": [
+        "40%",
+        "250%",
+        "25%",
+        "60%"
+      ],
+      "ok": 0,
+      "why": "Divide useful output by required input: 240/600 = 0.40.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "A thermal power plant's net heat rate is 8530 Btu/kWh. Using 1 kWh ≈ 3412 Btu, what is its net efficiency?",
+      "opts": [
+        "40%",
+        "85.3%",
+        "25%",
+        "60%"
+      ],
+      "ok": 0,
+      "why": "Express input and net output in the same energy units: 3412/8530 = 0.40.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Systems, Properties, Energy and Efficiency",
+      "q": "Two plants deliver the same net electricity. Plant A uses 8000 Btu/kWh and plant B uses 10,000 Btu/kWh. How much less fuel energy does A use than B?",
+      "opts": [
+        "20% less",
+        "80% less",
+        "2% less",
+        "25% less"
+      ],
+      "ok": 0,
+      "why": "Use B as the baseline: (10,000 − 8000)/10,000 = 0.20.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Thermodynamic system",
+      "b": "The matter or region chosen for analysis."
+    },
+    {
+      "f": "Surroundings",
+      "b": "Everything outside the system boundary."
+    },
+    {
+      "f": "Closed system",
+      "b": "A fixed amount of matter whose boundary allows energy transfer but no mass transfer."
+    },
+    {
+      "f": "Isolated system",
+      "b": "A model with neither mass transfer nor energy transfer across the boundary."
+    },
+    {
+      "f": "Control surface",
+      "b": "The boundary of a control volume, across which fluid can enter or leave."
+    },
+    {
+      "f": "Intensive property",
+      "b": "A property that does not scale with the amount of material in a uniform state."
+    },
+    {
+      "f": "Extensive property",
+      "b": "An additive property that scales with the amount of material when the state is held fixed."
+    },
+    {
+      "f": "Specific volume",
+      "b": "Total volume per unit mass; v = V/m, in m³/kg."
+    },
+    {
+      "f": "Zeroth law of thermodynamics",
+      "b": "Two bodies each in thermal equilibrium with a third are in thermal equilibrium with one another."
+    },
+    {
+      "f": "Mechanical equilibrium",
+      "b": "A condition without an unbalanced driving force for macroscopic mechanical change."
+    },
+    {
+      "f": "Absolute temperature",
+      "b": "Temperature measured from absolute zero, commonly in kelvin."
+    },
+    {
+      "f": "Gauge pressure",
+      "b": "Pressure measured relative to the local atmospheric pressure."
+    },
+    {
+      "f": "Simple compressible system",
+      "b": "A system modeled without significant electrical, magnetic, surface, or other additional work effects in specifying its equilibrium state."
+    },
+    {
+      "f": "Internal energy",
+      "b": "Stored energy associated with microscopic motion and interactions, excluding bulk kinetic and gravitational potential energy."
+    },
+    {
+      "f": "Translational kinetic energy",
+      "b": "Energy associated with bulk motion, ½mu² for mass m at speed u."
+    },
+    {
+      "f": "Gravitational potential energy change",
+      "b": "Near Earth's surface, the difference mgΔz for constant gravitational acceleration."
+    },
+    {
+      "f": "Power",
+      "b": "Energy transferred or converted per unit time; one watt is one joule per second."
+    },
+    {
+      "f": "Net electric generation",
+      "b": "Electricity delivered by a generating plant after subtracting what it uses for its own operations."
+    },
+    {
+      "f": "Heat rate",
+      "b": "Input energy per unit of net electricity produced, commonly Btu/kWh."
+    },
+    {
+      "f": "Thermal efficiency of a power plant",
+      "b": "Net electric energy output divided by fuel energy input, with matching units."
+    }
+  ]
+}

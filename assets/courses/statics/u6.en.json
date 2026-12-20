@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Trusses: Method of Joints and Method of Sections","q":"Each member of an ideal truss is a…","opts":["beam","two-force member","cable","couple"],"ok":1,"why":"Loads only at pinned joints.","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4"},{"type":"mc","topic":"Trusses: Method of Joints and Method of Sections","q":"The method of sections can cut at most how many members with unknown forces?","opts":["1","2","3","6"],"ok":2,"why":"Three equations for a planar body.","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4"},{"type":"mc","topic":"Trusses: Method of Joints and Method of Sections","q":"For a plane truss, determinacy needs…","opts":["m = j","m + r = 2j","m = 3j","r = 3"],"ok":1,"why":"Two equations per joint.","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4"},{"type":"mc","topic":"Trusses: Method of Joints and Method of Sections","q":"A member pulled by its joints is in…","opts":["compression","tension","shear","torsion"],"ok":1,"why":"Pulling stretches it.","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4"},{"type":"mc","topic":"Trusses: Method of Joints and Method of Sections","q":"In the Try it, the bottom chord AB carries…","ok":2,"why":"F<sub>A</sub>B = 10 × 4/5 = 8 kN, pulling: tension","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4","opts":["10 kN tension","6 kN tension","8 kN tension","8 kN compression"]},{"type":"mc","topic":"Trusses: Method of Joints and Method of Sections","q":"…and each sloping member carries…","ok":3,"why":"F<sub>A</sub>C × 3/5 = 6 kN","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4","opts":["10 kN tension","6 kN compression","12 kN compression","10 kN compression"]},{"type":"tf","topic":"Trusses: Method of Joints and Method of Sections","q":"In an ideal truss every member is a two-force member.","ok":true,"why":"Members are pinned at their ends and loaded only at the joints.","src":"https://engineeringstatics.org/Chapter_06-trusses.html","srcName":"Engineering Statics: Open and Interactive, 6.3"},{"type":"mc","topic":"Trusses: Method of Joints and Method of Sections","q":"A plane truss has 13 members, 8 joints and 3 reactions. It is…","ok":1,"why":"13 + 3 = 16 = 2 × 8","src":"https://engineeringstatics.org/Chapter_06-trusses.html","srcName":"Engineering Statics: Open and Interactive, 6.3","opts":["impossible to analyze","determinate if stable (m + r = 16 = 2j)","indeterminate","a mechanism"]},{"type":"mc","topic":"Trusses: Method of Joints and Method of Sections","q":"At an unloaded joint with only two members that are not in line, the members carry…","ok":2,"why":"Neither can balance the other’s sideways part, so both are zero.","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4","opts":["equal compression","the full load","zero force","equal tension"]},{"type":"mc","topic":"Trusses: Method of Joints and Method of Sections","q":"At an unloaded joint where two members are in line and a third joins at an angle, the third member carries…","ok":3,"why":"Across the line of the two, only the third has a component, so it must be zero.","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4","opts":["the same as the others","twice the others","all the load","zero force"]},{"type":"mc","topic":"Trusses: Method of Joints and Method of Sections","q":"The method of sections is best when you need…","ok":0,"why":"One cut and one moment equation can give the member directly.","src":"https://engineeringstatics.org/method-of-sections.html","srcName":"Engineering Statics: Open and Interactive, 6.5","opts":["the force in one member near the middle of a large truss","every member force","only the reactions","the truss weight"]},{"type":"mc","topic":"Trusses: Method of Joints and Method of Sections","q":"A section should cut no more than…","ok":1,"why":"A rigid section gives only three equations.","src":"https://engineeringstatics.org/method-of-sections.html","srcName":"Engineering Statics: Open and Interactive, 6.5","opts":["two joints","three members with unknown forces","one member","five members"]},{"type":"tf","topic":"Trusses: Method of Joints and Method of Sections","q":"A positive member force (assumed tension) means the member is being stretched.","ok":true,"why":"Tension pulls on the joints; compression pushes.","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4"},{"type":"mc","topic":"Trusses: Method of Joints and Method of Sections","q":"In a section, to find the bottom chord force, take moments about…","ok":3,"why":"The two other unknown forces pass through that joint and drop out.","src":"https://engineeringstatics.org/method-of-sections.html","srcName":"Engineering Statics: Open and Interactive, 6.5","opts":["a support","the load","the middle of the cut chord","the joint where the other two cut members meet"]},{"type":"mc","topic":"Trusses: Method of Joints and Method of Sections","q":"Triangles are the basic unit of a truss because…","ok":0,"why":"A pinned rectangle can fold into a parallelogram; a triangle stays rigid.","src":"https://engineeringstatics.org/Chapter_06-trusses.html","srcName":"Engineering Statics: Open and Interactive, 6.3","opts":["a triangle of pinned bars cannot change shape","they use the least steel","they look good","they have no forces"]},{"type":"mc","topic":"Trusses: Method of Joints and Method of Sections","q":"A member at 30° to horizontal carries 20 kN. Its vertical component is…","ok":1,"why":"20 sin 30° = 10 kN","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4","opts":["11.5 kN","10 kN","17.3 kN","20 kN"]},{"type":"tf","topic":"Trusses: Method of Joints and Method of Sections","q":"Zero-force members can be removed from a real bridge with no effect.","ok":false,"why":"They brace compression members against buckling and carry load when the load moves.","src":"https://engineeringstatics.org/method-of-joints.html","srcName":"Engineering Statics: Open and Interactive, 6.4"},{"type":"mc","topic":"Trusses: Method of Joints and Method of Sections","q":"A simply supported truss under downward loads usually has its top chord in…","ok":3,"why":"Like the top of a bent beam, the top chord is squeezed.","src":"https://engineeringstatics.org/method-of-sections.html","srcName":"Engineering Statics: Open and Interactive, 6.5","opts":["tension","zero force","bending","compression"]},{"type":"mc","topic":"Trusses: Method of Joints and Method of Sections","q":"NASA lists the ISS integrated truss as 94 m long. A 109 m station end to end is how much longer than its truss?","ok":0,"why":"109 − 94 = 15 m (NASA figures quoted in the unit)","src":"https://engineeringstatics.org/Chapter_06-trusses.html","srcName":"Engineering Statics: Open and Interactive, 6.3","opts":["15 m","94 m","203 m","86 m"]},{"type":"mc","topic":"Trusses: Method of Joints and Method of Sections","q":"For a space (3D) truss the determinacy count is…","ok":1,"why":"Each 3D joint gives three equations.","src":"https://engineeringstatics.org/Chapter_06-trusses.html","srcName":"Engineering Statics: Open and Interactive, 6.3","opts":["m + r = 6j","m + r = 3j","m + r = 2j","m = j"]}],"cards":[{"f":"Ideal truss","b":"Pinned joints, loads at joints, straight members."},{"f":"Method of joints","b":"ΣF = 0 at each joint."},{"f":"Method of sections","b":"Cut ≤ 3 members; use the rigid-body equations."},{"f":"Zero-force member","b":"Carries no load under the given loading."},{"f":"m + r = 2j","b":"Plane truss determinacy."},{"f":"T and C","b":"Tension pulls on joints; compression pushes."},{"f":"Ideal truss assumptions","b":"Pinned joints, loads only at joints, members weightless"},{"f":"Tension sign","b":"Assume tension; a negative answer is compression"},{"f":"Joint equations","b":"ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0"},{"f":"Start a joint analysis","b":"At a joint with no more than two unknown members"},{"f":"Zero-force rule 1","b":"Two non-collinear members at an unloaded joint: both zero"},{"f":"Zero-force rule 2","b":"Two collinear members plus one: the odd one is zero"},{"f":"Section limit","b":"Cut at most three unknown members"},{"f":"Section moment point","b":"Where two of the cut members meet"},{"f":"Plane truss determinacy","b":"m + r = 2j"},{"f":"Space truss determinacy","b":"m + r = 3j"},{"f":"Simple truss","b":"Built by adding two members and one joint to a triangle"},{"f":"Top and bottom chords","b":"Under gravity loads: top in compression, bottom in tension"},{"f":"Buckling","b":"Slender compression members can bow out sideways: bracing prevents it"},{"f":"3–4–5 triangle","b":"sin = 3/5, cos = 4/5: handy for truss geometry"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "Each member of an ideal truss is a…",
+      "opts": [
+        "two-force member",
+        "couple",
+        "cable",
+        "beam"
+      ],
+      "ok": 0,
+      "why": "Loads only at pinned joints.",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "How many independent equilibrium equations are available when one portion of a planar truss is isolated by a section?",
+      "opts": [
+        "One",
+        "Six",
+        "Two",
+        "Three"
+      ],
+      "ok": 3,
+      "why": "A planar free body supplies two force sums and one moment sum.",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "For a stable, statically determinate plane truss, what necessary counting identity relates members m, reactions r and joints j?",
+      "opts": [
+        "m = 3j",
+        "m = j",
+        "m + r = 2j",
+        "r = 3"
+      ],
+      "ok": 2,
+      "why": "Two equations per joint.",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "A member pulled by its joints is in…",
+      "opts": [
+        "tension",
+        "shear",
+        "compression",
+        "torsion"
+      ],
+      "ok": 0,
+      "why": "Pulling stretches it.",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "A triangular truss spans 8 m with a pin at A and roller at B. Apex C is 3 m above their midpoint and carries 12 kN vertically downward. What force is in the horizontal bar AB?",
+      "ok": 3,
+      "why": "F<sub>A</sub>B = 10 × 4/5 = 8 kN, pulling: tension",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4",
+      "opts": [
+        "8 kN compression",
+        "6 kN tension",
+        "10 kN tension",
+        "8 kN tension"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "A symmetric triangular pin-jointed truss has a bottom chord 8 m long and an apex 3 m above its middle. A 12 kN downward load acts at the apex; supports are a pin and a horizontal-surface roller at the chord ends. What is each inclined member force?",
+      "ok": 0,
+      "why": "F<sub>A</sub>C × 3/5 = 6 kN",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4",
+      "opts": [
+        "10 kN compression",
+        "10 kN tension",
+        "12 kN compression",
+        "6 kN compression"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "Which assumption makes each member in an ideal pin-jointed truss a two-force member?",
+      "ok": 3,
+      "why": "With only two end forces, force and moment balance require equal, opposite, collinear forces.",
+      "src": "https://engineeringstatics.org/Chapter_06-trusses.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.3",
+      "opts": [
+        "Loads are uniformly distributed along the bars",
+        "Every joint is fixed against rotation",
+        "All bars have the same length",
+        "It is pinned at both ends and loaded only through the joints"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "A plane truss has 13 members, 8 joints and 3 reactions. It is…",
+      "ok": 1,
+      "why": "13 + 3 = 16 = 2 × 8",
+      "src": "https://engineeringstatics.org/Chapter_06-trusses.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.3",
+      "opts": [
+        "impossible to analyze",
+        "determinate if stable (m + r = 16 = 2j)",
+        "indeterminate",
+        "a mechanism"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "At an unloaded joint with only two members that are not in line, the members carry…",
+      "ok": 1,
+      "why": "Neither can balance the other’s sideways part, so both are zero.",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4",
+      "opts": [
+        "the full load",
+        "zero force",
+        "equal tension",
+        "equal compression"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "At an unloaded joint where two members are in line and a third joins at an angle, the third member carries…",
+      "ok": 1,
+      "why": "Across the line of the two, only the third has a component, so it must be zero.",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4",
+      "opts": [
+        "all the load",
+        "zero force",
+        "the same as the others",
+        "twice the others"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "The method of sections is best when you need…",
+      "ok": 0,
+      "why": "One cut and one moment equation can give the member directly.",
+      "src": "https://engineeringstatics.org/method-of-sections.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.5",
+      "opts": [
+        "the force in one member near the middle of a large truss",
+        "only the reactions",
+        "every member force",
+        "the truss weight"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "To solve every intersected unknown axial force using the three planar equilibrium equations on a single cut, a section should cut no more than how many unknowns?",
+      "ok": 2,
+      "why": "A rigid section gives only three equations.",
+      "src": "https://engineeringstatics.org/method-of-sections.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.5",
+      "opts": [
+        "one member",
+        "five members",
+        "three members with unknown forces",
+        "two joints"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "A member force was assumed to pull away from a truss joint. The solution is positive. What is the member carrying?",
+      "ok": 2,
+      "why": "With the assumed outward arrow, the bar pulls the joint; a positive result confirms tension.",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4",
+      "opts": [
+        "A pure bending couple",
+        "Pure shear",
+        "Tension",
+        "Compression"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "A truss cut crosses a horizontal bottom chord and two other members whose lines of action intersect at a point off the chord. Where should you take moments to isolate the chord force?",
+      "ok": 2,
+      "why": "The two other unknown forces pass through that joint and drop out.",
+      "src": "https://engineeringstatics.org/method-of-sections.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.5",
+      "opts": [
+        "the load",
+        "the middle of the cut chord",
+        "the joint where the other two cut members meet",
+        "a support"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "Triangles are the basic unit of a truss because…",
+      "ok": 1,
+      "why": "A pinned rectangle can fold into a parallelogram; a triangle stays rigid.",
+      "src": "https://engineeringstatics.org/Chapter_06-trusses.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.3",
+      "opts": [
+        "they have no forces",
+        "a triangle of pinned bars cannot change shape",
+        "they look good",
+        "they use the least steel"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "A member at 30° to horizontal carries 20 kN. Its vertical component is…",
+      "ok": 0,
+      "why": "20 sin 30° = 10 kN",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4",
+      "opts": [
+        "10 kN",
+        "11.5 kN",
+        "20 kN",
+        "17.3 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "A truss member carries zero axial force for one loading case. What can you conclude?",
+      "ok": 3,
+      "why": "Zero force depends on load and support conditions; it is not a general statement about the member’s structural role.",
+      "src": "https://engineeringstatics.org/method-of-joints.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.4",
+      "opts": [
+        "It always carries the maximum compressive force",
+        "It is redundant for every possible load and can be removed",
+        "Its ends must be fixed rather than pinned",
+        "It may carry force for a different loading case"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "A simply supported truss under downward loads usually has its top chord in…",
+      "ok": 3,
+      "why": "Like the top of a bent beam, the top chord is squeezed.",
+      "src": "https://engineeringstatics.org/method-of-sections.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.5",
+      "opts": [
+        "tension",
+        "bending",
+        "zero force",
+        "compression"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "NASA lists the ISS integrated truss as 94 m long. A 109 m station end to end is how much longer than its truss?",
+      "ok": 1,
+      "why": "109 − 94 = 15 m (NASA figures quoted in the unit)",
+      "src": "https://engineeringstatics.org/Chapter_06-trusses.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.3",
+      "opts": [
+        "203 m",
+        "15 m",
+        "94 m",
+        "86 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trusses: Method of Joints and Method of Sections",
+      "q": "For a space (3D) truss the determinacy count is…",
+      "ok": 2,
+      "why": "Each 3D joint gives three equations.",
+      "src": "https://engineeringstatics.org/Chapter_06-trusses.html",
+      "srcName": "Engineering Statics: Open and Interactive, 6.3",
+      "opts": [
+        "m + r = 2j",
+        "m + r = 6j",
+        "m + r = 3j",
+        "m = j"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "External truss reactions first",
+      "b": "Use the whole-truss free-body diagram to solve reactions before individual joint or section equations when needed."
+    },
+    {
+      "f": "Method of joints",
+      "b": "ΣF = 0 at each joint."
+    },
+    {
+      "f": "Method of sections",
+      "b": "Cut ≤ 3 members; use the rigid-body equations."
+    },
+    {
+      "f": "Zero-force member under another load",
+      "b": "A bar unloaded in one load case may carry force in another or provide stability."
+    },
+    {
+      "f": "Planar truss count notation",
+      "b": "m counts bars, r reaction components and j joints. A count alone does not prove stability."
+    },
+    {
+      "f": "Compression sign under a tension assumption",
+      "b": "A negative solved axial result means the member pushes the joint."
+    },
+    {
+      "f": "Ideal truss pin idealization",
+      "b": "Frictionless joints do not transmit bending couples between bars."
+    },
+    {
+      "f": "Tension sign",
+      "b": "Assume tension; a negative answer is compression"
+    },
+    {
+      "f": "Joint equations",
+      "b": "ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0"
+    },
+    {
+      "f": "Start a joint analysis",
+      "b": "At a joint with no more than two unknown members"
+    },
+    {
+      "f": "Zero-force rule 1",
+      "b": "Two non-collinear members at an unloaded joint: both zero"
+    },
+    {
+      "f": "Zero-force rule 2",
+      "b": "Two collinear members plus one: the odd one is zero"
+    },
+    {
+      "f": "Section limit",
+      "b": "Cut at most three unknown members"
+    },
+    {
+      "f": "Section moment point",
+      "b": "Where two of the cut members meet"
+    },
+    {
+      "f": "Plane truss determinacy",
+      "b": "m + r = 2j"
+    },
+    {
+      "f": "Space truss determinacy",
+      "b": "m + r = 3j"
+    },
+    {
+      "f": "Simple truss",
+      "b": "Built by adding two members and one joint to a triangle"
+    },
+    {
+      "f": "Top and bottom chords",
+      "b": "Under gravity loads: top in compression, bottom in tension"
+    },
+    {
+      "f": "Buckling",
+      "b": "Slender compression members can bow out sideways: bracing prevents it"
+    },
+    {
+      "f": "3–4–5 triangle",
+      "b": "sin = 3/5, cos = 4/5: handy for truss geometry"
+    }
+  ]
+}

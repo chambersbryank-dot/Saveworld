@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Equilibrio del corpo rigido in 3D","q":"Equazioni di equilibrio di un corpo rigido in 3D:","opts":["3","4","6","9"],"ok":2,"why":"Tre di forza e tre di momento.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5"},{"type":"mc","topic":"Equilibrio del corpo rigido in 3D","q":"Quante reazioni dà un cavo?","opts":["1","2","3","6"],"ok":0,"why":"Trazione lungo il cavo.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5"},{"type":"mc","topic":"Equilibrio del corpo rigido in 3D","q":"Un asse che passa per due forze incognite le elimina…","opts":["ΣF","dall’equazione dei momenti rispetto a quell’asse","da ogni equazione","niente"],"ok":1,"why":"Le forze che passano per un asse non hanno momento rispetto a esso.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5"},{"type":"mc","topic":"Equilibrio del corpo rigido in 3D","q":"Un incastro in 3D dà…","opts":["3 reazioni","5 reazioni","6 reazioni","1 reazione"],"ok":2,"why":"Tre forze e tre coppie.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5"},{"type":"mc","topic":"Equilibrio del corpo rigido in 3D","q":"Quante equazioni di equilibrio indipendenti ha un corpo rigido in 3D?","ok":1,"why":"Tre somme di forze e tre somme di momenti.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["9","6","3","2"]},{"type":"mc","topic":"Equilibrio del corpo rigido in 3D","q":"Un cuscinetto (senza coppie) su un albero fornisce…","ok":2,"why":"Tiene l’albero lateralmente ma lo lascia ruotare e (se non è un cuscinetto reggispinta) scorrere lungo il suo asse.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["una forza lungo l’albero","nessuna reazione","due componenti di forza perpendicolari all’albero","tre forze e tre coppie"]},{"type":"mc","topic":"Equilibrio del corpo rigido in 3D","q":"F = (300, 0, 0) N agisce in (0, 0, 2) m. M<sub>O</sub> è…","ok":3,"why":"M<sub>y</sub> = r<sub>z</sub>F<sub>x</sub> − r<sub>x</sub>F<sub>z</sub> = 2 × 300 − 0 = 600 N·m","src":"https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html","srcName":"Engineering Statics: Open and Interactive, 4.4","opts":["(0, −600, 0) N·m","(600, 0, 0) N·m","(0, 0, 600) N·m","(0, 600, 0) N·m"]},{"type":"tf","topic":"Equilibrio del corpo rigido in 3D","q":"Prendere i momenti rispetto a un asse che passa per due forze di vincolo incognite le elimina entrambe da quell’equazione.","ok":true,"why":"Una forza che interseca un asse (o è parallela a esso) non ha momento rispetto a quell’asse.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5"},{"type":"mc","topic":"Equilibrio del corpo rigido in 3D","q":"In «Prova tu», spostare il carico in (0,4, 0,2) m (900 N) dà R₃ = …","ok":1,"why":"ΣM<sub>x</sub>: R₃ × 1 = 900 × 0,2 = 180 N","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["90 N","180 N","360 N","450 N"]},{"type":"mc","topic":"Equilibrio del corpo rigido in 3D","q":"…e R₂ = …","ok":2,"why":"ΣM<sub>y</sub>: 2R₂ = 900 × 0,4, quindi R₂ = 180 N; poi R₁ = 900 − 180 − 180 = 540 N","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["450 N","540 N","180 N","360 N"]},{"type":"mc","topic":"Equilibrio del corpo rigido in 3D","q":"Una cerniera sferica fornisce…","ok":3,"why":"Impedisce la traslazione in ogni direzione ma consente la rotazione attorno a ogni asse.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["due forze","tre forze e tre coppie","una forza","tre componenti di forza e nessuna coppia"]},{"type":"tf","topic":"Equilibrio del corpo rigido in 3D","q":"Un corpo con meno di sei reazioni ben disposte in 3D può comunque essere in equilibrio per alcuni carichi.","ok":true,"why":"È parzialmente vincolato: regge i carichi a cui può resistere, ma non ogni carico possibile.","src":"https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html","srcName":"Engineering Statics: Open and Interactive, 5.6"},{"type":"mc","topic":"Equilibrio del corpo rigido in 3D","q":"Un cavo fissato a un corpo in 3D dà…","ok":1,"why":"La sua direzione è nota; solo il modulo è incognito.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["due incognite","un’incognita: la sua tensione, lungo il cavo","tre incognite","una coppia"]},{"type":"mc","topic":"Equilibrio del corpo rigido in 3D","q":"Un incastro (saldato) in 3D fornisce…","ok":2,"why":"Impedisce ogni traslazione e ogni rotazione.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["due forze e una coppia","sei forze","tre forze e tre coppie","tre forze"]},{"type":"mc","topic":"Equilibrio del corpo rigido in 3D","q":"Il momento di F rispetto a un asse con versore û è…","ok":3,"why":"La proiezione sull’asse del momento rispetto a un punto dell’asse.","src":"https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html","srcName":"Engineering Statics: Open and Interactive, 4.4","opts":["r × F","|F|·|r|","F · û","û · (r × F)"]},{"type":"tf","topic":"Equilibrio del corpo rigido in 3D","q":"Per una piastra piana con soli carichi e vincoli verticali, ΣF<sub>x</sub>, ΣF<sub>y</sub> e ΣM<sub>z</sub> sono automaticamente nulli.","ok":true,"why":"Nessuna forza ha una parte x o y, quindi solo ΣF<sub>z</sub>, ΣM<sub>x</sub> e ΣM<sub>y</sub> danno informazioni.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5"},{"type":"mc","topic":"Equilibrio del corpo rigido in 3D","q":"Un tavolo a quattro gambe sotto un carico verticale è…","ok":1,"why":"Solo ΣF<sub>z</sub>, ΣM<sub>x</sub> e ΣM<sub>y</sub> coinvolgono le forze verticali delle gambe.","src":"https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html","srcName":"Engineering Statics: Open and Interactive, 5.6","opts":["vincolato in modo improprio","iperstatico: tre equazioni utili, quattro forze nelle gambe","isostatico","un meccanismo"]},{"type":"mc","topic":"Equilibrio del corpo rigido in 3D","q":"La componente z di M<sub>O</sub> per F = (100, 50, 0) N in (0,2, 0,4, 0) m è…","ok":2,"why":"xF<sub>y</sub> − yF<sub>x</sub> = 0,2 × 50 − 0,4 × 100 = −30 N·m","src":"https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html","srcName":"Engineering Statics: Open and Interactive, 4.4","opts":["50 N·m","−10 N·m","−30 N·m","30 N·m"]},{"type":"mc","topic":"Equilibrio del corpo rigido in 3D","q":"Per trovare in fretta la forza in un cavo in un problema 3D, prendi i momenti rispetto a…","ok":3,"why":"Le altre incognite spariscono e resta solo il cavo.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["l’ancoraggio del cavo","il baricentro","un punto qualsiasi del cavo","un asse che passa per gli altri vincoli"]},{"type":"mc","topic":"Equilibrio del corpo rigido in 3D","q":"Una risposta in 3D dà una forza di vincolo di −200 N in z. Questo significa…","ok":0,"why":"Come in 2D, un segno negativo inverte il verso assunto (un cavo, però, non può spingere).","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["che agisce in −z, al contrario del verso disegnato","che il problema non ha soluzione","che il vincolo è un cavo","che il vincolo cede"]}],"cards":[{"f":"Equilibrio in 3D","b":"ΣF = 0 e ΣM = 0: sei equazioni."},{"f":"Snodo sferico","b":"Tre forze."},{"f":"Incastro (3D)","b":"Tre forze, tre coppie."},{"f":"Momento rispetto a un asse: segno","b":"M<sub>a</sub> > 0: con il pollice destro lungo û, le dita si piegano nel verso in cui la forza fa ruotare il corpo."},{"f":"Piastra su tre appoggi","b":"Isostatica per carichi verticali."},{"f":"Tavolo a quattro gambe","b":"Iperstatico per carichi verticali."},{"f":"Equazioni di equilibrio in 3D","b":"ΣF<sub>x</sub> = ΣF<sub>y</sub> = ΣF<sub>z</sub> = 0,  ΣM<sub>x</sub> = ΣM<sub>y</sub> = ΣM<sub>z</sub> = 0"},{"f":"Cerniera sferica: reazioni","b":"Tre forze, nessuna coppia"},{"f":"Cuscinetto","b":"Due forze perpendicolari all’albero (coppie solo se è l’unico cuscinetto)"},{"f":"Cuscinetto reggispinta","b":"Tre forze: impedisce anche lo scorrimento lungo l’albero"},{"f":"Cardine","b":"Forze in tre direzioni e coppie attorno ai due assi trasversali al perno"},{"f":"Incastro in 3D","b":"Tre forze e tre coppie"},{"f":"Momento rispetto a un asse: formula","b":"M<sub>a</sub> = û · (r × F)"},{"f":"Asse per due vincoli","b":"Le loro forze spariscono da quell’equazione dei momenti"},{"f":"Piastra piana, carichi verticali","b":"Usa ΣF<sub>z</sub>, ΣM<sub>x</sub> e ΣM<sub>y</sub>"},{"f":"Parzialmente vincolato","b":"Troppe poche reazioni, o mal disposte, per alcuni carichi"},{"f":"Vincolo sovrabbondante","b":"Più reazioni che equazioni: iperstatico"},{"f":"Forza di un cavo in 3D","b":"Scrivi la tensione come T·û, un’incognita T"},{"f":"Prodotto misto","b":"û · (r × F) come determinante 3 × 3"},{"f":"Verifica in 3D","b":"Le reazioni verticali sommano i carichi verticali"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "Equazioni di equilibrio di un corpo rigido in 3D:",
+      "opts": [
+        "3",
+        "9",
+        "4",
+        "6"
+      ],
+      "ok": 3,
+      "why": "Tre di forza e tre di momento.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "Quante reazioni dà un cavo?",
+      "opts": [
+        "1",
+        "2",
+        "6",
+        "3"
+      ],
+      "ok": 0,
+      "why": "Trazione lungo il cavo.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "Un asse che passa per due forze incognite le elimina…",
+      "opts": [
+        "ΣF",
+        "niente",
+        "da ogni equazione",
+        "dall’equazione dei momenti rispetto a quell’asse"
+      ],
+      "ok": 3,
+      "why": "Le forze che passano per un asse non hanno momento rispetto a esso.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "Un incastro in 3D dà…",
+      "opts": [
+        "6 reazioni",
+        "5 reazioni",
+        "3 reazioni",
+        "1 reazione"
+      ],
+      "ok": 0,
+      "why": "Tre forze e tre coppie.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "Quante equazioni di equilibrio indipendenti ha un corpo rigido in 3D?",
+      "ok": 0,
+      "why": "Tre somme di forze e tre somme di momenti.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "6",
+        "9",
+        "3",
+        "2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "Un cuscinetto (senza coppie) su un albero fornisce…",
+      "ok": 0,
+      "why": "Tiene l’albero lateralmente ma lo lascia ruotare e (se non è un cuscinetto reggispinta) scorrere lungo il suo asse.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "due componenti di forza perpendicolari all’albero",
+        "nessuna reazione",
+        "una forza lungo l’albero",
+        "tre forze e tre coppie"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "F = (300, 0, 0) N agisce in (0, 0, 2) m. M<sub>O</sub> è…",
+      "ok": 3,
+      "why": "M<sub>y</sub> = r<sub>z</sub>F<sub>x</sub> − r<sub>x</sub>F<sub>z</sub> = 2 × 300 − 0 = 600 N·m",
+      "src": "https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.4",
+      "opts": [
+        "(600, 0, 0) N·m",
+        "(0, −600, 0) N·m",
+        "(0, 0, 600) N·m",
+        "(0, 600, 0) N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "La retta d’azione di una reazione vincolare interseca l’asse scelto per il calcolo del momento. Quanto vale la componente del momento rispetto a tale asse?",
+      "ok": 1,
+      "why": "Scegli come riferimento il punto d’intersezione: lì la forza ha braccio nullo.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "Il modulo della forza",
+        "Zero",
+        "Il modulo del suo momento rispetto a un punto qualsiasi",
+        "Non nullo, salvo che la forza sia perpendicolare all’asse"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "Su una piastra orizzontale leggera, un peso di 900 N agisce verticalmente verso il basso in (0,4; 0,2) m. Le reazioni verticali R₁, R₂ e R₃ agiscono rispettivamente in (0; 0), (2; 0) e (0; 1) m. Quanto vale R₃?",
+      "ok": 1,
+      "why": "ΣM<sub>x</sub>: R₃ × 1 = 900 × 0,2 = 180 N",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "90 N",
+        "180 N",
+        "450 N",
+        "360 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "Su una piastra leggera, un peso di 900 N agisce verticalmente verso il basso in (0,4; 0,2) m. I vincoli verticali si trovano in (0; 0), (2; 0) e (0; 1) m. Quanto vale la reazione in (2; 0) m?",
+      "ok": 1,
+      "why": "ΣM<sub>y</sub>: 2R₂ = 900 × 0,4, quindi R₂ = 180 N; poi R₁ = 900 − 180 − 180 = 540 N",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "450 N",
+        "180 N",
+        "360 N",
+        "540 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "Una cerniera sferica fornisce…",
+      "ok": 2,
+      "why": "Impedisce la traslazione in ogni direzione ma consente la rotazione attorno a ogni asse.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "due forze",
+        "una forza",
+        "tre componenti di forza e nessuna coppia",
+        "tre forze e tre coppie"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "Che cosa può accadere a un corpo rigido nello spazio vincolato solo parzialmente?",
+      "ok": 0,
+      "why": "I vincoli possono equilibrare alcuni carichi pur lasciando al corpo la possibilità di muoversi rigidamente.",
+      "src": "https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.6",
+      "opts": [
+        "Può equilibrare alcuni carichi, ma non carichi arbitrari",
+        "Può sempre resistere a qualsiasi direzione di carico",
+        "Non può essere in equilibrio per alcun carico",
+        "Deve avere sei componenti indipendenti di reazione"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "Un cavo fissato a un corpo in 3D dà…",
+      "ok": 1,
+      "why": "La sua direzione è nota; solo il modulo è incognito.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "una coppia",
+        "un’incognita: la sua tensione, lungo il cavo",
+        "due incognite",
+        "tre incognite"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "Un incastro (saldato) in 3D fornisce…",
+      "ok": 1,
+      "why": "Impedisce ogni traslazione e ogni rotazione.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "due forze e una coppia",
+        "tre forze e tre coppie",
+        "sei forze",
+        "tre forze"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "Il momento di F rispetto a un asse con versore û è…",
+      "ok": 2,
+      "why": "La proiezione sull’asse del momento rispetto a un punto dell’asse.",
+      "src": "https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.4",
+      "opts": [
+        "|F|·|r|",
+        "r × F",
+        "û · (r × F)",
+        "F · û"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "Su una piastra agiscono solo forze verticali (lungo z), senza coppie applicate. Quali tre equazioni possono contenere termini non nulli?",
+      "ok": 2,
+      "why": "Una forza verticale non ha componenti orizzontali e non genera una componente di momento rispetto a un asse verticale.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "ΣF lungo x e y e ΣM attorno a z",
+        "ΣF lungo z e ΣM attorno a y e z",
+        "ΣF lungo z e ΣM attorno a x e y",
+        "ΣF in tutte e tre le direzioni"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "Un tavolo a quattro gambe sotto un carico verticale è…",
+      "ok": 3,
+      "why": "Solo ΣF<sub>z</sub>, ΣM<sub>x</sub> e ΣM<sub>y</sub> coinvolgono le forze verticali delle gambe.",
+      "src": "https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.6",
+      "opts": [
+        "vincolato in modo improprio",
+        "isostatico",
+        "un meccanismo",
+        "iperstatico: tre equazioni utili, quattro forze nelle gambe"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "Qual è la componente z di M<sub>O</sub> per F = (100; 50; 0) N applicata in (0,2; 0,4; 0) m?",
+      "ok": 3,
+      "why": "xF<sub>y</sub> − yF<sub>x</sub> = 0,2 × 50 − 0,4 × 100 = −30 N·m",
+      "src": "https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.4",
+      "opts": [
+        "−10 N·m",
+        "50 N·m",
+        "30 N·m",
+        "−30 N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "La forza di un cavo ha momento non nullo rispetto a una retta che interseca le altre reazioni vincolari; non ci sono coppie di reazione attorno a tale retta. Quale asse dei momenti permette di isolare meglio la tensione del cavo?",
+      "ok": 2,
+      "why": "Le altre incognite spariscono e resta solo il cavo.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "l’ancoraggio del cavo",
+        "il baricentro",
+        "un asse che passa per gli altri vincoli",
+        "un punto qualsiasi del cavo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del corpo rigido in 3D",
+      "q": "Una risposta in 3D dà una forza di vincolo di −200 N in z. Questo significa…",
+      "ok": 2,
+      "why": "Come in 2D, un segno negativo inverte il verso assunto (un cavo, però, non può spingere).",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "che il problema non ha soluzione",
+        "che il vincolo cede",
+        "che agisce in −z, al contrario del verso disegnato",
+        "che il vincolo è un cavo"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Componenti del momento in 3D",
+      "b": "Si può imporre l’equilibrio dei momenti rispetto a tre assi indipendenti, oltre alle tre equazioni delle forze."
+    },
+    {
+      "f": "Rotazione consentita da una cerniera sferica ideale",
+      "b": "La cerniera permette di ruotare attorno a qualsiasi asse, quindi non trasmette coppie."
+    },
+    {
+      "f": "Coppia di reazione di un incastro in 3D",
+      "b": "Il momento di reazione può avere tre componenti cartesiane indipendenti."
+    },
+    {
+      "f": "Momento rispetto a un asse: segno",
+      "b": "M<sub>a</sub> > 0: con il pollice destro lungo û, le dita si piegano nel verso in cui la forza fa ruotare il corpo."
+    },
+    {
+      "f": "Piastra su tre appoggi",
+      "b": "Isostatica per carichi verticali."
+    },
+    {
+      "f": "Tavolo a quattro gambe",
+      "b": "Iperstatico per carichi verticali."
+    },
+    {
+      "f": "Equazioni di equilibrio in 3D",
+      "b": "ΣF<sub>x</sub> = ΣF<sub>y</sub> = ΣF<sub>z</sub> = 0,  ΣM<sub>x</sub> = ΣM<sub>y</sub> = ΣM<sub>z</sub> = 0"
+    },
+    {
+      "f": "Cerniera sferica: reazioni",
+      "b": "Tre forze, nessuna coppia"
+    },
+    {
+      "f": "Cuscinetto",
+      "b": "Due forze perpendicolari all’albero (coppie solo se è l’unico cuscinetto)"
+    },
+    {
+      "f": "Cuscinetto reggispinta",
+      "b": "Tre forze: impedisce anche lo scorrimento lungo l’albero"
+    },
+    {
+      "f": "Cardine",
+      "b": "Forze in tre direzioni e coppie attorno ai due assi trasversali al perno"
+    },
+    {
+      "f": "Movimento consentito da un cuscinetto radiale",
+      "b": "Un cuscinetto ideale esclusivamente radiale non si oppone alla traslazione lungo l’asse dell’albero."
+    },
+    {
+      "f": "Segno del momento rispetto a un asse assegnato",
+      "b": "Confronta il verso della componente assiale di r × F con il verso positivo dell’asse."
+    },
+    {
+      "f": "Proiezione assiale di una coppia nello spazio",
+      "b": "Proietta il vettore momento della coppia sull’asse scelto; il punto di applicazione è irrilevante."
+    },
+    {
+      "f": "Appoggio su tre punti",
+      "b": "Per carichi verticali, se la risultante del peso passa all’interno del triangolo degli appoggi, tutte le reazioni possono essere di compressione."
+    },
+    {
+      "f": "Vincolo verticale stabile per una piastra",
+      "b": "Tre appoggi verticali non allineati impediscono la traslazione verticale e le rotazioni attorno a due assi orizzontali."
+    },
+    {
+      "f": "Vincolo sovrabbondante",
+      "b": "Più reazioni che equazioni: iperstatico"
+    },
+    {
+      "f": "Forza di un cavo in 3D",
+      "b": "Scrivi la tensione come T·û, un’incognita T"
+    },
+    {
+      "f": "Prodotto misto",
+      "b": "û · (r × F) come determinante 3 × 3"
+    },
+    {
+      "f": "Verifica in 3D",
+      "b": "Le reazioni verticali sommano i carichi verticali"
+    }
+  ]
+}

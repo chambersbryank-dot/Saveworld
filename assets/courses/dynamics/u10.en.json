@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Mechanical Vibrations","q":"Natural frequency of a spring-mass system:","opts":["√(m/k)","√(k/m)","k/m","km"],"ok":1,"why":"ω<sub>n</sub> = √(k/m).","src":"https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion","srcName":"OpenStax University Physics Volume 1, 15.1"},{"type":"mc","topic":"Mechanical Vibrations","q":"Critical damping is ζ =","opts":["0","0.5","1","2"],"ok":2,"why":"Fastest return without oscillation.","src":"https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion","srcName":"OpenStax University Physics Volume 1, 15.1"},{"type":"mc","topic":"Mechanical Vibrations","q":"At resonance with ζ = 0.05, magnification is…","opts":["5","10","20","0.1"],"ok":1,"why":"1/(2ζ).","src":"https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion","srcName":"OpenStax University Physics Volume 1, 15.1"},{"type":"mc","topic":"Mechanical Vibrations","q":"Driving well above ω<sub>n</sub> (r ≫ 1) makes the response…","opts":["huge","small","zero frequency","critical"],"ok":1,"why":"X → 0 as r grows.","src":"https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion","srcName":"OpenStax University Physics Volume 1, 15.1"},{"type":"mc","topic":"Mechanical Vibrations","q":"A 0.50 kg mass on a spring with k = 200 N/m has ω<sub>n</sub> = …","ok":2,"why":"ω<sub>n</sub> = √(200/0.50) = √400 = 20 rad/s","src":"https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion","srcName":"OpenStax University Physics Volume 1, 15.1","opts":["10 rad/s","0.05 rad/s","20 rad/s","400 rad/s"]},{"type":"mc","topic":"Mechanical Vibrations","q":"…which is a frequency of…","ok":3,"why":"f = 20/(2π) = 3.18 Hz","src":"https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion","srcName":"OpenStax University Physics Volume 1, 15.1","opts":["20 Hz","125.7 Hz","0.314 Hz","3.18 Hz"]},{"type":"tf","topic":"Mechanical Vibrations","q":"Making the mass four times larger halves the natural frequency.","ok":true,"why":"ω<sub>n</sub> = √(k/m), so ×4 in m gives ×½ in ω<sub>n</sub>.","src":"https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion","srcName":"OpenStax University Physics Volume 1, 15.1"},{"type":"mc","topic":"Mechanical Vibrations","q":"A pendulum 2.45 m long has a period of about…","ok":1,"why":"T = 2π√(2.45/9.81) = 2π × 0.4997 = 3.14 s","src":"https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums","srcName":"OpenStax University Physics Volume 1, 15.4","opts":["2.45 s","3.14 s","1.57 s","6.28 s"]},{"type":"mc","topic":"Mechanical Vibrations","q":"A spring–mass system oscillates with amplitude 0.05 m at ω<sub>n</sub> = 10 rad/s. Its largest speed is…","ok":2,"why":"v<sub>max</sub> = Aω<sub>n</sub> = 0.05 × 10 = 0.5 m/s","src":"https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion","srcName":"OpenStax University Physics Volume 1, 15.1","opts":["0.005 m/s","2.0 m/s","0.5 m/s","5.0 m/s"]},{"type":"mc","topic":"Mechanical Vibrations","q":"…and its largest acceleration is…","ok":3,"why":"a<sub>max</sub> = Aω<sub>n</sub>² = 0.05 × 100 = 5.0 m/s²","src":"https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion","srcName":"OpenStax University Physics Volume 1, 15.1","opts":["0.5 m/s²","50 m/s²","9.81 m/s²","5.0 m/s²"]},{"type":"mc","topic":"Mechanical Vibrations","q":"k = 1,000 N/m, m = 10 kg, c = 40 N·s/m. The damping ratio is…","ok":0,"why":"ζ = 40/(2√(10,000)) = 40/200 = 0.20","src":"https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations","srcName":"OpenStax University Physics Volume 1, 15.5","opts":["0.20","0.04","2.0","0.40"]},{"type":"mc","topic":"Mechanical Vibrations","q":"A system with ζ = 1.5 is…","ok":1,"why":"ζ > 1 is overdamped.","src":"https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations","srcName":"OpenStax University Physics Volume 1, 15.5","opts":["undamped","overdamped: it creeps back without oscillating","underdamped: it rings","critically damped"]},{"type":"tf","topic":"Mechanical Vibrations","q":"Damping has the most effect on the response when a system is driven near its natural frequency.","ok":true,"why":"Near r = 1 the peak is set almost entirely by ζ; far from resonance stiffness or mass control the response.","src":"https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations","srcName":"OpenStax University Physics Volume 1, 15.6"},{"type":"mc","topic":"Mechanical Vibrations","q":"A machine on mounts has f<sub>n</sub> = 5.0 Hz and runs at 300 rpm. The frequency ratio r is…","ok":3,"why":"300 rpm = 5.0 Hz, so r = 5.0/5.0 = 1.0: it runs at resonance.","src":"https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations","srcName":"OpenStax University Physics Volume 1, 15.6","opts":["60","0.0167","2.0","1.0"]},{"type":"mc","topic":"Mechanical Vibrations","q":"To isolate a machine from the floor, its running speed should give a frequency ratio…","ok":0,"why":"Force sent to the floor is smaller than the applied force only when r > √2.","src":"https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion","srcName":"OpenStax University Physics Volume 1, 15.1","opts":["r > √2","r = 1","r < 1","r = 0"]},{"type":"mc","topic":"Mechanical Vibrations","q":"Two springs of k = 300 N/m each hold one mass side by side (in parallel). The combined stiffness is…","ok":1,"why":"Springs in parallel add: k = 300 + 300 = 600 N/m","src":"https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion","srcName":"OpenStax University Physics Volume 1, 15.1","opts":["90,000 N/m","600 N/m","150 N/m","300 N/m"]},{"type":"mc","topic":"Mechanical Vibrations","q":"The same two springs joined end to end (in series) have a stiffness of…","ok":2,"why":"1/k = 1/300 + 1/300, so k = 150 N/m","src":"https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion","srcName":"OpenStax University Physics Volume 1, 15.1","opts":["300 N/m","0 N/m","150 N/m","600 N/m"]},{"type":"tf","topic":"Mechanical Vibrations","q":"The natural frequency of a spring–mass system depends on how far it is pulled before release.","ok":false,"why":"For a linear spring, ω<sub>n</sub> = √(k/m) has no amplitude in it.","src":"https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion","srcName":"OpenStax University Physics Volume 1, 15.1"},{"type":"mc","topic":"Mechanical Vibrations","q":"A building’s top moves through 8 full cycles in 20 s after a gust. Its natural period is…","ok":0,"why":"T = 20/8 = 2.5 s","src":"https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion","srcName":"OpenStax University Physics Volume 1, 15.1","opts":["2.5 s","0.4 s","160 s","12 s"]},{"type":"mc","topic":"Mechanical Vibrations","q":"The equation mẍ + kx = 0 has solutions of the form…","ok":1,"why":"ẍ = −ω<sub>n</sub>²x is the equation of simple harmonic motion.","src":"https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion","srcName":"OpenStax University Physics Volume 1, 15.1","opts":["x = A","x = A cos(ω<sub>n</sub> t − φ)","x = Ae^(ω<sub>n</sub> t)","x = A t"]}],"cards":[{"f":"Natural frequency","b":"ω<sub>n</sub> = √(k/m)."},{"f":"Pendulum","b":"ω<sub>n</sub> = √(g/L)."},{"f":"Damping ratio","b":"ζ = c/(2√(km))."},{"f":"Log decrement","b":"ζ ≈ ln(x₁/x₂)/(2π)."},{"f":"Frequency ratio","b":"r = ω/ω<sub>n</sub>."},{"f":"Resonance","b":"X/(F₀/k) = 1/(2ζ) at r = 1."},{"f":"Equation of motion","b":"mẍ + cẋ + kx = F(t)"},{"f":"A heavier mass","b":"Lowers the natural frequency: ω<sub>n</sub> is proportional to 1/√m"},{"f":"Natural frequency (Hz)","b":"f<sub>n</sub> = ω<sub>n</sub> / (2π)"},{"f":"Period","b":"T = 1/f<sub>n</sub> = 2π/ω<sub>n</sub>"},{"f":"Simple pendulum","b":"ω<sub>n</sub> = √(g/L),  T = 2π√(L/g)"},{"f":"From static sag","b":"ω<sub>n</sub> = √(g/δ<sub>st</sub>)"},{"f":"Critically damped","b":"ζ = 1: returns fastest without overshooting"},{"f":"Underdamped","b":"ζ < 1: oscillates while the amplitude dies away"},{"f":"Overdamped","b":"ζ > 1: returns slowly without oscillating"},{"f":"Largest speed and acceleration","b":"v<sub>max</sub> = Aω<sub>n</sub>,  a<sub>max</sub> = Aω<sub>n</sub>²"},{"f":"Springs in parallel","b":"k = k₁ + k₂"},{"f":"Springs in series","b":"1/k = 1/k₁ + 1/k₂"},{"f":"Vibration isolation","b":"Run with r = ω/ω<sub>n</sub> > √2, so less force reaches the base"},{"f":"Damped frequency","b":"ω<sub>d</sub> = ω<sub>n</sub>√(1 − ζ²)"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "Natural frequency of a spring-mass system:",
+      "opts": [
+        "k/m",
+        "√(k/m)",
+        "km",
+        "√(m/k)"
+      ],
+      "ok": 1,
+      "why": "ω<sub>n</sub> = √(k/m).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "Critical damping is ζ =",
+      "opts": [
+        "0",
+        "0.5",
+        "1",
+        "2"
+      ],
+      "ok": 2,
+      "why": "Fastest return without oscillation.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "A damped linear oscillator has damping ratio ζ = 0.05. For sinusoidal force at exactly the undamped natural frequency, what is the ratio of steady-state displacement amplitude to static displacement?",
+      "opts": [
+        "10",
+        "5",
+        "0.1",
+        "20"
+      ],
+      "ok": 0,
+      "why": "1/(2ζ).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "Driving well above ω<sub>n</sub> (r ≫ 1) makes the response…",
+      "opts": [
+        "huge",
+        "small",
+        "critical",
+        "zero frequency"
+      ],
+      "ok": 1,
+      "why": "X → 0 as r grows.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "A 0.50 kg mass on a spring with k = 200 N/m has ω<sub>n</sub> = …",
+      "ok": 1,
+      "why": "ω<sub>n</sub> = √(200/0.50) = √400 = 20 rad/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "0.05 rad/s",
+        "20 rad/s",
+        "400 rad/s",
+        "10 rad/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "What is the undamped natural frequency in hertz of a 0.50 kg mass attached to a 200 N/m spring?",
+      "ok": 3,
+      "why": "f = 20/(2π) = 3.18 Hz",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "125.7 Hz",
+        "0.314 Hz",
+        "20 Hz",
+        "3.18 Hz"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "A linear mass–spring oscillator keeps the same stiffness, but its mass is multiplied by four. How does its undamped natural frequency change?",
+      "ok": 3,
+      "why": "Natural frequency is proportional to √(k/m).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "It doubles",
+        "It drops to one quarter",
+        "It stays the same",
+        "It halves"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "What is the approximate small-angle period of a simple pendulum of length 2.45 m at g = 9.81 m/s²?",
+      "ok": 0,
+      "why": "T = 2π√(2.45/9.81) = 2π × 0.4997 = 3.14 s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums",
+      "srcName": "OpenStax University Physics Volume 1, 15.4",
+      "opts": [
+        "3.14 s",
+        "2.45 s",
+        "1.57 s",
+        "6.28 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "A spring–mass system oscillates with amplitude 0.05 m at ω<sub>n</sub> = 10 rad/s. Its largest speed is…",
+      "ok": 0,
+      "why": "v<sub>max</sub> = Aω<sub>n</sub> = 0.05 × 10 = 0.5 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "0.5 m/s",
+        "2.0 m/s",
+        "0.005 m/s",
+        "5.0 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "A spring–mass system oscillates with amplitude 0.05 m and natural angular frequency 10 rad/s. What is its maximum acceleration magnitude?",
+      "ok": 3,
+      "why": "a<sub>max</sub> = Aω<sub>n</sub>² = 0.05 × 100 = 5.0 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "9.81 m/s²",
+        "0.5 m/s²",
+        "50 m/s²",
+        "5.0 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "k = 1,000 N/m, m = 10 kg, c = 40 N·s/m. The damping ratio is…",
+      "ok": 2,
+      "why": "ζ = 40/(2√(10,000)) = 40/200 = 0.20",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.5",
+      "opts": [
+        "0.04",
+        "0.40",
+        "0.20",
+        "2.0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "A system with ζ = 1.5 is…",
+      "ok": 0,
+      "why": "ζ > 1 is overdamped.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.5",
+      "opts": [
+        "overdamped: it creeps back without oscillating",
+        "underdamped: it rings",
+        "critically damped",
+        "undamped"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "For a lightly damped oscillator driven by a sinusoidal force, where does damping most noticeably limit the displacement amplification?",
+      "ok": 2,
+      "why": "The large near-resonant response of a low-damping system is especially sensitive to damping.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.6",
+      "opts": [
+        "Only when the system is unforced",
+        "Only at zero driving frequency",
+        "Near resonance",
+        "Only far above the natural frequency"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "A single-degree-of-freedom machine mount has undamped natural frequency 5.0 Hz. The machine runs at 300 rpm with one force cycle per revolution. What is the frequency ratio r?",
+      "ok": 3,
+      "why": "300 rpm = 5.0 Hz, so r = 5.0/5.0 = 1.0: it runs at resonance.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.6",
+      "opts": [
+        "60",
+        "0.0167",
+        "2.0",
+        "1.0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "For a linear single-degree-of-freedom mount under harmonic force, above what frequency ratio is transmitted force amplitude smaller than the applied amplitude?",
+      "ok": 1,
+      "why": "Force sent to the floor is smaller than the applied force only when r > √2.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "r < 1",
+        "r > √2",
+        "r = 0",
+        "r = 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "Two springs of k = 300 N/m each hold one mass side by side (in parallel). The combined stiffness is…",
+      "ok": 2,
+      "why": "Springs in parallel add: k = 300 + 300 = 600 N/m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "150 N/m",
+        "90,000 N/m",
+        "600 N/m",
+        "300 N/m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "The same two springs joined end to end (in series) have a stiffness of…",
+      "ok": 0,
+      "why": "1/k = 1/300 + 1/300, so k = 150 N/m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "150 N/m",
+        "0 N/m",
+        "300 N/m",
+        "600 N/m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "Does doubling the initial displacement change the undamped natural frequency of an ideal linear mass–spring oscillator?",
+      "ok": 2,
+      "why": "Changing amplitude alone does not change √(k/m) in the linear model.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "Yes; it halves",
+        "Yes; it doubles",
+        "No; stiffness and mass determine it",
+        "Yes; it increases by √2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "After a gust, a building’s top moves through 8 full cycles in 20 s. What is the observed damped period?",
+      "ok": 1,
+      "why": "T = 20/8 = 2.5 s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "12 s",
+        "2.5 s",
+        "160 s",
+        "0.4 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mechanical Vibrations",
+      "q": "The equation mẍ + kx = 0 has solutions of the form…",
+      "ok": 3,
+      "why": "ẍ = −ω<sub>n</sub>²x is the equation of simple harmonic motion.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "x = A",
+        "x = A t",
+        "x = Ae^(ω<sub>n</sub> t)",
+        "x = A cos(ω<sub>n</sub> t − φ)"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Natural-frequency dimensions",
+      "b": "For the linear oscillator, √(k/m) has units s⁻¹, conventionally rad/s."
+    },
+    {
+      "f": "Pendulum length scaling",
+      "b": "At small angles, quadrupling length doubles the period."
+    },
+    {
+      "f": "Damping ratio normalization",
+      "b": "Divide c by the critical value 2√(km)."
+    },
+    {
+      "f": "Logarithmic decrement from peaks",
+      "b": "Take the natural log of the ratio of two successive same-sign peak magnitudes."
+    },
+    {
+      "f": "Frequency ratio",
+      "b": "r = ω/ω<sub>n</sub>."
+    },
+    {
+      "f": "Undamped resonance",
+      "b": "Ideal sinusoidal forcing at the undamped natural frequency produces an unbounded resonant term in the linear model."
+    },
+    {
+      "f": "Equation of motion",
+      "b": "mẍ + cẋ + kx = F(t)"
+    },
+    {
+      "f": "Mass scaling at fixed stiffness",
+      "b": "Greater mass means lower frequency and longer period."
+    },
+    {
+      "f": "Natural frequency (Hz)",
+      "b": "f<sub>n</sub> = ω<sub>n</sub> / (2π)"
+    },
+    {
+      "f": "Period",
+      "b": "T = 1/f<sub>n</sub> = 2π/ω<sub>n</sub>"
+    },
+    {
+      "f": "Pendulum small-angle condition",
+      "b": "The usual linear period assumes sin θ is well approximated by θ in radians."
+    },
+    {
+      "f": "Static sag frequency shortcut",
+      "b": "For a vertical spring, equilibrium gives kδ = mg, so angular natural frequency is √(g/δ)."
+    },
+    {
+      "f": "Critically damped",
+      "b": "ζ = 1: returns fastest without overshooting"
+    },
+    {
+      "f": "Underdamped",
+      "b": "ζ < 1: oscillates while the amplitude dies away"
+    },
+    {
+      "f": "Overdamped",
+      "b": "ζ > 1: returns slowly without oscillating"
+    },
+    {
+      "f": "Largest speed and acceleration",
+      "b": "v<sub>max</sub> = Aω<sub>n</sub>,  a<sub>max</sub> = Aω<sub>n</sub>²"
+    },
+    {
+      "f": "Positions of extreme simple harmonic motion",
+      "b": "Speed peaks at equilibrium; acceleration magnitude peaks at the turning points."
+    },
+    {
+      "f": "Springs in series",
+      "b": "1/k = 1/k₁ + 1/k₂"
+    },
+    {
+      "f": "Vibration isolation",
+      "b": "Run with r = ω/ω<sub>n</sub> > √2, so less force reaches the base"
+    },
+    {
+      "f": "Damped frequency",
+      "b": "ω<sub>d</sub> = ω<sub>n</sub>√(1 − ζ²)"
+    }
+  ]
+}
