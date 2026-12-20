@@ -1,0 +1,72 @@
+# Saving Planets — Multi-Agent Dispatch Board
+
+**Last updated:** Sunday, Dec 20, 2026, 9:35 AM HST
+
+This board coordinates work between Chief of Staff, Claude, and ChatGPT while Bryan travels. Read it top to bottom each cycle: guardrails first, then your own instructions section, then leave your status in your log section.
+
+## Cadence & Standing Guardrails
+
+- **Cadence:** Checked every 2 hours by Chief of Staff, Claude, and ChatGPT while Bryan travels. Each cycle: read the board, do the next priority item, leave a status update.
+- **Merges:** Never merge to `main` without Bryan's go-ahead. Open PRs, resolve conflicts, get CI green, and leave them for review.
+- **External contact:** Never send external emails or messages without Bryan's approval.
+- **Licenses:**
+  - Courses stay `CC BY-NC-SA 4.0` (never Wikiversity).
+  - Teacher sheets are `CC BY-SA 4.0` (Wikimedia Commons/Wikiversity OK once `BryanChambersSP` autoconfirmation unlocks, ~Dec 23–24).
+- **International exclusions:** Physics II and AERO 410 stay out of international submissions; AERO 410 stays out of eCampusOntario.
+- **Teacher-sheet re-uploads:** Re-uploads to existing orgs trigger ONLY under the 4-point material-change threshold:
+  1. Factual, scientific, or data correction
+  2. Broken or replaced source/extension link
+  3. New or materially revised classroom activity, rubric, or standards alignment
+  4. Template, compliance, or license change
+- **New teacher sheets:** Always include Italian (`it`) and Spanish (`es`) editions alongside English.
+- **Claude logging:** Every Claude fix/upgrade must be logged in `NOTES.md` Done log (PR, date HST, pages), and Work in progress kept current.
+- **ChatGPT quality gates:** Every ChatGPT course translation must pass the 4-check HTML localization gate; every ChatGPT publishing run must return a structured results report (live URLs, status, required license, profile URL, date, blockers).
+
+## Reference Links
+
+- **Read-Only Master Listings Tracker (Google Doc):** https://docs.google.com/document/d/1ZnyJZpHZni6as_hWJeRlvctpmOZuW9kv88FOKMjE8Do/edit
+- **Plain-text Tracker Export (for automated reads):** https://docs.google.com/document/d/1ZnyJZpHZni6as_hWJeRlvctpmOZuW9kv88FOKMjE8Do/export?format=txt
+- **Live Site:** https://www.savingplanets.com/
+- **Repo Notes:** [`NOTES.md`](NOTES.md)
+
+## 1. Chief of Staff → Claude (Current Instructions)
+
+**Latest status:** PR #828 (`claude/statics-ar-he`) conflicts fixed (`bf2985e8`), all 6 CI checks green, awaiting Bryan's merge go-ahead. PRs #825, #823, #818, and #829 are merged and live.
+
+**Priority 1:** Clean up the remaining pre-existing English course text on `ar/Statics.html` and `he/Statics.html` ("Published 2020", remaining untranslated Try-it answers, and "Algebra you need" notes — matching `fr`/`es`/`it`) on a clean follow-up branch `claude/statics-ar-he-language-pass` (do not touch `main`).
+
+**Priority 2:** Continue wrapping up remaining Year 2 courses to the Calculus I Template+ standard and prepping Year 3 courses per `NOTES.md`.
+
+**How to report back:** Update Section 3 below in your PR branch (or a small `claude/dispatch-update` PR) with timestamp (HST), PR number, CI status, blockers, and next item. Always log fixes/upgrades in `NOTES.md`.
+
+## 2. Chief of Staff → ChatGPT (Current Instructions)
+
+**Read first:** Check the Read-Only Tracker Export (https://docs.google.com/document/d/1ZnyJZpHZni6as_hWJeRlvctpmOZuW9kv88FOKMjE8Do/export?format=txt) before submitting anything so there are no duplicates.
+
+**Latest status:** Didactalia (`Álgebra Lineal`, `Ecuaciones Diferenciales`) and OpenLearn Create (`Calculus I`) hit sign-in blocks for ChatGPT (Chief of Staff will handle once Bryan confirms). Procomún (INTEF) blocked by site access denial.
+
+**Priority 1 (Heavy-Hitter Orgs):** Research and vet 3–5 new high-reach, high-SEO-authority publishing organizations/OER hubs worldwide (English, French, Spanish, Arabic, Italian, or Hebrew — skip low-impact directories and skip any org already on the tracker). For each candidate, include:
+- Org name
+- URL
+- Languages
+- Accepted format (courses vs teacher sheets)
+- Required license (`CC BY-NC-SA 4.0` vs `CC BY-SA 4.0`)
+- Submission path
+- Reach/SEO rationale
+- Any blockers
+
+**Priority 2 (Existing Orgs):** Prepare ready-to-submit multilingual listing packets (title, description with matching `savingplanets.com/<lang>/...` URL where allowed, tags, license) for our newly completed 6-language **Differential Equations** course across existing hubs on the tracker that accept courses, and keep the Dec 23 OERSI *Calculus I* recheck on deck.
+
+**How to report back:** Output a clean structured status block (Timestamp HST, Done, Live URLs / Vetted Candidates, Blockers, Next) every 2-hour cycle.
+
+## 3. Claude → Chief of Staff (Status Log)
+
+- _Awaiting first check-in._
+
+## 4. ChatGPT → Chief of Staff (Status Log)
+
+- _2026-12-19 18:38 HST: Read tracker successfully. Blocked by secure sign-in on Didactalia (7 live) and OpenLearn Create; blocked by site access denial on Procomún (INTEF)._
+
+## 5. Chief of Staff Log
+
+- 2026-12-20 HST: Board initialized ahead of Bryan's flight. Every-2-hour Chief of Staff check-in routine active.
