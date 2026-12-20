@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "D’après le théorème du rang, à quoi est égal r + dim N(A) ?",
+      "opts": [
+        "m",
+        "n",
+        "m + n",
+        "r"
+      ],
+      "ok": 1,
+      "why": "Nombre de colonnes.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Le système Ax = b est compatible si et seulement si b appartient à…",
+      "opts": [
+        "N(A)",
+        "C(A)",
+        "N(Aᵀ)",
+        "C(Aᵀ)"
+      ],
+      "ok": 1,
+      "why": "b doit être une combinaison des colonnes.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Le noyau est orthogonal à…",
+      "opts": [
+        "l’espace engendré par les colonnes",
+        "l’espace engendré par les lignes",
+        "b",
+        "le noyau de la transposée"
+      ],
+      "ok": 1,
+      "why": "Pour x dans le noyau, le produit scalaire de chaque ligne avec x vaut 0.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Combien de vecteurs une base de ℝ³ contient-elle ?",
+      "opts": [
+        "2",
+        "3",
+        "4",
+        "n'importe quel numéro"
+      ],
+      "ok": 1,
+      "why": "Dimension 3.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Quel ensemble est un sous-espace de ℝ² ?",
+      "ok": 2,
+      "why": "L’axe des x contient le vecteur nul et est stable par addition et multiplication par un scalaire.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "{(x, y) : x² + y² = 1}",
+        "{(x, y) : x > 0}",
+        "{(x, 0) : x réel}",
+        "{( x, 1) : x réel}"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Quelle condition suffit à montrer qu’un ensemble n’est pas un sous-espace vectoriel ?",
+      "ok": 3,
+      "why": "Tout sous-espace vectoriel contient l’élément neutre de l’addition.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "Il contient exactement le vecteur zéro",
+        "Il a plus d'un vecteur",
+        "Il contient un vecteur avec une coordonnée négative",
+        "Il ne contient pas de zéro"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Une matrice 3 × 5 est de rang 2. Quelle est la dimension de l’espace engendré par ses lignes ?",
+      "ok": 0,
+      "why": "Les espaces engendrés par les lignes et par les colonnes ont tous deux une dimension égale au rang.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "2",
+        "3",
+        "5",
+        "1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Une matrice 3 × 5 est de rang 2. Quelle est la dimension du noyau de sa transposée ?",
+      "ok": 0,
+      "why": "Le domaine de Aᵀ est ℝ³ et son rang est 2.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Dans quel espace est inclus le noyau d’une matrice 2 × 7 ?",
+      "ok": 2,
+      "why": "Les vecteurs du noyau appartiennent à l’espace de départ et ont une composante par colonne.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "ℝ⁹",
+        "ℝ⁵",
+        "ℝ⁷",
+        "ℝ²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Une matrice 2 × 4 est de rang maximal. Quelle est la dimension de son noyau ?",
+      "ok": 3,
+      "why": "Son rang est 2, donc la dimension du noyau est 4 − 2.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "0",
+        "4",
+        "6",
+        "2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Quelle liste est une base de ℝ² ?",
+      "ok": 3,
+      "why": "Ces vecteurs engendrent le plan et sont linéairement indépendants.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "(1, 0), (2, 0)",
+        "(1, 1) seul",
+        "(1, 0), (0, 1), (1, 1)",
+        "(1, 0), (1, 1)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Quels vecteurs sont indépendants?",
+      "ok": 0,
+      "why": "Ces deux vecteurs ne sont pas des multiples scalaires l’un de l’autre.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "(1, 1, 0) et (1, 0, 1)",
+        "(1, 2, 3) et (−2, −4, −6)",
+        "(0, 0, 0) et (0, 1, 0)",
+        "(1, 0, 0) et (1, 0, 0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Quel est le rang d’une matrice dont chaque ligne est un multiple d’une ligne non nulle ?",
+      "ok": 2,
+      "why": "L’espace engendré par les lignes est la droite engendrée par cette ligne.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "Son nombre de colonnes",
+        "Son nombre de lignes",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Après échelonnement, comment obtient-on une base de l’espace engendré par les colonnes ?",
+      "ok": 2,
+      "why": "Les opérations sur les lignes repèrent les colonnes indépendantes, mais peuvent modifier l’espace engendré par les colonnes initiales.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "Prendre les lignes zéro de la forme réduite",
+        "Sélectionnez les colonnes non pivot de la matrice originale",
+        "Choisir dans la matrice initiale les colonnes qui correspondent aux pivots",
+        "Prendre toutes les colonnes de la forme réduite"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Deux solutions x et y satisfont Ax = Ay = b. Où doit se trouver x − y ?",
+      "ok": 3,
+      "why": "A(x − y) = b − b = 0.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "En C ( A)",
+        "Dans C ( Aᵀ) seulement)",
+        "Hors N ( A)",
+        "Dans N(A)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Quel est le noyau de la matrice ligne [1, 0, 1] ?",
+      "ok": 0,
+      "why": "L'équation de définition est x + z = 0 ; y est libre.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "Tous les vecteurs (−t, s, t) pour s et t réels",
+        "Seulement (1, 0, 1)",
+        "L'ensemble ℝ³",
+        "Tous (t, s, t) pour le vrai s, t"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Si C(A) = ℝᵐ, que peut-on dire du système Ax = b ?",
+      "ok": 1,
+      "why": "C(A) contient exactement les seconds membres possibles.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "La nullité est nécessairement une",
+        "Il admet une solution pour tout b dans ℝᵐ",
+        "La solution est toujours unique",
+        "Il est incohérent pour les valeurs non nulles b"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Combien de degrés de liberté possède une droite passant par l’origine ?",
+      "ok": 2,
+      "why": "Un seul paramètre scalaire détermine un point de cette droite.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "Deux",
+        "Trois",
+        "Un",
+        "Zéro"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Quelle est la valeur de dim N(A) lorsque A possède 4 colonnes et 4 pivots ?",
+      "ok": 3,
+      "why": "La somme du rang et de la dimension du noyau est 4 ; il ne reste aucune direction libre.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "1",
+        "4",
+        "8",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
+      "q": "Quel est l’orthogonal de C(A) dans l’espace d’arrivée ?",
+      "ok": 0,
+      "why": "Être orthogonal à toutes les colonnes de A revient à vérifier Aᵀy = 0.",
+      "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
+      "opts": [
+        "N(Aᵀ)",
+        "N(A)",
+        "C(Aᵀ)",
+        "C(A)"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Sous-espace vectoriel",
+      "b": "Contient 0 ; fermé sous + et graduation."
+    },
+    {
+      "f": "Espace engendré par les colonnes",
+      "b": "Tous les Ax."
+    },
+    {
+      "f": "Noyau",
+      "b": "Tous les vecteurs x tels que Ax = 0."
+    },
+    {
+      "f": "Base",
+      "b": "Famille libre et génératrice."
+    },
+    {
+      "f": "Rang",
+      "b": "Nombre de pivots."
+    },
+    {
+      "f": "Relation entre le rang et la dimension du noyau",
+      "b": "r + dim N ( A) = n)."
+    },
+    {
+      "f": "Espace engendré par les lignes",
+      "b": "L’espace engendré par les lignes de A, considéré comme un sous-espace de l’espace des coordonnées d’entrée."
+    },
+    {
+      "f": "Noyau de la transposée",
+      "b": "Les vecteurs y satisfaisant Aᵀy = 0, perpendiculairement à toutes les colonnes de A."
+    },
+    {
+      "f": "Espace ambiant",
+      "b": "L'espace vecteur plus grand dans lequel se trouvent les vecteurs en discussion."
+    },
+    {
+      "f": "Coordonnées dans une base",
+      "b": "Les scalars multiplient les vecteurs de base pour former un vecteur donné; ils sont uniques pour une base."
+    },
+    {
+      "f": "Solution particulière",
+      "b": "Un vecteur xₚ satisfaisant Axₚ = b lorsque le système est cohérent."
+    },
+    {
+      "f": "Ensemble des solutions d’un système compatible",
+      "b": "Une solution particulière à laquelle on ajoute un vecteur quelconque du noyau."
+    },
+    {
+      "f": "Choix d’une base parmi les colonnes",
+      "b": "Localiser les indices de pivot après réduction et collecter ces colonnes à partir de la matrice d'origine."
+    },
+    {
+      "f": "Construction d’une base du noyau",
+      "b": "Assignez chaque variable libre 1 en configurant les autres variables libres à 0, puis résolvez pour les variables de pivot."
+    },
+    {
+      "f": "Rang colonne maximal",
+      "b": "Toutes les colonnes sont des colonnes pivots ; le noyau est donc réduit au vecteur nul."
+    },
+    {
+      "f": "Rang ligne maximal",
+      "b": "Il y a autant de pivots que de lignes : tout vecteur de l’espace d’arrivée peut donc être obtenu."
+    },
+    {
+      "f": "Orthogonal de l’espace engendré par les lignes",
+      "b": "Le noyau de A, inclus dans son espace des coordonnées d’entrée."
+    },
+    {
+      "f": "Vecteur redondant",
+      "b": "Membre A qui peut être retiré d'une liste de travées sans changer sa travée."
+    },
+    {
+      "f": "Dimension d’un ensemble affine de solutions",
+      "b": "Le nombre de directions libres indépendantes; la traduction d'un sous-espace ne change pas ce nombre."
+    },
+    {
+      "f": "Égalité des rangs ligne et colonne",
+      "b": "A et Aᵀ ont un rang égal, bien que leurs espaces associés puissent vivre dans différentes dimensions."
+    }
+  ]
+}

@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Equilibrio del cuerpo rígido en 3D","q":"Ecuaciones de equilibrio de un cuerpo rígido en 3D:","opts":["3","4","6","9"],"ok":2,"why":"Tres de fuerza y tres de momento.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5"},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 3D","q":"¿Cuántas reacciones da un cable?","opts":["1","2","3","6"],"ok":0,"why":"Tensión a lo largo del cable.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5"},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 3D","q":"Un eje que pasa por dos fuerzas incógnitas las elimina de…","opts":["ΣF","la ecuación de momentos respecto a ese eje","todas las ecuaciones","nada"],"ok":1,"why":"Las fuerzas que pasan por un eje no tienen momento respecto a él.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5"},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 3D","q":"Un empotramiento en 3D da…","opts":["3 reacciones","5 reacciones","6 reacciones","1 reacción"],"ok":2,"why":"Tres fuerzas y tres pares.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5"},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 3D","q":"¿Cuántas ecuaciones de equilibrio independientes tiene un cuerpo rígido en 3D?","ok":1,"why":"Tres sumas de fuerzas y tres sumas de momentos.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["9","6","3","2"]},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 3D","q":"Un cojinete (sin pares) en un eje proporciona…","ok":2,"why":"Sujeta el eje lateralmente pero lo deja girar y (si no es un cojinete de empuje) deslizar a lo largo de su eje.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["una fuerza a lo largo del eje","ninguna reacción","dos componentes de fuerza perpendiculares al eje","tres fuerzas y tres pares"]},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 3D","q":"F = (300, 0, 0) N actúa en (0, 0, 2) m. M<sub>O</sub> es…","ok":3,"why":"M<sub>y</sub> = r<sub>z</sub>F<sub>x</sub> − r<sub>x</sub>F<sub>z</sub> = 2 × 300 − 0 = 600 N·m","src":"https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html","srcName":"Engineering Statics: Open and Interactive, 4.4","opts":["(0, −600, 0) N·m","(600, 0, 0) N·m","(0, 0, 600) N·m","(0, 600, 0) N·m"]},{"type":"tf","topic":"Equilibrio del cuerpo rígido en 3D","q":"Tomar momentos respecto a un eje que pasa por dos fuerzas de apoyo desconocidas las elimina a ambas de esa ecuación.","ok":true,"why":"Una fuerza que corta un eje (o es paralela a él) no tiene momento respecto a ese eje.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5"},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 3D","q":"En «Inténtalo», mover la carga a (0,4, 0,2) m (900 N) da R₃ = …","ok":1,"why":"ΣM<sub>x</sub>: R₃ × 1 = 900 × 0,2 = 180 N","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["90 N","180 N","360 N","450 N"]},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 3D","q":"…y R₂ = …","ok":2,"why":"ΣM<sub>y</sub>: 2R₂ = 900 × 0,4, así que R₂ = 180 N; luego R₁ = 900 − 180 − 180 = 540 N","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["450 N","540 N","180 N","360 N"]},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 3D","q":"Una rótula proporciona…","ok":3,"why":"Impide la traslación en todas las direcciones pero permite el giro alrededor de todos los ejes.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["dos fuerzas","tres fuerzas y tres pares","una fuerza","tres componentes de fuerza y ningún par"]},{"type":"tf","topic":"Equilibrio del cuerpo rígido en 3D","q":"Un cuerpo con menos de seis reacciones bien colocadas en 3D aún puede estar en equilibrio para algunas cargas.","ok":true,"why":"Está parcialmente vinculado: aguanta las cargas que puede resistir, pero no cualquier carga posible.","src":"https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html","srcName":"Engineering Statics: Open and Interactive, 5.6"},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 3D","q":"Un cable unido a un cuerpo en 3D da…","ok":1,"why":"Su dirección se conoce; solo el módulo es desconocido.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["dos incógnitas","una incógnita: su tensión, a lo largo del cable","tres incógnitas","un par"]},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 3D","q":"Un empotramiento (soldado) en 3D proporciona…","ok":2,"why":"Impide toda traslación y todo giro.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["dos fuerzas y un par","seis fuerzas","tres fuerzas y tres pares","tres fuerzas"]},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 3D","q":"El momento de F respecto a un eje con vector unitario û es…","ok":3,"why":"La proyección sobre el eje del momento respecto a un punto del eje.","src":"https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html","srcName":"Engineering Statics: Open and Interactive, 4.4","opts":["r × F","|F|·|r|","F · û","û · (r × F)"]},{"type":"tf","topic":"Equilibrio del cuerpo rígido en 3D","q":"Para una placa plana con solo cargas y apoyos verticales, ΣF<sub>x</sub>, ΣF<sub>y</sub> y ΣM<sub>z</sub> son automáticamente cero.","ok":true,"why":"Ninguna fuerza tiene parte x o y, así que solo ΣF<sub>z</sub>, ΣM<sub>x</sub> y ΣM<sub>y</sub> aportan información.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5"},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 3D","q":"Una mesa de cuatro patas con una carga vertical es…","ok":1,"why":"Solo ΣF<sub>z</sub>, ΣM<sub>x</sub> y ΣM<sub>y</sub> incluyen las fuerzas verticales de las patas.","src":"https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html","srcName":"Engineering Statics: Open and Interactive, 5.6","opts":["mal vinculada","estáticamente indeterminada: tres ecuaciones útiles, cuatro fuerzas en las patas","determinada","un mecanismo"]},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 3D","q":"La componente z de M<sub>O</sub> para F = (100, 50, 0) N en (0,2, 0,4, 0) m es…","ok":2,"why":"xF<sub>y</sub> − yF<sub>x</sub> = 0,2 × 50 − 0,4 × 100 = −30 N·m","src":"https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html","srcName":"Engineering Statics: Open and Interactive, 4.4","opts":["50 N·m","−10 N·m","−30 N·m","30 N·m"]},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 3D","q":"Para hallar rápido la fuerza de un cable en un problema 3D, toma momentos respecto a…","ok":3,"why":"Las demás incógnitas desaparecen y solo queda el cable.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["el anclaje del cable","el centro de gravedad","cualquier punto del cable","un eje que pase por los demás apoyos"]},{"type":"mc","topic":"Equilibrio del cuerpo rígido en 3D","q":"Una respuesta en 3D da una fuerza de apoyo de −200 N en z. Esto significa…","ok":0,"why":"Como en 2D, un signo negativo invierte el sentido supuesto (aunque un cable no puede empujar).","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["que actúa en −z, al revés del sentido dibujado","que el problema no tiene solución","que el apoyo es un cable","que el apoyo falla"]}],"cards":[{"f":"Equilibrio en 3D","b":"ΣF = 0 y ΣM = 0: seis ecuaciones."},{"f":"Rótula","b":"Tres fuerzas."},{"f":"Empotramiento (3D)","b":"Tres fuerzas, tres pares."},{"f":"Momento respecto a un eje: signo","b":"M<sub>a</sub> > 0: con el pulgar derecho a lo largo de û, los dedos se curvan en el sentido en que la fuerza gira el cuerpo."},{"f":"Placa sobre tres apoyos","b":"Determinada para cargas verticales."},{"f":"Mesa de cuatro patas","b":"Indeterminada para cargas verticales."},{"f":"Ecuaciones de equilibrio en 3D","b":"ΣF<sub>x</sub> = ΣF<sub>y</sub> = ΣF<sub>z</sub> = 0,  ΣM<sub>x</sub> = ΣM<sub>y</sub> = ΣM<sub>z</sub> = 0"},{"f":"Rótula: reacciones","b":"Tres fuerzas, ningún par"},{"f":"Cojinete","b":"Dos fuerzas perpendiculares al eje (pares solo si es el único cojinete)"},{"f":"Cojinete de empuje","b":"Tres fuerzas: también impide el deslizamiento a lo largo del eje"},{"f":"Bisagra","b":"Fuerzas en tres direcciones y pares alrededor de los dos ejes transversales al pasador"},{"f":"Empotramiento en 3D","b":"Tres fuerzas y tres pares"},{"f":"Momento respecto a un eje: fórmula","b":"M<sub>a</sub> = û · (r × F)"},{"f":"Eje que pasa por dos apoyos","b":"Sus fuerzas desaparecen de esa ecuación de momentos"},{"f":"Placa plana, cargas verticales","b":"Usa ΣF<sub>z</sub>, ΣM<sub>x</sub> y ΣM<sub>y</sub>"},{"f":"Parcialmente vinculado","b":"Muy pocas reacciones, o mal colocadas, para algunas cargas"},{"f":"Apoyo redundante","b":"Más reacciones que ecuaciones: estáticamente indeterminado"},{"f":"Fuerza de un cable en 3D","b":"Escribe la tensión como T·û, una incógnita T"},{"f":"Producto mixto","b":"û · (r × F) como determinante 3 × 3"},{"f":"Comprobación en 3D","b":"Las reacciones verticales suman las cargas verticales"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "Ecuaciones de equilibrio de un cuerpo rígido en 3D:",
+      "opts": [
+        "3",
+        "9",
+        "4",
+        "6"
+      ],
+      "ok": 3,
+      "why": "Tres de fuerza y tres de momento.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "¿Cuántas reacciones da un cable?",
+      "opts": [
+        "1",
+        "2",
+        "6",
+        "3"
+      ],
+      "ok": 0,
+      "why": "Tensión a lo largo del cable.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "Un eje que pasa por dos fuerzas incógnitas las elimina de…",
+      "opts": [
+        "ΣF",
+        "nada",
+        "todas las ecuaciones",
+        "la ecuación de momentos respecto a ese eje"
+      ],
+      "ok": 3,
+      "why": "Una fuerza cuya línea de acción corta el eje no aporta componente de momento respecto a ese eje.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "Un empotramiento en 3D da…",
+      "opts": [
+        "6 reacciones",
+        "5 reacciones",
+        "3 reacciones",
+        "1 reacción"
+      ],
+      "ok": 0,
+      "why": "Tres fuerzas y tres pares.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "¿Cuántas ecuaciones de equilibrio independientes tiene un cuerpo rígido en 3D?",
+      "ok": 0,
+      "why": "Tres sumas de fuerzas y tres sumas de momentos.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "6",
+        "9",
+        "3",
+        "2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "Un cojinete (sin pares) en un eje proporciona…",
+      "ok": 0,
+      "why": "Sujeta el eje lateralmente pero lo deja girar y (si no es un cojinete de empuje) deslizar a lo largo de su eje.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "dos componentes de fuerza perpendiculares al eje",
+        "ninguna reacción",
+        "una fuerza a lo largo del eje",
+        "tres fuerzas y tres pares"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "F = (300, 0, 0) N actúa en (0, 0, 2) m. M<sub>O</sub> es…",
+      "ok": 3,
+      "why": "M<sub>y</sub> = r<sub>z</sub>F<sub>x</sub> − r<sub>x</sub>F<sub>z</sub> = 2 × 300 − 0 = 600 N·m",
+      "src": "https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.4",
+      "opts": [
+        "(600, 0, 0) N·m",
+        "(0, −600, 0) N·m",
+        "(0, 0, 600) N·m",
+        "(0, 600, 0) N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "La línea de acción de una fuerza de apoyo corta el eje elegido para calcular el momento. ¿Cuánto vale la componente del momento respecto a ese eje?",
+      "ok": 1,
+      "why": "Toma la intersección como referencia: el brazo de palanca de la fuerza respecto a ese punto es nulo.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "El módulo de la fuerza",
+        "Cero",
+        "El módulo total de su momento respecto a cualquier punto",
+        "No nulo, salvo que la fuerza sea perpendicular al eje"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "Un peso de 900 N actúa verticalmente hacia abajo en (0,4; 0,2) m sobre una placa horizontal ligera. Las reacciones verticales R₁, R₂ y R₃ actúan en (0; 0), (2; 0) y (0; 1) m, respectivamente. ¿Cuánto vale R₃?",
+      "ok": 1,
+      "why": "ΣM<sub>x</sub>: R₃ × 1 = 900 × 0,2 = 180 N",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "90 N",
+        "180 N",
+        "450 N",
+        "360 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "Un peso de 900 N actúa verticalmente hacia abajo en (0,4; 0,2) m sobre una placa ligera con reacciones verticales en (0; 0), (2; 0) y (0; 1) m. ¿Cuánto vale la reacción en (2; 0) m?",
+      "ok": 1,
+      "why": "ΣM<sub>y</sub>: 2R₂ = 900 × 0,4, así que R₂ = 180 N; luego R₁ = 900 − 180 − 180 = 540 N",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "450 N",
+        "180 N",
+        "360 N",
+        "540 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "Una rótula proporciona…",
+      "ok": 2,
+      "why": "Impide la traslación en todas las direcciones pero permite el giro alrededor de todos los ejes.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "dos fuerzas",
+        "una fuerza",
+        "tres componentes de fuerza y ningún par",
+        "tres fuerzas y tres pares"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "¿Qué puede ocurrir con un cuerpo rígido parcialmente restringido en tres dimensiones?",
+      "ok": 0,
+      "why": "Los apoyos pueden equilibrar ciertas cargas aunque dejen libre algún movimiento del cuerpo rígido.",
+      "src": "https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.6",
+      "opts": [
+        "Puede equilibrar algunas cargas, pero no cargas arbitrarias",
+        "Siempre puede equilibrar cargas en todas las direcciones posibles",
+        "No puede satisfacer el equilibrio con ninguna carga",
+        "Debe tener seis componentes independientes de reacción"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "Un cable unido a un cuerpo en 3D da…",
+      "ok": 1,
+      "why": "Su dirección se conoce; solo el módulo es desconocido.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "un par",
+        "una incógnita: su tensión, a lo largo del cable",
+        "dos incógnitas",
+        "tres incógnitas"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "Un empotramiento (soldado) en 3D proporciona…",
+      "ok": 1,
+      "why": "Impide toda traslación y todo giro.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "dos fuerzas y un par",
+        "tres fuerzas y tres pares",
+        "seis fuerzas",
+        "tres fuerzas"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "El momento de F respecto a un eje con vector unitario û es…",
+      "ok": 2,
+      "why": "La proyección sobre el eje del momento respecto a un punto del eje.",
+      "src": "https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.4",
+      "opts": [
+        "|F|·|r|",
+        "r × F",
+        "û · (r × F)",
+        "F · û"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "Sobre una placa solo actúan fuerzas verticales (en z) y no se aplican pares. ¿Qué tres ecuaciones pueden contener términos no nulos?",
+      "ok": 2,
+      "why": "Una fuerza vertical no tiene componente horizontal ni genera momento respecto a un eje vertical.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "ΣF en x e y, y ΣM respecto a z",
+        "ΣF en z, y ΣM respecto a y y z",
+        "ΣF en z, y ΣM respecto a x e y",
+        "ΣF en las tres direcciones"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "Una mesa de cuatro patas con una carga vertical es…",
+      "ok": 3,
+      "why": "Solo ΣF<sub>z</sub>, ΣM<sub>x</sub> y ΣM<sub>y</sub> incluyen las fuerzas verticales de las patas.",
+      "src": "https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.6",
+      "opts": [
+        "mal vinculada",
+        "determinada",
+        "un mecanismo",
+        "estáticamente indeterminada: tres ecuaciones útiles, cuatro fuerzas en las patas"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "¿Cuál es la componente z de M<sub>O</sub> si F = (100, 50, 0) N actúa en (0,2; 0,4; 0) m?",
+      "ok": 3,
+      "why": "xF<sub>y</sub> − yF<sub>x</sub> = 0,2 × 50 − 0,4 × 100 = −30 N·m",
+      "src": "https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.4",
+      "opts": [
+        "−10 N·m",
+        "50 N·m",
+        "30 N·m",
+        "−30 N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "Un cable tiene un momento no nulo respecto a una recta que corta las otras fuerzas de apoyo; ningún par de reacción actúa respecto a esa recta. ¿Qué eje de momentos permite aislar la tensión del cable?",
+      "ok": 2,
+      "why": "Las otras incógnitas desaparecen de la ecuación de momentos y queda solo la tensión del cable.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "el anclaje del cable",
+        "el centro de gravedad",
+        "un eje que pase por los demás apoyos",
+        "cualquier punto del cable"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio del cuerpo rígido en 3D",
+      "q": "Una respuesta en 3D da una fuerza de apoyo de −200 N en z. Esto significa…",
+      "ok": 2,
+      "why": "Como en 2D, un signo negativo invierte el sentido supuesto (aunque un cable no puede empujar).",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "que el problema no tiene solución",
+        "que el apoyo falla",
+        "que actúa en −z, al revés del sentido dibujado",
+        "que el apoyo es un cable"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Componentes de momento en 3D",
+      "b": "El equilibrio de momentos se puede imponer respecto a tres ejes independientes, además de los tres equilibrios de fuerzas."
+    },
+    {
+      "f": "Rotación en una rótula",
+      "b": "La rótula ideal permite girar alrededor de cualquier eje, por lo que no transmite pares."
+    },
+    {
+      "f": "Par de reacción de un empotramiento espacial",
+      "b": "Su momento de reacción puede tener tres componentes cartesianas independientes."
+    },
+    {
+      "f": "Momento respecto a un eje: signo",
+      "b": "M<sub>a</sub> > 0: con el pulgar derecho a lo largo de û, los dedos se curvan en el sentido en que la fuerza gira el cuerpo."
+    },
+    {
+      "f": "Placa sobre tres apoyos",
+      "b": "Determinada para cargas verticales."
+    },
+    {
+      "f": "Mesa de cuatro patas",
+      "b": "Indeterminada para cargas verticales."
+    },
+    {
+      "f": "Ecuaciones de equilibrio en 3D",
+      "b": "ΣF<sub>x</sub> = ΣF<sub>y</sub> = ΣF<sub>z</sub> = 0,  ΣM<sub>x</sub> = ΣM<sub>y</sub> = ΣM<sub>z</sub> = 0"
+    },
+    {
+      "f": "Rótula: reacciones",
+      "b": "Tres fuerzas, ningún par"
+    },
+    {
+      "f": "Cojinete",
+      "b": "Dos fuerzas perpendiculares al eje (pares solo si es el único cojinete)"
+    },
+    {
+      "f": "Cojinete de empuje",
+      "b": "Tres fuerzas: también impide el deslizamiento a lo largo del eje"
+    },
+    {
+      "f": "Bisagra",
+      "b": "Fuerzas en tres direcciones y pares alrededor de los dos ejes transversales al pasador"
+    },
+    {
+      "f": "Movimiento permitido por un cojinete radial",
+      "b": "Un cojinete ideal que solo trabaja radialmente no impide la traslación a lo largo del eje."
+    },
+    {
+      "f": "Signo del momento respecto al eje elegido",
+      "b": "Compara la componente axial de r × F con el sentido positivo declarado del eje."
+    },
+    {
+      "f": "Proyección de un par espacial sobre un eje",
+      "b": "Proyecta el vector del par sobre el eje elegido para los momentos; no importa el punto de aplicación."
+    },
+    {
+      "f": "Carga vertical sobre un triángulo de apoyo",
+      "b": "Si la resultante del peso queda dentro del triángulo de apoyo, todas las reacciones pueden ser de compresión."
+    },
+    {
+      "f": "Estabilidad vertical de una placa",
+      "b": "Tres apoyos verticales no colineales impiden la traslación vertical de la placa y sus rotaciones respecto a dos ejes horizontales."
+    },
+    {
+      "f": "Apoyo redundante",
+      "b": "Más reacciones que ecuaciones: estáticamente indeterminado"
+    },
+    {
+      "f": "Fuerza de un cable en 3D",
+      "b": "Escribe la tensión como T·û, una incógnita T"
+    },
+    {
+      "f": "Comprobación del producto mixto",
+      "b": "El vector unitario del eje hace que el resultado escalar sea un momento físico en N·m, no un valor escalado."
+    },
+    {
+      "f": "Comprobación en 3D",
+      "b": "Las reacciones verticales suman las cargas verticales"
+    }
+  ]
+}

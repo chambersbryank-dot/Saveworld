@@ -1,0 +1,220 @@
+{
+ "slug": "iss-water-recovery-98-percent-lesson",
+ "drop": [
+  "tasks",
+  "answers",
+  "data_table",
+  "tasks_intro"
+ ],
+ "replace": [
+  [
+   "Print Tasks 1 to 3, or project them.",
+   "Print Student pages A and B for each student, or project them. Keep the Answer Key pages back until students have finished."
+  ],
+  [
+   "Hand out Task 1.",
+   "Hand out Student page A, Task 1."
+  ]
+ ],
+ "set": {
+  "extension_required": true,
+  "glance": [
+   [
+    "Subject",
+    "Physical science and engineering (life support and water recycling), with math (percents, rates and unit conversion)"
+   ],
+   [
+    "Age and grade",
+    "Ages 11 to 14, grades 6 to 8"
+   ],
+   [
+    "Time",
+    "60 minutes in class, about 15 minutes to prepare"
+   ],
+   [
+    "What is included",
+    "Teacher guide, timed plan, two student pages with NASA's real numbers and a practice water budget, support options, rubric, Answer Key, standards and sources. PDF and editable Word versions."
+   ],
+   [
+    "Materials",
+    "Printed or projected student tasks, pencils, calculators"
+   ],
+   [
+    "Safety",
+    "Classroom only. No special safety needs."
+   ],
+   [
+    "Classroom trial",
+    "Not yet trialed in a classroom."
+   ]
+  ],
+  "student_pages": [
+   {
+    "title": "Student page A: what 98 percent means",
+    "blocks": [
+     {
+      "namedate": 1
+     },
+     {
+      "p": "Numbers come from NASA's article [1]. Where a task says \"practice\", the number is made up for this lesson. Use 1 gallon = about 3.8 liters."
+     },
+     {
+      "table": {
+       "head": [
+        "Fact",
+        "Number",
+        "Source"
+       ],
+       "rows": [
+        [
+         "Water each crew member needs per day",
+         "about 1 gallon",
+         "[1]"
+        ],
+        [
+         "Recovery goal for life support",
+         "close to 98 percent",
+         "[1]"
+        ],
+        [
+         "Total recovery before the Brine Processor Assembly",
+         "93 to 94 percent",
+         "[1]"
+        ],
+        [
+         "Recovery reached (article of June 20, 2023)",
+         "98 percent",
+         "[1]"
+        ],
+        [
+         "Water lost per 100 pounds collected, at 98 percent",
+         "2 pounds",
+         "[1]"
+        ]
+       ],
+       "cls": "ts-table ts-data"
+      }
+     },
+     {
+      "h": "Task 1: what does 98 percent mean?"
+     },
+     {
+      "ol": [
+       "Out of 100 pounds of water collected, how many pounds are lost at 98 percent recovery? At 93 percent? At 94 percent?",
+       "How many times as much water was lost before the Brine Processor Assembly as after it? Give an answer for 93 percent and for 94 percent.",
+       "A classmate says going from 94 to 98 percent is \"only 4 percent better\". Use your answers to explain why that misses the point."
+      ]
+     },
+     {
+      "writing": 4
+     },
+     {
+      "h": "Task 2: a water budget for a long trip"
+     },
+     {
+      "ol": [
+       "A crew member needs about 1 gallon a day [1]. About how many gallons is that in a year (365 days)? About how many liters?",
+       "Practice trip, made up for this lesson: a crew of 4 on a 3-year mission, with all of its water going through the recovery system. How many gallons does the crew use?",
+       "How many gallons are lost at 98 percent recovery, and how many at 94 percent? How much extra water would the trip need to carry at 94 percent?"
+      ]
+     },
+     {
+      "writing": 4
+     }
+    ]
+   },
+   {
+    "title": "Student page B: the loop, the claim and the big question",
+    "blocks": [
+     {
+      "namedate": 1
+     },
+     {
+      "h": "Task 3: the loop and the claim"
+     },
+     {
+      "ol": [
+       "Match each part to its job: dehumidifiers, Urine Processor Assembly, Brine Processor Assembly, Water Processor Assembly. Jobs: (a) makes drinkable water from collected wastewater, (b) captures moisture from breath and sweat, (c) gets water from urine by vacuum distillation, (d) gets the last water out of brine with a membrane and warm, dry air.",
+       "The article quotes an expert saying the water is \"cleaner than what we drink here on Earth\" [1]. Is that a measurement shown in the article, or an expert's judgment? What evidence would you want to see?",
+       "Why does NASA say high recovery matters most for missions beyond low Earth orbit [1]?"
+      ]
+     },
+     {
+      "writing": 6
+     },
+     {
+      "h": "Exit task: answer the big question"
+     },
+     {
+      "ol": [
+       "Write a claim about why reaching 98 percent water recovery matters. Include two numbers with source numbers, one limit, and one sentence of reasoning."
+      ]
+     },
+     {
+      "writing": 5
+     }
+    ]
+   }
+  ],
+  "answers_blocks": [
+   {
+    "p": "Teacher only. Keep the answer key pages back when you hand out the student pages."
+   },
+   {
+    "h": "Task 1"
+   },
+   {
+    "ol": [
+     "100 − 98 = 2 pounds lost at 98 percent [1]; 100 − 93 = 7 pounds at 93 percent; 100 − 94 = 6 pounds at 94 percent.",
+     "7 ÷ 2 = 3.5 times at 93 percent, and 6 ÷ 2 = 3 times at 94 percent.",
+     "The amount lost is what has to be replaced. At 94 percent, 6 pounds of every 100 are lost; at 98 percent, only 2, so about a third as much water has to be brought along."
+    ]
+   },
+   {
+    "h": "Task 2"
+   },
+   {
+    "ol": [
+     "1 × 365 = 365 gallons a year, and 365 × 3.8 ≈ 1,387 liters, about 1,400 liters.",
+     "4 × 365 × 3 = 4,380 gallons.",
+     "At 98 percent: 4,380 × 0.02 = 87.6 gallons lost. At 94 percent: 4,380 × 0.06 = 262.8 gallons lost. Extra water: 262.8 − 87.6 = 175.2 gallons, about 175 gallons. These are practice numbers; a real mission plan would count much more than this."
+    ]
+   },
+   {
+    "h": "Task 3"
+   },
+   {
+    "ol": [
+     "Dehumidifiers: (b). Urine Processor Assembly: (c). Brine Processor Assembly: (d). Water Processor Assembly: (a) [1].",
+     "It is an expert's judgment quoted in the article, not a measurement shown there [1]. Strong answers ask for test results, such as what the water was tested for and how it compares with drinking water limits on Earth.",
+     "Far from Earth, the crew cannot count on resupply, so it has to reclaim almost all of its water [1]."
+    ]
+   },
+   {
+    "h": "Exit task (strong answer)"
+   },
+   {
+    "p": "Reaching 98 percent matters because before the Brine Processor Assembly, the station recovered only 93 to 94 percent of its water, and now it loses about 2 pounds of every 100 [1]. That means about a third as much water to replace, which counts on long missions where resupply is not possible [1]. One limit is that the article gives the recovery rate but not the test data behind the claim that the water is cleaner than tap water."
+   }
+  ],
+  "rubric_intro": "Score each row 1 to 3. Use the rows as a conversation guide, not a grade for the whole lesson.",
+  "design": "Planned backward from the goals (Understanding by Design). Taught in five stages (5E model). Support and challenge follow the CAST Universal Design for Learning Guidelines. Text contrast meets WCAG 2.2 level AA.",
+  "endorse_note": "This sheet was not reviewed or endorsed by NASA, or the NGSS or Common Core organizations.",
+  "site_links": [
+   [
+    "ISS Water Recovery: the lesson page, with its Five W's and sources",
+    "ISS_Water_Recovery.html"
+   ]
+  ],
+  "extension": {
+   "notes": "Optional: show NASA's three-minute STEMonstrations video, in which astronaut Drew Feustel explains the station's water recovery system, then use its free educator guide for a follow-up where students design and test a simple water filter (2 to 3 class periods).",
+   "line": "NASA STEMonstrations: Water Filtration, a free video on the space station's water recovery system with an educator guide for a water-filter design activity (grades 5 to 12). For the optional extension in the lesson plan.",
+   "url": "https://www.nasa.gov/stem-content/stemonstrations-water-filtration/"
+  },
+  "review_required": [
+   "fact_check",
+   "founder"
+  ],
+  "version": "2.1"
+ }
+}

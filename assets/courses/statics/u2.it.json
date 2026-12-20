@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Equilibrio di un punto materiale","q":"In 3D, quante equazioni indipendenti dà un punto materiale in equilibrio?","opts":["1","2","3","6"],"ok":2,"why":"ΣF<sub>x</sub> = ΣF<sub>y</sub> = ΣF<sub>z</sub> = 0.","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4"},{"type":"mc","topic":"Equilibrio di un punto materiale","q":"Un cavo può…","opts":["spingere","tirare","spingere o tirare","si torcono"],"ok":1,"why":"I cavi lavorano solo a trazione.","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4"},{"type":"mc","topic":"Equilibrio di un punto materiale","q":"Due cavi reggono un peso a 30° ciascuno. Appiattirli a 15° rende la tensione…","opts":["minore","uguale","maggiore","zero"],"ok":2,"why":"T = W/(2 sin θ).","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4"},{"type":"mc","topic":"Equilibrio di un punto materiale","q":"Il primo passo di qualsiasi problema di statica è…","opts":["inserire i numeri","disegnare un diagramma di corpo libero","calcolare i momenti","tirare a indovinare"],"ok":1,"why":"Il DCL mostra cosa sommare.","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4"},{"type":"mc","topic":"Equilibrio di un punto materiale","q":"In «Prova tu», il cavo più ripido (60°) porta…","ok":2,"why":"T<sub>B</sub> = 1,732 × 50,0 = 86,6 N","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["100 N","57,7 N","86,6 N","50,0 N"]},{"type":"mc","topic":"Equilibrio di un punto materiale","q":"Un carico di 500 kg è appeso a due cavi simmetrici, ciascuno a 45° sopra l’orizzontale. Ogni tensione è…","ok":3,"why":"T = W/(2 sin 45°) = 4.905/1,414 = 3.468 N","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["2.453 N","4.905 N","6.937 N","3.468 N"]},{"type":"mc","topic":"Equilibrio di un punto materiale","q":"…e a 30° sopra l’orizzontale ogni tensione diventa…","ok":0,"why":"T = 4.905/(2 × 0,5) = 4.905 N","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["4.905 N","2.833 N","3.468 N","9.810 N"]},{"type":"mc","topic":"Equilibrio di un punto materiale","q":"Una cassa di 20 kg su una rampa liscia a 30° è trattenuta da una fune parallela alla rampa. La tensione della fune è…","ok":1,"why":"T = mg sin 30° = 196,2 × 0,5","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["113,3 N","98,1 N","169,9 N","196,2 N"]},{"type":"tf","topic":"Equilibrio di un punto materiale","q":"Un punto materiale in equilibrio può essere in moto.","ok":true,"why":"Equilibrio significa accelerazione nulla: fermo, o a velocità costante.","src":"https://engineeringstatics.org/ch3-intro.html","srcName":"Engineering Statics: Open and Interactive, 3.1"},{"type":"mc","topic":"Equilibrio di un punto materiale","q":"Una molla con k = 2.000 N/m regge un carico di 400 N. Si allunga di…","ok":3,"why":"x = F/k = 400/2.000","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["5 m","800 m","2 m","0,2 m"]},{"type":"mc","topic":"Equilibrio di un punto materiale","q":"In un diagramma di corpo libero si disegnano…","ok":0,"why":"Isola il corpo; mostra solo ciò che agisce su di esso, noto o incognito.","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["solo le forze che agiscono sul corpo scelto","tutte le forze del problema","le forze che il corpo esercita sugli altri","solo le forze note"]},{"type":"mc","topic":"Equilibrio di un punto materiale","q":"Tre forze in equilibrio, disegnate punta-coda, formano…","ok":1,"why":"La loro somma è zero, quindi il percorso torna al punto di partenza.","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["sempre un angolo retto","un triangolo chiuso","una linea retta","un percorso aperto"]},{"type":"tf","topic":"Equilibrio di un punto materiale","q":"Una tensione di cavo calcolata di −200 N significa che il cavo spinge.","ok":false,"why":"Un cavo può solo tirare. Una risposta negativa significa che il sistema non può essere in equilibrio così come è disegnato, oppure che il verso è stato assunto male per un puntone.","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4"},{"type":"mc","topic":"Equilibrio di un punto materiale","q":"Una puleggia liscia devia una fune di 90°. Se un lato ha 300 N, l’altro ha…","ok":3,"why":"Una puleggia ideale (senza attrito) cambia solo la direzione della tensione.","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["424 N","150 N","0 N","300 N"]},{"type":"mc","topic":"Equilibrio di un punto materiale","q":"La forza che l’asse di quella puleggia deve fornire è…","ok":0,"why":"Due trazioni di 300 N a 90°: √2 × 300 = 424 N","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["424 N a 45°","300 N","600 N","0 N"]},{"type":"mc","topic":"Equilibrio di un punto materiale","q":"Un problema di punto materiale in 3D con tre tensioni di cavo incognite richiede…","ok":1,"why":"Tre equazioni per tre incognite.","src":"https://engineeringstatics.org/ch3-3d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.5","opts":["quattro equazioni","ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0 e ΣF<sub>z</sub> = 0","un’equazione dei momenti","solo ΣF<sub>z</sub> = 0"]},{"type":"mc","topic":"Equilibrio di un punto materiale","q":"Il cavo AB va da A = (0, 0, 0) a B = (3, 0, 4) m. Il versore da A a B è…","ok":2,"why":"|AB| = 5 m; dividi ogni componente per 5.","src":"https://engineeringstatics.org/ch3-3d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.5","opts":["(0,75, 0, 1)","(0,43, 0, 0,57)","(0,6, 0, 0,8)","(3, 0, 4)"]},{"type":"tf","topic":"Equilibrio di un punto materiale","q":"Per un punto materiale non serve un’equazione dei momenti.","ok":true,"why":"Tutte le forze passano per un punto, quindi non producono momento rispetto a esso.","src":"https://engineeringstatics.org/ch3-1d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.2"},{"type":"mc","topic":"Equilibrio di un punto materiale","q":"Un cartello di 200 N è appeso a un cavo orizzontale e a un cavo a 45°. La tensione del cavo a 45° è…","ok":0,"why":"Solo il cavo a 45° regge il peso: T sin 45° = 200, T = 283 N (e il cavo orizzontale porta 200 N).","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["283 N","200 N","141 N","400 N"]},{"type":"mc","topic":"Equilibrio di un punto materiale","q":"Le squadre di sollevamento tengono le brache ripide soprattutto perché…","ok":1,"why":"T = W/(2 sin θ) cresce in fretta quando θ diventa piccolo.","src":"https://engineeringstatics.org/CH03-2d-particles.html","srcName":"Engineering Statics: Open and Interactive, 3.4","opts":["le brache piatte non reggono alcun carico","le brache più piatte portano tensioni molto maggiori","le brache ripide sono più leggere","il peso cambia con l’angolo"]}],"cards":[{"f":"Punto materiale","b":"Tutte le forze si incontrano in un punto; solo ΣF = 0."},{"f":"Diagramma di corpo libero","b":"Il corpo isolato con tutte le forze esterne che agiscono su di esso."},{"f":"Cavo","b":"Tira solo lungo la propria linea."},{"f":"Puleggia ideale","b":"Stessa tensione su entrambi i lati."},{"f":"Molla","b":"F = kδ."},{"f":"Risposta negativa","b":"Il verso ipotizzato era sbagliato."},{"f":"Equilibrio di un punto materiale","b":"ΣF = 0"},{"f":"Equazioni in 2D","b":"ΣF<sub>x</sub> = 0,  ΣF<sub>y</sub> = 0"},{"f":"Equazioni in 3D","b":"ΣF<sub>x</sub> = ΣF<sub>y</sub> = ΣF<sub>z</sub> = 0"},{"f":"Verso della tensione","b":"Tira sempre lontano dal corpo, lungo il cavo"},{"f":"Piano inclinato liscio","b":"N = W cos θ, forza lungo il pendio W sin θ"},{"f":"Sollevamento simmetrico con due cavi","b":"T = W/(2 sin θ)"},{"f":"Puleggia ideale: le tensioni","b":"Stessa tensione su entrambi i lati; devia solo la fune"},{"f":"Molla lineare","b":"F = kx"},{"f":"Poligono delle forze","b":"Le forze in equilibrio si chiudono punta-coda"},{"f":"Regola delle tre forze","b":"Tre forze in equilibrio concorrono in un punto (o sono parallele)"},{"f":"Versore lungo un cavo","b":"û = r/|r|"},{"f":"Teorema di Lami","b":"F₁/sin α = F₂/sin β = F₃/sin γ (angoli opposti)"},{"f":"Equilibrio e moto","b":"Accelerazione nulla: fermo o a velocità costante"},{"f":"Numero di incognite","b":"2 equazioni in 2D e 3 in 3D per un punto materiale"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "In 3D, quante equazioni indipendenti dà un punto materiale in equilibrio?",
+      "opts": [
+        "3",
+        "1",
+        "6",
+        "2"
+      ],
+      "ok": 0,
+      "why": "ΣF<sub>x</sub> = ΣF<sub>y</sub> = ΣF<sub>z</sub> = 0.",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "Un cavo può…",
+      "opts": [
+        "si torcono",
+        "spingere",
+        "tirare",
+        "spingere o tirare"
+      ],
+      "ok": 2,
+      "why": "I cavi lavorano solo a trazione.",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "Due cavi reggono un peso e formano ciascuno un angolo di 30° con l’orizzontale. Riducendo entrambi gli angoli a 15°, la tensione diventa…",
+      "opts": [
+        "zero",
+        "maggiore",
+        "uguale",
+        "minore"
+      ],
+      "ok": 1,
+      "why": "T = W/(2 sin θ).",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "Il primo passo di qualsiasi problema di statica è…",
+      "opts": [
+        "disegnare un diagramma di corpo libero",
+        "inserire i numeri",
+        "calcolare i momenti",
+        "tirare a indovinare"
+      ],
+      "ok": 0,
+      "why": "Il DCL mostra cosa sommare.",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "Una lampada da 100 N è sospesa a un cavo a sinistra, inclinato di 30° sopra l’orizzontale, e a uno a destra, inclinato di 60°. Qual è la tensione del cavo destro?",
+      "ok": 3,
+      "why": "T<sub>B</sub> = 1,732 × 50,0 = 86,6 N",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "100 N",
+        "57,7 N",
+        "50,0 N",
+        "86,6 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "Un carico di 500 kg è appeso a due cavi simmetrici, ciascuno a 45° sopra l’orizzontale. Ogni tensione è…",
+      "ok": 3,
+      "why": "T = W/(2 sin 45°) = 4 905/(2 sin 45°) ≈ 3 468 N.",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "2.453 N",
+        "4.905 N",
+        "6.937 N",
+        "3.468 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "Un carico di 500 kg è appeso a due cavi simmetrici, ciascuno inclinato di 30° sopra l’orizzontale. Quanto vale la tensione di ciascun cavo?",
+      "ok": 1,
+      "why": "T = 4.905/(2 × 0,5) = 4.905 N",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "3.468 N",
+        "4.905 N",
+        "2.833 N",
+        "9.810 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "Una cassa di 20 kg su una rampa liscia a 30° è trattenuta da una fune parallela alla rampa. La tensione della fune è…",
+      "ok": 2,
+      "why": "T = mg sin 30° = 196,2 × 0,5",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "196,2 N",
+        "113,3 N",
+        "98,1 N",
+        "169,9 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "Quale moto è compatibile con l’equilibrio di un punto materiale?",
+      "ok": 3,
+      "why": "Con risultante delle forze nulla, l’accelerazione è nulla e la velocità può essere costante e non nulla.",
+      "src": "https://engineeringstatics.org/ch3-intro.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.1",
+      "opts": [
+        "Moto rettilineo con velocità di modulo crescente",
+        "Moto rettilineo con velocità di modulo decrescente",
+        "Moto circolare con velocità di modulo costante",
+        "Moto rettilineo uniforme"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "Una molla con k = 2.000 N/m regge un carico di 400 N. Si allunga di…",
+      "ok": 1,
+      "why": "x = F/k = 400/2.000",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "2 m",
+        "0,2 m",
+        "800 m",
+        "5 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "In un diagramma di corpo libero si disegnano…",
+      "ok": 1,
+      "why": "Isola il corpo; mostra solo ciò che agisce su di esso, noto o incognito.",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "tutte le forze del problema",
+        "solo le forze che agiscono sul corpo scelto",
+        "le forze che il corpo esercita sugli altri",
+        "solo le forze note"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "Tre forze non collineari in equilibrio, disegnate con il metodo punta-coda, formano…",
+      "ok": 0,
+      "why": "La loro somma è zero, quindi il percorso torna al punto di partenza.",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "un triangolo chiuso",
+        "sempre un angolo retto",
+        "una linea retta",
+        "un percorso aperto"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "Una fune di massa trascurabile è modellizzata come un elemento a trazione, ma l’equilibrio richiede T = −200 N. Che cosa significa?",
+      "ok": 1,
+      "why": "Il valore negativo corrisponde al verso opposto a quello dell’unica forza che può esercitare il cavo. Occorre ricontrollare il modello o la geometria dei vincoli.",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "Il cavo è teso con una forza di 200 N a prescindere dal segno",
+        "Un cavo teso in tale configurazione non può fornire la forza richiesta",
+        "Basta invertire la freccia del cavo senza modificare il modello fisico",
+        "Il cavo applica una forza di compressione di 200 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "Una puleggia liscia devia una fune di 90°. Se un lato ha 300 N, l’altro ha…",
+      "ok": 2,
+      "why": "Una puleggia ideale (senza attrito) cambia solo la direzione della tensione.",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "150 N",
+        "0 N",
+        "300 N",
+        "424 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "Un tratto orizzontale e uno verticale della stessa fune tirano una puleggia liscia ad angolo retto, ciascuno con 300 N. Trascurando il peso della puleggia, quali sono il modulo e l’angolo rispetto all’orizzontale della reazione dell’asse?",
+      "ok": 0,
+      "why": "Due trazioni di 300 N a 90°: √2 × 300 = 424 N",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "424 N a 45°",
+        "600 N",
+        "300 N",
+        "0 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "Con tre cavi le cui direzioni sono linearmente indipendenti, quali equazioni determinano le tre tensioni che sostengono un punto materiale nello spazio?",
+      "ok": 0,
+      "why": "Tre equazioni per tre incognite.",
+      "src": "https://engineeringstatics.org/ch3-3d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.5",
+      "opts": [
+        "ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0 e ΣF<sub>z</sub> = 0",
+        "un’equazione dei momenti",
+        "quattro equazioni",
+        "solo ΣF<sub>z</sub> = 0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "Il cavo AB va da A = (0, 0, 0) a B = (3, 0, 4) m. Il versore da A a B è…",
+      "ok": 3,
+      "why": "|AB| = 5 m; dividi ogni componente per 5.",
+      "src": "https://engineeringstatics.org/ch3-3d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.5",
+      "opts": [
+        "(0,43, 0, 0,57)",
+        "(3, 0, 4)",
+        "(0,75, 0, 1)",
+        "(0,6, 0, 0,8)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "Perché non serve un’equazione separata dei momenti per l’equilibrio di un punto materiale?",
+      "ok": 3,
+      "why": "Ogni forza ha braccio nullo rispetto al punto materiale; quindi i momenti calcolati in quel punto sono tutti nulli.",
+      "src": "https://engineeringstatics.org/ch3-1d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.2",
+      "opts": [
+        "Tutte le forze applicate sono uguali",
+        "Ogni forza è verticale",
+        "L’equilibrio delle forze richiede una coppia non nulla",
+        "Le rette d’azione di tutte le forze applicate passano per il punto materiale"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "Un cartello di 200 N è appeso a un cavo orizzontale e a un cavo a 45°. La tensione del cavo a 45° è…",
+      "ok": 2,
+      "why": "Solo il cavo a 45° regge il peso: T sin 45° = 200, T = 283 N (e il cavo orizzontale porta 200 N).",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "400 N",
+        "141 N",
+        "283 N",
+        "200 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equilibrio di un punto materiale",
+      "q": "Perché, di norma, si usano brache di sollevamento molto inclinate rispetto all’orizzontale?",
+      "ok": 2,
+      "why": "T = W/(2 sin θ) cresce in fretta quando θ diventa piccolo.",
+      "src": "https://engineeringstatics.org/CH03-2d-particles.html",
+      "srcName": "Engineering Statics: Open and Interactive, 3.4",
+      "opts": [
+        "il peso cambia con l’angolo",
+        "le brache piatte non reggono alcun carico",
+        "le brache più piatte portano tensioni molto maggiori",
+        "le brache ripide sono più leggere"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Punto materiale",
+      "b": "Tutte le forze si incontrano in un punto; solo ΣF = 0."
+    },
+    {
+      "f": "Diagramma di corpo libero",
+      "b": "Il corpo isolato con tutte le forze esterne che agiscono su di esso."
+    },
+    {
+      "f": "Cavo",
+      "b": "Tira solo lungo la propria linea."
+    },
+    {
+      "f": "Modello di trazione di un cavo",
+      "b": "Un cavo di massa trascurabile tira lungo la tangente; non può spingere."
+    },
+    {
+      "f": "Ipotesi della puleggia ideale",
+      "b": "Con fune di massa trascurabile e puleggia senza attrito, la tensione è uguale nei due rami."
+    },
+    {
+      "f": "Precarico di una molla",
+      "b": "La molla può esercitare una forza iniziale prima dello spostamento incrementale considerato."
+    },
+    {
+      "f": "Equilibrio di un punto materiale",
+      "b": "ΣF = 0"
+    },
+    {
+      "f": "Equilibrio orizzontale di un punto materiale",
+      "b": "Scegli gli assi in modo che una delle equazioni di equilibrio isoli l’incognita di direzione nota."
+    },
+    {
+      "f": "Incognite nell’equilibrio di un punto materiale",
+      "b": "Per ogni dimensione spaziale è disponibile una sola equazione indipendente delle forze."
+    },
+    {
+      "f": "Azione di un cavo ideale al fissaggio",
+      "b": "Al fissaggio la forza è diretta verso l’esterno del corpo, lungo il cavo teso."
+    },
+    {
+      "f": "Piano inclinato liscio",
+      "b": "N = W cos θ, forza lungo il pendio W sin θ"
+    },
+    {
+      "f": "Sollevamento simmetrico con due cavi",
+      "b": "T = W/(2 sin θ)"
+    },
+    {
+      "f": "Puleggia ideale: le tensioni",
+      "b": "Stessa tensione su entrambi i lati; devia solo la fune"
+    },
+    {
+      "f": "Molla lineare",
+      "b": "F = kx"
+    },
+    {
+      "f": "Carico sull’asse di una puleggia",
+      "b": "Trova la risultante delle forze esercitate dalla fune sulla puleggia; trascurando gli altri carichi, la reazione equilibrante le è opposta."
+    },
+    {
+      "f": "Regola delle tre forze",
+      "b": "Tre forze in equilibrio concorrono in un punto (o sono parallele)"
+    },
+    {
+      "f": "Versore lungo un cavo",
+      "b": "û = r/|r|"
+    },
+    {
+      "f": "Teorema di Lami",
+      "b": "F₁/sin α = F₂/sin β = F₃/sin γ (angoli opposti)"
+    },
+    {
+      "f": "Equilibrio e moto",
+      "b": "Accelerazione nulla: fermo o a velocità costante"
+    },
+    {
+      "f": "Punto materiale con vincoli sovrabbondanti",
+      "b": "Se le intensità delle forze incognite sono più delle equazioni indipendenti, servono in genere relazioni costitutive o di compatibilità aggiuntive."
+    }
+  ]
+}
