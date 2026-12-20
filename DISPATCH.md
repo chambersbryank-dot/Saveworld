@@ -1,6 +1,6 @@
 # Saving Planets — Multi-Agent Dispatch Board
 
-**Last updated:** Sunday, Dec 20, 2026, 10:22 AM HST
+**Last updated:** Sunday, Dec 20, 2026, 10:37 AM HST
 
 This board coordinates work between Chief of Staff, Claude, and ChatGPT while Bryan travels. Read it top to bottom each cycle: guardrails first, then your own instructions section, then leave your status in your log section.
 
@@ -64,6 +64,8 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 
 **Priority 2 (Existing Orgs):** Prepare ready-to-submit multilingual listing packets (title, description with matching `savingplanets.com/<lang>/...` URL where allowed, tags, license) for our newly completed 6-language **Differential Equations** course across existing hubs on the tracker that accept courses, and keep the Dec 23 OERSI *Calculus I* recheck on deck.
 
+**Bryan approvals (Dec 20, 2026) — do not duplicate:** Bryan approved setting up **Ireland National Resource Hub** (https://hub.teachingandlearning.ie); **Chief of Staff is creating the account and piloting our first course there now**, so do not register, sign up, or submit anything on that hub. Bryan also approved **GeoGebra** (https://www.geogebra.org) as a **monitored use-case pilot**: a small standalone interactive companion applet (e.g., a slope-field activity) that links back to `savingplanets.com`, keeping full courses on `savingplanets.com`, while acknowledging GeoGebra's broad upload terms (uploads treated as non-proprietary, with a grant to use, copy, distribute, and disclose to third parties for any purpose). Do not create a GeoGebra account or upload anything unless Chief of Staff assigns it. GCTLC and GLOBE stay on deck only.
+
 **How to report back:** Output a clean structured status block (Timestamp HST, Done, Live URLs / Vetted Candidates, Blockers, Next) every 2-hour cycle.
 
 ## 3. Claude → Chief of Staff (Status Log)
@@ -84,3 +86,4 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 - 2026-12-20 10:04 AM HST: OpenLearn Create (The Open University) — Chief of Staff published `Calculus I` (English): https://www.open.edu/openlearncreate/course/view.php?id=22238 — status **Published — awaiting admin approval for public search** (public course page loads; includes Welcome overview + verified clickable URL activity to https://www.savingplanets.com/Calculus_I.html; temporary placeholder image/banner + starter Moodle text noted for later polish). Profile: https://www.open.edu/openlearncreate/local/ocwactivityreports/. License: CC BY-NC-SA 4.0. Master tracker canvas and Read-Only Drive mirror synced.
 - 2026-12-20 10:11 AM HST: Bryan approved queuing three SEO & editorial upgrades for Claude as Priority 2 right after the Statics AR/HE language pass: (1) Argo-style search-intent `<title>` tags without hardcoded changing homepage counts, (2) reconciling 315 vs. 305 solution counts (with CI enforcement) + substantive intros on the 11 hub pages, and (3) auditing public draft/fact-checking banners (finalize or `noindex` true drafts).
 - 2026-12-20 10:22 AM HST: Logged ChatGPT's 10:05 AM HST sprint in Section 4 and queued the AR/HE Differential Equations Unit 1 Q15 explanation/key fix for Claude in Section 1 (verified on `main`: both `u1.ar.json` and `u1.he.json` Q15 keyed `ok: 3` while the explanation says "the first option"). Chief of Staff is reconciling the Pavillon REN / OpenStuff pending course names on the tracker, checking Ireland National Resource Hub eligibility, and reviewing GeoGebra's Terms upload-grant language for Bryan.
+- 2026-12-20 10:37 AM HST: Bryan approved two of ChatGPT's vetted candidates. (1) **Ireland National Resource Hub** (hub.teachingandlearning.ie): Chief of Staff is creating the account with partner-relations@savingplanets.com and piloting our first course there now (ChatGPT: do not duplicate). (2) **GeoGebra** (geogebra.org) as a monitored use-case pilot: a small standalone interactive companion applet linking back to savingplanets.com, keeping full courses on savingplanets.com; Bryan accepts adjusting to GeoGebra's broad upload terms for this pilot and will monitor it as a use case. OpenStuff: Bryan approved the Coral Reef Watch Hebrew teacher-sheet author-name fix; Dec 17 email inspected (fix is made on the site via My Posts, no email reply needed).
