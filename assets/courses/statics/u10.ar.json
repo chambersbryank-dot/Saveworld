@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"الاحتكاك","q":"تبقى الكتلة على المنحدر إذا كان…","opts":["⁦tan θ ≤ μ<sub>s</sub>⁩","⁦sin θ ≤ μ<sub>s</sub>⁩","⁦θ < 45°⁩","⁦N > W⁩"],"ok":0,"why":"قارن mg sin θ مع μ<sub>s</sub> mg cos θ.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"الاحتكاك","q":"قبل الانزلاق يكون الاحتكاك السكوني…","opts":["دائمًا μ<sub>s</sub>N","ما يتطلبه الاتزان، حتى μ<sub>s</sub>N","صفر","μ<sub>k</sub>N"],"ok":1,"why":"يتكيف.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"الاحتكاك","q":"إضافة لفة حبل حول عمود تضرب نسبة الإمساك في…","opts":["μ","2π","⁦e^{2πμ}⁩","1"],"ok":2,"why":"أُسّي في β.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"الاحتكاك","q":"الصندوق الطويل الضيق المدفوع من أعلاه يميل إلى أن…","opts":["ينزلق أولًا","ينقلب أولًا","لا يتحرك أبدًا","float"],"ok":1,"why":"قاعدة صغيرة ودفع مرتفع.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"الاحتكاك","q":"زاوية السكون عند ⁦μ<sub>s</sub> = 0.6⁩ تساوي…","ok":2,"why":"⁦tan⁻¹ 0.6 = 31.0°⁩","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["⁦53.1°⁩","⁦0.6°⁩","⁦31.0°⁩","⁦36.9°⁩"]},{"type":"mc","topic":"الاحتكاك","q":"صندوق وزنه ⁦500 N⁩ على أرض مستوية و ⁦μ<sub>s</sub> = 0.4⁩. الدفعة الأفقية التي تبدأ تحريكه بالكاد تساوي…","ok":3,"why":"⁦μ<sub>s</sub>N = 0.4 × 500⁩","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["⁦500 N⁩","⁦1,250 N⁩","⁦20 N⁩","⁦200 N⁩"]},{"type":"mc","topic":"الاحتكاك","q":"صندوق كتلته ⁦50 kg⁩ ينزلق على أرض ⁦μ<sub>k</sub> = 0.3⁩. قوة الاحتكاك تساوي…","ok":0,"why":"⁦μ<sub>k</sub> mg = 0.3 × 50 × 9.81 = 147 N⁩","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["⁦147 N⁩","⁦15 N⁩","⁦490 N⁩","⁦167 N⁩"]},{"type":"tf","topic":"الاحتكاك","q":"الاحتكاك السكوني يساوي دائمًا μ<sub>s</sub>N.","ok":false,"why":"μ<sub>s</sub>N هي فقط أكبر قيمة ممكنة له، ويبلغها عند الانزلاق الوشيك.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"الاحتكاك","q":"حبل ملفوف نصف لفة (β ⁦=⁩ π) حول عمود مع ⁦μ = 0.3⁩. نسبة الإمساك ⁦T₂/T₁⁩ تساوي تقريبًا…","ok":2,"why":"⁦e^(0.3π) = e^0.942 = 2.57⁩","src":"https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.5","opts":["⁦0.94⁩","⁦9.4⁩","⁦2.57⁩","⁦1.3⁩"]},{"type":"mc","topic":"الاحتكاك","q":"سحب قدره ⁦100 N⁩ يمسك حملًا عبر لفة كاملة ⁦(β = 2π)⁩ من حبل مع ⁦μ = 0.25⁩. أكبر حمل يستطيع إمساكه نحو…","ok":3,"why":"⁦100 × e^(0.25 × 2π) = 100 × e^1.571 = 481 N⁩","src":"https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.5","opts":["⁦157 N⁩","⁦250 N⁩","⁦125 N⁩","⁦481 N⁩"]},{"type":"tf","topic":"الاحتكاك","q":"في معظم الأسطح الجافة، يكون μ<sub>k</sub> أصغر قليلًا من μ<sub>s</sub>.","ok":true,"why":"عادةً تحتاج إلى قوة أكبر لبدء الانزلاق منها للاستمرار فيه.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"الاحتكاك","q":"تبقى كتلة على منحدر ساكنة عندما…","ok":1,"why":"السحب إلى أسفل المنحدر ⁦W sin θ ≤ μ<sub>s</sub>W cos θ⁩","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["⁦cos θ ≤ μ<sub>s</sub>⁩","⁦tan θ ≤ μ<sub>s</sub>⁩","⁦tan θ > μ<sub>s</sub>⁩","⁦sin θ = μ<sub>k</sub>⁩"]},{"type":"mc","topic":"الاحتكاك","q":"صندوق عرضه ⁦0.6 m⁩ وارتفاعه ⁦1.2 m (μ<sub>s</sub> = 0.5)⁩ يُدفع من حافته العليا. إنه…","ok":2,"why":"ينقلب عندما ⁦P × 1.2 = W × 0.3⁩، إذن ⁦P = 0.25W⁩؛ وينزلق عند ⁦0.5W⁩","src":"https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html","srcName":"Engineering Statics: Open and Interactive, 9.2","opts":["يفعل الأمرين معًا","لا يتحرك أبدًا","ينقلب أولًا: ⁦0.25W⁩ للانقلاب و⁦0.5W⁩ للانزلاق","ينزلق أولًا"]},{"type":"tf","topic":"الاحتكاك","q":"دفع صندوق طويل من نقطة أخفض يجعله أميل إلى الانزلاق منه إلى الانقلاب.","ok":true,"why":"الدفعة الأخفض لها عزم أصغر حول الحافة الأمامية.","src":"https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html","srcName":"Engineering Statics: Open and Interactive, 9.2"},{"type":"mc","topic":"الاحتكاك","q":"يؤثر الاحتكاك في الجسم…","ok":0,"why":"القوة العمودية متعامدة على السطح؛ والاحتكاك مماس له.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["على امتداد سطح التلامس، معاكسًا للحركة (الوشيكة)","عموديًا على السطح","إلى الأسفل دائمًا","على امتداد القوة المؤثرة"]},{"type":"mc","topic":"الاحتكاك","q":"لإسفين يُدقّ تحت حمل، يؤثر الاحتكاك على…","ok":1,"why":"ارسم مخطط الجسم الحر لكل قطعة مع الاحتكاك عند كل تلامس.","src":"https://engineeringstatics.org/Chapter_09-block-and-wedge-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.3","opts":["المطرقة فقط","كل سطح منزلق، وكلٌّ يعاكس حركته النسبية","السطح العلوي فقط","لا سطح"]},{"type":"mc","topic":"الاحتكاك","q":"لا تعتمد قوة الاحتكاك (في النموذج البسيط للاحتكاك الجاف) على…","ok":2,"why":"احتكاك كولوم: تعتمد F على N وμ، لا على المساحة.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["المواد","كونه ينزلق أم لا","حجم مساحة التلامس","القوة العمودية"]},{"type":"mc","topic":"الاحتكاك","q":"صندوق وزنه ⁦200 N⁩ على منحدر بزاوية ⁦20° (μ<sub>s</sub> = 0.3)⁩ يُترك وحده. إنه…","ok":3,"why":"⁦tan 20° = 0.364 > μ<sub>s</sub> = 0.3⁩، لذا لا يستطيع الاحتكاك إمساكه: إنه ينزلق.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["يبقى ساكنًا","ينقلب","يتحرك صعودًا على المنحدر","ينزلق: ⁦tan 20° = 0.364⁩ أكبر من ⁦μ<sub>s</sub> = 0.3⁩"]},{"type":"tf","topic":"الاحتكاك","q":"ينزلق السير الناقل أولًا على البكرة الأصغر.","ok":true,"why":"زاوية الالتفاف β الأصغر تعطي ⁦e^(μβ)⁩ الأصغر.","src":"https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.5"},{"type":"mc","topic":"الاحتكاك","q":"تُصمَّم محامل التمدد في الجسور ومنزلقات الآلات بقيمة μ منخفضة أساسًا من أجل…","ok":1,"why":"الاحتكاك المنخفض يسمح للجسر بالتمدد والانكماش مع الحرارة دون أن يدفع مساندَه.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["رفع القوة العمودية","السماح للأجزاء بالحركة دون قوى كبيرة","زيادة فواقد الاحتكاك","إبقاء الأجزاء ثابتة"]}],"cards":[{"f":"الاحتكاك السكوني","b":"⁦F ≤ μ<sub>s</sub>N⁩."},{"f":"الاحتكاك الحركي","b":"⁦F ≈ μ<sub>k</sub>N⁩، وعادة أصغر قليلًا."},{"f":"زاوية السكون","b":"⁦tan θ = μ<sub>s</sub>⁩."},{"f":"التحقق من الانقلاب","b":"قارن العزوم حول حافة الانقلاب."},{"f":"معادلة الرحوية","b":"⁦T₂/T₁ = e^{μβ}⁩."},{"f":"الحركة الوشيكة","b":"الاحتكاك عند قيمته القصوى، معاكسًا للحركة التي توشك أن تحدث."},{"f":"حدّ الاحتكاك السكوني","b":"⁦F ≤ μ<sub>s</sub>N⁩"},{"f":"قوة الاحتكاك الحركي","b":"⁦F = μ<sub>k</sub>N⁩"},{"f":"الحركة الوشيكة: قيمة الاحتكاك","b":"الاحتكاك السكوني في أقصاه: ⁦F = μ<sub>s</sub>N⁩"},{"f":"صيغة زاوية السكون","b":"⁦tan φ = μ<sub>s</sub>⁩"},{"f":"اتجاه الاحتكاك","b":"على امتداد السطح، معاكسًا للحركة التي كانت ستحدث"},{"f":"التحقق من افتراض عدم الانزلاق","b":"يجب أن تكون F التي تجدها ⁦≤ μ<sub>s</sub>N⁩"},{"f":"الانزلاق أم الانقلاب","b":"احسب الاثنين؛ والدفعة الأصغر هي التي تحدث"},{"f":"معادلة الكابستان (السير)","b":"⁦T₂/T₁ = e^(μβ)⁩، وβ بالراديان"},{"f":"لفة كاملة","b":"⁦β = 2π rad⁩"},{"f":"الإسفين","b":"احتكاك على كل وجه منزلق؛ ارسم كل قطعة على حدة"},{"f":"نموذج احتكاك كولوم","b":"مستقل عن مساحة التلامس والسرعة"},{"f":"مسائل السلالم","b":"احتكاك عند الأرض؛ والجدار الأملس يعطي قوة عمودية فقط"},{"f":"التدحرج مقابل الانزلاق","b":"مقاومة التدحرج عادةً أصغر بكثير من احتكاك الانزلاق"},{"f":"⁦μ<sub>s</sub> vs μ<sub>k</sub>⁩","b":"عادةً ⁦μ<sub>k</sub> < μ<sub>s</sub>⁩"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "بإهمال الانقلاب، متى يمكن أن يبقى قالب ساكنًا تحت وزنه على مستوى مائل زاويته ⁦θ⁩؟",
+      "opts": [
+        "⁦N > W⁩",
+        "⁦θ < 45°⁩",
+        "⁦sin θ ≤ μ<sub>s</sub>⁩",
+        "⁦tan θ ≤ μ<sub>s</sub>⁩"
+      ],
+      "ok": 3,
+      "why": "قارن mg sin θ مع μ<sub>s</sub> mg cos θ.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "قبل الانزلاق يكون الاحتكاك السكوني…",
+      "opts": [
+        "μ<sub>k</sub>N",
+        "دائمًا μ<sub>s</sub>N",
+        "ما يتطلبه الاتزان، حتى μ<sub>s</sub>N",
+        "صفر"
+      ],
+      "ok": 2,
+      "why": "يتكيف.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "إضافة لفة حبل حول عمود تضرب نسبة الإمساك في…",
+      "opts": [
+        "2π",
+        "μ",
+        "1",
+        "⁦e^{2πμ}⁩"
+      ],
+      "ok": 3,
+      "why": "أُسّي في β.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "لصندوق قائم على أرضية مستوية، أيّ تغيير يرجّح الانقلاب قبل الانزلاق إذا بقيت القاعدة والاحتكاك ثابتين؟",
+      "opts": [
+        "تطبيق الدفعة نفسها على الارتفاع نفسه من الجانب المقابل لصندوق متماثل",
+        "نقل خط الدفعة إلى مستوى الأرضية",
+        "تطبيق الدفعة الأفقية في موضع أدنى",
+        "تطبيق الدفعة الأفقية في موضع أعلى"
+      ],
+      "ok": 3,
+      "why": "الارتفاع الأكبر يزيد عزم الانقلاب لقوة أفقية معيّنة؛ وحدّ الانزلاق لا يعتمد على الارتفاع في هذا النموذج.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "زاوية السكون عند ⁦μ<sub>s</sub> = 0.6⁩ تساوي…",
+      "ok": 1,
+      "why": "⁦tan⁻¹ 0.6 = 31.0°⁩",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "⁦36.9°⁩",
+        "⁦31.0°⁩",
+        "⁦0.6°⁩",
+        "⁦53.1°⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "صندوق وزنه ⁦500 N⁩ على أرضية مستوية مع ⁦μₛ = 0.4⁩. بإهمال الانقلاب، ما الدفعة الأفقية التي تبلغ عتبة الانزلاق؟",
+      "ok": 3,
+      "why": "⁦μ<sub>s</sub>N = 0.4 × 500⁩",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "⁦20 N⁩",
+        "⁦1,250 N⁩",
+        "⁦500 N⁩",
+        "⁦200 N⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "صندوق كتلته ⁦50 kg⁩ ينزلق على أرض ⁦μ<sub>k</sub> = 0.3⁩. قوة الاحتكاك تساوي…",
+      "ok": 1,
+      "why": "⁦μ<sub>k</sub> mg = 0.3 × 50 × 9.81 = 147 N⁩",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "⁦167 N⁩",
+        "⁦147 N⁩",
+        "⁦490 N⁩",
+        "⁦15 N⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "كيف يتحدد مقدار الاحتكاك السكوني قبل الانزلاق؟",
+      "ok": 2,
+      "why": "المعامل يعطي حدًّا أعلى، لا قوة الاحتكاك الفعلية، إلا إذا كان السطح على وشك الانزلاق.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "هو صفر لكل جسم ساكن",
+        "يساوي دائمًا ⁦μₛN⁩",
+        "يتكيف ليحقق الاتزان المماسي حتى ⁦μₛN⁩",
+        "يساوي دائمًا ⁦μₖN⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "حبل ملفوف نصف لفة (β ⁦=⁩ π) حول عمود مع ⁦μ = 0.3⁩. نسبة الإمساك ⁦T₂/T₁⁩ تساوي تقريبًا…",
+      "ok": 3,
+      "why": "⁦e^(0.3π) = e^0.942 = 2.57⁩",
+      "src": "https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.5",
+      "opts": [
+        "⁦1.3⁩",
+        "⁦9.4⁩",
+        "⁦0.94⁩",
+        "⁦2.57⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "سحب قدره ⁦100 N⁩ يمسك حملًا عبر لفة كاملة ⁦(β = 2π)⁩ من حبل مع ⁦μ = 0.25⁩. أكبر حمل يستطيع إمساكه نحو…",
+      "ok": 1,
+      "why": "⁦100 × e^(0.25 × 2π) = 100 × e^1.571 = 481 N⁩",
+      "src": "https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.5",
+      "opts": [
+        "⁦250 N⁩",
+        "⁦481 N⁩",
+        "⁦157 N⁩",
+        "⁦125 N⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "تلامس مثالي فيه ⁦μₛ = 0.45⁩ و⁦μₖ = 0.30⁩ و⁦N = 200 N⁩. ما مقدارا الاحتكاك السكوني الحدّي والاحتكاك الانزلاقي؟",
+      "ok": 0,
+      "why": "استخدم ⁦μₛN⁩ عند وشك الانزلاق و⁦μₖN⁩ بعد بدء الانزلاق.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "⁦90 N⁩ و⁦60 N⁩",
+        "⁦90 N⁩ و⁦90 N⁩",
+        "⁦60 N⁩ و⁦90 N⁩",
+        "⁦200 N⁩ و⁦90 N⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "في غياب قوى أخرى وبإهمال الانقلاب، ما متباينة الاحتكاك السكوني التي تسمح لقالب بالبقاء ساكنًا على مستوى مائل؟",
+      "ok": 0,
+      "why": "السحب إلى أسفل المنحدر ⁦W sin θ ≤ μ<sub>s</sub>W cos θ⁩",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "⁦tan θ ≤ μ<sub>s</sub>⁩",
+        "⁦cos θ ≤ μ<sub>s</sub>⁩",
+        "⁦tan θ > μ<sub>s</sub>⁩",
+        "⁦sin θ = μ<sub>k</sub>⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "قالب منتظم عرضه ⁦0.6 m⁩ في اتجاه الدفع وارتفاعه ⁦1.2 m⁩، على أرضية مستوية مع ⁦μₛ = 0.5⁩. تُزاد دفعة أفقية تدريجيًا عند الحافة العلوية. ماذا يحدث أولًا؟",
+      "ok": 2,
+      "why": "ينقلب عندما ⁦P × 1.2 = W × 0.3⁩، إذن ⁦P = 0.25W⁩؛ وينزلق عند ⁦0.5W⁩",
+      "src": "https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.2",
+      "opts": [
+        "يفعل الأمرين معًا",
+        "لا يتحرك أبدًا",
+        "ينقلب أولًا: ⁦0.25W⁩ للانقلاب و⁦0.5W⁩ للانزلاق",
+        "ينزلق أولًا"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "ماذا يحدث للدفعة الأفقية اللازمة لبدء انقلاب صندوق عندما تُنقَل الدفعة إلى أسفل، مع بقاء القاعدة والوزن كما هما؟",
+      "ok": 1,
+      "why": "خط التأثير الأدنى له ذراع أقصر حول الحافة الأمامية؛ بينما يبقى عزم الوزن المقاوم ثابتًا.",
+      "src": "https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.2",
+      "opts": [
+        "تنقص",
+        "تزداد",
+        "تبقى ثابتة",
+        "تصبح مساوية للوزن"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "يؤثر الاحتكاك في الجسم…",
+      "ok": 0,
+      "why": "القوة العمودية متعامدة على السطح؛ والاحتكاك مماس له.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "على امتداد سطح التلامس، معاكسًا للحركة (الوشيكة)",
+        "عموديًا على السطح",
+        "إلى الأسفل دائمًا",
+        "على امتداد القوة المؤثرة"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "لإسفين يُدقّ تحت حمل، يؤثر الاحتكاك على…",
+      "ok": 2,
+      "why": "ارسم مخطط الجسم الحر لكل قطعة مع الاحتكاك عند كل تلامس.",
+      "src": "https://engineeringstatics.org/Chapter_09-block-and-wedge-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.3",
+      "opts": [
+        "المطرقة فقط",
+        "لا سطح",
+        "كل سطح منزلق، وكلٌّ يعاكس حركته النسبية",
+        "السطح العلوي فقط"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "في نموذج كولوم البسيط مع ثبات القوة العمودية ومعامل الاحتكاك، لا يعتمد الاحتكاك السكوني الحدّي والاحتكاك الانزلاقي على…",
+      "ok": 0,
+      "why": "احتكاك كولوم: تعتمد F على N وμ، لا على المساحة.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "حجم مساحة التلامس",
+        "كونه ينزلق أم لا",
+        "المواد",
+        "القوة العمودية"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "صندوق وزنه ⁦200 N⁩ على منحدر بزاوية ⁦20° (μ<sub>s</sub> = 0.3)⁩ يُترك وحده. إنه…",
+      "ok": 0,
+      "why": "⁦tan 20° = 0.364 > μ<sub>s</sub> = 0.3⁩، لذا لا يستطيع الاحتكاك إمساكه: إنه ينزلق.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "ينزلق: ⁦tan 20° = 0.364⁩ أكبر من ⁦μ<sub>s</sub> = 0.3⁩",
+        "يبقى ساكنًا",
+        "ينقلب",
+        "يتحرك صعودًا على المنحدر"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "عند وشك انزلاق السير بمعامل الاحتكاك نفسه على بكرتين، أيّ البكرتين تبلغ حدّ نسبة الشد أولًا؟",
+      "ok": 1,
+      "why": "حدّ الكابستان هو ⁦exp(μβ)⁩. مع تساوي ⁦μ⁩ تعطي زاوية التلامس الأصغر الحدَّ الأدنى.",
+      "src": "https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.5",
+      "opts": [
+        "لا هذه ولا تلك؛ لا أثر لزاوية الالتفاف",
+        "البكرة ذات زاوية الالتفاف الأصغر",
+        "البكرة ذات القطر الأكبر بغض النظر عن الالتفاف",
+        "البكرة ذات زاوية الالتفاف الأكبر"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتكاك",
+      "q": "تُصمَّم محامل التمدد في الجسور ومنزلقات الآلات بقيمة μ منخفضة أساسًا من أجل…",
+      "ok": 2,
+      "why": "الاحتكاك المنخفض يسمح للجسر بالتمدد والانكماش مع الحرارة دون أن يدفع مساندَه.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "زيادة فواقد الاحتكاك",
+        "رفع القوة العمودية",
+        "السماح للأجزاء بالحركة دون قوى كبيرة",
+        "إبقاء الأجزاء ثابتة"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "الاحتكاك السكوني قبل الحد",
+      "b": "قيمته الفعلية تنتج من الاتزان؛ ويمكن أن تكون صفرًا رغم أن معامل الاحتكاك غير صفري."
+    },
+    {
+      "f": "اتجاه الاحتكاك الحركي",
+      "b": "يعاكس سرعة الانزلاق النسبي لسطحي التلامس."
+    },
+    {
+      "f": "تلامس أفقي تحت حمل رأسي",
+      "b": "عند غياب أي ميل للحركة الجانبية، تكون قوة الاحتكاك المماسية المطلوبة صفرًا."
+    },
+    {
+      "f": "معادلة عزم الانقلاب",
+      "b": "وازِن عزم الدفعة مع عزم الوزن حول حافة الدوران المتوقعة."
+    },
+    {
+      "f": "متباينة عدم الانزلاق في الكابستان",
+      "b": "نسبة الشد في الجانب المشدود إلى الشد في الجانب المرتخي لا يمكن أن تتجاوز ⁦exp(μβ)⁩ في النموذج المثالي."
+    },
+    {
+      "f": "خط التأثير عند وشك الانقلاب",
+      "b": "لحظة بدء الجسم بالتأرجح، تمر محصلة التلامس بحافة الدوران."
+    },
+    {
+      "f": "حد الاحتكاك السكوني",
+      "b": "أقصى احتكاك سكوني متاح يزداد بالتناسب مع الحمل العمودي في نموذج كولوم."
+    },
+    {
+      "f": "تلامس انزلاقي تحت حمل عمودي ثابت",
+      "b": "مقدار الاحتكاك الحركي المثالي ⁦μₖN⁩ ما دام الانزلاق مستمرًا."
+    },
+    {
+      "f": "التحقق من الانزلاق بعد الاتزان",
+      "b": "إذا تجاوزت القوة المماسية المطلوبة ⁦μₛN⁩ فإن الاتزان المفترض دون انزلاق مستحيل."
+    },
+    {
+      "f": "زاوية السكون من بيانات الميل",
+      "b": "عند العتبة على مستوى مائل منفرد، ⁦μₛ = tan θ⁩."
+    },
+    {
+      "f": "اتجاه الاحتكاك",
+      "b": "على امتداد السطح، معاكسًا للحركة التي كانت ستحدث"
+    },
+    {
+      "f": "التحقق من عدم الانزلاق على مستوى مائل محمَّل",
+      "b": "افحص مجموع كل القوى المماسية؛ فالجاذبية وحدها لا تكفي عند وجود قوة خارجية."
+    },
+    {
+      "f": "انزلاق وانقلاب في آن واحد",
+      "b": "يمكن أن يكون كلاهما وشيكًا إذا تساوت قيمتا الدفعة الحرجتان."
+    },
+    {
+      "f": "اتجاه شد السير حول البكرة",
+      "b": "حدد الجانب المشدود من ميل الانزلاق النسبي قبل استخدام حد الكابستان."
+    },
+    {
+      "f": "لفة كاملة",
+      "b": "⁦β = 2π rad⁩"
+    },
+    {
+      "f": "الإسفين",
+      "b": "احتكاك على كل وجه منزلق؛ ارسم كل قطعة على حدة"
+    },
+    {
+      "f": "نموذج احتكاك كولوم",
+      "b": "مستقل عن مساحة التلامس والسرعة"
+    },
+    {
+      "f": "مسائل السلالم",
+      "b": "احتكاك عند الأرض؛ والجدار الأملس يعطي قوة عمودية فقط"
+    },
+    {
+      "f": "التدحرج مقابل الانزلاق",
+      "b": "مقاومة التدحرج عادةً أصغر بكثير من احتكاك الانزلاق"
+    },
+    {
+      "f": "⁦μ<sub>s</sub> vs μ<sub>k</sub>⁩",
+      "b": "عادةً ⁦μ<sub>k</sub> < μ<sub>s</sub>⁩"
+    }
+  ]
+}

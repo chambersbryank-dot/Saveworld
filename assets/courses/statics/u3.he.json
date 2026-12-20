@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"הזזת כוח לאורך הקו שלו משנה את המומנט שלו סביב O על ידי…","opts":["הכפלתו","כלום","היפוכו","איפוסו"],"ok":1,"why":"המרחק הניצב אינו משתנה.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1"},{"type":"mc","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"המומנט של זוג כוחות סביב נקודות שונות הוא…","opts":["שונה","אותו דבר","אפס","לא מוגדר"],"ok":1,"why":"זוג כוחות הוא וקטור חופשי.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1"},{"type":"mc","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"לעומס אחיד w לאורך L יש שקול של…","opts":["w","wL ב-⁦L/2⁩","wL ב-L","⁦wL²/2⁩"],"ok":1,"why":"השטח במרכז הגאומטרי.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1"},{"type":"mc","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"יחידת המומנט ב-SI היא…","opts":["N","N·m","⁦N/m⁩","Pa"],"ok":1,"why":"כוח × מרחק.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1"},{"type":"mc","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"כוח של ⁦50 N⁩ פועל עם זרוע ניצבת של ⁦0.3 m⁩. המומנט הוא…","ok":3,"why":"⁦M = F·d = 50 × 0.3⁩","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1","opts":["⁦166.7 N·m⁩","⁦50.3 N·m⁩","⁦0.006 N·m⁩","⁦15 N·m⁩"]},{"type":"mc","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"כוח של ⁦200 N⁩ דוחף בזווית ⁦60°⁩ לידית מפתח ברגים באורך ⁦1.5 m⁩, בקצהּ. המומנט סביב הבורג הוא…","ok":0,"why":"רק החלק הניצב מסובב: ⁦200 sin 60° × 1.5 = 259.8 N·m⁩","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1","opts":["⁦259.8 N·m⁩","⁦300 N·m⁩","⁦150 N·m⁩","⁦173.2 N·m⁩"]},{"type":"tf","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"לכוח שקו הפעולה שלו עובר דרך O יש מומנט אפס סביב O.","ok":true,"why":"הזרוע d שלו היא אפס.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1"},{"type":"mc","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"שני כוחות של ⁦120 N⁩, מנוגדים ומקבילים, במרחק ⁦0.4 m⁩ זה מזה. מומנט הזוג הוא…","ok":2,"why":"⁦M = F·d = 120 × 0.4⁩","src":"https://engineeringstatics.org/Chapter_04-couples.html","srcName":"Engineering Statics: Open and Interactive, 4.5","opts":["⁦0 N·m⁩","⁦300 N·m⁩","⁦48 N·m⁩","⁦96 N·m⁩"]},{"type":"mc","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"ב\"נסו בעצמכם\", הגודל של M<sub>O</sub> הוא בערך…","ok":3,"why":"⁦√(100 + 1,225 + 400) = √1,725 = 41.5 N·m⁩","src":"https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html","srcName":"Engineering Statics: Open and Interactive, 4.4","opts":["⁦65 N·m⁩","⁦35 N·m⁩","⁦25 N·m⁩","⁦41.5 N·m⁩"]},{"type":"mc","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"משפט וריניון אומר שהמומנט של כוח שווה ל…","ok":0,"why":"פרקו את F לרכיבים וחברו את המומנטים שלהם; לרוב קל יותר ממציאת d.","src":"https://engineeringstatics.org/varignons-theorem.html","srcName":"Engineering Statics: Open and Interactive, 4.3","opts":["סכום המומנטים של רכיביו","הכוח כפול אורכו","אפס לכל נקודה","רק המומנט של הרכיב הגדול ביותר"]},{"type":"mc","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"עומסים כלפי מטה של ⁦10 kN⁩ ב-⁦x = 2 m⁩ ושל ⁦5 kN⁩ ב-⁦x = 4 m⁩ מוחלפים בכוח אחד. הוא פועל ב…","ok":1,"why":"⁦x̄ = (10 × 2 + 5 × 4)/15 = 40/15 = 2.67 m⁩","src":"https://engineeringstatics.org/statically-equivalent-systems.html","srcName":"Engineering Statics: Open and Interactive, 4.7","opts":["⁦x = 2 m⁩","⁦x = 2.67 m⁩","⁦x = 3 m⁩","⁦x = 6 m⁩"]},{"type":"tf","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"אפשר להזיז זוג כוחות לכל מקום במישור שלו בלי לשנות את השפעתו על גוף קשיח.","ok":true,"why":"המומנט שלו זהה סביב כל נקודה: זהו וקטור חופשי.","src":"https://engineeringstatics.org/Chapter_04-couples.html","srcName":"Engineering Statics: Open and Interactive, 4.5"},{"type":"mc","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"כיוון המומנט ב-2D עבור M<sub>z</sub> חיובי (כלל יד ימין) הוא…","ok":3,"why":"כופפו את אצבעות יד ימין נגד כיוון השעון; האגודל מצביע החוצה מהדף ⁦(+z)⁩.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1","opts":["עם כיוון השעון, לתוך הדף","לאורך +x","לאורך הכוח","נגד כיוון השעון, החוצה מהדף"]},{"type":"mc","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"כוח F בנקודה A מוזז לנקודה B. כדי לשמור על מערכת שקולה יש להוסיף…","ok":0,"why":"הזזת כוח מהקו שלו משנה את המומנט שלו, ולכן זוג כוחות משלים את ההפרש.","src":"https://engineeringstatics.org/equivalent-tranformations.html","srcName":"Engineering Statics: Open and Interactive, 4.6","opts":["זוג כוחות השווה למומנט של F סביב B","כלום","כוח שני F","כוח −F ב-A"]},{"type":"mc","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"⁦r × F⁩ ו-⁦F × r⁩ הם…","ok":1,"why":"המכפלה הווקטורית מחליפה סימן כשמחליפים את הסדר.","src":"https://engineeringstatics.org/cross-product-math.html","srcName":"Engineering Statics: Open and Interactive, 2.8","opts":["מאונכים זה לזה","שווים בגודלם והפוכים בכיוונם","שווים","שניהם אפס"]},{"type":"mc","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"דוחפים ידית דלת ב-⁦20 N⁩ במרחק ⁦0.8 m⁩ מהציר, בניצב לדלת. המומנט הוא…","ok":2,"why":"⁦20 × 0.8 = 16 N·m⁩","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1","opts":["⁦20.8 N·m⁩","⁦0 N·m⁩","⁦16 N·m⁩","⁦25 N·m⁩"]},{"type":"tf","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"דחיפת דלת ליד הציר שלה דורשת כוח גדול יותר לאותו מומנט.","ok":true,"why":"⁦M = F·d⁩: ‏d קטן יותר דורש F גדול יותר.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1"},{"type":"mc","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"⁦F = (0, 0, 100) N⁩ פועל ב-(2, 0, 0) m. ‏M<sub>O</sub> הוא…","ok":0,"why":"⁦M<sub>y</sub> = r<sub>z</sub>F<sub>x</sub> − r<sub>x</sub>F<sub>z</sub> = 0 − 2 × 100 = −200 N·m⁩","src":"https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html","srcName":"Engineering Statics: Open and Interactive, 4.4","opts":["⁦(0, −200, 0) N·m⁩","⁦(0, 200, 0) N·m⁩","⁦(200, 0, 0) N·m⁩","⁦(0, 0, 200) N·m⁩"]},{"type":"mc","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"מערכת כוחות המצטמצמת לכוח יחיד ולזוג כוחות המקביל לו נקראת…","ok":1,"why":"המערכת הכללית ביותר מצטמצמת לבורג כוחות: כוח ועוד זוג כוחות מקביל, כמו מברג.","src":"https://engineeringstatics.org/statically-equivalent-systems.html","srcName":"Engineering Statics: Open and Interactive, 4.7","opts":["גוף חופשי","בורג כוחות","זוג כוחות","שקול"]},{"type":"mc","topic":"מומנטים, זוגות כוחות ומערכות שקולות","q":"עומס רוח של ⁦400 kN⁩ על רכזת בגובה ⁦100 m⁩ נותן מומנט הפיכה של ⁦40 MN·m⁩. הכפלת גובה הרכזת באותו עומס נותנת…","ok":2,"why":"⁦M = F·d⁩ פרופורציונלי לגובה (ערכים לדוגמה).","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1","opts":["⁦160 MN·m⁩","⁦20 MN·m⁩","⁦80 MN·m⁩","⁦40 MN·m⁩"]}],"cards":[{"f":"מומנט","b":"⁦M<sub>O</sub> = r × F⁩; גודל Fd."},{"f":"וריניון","b":"מומנט של כוח ⁦=⁩ סכום המומנטים של רכיביו."},{"f":"מומנט סביב ציר","b":"⁦M<sub>a</sub> = û·(r × F)⁩."},{"f":"זוג כוחות","b":"כוחות שווים, מנוגדים ומקבילים; מומנט Fd בכל מקום."},{"f":"מערכת שקולה","b":"כוח אחד ועוד זוג אחד בכל נקודה."},{"f":"עומס מפולג","b":"שקול ⁦=⁩ שטח, הפועל במרכז הגאומטרי."},{"f":"מומנט ב-2D","b":"⁦M = F·d⁩, ‏d ניצב לקו הפעולה"},{"f":"מומנט לפי רכיבים","b":"⁦M<sub>O</sub> = xF<sub>y</sub> − yF<sub>x</sub>⁩"},{"f":"מומנט ב-3D","b":"⁦M<sub>O</sub> = r × F⁩"},{"f":"כלל יד ימין","b":"האצבעות מתכופפות עם הסיבוב; האגודל נותן את כיוון המומנט"},{"f":"זרוע","b":"המרחק הניצב מהנקודה לקו הכוח"},{"f":"עקרון ההעברה","b":"כוח יכול להחליק לאורך הקו שלו בלי לשנות את השפעתו החיצונית"},{"f":"מומנט של זוג כוחות","b":"⁦M = F·d⁩, זהה סביב כל נקודה"},{"f":"מערכת כוח–זוג","b":"כוח בנקודה חדשה ועוד זוג הכוחות ששומר על המומנט"},{"f":"מבחן מערכות שקולות","b":"אותו כוח שקול ואותו מומנט שקול סביב כל נקודה"},{"f":"מיקום השקול","b":"⁦x̄ = ΣF<sub>i</sub> x<sub>i</sub>/ΣF<sub>i</sub>⁩"},{"f":"בורג כוחות","b":"כוח וזוג כוחות לאורך אותו קו"},{"f":"דטרמיננטת המכפלה הווקטורית","b":"שורות: î ĵ k̂; ‏r<sub>x</sub> r<sub>y</sub> r<sub>z</sub>; ‏F<sub>x</sub> F<sub>y</sub> F<sub>z</sub>"},{"f":"מוסכמת סימן ב-2D","b":"נגד כיוון השעון חיובי (החוצה מהדף)"},{"f":"יחידות המומנט","b":"N·m ‏(או kN·m); לא ג׳אול, שהוא יחידת אנרגיה"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "הזזת כוח לאורך הקו שלו משנה את המומנט שלו סביב O על ידי…",
+      "opts": [
+        "איפוסו",
+        "כלום",
+        "היפוכו",
+        "הכפלתו"
+      ],
+      "ok": 1,
+      "why": "המרחק הניצב אינו משתנה.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "המומנט של זוג כוחות סביב נקודות שונות הוא…",
+      "opts": [
+        "אפס",
+        "שונה",
+        "לא מוגדר",
+        "אותו דבר"
+      ],
+      "ok": 3,
+      "why": "זוג כוחות הוא וקטור חופשי.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "לעומס אחיד w לאורך L יש שקול של…",
+      "opts": [
+        "wL ב-⁦L/2⁩",
+        "⁦wL²/2⁩",
+        "w",
+        "wL ב-L"
+      ],
+      "ok": 0,
+      "why": "השטח במרכז הגאומטרי.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "יחידת המומנט ב-SI היא…",
+      "opts": [
+        "N·m",
+        "N",
+        "⁦N/m⁩",
+        "Pa"
+      ],
+      "ok": 0,
+      "why": "כוח × מרחק.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "לכוח של ⁦50 N⁩ זרוע ניצבת של ⁦0.3 m⁩. מהו גודל המומנט שלו?",
+      "ok": 1,
+      "why": "⁦M = F·d = 50 × 0.3⁩",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "⁦50.3 N·m⁩",
+        "⁦15 N·m⁩",
+        "⁦166.7 N·m⁩",
+        "⁦0.006 N·m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "כוח של ⁦200 N⁩ פועל בקצה מפתח ברגים באורך ⁦1.5 m⁩, בזווית ⁦60°⁩ לידית. מהו גודל המומנט סביב הבורג?",
+      "ok": 0,
+      "why": "רק החלק הניצב מסובב: ⁦200 sin 60° × 1.5 = 259.8 N·m⁩",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "⁦259.8 N·m⁩",
+        "⁦300 N·m⁩",
+        "⁦173.2 N·m⁩",
+        "⁦150 N·m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "כוח של ⁦75 N⁩ פועל לאורך קו העובר דרך ⁦O⁩. מהו המומנט שלו סביב ⁦O⁩?",
+      "ok": 2,
+      "why": "המרחק הניצב מ-⁦O⁩ אל הקו הוא אפס.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "⁦75 N·m⁩",
+        "תלוי במרחק מ-⁦O⁩ לנקודת הפעולה",
+        "⁦0 N·m⁩",
+        "תלוי בזווית הכוח מציר ⁦x⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "שני כוחות של ⁦120 N⁩, מנוגדים ומקבילים, במרחק ⁦0.4 m⁩ זה מזה. מומנט הזוג הוא…",
+      "ok": 0,
+      "why": "⁦M = F·d = 120 × 0.4⁩",
+      "src": "https://engineeringstatics.org/Chapter_04-couples.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.5",
+      "opts": [
+        "⁦48 N·m⁩",
+        "⁦0 N·m⁩",
+        "⁦96 N·m⁩",
+        "⁦300 N·m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "כוח ⁦F = (10, 0, −5) N⁩ פועל במיקום ⁦r = (1, 2, 3) m⁩ ביחס ל-⁦O⁩. מהו גודל המומנט שלו סביב ⁦O⁩?",
+      "ok": 3,
+      "why": "⁦√(100 + 1,225 + 400) = √1,725 = 41.5 N·m⁩",
+      "src": "https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.4",
+      "opts": [
+        "⁦25 N·m⁩",
+        "⁦35 N·m⁩",
+        "⁦65 N·m⁩",
+        "⁦41.5 N·m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "משפט וריניון אומר שהמומנט של כוח שווה ל…",
+      "ok": 2,
+      "why": "פרקו את F לרכיבים וחברו את המומנטים שלהם; לרוב קל יותר ממציאת d.",
+      "src": "https://engineeringstatics.org/varignons-theorem.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.3",
+      "opts": [
+        "הכוח כפול אורכו",
+        "רק המומנט של הרכיב הגדול ביותר",
+        "סכום המומנטים של רכיביו",
+        "אפס לכל נקודה"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "עומסים כלפי מטה של ⁦10 kN⁩ ב-⁦x = 2 m⁩ ושל ⁦5 kN⁩ ב-⁦x = 4 m⁩ מוחלפים בכוח אחד. הוא פועל ב…",
+      "ok": 3,
+      "why": "⁦x̄ = (10 × 2 + 5 × 4)/15 = 40/15 = 2.67 m⁩",
+      "src": "https://engineeringstatics.org/statically-equivalent-systems.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.7",
+      "opts": [
+        "⁦x = 6 m⁩",
+        "⁦x = 3 m⁩",
+        "⁦x = 2 m⁩",
+        "⁦x = 2.67 m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "זוג כוחות מוזז למקום אחר על אותו גוף קשיח, ווקטור המומנט שלו אינו משתנה. מה קורה להשפעה החיצונית?",
+      "ok": 1,
+      "why": "לזוג כוחות שקול כוחות אפס ומומנט זהה סביב כל נקודת ייחוס.",
+      "src": "https://engineeringstatics.org/Chapter_04-couples.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.5",
+      "opts": [
+        "יש להוסיף מומנט חדש סביב הנקודה הישנה",
+        "לא הכוח השקול ולא המומנט השקול משתנים",
+        "המומנט השקול מתאפס",
+        "הכוח השקול מוכפל"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "כיוון המומנט ב-2D עבור M<sub>z</sub> חיובי (כלל יד ימין) הוא…",
+      "ok": 0,
+      "why": "כופפו את אצבעות יד ימין נגד כיוון השעון; האגודל מצביע החוצה מהדף ⁦(+z)⁩.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "נגד כיוון השעון, החוצה מהדף",
+        "עם כיוון השעון, לתוך הדף",
+        "לאורך הכוח",
+        "לאורך +x"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "כוח F בנקודה A מוזז לנקודה B. כדי לשמור על מערכת שקולה יש להוסיף…",
+      "ok": 1,
+      "why": "הזזת כוח מהקו שלו משנה את המומנט שלו, ולכן זוג כוחות משלים את ההפרש.",
+      "src": "https://engineeringstatics.org/equivalent-tranformations.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.6",
+      "opts": [
+        "כוח −F ב-A",
+        "זוג כוחות השווה למומנט של F סביב B",
+        "כוח שני F",
+        "כלום"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "⁦r × F⁩ ו-⁦F × r⁩ הם…",
+      "ok": 3,
+      "why": "המכפלה הווקטורית מחליפה סימן כשמחליפים את הסדר.",
+      "src": "https://engineeringstatics.org/cross-product-math.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.8",
+      "opts": [
+        "שווים",
+        "מאונכים זה לזה",
+        "שניהם אפס",
+        "שווים בגודלם והפוכים בכיוונם"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "דוחפים ידית דלת ב-⁦20 N⁩ במרחק ⁦0.8 m⁩ מהציר, בניצב לדלת. המומנט הוא…",
+      "ok": 3,
+      "why": "⁦20 × 0.8 = 16 N·m⁩",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "⁦0 N·m⁩",
+        "⁦25 N·m⁩",
+        "⁦20.8 N·m⁩",
+        "⁦16 N·m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "כוח מאונך לדלת יוצר מומנט קבוע סביב הציר. אם הזרוע שלו קטנה בחצי, איזה כוח נדרש?",
+      "ok": 2,
+      "why": "שמירה על ⁦M = Fd⁩ קבוע תוך חציית ⁦d⁩ מחייבת הכפלת ⁦F⁩.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "הכוח המקורי",
+        "פי ארבעה מהכוח המקורי",
+        "פי שניים מהכוח המקורי",
+        "חצי מהכוח המקורי"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "⁦F = (0, 0, 100) N⁩ פועל ב-(2, 0, 0) m. ‏M<sub>O</sub> הוא…",
+      "ok": 2,
+      "why": "⁦M<sub>y</sub> = r<sub>z</sub>F<sub>x</sub> − r<sub>x</sub>F<sub>z</sub> = 0 − 2 × 100 = −200 N·m⁩",
+      "src": "https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.4",
+      "opts": [
+        "⁦(0, 0, 200) N·m⁩",
+        "⁦(200, 0, 0) N·m⁩",
+        "⁦(0, −200, 0) N·m⁩",
+        "⁦(0, 200, 0) N·m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "מערכת כוחות המצטמצמת לכוח יחיד ולזוג כוחות המקביל לו נקראת…",
+      "ok": 1,
+      "why": "בורג־כוח (wrench) הוא כוח שקול שונה מאפס יחד עם זוג כוחות מקביל לו.",
+      "src": "https://engineeringstatics.org/statically-equivalent-systems.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.7",
+      "opts": [
+        "גוף חופשי",
+        "בורג כוחות",
+        "שקול",
+        "זוג כוחות"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "מומנטים, זוגות כוחות ומערכות שקולות",
+      "q": "עומס רוח של ⁦400 kN⁩ על רכזת בגובה ⁦100 m⁩ נותן מומנט הפיכה של ⁦40 MN·m⁩. הכפלת גובה הרכזת באותו עומס נותנת…",
+      "ok": 2,
+      "why": "⁦M = F·d⁩ פרופורציונלי לגובה (ערכים לדוגמה).",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "⁦160 MN·m⁩",
+        "⁦20 MN·m⁩",
+        "⁦80 MN·m⁩",
+        "⁦40 MN·m⁩"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "מומנט אפס סביב נקודה",
+      "b": "קורה כאשר קו הפעולה עובר דרך הנקודה או כאשר הכוח הוא אפס."
+    },
+    {
+      "f": "וריניון",
+      "b": "מומנט של כוח ⁦=⁩ סכום המומנטים של רכיביו."
+    },
+    {
+      "f": "מומנט אפס סביב ציר",
+      "b": "כל כוח שקו הפעולה שלו חותך את הציר או מקביל לו תורם מומנט צירי אפס."
+    },
+    {
+      "f": "שקול הכוחות של זוג כוחות",
+      "b": "לזוג כוחות כוח שקול אפס, ללא תלות במרחק בין שני כוחותיו."
+    },
+    {
+      "f": "מבחן שקילות מערכות בנקודה אחת",
+      "b": "משווים את שקול הכוחות ואת המומנט סביב נקודת ייחוס משותפת אחת כלשהי."
+    },
+    {
+      "f": "החלפה שקולה של כוח יחיד",
+      "b": "מעבירים את הכוח לנקודה החדשה ומוסיפים את המומנט המקורי שלו סביב אותה נקודה."
+    },
+    {
+      "f": "מומנט מישורי חיובי",
+      "b": "נגד כיוון השעון כאשר ⁦+z⁩ מצביע לעבר הצופה."
+    },
+    {
+      "f": "מומנט לפי רכיבים",
+      "b": "⁦M<sub>O</sub> = xF<sub>y</sub> − yF<sub>x</sub>⁩"
+    },
+    {
+      "f": "היפוך המומנט",
+      "b": "החלפת סדר הגורמים ב-⁦r × F⁩ הופכת את סימן וקטור המומנט."
+    },
+    {
+      "f": "כלל יד ימין",
+      "b": "האצבעות מתכופפות עם הסיבוב; האגודל נותן את כיוון המומנט"
+    },
+    {
+      "f": "זרוע",
+      "b": "המרחק הניצב מהנקודה לקו הכוח"
+    },
+    {
+      "f": "עקרון ההעברה",
+      "b": "כוח יכול להחליק לאורך הקו שלו בלי לשנות את השפעתו החיצונית"
+    },
+    {
+      "f": "מומנט של זוג כוחות",
+      "b": "⁦M = F·d⁩, זהה סביב כל נקודה"
+    },
+    {
+      "f": "מערכת כוח–זוג",
+      "b": "כוח בנקודה חדשה ועוד זוג הכוחות ששומר על המומנט"
+    },
+    {
+      "f": "זוג כוחות טהור אינו כוח יחיד",
+      "b": "לזוג כוחות שונה מאפס שקול כוחות אפס, בניגוד לכוח בודד שונה מאפס."
+    },
+    {
+      "f": "מיקום השקול",
+      "b": "⁦x̄ = ΣF<sub>i</sub> x<sub>i</sub>/ΣF<sub>i</sub>⁩"
+    },
+    {
+      "f": "בורג כוחות",
+      "b": "כוח וזוג כוחות לאורך אותו קו"
+    },
+    {
+      "f": "דטרמיננטת המכפלה הווקטורית",
+      "b": "שורות: î ĵ k̂; ‏r<sub>x</sub> r<sub>y</sub> r<sub>z</sub>; ‏F<sub>x</sub> F<sub>y</sub> F<sub>z</sub>"
+    },
+    {
+      "f": "מוסכמת סימן ב-2D",
+      "b": "נגד כיוון השעון חיובי (החוצה מהדף)"
+    },
+    {
+      "f": "יחידות המומנט",
+      "b": "N·m ‏(או kN·m); לא ג׳אול, שהוא יחידת אנרגיה"
+    }
+  ]
+}

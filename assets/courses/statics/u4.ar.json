@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"اتزان الجسم الجاسئ في 2D","q":"ركيزة الأسطوانة توفر…","opts":["قوة واحدة","قوتين","قوة ومزدوجة","لا شيء"],"ok":0,"why":"عمودية على سطح التدحرج.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"اتزان الجسم الجاسئ في 2D","q":"كم رد فعل يوفره التثبيت الكامل في 2D؟","opts":["1","2","3","6"],"ok":2,"why":"قوتان ومزدوجة.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"اتزان الجسم الجاسئ في 2D","q":"قوى العنصر ثنائي القوى تؤثر…","opts":["في أي اتجاه","على امتداد الخط الواصل بين النقطتين","عموديًا على العنصر","كمزدوجة"],"ok":1,"why":"وإلا لما توازنت العزوم.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"اتزان الجسم الجاسئ في 2D","q":"كم معادلة مستقلة يعطيها جسم جاسئ في 2D؟","opts":["2","3","4","6"],"ok":1,"why":"قوتان وعزم واحد.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"اتزان الجسم الجاسئ في 2D","q":"كابولي طوله ⁦3 m⁩ يحمل ⁦4 kN⁩ عند طرفه و⁦2 kN/m⁩ على طوله. رد الفعل الرأسي للجدار يساوي…","ok":0,"why":"⁦4 + 2 × 3 = 10 kN⁩","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["⁦10 kN⁩","⁦6 kN⁩","⁦4 kN⁩","⁦12 kN⁩"]},{"type":"mc","topic":"اتزان الجسم الجاسئ في 2D","q":"…وعزم الجدار يساوي…","ok":1,"why":"⁦4 × 3 + (2 × 3) × 1.5 = 12 + 9 = 21 kN·m⁩","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["⁦9 kN·m⁩","⁦21 kN·m⁩","⁦12 kN·m⁩","⁦30 kN·m⁩"]},{"type":"mc","topic":"اتزان الجسم الجاسئ في 2D","q":"المسند المفصلي يقدّم…","ok":2,"why":"يمنع الحركة في الاتجاهين لكنه يسمح للجسم بالدوران.","src":"https://engineeringstatics.org/Chapter_05-free-body-diagrams.html","srcName":"Engineering Statics: Open and Interactive, 5.2","opts":["قوتين ومزدوجة","مزدوجة فقط","مركّبتي قوة","قوة واحدة"]},{"type":"tf","topic":"اتزان الجسم الجاسئ في 2D","q":"يكون الجسم متزنًا في 2D إذا كان ⁦ΣF<sub>x</sub> = 0⁩ و⁦ΣF<sub>y</sub> = 0⁩، مهما كانت العزوم.","ok":false,"why":"يحتاج أيضًا إلى ⁦ΣM = 0⁩، وإلا بدأ بالدوران.","src":"https://engineeringstatics.org/Chapter_05-equations-of-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.3"},{"type":"mc","topic":"اتزان الجسم الجاسئ في 2D","q":"ذراع رافعة طوله ⁦3 m⁩، مثبت بمفصل في جدار، يحمل ⁦2 kN⁩ عند طرفه بواسطة كابل يصنع ⁦40°⁩ مع الذراع، مثبت أيضًا عند الطرف. شد الكابل يساوي…","ok":0,"why":"ΣM حول المفصل: ⁦T sin 40° × 3 = 2 × 3⁩، إذن ⁦T = 2/0.643 = 3.11 kN⁩","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["⁦3.11 kN⁩","⁦2.00 kN⁩","⁦2.61 kN⁩","⁦4.67 kN⁩"]},{"type":"mc","topic":"اتزان الجسم الجاسئ في 2D","q":"…ورد الفعل الأفقي للمفصل يساوي…","ok":1,"why":"⁦A<sub>x</sub> = T cos 40° = 3.11 × 0.766 = 2.38 kN⁩","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["⁦2.00 kN⁩","⁦2.38 kN⁩","⁦3.11 kN⁩","⁦0 kN⁩"]},{"type":"mc","topic":"اتزان الجسم الجاسئ في 2D","q":"العتبة المحمولة على مفصل ومسند أسطواني تكون…","ok":2,"why":"ثلاثة ردود أفعال، وثلاث معادلات.","src":"https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html","srcName":"Engineering Statics: Open and Interactive, 5.6","opts":["آلية متحركة","غير مستقرة مهما كان الحمل","محددة استاتيكيًّا (ثلاثة ردود أفعال)","غير محددة"]},{"type":"tf","topic":"اتزان الجسم الجاسئ في 2D","q":"إذا أثرت في عضو قوى عند نقطتين فقط بلا مزدوجات، فإن هذه القوى تؤثر على امتداد الخط الواصل بين النقطتين.","ok":true,"why":"عضو ثنائي القوة: قوتان متساويتان ومتعاكستان وعلى خط واحد.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"اتزان الجسم الجاسئ في 2D","q":"حمل مقداره ⁦10 kN⁩ على بعد ⁦4 m⁩ من A على عتبة بسيطة طولها ⁦5 m⁩. ‏R<sub>A</sub> يساوي…","ok":0,"why":"⁦R<sub>B</sub> = 10 × 4/5 = 8 kN; R<sub>A</sub> = 10 − 8 = 2 kN⁩","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["⁦2 kN⁩","⁦8 kN⁩","⁦5 kN⁩","⁦10 kN⁩"]},{"type":"mc","topic":"اتزان الجسم الجاسئ في 2D","q":"أفضل نقطة لمعادلة العزوم الأولى عادةً هي…","ok":1,"why":"المجاهيل المارة بتلك النقطة تختفي من المعادلة.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["أي نقطة عشوائيًّا","حيث تؤثر أكثر القوى المجهولة","منتصف العتبة","حيث يؤثر أكبر حمل"]},{"type":"tf","topic":"اتزان الجسم الجاسئ في 2D","q":"رد الفعل السالب في إجابتك يعني أن المسألة خاطئة.","ok":false,"why":"يعني أن رد الفعل يشير عكس الاتجاه الذي رسمته.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4"},{"type":"mc","topic":"اتزان الجسم الجاسئ في 2D","q":"عتبة منتظمة طولها ⁦4 m⁩ تزن ⁦800 N⁩. في مخطط الجسم الحر يؤثر وزنها…","ok":3,"why":"وزن الجسم المنتظم يؤثر عند مركز ثقله.","src":"https://engineeringstatics.org/Chapter_05-free-body-diagrams.html","srcName":"Engineering Statics: Open and Interactive, 5.2","opts":["عند كل طرف، ⁦400 N⁩","عند المساند","موزعًا كمزدوجة","عند منتصفها، على بعد ⁦2 m⁩ من كل طرف"]},{"type":"mc","topic":"اتزان الجسم الجاسئ في 2D","q":"المسند المثبّت في 2D يقدّم…","ok":0,"why":"يمنع الانتقال في الاتجاهين والدوران.","src":"https://engineeringstatics.org/Chapter_05-free-body-diagrams.html","srcName":"Engineering Statics: Open and Interactive, 5.2","opts":["قوتين ومزدوجة","قوة واحدة","قوتين فقط","مزدوجة فقط"]},{"type":"mc","topic":"اتزان الجسم الجاسئ في 2D","q":"ترتكز عتبة على مسندين أسطوانيين فقط، كلاهما رأسي، مع حمل مائل. إنها…","ok":1,"why":"تقييد غير سليم: لا يوجد رد فعل يوازن قوة أفقية.","src":"https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html","srcName":"Engineering Statics: Open and Interactive, 5.6","opts":["تنقلب لكنها لا تنزلق","تنزلق: لا شيء يقاوم الجزء الأفقي من الحمل","تكون متزنة","تكون غير محددة"]},{"type":"mc","topic":"اتزان الجسم الجاسئ في 2D","q":"عربة يد حملها ⁦600 N⁩ على بعد ⁦0.5 m⁩ خلف محور العجلة؛ والمقبضان على بعد ⁦1.5 m⁩ خلف المحور. قوة الرفع تساوي…","ok":2,"why":"العزوم حول المحور: ⁦F × 1.5 = 600 × 0.5⁩","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["⁦1,800 N⁩","⁦300 N⁩","⁦200 N⁩","⁦600 N⁩"]},{"type":"mc","topic":"اتزان الجسم الجاسئ في 2D","q":"الجسم ثلاثي القوى المتزن تكون قواه الثلاث…","ok":3,"why":"إذا تقاطع خطان، فيجب أن يمر الثالث بتلك النقطة أيضًا، وإلا أحدث عزمًا عندها.","src":"https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.4","opts":["كلها متساوية","كلها متعامدة","بلا عزم حول أي نقطة فقط إذا كانت متساوية","تلتقي في نقطة واحدة، أو كلها متوازية"]}],"cards":[{"f":"الأسطوانة","b":"رد فعل واحد عمودي على السطح."},{"f":"Pin","b":"ردّا فعل من القوى."},{"f":"التثبيت الكامل","b":"قوتان ومزدوجة ⁦(2D)⁩."},{"f":"العنصر ثنائي القوى","b":"قوتان متساويتان ومتعاكستان على امتداد الخط بين طرفيه."},{"f":"غير محدد استاتيكيًا","b":"مجاهيل أكثر من معادلات الاتزان."},{"f":"التقييد غير السليم","b":"ردود أفعال كلها متوازية أو متلاقية."},{"f":"معادلات الجسم الجاسئ في 2D","b":"⁦ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0, ΣM = 0⁩"},{"f":"رد فعل المسند الأسطواني","b":"قوة واحدة، عمودية على السطح"},{"f":"رد فعل المفصل","b":"مركّبتا قوة؛ حرّ الدوران"},{"f":"المسند المثبّت ⁦(2D)⁩","b":"مركّبتا قوة ومزدوجة"},{"f":"كابل أو وصلة","b":"قوة واحدة على امتداد الكابل أو الوصلة"},{"f":"التلامس مع سطح أملس","b":"قوة واحدة، عمودية على السطح"},{"f":"الوزن في مخطط الجسم الحر","b":"قوة واحدة عند مركز الثقل"},{"f":"العضو ثنائي القوة: اتجاه القوة","b":"قوتان متساويتان ومتعاكستان وعلى امتداد الخط بين النقطتين"},{"f":"العضو ثلاثي القوى","b":"تلتقي القوى الثلاث في نقطة أو تكون متوازية"},{"f":"رد فعل العتبة البسيطة","b":"⁦R<sub>B</sub> = Pa/L⁩"},{"f":"اختيار نقطة العزوم","b":"حيث تلتقي أكثر المجاهيل"},{"f":"معادلة التحقق","b":"يجب أن يكون مجموع العزوم حول نقطة ثانية صفرًا"},{"f":"محدد استاتيكيًّا ⁦(2D)⁩","b":"ثلاثة ردود أفعال مستقلة، موضوعة بشكل سليم"},{"f":"رد فعل سالب","b":"يؤثر عكس اتجاه رسمك"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "ركيزة الأسطوانة توفر…",
+      "opts": [
+        "قوة ومزدوجة",
+        "لا شيء",
+        "قوتين",
+        "قوة واحدة"
+      ],
+      "ok": 3,
+      "why": "عمودية على سطح التدحرج.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "كم مركّبة رد فعل مستقلة يمكن أن توفرها ركيزة تثبيت كامل مثالية في نموذج ثنائي الأبعاد؟",
+      "opts": [
+        "3",
+        "2",
+        "6",
+        "1"
+      ],
+      "ok": 0,
+      "why": "قوتان ومزدوجة.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "قوى العنصر ثنائي القوى تؤثر…",
+      "opts": [
+        "كمزدوجة",
+        "عموديًا على العنصر",
+        "على امتداد الخط الواصل بين النقطتين",
+        "في أي اتجاه"
+      ],
+      "ok": 2,
+      "why": "وإلا لما توازنت العزوم.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "كم معادلة مستقلة يعطيها جسم جاسئ في 2D؟",
+      "opts": [
+        "4",
+        "2",
+        "6",
+        "3"
+      ],
+      "ok": 3,
+      "why": "قوتان وعزم واحد.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4"
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "كابولي طوله ⁦3 m⁩ يحمل ⁦4 kN⁩ عند طرفه و⁦2 kN/m⁩ على طوله. رد الفعل الرأسي للجدار يساوي…",
+      "ok": 2,
+      "why": "⁦4 + 2 × 3 = 10 kN⁩",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "⁦6 kN⁩",
+        "⁦4 kN⁩",
+        "⁦10 kN⁩",
+        "⁦12 kN⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "عتبة كابولية طولها ⁦3 m⁩ تحمل ⁦4 kN⁩ إلى الأسفل عند طرفها وحملًا منتظمًا ⁦2 kN/m⁩ إلى الأسفل على طولها كله. ما مقدار عزم رد فعل الجدار؟",
+      "ok": 0,
+      "why": "⁦4 × 3 + (2 × 3) × 1.5 = 12 + 9 = 21 kN·m⁩",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "⁦21 kN·m⁩",
+        "⁦30 kN·m⁩",
+        "⁦9 kN·m⁩",
+        "⁦12 kN·m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "المسند المفصلي يقدّم…",
+      "ok": 1,
+      "why": "يمنع الحركة في الاتجاهين لكنه يسمح للجسم بالدوران.",
+      "src": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.2",
+      "opts": [
+        "مزدوجة فقط",
+        "مركّبتي قوة",
+        "قوة واحدة",
+        "قوتين ومزدوجة"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "جسم جاسئ مستوٍ محصلة القوى عليه صفر لكن العزم المحصل غير صفري. أيّ العبارات صحيحة؟",
+      "ok": 2,
+      "why": "اتزان الجسم الجاسئ المستوي يتطلب أن ينعدم مجموع العزوم أيضًا.",
+      "src": "https://engineeringstatics.org/Chapter_05-equations-of-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.3",
+      "opts": [
+        "يكون في اتزان إذا كان العزم مع عقارب الساعة",
+        "يكون في اتزان كلما انعدم مجموعا القوى",
+        "ليس في حالة اتزان",
+        "يكون في اتزان إذا أُخذ العزم حول ركيزة مفصلية"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "ذراع أفقية طولها ⁦3 m⁩ موصولة بالجدار بركيزة مفصلية. يؤثر حمل رأسي ⁦2 kN⁩ إلى الأسفل عند طرفها، وكابل عند الطرف يشدّ بزاوية ⁦40°⁩ فوق الذراع نحو الجدار. أهمل وزن الذراع. أوجد الشد في الكابل.",
+      "ok": 2,
+      "why": "ΣM حول المفصل: ⁦T sin 40° × 3 = 2 × 3⁩، إذن ⁦T = 2/0.643 = 3.11 kN⁩",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "⁦2.61 kN⁩",
+        "⁦2.00 kN⁩",
+        "⁦3.11 kN⁩",
+        "⁦4.67 kN⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "ذراع أفقية تحمل حملًا ⁦2 kN⁩ إلى الأسفل عند طرفها. القوة الأخرى الوحيدة عند الطرف كابل يشدّ إلى الأعلى نحو الجدار بزاوية ⁦40°⁩ مع الذراع. أهمل وزن الذراع. ما مقدار رد الفعل الأفقي للركيزة المفصلية في الجدار؟",
+      "ok": 1,
+      "why": "⁦A<sub>x</sub> = T cos 40° = 3.11 × 0.766 = 2.38 kN⁩",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "⁦3.11 kN⁩",
+        "⁦2.38 kN⁩",
+        "⁦2.00 kN⁩",
+        "⁦0 kN⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "عتبة أفقية تمتد بين ركيزة مفصلية مثالية وركيزة أسطوانية تعطي رد فعل رأسيًا عند نقطة مختلفة. تحت الأحمال المستوية، تجعل ردود الأفعال هذا الترتيب للركائز…",
+      "ok": 3,
+      "why": "ثلاثة ردود أفعال، وثلاث معادلات.",
+      "src": "https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.6",
+      "opts": [
+        "آلية متحركة",
+        "غير محددة",
+        "غير مستقرة مهما كان الحمل",
+        "محددة استاتيكيًّا (ثلاثة ردود أفعال)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "كيف تؤثر القوتان الطرفيتان على عنصر ثنائي القوى مستقيم في حالة اتزان؟",
+      "ok": 1,
+      "why": "توازن القوى يتطلب قوتين متساويتين ومتعاكستين، وتوازن العزوم يتطلب خط تأثير مشتركًا واحدًا.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "عموديتان على العنصر وبمقدارين مختلفين",
+        "متساويتان ومتعاكستان وعلى امتداد الخط الواصل بين الطرفين",
+        "متساويتان ومتعاكستان لكن على خطين متوازيين منفصلين",
+        "متساويتان ومتوازيتان وفي الاتجاه نفسه"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "حمل مقداره ⁦10 kN⁩ على بعد ⁦4 m⁩ من A على عتبة بسيطة طولها ⁦5 m⁩. ‏R<sub>A</sub> يساوي…",
+      "ok": 0,
+      "why": "⁦R<sub>B</sub> = 10 × 4/5 = 8 kN; R<sub>A</sub> = 10 − 8 = 2 kN⁩",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "⁦2 kN⁩",
+        "⁦10 kN⁩",
+        "⁦5 kN⁩",
+        "⁦8 kN⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "أفضل نقطة لمعادلة العزوم الأولى عادةً هي…",
+      "ok": 1,
+      "why": "المجاهيل المارة بتلك النقطة تختفي من المعادلة.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "منتصف العتبة",
+        "حيث تؤثر أكثر القوى المجهولة",
+        "حيث يؤثر أكبر حمل",
+        "أي نقطة عشوائيًّا"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "رد فعل ركيزة مفصلية ثنائي الاتجاه افتُرض أنه يتجه إلى اليمين، فكانت نتيجة الحل ⁦−2 kN⁩. كيف يُذكر؟",
+      "ok": 0,
+      "why": "الإشارة السالبة تعكس الاتجاه المفترض؛ ولا تغيّر المحور المحدد.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "⁦2 kN⁩ إلى اليسار",
+        "⁦2 kN⁩ إلى الأعلى",
+        "⁦2 kN⁩ إلى اليمين",
+        "صفر لأن ردود الأفعال لا يمكن أن تكون سالبة"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "عتبة منتظمة طولها ⁦4 m⁩ تزن ⁦800 N⁩. في مخطط الجسم الحر يؤثر وزنها…",
+      "ok": 3,
+      "why": "وزن الجسم المنتظم يؤثر عند مركز ثقله.",
+      "src": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.2",
+      "opts": [
+        "عند المساند",
+        "عند كل طرف، ⁦400 N⁩",
+        "موزعًا كمزدوجة",
+        "عند منتصفها، على بعد ⁦2 m⁩ من كل طرف"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "المسند المثبّت في 2D يقدّم…",
+      "ok": 1,
+      "why": "يمنع الانتقال في الاتجاهين والدوران.",
+      "src": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.2",
+      "opts": [
+        "قوتين فقط",
+        "قوتين ومزدوجة",
+        "قوة واحدة",
+        "مزدوجة فقط"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "عتبة على ركيزتين أسطوانيتين عديمتي الاحتكاك يمكنها أن تتحرك أفقيًا. لحمل مطبَّق مركّبة أفقية محصلة غير صفرية. ماذا تعني القوة الأفقية غير المتوازنة؟",
+      "ok": 0,
+      "why": "تقييد غير سليم: لا يوجد رد فعل يوازن قوة أفقية.",
+      "src": "https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.6",
+      "opts": [
+        "تنزلق: لا شيء يقاوم الجزء الأفقي من الحمل",
+        "تكون غير محددة",
+        "تنقلب لكنها لا تنزلق",
+        "تكون متزنة"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "عربة يد خفيفة تحمل حملًا ⁦600 N⁩ يؤثر على بعد ⁦0.5 m⁩ أفقيًا خلف المحور. والمقبضان على بعد ⁦1.5 m⁩ أفقيًا خلفه. ما قوة الرفع الرأسية المحصلة عند المقبضين التي توازن الحمل؟",
+      "ok": 2,
+      "why": "العزوم حول المحور: ⁦F × 1.5 = 600 × 0.5⁩",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "⁦1,800 N⁩",
+        "⁦600 N⁩",
+        "⁦200 N⁩",
+        "⁦300 N⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "اتزان الجسم الجاسئ في 2D",
+      "q": "الجسم ثلاثي القوى المتزن تكون قواه الثلاث…",
+      "ok": 3,
+      "why": "إذا تقاطع خطان، فيجب أن يمر الثالث بتلك النقطة أيضًا، وإلا أحدث عزمًا عندها.",
+      "src": "https://engineeringstatics.org/Chapter_05-2d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.4",
+      "opts": [
+        "كلها متساوية",
+        "بلا عزم حول أي نقطة فقط إذا كانت متساوية",
+        "كلها متعامدة",
+        "تلتقي في نقطة واحدة، أو كلها متوازية"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "ركيزة أسطوانية على سطح مائل",
+      "b": "رد فعلها عمودي على السطح المائل، وليس رأسيًا بالضرورة."
+    },
+    {
+      "f": "العزم حول ركيزة مفصلية",
+      "b": "مركّبتا قوة المفصل تمران بالمفصل، فلا تسهمان بأي عزم حوله."
+    },
+    {
+      "f": "الدوران عند الطرف المثبت",
+      "b": "يستطيع المشبك منع الدوران بتوفير مزدوجة رد فعل."
+    },
+    {
+      "f": "العنصر ثنائي القوى: كيف تتعرف عليه",
+      "b": "تحقق من أنه لا تؤثر إلا محصلتا قوى اثنتان ولا توجد مزدوجة مطبَّقة قبل افتراض الفعل المحوري."
+    },
+    {
+      "f": "رد فعل مستوٍ زائد",
+      "b": "رد فعل لا يمكن تحديد قيمته من الاتزان المستوي وحده."
+    },
+    {
+      "f": "التقييد غير السليم",
+      "b": "ردود أفعال كلها متوازية أو متلاقية."
+    },
+    {
+      "f": "معادلات الجسم الجاسئ في 2D",
+      "b": "⁦ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0, ΣM = 0⁩"
+    },
+    {
+      "f": "رد فعل المسند الأسطواني",
+      "b": "قوة واحدة، عمودية على السطح"
+    },
+    {
+      "f": "رد فعل المفصل",
+      "b": "مركّبتا قوة؛ حرّ الدوران"
+    },
+    {
+      "f": "المسند المثبّت ⁦(2D)⁩",
+      "b": "مركّبتا قوة ومزدوجة"
+    },
+    {
+      "f": "افتراض اتجاه قوة الركيزة",
+      "b": "النتيجة ذات الإشارة قد تعكس رد فعل ثنائي الاتجاه مفترضًا؛ أما التلامس الأحادي الاتجاه فلا يمكنه أن يشدّ."
+    },
+    {
+      "f": "التلامس مع سطح أملس",
+      "b": "قوة واحدة، عمودية على السطح"
+    },
+    {
+      "f": "الوزن في مخطط الجسم الحر",
+      "b": "قوة واحدة عند مركز الثقل"
+    },
+    {
+      "f": "العضو ثنائي القوة: اتجاه القوة",
+      "b": "قوتان متساويتان ومتعاكستان وعلى امتداد الخط بين النقطتين"
+    },
+    {
+      "f": "العضو ثلاثي القوى",
+      "b": "تلتقي القوى الثلاث في نقطة أو تكون متوازية"
+    },
+    {
+      "f": "التحقق بالعزوم حول الركيزة الأخرى",
+      "b": "بعد حلّ ردود الأفعال بالعزوم حول ركيزة، وازن العزوم حول الأخرى تحققًا حسابيًا مستقلًا."
+    },
+    {
+      "f": "اختيار نقطة العزوم",
+      "b": "حيث تلتقي أكثر المجاهيل"
+    },
+    {
+      "f": "التحديد الاستاتيكي مقابل الاستقرار",
+      "b": "عدّ ثلاث مركّبات رد فعل مستوية لا يكفي إذا كان ترتيبها يسمح بحركة الجسم الجاسئ."
+    },
+    {
+      "f": "محدد استاتيكيًّا ⁦(2D)⁩",
+      "b": "ثلاثة ردود أفعال مستقلة، موضوعة بشكل سليم"
+    },
+    {
+      "f": "رد فعل سالب",
+      "b": "يؤثر عكس اتجاه رسمك"
+    }
+  ]
+}

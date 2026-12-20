@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"חיכוך","q":"גוש נשאר על מדרון אם…","opts":["⁦tan θ ≤ μ<sub>s</sub>⁩","⁦sin θ ≤ μ<sub>s</sub>⁩","⁦θ < 45°⁩","⁦N > W⁩"],"ok":0,"why":"השוו את mg sin θ ל-μ<sub>s</sub> mg cos θ.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"חיכוך","q":"לפני החלקה, החיכוך הסטטי הוא…","opts":["תמיד μ<sub>s</sub>N","מה שהאיזון דורש, עד μ<sub>s</sub>N","אפס","μ<sub>k</sub>N"],"ok":1,"why":"הוא מסתגל.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"חיכוך","q":"הוספת ליפוף חבל סביב עמוד מכפילה את יחס האחיזה ב…","opts":["μ","2π","⁦e^{2πμ}⁩","1"],"ok":2,"why":"אקספוננציאלי ב-β.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"חיכוך","q":"ארגז גבוה וצר שנדחף גבוה נוטה…","opts":["להחליק קודם","להתהפך קודם","לא לזוז לעולם","float"],"ok":1,"why":"בסיס קטן, דחיפה גבוהה.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"חיכוך","q":"זווית המנוחה עבור ⁦μ<sub>s</sub> = 0.6⁩ היא…","ok":2,"why":"⁦tan⁻¹ 0.6 = 31.0°⁩","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["⁦53.1°⁩","⁦0.6°⁩","⁦31.0°⁩","⁦36.9°⁩"]},{"type":"mc","topic":"חיכוך","q":"לארגז של ⁦500 N⁩ על רצפה ישרה ⁦μ<sub>s</sub> = 0.4⁩. הדחיפה האופקית שבקושי מתחילה להזיז אותו היא…","ok":3,"why":"⁦μ<sub>s</sub>N = 0.4 × 500⁩","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["⁦500 N⁩","⁦1,250 N⁩","⁦20 N⁩","⁦200 N⁩"]},{"type":"mc","topic":"חיכוך","q":"קופסה של ⁦50 kg⁩ מחליקה על רצפה עם ⁦μ<sub>k</sub> = 0.3⁩. כוח החיכוך הוא…","ok":0,"why":"⁦μ<sub>k</sub> mg = 0.3 × 50 × 9.81 = 147 N⁩","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["⁦147 N⁩","⁦15 N⁩","⁦490 N⁩","⁦167 N⁩"]},{"type":"tf","topic":"חיכוך","q":"חיכוך סטטי תמיד שווה ל-μ<sub>s</sub>N.","ok":false,"why":"μ<sub>s</sub>N הוא רק הערך הגדול ביותר האפשרי שלו, שמושג כשההחלקה עומדת להתחיל.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"חיכוך","q":"חבל כרוך חצי סיבוב (β ⁦=⁩ π) סביב עמוד עם ⁦μ = 0.3⁩. יחס האחיזה ⁦T₂/T₁⁩ הוא בערך…","ok":2,"why":"⁦e^(0.3π) = e^0.942 = 2.57⁩","src":"https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.5","opts":["⁦0.94⁩","⁦9.4⁩","⁦2.57⁩","⁦1.3⁩"]},{"type":"mc","topic":"חיכוך","q":"משיכה של ⁦100 N⁩ מחזיקה עומס דרך סיבוב שלם ⁦(β = 2π)⁩ של חבל עם ⁦μ = 0.25⁩. העומס הגדול ביותר שהיא יכולה להחזיק הוא בערך…","ok":3,"why":"⁦100 × e^(0.25 × 2π) = 100 × e^1.571 = 481 N⁩","src":"https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.5","opts":["⁦157 N⁩","⁦250 N⁩","⁦125 N⁩","⁦481 N⁩"]},{"type":"tf","topic":"חיכוך","q":"ברוב המשטחים היבשים, μ<sub>k</sub> קטן מעט מ-μ<sub>s</sub>.","ok":true,"why":"בדרך כלל נדרש כוח גדול יותר כדי להתחיל להחליק מאשר כדי להמשיך להחליק.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1"},{"type":"mc","topic":"חיכוך","q":"גוש על מדרון נשאר במקומו כאשר…","ok":1,"why":"המשיכה במורד המדרון ⁦W sin θ ≤ μ<sub>s</sub>W cos θ⁩","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["⁦cos θ ≤ μ<sub>s</sub>⁩","⁦tan θ ≤ μ<sub>s</sub>⁩","⁦tan θ > μ<sub>s</sub>⁩","⁦sin θ = μ<sub>k</sub>⁩"]},{"type":"mc","topic":"חיכוך","q":"קופסה ברוחב ⁦0.6 m⁩ ובגובה ⁦1.2 m⁩ ‏⁦(μ<sub>s</sub> = 0.5)⁩ נדחפת בשפה העליונה. היא…","ok":2,"why":"מתהפכת כש-⁦P × 1.2 = W × 0.3⁩, ולכן ⁦P = 0.25W⁩; מחליקה ב-⁦0.5W⁩","src":"https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html","srcName":"Engineering Statics: Open and Interactive, 9.2","opts":["עושה את שניהם בבת אחת","לעולם אינה זזה","מתהפכת קודם: ⁦0.25W⁩ להתהפכות, ⁦0.5W⁩ להחלקה","מחליקה קודם"]},{"type":"tf","topic":"חיכוך","q":"דחיפת קופסה גבוהה נמוך יותר מגדילה את הסיכוי שתחליק ולא תתהפך.","ok":true,"why":"לדחיפה נמוכה יותר מומנט קטן יותר סביב השפה הקדמית.","src":"https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html","srcName":"Engineering Statics: Open and Interactive, 9.2"},{"type":"mc","topic":"חיכוך","q":"החיכוך על גוף פועל…","ok":0,"why":"הכוח הנורמלי ניצב; החיכוך משיק למשטח.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["לאורך משטח המגע, מנוגד לתנועה (העומדת להתחיל)","בניצב למשטח","תמיד כלפי מטה","לאורך הכוח המופעל"]},{"type":"mc","topic":"חיכוך","q":"לטריז הננעץ מתחת לעומס, החיכוך פועל על…","ok":1,"why":"שרטטו תרשים גוף חופשי לכל חלק עם חיכוך בכל מגע.","src":"https://engineeringstatics.org/Chapter_09-block-and-wedge-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.3","opts":["הפטיש בלבד","כל משטח מחליק, כל אחד מנוגד לתנועה היחסית שלו","המשטח העליון בלבד","שום משטח"]},{"type":"mc","topic":"חיכוך","q":"כוח החיכוך אינו תלוי (במודל הפשוט של חיכוך יבש) ב…","ok":2,"why":"חיכוך קולון: F תלוי ב-N וב-μ, לא בשטח.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["החומרים","אם הוא מחליק","גודל שטח המגע","הכוח הנורמלי"]},{"type":"mc","topic":"חיכוך","q":"ארגז של ⁦200 N⁩ על רמפה בזווית ⁦20°⁩ ‏⁦(μ<sub>s</sub> = 0.3)⁩ נעזב לנפשו. הוא…","ok":3,"why":"⁦tan 20° = 0.364 > μ<sub>s</sub> = 0.3⁩, ולכן החיכוך לא יכול להחזיק אותו: הוא מחליק.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["נשאר במקומו","מתהפך","נע במעלה הרמפה","מחליק: ⁦tan 20° = 0.364⁩ גדול מ-⁦μ<sub>s</sub> = 0.3⁩"]},{"type":"tf","topic":"חיכוך","q":"הנעת רצועה מחליקה קודם על הגלגלת הקטנה.","ok":true,"why":"זווית הליפוף β הקטנה יותר נותנת ⁦e^(μβ)⁩ קטן יותר.","src":"https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.5"},{"type":"mc","topic":"חיכוך","q":"מיסבי התפשטות בגשרים ומסילות במכונות מתוכננים עם μ נמוך בעיקר כדי…","ok":1,"why":"חיכוך נמוך מאפשר לגשר להתפשט ולהתכווץ עם הטמפרטורה בלי לדחוף את הסמכים שלו.","src":"https://engineeringstatics.org/Chapter_09-dry-friction.html","srcName":"Engineering Statics: Open and Interactive, 9.1","opts":["להגדיל את הכוח הנורמלי","לאפשר לחלקים לזוז בלי כוחות גדולים","להגדיל את הפסדי החיכוך","להחזיק את החלקים במקומם"]}],"cards":[{"f":"חיכוך סטטי","b":"⁦F ≤ μ<sub>s</sub>N⁩."},{"f":"חיכוך קינטי","b":"⁦F ≈ μ<sub>k</sub>N⁩, לרוב מעט קטן יותר."},{"f":"זווית מנוחה","b":"⁦tan θ = μ<sub>s</sub>⁩."},{"f":"בדיקת התהפכות","b":"השוו מומנטים סביב קצה ההתהפכות."},{"f":"משוואת הכננת","b":"⁦T₂/T₁ = e^{μβ}⁩."},{"f":"תנועה עומדת להתרחש","b":"חיכוך בערכו המרבי, המתנגד לתנועה שעומדת לקרות."},{"f":"גבול החיכוך הסטטי","b":"⁦F ≤ μ<sub>s</sub>N⁩"},{"f":"כוח חיכוך קינטי","b":"⁦F = μ<sub>k</sub>N⁩"},{"f":"תנועה עומדת להתחיל: ערך החיכוך","b":"החיכוך הסטטי בשיאו: ⁦F = μ<sub>s</sub>N⁩"},{"f":"נוסחת זווית המנוחה","b":"⁦tan φ = μ<sub>s</sub>⁩"},{"f":"כיוון החיכוך","b":"לאורך המשטח, מנוגד לתנועה שהייתה מתרחשת"},{"f":"בדיקת ההנחה שאין החלקה","b":"ה-F שמצאתם חייב להיות ⁦≤ μ<sub>s</sub>N⁩"},{"f":"החלקה או התהפכות","b":"חשבו את שניהם; הדחיפה הקטנה יותר קובעת"},{"f":"משוואת הכננת (רצועה)","b":"⁦T₂/T₁ = e^(μβ)⁩, ‏β ברדיאנים"},{"f":"סיבוב שלם","b":"⁦β = 2π rad⁩"},{"f":"טריז","b":"חיכוך על כל פאה מחליקה; שרטטו כל חלק בנפרד"},{"f":"מודל החיכוך של קולון","b":"בלתי תלוי בשטח המגע ובמהירות"},{"f":"בעיות סולם","b":"חיכוך ברצפה; קיר חלק נותן רק כוח נורמלי"},{"f":"גלגול מול החלקה","b":"התנגדות הגלגול בדרך כלל קטנה בהרבה מחיכוך ההחלקה"},{"f":"⁦μ<sub>s</sub> vs μ<sub>k</sub>⁩","b":"בדרך כלל ⁦μ<sub>k</sub> < μ<sub>s</sub>⁩"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "בהזנחת התהפכות, מתי גוש יכול להישאר במנוחה תחת משקלו על מישור משופע בזווית ⁦θ⁩?",
+      "opts": [
+        "⁦N > W⁩",
+        "⁦θ < 45°⁩",
+        "⁦sin θ ≤ μ<sub>s</sub>⁩",
+        "⁦tan θ ≤ μ<sub>s</sub>⁩"
+      ],
+      "ok": 3,
+      "why": "השוו את mg sin θ ל-μ<sub>s</sub> mg cos θ.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "לפני החלקה, החיכוך הסטטי הוא…",
+      "opts": [
+        "μ<sub>k</sub>N",
+        "תמיד μ<sub>s</sub>N",
+        "מה שהאיזון דורש, עד μ<sub>s</sub>N",
+        "אפס"
+      ],
+      "ok": 2,
+      "why": "הוא מסתגל.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "הוספת ליפוף חבל סביב עמוד מכפילה את יחס האחיזה ב…",
+      "opts": [
+        "2π",
+        "μ",
+        "1",
+        "⁦e^{2πμ}⁩"
+      ],
+      "ok": 3,
+      "why": "אקספוננציאלי ב-β.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "לארגז זקוף על רצפה מפולסת, איזה שינוי מעדיף התהפכות לפני החלקה אם הבסיס והחיכוך נשארים קבועים?",
+      "opts": [
+        "להפעיל אותה דחיפה באותו גובה מהצד הנגדי של ארגז סימטרי",
+        "להעביר את קו הדחיפה לגובה הרצפה",
+        "להפעיל את הדחיפה האופקית נמוך יותר",
+        "להפעיל את הדחיפה האופקית גבוה יותר"
+      ],
+      "ok": 3,
+      "why": "גובה רב יותר מגדיל את מומנט ההפלה עבור כוח אופקי נתון; גבול ההחלקה אינו תלוי בגובה במודל הזה.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1"
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "זווית המנוחה עבור ⁦μ<sub>s</sub> = 0.6⁩ היא…",
+      "ok": 1,
+      "why": "⁦tan⁻¹ 0.6 = 31.0°⁩",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "⁦36.9°⁩",
+        "⁦31.0°⁩",
+        "⁦0.6°⁩",
+        "⁦53.1°⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "ארגז של ⁦500 N⁩ על רצפה מפולסת עם ⁦μₛ = 0.4⁩. בהזנחת התהפכות, איזו דחיפה אופקית מגיעה לסף ההחלקה?",
+      "ok": 3,
+      "why": "⁦μ<sub>s</sub>N = 0.4 × 500⁩",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "⁦20 N⁩",
+        "⁦1,250 N⁩",
+        "⁦500 N⁩",
+        "⁦200 N⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "קופסה של ⁦50 kg⁩ מחליקה על רצפה עם ⁦μ<sub>k</sub> = 0.3⁩. כוח החיכוך הוא…",
+      "ok": 1,
+      "why": "⁦μ<sub>k</sub> mg = 0.3 × 50 × 9.81 = 147 N⁩",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "⁦167 N⁩",
+        "⁦147 N⁩",
+        "⁦490 N⁩",
+        "⁦15 N⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "כיצד נקבע גודל החיכוך הסטטי לפני ההחלקה?",
+      "ok": 2,
+      "why": "המקדם נותן חסם, לא את כוח החיכוך בפועל, אלא אם המשטח על סף החלקה.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "הוא אפס לכל גוף נייח",
+        "הוא תמיד שווה ל-⁦μₛN⁩",
+        "הוא מסתגל כדי לקיים שיווי משקל משיקי עד ⁦μₛN⁩",
+        "הוא תמיד שווה ל-⁦μₖN⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "חבל כרוך חצי סיבוב (β ⁦=⁩ π) סביב עמוד עם ⁦μ = 0.3⁩. יחס האחיזה ⁦T₂/T₁⁩ הוא בערך…",
+      "ok": 3,
+      "why": "⁦e^(0.3π) = e^0.942 = 2.57⁩",
+      "src": "https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.5",
+      "opts": [
+        "⁦1.3⁩",
+        "⁦9.4⁩",
+        "⁦0.94⁩",
+        "⁦2.57⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "משיכה של ⁦100 N⁩ מחזיקה עומס דרך סיבוב שלם ⁦(β = 2π)⁩ של חבל עם ⁦μ = 0.25⁩. העומס הגדול ביותר שהיא יכולה להחזיק הוא בערך…",
+      "ok": 1,
+      "why": "⁦100 × e^(0.25 × 2π) = 100 × e^1.571 = 481 N⁩",
+      "src": "https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.5",
+      "opts": [
+        "⁦250 N⁩",
+        "⁦481 N⁩",
+        "⁦157 N⁩",
+        "⁦125 N⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "במגע אידיאלי ⁦μₛ = 0.45⁩, ⁦μₖ = 0.30⁩ ו-⁦N = 200 N⁩. מהם גודלי החיכוך הסטטי הגבולי וחיכוך ההחלקה?",
+      "ok": 0,
+      "why": "משתמשים ב-⁦μₛN⁩ בסף החלקה וב-⁦μₖN⁩ כשההחלקה כבר החלה.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "⁦90 N⁩ ו-⁦60 N⁩",
+        "⁦90 N⁩ ו-⁦90 N⁩",
+        "⁦60 N⁩ ו-⁦90 N⁩",
+        "⁦200 N⁩ ו-⁦90 N⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "בהיעדר כוחות אחרים ובהזנחת התהפכות, איזה אי-שוויון של חיכוך סטטי מאפשר לגוש להישאר במנוחה על מישור משופע?",
+      "ok": 0,
+      "why": "המשיכה במורד המדרון ⁦W sin θ ≤ μ<sub>s</sub>W cos θ⁩",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "⁦tan θ ≤ μ<sub>s</sub>⁩",
+        "⁦cos θ ≤ μ<sub>s</sub>⁩",
+        "⁦tan θ > μ<sub>s</sub>⁩",
+        "⁦sin θ = μ<sub>k</sub>⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "גוש אחיד ברוחב ⁦0.6 m⁩ בכיוון הדחיפה ובגובה ⁦1.2 m⁩, על רצפה מפולסת עם ⁦μₛ = 0.5⁩. דחיפה אופקית מוגברת בהדרגה בשפה העליונה. מה קורה קודם?",
+      "ok": 2,
+      "why": "מתהפכת כש-⁦P × 1.2 = W × 0.3⁩, ולכן ⁦P = 0.25W⁩; מחליקה ב-⁦0.5W⁩",
+      "src": "https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.2",
+      "opts": [
+        "עושה את שניהם בבת אחת",
+        "לעולם אינה זזה",
+        "מתהפכת קודם: ⁦0.25W⁩ להתהפכות, ⁦0.5W⁩ להחלקה",
+        "מחליקה קודם"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "מה קורה לדחיפה האופקית הדרושה כדי להתחיל להפיל ארגז כשמנמיכים את נקודת הדחיפה, עם אותו בסיס ואותו משקל?",
+      "ok": 1,
+      "why": "לקו פעולה נמוך יותר יש זרוע קצרה יותר סביב השפה הקדמית; מומנט המשקל המתנגד נשאר קבוע.",
+      "src": "https://engineeringstatics.org/Chapter_09-slipping-vs--tipping.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.2",
+      "opts": [
+        "היא קטנה",
+        "היא גדלה",
+        "היא נשארת קבועה",
+        "היא נעשית שווה למשקל"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "החיכוך על גוף פועל…",
+      "ok": 0,
+      "why": "הכוח הנורמלי ניצב; החיכוך משיק למשטח.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "לאורך משטח המגע, מנוגד לתנועה (העומדת להתחיל)",
+        "בניצב למשטח",
+        "תמיד כלפי מטה",
+        "לאורך הכוח המופעל"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "לטריז הננעץ מתחת לעומס, החיכוך פועל על…",
+      "ok": 2,
+      "why": "שרטטו תרשים גוף חופשי לכל חלק עם חיכוך בכל מגע.",
+      "src": "https://engineeringstatics.org/Chapter_09-block-and-wedge-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.3",
+      "opts": [
+        "הפטיש בלבד",
+        "שום משטח",
+        "כל משטח מחליק, כל אחד מנוגד לתנועה היחסית שלו",
+        "המשטח העליון בלבד"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "במודל קולון הפשוט, עם כוח נורמלי ומקדם חיכוך קבועים, החיכוך הסטטי הגבולי וחיכוך ההחלקה אינם תלויים ב…",
+      "ok": 0,
+      "why": "חיכוך קולון: F תלוי ב-N וב-μ, לא בשטח.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "גודל שטח המגע",
+        "אם הוא מחליק",
+        "החומרים",
+        "הכוח הנורמלי"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "ארגז של ⁦200 N⁩ על רמפה בזווית ⁦20°⁩ ‏⁦(μ<sub>s</sub> = 0.3)⁩ נעזב לנפשו. הוא…",
+      "ok": 0,
+      "why": "⁦tan 20° = 0.364 > μ<sub>s</sub> = 0.3⁩, ולכן החיכוך לא יכול להחזיק אותו: הוא מחליק.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "מחליק: ⁦tan 20° = 0.364⁩ גדול מ-⁦μ<sub>s</sub> = 0.3⁩",
+        "נשאר במקומו",
+        "מתהפך",
+        "נע במעלה הרמפה"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "בסף החלקת רצועה, עם אותו מקדם חיכוך על שתי גלגלות, איזו גלגלת מגיעה ראשונה לגבול יחס המתיחויות?",
+      "ok": 1,
+      "why": "גבול הקפסטן הוא ⁦exp(μβ)⁩. כאשר ⁦μ⁩ שווה, זווית מגע קטנה יותר נותנת גבול נמוך יותר.",
+      "src": "https://engineeringstatics.org/Chapter_09-flexible-belt-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.5",
+      "opts": [
+        "אף אחת; לזווית הליפוף אין השפעה",
+        "הגלגלת עם זווית הליפוף הקטנה יותר",
+        "הגלגלת בעלת הקוטר הגדול יותר, ללא תלות בליפוף",
+        "הגלגלת עם זווית הליפוף הגדולה יותר"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "חיכוך",
+      "q": "מיסבי התפשטות בגשרים ומסילות במכונות מתוכננים עם μ נמוך בעיקר כדי…",
+      "ok": 2,
+      "why": "חיכוך נמוך מאפשר לגשר להתפשט ולהתכווץ עם הטמפרטורה בלי לדחוף את הסמכים שלו.",
+      "src": "https://engineeringstatics.org/Chapter_09-dry-friction.html",
+      "srcName": "Engineering Statics: Open and Interactive, 9.1",
+      "opts": [
+        "להגדיל את הפסדי החיכוך",
+        "להגדיל את הכוח הנורמלי",
+        "לאפשר לחלקים לזוז בלי כוחות גדולים",
+        "להחזיק את החלקים במקומם"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "חיכוך סטטי לפני הגבול",
+      "b": "ערכו בפועל נובע משיווי המשקל; הוא יכול להיות אפס אף שמקדם החיכוך שונה מאפס."
+    },
+    {
+      "f": "כיוון החיכוך הקינטי",
+      "b": "הוא מתנגד למהירות ההחלקה היחסית של שני משטחי המגע."
+    },
+    {
+      "f": "מגע אופקי תחת עומס אנכי",
+      "b": "כשאין נטייה לנוע הצידה, כוח החיכוך המשיקי הדרוש הוא אפס."
+    },
+    {
+      "f": "משוואת מומנט ההתהפכות",
+      "b": "מאזנים את מומנט הדחיפה מול מומנט המשקל סביב שפת הסיבוב הצפויה."
+    },
+    {
+      "f": "אי-שוויון אי-ההחלקה בקפסטן",
+      "b": "יחס המתיחות בצד המתוח למתיחות בצד הרפוי אינו יכול לעלות על ⁦exp(μβ)⁩ במודל האידיאלי."
+    },
+    {
+      "f": "קו הפעולה בסף התהפכות",
+      "b": "ברגע שהגוף מתחיל להתנדנד, שקול המגע עובר דרך שפת הסיבוב."
+    },
+    {
+      "f": "גבול החיכוך הסטטי",
+      "b": "החיכוך הסטטי המרבי הזמין גדל ביחס ישר לעומס הנורמלי במודל קולון."
+    },
+    {
+      "f": "מגע מחליק בעומס נורמלי קבוע",
+      "b": "גודל החיכוך הקינטי האידיאלי הוא ⁦μₖN⁩ כל עוד ההחלקה נמשכת."
+    },
+    {
+      "f": "בדיקת החלקה אחרי שיווי משקל",
+      "b": "אם הכוח המשיקי הדרוש עולה על ⁦μₛN⁩, שיווי המשקל ללא החלקה שהונח אינו אפשרי."
+    },
+    {
+      "f": "זווית מנוחה מנתוני השיפוע",
+      "b": "בסף, על מישור משופע מבודד, ⁦μₛ = tan θ⁩."
+    },
+    {
+      "f": "כיוון החיכוך",
+      "b": "לאורך המשטח, מנוגד לתנועה שהייתה מתרחשת"
+    },
+    {
+      "f": "בדיקת אי-החלקה במישור משופע מועמס",
+      "b": "בודקים את סכום כל הכוחות המשיקיים; הכבידה לבדה אינה מספיקה כשפועל כוח חיצוני."
+    },
+    {
+      "f": "החלקה והתהפכות בו-זמנית",
+      "b": "שתיהן יכולות להיות בסף אם שני ערכי הדחיפה הקריטיים מתלכדים."
+    },
+    {
+      "f": "כיוון מתיחות החגורה סביב הגלגלת",
+      "b": "מזהים את הצד המתוח לפי נטיית ההחלקה היחסית לפני שמשתמשים בגבול הקפסטן."
+    },
+    {
+      "f": "סיבוב שלם",
+      "b": "⁦β = 2π rad⁩"
+    },
+    {
+      "f": "טריז",
+      "b": "חיכוך על כל פאה מחליקה; שרטטו כל חלק בנפרד"
+    },
+    {
+      "f": "מודל החיכוך של קולון",
+      "b": "בלתי תלוי בשטח המגע ובמהירות"
+    },
+    {
+      "f": "בעיות סולם",
+      "b": "חיכוך ברצפה; קיר חלק נותן רק כוח נורמלי"
+    },
+    {
+      "f": "גלגול מול החלקה",
+      "b": "התנגדות הגלגול בדרך כלל קטנה בהרבה מחיכוך ההחלקה"
+    },
+    {
+      "f": "⁦μ<sub>s</sub> vs μ<sub>k</sub>⁩",
+      "b": "בדרך כלל ⁦μ<sub>k</sub> < μ<sub>s</sub>⁩"
+    }
+  ]
+}
