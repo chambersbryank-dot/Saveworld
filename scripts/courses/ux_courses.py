@@ -40,3 +40,17 @@ UX['diffeq'] = dict(Y2, base='4e470856', page='Differential_Equations.html', boo
 UX['linalg'] = dict(Y2, base='b719b5dc2dd0b57dc2a7b1a8e96b810250001989', page='Linear_Algebra.html', book=('Interactive Linear Algebra', 'https://textbooks.math.gatech.edu/ila/'))
 UX['thermo'] = dict(no_guide_pdfs=True, print_unit=True, review='2026-12-16', year=3, page='Thermodynamics.html',
                     book=('OpenStax University Physics Volume 2', 'https://openstax.org/details/books/university-physics-volume-2'))
+
+# Junior Year, Phase 1 design pass, batch 1 (owner go Dec 20 2026 10:13 HST; Calculus I master). No guide PDFs; Print this unit.
+# base = the stage A commit (course shell, scripts/apply-course-shell.py)
+Y3 = dict(no_guide_pdfs=True, print_unit=True, review='2026-12-20', year=3)
+_UP1 = ('OpenStax University Physics Volume 1', 'https://openstax.org/details/books/university-physics-volume-1')
+UX['aero1'] = dict(Y3, base='241fe4d807aba90ad260c7baef63053ee40f595b', page='Aerodynamics_I.html', book=_UP1)
+UX['fluids'] = dict(Y3, base='241fe4d807aba90ad260c7baef63053ee40f595b', page='Fluid_Mechanics.html', book=_UP1)
+UX['orbit'] = dict(Y3, base='241fe4d807aba90ad260c7baef63053ee40f595b', page='Orbital_Mechanics.html', book=_UP1)
+# batch 2 (owner go Dec 20 2026 10:13 HST)
+UX['perf'] = dict(Y3, base='f1e5a0860983cb371d0dd138ad0999d015963aea', page='Aircraft_Performance.html', book=('FAA Pilot’s Handbook of Aeronautical Knowledge', 'https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak'))
+UX['struct'] = dict(Y3, base='f1e5a0860983cb371d0dd138ad0999d015963aea', page='Aerospace_Structures.html', book=_UP1)
+UX['numerics'] = dict(Y3, base='f1e5a0860983cb371d0dd138ad0999d015963aea', page='Numerical_Methods.html', book=('OpenStax Calculus Volume 2', 'https://openstax.org/details/books/calculus-volume-2'))
+# batch 3 (owner go Dec 20 2026 10:13 HST)
+UX['probstat'] = dict(Y3, base='56db6a2b404ce33e9d324a8dc3a5bab53595c3e4', page='Probability_Statistics.html', book=('OpenStax Introductory Statistics 2e', 'https://openstax.org/details/books/introductory-statistics-2e'))
