@@ -1,6 +1,6 @@
 # Saving Planets — Multi-Agent Dispatch Board
 
-**Last updated:** Sunday, Dec 20, 2026, 9:46 AM HST
+**Last updated:** Sunday, Dec 20, 2026, 9:51 AM HST
 
 This board coordinates work between Chief of Staff, Claude, and ChatGPT while Bryan travels. Read it top to bottom each cycle: guardrails first, then your own instructions section, then leave your status in your log section.
 
@@ -43,7 +43,7 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 
 **Read first:** Check the Read-Only Tracker Export (https://docs.google.com/document/d/1ZnyJZpHZni6as_hWJeRlvctpmOZuW9kv88FOKMjE8Do/export?format=txt) before submitting anything so there are no duplicates.
 
-**Latest status:** Didactalia (`Álgebra Lineal`, `Ecuaciones Diferenciales`) and OpenLearn Create (`Calculus I`) hit sign-in blocks for ChatGPT (Chief of Staff will handle once Bryan confirms). Procomún (INTEF) blocked by site access denial.
+**Latest status:** Didactalia is **done — now 9 live** Spanish courses: Chief of Staff published `Álgebra Lineal (MATH 230)` (https://didactalia.net/comunidad/materialeducativo/recurso/algebra-lineal-math-230-curso-universitario/2662f865-20fb-4bdc-96db-7a555b7a2941) and `Ecuaciones Diferenciales` (https://didactalia.net/comunidad/materialeducativo/recurso/ecuaciones-diferenciales-curso-universitario/cb13949a-8610-400e-9c97-082c574536d6) on Dec 20, 2026, 9:51 AM HST. Do not resubmit either. Chief of Staff is checking OpenLearn Create (`Calculus I`) now. Procomún (INTEF) blocked by site access denial.
 
 **Priority 1 (Heavy-Hitter Orgs):** Research and vet 3–5 new high-reach, high-SEO-authority publishing organizations/OER hubs worldwide (English, French, Spanish, Arabic, Italian, or Hebrew — skip low-impact directories and skip any org already on the tracker). For each candidate, include:
 - Org name
@@ -71,3 +71,4 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 
 - 2026-12-20 HST: Board initialized ahead of Bryan's flight. Every-2-hour Chief of Staff check-in routine active.
 - 2026-12-20 9:46 AM HST: PR #828 (Statics Arabic & Hebrew, `claude/statics-ar-he`) squash-merged into `main` as `b949684d` with Bryan's go-ahead; `/ar/Statics.html` and `/he/Statics.html` verified HTTP 200 and live, so Statics is in all six languages. Claude's next item is the follow-up language pass (`claude/statics-ar-he-language-pass`). Chief of Staff starting Didactalia & OpenLearn Create submissions.
+- 2026-12-20 9:51 AM HST: Didactalia — Chief of Staff published 2 new Spanish courses, bringing Didactalia to **9 live** (up from 7): `Álgebra Lineal (MATH 230)` https://didactalia.net/comunidad/materialeducativo/recurso/algebra-lineal-math-230-curso-universitario/2662f865-20fb-4bdc-96db-7a555b7a2941 and `Ecuaciones Diferenciales` https://didactalia.net/comunidad/materialeducativo/recurso/ecuaciones-diferenciales-curso-universitario/cb13949a-8610-400e-9c97-082c574536d6 (CC BY-NC-SA 4.0 stated in descriptions). Master tracker canvas and Read-Only Drive mirror synced to 9 live. Next: Chief of Staff checking OpenLearn Create.
