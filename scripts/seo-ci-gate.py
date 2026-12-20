@@ -123,7 +123,7 @@ def pages():
     for lang in LANGS:
         folder = '.' if lang == 'en' else lang
         for name in sorted(os.listdir(folder)):
-            if name.endswith('.html') and not re.match(r'google[0-9a-f]+\.html$', name):
+            if name.endswith('.html') and not re.match(r'(?:google|yandex_)[0-9a-f]+\.html$', name):
                 found.append(name if lang == 'en' else f'{lang}/{name}')
     return found
 

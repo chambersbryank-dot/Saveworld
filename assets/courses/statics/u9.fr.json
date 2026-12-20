@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"dM/dx est égal à…","opts":["w","V","N","0"],"ok":1,"why":"Relation moment–effort tranchant.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4"},{"type":"mc","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"Une charge ponctuelle provoque un saut de…","opts":["M","V","les deux","aucun des deux"],"ok":1,"why":"L’effort tranchant saute de la valeur de la charge.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4"},{"type":"mc","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"M<sub>max</sub> d’une poutre sur appuis simples sous charge uniforme w sur L :","opts":["wL/2","wL²/2","wL²/8","wL³/12"],"ok":2,"why":"Résultat classique.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4"},{"type":"mc","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"Diviser par deux la flèche d’un câble rend H…","opts":["moitié","pareil","double","quatre fois plus grande"],"ok":2,"why":"H ∝ 1/s.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4"},{"type":"mc","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"Une poutre simple de 6 m porte 4 kN/m sur toute sa longueur. Chaque réaction vaut…","ok":1,"why":"wL/2 = 4 × 6/2","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["4 kN","12 kN","24 kN","6 kN"]},{"type":"mc","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"…et son plus grand moment vaut…","ok":2,"why":"wL²/8 = 4 × 36/8","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["12 kN·m","72 kN·m","18 kN·m","36 kN·m"]},{"type":"mc","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"Une poutre simple de 8 m porte 10 kN au milieu de la portée. M<sub>max</sub> vaut…","ok":3,"why":"PL/4 = 10 × 8/4","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["40 kN·m","10 kN·m","80 kN·m","20 kN·m"]},{"type":"mc","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"Une console de 4 m porte 2 kN/m sur sa longueur. Le moment à l’encastrement a pour valeur…","ok":0,"why":"wL²/2 = 2 × 16/2 = 16 kN·m","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["16 kN·m","8 kN·m","32 kN·m","4 kN·m"]},{"type":"tf","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"Le moment fléchissant est maximal là où l’effort tranchant s’annule.","ok":true,"why":"dM/dx = V, donc M a un maximum (ou un minimum) là où V = 0.","src":"https://engineeringstatics.org/VM_relations.html","srcName":"Engineering Statics: Open and Interactive, 8.5"},{"type":"mc","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"Un couple appliqué en un point d’une poutre provoque un saut dans…","ok":2,"why":"Un couple change brusquement M mais pas V.","src":"https://engineeringstatics.org/VM_relations.html","srcName":"Engineering Statics: Open and Interactive, 8.5","opts":["la charge","aucun des deux diagrammes","le diagramme des moments","le diagramme de l’effort tranchant"]},{"type":"mc","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"Sous une charge uniforme, le diagramme des moments est…","ok":3,"why":"V est linéaire, donc son intégrale M est du second degré.","src":"https://engineeringstatics.org/VM_relations.html","srcName":"Engineering Statics: Open and Interactive, 8.5","opts":["une ligne droite","constant","une cubique","une parabole"]},{"type":"mc","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"Sans charge entre deux points, le diagramme de l’effort tranchant y est…","ok":0,"why":"dV/dx = −w = 0","src":"https://engineeringstatics.org/VM_relations.html","srcName":"Engineering Statics: Open and Interactive, 8.5","opts":["constant (plat)","linéaire","une parabole","toujours nul"]},{"type":"tf","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"Avec la convention habituelle, un moment fléchissant positif fait fléchir une poutre en « sourire ».","ok":true,"why":"Fibres supérieures comprimées, fibres inférieures tendues.","src":"https://engineeringstatics.org/VM_sign_convention.html","srcName":"Engineering Statics: Open and Interactive, 8.2"},{"type":"mc","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"La variation du moment entre deux points est égale à…","ok":2,"why":"ΔM = ∫V dx","src":"https://engineeringstatics.org/VM_relations.html","srcName":"Engineering Statics: Open and Interactive, 8.5","opts":["l’effort tranchant au second point","zéro","l’aire sous le diagramme de l’effort tranchant entre eux","la charge au second point"]},{"type":"mc","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"Un câble franchit 100 m avec une flèche de 10 m et porte 10 kN/m le long de la portée. Sa tension horizontale vaut…","ok":3,"why":"H = wL²/(8h) = 10 × 10 000/80 = 1 250 kN","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["125 kN","12 500 kN","500 kN","1 250 kN"]},{"type":"mc","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"La plus grande tension d’un câble se trouve…","ok":0,"why":"La partie horizontale H est constante ; la partie verticale augmente vers les appuis.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["aux appuis, là où il est le plus incliné","au point le plus bas","toujours au milieu de la portée","n’importe où : elle est constante"]},{"type":"tf","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"Les efforts internes se trouvent avec les mêmes équations d’équilibre que les réactions.","ok":true,"why":"Coupez l’élément ; le morceau coupé est un corps libre en équilibre.","src":"https://engineeringstatics.org/Chapter_08-internal-forces.html","srcName":"Engineering Statics: Open and Interactive, 8.1"},{"type":"mc","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"Dans « À vous de jouer », l’effort tranchant juste à droite de la charge de 20 kN vaut…","ok":2,"why":"14 − 20 = −6 kN, en accord avec la réaction de droite","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["−20 kN","0 kN","−6 kN","14 kN"]},{"type":"mc","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"À un appui simple sans couple appliqué, le moment fléchissant est…","ok":3,"why":"Une articulation ou un rouleau ne peut pas reprendre de moment.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["le plus grand","égal à la réaction","non défini","zéro"]},{"type":"mc","topic":"Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles","q":"Les ingénieurs tracent les diagrammes d’effort tranchant et de moment surtout pour…","ok":0,"why":"Les plus grands V et M fixent la taille de la poutre et ses points faibles.","src":"https://engineeringstatics.org/VM_diagrams.html","srcName":"Engineering Statics: Open and Interactive, 8.4","opts":["trouver où et combien une poutre doit résister, pour la dimensionner","trouver seulement les réactions d’appui","mesurer directement la flèche","remplacer le diagramme du corps libre"]}],"cards":[{"f":"Efforts internes","b":"N, V et M à une coupure."},{"f":"dV/dx = −w","b":"La charge fixe la pente de l’effort tranchant."},{"f":"dM/dx = V","b":"L’effort tranchant fixe la pente du moment."},{"f":"M<sub>max</sub>","b":"Là où V = 0 ou saute."},{"f":"wL²/8","b":"Moment maximal, charge uniforme, travée simple."},{"f":"Câble parabolique","b":"H = wL²/(8s)."},{"f":"Efforts internes dans une poutre","b":"Effort normal N, effort tranchant V et moment fléchissant M sur une coupe"},{"f":"Relation charge–effort tranchant","b":"dV/dx = −w"},{"f":"Relation effort tranchant–moment","b":"dM/dx = V"},{"f":"Effet d’une charge ponctuelle","b":"Un saut de V égal à la charge"},{"f":"Effet d’un couple appliqué","b":"Un saut de M égal au couple"},{"f":"Formes sous charge uniforme","b":"V linéaire, M parabolique"},{"f":"Poutre simple, charge ponctuelle au centre","b":"M<sub>max</sub> = PL/4"},{"f":"Console, charge en bout","b":"M<sub>max</sub> = PL à l’encastrement"},{"f":"Console, charge uniforme","b":"M<sub>max</sub> = wL²/2 à l’encastrement"},{"f":"Convention de signe pour M","b":"Positif : la poutre fléchit en sourire"},{"f":"Extrémités d’une poutre simple","b":"M = 0 aux articulations et rouleaux"},{"f":"Tension horizontale d’un câble","b":"H = wL²/(8h)"},{"f":"Tension maximale d’un câble","b":"Aux appuis, là où la pente est la plus forte"},{"f":"Méthode de la coupe","b":"Coupez en x, gardez un côté, trouvez V(x) et M(x)"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "dM/dx est égal à…",
+      "opts": [
+        "N",
+        "V",
+        "w",
+        "0"
+      ],
+      "ok": 1,
+      "why": "Relation moment–effort tranchant.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "Une charge ponctuelle provoque un saut de…",
+      "opts": [
+        "les deux",
+        "V",
+        "aucun des deux",
+        "M"
+      ],
+      "ok": 1,
+      "why": "L’effort tranchant saute de la valeur de la charge.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "Quel est le moment fléchissant maximal d’une poutre de portée L sur deux appuis simples, soumise à une charge linéique uniforme descendante w sur toute la portée ?",
+      "opts": [
+        "wL²/8",
+        "wL³/12",
+        "wL/2",
+        "wL²/2"
+      ],
+      "ok": 0,
+      "why": "Résultat classique.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "Un câble repose sur deux appuis de même niveau et subit une charge verticale uniforme rapportée au mètre horizontal. Que devient H si la flèche est divisée par deux à portée et charge linéique constantes ?",
+      "opts": [
+        "il double",
+        "il est divisé par deux",
+        "il ne change pas",
+        "il quadruple"
+      ],
+      "ok": 0,
+      "why": "H ∝ 1/s.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "Une poutre simple de 6 m porte 4 kN/m sur toute sa longueur. Chaque réaction vaut…",
+      "ok": 2,
+      "why": "wL/2 = 4 × 6/2",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "6 kN",
+        "24 kN",
+        "12 kN",
+        "4 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "Une poutre sur appuis simples de 6 m subit une charge uniforme descendante de 4 kN/m sur toute sa portée. Quel est son moment fléchissant maximal ?",
+      "ok": 2,
+      "why": "wL²/8 = 4 × 36/8",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "12 kN·m",
+        "36 kN·m",
+        "18 kN·m",
+        "72 kN·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "Une poutre simple de 8 m porte 10 kN au milieu de la portée. M<sub>max</sub> vaut…",
+      "ok": 3,
+      "why": "PL/4 = 10 × 8/4",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "10 kN·m",
+        "80 kN·m",
+        "40 kN·m",
+        "20 kN·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "Une console de 4 m porte une charge descendante de 2 kN/m sur toute sa longueur. Quelle est la norme du moment à l’encastrement ?",
+      "ok": 2,
+      "why": "wL²/2 = 2 × 16/2 = 16 kN·m",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "32 kN·m",
+        "4 kN·m",
+        "16 kN·m",
+        "8 kN·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "Dans une partie lisse du diagramme de moment fléchissant, l’effort tranchant passe du positif au négatif en x = a. Que se passe-t-il en ce point ?",
+      "ok": 0,
+      "why": "La pente dM/dx est égale à V. Le passage d’une pente positive à une pente négative produit un maximum local.",
+      "src": "https://engineeringstatics.org/VM_relations.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.5",
+      "opts": [
+        "Un maximum local du moment fléchissant",
+        "Un saut automatique du moment fléchissant",
+        "Un point où le moment fléchissant est nécessairement nul",
+        "Un minimum local du moment fléchissant"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "Un couple appliqué en un point d’une poutre provoque un saut dans…",
+      "ok": 3,
+      "why": "Un couple change brusquement M mais pas V.",
+      "src": "https://engineeringstatics.org/VM_relations.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.5",
+      "opts": [
+        "le diagramme des efforts tranchants",
+        "la charge",
+        "aucun des deux diagrammes",
+        "le diagramme des moments"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "Sous une charge uniforme, le diagramme des moments est…",
+      "ok": 3,
+      "why": "V est linéaire, donc son intégrale M est du second degré.",
+      "src": "https://engineeringstatics.org/VM_relations.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.5",
+      "opts": [
+        "constant",
+        "une courbe cubique",
+        "une droite",
+        "une parabole"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "Sans charge entre deux points, le diagramme de l’effort tranchant y est…",
+      "ok": 3,
+      "why": "dV/dx = −w = 0",
+      "src": "https://engineeringstatics.org/VM_relations.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.5",
+      "opts": [
+        "une parabole",
+        "toujours nul",
+        "linéaire",
+        "constant (horizontal)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "Dans la convention usuelle où la flexion en « sourire » est positive, quelles fibres sont comprimées en flexion pure sous un moment positif ?",
+      "ok": 1,
+      "why": "Un moment positif courbe la poutre en « sourire » ; les fibres supérieures se raccourcissent.",
+      "src": "https://engineeringstatics.org/VM_sign_convention.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.2",
+      "opts": [
+        "Les fibres inférieures",
+        "Les fibres supérieures",
+        "Uniquement les fibres de l’axe neutre",
+        "Toutes les fibres de manière égale"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "En l’absence de couple ponctuel entre deux sections, que vaut la variation algébrique du moment fléchissant ?",
+      "ok": 2,
+      "why": "Intégrez dM/dx = V sur l’intervalle. Sans couple ponctuel, il n’y a aucun saut de moment à ajouter.",
+      "src": "https://engineeringstatics.org/VM_relations.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.5",
+      "opts": [
+        "La force totale appliquée sur la deuxième section",
+        "L’effort tranchant à la deuxième section",
+        "L’aire algébrique sous le diagramme de l’effort tranchant entre les deux sections",
+        "L’aire totale sous le diagramme du moment"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "Un câble de portée 100 m entre appuis de même niveau a une flèche de 10 m. Il porte une charge descendante uniforme de 10 kN par mètre horizontal. Calculez la composante horizontale de sa tension.",
+      "ok": 0,
+      "why": "H = wL²/(8h) = 10 × 10 000/80 = 1 250 kN",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "1 250 kN",
+        "125 kN",
+        "12 500 kN",
+        "500 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "Dans un câble entre appuis de même niveau sous charge verticale uniforme par mètre horizontal, où la tension est-elle maximale ?",
+      "ok": 1,
+      "why": "La partie horizontale H est constante ; la partie verticale augmente vers les appuis.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "Partout : elle est constante",
+        "Aux appuis, où la pente est la plus forte",
+        "Au point le plus bas",
+        "Toujours à mi-portée"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "Après avoir coupé une poutre chargée, comment détermine-t-on les efforts internes sur une section mise à nu ?",
+      "ok": 2,
+      "why": "Sur le diagramme du corps libre de la partie isolée, les efforts et le moment de section agissent comme des charges extérieures. Équilibrez-les avec les autres charges et réactions.",
+      "src": "https://engineeringstatics.org/Chapter_08-internal-forces.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.1",
+      "opts": [
+        "Appliquer l’équilibre seulement à la poutre entière non coupée",
+        "Annuler tous les efforts de section à chaque coupe",
+        "Appliquer l’équilibre à la partie isolée en y incluant les efforts de section",
+        "Calculer les efforts de section à partir de la seule aire de la section"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "Une poutre sur appuis simples a une réaction gauche verticale ascendante de 14 kN. En allant de gauche à droite, on franchit une charge ponctuelle descendante de 20 kN, sans autre charge intermédiaire. Quel est l’effort tranchant immédiatement à droite ?",
+      "ok": 0,
+      "why": "La charge ponctuelle descendante fait varier l’effort tranchant de −20 kN : 14 − 20 = −6 kN.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "−6 kN",
+        "14 kN",
+        "−20 kN",
+        "0 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "À l’extrémité d’une poutre sur appuis simples, sur une articulation ou un rouleau et sans couple appliqué à l’extrémité, que vaut le moment fléchissant ?",
+      "ok": 1,
+      "why": "Sans couple d’extrémité, le moment s’y annule. L’effort tranchant n’y est pas nécessairement nul.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "Il est égal à la réaction d’appui",
+        "Zéro",
+        "Il est nécessairement maximal sur la portée",
+        "Il est indéfini"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts internes : diagrammes d’effort tranchant et de moment fléchissant, et câbles",
+      "q": "Les ingénieurs tracent les diagrammes d’effort tranchant et de moment surtout pour…",
+      "ok": 3,
+      "why": "Les diagrammes montrent les efforts et moments internes à reprendre. La résistance dépend aussi de la section, du matériau et du mode de rupture.",
+      "src": "https://engineeringstatics.org/VM_diagrams.html",
+      "srcName": "Engineering Statics: Open and Interactive, 8.4",
+      "opts": [
+        "mesurer directement la flèche",
+        "remplacer le diagramme du corps libre",
+        "trouver seulement les réactions d’appui",
+        "déterminer où et à quels efforts la poutre doit résister pour la dimensionner"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Efforts internes",
+      "b": "N, V et M à une coupure."
+    },
+    {
+      "f": "Portion non chargée : allure de l’effort tranchant",
+      "b": "Si w = 0 sur une portion de poutre, l’effort tranchant y est constant, même s’il est non nul."
+    },
+    {
+      "f": "Effort tranchant constant non nul : allure du moment",
+      "b": "Le moment varie linéairement avec une pente non nulle."
+    },
+    {
+      "f": "Extrema intérieurs du moment fléchissant",
+      "b": "Repérez les zéros ou les changements de signe de l’effort tranchant et examinez aussi les discontinuités et les extrémités."
+    },
+    {
+      "f": "Poutre sur appuis simples sous charge répartie symétrique",
+      "b": "Le moment est maximal à mi-portée si la charge est uniforme sur toute la portée."
+    },
+    {
+      "f": "Hypothèse du câble parabolique",
+      "b": "Un câble flexible est parabolique sous une charge verticale uniforme par mètre horizontal, mais pas sous son seul poids propre."
+    },
+    {
+      "f": "Faces opposées d’une coupe de poutre",
+      "b": "Les efforts de section et les moments sur les deux corps libres sont égaux et opposés."
+    },
+    {
+      "f": "Relation charge–effort tranchant",
+      "b": "dV/dx = −w"
+    },
+    {
+      "f": "Relation effort tranchant–moment",
+      "b": "dM/dx = V"
+    },
+    {
+      "f": "Effet d’une charge ponctuelle",
+      "b": "Un saut de V égal à la charge"
+    },
+    {
+      "f": "Effet d’un couple appliqué",
+      "b": "Un saut de M égal au couple"
+    },
+    {
+      "f": "Formes sous charge uniforme",
+      "b": "V linéaire, M parabolique"
+    },
+    {
+      "f": "Poutre simple, charge ponctuelle au centre",
+      "b": "M<sub>max</sub> = PL/4"
+    },
+    {
+      "f": "Console, charge en bout",
+      "b": "M<sub>max</sub> = PL à l’encastrement"
+    },
+    {
+      "f": "Console, charge uniforme",
+      "b": "M<sub>max</sub> = wL²/2 à l’encastrement"
+    },
+    {
+      "f": "Convention de signe pour M",
+      "b": "Positif : la poutre fléchit en sourire"
+    },
+    {
+      "f": "Extrémités d’une poutre sur appuis simples",
+      "b": "M = 0 à une articulation ou à un rouleau situé en bout de poutre, en l’absence de couple extérieur appliqué à cette extrémité."
+    },
+    {
+      "f": "Tension horizontale d’un câble",
+      "b": "H = wL²/(8h)"
+    },
+    {
+      "f": "Tension maximale d’un câble",
+      "b": "Aux appuis, là où la pente est la plus forte"
+    },
+    {
+      "f": "Méthode de la coupe",
+      "b": "Coupez en x, gardez un côté, trouvez V(x) et M(x)"
+    }
+  ]
+}

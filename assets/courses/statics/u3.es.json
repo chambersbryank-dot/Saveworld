@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Momentos, pares y sistemas equivalentes","q":"Mover una fuerza a lo largo de su propia línea cambia su momento respecto a O…","opts":["duplicándolo","nada","invirtiéndolo","anulándolo"],"ok":1,"why":"La distancia perpendicular no cambia.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1"},{"type":"mc","topic":"Momentos, pares y sistemas equivalentes","q":"El momento de un par respecto a distintos puntos es…","opts":["distinto","igual","cero","indefinido"],"ok":1,"why":"Un par es un vector libre.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1"},{"type":"mc","topic":"Momentos, pares y sistemas equivalentes","q":"Una carga uniforme w sobre una longitud L tiene como resultante…","opts":["w","wL en L/2","wL en L","wL²/2"],"ok":1,"why":"Área en el centroide.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1"},{"type":"mc","topic":"Momentos, pares y sistemas equivalentes","q":"La unidad de momento en el SI es…","opts":["N","N·m","N/m","Pa"],"ok":1,"why":"Fuerza × distancia.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1"},{"type":"mc","topic":"Momentos, pares y sistemas equivalentes","q":"Una fuerza de 50 N actúa con un brazo de palanca perpendicular de 0,3 m. El momento es…","ok":3,"why":"M = F·d = 50 × 0,3","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1","opts":["166,7 N·m","50,3 N·m","0,006 N·m","15 N·m"]},{"type":"mc","topic":"Momentos, pares y sistemas equivalentes","q":"Una fuerza de 200 N empuja a 60° respecto al mango de una llave de 1,5 m, en su extremo. El momento respecto al perno es…","ok":0,"why":"Solo la parte perpendicular lo hace girar: 200 sin 60° × 1,5 = 259,8 N·m","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1","opts":["259,8 N·m","300 N·m","150 N·m","173,2 N·m"]},{"type":"tf","topic":"Momentos, pares y sistemas equivalentes","q":"Una fuerza cuya línea de acción pasa por O tiene momento cero respecto a O.","ok":true,"why":"Su brazo de palanca d es cero.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1"},{"type":"mc","topic":"Momentos, pares y sistemas equivalentes","q":"Dos fuerzas de 120 N, opuestas y paralelas, están separadas 0,4 m. El momento del par es…","ok":2,"why":"M = F·d = 120 × 0,4","src":"https://engineeringstatics.org/Chapter_04-couples.html","srcName":"Engineering Statics: Open and Interactive, 4.5","opts":["0 N·m","300 N·m","48 N·m","96 N·m"]},{"type":"mc","topic":"Momentos, pares y sistemas equivalentes","q":"En «Inténtalo», el módulo de M<sub>O</sub> es aproximadamente…","ok":3,"why":"√(100 + 1 225 + 400) = √1 725 = 41,5 N·m","src":"https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html","srcName":"Engineering Statics: Open and Interactive, 4.4","opts":["65 N·m","35 N·m","25 N·m","41,5 N·m"]},{"type":"mc","topic":"Momentos, pares y sistemas equivalentes","q":"El teorema de Varignon dice que el momento de una fuerza es igual a…","ok":0,"why":"Descompón F en componentes y suma sus momentos; a menudo es más fácil que hallar d.","src":"https://engineeringstatics.org/varignons-theorem.html","srcName":"Engineering Statics: Open and Interactive, 4.3","opts":["la suma de los momentos de sus componentes","la fuerza por su longitud","cero para cualquier punto","solo el momento de la componente mayor"]},{"type":"mc","topic":"Momentos, pares y sistemas equivalentes","q":"Cargas hacia abajo de 10 kN en x = 2 m y 5 kN en x = 4 m se sustituyen por una sola fuerza. Actúa en…","ok":1,"why":"x̄ = (10 × 2 + 5 × 4)/15 = 40/15 = 2,67 m","src":"https://engineeringstatics.org/statically-equivalent-systems.html","srcName":"Engineering Statics: Open and Interactive, 4.7","opts":["x = 2 m","x = 2,67 m","x = 3 m","x = 6 m"]},{"type":"tf","topic":"Momentos, pares y sistemas equivalentes","q":"Un par puede moverse a cualquier lugar de su plano sin cambiar su efecto sobre un cuerpo rígido.","ok":true,"why":"Su momento es el mismo respecto a cualquier punto: es un vector libre.","src":"https://engineeringstatics.org/Chapter_04-couples.html","srcName":"Engineering Statics: Open and Interactive, 4.5"},{"type":"mc","topic":"Momentos, pares y sistemas equivalentes","q":"El sentido del momento en 2D para un M<sub>z</sub> positivo (regla de la mano derecha) es…","ok":3,"why":"Curva los dedos de la mano derecha en sentido antihorario; el pulgar sale de la página (+z).","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1","opts":["horario, entrando en la página","a lo largo de +x","a lo largo de la fuerza","antihorario, saliendo de la página"]},{"type":"mc","topic":"Momentos, pares y sistemas equivalentes","q":"Una fuerza F en el punto A se traslada al punto B. Para mantener el sistema equivalente hay que añadir…","ok":0,"why":"Sacar una fuerza de su línea cambia su momento, así que un par compensa la diferencia.","src":"https://engineeringstatics.org/equivalent-tranformations.html","srcName":"Engineering Statics: Open and Interactive, 4.6","opts":["un par igual al momento de F respecto a B","nada","una segunda fuerza F","una fuerza −F en A"]},{"type":"mc","topic":"Momentos, pares y sistemas equivalentes","q":"r × F y F × r son…","ok":1,"why":"El producto vectorial cambia de signo al invertir el orden.","src":"https://engineeringstatics.org/cross-product-math.html","srcName":"Engineering Statics: Open and Interactive, 2.8","opts":["perpendiculares entre sí","iguales en módulo y de sentido opuesto","iguales","ambos cero"]},{"type":"mc","topic":"Momentos, pares y sistemas equivalentes","q":"Se empuja el pomo de una puerta con 20 N a 0,8 m de la bisagra, perpendicular a la puerta. El momento es…","ok":2,"why":"20 × 0,8 = 16 N·m","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1","opts":["20,8 N·m","0 N·m","16 N·m","25 N·m"]},{"type":"tf","topic":"Momentos, pares y sistemas equivalentes","q":"Empujar una puerta cerca de la bisagra requiere más fuerza para el mismo momento.","ok":true,"why":"M = F·d: una d menor exige una F mayor.","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1"},{"type":"mc","topic":"Momentos, pares y sistemas equivalentes","q":"F = (0, 0, 100) N actúa en (2, 0, 0) m. M<sub>O</sub> es…","ok":0,"why":"M<sub>y</sub> = r<sub>z</sub>F<sub>x</sub> − r<sub>x</sub>F<sub>z</sub> = 0 − 2 × 100 = −200 N·m","src":"https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html","srcName":"Engineering Statics: Open and Interactive, 4.4","opts":["(0, −200, 0) N·m","(0, 200, 0) N·m","(200, 0, 0) N·m","(0, 0, 200) N·m"]},{"type":"mc","topic":"Momentos, pares y sistemas equivalentes","q":"Un sistema de fuerzas que se reduce a una sola fuerza y un par paralelo a ella se llama…","ok":1,"why":"El sistema más general se reduce a un torsor: una fuerza más un par paralelo, como un destornillador.","src":"https://engineeringstatics.org/statically-equivalent-systems.html","srcName":"Engineering Statics: Open and Interactive, 4.7","opts":["cuerpo libre","torsor","par","resultante"]},{"type":"mc","topic":"Momentos, pares y sistemas equivalentes","q":"Una carga de viento de 400 kN en un buje a 100 m de altura da un momento de vuelco de 40 MN·m. Duplicar la altura del buje con la misma carga da…","ok":2,"why":"M = F·d es proporcional a la altura (valores de ejemplo).","src":"https://engineeringstatics.org/moment-of-force.html","srcName":"Engineering Statics: Open and Interactive, 4.1","opts":["160 MN·m","20 MN·m","80 MN·m","40 MN·m"]}],"cards":[{"f":"Momento","b":"M<sub>O</sub> = r × F; magnitud Fd."},{"f":"Varignon","b":"Momento de una fuerza = suma de los momentos de sus componentes."},{"f":"Momento respecto a un eje","b":"M<sub>a</sub> = û·(r × F)."},{"f":"Par","b":"Fuerzas iguales, opuestas y paralelas; momento Fd en todas partes."},{"f":"Sistema equivalente","b":"Una fuerza más un par en cualquier punto."},{"f":"Carga distribuida","b":"Resultante = área, aplicada en el centroide."},{"f":"Momento en 2D","b":"M = F·d, d perpendicular a la línea de acción"},{"f":"Momento por componentes","b":"M<sub>O</sub> = xF<sub>y</sub> − yF<sub>x</sub>"},{"f":"Momento en 3D","b":"M<sub>O</sub> = r × F"},{"f":"Regla de la mano derecha","b":"Los dedos siguen el giro; el pulgar da la dirección del momento"},{"f":"Brazo de palanca","b":"La distancia perpendicular del punto a la línea de la fuerza"},{"f":"Principio de transmisibilidad","b":"Una fuerza puede deslizarse a lo largo de su propia línea sin cambiar su efecto externo"},{"f":"Momento de un par","b":"M = F·d, el mismo respecto a cualquier punto"},{"f":"Sistema fuerza-par","b":"Una fuerza en un nuevo punto más el par que conserva el momento"},{"f":"Prueba de sistemas equivalentes","b":"Misma fuerza resultante y mismo momento resultante respecto a cualquier punto"},{"f":"Posición de la resultante","b":"x̄ = ΣF<sub>i</sub> x<sub>i</sub>/ΣF<sub>i</sub>"},{"f":"Torsor","b":"Una fuerza y un par a lo largo de la misma línea"},{"f":"Determinante del producto vectorial","b":"Filas: î ĵ k̂; r<sub>x</sub> r<sub>y</sub> r<sub>z</sub>; F<sub>x</sub> F<sub>y</sub> F<sub>z</sub>"},{"f":"Convenio de signos en 2D","b":"Antihorario positivo (saliendo de la página)"},{"f":"Unidades del momento","b":"N·m (o kN·m); no julios, que son para la energía"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "Mover una fuerza a lo largo de su propia línea cambia su momento respecto a O…",
+      "opts": [
+        "anulándolo",
+        "nada",
+        "invirtiéndolo",
+        "duplicándolo"
+      ],
+      "ok": 1,
+      "why": "La distancia perpendicular no cambia.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "El momento de un par respecto a distintos puntos es…",
+      "opts": [
+        "cero",
+        "distinto",
+        "indefinido",
+        "igual"
+      ],
+      "ok": 3,
+      "why": "El momento de un par es un vector libre.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "Una carga uniforme w sobre una longitud L tiene como resultante…",
+      "opts": [
+        "wL en L/2",
+        "wL²/2",
+        "w",
+        "wL en L"
+      ],
+      "ok": 0,
+      "why": "Área en el centroide.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "La unidad de momento en el SI es…",
+      "opts": [
+        "N·m",
+        "N",
+        "N/m",
+        "Pa"
+      ],
+      "ok": 0,
+      "why": "Fuerza × distancia.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "Una fuerza de 50 N actúa con un brazo de palanca perpendicular de 0,3 m. El momento es…",
+      "ok": 1,
+      "why": "M = F·d = 50 × 0,3",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "50,3 N·m",
+        "15 N·m",
+        "166,7 N·m",
+        "0,006 N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "Una fuerza de 200 N empuja a 60° respecto al mango de una llave de 1,5 m, en su extremo. El momento respecto al perno es…",
+      "ok": 0,
+      "why": "Solo la parte perpendicular lo hace girar: 200 sin 60° × 1,5 = 259,8 N·m",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "259,8 N·m",
+        "300 N·m",
+        "173,2 N·m",
+        "150 N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "Una fuerza de 75 N actúa sobre una recta que pasa por O. ¿Cuál es su momento respecto a O?",
+      "ok": 2,
+      "why": "Su brazo de palanca d es cero.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "75 N·m",
+        "Depende de la distancia de O al punto de aplicación",
+        "0 N·m",
+        "Depende del ángulo de la fuerza con el eje x"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "Dos fuerzas de 120 N, opuestas y paralelas, están separadas 0,4 m. El momento del par es…",
+      "ok": 0,
+      "why": "M = F·d = 120 × 0,4",
+      "src": "https://engineeringstatics.org/Chapter_04-couples.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.5",
+      "opts": [
+        "48 N·m",
+        "0 N·m",
+        "96 N·m",
+        "300 N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "Una fuerza F = (10, 0, −5) N actúa en la posición r = (1, 2, 3) m respecto a O. ¿Cuál es el módulo de su momento respecto a O?",
+      "ok": 3,
+      "why": "√(100 + 1 225 + 400) = √1 725 = 41,5 N·m",
+      "src": "https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.4",
+      "opts": [
+        "25 N·m",
+        "35 N·m",
+        "65 N·m",
+        "41,5 N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "El teorema de Varignon dice que el momento de una fuerza es igual a…",
+      "ok": 2,
+      "why": "Descompón F en componentes y suma sus momentos; a menudo es más fácil que hallar d.",
+      "src": "https://engineeringstatics.org/varignons-theorem.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.3",
+      "opts": [
+        "la fuerza por su longitud",
+        "solo el momento de la componente mayor",
+        "la suma de los momentos de sus componentes",
+        "cero para cualquier punto"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "Cargas hacia abajo de 10 kN en x = 2 m y 5 kN en x = 4 m se sustituyen por una sola fuerza. Actúa en…",
+      "ok": 3,
+      "why": "x̄ = (10 × 2 + 5 × 4)/15 = 40/15 = 2,67 m",
+      "src": "https://engineeringstatics.org/statically-equivalent-systems.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.7",
+      "opts": [
+        "x = 6 m",
+        "x = 3 m",
+        "x = 2 m",
+        "x = 2,67 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "Un par se traslada a otro lugar del mismo cuerpo rígido sin cambiar su vector momento. ¿Qué ocurre con el efecto externo?",
+      "ok": 1,
+      "why": "Un par tiene fuerza resultante nula y el mismo momento respecto a cualquier punto de referencia.",
+      "src": "https://engineeringstatics.org/Chapter_04-couples.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.5",
+      "opts": [
+        "Hay que añadir un nuevo momento respecto al punto original",
+        "No cambian ni la fuerza resultante ni el momento resultante",
+        "El momento resultante se anula",
+        "La fuerza resultante se duplica"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "El sentido del momento en 2D para un M<sub>z</sub> positivo (regla de la mano derecha) es…",
+      "ok": 0,
+      "why": "Curva los dedos de la mano derecha en sentido antihorario; el pulgar sale de la página (+z).",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "antihorario, saliendo de la página",
+        "horario, entrando en la página",
+        "a lo largo de la fuerza",
+        "a lo largo de +x"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "Una fuerza F en el punto A se traslada al punto B. Para mantener el sistema equivalente hay que añadir…",
+      "ok": 1,
+      "why": "Sacar una fuerza de su línea cambia su momento, así que un par compensa la diferencia.",
+      "src": "https://engineeringstatics.org/equivalent-tranformations.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.6",
+      "opts": [
+        "una fuerza −F en A",
+        "un par igual al momento de F respecto a B",
+        "una segunda fuerza F",
+        "nada"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "r × F y F × r son…",
+      "ok": 3,
+      "why": "El producto vectorial cambia de signo al invertir el orden.",
+      "src": "https://engineeringstatics.org/cross-product-math.html",
+      "srcName": "Engineering Statics: Open and Interactive, 2.8",
+      "opts": [
+        "iguales",
+        "perpendiculares entre sí",
+        "ambos cero",
+        "iguales en módulo y de sentido opuesto"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "Se empuja el pomo de una puerta con 20 N a 0,8 m de la bisagra, perpendicular a la puerta. El momento es…",
+      "ok": 3,
+      "why": "20 × 0,8 = 16 N·m",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "0 N·m",
+        "25 N·m",
+        "20,8 N·m",
+        "16 N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "Una fuerza perpendicular a una puerta produce un momento fijo respecto a la bisagra. Si el brazo de palanca se reduce a la mitad, ¿qué fuerza se necesita?",
+      "ok": 2,
+      "why": "Si M = Fd permanece constante y d se reduce a la mitad, F debe duplicarse.",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "La fuerza original",
+        "Cuatro veces la fuerza original",
+        "El doble de la fuerza original",
+        "La mitad de la fuerza original"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "F = (0, 0, 100) N actúa en (2, 0, 0) m. M<sub>O</sub> es…",
+      "ok": 2,
+      "why": "M<sub>y</sub> = r<sub>z</sub>F<sub>x</sub> − r<sub>x</sub>F<sub>z</sub> = 0 − 2 × 100 = −200 N·m",
+      "src": "https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.4",
+      "opts": [
+        "(0, 0, 200) N·m",
+        "(200, 0, 0) N·m",
+        "(0, −200, 0) N·m",
+        "(0, 200, 0) N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "Un sistema de fuerzas que se reduce a una sola fuerza y un par paralelo a ella se llama…",
+      "ok": 1,
+      "why": "Un torsor con fuerza axial es un sistema equivalente con fuerza resultante no nula y un par paralelo a ella.",
+      "src": "https://engineeringstatics.org/statically-equivalent-systems.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.7",
+      "opts": [
+        "cuerpo libre",
+        "torsor",
+        "resultante",
+        "par"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Momentos, pares y sistemas equivalentes",
+      "q": "Una carga de viento de 400 kN en un buje a 100 m de altura da un momento de vuelco de 40 MN·m. Duplicar la altura del buje con la misma carga da…",
+      "ok": 2,
+      "why": "M = F·d es proporcional a la altura (valores de ejemplo).",
+      "src": "https://engineeringstatics.org/moment-of-force.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.1",
+      "opts": [
+        "160 MN·m",
+        "20 MN·m",
+        "80 MN·m",
+        "40 MN·m"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Momento nulo respecto a un punto",
+      "b": "Se da si la línea de acción pasa por el punto o si la fuerza es nula."
+    },
+    {
+      "f": "Varignon",
+      "b": "Momento de una fuerza = suma de los momentos de sus componentes."
+    },
+    {
+      "f": "Momento nulo respecto a un eje",
+      "b": "Si la línea de acción de una fuerza corta el eje o es paralela a él, el momento respecto a ese eje es cero."
+    },
+    {
+      "f": "Fuerza resultante de un par",
+      "b": "Un par tiene fuerza resultante nula, sea cual sea la distancia entre sus dos fuerzas."
+    },
+    {
+      "f": "Comprobación de equivalencia en un punto",
+      "b": "La fuerza resultante y el momento respecto a un mismo punto de referencia deben coincidir."
+    },
+    {
+      "f": "Traslado equivalente de una fuerza única",
+      "b": "Traslada la fuerza al nuevo punto y añade su momento original respecto a dicho punto."
+    },
+    {
+      "f": "Momento positivo en el plano",
+      "b": "Tiene sentido antihorario cuando +z apunta hacia el observador."
+    },
+    {
+      "f": "Momento por componentes",
+      "b": "M<sub>O</sub> = xF<sub>y</sub> − yF<sub>x</sub>"
+    },
+    {
+      "f": "Inversión del vector momento",
+      "b": "Al intercambiar los factores de r × F se invierte el signo del vector momento."
+    },
+    {
+      "f": "Regla de la mano derecha",
+      "b": "Los dedos siguen el giro; el pulgar da la dirección del momento"
+    },
+    {
+      "f": "Brazo de palanca",
+      "b": "La distancia perpendicular del punto a la línea de la fuerza"
+    },
+    {
+      "f": "Principio de transmisibilidad",
+      "b": "Una fuerza puede deslizarse a lo largo de su propia línea sin cambiar su efecto externo"
+    },
+    {
+      "f": "Momento de un par",
+      "b": "M = F·d, el mismo respecto a cualquier punto"
+    },
+    {
+      "f": "Sistema fuerza-par",
+      "b": "Una fuerza en un nuevo punto más el par que conserva el momento"
+    },
+    {
+      "f": "Por qué un par puro no equivale a una fuerza única",
+      "b": "Un par no nulo tiene fuerza resultante nula, a diferencia de una fuerza no nula aislada."
+    },
+    {
+      "f": "Posición de la resultante",
+      "b": "x̄ = ΣF<sub>i</sub> x<sub>i</sub>/ΣF<sub>i</sub>"
+    },
+    {
+      "f": "Torsor",
+      "b": "Una fuerza y un par a lo largo de la misma línea"
+    },
+    {
+      "f": "Determinante del producto vectorial",
+      "b": "Filas: î ĵ k̂; r<sub>x</sub> r<sub>y</sub> r<sub>z</sub>; F<sub>x</sub> F<sub>y</sub> F<sub>z</sub>"
+    },
+    {
+      "f": "Convenio de signos en 2D",
+      "b": "Antihorario positivo (saliendo de la página)"
+    },
+    {
+      "f": "Unidades del momento",
+      "b": "N·m (o kN·m); no julios, que son para la energía"
+    }
+  ]
+}

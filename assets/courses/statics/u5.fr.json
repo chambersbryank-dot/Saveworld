@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Équilibre d’un solide en 3D","q":"Équations d’équilibre d’un solide en 3D :","opts":["3","4","6","9"],"ok":2,"why":"Trois forces et trois moments.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5"},{"type":"mc","topic":"Équilibre d’un solide en 3D","q":"Combien de réactions donne un câble ?","opts":["1","2","3","6"],"ok":0,"why":"Traction le long du câble.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5"},{"type":"mc","topic":"Équilibre d’un solide en 3D","q":"Un axe passant par deux forces inconnues les élimine…","opts":["ΣF","de l’équation des moments par rapport à cet axe","de toutes les équations","rien"],"ok":1,"why":"Les forces passant par un axe n’ont aucun moment par rapport à lui.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5"},{"type":"mc","topic":"Équilibre d’un solide en 3D","q":"Un encastrement en 3D donne…","opts":["3 réactions","5 réactions","6 réactions","1 réaction"],"ok":2,"why":"Trois forces et trois couples.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5"},{"type":"mc","topic":"Équilibre d’un solide en 3D","q":"Combien d’équations d’équilibre indépendantes a un solide en 3D ?","ok":1,"why":"Trois sommes de forces et trois sommes de moments.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["9","6","3","2"]},{"type":"mc","topic":"Équilibre d’un solide en 3D","q":"Un palier (sans couples) sur un arbre fournit…","ok":2,"why":"Il maintient l’arbre latéralement mais le laisse tourner et (si ce n’est pas une butée) glisser le long de son axe.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["une force selon l’arbre","aucune réaction","deux composantes de force perpendiculaires à l’arbre","trois forces et trois couples"]},{"type":"mc","topic":"Équilibre d’un solide en 3D","q":"F = (300, 0, 0) N agit en (0, 0, 2) m. M<sub>O</sub> vaut…","ok":3,"why":"M<sub>y</sub> = r<sub>z</sub>F<sub>x</sub> − r<sub>x</sub>F<sub>z</sub> = 2 × 300 − 0 = 600 N·m","src":"https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html","srcName":"Engineering Statics: Open and Interactive, 4.4","opts":["(0, −600, 0) N·m","(600, 0, 0) N·m","(0, 0, 600) N·m","(0, 600, 0) N·m"]},{"type":"tf","topic":"Équilibre d’un solide en 3D","q":"Prendre les moments par rapport à un axe passant par deux forces d’appui inconnues les élimine toutes deux de cette équation.","ok":true,"why":"Une force qui coupe un axe (ou lui est parallèle) n’a pas de moment par rapport à cet axe.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5"},{"type":"mc","topic":"Équilibre d’un solide en 3D","q":"Dans « À vous de jouer », déplacer la charge en (0,4, 0,2) m (900 N) donne R₃ = …","ok":1,"why":"ΣM<sub>x</sub>: R₃ × 1 = 900 × 0,2 = 180 N","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["90 N","180 N","360 N","450 N"]},{"type":"mc","topic":"Équilibre d’un solide en 3D","q":"…et R₂ = …","ok":2,"why":"ΣM<sub>y</sub> : 2R₂ = 900 × 0,4, donc R₂ = 180 N ; puis R₁ = 900 − 180 − 180 = 540 N","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["450 N","540 N","180 N","360 N"]},{"type":"mc","topic":"Équilibre d’un solide en 3D","q":"Une rotule fournit…","ok":3,"why":"Elle empêche la translation dans toutes les directions mais permet la rotation autour de tous les axes.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["deux forces","trois forces et trois couples","une force","trois composantes de force et aucun couple"]},{"type":"tf","topic":"Équilibre d’un solide en 3D","q":"Un corps avec moins de six réactions bien placées en 3D peut quand même être en équilibre pour certaines charges.","ok":true,"why":"Il est partiellement lié : il tient pour les charges qu’il peut reprendre, mais pas pour toutes les charges possibles.","src":"https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html","srcName":"Engineering Statics: Open and Interactive, 5.6"},{"type":"mc","topic":"Équilibre d’un solide en 3D","q":"Un câble fixé à un corps en 3D donne…","ok":1,"why":"Sa direction est connue ; seule sa norme est inconnue.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["deux inconnues","une inconnue : sa tension, le long du câble","trois inconnues","un couple"]},{"type":"mc","topic":"Équilibre d’un solide en 3D","q":"Un encastrement (soudé) en 3D fournit…","ok":2,"why":"Il empêche toute translation et toute rotation.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["deux forces et un couple","six forces","trois forces et trois couples","trois forces"]},{"type":"mc","topic":"Équilibre d’un solide en 3D","q":"Le moment de F par rapport à un axe de vecteur unitaire û est…","ok":3,"why":"La projection sur l’axe du moment par rapport à un point de cet axe.","src":"https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html","srcName":"Engineering Statics: Open and Interactive, 4.4","opts":["r × F","|F|·|r|","F · û","û · (r × F)"]},{"type":"tf","topic":"Équilibre d’un solide en 3D","q":"Pour une plaque plane avec uniquement des charges et des appuis verticaux, ΣF<sub>x</sub>, ΣF<sub>y</sub> et ΣM<sub>z</sub> sont automatiquement nuls.","ok":true,"why":"Aucune force n’a de partie x ou y, donc seules ΣF<sub>z</sub>, ΣM<sub>x</sub> et ΣM<sub>y</sub> apportent de l’information.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5"},{"type":"mc","topic":"Équilibre d’un solide en 3D","q":"Une table à quatre pieds sous une charge verticale est…","ok":1,"why":"Seules ΣF<sub>z</sub>, ΣM<sub>x</sub> et ΣM<sub>y</sub> font intervenir les forces verticales des pieds.","src":"https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html","srcName":"Engineering Statics: Open and Interactive, 5.6","opts":["mal lié","hyperstatique : trois équations utiles, quatre forces dans les pieds","isostatique","un mécanisme"]},{"type":"mc","topic":"Équilibre d’un solide en 3D","q":"La composante z de M<sub>O</sub> pour F = (100, 50, 0) N en (0,2, 0,4, 0) m vaut…","ok":2,"why":"xF<sub>y</sub> − yF<sub>x</sub> = 0,2 × 50 − 0,4 × 100 = −30 N·m","src":"https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html","srcName":"Engineering Statics: Open and Interactive, 4.4","opts":["50 N·m","−10 N·m","−30 N·m","30 N·m"]},{"type":"mc","topic":"Équilibre d’un solide en 3D","q":"Pour trouver vite une force de câble dans un problème en 3D, prenez les moments par rapport à…","ok":3,"why":"Les autres inconnues disparaissent alors, il ne reste que le câble.","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["l’ancrage du câble","le centre de gravité","n’importe quel point du câble","un axe passant par les autres appuis"]},{"type":"mc","topic":"Équilibre d’un solide en 3D","q":"Une réponse en 3D donne une force d’appui de −200 N selon z. Cela signifie…","ok":0,"why":"Comme en 2D, un signe négatif inverse le sens supposé (un câble, lui, ne peut pas pousser).","src":"https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html","srcName":"Engineering Statics: Open and Interactive, 5.5","opts":["qu’elle agit selon −z, à l’opposé du sens dessiné","que le problème n’a pas de solution","que l’appui est un câble","que l’appui cède"]}],"cards":[{"f":"Équilibre en 3D","b":"ΣF = 0 et ΣM = 0 : six équations."},{"f":"Rotule","b":"Trois forces."},{"f":"Encastrement (3D)","b":"Trois forces, trois couples."},{"f":"Moment par rapport à un axe : signe","b":"M<sub>a</sub> > 0 : pouce droit le long de û, les doigts s’enroulent dans le sens où la force fait tourner le corps."},{"f":"Plaque sur trois appuis","b":"Isostatique pour des charges verticales."},{"f":"Table à quatre pieds","b":"Hyperstatique pour des charges verticales."},{"f":"Équations d’équilibre en 3D","b":"ΣF<sub>x</sub> = ΣF<sub>y</sub> = ΣF<sub>z</sub> = 0,  ΣM<sub>x</sub> = ΣM<sub>y</sub> = ΣM<sub>z</sub> = 0"},{"f":"Rotule : réactions","b":"Trois forces, aucun couple"},{"f":"Palier","b":"Deux forces perpendiculaires à l’arbre (des couples seulement s’il est le seul palier)"},{"f":"Butée","b":"Trois forces : elle empêche aussi le glissement le long de l’arbre"},{"f":"Charnière","b":"Des forces dans trois directions et des couples autour des deux axes perpendiculaires à l’axe de la charnière"},{"f":"Encastrement en 3D","b":"Trois forces et trois couples"},{"f":"Moment par rapport à un axe : formule","b":"M<sub>a</sub> = û · (r × F)"},{"f":"Axe passant par deux appuis","b":"Leurs forces disparaissent de cette équation des moments"},{"f":"Plaque plane, charges verticales","b":"Utilisez ΣF<sub>z</sub>, ΣM<sub>x</sub> et ΣM<sub>y</sub>"},{"f":"Partiellement lié","b":"Trop peu de réactions, ou mal placées, pour certaines charges"},{"f":"Appui surabondant","b":"Plus de réactions que d’équations : hyperstatique"},{"f":"Force d’un câble en 3D","b":"Écrivez la tension sous la forme T·û, une seule inconnue T"},{"f":"Produit mixte","b":"û · (r × F) sous forme de déterminant 3 × 3"},{"f":"Vérification en 3D","b":"Les réactions verticales totalisent les charges verticales"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "Équations d’équilibre d’un solide en 3D :",
+      "opts": [
+        "3",
+        "9",
+        "4",
+        "6"
+      ],
+      "ok": 3,
+      "why": "Trois forces et trois moments.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "Combien de réactions donne un câble ?",
+      "opts": [
+        "1",
+        "2",
+        "6",
+        "3"
+      ],
+      "ok": 0,
+      "why": "Traction le long du câble.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "Un axe passant par deux forces inconnues les élimine…",
+      "opts": [
+        "ΣF",
+        "d’aucune équation",
+        "de toutes les équations",
+        "de l’équation des moments par rapport à cet axe"
+      ],
+      "ok": 3,
+      "why": "Les forces passant par un axe n’ont aucun moment par rapport à lui.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "Un encastrement en 3D donne…",
+      "opts": [
+        "6 réactions",
+        "5 réactions",
+        "3 réactions",
+        "1 réaction"
+      ],
+      "ok": 0,
+      "why": "Trois forces et trois couples.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "Combien d’équations d’équilibre indépendantes a un solide en 3D ?",
+      "ok": 0,
+      "why": "Trois sommes de forces et trois sommes de moments.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "6",
+        "9",
+        "3",
+        "2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "Un palier radial sans transmission de couple, monté sur un arbre, fournit…",
+      "ok": 0,
+      "why": "Il maintient l’arbre latéralement mais le laisse tourner et (si ce n’est pas une butée) glisser le long de son axe.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "deux composantes de force perpendiculaires à l’arbre",
+        "aucune réaction",
+        "une force suivant l’axe de l’arbre",
+        "trois forces et trois couples"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "F = (300, 0, 0) N agit en (0, 0, 2) m. M<sub>O</sub> vaut…",
+      "ok": 3,
+      "why": "M<sub>y</sub> = r<sub>z</sub>F<sub>x</sub> − r<sub>x</sub>F<sub>z</sub> = 2 × 300 − 0 = 600 N·m",
+      "src": "https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.4",
+      "opts": [
+        "(600, 0, 0) N·m",
+        "(0, −600, 0) N·m",
+        "(0, 0, 600) N·m",
+        "(0, 600, 0) N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "La ligne d’action d’une réaction d’appui coupe l’axe choisi pour le calcul des moments. Quelle est la composante de son moment selon cet axe ?",
+      "ok": 1,
+      "why": "Prenez l’intersection comme point de référence : le bras de levier de la force y est nul.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "La norme de la force",
+        "Zéro",
+        "La norme entière de son moment en tout point",
+        "Non nulle, sauf si la force est perpendiculaire à l’axe"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "Un poids de 900 N agit verticalement vers le bas en (0,4 ; 0,2) m sur une plaque horizontale légère. Les réactions verticales R₁, R₂ et R₃ s’exercent respectivement en (0, 0), (2, 0) et (0, 1) m. Que vaut R₃ ?",
+      "ok": 1,
+      "why": "ΣM<sub>x</sub> : R₃ × 1 = 900 × 0,2, donc R₃ = 180 N.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "90 N",
+        "180 N",
+        "450 N",
+        "360 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "Un poids de 900 N agit verticalement vers le bas en (0,4 ; 0,2) m sur une plaque légère, avec des réactions verticales en (0, 0), (2, 0) et (0, 1) m. Quelle est la réaction en (2, 0) m ?",
+      "ok": 1,
+      "why": "ΣM<sub>y</sub> : 2R₂ = 900 × 0,4, donc R₂ = 180 N ; puis R₁ = 900 − 180 − 180 = 540 N",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "450 N",
+        "180 N",
+        "360 N",
+        "540 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "Une rotule fournit…",
+      "ok": 2,
+      "why": "Elle empêche la translation dans toutes les directions mais permet la rotation autour de tous les axes.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "deux forces",
+        "une force",
+        "trois composantes de force et aucun couple",
+        "trois forces et trois couples"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "Que peut-on dire d’un solide partiellement contraint en 3D ?",
+      "ok": 0,
+      "why": "Les liaisons présentes peuvent équilibrer certaines charges, même si elles laissent subsister un mouvement possible du solide.",
+      "src": "https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.6",
+      "opts": [
+        "Il peut équilibrer certaines charges, mais pas n’importe lesquelles",
+        "Il s’oppose toujours à toutes les directions possibles de charge",
+        "Il ne peut être à l’équilibre sous aucune charge",
+        "Il possède nécessairement six composantes de réaction indépendantes"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "Un câble fixé à un corps en 3D donne…",
+      "ok": 1,
+      "why": "Sa direction est connue ; seule sa norme est inconnue.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "un couple",
+        "une inconnue : la tension suivant le câble",
+        "deux inconnues",
+        "trois inconnues"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "Un encastrement (soudé) en 3D fournit…",
+      "ok": 1,
+      "why": "Il empêche toute translation et toute rotation.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "deux forces et un couple",
+        "trois forces et trois couples",
+        "six forces",
+        "trois forces"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "Le moment de F par rapport à un axe de vecteur unitaire û est…",
+      "ok": 2,
+      "why": "La projection sur l’axe du moment par rapport à un point de cet axe.",
+      "src": "https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.4",
+      "opts": [
+        "|F|·|r|",
+        "r × F",
+        "û · (r × F)",
+        "F · û"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "Une plaque n’est soumise qu’à des forces verticales selon z, sans couples appliqués. Quelles trois équations peuvent comporter des termes non nuls ?",
+      "ok": 2,
+      "why": "Une force verticale n’a pas de composante horizontale et ne crée aucune composante du moment selon l’axe vertical.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "ΣF selon x et y et ΣM autour de z",
+        "ΣF selon z et ΣM autour de y et z",
+        "ΣF selon z et ΣM autour de x et y",
+        "ΣF dans les trois directions"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "Une table à quatre pieds sous une charge verticale est…",
+      "ok": 3,
+      "why": "Seules ΣF<sub>z</sub>, ΣM<sub>x</sub> et ΣM<sub>y</sub> font intervenir les forces verticales des pieds.",
+      "src": "https://engineeringstatics.org/Chapter_05-stability-and-determinacy.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.6",
+      "opts": [
+        "mal contrainte",
+        "isostatique",
+        "un mécanisme",
+        "hyperstatique : trois équations utiles pour les quatre réactions aux pieds"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "Quelle est la composante z de M<sub>O</sub> pour F = (100, 50, 0) N appliquée en (0,2 ; 0,4 ; 0) m ?",
+      "ok": 3,
+      "why": "xF<sub>y</sub> − yF<sub>x</sub> = 0,2 × 50 − 0,4 × 100 = −30 N·m",
+      "src": "https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html",
+      "srcName": "Engineering Statics: Open and Interactive, 4.4",
+      "opts": [
+        "−10 N·m",
+        "50 N·m",
+        "30 N·m",
+        "−30 N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "Un câble a un moment non nul autour d’une droite qui coupe les lignes d’action des autres réactions d’appui. Aucun couple de réaction n’agit autour de cette droite. Quel axe isole la tension du câble ?",
+      "ok": 2,
+      "why": "Les autres inconnues disparaissent alors, il ne reste que le câble.",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "l’ancrage du câble",
+        "le centre de gravité",
+        "un axe passant par les autres appuis",
+        "n’importe quel point du câble"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibre d’un solide en 3D",
+      "q": "Une réponse en 3D donne une force d’appui de −200 N selon z. Cela signifie…",
+      "ok": 2,
+      "why": "Comme en 2D, un signe négatif inverse le sens supposé (un câble, lui, ne peut pas pousser).",
+      "src": "https://engineeringstatics.org/Chapter_05-3d-rigid-body-equilibrium.html",
+      "srcName": "Engineering Statics: Open and Interactive, 5.5",
+      "opts": [
+        "le problème n’a pas de solution",
+        "l’appui cède",
+        "elle agit selon −z, à l’opposé du sens dessiné",
+        "l’appui est un câble"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Composantes du moment en 3D",
+      "b": "On peut imposer l’équilibre des moments autour de trois axes indépendants, en plus des trois équations de résultante."
+    },
+    {
+      "f": "Rotations autorisées par une rotule",
+      "b": "La rotule idéale permet la rotation autour de n’importe quel axe et ne transmet donc aucun couple."
+    },
+    {
+      "f": "Couple de réaction d’un encastrement spatial",
+      "b": "Le moment de réaction peut avoir trois composantes cartésiennes indépendantes."
+    },
+    {
+      "f": "Moment par rapport à un axe : signe",
+      "b": "M<sub>a</sub> > 0 : pouce droit le long de û, les doigts s’enroulent dans le sens où la force fait tourner le corps."
+    },
+    {
+      "f": "Plaque sur trois appuis",
+      "b": "Isostatique pour des charges verticales."
+    },
+    {
+      "f": "Table à quatre pieds",
+      "b": "Hyperstatique pour des charges verticales."
+    },
+    {
+      "f": "Équations d’équilibre en 3D",
+      "b": "ΣF<sub>x</sub> = ΣF<sub>y</sub> = ΣF<sub>z</sub> = 0,  ΣM<sub>x</sub> = ΣM<sub>y</sub> = ΣM<sub>z</sub> = 0"
+    },
+    {
+      "f": "Rotule : réactions",
+      "b": "Trois forces, aucun couple"
+    },
+    {
+      "f": "Palier",
+      "b": "Deux forces perpendiculaires à l’arbre (des couples seulement s’il est le seul palier)"
+    },
+    {
+      "f": "Butée",
+      "b": "Trois forces : elle empêche aussi le glissement le long de l’arbre"
+    },
+    {
+      "f": "Charnière",
+      "b": "Des forces dans trois directions et des couples autour des deux axes perpendiculaires à l’axe de la charnière"
+    },
+    {
+      "f": "Mouvement autorisé par un palier radial",
+      "b": "Un palier idéal ne reprenant que des forces radiales ne s’oppose pas à la translation le long de l’arbre."
+    },
+    {
+      "f": "Signe du moment selon un axe choisi",
+      "b": "Comparez la composante de r × F selon l’axe au sens positif déclaré de cet axe."
+    },
+    {
+      "f": "Projection axiale d’un couple spatial",
+      "b": "Projetez le vecteur couple sur l’axe des moments choisi ; le point d’application est sans effet."
+    },
+    {
+      "f": "Appui sur trois points",
+      "b": "Pour des charges verticales, une résultante des poids à l’intérieur du triangle d’appui permet des réactions toutes compressives."
+    },
+    {
+      "f": "Stabilité verticale d’une plaque",
+      "b": "Trois appuis verticaux non alignés bloquent la translation verticale et les rotations autour des deux axes horizontaux."
+    },
+    {
+      "f": "Appui surabondant",
+      "b": "Plus de réactions que d’équations : hyperstatique"
+    },
+    {
+      "f": "Force d’un câble en 3D",
+      "b": "Écrivez la tension sous la forme T·û, une seule inconnue T"
+    },
+    {
+      "f": "Produit mixte",
+      "b": "û · (r × F) sous forme de déterminant 3 × 3"
+    },
+    {
+      "f": "Vérification en 3D",
+      "b": "Les réactions verticales totalisent les charges verticales"
+    }
+  ]
+}

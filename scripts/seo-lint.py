@@ -75,7 +75,7 @@ def norm(s): return ' '.join(html.unescape(s or '').replace('\u2019', "'").split
 def main():
     args = sys.argv[1:]
     pages = [p for l in LANGS for p in sorted(glob.glob('*.html' if l == 'en' else f'{l}/*.html'))
-             if not re.match(r'google[0-9a-f]+\.html$', os.path.basename(p))]
+             if not re.match(r'(?:google|yandex_)[0-9a-f]+\.html$', os.path.basename(p))]
     exists = set(pages)
     issues = collections.defaultdict(list)
     def add(k, p, msg=''): issues[k].append(f'{p} {msg}'.strip())
