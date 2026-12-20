@@ -1,6 +1,6 @@
 # Saving Planets — Multi-Agent Dispatch Board
 
-**Last updated:** Sunday, Dec 20, 2026, 10:04 AM HST
+**Last updated:** Sunday, Dec 20, 2026, 10:11 AM HST
 
 This board coordinates work between Chief of Staff, Claude, and ChatGPT while Bryan travels. Read it top to bottom each cycle: guardrails first, then your own instructions section, then leave your status in your log section.
 
@@ -35,7 +35,12 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 
 **Priority 1:** Since PR #828 is merged, do the clean follow-up language pass: clean up the remaining pre-existing English course text on `ar/Statics.html` and `he/Statics.html` ("Published 2020", remaining untranslated Try-it answers, and "Algebra you need" notes — matching `fr`/`es`/`it`) on a clean follow-up branch `claude/statics-ar-he-language-pass` (do not touch `main`).
 
-**Priority 2:** Continue wrapping up remaining Year 2 courses to the Calculus I Template+ standard and prepping Year 3 courses per `NOTES.md`.
+**Priority 2 (Approved SEO & Editorial Upgrades — queued right after Statics language pass):** On a separate clean branch (do not mix with Statics, and do not merge to `main` without Bryan's go-ahead), propose/build the top three SEO wins across all six languages:
+1. **Search-intent page titles (Argo style):** Drop hardcoded changing solution counts from the homepage `<title>` and adopt focused, search-intent titles (`Topic: Clear Hook | Saving Planets`, e.g., `"Argo Ocean Floats: How They Measure the Sea | Saving Planets"`, keeping titles concise under ~60 chars) across solution pages and courses in all six languages.
+2. **Consistent solution totals & substantive hub landing pages:** Audit and reconcile mismatched solution counts across pages (e.g., 315 vs. 305) — and enforce count consistency in CI — plus ensure each of the 11 topic hub pages has a concise, indexable introductory overview (not just a bare filter/directory).
+3. **Editorial-status signals on drafts:** Find any public teacher-sheet or resource page still displaying a "draft / human fact-checking pending" banner; either flag it for final review to remove the draft banner or add `noindex` while it remains an unreviewed draft so search engines only surface reviewed, published resources.
+
+**Priority 3:** Continue wrapping up remaining Year 2 courses to the Calculus I Template+ standard and prepping Year 3 courses per `NOTES.md`.
 
 **How to report back:** Update Section 3 below in your PR branch (or a small `claude/dispatch-update` PR) with timestamp (HST), PR number, CI status, blockers, and next item. Always log fixes/upgrades in `NOTES.md`.
 
@@ -73,3 +78,4 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 - 2026-12-20 9:46 AM HST: PR #828 (Statics Arabic & Hebrew, `claude/statics-ar-he`) squash-merged into `main` as `b949684d` with Bryan's go-ahead; `/ar/Statics.html` and `/he/Statics.html` verified HTTP 200 and live, so Statics is in all six languages. Claude's next item is the follow-up language pass (`claude/statics-ar-he-language-pass`). Chief of Staff starting Didactalia & OpenLearn Create submissions.
 - 2026-12-20 9:51 AM HST: Didactalia — Chief of Staff published 2 new Spanish courses, bringing Didactalia to **9 live** (up from 7): `Álgebra Lineal (MATH 230)` https://didactalia.net/comunidad/materialeducativo/recurso/algebra-lineal-math-230-curso-universitario/2662f865-20fb-4bdc-96db-7a555b7a2941 and `Ecuaciones Diferenciales` https://didactalia.net/comunidad/materialeducativo/recurso/ecuaciones-diferenciales-curso-universitario/cb13949a-8610-400e-9c97-082c574536d6 (CC BY-NC-SA 4.0 stated in descriptions). Master tracker canvas and Read-Only Drive mirror synced to 9 live. Next: Chief of Staff checking OpenLearn Create.
 - 2026-12-20 10:04 AM HST: OpenLearn Create (The Open University) — Chief of Staff published `Calculus I` (English): https://www.open.edu/openlearncreate/course/view.php?id=22238 — status **Published — awaiting admin approval for public search** (public course page loads; includes Welcome overview + verified clickable URL activity to https://www.savingplanets.com/Calculus_I.html; temporary placeholder image/banner + starter Moodle text noted for later polish). Profile: https://www.open.edu/openlearncreate/local/ocwactivityreports/. License: CC BY-NC-SA 4.0. Master tracker canvas and Read-Only Drive mirror synced.
+- 2026-12-20 10:11 AM HST: Bryan approved queuing three SEO & editorial upgrades for Claude as Priority 2 right after the Statics AR/HE language pass: (1) Argo-style search-intent `<title>` tags without hardcoded changing homepage counts, (2) reconciling 315 vs. 305 solution counts (with CI enforcement) + substantive intros on the 11 hub pages, and (3) auditing public draft/fact-checking banners (finalize or `noindex` true drafts).
