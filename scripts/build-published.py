@@ -320,6 +320,8 @@ def join(items, lang):
     conj = AND[lang]
     if lang == 'he' and re.match(r'^(?:<[^>]+>)*[A-Za-z0-9]', items[-1]):
         conj = ' ו-'  # Hebrew joins "and" to a Latin name with a hyphen
+    if lang == 'it' and re.match(r'^(?:<[^>]+>)*[eE]', items[-1]):
+        conj = ' ed '  # Italian euphonic d before a word that starts with e (e.g. "ed ebraico")
     return sep.join(items[:-1]) + conj + items[-1]
 
 
