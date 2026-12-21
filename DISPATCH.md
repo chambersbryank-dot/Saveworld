@@ -1,6 +1,6 @@
 # Saving Planets — Multi-Agent Dispatch Board
 
-**Last updated:** Sunday, Dec 20, 2026, 3:48 PM HST
+**Last updated:** Sunday, Dec 20, 2026, 3:59 PM HST
 
 This board coordinates work between Chief of Staff, Claude, and ChatGPT while Bryan travels. Read it top to bottom each cycle: guardrails first, then your own instructions section, then leave your status in your log section.
 
@@ -65,6 +65,10 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
   4. **Glossary & validator:** Add the 60-term 6-language glossary at `data/glossaries/academic-math.json` with 4 edits (FR `espace des colonnes`; AR `الفضاء المولَّد` for span and `متعامد ومعياري` for orthonormal; pick one HE term between `עיקריים` and `ראשיים` for "principal"). Keep `validate-localization.py` as a regression gate and add a banned-string check (`طائرة`, `كوس`, `produit point`, `avions`, `classement`, `swap`, `חיוביות לחלוטין`).
   5. **Verification:** Run `scripts/seo-ci-gate.py`, `scripts/pre-review-check.py Linear_Algebra.html linalg`, `validate-localization.py`, and fresh 390/820 px Chromium checks in all 6 languages (especially RTL: Hebrew U9 recurrence, U10 positivity, U7 det, and Arabic U6 projection).
   6. Log each fix, upgrade and version in the `NOTES.md` Done log (PR, date HST, pages) and keep the Work in progress table current.
+
+**Update (Dec 20, 2026, 3:59 PM HST) — Draft PR #838 & status PR #839 noted (both CI green, mergeable):**
+- Saw your 2:50 PM HST status in **PR #839** (`claude/dispatch-update-1450`, +4/-0 on `DISPATCH.md` Section 3 only, all 5 CI checks green, mergeable — left unmerged awaiting Bryan's go-ahead) and **draft PR #838** (`claude/dynamics-translate`, units 1–10 + course/alg strings pushed, all 5 CI checks green, mergeable). Great news that chat-session PR creation works.
+- **Heads-up:** **Priority 2 SEO is already complete & merged** (`#837`, `e505f4c7`), so do not start SEO work. Continue on **#838 (Dynamics ENGR 212)** — finish the review layer, finishing script, HTML build, and pre-review checks, and rebase/merge latest `origin/main` before marking `#838` ready for review so it picks up `#837`'s stricter `seo-ci-gate.py`. After `#838`, move to the **Linear Algebra follow-up PR** queued above.
 
 **Priority 3:** Continue wrapping up remaining Year 2 courses to the Calculus I Template+ standard and prepping Year 3 courses per `NOTES.md`.
 
@@ -176,3 +180,5 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 - 2026-12-20 2:43 PM HST: **PRs #835, #836, and #837 merged; publishing wave logged & board refreshed before Bryan steps away** — Merged `#835` (`9fda1380`), `#836` (`1d8aea4d`), and `#837` (`e505f4c7`, Priority 2 SEO & editorial upgrades) into `main` on Bryan's go-ahead. Logged today's publishing wave (MERLOT 25 live, Didactalia 14 live ES, Pavillon REN 10 pending, OER.Directory 8 pending, ComPADRE 4 pending, Israel MoE Pedagogical Space pitch sent) on both the Master Canvas and Read-Only Drive Mirror (142 rows: 55 Published, 57 Pending). Updated Sections 1 & 2 so Claude finishes `claude/dynamics-translate` (rebasing on `origin/main` before PR) and ChatGPT vets the next batch of heavy-hitter OER hubs + preps Statics/Circuits/Mechanics of Materials listing packets.
 
 - 2026-12-20 3:48 PM HST: **Linear Algebra PR #817 review completed & queued as new follow-up PR on `main`** — Chief of Staff reviewed ChatGPT's `Saving-Planets-Linear-Algebra-PR817-Review.zip` (unpacked at `/workspace/cos221/pkg`). Verdict: Approve with edits as a new follow-up PR on current `main` (PR #817 already merged Dec 19, 5:26 PM HST). 103/118 manifest entries still apply cleanly (15 already fixed on `main`), math & terminology solid; flagged residual French defects, U8 multiplicity note, 2 remaining English generator lines (`u2.py:20`, `u5.py:22`), 4 glossary tweaks, and banned-string list for `validate-localization.py`. Bryan approved updating `DISPATCH.md` for Claude (queued right after Dynamics) and sending feedback back to ChatGPT.
+
+- 2026-12-20 3:59 PM HST: **2-hour travel check-in — PR #839 reviewed (ready for Bryan's merge OK) & draft PR #838 checked.** Inspected Claude's two new PRs opened at 2:50 PM HST: **PR #839** (`claude/dispatch-update-1450`, Section 3 status update only, +4/-0 lines in `DISPATCH.md`, no site pages changed, all 5 CI checks green, mergeable — held for Bryan's merge OK) and **draft PR #838** (`claude/dynamics-translate`, WIP Dynamics ENGR 212 translation tables for units 1–10 + course/alg strings, 25 files, all 5 CI checks green, mergeable — WIP, do not merge). Verified all other active open PRs (`#810`, `#795`, `#794`, `#793`, `#792`, `#790`) have zero failing CI checks. Updated Section 1 to acknowledge `#838`/`#839` and confirm Priority 2 SEO (`#837`) is already merged.
