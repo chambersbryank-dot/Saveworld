@@ -181,10 +181,10 @@ TR = {
  'Una curva sopraelevata di raggio 100 m è progettata per 20 m/s senza bisogno di attrito. L’angolo di sopraelevazione è…',
  'עיקול משופע ברדיוס 100 m מתוכנן ל־20 m/s בלי צורך בחיכוך. זווית ההטיה היא…'),
 'tan θ = v²/(rg) = 400/981 = 0.408, so θ = 22.2°': (
- 'tan θ = v²/(rg) = 400/981 = 0,408, donc θ = 22.2°',
- 'tan θ = v²/(rg) = 400/981 = 0,408, así que θ = 22.2°',
+ 'tan θ = v²/(rg) = 400/981 = 0.408, donc θ = 22.2°',
+ 'tan θ = v²/(rg) = 400/981 = 0.408, así que θ = 22.2°',
  'tan θ = v²/(rg) = 400/981 = 0.408، إذن θ = 22.2°',
- 'tan θ = v²/(rg) = 400/981 = 0,408, quindi θ = 22.2°',
+ 'tan θ = v²/(rg) = 400/981 = 0.408, quindi θ = 22.2°',
  'tan θ = v²/(rg) = 400/981 = 0.408, ולכן θ = 22.2°'),
 'Newton’s second law in the form ΣF = ma holds only in an inertial (non-accelerating) frame.': (
  'La deuxième loi de Newton sous la forme ΣF = ma n’est valable que dans un repère galiléen (non accéléré).',

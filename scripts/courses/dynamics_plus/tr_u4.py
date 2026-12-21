@@ -7,10 +7,10 @@ TR = {
  'Lavoro, energia e potenza',
  'עבודה, אנרגיה והספק'),
 'Lecture 6 of MIT 2.003SC: torque and angular momentum, with the worked example showing that the work done on a particle equals its change in kinetic energy.': (
- 'Cours 6 de MIT 2,003SC : moment d’une force et moment cinétique, avec l’exemple résolu qui montre que le travail fourni à un point égale sa variation d’énergie cinétique.',
- 'Clase 6 de MIT 2,003SC: momento de una fuerza y momento angular, con el ejemplo resuelto que muestra que el trabajo sobre una partícula es igual a su cambio de energía cinética.',
+ 'Cours 6 de MIT 2.003SC : moment d’une force et moment cinétique, avec l’exemple résolu qui montre que le travail fourni à un point égale sa variation d’énergie cinétique.',
+ 'Clase 6 de MIT 2.003SC: momento de una fuerza y momento angular, con el ejemplo resuelto que muestra que el trabajo sobre una partícula es igual a su cambio de energía cinética.',
  'المحاضرة 6 من MIT 2.003SC: العزم والزخم الزاوي، مع المثال المحلول الذي يبيّن أن الشغل المبذول على جسيم يساوي التغير في طاقته الحركية.',
- 'Lezione 6 di MIT 2,003SC: momento di una forza e momento angolare, con l’esempio svolto che mostra che il lavoro su un punto è uguale alla sua variazione di energia cinetica.',
+ 'Lezione 6 di MIT 2.003SC: momento di una forza e momento angolare, con l’esempio svolto che mostra che il lavoro su un punto è uguale alla sua variazione di energia cinetica.',
  'הרצאה 6 של MIT 2.003SC: מומנט ותנע זוויתי, עם הדוגמה הפתורה שמראה שהעבודה על חלקיק שווה לשינוי באנרגיה הקינטית שלו.'),
 'Pick the two positions (1 and 2) and list the speed and height at each.': (
  'Choisissez les deux positions (1 et 2) et notez la vitesse et la hauteur en chacune.',

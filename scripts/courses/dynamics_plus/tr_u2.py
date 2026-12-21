@@ -61,10 +61,10 @@ TR = {
  'Tempo di volo t = 2v_y0/g; gittata R = vₓ t; altezza h = v_y0²/(2g)',
  'זמן מעוף t = 2v_y0/g; טווח R = vₓ t; גובה h = v_y0²/(2g)'),
 'R = 17.32 × 2.04 = 35.3 m (or v₀² sin 60°/g = 400 × 0.866/9.81 = 35.3 m)': (
- 'R = 17.32 × 2.04 = 35.3 m (ou v₀² sin 60°/g = 400 × 0,866/9.81 = 35.3 m)',
- 'R = 17.32 × 2.04 = 35.3 m (o v₀² sin 60°/g = 400 × 0,866/9.81 = 35.3 m)',
+ 'R = 17.32 × 2.04 = 35.3 m (ou v₀² sin 60°/g = 400 × 0.866/9.81 = 35.3 m)',
+ 'R = 17.32 × 2.04 = 35.3 m (o v₀² sin 60°/g = 400 × 0.866/9.81 = 35.3 m)',
  'R = 17.32 × 2.04 = 35.3 m (أو v₀² sin 60°/g = 400 × 0.866/9.81 = 35.3 m)',
- 'R = 17.32 × 2.04 = 35.3 m (oppure v₀² sin 60°/g = 400 × 0,866/9.81 = 35.3 m)',
+ 'R = 17.32 × 2.04 = 35.3 m (oppure v₀² sin 60°/g = 400 × 0.866/9.81 = 35.3 m)',
  'R = 17.32 × 2.04 = 35.3 m (או v₀² sin 60°/g = 400 × 0.866/9.81 = 35.3 m)'),
 'Period 90 min = 5,400 s. Speed is the circumference 2πr divided by the period; then a_n = v²/r.': (
  'Période 90 min = 5,400 s. La vitesse est la circonférence 2πr divisée par la période ; puis a_n = v²/r.',
@@ -97,10 +97,10 @@ TR = {
  'Una pallina rotola giù da un tavolo alto 1.25 m a 3.0 m/s. Tocca il pavimento dopo circa…',
  'כדור מתגלגל מקצה שולחן בגובה 1.25 m ב־3.0 m/s. הוא פוגע ברצפה אחרי בערך…'),
 'It starts with no vertical speed: t = √(2h/g) = √(2.5/9.81) = 0.505 s': (
- 'Elle part sans vitesse verticale : t = √(2h/g) = √(2.5/9.81) = 0,505 s',
- 'Parte sin rapidez vertical: t = √(2h/g) = √(2.5/9.81) = 0,505 s',
+ 'Elle part sans vitesse verticale : t = √(2h/g) = √(2.5/9.81) = 0.505 s',
+ 'Parte sin rapidez vertical: t = √(2h/g) = √(2.5/9.81) = 0.505 s',
  'تبدأ دون سرعة رأسية: t = √(2h/g) = √(2.5/9.81) = 0.505 s',
- 'Parte senza velocità verticale: t = √(2h/g) = √(2.5/9.81) = 0,505 s',
+ 'Parte senza velocità verticale: t = √(2h/g) = √(2.5/9.81) = 0.505 s',
  'הוא מתחיל בלי מהירות אנכית: t = √(2h/g) = √(2.5/9.81) = 0.505 s'),
 'How far from the table does that ball land?': (
  'À quelle distance de la table cette bille atterrit-elle ?',
