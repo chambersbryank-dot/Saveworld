@@ -1,5 +1,5 @@
 """Unit 10: Mechanical Vibrations. English first (Dec 16 2026); every answer worked by hand and re-computed in check.py."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -86,3 +86,5 @@ U = {
  ('IRIS/EarthScope: Building Resonance', 'https://www.iris.edu/hq/inclass/animation/224', T('Why buildings of different heights shake differently in an earthquake.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (owner OK on the English, Dec 20 2026 10:13 HST)

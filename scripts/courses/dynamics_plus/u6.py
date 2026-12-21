@@ -1,5 +1,5 @@
 """Unit 6: Systems of Particles and Variable Mass: Jets and Rockets. English first (Dec 16 2026); every answer worked by hand and re-computed in check.py."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -87,3 +87,5 @@ U = {
  ('MIT OpenCourseWare: 8.01SC Classical Mechanics', 'https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/', T('Lessons and worked problems on the center of mass, rockets and variable mass.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (owner OK on the English, Dec 20 2026 10:13 HST)
