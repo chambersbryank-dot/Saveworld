@@ -24,6 +24,9 @@ keeps them:
    vendored CSS, as scripts/diffeq-rtl-finish.py; checked to reproduce the English cache byte for byte first.
 3. The plain-text line under those formulas (p.crs-eqtext) and the "KCL" / "KVL" figure captions, which the base pages
    never translated, in the page's language.
+4. The textbook line's "Published 2016" in the page's language (the stage A base predates the shell-builder fix of
+   Dec 20; same wording as scripts/course-shell-data.py published_text). `--published-only` applies just this step to
+   the pages as they are, without a rebuild.
 Order: tplus.py circuits, then this script, then build-critical.py --only Circuits.html. Safe to rerun after tplus.py.
 """
 import hashlib
@@ -109,6 +112,17 @@ def tex_of(rec):
     return re.search(r'<annotation encoding="application/x-tex">(.*?)</annotation>', rec, re.S).group(1)
 
 
+PUB = re.compile(r'<bdi dir="ltr">(Published \d{4}(?:, revised \d{4})?)</bdi>')
+
+
+def localize_published(s, l):
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('shell_data', os.path.join(ROOT, 'scripts', 'course-shell-data.py'))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return PUB.sub(lambda m: mod.published_text(m.group(1), l), s)
+
+
 def path(l):
     return PAGE if l == 'en' else f'{l}/{PAGE}'
 
@@ -135,6 +149,7 @@ def main():
             v = re.search(rf'assets/{re.escape(css)}\?v=([0-9A-Za-z]+)', calc1).group(1)
             s = re.sub(rf'(assets/{re.escape(css)}\?v=)[0-9A-Za-z]+', lambda m: m.group(1) + v, s)
         if l != 'en':
+            s = localize_published(s, l)
             for en, loc in EQ.items():
                 n = s.count(en)
                 assert n == 1 or loc[l] in s, (l, en, n)
@@ -156,4 +171,10 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    import sys
+    if '--published-only' in sys.argv:
+        for l in LANGS[1:]:
+            t = open(path(l), encoding='utf8').read()
+            open(path(l), 'w', encoding='utf8').write(localize_published(t, l))
+    else:
+        main()
