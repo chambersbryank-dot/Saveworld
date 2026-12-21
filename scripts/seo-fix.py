@@ -261,7 +261,13 @@ def fix(p):
         if not img.startswith('http'): img = SITE + img.lstrip('./')
         card = (soup.find('meta', attrs={'name': 'twitter:card'}) or {}).get('content') or 'summary_large_image'
         ogtype = (soup.find('meta', property='og:type') or {}).get('content') or 'website'
-        rob = 'noindex,nofollow' if (lang == 'he' and not L10N.HE_PUBLIC) else 'index,follow'
+        draft = bool(re.search(
+            r'<p class="ts-meta">[^<]*(?:\(draft\)|\(pilot draft\)|Review by a person: pending|fact-checking pending)',
+            raw, re.I))
+        if draft:
+            rob = 'noindex, follow'
+        else:
+            rob = 'noindex,nofollow' if (lang == 'he' and not L10N.HE_PUBLIC) else 'index,follow'
         block = [f'<meta name="robots" content="{rob}">', f'<link rel="canonical" href="{url}">']
         block += [f'<link rel="alternate" hreflang="{h}" href="{page_url(h, base)}">' for h in have_l] + ([f'<link rel="alternate" hreflang="x-default" href="{page_url("en", base)}">'] if 'en' in have_l else [])
         iw = ih = None; lf = img[len(SITE):].split('?')[0] if img.startswith(SITE) else None

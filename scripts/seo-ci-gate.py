@@ -16,6 +16,10 @@ Checks every public HTML page (en, fr, es, ar, it, he):
 The count is the number of unique solution cards on Solutions.html (the same
 directory build-stats.js treats as canonical), and it must match
 assets/data/solutions.json site.solutions, taggedSolutions, and the solution pages.
+The same catalog total is checked on every public page, so a stale 314 / 305 / 286
+cannot ship. Each of the 11 topic hubs must keep a substantive introductory
+overview. A page that still shows a draft / fact-checking-pending teacher-sheet
+banner must carry noindex.
 
 Homepage hub teasers must not list the same solution twice. Each "additional N"
 link and each domain "see all N" link must match the cards on Solutions.html.
@@ -54,6 +58,17 @@ HUB_PAGE = {
     'forests': 'Deforestation.html',
     'space': 'Space.html',
 }
+TOPIC_HUBS = (
+    'Earth_Observation.html', 'Deforestation.html', 'Lakes.html', 'Oceans.html',
+    'Planetary_Defense.html', 'Polar.html', 'Rivers.html', 'Space.html',
+    'Space_Disposal.html', 'Space_Weather.html', 'Upcoming_Launches.html',
+)
+DRAFT_BANNER = re.compile(
+    r'<p class="ts-meta">[^<]*(?:\(draft\)|\(pilot draft\)|Review by a person: pending|'
+    r'fact-checking pending|brouillon|borrador|bozza|مسودة|טיוטה)',
+    re.I,
+)
+HUB_BLUF = re.compile(r'<p class="(?:hub-bluf|ul-bluf)">(.*?)</p>', re.S)
 
 LINK = re.compile(r'<link\b([^>]*)>', re.I)
 META = re.compile(r'<meta\b([^>]*)>', re.I)
@@ -310,6 +325,34 @@ def main():
             bad = sorted({x for x in nums if x != n})
             if bad:
                 add(errors, 'solutions', f'{path} catalog counts {bad} != {n}')
+        for path, raw in parsed.items():
+            if lang_of(path) != lang:
+                continue
+            if REFRESH.search(head_of(raw)):
+                continue
+            nums = catalog_numbers(raw)
+            stale = sorted({x for x in nums if x in (246, 286, 305, 314) and x != n})
+            if stale:
+                add(errors, 'solutions', f'{path} stale catalog counts {stale} != {n}')
+        for hub in TOPIC_HUBS:
+            path = path_of(lang, hub)
+            raw = parsed.get(path)
+            if not raw:
+                add(errors, 'hubs', f'missing {path}')
+                continue
+            m = HUB_BLUF.search(raw)
+            text = re.sub(r'<[^>]+>', ' ', m.group(1) if m else '')
+            text = re.sub(r'\s+', ' ', html.unescape(text)).strip()
+            if len(text) < 80:
+                add(errors, 'hubs', f'{path} intro {len(text)} chars')
+        for path, raw in parsed.items():
+            if lang_of(path) != lang:
+                continue
+            if DRAFT_BANNER.search(raw):
+                rob = ROBOTS.search(head_of(raw))
+                rc = (attrs(rob.group(0)).get('content', '') if rob else '').replace(' ', '').lower()
+                if 'noindex' not in rc:
+                    add(errors, 'drafts', f'{path} draft banner without noindex')
         home = path_of(lang, 'index.html')
         raw = parsed[home]
         seen = defaultdict(list)

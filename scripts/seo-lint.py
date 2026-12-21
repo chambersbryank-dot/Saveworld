@@ -106,7 +106,10 @@ def main():
         stub = 'http-equiv="refresh"' in raw
         if '9d4cc1c099e74c1e8b66eb937aa58186' not in raw:
             add('beacon-missing', p)
-        if stub or base in NOINDEX:
+        draft = bool(re.search(
+            r'<p class="ts-meta">[^<]*(?:\(draft\)|\(pilot draft\)|Review by a person: pending|fact-checking pending)',
+            raw, re.I))
+        if stub or base in NOINDEX or draft or 'noindex' in rc:
             stats['noindex/redirect'] += 1
             if 'noindex' not in rc: add('robots', p, 'redirect/noindex page should carry noindex')
             if U in sm_urls: add('sitemap-noindex', p)
