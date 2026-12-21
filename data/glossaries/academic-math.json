@@ -1,0 +1,747 @@
+{
+  "version": "0.2-reviewed",
+  "scope": "Saving Planets undergraduate mathematics; reviewed glossary for the MATH 230 follow-up",
+  "locale_order": [
+    "en",
+    "fr",
+    "es",
+    "ar",
+    "it",
+    "he"
+  ],
+  "rtl": [
+    "ar",
+    "he"
+  ],
+  "guidance": [
+    "Use the term for its mathematical sense; inflect idiomatically. Do not blind replace strings.",
+    "Protect formula notation (det, cos, tr, A, Ax, Av, matrix brackets, minus signs, inequality signs, Unicode subscripts and superscripts).",
+    "Use the existing Template+ dir=ltr math and bdi or paired LRI/PDI for Arabic and Hebrew inline math. Keep complete expressions, including operators and parentheses, in the same isolate.",
+    "Preserve links, source titles, stable IDs, quiz option order and keys; use explanations that refer to the mathematical object, not the option position.",
+    "Use decimal punctuation and grouping consistently according to site locale policy, never change the underlying value. Keep technical formulas and source convention unchanged.",
+    "When a source mathematical statement requires modification, approve in English first; then update the equivalents in all five languages and rerun the gate.",
+    "Use the glossary for new translations and targeted corrections; retain correct inflections and avoid global substitutions of ambiguous terms."
+  ],
+  "terms": [
+    {
+      "id": "vector",
+      "preferred": {
+        "en": "vector",
+        "fr": "vecteur",
+        "es": "vector",
+        "ar": "متجه",
+        "it": "vettore",
+        "he": "וקטור"
+      },
+      "note": "An element of a vector space; not a geographic carrier."
+    },
+    {
+      "id": "scalar",
+      "preferred": {
+        "en": "scalar",
+        "fr": "scalaire",
+        "es": "escalar",
+        "ar": "عدد قياسي",
+        "it": "scalare",
+        "he": "סקלר"
+      },
+      "note": "A field element; use scalar multiplication, not physical scaling indiscriminately."
+    },
+    {
+      "id": "plane",
+      "preferred": {
+        "en": "plane (geometry)",
+        "fr": "plan",
+        "es": "plano",
+        "ar": "مستوى",
+        "it": "piano",
+        "he": "מישור"
+      },
+      "note": "A geometric plane; Arabic طائرة means aircraft, not plane in geometry."
+    },
+    {
+      "id": "line",
+      "preferred": {
+        "en": "line (geometry)",
+        "fr": "droite",
+        "es": "recta",
+        "ar": "مستقيم",
+        "it": "retta",
+        "he": "ישר"
+      },
+      "note": "A geometric line; distinguish a row of a matrix."
+    },
+    {
+      "id": "row",
+      "preferred": {
+        "en": "row (matrix)",
+        "fr": "ligne",
+        "es": "fila",
+        "ar": "صف",
+        "it": "riga",
+        "he": "שורה"
+      },
+      "note": "Use line only for a geometric line in English."
+    },
+    {
+      "id": "column",
+      "preferred": {
+        "en": "column (matrix)",
+        "fr": "colonne",
+        "es": "columna",
+        "ar": "عمود",
+        "it": "colonna",
+        "he": "עמודה"
+      },
+      "note": ""
+    },
+    {
+      "id": "linear_combination",
+      "preferred": {
+        "en": "linear combination",
+        "fr": "combinaison linéaire",
+        "es": "combinación lineal",
+        "ar": "تركيب خطي",
+        "it": "combinazione lineare",
+        "he": "צירוף ליניארי"
+      },
+      "note": ""
+    },
+    {
+      "id": "span",
+      "preferred": {
+        "en": "span (linear span)",
+        "fr": "sous-espace engendré",
+        "es": "espacio generado",
+        "ar": "الفضاء المولَّد",
+        "it": "sottospazio generato",
+        "he": "מרחב נפרש"
+      },
+      "note": "All linear combinations; not a scale or a physical span. French verb engendrer."
+    },
+    {
+      "id": "subspace",
+      "preferred": {
+        "en": "subspace",
+        "fr": "sous-espace vectoriel",
+        "es": "subespacio",
+        "ar": "فضاء جزئي",
+        "it": "sottospazio",
+        "he": "תת־מרחב"
+      },
+      "note": ""
+    },
+    {
+      "id": "basis",
+      "preferred": {
+        "en": "basis",
+        "fr": "base",
+        "es": "base",
+        "ar": "أساس",
+        "it": "base",
+        "he": "בסיס"
+      },
+      "note": "Linearly independent spanning set, not a physical base."
+    },
+    {
+      "id": "dimension",
+      "preferred": {
+        "en": "dimension",
+        "fr": "dimension",
+        "es": "dimensión",
+        "ar": "بُعد",
+        "it": "dimensione",
+        "he": "ממד"
+      },
+      "note": ""
+    },
+    {
+      "id": "linear_independence",
+      "preferred": {
+        "en": "linear independence",
+        "fr": "indépendance linéaire",
+        "es": "independencia lineal",
+        "ar": "استقلال خطي",
+        "it": "indipendenza lineare",
+        "he": "אי־תלות ליניארית"
+      },
+      "note": ""
+    },
+    {
+      "id": "norm",
+      "preferred": {
+        "en": "norm (vector length)",
+        "fr": "norme",
+        "es": "norma",
+        "ar": "معيار المتجه",
+        "it": "norma",
+        "he": "נורמה"
+      },
+      "note": "Arabic طول المتجه acceptable in introductory Euclidean geometry; never المدة (duration)."
+    },
+    {
+      "id": "unit_vector",
+      "preferred": {
+        "en": "unit vector",
+        "fr": "vecteur unitaire",
+        "es": "vector unitario",
+        "ar": "متجه وحدة",
+        "it": "versore",
+        "he": "וקטור יחידה"
+      },
+      "note": ""
+    },
+    {
+      "id": "dot_product",
+      "preferred": {
+        "en": "dot product",
+        "fr": "produit scalaire",
+        "es": "producto escalar",
+        "ar": "ضرب قياسي",
+        "it": "prodotto scalare",
+        "he": "מכפלה סקלרית"
+      },
+      "note": "French produit à points/produit point incorrect."
+    },
+    {
+      "id": "orthogonal",
+      "preferred": {
+        "en": "orthogonal",
+        "fr": "orthogonal",
+        "es": "ortogonal",
+        "ar": "متعامد",
+        "it": "ortogonale",
+        "he": "אורתוגונלי"
+      },
+      "note": "Dot/inner product is zero. Perpendicular is geometric; zero vector is orthogonal to every vector."
+    },
+    {
+      "id": "orthogonality",
+      "preferred": {
+        "en": "orthogonality",
+        "fr": "orthogonalité",
+        "es": "ortogonalidad",
+        "ar": "تعامد",
+        "it": "ortogonalità",
+        "he": "אורתוגונליות"
+      },
+      "note": ""
+    },
+    {
+      "id": "orthonormal",
+      "preferred": {
+        "en": "orthonormal",
+        "fr": "orthonormé",
+        "es": "ortonormal",
+        "ar": "متعامد ومعياري",
+        "it": "ortonormale",
+        "he": "אורתונורמלי"
+      },
+      "note": "Pairwise orthogonal vectors of norm 1, not merely orthogonal."
+    },
+    {
+      "id": "matrix",
+      "preferred": {
+        "en": "matrix",
+        "fr": "matrice",
+        "es": "matriz",
+        "ar": "مصفوفة",
+        "it": "matrice",
+        "he": "מטריצה"
+      },
+      "note": ""
+    },
+    {
+      "id": "identity_matrix",
+      "preferred": {
+        "en": "identity matrix",
+        "fr": "matrice identité",
+        "es": "matriz identidad",
+        "ar": "مصفوفة الوحدة",
+        "it": "matrice identità",
+        "he": "מטריצת היחידה"
+      },
+      "note": "Arabic مصفوفة الهوية also valid; preferred current pack term."
+    },
+    {
+      "id": "transpose",
+      "preferred": {
+        "en": "transpose",
+        "fr": "transposée",
+        "es": "traspuesta",
+        "ar": "منقول المصفوفة",
+        "it": "trasposta",
+        "he": "מטריצה משוחלפת"
+      },
+      "note": "Keep Aᵀ invariant."
+    },
+    {
+      "id": "inverse",
+      "preferred": {
+        "en": "inverse matrix",
+        "fr": "matrice inverse",
+        "es": "matriz inversa",
+        "ar": "معكوس المصفوفة",
+        "it": "matrice inversa",
+        "he": "מטריצה הופכית"
+      },
+      "note": ""
+    },
+    {
+      "id": "singular",
+      "preferred": {
+        "en": "singular matrix",
+        "fr": "matrice singulière",
+        "es": "matriz singular",
+        "ar": "مصفوفة غير قابلة للعكس",
+        "it": "matrice singolare",
+        "he": "מטריצה סינגולרית"
+      },
+      "note": "Only square matrices in ordinary determinant-based definition."
+    },
+    {
+      "id": "pivot",
+      "preferred": {
+        "en": "pivot",
+        "fr": "pivot",
+        "es": "pivote",
+        "ar": "عنصر محوري",
+        "it": "pivot",
+        "he": "איבר מוביל"
+      },
+      "note": "Pivoting = permutations of rows/columns, never voting."
+    },
+    {
+      "id": "row_echelon_form",
+      "preferred": {
+        "en": "row echelon form",
+        "fr": "forme échelonnée",
+        "es": "forma escalonada",
+        "ar": "شكل سُلّمي",
+        "it": "forma a scala",
+        "he": "צורה מדורגת"
+      },
+      "note": ""
+    },
+    {
+      "id": "reduced_row_echelon_form",
+      "preferred": {
+        "en": "reduced row echelon form",
+        "fr": "forme échelonnée réduite",
+        "es": "forma escalonada reducida",
+        "ar": "شكل سُلّمي مختزل",
+        "it": "forma a scala ridotta",
+        "he": "צורה מדורגת קנונית"
+      },
+      "note": ""
+    },
+    {
+      "id": "elimination",
+      "preferred": {
+        "en": "Gaussian elimination",
+        "fr": "élimination de Gauss",
+        "es": "eliminación de Gauss",
+        "ar": "حذف غاوس",
+        "it": "eliminazione di Gauss",
+        "he": "אלימינציה גאוסית"
+      },
+      "note": ""
+    },
+    {
+      "id": "back_substitution",
+      "preferred": {
+        "en": "back substitution",
+        "fr": "substitution arrière",
+        "es": "sustitución hacia atrás",
+        "ar": "تعويض عكسي",
+        "it": "sostituzione all’indietro",
+        "he": "הצבה לאחור"
+      },
+      "note": ""
+    },
+    {
+      "id": "rank",
+      "preferred": {
+        "en": "rank",
+        "fr": "rang",
+        "es": "rango",
+        "ar": "رتبة",
+        "it": "rango",
+        "he": "דרגה"
+      },
+      "note": "Dimension of column space; French classement incorrect."
+    },
+    {
+      "id": "null_space",
+      "preferred": {
+        "en": "null space/kernel",
+        "fr": "noyau",
+        "es": "espacio nulo",
+        "ar": "فضاء صفري",
+        "it": "nucleo",
+        "he": "מרחב האפס"
+      },
+      "note": "Arabic نواة also valid; Hebrew גרעין also valid. Use current course consistently."
+    },
+    {
+      "id": "nullity",
+      "preferred": {
+        "en": "nullity",
+        "fr": "dimension du noyau",
+        "es": "dimensión del espacio nulo",
+        "ar": "بُعد الفضاء الصفري",
+        "it": "dimensione del nucleo",
+        "he": "ממד מרחב האפס"
+      },
+      "note": "Not the zero space itself."
+    },
+    {
+      "id": "column_space",
+      "preferred": {
+        "en": "column space",
+        "fr": "espace des colonnes",
+        "es": "espacio columna",
+        "ar": "فضاء الأعمدة",
+        "it": "spazio delle colonne",
+        "he": "מרחב העמודות"
+      },
+      "note": ""
+    },
+    {
+      "id": "row_space",
+      "preferred": {
+        "en": "row space",
+        "fr": "espace engendré par les lignes",
+        "es": "espacio fila",
+        "ar": "فضاء الصفوف",
+        "it": "spazio delle righe",
+        "he": "מרחב השורות"
+      },
+      "note": ""
+    },
+    {
+      "id": "rank_nullity",
+      "preferred": {
+        "en": "rank–nullity theorem",
+        "fr": "théorème du rang",
+        "es": "teorema del rango y la nulidad",
+        "ar": "مبرهنة الرتبة وبُعد الفضاء الصفري",
+        "it": "teorema del rango e della nullità",
+        "he": "משפט הדרגה וממד מרחב האפס"
+      },
+      "note": "rank A + dim ker A = number of columns."
+    },
+    {
+      "id": "projection",
+      "preferred": {
+        "en": "orthogonal projection",
+        "fr": "projection orthogonale",
+        "es": "proyección ortogonal",
+        "ar": "إسقاط متعامد",
+        "it": "proiezione ortogonale",
+        "he": "היטל אורתוגונלי"
+      },
+      "note": ""
+    },
+    {
+      "id": "residual",
+      "preferred": {
+        "en": "residual",
+        "fr": "résidu",
+        "es": "residuo",
+        "ar": "باقٍ",
+        "it": "residuo",
+        "he": "שארית"
+      },
+      "note": "b − Ax̂, not general measurement error."
+    },
+    {
+      "id": "least_squares",
+      "preferred": {
+        "en": "least squares",
+        "fr": "moindres carrés",
+        "es": "mínimos cuadrados",
+        "ar": "مربعات صغرى",
+        "it": "minimi quadrati",
+        "he": "ריבועים מזעריים"
+      },
+      "note": ""
+    },
+    {
+      "id": "normal_equations",
+      "preferred": {
+        "en": "normal equations",
+        "fr": "équations normales",
+        "es": "ecuaciones normales",
+        "ar": "معادلات ناظمية",
+        "it": "equazioni normali",
+        "he": "משוואות נורמליות"
+      },
+      "note": ""
+    },
+    {
+      "id": "gram_schmidt",
+      "preferred": {
+        "en": "Gram–Schmidt",
+        "fr": "procédé de Gram–Schmidt",
+        "es": "método de Gram–Schmidt",
+        "ar": "طريقة غرام–شميت",
+        "it": "procedimento di Gram–Schmidt",
+        "he": "תהליך גרם–שמידט"
+      },
+      "note": ""
+    },
+    {
+      "id": "lu",
+      "preferred": {
+        "en": "LU factorization",
+        "fr": "factorisation LU",
+        "es": "factorización LU",
+        "ar": "تحليل LU",
+        "it": "fattorizzazione LU",
+        "he": "פירוק LU"
+      },
+      "note": "Preserve LU; use PA = LU for row permutations."
+    },
+    {
+      "id": "determinant",
+      "preferred": {
+        "en": "determinant",
+        "fr": "déterminant",
+        "es": "determinante",
+        "ar": "محدِّدة",
+        "it": "determinante",
+        "he": "דטרמיננטה"
+      },
+      "note": "Arabic محدِّد also accepted; continue head's feminine usage consistently. Keep det notation."
+    },
+    {
+      "id": "cofactor",
+      "preferred": {
+        "en": "cofactor",
+        "fr": "cofacteur",
+        "es": "cofactor",
+        "ar": "معامل مرافق",
+        "it": "cofattore",
+        "he": "קופקטור"
+      },
+      "note": "Signed minor; distinguish from minor itself."
+    },
+    {
+      "id": "minor",
+      "preferred": {
+        "en": "minor (matrix)",
+        "fr": "mineur",
+        "es": "menor",
+        "ar": "مصغّر",
+        "it": "minore",
+        "he": "מינור"
+      },
+      "note": ""
+    },
+    {
+      "id": "eigenvalue",
+      "preferred": {
+        "en": "eigenvalue",
+        "fr": "valeur propre",
+        "es": "valor propio",
+        "ar": "قيمة ذاتية",
+        "it": "autovalore",
+        "he": "ערך עצמי"
+      },
+      "note": "Keep λ invariant."
+    },
+    {
+      "id": "eigenvector",
+      "preferred": {
+        "en": "eigenvector",
+        "fr": "vecteur propre",
+        "es": "vector propio",
+        "ar": "متجه ذاتي",
+        "it": "autovettore",
+        "he": "וקטור עצמי"
+      },
+      "note": "Nonzero vector."
+    },
+    {
+      "id": "eigenspace",
+      "preferred": {
+        "en": "eigenspace",
+        "fr": "espace propre",
+        "es": "espacio propio",
+        "ar": "فضاء ذاتي",
+        "it": "autospazio",
+        "he": "מרחב עצמי"
+      },
+      "note": "Includes zero, plus nonzero eigenvectors for a given eigenvalue."
+    },
+    {
+      "id": "diagonalization",
+      "preferred": {
+        "en": "diagonalization",
+        "fr": "diagonalisation",
+        "es": "diagonalización",
+        "ar": "تحويل إلى الصورة القطرية",
+        "it": "diagonalizzazione",
+        "he": "לכסון"
+      },
+      "note": ""
+    },
+    {
+      "id": "markov_matrix",
+      "preferred": {
+        "en": "Markov matrix",
+        "fr": "matrice de Markov",
+        "es": "matriz de Markov",
+        "ar": "مصفوفة ماركوف",
+        "it": "matrice di Markov",
+        "he": "מטריצת מרקוב"
+      },
+      "note": "Course convention: column-stochastic, not row-stochastic."
+    },
+    {
+      "id": "stationary_distribution",
+      "preferred": {
+        "en": "stationary distribution",
+        "fr": "distribution stationnaire",
+        "es": "distribución estacionaria",
+        "ar": "توزيع مستقر",
+        "it": "distribuzione stazionaria",
+        "he": "התפלגות סטציונרית"
+      },
+      "note": "Distinct from convergence or uniqueness; nonnegative and sum 1."
+    },
+    {
+      "id": "positive_definite",
+      "preferred": {
+        "en": "positive definite",
+        "fr": "définie positive",
+        "es": "definida positiva",
+        "ar": "موجبة التحديد",
+        "it": "definita positiva",
+        "he": "מוגדרת חיובית"
+      },
+      "note": "For real symmetric A: xᵀAx>0 for all x≠0."
+    },
+    {
+      "id": "positive_semidefinite",
+      "preferred": {
+        "en": "positive semidefinite",
+        "fr": "semi-définie positive",
+        "es": "semidefinida positiva",
+        "ar": "شبه موجبة التحديد",
+        "it": "semidefinita positiva",
+        "he": "מוגדרת חיובית למחצה"
+      },
+      "note": "For real symmetric A: xᵀAx≥0 for all x."
+    },
+    {
+      "id": "singular_value",
+      "preferred": {
+        "en": "singular value",
+        "fr": "valeur singulière",
+        "es": "valor singular",
+        "ar": "قيمة مفردة",
+        "it": "valore singolare",
+        "he": "ערך סינגולרי"
+      },
+      "note": "Nonnegative; distinct from eigenvalue."
+    },
+    {
+      "id": "svd",
+      "preferred": {
+        "en": "singular value decomposition (SVD)",
+        "fr": "décomposition en valeurs singulières (SVD)",
+        "es": "descomposición en valores singulares (SVD)",
+        "ar": "تحليل إلى القيم المفردة (SVD)",
+        "it": "decomposizione ai valori singolari (SVD)",
+        "he": "פירוק לערכים סינגולריים (SVD)"
+      },
+      "note": ""
+    },
+    {
+      "id": "condition_number",
+      "preferred": {
+        "en": "condition number",
+        "fr": "nombre de conditionnement",
+        "es": "número de condición",
+        "ar": "عدد التكييف",
+        "it": "numero di condizionamento",
+        "he": "מספר התניה"
+      },
+      "note": "2-norm ratio for nonsingular square matrix; distinguish infinite or undefined conventions."
+    },
+    {
+      "id": "pca",
+      "preferred": {
+        "en": "principal component analysis (PCA)",
+        "fr": "analyse en composantes principales (ACP/PCA)",
+        "es": "análisis de componentes principales (ACP/PCA)",
+        "ar": "تحليل المكوّنات الرئيسية (PCA)",
+        "it": "analisi delle componenti principali (PCA)",
+        "he": "ניתוח רכיבים עיקריים (PCA)"
+      },
+      "note": "Hebrew: standardize principal in PCA as עיקריים (singular עיקרי); use consistently instead of alternating variants."
+    },
+    {
+      "id": "covariance",
+      "preferred": {
+        "en": "covariance",
+        "fr": "covariance",
+        "es": "covarianza",
+        "ar": "تغاير",
+        "it": "covarianza",
+        "he": "שונות משותפת"
+      },
+      "note": ""
+    },
+    {
+      "id": "leontief_inverse",
+      "preferred": {
+        "en": "Leontief inverse",
+        "fr": "inverse de Leontief",
+        "es": "inversa de Leontief",
+        "ar": "معكوس ليونتيف",
+        "it": "inversa di Leontief",
+        "he": "מטריצת לאונטיף ההופכית"
+      },
+      "note": "(I − A)⁻¹ if it exists."
+    },
+    {
+      "id": "cosine",
+      "preferred": {
+        "en": "cosine",
+        "fr": "cosinus",
+        "es": "coseno",
+        "ar": "جيب التمام",
+        "it": "coseno",
+        "he": "קוסינוס"
+      },
+      "note": "Formula operator cos is invariant. Never transliterate as كوس in the formula."
+    },
+    {
+      "id": "trace",
+      "preferred": {
+        "en": "trace",
+        "fr": "trace",
+        "es": "traza",
+        "ar": "أثر",
+        "it": "traccia",
+        "he": "עקבה"
+      },
+      "note": "Sum of diagonal entries; notation tr A."
+    },
+    {
+      "id": "angular_frequency",
+      "preferred": {
+        "en": "angular frequency",
+        "fr": "pulsation",
+        "es": "frecuencia angular",
+        "ar": "تردد زاوي",
+        "it": "frequenza angolare",
+        "he": "תדירות זוויתית"
+      },
+      "note": "ω in rad/s; frequency f in Hz = ω/(2π)."
+    }
+  ]
+}
