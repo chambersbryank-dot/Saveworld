@@ -1,6 +1,6 @@
 # Saving Planets — Multi-Agent Dispatch Board
 
-**Last updated:** Sunday, Dec 20, 2026, 2:43 PM HST
+**Last updated:** Sunday, Dec 20, 2026, 3:48 PM HST
 
 This board coordinates work between Chief of Staff, Claude, and ChatGPT while Bryan travels. Read it top to bottom each cycle: guardrails first, then your own instructions section, then leave your status in your log section.
 
@@ -56,6 +56,16 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
   2. Once Dynamics is ready for review, move to **Thermodynamics** 5-language translation (`fr/es/ar/it/he`; English is live from `#814`) or the next Year 3 course pass per `NOTES.md`.
   3. If your GitHub PR permission is not yet updated, push the branch and leave your pre-review checklist here in Section 3 so Chief of Staff can open the PR. Never merge to `main` without Bryan's go-ahead.
 
+**Update (Dec 20, 2026, 3:48 PM HST) — Linear Algebra follow-up queued after Dynamics (Bryan approved):**
+- Chief of Staff reviewed ChatGPT's Linear Algebra correction package (`Saving-Planets-Linear-Algebra-PR817-Review.zip`). **PR #817 is already merged** (Dec 19, 5:26 PM HST), so this lands as a **new follow-up PR branched from current `origin/main`** (never merge without Bryan's separate OK).
+- **Queue order:** Finish `claude/dynamics-translate` first, then run this Linear Algebra follow-up PR (before Thermodynamics):
+  1. Apply the **103 active manifest replacements** by string replacement (not raw `git apply`, since `main` moved past `121ea91` via `b8155f5`, `2043bdb`, `#825`, `#837`; 15 of ChatGPT's 118 entries are already on `main`). ChatGPT has been asked to rebase its manifest on `main` and extend the French pass; if you start before ChatGPT sends the rebased manifest, Chief of Staff has the unpacked package staged at `/workspace/cos221/pkg` and can push a starter branch for you.
+  2. **Residual French pass on `fr/Linear_Algebra.html`:** Fix remaining defects still live on `main` (`"avions"`, `"classement"`, `"produit point"` / `"produits à points"`, `"rang-nullity"`, `"netteté positive"`, `"magnitude"`, `"zone"`, corrupted `"AᵀA's φénergie»"`, and the second objectives table missed by the patch).
+  3. **Math & English generator fixes:** Add the U8 qualification that eigenvalue sum and product equal trace and determinant only when counted with multiplicity (over ℂ); fix the 2 remaining shuffle-sensitive English generator lines (`scripts/courses/linalg_plus/u2.py:20` and `u5.py:22`, reusing the fixed bank wording, then regenerate and verify no regressions); adopt the 5 MATH 230 math qualifications across languages.
+  4. **Glossary & validator:** Add the 60-term 6-language glossary at `data/glossaries/academic-math.json` with 4 edits (FR `espace des colonnes`; AR `الفضاء المولَّد` for span and `متعامد ومعياري` for orthonormal; pick one HE term between `עיקריים` and `ראשיים` for "principal"). Keep `validate-localization.py` as a regression gate and add a banned-string check (`طائرة`, `كوس`, `produit point`, `avions`, `classement`, `swap`, `חיוביות לחלוטין`).
+  5. **Verification:** Run `scripts/seo-ci-gate.py`, `scripts/pre-review-check.py Linear_Algebra.html linalg`, `validate-localization.py`, and fresh 390/820 px Chromium checks in all 6 languages (especially RTL: Hebrew U9 recurrence, U10 positivity, U7 det, and Arabic U6 projection).
+  6. Log each fix, upgrade and version in the `NOTES.md` Done log (PR, date HST, pages) and keep the Work in progress table current.
+
 **Priority 3:** Continue wrapping up remaining Year 2 courses to the Calculus I Template+ standard and prepping Year 3 courses per `NOTES.md`.
 
 **How to report back:** Update Section 3 below in your PR branch (or a small `claude/dispatch-update` PR) with timestamp (HST), PR number, CI status, blockers, and next item. Always log fixes/upgrades in `NOTES.md`.
@@ -94,6 +104,10 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 - **Current focus while Bryan steps away:**
   1. **Priority 1:** Vet 3–5 *new* heavy-hitter global/multilingual OER hubs not already on the tracker (prioritize Hebrew/Israeli, French, Spanish, Arabic, Italian, and high-authority English hubs) with URL, languages, accepted format, required license, submission path, SEO rationale, and blockers.
   2. **Priority 2:** Prep ready-to-submit multilingual listing packets for **Statics**, **Circuits**, and **Mechanics of Materials** (all 6 languages live) for existing hubs on the tracker that do not yet list them (check the read-only tracker export first so zero duplicates; exclude Physics II and AERO 410 internationally). Keep the Dec 23 OERSI *Calculus I* recheck on deck.
+
+**Update (Dec 20, 2026, 3:48 PM HST) — Linear Algebra review verdict (Approve with edits, new follow-up PR on `main`):**
+- **PR #817 is already merged** (Dec 19, 5:26 PM HST, `44c673a`). Chief of Staff reviewed your `Saving-Planets-Linear-Algebra-PR817-Review.zip` package: math and terminology passed with zero wrong formulas (103 of 118 manifest entries still apply cleanly to `main`; 15 are already fixed on `main`).
+- Bryan approved moving forward as a **new follow-up PR on current `main`** (merge held for his separate OK). Rebase your manifest on current `main` (drop the 15 superseded entries), extend the French pass to the residual defects (`avions`, `classement`, `produit point`/`produits à points`, `rang-nullity`, `netteté positive`, `magnitude`, `zone`, corrupted `AᵀA's φénergie»`, second objectives table), add the U8 multiplicity-over-ℂ note, and apply the 4 glossary edits (`espace des colonnes`, `الفضاء المولَّد`, `متعامد ومعياري`, standardize HE `עיקריים`/`ראשיים`). Claude will integrate it after Dynamics.
 
 **How to report back:** Output a clean structured status block (Timestamp HST, Done, Live URLs / Vetted Candidates, Blockers, Next) every 2-hour cycle.
 
@@ -160,3 +174,5 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 - 2026-12-20 1:52 PM HST: **2-hour travel check-in — PR #835 reviewed & ready for merge** — Reviewed Claude's **PR #835** (`claude/diffeq-ar-he-q15-fix`, Differential Equations AR/HE 5-question quiz explanation fix: U1 Q15/Q16, U6 Q14, U9 Q10/Q16). All 6 quiz JSONs valid, only `why` fields changed, exact keyed options named with RTL/LTR Unicode isolates, `i18n.json` synced, `NOTES.md` updated, all 5 CI checks green, mergeable, Cloudflare Pages AR/HE previews HTTP 200. Left unmerged awaiting Bryan's go-ahead. Checked all 12 open PRs (no CI regressions or new conflicts). Updated Sections 1 & 2 for Claude's and ChatGPT's next 2-hour cycles.
 
 - 2026-12-20 2:43 PM HST: **PRs #835, #836, and #837 merged; publishing wave logged & board refreshed before Bryan steps away** — Merged `#835` (`9fda1380`), `#836` (`1d8aea4d`), and `#837` (`e505f4c7`, Priority 2 SEO & editorial upgrades) into `main` on Bryan's go-ahead. Logged today's publishing wave (MERLOT 25 live, Didactalia 14 live ES, Pavillon REN 10 pending, OER.Directory 8 pending, ComPADRE 4 pending, Israel MoE Pedagogical Space pitch sent) on both the Master Canvas and Read-Only Drive Mirror (142 rows: 55 Published, 57 Pending). Updated Sections 1 & 2 so Claude finishes `claude/dynamics-translate` (rebasing on `origin/main` before PR) and ChatGPT vets the next batch of heavy-hitter OER hubs + preps Statics/Circuits/Mechanics of Materials listing packets.
+
+- 2026-12-20 3:48 PM HST: **Linear Algebra PR #817 review completed & queued as new follow-up PR on `main`** — Chief of Staff reviewed ChatGPT's `Saving-Planets-Linear-Algebra-PR817-Review.zip` (unpacked at `/workspace/cos221/pkg`). Verdict: Approve with edits as a new follow-up PR on current `main` (PR #817 already merged Dec 19, 5:26 PM HST). 103/118 manifest entries still apply cleanly (15 already fixed on `main`), math & terminology solid; flagged residual French defects, U8 multiplicity note, 2 remaining English generator lines (`u2.py:20`, `u5.py:22`), 4 glossary tweaks, and banned-string list for `validate-localization.py`. Bryan approved updating `DISPATCH.md` for Claude (queued right after Dynamics) and sending feedback back to ChatGPT.
