@@ -2,7 +2,7 @@
 """Build the English Statics review additions on the current Statics Phase 2 output.
 
 Run from Saveworld: python3 scripts/courses/statics_plus/review/build.py
-Safe to rerun. Leaves shared tooling, formula asset and other languages alone.
+Safe to rerun. Companion lectures are linked only from the Sources list, through the superscript number (owner, Dec 20 2026). Leaves shared tooling, formula asset and other languages alone.
 """
 from collections import Counter
 import hashlib
@@ -74,7 +74,7 @@ def unit_page(matches, page, idx, course, videos, srcrows, next_src):
         label = f"{n}.{j}"
         sid = next_src + len(srcrows)
         t,p,u = map(escape, (title, publisher, url))
-        lines.append(f'<li><strong>Video {label}.</strong> <a href="{u}" rel="noopener">{t}</a> ({p})'
+        lines.append(f'<li><strong>Video {label}.</strong> {t} ({p})'
                      f'<sup class="crs-cite"><a href="#src-{sid}" id="ref-{sid}" role="doc-noteref" '
                      f'aria-label="Source {sid}">{sid}</a></sup></li>')
         srcrows.append(
@@ -92,8 +92,8 @@ def unit_page(matches, page, idx, course, videos, srcrows, next_src):
     if not lead:
         lead = re.search(r'<h3>[^<]+</h3><p>[^<]+</p><ol class="crs-how">', left)
     assert lead, n
-    left = left[:lead.start()] + mark("LECTURES", '<h3>Watch on the publisher’s site</h3>'
-           '<p>Open these free companion lectures on the publisher’s site. No Saving Planets login is needed.</p>'
+    left = left[:lead.start()] + mark("LECTURES", '<h3>Companion video lectures</h3>'
+           '<p>These free lectures are on their publishers’ sites. Follow the source number to the Sources list, where the link is. No Saving Planets login is needed.</p>'
            '<ul class="crs-how">' + "".join(lines) + '</ul>') + left[lead.start():]
     assert left.count('class="crs-card crs-worked crs-tryit"') == 4, n
     if n == 9:
