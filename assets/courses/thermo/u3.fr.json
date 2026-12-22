@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Avec Q positif vers le système et W positif vers l’extérieur, quels signes donner à la chaleur perdue par la paroi d’un réservoir et au travail fourni au contenu par un moteur ?",
+      "opts": [
+        "Q < 0 et W < 0",
+        "Q > 0 et W > 0",
+        "Q > 0 et W < 0",
+        "Q < 0 et W > 0"
+      ],
+      "ok": 0,
+      "why": "La chaleur quitte le système choisi et le travail d’arbre y entre ; avec cette convention, les deux transferts sont négatifs.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Un gaz se détend de façon quasi statique de 0.10 à 0.25 m³ à 160 kPa. Quel est son travail de frontière, positif s’il est fourni par le gaz ?",
+      "opts": [
+        "+40 kJ",
+        "−24 kJ",
+        "+24 kJ",
+        "+240 kJ"
+      ],
+      "ok": 2,
+      "why": "Multipliez la pression par l’augmentation de volume : 160(0.25 − 0.10) = 24 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Un gaz est comprimé de façon quasi statique à 180 kPa de 0.35 à 0.15 m³. Quel est son travail de frontière, positif s’il est fourni par le gaz ?",
+      "opts": [
+        "+27 kJ",
+        "−36 kJ",
+        "−63 kJ",
+        "+36 kJ"
+      ],
+      "ok": 1,
+      "why": "La variation de volume est −0.20 m³, donc le travail est 180(−0.20) = −36 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Quelle affirmation s’applique à un récipient rigide et scellé contenant une résistance électrique en marche ?",
+      "opts": [
+        "Le travail électrique est forcément nul, car aucun piston ne bouge",
+        "Le travail de frontière est nul, mais du travail électrique peut traverser la frontière du système",
+        "Le travail de frontière est la pression multipliée par le volume fixe",
+        "Aucun transfert d’énergie n’est possible"
+      ],
+      "ok": 1,
+      "why": "La rigidité impose dV = 0 ; l’énergie électrique peut tout de même entrer sous forme de travail par les fils.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Deux détentes quasi statiques ont les mêmes états initial et final. À chaque volume intermédiaire, la pression du chemin A dépasse celle du chemin B. Laquelle a le plus grand travail de frontière ?",
+      "opts": [
+        "Le chemin B",
+        "Le chemin A",
+        "Les deux sont forcément égaux",
+        "La forme du chemin n’a aucun effet sur le travail"
+      ],
+      "ok": 1,
+      "why": "Le travail de chaque détente est l’aire sous sa courbe pression–volume ; la courbe la plus haute donne un travail positif plus grand.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Un chemin quasi statique est vertical sur un diagramme avec la pression en ordonnée et le volume en abscisse. Quel est le travail de frontière sur ce segment ?",
+      "opts": [
+        "Égal à la variation de pression",
+        "Égal à la variation de pression multipliée par le volume fixe",
+        "Égal au pV final",
+        "Nul"
+      ],
+      "ok": 3,
+      "why": "Un segment vertical ne change pas le volume ; son intégrale de p dV est donc nulle.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Un gaz se détend de 0.20 m³ pendant que sa pression baisse linéairement de 220 à 140 kPa. Trouvez le travail de frontière.",
+      "opts": [
+        "44 kJ",
+        "72 kJ",
+        "36 kJ",
+        "28 kJ"
+      ],
+      "ok": 2,
+      "why": "Prenez l’aire du trapèze : pression moyenne 180 kPa fois 0.20 m³.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Pour une détente isotherme quasi statique d’un gaz parfait, mRT = 90 kJ et le volume final est le triple du volume initial. Quel est le travail de frontière, au kJ près ?",
+      "opts": [
+        "+180 kJ",
+        "+270 kJ",
+        "−99 kJ",
+        "+99 kJ"
+      ],
+      "ok": 3,
+      "why": "W = mRT ln(V₂/V₁) = 90 ln 3 ≈ 98.9 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Une transformation isotherme quasi statique d’un gaz parfait donne V₂ = V₁/2. Comment son travail se compare-t-il à celui du même chemin parcouru en sens inverse ?",
+      "opts": [
+        "Même valeur absolue, signe opposé",
+        "Même valeur absolue et même signe",
+        "Les deux travaux sont nuls",
+        "La compression a une valeur absolue double"
+      ],
+      "ok": 0,
+      "why": "Inverser le sens change le signe de l’intégrale ; ln(1/2) = −ln 2.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Pour une détente polytropique quasi statique avec n = 2, p₁ = 200 kPa, V₁ = 0.10 m³ et V₂ = 0.20 m³, que vaut p₂ ?",
+      "opts": [
+        "100 kPa",
+        "200 kPa",
+        "50 kPa",
+        "800 kPa"
+      ],
+      "ok": 2,
+      "why": "Utilisez p₂ = p₁(V₁/V₂)² = 200(0.5)² = 50 kPa.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Quelle expression donne le travail de frontière quasi statique quand pV¹ est constant ?",
+      "opts": [
+        "Zéro, car pV est constant",
+        "(p₂V₂ − p₁V₁)/(1 − 1)",
+        "p₁(V₂ − V₁) quels que soient les états extrêmes",
+        "p₁V₁ ln(V₂/V₁)"
+      ],
+      "ok": 3,
+      "why": "Avec un exposant égal à un, p est proportionnelle à 1/V, et l’intégration donne un logarithme.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Un arbre tourne à 600 rpm en exerçant un couple de 12 N·m dans le sens de rotation. Quelle puissance transmet-il environ ?",
+      "opts": [
+        "120 W",
+        "7200 W",
+        "75.4 W",
+        "754 W"
+      ],
+      "ok": 3,
+      "why": "600 rpm = 10 tours/s, soit 20π rad/s ; multipliez par 12 N·m.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Un moteur de ventilateur de 24 V consomme 2.5 A pendant 4 minutes. Quelle énergie électrique entre dans le moteur ?",
+      "opts": [
+        "0.24 kJ",
+        "14.4 kJ",
+        "144 kJ",
+        "60 kJ"
+      ],
+      "ok": 1,
+      "why": "La puissance est VI = 60 W ; multipliez par 240 secondes pour obtenir 14 400 J.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Une roue à palettes isolée transfère du travail à un fluide et élève sa température. Le transfert d’énergie par l’arbre est-il de la chaleur ?",
+      "opts": [
+        "Oui, car le fluide se réchauffe",
+        "Non, l’arbre transfère du travail mécanique",
+        "Oui, car le fluide stocke de la chaleur",
+        "Non, car aucune énergie n’a traversé la frontière"
+      ],
+      "ok": 1,
+      "why": "C’est la cause du transfert à la frontière qui distingue la chaleur du travail ; le couple et la rotation de l’arbre transmettent du travail.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Une paroi plane a k = 0.06 W/(m·K), une aire de 5 m², une épaisseur de 0.15 m et un écart permanent de 15 K entre ses surfaces. Quel est le flux de chaleur par conduction, en valeur absolue ?",
+      "opts": [
+        "30 W",
+        "3 W",
+        "45 W",
+        "4.5 W"
+      ],
+      "ok": 0,
+      "why": "Utilisez kAΔT/L = 0.06(5)(15)/0.15 = 30 W.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Dans le même modèle de conduction permanente en paroi plane, on double l’épaisseur et l’aire, k et l’écart de température étant fixés. Que devient le flux ?",
+      "opts": [
+        "Il reste le même",
+        "Il est multiplié par quatre",
+        "Il double",
+        "Il est divisé par deux"
+      ],
+      "ok": 0,
+      "why": "L’aire et l’épaisseur interviennent sous forme de rapport ; les deux changements se compensent.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Une plaque à 48 °C est refroidie par de l’air à 28 °C. Avec h = 15 W/(m²·K) et A = 0.40 m², quel est le flux convectif en valeur absolue ?",
+      "opts": [
+        "600 W",
+        "12 W",
+        "120 W",
+        "300 W"
+      ],
+      "ok": 2,
+      "why": "Utilisez hAΔT = 15(0.40)(20) = 120 W.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Le vent augmente le coefficient de convection d’une surface ; les températures de la surface et de l’air et l’aire exposée sont fixées. Que devient le flux convectif en valeur absolue ?",
+      "opts": [
+        "Il diminue",
+        "Il devient forcément nul",
+        "Il ne change pas",
+        "Il augmente"
+      ],
+      "ok": 3,
+      "why": "Le produit hA par l’écart absolu de température croît avec h dans ces conditions.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Quelles températures utiliser dans un calcul de rayonnement net proportionnel à T(surface)⁴ − T(environnement)⁴ ?",
+      "opts": [
+        "Les deux en degrés Celsius",
+        "Seulement leur écart de température, élevé à la puissance quatre",
+        "Les deux en kelvins",
+        "La surface en kelvins et l’environnement en degrés Celsius"
+      ],
+      "ok": 2,
+      "why": "Chaque puissance quatrième exige une température absolue ; la différence des puissances quatrièmes n’est pas la puissance quatrième de la différence.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transfert d’énergie par travail et chaleur",
+      "q": "Quel mode de transfert de chaleur peut transporter l’énergie du Soleil jusqu’à un capteur à travers le vide ?",
+      "opts": [
+        "Rayonnement",
+        "Convection",
+        "Conduction à travers l’air",
+        "Mélange de fluides"
+      ],
+      "ok": 0,
+      "why": "Le rayonnement électromagnétique n’a pas besoin de matière pour transporter l’énergie.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Chaleur",
+      "b": "Énergie transférée à travers la frontière d’un système uniquement à cause d’un écart de température."
+    },
+    {
+      "f": "Travail",
+      "b": "Transfert d’énergie à travers une frontière par un déplacement mécanique, la rotation d’un arbre ou un courant électrique, par exemple, et non par le seul écart de température."
+    },
+    {
+      "f": "Convention de signe pour la chaleur et le travail",
+      "b": "Dans ce cours, la chaleur reçue par le système est positive ; le travail fourni par le système est positif."
+    },
+    {
+      "f": "Grandeur de chemin",
+      "b": "Grandeur de transfert dont la valeur dépend du déroulement de la transformation, et pas seulement des états extrêmes."
+    },
+    {
+      "f": "Travail de frontière",
+      "b": "Travail mécanique lié au déplacement de la frontière du système ; pour un piston en mouvement quasi statique, c’est l’intégrale de p dV."
+    },
+    {
+      "f": "Aire sur le diagramme p–V",
+      "b": "L’aire sous un chemin pression–volume donne la valeur absolue du travail sur un segment quasi statique monotone ; le sens détermine le signe."
+    },
+    {
+      "f": "Transformation isochore",
+      "b": "Transformation à volume constant ; un récipient rigide ne peut échanger de travail de frontière mobile."
+    },
+    {
+      "f": "Transformation isobare",
+      "b": "Transformation à pression constante, qui donne pΔV pour le travail de frontière quasi statique."
+    },
+    {
+      "f": "Travail isotherme d’un gaz parfait",
+      "b": "Pour un chemin quasi statique à température fixée, W = mRT ln(V₂/V₁)."
+    },
+    {
+      "f": "Exposant polytropique",
+      "b": "Exposant n du chemin imposé pVⁿ = constante ; n = 1 exige l’expression logarithmique du travail."
+    },
+    {
+      "f": "Puissance d’arbre",
+      "b": "Couple multiplié par la vitesse angulaire lorsque le couple s’exerce selon l’axe de rotation."
+    },
+    {
+      "f": "Travail électrique à tension et courant constants",
+      "b": "La valeur absolue de l’énergie transférée est tension × courant × durée."
+    },
+    {
+      "f": "Conduction",
+      "b": "Transfert de chaleur à travers un milieu sans que le transport soit dû à un mouvement d’ensemble."
+    },
+    {
+      "f": "Convection",
+      "b": "Transfert de chaleur entre une surface et un fluide, par diffusion près de la surface et mouvement d’ensemble du fluide."
+    },
+    {
+      "f": "Rayonnement",
+      "b": "Transfert de chaleur par ondes électromagnétiques."
+    },
+    {
+      "f": "Conductivité thermique",
+      "b": "Coefficient k du matériau, en W/(m·K), qui régit la conduction de la chaleur."
+    },
+    {
+      "f": "Coefficient de convection",
+      "b": "Coefficient effectif h, en W/(m²·K), reliant le flux convectif à l’aire de la surface et à l’écart de température surface–fluide."
+    },
+    {
+      "f": "Émissivité",
+      "b": "Rapport sans dimension entre le rayonnement émis par une surface et celui d’un corps noir à la même température."
+    },
+    {
+      "f": "Résistance thermique d’une paroi plane",
+      "b": "L/(kA) pour une conduction permanente unidimensionnelle à conductivité thermique constante."
+    },
+    {
+      "f": "Écart de température moteur",
+      "b": "Écart de température à travers le matériau pour la conduction dans une plaque, ou entre la surface et la masse du fluide pour la convection."
+    }
+  ]
+}

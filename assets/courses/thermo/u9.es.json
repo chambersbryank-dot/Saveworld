@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "En un ciclo de aire estándar, ¿qué sustituye al proceso de combustión modelado?",
+      "opts": [
+        "Expansión adiabática",
+        "Masa que sale por una válvula de escape",
+        "Transferencia de calor al aire de trabajo",
+        "Salida eléctrica"
+      ],
+      "ok": 2,
+      "why": "La idealización aporta calor externo a un fluido de trabajo fijo en lugar de modelar la química del combustible.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "¿Qué suposición añade el modelo de aire estándar frío?",
+      "opts": [
+        "Los calores específicos son constantes, con sus valores a temperatura ambiente",
+        "El calor se cede a temperatura ambiente",
+        "Todos los procesos son adiabáticos",
+        "La presión del aire permanece en la ambiente"
+      ],
+      "ok": 0,
+      "why": "La suposición extra se refiere a los valores de los calores específicos, no a una condición isotérmica.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "¿Qué ciclo ideal aporta calor a volumen constante?",
+      "opts": [
+        "Brayton",
+        "Los tres",
+        "Otto",
+        "Diesel"
+      ],
+      "ok": 2,
+      "why": "El modelo Otto trata el aporte de calor como tan rápido que se desprecia el desplazamiento del pistón mientras ocurre.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "En el modelo Diesel ideal, ¿qué propiedad aumenta durante el aporte de calor a presión constante?",
+      "opts": [
+        "La relación de compresión",
+        "La densidad",
+        "Ni la temperatura ni el volumen",
+        "El volumen del cilindro"
+      ],
+      "ok": 3,
+      "why": "A presión constante, calentar un gas ideal eleva su temperatura y su volumen.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "Un ciclo de pistón produce 180 J de trabajo neto con una cilindrada de 0.00060 m³. ¿Cuál es su presión media efectiva?",
+      "opts": [
+        "108 kPa",
+        "300 kPa",
+        "30 kPa",
+        "1 080 kPa"
+      ],
+      "ok": 1,
+      "why": "Divide 180 J entre 0.00060 m³ para obtener 300 000 Pa.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "Un cilindro de ciclo Otto tiene volúmenes máximo y mínimo de 540 cm³ y 60 cm³. ¿Cuál es su relación de compresión?",
+      "opts": [
+        "8",
+        "10",
+        "9",
+        "0.111"
+      ],
+      "ok": 2,
+      "why": "La relación de compresión es el volumen máximo entre el mínimo, 540/60.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "Para un ciclo Otto de aire estándar frío con relación de compresión 10 y k = 1.4, ¿cuál es la eficiencia ideal redondeada al uno por ciento?",
+      "opts": [
+        "90%",
+        "71%",
+        "60%",
+        "40%"
+      ],
+      "ok": 2,
+      "why": "La eficiencia es 1 − 10⁻⁰·⁴ ≈ 0.602.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "Compara ciclos Otto y Diesel ideales con igual relación de compresión y k, y una relación de corte Diesel mayor que 1. ¿Cuál tiene mayor eficiencia térmica?",
+      "opts": [
+        "La relación de compresión no puede ayudar en la comparación",
+        "Siempre empatan",
+        "Diesel",
+        "Otto"
+      ],
+      "ok": 3,
+      "why": "El factor de corrección Diesel supera 1, así que el término restado es mayor que en la fórmula Otto con la misma relación de compresión.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "En un ciclo Diesel ideal, el aire empieza a recibir calor a 40 cm³ y termina a 92 cm³. ¿Cuál es la relación de corte?",
+      "opts": [
+        "2.30",
+        "1.30",
+        "0.435",
+        "3.30"
+      ],
+      "ok": 0,
+      "why": "La relación de corte es el volumen final entre el inicial, 92/40.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "¿Cuál es la secuencia ideal de Brayton a partir de la entrada del compresor?",
+      "opts": [
+        "Compresión isentrópica, calentamiento a volumen constante, expansión isentrópica, enfriamiento a volumen constante",
+        "Compresión isentrópica, calentamiento a presión constante, expansión isentrópica, enfriamiento a presión constante",
+        "Compresión a temperatura constante, calentamiento a presión constante, expansión isentrópica, enfriamiento a volumen constante",
+        "Compresión a presión constante, calentamiento isentrópico, expansión a presión constante, enfriamiento isentrópico"
+      ],
+      "ok": 1,
+      "why": "El compresor y la turbina se idealizan como isentrópicos, y el calentador y el enfriador no tienen caída de presión.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "En un ciclo Brayton simple, el compresor requiere 210 kJ/kg y la turbina suministra 350 kJ/kg. ¿Cuál es la relación de trabajo de retroceso?",
+      "opts": [
+        "0.67",
+        "0.60",
+        "0.40",
+        "1.67"
+      ],
+      "ok": 1,
+      "why": "Es la entrada del compresor entre la salida de la turbina, 210/350.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "Un compresor Brayton ideal tiene 105 kPa en la entrada y 840 kPa en la salida. ¿Qué relación de presiones entra en la fórmula de eficiencia ideal?",
+      "opts": [
+        "8",
+        "0.125",
+        "735",
+        "7"
+      ],
+      "ok": 0,
+      "why": "La relación es la presión absoluta de salida entre la de entrada, 840/105.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "¿Qué predice la fórmula de eficiencia del Brayton ideal con k constante al subir la relación de presiones, dentro de estados viables?",
+      "opts": [
+        "La eficiencia sube",
+        "La eficiencia baja",
+        "La eficiencia se mantiene fija",
+        "La eficiencia siempre llega al 100% con una relación de presiones de 10"
+      ],
+      "ok": 0,
+      "why": "Al crecer la relación de presiones, su inverso elevado al exponente positivo (k − 1)/k disminuye.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "Con temperaturas fijas a la entrada del compresor y de la turbina, ¿por qué una mayor relación de presiones puede no aumentar el trabajo neto específico de un Brayton?",
+      "opts": [
+        "El trabajo del compresor permanece exactamente fijo",
+        "Un aumento de presión siempre elimina la necesidad de una turbina",
+        "La eficiencia térmica y el trabajo neto específico son la misma magnitud",
+        "Cambian tanto la entrada del compresor como la salida de la turbina, y su diferencia puede reducirse"
+      ],
+      "ok": 3,
+      "why": "La eficiencia térmica es un cociente; puede subir mientras baja la diferencia entre trabajo de turbina y de compresor.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "El escape de una turbina de gas entra en un regenerador propuesto a 550 K, pero la descarga del compresor ya está a 600 K. ¿Puede el escape precalentar esa descarga de forma pasiva?",
+      "opts": [
+        "Sí; el calor siempre fluye desde la corriente de menor presión",
+        "Sí; cambiar el flujo másico invierte el orden de temperaturas necesario",
+        "Sí; solo importan las presiones",
+        "No; el calor fluiría de forma natural del aire comprimido al escape"
+      ],
+      "ok": 3,
+      "why": "Un intercambiador pasivo no puede transferir calor del escape más frío al aire comprimido más caliente.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "¿Para qué sirve el enfriamiento intermedio entre dos etapas de compresión?",
+      "opts": [
+        "Calentar el escape de la turbina tras la expansión",
+        "Eliminar la necesidad de ceder calor en el ciclo",
+        "Reducir el trabajo de compresión enfriando el aire antes de la etapa siguiente",
+        "Aumentar el trabajo de compresión para elevar la presión más rápido"
+      ],
+      "ok": 2,
+      "why": "El aire más frío requiere menos trabajo específico para alcanzar una relación de presiones dada, en condiciones comparables.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "Con relación de presiones total fija, ¿qué efecto suele tener recalentar el aire entre etapas ideales de turbina sobre el trabajo de turbina?",
+      "opts": [
+        "Elimina el trabajo de la segunda etapa",
+        "Lo reduce porque todo recalentamiento es cesión de calor",
+        "Lo mantiene fijo porque la presión final no cambia",
+        "Aumenta el trabajo total de turbina frente a la expansión sin recalentamiento"
+      ],
+      "ok": 3,
+      "why": "Con una relación de presiones dada en la segunda etapa, entrar en ella a mayor temperatura aumenta la caída de entalpía.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "¿Por qué el recalentamiento por sí solo no garantiza mayor eficiencia térmica?",
+      "opts": [
+        "La eficiencia térmica depende solo de la masa del fluido",
+        "Hay que comparar el trabajo añadido con el calor adicional suministrado",
+        "El recalentamiento siempre reduce el trabajo específico de turbina",
+        "La turbina no puede entregar trabajo tras el recalentamiento"
+      ],
+      "ok": 1,
+      "why": "La eficiencia es el trabajo neto entre el calor recibido, así que aumentar ambos no determina cómo cambia su cociente.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "¿Qué une los dos ciclos de una central de ciclo combinado gas–vapor?",
+      "opts": [
+        "Un generador de vapor por recuperación de calor transfiere el calor del escape de la turbina de gas al ciclo de vapor",
+        "El vapor caliente sustituye al aire comprimido dentro del compresor de gas",
+        "Ambas turbinas deben expandir el mismo fluido de trabajo",
+        "El condensador de vapor suministra todo el calor de entrada de la turbina de gas"
+      ],
+      "ok": 0,
+      "why": "Recuperar el calor del escape para generar vapor permite trabajo eléctrico adicional sin mezclar los dos fluidos de trabajo.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de gas: Otto, Diesel y Brayton",
+      "q": "Un modelo Brayton simple recibe 510 kJ/kg de calor y cede 315 kJ/kg. ¿Cuál es su trabajo neto específico?",
+      "opts": [
+        "510 kJ/kg",
+        "195 kJ/kg",
+        "825 kJ/kg",
+        "315 kJ/kg"
+      ],
+      "ok": 1,
+      "why": "El fluido de trabajo vuelve a su estado inicial, así que el trabajo neto es el calor neto recibido: 510 − 315 = 195 kJ/kg.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    }
+  ],
+  "cards": [
+    {
+      "f": "¿Qué hace que el modelo de aire estándar sea un ciclo cerrado?",
+      "b": "Circula un fluido de trabajo fijo; el calentamiento y el enfriamiento externos representan la combustión y el escape."
+    },
+    {
+      "f": "¿Cuándo es menos fiable suponer calores específicos constantes en un ciclo de gas?",
+      "b": "Cuando el intervalo de temperaturas es amplio, porque los calores específicos cambian con la temperatura."
+    },
+    {
+      "f": "¿Qué limita al modelo Otto ideal como descripción del motor de un coche?",
+      "b": "La combustión real lleva tiempo y no ocurre por completo a un solo volumen del cilindro."
+    },
+    {
+      "f": "¿Qué etapa del Diesel ideal termina en el volumen máximo del cilindro?",
+      "b": "La expansión isentrópica, antes de ceder calor a volumen constante."
+    },
+    {
+      "f": "¿Cómo se calcula el calor de entrada al calentar a volumen constante un gas ideal con calores específicos constantes?",
+      "b": "Usa cᵥ por el aumento de temperatura, por unidad de masa."
+    },
+    {
+      "f": "¿Cómo se calcula el calor de entrada al calentar a presión constante, con calores específicos constantes y sin trabajo distinto del de flujo?",
+      "b": "Usa cₚ por el aumento de temperatura, por unidad de masa del gas ideal."
+    },
+    {
+      "f": "¿Qué representa el área dentro de un ciclo de pistón en sentido horario en un diagrama presión–volumen?",
+      "b": "El trabajo de frontera neto realizado por el gas en un ciclo."
+    },
+    {
+      "f": "Comparación con la presión media efectiva",
+      "b": "Divide el trabajo neto del ciclo entre la cilindrada para comparar motores de distinto tamaño, sin suponer que la presión fue constante."
+    },
+    {
+      "f": "¿Qué temperaturas extremas relaciona la fórmula de compresión isentrópica de Otto?",
+      "b": "Las de la carrera de compresión cumplen T₂/T₁ = rᵏ⁻¹ con k constante y temperaturas absolutas."
+    },
+    {
+      "f": "¿Cómo afecta una mayor relación de corte a la eficiencia Diesel ideal con r y k fijos?",
+      "b": "Aumentar la relación de corte reduce la eficiencia térmica ideal dentro del intervalo viable del modelo."
+    },
+    {
+      "f": "¿Qué pérdidas de presión desprecia el modelo Brayton ideal simple?",
+      "b": "Las pérdidas de presión al aportar y al ceder calor."
+    },
+    {
+      "f": "¿Por qué una temperatura fija a la entrada de la turbina limita la compresión viable en Brayton?",
+      "b": "La salida del compresor debe estar por debajo de la temperatura de entrada de la turbina para que el aporte de calor sea positivo."
+    },
+    {
+      "f": "¿Qué ocurre con la salida neta de eje cuando la relación de trabajo de retroceso se acerca a 1?",
+      "b": "El compresor absorbe casi toda la salida de la turbina; con salida de turbina fija, el trabajo neto de eje tiende a cero."
+    },
+    {
+      "f": "¿Cómo se calcula la salida específica de una turbina de gas a partir de una caída de temperatura medida del gas ideal?",
+      "b": "Multiplica la caída por cₚ si cₚ es constante y la transferencia de calor y los cambios de energía cinética y potencial son despreciables."
+    },
+    {
+      "f": "¿Cómo se relaciona el trabajo ideal del compresor con sus entalpías de entrada y salida?",
+      "b": "En compresión adiabática estacionaria con cambios despreciables de velocidad y altura, el trabajo de entrada es igual al aumento de entalpía."
+    },
+    {
+      "f": "¿Qué cálculo aparte da la potencia de una central a partir del trabajo neto específico?",
+      "b": "Multiplica el trabajo neto específico por el flujo másico del fluido de trabajo."
+    },
+    {
+      "f": "¿Por qué un regenerador ideal reduce el calor externo de entrada?",
+      "b": "El calor recuperado del escape eleva la temperatura del fluido comprimido antes del calentamiento externo."
+    },
+    {
+      "f": "¿Qué limita la recuperación de calor en un regenerador de aire ideal con iguales capacidades térmicas de flujo y sin pérdidas?",
+      "b": "La salida fría no puede superar la temperatura de la entrada caliente."
+    },
+    {
+      "f": "¿Puede un enfriador intermedio eliminar el calor que el ciclo acaba cediendo?",
+      "b": "No. Es un punto adicional de cesión de calor, no una forma de evitarla."
+    },
+    {
+      "f": "¿Cuál es el ciclo inferior en una central combinada gas–vapor convencional?",
+      "b": "El ciclo Rankine de vapor, que usa energía recuperada del escape de la turbina de gas del ciclo superior."
+    }
+  ]
+}

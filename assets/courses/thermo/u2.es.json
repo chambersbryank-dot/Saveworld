@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "¿Pueden el agua líquida y el vapor de agua juntos considerarse una sola sustancia pura?",
+      "opts": [
+        "No, el vapor es una especie química distinta",
+        "Solo si las dos fases ocupan volúmenes iguales",
+        "No, la pureza exige una sola fase",
+        "Sí, si ambos son H₂O sin otros componentes químicos"
+      ],
+      "ok": 3,
+      "why": "La pureza se refiere a la composición química, no al número de fases.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "Por debajo del punto crítico, ¿qué indica la presión de saturación a una temperatura dada?",
+      "opts": [
+        "La presión de cualquier muestra a esa temperatura",
+        "La presión máxima que puede alcanzar un líquido",
+        "La presión a la que el líquido y el vapor de la sustancia pura pueden coexistir en equilibrio",
+        "La presión por debajo de la cual la ley del gas ideal es exacta"
+      ],
+      "ok": 2,
+      "why": "En el equilibrio líquido–vapor, la presión y la temperatura de saturación están ligadas.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "A una presión dada, un fluido puro tiene una temperatura de saturación de 120 °C. Una muestra está a 105 °C, en la región de líquido estable. ¿Cómo se clasifica?",
+      "opts": [
+        "Vapor saturado",
+        "Mezcla saturada líquido–vapor",
+        "Líquido comprimido",
+        "Vapor sobrecalentado"
+      ],
+      "ok": 2,
+      "why": "El líquido está por debajo de la temperatura de saturación a esa presión.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "A una presión dada, una sustancia pura hierve a 85 °C. ¿Cómo se llama su estado de vapor estable a 110 °C?",
+      "opts": [
+        "Vapor sobrecalentado",
+        "Líquido saturado",
+        "Mezcla saturada",
+        "Líquido comprimido"
+      ],
+      "ok": 0,
+      "why": "A esa presión, la temperatura del vapor supera la de saturación.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "Un recipiente rígido contiene un fluido puro cuya presión y temperatura coinciden con la tabla de saturación. ¿Qué dicen por sí solas esas dos medidas sobre la calidad?",
+      "opts": [
+        "La calidad debe ser cero",
+        "La calidad debe ser 0.50",
+        "No permiten determinarla",
+        "La calidad debe ser uno"
+      ],
+      "ok": 2,
+      "why": "La presión y la temperatura no son independientes sobre la curva de saturación. Una propiedad como el volumen específico permite distinguir los estados allí.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "Un recipiente contiene 0.30 kg de vapor y 0.90 kg de líquido en equilibrio. ¿Cuál es la calidad?",
+      "opts": [
+        "0.33",
+        "0.30",
+        "0.25",
+        "0.75"
+      ],
+      "ok": 2,
+      "why": "Divide la masa de vapor entre la total, 0.30/(0.30 + 0.90).",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "Una mezcla saturada tiene una masa total de 8.0 kg y calidad 0.125. ¿Cuál es su masa de líquido?",
+      "opts": [
+        "7.0 kg",
+        "1.0 kg",
+        "6.0 kg",
+        "0.875 kg"
+      ],
+      "ok": 0,
+      "why": "La fracción de líquido es 1 − 0.125 = 0.875, lo que da 7.0 kg.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "A una presión de saturación fija, h del líquido saturado es 300 kJ/kg y h del vapor saturado es 2300 kJ/kg. Halla h para una calidad de 0.20.",
+      "opts": [
+        "600 kJ/kg",
+        "700 kJ/kg",
+        "1900 kJ/kg",
+        "460 kJ/kg"
+      ],
+      "ok": 1,
+      "why": "Pondera los dos extremos con sus fracciones másicas: 0.80(300) + 0.20(2300) = 700.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "A una misma presión de saturación, los volúmenes específicos del líquido y del vapor son 0.002 y 0.502 m³/kg. El de la mezcla es 0.102 m³/kg. Halla su calidad.",
+      "opts": [
+        "0.10",
+        "0.20",
+        "0.80",
+        "0.40"
+      ],
+      "ok": 1,
+      "why": "La fracción del intervalo desde el líquido saturado es (0.102 − 0.002)/(0.502 − 0.002).",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "¿Qué valor de calidad describe el vapor saturado en el límite de la región de mezcla?",
+      "opts": [
+        "0.50",
+        "Un número arbitrariamente grande",
+        "1",
+        "0"
+      ],
+      "ok": 2,
+      "why": "En el extremo de vapor saturado, toda la masa es vapor.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "¿Cómo cambia la temperatura de equilibrio cuando un líquido puro hierve a una presión fija inferior a la crítica, antes de que desaparezca todo el líquido?",
+      "opts": [
+        "Es igual a la temperatura crítica a cualquier presión",
+        "Baja en proporción a la fracción de líquido",
+        "Aumenta de forma constante mientras la calidad disminuye",
+        "Se mantiene en la temperatura de saturación"
+      ],
+      "ok": 3,
+      "why": "La presión fija la temperatura de ebullición mientras coexisten ambas fases; el aumento de la calidad refleja la conversión en vapor.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "Dentro de la campana de un diagrama temperatura–volumen específico, ¿qué une los dos extremos de saturación a una temperatura subcrítica fija?",
+      "opts": [
+        "Una línea de unión horizontal",
+        "Una línea de unión vertical",
+        "Una línea que representa solo líquido comprimido",
+        "Una curva de densidad constante"
+      ],
+      "ok": 0,
+      "why": "La temperatura es la coordenada vertical, así que todos los estados de mezcla en equilibrio a esa temperatura están en un segmento horizontal.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "¿Qué ocurre con los estados de líquido saturado y vapor saturado al acercarse al punto crítico por la curva de saturación?",
+      "opts": [
+        "Sus volúmenes específicos tienden al mismo valor",
+        "La calidad supera uno",
+        "Su diferencia de temperatura aumenta",
+        "La densidad del vapor saturado tiende a cero"
+      ],
+      "ok": 0,
+      "why": "Los extremos de líquido y de vapor se encuentran en el punto crítico.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "Una tabla de propiedades de una sola fase a presión fija da y = 320 a 40 °C e y = 380 a 70 °C. ¿Cuánto vale y a 50 °C por interpolación lineal?",
+      "opts": [
+        "350",
+        "400",
+        "360",
+        "340"
+      ],
+      "ok": 3,
+      "why": "El valor buscado está a un tercio del intervalo por encima de 40 °C. Suma un tercio de 60 a 320.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "¿Qué dos filas son adecuadas para interpolar una propiedad de vapor sobrecalentado a presión fija?",
+      "opts": [
+        "Dos filas de líquido saturado a presiones sin relación",
+        "Filas de vapor sobrecalentado a esa presión que encierren la temperatura buscada",
+        "Las filas de temperatura más alejadas de toda la tabla",
+        "Una fila de líquido subenfriado y otra de vapor, a ambos lados de la saturación"
+      ],
+      "ok": 1,
+      "why": "Interpola entre datos cercanos de la misma fase, con la otra coordenada pedida fija.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "Una muestra de gas ideal tiene V = 0.24 m³, R = 0.300 kJ/(kg·K) y T = 320 K. Halla su masa a 200 kPa absolutos.",
+      "opts": [
+        "0.25 kg",
+        "2.00 kg",
+        "5.00 kg",
+        "0.50 kg"
+      ],
+      "ok": 3,
+      "why": "m = pV/(RT) = (200 × 0.24)/(0.300 × 320) = 0.50 kg.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "Un gas tiene masa molar 28.0 kg/kmol. Usa una constante universal de 8.314 kJ/(kmol·K). ¿Cuál es la constante específica del gas, con tres cifras significativas?",
+      "opts": [
+        "3.37 kJ/(kg·K)",
+        "0.297 kJ/(kg·K)",
+        "8.31 kJ/(kg·K)",
+        "233 kJ/(kg·K)"
+      ],
+      "ok": 1,
+      "why": "Divide la constante molar universal entre la masa molar: 8.314/28.0 ≈ 0.297.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "Un gas ideal en un tanque rígido sellado se calienta de 300 K a 360 K. ¿Qué ocurre con su presión absoluta?",
+      "opts": [
+        "Disminuye un 20%",
+        "Aumenta un 20%",
+        "Permanece constante",
+        "Aumenta un 60%"
+      ],
+      "ok": 1,
+      "why": "Con masa y volumen fijos, p₂/p₁ = T₂/T₁ = 1.20.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "A temperatura y presión fijas, la estimación de gas ideal da v = 0.80 m³/kg. Una tabla da un valor real v = 0.72 m³/kg. ¿Cuánto vale Z?",
+      "opts": [
+        "0.90",
+        "0.72",
+        "1.11",
+        "0.08"
+      ],
+      "ok": 0,
+      "why": "Z = pv/(RT) es el volumen específico real dividido entre la estimación de gas ideal a la misma presión y temperatura.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustancias puras, cambio de fase y tablas de propiedades",
+      "q": "¿Qué caso exige más consultar una tabla de fluido real en lugar de suponer Z ≈ 1?",
+      "opts": [
+        "Un gas modelado expresamente como ideal",
+        "Un gas muy diluido lejos de la condensación",
+        "Un gas de baja densidad con efectos intermoleculares despreciables",
+        "Vapor denso cerca de la saturación"
+      ],
+      "ok": 3,
+      "why": "Cerca de la saturación, las interacciones moleculares pueden hacer poco fiable la aproximación de gas ideal.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Sustancia pura",
+      "b": "Materia de composición química uniforme y fija; puede haber más de una fase."
+    },
+    {
+      "f": "Fase",
+      "b": "Forma físicamente homogénea de la materia, como líquido o vapor."
+    },
+    {
+      "f": "Temperatura de saturación",
+      "b": "Temperatura a la que el líquido y el vapor coexisten en equilibrio para una presión subcrítica dada."
+    },
+    {
+      "f": "Presión de saturación",
+      "b": "Presión a la que el líquido y el vapor coexisten en equilibrio para una temperatura subcrítica dada."
+    },
+    {
+      "f": "Líquido subenfriado",
+      "b": "Líquido por debajo de la temperatura de saturación a su presión actual; también se llama líquido comprimido."
+    },
+    {
+      "f": "Líquido saturado",
+      "b": "Extremo líquido del equilibrio líquido–vapor, justo antes de que se forme vapor al calentar a presión fija."
+    },
+    {
+      "f": "Vapor saturado",
+      "b": "Extremo de vapor del equilibrio líquido–vapor, justo antes de que se forme líquido al enfriar a presión fija."
+    },
+    {
+      "f": "Vapor sobrecalentado",
+      "b": "Vapor por encima de la temperatura de saturación a su presión actual, cuando existe tal temperatura de saturación."
+    },
+    {
+      "f": "Calidad",
+      "b": "Fracción másica de vapor de una mezcla saturada líquido–vapor y de sus extremos."
+    },
+    {
+      "f": "Regla de la palanca para dos fases",
+      "b": "Una propiedad de la mezcla por unidad de masa total es el valor del extremo líquido más la calidad por la diferencia entre los valores de vapor y de líquido."
+    },
+    {
+      "f": "Entalpía de vaporización",
+      "b": "En un estado de saturación dado, entalpía específica del vapor saturado menos la del líquido saturado."
+    },
+    {
+      "f": "Punto crítico",
+      "b": "Extremo de la curva de coexistencia líquido–vapor, donde las dos fases dejan de ser distintas."
+    },
+    {
+      "f": "Campana de saturación",
+      "b": "Región limitada por las curvas de líquido saturado y vapor saturado en diagramas como el T–v."
+    },
+    {
+      "f": "Línea de unión",
+      "b": "Segmento que une los extremos líquido y vapor en equilibrio a una temperatura y presión de coexistencia."
+    },
+    {
+      "f": "Interpolación lineal",
+      "b": "Estimación local que supone que la magnitud tabulada varía linealmente entre dos puntos que encierran el valor."
+    },
+    {
+      "f": "Ecuación de estado del gas ideal",
+      "b": "Relación pv = RT con p y T absolutas y R por unidad de masa."
+    },
+    {
+      "f": "Masa molar",
+      "b": "Masa por cantidad de sustancia, a menudo en kg/kmol en cálculos de ingeniería."
+    },
+    {
+      "f": "Constante específica del gas",
+      "b": "Constante universal de los gases dividida entre la masa molar en unidades coherentes."
+    },
+    {
+      "f": "Factor de compresibilidad",
+      "b": "Z = pv/(RT), indicador adimensional de cuánto se aparta un gas real de la relación de gas ideal."
+    },
+    {
+      "f": "Elección de la tabla de saturación",
+      "b": "Usa una tabla ordenada por la presión o la temperatura dada; ambas localizan el mismo estado de coexistencia si las unidades coinciden."
+    }
+  ]
+}

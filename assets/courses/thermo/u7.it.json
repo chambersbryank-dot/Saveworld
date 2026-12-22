@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "Un gas passa dallo stesso stato di equilibrio iniziale allo stesso stato finale per due percorsi diversi. Che cosa deve essere identico?",
+      "opts": [
+        "Il calore scambiato",
+        "L’entropia generata nel gas",
+        "La variazione di entropia del gas",
+        "Il lavoro scambiato"
+      ],
+      "ok": 2,
+      "why": "L’entropia è una funzione di stato. Calore, lavoro e generazione di entropia possono dipendere dal percorso e da come si traccia il contorno.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "Un sistema chiuso riceve 60 kJ di calore attraverso un contorno a 400 K costanti. La sua entropia aumenta di 0.200 kJ/K. Quanta entropia si genera dentro il contorno scelto?",
+      "opts": [
+        "0.200 kJ/K",
+        "0.150 kJ/K",
+        "0.350 kJ/K",
+        "0.050 kJ/K"
+      ],
+      "ok": 3,
+      "why": "Il calore porta 60/400 = 0.150 kJ/K di entropia. La generazione è la variazione misurata meno questo trasferimento, 0.200 − 0.150 = 0.050 kJ/K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "Si afferma che una trasformazione adiabatica di un corpo chiuso ne riduce l’entropia di 0.030 kJ/K. Che cosa ne segue?",
+      "opts": [
+        "La trasformazione è reversibile perché è adiabatica.",
+        "La trasformazione è impossibile così come descritta.",
+        "Il risultato è possibile se esce lavoro.",
+        "L’entropia generata deve essere +0.030 kJ/K."
+      ],
+      "ok": 1,
+      "why": "Nessuna entropia attraversa il contorno chiuso e adiabatico. L’affermazione richiederebbe una generazione di entropia negativa, che il lavoro non può fornire.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "Due serbatoi a 400 K e 300 K scambiano 200 kJ direttamente dal caldo al freddo; insieme sono isolati da tutto il resto. Qual è la generazione totale di entropia?",
+      "opts": [
+        "−0.167 kJ/K",
+        "0.167 kJ/K",
+        "0.500 kJ/K",
+        "1.167 kJ/K"
+      ],
+      "ok": 1,
+      "why": "Il serbatoio caldo perde 200/400 = 0.500 kJ/K e quello freddo guadagna 200/300 = 0.667 kJ/K. Il totale isolato aumenta di 0.167 kJ/K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "Un insieme chiuso ben isolato comprende un blocco caldo e uno freddo a contatto. Che cosa può accadere all’entropia del blocco caldo mentre si portano all’equilibrio?",
+      "opts": [
+        "Deve restare costante anche se perde calore.",
+        "Non può diminuire perché l’insieme è isolato.",
+        "Può diminuire mentre quella dell’insieme aumenta.",
+        "Deve aumentare esattamente di quanto perde il blocco più freddo."
+      ],
+      "ok": 2,
+      "why": "L’isolamento riguarda il contorno esterno, non ciascun blocco. Il blocco caldo può cedere entropia a quello freddo mentre il totale cresce.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "Un solido di 2.00 kg si riscalda da 300 K a 360 K con calore specifico circa costante di 1.20 kJ/(kg·K). Qual è la sua variazione di entropia?",
+      "opts": [
+        "0.438 kJ/K",
+        "144 kJ/K",
+        "−0.438 kJ/K",
+        "0.219 kJ/K"
+      ],
+      "ok": 0,
+      "why": "In questo semplice modello a calore specifico costante, ΔS = mc ln(T₂/T₁) = 2.00(1.20) ln(360/300) ≈ 0.438 kJ/K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "Un gas ideale è compresso isotermicamente fino a raddoppiare la pressione assoluta, con R = 0.287 kJ/(kg·K). Qual è la variazione di entropia specifica?",
+      "opts": [
+        "0 kJ/(kg·K)",
+        "−0.199 kJ/(kg·K)",
+        "−0.574 kJ/(kg·K)",
+        "+0.199 kJ/(kg·K)"
+      ],
+      "ok": 1,
+      "why": "Il termine di temperatura si annulla e resta −R ln(p₂/p₁) = −0.287 ln 2 ≈ −0.199 kJ/(kg·K).",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "Un gas ideale con cₚ = 1.00 kJ/(kg·K) costante è riscaldato a pressione costante da 300 K a 450 K. Di quanto aumenta l’entropia specifica?",
+      "opts": [
+        "0.405 kJ/(kg·K)",
+        "0.667 kJ/(kg·K)",
+        "0.150 kJ/(kg·K)",
+        "−0.405 kJ/(kg·K)"
+      ],
+      "ok": 0,
+      "why": "Il termine di pressione è zero. Integrando cₚ dT/T si ha 1.00 ln(1.50) = 0.405 kJ/(kg·K).",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "A che cosa si riduce la relazione dei gas ideali T ds = dh − v dp lungo un percorso a pressione costante?",
+      "opts": [
+        "T ds = −dh",
+        "T ds = v dp",
+        "ds = 0 per qualsiasi variazione di temperatura",
+        "T ds = dh"
+      ],
+      "ok": 3,
+      "why": "Poiché dp = 0, il termine di pressione scompare. L’entropia può comunque variare con l’entalpia.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "Per un gas ideale a calori specifici costanti con k = 1.25, un modello adiabatico reversibile parte da 300 K e moltiplica la pressione assoluta per 32. Qual è la temperatura finale?",
+      "opts": [
+        "9 600 K",
+        "600 K",
+        "300 K",
+        "1 500 K"
+      ],
+      "ok": 1,
+      "why": "L’esponente è (k − 1)/k = 0.20 e 32 elevato a 0.20 fa 2. Il modello isoentropico dà 600 K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "Quale trasformazione di un sistema chiuso basta a garantire entropia costante?",
+      "opts": [
+        "Qualsiasi trasformazione a temperatura costante.",
+        "Qualsiasi trasformazione adiabatica.",
+        "Una trasformazione adiabatica internamente reversibile.",
+        "Qualsiasi trasformazione a pressione costante."
+      ],
+      "ok": 2,
+      "why": "Adiabatico significa nessun trasferimento di entropia con il calore; internamente reversibile significa nessuna generazione di entropia. Insieme garantiscono variazione nulla.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "Su un diagramma T–s, un percorso internamente reversibile resta a 300 K costanti mentre s aumenta di 0.200 kJ/(kg·K). Quanto calore per chilogrammo entra?",
+      "opts": [
+        "0 kJ/kg",
+        "0.667 kJ/kg",
+        "60.0 kJ/kg",
+        "1 500 kJ/kg"
+      ],
+      "ok": 2,
+      "why": "Per questo percorso internamente reversibile, q = ∫T ds. L’area rettangolare sul T–s è 300(0.200) = 60.0 kJ/kg.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "L’entalpia d’ingresso di una turbina adiabatica è 700 kJ/kg. Quella d’uscita è 500 kJ/kg nella realtà e 450 kJ/kg per un’espansione isoentropica alla stessa pressione. Trascura le variazioni di velocità e quota. Qual è il rendimento isoentropico?",
+      "opts": [
+        "20.0%",
+        "71.4%",
+        "125.0%",
+        "80.0%"
+      ],
+      "ok": 3,
+      "why": "Il lavoro reale per chilogrammo è 700 − 500 = 200 kJ/kg e il riferimento isoentropico è 700 − 450 = 250. Il loro rapporto è 0.800.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "Un compressore adiabatico parte da 280 kJ/kg. Alla stessa pressione di mandata, l’entalpia d’uscita isoentropica sarebbe 330 kJ/kg e quella reale è 345 kJ/kg. Trascura le variazioni di velocità e quota. Qual è il rendimento isoentropico?",
+      "opts": [
+        "76.9%",
+        "23.1%",
+        "95.7%",
+        "130.0%"
+      ],
+      "ok": 0,
+      "why": "Il lavoro minimo di riferimento è 330 − 280 = 50 kJ/kg; quello reale in ingresso è 345 − 280 = 65 kJ/kg. Il rendimento è 50/65 ≈ 0.769.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "Un ugello dimostrativo adiabatico ha velocità d’ingresso trascurabile. A una data pressione d’uscita, la velocità d’uscita isoentropica ideale è 200 m/s e quella reale è 180 m/s. Qual è il rendimento isoentropico?",
+      "opts": [
+        "81%",
+        "90%",
+        "111%",
+        "19%"
+      ],
+      "ok": 0,
+      "why": "Con velocità d’ingresso trascurabile si confrontano le energie cinetiche d’uscita. Il rapporto è (180/200)² = 0.81, non quello delle velocità.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "Un gas si espande liberamente nel vuoto in un sistema rigido isolato. Resta ideale e finisce alla temperatura iniziale. Che cosa accade alla sua entropia?",
+      "opts": [
+        "Diminuisce perché la pressione cala.",
+        "Resta fissa perché la temperatura non cambia.",
+        "Aumenta perché è accessibile più volume, pur senza apporto di calore.",
+        "Aumenta solo se l’ambiente esterno gli trasferisce calore."
+      ],
+      "ok": 2,
+      "why": "Per la massa fissa, l’entropia aumenta di R ln(v₂/v₁) per unità di massa, con rapporto dei volumi maggiore di uno. L’aumento è generato internamente, non trasferito.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "Quale segno ammette il secondo principio per la generazione di entropia in un sistema?",
+      "opts": [
+        "Sempre strettamente positivo, anche nel limite reversibile.",
+        "Sempre zero in condizioni stazionarie.",
+        "Positivo o negativo, a seconda che entri calore.",
+        "Non negativo, incluso zero per una trasformazione internamente reversibile."
+      ],
+      "ok": 3,
+      "why": "L’entropia può entrare o uscire, ma nessun processo fisico la distrugge. La generazione è zero solo se non c’è irreversibilità interna nel contorno modellato.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "Per un ciclo, che cosa dice la disuguaglianza di Clausius dell’integrale del calore ricevuto diviso per la temperatura assoluta locale del contorno?",
+      "opts": [
+        "L’integrale ciclico è sempre positivo.",
+        "L’integrale ciclico è al massimo zero.",
+        "L’integrale ciclico deve essere esattamente zero per ogni ciclo.",
+        "L’integrale ciclico è sempre uguale al massimo lavoro fornito."
+      ],
+      "ok": 1,
+      "why": "La variazione di entropia su un ciclo è nulla. Sottraendo una generazione non negativa, l’integrale ciclico del calore non può superare zero.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "Un dispositivo adiabatico stazionario trasporta 0.50 kg/s da un ingresso a un’uscita. L’entropia specifica in uscita supera quella in ingresso di 0.120 kJ/(kg·K). Qual è il tasso di generazione di entropia?",
+      "opts": [
+        "0.240 kW/K",
+        "0.120 kW/K",
+        "0 kW/K",
+        "0.060 kW/K"
+      ],
+      "ok": 3,
+      "why": "Non c’è accumulo interno né flusso di entropia con il calore, quindi la generazione è l’aumento del flusso di entropia della corrente: 0.50(0.120) = 0.060 kW/K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropia e rendimento isoentropico",
+      "q": "Un compressore isolato opera in regime stazionario. Rispetto a un’uscita adiabatica reversibile alla stessa pressione e con lo stesso stato d’ingresso, che cosa distingue l’uscita reale se c’è attrito interno?",
+      "opts": [
+        "La sua entropia specifica è maggiore.",
+        "La sua entropia specifica è zero perché è in regime stazionario.",
+        "La sua entropia specifica è minore.",
+        "La sua entropia specifica è la stessa perché è isolato."
+      ],
+      "ok": 0,
+      "why": "Senza trasferimento di entropia con il calore né accumulo, la generazione interna porta l’entropia d’uscita sopra quella d’ingresso. L’uscita isoentropica di riferimento ha l’entropia d’ingresso.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Che cosa fissa una variazione di entropia",
+      "b": "I due stati di equilibrio del sistema fissano la sua variazione di entropia; il meccanismo o percorso reale non deve essere reversibile."
+    },
+    {
+      "f": "Entropia specifica ed entropia totale",
+      "b": "L’entropia specifica è per chilogrammo. Moltiplica per la massa fissa per passare da una variazione specifica a un totale in kJ/K."
+    },
+    {
+      "f": "Trasferimento di entropia a un contorno con calore",
+      "b": "Dividi l’elemento di calore con segno per la temperatura assoluta locale del contorno; non usare automaticamente la temperatura media del sistema."
+    },
+    {
+      "f": "Entropia trasportata da una corrente",
+      "b": "Una corrente di massa contribuisce con la portata massica per l’entropia specifica nella sezione di ingresso o uscita."
+    },
+    {
+      "f": "Generazione di entropia",
+      "b": "Tiene conto dei processi irreversibili dentro il contorno scelto e non può essere negativa."
+    },
+    {
+      "f": "Accumulo di entropia in regime stazionario",
+      "b": "L’entropia immagazzinata nel volume di controllo è costante, anche se dell’entropia ne attraversa di continuo il contorno o vi è generata."
+    },
+    {
+      "f": "Adiabatico non vuol dire automaticamente isoentropico",
+      "b": "L’isolamento blocca il trasferimento di entropia con il calore, ma attrito o miscelazione possono generare entropia all’interno."
+    },
+    {
+      "f": "L’entropia di un sistema isolato",
+      "b": "Senza scambio di massa né di calore non può diminuire. Può restare costante nel limite reversibile."
+    },
+    {
+      "f": "Entropia in un sottosistema raffreddato",
+      "b": "Il sottosistema può perdere entropia con il calore mentre sistema più ambiente hanno comunque una variazione di entropia non negativa."
+    },
+    {
+      "f": "Variazione di entropia di un solido o liquido a c costante",
+      "b": "Usa c ln(T₂/T₁) per chilogrammo quando vale l’approssimazione di calore specifico costante e la fase non cambia."
+    },
+    {
+      "f": "Contributo della pressione alla variazione di entropia di un gas ideale",
+      "b": "Nella forma temperatura–pressione con cₚ costante, il termine di pressione è −R ln(p₂/p₁)."
+    },
+    {
+      "f": "Uso delle relazioni T ds",
+      "b": "Collegano variazioni di proprietà di equilibrio anche se il percorso reale è irreversibile; non affermano che il calore reale sia T ds."
+    },
+    {
+      "f": "Perché solo l’area T–s internamente reversibile dà il calore",
+      "b": "In ogni punto di un tale percorso, δq = T ds. Un processo irreversibile crea anche entropia e in generale non soddisfa questa uguaglianza."
+    },
+    {
+      "f": "Aspetto di un percorso isoentropico sugli assi T–s",
+      "b": "L’entropia è in ascissa, quindi un percorso a entropia costante è verticale."
+    },
+    {
+      "f": "Uscita di riferimento per il rendimento isoentropico",
+      "b": "Usa lo stesso stato d’ingresso e la stessa pressione d’uscita, ma imponi nessuna variazione di entropia specifica lungo la trasformazione ideale di riferimento."
+    },
+    {
+      "f": "Lavoro reale e di riferimento di una turbina adiabatica",
+      "b": "A parità di tutto il resto, l’irreversibilità riduce il lavoro sotto il riferimento dell’espansione isoentropica."
+    },
+    {
+      "f": "Lavoro reale e di riferimento di un compressore adiabatico",
+      "b": "Il lavoro reale in ingresso supera quello isoentropico di riferimento a parità di aumento di pressione e di stato d’ingresso."
+    },
+    {
+      "f": "Grandezza utile nel rendimento di un ugello",
+      "b": "Confronta gli aumenti reale e ideale di energia cinetica specifica, non le velocità d’uscita."
+    },
+    {
+      "f": "Che cosa dimostra l’espansione libera",
+      "b": "Un gas ideale isolato può acquistare entropia diffondendosi nel vuoto senza variazione di energia interna né apporto di calore."
+    },
+    {
+      "f": "Verifica del segno dell’integrale ciclico",
+      "b": "L’integrale di Clausius di δQ/T su un ciclo è non positivo; l’uguaglianza richiede nessuna generazione di entropia dentro il contorno scelto."
+    }
+  ]
+}

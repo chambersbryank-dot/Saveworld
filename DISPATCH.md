@@ -228,6 +228,25 @@ Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages)
   - **Found, not changed:** the English Thermodynamics page loads `print-unit.js` twice and has the `crs-pu-i18n` block twice. Needs Bryan's OK to fix, since the English page is approved as it is.
   - **Blockers:** none. **Next pickup:** Unit 2 table.
 
+- **2026-12-22 9:30 AM HST — Claude.** **PR #846 is finished and ready for review** (`claude/thermo-translate`). It replaces the 8:40 AM status above. **Not merged; waiting for Bryan's go-ahead.**
+  - **Done:** Thermodynamics (ENGR 320) in fr/es/ar/it/he, all ten units with the #814 review layer; the duplicate print script on English `Thermodynamics.html` is removed (Bryan's OK); the CodeQL finding in `build_i18n.py` is fixed.
+  - **Pre-review checklist** (`pre-review-check.py Thermodynamics.html thermo`, six languages, 390 and 820 px):
+    - ✔ Course-id lists: "thermo" in every Calc I rule of courses.css and mobile-fix.css (Calc I's own watermark and its RTL banner rule left out)
+    - ✔ ?v= versions match Calc I (check.js 20261216d, course-ux.css 20261214d, course-ux.js 20261214d, courses.css 20261222a, courses.js 20261213a, mobile-fix.css 20261219c, print-unit.css 20261216d, print-unit.js 20261216d)
+    - ✔ Glossary table (AERO 101 form, 20 terms in en)
+    - ✔ No underscore subscripts (page text and quiz/flashcard banks)
+    - ✔ Quiz answer positions spread (200 questions, correct answer in positions 1–4: 50 / 50 / 50 / 50)
+    - ✔ No duplicate flashcards across all units (200 cards in en)
+    - ✔ Films, links and print (0 films with numbered captions and Sources entries; in-page and local links resolve; Print this unit in all 10 units)
+    - ✔ Six languages and RTL (dir="rtl" on ar and he, lang set, banks in every language)
+    - ✔ Styling vs Calc I at 390 and 820 px (body, headings, folds, glossary, films, print buttons, banner: same fonts, sizes, colors, radius)
+    - ✔ Formulas render (KaTeX, 59 in en, no errors in any language or width)
+    - ✔ No script errors, and the page is no wider than the screen (or than Calc I) at 390 and 820 px
+  - **Also checked:** SEO gate pass; all 50 translated quizzes start; Print this unit (Units 1 and 10) and Print whole course each print once in all six languages.
+  - **Not checked:** the translations have not been read by a native speaker of any of the five languages.
+  - **Found, not changed:** (a) in Arabic and Hebrew printouts, quiz and answer-key numbers from 10 up lose their last digit (“1.” instead of “10.”). Arabic Calculus I does it too, so the cause is in the shared `print-unit.css`; needs Bryan's OK for a separate small PR. (b) Thermodynamics has no lecture films or refresher in any language, English included, so it is not yet Template+ complete.
+  - **Blockers:** none. **Next pickup:** after Bryan's decision on #846, the Arabic/Hebrew print numbers if approved.
+
 ## 4. ChatGPT → Chief of Staff (Status Log)
 
 - 2026-12-20 10:05 AM HST: ChatGPT sprint report. Read the tracker mirror and DISPATCH.md and used the tracker as a no-duplicate gate. Vetted 4 new candidate publishing orgs: Ireland National Resource Hub (hub.teachingandlearning.ie), GeoGebra (geogebra.org), GCTLC (gctlc.org), and GLOBE (globe.gov). Prepared 9 Differential Equations (MATH 220) listing packets for existing hubs (OER Commons, eCampusOntario, Pavillon REN, OpenStuff, Comparte IDEA, FRELIP, OER.Directory, Smithsonian Learning Lab, ComPADRE/OSP) plus 6 localized descriptions (EN/FR/ES/AR/IT/HE) — drafts only, nothing submitted. QA catch: AR/HE Differential Equations Unit 1 Q15 explanation says "the first option" while D is keyed (queued for Claude). No messages, registrations, uploads, tracker edits, or repo edits. Next scheduled check: 11:38 AM HST, Dec 20, 2026. OERSI Calculus I recheck: Dec 23, 2026, 10:00 AM HST.

@@ -20,6 +20,7 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+from urllib.parse import urlsplit
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
@@ -228,10 +229,10 @@ def number_sources(s, lang, en):
         backs = ' '.join(f'<a class="crs-back" href="#ref-{k}{f"-{i}" if i > 1 else ""}" role="doc-backlink" aria-label="{ui["back"].format(n=k)}{f" ({i})" if c > 1 else ""}">'
                          f'<span aria-hidden="true">↩{f"<sup>{i}</sup>" if c > 1 else ""}</span></a>' for i in range(1, c + 1))
         url = re.search(r'href="([^"]+)"', bib).group(1)
-        if 'ocw.mit.edu/courses' in url and re.search(rf'<li id="src-{k}" .*?privacy-and-terms', next(x for x in en.split('\n') if f'<li id="src-{k}"' in x)):
+        if urlsplit(url).hostname == 'ocw.mit.edu' and urlsplit(url).path.startswith('/courses') and re.search(rf'<li id="src-{k}" .*?privacy-and-terms', next(x for x in en.split('\n') if f'<li id="src-{k}"' in x)):
             note = (f'{tr["lic"]}: <a href="{course_ux.FN.CC}" rel="noopener license"><bdi dir="ltr">CC BY-NC-SA 4.0</bdi></a> · '
                     f'<a href="https://ocw.mit.edu/pages/privacy-and-terms-of-use/" rel="noopener">{tr["terms"]}</a>. {tr["vidnote"]}')
-        elif 'openstax.org' in url:
+        elif urlsplit(url).hostname == 'openstax.org':
             note = f'{tr["web"]} <span lang="en" dir="ltr">Access for free at openstax.org.</span>'
         else:
             note = tr['web']
@@ -271,6 +272,10 @@ def build(lang, acs, d, videos, en, draft):
         banks[n] = bank(n, d[str(n)], t, topic, lang)
     s, missing, unused, cnt = number_sources(s, lang, en)
     s = tplus.sub_html(tplus.course_scripts(s, lang))
+    calc1 = read(ROOT / lang / 'Calculus_I.html')
+    for css in ('courses.css', 'mobile-fix.css', 'courses.js'):   # same shared files as Calculus I in this language
+        v = re.search(rf'assets/{re.escape(css)}\?v=(\w+)', calc1).group(1)
+        s = re.sub(rf'(assets/{re.escape(css)}\?v=)\w+', lambda m: m.group(1) + v, s)
     return s, banks, missing, unused, cnt
 
 

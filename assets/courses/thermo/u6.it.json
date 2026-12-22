@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Una macchina ciclica assorbe 800 J da un serbatoio caldo e cede 520 J a uno più freddo. Quale lavoro netto fornisce per ciclo?",
+      "opts": [
+        "800 J",
+        "280 J",
+        "520 J",
+        "1 320 J"
+      ],
+      "ok": 1,
+      "why": "Il fluido di lavoro torna allo stato iniziale, quindi la sua variazione netta di energia è zero. Il lavoro netto è 800 − 520 = 280 J.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Una piccola macchina fornisce 90 J di lavoro per ciclo con rendimento termico del 30%. Quanto calore entra per ciclo dalla sorgente calda?",
+      "opts": [
+        "300 J",
+        "63 J",
+        "390 J",
+        "27 J"
+      ],
+      "ok": 0,
+      "why": "Il rendimento è il lavoro fornito diviso per il calore ricevuto dalla sorgente calda. Risolvendo per il calore si ha 90/0.30 = 300 J.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Una macchina cede il 60% del calore ricevuto dalla sorgente calda. Qual è il suo rendimento termico?",
+      "opts": [
+        "40%",
+        "67%",
+        "60%",
+        "160%"
+      ],
+      "ok": 0,
+      "why": "La frazione restante esce come lavoro netto: 1 − 0.60 = 0.40.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Qual è il rendimento di una macchina reversibile tra serbatoi a 540 K e 300 K?",
+      "opts": [
+        "24.0%",
+        "80.0%",
+        "55.6%",
+        "44.4%"
+      ],
+      "ok": 3,
+      "why": "Usa 1 − 300/540 = 0.4444. Le temperature nel rapporto devono essere assolute.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Qual è il rendimento di Carnot per serbatoi a 75 °C e 25 °C?",
+      "opts": [
+        "66.7%",
+        "6.7%",
+        "83.9%",
+        "14.4%"
+      ],
+      "ok": 3,
+      "why": "Il serbatoio caldo è a 348.15 K e quello freddo a 298.15 K. La differenza è 50 K, quindi il limite è 50/348.15, circa il 14.4%.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Un progetto dichiara di ricevere 100 W di calore a 500 K, cederne 45 W a 300 K e fornire 55 W di lavoro d’albero in funzionamento ciclico stazionario. Qual è il verdetto corretto?",
+      "opts": [
+        "Il primo principio è violato perché entrano 100 W ed escono solo 55 W.",
+        "Il primo e il secondo principio ammettono il progetto perché cede del calore.",
+        "L’energia è in pareggio, ma il rendimento dichiarato supera il limite di Carnot.",
+        "Il progetto è possibile perché 55% è meno di 100%."
+      ],
+      "ok": 2,
+      "why": "Le uscite sommano a 100 W, ma il 55% dichiarato supera 1 − 300/500 = 40%.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Quale dispositivo ciclico proposto è vietato direttamente dall’enunciato di Kelvin–Planck?",
+      "opts": [
+        "Un dispositivo che usa lavoro elettrico per fornire calore a una stanza più calda.",
+        "Una pala che dissipa lavoro d’albero in calore in un solo serbatoio.",
+        "Un dispositivo il cui unico effetto netto è ricevere calore da un solo serbatoio e fornire altrettanto lavoro.",
+        "Un dispositivo che assorbe calore a una temperatura, ne cede una parte a temperatura più bassa e produce lavoro."
+      ],
+      "ok": 2,
+      "why": "Kelvin–Planck esclude la conversione completa in lavoro del calore di un’unica sorgente come solo effetto di un ciclo. Nel verso opposto, il lavoro può dissiparsi in calore.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Quale risultato ciclico proposto viola direttamente l’enunciato di Clausius?",
+      "opts": [
+        "Il calore passa dall’acqua calda a una stanza più fredda senza motore.",
+        "Una stufa converte lavoro elettrico in calore in una stanza.",
+        "Il calore passa da un serbatoio più freddo a uno più caldo senza apporto di lavoro né altri effetti netti.",
+        "Un frigorifero sottrae calore a uno scomparto freddo usando lavoro elettrico."
+      ],
+      "ok": 2,
+      "why": "Portare calore verso una temperatura più alta è possibile solo se un altro effetto fornisce l’apporto necessario; come unico effetto è vietato.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Un frigorifero ha COP 3.0 e assorbe 1.20 kW. Quale potenza frigorifera fornisce?",
+      "opts": [
+        "4.80 kW",
+        "3.60 kW",
+        "1.20 kW",
+        "0.40 kW"
+      ],
+      "ok": 1,
+      "why": "Il raffreddamento è il COP per la potenza in ingresso: 3.0 × 1.20 = 3.60 kW. Il valore 4.80 kW sarebbe il calore ceduto.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Una pompa di calore fornisce 7.5 kWh di calore all’interno prelevandone 5.0 kWh all’esterno. Qual è il suo COP di riscaldamento?",
+      "opts": [
+        "2.0",
+        "1.5",
+        "0.5",
+        "3.0"
+      ],
+      "ok": 3,
+      "why": "Il lavoro richiesto è 7.5 − 5.0 = 2.5 kWh; il COP di riscaldamento è 7.5/2.5 = 3.0.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Lo stesso ciclo inverso ha un COP di refrigerazione di 2.3 quando il prodotto utile è il raffreddamento. Qual è il COP se il prodotto utile è il riscaldamento?",
+      "opts": [
+        "2.3",
+        "3.3",
+        "5.3",
+        "1.3"
+      ],
+      "ok": 1,
+      "why": "Il calore fornito sul lato caldo è quello sottratto al lato freddo più il lavoro in ingresso. Dividendo per tale lavoro si aggiunge uno al COP.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Un frigorifero reversibile ideale sottrae 6.0 kW a 270 K e cede calore a 300 K. Qual è la potenza minima in ingresso?",
+      "opts": [
+        "0.667 kW",
+        "6.00 kW",
+        "0.600 kW",
+        "54.0 kW"
+      ],
+      "ok": 0,
+      "why": "Il COP frigorifero di Carnot è 270/(300 − 270) = 9.0; la potenza in ingresso è 6.0/9.0 = 0.667 kW.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Qual è il massimo COP di riscaldamento possibile per una pompa di calore che opera solo tra 280 K all’esterno e 315 K all’interno?",
+      "opts": [
+        "8.0",
+        "9.0",
+        "0.111",
+        "1.125"
+      ],
+      "ok": 1,
+      "why": "Nel riscaldamento conta il calore sul lato caldo, quindi il limite reversibile è 315/(315 − 280) = 9.0.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Una pompa di calore ideale fornisce sempre calore a 310 K, ma la temperatura della sorgente fredda sale da 260 K a 280 K. Che cosa accade al suo COP di riscaldamento reversibile?",
+      "opts": [
+        "Sale perché il salto di temperatura si riduce.",
+        "Resta fisso perché la temperatura del lato caldo resta fissa.",
+        "Diventa esattamente uno perché le due temperature sono più vicine.",
+        "Cala perché la sorgente di calore è più calda."
+      ],
+      "ok": 0,
+      "why": "In T(H)/[T(H) − T(L)] il numeratore resta fisso e il denominatore scende da 50 K a 30 K.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Due macchine termiche reversibili operano tra gli stessi due serbatoi con fluidi di lavoro diversi. Come si confrontano i loro rendimenti termici?",
+      "opts": [
+        "La macchina con più lavoro in uscita ha rendimento più alto, qualunque sia il calore ricevuto.",
+        "Il fluido con maggiore capacità termica garantisce un rendimento più alto.",
+        "I loro rendimenti sono uguali.",
+        "La macchina con portata massica minore ha sempre rendimento più alto."
+      ],
+      "ok": 2,
+      "why": "Tutte le macchine reversibili a due serbatoi hanno lo stesso rendimento a quelle temperature. Potenza o lavoro per ciclo possono comunque differire.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Quale trasformazione è necessariamente irreversibile anche se l’ambiente è per il resto idealizzato?",
+      "opts": [
+        "Una compressione adiabatica ideale, senza attrito e quasi statica.",
+        "Un’espansione isoterma reversibile con una differenza termica infinitesima.",
+        "Una compressione quasi statica di un gas ideale senza attrito né gradienti.",
+        "Lo scambio diretto di calore attraverso una differenza finita di temperatura."
+      ],
+      "ok": 3,
+      "why": "Lo scambio di calore attraverso una differenza finita di temperatura non può invertirsi senza un effetto compensativo e genera entropia.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Qual è la variazione netta di energia interna del fluido di lavoro dopo un ciclo termodinamico completo?",
+      "opts": [
+        "Zero",
+        "Uguale al calore ricevuto dalla sorgente calda",
+        "Uguale al calore ceduto al pozzo freddo",
+        "Uguale al lavoro fornito"
+      ],
+      "ok": 0,
+      "why": "L’energia interna è una funzione di stato; il fluido di lavoro torna allo stato di partenza anche se calore e lavoro ne attraversano il contorno.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "In una macchina termica ideale con il serbatoio caldo a 600 K, che cosa accade quando la temperatura del pozzo sale da 300 K a 360 K?",
+      "opts": [
+        "Il rendimento reversibile resta al 50%.",
+        "Il rendimento reversibile crolla al 10%.",
+        "Il rendimento reversibile scende dal 50% al 40%.",
+        "Il rendimento reversibile sale dal 50% al 60%."
+      ],
+      "ok": 2,
+      "why": "A parità di temperatura calda, 1 − T(L)/T(H) passa da 1 − 0.50 a 1 − 0.60.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Quale successione di trasformazioni costituisce un ciclo di Carnot?",
+      "opts": [
+        "Quattro trasformazioni a pressione costante.",
+        "Due trasformazioni a volume costante e due adiabatiche irreversibili.",
+        "Un’isoterma e tre laminazioni.",
+        "Due isoterme reversibili e due adiabatiche reversibili."
+      ],
+      "ok": 3,
+      "why": "Il calore si scambia reversibilmente su due isoterme e tratti adiabatici reversibili ne collegano le temperature senza scambio di calore.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il secondo principio: macchine termiche, frigoriferi e limiti di Carnot",
+      "q": "Una macchina ciclica riceve 1 000 J e fornisce 400 J di lavoro netto. Tutto questo lavoro aziona un frigorifero con COP di raffreddamento 2.0. Quanto calore sottrae il frigorifero al suo spazio freddo per ciclo della macchina?",
+      "opts": [
+        "600 J",
+        "800 J",
+        "1 400 J",
+        "200 J"
+      ],
+      "ok": 1,
+      "why": "Solo i 400 J di lavoro della macchina alimentano il frigorifero. Il calore sottratto al lato freddo è 2.0 × 400 = 800 J.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Enunciato di Kelvin–Planck",
+      "b": "Un ciclo non può avere come unico effetto netto la conversione completa in lavoro del calore di un solo serbatoio."
+    },
+    {
+      "f": "Enunciato di Clausius del secondo principio",
+      "b": "Un dispositivo ciclico non può avere come unico effetto netto il trasferimento di calore dal freddo al caldo."
+    },
+    {
+      "f": "Calore della sorgente calda in una macchina",
+      "b": "È l’energia in ingresso che fornisce sia il lavoro utile del ciclo sia il calore inviato al serbatoio più freddo."
+    },
+    {
+      "f": "Ruolo del pozzo freddo in una macchina",
+      "b": "Riceve il calore ceduto, necessario perché il ciclo a due serbatoi si ripeta producendo lavoro."
+    },
+    {
+      "f": "Significato del lavoro netto di una macchina",
+      "b": "Su un ciclo completo, sottrai tutti i lavori in ingresso da quelli in uscita; nel modello a due scambi di calore è il calore ricevuto meno quello ceduto."
+    },
+    {
+      "f": "Denominatore del rendimento termico",
+      "b": "Usa l’energia assorbita come calore dalla sorgente calda, non il calore ceduto né quello netto scambiato."
+    },
+    {
+      "f": "Effetto utile di un frigorifero",
+      "b": "L’effetto utile nella refrigerazione è il calore sottratto allo scomparto freddo."
+    },
+    {
+      "f": "Effetto utile di una pompa di calore",
+      "b": "L’effetto utile nel riscaldamento è il calore fornito sul lato caldo, che include il calore trasferito e il lavoro in ingresso."
+    },
+    {
+      "f": "Perché un COP può superare uno",
+      "b": "Il lavoro sposta energia già esistente; il calore contato può superare il lavoro senza creare energia."
+    },
+    {
+      "f": "Differenza tra COP di riscaldamento e di raffreddamento",
+      "b": "Per lo stesso ciclo inverso e lo stesso lavoro in ingresso, il COP di riscaldamento supera esattamente di uno quello di raffreddamento."
+    },
+    {
+      "f": "Significato del salto di temperatura",
+      "b": "È la temperatura assoluta del lato caldo meno quella del lato freddo. Un salto maggiore abbassa il COP reversibile a temperatura calda fissata."
+    },
+    {
+      "f": "Scala di temperatura nel rapporto di Carnot",
+      "b": "Usa i kelvin per le temperature assolute; un rapporto in Celsius è spostato di 273.15 e qui non ha senso."
+    },
+    {
+      "f": "Tre usi di un riferimento reversibile",
+      "b": "Fornisce il limite superiore del rendimento di una macchina, il COP massimo di raffreddamento di un frigorifero e il COP massimo di riscaldamento di una pompa di calore."
+    },
+    {
+      "f": "Criterio di reversibilità",
+      "b": "Sarebbe possibile riportare sistema e ambiente alle condizioni originali senza altri cambiamenti."
+    },
+    {
+      "f": "Un’irreversibilità meccanica comune",
+      "b": "L’attrito converte energia meccanica ordinata in energia interna dispersa, limitandone il recupero come lavoro utile."
+    },
+    {
+      "f": "Che cosa un ciclo non accumula",
+      "b": "Le proprietà di stato del fluido di lavoro tornano ai valori originali; calore e lavoro possono comunque avere totali non nulli sul ciclo."
+    },
+    {
+      "f": "Tratti di Carnot con scambio di calore",
+      "b": "Sulle due isoterme reversibili si scambia calore mentre, nel limite reversibile, il fluido è alla temperatura del serbatoio corrispondente."
+    },
+    {
+      "f": "Tratti di collegamento di Carnot",
+      "b": "Gli stadi adiabatici reversibili collegano le due temperature isoterme senza scambiare calore."
+    },
+    {
+      "f": "Cedere calore non dimostra il rispetto del secondo principio",
+      "b": "Una macchina può cedere del calore e dichiarare comunque troppo lavoro; confronta il suo rendimento con il limite reversibile."
+    },
+    {
+      "f": "Che cosa la potenza non dice di una macchina",
+      "b": "La potenza è lavoro fornito per unità di tempo; senza il flusso di calore ricevuto non determina il rendimento termico."
+    }
+  ]
+}

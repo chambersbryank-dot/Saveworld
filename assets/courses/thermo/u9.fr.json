@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "Dans un cycle à air standard, par quoi remplace-t-on la combustion modélisée ?",
+      "opts": [
+        "Une détente adiabatique",
+        "De la masse qui sort par une soupape d’échappement",
+        "Un transfert de chaleur vers l’air de travail",
+        "Une production électrique"
+      ],
+      "ok": 2,
+      "why": "L’idéalisation fournit de la chaleur extérieure à un fluide de travail fixe au lieu de modéliser la chimie du combustible.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "Quelle hypothèse le modèle à air standard froid ajoute-t-il ?",
+      "opts": [
+        "Les chaleurs massiques restent constantes, à leur valeur à température ambiante",
+        "La chaleur est rejetée à température ambiante",
+        "Toutes les transformations sont adiabatiques",
+        "La pression de l’air reste à la pression ambiante"
+      ],
+      "ok": 0,
+      "why": "L’hypothèse supplémentaire porte sur la valeur des chaleurs massiques ; elle n’impose pas une transformation isotherme.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "Quel cycle idéal reçoit la chaleur à volume constant ?",
+      "opts": [
+        "Brayton",
+        "Les trois",
+        "Otto",
+        "Diesel"
+      ],
+      "ok": 2,
+      "why": "Le modèle d’Otto suppose l’apport de chaleur assez rapide pour négliger le déplacement du piston pendant ce temps.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "Dans le modèle Diesel idéal, quelle propriété augmente pendant l’apport de chaleur à pression constante ?",
+      "opts": [
+        "Le rapport volumétrique",
+        "La masse volumique",
+        "Ni la température ni le volume",
+        "Le volume du cylindre"
+      ],
+      "ok": 3,
+      "why": "À pression constante, chauffer un gaz parfait augmente sa température et son volume.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "Un cycle à piston produit 180 J de travail net pour une cylindrée de 0.00060 m³. Quelle est sa pression moyenne effective ?",
+      "opts": [
+        "108 kPa",
+        "300 kPa",
+        "30 kPa",
+        "1 080 kPa"
+      ],
+      "ok": 1,
+      "why": "Divisez 180 J par 0.00060 m³ : on obtient 300 000 Pa.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "Un cylindre à cycle d’Otto a des volumes maximal et minimal de 540 cm³ et 60 cm³. Quel est son rapport volumétrique ?",
+      "opts": [
+        "8",
+        "10",
+        "9",
+        "0.111"
+      ],
+      "ok": 2,
+      "why": "Le rapport volumétrique est le volume maximal divisé par le volume minimal, 540/60.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "Pour un cycle d’Otto à air standard froid de rapport volumétrique 10 et k = 1.4, quel est le rendement idéal au pour cent près ?",
+      "opts": [
+        "90%",
+        "71%",
+        "60%",
+        "40%"
+      ],
+      "ok": 2,
+      "why": "Le rendement est 1 − 10⁻⁰·⁴ ≈ 0.602.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "Comparez des cycles d’Otto et Diesel idéaux de même rapport volumétrique et de même k, avec un rapport d’injection Diesel supérieur à 1. Lequel a le meilleur rendement thermique ?",
+      "opts": [
+        "Le rapport volumétrique ne peut pas servir à la comparaison",
+        "Ils sont toujours à égalité",
+        "Diesel",
+        "Otto"
+      ],
+      "ok": 3,
+      "why": "Le facteur correctif Diesel dépasse 1 ; le terme retranché est donc plus grand que dans la formule d’Otto au même rapport volumétrique.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "Dans un cycle Diesel idéal, l’air commence à recevoir la chaleur à 40 cm³ et finit à 92 cm³. Quel est le rapport d’injection ?",
+      "opts": [
+        "2.30",
+        "1.30",
+        "0.435",
+        "3.30"
+      ],
+      "ok": 0,
+      "why": "Le rapport d’injection est le volume final divisé par le volume initial de cet apport, 92/40.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "Quelle est la suite des transformations d’un cycle de Brayton idéal à partir de l’entrée du compresseur ?",
+      "opts": [
+        "Compression isentropique, chauffage à volume constant, détente isentropique, refroidissement à volume constant",
+        "Compression isentropique, chauffage à pression constante, détente isentropique, refroidissement à pression constante",
+        "Compression à température constante, chauffage à pression constante, détente isentropique, refroidissement à volume constant",
+        "Compression à pression constante, chauffage isentropique, détente à pression constante, refroidissement isentropique"
+      ],
+      "ok": 1,
+      "why": "Le compresseur et la turbine sont supposés isentropiques ; le réchauffeur et le refroidisseur n’ont pas de perte de pression.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "Dans un cycle de Brayton simple, le compresseur demande 210 kJ/kg et la turbine fournit 350 kJ/kg. Quel est le rapport de travail de compression ?",
+      "opts": [
+        "0.67",
+        "0.60",
+        "0.40",
+        "1.67"
+      ],
+      "ok": 1,
+      "why": "C’est le travail du compresseur divisé par celui de la turbine, 210/350.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "Un compresseur de Brayton idéal a 105 kPa à l’entrée et 840 kPa à la sortie. Quel rapport de pression entre dans la formule du rendement idéal ?",
+      "opts": [
+        "8",
+        "0.125",
+        "735",
+        "7"
+      ],
+      "ok": 0,
+      "why": "Le rapport est la pression absolue de sortie divisée par celle d’entrée, 840/105.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "Que prévoit la formule du rendement de Brayton idéal à k constant quand le rapport de pression augmente, pour des états réalisables ?",
+      "opts": [
+        "Le rendement augmente",
+        "Le rendement baisse",
+        "Le rendement reste fixe",
+        "Le rendement atteint toujours 100% pour un rapport de pression de 10"
+      ],
+      "ok": 0,
+      "why": "Quand le rapport de pression croît, son inverse élevé à l’exposant positif (k − 1)/k diminue.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "À températures d’entrée du compresseur et de la turbine fixées, pourquoi un rapport de pression plus élevé peut-il ne pas augmenter le travail net massique d’un cycle de Brayton ?",
+      "opts": [
+        "Le travail du compresseur reste exactement fixe",
+        "Une hausse de pression supprime toujours le besoin d’une turbine",
+        "Le rendement thermique et le travail net massique sont la même grandeur",
+        "Le travail du compresseur et celui de la turbine varient tous deux, et leur écart peut se réduire"
+      ],
+      "ok": 3,
+      "why": "Le rendement thermique est un rapport ; il peut augmenter alors que l’écart entre travail de turbine et travail de compresseur diminue.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "L’échappement d’une turbine à gaz entre dans un régénérateur envisagé à 550 K, mais l’air sortant du compresseur est déjà à 600 K. L’échappement peut-il le préchauffer passivement ?",
+      "opts": [
+        "Oui ; la chaleur vient toujours de l’écoulement à plus basse pression",
+        "Oui ; changer le débit massique inverse l’ordre de températures requis",
+        "Oui ; seules les pressions comptent",
+        "Non ; la chaleur irait naturellement de l’air comprimé vers l’échappement"
+      ],
+      "ok": 3,
+      "why": "Un échangeur passif ne peut pas transférer de chaleur de l’échappement plus froid vers l’air comprimé plus chaud.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "À quoi sert le refroidissement intermédiaire entre deux étages de compression ?",
+      "opts": [
+        "Chauffer l’échappement de la turbine après la détente",
+        "Supprimer le besoin de rejeter de la chaleur",
+        "Réduire le travail de compression en refroidissant l’air avant l’étage suivant",
+        "Augmenter le travail de compression pour élever la pression plus vite"
+      ],
+      "ok": 2,
+      "why": "De l’air plus froid demande moins de travail massique pour atteindre un rapport de pression donné, toutes choses comparables par ailleurs.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "À rapport de pression total fixé, quel effet a en général la resurchauffe de l’air entre des étages de turbine idéaux sur le travail de turbine ?",
+      "opts": [
+        "Il supprime le travail du second étage",
+        "Il le réduit, car toute resurchauffe est un rejet de chaleur",
+        "Il le laisse fixe, car la pression finale ne change pas",
+        "Il augmente le travail total de turbine par rapport à une détente sans resurchauffe"
+      ],
+      "ok": 3,
+      "why": "Pour un rapport de pression donné du second étage, y entrer à une température plus élevée augmente la chute d’enthalpie.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "Pourquoi la resurchauffe seule ne garantit-elle pas un meilleur rendement thermique ?",
+      "opts": [
+        "Le rendement thermique ne dépend que de la masse du fluide",
+        "Il faut mettre en balance le travail gagné et la chaleur supplémentaire fournie",
+        "La resurchauffe réduit toujours le travail massique de turbine",
+        "La turbine ne peut plus fournir de travail après la resurchauffe"
+      ],
+      "ok": 1,
+      "why": "Le rendement est le travail net divisé par la chaleur reçue ; les augmenter tous deux ne dit pas comment évolue leur rapport.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "Qu’est-ce qui relie les deux cycles d’une centrale à cycle combiné gaz–vapeur ?",
+      "opts": [
+        "Une chaudière de récupération transfère la chaleur d’échappement de la turbine à gaz au cycle à vapeur",
+        "De la vapeur chaude remplace l’air comprimé dans le compresseur à gaz",
+        "Les deux turbines détendent forcément le même fluide de travail",
+        "Le condenseur de vapeur fournit toute la chaleur reçue par la turbine à gaz"
+      ],
+      "ok": 0,
+      "why": "Récupérer la chaleur d’échappement pour produire de la vapeur donne un travail électrique supplémentaire sans mélanger les deux fluides de travail.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles moteurs à gaz : Otto, Diesel et Brayton",
+      "q": "Un modèle de Brayton simple reçoit 510 kJ/kg de chaleur et en rejette 315 kJ/kg. Quel est son travail net massique ?",
+      "opts": [
+        "510 kJ/kg",
+        "195 kJ/kg",
+        "825 kJ/kg",
+        "315 kJ/kg"
+      ],
+      "ok": 1,
+      "why": "Le fluide de travail revient à son état initial ; le travail net est donc égal à la chaleur nette reçue : 510 − 315 = 195 kJ/kg.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html",
+      "srcName": "The First Law Applied to Engineering Cycles"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Qu’est-ce qui fait du modèle à air standard un cycle fermé ?",
+      "b": "Un fluide de travail fixe circule ; un chauffage et un refroidissement extérieurs représentent la combustion et l’échappement."
+    },
+    {
+      "f": "Quand le modèle à chaleurs massiques constantes est-il le moins fiable pour un cycle à gaz ?",
+      "b": "Quand l’intervalle de température est large, car les chaleurs massiques varient avec la température."
+    },
+    {
+      "f": "Quelle limite le modèle d’Otto idéal a-t-il pour décrire un moteur de voiture ?",
+      "b": "La combustion réelle prend du temps et n’a pas lieu entièrement à un seul volume du cylindre."
+    },
+    {
+      "f": "Quelle étape du cycle Diesel idéal se termine au volume maximal du cylindre ?",
+      "b": "La détente isentropique, avant le rejet de chaleur à volume constant."
+    },
+    {
+      "f": "Comment calculer la chaleur reçue lors du chauffage à volume constant d’un gaz parfait à chaleurs massiques constantes ?",
+      "b": "Prenez cᵥ multiplié par l’élévation de température, par unité de masse."
+    },
+    {
+      "f": "Comment calculer la chaleur reçue lors du chauffage à pression constante, à chaleurs massiques constantes et sans autre travail que celui de l’écoulement ?",
+      "b": "Prenez cₚ multiplié par l’élévation de température, par unité de masse de gaz parfait."
+    },
+    {
+      "f": "Que représente l’aire à l’intérieur d’une boucle de cycle à piston parcourue dans le sens horaire sur un diagramme pression–volume ?",
+      "b": "Le travail de frontière net fourni par le gaz en un cycle."
+    },
+    {
+      "f": "Comparer avec la pression moyenne effective",
+      "b": "Divisez le travail net du cycle par la cylindrée pour comparer des moteurs de tailles différentes, sans supposer que la pression est restée constante."
+    },
+    {
+      "f": "Quelles températures la formule de compression isentropique d’Otto relie-t-elle ?",
+      "b": "Celles de la course de compression vérifient T₂/T₁ = rᵏ⁻¹ pour k constant et des températures absolues."
+    },
+    {
+      "f": "Quel effet a un rapport d’injection plus élevé sur le rendement Diesel idéal, à r et k fixés ?",
+      "b": "Augmenter le rapport d’injection abaisse le rendement thermique idéal, dans le domaine de validité du modèle."
+    },
+    {
+      "f": "Quelles pertes de pression le modèle de Brayton idéal simple néglige-t-il ?",
+      "b": "Les pertes de pression pendant l’apport et le rejet de chaleur."
+    },
+    {
+      "f": "Pourquoi une température d’entrée de turbine fixée limite-t-elle la compression possible d’un cycle de Brayton ?",
+      "b": "La sortie du compresseur doit rester plus froide que l’entrée de la turbine pour que l’apport de chaleur soit positif."
+    },
+    {
+      "f": "Que devient le travail d’arbre net quand le rapport de travail de compression d’un cycle de Brayton approche de 1 ?",
+      "b": "Le compresseur absorbe presque tout le travail de la turbine ; à travail de turbine fixé, le travail d’arbre net tend vers zéro."
+    },
+    {
+      "f": "Comment calculer le travail massique d’une turbine à gaz à partir d’une chute de température mesurée, pour un gaz parfait ?",
+      "b": "Multipliez cette chute par cₚ si cₚ est constant et si le transfert de chaleur et les variations d’énergie cinétique et potentielle sont négligeables."
+    },
+    {
+      "f": "Quel lien y a-t-il entre le travail d’un compresseur idéal et ses enthalpies d’entrée et de sortie ?",
+      "b": "Pour une compression adiabatique en régime permanent, avec des changements de vitesse et de hauteur négligeables, le travail reçu est égal à la hausse d’enthalpie."
+    },
+    {
+      "f": "Quel calcul distinct donne la puissance d’une centrale à partir du travail net massique ?",
+      "b": "Multipliez le travail net massique par le débit massique du fluide de travail."
+    },
+    {
+      "f": "Pourquoi un régénérateur idéal réduit-il la chaleur extérieure à fournir ?",
+      "b": "La chaleur récupérée à l’échappement élève la température du fluide comprimé avant le chauffage extérieur."
+    },
+    {
+      "f": "Qu’est-ce qui limite la récupération dans un régénérateur à air idéal, à débits de capacité thermique égaux et sans pertes ?",
+      "b": "La sortie froide ne peut dépasser la température de l’entrée chaude."
+    },
+    {
+      "f": "Un refroidisseur intermédiaire peut-il supprimer la chaleur que le cycle finit par rejeter ?",
+      "b": "Non. C’est un point de rejet de chaleur supplémentaire, pas un moyen de l’éviter."
+    },
+    {
+      "f": "Quel est le cycle aval d’une centrale combinée gaz–vapeur classique ?",
+      "b": "Le cycle de Rankine à vapeur, qui utilise l’énergie récupérée à l’échappement de la turbine à gaz en amont."
+    }
+  ]
+}

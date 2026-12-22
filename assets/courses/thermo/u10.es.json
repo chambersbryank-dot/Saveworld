@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "A partir de la salida del condensador de un ciclo Rankine ideal simple, ¿qué dispositivo sigue?",
+      "opts": [
+        "La bomba",
+        "La caldera",
+        "La válvula de expansión",
+        "La turbina"
+      ],
+      "ok": 0,
+      "why": "La bomba eleva la presión del condensado líquido antes de que entre en la caldera.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "¿Por qué una bomba Rankine ideal suele necesitar mucho menos trabajo del que produce la turbina?",
+      "opts": [
+        "El condensador acciona directamente la bomba mediante el agua de refrigeración",
+        "La bomba eleva mucho la entropía del fluido",
+        "La bomba recibe vapor seco",
+        "El volumen específico del líquido se mantiene pequeño durante la compresión"
+      ],
+      "ok": 3,
+      "why": "El trabajo de la bomba es aproximadamente el pequeño volumen específico del líquido por el aumento de presión.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "El volumen específico a la entrada de una bomba Rankine es 0.0010 m³/kg. Estima el trabajo de la bomba para un aumento de presión de 4 000 kPa.",
+      "opts": [
+        "0.0040 kJ/kg",
+        "4 000 kJ/kg",
+        "4.0 kJ/kg",
+        "40 kJ/kg"
+      ],
+      "ok": 2,
+      "why": "Multiplica el volumen específico por el aumento de presión: 0.0010 × 4 000 = 4.0 kPa·m³/kg = 4.0 kJ/kg.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "Entra vapor en una turbina adiabática estacionaria a 3 380 kJ/kg y sale a 2 480 kJ/kg. Desprecia los cambios de velocidad y altura. ¿Qué entrega la turbina?",
+      "opts": [
+        "2 480 kJ/kg de trabajo",
+        "900 kJ/kg de trabajo",
+        "900 kJ/kg de calor",
+        "5 860 kJ/kg de trabajo"
+      ],
+      "ok": 1,
+      "why": "Con las suposiciones dadas, el trabajo de eje es la caída de entalpía entre la entrada y la salida.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "Un ciclo Rankine ideal da 1 100 kJ/kg de trabajo de turbina, usa 8 kJ/kg de trabajo de bomba y recibe 3 100 kJ/kg de calor. ¿Cuál es su eficiencia térmica, redondeada a la décima de por ciento?",
+      "opts": [
+        "35.5%",
+        "35.2%",
+        "0.4%",
+        "64.8%"
+      ],
+      "ok": 1,
+      "why": "Resta el trabajo de la bomba antes de dividir entre el calor recibido: (1 100 − 8)/3 100 ≈ 0.3523.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "En un ciclo Rankine ideal con las mismas condiciones a la entrada de la turbina, ¿qué inconveniente de humedad puede surgir al reducir la presión del condensador?",
+      "opts": [
+        "La turbina puede producir más trabajo, pero el vapor sale con mayor fracción de líquido",
+        "La salida de la turbina baja y el escape siempre se seca",
+        "El condensador deja de transferir calor",
+        "El trabajo de la turbina no cambia y la bomba no usa trabajo"
+      ],
+      "ok": 0,
+      "why": "Expandir hasta una presión menor con la misma entropía de entrada puede aumentar la caída de entalpía y llevar la salida más adentro de la región bifásica.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "¿Qué cambio tiende a elevar la temperatura media de aporte de calor en un Rankine simple con presión de caldera fija?",
+      "opts": [
+        "Bajar la temperatura de entrada de la turbina",
+        "Quitar la parte final del sobrecalentamiento",
+        "Aislar el acoplamiento del eje",
+        "Añadir más sobrecalentamiento a la salida de la caldera"
+      ],
+      "ok": 3,
+      "why": "Añadir sobrecalentamiento suministra más parte del calor a alta temperatura.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "¿Dónde ocurre el recalentamiento en un ciclo Rankine con recalentamiento?",
+      "opts": [
+        "En una válvula de expansión justo antes de la bomba",
+        "Entre la entrada de la bomba y la salida del condensador",
+        "Entre el condensador y su fuente de agua de refrigeración",
+        "Entre las secciones de alta y baja presión de la turbina"
+      ],
+      "ok": 3,
+      "why": "El vapor que sale de la primera expansión vuelve a un calentador y se expande de nuevo en la sección siguiente de la turbina.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "¿De dónde obtiene su energía el calentamiento regenerativo del agua de alimentación en una central de vapor?",
+      "opts": [
+        "Extrae de la turbina parte del vapor parcialmente expandido",
+        "Eleva la presión de escape de la turbina sin trabajo",
+        "Convierte directamente en vapor el agua de refrigeración del condensador principal",
+        "Transfiere calor de una habitación más fría a la caldera caliente"
+      ],
+      "ok": 0,
+      "why": "El vapor extraído calienta el agua de alimentación antes de la caldera y no completa el resto de la expansión en la turbina.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "A la salida de la turbina, la entropía hallada con la expansión isentrópica es 6.9 kJ/(kg·K). Las entropías del líquido y del vapor saturados a esa presión son 0.9 y 7.9 kJ/(kg·K). ¿Cuál es la calidad?",
+      "opts": [
+        "0.857",
+        "0.143",
+        "0.750",
+        "0.873"
+      ],
+      "ok": 0,
+      "why": "La entropía está entre los extremos de saturación, así que calidad = (6.9 − 0.9)/(7.9 − 0.9) ≈ 0.857.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "A una presión conocida a la salida de la caldera, una temperatura independiente supera la de saturación. ¿Qué tabla de propiedades se aplica?",
+      "opts": [
+        "La tabla de mezcla saturada con calidad fija de 0.5",
+        "Solo la tabla de líquido saturado",
+        "La tabla de vapor sobrecalentado",
+        "La tabla de vapor saturado a la presión dada"
+      ],
+      "ok": 2,
+      "why": "El vapor a una temperatura superior a la de saturación a esa presión está sobrecalentado.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "¿Qué se mantiene constante en la válvula de expansión ideal de refrigeración, despreciando el calor y los cambios de energía cinética y potencial?",
+      "opts": [
+        "La calidad del vapor",
+        "La entalpía específica",
+        "La entropía específica",
+        "La presión"
+      ],
+      "ok": 1,
+      "why": "El estrangulamiento no tiene trabajo de eje, así que el balance de flujo estacionario da entalpías iguales a la entrada y a la salida.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "¿Qué componente de un refrigerador por compresión de vapor toma calor del espacio enfriado?",
+      "opts": [
+        "La válvula de expansión",
+        "El compresor",
+        "El evaporador",
+        "El condensador"
+      ],
+      "ok": 2,
+      "why": "El refrigerante se evapora en el lado de baja presión y toma calor del espacio enfriado.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "Un ciclo de refrigeración tiene entalpías de entrada y salida del evaporador de 250 y 400 kJ/kg, y de salida del compresor de 450 kJ/kg. ¿Cuál es su COP de refrigeración?",
+      "opts": [
+        "0.33",
+        "1.0",
+        "3.0",
+        "4.0"
+      ],
+      "ok": 2,
+      "why": "El evaporador absorbe 150 kJ/kg y el compresor requiere 50 kJ/kg, así que el COP es 150/50.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "Una bomba de calor usa 1.2 kW en el compresor y toma 2.4 kW de calor del exterior. ¿Qué tasa de calor entrega en el interior?",
+      "opts": [
+        "4.8 kW",
+        "2.4 kW",
+        "3.6 kW",
+        "1.2 kW"
+      ],
+      "ok": 2,
+      "why": "Sin otras transferencias en este modelo, el calor entregado es el absorbido más el trabajo de entrada.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "Para el mismo ciclo estacionario, sin transferencias de energía omitidas, ¿cuál es el COP de calefacción cuando el de enfriamiento es 2.8?",
+      "opts": [
+        "0.36",
+        "3.8",
+        "1.8",
+        "2.8"
+      ],
+      "ok": 1,
+      "why": "El calor cedido es el absorbido más el trabajo: el COP de calefacción es uno más que el de enfriamiento.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "¿Por qué un COP de 3 en una bomba de calor es compatible con la conservación de la energía?",
+      "opts": [
+        "Un COP mayor que 1 significa que la bomba crea calor de la nada",
+        "La eficiencia del compresor supera el 100%",
+        "El entorno no aporta energía",
+        "El calor entregado al interior incluye energía traída del exterior además del trabajo de entrada"
+      ],
+      "ok": 3,
+      "why": "El numerador incluye calor transferido desde fuera; no es solo energía convertida a partir de trabajo.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "Una bomba de calor mantiene la misma entrega de calor interior mientras su COP baja de 4 a 2. ¿Cómo cambia la entrada eléctrica necesaria en el modelo simple?",
+      "opts": [
+        "Se duplica",
+        "Se reduce a la mitad",
+        "Se cuadruplica",
+        "No cambia"
+      ],
+      "ok": 0,
+      "why": "El trabajo de entrada es el calor entregado entre el COP, así que reducir el COP a la mitad duplica el trabajo con la misma entrega de calor.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "Además del comportamiento de saturación y la seguridad, ¿qué criterio ambiental importante influye al elegir un refrigerante?",
+      "opts": [
+        "Si tiene un color vivo",
+        "El potencial de calentamiento global",
+        "Si congela el agua al instante",
+        "Si necesita un armario de almacenamiento más alto"
+      ],
+      "ok": 1,
+      "why": "Ayuda a comparar el impacto climático de una fuga; el peligro y la compatibilidad requieren comprobaciones aparte.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Ciclos de potencia de vapor y de refrigeración",
+      "q": "¿Qué distingue la cogeneración de la producción de electricidad sola?",
+      "opts": [
+        "Un refrigerador enfría dos espacios con alimentaciones independientes",
+        "La central produce electricidad y desecha todo el calor cedido",
+        "La central tiene dos contadores eléctricos pero ningún usuario de calor",
+        "La central entrega calor útil y trabajo o electricidad a partir de la misma entrada de energía"
+      ],
+      "ok": 3,
+      "why": "La cogeneración proporciona calor útil, como calor de proceso, además de electricidad.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    }
+  ],
+  "cards": [
+    {
+      "f": "¿Qué entra en la bomba de un ciclo Rankine ideal simple?",
+      "b": "Normalmente líquido saturado a la presión del condensador."
+    },
+    {
+      "f": "¿Por qué el condensador del Rankine ideal simple se modela a presión constante?",
+      "b": "Se desprecian las pérdidas de presión mientras el vapor cede calor y se condensa."
+    },
+    {
+      "f": "¿Cuáles son las dos propiedades independientes que suelen darse a la entrada de una turbina Rankine con vapor sobrecalentado?",
+      "b": "La presión y la temperatura, suficientes para leer la entalpía y la entropía de entrada en una tabla de vapor."
+    },
+    {
+      "f": "Salida isentrópica de turbina dentro de la campana de vapor",
+      "b": "Con la presión de salida conocida, obtén la calidad a partir de la entropía antes de interpolar la entalpía entre los extremos saturados."
+    },
+    {
+      "f": "Leer la entalpía del vapor sobrecalentado",
+      "b": "Usa la tabla de vapor sobrecalentado a la presión y temperatura dadas, en lugar de interpolar con la calidad entre líquido y vapor saturados."
+    },
+    {
+      "f": "¿Qué puede comprobar un diseñador para decidir si es práctica una presión de condensador menor?",
+      "b": "La temperatura de refrigeración disponible, las condiciones del condensador y la humedad admisible en el escape de la turbina."
+    },
+    {
+      "f": "¿Por qué el recalentamiento suele dejar un escape de turbina más seco?",
+      "b": "Calentar entre expansiones eleva la entropía a la entrada de la turbina de baja presión, lo que suele aumentar la calidad de salida con la misma presión de escape."
+    },
+    {
+      "f": "¿Qué hace un calentador abierto de agua de alimentación con el vapor de extracción y el agua a presión?",
+      "b": "Los mezcla directamente a una presión común."
+    },
+    {
+      "f": "¿Por qué restar la entrada de la bomba al calcular la salida neta de eje de una central?",
+      "b": "Parte de la salida de la turbina se necesita para recircular el líquido a alta presión."
+    },
+    {
+      "f": "¿Por qué el calor útil de la cogeneración puede ser valioso aunque no aumente la salida eléctrica?",
+      "b": "Puede sustituir combustible o electricidad que de otro modo harían falta para suministrar el mismo calor."
+    },
+    {
+      "f": "¿Qué condición física debe cumplir en general el refrigerante que se evapora para absorber calor de un recinto?",
+      "b": "Debe estar más frío que el recinto o que el fluido que se enfría."
+    },
+    {
+      "f": "¿Qué condición debe cumplir en general el refrigerante que se condensa para calentar un edificio?",
+      "b": "Debe estar más caliente que el medio interior que recibe el calor."
+    },
+    {
+      "f": "¿Qué estado suele salir de la válvula de estrangulamiento en un modelo ideal de compresión de vapor?",
+      "b": "Una mezcla líquido–vapor a baja presión."
+    },
+    {
+      "f": "¿Qué idealización se suele hacer a la entrada del compresor en el ciclo simple de compresión de vapor?",
+      "b": "Vapor saturado a la presión del evaporador."
+    },
+    {
+      "f": "¿Por qué evitar enviar una cantidad apreciable de refrigerante líquido a un compresor diseñado para vapor?",
+      "b": "El líquido es casi incompresible y puede dañar un compresor de vapor."
+    },
+    {
+      "f": "¿Cómo suele afectar un mayor salto de temperatura al COP de una bomba de calor?",
+      "b": "Operar con una mayor diferencia de temperatura entre fuente y sumidero suele reducir el COP."
+    },
+    {
+      "f": "¿Cómo determinan la carga de refrigeración y el efecto refrigerante el flujo másico de refrigerante?",
+      "b": "Divide la tasa de enfriamiento entre el calor absorbido por kilogramo en el evaporador."
+    },
+    {
+      "f": "¿Por qué el COP es adimensional?",
+      "b": "Divide una energía entre otra, o una tasa de calor entre una potencia, en unidades coherentes."
+    },
+    {
+      "f": "¿Por qué la transferencia de calor deseada es distinta en un refrigerador y en una bomba de calor?",
+      "b": "En un refrigerador cuenta el calor extraído de un espacio frío; en una bomba de calor, el entregado a un espacio más cálido."
+    },
+    {
+      "f": "¿Un menor potencial de calentamiento global implica que un refrigerante es más seguro en todos los equipos?",
+      "b": "No. La toxicidad, la inflamabilidad, las presiones de trabajo y la compatibilidad requieren evaluación aparte."
+    }
+  ]
+}
