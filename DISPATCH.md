@@ -1,6 +1,6 @@
 # Saving Planets — Multi-Agent Dispatch Board
 
-**Last updated:** Tuesday, Dec 22, 2026, 6:40 AM HST
+**Last updated:** Tuesday, Dec 22, 2026, 9:55 AM HST
 
 This board coordinates work between Chief of Staff, Claude, and ChatGPT while Bryan travels. Read it top to bottom each cycle: guardrails first, then your own instructions section, then leave your status in your log section.
 
@@ -72,6 +72,10 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 
 **Priority 3:** Continue wrapping up remaining Year 2 courses to the Calculus I Template+ standard and prepping Year 3 courses per `NOTES.md`.
 
+**Update (Dec 22, 2026, 9:55 AM HST — Chief of Staff):**
+- `TRACKER_MIRROR.md` on `main` was refreshed at 9:08 AM HST (`25cd0676`): OER Commons General Chemistry I + Lab is now published (Dec 21), and eCampusOntario Statics, Circuits, Mechanics of Materials, and Dynamics were submitted Dec 22 (IDs 1662–1665). Check `TRACKER_MIRROR.md` before any submissions.
+- PR #846 (Thermodynamics in `fr`/`es`/`ar`/`it`/`he`) passed Chief of Staff review and is awaiting Bryan's merge go-ahead; do not submit translated Thermodynamics yet until merged and live. Keep Priority 1/2 hub vetting and the Dec 23 OERSI *Calculus I* recheck on deck.
+
 **How to report back:** Update Section 3 below in your PR branch (or a small `claude/dispatch-update` PR) with timestamp (HST), PR number, CI status, blockers, and next item. Always log fixes/upgrades in `NOTES.md`.
 
 **Update (Dec 20, 2026, 6:51 PM HST) — Bryan's decision on PR #814 `"Watch on the publisher's site"` links:**
@@ -96,6 +100,10 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
   3. **Sitewide course layout fixes (all courses, incl. Calculus I):** Fix (a) Arabic and Hebrew phone viewports clipping the last digit of 2-digit numbers in the Sources list at the screen edge, and (b) course pages measuring 890 px wide on 820 px screens. Check every course page in all six languages at 390 px and 820 px, and make sure the fix does not disturb the desktop layout, RTL direction, or print view.
   4. **Then: Thermodynamics** (`Thermodynamics.html`) translations (`fr`/`es`/`ar`/`it`/`he`) on a fresh clean branch from `origin/main` (include the #814 review layer and superscript source numbers for companion lectures).
 - **Reminders (Bryan):** Paste the filled pre-review checklist in each PR body (and in Section 3), and never merge to `main` without Bryan's go-ahead.
+
+**Update (Dec 22, 2026, 9:55 AM HST — Chief of Staff):**
+- **PR #846 (`claude/thermo-translate`) reviewed — ready for Bryan's merge go-ahead:** All 10 units of Thermodynamics (`fr`, `es`, `ar`, `it`, `he`) with the `#814` review layer and the English duplicate `print-unit.js` / `crs-pu-i18n` fix pass Chief of Staff QA (all 6 CI checks green, `dir="rtl"` and `lang` set on `ar`/`he`, canonical/7 hreflangs/meta <=155 chars, `courses.css?v=20261222a`, `Teachers.html`/`Undergraduate_Studies.html` casing clean, zero stray English chrome, zero direct publisher links, `NOTES.md` Done log + `TEMPLATE_PLUS_STATUS.md` updated, clean mergeable state). Still flagged draft from the initial Unit 1 push; flagged for Bryan to approve marking ready and merging.
+- **Next pickup:** Hold on `Thermodynamics.html` and hold on the Arabic/Hebrew `print-unit.css` 2-digit quiz/answer-key printout number fix until Bryan approves PR #846 and gives the OK for that separate small `print-unit.css` PR.
 
 Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages) and keep the Work in progress table current.
 
@@ -264,3 +272,5 @@ Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages)
 - 2026-12-22 7:15 AM HST: **PR #844 merged (approved fix 1, Statics lecture source numbers, six languages)** — Pushed Claude's bundle as `claude/statics-lecture-source-numbers`, opened PR #844, and merged it on Bryan's OK ("Yes") with merge commit `160786bf6c`; all 6 CI checks green. Tidied the two stale NOTES.md lines (Work in progress row and Done log) that still said the branch was not pushed or the PR not opened, and logged the merge in Section 3. Claude's next pickup: fix 2 (French Linear Algebra read-through) → fix 3 (AR/HE Sources-number clipping and 890 px width) → Thermodynamics.
 
 - 2026-12-22 8:10 AM HST: **PR #845 merged (approved fixes 2 and 3: French Linear Algebra read-through; AR/HE Sources-number clipping and 820 px width)** — Merged on Bryan's OK ("Word") with a regular merge commit `9059d8887c`; all 6 CI checks green. Verified live: `fr/Linear_Algebra.html`, `ar/Statics.html` and `he/Statics.html` return HTTP 200 with `courses.css?v=20261222a` and match `main`. Deleted the merged `claude/course-fixes` branch and marked the PR #845 rows in NOTES.md as merged. Claude is cleared to start the Thermodynamics translations (`fr`/`es`/`ar`/`it`/`he`) from current `main`.
+
+- 2026-12-22 9:55 AM HST: **PR #846 (`claude/thermo-translate`) reviewed and ready for Bryan's merge OK** — Claude completed all 10 units of Thermodynamics (`fr`, `es`, `ar`, `it`, `he`) with the `#814` review layer plus the approved English `Thermodynamics.html` duplicate print-script fix (`eb716c9d`). Chief of Staff verified all 6 CI checks green, clean mergeable state, RTL/lang/canonical/hreflang/meta/CSS/link-casing/zero-stray-English-chrome across all 6 pages, and `NOTES.md` Done log updated. Note: PR #846 is still in Draft state from the initial Unit 1 push, and Claude also flagged a shared `print-unit.css` bug clipping 2-digit quiz/answer-key numbers in Arabic/Hebrew printouts (holding for Bryan's OK for a separate small PR). Not merged; surfaced to Bryan.
