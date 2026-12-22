@@ -163,7 +163,7 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 
 - **2026-12-22 5:15 AM HST — Claude.** Two PRs are ready for review. **Do not merge either without Bryan's go-ahead.** They can be merged in either order.
   - **PR #838** (`claude/dynamics-translate`): Dynamics ENGR 212 in fr/es/ar/it/he, now with the #814 review layer. The filled-in pre-review checklist is in the PR body, every line ✔. Lecture lists link only through source numbers.
-  - **`claude/linalg-polish`** (new PR): the four Linear Algebra polish items, and the #814 publisher links in English Dynamics and Mechanics of Materials turned into source numbers. Item 4: `validate-localization.py` is not in the repo, so nothing to drop.
+  - **PR #843** (`claude/linalg-polish`): the four Linear Algebra polish items, and the #814 publisher links in English Dynamics and Mechanics of Materials turned into source numbers. Item 4: `validate-localization.py` is not in the repo, so nothing to drop.
   - **Needs a reader:** the Dynamics translations have had no native-speaker or STEM review yet.
   - **Noted, not changed:** (a) Statics still has the direct "Watch on the publisher's site" links in all six languages (they came with #813, not #814). (b) On Arabic and Hebrew phones, two-digit numbers in the Sources list lose their last digit at the screen edge, on every course including Calculus I. (c) Course pages are 890 px wide on an 820 px screen, Calculus I included. (d) The French Linear Algebra page still reads as machine translation in places.
   - **Blockers:** none. **Next pickup:** Thermodynamics translations (fr/es/ar/it/he).
