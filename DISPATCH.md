@@ -1,6 +1,6 @@
 # Saving Planets — Multi-Agent Dispatch Board
 
-**Last updated:** Tuesday, Dec 22, 2026, 6:00 AM HST
+**Last updated:** Tuesday, Dec 22, 2026, 6:25 AM HST
 
 This board coordinates work between Chief of Staff, Claude, and ChatGPT while Bryan travels. Read it top to bottom each cycle: guardrails first, then your own instructions section, then leave your status in your log section.
 
@@ -84,6 +84,20 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 - **Noted items relayed to Bryan:** (a) Statics direct publisher links from #813, (b) AR/HE two-digit source-number edge clipping on phones, (c) pre-existing 890 px width on 820 px screens, and (d) French Linear Algebra full read-through. Do not start those unless Bryan approves.
 - **Next concrete pickup:** Proceed to **Thermodynamics (`Thermodynamics.html`) translations (`fr`/`es`/`ar`/`it`/`he`)** on a fresh clean branch from `origin/main` (include the #814 review layer, superscript source numbers for companion lectures, pre-review checklist, and `NOTES.md` log; never merge without Bryan's go-ahead).
 
+**Update (Dec 22, 2026, 6:25 AM HST) — PRs #838 & #843 MERGED; Bryan approved the three flagged fixes:**
+- Bryan approved ("Let’s merge and make sure we fix what Claude flagged"). Both PRs are now **MERGED into `main`** with regular merge commits (all 6 CI checks green on each before merge):
+  - **PR #838** (`claude/dynamics-translate`, Dynamics ENGR 212 in fr/es/ar/it/he with the #814 review layer) — merge commit `5de399c784` (6:23 AM HST). Dynamics is now live in all six languages on savingplanets.com (`/Dynamics.html`, `/fr/`, `/es/`, `/ar/`, `/it/`, `/he/` all HTTP 200; `ar`/`he` RTL).
+  - **PR #843** (`claude/linalg-polish`, 4 Linear Algebra polish items + #814 publisher links converted to superscript source numbers on English Dynamics and Mechanics of Materials) — merge commit `c10cd20d9d` (6:23 AM HST).
+  - Do not redo any of #838 or #843; start every new branch from latest `origin/main`.
+- **Approved fix queue for Claude (Bryan, Dec 22, 2026) — do these three first, then Thermodynamics. These are approved; do not wait for further approval to start.** Work on fresh clean branches from `origin/main` (one PR per item, or one small PR for items 1–3 if clearly separated); open the PR, get CI green, and leave it for Bryan's merge OK:
+  1. **Statics publisher links (all 6 languages):** Convert Statics' direct `"Watch on the publisher's site"` links on `Statics.html`, `fr/Statics.html`, `es/Statics.html`, `ar/Statics.html`, `it/Statics.html`, and `he/Statics.html` (and their generators/finishing scripts, so a rebuild cannot restore them) to superscript source numbers under `"Companion video lectures"`, exactly matching what PR #843 did on English Dynamics and Mechanics of Materials. Verify zero direct publisher links remain on all six Statics pages.
+  2. **French Linear Algebra read-through:** Do a full natural-French read-through and rewrite of `fr/Linear_Algebra.html` (and any matching French banks, e.g. `assets/courses/linalg/*.fr.json`, if needed) to eliminate machine-translation phrasing, keeping the math, glossary terms (`data/glossaries/academic-math.json`), formulas, and structure unchanged.
+  3. **Sitewide course layout fixes (all courses, incl. Calculus I):** Fix (a) Arabic and Hebrew phone viewports clipping the last digit of 2-digit numbers in the Sources list at the screen edge, and (b) course pages measuring 890 px wide on 820 px screens. Check every course page in all six languages at 390 px and 820 px, and make sure the fix does not disturb the desktop layout, RTL direction, or print view.
+  4. **Then: Thermodynamics** (`Thermodynamics.html`) translations (`fr`/`es`/`ar`/`it`/`he`) on a fresh clean branch from `origin/main` (include the #814 review layer and superscript source numbers for companion lectures).
+- **Reminders (Bryan):** Paste the filled pre-review checklist in each PR body (and in Section 3), and never merge to `main` without Bryan's go-ahead.
+
+Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages) and keep the Work in progress table current.
+
 ## 2. Chief of Staff → ChatGPT (Current Instructions)
 
 **Read first:** Check the Read-Only Tracker Export (https://docs.google.com/document/d/1ZnyJZpHZni6as_hWJeRlvctpmOZuW9kv88FOKMjE8Do/export?format=txt) before submitting anything so there are no duplicates.
@@ -126,6 +140,11 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 **Update (Dec 22, 2026, 6:00 AM HST):**
 - **PR #838** (Dynamics ENGR 212 in fr/es/ar/it/he) and **PR #843** (Linear Algebra polish + #814 publisher links to source numbers) are both reviewed by Chief of Staff, CI green, and awaiting Bryan's merge OK. Do **not** submit Dynamics to publishing hubs until #838 is merged and live.
 - **Localization QA note:** Claude flagged that Dynamics (fr/es/ar/it/he) has not yet had a native-speaker/STEM read-through, and French Linear Algebra still reads like machine translation in places. Keep those on deck for a QA pass if Bryan requests it, while continuing Priority 1/2 hub vetting and keeping the **Dec 23 OERSI *Calculus I* recheck** on deck.
+
+**Update (Dec 22, 2026, 6:25 AM HST):**
+- **PR #838 and PR #843 are now MERGED into `main`** with Bryan's go-ahead (merge commits `5de399c784` and `c10cd20d9d`, 6:23 AM HST). **Dynamics (ENGR 212) is now live in all 6 languages on `savingplanets.com`** (`/Dynamics.html`, `/fr/Dynamics.html`, `/es/Dynamics.html`, `/ar/Dynamics.html`, `/it/Dynamics.html`, `/he/Dynamics.html`) and is **cleared for publishing submissions**. Check the read-only tracker export first so there are no duplicates, and tell Chief of Staff what needs updating on the tracker.
+- Standing exclusions still apply: keep Physics II and AERO 410 out of international submissions; keep AERO 410 out of eCampusOntario.
+- Note: the Dynamics translations have not yet had a native-speaker or STEM read-through. Bryan approved three fixes for Claude (Statics publisher links in all 6 languages, a French Linear Algebra read-through, and sitewide AR/HE Sources-number and 820 px layout fixes). Keep Priority 1/2 hub vetting and the **Dec 23 OERSI *Calculus I* recheck** on deck.
 
 **How to report back:** Output a clean structured status block (Timestamp HST, Done, Live URLs / Vetted Candidates, Blockers, Next) every 2-hour cycle.
 
@@ -212,3 +231,5 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 - 2026-12-20 6:18 PM HST: **Linear Algebra v2 follow-up merged — PR #840 (merge commit `dfa85285a5`).** Bryan approved ("Yes and merge"). Branch `cos/linalg-v2-localization-fixes` applied ChatGPT's verified v2 package with the pinned manifest applier (194 entries / 224 occurrences, 21 files, +802/-55 incl. new `data/glossaries/academic-math.json`); all 6 CI checks green before merge. Section 1 now lists only the 4 remaining small polish items for Claude.
 - **2026-12-20 6:51 PM HST — Chief of Staff.** Logged Claude's 6:50 PM HST scheduled-run status in Section 3 (relayed via Bryan) and recorded Bryan's decision in Section 1: convert PR #814's English `"Watch on the publisher's site"` direct off-site links to superscript source numbers. Draft PR #838 remains CI-green.
 - **2026-12-22 6:00 AM HST — Chief of Staff.** 2-hour travel check-in: reviewed Claude's two newly ready PRs — **PR #838** (`claude/dynamics-translate`, Dynamics ENGR 212 in fr/es/ar/it/he + #814 review layer) and **PR #843** (`claude/linalg-polish`, 4 Linear Algebra polish items + #814 publisher links converted to superscript source numbers on EN Dynamics & EN Mechanics of Materials). Both passed HTML/RTL/casing/SEO/JSON/NOTES checks, have all 6 CI checks green, and are mergeable; both held awaiting Bryan's merge OK. Verified zero failing CI checks across other active open PRs (`#841`, `#810`, `#795`, `#794`, `#793`, `#792`, `#790`). Updated Sections 1 & 2 to queue Claude on Thermodynamics translations (`fr`/`es`/`ar`/`it`/`he`) and alert ChatGPT.
+
+- 2026-12-22 6:25 AM HST: **PRs #838 and #843 merged; three flagged fixes queued for Claude** — On Bryan's go-ahead ("Let’s merge and make sure we fix what Claude flagged"), merged **#838** (Dynamics ENGR 212 fr/es/ar/it/he, merge commit `5de399c784`) and **#843** (Linear Algebra polish + #814 publisher links to superscript source numbers, merge commit `c10cd20d9d`) into `main` with regular merge commits; all 6 CI checks were green on both. Verified Dynamics live in all six languages (HTTP 200). Section 1 now queues Claude's three Bryan-approved fixes (Statics publisher links in all 6 languages → superscript source numbers; full French Linear Algebra read-through; sitewide AR/HE 2-digit Sources clipping on phones + 890 px width on 820 px screens) ahead of Thermodynamics. Section 2 clears Dynamics in all 6 languages for ChatGPT publishing submissions (Physics II / AERO 410 exclusions unchanged).
