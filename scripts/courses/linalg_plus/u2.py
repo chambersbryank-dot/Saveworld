@@ -17,7 +17,7 @@ U = make(2,'1.2',refresh=['la-row','la-vector'],
 Which ordered pair solves 2x + y = 7 and x − y = 2? | (3, 1) | (2, 3) | (1, 5) | (4, −1) | Adding the equations gives 3x = 9 and then y = 1.
 The second equation is 4x − 2y = 8 and the first is 2x − y = 4. What happens if you subtract twice the first from the second? | 0 = 0 | 0 = 4 | x = 4 | y = 2 | The two equations represent the same line.
 Two equations have proportional left-hand sides and incompatible right-hand sides. How many solutions do they have? | Zero | One | Two | Infinitely many | An elimination step gives a contradiction.
-Which augmented row gives no constraint at all? | [0, 0, 0 : 0] | [0, 0, 0 : 1] | [0, 1, 0 : 0] | [1, 0, 0 : 0] | Only the first row reads 0 = 0.
+Which augmented row gives no constraint at all? | [0, 0, 0 : 0] | [0, 0, 0 : 1] | [0, 1, 0 : 0] | [1, 0, 0 : 0] | Only the zero row expresses the identity 0 = 0 and imposes no constraint.
 There are 6 variables, 4 pivot columns in the coefficient matrix, and no contradiction. How many free parameters are needed? | 2 | 0 | 4 | 6 | One parameter is needed for each of the 6 − 4 nonpivot columns.
 What is the result of R₂ ← R₂ − 3R₁ for rows [2, 1 : 4] and [6, 5 : 14]? | [0, 2 : 2] | [0, 2 : 14] | [0, 8 : 2] | [0, 2 : −2] | The right-hand side changes by −3 × 4 as well.
 Which operation is permitted if the leading coefficient in the first row is zero, but the row below has a nonzero coefficient there? | Swap those rows | Divide the first row by zero | Delete both rows | Square the row below | Row swaps are invertible and bring a nonzero pivot into position.

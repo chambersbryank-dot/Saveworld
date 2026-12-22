@@ -35,8 +35,8 @@
       "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
       "q": "Le noyau est orthogonal à…",
       "opts": [
-        "l’espace engendré par les colonnes",
-        "l’espace engendré par les lignes",
+        "l’espace des colonnes",
+        "l’espace des lignes",
         "b",
         "le noyau de la transposée"
       ],
@@ -93,9 +93,9 @@
     {
       "type": "mc",
       "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
-      "q": "Une matrice 3 × 5 est de rang 2. Quelle est la dimension de l’espace engendré par ses lignes ?",
+      "q": "Une matrice 3 × 5 est de rang 2. Quelle est la dimension de son espace des lignes ?",
       "ok": 0,
-      "why": "Les espaces engendrés par les lignes et par les colonnes ont tous deux une dimension égale au rang.",
+      "why": "L’espace des lignes et l’espace des colonnes ont tous deux une dimension égale au rang.",
       "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
       "opts": [
@@ -185,7 +185,7 @@
       "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
       "q": "Quel est le rang d’une matrice dont chaque ligne est un multiple d’une ligne non nulle ?",
       "ok": 2,
-      "why": "L’espace engendré par les lignes est la droite engendrée par cette ligne.",
+      "why": "L’espace des lignes est la droite engendrée par cette ligne.",
       "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
       "opts": [
@@ -198,9 +198,9 @@
     {
       "type": "mc",
       "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
-      "q": "Après échelonnement, comment obtient-on une base de l’espace engendré par les colonnes ?",
+      "q": "Après échelonnement, comment obtient-on une base de l’espace des colonnes ?",
       "ok": 2,
-      "why": "Les opérations sur les lignes repèrent les colonnes indépendantes, mais peuvent modifier l’espace engendré par les colonnes initiales.",
+      "why": "Les opérations sur les lignes repèrent les colonnes indépendantes, mais peuvent modifier l’espace des colonnes initial.",
       "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
       "opts": [
@@ -220,7 +220,7 @@
       "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
       "opts": [
         "En C ( A)",
-        "Dans C ( Aᵀ) seulement)",
+        "Dans C(Aᵀ) seulement",
         "Hors N ( A)",
         "Dans N(A)"
       ]
@@ -307,7 +307,7 @@
       "b": "Contient 0 ; fermé sous + et graduation."
     },
     {
-      "f": "Espace engendré par les colonnes",
+      "f": "Espace des colonnes",
       "b": "Tous les Ax."
     },
     {
@@ -324,11 +324,11 @@
     },
     {
       "f": "Relation entre le rang et la dimension du noyau",
-      "b": "r + dim N ( A) = n)."
+      "b": "r + dim N(A) = n."
     },
     {
-      "f": "Espace engendré par les lignes",
-      "b": "L’espace engendré par les lignes de A, considéré comme un sous-espace de l’espace des coordonnées d’entrée."
+      "f": "Espace des lignes",
+      "b": "Le sous-espace engendré par les lignes de A, considéré comme un sous-espace de l’espace des coordonnées d’entrée."
     },
     {
       "f": "Noyau de la transposée",
@@ -367,7 +367,7 @@
       "b": "Il y a autant de pivots que de lignes : tout vecteur de l’espace d’arrivée peut donc être obtenu."
     },
     {
-      "f": "Orthogonal de l’espace engendré par les lignes",
+      "f": "Orthogonal de l’espace des lignes",
       "b": "Le noyau de A, inclus dans son espace des coordonnées d’entrée."
     },
     {
