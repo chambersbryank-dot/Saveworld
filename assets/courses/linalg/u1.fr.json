@@ -3,7 +3,7 @@
     {
       "type": "mc",
       "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
-      "q": "‖ (3, 4) ‖ est égal...",
+      "q": "‖(3, 4)‖ est égal à…",
       "opts": [
         "7",
         "5",
@@ -18,7 +18,7 @@
     {
       "type": "mc",
       "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
-      "q": "v·w = 0 signifie que les vecteurs sont...",
+      "q": "v·w = 0 signifie que les vecteurs sont…",
       "opts": [
         "parallèles",
         "orthogonaux",
@@ -36,9 +36,9 @@
       "q": "Le sous-espace engendré par deux vecteurs non parallèles de ℝ³ est…",
       "opts": [
         "un point",
-        "une ligne",
+        "une droite",
         "un plan",
-        "tous les ℝ³"
+        "ℝ³ tout entier"
       ],
       "ok": 2,
       "why": "Deux directions linéairement indépendantes engendrent un plan.",
@@ -95,7 +95,7 @@
       "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
       "q": "Un déplacement a pour composantes (−4, 3, 12) m. Quelle distance sépare ses extrémités ?",
       "ok": 3,
-      "why": "La longueur est √ (16 + 9 + 144) = 13 m.",
+      "why": "La longueur est √(16 + 9 + 144) = 13 m.",
       "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
       "opts": [
@@ -108,16 +108,16 @@
     {
       "type": "mc",
       "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
-      "q": "Si v ≠ 0, quel point commun v/‖v‖ a-t-il avec v ?",
+      "q": "Si v ≠ 0, qu’ont v/‖v‖ et v en commun ?",
       "ok": 0,
       "why": "Diviser par une norme positive modifie la longueur sans changer la direction.",
       "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
       "opts": [
-        "Sa direction",
-        "Son ampleur dans tous les cas",
-        "La direction opposée",
-        "A longueur zéro"
+        "La direction et le sens",
+        "La norme, dans tous les cas",
+        "Des sens opposés",
+        "Une norme nulle"
       ]
     },
     {
@@ -138,16 +138,16 @@
     {
       "type": "mc",
       "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
-      "q": "Si a et b ne sont pas zéro et a·b < 0, comment sont-ils orientés?",
+      "q": "Si a et b sont non nuls et que a·b < 0, comment sont-ils orientés l’un par rapport à l’autre ?",
       "ok": 2,
-      "why": "Le cosinus de leur plus petit angle est négatif.",
+      "why": "Le cosinus de l’angle entre les deux vecteurs est négatif.",
       "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
       "opts": [
-        "Ils doivent être perpendiculaires",
-        "Ils doivent indiquer dans la même direction",
-        "Leur plus petit angle est obtus",
-        "Leur plus petit angle est aigu"
+        "Ils sont nécessairement perpendiculaires",
+        "Ils ont nécessairement la même direction et le même sens",
+        "L’angle entre eux est obtus",
+        "L’angle entre eux est aigu"
       ]
     },
     {
@@ -155,20 +155,20 @@
       "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
       "q": "Le vecteur (4, 3) appartient-il à la droite engendrée par (2, 1) seul ?",
       "ok": 3,
-      "why": "Deux fois (2, 1) est (4, 2), et le premier élément oblige le multiplicateur à être 2.",
+      "why": "Deux fois (2, 1) donne (4, 2), et la première composante impose un multiplicateur égal à 2.",
       "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
       "opts": [
-        "Oui, multiplier par 2",
-        "Oui, multiplier par 3",
-        "Oui, ajouter une deuxième copie de (2, 1) à (4, 3)",
+        "Oui, en multipliant par 2",
+        "Oui, en multipliant par 3",
+        "Oui, en ajoutant une deuxième copie de (2, 1) à (4, 3)",
         "Non"
       ]
     },
     {
       "type": "mc",
       "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
-      "q": "Quels sont les deux vecteurs qui couvrent tout le plan ?",
+      "q": "Quels sont les deux vecteurs qui engendrent tout le plan ?",
       "ok": 0,
       "why": "Seuls (1, 2) et (2, 1) ne sont pas colinéaires.",
       "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
@@ -230,7 +230,7 @@
       "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
       "q": "Si v = (0, 0), que vaut v/‖v‖ ?",
       "ok": 0,
-      "why": "Son dénominateur est zéro, de sorte que le vecteur zéro ne peut pas être normalisé.",
+      "why": "Le dénominateur est nul : on ne peut donc pas normaliser le vecteur nul.",
       "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
       "opts": [
@@ -249,10 +249,10 @@
       "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
       "opts": [
-        "Soustraire un vecteur d'un autre",
-        "Produit scalaire",
-        "Ajout de vecteurs de longueur égale",
-        "Étalonnage d'un vecteur"
+        "Soustraire un vecteur d’un autre",
+        "Calculer un produit scalaire",
+        "Additionner des vecteurs de même norme",
+        "Multiplier un vecteur par un scalaire"
       ]
     },
     {
@@ -260,14 +260,14 @@
       "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
       "q": "Quel ensemble est engendré par une famille vide de vecteurs ?",
       "ok": 2,
-      "why": "La combinaison linéaire vide a une valeur zéro.",
+      "why": "La combinaison linéaire vide vaut zéro.",
       "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
       "opts": [
-        "Le jeu vide",
-        "Ligne A à travers l'origine",
-        "Seul le vecteur zéro",
-        "Chaque vecteur dans l'espace ambiant"
+        "L’ensemble vide",
+        "Une droite passant par l’origine",
+        "Le vecteur nul seulement",
+        "Tous les vecteurs de l’espace ambiant"
       ]
     },
     {
@@ -281,23 +281,23 @@
       "opts": [
         "La direction tourne",
         "La longueur double",
-        "Seuls les changements de la composante est",
+        "Seule la composante est change",
         "Les deux composantes et la valeur numérique de la norme sont divisées par 1000 ; la direction ne change pas"
       ]
     },
     {
       "type": "mc",
       "topic": "Vecteurs : combinaisons linéaires, normes et produits scalaires",
-      "q": "Deux déplacements de longueur égale pointent dans des directions opposées. Quelle est leur somme vectorielle?",
+      "q": "Deux déplacements de même longueur ont des sens opposés. Quelle est leur somme vectorielle ?",
       "ok": 0,
       "why": "Les composantes opposées se compensent exactement.",
       "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
       "opts": [
-        "Le vecteur zéro",
-        "A vecteur de longueur double",
-        "vecteur unitaire A",
-        "Déplacement perpendiculaire A"
+        "Le vecteur nul",
+        "Un vecteur de longueur double",
+        "Un vecteur unitaire",
+        "Un déplacement perpendiculaire"
       ]
     }
   ],
@@ -316,7 +316,7 @@
     },
     {
       "f": "Produit scalaire",
-      "b": "v·w = Σ vᵢwᵢ = ‖ v ‖ ‖ w ‖ cos θ."
+      "b": "v·w = Σ vᵢwᵢ = ‖v‖‖w‖ cos θ."
     },
     {
       "f": "Orthogonal",
@@ -328,31 +328,31 @@
     },
     {
       "f": "Composante",
-      "b": "La valeur scalaire d'un vecteur le long d'un axe de coordonnées choisi."
+      "b": "Valeur scalaire d’un vecteur le long d’un axe choisi du repère."
     },
     {
       "f": "Repère de coordonnées",
-      "b": "Une origine et des directions organisées utilisées pour exprimer les positions ou les éléments de déplacement."
+      "b": "Une origine et des directions ordonnées qui servent à exprimer des positions ou les composantes d’un déplacement."
     },
     {
       "f": "Soustraction de vecteurs",
-      "b": "Ajout de la négation: u − v = u + ( − v)"
+      "b": "Addition de l’opposé : u − v = u + (−v)."
     },
     {
       "f": "Déplacement résultant",
-      "b": "Position finale moins position initiale, pas la longueur du chemin suivi."
+      "b": "Position finale moins position initiale, et non la longueur du chemin parcouru."
     },
     {
       "f": "Norme après multiplication par un scalaire",
-      "b": "‖ cv ‖ est égal à la valeur absolue de c fois ‖ v ‖."
+      "b": "‖cv‖ est égal à la valeur absolue de c multipliée par ‖v‖."
     },
     {
       "f": "Vecteur nul",
-      "b": "L'identité additive ayant chaque composant égal à zéro."
+      "b": "Élément neutre de l’addition, dont toutes les composantes sont nulles."
     },
     {
       "f": "Vecteurs colinéaires",
-      "b": "Vecteurs sur une ligne à travers l'origine; si l'un n'est pas zéro, l'autre est son multiple scalaire."
+      "b": "Vecteurs portés par une même droite passant par l’origine ; si l’un est non nul, l’autre en est un multiple scalaire."
     },
     {
       "f": "Signe du produit scalaire",
@@ -364,7 +364,7 @@
     },
     {
       "f": "Borne de Cauchy–Schwarz",
-      "b": "La valeur absolue de u·v ne peut excéder ‖ u ‖ ‖ v ‖."
+      "b": "La valeur absolue de u·v ne peut pas dépasser ‖u‖‖v‖."
     },
     {
       "f": "Unités des composantes",
@@ -372,15 +372,15 @@
     },
     {
       "f": "Combinaison linéaire vide",
-      "b": "La somme sans termes, égale au vecteur zéro."
+      "b": "La somme sans aucun terme, égale au vecteur nul."
     },
     {
       "f": "Vecteur de coordonnées eᵢ",
-      "b": "vecteur A avec 1 en position i et 0 dans toutes les autres positions."
+      "b": "Vecteur qui a 1 en position i et 0 dans toutes les autres positions."
     },
     {
       "f": "Norme et carré de la norme",
-      "b": "Pour v, la norme carrée est v·v ; la norme est sa racine carrée non négative."
+      "b": "Pour v, le carré de la norme est v·v ; la norme en est la racine carrée positive ou nulle."
     }
   ]
 }

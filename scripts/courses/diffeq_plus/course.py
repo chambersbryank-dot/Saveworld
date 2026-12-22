@@ -130,4 +130,4 @@ CFG = {
 }
 # Dec 19 2026: the Arabic and Hebrew base pages still had y_{n+1} in the Euler key concept (the English one is fixed in base_fix)
 CFG["fix_text"] = [("y_{n+1} = y_n +", "y<sub>n+1</sub> = y_n +")]
-CFG["css_v"] = {"courses.css": "20261219c", "mobile-fix.css": "20261219c"}  # diffeq is in the Calc I course-id lists; same versions as Calc I
+CFG["css_v"] = {"courses.css": "20261222a", "mobile-fix.css": "20261219c"}  # diffeq is in the Calc I course-id lists; same versions as Calc I

@@ -28,7 +28,7 @@ LANGS = ('en', 'fr', 'es', 'ar', 'it', 'he')
 SITE = 'https://www.savingplanets.com/'
 TODAY = '2026-12-19'
 PUBLISHED = '2026-12-18'
-COURSES_CSS = '20261208a'
+COURSES_CSS = '20261222a'
 OG = 'https://media.savingplanets.com/assets/og/share/x59-sunrise-20261129.jpg'
 E = lambda s: html.escape(s, quote=False)
 EQ = lambda s: html.escape(s, quote=True)

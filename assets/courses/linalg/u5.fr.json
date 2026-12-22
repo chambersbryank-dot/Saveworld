@@ -53,10 +53,10 @@
         "2",
         "3",
         "4",
-        "n'importe quel numéro"
+        "n’importe quel nombre"
       ],
       "ok": 1,
-      "why": "Dimension 3.",
+      "why": "L’espace est de dimension 3.",
       "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 2.7"
     },
@@ -72,7 +72,7 @@
         "{(x, y) : x² + y² = 1}",
         "{(x, y) : x > 0}",
         "{(x, 0) : x réel}",
-        "{( x, 1) : x réel}"
+        "{(x, 1) : x réel}"
       ]
     },
     {
@@ -84,10 +84,10 @@
       "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
       "opts": [
-        "Il contient exactement le vecteur zéro",
-        "Il a plus d'un vecteur",
-        "Il contient un vecteur avec une coordonnée négative",
-        "Il ne contient pas de zéro"
+        "Il contient exactement le vecteur nul",
+        "Il a plus d’un vecteur",
+        "Il contient un vecteur dont une coordonnée est négative",
+        "Il ne contient pas le vecteur nul"
       ]
     },
     {
@@ -168,7 +168,7 @@
     {
       "type": "mc",
       "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
-      "q": "Quels vecteurs sont indépendants?",
+      "q": "Quels vecteurs sont linéairement indépendants ?",
       "ok": 0,
       "why": "Les vecteurs (1, 1, 0) et (1, 0, 1) ne sont pas proportionnels ; ils sont linéairement indépendants.",
       "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
@@ -204,8 +204,8 @@
       "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
       "opts": [
-        "Prendre les lignes zéro de la forme réduite",
-        "Sélectionnez les colonnes non pivot de la matrice originale",
+        "Prendre les lignes nulles de la forme réduite",
+        "Choisir les colonnes sans pivot de la matrice initiale",
         "Choisir dans la matrice initiale les colonnes qui correspondent aux pivots",
         "Prendre toutes les colonnes de la forme réduite"
       ]
@@ -213,16 +213,16 @@
     {
       "type": "mc",
       "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
-      "q": "Deux solutions x et y satisfont Ax = Ay = b. Où doit se trouver x − y ?",
+      "q": "Deux solutions x et y vérifient Ax = Ay = b. À quel ensemble appartient x − y ?",
       "ok": 3,
       "why": "A(x − y) = b − b = 0.",
       "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
       "opts": [
-        "En C ( A)",
-        "Dans C(Aᵀ) seulement",
-        "Hors N ( A)",
-        "Dans N(A)"
+        "À C(A)",
+        "À C(Aᵀ) seulement",
+        "Au complémentaire de N(A)",
+        "À N(A)"
       ]
     },
     {
@@ -230,14 +230,14 @@
       "topic": "Espaces vectoriels, sous-espaces, indépendance, bases, rang et quatre sous-espaces fondamentaux",
       "q": "Quel est le noyau de la matrice ligne [1, 0, 1] ?",
       "ok": 0,
-      "why": "L'équation de définition est x + z = 0 ; y est libre.",
+      "why": "L’équation qui le définit est x + z = 0 ; y est libre.",
       "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
       "opts": [
         "Tous les vecteurs (−t, s, t) pour s et t réels",
         "Seulement (1, 0, 1)",
-        "L'ensemble ℝ³",
-        "Tous (t, s, t) pour le vrai s, t"
+        "ℝ³ tout entier",
+        "Tous les vecteurs (t, s, t) pour s et t réels"
       ]
     },
     {
@@ -249,10 +249,10 @@
       "src": "https://textbooks.math.gatech.edu/ila/dimension.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 2.7",
       "opts": [
-        "La nullité est nécessairement une",
+        "Le noyau est nécessairement de dimension un",
         "Il admet une solution pour tout b dans ℝᵐ",
         "La solution est toujours unique",
-        "Il est incohérent pour les valeurs non nulles b"
+        "Il est incompatible pour tout b non nul"
       ]
     },
     {
@@ -304,11 +304,11 @@
   "cards": [
     {
       "f": "Sous-espace vectoriel",
-      "b": "Contient 0 ; fermé sous + et graduation."
+      "b": "Contient 0 ; stable par addition et par multiplication par un scalaire."
     },
     {
       "f": "Espace des colonnes",
-      "b": "Tous les Ax."
+      "b": "Tous les vecteurs Ax."
     },
     {
       "f": "Noyau",
@@ -332,19 +332,19 @@
     },
     {
       "f": "Noyau de la transposée",
-      "b": "Les vecteurs y satisfaisant Aᵀy = 0, perpendiculairement à toutes les colonnes de A."
+      "b": "Les vecteurs y tels que Aᵀy = 0 ; ils sont orthogonaux à toutes les colonnes de A."
     },
     {
       "f": "Espace ambiant",
-      "b": "L'espace vecteur plus grand dans lequel se trouvent les vecteurs en discussion."
+      "b": "L’espace vectoriel plus grand qui contient les vecteurs étudiés."
     },
     {
       "f": "Coordonnées dans une base",
-      "b": "Les scalars multiplient les vecteurs de base pour former un vecteur donné; ils sont uniques pour une base."
+      "b": "Les scalaires par lesquels on multiplie les vecteurs de base pour obtenir un vecteur donné ; pour une base donnée, ils sont uniques."
     },
     {
       "f": "Solution particulière",
-      "b": "Un vecteur xₚ satisfaisant Axₚ = b lorsque le système est cohérent."
+      "b": "Un vecteur xₚ tel que Axₚ = b, lorsque le système est compatible."
     },
     {
       "f": "Ensemble des solutions d’un système compatible",
@@ -352,11 +352,11 @@
     },
     {
       "f": "Choix d’une base parmi les colonnes",
-      "b": "Localiser les indices de pivot après réduction et collecter ces colonnes à partir de la matrice d'origine."
+      "b": "Repérez les positions des pivots après réduction, puis prenez les colonnes correspondantes dans la matrice de départ."
     },
     {
       "f": "Construction d’une base du noyau",
-      "b": "Assignez chaque variable libre 1 en configurant les autres variables libres à 0, puis résolvez pour les variables de pivot."
+      "b": "Donnez à chaque variable libre, tour à tour, la valeur 1 et aux autres la valeur 0, puis calculez les variables pivots."
     },
     {
       "f": "Rang colonne maximal",
@@ -372,15 +372,15 @@
     },
     {
       "f": "Vecteur redondant",
-      "b": "Membre A qui peut être retiré d'une liste de travées sans changer sa travée."
+      "b": "Vecteur que l’on peut retirer d’une famille génératrice sans changer le sous-espace engendré."
     },
     {
       "f": "Dimension d’un ensemble affine de solutions",
-      "b": "Le nombre de directions libres indépendantes; la traduction d'un sous-espace ne change pas ce nombre."
+      "b": "Le nombre de directions libres indépendantes ; translater un sous-espace ne change pas ce nombre."
     },
     {
       "f": "Égalité des rangs ligne et colonne",
-      "b": "A et Aᵀ ont un rang égal, bien que leurs espaces associés puissent vivre dans différentes dimensions."
+      "b": "A et Aᵀ ont le même rang, même si les espaces associés peuvent se trouver dans des espaces de dimensions différentes."
     }
   ]
 }
