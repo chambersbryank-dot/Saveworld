@@ -6,7 +6,7 @@
     python3 scripts/build-critical.py --only Dynamics.html
 
 tplus.py builds the six pages from the stage A shell (CFG['base'], Dec 16). Then this script:
-0. puts the English page and banks back as they are on MAIN_REF: the English was approved there with the #814 review layer.
+0. puts the English page and banks back as committed (HEAD): the approved English with the #814 review layer.
 1. adds the translated review layer of #814 (scripts/courses/dynamics_plus/review/build_i18n.py).
 2. re-applies the site-wide passes that ran after the base, as scripts/circuits-language-finish.py does: course keywords
    (#782), top navigation with Future Programs (#798) and hero title line from MAIN_REF; stylesheet versions of
@@ -85,7 +85,7 @@ TOOLKIT = {
 
 
 def main():
-    subprocess.check_call(['git', 'checkout', '-q', MAIN_REF, '--', PAGE] + [f'assets/courses/dynamics/u{n}.en.json' for n in range(1, 11)])
+    subprocess.check_call(['git', 'checkout', '-q', 'HEAD', '--', PAGE] + [f'assets/courses/dynamics/u{n}.en.json' for n in range(1, 11)])
     subprocess.check_call([sys.executable, 'scripts/courses/dynamics_plus/review/build_i18n.py'])
     spec = importlib.util.spec_from_file_location('shell_data', os.path.join(ROOT, 'scripts', 'course-shell-data.py'))
     shell = importlib.util.module_from_spec(spec)
