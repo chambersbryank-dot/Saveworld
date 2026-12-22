@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "Une chambre de mélange en régime permanent reçoit des débits de 0.35 et 0.65 kg/s. Elle n’a ni fuite ni seconde sortie. Quel est le débit de sortie ?",
+      "opts": [
+        "0.35 kg/s",
+        "0.65 kg/s",
+        "1.00 kg/s",
+        "0.30 kg/s"
+      ],
+      "ok": 2,
+      "why": "En régime permanent, le débit massique de sortie est la somme des débits massiques d’entrée.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "L’entrée d’un tuyau a une aire de 0.010 m², une vitesse normale moyenne de 2.0 m/s et une masse volumique uniforme de 1 000 kg/m³. Quelle masse entre par seconde ?",
+      "opts": [
+        "0.020 kg/s",
+        "200 kg/s",
+        "20 kg/s",
+        "2 kg/s"
+      ],
+      "ok": 2,
+      "why": "Le débit massique est ρAV = 1 000 × 0.010 × 2.0 = 20 kg/s.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "Les mesures de débit et de puissance d’un appareil sont constantes dans le temps, mais le fluide entre plus chaud qu’il ne sort. Est-ce compatible avec un écoulement permanent ?",
+      "opts": [
+        "Oui ; les conditions peuvent différer d’un endroit à l’autre sans changer dans le temps.",
+        "Non ; un refroidissement signifie toujours que de la masse s’accumule.",
+        "Non ; toutes les propriétés du fluide doivent être uniformes dans un appareil en régime permanent.",
+        "Seulement si l’appareil n’échange ni chaleur ni travail."
+      ],
+      "ok": 0,
+      "why": "Un écoulement permanent ne dépend pas du temps en un point donné ; il n’est pas pour autant uniforme dans tout l’appareil.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "Un écoulement traverse une surface de contrôle. Quelle propriété réunit son énergie interne et son travail de transvasement, par unité de masse ?",
+      "opts": [
+        "L’énergie cinétique massique",
+        "La chaleur massique à pression constante",
+        "Le volume massique",
+        "L’enthalpie massique"
+      ],
+      "ok": 3,
+      "why": "La combinaison est h = u + pv, où pv représente le travail de transvasement à l’orifice.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "Dans le bilan en écoulement permanent, quelle unité convient à un flux de chaleur ?",
+      "opts": [
+        "kg/s",
+        "kJ",
+        "kW",
+        "kJ/kg"
+      ],
+      "ok": 2,
+      "why": "Un flux de chaleur est une énergie par unité de temps ; 1 kW = 1 kJ/s.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "Quelle erreur commet-on en ajoutant séparément le travail de transvasement à un bilan qui utilise déjà les enthalpies des écoulements ?",
+      "opts": [
+        "On retire du bilan la contribution de la pression.",
+        "On compte deux fois le travail de transvasement.",
+        "Aucune ; travail d’arbre et travail de transvasement sont le même transfert.",
+        "On oublie l’énergie interne de l’écoulement."
+      ],
+      "ok": 1,
+      "why": "L’enthalpie comprend déjà pv. Le travail d’arbre, lui, se compte à part.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "Une buse de ventilation adiabatique accélère l’air, avec un changement d’altitude négligeable et sans travail d’arbre. Que devient l’enthalpie statique de l’air ?",
+      "opts": [
+        "Elle augmente quand l’énergie cinétique augmente.",
+        "Elle reste constante, car le transfert de chaleur est nul.",
+        "Elle ne peut pas changer sans travail d’arbre.",
+        "Elle diminue quand l’énergie cinétique augmente."
+      ],
+      "ok": 3,
+      "why": "Comme h + V²/2 se conserve, une hausse de l’énergie cinétique exige une baisse de l’enthalpie statique.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "De l’air entre à 20 m/s dans une buse adiabatique en régime permanent. Sans travail d’arbre ni changement d’altitude, une baisse d’enthalpie statique de 4.8 kJ/kg porte la vitesse à quelle valeur ?",
+      "opts": [
+        "100 m/s",
+        "98 m/s",
+        "69 m/s",
+        "220 m/s"
+      ],
+      "ok": 0,
+      "why": "Utilisez V₂² = 20² + 2 × 4 800 = 10 000 m²/s², donc V₂ = 100 m/s.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "De l’air ralentit dans un diffuseur adiabatique. Le travail d’arbre et les changements de hauteur sont négligeables. Que déduit-on du premier principe ?",
+      "opts": [
+        "L’enthalpie statique diminue forcément.",
+        "L’enthalpie statique augmente.",
+        "L’enthalpie statique reste constante, car il n’y a pas de transfert de chaleur.",
+        "Le débit massique de sortie devient inférieur à celui d’entrée."
+      ],
+      "ok": 1,
+      "why": "La baisse d’énergie cinétique par unité de masse est compensée par une hausse d’enthalpie statique.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "Une turbine adiabatique en régime permanent laisse passer 1.5 kg/s avec une chute d’enthalpie de 180 kJ/kg. Négligez les changements de vitesse et de hauteur. Quelle puissance d’arbre produit-elle ?",
+      "opts": [
+        "180 kW",
+        "270 kW",
+        "120 kW",
+        "−270 kW"
+      ],
+      "ok": 1,
+      "why": "Sans transfert de chaleur, multipliez la chute d’enthalpie par le débit massique : 1.5 × 180 = 270 kW fournis.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "L’écoulement d’une turbine perd de l’enthalpie à raison de 50 kW et le carter perd 6 kW de chaleur. Négligez les variations d’énergie cinétique et potentielle, en régime permanent. Quelle est la puissance d’arbre ?",
+      "opts": [
+        "50 kW",
+        "44 kW",
+        "56 kW",
+        "6 kW"
+      ],
+      "ok": 1,
+      "why": "Sur les 50 kW cédés par l’écoulement, 6 kW partent en chaleur ; il reste 44 kW de travail d’arbre.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "Un compresseur d’air adiabatique en régime permanent augmente l’enthalpie de 40 kJ/kg à 0.40 kg/s. Négligez les variations de KE et PE. Quelle puissance d’arbre faut-il ?",
+      "opts": [
+        "16 kW fournis",
+        "100 kW reçus",
+        "16 kW reçus",
+        "40 kW reçus"
+      ],
+      "ok": 2,
+      "why": "Sans transfert de chaleur, la puissance reçue est ṁ(h₂ − h₁) = 0.40 × 40 = 16 kW.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "Une vanne de détente isolée n’a pas de travail d’arbre, et les changements de vitesse et de hauteur y sont négligeables. Qu’est-ce qui reste à peu près constant ?",
+      "opts": [
+        "L’entropie massique",
+        "La pression",
+        "La température, pour tout fluide",
+        "L’enthalpie massique"
+      ],
+      "ok": 3,
+      "why": "Avec ces hypothèses, le laminage donne h₁ ≈ h₂, et non p₁ ≈ p₂ ni s₁ ≈ s₂.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "Un gaz parfait traverse en régime permanent un organe de laminage, avec des vitesses et des hauteurs pratiquement égales, sans travail d’arbre et avec un transfert de chaleur négligeable. Comment se comparent les températures d’entrée et de sortie ?",
+      "opts": [
+        "Elles sont égales avec ces hypothèses.",
+        "Le rapport des températures est forcément égal au rapport des pressions.",
+        "La sortie est toujours plus chaude.",
+        "La sortie est toujours plus froide."
+      ],
+      "ok": 0,
+      "why": "Le laminage est isenthalpique dans ces conditions. L’enthalpie d’un gaz parfait ne dépend que de la température.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "Dans un échangeur de chaleur isolé de l’extérieur, sans travail d’arbre et avec des variations de KE et PE négligeables, quelle affirmation décrit les deux écoulements ?",
+      "opts": [
+        "L’enthalpie perdue par unité de temps par l’écoulement chaud est égale à celle gagnée par l’écoulement froid.",
+        "Les écoulements se mélangent forcément à la sortie.",
+        "L’enthalpie de chaque écoulement reste constante.",
+        "Les deux écoulements ont forcément le même débit massique."
+      ],
+      "ok": 0,
+      "why": "Une frontière englobant les deux écoulements n’échange aucune chaleur nette avec l’extérieur, mais de l’énergie passe à l’intérieur de l’un à l’autre.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "L’écoulement chaud d’un échangeur isolé de l’extérieur perd 24 kW. L’écoulement froid circule à 0.80 kg/s. Sans travail d’arbre et avec des variations de KE et PE négligeables, de combien augmente l’enthalpie massique de l’écoulement froid ?",
+      "opts": [
+        "30 kJ/kg",
+        "0 kJ/kg",
+        "19.2 kJ/kg",
+        "24 kJ/kg"
+      ],
+      "ok": 0,
+      "why": "L’écoulement froid gagne 24 kJ/s ; divisez par 0.80 kg/s pour obtenir 30 kJ/kg.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "Deux courants d’eau se mélangent en régime permanent et adiabatique, sans travail ni variation notable de KE ou PE. Ils ont la même capacité thermique massique constante : 0.25 kg/s à 20 °C et 0.75 kg/s à 40 °C. Quelle est la température de sortie ?",
+      "opts": [
+        "60 °C",
+        "30 °C",
+        "25 °C",
+        "35 °C"
+      ],
+      "ok": 3,
+      "why": "Prenez la moyenne pondérée par les débits : (0.25 × 20 + 0.75 × 40)/1.0 = 35 °C.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "Quel terme faut-il en général garder quand la vitesse d’un écoulement permanent change beaucoup, même si le changement d’altitude est négligeable ?",
+      "opts": [
+        "La variation d’énergie potentielle de pesanteur massique",
+        "La variation d’énergie cinétique massique",
+        "La variation de la masse molaire du fluide",
+        "L’accumulation d’énergie dans le volume de contrôle"
+      ],
+      "ok": 1,
+      "why": "Le terme Δ(V²/2) peut être important quand la vitesse change, quel que soit le changement de hauteur.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "De l’eau monte de 25 m dans un appareil en écoulement permanent. Quelle est la variation d’énergie potentielle massique avec g = 9.81 m/s² ?",
+      "opts": [
+        "245 kJ/kg",
+        "24.5 kJ/kg",
+        "2.45 kJ/kg",
+        "0.245 kJ/kg"
+      ],
+      "ok": 3,
+      "why": "gΔz = 9.81 × 25 = 245.25 J/kg ≈ 0.245 kJ/kg.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Le premier principe pour les volumes de contrôle : dispositifs en écoulement permanent",
+      "q": "La masse dans un réservoir augmente car le débit entrant dépasse le débit sortant. Quelle simplification du régime permanent ne tient plus ?",
+      "opts": [
+        "Utiliser la conservation de la masse",
+        "Exprimer les débits en kg/s",
+        "Poser nulle l’accumulation de masse dans le volume de contrôle",
+        "Inclure l’enthalpie d’entrée dans l’énergie apportée par la masse entrante"
+      ],
+      "ok": 2,
+      "why": "Le bilan de masse général reste valable ; l’écart entre les débits est un taux d’accumulation non nul.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Surfaces de contrôle aux orifices",
+      "b": "Placez la frontière là où l’on peut préciser les états et les débits d’entrée et de sortie sans compter deux fois le même écoulement."
+    },
+    {
+      "f": "En quoi des conditions permanentes diffèrent-elles de conditions uniformes dans l’espace ?",
+      "b": "En régime permanent, les valeurs locales ne changent pas dans le temps, mais elles peuvent différer d’un orifice à l’autre."
+    },
+    {
+      "f": "Bilan de masse permanent d’un volume de contrôle",
+      "b": "La somme des débits massiques d’entrée est égale à la somme des débits massiques de sortie."
+    },
+    {
+      "f": "Débit massique pour une masse volumique et une vitesse normale uniformes",
+      "b": "ṁ = ρAV, en kg/s."
+    },
+    {
+      "f": "Qu’est-ce que le travail de transvasement par unité de masse à un orifice ?",
+      "b": "pv, où p est la pression et v le volume massique."
+    },
+    {
+      "f": "Quel est le lien entre h et u ?",
+      "b": "h = u + pv : l’énergie interne plus le travail de transvasement par unité de masse."
+    },
+    {
+      "f": "Quelle énergie massique un écoulement transporte-t-il dans le bilan d’un volume de contrôle ?",
+      "b": "h + V²/2 + gz, tous les termes étant exprimés dans la même unité d’énergie par masse."
+    },
+    {
+      "f": "Quel terme représente le travail d’arbre et non le travail de transvasement ?",
+      "b": "Le terme distinct de puissance transférée par travail ; le travail de transvasement est déjà dans le h de chaque écoulement."
+    },
+    {
+      "f": "Que signifie un travail d’arbre positif, avec chaleur reçue et travail fourni positifs ?",
+      "b": "Le volume de contrôle fournit de la puissance d’arbre au milieu extérieur."
+    },
+    {
+      "f": "Comment convertir une variation d’énergie massique en puissance, en régime permanent ?",
+      "b": "Multipliez-la par le débit massique de l’écoulement. Par exemple, (kg/s)(kJ/kg) donne des kW."
+    },
+    {
+      "f": "Quel est l’effet d’une tuyère sur la vitesse d’un fluide ?",
+      "b": "Elle accélère l’écoulement ; dans le modèle adiabatique habituel, sans travail d’arbre ni changement d’altitude, l’enthalpie statique baisse."
+    },
+    {
+      "f": "Quel est l’effet d’un diffuseur sur la vitesse d’un fluide ?",
+      "b": "Il ralentit l’écoulement ; dans le modèle adiabatique, sans travail d’arbre ni changement d’altitude, l’enthalpie statique augmente."
+    },
+    {
+      "f": "Comment savoir si V²/2 est négligeable ?",
+      "b": "Comparez sa variation, dans la même unité, aux autres termes d’énergie au lieu de la supposer nulle."
+    },
+    {
+      "f": "Quel transfert d’énergie distingue une turbine d’un compresseur ?",
+      "b": "Une turbine fournit du travail d’arbre ; un compresseur en consomme."
+    },
+    {
+      "f": "Quelle grandeur se conserve dans le modèle usuel de laminage permanent ?",
+      "b": "Les enthalpies massiques d’entrée et de sortie sont à peu près égales quand la chaleur, le travail d’arbre et les variations de KE et PE sont négligeables."
+    },
+    {
+      "f": "Pourquoi la température peut-elle changer lors d’un laminage, même à h constante ?",
+      "b": "L’enthalpie d’un fluide réel ne dépend pas forcément de la seule température ; l’état en aval reflète aussi le changement de pression."
+    },
+    {
+      "f": "Que devient la chaleur échangée entre les écoulements dans le bilan global d’un échangeur isolé ?",
+      "b": "Elle est interne et n’apparaît pas dans le bilan comme une chaleur traversant la surface de contrôle extérieure."
+    },
+    {
+      "f": "Comment trouver l’enthalpie de sortie d’un mélangeur permanent et adiabatique, avec travail, KE et PE négligeables ?",
+      "b": "Prenez la moyenne des enthalpies massiques d’entrée pondérée par les débits massiques."
+    },
+    {
+      "f": "Quelle erreur de comptabilité du travail de pression peut-on commettre à un orifice ?",
+      "b": "Ajouter pv à part après avoir inclus h compterait deux fois le travail de transvasement."
+    },
+    {
+      "f": "Pourquoi le remplissage d’un réservoir n’est-il pas permanent ?",
+      "b": "De la masse s’y accumule ; le bilan de masse permanent ne s’applique donc pas."
+    }
+  ]
+}

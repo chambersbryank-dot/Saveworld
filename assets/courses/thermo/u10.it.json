@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "Partendo dall’uscita del condensatore di un ciclo Rankine ideale semplice, quale dispositivo segue?",
+      "opts": [
+        "La pompa",
+        "La caldaia",
+        "La valvola di espansione",
+        "La turbina"
+      ],
+      "ok": 0,
+      "why": "La pompa alza la pressione della condensa liquida prima che entri in caldaia.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "Perché una pompa Rankine ideale richiede in genere molto meno lavoro di quello prodotto dalla turbina?",
+      "opts": [
+        "Il condensatore aziona direttamente la pompa tramite l’acqua di raffreddamento",
+        "La pompa alza bruscamente l’entropia del fluido",
+        "La pompa riceve vapore secco",
+        "Il volume specifico del liquido resta piccolo durante la compressione"
+      ],
+      "ok": 3,
+      "why": "Il lavoro della pompa è circa il piccolo volume specifico del liquido per l’aumento di pressione.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "Il volume specifico all’ingresso di una pompa Rankine è 0.0010 m³/kg. Stima il lavoro della pompa per un aumento di pressione di 4 000 kPa.",
+      "opts": [
+        "0.0040 kJ/kg",
+        "4 000 kJ/kg",
+        "4.0 kJ/kg",
+        "40 kJ/kg"
+      ],
+      "ok": 2,
+      "why": "Moltiplica il volume specifico per l’aumento di pressione: 0.0010 × 4 000 = 4.0 kPa·m³/kg = 4.0 kJ/kg.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "Il vapore entra in una turbina adiabatica stazionaria a 3 380 kJ/kg ed esce a 2 480 kJ/kg. Trascura le variazioni di velocità e quota. Che cosa fornisce la turbina?",
+      "opts": [
+        "2 480 kJ/kg di lavoro",
+        "900 kJ/kg di lavoro",
+        "900 kJ/kg di calore",
+        "5 860 kJ/kg di lavoro"
+      ],
+      "ok": 1,
+      "why": "Con le ipotesi date, il lavoro d’albero fornito è il salto entalpico tra ingresso e uscita.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "Un ciclo Rankine ideale fornisce 1 100 kJ/kg di lavoro di turbina, usa 8 kJ/kg di lavoro di pompa e riceve 3 100 kJ/kg di calore. Qual è il suo rendimento termico, arrotondato al decimo di punto percentuale?",
+      "opts": [
+        "35.5%",
+        "35.2%",
+        "0.4%",
+        "64.8%"
+      ],
+      "ok": 1,
+      "why": "Sottrai il lavoro della pompa prima di dividere per il calore ricevuto: (1 100 − 8)/3 100 ≈ 0.3523.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "In un ciclo Rankine ideale con condizioni d’ingresso turbina invariate, quale compromesso sull’umidità può nascere riducendo la pressione del condensatore?",
+      "opts": [
+        "La turbina può produrre più lavoro ma lasciare vapore con una frazione liquida maggiore",
+        "Il lavoro della turbina cala e lo scarico si asciuga sempre",
+        "Il condensatore non trasferisce più calore",
+        "Il lavoro della turbina non cambia e la pompa non usa lavoro"
+      ],
+      "ok": 0,
+      "why": "L’espansione a pressione più bassa con la stessa entropia d’ingresso può aumentare il salto entalpico e portare l’uscita più dentro la regione bifase.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "Quale modifica tende ad alzare la temperatura media di apporto del calore in un Rankine semplice a pressione di caldaia fissata?",
+      "opts": [
+        "Abbassare la temperatura d’ingresso della turbina",
+        "Togliere la parte finale del surriscaldamento",
+        "Isolare il giunto dell’albero",
+        "Aumentare il surriscaldamento all’uscita della caldaia"
+      ],
+      "ok": 3,
+      "why": "Aumentare il surriscaldamento fornisce più calore ad alta temperatura.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "Dove avviene il risurriscaldamento in un ciclo Rankine con risurriscaldamento?",
+      "opts": [
+        "In una valvola di espansione subito prima della pompa",
+        "Tra l’ingresso della pompa e l’uscita del condensatore",
+        "Tra il condensatore e la sua sorgente d’acqua di raffreddamento",
+        "Tra le sezioni di alta e bassa pressione della turbina"
+      ],
+      "ok": 3,
+      "why": "Il vapore che esce dalla prima espansione torna a un riscaldatore, poi si espande di nuovo nella sezione successiva della turbina.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "Da dove prende l’energia il riscaldamento rigenerativo dell’acqua di alimento in una centrale a vapore?",
+      "opts": [
+        "Spilla dalla turbina una parte del vapore parzialmente espanso",
+        "Alza la pressione di scarico della turbina senza lavoro",
+        "Trasforma direttamente in vapore l’acqua di raffreddamento del condensatore principale",
+        "Trasferisce calore da una stanza più fredda alla caldaia calda"
+      ],
+      "ok": 0,
+      "why": "Il vapore spillato scalda l’acqua di alimento prima della caldaia e non completa il resto dell’espansione in turbina.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "All’uscita della turbina, l’entropia ottenuta dall’espansione isoentropica è 6.9 kJ/(kg·K). Le entropie del liquido e del vapore saturi a quella pressione sono 0.9 e 7.9 kJ/(kg·K). Qual è il titolo?",
+      "opts": [
+        "0.857",
+        "0.143",
+        "0.750",
+        "0.873"
+      ],
+      "ok": 0,
+      "why": "L’entropia è compresa tra gli estremi di saturazione, quindi titolo = (6.9 − 0.9)/(7.9 − 0.9) ≈ 0.857.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "A una pressione nota all’uscita della caldaia, una temperatura indipendente supera quella di saturazione. Quale tabella si applica?",
+      "opts": [
+        "La tabella della miscela satura con titolo fissato a 0.5",
+        "Solo la tabella del liquido saturo",
+        "La tabella del vapore surriscaldato",
+        "La tabella del vapore saturo alla pressione data"
+      ],
+      "ok": 2,
+      "why": "Il vapore a temperatura superiore a quella di saturazione a quella pressione è surriscaldato.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "Che cosa resta costante nella valvola di espansione ideale di un frigorifero, trascurando calore e variazioni di energia cinetica e potenziale?",
+      "opts": [
+        "Il titolo del vapore",
+        "L’entalpia specifica",
+        "L’entropia specifica",
+        "La pressione"
+      ],
+      "ok": 1,
+      "why": "La laminazione non ha lavoro d’albero, quindi il bilancio in regime stazionario dà entalpie uguali in ingresso e uscita.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "Quale componente di un frigorifero a compressione di vapore preleva calore dallo spazio raffreddato?",
+      "opts": [
+        "La valvola di espansione",
+        "Il compressore",
+        "L’evaporatore",
+        "Il condensatore"
+      ],
+      "ok": 2,
+      "why": "Il refrigerante evapora sul lato a bassa pressione e preleva calore dallo spazio raffreddato.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "Un ciclo frigorifero ha entalpie d’ingresso e uscita dell’evaporatore di 250 e 400 kJ/kg e d’uscita del compressore di 450 kJ/kg. Qual è il suo COP di refrigerazione?",
+      "opts": [
+        "0.33",
+        "1.0",
+        "3.0",
+        "4.0"
+      ],
+      "ok": 2,
+      "why": "L’evaporatore assorbe 150 kJ/kg e il compressore richiede 50 kJ/kg, quindi il COP è 150/50.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "Una pompa di calore usa 1.2 kW al compressore e preleva 2.4 kW di calore dall’esterno. Quale potenza termica fornisce all’interno?",
+      "opts": [
+        "4.8 kW",
+        "2.4 kW",
+        "3.6 kW",
+        "1.2 kW"
+      ],
+      "ok": 2,
+      "why": "Senza altri scambi in questo modello, il calore fornito è quello assorbito più il lavoro in ingresso.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "Per lo stesso ciclo stazionario, senza trasferimenti di energia trascurati, qual è il COP di riscaldamento quando quello di raffreddamento è 2.8?",
+      "opts": [
+        "0.36",
+        "3.8",
+        "1.8",
+        "2.8"
+      ],
+      "ok": 1,
+      "why": "Il calore ceduto è quello assorbito più il lavoro: il COP di riscaldamento è uno in più di quello di raffreddamento.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "Perché un COP di 3 per una pompa di calore è compatibile con la conservazione dell’energia?",
+      "opts": [
+        "Un COP maggiore di 1 significa che la pompa crea calore dal nulla",
+        "Il rendimento del compressore supera il 100%",
+        "L’ambiente esterno non fornisce energia",
+        "Il calore fornito all’interno include energia spostata dall’esterno oltre al lavoro in ingresso"
+      ],
+      "ok": 3,
+      "why": "Il numeratore include calore trasferito dall’esterno; non è solo energia convertita dal lavoro.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "Una pompa di calore mantiene la stessa fornitura di calore interna mentre il COP scende da 4 a 2. Come cambia l’energia elettrica richiesta nel modello semplice?",
+      "opts": [
+        "Raddoppia",
+        "Si dimezza",
+        "Quadruplica",
+        "Non cambia"
+      ],
+      "ok": 0,
+      "why": "Il lavoro in ingresso è il calore fornito diviso per il COP, quindi dimezzare il COP raddoppia il lavoro a parità di calore fornito.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "Oltre al comportamento di saturazione e alla sicurezza, quale criterio ambientale importante conta nella scelta di un refrigerante?",
+      "opts": [
+        "Se ha un colore vivace",
+        "Il potenziale di riscaldamento globale",
+        "Se congela l’acqua all’istante",
+        "Se richiede un armadio di stoccaggio più alto"
+      ],
+      "ok": 1,
+      "why": "Aiuta a confrontare l’impatto climatico di una perdita; pericolosità e compatibilità vanno verificate a parte.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cicli di potenza a vapore e cicli frigoriferi",
+      "q": "Che cosa distingue la cogenerazione dalla sola produzione di energia elettrica?",
+      "opts": [
+        "Un frigorifero raffredda due spazi con alimentazioni indipendenti",
+        "L’impianto produce elettricità e disperde tutto il calore ceduto",
+        "L’impianto ha due contatori elettrici ma nessun utente del calore",
+        "L’impianto fornisce calore utile e lavoro o elettricità dallo stesso apporto di energia"
+      ],
+      "ok": 3,
+      "why": "La cogenerazione fornisce calore utile, per esempio calore di processo, oltre alla potenza.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Che cosa entra nella pompa di un ciclo Rankine ideale semplice?",
+      "b": "Di solito liquido saturo alla pressione del condensatore."
+    },
+    {
+      "f": "Perché il condensatore del Rankine ideale semplice è modellato a pressione costante?",
+      "b": "Si trascurano le perdite di pressione mentre il vapore cede calore e condensa."
+    },
+    {
+      "f": "Quali sono le due proprietà indipendenti date di solito all’ingresso di una turbina Rankine a vapore surriscaldato?",
+      "b": "Pressione e temperatura, sufficienti per leggere entalpia ed entropia d’ingresso da una tabella del vapore."
+    },
+    {
+      "f": "Uscita isoentropica della turbina sotto la campana",
+      "b": "A pressione d’uscita nota, ricava il titolo dall’entropia prima di interpolare l’entalpia tra gli estremi saturi."
+    },
+    {
+      "f": "Leggere l’entalpia del vapore surriscaldato",
+      "b": "Usa la tabella del vapore surriscaldato alla pressione e temperatura date, invece di interpolare con il titolo tra liquido e vapore saturi."
+    },
+    {
+      "f": "Che cosa può verificare un progettista per decidere se una pressione di condensatore più bassa è praticabile?",
+      "b": "La temperatura di raffreddamento disponibile, le condizioni del condensatore e l’umidità ammissibile allo scarico della turbina."
+    },
+    {
+      "f": "Perché il risurriscaldamento lascia spesso uno scarico di turbina più secco?",
+      "b": "Riscaldare tra le espansioni alza l’entropia all’ingresso della turbina di bassa pressione, e questo spesso aumenta il titolo d’uscita a pari pressione di scarico."
+    },
+    {
+      "f": "Che cosa fa un riscaldatore a miscela dell’acqua di alimento con il vapore spillato e l’acqua in pressione?",
+      "b": "Li mescola direttamente a una pressione comune."
+    },
+    {
+      "f": "Perché sottrarre il lavoro della pompa nel calcolare il lavoro d’albero netto di un impianto?",
+      "b": "Una parte del lavoro della turbina serve a far ricircolare il liquido ad alta pressione."
+    },
+    {
+      "f": "Perché il calore utile della cogenerazione può essere prezioso anche se la produzione elettrica non aumenta?",
+      "b": "Può sostituire il combustibile o l’elettricità che altrimenti servirebbero per fornire lo stesso calore."
+    },
+    {
+      "f": "Quale condizione fisica deve soddisfare in genere il refrigerante che evapora per assorbire calore da un ambiente chiuso?",
+      "b": "Deve essere più freddo dell’ambiente o del fluido da raffreddare."
+    },
+    {
+      "f": "Quale condizione deve soddisfare in genere il refrigerante che condensa per riscaldare un edificio?",
+      "b": "Deve essere più caldo del mezzo interno che riceve calore."
+    },
+    {
+      "f": "In quale stato esce spesso il fluido dalla valvola di laminazione in un modello ideale a compressione di vapore?",
+      "b": "Una miscela liquido–vapore a bassa pressione."
+    },
+    {
+      "f": "Quale idealizzazione si usa di solito all’ingresso del compressore nel ciclo semplice a compressione di vapore?",
+      "b": "Vapore saturo alla pressione dell’evaporatore."
+    },
+    {
+      "f": "Perché evitare di mandare una quantità apprezzabile di refrigerante liquido in un compressore per vapore?",
+      "b": "Il liquido è quasi incomprimibile e può danneggiare un compressore per vapore."
+    },
+    {
+      "f": "Che effetto ha in genere un salto di temperatura maggiore sul COP di una pompa di calore?",
+      "b": "Operare con una differenza di temperatura maggiore tra sorgente e pozzo in genere riduce il COP."
+    },
+    {
+      "f": "Come determinano il carico frigorifero e l’effetto frigorifero la portata di refrigerante?",
+      "b": "Dividi la potenza frigorifera per il calore assorbito per chilogrammo nell’evaporatore."
+    },
+    {
+      "f": "Perché il COP è adimensionale?",
+      "b": "Divide un’energia per un’altra, o un flusso di calore per una potenza, in unità coerenti."
+    },
+    {
+      "f": "Perché lo scambio di calore desiderato è diverso per un frigorifero e una pompa di calore?",
+      "b": "Per un frigorifero conta il calore sottratto a uno spazio freddo; per una pompa di calore quello fornito a uno spazio più caldo."
+    },
+    {
+      "f": "Un refrigerante con minore potenziale di riscaldamento globale è più sicuro in ogni apparecchio?",
+      "b": "No. Tossicità, infiammabilità, pressioni di esercizio e compatibilità richiedono valutazioni a parte."
+    }
+  ]
+}

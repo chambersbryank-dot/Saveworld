@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "Un gaz passe du même état d’équilibre initial au même état final par deux chemins différents. Qu’est-ce qui est forcément identique ?",
+      "opts": [
+        "La chaleur échangée",
+        "L’entropie produite dans le gaz",
+        "La variation d’entropie du gaz",
+        "Le travail échangé"
+      ],
+      "ok": 2,
+      "why": "L’entropie est une fonction d’état. La chaleur, le travail et la production d’entropie peuvent dépendre du chemin et du tracé de la frontière.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "Un système fermé reçoit 60 kJ de chaleur à travers une frontière à 400 K constants. Son entropie augmente de 0.200 kJ/K. Quelle entropie est produite à l’intérieur de la frontière choisie ?",
+      "opts": [
+        "0.200 kJ/K",
+        "0.150 kJ/K",
+        "0.350 kJ/K",
+        "0.050 kJ/K"
+      ],
+      "ok": 3,
+      "why": "La chaleur apporte 60/400 = 0.150 kJ/K d’entropie. La production est la variation mesurée moins ce transfert : 0.200 − 0.150 = 0.050 kJ/K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "On affirme qu’une transformation adiabatique d’un corps fermé diminue son entropie de 0.030 kJ/K. Que faut-il en conclure ?",
+      "opts": [
+        "La transformation est réversible, car elle est adiabatique.",
+        "La transformation est impossible telle que décrite.",
+        "Le résultat est possible si du travail sort.",
+        "L’entropie produite est forcément de +0.030 kJ/K."
+      ],
+      "ok": 1,
+      "why": "Aucune entropie ne traverse une frontière fermée et adiabatique. L’affirmation exigerait une production d’entropie négative, qu’un transfert de travail ne peut pas fournir.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "Deux réservoirs à 400 K et 300 K échangent directement 200 kJ, du chaud vers le froid ; ensemble, ils sont isolés de tout le reste. Quelle est la production totale d’entropie ?",
+      "opts": [
+        "−0.167 kJ/K",
+        "0.167 kJ/K",
+        "0.500 kJ/K",
+        "1.167 kJ/K"
+      ],
+      "ok": 1,
+      "why": "Le réservoir chaud perd 200/400 = 0.500 kJ/K et le froid gagne 200/300 = 0.667 kJ/K. Leur total isolé augmente de 0.167 kJ/K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "Un ensemble fermé bien isolé contient un bloc chaud et un bloc froid en contact. Que peut devenir l’entropie du bloc chaud pendant que les blocs s’équilibrent ?",
+      "opts": [
+        "Elle reste forcément constante, même s’il perd de la chaleur.",
+        "Elle ne peut pas diminuer, car l’ensemble est isolé.",
+        "Elle peut diminuer tandis que celle de l’ensemble augmente.",
+        "Elle augmente forcément d’exactement ce que perd le bloc froid."
+      ],
+      "ok": 2,
+      "why": "L’isolement concerne la frontière extérieure, pas chaque bloc. Le bloc chaud peut céder de l’entropie au bloc froid pendant que le total augmente.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "Un solide de 2.00 kg se réchauffe de 300 K à 360 K avec une chaleur massique à peu près constante de 1.20 kJ/(kg·K). Quelle est sa variation d’entropie ?",
+      "opts": [
+        "0.438 kJ/K",
+        "144 kJ/K",
+        "−0.438 kJ/K",
+        "0.219 kJ/K"
+      ],
+      "ok": 0,
+      "why": "Dans ce modèle simple à chaleur massique constante, ΔS = mc ln(T₂/T₁) = 2.00(1.20) ln(360/300) ≈ 0.438 kJ/K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "Un gaz parfait subit une compression isotherme qui double sa pression absolue, avec R = 0.287 kJ/(kg·K). Quelle est sa variation d’entropie massique ?",
+      "opts": [
+        "0 kJ/(kg·K)",
+        "−0.199 kJ/(kg·K)",
+        "−0.574 kJ/(kg·K)",
+        "+0.199 kJ/(kg·K)"
+      ],
+      "ok": 1,
+      "why": "Le terme de température s’annule ; il reste −R ln(p₂/p₁) = −0.287 ln 2 ≈ −0.199 kJ/(kg·K).",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "Un gaz parfait avec cₚ = 1.00 kJ/(kg·K) constant est chauffé à pression constante de 300 K à 450 K. De combien augmente son entropie massique ?",
+      "opts": [
+        "0.405 kJ/(kg·K)",
+        "0.667 kJ/(kg·K)",
+        "0.150 kJ/(kg·K)",
+        "−0.405 kJ/(kg·K)"
+      ],
+      "ok": 0,
+      "why": "Le terme de pression est nul. L’intégration de cₚ dT/T donne 1.00 ln(1.50) = 0.405 kJ/(kg·K).",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "À quoi se réduit la relation des gaz parfaits T ds = dh − v dp le long d’un chemin à pression constante ?",
+      "opts": [
+        "T ds = −dh",
+        "T ds = v dp",
+        "ds = 0 pour toute variation de température",
+        "T ds = dh"
+      ],
+      "ok": 3,
+      "why": "Comme dp = 0, le terme de pression disparaît. L’entropie peut encore varier avec l’enthalpie.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "Pour un gaz parfait à chaleurs massiques constantes avec k = 1.25, un modèle adiabatique réversible part de 300 K et multiplie la pression absolue par 32. Quelle est la température finale ?",
+      "opts": [
+        "9 600 K",
+        "600 K",
+        "300 K",
+        "1 500 K"
+      ],
+      "ok": 1,
+      "why": "L’exposant est (k − 1)/k = 0.20, et 32 à la puissance 0.20 vaut 2. Le modèle isentropique donne 600 K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "Quelle transformation d’un système fermé suffit à garantir une entropie constante ?",
+      "opts": [
+        "N’importe quelle transformation à température constante.",
+        "N’importe quelle transformation adiabatique.",
+        "Une transformation adiabatique intérieurement réversible.",
+        "N’importe quelle transformation à pression constante."
+      ],
+      "ok": 2,
+      "why": "Adiabatique signifie sans transfert d’entropie par la chaleur ; intérieurement réversible signifie sans production d’entropie. Ensemble, ces deux conditions garantissent une variation nulle.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "Sur un diagramme T–s, un chemin intérieurement réversible reste à 300 K constants pendant que s augmente de 0.200 kJ/(kg·K). Quelle chaleur par kilogramme entre ?",
+      "opts": [
+        "0 kJ/kg",
+        "0.667 kJ/kg",
+        "60.0 kJ/kg",
+        "1 500 kJ/kg"
+      ],
+      "ok": 2,
+      "why": "Pour ce chemin intérieurement réversible, q = ∫T ds. L’aire rectangulaire sur T–s est 300(0.200) = 60.0 kJ/kg.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "L’enthalpie d’entrée d’une turbine adiabatique est de 700 kJ/kg. Celle de sortie est de 500 kJ/kg en réalité, et de 450 kJ/kg pour une détente isentropique jusqu’à la même pression. Négligez les changements de vitesse et de hauteur. Quel est son rendement isentropique ?",
+      "opts": [
+        "20.0%",
+        "71.4%",
+        "125.0%",
+        "80.0%"
+      ],
+      "ok": 3,
+      "why": "Le travail réel par kilogramme est 700 − 500 = 200 kJ/kg et la référence isentropique est 700 − 450 = 250. Leur rapport est 0.800.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "Un compresseur adiabatique part de 280 kJ/kg. Pour la même pression de refoulement, son enthalpie de sortie isentropique serait de 330 kJ/kg et la réelle est de 345 kJ/kg. Négligez les changements de vitesse et de hauteur. Quel est son rendement isentropique ?",
+      "opts": [
+        "76.9%",
+        "23.1%",
+        "95.7%",
+        "130.0%"
+      ],
+      "ok": 0,
+      "why": "Le travail de référence minimal est 330 − 280 = 50 kJ/kg ; le travail réel reçu est 345 − 280 = 65 kJ/kg. Le rendement est 50/65 ≈ 0.769.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "Une tuyère de démonstration adiabatique a une vitesse d’entrée négligeable. Pour une pression de sortie fixée, sa vitesse de sortie isentropique idéale est de 200 m/s et la réelle de 180 m/s. Quel est son rendement isentropique ?",
+      "opts": [
+        "81%",
+        "90%",
+        "111%",
+        "19%"
+      ],
+      "ok": 0,
+      "why": "Avec une vitesse d’entrée négligeable, on compare les énergies cinétiques de sortie. Le rapport est (180/200)² = 0.81, et non le rapport des vitesses.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "Un gaz se détend librement dans le vide, dans un système rigide isolé. Il reste parfait et finit à sa température initiale. Que devient son entropie ?",
+      "opts": [
+        "Elle diminue, car la pression baisse.",
+        "Elle reste fixe, car la température ne change pas.",
+        "Elle augmente, car un plus grand volume est accessible, même sans apport de chaleur.",
+        "Elle n’augmente que si le milieu extérieur lui transfère de la chaleur."
+      ],
+      "ok": 2,
+      "why": "Pour cette masse fixe, l’entropie augmente de R ln(v₂/v₁) par unité de masse, avec un rapport de volumes supérieur à un. Cette hausse est produite à l’intérieur, pas transférée.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "Quel signe le second principe autorise-t-il pour la production d’entropie dans un système ?",
+      "opts": [
+        "Toujours strictement positif, même à la limite réversible.",
+        "Toujours nul en régime permanent.",
+        "Positif ou négatif, selon que de la chaleur entre ou non.",
+        "Positif ou nul ; nul pour une transformation intérieurement réversible."
+      ],
+      "ok": 3,
+      "why": "L’entropie peut entrer ou sortir, mais aucun processus physique ne la détruit. La production n’est nulle qu’en l’absence d’irréversibilité interne dans la frontière modélisée.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "Pour un cycle, que dit l’inégalité de Clausius de l’intégrale de la chaleur reçue divisée par la température absolue locale de la frontière ?",
+      "opts": [
+        "L’intégrale sur le cycle est toujours positive.",
+        "L’intégrale sur le cycle est au plus nulle.",
+        "L’intégrale est exactement nulle pour tout cycle.",
+        "L’intégrale sur le cycle est toujours égale au travail maximal fourni."
+      ],
+      "ok": 1,
+      "why": "La variation d’entropie sur un cycle est nulle. En retranchant une production d’entropie positive ou nulle, l’intégrale cyclique de la chaleur ne peut dépasser zéro.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "Un appareil adiabatique en régime permanent fait passer 0.50 kg/s d’une entrée à une sortie. L’entropie massique de sortie dépasse celle d’entrée de 0.120 kJ/(kg·K). Quel est le taux de production d’entropie ?",
+      "opts": [
+        "0.240 kW/K",
+        "0.120 kW/K",
+        "0 kW/K",
+        "0.060 kW/K"
+      ],
+      "ok": 3,
+      "why": "Il n’y a ni accumulation interne ni flux d’entropie par la chaleur ; la production est donc la hausse du flux d’entropie de l’écoulement : 0.50(0.120) = 0.060 kW/K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropie et rendement isentropique",
+      "q": "Un compresseur isolé fonctionne en régime permanent. Par rapport à une sortie adiabatique réversible à la même pression et depuis le même état d’entrée, qu’est-ce qui caractérise sa sortie réelle s’il y a frottement interne ?",
+      "opts": [
+        "Son entropie massique est plus élevée.",
+        "Son entropie massique est nulle, car il est en régime permanent.",
+        "Son entropie massique est plus faible.",
+        "Son entropie massique est la même, car il est isolé."
+      ],
+      "ok": 0,
+      "why": "Sans transfert d’entropie par la chaleur ni accumulation, la production interne élève l’entropie de sortie au-dessus de celle d’entrée. La sortie isentropique de référence a l’entropie d’entrée.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Ce qui fixe une variation d’entropie",
+      "b": "Les deux états d’équilibre du système fixent sa variation d’entropie ; le mécanisme ou le chemin réel n’a pas besoin d’être réversible."
+    },
+    {
+      "f": "Entropie massique et entropie totale",
+      "b": "L’entropie massique se rapporte à un kilogramme. Multipliez par la masse fixe pour passer d’une variation massique à un total en kJ/K."
+    },
+    {
+      "f": "Transfert d’entropie à une frontière où passe de la chaleur",
+      "b": "Divisez l’élément de chaleur signé par la température absolue locale de la frontière ; n’utilisez pas d’office la température moyenne du système."
+    },
+    {
+      "f": "Entropie transportée par un écoulement",
+      "b": "Un écoulement apporte son débit massique multiplié par l’entropie massique à la section d’entrée ou de sortie."
+    },
+    {
+      "f": "Production d’entropie",
+      "b": "Elle rend compte des processus irréversibles à l’intérieur de la frontière choisie et ne peut être négative."
+    },
+    {
+      "f": "Accumulation d’entropie en régime permanent",
+      "b": "L’entropie stockée dans le volume de contrôle est constante, même si de l’entropie traverse sans cesse sa frontière ou est produite à l’intérieur."
+    },
+    {
+      "f": "Adiabatique ne veut pas dire d’office isentropique",
+      "b": "L’isolation arrête le transfert d’entropie par la chaleur, mais le frottement ou le mélange peuvent produire de l’entropie à l’intérieur."
+    },
+    {
+      "f": "L’entropie d’un système isolé",
+      "b": "Sans échange de masse ni de chaleur, elle ne peut pas diminuer. Elle peut rester constante à la limite réversible."
+    },
+    {
+      "f": "Entropie d’un sous-système refroidi",
+      "b": "Le sous-système peut perdre de l’entropie par la chaleur, alors que la variation d’entropie du système et du milieu extérieur réunis reste positive ou nulle."
+    },
+    {
+      "f": "Variation d’entropie d’un solide ou d’un liquide à c constante",
+      "b": "Utilisez c ln(T₂/T₁) par kilogramme quand l’approximation de chaleur massique constante convient et que la phase ne change pas."
+    },
+    {
+      "f": "Contribution de la pression à la variation d’entropie d’un gaz parfait",
+      "b": "Dans la forme température–pression avec cₚ constant, le terme de pression est −R ln(p₂/p₁)."
+    },
+    {
+      "f": "Usage des relations T ds",
+      "b": "Elles relient des variations de propriétés à l’équilibre, même si le chemin réel est irréversible ; elles n’affirment pas que la chaleur réelle vaut T ds."
+    },
+    {
+      "f": "Pourquoi seule l’aire T–s d’un chemin intérieurement réversible donne la chaleur",
+      "b": "En chaque point d’un tel chemin, δq = T ds. Un processus irréversible crée aussi de l’entropie et, en général, cette égalité ne tient pas."
+    },
+    {
+      "f": "Allure d’un chemin isentropique sur un diagramme T–s",
+      "b": "L’entropie est en abscisse ; un chemin à entropie constante est donc vertical."
+    },
+    {
+      "f": "Sortie de référence pour le rendement isentropique d’un appareil",
+      "b": "Prenez le même état d’entrée et la même pression de sortie, mais imposez une entropie massique constante le long de la transformation idéale de référence."
+    },
+    {
+      "f": "Travail réel et de référence d’une turbine adiabatique",
+      "b": "Toutes choses égales par ailleurs, l’irréversibilité abaisse le travail sous la référence de la détente isentropique."
+    },
+    {
+      "f": "Travail réel et de référence d’un compresseur adiabatique",
+      "b": "Le travail réel reçu dépasse le travail isentropique de référence pour la même élévation de pression et le même état d’entrée."
+    },
+    {
+      "f": "Grandeur utile dans le rendement d’une tuyère",
+      "b": "Comparez les hausses réelle et idéale d’énergie cinétique massique, et non les vitesses de sortie elles-mêmes."
+    },
+    {
+      "f": "Ce que montre la détente libre",
+      "b": "Un gaz parfait isolé peut gagner de l’entropie en se répandant dans le vide, sans variation d’énergie interne ni apport de chaleur."
+    },
+    {
+      "f": "Vérifier le signe de l’intégrale sur un cycle",
+      "b": "L’intégrale de Clausius de δQ/T sur un cycle est négative ou nulle ; l’égalité exige qu’aucune entropie ne soit produite dans la frontière choisie."
+    }
+  ]
+}

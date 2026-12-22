@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "Con Q positivo verso il sistema e W positivo verso l’esterno, quali segni hanno il calore perso dalla parete di un serbatoio e il lavoro compiuto da un motore sul contenuto?",
+      "opts": [
+        "Q < 0 e W < 0",
+        "Q > 0 e W > 0",
+        "Q > 0 e W < 0",
+        "Q < 0 e W > 0"
+      ],
+      "ok": 0,
+      "why": "Il calore esce dal sistema scelto e il lavoro d’albero vi entra, quindi con questa convenzione entrambi i trasferimenti sono negativi.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "Un gas si espande in modo quasi statico da 0.10 a 0.25 m³ a 160 kPa. Qual è il suo lavoro di contorno, positivo se compiuto dal gas?",
+      "opts": [
+        "+40 kJ",
+        "−24 kJ",
+        "+24 kJ",
+        "+240 kJ"
+      ],
+      "ok": 2,
+      "why": "Moltiplica la pressione per l’aumento di volume: 160(0.25 − 0.10) = 24 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "Un gas è compresso in modo quasi statico a 180 kPa da 0.35 a 0.15 m³. Qual è il suo lavoro di contorno, positivo se compiuto dal gas?",
+      "opts": [
+        "+27 kJ",
+        "−36 kJ",
+        "−63 kJ",
+        "+36 kJ"
+      ],
+      "ok": 1,
+      "why": "La variazione di volume è −0.20 m³, quindi il lavoro è 180(−0.20) = −36 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "Quale affermazione vale per un recipiente rigido e sigillato con un riscaldatore elettrico acceso all’interno?",
+      "opts": [
+        "Il lavoro elettrico deve essere zero perché nessun pistone si muove",
+        "Il lavoro di contorno è zero, ma il lavoro elettrico può attraversare il contorno del sistema",
+        "Il lavoro di contorno è la pressione moltiplicata per il volume fisso",
+        "Nessun trasferimento di energia è possibile"
+      ],
+      "ok": 1,
+      "why": "La rigidità impone dV = 0; l’energia elettrica può comunque entrare come lavoro attraverso i fili.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "Due espansioni quasi statiche hanno gli stessi stati iniziale e finale. A ogni volume intermedio il percorso A ha pressione maggiore del percorso B. Quale ha il lavoro di contorno maggiore?",
+      "opts": [
+        "Il percorso B",
+        "Il percorso A",
+        "Devono essere uguali",
+        "La forma non può influire sul lavoro"
+      ],
+      "ok": 1,
+      "why": "Il lavoro di ciascuna espansione è l’area sotto la curva pressione–volume; la curva più alta dà un lavoro positivo maggiore.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "Un percorso quasi statico è verticale su un diagramma con la pressione in ordinata e il volume in ascissa. Qual è il lavoro di contorno lungo quel tratto?",
+      "opts": [
+        "Uguale alla variazione di pressione",
+        "Uguale alla variazione di pressione per il volume fisso",
+        "Uguale al pV finale",
+        "Zero"
+      ],
+      "ok": 3,
+      "why": "Un tratto verticale non cambia il volume, quindi il suo integrale di p dV è zero.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "Un gas si espande di 0.20 m³ mentre la pressione scende linearmente da 220 a 140 kPa. Trova il lavoro di contorno.",
+      "opts": [
+        "44 kJ",
+        "72 kJ",
+        "36 kJ",
+        "28 kJ"
+      ],
+      "ok": 2,
+      "why": "Usa l’area del trapezio: pressione media 180 kPa per 0.20 m³.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "In un’espansione isoterma quasi statica di un gas ideale, mRT = 90 kJ e il volume finale è il triplo di quello iniziale. Qual è il lavoro di contorno, arrotondato al kJ?",
+      "opts": [
+        "+180 kJ",
+        "+270 kJ",
+        "−99 kJ",
+        "+99 kJ"
+      ],
+      "ok": 3,
+      "why": "W = mRT ln(V₂/V₁) = 90 ln 3 ≈ 98.9 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "Una trasformazione isoterma quasi statica di un gas ideale ha V₂ = V₁/2. Come si confronta il suo lavoro con quello dello stesso percorso invertito?",
+      "opts": [
+        "Stesso modulo, segno opposto",
+        "Stesso modulo e stesso segno",
+        "Entrambi i lavori sono nulli",
+        "La compressione ha modulo doppio"
+      ],
+      "ok": 0,
+      "why": "Invertire il verso cambia il segno dell’integrale; ln(1/2) = −ln 2.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "In un’espansione politropica quasi statica con n = 2, p₁ = 200 kPa, V₁ = 0.10 m³ e V₂ = 0.20 m³, quanto vale p₂?",
+      "opts": [
+        "100 kPa",
+        "200 kPa",
+        "50 kPa",
+        "800 kPa"
+      ],
+      "ok": 2,
+      "why": "Usa p₂ = p₁(V₁/V₂)² = 200(0.5)² = 50 kPa.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "Quale espressione vale per il lavoro di contorno quasi statico quando pV¹ è costante?",
+      "opts": [
+        "Zero, perché pV è costante",
+        "(p₂V₂ − p₁V₁)/(1 − 1)",
+        "p₁(V₂ − V₁) per qualsiasi coppia di estremi",
+        "p₁V₁ ln(V₂/V₁)"
+      ],
+      "ok": 3,
+      "why": "Con esponente uno, p è proporzionale a 1/V, quindi l’integrazione dà un logaritmo.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "Un albero ruota a 600 rpm applicando una coppia di 12 N·m nel verso di rotazione. Quanta potenza trasmette all’incirca?",
+      "opts": [
+        "120 W",
+        "7200 W",
+        "75.4 W",
+        "754 W"
+      ],
+      "ok": 3,
+      "why": "600 rpm = 10 giri/s, cioè 20π rad/s; moltiplica per 12 N·m.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "Il motore di una ventola a 24 V assorbe 2.5 A per 4 minuti. Quanta energia elettrica entra nel motore?",
+      "opts": [
+        "0.24 kJ",
+        "14.4 kJ",
+        "144 kJ",
+        "60 kJ"
+      ],
+      "ok": 1,
+      "why": "La potenza è VI = 60 W; moltiplica per 240 secondi per ottenere 14 400 J.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "Una ruota a pale isolata trasferisce lavoro a un fluido e ne alza la temperatura. Il trasferimento di energia attraverso l’albero è classificato come calore?",
+      "opts": [
+        "Sì, perché il fluido si scalda",
+        "No, l’albero trasferisce lavoro meccanico",
+        "Sì, perché il fluido immagazzina calore",
+        "No, perché nessuna energia ha attraversato il contorno"
+      ],
+      "ok": 1,
+      "why": "È la causa del trasferimento al contorno a distinguere il calore dal lavoro; coppia e rotazione dell’albero trasmettono lavoro.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "Una parete piana ha k = 0.06 W/(m·K), area 5 m², spessore 0.15 m e una differenza stazionaria di 15 K tra le superfici. Qual è il modulo del flusso di calore per conduzione?",
+      "opts": [
+        "30 W",
+        "3 W",
+        "45 W",
+        "4.5 W"
+      ],
+      "ok": 0,
+      "why": "Usa kAΔT/L = 0.06(5)(15)/0.15 = 30 W.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "Nello stesso modello di conduzione stazionaria in parete piana, spessore e area raddoppiano mentre k e la differenza di temperatura restano fissi. Che cosa accade al flusso?",
+      "opts": [
+        "Resta lo stesso",
+        "Quadruplica",
+        "Raddoppia",
+        "Si dimezza"
+      ],
+      "ok": 0,
+      "why": "Area e spessore compaiono come rapporto, quindi le due variazioni si compensano.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "Una piastra a 48 °C è raffreddata da aria a 28 °C. Con h = 15 W/(m²·K) e A = 0.40 m², qual è il modulo del flusso convettivo?",
+      "opts": [
+        "600 W",
+        "12 W",
+        "120 W",
+        "300 W"
+      ],
+      "ok": 2,
+      "why": "Usa hAΔT = 15(0.40)(20) = 120 W.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "Il vento aumenta il coefficiente di convezione di una superficie, con temperature della superficie e dell’aria e area esposta fissate. Che cosa accade al modulo del flusso convettivo?",
+      "opts": [
+        "Diminuisce",
+        "Deve diventare zero",
+        "Non cambia",
+        "Aumenta"
+      ],
+      "ok": 3,
+      "why": "Il modulo hA per la differenza assoluta di temperatura cresce con h nelle condizioni date.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "Quali temperature si usano in un calcolo di scambio radiativo netto proporzionale a T(superficie)⁴ − T(ambiente)⁴?",
+      "opts": [
+        "Entrambe in gradi Celsius",
+        "Solo la loro differenza di temperatura, elevata alla quarta potenza",
+        "Entrambe in kelvin",
+        "La superficie in kelvin e l’ambiente in gradi Celsius"
+      ],
+      "ok": 2,
+      "why": "Ogni quarta potenza richiede una temperatura assoluta; la differenza di quarte potenze non è la quarta potenza della differenza.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimento di energia come lavoro e calore",
+      "q": "Quale meccanismo di trasmissione del calore può portare l’energia della luce solare a un collettore attraverso il vuoto?",
+      "opts": [
+        "Irraggiamento",
+        "Convezione",
+        "Conduzione attraverso l’aria",
+        "Miscelazione di fluidi"
+      ],
+      "ok": 0,
+      "why": "La radiazione elettromagnetica non ha bisogno di materia per trasportare energia.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Calore",
+      "b": "Energia trasferita attraverso il contorno di un sistema solo a causa di una differenza di temperatura."
+    },
+    {
+      "f": "Lavoro",
+      "b": "Trasferimento di energia attraverso un contorno con meccanismi come lo spostamento meccanico, la rotazione di un albero o la corrente elettrica, e non solo per una differenza di temperatura."
+    },
+    {
+      "f": "Convenzione dei segni per calore e lavoro",
+      "b": "In questo corso il calore che entra nel sistema è positivo; il lavoro che esce dal sistema è positivo."
+    },
+    {
+      "f": "Funzione di percorso",
+      "b": "Grandezza di trasferimento il cui valore dipende da come avviene la trasformazione, non solo dagli stati estremi."
+    },
+    {
+      "f": "Lavoro di contorno",
+      "b": "Lavoro meccanico legato al moto del contorno del sistema; per un moto quasi statico del pistone è l’integrale di p dV."
+    },
+    {
+      "f": "Area sul diagramma p–V",
+      "b": "L’area sotto un percorso pressione–volume dà il modulo del lavoro per un tratto quasi statico monotono; il verso determina il segno."
+    },
+    {
+      "f": "Trasformazione isocora",
+      "b": "Trasformazione a volume costante; un recipiente rigido non può scambiare lavoro di contorno mobile."
+    },
+    {
+      "f": "Trasformazione isobara",
+      "b": "Trasformazione a pressione costante, che dà pΔV per il lavoro di contorno quasi statico."
+    },
+    {
+      "f": "Lavoro isotermo di un gas ideale",
+      "b": "Per un percorso quasi statico a temperatura fissata, W = mRT ln(V₂/V₁)."
+    },
+    {
+      "f": "Esponente politropico",
+      "b": "Potenza n nel percorso assegnato pVⁿ = costante; n = 1 richiede l’espressione logaritmica del lavoro."
+    },
+    {
+      "f": "Potenza all’albero",
+      "b": "Coppia per velocità angolare quando la coppia agisce lungo l’asse di rotazione."
+    },
+    {
+      "f": "Lavoro elettrico a tensione e corrente costanti",
+      "b": "Il modulo dell’energia trasferita è tensione × corrente × tempo trascorso."
+    },
+    {
+      "f": "Conduzione",
+      "b": "Trasmissione di calore attraverso un mezzo senza che il moto d’insieme sia il meccanismo di trasporto."
+    },
+    {
+      "f": "Convezione",
+      "b": "Trasmissione di calore tra una superficie e un fluido, per diffusione vicino alla superficie e moto d’insieme del fluido."
+    },
+    {
+      "f": "Irraggiamento",
+      "b": "Trasmissione di calore mediante onde elettromagnetiche."
+    },
+    {
+      "f": "Conducibilità termica",
+      "b": "Coefficiente k del materiale, in W/(m·K), che regola la conduzione di calore."
+    },
+    {
+      "f": "Coefficiente di convezione",
+      "b": "Coefficiente effettivo h, in W/(m²·K), che lega il flusso convettivo all’area e alla differenza di temperatura tra superficie e fluido."
+    },
+    {
+      "f": "Emissività",
+      "b": "Rapporto adimensionale tra la radiazione emessa da una superficie e quella di un corpo nero alla stessa temperatura."
+    },
+    {
+      "f": "Resistenza termica di una parete piana",
+      "b": "L/(kA) per conduzione stazionaria monodimensionale con conducibilità termica costante."
+    },
+    {
+      "f": "Differenza di temperatura motrice",
+      "b": "Differenza di temperatura attraverso il materiale per la conduzione in una lastra, o tra superficie e massa del fluido per la convezione."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "Una cámara de mezcla en régimen estacionario recibe flujos de 0.35 y 0.65 kg/s. No tiene fugas y solo hay una salida. ¿Cuál es el flujo de salida?",
+      "opts": [
+        "0.35 kg/s",
+        "0.65 kg/s",
+        "1.00 kg/s",
+        "0.30 kg/s"
+      ],
+      "ok": 2,
+      "why": "En régimen estacionario, el flujo másico de salida es la suma de los flujos másicos de entrada.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "La entrada de una tubería tiene área 0.010 m², velocidad normal media 2.0 m/s y densidad uniforme 1 000 kg/m³. ¿Qué masa entra por segundo?",
+      "opts": [
+        "0.020 kg/s",
+        "200 kg/s",
+        "20 kg/s",
+        "2 kg/s"
+      ],
+      "ok": 2,
+      "why": "El flujo másico es ρAV = 1 000 × 0.010 × 2.0 = 20 kg/s.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "Las lecturas de flujo y potencia de un dispositivo son constantes en el tiempo, pero el fluido entra más caliente de lo que sale. ¿Es compatible con un flujo estacionario?",
+      "opts": [
+        "Sí; las condiciones pueden diferir entre lugares sin cambiar en el tiempo.",
+        "No; el enfriamiento significa que siempre se acumula masa.",
+        "No; todas las propiedades del fluido deben ser uniformes en un dispositivo estacionario.",
+        "Solo si el dispositivo no intercambia calor ni trabajo."
+      ],
+      "ok": 0,
+      "why": "Flujo estacionario significa que no depende del tiempo en un punto fijo, no que las condiciones sean uniformes en todo el dispositivo.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "Una corriente cruza una superficie de control. ¿Qué propiedad combina su energía interna y su trabajo de flujo, por unidad de masa?",
+      "opts": [
+        "La energía cinética específica",
+        "El calor específico a presión constante",
+        "El volumen específico",
+        "La entalpía específica"
+      ],
+      "ok": 3,
+      "why": "La combinación es h = u + pv, donde pv representa el trabajo de flujo en la abertura.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "En el balance de flujo estacionario, ¿qué unidad corresponde a una tasa de transferencia de calor?",
+      "opts": [
+        "kg/s",
+        "kJ",
+        "kW",
+        "kJ/kg"
+      ],
+      "ok": 2,
+      "why": "La tasa de transferencia de calor es energía por tiempo; 1 kW = 1 kJ/s.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "¿Qué falla si sumas aparte el trabajo de flujo a un balance de energía que ya usa las entalpías de las corrientes?",
+      "opts": [
+        "Eliminas del balance la contribución de la presión.",
+        "Cuentas dos veces el trabajo de flujo.",
+        "Nada; el trabajo de eje y el de flujo son la misma transferencia.",
+        "Omites la energía interna de la corriente."
+      ],
+      "ok": 1,
+      "why": "La entalpía ya incluye pv. El trabajo de eje, a diferencia del de flujo, se cuenta aparte.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "Una tobera de ventilación adiabática entrega aire más rápido con cambio de altura despreciable y sin trabajo de eje. ¿Qué ocurre con la entalpía estática del aire?",
+      "opts": [
+        "Aumenta al aumentar la energía cinética.",
+        "Permanece constante porque no hay transferencia de calor.",
+        "No puede cambiar si no hay trabajo de eje.",
+        "Disminuye al aumentar la energía cinética."
+      ],
+      "ok": 3,
+      "why": "Al conservarse h + V²/2, un aumento de la energía cinética exige una disminución de la entalpía estática.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "Entra aire a 20 m/s en una tobera adiabática estacionaria. Sin trabajo de eje ni cambio de altura, una caída de entalpía estática de 4.8 kJ/kg eleva la velocidad ¿a qué valor?",
+      "opts": [
+        "100 m/s",
+        "98 m/s",
+        "69 m/s",
+        "220 m/s"
+      ],
+      "ok": 0,
+      "why": "Usa V₂² = 20² + 2 × 4 800 = 10 000 m²/s², así que V₂ = 100 m/s.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "El aire se frena en un difusor adiabático. El trabajo de eje y los cambios de altura son despreciables. ¿Qué cambio se deduce de la primera ley?",
+      "opts": [
+        "La entalpía estática debe disminuir.",
+        "La entalpía estática aumenta.",
+        "La entalpía estática permanece constante porque no hay transferencia de calor.",
+        "El flujo másico de salida cae por debajo del de entrada."
+      ],
+      "ok": 1,
+      "why": "La disminución de energía cinética por unidad de masa se compensa con un aumento de entalpía estática.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "Por una turbina adiabática estacionaria pasan 1.5 kg/s con una caída de entalpía de 180 kJ/kg. Desprecia los cambios de velocidad y altura. ¿Qué potencia de eje produce?",
+      "opts": [
+        "180 kW",
+        "270 kW",
+        "120 kW",
+        "−270 kW"
+      ],
+      "ok": 1,
+      "why": "Sin transferencia de calor, multiplica la caída de entalpía por el flujo másico: 1.5 × 180 = 270 kW de salida.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "La corriente de una turbina pierde entalpía a razón de 50 kW y la carcasa pierde 6 kW de calor. Desprecia los cambios de energía cinética y potencial y supón flujo estacionario. ¿Cuál es la salida de eje?",
+      "opts": [
+        "50 kW",
+        "44 kW",
+        "56 kW",
+        "6 kW"
+      ],
+      "ok": 1,
+      "why": "De los 50 kW que cede la corriente, 6 kW salen como calor; quedan 44 kW para trabajo de eje.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "Un compresor de aire adiabático estacionario aumenta la entalpía 40 kJ/kg a 0.40 kg/s. Desprecia los cambios de KE y PE. ¿Qué potencia de eje requiere?",
+      "opts": [
+        "16 kW de salida",
+        "100 kW de entrada",
+        "16 kW de entrada",
+        "40 kW de entrada"
+      ],
+      "ok": 2,
+      "why": "Sin transferencia de calor, la entrada de eje es ṁ(h₂ − h₁) = 0.40 × 40 = 16 kW.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "Una válvula de expansión aislada no tiene trabajo de eje, y los cambios de velocidad y altura son despreciables. ¿Qué permanece aproximadamente constante?",
+      "opts": [
+        "La entropía específica",
+        "La presión",
+        "La temperatura, para cualquier fluido",
+        "La entalpía específica"
+      ],
+      "ok": 3,
+      "why": "Con estas suposiciones, el estrangulamiento da h₁ ≈ h₂, no p₁ ≈ p₂ ni s₁ ≈ s₂.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "Un gas ideal atraviesa de forma estacionaria una válvula de estrangulamiento con velocidades y alturas prácticamente iguales, sin trabajo de eje y con transferencia de calor despreciable. ¿Cómo se comparan las temperaturas de entrada y salida?",
+      "opts": [
+        "Son iguales con estas suposiciones.",
+        "El cociente de temperaturas debe ser igual al de presiones.",
+        "La salida siempre está más caliente.",
+        "La salida siempre está más fría."
+      ],
+      "ok": 0,
+      "why": "El estrangulamiento es isentálpico con las suposiciones dadas. La entalpía de un gas ideal depende solo de la temperatura.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "En un intercambiador de calor aislado del exterior, sin trabajo de eje y con cambios de KE y PE despreciables, ¿qué afirmación describe las dos corrientes?",
+      "opts": [
+        "La tasa de pérdida de entalpía de la corriente caliente es igual a la tasa de ganancia de la fría.",
+        "Las corrientes deben mezclarse a la salida.",
+        "La entalpía de cada corriente permanece constante.",
+        "Las dos corrientes deben tener el mismo flujo másico."
+      ],
+      "ok": 0,
+      "why": "Una frontera que encierra ambas corrientes no cede calor neto al entorno, pero la energía pasa internamente de una corriente a otra.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "La corriente caliente de un intercambiador aislado del exterior pierde 24 kW. La fría circula a 0.80 kg/s. Sin trabajo de eje y con cambios de KE y PE despreciables, ¿cuánto aumenta la entalpía específica de la corriente fría?",
+      "opts": [
+        "30 kJ/kg",
+        "0 kJ/kg",
+        "19.2 kJ/kg",
+        "24 kJ/kg"
+      ],
+      "ok": 0,
+      "why": "La corriente fría gana energía a 24 kJ/s; divide entre 0.80 kg/s para obtener 30 kJ/kg.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "Dos corrientes de agua se mezclan de forma estacionaria y adiabática, sin trabajo ni cambios apreciables de KE o PE. Tienen el mismo calor específico constante: 0.25 kg/s a 20 °C y 0.75 kg/s a 40 °C. ¿Cuál es la temperatura de salida?",
+      "opts": [
+        "60 °C",
+        "30 °C",
+        "25 °C",
+        "35 °C"
+      ],
+      "ok": 3,
+      "why": "Usa la media ponderada por el flujo másico: (0.25 × 20 + 0.75 × 40)/1.0 = 35 °C.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "¿Qué término suele conservarse cuando la velocidad de una corriente estacionaria cambia mucho, aunque el cambio de altura sea despreciable?",
+      "opts": [
+        "El cambio de energía potencial gravitatoria específica",
+        "El cambio de energía cinética específica",
+        "El cambio de la masa molar del fluido",
+        "La acumulación de energía en el volumen de control"
+      ],
+      "ok": 1,
+      "why": "El término Δ(V²/2) puede ser importante cuando cambia la velocidad, al margen de cualquier cambio de altura.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "El agua sube 25 m en un dispositivo de flujo estacionario. ¿Cuál es el cambio de energía potencial gravitatoria específica con g = 9.81 m/s²?",
+      "opts": [
+        "245 kJ/kg",
+        "24.5 kJ/kg",
+        "2.45 kJ/kg",
+        "0.245 kJ/kg"
+      ],
+      "ok": 3,
+      "why": "gΔz = 9.81 × 25 = 245.25 J/kg ≈ 0.245 kJ/kg.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para volúmenes de control: dispositivos de flujo estacionario",
+      "q": "La masa en un tanque aumenta porque entra más de lo que sale. ¿Qué simplificación de flujo estacionario falla?",
+      "opts": [
+        "Usar la conservación de la masa",
+        "Expresar los flujos en kg/s",
+        "Tomar como cero la acumulación de masa en el volumen de control",
+        "Incluir la entalpía de entrada en la energía que lleva la masa que entra"
+      ],
+      "ok": 2,
+      "why": "El balance de masa general sigue siendo válido; la diferencia de flujos es una tasa de acumulación distinta de cero.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Superficies de control en las aberturas",
+      "b": "Coloca la frontera donde se puedan especificar los estados y flujos de entrada y salida sin contar dos veces la misma corriente."
+    },
+    {
+      "f": "¿En qué se diferencian las condiciones estacionarias de las uniformes en el espacio?",
+      "b": "En régimen estacionario los valores locales no cambian en el tiempo, pero pueden diferir de una abertura a otra."
+    },
+    {
+      "f": "Balance de masa estacionario de un volumen de control",
+      "b": "La suma de los flujos másicos de entrada es igual a la suma de los de salida."
+    },
+    {
+      "f": "Flujo másico con densidad y velocidad normal uniformes",
+      "b": "ṁ = ρAV, en kg/s."
+    },
+    {
+      "f": "¿Qué es el trabajo de flujo por unidad de masa en una abertura?",
+      "b": "pv, donde p es la presión y v el volumen específico."
+    },
+    {
+      "f": "¿Cómo se relacionan h y u?",
+      "b": "h = u + pv, que combina la energía interna con el trabajo de flujo por unidad de masa."
+    },
+    {
+      "f": "¿Qué energía específica transporta una corriente en el balance de un volumen de control?",
+      "b": "h + V²/2 + gz, con todos los términos en las mismas unidades de energía por masa."
+    },
+    {
+      "f": "¿Qué término registra el trabajo de eje y no el de flujo?",
+      "b": "La tasa de transferencia de trabajo que va aparte; el trabajo de flujo ya está en la h de cada corriente."
+    },
+    {
+      "f": "¿Qué significa un trabajo de eje positivo, con calor entrante y trabajo saliente positivos?",
+      "b": "El volumen de control entrega potencia de eje a su entorno."
+    },
+    {
+      "f": "¿Cómo se convierte un cambio de energía específica en un término de potencia estacionario?",
+      "b": "Multiplícalo por el flujo másico de la corriente. Por ejemplo, (kg/s)(kJ/kg) da kW."
+    },
+    {
+      "f": "¿Qué hace una tobera con la velocidad de un fluido?",
+      "b": "Acelera la corriente; en el modelo adiabático habitual, sin trabajo de eje ni cambio de altura, la entalpía estática baja."
+    },
+    {
+      "f": "¿Qué hace un difusor con la velocidad de un fluido?",
+      "b": "Frena la corriente; en el modelo adiabático, sin trabajo de eje ni cambio de altura, la entalpía estática sube."
+    },
+    {
+      "f": "¿Cómo saber si V²/2 es despreciable?",
+      "b": "Compara su cambio, en unidades coherentes, con los demás términos de energía en vez de suponer que se anula."
+    },
+    {
+      "f": "¿Qué transferencia de energía distingue una turbina de un compresor?",
+      "b": "Una turbina suministra trabajo de eje; un compresor lo consume."
+    },
+    {
+      "f": "¿Qué magnitud invariante caracteriza el modelo habitual de estrangulamiento estacionario?",
+      "b": "Las entalpías específicas de entrada y salida son aproximadamente iguales cuando el calor, el trabajo de eje y los cambios de KE y PE son despreciables."
+    },
+    {
+      "f": "¿Por qué puede cambiar la temperatura en un estrangulamiento aunque h sea constante?",
+      "b": "La entalpía de un fluido real no tiene por qué depender solo de la temperatura; el estado aguas abajo refleja también el cambio de presión."
+    },
+    {
+      "f": "¿Qué pasa con el calor intercambiado entre corrientes en un balance global de un intercambiador aislado?",
+      "b": "Es interno y no entra en el balance como calor que cruza la superficie de control exterior."
+    },
+    {
+      "f": "¿Cómo se halla la entalpía de salida de un mezclador estacionario adiabático con trabajo, KE y PE despreciables?",
+      "b": "Usa la media de las entalpías específicas de entrada ponderada por el flujo másico."
+    },
+    {
+      "f": "¿Qué error de contabilidad del trabajo de presión puede cometerse en una abertura?",
+      "b": "Añadir pv como aporte separado después de incluir h contaría dos veces el trabajo de flujo."
+    },
+    {
+      "f": "¿Qué hace que un tanque que se llena no sea estacionario?",
+      "b": "Se acumula masa en su interior, así que no se aplica un balance de masa estacionario."
+    }
+  ]
+}

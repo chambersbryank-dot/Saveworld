@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "Una muestra en reposo está en equilibrio con un entorno dado en temperatura, presión y composición. ¿Qué es cero por la convención del estado muerto?",
+      "opts": [
+        "Su masa",
+        "Su energía interna absoluta",
+        "Su entropía absoluta",
+        "Su exergía respecto a ese entorno"
+      ],
+      "ok": 3,
+      "why": "La muestra ya no tiene potencial para entregar trabajo útil respecto al entorno dado. Eso no implica energía ni entropía nulas.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "Un depósito a 500 K suministra 250 kJ de calor. El entorno de referencia está a 300 K. ¿Qué exergía acompaña a ese calor?",
+      "opts": [
+        "250 kJ",
+        "100 kJ",
+        "150 kJ",
+        "400 kJ"
+      ],
+      "ok": 1,
+      "why": "La exergía del calor es 250(1 − 300/500) = 100 kJ. Los 250 kJ completos son energía, no todo trabajo disponible.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "Dos fuentes a temperatura constante suministran 100 kJ cada una, una a 400 K y otra a 600 K. Con un entorno a 300 K, ¿cuál es el cociente entre la exergía del calor de la más caliente y la de la más fría?",
+      "opts": [
+        "2.0",
+        "1.0",
+        "1.5",
+        "0.5"
+      ],
+      "ok": 0,
+      "why": "Sus exergías son 100(1 − 300/600) = 50 kJ y 100(1 − 300/400) = 25 kJ. El cociente es 2.0.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "¿Qué exergía se transfiere con 150 kJ de calor intercambiados reversiblemente a la temperatura del entorno, 300 K?",
+      "opts": [
+        "300 kJ",
+        "0 kJ",
+        "75 kJ",
+        "150 kJ"
+      ],
+      "ok": 1,
+      "why": "El factor de transferencia es 1 − 300/300 = 0. El calor a la temperatura de referencia no puede dar trabajo aprovechando una diferencia de temperatura con ese mismo entorno.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "Un motor entrega 12 kJ de trabajo de eje fuera de una frontera de análisis. ¿Cuánta exergía sale con ese trabajo?",
+      "opts": [
+        "0 kJ",
+        "12 kJ",
+        "Menos de 12 kJ porque siempre se pierde calor más adelante.",
+        "Más de 12 kJ porque una máquina puede amplificar el trabajo."
+      ],
+      "ok": 1,
+      "why": "El trabajo de eje ya es trabajo útil, así que lleva igual cantidad de exergía al cruzar la frontera. Cualquier degradación posterior ocurre más adelante.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "Un proceso genera 0.080 kJ/K de entropía en un lugar cuyo entorno de referencia está a 310 K. ¿Qué exergía destruye?",
+      "opts": [
+        "3 875 kJ",
+        "310 kJ",
+        "24.8 kJ",
+        "0.000258 kJ"
+      ],
+      "ok": 2,
+      "why": "Gouy–Stodola da la exergía destruida como T₀ por la entropía generada: 310(0.080) = 24.8 kJ.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "En un dispositivo estacionario se genera entropía a 0.040 kW/K. El entorno de referencia está a 295 K. ¿Cuál es la tasa de destrucción de exergía?",
+      "opts": [
+        "11.8 kW",
+        "0.040 kW",
+        "7 375 kW",
+        "0.000136 kW"
+      ],
+      "ok": 0,
+      "why": "Multiplica la temperatura de referencia por la tasa de generación de entropía: 295(0.040) = 11.8 kW. Es una potencia, no una cantidad de energía.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "Una caja aislada contiene un bloque pequeño caliente y otro más frío. Intercambian calor internamente. Respecto a un entorno exterior fijo, ¿qué ocurre en conjunto?",
+      "opts": [
+        "La energía se conserva, mientras la exergía baja porque el intercambio irreversible genera entropía.",
+        "La energía baja, mientras la exergía sube porque el bloque frío se calienta.",
+        "La exergía se conserva porque ningún calor cruza la pared exterior de la caja.",
+        "La energía y la exergía bajan ambas en la energía que sale del bloque caliente."
+      ],
+      "ok": 0,
+      "why": "La frontera exterior aislada no transfiere energía ni exergía. El flujo interno de calor con una diferencia finita de temperatura genera entropía y destruye exergía.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "Una corriente tiene h = 175 kJ/kg y s = 0.600 kJ/(kg·K). Sus valores de referencia en el estado del entorno son h₀ = 80 kJ/kg y s₀ = 0.400 kJ/(kg·K), con T₀ = 300 K. Ignora velocidad y altura. ¿Cuál es su exergía física específica de flujo?",
+      "opts": [
+        "155 kJ/kg",
+        "−35 kJ/kg",
+        "95 kJ/kg",
+        "35 kJ/kg"
+      ],
+      "ok": 3,
+      "why": "Resta la penalización de entropía a la diferencia de entalpía: (175 − 80) − 300(0.600 − 0.400) = 95 − 60 = 35 kJ/kg.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "Una corriente con la temperatura, presión y composición del entorno aún se mueve a 40 m/s respecto a él. A la altura de referencia, ¿qué exergía cinética específica aporta su movimiento?",
+      "opts": [
+        "0.80 kJ/kg",
+        "0 kJ/kg",
+        "1.60 kJ/kg",
+        "800 kJ/kg"
+      ],
+      "ok": 0,
+      "why": "El término cinético dirigido es V²/2 = 800 J/kg = 0.80 kJ/kg. El estado termodinámico no borra el movimiento respecto al entorno.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "Una porción de agua se mantiene inmóvil 20.0 m por encima de la altura de referencia. Con g = 9.81 m/s², ¿cuál es la contribución gravitatoria específica positiva a su exergía?",
+      "opts": [
+        "0.981 kJ/kg",
+        "196 kJ/kg",
+        "0.196 kJ/kg",
+        "20.0 kJ/kg"
+      ],
+      "ok": 2,
+      "why": "El término directo de energía potencial es gΔz = 196.2 J/kg, o 0.1962 kJ/kg respecto al nivel elegido.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "Un dispositivo ideal estacionario admite 2.0 kg/s con 34 kJ/kg de exergía de flujo y los descarga con 14 kJ/kg. Supón que no entra ni sale exergía con calor. ¿Cuál es la potencia de eje máxima que puede extraerse entre esos estados?",
+      "opts": [
+        "96 kW",
+        "20 kW",
+        "40 kW",
+        "68 kW"
+      ],
+      "ok": 2,
+      "why": "Sin destrucción, toda la caída de exergía de la corriente puede salir como trabajo de eje: 2.0(34 − 14) = 40 kW.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "En un dispositivo adiabático estacionario, la exergía de la corriente cae a 45 kW y se entregan 34 kW de trabajo de eje. No hay otras transferencias de exergía. ¿Cuál es la tasa de destrucción de exergía?",
+      "opts": [
+        "34 kW",
+        "11 kW",
+        "79 kW",
+        "45 kW"
+      ],
+      "ok": 1,
+      "why": "La corriente pierde 45 kW de potencial de trabajo recuperable. El producto es 34 kW, así que se destruyen 45 − 34 = 11 kW.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "Si el entorno se calienta pero sigue por debajo de la temperatura fija de una fuente caliente, ¿qué ocurre con el potencial de trabajo de una cantidad fija de calor suministrada a esa temperatura?",
+      "opts": [
+        "Aumenta.",
+        "Supera el calor aportado.",
+        "Se mantiene igual porque la cantidad de calor no cambia.",
+        "Disminuye."
+      ],
+      "ok": 3,
+      "why": "Con T₀ mayor y la temperatura de la fuente fija, el factor 1 − T₀/T se reduce, aunque la energía transferida es la misma.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "Una máquina tiene eficiencia térmica real del 22%. La eficiencia reversible para los depósitos y el fin dados es del 40%. ¿Cuál es su eficiencia según la segunda ley respecto a esa referencia?",
+      "opts": [
+        "55%",
+        "182%",
+        "18%",
+        "62%"
+      ],
+      "ok": 0,
+      "why": "El cociente entre el rendimiento real y el reversible es 0.22/0.40 = 0.55. La diferencia de 18 puntos porcentuales no es ese cociente.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "Una bomba de calor tiene un COP de calefacción real de 2.8, frente a un COP reversible de 7.0 para la misma tarea y los mismos depósitos. ¿Cuál es su eficiencia según la segunda ley?",
+      "opts": [
+        "28%",
+        "42%",
+        "40%",
+        "250%"
+      ],
+      "ok": 2,
+      "why": "El cociente entre el COP real y el reversible es 2.8/7.0 = 0.40; en ambos casos se usa el COP de calefacción.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "¿Por qué una bomba de calor puede usar menos trabajo eléctrico de alta calidad que una resistencia para la misma calefacción?",
+      "opts": [
+        "Solo aumenta la entropía exterior haciendo negativo el trabajo eléctrico.",
+        "Su producto útil es trabajo eléctrico y no calor interior.",
+        "Convierte cada julio de trabajo eléctrico en más de un julio de energía sin otro aporte.",
+        "Traslada parte de la energía desde una fuente más fría y solo necesita trabajo para impulsar la transferencia."
+      ],
+      "ok": 3,
+      "why": "El calor entregado procede tanto del trabajo eléctrico como del calor tomado de la fuente más fría. La energía sigue conservándose.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "¿Cuándo cuenta como producto útil adicional usar para calefacción el calor cedido en la generación eléctrica?",
+      "opts": [
+        "Solo cuando el calor cedido puede convertirse por completo de nuevo en trabajo de eje.",
+        "Cuando una demanda de calor cercana puede usar ese nivel de temperatura y el sistema realmente la suministra.",
+        "Solo cuando el calor se suministra exactamente a la temperatura exterior.",
+        "Siempre que se libera calor al aire ambiente."
+      ],
+      "ok": 1,
+      "why": "La cogeneración cuenta el calor útil entregado, no la liberación incontrolada. Una demanda adecuada puede aprovechar calor de temperatura demasiado baja para dar mucho trabajo.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "Una entrada de calor con signo de +100 kJ cruza una frontera a 250 K. El entorno de referencia está a 300 K. Según el término con signo Q(1 − T₀/T), ¿cuál es la transferencia de exergía hacia el sistema?",
+      "opts": [
+        "+100 kJ",
+        "+20 kJ",
+        "−120 kJ",
+        "−20 kJ"
+      ],
+      "ok": 3,
+      "why": "El factor es 1 − 300/250 = −0.20. El signo describe la transferencia de exergía en esta convención; no es generación negativa de exergía ni dice nada del signo de la transferencia de energía.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergía: cuánta energía es útil",
+      "q": "Un gas entra en un dispositivo a velocidad despreciable y a la altura de referencia. Su temperatura es la del entorno, pero su presión es mayor. ¿Qué se concluye sobre su exergía física de flujo?",
+      "opts": [
+        "Su exergía es negativa porque su presión es mayor.",
+        "La igualdad de temperaturas siempre anula la exergía de flujo.",
+        "Aún puede dar trabajo útil gracias a su diferencia de presión.",
+        "Solo las reacciones químicas pueden dar trabajo útil a la temperatura del entorno."
+      ],
+      "ok": 2,
+      "why": "La igualdad térmica elimina el desajuste de temperatura, pero no el mecánico. Una relajación reversible controlada hasta la presión del entorno puede dar trabajo.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Entorno de referencia",
+      "b": "Entorno fijo usado para juzgar qué trabajo podría entregar un sistema; suele especificarse por su temperatura, presión, composición y referencia de movimiento."
+    },
+    {
+      "f": "Potencial de trabajo en el estado muerto",
+      "b": "Un sistema en equilibrio total con su entorno de referencia no tiene potencial de trabajo útil, aunque conserve energía."
+    },
+    {
+      "f": "Calidad de la energía",
+      "b": "Cantidades iguales de energía pueden tener distinto potencial de trabajo; en el calor por encima del ambiente influye su temperatura respecto al entorno."
+    },
+    {
+      "f": "Factor de transferencia de exergía con calor",
+      "b": "En una frontera a temperatura constante T, una transferencia de calor lleva exergía en la proporción con signo 1 − T₀/T."
+    },
+    {
+      "f": "Transferencia de calor a temperatura ambiente",
+      "b": "El calor intercambiado a la temperatura de referencia no lleva exergía, aunque sí lleva energía."
+    },
+    {
+      "f": "Factor con signo por debajo del ambiente",
+      "b": "Para T menor que T₀ el factor del calor es negativo; su signo no es el de la generación de entropía."
+    },
+    {
+      "f": "Exergía del trabajo de eje y eléctrico",
+      "b": "El trabajo útil ya tiene calidad de trabajo, así que su transferencia de exergía es igual a la de trabajo en el mismo sentido."
+    },
+    {
+      "f": "Exergía destruida frente a exergía descargada",
+      "b": "La destrucción procede de la irreversibilidad. La exergía que sale con una corriente o como trabajo es una transferencia, no algo destruido dentro."
+    },
+    {
+      "f": "Relación de Gouy–Stodola",
+      "b": "La exergía destruida es la temperatura del entorno de referencia por la entropía generada dentro de la frontera indicada."
+    },
+    {
+      "f": "Términos mecánicos de la exergía de flujo",
+      "b": "La energía cinética dirigida y la gravitatoria contribuyen directamente como V²/2 y gΔz respecto a sus condiciones de referencia."
+    },
+    {
+      "f": "Diferencia no mecánica de la exergía física de flujo",
+      "b": "El término (h − h₀) − T₀(s − s₀) representa el desajuste térmico y de presión de una corriente de igual composición."
+    },
+    {
+      "f": "Desajuste solo de presión",
+      "b": "Un sistema a temperatura ambiente pero no a presión ambiente puede conservar potencial de trabajo; igualar una propiedad del entorno no es equilibrio total."
+    },
+    {
+      "f": "Referencia de trabajo reversible",
+      "b": "La mayor salida, o la menor entrada necesaria, de trabajo útil para estados, condiciones y tarea dados cuando desaparecen las irreversibilidades."
+    },
+    {
+      "f": "Contabilidad de exergía producto–recurso",
+      "b": "Clasifica la exergía útil deseada como producto y la exergía suministrada para obtenerla como recurso. Hay que indicar las fronteras y el producto buscado."
+    },
+    {
+      "f": "Eficiencia de una máquina según la segunda ley",
+      "b": "Compara las eficiencias térmicas real y reversible con las mismas condiciones de calor y depósitos para cuantificar el rendimiento respecto al límite."
+    },
+    {
+      "f": "Eficiencia de una bomba de calor según la segunda ley",
+      "b": "Compara el COP de calefacción real y el reversible para la misma tarea y temperaturas; ambos deben contar el mismo producto."
+    },
+    {
+      "f": "Recuperar calor útil de baja temperatura",
+      "b": "El calor con potencial de trabajo modesto aún puede atender una demanda real a menor temperatura y reducir la necesidad de energía de mayor calidad."
+    },
+    {
+      "f": "Ventaja de la cogeneración",
+      "b": "Una instalación puede entregar trabajo y calor útil con un mismo aporte si un usuario cercano puede realmente aceptar el calor a su temperatura de entrega."
+    },
+    {
+      "f": "Por qué enfriar una fuente finita requiere una integral",
+      "b": "La exergía por unidad de calor baja al enfriarse la fuente, así que un único factor a la temperatura inicial sobrestima el trabajo disponible."
+    },
+    {
+      "f": "Cambio de referencia de exergía",
+      "b": "La misma corriente física puede tener distinto potencial de trabajo calculado al cambiar el entorno de referencia; las comparaciones exigen referencias coherentes."
+    }
+  ]
+}
