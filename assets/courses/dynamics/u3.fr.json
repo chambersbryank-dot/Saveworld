@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "La deuxième loi de Newton est valable dans…",
+      "opts": [
+        "n’importe quel référentiel",
+        "un référentiel galiléen",
+        "uniquement pour des points au repos",
+        "uniquement sur Terre"
+      ],
+      "ok": 1,
+      "why": "Les référentiels non galiléens exigent des termes supplémentaires.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "Pour une voiture qui dérape, μ<sub>k</sub> g est la…",
+      "opts": [
+        "la force",
+        "décélération",
+        "la vitesse scalaire",
+        "la distance parcourue"
+      ],
+      "ok": 1,
+      "why": "a = μ<sub>k</sub>N/m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "Une orbite circulaire de plus grand rayon est…",
+      "opts": [
+        "plus vite",
+        "à la même vitesse",
+        "impossible",
+        "plus lentement"
+      ],
+      "ok": 3,
+      "why": "v = √(GM/r).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "Qu’est-ce qui fournit l’accélération normale dans un virage relevé sans frottement ?",
+      "opts": [
+        "la composante de la réaction normale",
+        "la pesanteur seule",
+        "à la traînée",
+        "la poussée des moteurs"
+      ],
+      "ok": 0,
+      "why": "N sin θ.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "Une force résultante de 12 N agit sur un chariot de 4,0 kg. Son accélération vaut…",
+      "ok": 2,
+      "why": "a = F/m = 12/4,0 = 3,0 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law",
+      "srcName": "OpenStax University Physics Volume 1, 5.3",
+      "opts": [
+        "0,33 m/s²",
+        "48 m/s²",
+        "3,0 m/s²",
+        "8,0 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "Un bloc de 2,0 kg pend à une corde dans un ascenseur qui accélère vers le haut à 2,0 m/s². La tension de la corde vaut…",
+      "ok": 2,
+      "why": "T − mg = ma: T = 2,0(9,81 + 2,0) = 23,6 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1",
+      "opts": [
+        "4,0 N",
+        "19,6 N",
+        "23,6 N",
+        "15,6 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "Machine d’Atwood : des masses de 3,0 kg et 2,0 kg pendent de part et d’autre d’une poulie légère sans frottement. L’accélération vaut…",
+      "ok": 1,
+      "why": "a = (m₁ − m₂)g/(m₁ + m₂) = (1,0)(9,81)/5,0 = 1,96 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1",
+      "opts": [
+        "0,98 m/s²",
+        "1,96 m/s²",
+        "3,92 m/s²",
+        "9,81 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "Des masses de 3,0 kg et 2,0 kg pendent d’une corde légère passant sur une poulie sans masse ni frottement. Quelle est la tension quand on les lâche ?",
+      "ok": 0,
+      "why": "T = m₂(g + a) = 2,0(9,81 + 1,96) = 23,5 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1",
+      "opts": [
+        "23,5 N",
+        "19,6 N",
+        "24,5 N",
+        "29,4 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "Un bloc sur un sol plat avec μ<sub>k</sub> = 0,25 glisse jusqu’à l’arrêt. Sa décélération vaut…",
+      "ok": 1,
+      "why": "μ<sub>k</sub> mg = ma, donc a = μ<sub>k</sub> g = 0,25 × 9,81 = 2,45 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+      "srcName": "OpenStax University Physics Volume 1, 6.2",
+      "opts": [
+        "4,9 m/s²",
+        "2,45 m/s²",
+        "0,25 m/s²",
+        "9,81 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "Une caisse repose sur un sol horizontal pendant qu’une sangle tire vers le haut avec une force P inférieure au poids W de la caisse. Que vaut la réaction normale ?",
+      "ok": 2,
+      "why": "Sans accélération verticale, N + P − W = 0.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1",
+      "opts": [
+        "P",
+        "W + P",
+        "W − P",
+        "W"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "La rampe la plus raide sur laquelle un bloc peut rester sans glisser (μ<sub>s</sub> = 0,50) fait environ…",
+      "ok": 0,
+      "why": "Il commence à glisser quand tan θ = μ<sub>s</sub> : θ = tan⁻¹ 0,50 = 26,6°",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+      "srcName": "OpenStax University Physics Volume 1, 6.2",
+      "opts": [
+        "26,6°",
+        "45,0°",
+        "30,0°",
+        "60,0°"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "Une voiture de 1 200 kg franchit le sommet d’une bosse de 40 m de rayon à 15 m/s. La réaction normale de la route vaut environ…",
+      "ok": 2,
+      "why": "mg − N = mv²/r: N = 1 200(9,81 − 225/40) = 1 200 × 4,185 = 5 022 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force",
+      "srcName": "OpenStax University Physics Volume 1, 6.3",
+      "opts": [
+        "11 770 N",
+        "6 750 N",
+        "5 020 N",
+        "18 520 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "À quelle vitesse cette voiture perdrait-elle tout juste le contact au sommet ?",
+      "ok": 3,
+      "why": "N = 0 quand v² = gr : v = √(9,81 × 40) = 19,8 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force",
+      "srcName": "OpenStax University Physics Volume 1, 6.3",
+      "opts": [
+        "15,0 m/s",
+        "392 m/s",
+        "9,81 m/s",
+        "19,8 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "Un virage relevé de 100 m de rayon est conçu pour 20 m/s sans frottement nécessaire. L’angle de dévers vaut…",
+      "ok": 0,
+      "why": "tan θ = v²/(rg) = 400/981 = 0,408, donc θ = 22,2°",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force",
+      "srcName": "OpenStax University Physics Volume 1, 6.3",
+      "opts": [
+        "22,2°",
+        "45,0°",
+        "11,5°",
+        "78,2°"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "Dans quel repère ΣF = ma est-elle valable telle quelle, avec les seules forces d’interaction physiques ?",
+      "ok": 0,
+      "why": "Un repère non galiléen exige des termes d’inertie supplémentaires quand on utilise l’accélération qui y est mesurée.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law",
+      "srcName": "OpenStax University Physics Volume 1, 5.3",
+      "opts": [
+        "Un repère galiléen",
+        "N’importe quel repère accéléré, sans termes supplémentaires",
+        "Seulement un repère lié au point en mouvement",
+        "N’importe quel repère en rotation, sans termes supplémentaires"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "Une balle de 0,50 kg au bout d’une ficelle de 1,2 m tourne en cercle horizontal sur une table sans frottement à 4,0 m/s. La tension vaut…",
+      "ok": 3,
+      "why": "T = mv²/r = 0,50 × 16/1,2 = 6,67 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force",
+      "srcName": "OpenStax University Physics Volume 1, 6.3",
+      "opts": [
+        "4,90 N",
+        "1,67 N",
+        "13,3 N",
+        "6,67 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "Deux blocs, de 3,0 kg et 1,0 kg, se touchent sur un sol sans frottement. Une poussée de 12 N sur le bloc de 3,0 kg met les deux en mouvement. La force entre eux vaut…",
+      "ok": 3,
+      "why": "a = 12/4,0 = 3,0 m/s² ; le bloc de 1,0 kg a besoin de F = 1,0 × 3,0 = 3,0 N.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/5-4-mass-and-weight",
+      "srcName": "OpenStax University Physics Volume 1, 5.4",
+      "opts": [
+        "4,0 N",
+        "9,0 N",
+        "12 N",
+        "3,0 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "Deux corps sont lâchés de la même hauteur avec la même vitesse initiale. Dans le même champ de pesanteur uniforme et sans traînée, que se passe-t-il ?",
+      "ok": 3,
+      "why": "Le poids est mg, et la division par m donne l’accélération g pour les deux.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/5-4-mass-and-weight",
+      "srcName": "OpenStax University Physics Volume 1, 5.4",
+      "opts": [
+        "Le corps le plus léger accélère toujours plus",
+        "Leurs accélérations dépendent de leurs sections",
+        "Le corps le plus lourd accélère toujours plus",
+        "Leurs accélérations sont égales"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "Sur un plan incliné à 20° sans frottement, l’accélération d’un bloc vers le bas de la pente vaut…",
+      "ok": 1,
+      "why": "a = g sin 20° = 9,81 × 0,342 = 3,36 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1",
+      "opts": [
+        "9,81 m/s²",
+        "3,36 m/s²",
+        "1,96 m/s²",
+        "9,22 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinétique du point : deuxième loi de Newton",
+      "q": "Le frottement statique sur un corps qui ne glisse pas vaut…",
+      "ok": 2,
+      "why": "μ<sub>s</sub> N n’est que la plus grande valeur que le frottement statique puisse atteindre.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+      "srcName": "OpenStax University Physics Volume 1, 6.2",
+      "opts": [
+        "toujours nul",
+        "toujours μ<sub>k</sub> N",
+        "aussi grand que nécessaire, jusqu’à μ<sub>s</sub> N",
+        "toujours μ<sub>s</sub> N"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "L’accélération suit la force résultante",
+      "b": "Pour une masse positive constante dans un repère galiléen, l’accélération est parallèle à la force résultante."
+    },
+    {
+      "f": "Diagramme des forces et diagramme cinétique",
+      "b": "Un diagramme des forces montre les forces réelles ; un diagramme cinétique montre à part le terme d’accélération."
+    },
+    {
+      "f": "Quand utiliser le modèle du frottement cinétique",
+      "b": "N’appliquez μₖN qu’après avoir établi que le contact glisse."
+    },
+    {
+      "f": "Machine d’Atwood",
+      "b": "a = (m₁ − m₂)g/(m₁ + m₂)."
+    },
+    {
+      "f": "Virage relevé hors de la vitesse de calcul",
+      "b": "Le frottement, s’il est nécessaire, comble l’écart entre la force disponible et la force requise vers l’intérieur."
+    },
+    {
+      "f": "Orbite circulaire",
+      "b": "v = √(GM/r)."
+    },
+    {
+      "f": "Poids",
+      "b": "W = mg, avec g = 9,81 m/s² près de la surface de la Terre"
+    },
+    {
+      "f": "Réaction normale",
+      "b": "La poussée d’une surface, perpendiculaire à celle-ci ; on la trouve avec ΣF, on ne la suppose pas"
+    },
+    {
+      "f": "Frottement statique",
+      "b": "F<sub>s</sub> ≤ μ<sub>s</sub> N"
+    },
+    {
+      "f": "Angle de frottement limite",
+      "b": "tan θ = μ<sub>s</sub>"
+    },
+    {
+      "f": "Bloc sur un plan incliné (qui glisse vers le bas)",
+      "b": "a = g(sin θ − μ<sub>k</sub> cos θ)"
+    },
+    {
+      "f": "Hypothèses pour des tensions égales",
+      "b": "Une tension égale de part et d’autre d’une poulie idéale suppose une corde légère et une poulie sans masse ni frottement."
+    },
+    {
+      "f": "Force du plancher d’un ascenseur",
+      "b": "N = m(g + a), a positif vers le haut"
+    },
+    {
+      "f": "Sommet d’une bosse",
+      "b": "mg − N = mv²/r"
+    },
+    {
+      "f": "Angle de dévers idéal",
+      "b": "tan θ = v²/(rg)"
+    },
+    {
+      "f": "Repère galiléen",
+      "b": "Un repère qui n’accélère pas, où ΣF = ma est valable tel quel"
+    },
+    {
+      "f": "Les forces de la troisième loi agissent sur des corps différents",
+      "b": "Ne les annulez pas sur le diagramme d’un seul des deux corps en interaction."
+    },
+    {
+      "f": "Corde tendue",
+      "b": "Les corps qu’elle relie ont une même accélération en norme ; une corde légère a la même tension sur toute sa longueur"
+    },
+    {
+      "f": "Condition sur l’accélération normale",
+      "b": "Sur une trajectoire courbe, la somme des composantes des forces vers l’intérieur doit valoir mv²/ρ."
+    },
+    {
+      "f": "Degrés de liberté",
+      "b": "Le nombre de coordonnées indépendantes nécessaires pour décrire le mouvement"
+    }
+  ]
+}

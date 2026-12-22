@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "L’accelerazione è la derivata di…",
+      "opts": [
+        "velocità",
+        "forza",
+        "distanza percorsa",
+        "posizione"
+      ],
+      "ok": 0,
+      "why": "a = dv/dt.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "Nel punto più alto di un lancio verticale, l’accelerazione è…",
+      "opts": [
+        "0",
+        "g verso l’alto",
+        "g verso il basso",
+        "la velocità massima"
+      ],
+      "ok": 2,
+      "why": "La gravità non si spegne mai.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "Raddoppiare la velocità moltiplica lo spazio di frenata (stessa a) per…",
+      "opts": [
+        "4",
+        "√2",
+        "1",
+        "2"
+      ],
+      "ok": 0,
+      "why": "x = v²/(2a).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "Se a è data in funzione di x, usa…",
+      "opts": [
+        "v = at",
+        "solo F = ma",
+        "x = vt",
+        "a dx = v dv"
+      ],
+      "ok": 3,
+      "why": "Regola della catena.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "Un punto si muove con x(t) = 4t² − 3t (x in m, t in s). La sua velocità a t = 2 s è…",
+      "ok": 1,
+      "why": "v = dx/dt = 8t − 3 = 8(2) − 3 = 13 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed",
+      "srcName": "OpenStax University Physics Volume 1, 3.2",
+      "opts": [
+        "10 m/s",
+        "13 m/s",
+        "16 m/s",
+        "8 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "Per lo stesso x(t) = 4t² − 3t, l’accelerazione è…",
+      "ok": 1,
+      "why": "a = dv/dt = d(8t − 3)/dt = 8 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-3-average-and-instantaneous-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.3",
+      "opts": [
+        "4 m/s², costante",
+        "8 m/s², costante",
+        "−3 m/s²",
+        "8t m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "Un treno accelera da fermo a 1,2 m/s² per 20 s. La sua velocità è allora…",
+      "ok": 3,
+      "why": "v = v₀ + at = 0 + 1,2 × 20 = 24 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4",
+      "opts": [
+        "12 m/s",
+        "240 m/s",
+        "1,2 m/s",
+        "24 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "Quanta strada percorre quel treno nei 20 s?",
+      "ok": 0,
+      "why": "x = ½at² = ½ × 1,2 × 20² = 240 m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4",
+      "opts": [
+        "240 m",
+        "120 m",
+        "480 m",
+        "24 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "Una palla viene lasciata cadere da ferma. La sua velocità dopo 20 m di caduta è circa…",
+      "ok": 3,
+      "why": "v = √(2gh) = √(2 × 9,81 × 20) = 19,8 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-5-free-fall",
+      "srcName": "OpenStax University Physics Volume 1, 3.5",
+      "opts": [
+        "14,0 m/s",
+        "39,2 m/s",
+        "9,81 m/s",
+        "19,8 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "Un grafico velocità–tempo è una retta da 0 a 12 m/s in 4 s. La distanza percorsa è…",
+      "ok": 0,
+      "why": "La distanza è l’area sotto il grafico v–t: ½ × 4 × 12 = 24 m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-6-finding-velocity-and-displacement-from-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.6",
+      "opts": [
+        "24 m",
+        "48 m",
+        "12 m",
+        "3 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "La pendenza di un grafico posizione–tempo è la…",
+      "ok": 1,
+      "why": "v = dx/dt, la pendenza di x(t).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed",
+      "srcName": "OpenStax University Physics Volume 1, 3.2",
+      "opts": [
+        "strappo (jerk)",
+        "velocità",
+        "accelerazione",
+        "distanza"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "Nel punto più alto, quali sono la velocità e l’accelerazione di una palla lanciata verticalmente verso l’alto, trascurando la resistenza dell’aria?",
+      "ok": 1,
+      "why": "La velocità si annulla per un istante, ma la gravità continua ad accelerare la palla verso il basso.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-5-free-fall",
+      "srcName": "OpenStax University Physics Volume 1, 3.5",
+      "opts": [
+        "Velocità nulla e accelerazione nulla",
+        "Velocità nulla e accelerazione verso il basso",
+        "Velocità verso l’alto e accelerazione verso l’alto",
+        "Velocità verso il basso e accelerazione nulla"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "Un carrello ha v = −5 m/s e a = −2 m/s². Che cosa succede al modulo della sua velocità in quell’istante?",
+      "ok": 2,
+      "why": "Velocità e accelerazione hanno lo stesso segno, quindi il modulo della velocità aumenta.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-3-average-and-instantaneous-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.3",
+      "opts": [
+        "Diminuisce",
+        "I segni non bastano per rispondere",
+        "Aumenta",
+        "È costante"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "Un’auto passa da 72 km/h a ferma in 4,0 s. La sua decelerazione media è…",
+      "ok": 2,
+      "why": "72 km/h = 20 m/s; a = 20/4,0 = 5,0 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4",
+      "opts": [
+        "2,0 m/s²",
+        "20 m/s²",
+        "5,0 m/s²",
+        "18 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "Due auto frenano dalla stessa velocità con la stessa decelerazione, ma una pesa il doppio. Il suo spazio di arresto è…",
+      "ok": 2,
+      "why": "Solo cinematica: Δx = v₀²/(2a) non contiene la massa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4",
+      "opts": [
+        "il doppio",
+        "la metà",
+        "lo stesso",
+        "quattro volte tanto"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "L’accelerazione di un punto è a = 6t m/s², partendo da fermo a t = 0. La sua velocità a t = 2 s è…",
+      "ok": 3,
+      "why": "v = ∫₀² 6t dt = 3t² da 0 a 2 = 12 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-6-finding-velocity-and-displacement-from-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.6",
+      "opts": [
+        "6 m/s",
+        "24 m/s",
+        "3 m/s",
+        "12 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "Con lo stesso a = 6t partendo da fermo in x = 0, la posizione a t = 2 s è…",
+      "ok": 0,
+      "why": "x = ∫ 3t² dt = t³ = 2³ = 8 m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-6-finding-velocity-and-displacement-from-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.6",
+      "opts": [
+        "8 m",
+        "4 m",
+        "12 m",
+        "24 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "Una palla viene lanciata in alto a 20 m/s. Torna nella mano di chi l’ha lanciata dopo circa…",
+      "ok": 2,
+      "why": "Salita e discesa durano lo stesso tempo: t = 2v₀/g = 40/9,81 = 4,08 s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-5-free-fall",
+      "srcName": "OpenStax University Physics Volume 1, 3.5",
+      "opts": [
+        "2,04 s",
+        "20,4 m",
+        "4,08 s",
+        "1,02 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "Una podista percorre 30 m all’andata e 30 m al ritorno in 12 s. Quali sono la velocità scalare media e il modulo della velocità media?",
+      "ok": 3,
+      "why": "La lunghezza del percorso è 60 m e lo spostamento netto è nullo.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-1-position-displacement-and-average-velocity",
+      "srcName": "OpenStax University Physics Volume 1, 3.1",
+      "opts": [
+        "Entrambe 2,5 m/s",
+        "Entrambe 5 m/s",
+        "0 m/s e 5 m/s",
+        "5 m/s e 0 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinematica del punto in linea retta",
+      "q": "In v² = v₀² + 2aΔx, quale grandezza non compare?",
+      "ok": 1,
+      "why": "È l’equazione «senza tempo», utile quando t non è dato né richiesto.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4",
+      "opts": [
+        "accelerazione",
+        "il tempo",
+        "la velocità iniziale",
+        "lo spostamento"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Velocità",
+      "b": "v = dx/dt."
+    },
+    {
+      "f": "Accelerazione",
+      "b": "a = dv/dt."
+    },
+    {
+      "f": "Accelerazione costante su un grafico",
+      "b": "Il grafico velocità–tempo è una retta la cui pendenza è l’accelerazione."
+    },
+    {
+      "f": "Equazione senza tempo",
+      "b": "v² = v₀² + 2aΔx."
+    },
+    {
+      "f": "a(x)",
+      "b": "a dx = v dv."
+    },
+    {
+      "f": "Distanza con inversione del moto",
+      "b": "Dividi il moto a ogni cambio di segno della velocità, poi somma i valori assoluti degli spostamenti."
+    },
+    {
+      "f": "Spostamento",
+      "b": "Variazione di posizione, Δx = x₂ − x₁, con il segno"
+    },
+    {
+      "f": "Velocità media",
+      "b": "v<sub>avg</sub> = Δx/Δt"
+    },
+    {
+      "f": "Accelerazione media",
+      "b": "a<sub>avg</sub> = Δv/Δt"
+    },
+    {
+      "f": "Velocità dall’accelerazione",
+      "b": "v = v₀ + ∫ a dt"
+    },
+    {
+      "f": "Posizione dalla velocità",
+      "b": "x = x₀ + ∫ v dt"
+    },
+    {
+      "f": "Spostamento con accelerazione costante",
+      "b": "Moltiplica il tempo trascorso per la media delle velocità iniziale e finale."
+    },
+    {
+      "f": "Caduta libera",
+      "b": "a = −g = −9,81 m/s² (verso l’alto positivo), uguale per ogni massa quando si trascura la resistenza"
+    },
+    {
+      "f": "Tempo per arrivare in cima",
+      "b": "t = v₀/g"
+    },
+    {
+      "f": "Altezza massima",
+      "b": "h = v₀²/(2g)"
+    },
+    {
+      "f": "Come scala lo spazio di arresto",
+      "b": "A parità di frenata costante, raddoppiare la velocità iniziale quadruplica lo spazio di arresto."
+    },
+    {
+      "f": "Area sotto un grafico v–t",
+      "b": "Lo spostamento"
+    },
+    {
+      "f": "Pendenza di una secante sul grafico v–t",
+      "b": "La pendenza di una secante dà l’accelerazione media, non necessariamente quella istantanea in uno dei due estremi."
+    },
+    {
+      "f": "Da km/h a m/s",
+      "b": "Dividi per 3,6"
+    },
+    {
+      "f": "Accelera o rallenta?",
+      "b": "Accelera quando v e a hanno lo stesso segno; rallenta quando hanno segni opposti"
+    }
+  ]
+}

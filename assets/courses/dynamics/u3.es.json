@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "La segunda ley de Newton se cumple en…",
+      "opts": [
+        "cualquier sistema de referencia",
+        "un sistema inercial",
+        "solo para partículas en reposo",
+        "solo en la Tierra"
+      ],
+      "ok": 1,
+      "why": "Los sistemas no inerciales requieren términos adicionales.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "En un coche que derrapa, μ<sub>k</sub> g es la…",
+      "opts": [
+        "la fuerza",
+        "desaceleración",
+        "la rapidez",
+        "la distancia"
+      ],
+      "ok": 1,
+      "why": "a = μ<sub>k</sub>N/m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "Una órbita circular de mayor radio tiene…",
+      "opts": [
+        "más rápido",
+        "la misma rapidez",
+        "imposible",
+        "más lento"
+      ],
+      "ok": 3,
+      "why": "v = √(GM/r).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "¿Qué proporciona la aceleración normal en una curva peraltada sin rozamiento?",
+      "opts": [
+        "la componente de la fuerza normal",
+        "solo la gravedad",
+        "la resistencia",
+        "el empuje del motor"
+      ],
+      "ok": 0,
+      "why": "N sin θ.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "Una fuerza neta de 12 N actúa sobre un carrito de 4,0 kg. Su aceleración es…",
+      "ok": 2,
+      "why": "a = F/m = 12/4,0 = 3,0 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law",
+      "srcName": "OpenStax University Physics Volume 1, 5.3",
+      "opts": [
+        "0,33 m/s²",
+        "48 m/s²",
+        "3,0 m/s²",
+        "8,0 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "Un bloque de 2,0 kg cuelga de una cuerda en un ascensor que acelera hacia arriba a 2,0 m/s². La tensión de la cuerda es…",
+      "ok": 2,
+      "why": "T − mg = ma: T = 2,0(9,81 + 2,0) = 23,6 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1",
+      "opts": [
+        "4,0 N",
+        "19,6 N",
+        "23,6 N",
+        "15,6 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "Máquina de Atwood: masas de 3,0 kg y 2,0 kg cuelgan de una polea ligera y sin rozamiento. La aceleración es…",
+      "ok": 1,
+      "why": "a = (m₁ − m₂)g/(m₁ + m₂) = (1,0)(9,81)/5,0 = 1,96 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1",
+      "opts": [
+        "0,98 m/s²",
+        "1,96 m/s²",
+        "3,92 m/s²",
+        "9,81 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "Masas de 3,0 kg y 2,0 kg cuelgan de una cuerda ligera que pasa por una polea sin masa ni rozamiento. ¿Cuál es la tensión al soltarlas?",
+      "ok": 0,
+      "why": "T = m₂(g + a) = 2,0(9,81 + 1,96) = 23,5 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1",
+      "opts": [
+        "23,5 N",
+        "19,6 N",
+        "24,5 N",
+        "29,4 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "Un bloque sobre un suelo horizontal con μ<sub>k</sub> = 0,25 se desliza hasta detenerse. Su desaceleración es…",
+      "ok": 1,
+      "why": "μ<sub>k</sub> mg = ma, así que a = μ<sub>k</sub> g = 0,25 × 9,81 = 2,45 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+      "srcName": "OpenStax University Physics Volume 1, 6.2",
+      "opts": [
+        "4,9 m/s²",
+        "2,45 m/s²",
+        "0,25 m/s²",
+        "9,81 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "Una caja descansa sobre un suelo horizontal mientras una correa tira hacia arriba con una fuerza P menor que el peso W de la caja. ¿Cuánto vale la reacción normal?",
+      "ok": 2,
+      "why": "Sin aceleración vertical, N + P − W = 0.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1",
+      "opts": [
+        "P",
+        "W + P",
+        "W − P",
+        "W"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "La rampa más empinada sobre la que un bloque puede quedarse sin deslizar (μ<sub>s</sub> = 0,50) es de unos…",
+      "ok": 0,
+      "why": "Empieza a deslizar cuando tan θ = μ<sub>s</sub>: θ = tan⁻¹ 0,50 = 26,6°",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+      "srcName": "OpenStax University Physics Volume 1, 6.2",
+      "opts": [
+        "26,6°",
+        "45,0°",
+        "30,0°",
+        "60,0°"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "Un coche de 1 200 kg pasa por lo alto de una loma de 40 m de radio a 15 m/s. La fuerza normal de la carretera sobre él es de unos…",
+      "ok": 2,
+      "why": "mg − N = mv²/r: N = 1 200(9,81 − 225/40) = 1 200 × 4,185 = 5 022 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force",
+      "srcName": "OpenStax University Physics Volume 1, 6.3",
+      "opts": [
+        "11 770 N",
+        "6 750 N",
+        "5 020 N",
+        "18 520 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "¿A qué rapidez perdería ese coche justo el contacto en lo alto de la loma?",
+      "ok": 3,
+      "why": "N = 0 cuando v² = gr: v = √(9,81 × 40) = 19,8 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force",
+      "srcName": "OpenStax University Physics Volume 1, 6.3",
+      "opts": [
+        "15,0 m/s",
+        "392 m/s",
+        "9,81 m/s",
+        "19,8 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "Una curva peraltada de 100 m de radio está diseñada para 20 m/s sin necesidad de rozamiento. El ángulo de peralte es…",
+      "ok": 0,
+      "why": "tan θ = v²/(rg) = 400/981 = 0,408, así que θ = 22,2°",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force",
+      "srcName": "OpenStax University Physics Volume 1, 6.3",
+      "opts": [
+        "22,2°",
+        "45,0°",
+        "11,5°",
+        "78,2°"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "¿En qué sistema de referencia se cumple ΣF = ma tal como está escrita, solo con las fuerzas de interacción físicas?",
+      "ok": 0,
+      "why": "Un sistema no inercial exige términos de inercia adicionales cuando se usa la aceleración medida en él.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law",
+      "srcName": "OpenStax University Physics Volume 1, 5.3",
+      "opts": [
+        "Un sistema inercial",
+        "Cualquier sistema acelerado, sin términos adicionales",
+        "Solo un sistema ligado a la partícula en movimiento",
+        "Cualquier sistema en rotación, sin términos adicionales"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "Una pelota de 0,50 kg en una cuerda de 1,2 m gira en un círculo horizontal sobre una mesa sin rozamiento a 4,0 m/s. La tensión es…",
+      "ok": 3,
+      "why": "T = mv²/r = 0,50 × 16/1,2 = 6,67 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force",
+      "srcName": "OpenStax University Physics Volume 1, 6.3",
+      "opts": [
+        "4,90 N",
+        "1,67 N",
+        "13,3 N",
+        "6,67 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "Dos bloques, de 3,0 kg y 1,0 kg, se tocan sobre un suelo sin rozamiento. Un empuje de 12 N sobre el de 3,0 kg mueve los dos. La fuerza entre ellos es…",
+      "ok": 3,
+      "why": "a = 12/4,0 = 3,0 m/s²; el bloque de 1,0 kg necesita F = 1,0 × 3,0 = 3,0 N.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/5-4-mass-and-weight",
+      "srcName": "OpenStax University Physics Volume 1, 5.4",
+      "opts": [
+        "4,0 N",
+        "9,0 N",
+        "12 N",
+        "3,0 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "Dos cuerpos se dejan caer desde la misma altura con la misma velocidad inicial. En el mismo campo gravitatorio uniforme y sin arrastre, ¿qué ocurre?",
+      "ok": 3,
+      "why": "El peso es mg, y al dividir entre m se obtiene la aceleración g para ambos.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/5-4-mass-and-weight",
+      "srcName": "OpenStax University Physics Volume 1, 5.4",
+      "opts": [
+        "El cuerpo más ligero siempre acelera más",
+        "Sus aceleraciones dependen de sus secciones transversales",
+        "El cuerpo más pesado siempre acelera más",
+        "Sus aceleraciones son iguales"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "En un plano inclinado de 20° sin rozamiento, la aceleración de un bloque pendiente abajo es…",
+      "ok": 1,
+      "why": "a = g sin 20° = 9,81 × 0,342 = 3,36 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1",
+      "opts": [
+        "9,81 m/s²",
+        "3,36 m/s²",
+        "1,96 m/s²",
+        "9,22 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinética de partículas: segunda ley de Newton",
+      "q": "El rozamiento estático sobre un cuerpo que no desliza es…",
+      "ok": 2,
+      "why": "μ<sub>s</sub> N es solo el mayor valor que puede alcanzar el rozamiento estático.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+      "srcName": "OpenStax University Physics Volume 1, 6.2",
+      "opts": [
+        "siempre cero",
+        "siempre μ<sub>k</sub> N",
+        "tan grande como haga falta, hasta μ<sub>s</sub> N",
+        "siempre μ<sub>s</sub> N"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "La aceleración sigue a la fuerza neta",
+      "b": "Para una masa positiva constante en un sistema inercial, la aceleración es paralela a la fuerza neta."
+    },
+    {
+      "f": "Diagrama de cuerpo libre y diagrama cinético",
+      "b": "El diagrama de cuerpo libre muestra las fuerzas reales; el diagrama cinético muestra aparte el término de aceleración."
+    },
+    {
+      "f": "Cuándo usar el modelo de rozamiento cinético",
+      "b": "Aplica μₖN solo después de comprobar que el contacto desliza."
+    },
+    {
+      "f": "Máquina de Atwood",
+      "b": "a = (m₁ − m₂)g/(m₁ + m₂)."
+    },
+    {
+      "f": "Curva peraltada fuera de la velocidad de diseño",
+      "b": "El rozamiento, si hace falta, cubre la diferencia entre la fuerza disponible y la fuerza hacia dentro necesaria."
+    },
+    {
+      "f": "Órbita circular",
+      "b": "v = √(GM/r)."
+    },
+    {
+      "f": "Peso",
+      "b": "W = mg, con g = 9,81 m/s² cerca de la superficie terrestre"
+    },
+    {
+      "f": "Fuerza normal",
+      "b": "El empuje de una superficie, perpendicular a ella; se obtiene de ΣF, no se supone"
+    },
+    {
+      "f": "Rozamiento estático",
+      "b": "F<sub>s</sub> ≤ μ<sub>s</sub> N"
+    },
+    {
+      "f": "Ángulo de reposo",
+      "b": "tan θ = μ<sub>s</sub>"
+    },
+    {
+      "f": "Bloque en un plano inclinado (deslizando hacia abajo)",
+      "b": "a = g(sin θ − μ<sub>k</sub> cos θ)"
+    },
+    {
+      "f": "Hipótesis para tensiones iguales",
+      "b": "La tensión igual a ambos lados de una polea ideal supone una cuerda ligera y una polea sin masa ni rozamiento."
+    },
+    {
+      "f": "Fuerza del suelo de un ascensor",
+      "b": "N = m(g + a), a positivo hacia arriba"
+    },
+    {
+      "f": "Lo alto de una loma",
+      "b": "mg − N = mv²/r"
+    },
+    {
+      "f": "Ángulo de peralte ideal",
+      "b": "tan θ = v²/(rg)"
+    },
+    {
+      "f": "Sistema inercial",
+      "b": "Un sistema que no acelera, donde ΣF = ma vale tal cual"
+    },
+    {
+      "f": "Las fuerzas de la tercera ley actúan sobre cuerpos distintos",
+      "b": "No las canceles en el diagrama de uno solo de los dos cuerpos que interactúan."
+    },
+    {
+      "f": "Cuerda tensa",
+      "b": "Los cuerpos que une comparten el módulo de la aceleración; una cuerda ligera tiene la misma tensión en toda su longitud"
+    },
+    {
+      "f": "Requisito de la aceleración normal",
+      "b": "En una trayectoria curva, las componentes de fuerza hacia dentro deben sumar mv²/ρ."
+    },
+    {
+      "f": "Grados de libertad",
+      "b": "El número de coordenadas independientes necesarias para describir el movimiento"
+    }
+  ]
+}

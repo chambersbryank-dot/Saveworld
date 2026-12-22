@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "L’énergie cinétique d’un corps qui roule comprend…",
+      "opts": [
+        "les deux termes",
+        "mgh",
+        "seulement ½mv²",
+        "seulement ½Iω²"
+      ],
+      "ok": 0,
+      "why": "Translation plus rotation.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Puissance d’un arbre en rotation :",
+      "opts": [
+        "mv",
+        "Iω",
+        "M/ω",
+        "Mω"
+      ],
+      "ok": 3,
+      "why": "P = Mω.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Diviser I par deux sans moment extérieur rend ω…",
+      "opts": [
+        "moitié",
+        "pareil",
+        "double",
+        "quatre fois plus grande"
+      ],
+      "ok": 2,
+      "why": "Iω constant.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Doubler la vitesse d’un volant d’inertie multiplie son énergie par…",
+      "opts": [
+        "2",
+        "4",
+        "8",
+        "√2"
+      ],
+      "ok": 1,
+      "why": "ω².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Un volant d’inertie avec I = 10 kg·m² tourne à 100 rad/s. Il stocke…",
+      "ok": 0,
+      "why": "T = ½Iω² = ½ × 10 × 100² = 50 000 J",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy",
+      "srcName": "OpenStax University Physics Volume 1, 10.4",
+      "opts": [
+        "50 kJ",
+        "1 kJ",
+        "100 kJ",
+        "5 kJ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Un cylindre plein de 2,0 kg roule à 3,0 m/s. Son énergie cinétique totale vaut…",
+      "ok": 2,
+      "why": "T = ¾mv² = 0,75 × 2,0 × 9,0 = 13,5 J (9,0 J de translation, 4,5 J de rotation)",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "9,0 J",
+        "4,5 J",
+        "13,5 J",
+        "18 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Un anneau part du repos et roule sans glisser sur un dénivelé de 1,0 m. Sa vitesse en bas vaut…",
+      "ok": 3,
+      "why": "Pour un anneau T = mv², donc mgh = mv² et v = √(gh) = 3,13 m/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "4,43 m/s",
+        "3,62 m/s",
+        "2,21 m/s",
+        "3,13 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Une roue rigide roule sans glisser sur un sol rigide fixe. En négligeant la résistance au roulement, quel travail le frottement statique fournit-il au contact ?",
+      "ok": 0,
+      "why": "Le point de contact, immobile à cet instant, donne une puissance de frottement nulle : F·v = 0.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "Zéro",
+        "Positif",
+        "Il est égal au travail de la pesanteur",
+        "Négatif"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Un couple constant de 20 N·m fait tourner une roue de 10 tours. Le travail fourni vaut environ…",
+      "ok": 3,
+      "why": "U = Mθ = 20 × 10 × 2π = 1 257 J",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion",
+      "srcName": "OpenStax University Physics Volume 1, 10.8",
+      "opts": [
+        "2 000 J",
+        "200 J",
+        "63 J",
+        "1 257 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Une patineuse tourne à 2,0 rev/s avec I = 4,0 kg·m², puis ramène les bras jusqu’à I = 1,6 kg·m². Négligez le moment axial extérieur. Quelle est sa nouvelle vitesse de rotation ?",
+      "ok": 1,
+      "why": "I₁ω₁ = I₂ω₂ : ω₂ = 4,0 × 2,0/1,6 = 5,0 tours/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3",
+      "opts": [
+        "2,0 tours/s",
+        "5,0 tours/s",
+        "3,2 tours/s",
+        "0,8 tour/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Une patineuse fait passer son inertie de 4,0 à 1,6 kg·m² sans moment axial extérieur. Quel est le rapport de l’énergie cinétique de rotation finale à l’initiale ?",
+      "ok": 2,
+      "why": "T = H²/(2I) avec H fixe, donc T ∝ 1/I : 4,0/1,6 = 2,5. Ce sont ses bras qui ont fourni le travail.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3",
+      "opts": [
+        "×1",
+        "×0,4",
+        "×2,5",
+        "×6,25"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Un moteur fournit 5,0 kW à un arbre qui tourne à 1 500 rpm. Le couple vaut environ…",
+      "ok": 2,
+      "why": "ω = 1 500 × 2π/60 = 157,1 rad/s; M = P/ω = 5 000/157,1 = 31,8 N·m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion",
+      "srcName": "OpenStax University Physics Volume 1, 10.8",
+      "opts": [
+        "3,33 N·m",
+        "200 N·m",
+        "31,8 N·m",
+        "7 500 N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Si la composante du moment extérieur résultant selon un axe galiléen fixe est nulle, qu’est-ce qui se conserve autour de cet axe ?",
+      "ok": 1,
+      "why": "La composante du moment extérieur fixe le taux de variation de la composante du moment cinétique.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3",
+      "opts": [
+        "Le moment d’inertie",
+        "La composante correspondante du moment cinétique",
+        "L’énergie cinétique dans tous les cas",
+        "La vitesse angulaire, même si l’inertie change"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Le moment cinétique d’une roue de 0,20 kg·m² qui tourne à 30 rad/s vaut…",
+      "ok": 1,
+      "why": "H = Iω = 0,20 × 30 = 6,0 kg·m²/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-2-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.2",
+      "opts": [
+        "0,0067 kg·m²/s",
+        "6,0 kg·m²/s",
+        "90 kg·m²/s",
+        "150 kg·m²/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Un frein applique un moment constant de 50 N·m à une roue avec I = 2,0 kg·m² qui tourne à 100 rad/s. Elle s’arrête en…",
+      "ok": 1,
+      "why": "Impulsion angulaire : Iω = Mt, donc t = 2,0 × 100/50 = 4,0 s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3",
+      "opts": [
+        "10 s",
+        "4,0 s",
+        "0,25 s",
+        "25 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Un disque immobile (I = 0,5 kg·m²) s’accouple coaxialement à un disque tournant à 40 rad/s (I = 1,5 kg·m²). Négligez l’impulsion angulaire extérieure. Quelle est leur vitesse angulaire commune ?",
+      "ok": 3,
+      "why": "1,5 × 40 = 2,0ω, donc ω = 30 rad/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3",
+      "opts": [
+        "20 rad/s",
+        "10 rad/s",
+        "40 rad/s",
+        "30 rad/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Un disque d’inertie 0,5 kg·m² au repos s’accouple à un disque d’inertie 1,5 kg·m² tournant à 40 rad/s sur le même axe. Négligez l’impulsion angulaire extérieure. Quelle fraction de l’énergie cinétique de rotation est perdue ?",
+      "ok": 3,
+      "why": "T₁ = ½ × 1,5 × 1 600 = 1 200 J; T₂ = ½ × 2,0 × 900 = 900 J; 300/1 200 = 25%",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3",
+      "opts": [
+        "75%",
+        "0%",
+        "50%",
+        "25%"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Par quel facteur l’énergie cinétique d’un volant d’inertie de moment d’inertie fixe est-elle multipliée si sa vitesse angulaire double ?",
+      "ok": 2,
+      "why": "L’énergie cinétique de rotation est ½Iω².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy",
+      "srcName": "OpenStax University Physics Volume 1, 10.4",
+      "opts": [
+        "Un demi",
+        "Deux",
+        "Quatre",
+        "Un"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Pour un corps articulé sur un axe fixe O, l’énergie cinétique peut s’écrire…",
+      "ok": 0,
+      "why": "Autour d’un pivot fixe, ½I<sub>O</sub>ω² inclut déjà le mouvement du centre de masse.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy",
+      "srcName": "OpenStax University Physics Volume 1, 10.4",
+      "opts": [
+        "½I<sub>O</sub>ω²",
+        "I<sub>O</sub>ω",
+        "½mv<sub>G</sub>² seulement",
+        "½I<sub>G</sub>ω² seulement"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Solides : méthodes de l’énergie et de la quantité de mouvement",
+      "q": "Dans l’énergie cinétique d’une sphère pleine qui roule, la part de rotation est…",
+      "ok": 0,
+      "why": "T<sub>rot</sub> = ⅕mv², T<sub>total</sub> = (7/10)mv², et (1/5)/(7/10) = 2/7.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "2/7",
+        "1/3",
+        "2/5",
+        "1/2"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Énergie en translation pure",
+      "b": "Quand ω = 0, l’énergie cinétique du solide est ½mv²."
+    },
+    {
+      "f": "Travail d’un couple de moment constant",
+      "b": "Multipliez le couple, avec son signe, par la rotation signée en radians."
+    },
+    {
+      "f": "Signe de la puissance d’un arbre tournant",
+      "b": "Un couple de même sens que la vitesse angulaire transmet une puissance positive à l’arbre."
+    },
+    {
+      "f": "Moment cinétique autour d’un axe fixe",
+      "b": "Pour une rotation plane autour d’un axe fixe, la composante axiale du moment cinétique vaut Iω."
+    },
+    {
+      "f": "Pourquoi la rotation accélère quand l’inertie diminue",
+      "b": "Si le moment axial extérieur est nul, un I plus petit impose un ω plus grand pour garder Iω constant."
+    },
+    {
+      "f": "Volant d’inertie",
+      "b": "Stocke ½Iω²."
+    },
+    {
+      "f": "Partage de l’énergie en mouvement plan général",
+      "b": "Additionnez la translation du centre de masse et la rotation autour du centre de masse."
+    },
+    {
+      "f": "Énergie cinétique autour d’un axe fixe",
+      "b": "T = ½I<sub>O</sub>ω²"
+    },
+    {
+      "f": "Cylindre plein qui roule",
+      "b": "T = ¾mv²"
+    },
+    {
+      "f": "Sphère pleine qui roule",
+      "b": "T = (7/10)mv²"
+    },
+    {
+      "f": "Anneau qui roule",
+      "b": "T = mv²"
+    },
+    {
+      "f": "Travail d’un moment qui dépend de l’angle",
+      "b": "Intégrez sur l’angle la composante du moment selon l’axe de rotation."
+    },
+    {
+      "f": "Couple à partir de la puissance et des rpm",
+      "b": "M = P/ω, avec ω = rpm × 2π/60"
+    },
+    {
+      "f": "Vitesse de rotation quand I change",
+      "b": "ω₂ = ω₁ I₁/I₂"
+    },
+    {
+      "f": "Effet de l’impulsion angulaire",
+      "b": "Un moment extérieur intégré dans le temps modifie le moment cinétique ; pour ce calcul, ne l’intégrez pas sur l’angle."
+    },
+    {
+      "f": "Énergie cinétique à partir du moment cinétique",
+      "b": "T = H²/(2I)"
+    },
+    {
+      "f": "Patineuse en rotation",
+      "b": "Se resserrer diminue I, donc ω augmente ; l’énergie cinétique augmente aussi"
+    },
+    {
+      "f": "Moment cinétique et énergie sont distincts",
+      "b": "Une patineuse peut augmenter son énergie de rotation à moment cinétique constant en fournissant un travail interne."
+    },
+    {
+      "f": "Énergie du roulement pur à un contact immobile",
+      "b": "Le frottement statique ne travaille pas au contact quand ce point est immobile à l’instant considéré."
+    },
+    {
+      "f": "Accoupler deux disques en rotation",
+      "b": "Le moment cinétique est conservé ; l’énergie cinétique est perdue"
+    }
+  ]
+}

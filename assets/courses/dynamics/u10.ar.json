@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "التردد الطبيعي لنظام كتلة-نابض:",
+      "opts": [
+        "⁦k/m⁩",
+        "⁦√(k/m)⁩",
+        "km",
+        "⁦√(m/k)⁩"
+      ],
+      "ok": 1,
+      "why": "⁦ω<sub>n</sub> = √(k/m)⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "التخميد الحرج هو ζ ⁦=⁩",
+      "opts": [
+        "0",
+        "0.5",
+        "1",
+        "2"
+      ],
+      "ok": 2,
+      "why": "أسرع عودة دون تذبذب.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "مهتز خطي مخمَّد نسبة تخميده ⁦ζ = 0.05⁩. لقوة جيبية عند التردد الطبيعي غير المخمَّد تمامًا، ما نسبة سعة الإزاحة في الحالة المستقرة إلى الإزاحة الساكنة؟",
+      "opts": [
+        "10",
+        "5",
+        "0.1",
+        "20"
+      ],
+      "ok": 0,
+      "why": "⁦1/(2ζ)⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "الإثارة فوق ω<sub>n</sub> بكثير (r ≫ 1) تجعل الاستجابة…",
+      "opts": [
+        "هائلة",
+        "صغيرة",
+        "حرجة",
+        "صفرية التردد"
+      ],
+      "ok": 1,
+      "why": "⁦X → 0⁩ مع ازدياد r.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "كتلة ⁦0.50 kg⁩ على نابض له ⁦k = 200 N/m⁩ لها ⁦ω<sub>n</sub> =⁩ …",
+      "ok": 1,
+      "why": "⁦ω<sub>n</sub> = √(200/0.50) = √400 = 20 rad/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "⁦0.05 rad/s⁩",
+        "⁦20 rad/s⁩",
+        "⁦400 rad/s⁩",
+        "⁦10 rad/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "ما التردد الطبيعي غير المخمَّد بالهرتز لكتلة ⁦0.50 kg⁩ متصلة بنابض ⁦200 N/m⁩؟",
+      "ok": 3,
+      "why": "⁦f = 20/(2π) = 3.18 Hz⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "⁦125.7 Hz⁩",
+        "⁦0.314 Hz⁩",
+        "⁦20 Hz⁩",
+        "⁦3.18 Hz⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "يحتفظ مهتز خطي من كتلة ونابض بالصلابة نفسها، لكن كتلته تُضرب في أربعة. كيف يتغير تردده الطبيعي غير المخمَّد؟",
+      "ok": 3,
+      "why": "يتناسب التردد الطبيعي مع ⁦√(k/m)⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "يتضاعف",
+        "ينخفض إلى الربع",
+        "يبقى كما هو",
+        "ينخفض إلى النصف"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "ما الدور التقريبي عند الزوايا الصغيرة لبندول بسيط طوله ⁦2.45 m⁩ مع ⁦g = 9.81 m/s²⁩؟",
+      "ok": 0,
+      "why": "⁦T = 2π√(2.45/9.81) = 2π × 0.4997 = 3.14 s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums",
+      "srcName": "OpenStax University Physics Volume 1, 15.4",
+      "opts": [
+        "⁦3.14 s⁩",
+        "⁦2.45 s⁩",
+        "⁦1.57 s⁩",
+        "⁦6.28 s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "نظام كتلة ونابض يهتز بسعة ⁦0.05 m⁩ عند ⁦ω<sub>n</sub> = 10 rad/s⁩. أكبر سرعة له…",
+      "ok": 0,
+      "why": "⁦v<sub>max</sub> = Aω<sub>n</sub> = 0.05 × 10 = 0.5 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "⁦0.5 m/s⁩",
+        "⁦2.0 m/s⁩",
+        "⁦0.005 m/s⁩",
+        "⁦5.0 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "يهتز نظام من كتلة ونابض بسعة ⁦0.05 m⁩ وتردد زاوي طبيعي ⁦10 rad/s⁩. ما أقصى مقدار لتسارعه؟",
+      "ok": 3,
+      "why": "⁦a<sub>max</sub> = Aω<sub>n</sub>² = 0.05 × 100 = 5.0 m/s²⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "⁦9.81 m/s²⁩",
+        "⁦0.5 m/s²⁩",
+        "⁦50 m/s²⁩",
+        "⁦5.0 m/s²⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "⁦k = 1,000 N/m⁩، ⁦m = 10 kg⁩، ⁦c = 40 N·s/m⁩. نسبة التخميد…",
+      "ok": 2,
+      "why": "⁦ζ = 40/(2√(10,000)) = 40/200 = 0.20⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.5",
+      "opts": [
+        "⁦0.04⁩",
+        "⁦0.40⁩",
+        "⁦0.20⁩",
+        "⁦2.0⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "النظام الذي له ⁦ζ = 1.5⁩…",
+      "ok": 0,
+      "why": "⁦ζ > 1⁩ تعني تخميدًا فوق الحرج.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.5",
+      "opts": [
+        "فوق حرج التخميد: يعود ببطء دون أن يهتز",
+        "دون حرج التخميد: يهتز",
+        "ذو تخميد حرج",
+        "بلا تخميد"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "في مهتز خفيف التخميد تدفعه قوة جيبية، أين يحدّ التخميد من تضخيم الإزاحة أكثر ما يكون؟",
+      "ok": 2,
+      "why": "الاستجابة الكبيرة لنظام منخفض التخميد قرب الرنين شديدة الحساسية للتخميد.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.6",
+      "opts": [
+        "فقط عندما لا تؤثر في النظام قوة دافعة",
+        "عند تردد دفع صفري فقط",
+        "قرب الرنين",
+        "فقط أعلى بكثير من التردد الطبيعي"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "حامل آلة ذو درجة حرية واحدة تردده الطبيعي غير المخمَّد ⁦5.0 Hz⁩. تعمل الآلة بسرعة ⁦300 rpm⁩ بدورة قوة واحدة لكل لفة. ما نسبة الترددات r؟",
+      "ok": 3,
+      "why": "⁦300 rpm = 5.0 Hz⁩، إذن ⁦r = 5.0/5.0 = 1.0⁩: إنها تعمل عند الرنين.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.6",
+      "opts": [
+        "⁦60⁩",
+        "⁦0.0167⁩",
+        "⁦2.0⁩",
+        "⁦1.0⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "لحامل خطي ذي درجة حرية واحدة تحت قوة توافقية، فوق أي نسبة ترددات تكون سعة القوة المنقولة أصغر من السعة المؤثرة؟",
+      "ok": 1,
+      "why": "تكون القوة المنقولة إلى الأرضية أصغر من القوة المؤثرة فقط عندما ⁦r > √2⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "⁦r < 1⁩",
+        "⁦r > √2⁩",
+        "⁦r = 0⁩",
+        "⁦r = 1⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "نابضان لكل منهما ⁦k = 300 N/m⁩ يحملان كتلة واحدة جنبًا إلى جنب (على التوازي). الصلابة المكافئة…",
+      "ok": 2,
+      "why": "النوابض على التوازي تُجمع: ⁦k = 300 + 300 = 600 N/m⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "⁦150 N/m⁩",
+        "⁦90,000 N/m⁩",
+        "⁦600 N/m⁩",
+        "⁦300 N/m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "النابضان نفساهما موصولين طرفًا بطرف (على التوالي) صلابتهما…",
+      "ok": 0,
+      "why": "⁦1/k = 1/300 + 1/300⁩، إذن ⁦k = 150 N/m⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "⁦150 N/m⁩",
+        "⁦0 N/m⁩",
+        "⁦300 N/m⁩",
+        "⁦600 N/m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "هل تغيّر مضاعفة الإزاحة الابتدائية التردد الطبيعي غير المخمَّد لمهتز خطي مثالي من كتلة ونابض؟",
+      "ok": 2,
+      "why": "تغيير السعة وحدها لا يغيّر ⁦√(k/m)⁩ في النموذج الخطي.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "نعم؛ ينخفض إلى النصف",
+        "نعم؛ يتضاعف",
+        "لا؛ الصلابة والكتلة تحددانه",
+        "نعم؛ يزداد بمعامل √2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "بعد هبّة ريح، يتحرك أعلى مبنى خلال 8 دورات كاملة في ⁦20 s⁩. ما الدور المخمَّد المرصود؟",
+      "ok": 1,
+      "why": "⁦T = 20/8 = 2.5 s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "⁦12 s⁩",
+        "⁦2.5 s⁩",
+        "⁦160 s⁩",
+        "⁦0.4 s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الاهتزازات الميكانيكية",
+      "q": "للمعادلة ⁦mẍ + kx = 0⁩ حلول على الصورة…",
+      "ok": 3,
+      "why": "⁦ẍ = −ω<sub>n</sub>²x⁩ هي معادلة الحركة التوافقية البسيطة.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "⁦x = A⁩",
+        "⁦x = A t⁩",
+        "⁦x = Ae^(ω<sub>n</sub> t)⁩",
+        "⁦x = A cos(ω<sub>n</sub> t − φ)⁩"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "أبعاد التردد الطبيعي",
+      "b": "للمهتز الخطي، وحدة ⁦√(k/m)⁩ هي ⁦s⁻¹⁩، وتُكتب اصطلاحًا ⁦rad/s⁩."
+    },
+    {
+      "f": "أثر طول البندول",
+      "b": "عند الزوايا الصغيرة، يؤدي جعل الطول أربعة أضعاف إلى مضاعفة الدور."
+    },
+    {
+      "f": "تطبيع نسبة التخميد",
+      "b": "اقسم c على القيمة الحرجة ⁦2√(km)⁩."
+    },
+    {
+      "f": "التناقص اللوغاريتمي من القمم",
+      "b": "خذ اللوغاريتم الطبيعي لنسبة مقداري قمتين متتاليتين من الإشارة نفسها."
+    },
+    {
+      "f": "نسبة التردد",
+      "b": "⁦r = ω/ω<sub>n</sub>⁩."
+    },
+    {
+      "f": "الرنين غير المخمَّد",
+      "b": "الإثارة الجيبية المثالية عند التردد الطبيعي غير المخمَّد تُنتج حدًا رنينيًا غير محدود في النموذج الخطي."
+    },
+    {
+      "f": "معادلة الحركة",
+      "b": "⁦mẍ + cẋ + kx = F(t)⁩"
+    },
+    {
+      "f": "أثر الكتلة عند صلابة ثابتة",
+      "b": "كتلة أكبر تعني ترددًا أقل ودورًا أطول."
+    },
+    {
+      "f": "التردد الطبيعي (Hz)",
+      "b": "⁦f<sub>n</sub> = ω<sub>n</sub> / (2π)⁩"
+    },
+    {
+      "f": "الدور",
+      "b": "⁦T = 1/f<sub>n</sub> = 2π/ω<sub>n</sub>⁩"
+    },
+    {
+      "f": "شرط الزاوية الصغيرة للبندول",
+      "b": "يفترض الدور الخطي المعتاد أن sin θ تُقرَّب جيدًا بقيمة θ بالراديان."
+    },
+    {
+      "f": "طريقة مختصرة للتردد من الهبوط الساكن",
+      "b": "لنابض رأسي، يعطي الاتزان ⁦kδ = mg⁩، لذا فإن التردد الزاوي الطبيعي ⁦√(g/δ)⁩."
+    },
+    {
+      "f": "تخميد حرج",
+      "b": "⁦ζ = 1⁩: يعود بأسرع ما يمكن دون تجاوز"
+    },
+    {
+      "f": "دون حرج التخميد",
+      "b": "⁦ζ < 1⁩: يهتز بينما تخمد السعة"
+    },
+    {
+      "f": "فوق حرج التخميد",
+      "b": "⁦ζ > 1⁩: يعود ببطء دون أن يهتز"
+    },
+    {
+      "f": "أكبر سرعة وأكبر تسارع",
+      "b": "⁦v<sub>max</sub> = Aω<sub>n</sub>,  a<sub>max</sub> = Aω<sub>n</sub>²⁩"
+    },
+    {
+      "f": "مواضع القيم القصوى في الحركة التوافقية البسيطة",
+      "b": "يبلغ مقدار السرعة ذروته عند الاتزان؛ ويبلغ مقدار التسارع ذروته عند نقطتي الارتداد."
+    },
+    {
+      "f": "نوابض على التوالي",
+      "b": "⁦1/k = 1/k₁ + 1/k₂⁩"
+    },
+    {
+      "f": "عزل الاهتزاز",
+      "b": "التشغيل عند ⁦r = ω/ω<sub>n</sub> > √2⁩، فتصل قوة أقل إلى القاعدة"
+    },
+    {
+      "f": "التردد المخمَّد",
+      "b": "⁦ω<sub>d</sub> = ω<sub>n</sub>√(1 − ζ²)⁩"
+    }
+  ]
+}

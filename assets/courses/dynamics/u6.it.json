@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "Il centro di massa di un sistema è mosso da…",
+      "opts": [
+        "entrambi",
+        "forze esterne",
+        "nessuno dei due",
+        "forze interne"
+      ],
+      "ok": 1,
+      "why": "ΣF<sub>ext</sub> = m a<sub>G</sub>.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "Il Δv ideale di un razzo dipende da v<sub>e</sub> e…",
+      "opts": [
+        "solo dal tempo di combustione",
+        "dalla densità dell’aria",
+        "dal rapporto di massa",
+        "dal colore"
+      ],
+      "ok": 2,
+      "why": "ln(m₀/m<sub>f</sub>).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "La spinta cresce con…",
+      "opts": [
+        "solo quota",
+        "lunghezza del razzo",
+        "carico utile",
+        "portata massica e velocità di scarico"
+      ],
+      "ok": 3,
+      "why": "F = ṁv<sub>e</sub> + termine di pressione.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "Perché un razzo ha più stadi?",
+      "opts": [
+        "per rallentare",
+        "per essere più bello",
+        "per aggiungere resistenza",
+        "per sganciare massa vuota"
+      ],
+      "ok": 3,
+      "why": "Miglior rapporto di massa per stadio.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "Masse da 2,0 kg in x = 0 e da 3,0 kg in x = 5,0 m. Il centro di massa è in…",
+      "ok": 0,
+      "why": "x<sub>G</sub> = (2,0 × 0 + 3,0 × 5,0)/5,0 = 3,0 m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+      "srcName": "OpenStax University Physics Volume 1, 9.6",
+      "opts": [
+        "x = 3,0 m",
+        "x = 2,0 m",
+        "x = 7,5 m",
+        "x = 2,5 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "Per un insieme fisso di punti materiali, che cosa può cambiare la velocità del centro di massa?",
+      "ok": 0,
+      "why": "Le forze interne si annullano nel bilancio della quantità di moto totale dell’insieme.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+      "srcName": "OpenStax University Physics Volume 1, 9.6",
+      "opts": [
+        "Una forza esterna risultante non nulla",
+        "Calcolare la posizione da un’altra origine fissa",
+        "Le sole forze interne di azione e reazione",
+        "Ridistribuire i punti senza forza esterna"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "Un proiettile esplode in volo (senza resistenza dell’aria). Il suo centro di massa poi…",
+      "ok": 1,
+      "why": "Solo la gravità agisce dall’esterno, quindi a<sub>G</sub> = g come prima.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+      "srcName": "OpenStax University Physics Volume 1, 9.6",
+      "opts": [
+        "cade in verticale",
+        "continua a seguire la stessa parabola",
+        "va più veloce",
+        "si ferma"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "Acqua (1.000 kg/m³) scorre in un tubo da 0,002 m² a 5,0 m/s. La portata in massa è…",
+      "ok": 0,
+      "why": "ṁ = ρAv = 1.000 × 0,002 × 5,0 = 10 kg/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "10 kg/s",
+        "2,5 kg/s",
+        "0,01 kg/s",
+        "50 kg/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "Quel getto colpisce un muro e si ferma. La forza sul muro è…",
+      "ok": 1,
+      "why": "F = ṁv = 10 × 5,0 = 50 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "10 N",
+        "50 N",
+        "5 N",
+        "250 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "Un motore a reazione aspira 100 kg/s d’aria a 250 m/s e la espelle a 600 m/s (trascura la massa del carburante). La sua spinta è…",
+      "ok": 3,
+      "why": "F = ṁ(v<sub>out</sub> − v<sub>in</sub>) = 100 × 350 = 35.000 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "350 N",
+        "85 kN",
+        "60 kN",
+        "35 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "Un razzo ideale con v<sub>e</sub> = 2.500 m/s ha m₀/m<sub>f</sub> = e (circa 2,72). Il suo Δv è…",
+      "ok": 0,
+      "why": "Δv = v<sub>e</sub> ln e = v<sub>e</sub> × 1 = 2.500 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "2.500 m/s",
+        "920 m/s",
+        "6.800 m/s",
+        "1.250 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "Per raddoppiare il Δv di un razzo ideale con lo stesso v<sub>e</sub>, il rapporto di massa deve essere…",
+      "ok": 2,
+      "why": "Δv ∝ ln(m₀/m<sub>f</sub>), e 2 ln R = ln R².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "dimezzato",
+        "aumentato di 1",
+        "elevato al quadrato",
+        "raddoppiato"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "Un razzo brucia 1.500 kg/s con v<sub>e</sub> = 3.000 m/s. La sua spinta è…",
+      "ok": 2,
+      "why": "Spinta = ṁ v<sub>e</sub> = 1.500 × 3.000 = 4,5 × 10⁶ N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "45 MN",
+        "0,5 MN",
+        "4,5 MN",
+        "1,5 MN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "In una dimostrazione ideale isolata, uno studente su un carrello a basso attrito lancia una palla in avanti. Perché il carrello rincula?",
+      "ok": 0,
+      "why": "Senza impulso orizzontale esterno, la quantità di moto orizzontale totale resta nulla.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "La palla acquista quantità di moto in avanti e il carrello una uguale all’indietro",
+        "La quantità di moto totale aumenta",
+        "La palla deve spingere contro l’aria",
+        "La pista esercita una forza d’attrito all’indietro"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "Perché i razzi sganciano gli stadi vuoti?",
+      "ok": 1,
+      "why": "Un serbatoio vuoto va comunque accelerato; sganciarlo rende più efficace ogni accensione successiva.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "Per ridurre v<sub>e</sub>",
+        "Per smettere di accelerare massa inutile, il che alza il rapporto di massa di ciò che resta",
+        "Perché lo impongono le regole",
+        "Per ridurre la spinta"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "Una persona da 60 kg cammina per 4,0 m verso la prua di una zattera da 240 kg ferma su acqua calma (senza resistenza dell’acqua). La zattera si sposta di…",
+      "ok": 3,
+      "why": "Il centro di massa resta fermo: 60(4,0 − d) = 240d, quindi d = 240/300 = 0,80 m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+      "srcName": "OpenStax University Physics Volume 1, 9.6",
+      "opts": [
+        "1,0 m all’indietro",
+        "0 m",
+        "4,0 m all’indietro",
+        "0,80 m all’indietro"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "Dove si trova il centro di massa di un anello circolare sottile e omogeneo?",
+      "ok": 3,
+      "why": "Due assi di simmetria perpendicolari si incontrano nel centro.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+      "srcName": "OpenStax University Physics Volume 1, 9.6",
+      "opts": [
+        "In qualsiasi punto dell’anello",
+        "Sulla circonferenza, nel punto più vicino all’origine",
+        "Oltre il raggio esterno dell’anello",
+        "Nel centro geometrico vuoto"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "Una manichetta antincendio lancia 20 kg/s d’acqua a 30 m/s. Il vigile del fuoco deve trattenerla con circa…",
+      "ok": 2,
+      "why": "F = ṁv = 20 × 30 = 600 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "20 N",
+        "18.000 N",
+        "600 N",
+        "1,5 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "La spinta di un razzo al decollo è 1,5 volte il suo peso. La sua accelerazione iniziale è…",
+      "ok": 1,
+      "why": "a = (1,5mg − mg)/m = 0,5g = 4,9 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "1,5 m/s² verso l’alto",
+        "4,9 m/s² verso l’alto",
+        "14,7 m/s² verso l’alto",
+        "9,81 m/s² verso l’alto"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di punti e massa variabile: getti e razzi",
+      "q": "Nell’equazione del razzo Δv = v<sub>e</sub> ln(m₀/m<sub>f</sub>), m<sub>f</sub> è la…",
+      "ok": 2,
+      "why": "La massa finale: struttura, motori e carico utile, con il carburante esaurito.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "massa del carburante",
+        "portata in massa",
+        "massa allo spegnimento",
+        "massa del solo carico utile"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Centro di massa",
+      "b": "Σm x/Σm."
+    },
+    {
+      "f": "Velocità del centro di massa",
+      "b": "Per un insieme fisso di punti materiali, dividi la quantità di moto totale per la massa totale."
+    },
+    {
+      "f": "Bilancio di flusso stazionario",
+      "b": "Quando la quantità di moto contenuta in un volume di controllo fisso è costante, la forza risultante è il flusso di quantità di moto uscente meno quello entrante."
+    },
+    {
+      "f": "Spinta",
+      "b": "ṁv<sub>e</sub> + (p<sub>e</sub> − p<sub>a</sub>)A<sub>e</sub>."
+    },
+    {
+      "f": "Equazione del razzo",
+      "b": "Δv = v<sub>e</sub> ln(m₀/m<sub>f</sub>)."
+    },
+    {
+      "f": "Stadi",
+      "b": "Sgancia i serbatoi vuoti per migliorare il rapporto di massa."
+    },
+    {
+      "f": "Centro di massa fuori dalla materia",
+      "b": "Per simmetria, il centro di massa di un anello omogeneo è nel suo centro vuoto."
+    },
+    {
+      "f": "Partenza da fermi",
+      "b": "Un riassetto interno non può spostare il centro di massa di un sistema isolato che parte da fermo."
+    },
+    {
+      "f": "Quantità di moto di un sistema",
+      "b": "L = Σmᵢvᵢ = m v<sub>G</sub>"
+    },
+    {
+      "f": "Quando le forze interne si annullano",
+      "b": "Si annullano a coppie quando si sommano le equazioni dell’intero insieme; restano nel bilancio di un sottosistema."
+    },
+    {
+      "f": "Dimensioni della portata in massa",
+      "b": "La portata in massa si misura in kg/s; la densità per la portata volumetrica dà la portata in massa."
+    },
+    {
+      "f": "Dimensioni del flusso di quantità di moto",
+      "b": "Moltiplicare la portata in massa per la velocità dà unità kg·m/s², cioè newton."
+    },
+    {
+      "f": "Getto che colpisce frontalmente un muro piano",
+      "b": "F = ṁv = ρAv²"
+    },
+    {
+      "f": "Persona che cammina su una zattera",
+      "b": "Senza forza esterna orizzontale, il centro di massa resta fermo mentre la persona cammina"
+    },
+    {
+      "f": "Che cosa distingue un sistema aperto",
+      "b": "Un volume di controllo scambia massa attraverso il suo contorno; un sistema materiale fisso segue gli stessi punti materiali."
+    },
+    {
+      "f": "Rapporto di massa",
+      "b": "m₀/m<sub>f</sub> = e^(Δv/v<sub>e</sub>)"
+    },
+    {
+      "f": "Impulso esterno con più corpi",
+      "b": "Le forze interne possono cambiare le singole velocità, ma la quantità di moto totale cambia solo per un impulso esterno."
+    },
+    {
+      "f": "Verso del trasporto di quantità di moto",
+      "b": "Usa componenti di velocità con la stessa convenzione di segno quando sottrai il flusso di quantità di moto in ingresso da quello in uscita."
+    },
+    {
+      "f": "Media pesata sulle masse per due corpi",
+      "b": "Il corpo più pesante avvicina il centro di massa alla propria posizione."
+    },
+    {
+      "f": "Zavorra scorrevole in un modello isolato",
+      "b": "Quando la zavorra si sposta da una parte, il carrello va dall’altra e il centro di massa del sistema resta fermo."
+    }
+  ]
+}

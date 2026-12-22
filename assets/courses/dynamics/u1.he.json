@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "התאוצה היא הנגזרת של…",
+      "opts": [
+        "המהירות",
+        "הכוח",
+        "הדרך",
+        "המיקום"
+      ],
+      "ok": 0,
+      "why": "⁦a = dv/dt⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "בשיא זריקה אנכית, התאוצה היא…",
+      "opts": [
+        "0",
+        "g כלפי מעלה",
+        "g כלפי מטה",
+        "המהירות המרבית"
+      ],
+      "ok": 2,
+      "why": "הכבידה לעולם אינה נכבית.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "הכפלת המהירות מכפילה את מרחק הבלימה (באותה a) ב…",
+      "opts": [
+        "4",
+        "√2",
+        "1",
+        "2"
+      ],
+      "ok": 0,
+      "why": "⁦x = v²/(2a)⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "אם a נתונה כפונקציה של x, השתמשו ב…",
+      "opts": [
+        "⁦v = at⁩",
+        "⁦F = ma⁩ בלבד",
+        "⁦x = vt⁩",
+        "⁦a dx = v dv⁩"
+      ],
+      "ok": 3,
+      "why": "כלל השרשרת.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "חלקיק נע לפי ⁦x(t) = 4t² − 3t⁩ ‏(x במטרים, t בשניות). המהירות שלו ב־⁦t = 2 s⁩ היא…",
+      "ok": 1,
+      "why": "⁦v = dx/dt = 8t − 3 = 8(2) − 3 = 13 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed",
+      "srcName": "OpenStax University Physics Volume 1, 3.2",
+      "opts": [
+        "⁦10 m/s⁩",
+        "⁦13 m/s⁩",
+        "⁦16 m/s⁩",
+        "⁦8 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "עבור אותו ⁦x(t) = 4t² − 3t⁩, התאוצה היא…",
+      "ok": 1,
+      "why": "⁦a = dv/dt = d(8t − 3)/dt = 8 m/s²⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-3-average-and-instantaneous-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.3",
+      "opts": [
+        "‏⁦4 m/s²⁩, קבועה",
+        "‏⁦8 m/s²⁩, קבועה",
+        "⁦−3 m/s²⁩",
+        "⁦8t m/s²⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "רכבת מאיצה ממנוחה ב־⁦1.2 m/s²⁩ במשך ⁦20 s⁩. המהירות שלה אז היא…",
+      "ok": 3,
+      "why": "⁦v = v₀ + at = 0 + 1.2 × 20 = 24 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4",
+      "opts": [
+        "⁦12 m/s⁩",
+        "⁦240 m/s⁩",
+        "⁦1.2 m/s⁩",
+        "⁦24 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "איזה מרחק עוברת הרכבת הזאת ב־20 השניות?",
+      "ok": 0,
+      "why": "⁦x = ½at² = ½ × 1.2 × 20² = 240 m⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4",
+      "opts": [
+        "⁦240 m⁩",
+        "⁦120 m⁩",
+        "⁦480 m⁩",
+        "⁦24 m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "כדור משוחרר ממנוחה. המהירות שלו אחרי נפילה של ⁦20 m⁩ היא בערך…",
+      "ok": 3,
+      "why": "⁦v = √(2gh) = √(2 × 9.81 × 20) = 19.8 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-5-free-fall",
+      "srcName": "OpenStax University Physics Volume 1, 3.5",
+      "opts": [
+        "⁦14.0 m/s⁩",
+        "⁦39.2 m/s⁩",
+        "⁦9.81 m/s⁩",
+        "⁦19.8 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "גרף מהירות–זמן הוא קו ישר מ־0 עד ⁦12 m/s⁩ במשך ⁦4 s⁩. המרחק שנעבר הוא…",
+      "ok": 0,
+      "why": "המרחק הוא השטח מתחת לגרף v–t: ‏⁦½ × 4 × 12 = 24 m⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-6-finding-velocity-and-displacement-from-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.6",
+      "opts": [
+        "⁦24 m⁩",
+        "⁦48 m⁩",
+        "⁦12 m⁩",
+        "⁦3 m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "השיפוע של גרף מיקום–זמן הוא…",
+      "ok": 1,
+      "why": "⁦v = dx/dt⁩, השיפוע של ⁦x(t)⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed",
+      "srcName": "OpenStax University Physics Volume 1, 3.2",
+      "opts": [
+        "הטלטול (jerk)",
+        "המהירות",
+        "התאוצה",
+        "המרחק"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "בנקודה הגבוהה ביותר, מה המהירות והתאוצה של כדור שנזרק אנכית כלפי מעלה, בהזנחת גרר האוויר?",
+      "ok": 1,
+      "why": "המהירות מתאפסת לרגע, אבל הכבידה ממשיכה להאיץ את הכדור כלפי מטה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-5-free-fall",
+      "srcName": "OpenStax University Physics Volume 1, 3.5",
+      "opts": [
+        "מהירות אפס ותאוצה אפס",
+        "מהירות אפס ותאוצה כלפי מטה",
+        "מהירות כלפי מעלה ותאוצה כלפי מעלה",
+        "מהירות כלפי מטה ותאוצה אפס"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "לעגלה יש ⁦v = −5 m/s⁩ ו־⁦a = −2 m/s²⁩. מה קורה לגודל המהירות שלה באותו רגע?",
+      "ok": 2,
+      "why": "למהירות ולתאוצה יש אותו סימן, ולכן גודל המהירות גדל.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-3-average-and-instantaneous-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.3",
+      "opts": [
+        "הוא קטן",
+        "הסימנים אינם קובעים את התשובה",
+        "הוא גדל",
+        "הוא קבוע"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "מכונית עוברת מ־⁦72 km/h⁩ לעצירה בתוך ⁦4.0 s⁩. התאוטה הממוצעת שלה היא…",
+      "ok": 2,
+      "why": "⁦72 km/h = 20 m/s; a = 20/4.0 = 5.0 m/s²⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4",
+      "opts": [
+        "⁦2.0 m/s²⁩",
+        "⁦20 m/s²⁩",
+        "⁦5.0 m/s²⁩",
+        "⁦18 m/s²⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "שתי מכוניות בולמות מאותה מהירות באותה תאוטה, אבל אחת כבדה פי שניים. מרחק העצירה שלה הוא…",
+      "ok": 2,
+      "why": "קינמטיקה בלבד: ב־⁦Δx = v₀²/(2a)⁩ אין מסה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4",
+      "opts": [
+        "ארוך פי שניים",
+        "קצר פי שניים",
+        "אותו מרחק",
+        "ארוך פי ארבעה"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "התאוצה של חלקיק היא ⁦a = 6t m/s²⁩, החל ממנוחה ב־⁦t = 0⁩. המהירות שלו ב־⁦t = 2 s⁩ היא…",
+      "ok": 3,
+      "why": "⁦v = ∫₀² 6t dt = 3t²⁩ מ־0 עד ⁦2 = 12 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-6-finding-velocity-and-displacement-from-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.6",
+      "opts": [
+        "⁦6 m/s⁩",
+        "⁦24 m/s⁩",
+        "⁦3 m/s⁩",
+        "⁦12 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "עם אותו ⁦a = 6t⁩ החל ממנוחה ב־⁦x = 0⁩, המיקום ב־⁦t = 2 s⁩ הוא…",
+      "ok": 0,
+      "why": "⁦x = ∫ 3t² dt = t³ = 2³ = 8 m⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-6-finding-velocity-and-displacement-from-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.6",
+      "opts": [
+        "⁦8 m⁩",
+        "⁦4 m⁩",
+        "⁦12 m⁩",
+        "⁦24 m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "כדור נזרק למעלה ב־⁦20 m/s⁩. הוא חוזר ליד הזורק אחרי בערך…",
+      "ok": 2,
+      "why": "העלייה והירידה לוקחות אותו זמן: ⁦t = 2v₀/g = 40/9.81 = 4.08 s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-5-free-fall",
+      "srcName": "OpenStax University Physics Volume 1, 3.5",
+      "opts": [
+        "⁦2.04 s⁩",
+        "⁦20.4 m⁩",
+        "⁦4.08 s⁩",
+        "⁦1.02 s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "רצה עוברת ⁦30 m⁩ הלוך ו־⁦30 m⁩ חזור ב־⁦12 s⁩. מהן מהירות הנסיעה הממוצעת והגודל של המהירות הממוצעת?",
+      "ok": 3,
+      "why": "אורך המסלול הוא ⁦60 m⁩ וההעתק הכולל הוא אפס.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-1-position-displacement-and-average-velocity",
+      "srcName": "OpenStax University Physics Volume 1, 3.1",
+      "opts": [
+        "שתיהן ⁦2.5 m/s⁩",
+        "שתיהן ⁦5 m/s⁩",
+        "⁦0 m/s⁩ ו־⁦5 m/s⁩",
+        "⁦5 m/s⁩ ו־⁦0 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה של חלקיק בקו ישר",
+      "q": "ב־⁦v² = v₀² + 2aΔx⁩, איזה גודל לא מופיע?",
+      "ok": 1,
+      "why": "זו המשוואה ״בלי זמן״, שימושית כש־t לא נתון ולא נשאל.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4",
+      "opts": [
+        "התאוצה",
+        "הזמן",
+        "המהירות ההתחלתית",
+        "ההעתק"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "מהירות",
+      "b": "⁦v = dx/dt⁩."
+    },
+    {
+      "f": "תאוצה",
+      "b": "⁦a = dv/dt⁩."
+    },
+    {
+      "f": "תאוצה קבועה בגרף",
+      "b": "גרף המהירות–זמן הוא קו ישר, והשיפוע שלו שווה לתאוצה."
+    },
+    {
+      "f": "משוואה ללא זמן",
+      "b": "⁦v² = v₀² + 2aΔx⁩."
+    },
+    {
+      "f": "⁦a(x)⁩",
+      "b": "⁦a dx = v dv⁩."
+    },
+    {
+      "f": "מרחק עם היפוך כיוון",
+      "b": "מחלקים את התנועה בכל שינוי סימן של המהירות, ואז מחברים את הערכים המוחלטים של ההעתקים."
+    },
+    {
+      "f": "העתק",
+      "b": "שינוי במיקום, ⁦Δx = x₂ − x₁⁩, עם סימן"
+    },
+    {
+      "f": "מהירות ממוצעת",
+      "b": "⁦v<sub>avg</sub> = Δx/Δt⁩"
+    },
+    {
+      "f": "תאוצה ממוצעת",
+      "b": "⁦a<sub>avg</sub> = Δv/Δt⁩"
+    },
+    {
+      "f": "מהירות מתוך התאוצה",
+      "b": "⁦v = v₀ + ∫ a dt⁩"
+    },
+    {
+      "f": "מיקום מתוך המהירות",
+      "b": "⁦x = x₀ + ∫ v dt⁩"
+    },
+    {
+      "f": "העתק בתאוצה קבועה",
+      "b": "כופלים את הזמן שעבר בממוצע של המהירות ההתחלתית והסופית."
+    },
+    {
+      "f": "נפילה חופשית",
+      "b": "⁦a = −g = −9.81 m/s²⁩ (למעלה חיובי), זהה לכל מסה כשמזניחים גרר"
+    },
+    {
+      "f": "הזמן עד השיא",
+      "b": "⁦t = v₀/g⁩"
+    },
+    {
+      "f": "גובה מרבי",
+      "b": "⁦h = v₀²/(2g)⁩"
+    },
+    {
+      "f": "איך מרחק העצירה משתנה עם המהירות",
+      "b": "באותה בלימה קבועה, הכפלת המהירות ההתחלתית מגדילה את מרחק העצירה פי ארבעה."
+    },
+    {
+      "f": "השטח מתחת לגרף v–t",
+      "b": "ההעתק"
+    },
+    {
+      "f": "שיפוע של מיתר בגרף v–t",
+      "b": "שיפוע המיתר נותן את התאוצה הממוצעת, ולא בהכרח את התאוצה הרגעית באחד הקצוות."
+    },
+    {
+      "f": "מ־⁦km/h⁩ ל־⁦m/s⁩",
+      "b": "חלקו ב־3.6"
+    },
+    {
+      "f": "מאיץ או מאט?",
+      "b": "מאיץ כשל־v ול־a אותו סימן; מאט כשהסימנים הפוכים"
+    }
+  ]
+}

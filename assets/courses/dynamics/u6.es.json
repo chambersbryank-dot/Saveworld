@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "El centro de masa de un sistema lo mueven…",
+      "opts": [
+        "ambos",
+        "las fuerzas externas",
+        "ninguno",
+        "las fuerzas internas"
+      ],
+      "ok": 1,
+      "why": "ΣF<sub>ext</sub> = m a<sub>G</sub>.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "El Δv ideal de un cohete depende de v<sub>e</sub> y de…",
+      "opts": [
+        "solo el tiempo de combustión",
+        "la densidad del aire",
+        "la relación de masas",
+        "el color"
+      ],
+      "ok": 2,
+      "why": "ln(m₀/m<sub>f</sub>).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "El empuje crece con…",
+      "opts": [
+        "solo la altitud",
+        "la longitud del cohete",
+        "la carga útil",
+        "el caudal másico y la velocidad de escape"
+      ],
+      "ok": 3,
+      "why": "F = ṁv<sub>e</sub> + término de presión.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "¿Por qué un cohete tiene etapas?",
+      "opts": [
+        "para frenar",
+        "para verse mejor",
+        "para añadir resistencia",
+        "para soltar masa vacía"
+      ],
+      "ok": 3,
+      "why": "Mejor relación de masas por etapa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "Masas de 2,0 kg en x = 0 y de 3,0 kg en x = 5,0 m. El centro de masa está en…",
+      "ok": 0,
+      "why": "x<sub>G</sub> = (2,0 × 0 + 3,0 × 5,0)/5,0 = 3,0 m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+      "srcName": "OpenStax University Physics Volume 1, 9.6",
+      "opts": [
+        "x = 3,0 m",
+        "x = 2,0 m",
+        "x = 7,5 m",
+        "x = 2,5 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "Para un conjunto fijo de partículas, ¿qué puede cambiar la velocidad del centro de masa?",
+      "ok": 0,
+      "why": "Las fuerzas internas se cancelan en el balance de cantidad de movimiento total del conjunto.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+      "srcName": "OpenStax University Physics Volume 1, 9.6",
+      "opts": [
+        "Una fuerza externa neta no nula",
+        "Calcular la posición desde otro origen fijo",
+        "Solo las fuerzas internas de acción y reacción",
+        "Redistribuir las partículas sin fuerza externa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "Un proyectil explota en pleno vuelo (sin arrastre). Su centro de masa después…",
+      "ok": 1,
+      "why": "Solo la gravedad actúa desde fuera, así que a<sub>G</sub> = g como antes.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+      "srcName": "OpenStax University Physics Volume 1, 9.6",
+      "opts": [
+        "cae en vertical",
+        "sigue la misma parábola",
+        "va más rápido",
+        "se detiene"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "Agua (1 000 kg/m³) circula por una tubería de 0,002 m² a 5,0 m/s. El caudal másico es…",
+      "ok": 0,
+      "why": "ṁ = ρAv = 1 000 × 0,002 × 5,0 = 10 kg/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "10 kg/s",
+        "2,5 kg/s",
+        "0,01 kg/s",
+        "50 kg/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "Ese chorro choca con una pared y se detiene. La fuerza sobre la pared es…",
+      "ok": 1,
+      "why": "F = ṁv = 10 × 5,0 = 50 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "10 N",
+        "50 N",
+        "5 N",
+        "250 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "Un motor a reacción toma 100 kg/s de aire a 250 m/s y lo expulsa a 600 m/s (desprecia la masa del combustible). Su empuje es…",
+      "ok": 3,
+      "why": "F = ṁ(v<sub>out</sub> − v<sub>in</sub>) = 100 × 350 = 35 000 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "350 N",
+        "85 kN",
+        "60 kN",
+        "35 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "Un cohete ideal con v<sub>e</sub> = 2 500 m/s tiene m₀/m<sub>f</sub> = e (unos 2,72). Su Δv es…",
+      "ok": 0,
+      "why": "Δv = v<sub>e</sub> ln e = v<sub>e</sub> × 1 = 2 500 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "2 500 m/s",
+        "920 m/s",
+        "6 800 m/s",
+        "1 250 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "Para duplicar el Δv de un cohete ideal con la misma v<sub>e</sub>, la razón de masas debe ser…",
+      "ok": 2,
+      "why": "Δv ∝ ln(m₀/m<sub>f</sub>), y 2 ln R = ln R².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "reducida a la mitad",
+        "aumentada en 1",
+        "elevada al cuadrado",
+        "duplicada"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "Un cohete quema 1 500 kg/s con v<sub>e</sub> = 3 000 m/s. Su empuje es…",
+      "ok": 2,
+      "why": "Empuje = ṁ v<sub>e</sub> = 1 500 × 3 000 = 4,5 × 10⁶ N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "45 MN",
+        "0,5 MN",
+        "4,5 MN",
+        "1,5 MN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "En una demostración ideal aislada, un estudiante sobre un carrito de bajo rozamiento lanza una pelota hacia delante. ¿Por qué retrocede el carrito?",
+      "ok": 0,
+      "why": "Sin impulso horizontal externo, la cantidad de movimiento horizontal total sigue siendo cero.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "La pelota gana cantidad de movimiento hacia delante y el carrito, una igual hacia atrás",
+        "La cantidad de movimiento total aumenta",
+        "La pelota tiene que empujar el aire",
+        "La pista ejerce una fuerza de rozamiento hacia atrás"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "¿Por qué los cohetes sueltan las etapas vacías?",
+      "ok": 1,
+      "why": "Un tanque vacío también hay que acelerarlo; soltarlo hace más eficaz cada encendido posterior.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "Para reducir v<sub>e</sub>",
+        "Para dejar de acelerar masa muerta, lo que aumenta la razón de masas de lo que queda",
+        "Porque lo exigen las normas",
+        "Para reducir el empuje"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "Una persona de 60 kg camina 4,0 m hacia la parte delantera de una balsa de 240 kg en reposo sobre agua quieta (sin arrastre del agua). La balsa se mueve…",
+      "ok": 3,
+      "why": "El centro de masa no se mueve: 60(4,0 − d) = 240d, así que d = 240/300 = 0,80 m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+      "srcName": "OpenStax University Physics Volume 1, 9.6",
+      "opts": [
+        "1,0 m hacia atrás",
+        "0 m",
+        "4,0 m hacia atrás",
+        "0,80 m hacia atrás"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "¿Dónde está el centro de masa de un aro circular delgado y homogéneo?",
+      "ok": 3,
+      "why": "Dos ejes de simetría perpendiculares se cruzan en el centro.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+      "srcName": "OpenStax University Physics Volume 1, 9.6",
+      "opts": [
+        "En cualquier lugar del aro",
+        "En la circunferencia, lo más cerca del origen",
+        "Fuera del radio exterior del aro",
+        "En el centro geométrico vacío"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "Una manguera de incendios lanza 20 kg/s de agua a 30 m/s. El bombero tiene que sujetarla con unos…",
+      "ok": 2,
+      "why": "F = ṁv = 20 × 30 = 600 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "20 N",
+        "18 000 N",
+        "600 N",
+        "1,5 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "El empuje de un cohete en el despegue es 1,5 veces su peso. Su aceleración inicial es…",
+      "ok": 1,
+      "why": "a = (1,5mg − mg)/m = 0,5g = 4,9 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "1,5 m/s² hacia arriba",
+        "4,9 m/s² hacia arriba",
+        "14,7 m/s² hacia arriba",
+        "9,81 m/s² hacia arriba"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de partículas y masa variable: chorros y cohetes",
+      "q": "En la ecuación del cohete Δv = v<sub>e</sub> ln(m₀/m<sub>f</sub>), m<sub>f</sub> es la…",
+      "ok": 2,
+      "why": "La masa final: estructura, motores y carga útil, con el combustible gastado.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "masa de combustible",
+        "caudal másico",
+        "masa al agotarse el combustible",
+        "masa de la carga útil solamente"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Centro de masa",
+      "b": "Σm x/Σm."
+    },
+    {
+      "f": "Velocidad del centro de masa",
+      "b": "Para un conjunto fijo de partículas, divide la cantidad de movimiento total entre la masa total."
+    },
+    {
+      "f": "Balance de flujo estacionario",
+      "b": "Cuando la cantidad de movimiento almacenada en un volumen de control fijo es constante, la fuerza neta es el flujo de cantidad de movimiento saliente menos el entrante."
+    },
+    {
+      "f": "Empuje",
+      "b": "ṁv<sub>e</sub> + (p<sub>e</sub> − p<sub>a</sub>)A<sub>e</sub>."
+    },
+    {
+      "f": "Ecuación del cohete",
+      "b": "Δv = v<sub>e</sub> ln(m₀/m<sub>f</sub>)."
+    },
+    {
+      "f": "Etapas",
+      "b": "Suelta tanques vacíos para mejorar la relación de masas."
+    },
+    {
+      "f": "Centro de masa fuera de la materia",
+      "b": "Por simetría, el centro de masa de un aro homogéneo está en su centro vacío."
+    },
+    {
+      "f": "Partida desde el reposo",
+      "b": "Un reordenamiento interno no puede mover el centro de masa de un sistema aislado que parte del reposo."
+    },
+    {
+      "f": "Cantidad de movimiento de un sistema",
+      "b": "L = Σmᵢvᵢ = m v<sub>G</sub>"
+    },
+    {
+      "f": "Cuándo se cancelan las fuerzas internas",
+      "b": "Se cancelan por pares al sumar las ecuaciones de todo el conjunto; permanecen en el balance de un subsistema."
+    },
+    {
+      "f": "Dimensiones del caudal másico",
+      "b": "El caudal másico tiene unidades kg/s; la densidad por el caudal volumétrico da el caudal másico."
+    },
+    {
+      "f": "Dimensiones del flujo de cantidad de movimiento",
+      "b": "Multiplicar el caudal másico por la velocidad da unidades kg·m/s², es decir, newtons."
+    },
+    {
+      "f": "Chorro que golpea de frente una pared plana",
+      "b": "F = ṁv = ρAv²"
+    },
+    {
+      "f": "Persona que camina sobre una balsa",
+      "b": "Sin fuerza exterior horizontal, el centro de masa no se mueve mientras la persona camina"
+    },
+    {
+      "f": "Qué distingue a un sistema abierto",
+      "b": "Un volumen de control intercambia masa a través de su frontera; un sistema material fijo sigue a las mismas partículas."
+    },
+    {
+      "f": "Razón de masas",
+      "b": "m₀/m<sub>f</sub> = e^(Δv/v<sub>e</sub>)"
+    },
+    {
+      "f": "Impulso externo con varios cuerpos",
+      "b": "Las fuerzas internas pueden cambiar las velocidades individuales, pero la cantidad de movimiento total solo cambia por un impulso externo."
+    },
+    {
+      "f": "Sentido del transporte de cantidad de movimiento",
+      "b": "Usa componentes de velocidad con un mismo convenio de signos al restar el flujo de cantidad de movimiento de entrada del de salida."
+    },
+    {
+      "f": "Media ponderada por la masa de dos cuerpos",
+      "b": "El cuerpo más pesado acerca el centro de masa a su posición."
+    },
+    {
+      "f": "Lastre deslizante en un modelo aislado",
+      "b": "Cuando el lastre se mueve hacia un lado, el carrito se mueve hacia el otro y el centro de masa del sistema queda fijo."
+    }
+  ]
+}

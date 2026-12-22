@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "التسارع مشتقة…",
+      "opts": [
+        "السرعة",
+        "القوة",
+        "المسافة",
+        "الموضع"
+      ],
+      "ok": 0,
+      "why": "⁦a = dv/dt⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "عند قمة القذف الرأسي يكون التسارع…",
+      "opts": [
+        "0",
+        "g إلى أعلى",
+        "g إلى أسفل",
+        "السرعة القصوى"
+      ],
+      "ok": 2,
+      "why": "الجاذبية لا تتوقف أبدًا.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "مضاعفة السرعة تضرب مسافة الكبح (بنفس a) في…",
+      "opts": [
+        "4",
+        "√2",
+        "1",
+        "2"
+      ],
+      "ok": 0,
+      "why": "⁦x = v²/(2a)⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "إذا أُعطي a دالةً لـ x فاستخدم…",
+      "opts": [
+        "⁦v = at⁩",
+        "⁦F = ma⁩ فقط",
+        "⁦x = vt⁩",
+        "⁦a dx = v dv⁩"
+      ],
+      "ok": 3,
+      "why": "قاعدة السلسلة.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "يتحرك جسيم وفق ⁦x(t) = 4t² − 3t⁩ ‏(x بالمتر وt بالثانية). سرعته عند ⁦t = 2 s⁩ تساوي…",
+      "ok": 1,
+      "why": "⁦v = dx/dt = 8t − 3 = 8(2) − 3 = 13 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed",
+      "srcName": "OpenStax University Physics Volume 1, 3.2",
+      "opts": [
+        "⁦10 m/s⁩",
+        "⁦13 m/s⁩",
+        "⁦16 m/s⁩",
+        "⁦8 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "لنفس ⁦x(t) = 4t² − 3t⁩، التسارع يساوي…",
+      "ok": 1,
+      "why": "⁦a = dv/dt = d(8t − 3)/dt = 8 m/s²⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-3-average-and-instantaneous-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.3",
+      "opts": [
+        "⁦4 m/s²⁩، ثابت",
+        "⁦8 m/s²⁩، ثابت",
+        "⁦−3 m/s²⁩",
+        "⁦8t m/s²⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "يتسارع قطار من السكون بمعدل ⁦1.2 m/s²⁩ لمدة ⁦20 s⁩. سرعته عندئذ…",
+      "ok": 3,
+      "why": "⁦v = v₀ + at = 0 + 1.2 × 20 = 24 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4",
+      "opts": [
+        "⁦12 m/s⁩",
+        "⁦240 m/s⁩",
+        "⁦1.2 m/s⁩",
+        "⁦24 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "ما المسافة التي يقطعها ذلك القطار خلال الـ ⁦20 s⁩؟",
+      "ok": 0,
+      "why": "⁦x = ½at² = ½ × 1.2 × 20² = 240 m⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4",
+      "opts": [
+        "⁦240 m⁩",
+        "⁦120 m⁩",
+        "⁦480 m⁩",
+        "⁦24 m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "تُترك كرة لتسقط من السكون. سرعتها بعد سقوط ⁦20 m⁩ تساوي تقريبًا…",
+      "ok": 3,
+      "why": "⁦v = √(2gh) = √(2 × 9.81 × 20) = 19.8 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-5-free-fall",
+      "srcName": "OpenStax University Physics Volume 1, 3.5",
+      "opts": [
+        "⁦14.0 m/s⁩",
+        "⁦39.2 m/s⁩",
+        "⁦9.81 m/s⁩",
+        "⁦19.8 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "منحنى السرعة–الزمن خط مستقيم من 0 إلى ⁦12 m/s⁩ خلال ⁦4 s⁩. المسافة المقطوعة…",
+      "ok": 0,
+      "why": "المسافة هي المساحة تحت منحنى v–t: ‏⁦½ × 4 × 12 = 24 m⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-6-finding-velocity-and-displacement-from-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.6",
+      "opts": [
+        "⁦24 m⁩",
+        "⁦48 m⁩",
+        "⁦12 m⁩",
+        "⁦3 m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "ميل منحنى الموضع–الزمن هو…",
+      "ok": 1,
+      "why": "⁦v = dx/dt⁩، ميل ⁦x(t)⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed",
+      "srcName": "OpenStax University Physics Volume 1, 3.2",
+      "opts": [
+        "النتر (jerk)",
+        "السرعة",
+        "التسارع",
+        "المسافة"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "عند أعلى نقطة، ما سرعة كرة قُذفت رأسيًا إلى أعلى وما تسارعها، بإهمال مقاومة الهواء؟",
+      "ok": 1,
+      "why": "تنعدم السرعة لحظةً، لكن الجاذبية تظل تسارع الكرة إلى أسفل.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-5-free-fall",
+      "srcName": "OpenStax University Physics Volume 1, 3.5",
+      "opts": [
+        "سرعة صفرية وتسارع صفري",
+        "سرعة صفرية وتسارع إلى أسفل",
+        "سرعة إلى أعلى وتسارع إلى أعلى",
+        "سرعة إلى أسفل وتسارع صفري"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "عربة لها ⁦v = −5 m/s⁩ و⁦a = −2 m/s²⁩. ماذا يحدث لمقدار سرعتها في تلك اللحظة؟",
+      "ok": 2,
+      "why": "للسرعة والتسارع الإشارة نفسها، لذا يزداد مقدار السرعة.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-3-average-and-instantaneous-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.3",
+      "opts": [
+        "يتناقص",
+        "الإشارات لا تحدد الإجابة",
+        "يزداد",
+        "يبقى ثابتًا"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "تتوقف سيارة من ⁦72 km/h⁩ خلال ⁦4.0 s⁩. تباطؤها المتوسط…",
+      "ok": 2,
+      "why": "⁦72 km/h = 20 m/s; a = 20/4.0 = 5.0 m/s²⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4",
+      "opts": [
+        "⁦2.0 m/s²⁩",
+        "⁦20 m/s²⁩",
+        "⁦5.0 m/s²⁩",
+        "⁦18 m/s²⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "تفرمل سيارتان من السرعة نفسها بالتباطؤ نفسه، لكن إحداهما أثقل بمرتين. مسافة توقفها…",
+      "ok": 2,
+      "why": "الحركيات وحدها: لا تحتوي ⁦Δx = v₀²/(2a)⁩ على الكتلة.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4",
+      "opts": [
+        "أطول بمرتين",
+        "أقصر بمرتين",
+        "هي نفسها",
+        "أطول بأربع مرات"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "تسارع جسيم ⁦a = 6t m/s²⁩، بدءًا من السكون عند ⁦t = 0⁩. سرعته عند ⁦t = 2 s⁩…",
+      "ok": 3,
+      "why": "⁦v = ∫₀² 6t dt = 3t²⁩ من 0 إلى ⁦2 = 12 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-6-finding-velocity-and-displacement-from-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.6",
+      "opts": [
+        "⁦6 m/s⁩",
+        "⁦24 m/s⁩",
+        "⁦3 m/s⁩",
+        "⁦12 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "مع ⁦a = 6t⁩ نفسه بدءًا من السكون عند ⁦x = 0⁩، الموضع عند ⁦t = 2 s⁩…",
+      "ok": 0,
+      "why": "⁦x = ∫ 3t² dt = t³ = 2³ = 8 m⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-6-finding-velocity-and-displacement-from-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.6",
+      "opts": [
+        "⁦8 m⁩",
+        "⁦4 m⁩",
+        "⁦12 m⁩",
+        "⁦24 m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "تُقذف كرة إلى أعلى بسرعة ⁦20 m/s⁩. تعود إلى يد القاذف بعد نحو…",
+      "ok": 2,
+      "why": "الصعود والهبوط يستغرقان الزمن نفسه: ⁦t = 2v₀/g = 40/9.81 = 4.08 s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-5-free-fall",
+      "srcName": "OpenStax University Physics Volume 1, 3.5",
+      "opts": [
+        "⁦2.04 s⁩",
+        "⁦20.4 m⁩",
+        "⁦4.08 s⁩",
+        "⁦1.02 s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "تقطع عدّاءة ⁦30 m⁩ ذهابًا و⁦30 m⁩ إيابًا في ⁦12 s⁩. ما متوسط السرعة القياسية وما مقدار متوسط السرعة المتجهة؟",
+      "ok": 3,
+      "why": "طول المسار ⁦60 m⁩ والإزاحة المحصلة صفر.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-1-position-displacement-and-average-velocity",
+      "srcName": "OpenStax University Physics Volume 1, 3.1",
+      "opts": [
+        "كلتاهما ⁦2.5 m/s⁩",
+        "كلتاهما ⁦5 m/s⁩",
+        "⁦0 m/s⁩ و⁦5 m/s⁩",
+        "⁦5 m/s⁩ و⁦0 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "حركيات الجسيم في خط مستقيم",
+      "q": "في ⁦v² = v₀² + 2aΔx⁩، أي كمية لا تظهر؟",
+      "ok": 1,
+      "why": "إنها معادلة «بلا زمن»، مفيدة عندما لا يُعطى t ولا يُطلب.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 3.4",
+      "opts": [
+        "التسارع",
+        "الزمن",
+        "السرعة الابتدائية",
+        "الإزاحة"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "السرعة",
+      "b": "⁦v = dx/dt⁩."
+    },
+    {
+      "f": "التسارع",
+      "b": "⁦a = dv/dt⁩."
+    },
+    {
+      "f": "التسارع الثابت على المنحنى البياني",
+      "b": "منحنى السرعة–الزمن خط مستقيم ميله يساوي التسارع."
+    },
+    {
+      "f": "معادلة بلا زمن",
+      "b": "⁦v² = v₀² + 2aΔx⁩."
+    },
+    {
+      "f": "⁦a(x)⁩",
+      "b": "⁦a dx = v dv⁩."
+    },
+    {
+      "f": "المسافة عند انعكاس الحركة",
+      "b": "قسّم الحركة عند كل تغير في إشارة السرعة، ثم اجمع القيم المطلقة للإزاحات."
+    },
+    {
+      "f": "الإزاحة",
+      "b": "التغير في الموضع، ⁦Δx = x₂ − x₁⁩، بإشارته"
+    },
+    {
+      "f": "متوسط السرعة",
+      "b": "⁦v<sub>avg</sub> = Δx/Δt⁩"
+    },
+    {
+      "f": "متوسط التسارع",
+      "b": "⁦a<sub>avg</sub> = Δv/Δt⁩"
+    },
+    {
+      "f": "السرعة من التسارع",
+      "b": "⁦v = v₀ + ∫ a dt⁩"
+    },
+    {
+      "f": "الموضع من السرعة",
+      "b": "⁦x = x₀ + ∫ v dt⁩"
+    },
+    {
+      "f": "الإزاحة بتسارع ثابت",
+      "b": "اضرب الزمن المنقضي في متوسط السرعتين الابتدائية والنهائية."
+    },
+    {
+      "f": "السقوط الحر",
+      "b": "⁦a = −g = −9.81 m/s²⁩ (الأعلى موجب)، وهي نفسها لكل كتلة عند إهمال مقاومة الهواء"
+    },
+    {
+      "f": "زمن الوصول إلى القمة",
+      "b": "⁦t = v₀/g⁩"
+    },
+    {
+      "f": "أقصى ارتفاع",
+      "b": "⁦h = v₀²/(2g)⁩"
+    },
+    {
+      "f": "كيف تتغير مسافة التوقف مع السرعة",
+      "b": "لمقدار كبح ثابت متساوٍ، تؤدي مضاعفة السرعة الابتدائية إلى أربعة أضعاف مسافة التوقف."
+    },
+    {
+      "f": "المساحة تحت منحنى v–t",
+      "b": "الإزاحة"
+    },
+    {
+      "f": "ميل القاطع على منحنى v–t",
+      "b": "يعطي ميل القاطع متوسط التسارع، لا التسارع اللحظي عند أي من الطرفين بالضرورة."
+    },
+    {
+      "f": "من ⁦km/h⁩ إلى ⁦m/s⁩",
+      "b": "اقسم على 3.6"
+    },
+    {
+      "f": "يتسارع أم يتباطأ؟",
+      "b": "يتسارع عندما تكون إشارتا v وa متماثلتين، ويتباطأ عندما تكونان متعاكستين"
+    }
+  ]
+}

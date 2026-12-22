@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "La seconda legge di Newton vale in…",
+      "opts": [
+        "qualsiasi sistema di riferimento",
+        "un sistema inerziale",
+        "solo per punti fermi",
+        "solo sulla Terra"
+      ],
+      "ok": 1,
+      "why": "I sistemi non inerziali richiedono termini aggiuntivi.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "Per un’auto che slitta, μ<sub>k</sub> g è la…",
+      "opts": [
+        "forza",
+        "decelerazione",
+        "il modulo della velocità",
+        "distanza percorsa"
+      ],
+      "ok": 1,
+      "why": "a = μ<sub>k</sub>N/m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "Un’orbita circolare di raggio maggiore ha…",
+      "opts": [
+        "più veloce",
+        "la stessa velocità",
+        "impossibile",
+        "più lento"
+      ],
+      "ok": 3,
+      "why": "v = √(GM/r).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "Cosa fornisce l’accelerazione normale su una curva sopraelevata senza attrito?",
+      "opts": [
+        "la componente della reazione normale",
+        "solo la gravità",
+        "alla resistenza",
+        "la spinta del motore"
+      ],
+      "ok": 0,
+      "why": "N sin θ.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "Una forza risultante di 12 N agisce su un carrello da 4,0 kg. La sua accelerazione è…",
+      "ok": 2,
+      "why": "a = F/m = 12/4,0 = 3,0 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law",
+      "srcName": "OpenStax University Physics Volume 1, 5.3",
+      "opts": [
+        "0,33 m/s²",
+        "48 m/s²",
+        "3,0 m/s²",
+        "8,0 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "Un blocco da 2,0 kg pende da una fune in un ascensore che accelera verso l’alto a 2,0 m/s². La tensione della fune è…",
+      "ok": 2,
+      "why": "T − mg = ma: T = 2,0(9,81 + 2,0) = 23,6 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1",
+      "opts": [
+        "4,0 N",
+        "19,6 N",
+        "23,6 N",
+        "15,6 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "Macchina di Atwood: masse da 3,0 kg e 2,0 kg pendono da una carrucola leggera e senza attrito. L’accelerazione è…",
+      "ok": 1,
+      "why": "a = (m₁ − m₂)g/(m₁ + m₂) = (1,0)(9,81)/5,0 = 1,96 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1",
+      "opts": [
+        "0,98 m/s²",
+        "1,96 m/s²",
+        "3,92 m/s²",
+        "9,81 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "Masse di 3,0 kg e 2,0 kg pendono da una fune leggera che passa su una carrucola senza massa né attrito. Qual è la tensione quando vengono lasciate?",
+      "ok": 0,
+      "why": "T = m₂(g + a) = 2,0(9,81 + 1,96) = 23,5 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1",
+      "opts": [
+        "23,5 N",
+        "19,6 N",
+        "24,5 N",
+        "29,4 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "Un blocco su un pavimento piano con μ<sub>k</sub> = 0,25 scivola fino a fermarsi. La sua decelerazione è…",
+      "ok": 1,
+      "why": "μ<sub>k</sub> mg = ma, quindi a = μ<sub>k</sub> g = 0,25 × 9,81 = 2,45 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+      "srcName": "OpenStax University Physics Volume 1, 6.2",
+      "opts": [
+        "4,9 m/s²",
+        "2,45 m/s²",
+        "0,25 m/s²",
+        "9,81 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "Una cassa poggia su un pavimento orizzontale mentre una cinghia tira verso l’alto con una forza P minore del peso W della cassa. Quanto vale la reazione normale?",
+      "ok": 2,
+      "why": "Senza accelerazione verticale, N + P − W = 0.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1",
+      "opts": [
+        "P",
+        "W + P",
+        "W − P",
+        "W"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "La rampa più ripida su cui un blocco può restare senza scivolare (μ<sub>s</sub> = 0,50) è circa…",
+      "ok": 0,
+      "why": "Comincia a scivolare quando tan θ = μ<sub>s</sub>: θ = tan⁻¹ 0,50 = 26,6°",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+      "srcName": "OpenStax University Physics Volume 1, 6.2",
+      "opts": [
+        "26,6°",
+        "45,0°",
+        "30,0°",
+        "60,0°"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "Un’auto da 1.200 kg passa sulla cima di un dosso di raggio 40 m a 15 m/s. La reazione normale della strada è circa…",
+      "ok": 2,
+      "why": "mg − N = mv²/r: N = 1.200(9,81 − 225/40) = 1.200 × 4,185 = 5.022 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force",
+      "srcName": "OpenStax University Physics Volume 1, 6.3",
+      "opts": [
+        "11.770 N",
+        "6.750 N",
+        "5.020 N",
+        "18.520 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "A quale velocità quell’auto perderebbe appena il contatto in cima?",
+      "ok": 3,
+      "why": "N = 0 quando v² = gr: v = √(9,81 × 40) = 19,8 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force",
+      "srcName": "OpenStax University Physics Volume 1, 6.3",
+      "opts": [
+        "15,0 m/s",
+        "392 m/s",
+        "9,81 m/s",
+        "19,8 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "Una curva sopraelevata di raggio 100 m è progettata per 20 m/s senza bisogno di attrito. L’angolo di sopraelevazione è…",
+      "ok": 0,
+      "why": "tan θ = v²/(rg) = 400/981 = 0,408, quindi θ = 22,2°",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force",
+      "srcName": "OpenStax University Physics Volume 1, 6.3",
+      "opts": [
+        "22,2°",
+        "45,0°",
+        "11,5°",
+        "78,2°"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "In quale sistema di riferimento vale ΣF = ma così com’è scritta, con le sole forze di interazione fisiche?",
+      "ok": 0,
+      "why": "Un sistema non inerziale richiede termini d’inerzia aggiuntivi quando si usa l’accelerazione misurata in esso.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law",
+      "srcName": "OpenStax University Physics Volume 1, 5.3",
+      "opts": [
+        "Un sistema inerziale",
+        "Qualsiasi sistema accelerato, senza termini aggiuntivi",
+        "Solo un sistema solidale al punto in moto",
+        "Qualsiasi sistema rotante, senza termini aggiuntivi"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "Una palla da 0,50 kg su un filo di 1,2 m gira in un cerchio orizzontale su un tavolo senza attrito a 4,0 m/s. La tensione è…",
+      "ok": 3,
+      "why": "T = mv²/r = 0,50 × 16/1,2 = 6,67 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force",
+      "srcName": "OpenStax University Physics Volume 1, 6.3",
+      "opts": [
+        "4,90 N",
+        "1,67 N",
+        "13,3 N",
+        "6,67 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "Due blocchi, da 3,0 kg e 1,0 kg, si toccano su un pavimento senza attrito. Una spinta di 12 N sul blocco da 3,0 kg muove entrambi. La forza tra loro è…",
+      "ok": 3,
+      "why": "a = 12/4,0 = 3,0 m/s²; il blocco da 1,0 kg ha bisogno di F = 1,0 × 3,0 = 3,0 N.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/5-4-mass-and-weight",
+      "srcName": "OpenStax University Physics Volume 1, 5.4",
+      "opts": [
+        "4,0 N",
+        "9,0 N",
+        "12 N",
+        "3,0 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "Due corpi vengono lasciati cadere dalla stessa altezza con la stessa velocità iniziale. Nello stesso campo gravitazionale uniforme e senza resistenza, che cosa succede?",
+      "ok": 3,
+      "why": "Il peso è mg, e dividendo per m si ottiene l’accelerazione g per entrambi.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/5-4-mass-and-weight",
+      "srcName": "OpenStax University Physics Volume 1, 5.4",
+      "opts": [
+        "Il corpo più leggero accelera sempre di più",
+        "Le loro accelerazioni dipendono dalle loro sezioni",
+        "Il corpo più pesante accelera sempre di più",
+        "Le loro accelerazioni sono uguali"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "Su un piano inclinato di 20° senza attrito, l’accelerazione di un blocco lungo la discesa è…",
+      "ok": 1,
+      "why": "a = g sin 20° = 9,81 × 0,342 = 3,36 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "srcName": "OpenStax University Physics Volume 1, 6.1",
+      "opts": [
+        "9,81 m/s²",
+        "3,36 m/s²",
+        "1,96 m/s²",
+        "9,22 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinetica del punto: seconda legge di Newton",
+      "q": "L’attrito statico su un corpo che non scivola è…",
+      "ok": 2,
+      "why": "μ<sub>s</sub> N è solo il valore massimo che l’attrito statico può raggiungere.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+      "srcName": "OpenStax University Physics Volume 1, 6.2",
+      "opts": [
+        "sempre nullo",
+        "sempre μ<sub>k</sub> N",
+        "grande quanto serve, fino a μ<sub>s</sub> N",
+        "sempre μ<sub>s</sub> N"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "L’accelerazione segue la forza risultante",
+      "b": "Per una massa positiva costante in un sistema inerziale, l’accelerazione è parallela alla forza risultante."
+    },
+    {
+      "f": "Diagramma di corpo libero e diagramma cinetico",
+      "b": "Il diagramma di corpo libero mostra le forze reali; quello cinetico mostra a parte il termine di accelerazione."
+    },
+    {
+      "f": "Quando usare il modello di attrito dinamico",
+      "b": "Applica μₖN solo dopo aver stabilito che il contatto striscia."
+    },
+    {
+      "f": "Macchina di Atwood",
+      "b": "a = (m₁ − m₂)g/(m₁ + m₂)."
+    },
+    {
+      "f": "Curva sopraelevata lontano dalla velocità di progetto",
+      "b": "L’attrito, se serve, copre la differenza tra la forza disponibile e quella richiesta verso l’interno."
+    },
+    {
+      "f": "Orbita circolare",
+      "b": "v = √(GM/r)."
+    },
+    {
+      "f": "Peso",
+      "b": "W = mg, con g = 9,81 m/s² vicino alla superficie terrestre"
+    },
+    {
+      "f": "Reazione normale",
+      "b": "La spinta di una superficie, perpendicolare a essa; si trova con ΣF, non si suppone"
+    },
+    {
+      "f": "Attrito statico",
+      "b": "F<sub>s</sub> ≤ μ<sub>s</sub> N"
+    },
+    {
+      "f": "Angolo di attrito",
+      "b": "tan θ = μ<sub>s</sub>"
+    },
+    {
+      "f": "Blocco su un piano inclinato (che scivola in giù)",
+      "b": "a = g(sin θ − μ<sub>k</sub> cos θ)"
+    },
+    {
+      "f": "Ipotesi per tensioni uguali",
+      "b": "Tensioni uguali ai due lati di una carrucola ideale presuppongono una fune leggera e una carrucola senza massa né attrito."
+    },
+    {
+      "f": "Forza del pavimento di un ascensore",
+      "b": "N = m(g + a), a positivo verso l’alto"
+    },
+    {
+      "f": "Cima di un dosso",
+      "b": "mg − N = mv²/r"
+    },
+    {
+      "f": "Angolo di sopraelevazione ideale",
+      "b": "tan θ = v²/(rg)"
+    },
+    {
+      "f": "Sistema inerziale",
+      "b": "Un sistema che non accelera, dove ΣF = ma vale così com’è"
+    },
+    {
+      "f": "Le forze della terza legge agiscono su corpi diversi",
+      "b": "Non annullarle nel diagramma di uno solo dei due corpi che interagiscono."
+    },
+    {
+      "f": "Fune tesa",
+      "b": "I corpi che collega hanno la stessa accelerazione in modulo; una fune leggera ha la stessa tensione lungo tutta la sua lunghezza"
+    },
+    {
+      "f": "Condizione sull’accelerazione normale",
+      "b": "Su una traiettoria curva, le componenti delle forze verso l’interno devono sommare a mv²/ρ."
+    },
+    {
+      "f": "Gradi di libertà",
+      "b": "Il numero di coordinate indipendenti necessarie per descrivere il moto"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "Frecuencia natural de un sistema masa-resorte:",
+      "opts": [
+        "k/m",
+        "√(k/m)",
+        "km",
+        "√(m/k)"
+      ],
+      "ok": 1,
+      "why": "ω<sub>n</sub> = √(k/m).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "El amortiguamiento crítico es ζ =",
+      "opts": [
+        "0",
+        "0.5",
+        "1",
+        "2"
+      ],
+      "ok": 2,
+      "why": "Retorno más rápido sin oscilación.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "Un oscilador lineal amortiguado tiene razón de amortiguamiento ζ = 0,05. Con una fuerza sinusoidal exactamente a la frecuencia natural no amortiguada, ¿cuál es la razón entre la amplitud del desplazamiento en régimen estacionario y el desplazamiento estático?",
+      "opts": [
+        "10",
+        "5",
+        "0.1",
+        "20"
+      ],
+      "ok": 0,
+      "why": "1/(2ζ).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "Excitar muy por encima de ω<sub>n</sub> (r ≫ 1) hace que la respuesta sea…",
+      "opts": [
+        "enorme",
+        "pequeña",
+        "crítica",
+        "de frecuencia cero"
+      ],
+      "ok": 1,
+      "why": "X → 0 al crecer r.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "Una masa de 0,50 kg en un resorte con k = 200 N/m tiene ω<sub>n</sub> = …",
+      "ok": 1,
+      "why": "ω<sub>n</sub> = √(200/0,50) = √400 = 20 rad/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "0,05 rad/s",
+        "20 rad/s",
+        "400 rad/s",
+        "10 rad/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "¿Cuál es la frecuencia natural no amortiguada, en hercios, de una masa de 0,50 kg unida a un resorte de 200 N/m?",
+      "ok": 3,
+      "why": "f = 20/(2π) = 3,18 Hz",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "125,7 Hz",
+        "0,314 Hz",
+        "20 Hz",
+        "3,18 Hz"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "Un oscilador lineal masa–resorte conserva la rigidez, pero su masa se multiplica por cuatro. ¿Cómo cambia su frecuencia natural no amortiguada?",
+      "ok": 3,
+      "why": "La frecuencia natural es proporcional a √(k/m).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "Se duplica",
+        "Baja a la cuarta parte",
+        "Sigue igual",
+        "Se reduce a la mitad"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "¿Cuál es el periodo aproximado, para ángulos pequeños, de un péndulo simple de 2,45 m de longitud con g = 9,81 m/s²?",
+      "ok": 0,
+      "why": "T = 2π√(2,45/9,81) = 2π × 0,4997 = 3,14 s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums",
+      "srcName": "OpenStax University Physics Volume 1, 15.4",
+      "opts": [
+        "3,14 s",
+        "2,45 s",
+        "1,57 s",
+        "6,28 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "Un sistema masa–resorte oscila con amplitud 0,05 m a ω<sub>n</sub> = 10 rad/s. Su rapidez máxima es…",
+      "ok": 0,
+      "why": "v<sub>max</sub> = Aω<sub>n</sub> = 0,05 × 10 = 0,5 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "0,5 m/s",
+        "2,0 m/s",
+        "0,005 m/s",
+        "5,0 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "Un sistema masa–resorte oscila con amplitud 0,05 m y frecuencia angular natural de 10 rad/s. ¿Cuál es el módulo máximo de su aceleración?",
+      "ok": 3,
+      "why": "a<sub>max</sub> = Aω<sub>n</sub>² = 0,05 × 100 = 5,0 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "9,81 m/s²",
+        "0,5 m/s²",
+        "50 m/s²",
+        "5,0 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "k = 1 000 N/m, m = 10 kg, c = 40 N·s/m. La razón de amortiguamiento es…",
+      "ok": 2,
+      "why": "ζ = 40/(2√(10 000)) = 40/200 = 0,20",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.5",
+      "opts": [
+        "0,04",
+        "0,40",
+        "0,20",
+        "2,0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "Un sistema con ζ = 1,5 está…",
+      "ok": 0,
+      "why": "ζ > 1 es sobreamortiguado.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.5",
+      "opts": [
+        "sobreamortiguado: vuelve despacio sin oscilar",
+        "subamortiguado: oscila",
+        "con amortiguamiento crítico",
+        "sin amortiguamiento"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "En un oscilador poco amortiguado excitado por una fuerza sinusoidal, ¿dónde limita más el amortiguamiento la amplificación del desplazamiento?",
+      "ok": 2,
+      "why": "La gran respuesta de un sistema poco amortiguado cerca de la resonancia es especialmente sensible al amortiguamiento.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.6",
+      "opts": [
+        "Solo cuando el sistema no está forzado",
+        "Solo a frecuencia de excitación nula",
+        "Cerca de la resonancia",
+        "Solo muy por encima de la frecuencia natural"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "Un soporte de máquina de un grado de libertad tiene una frecuencia natural no amortiguada de 5,0 Hz. La máquina gira a 300 rpm con un ciclo de fuerza por vuelta. ¿Cuál es la razón de frecuencias r?",
+      "ok": 3,
+      "why": "300 rpm = 5,0 Hz, así que r = 5,0/5,0 = 1,0: funciona en resonancia.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.6",
+      "opts": [
+        "60",
+        "0,0167",
+        "2,0",
+        "1,0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "En un soporte lineal de un grado de libertad sometido a una fuerza armónica, ¿por encima de qué razón de frecuencias la amplitud de la fuerza transmitida es menor que la aplicada?",
+      "ok": 1,
+      "why": "La fuerza transmitida al suelo es menor que la fuerza aplicada solo cuando r > √2.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "r < 1",
+        "r > √2",
+        "r = 0",
+        "r = 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "Dos resortes de k = 300 N/m cada uno sostienen una masa uno al lado del otro (en paralelo). La rigidez combinada es…",
+      "ok": 2,
+      "why": "Los resortes en paralelo se suman: k = 300 + 300 = 600 N/m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "150 N/m",
+        "90 000 N/m",
+        "600 N/m",
+        "300 N/m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "Los mismos dos resortes unidos uno tras otro (en serie) tienen una rigidez de…",
+      "ok": 0,
+      "why": "1/k = 1/300 + 1/300, así que k = 150 N/m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "150 N/m",
+        "0 N/m",
+        "300 N/m",
+        "600 N/m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "¿Duplicar el desplazamiento inicial cambia la frecuencia natural no amortiguada de un oscilador lineal ideal masa–resorte?",
+      "ok": 2,
+      "why": "Cambiar solo la amplitud no cambia √(k/m) en el modelo lineal.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "Sí; se reduce a la mitad",
+        "Sí; se duplica",
+        "No; la determinan la rigidez y la masa",
+        "Sí; aumenta en un factor √2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "Tras una ráfaga, la parte alta de un edificio completa 8 ciclos en 20 s. ¿Cuál es el periodo amortiguado observado?",
+      "ok": 1,
+      "why": "T = 20/8 = 2,5 s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "12 s",
+        "2,5 s",
+        "160 s",
+        "0,4 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibraciones mecánicas",
+      "q": "La ecuación mẍ + kx = 0 tiene soluciones de la forma…",
+      "ok": 3,
+      "why": "ẍ = −ω<sub>n</sub>²x es la ecuación del movimiento armónico simple.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "x = A",
+        "x = A t",
+        "x = Ae^(ω<sub>n</sub> t)",
+        "x = A cos(ω<sub>n</sub> t − φ)"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Dimensiones de la frecuencia natural",
+      "b": "Para el oscilador lineal, √(k/m) tiene unidades s⁻¹, por convenio rad/s."
+    },
+    {
+      "f": "Efecto de la longitud del péndulo",
+      "b": "Para ángulos pequeños, cuadruplicar la longitud duplica el periodo."
+    },
+    {
+      "f": "Normalización de la razón de amortiguamiento",
+      "b": "Divide c entre el valor crítico 2√(km)."
+    },
+    {
+      "f": "Decremento logarítmico a partir de los picos",
+      "b": "Toma el logaritmo natural de la razón entre dos picos sucesivos del mismo signo."
+    },
+    {
+      "f": "Razón de frecuencias",
+      "b": "r = ω/ω<sub>n</sub>."
+    },
+    {
+      "f": "Resonancia no amortiguada",
+      "b": "Una excitación sinusoidal ideal a la frecuencia natural no amortiguada produce un término resonante sin límite en el modelo lineal."
+    },
+    {
+      "f": "Ecuación del movimiento",
+      "b": "mẍ + cẋ + kx = F(t)"
+    },
+    {
+      "f": "Efecto de la masa con rigidez fija",
+      "b": "Más masa significa menor frecuencia y mayor periodo."
+    },
+    {
+      "f": "Frecuencia natural (Hz)",
+      "b": "f<sub>n</sub> = ω<sub>n</sub> / (2π)"
+    },
+    {
+      "f": "Periodo",
+      "b": "T = 1/f<sub>n</sub> = 2π/ω<sub>n</sub>"
+    },
+    {
+      "f": "Condición de ángulo pequeño del péndulo",
+      "b": "El periodo lineal habitual supone que sin θ se aproxima bien por θ en radianes."
+    },
+    {
+      "f": "Frecuencia a partir de la deflexión estática",
+      "b": "Para un resorte vertical, el equilibrio da kδ = mg, así que la frecuencia angular natural es √(g/δ)."
+    },
+    {
+      "f": "Amortiguamiento crítico",
+      "b": "ζ = 1: vuelve lo más rápido posible sin sobrepasar"
+    },
+    {
+      "f": "Subamortiguado",
+      "b": "ζ < 1: oscila mientras la amplitud se apaga"
+    },
+    {
+      "f": "Sobreamortiguado",
+      "b": "ζ > 1: vuelve despacio sin oscilar"
+    },
+    {
+      "f": "Rapidez y aceleración máximas",
+      "b": "v<sub>max</sub> = Aω<sub>n</sub>,  a<sub>max</sub> = Aω<sub>n</sub>²"
+    },
+    {
+      "f": "Posiciones de los extremos en el movimiento armónico simple",
+      "b": "La rapidez es máxima en el equilibrio; el módulo de la aceleración es máximo en los puntos de retorno."
+    },
+    {
+      "f": "Resortes en serie",
+      "b": "1/k = 1/k₁ + 1/k₂"
+    },
+    {
+      "f": "Aislamiento de vibraciones",
+      "b": "Funcionar con r = ω/ω<sub>n</sub> > √2, para que llegue menos fuerza a la base"
+    },
+    {
+      "f": "Frecuencia amortiguada",
+      "b": "ω<sub>d</sub> = ω<sub>n</sub>√(1 − ζ²)"
+    }
+  ]
+}

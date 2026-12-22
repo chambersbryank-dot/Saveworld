@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "لمقذوف دون مقاومة يكون a<sub>x</sub>…",
+      "opts": [
+        "0",
+        "⁦v²/r⁩",
+        "−g",
+        "g"
+      ],
+      "ok": 0,
+      "why": "لا تؤثر إلا الجاذبية، رأسيًا.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "التسارع العمودي على منعطف…",
+      "opts": [
+        "0",
+        "⁦v²/ρ⁩",
+        "rθ̈",
+        "⁦dv/dt⁩"
+      ],
+      "ok": 1,
+      "why": "يغيّر الاتجاه.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "الحد 2ṙθ̇ في الإحداثيات القطبية هو…",
+      "opts": [
+        "حد كوريوليس",
+        "الحد المماسي",
+        "الحد المركزي",
+        "حد المقاومة"
+      ],
+      "ok": 0,
+      "why": "كوريوليس.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "مضاعفة السرعة على المنعطف نفسه تضرب a<sub>n</sub> في…",
+      "opts": [
+        "2",
+        "½",
+        "4",
+        "1"
+      ],
+      "ok": 2,
+      "why": "v².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "تتدحرج كرة عن طاولة ارتفاعها ⁦1.25 m⁩ بسرعة ⁦3.0 m/s⁩. تصطدم بالأرض بعد نحو…",
+      "ok": 1,
+      "why": "تبدأ دون سرعة رأسية: ⁦t = √(2h/g) = √(2.5/9.81) = 0.505 s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "⁦0.255 s⁩",
+        "⁦0.505 s⁩",
+        "⁦0.417 s⁩",
+        "⁦1.01 s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "على أي بعد من الطاولة تهبط تلك الكرة؟",
+      "ok": 0,
+      "why": "⁦x = vₓ t = 3.0 × 0.505 = 1.51 m⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "⁦1.51 m⁩",
+        "⁦3.0 m⁩",
+        "⁦1.25 m⁩",
+        "⁦0.76 m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "مقذوف أُطلق بزاوية ⁦15°⁩ وآخر بزاوية ⁦75°⁩ بالسرعة نفسها على أرض مستوية لهما…",
+      "ok": 0,
+      "why": "⁦sin 30° = sin 150°⁩: الزاويتان المتتامتان تعطيان المدى نفسه (دون مقاومة هواء).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "المدى نفسه",
+        "مديين بنسبة 1 : 5",
+        "أعلى نقطة نفسها",
+        "زمن الطيران نفسه"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "عند أعلى نقطة في المسار المنحني لكرة في هواء ساكن وبمقاومة مهملة، ما الحركة التي تبقى إذا أُطلقت مائلة بسرعة أفقية غير صفرية؟",
+      "ok": 1,
+      "why": "تنعدم السرعة الرأسية عند القمة؛ وتبقى المركّبة الأفقية وتظل الجاذبية تؤثر إلى أسفل.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "سرعة صفرية وتسارع صفري",
+        "سرعة أفقية غير صفرية وتسارع إلى أسفل",
+        "سرعة رأسية فقط",
+        "سرعة صفرية لكن تسارع أفقي"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "تسلك سيارة منعطفًا نصف قطره ⁦80 m⁩ بسرعة ثابتة ⁦20 m/s⁩. تسارعها…",
+      "ok": 2,
+      "why": "السرعة الثابتة تعني ⁦a<sub>t</sub> = 0⁩؛ و⁦a<sub>n</sub> = v²/ρ = 400/80 = 5.0 m/s²⁩ نحو المركز.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "صفر",
+        "⁦5.0 m/s²⁩ بعيدًا عن المركز",
+        "⁦5.0 m/s²⁩ نحو المركز",
+        "⁦0.25 m/s²⁩ على امتداد المسار"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "تتسارع السيارة نفسها الآن أيضًا بمعدل ⁦2.0 m/s²⁩ في ذلك المنعطف. مقدار تسارعها…",
+      "ok": 3,
+      "why": "⁦|a| = √(2.0² + 5.0²) = √29 = 5.39 m/s²⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "⁦7.0 m/s²⁩",
+        "⁦3.0 m/s²⁩",
+        "⁦5.0 m/s²⁩",
+        "⁦5.39 m/s²⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "في الإحداثيات العمودية–المماسية، يغيّر التسارع المماسي…",
+      "ok": 1,
+      "why": "⁦a<sub>t</sub> = dv/dt⁩: يسرّع الجسيم أو يبطئه.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "الاتجاه فقط",
+        "السرعة",
+        "نصف قطر الانحناء",
+        "الكتلة"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "نقطة على عجلة نصف قطرها ⁦0.30 m⁩ تدور بمعدل ⁦10 rad/s⁩. سرعتها…",
+      "ok": 3,
+      "why": "⁦v = ωr = 10 × 0.30 = 3.0 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "⁦0.03 m/s⁩",
+        "⁦30 m/s⁩",
+        "⁦33 m/s⁩",
+        "⁦3.0 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "نقطة تبعد ⁦0.30 m⁩ عن محور عجلة تدور بسرعة ⁦10 rad/s⁩. ما تسارعها العمودي نحو الداخل؟",
+      "ok": 3,
+      "why": "⁦a<sub>n</sub> = ω²r = 100 × 0.30 = 30 m/s²⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "⁦3.0 m/s²⁩",
+        "⁦300 m/s²⁩",
+        "⁦9.0 m/s²⁩",
+        "⁦30 m/s²⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "في الإحداثيات القطبية، الحد ⁦−rθ⁩̇² في a<sub>r</sub> هو…",
+      "ok": 2,
+      "why": "يتجه نحو نقطة الأصل ويوجد حتى عندما لا يتغير r.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "التسارع المماسي",
+        "تسارع كوريوليس",
+        "التسارع المركزي",
+        "التسارع الزاوي"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "تنزلق خرزة على امتداد قضيب بسرعة ⁦ṙ = 0.5 m/s⁩ بينما يدور القضيب بمعدل θ̇ ⁦= 2 rad/s⁩، مع θ̈ ⁦= 0⁩. قيمة a_θ…",
+      "ok": 3,
+      "why": "⁦a_θ = rθ̈ + 2ṙθ̇ = 0 + 2 × 0.5 × 2 = 2.0 m/s²⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "⁦0.5 m/s²⁩",
+        "⁦1.0 m/s²⁩",
+        "⁦4.0 m/s²⁩",
+        "⁦2.0 m/s²⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "تطير طائرة بسرعة ⁦60 m/s⁩ نحو الشمال في ريح سرعتها ⁦20 m/s⁩ تهب نحو الشرق. سرعتها بالنسبة إلى الأرض نحو…",
+      "ok": 3,
+      "why": "⁦√(60² + 20²) = √4,000 = 63.2 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-5-relative-motion-in-one-and-two-dimensions",
+      "srcName": "OpenStax University Physics Volume 1, 4.5",
+      "opts": [
+        "⁦40 m/s⁩",
+        "⁦56.6 m/s⁩",
+        "⁦80 m/s⁩",
+        "⁦63.2 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "في حركة المقذوف المثالية قرب الأرض بمقاومة هواء مهملة، أي مركّبة للسرعة تبقى ثابتة؟",
+      "ok": 1,
+      "why": "تُنتج الجاذبية تسارعًا رأسيًا لا أفقيًا.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "العمودية على المسار",
+        "الأفقية",
+        "لا هذه المركّبة ولا تلك",
+        "الرأسية"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "يبلغ مقذوف ⁦5.10 m⁩ عند أعلى نقطة. كانت سرعة إطلاقه الرأسية نحو…",
+      "ok": 2,
+      "why": "⁦v<sub>y0</sub> = √(2gh) = √(2 × 9.81 × 5.10) = 10.0 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "⁦50.0 m/s⁩",
+        "⁦7.1 m/s⁩",
+        "⁦10.0 m/s⁩",
+        "⁦5.10 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "تدور عربة في مضمار دائري بسرعة ثابتة المقدار v. أي مركّبات التسارع موجودة؟",
+      "ok": 0,
+      "why": "يتغير اتجاه السرعة حتى عندما لا يتغير مقدارها.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "التسارع العمودي نحو الداخل ⁦v²/r⁩ فقط",
+        "التسارع المماسي فقط",
+        "كلتا المركّبتين، لأن مقدار السرعة ثابت",
+        "لا هذه المركّبة ولا تلك"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الحركة المنحنية: المقذوفات والإحداثيات العمودية–المماسية والقطبية",
+      "q": "مضاعفة سرعة إطلاق مقذوف (بالزاوية نفسها ودون مقاومة هواء) تضرب مداه في…",
+      "ok": 2,
+      "why": "⁦R = v₀² sin 2θ/g⁩، إذن R ∝ ⁦v₀²⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "⁦√2⁩",
+        "⁦8⁩",
+        "⁦4⁩",
+        "⁦2⁩"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "الإطلاق الأفقي",
+      "b": "السرعة الرأسية الابتدائية صفر؛ ومسافة السقوط الرأسية تحدد زمن الطيران عند إهمال مقاومة الهواء."
+    },
+    {
+      "f": "زاويتا إطلاق بالسرعة نفسها على أرض مستوية",
+      "b": "الزاويتان المتتامتان تعطيان المدى الأفقي المثالي نفسه."
+    },
+    {
+      "f": "إشارة المركّبة المماسية",
+      "b": "التسارع المماسي السالب يعني أن مقدار السرعة يتناقص."
+    },
+    {
+      "f": "سرعة ثابتة على مسار مستقيم",
+      "b": "ينعدم التسارعان المماسي والعمودي كلاهما."
+    },
+    {
+      "f": "القطبي",
+      "b": "⁦a<sub>r</sub> = r⁩̈ ⁦− rθ⁩̇⁦², a_θ = rθ⁩̈ ⁦+ 2ṙθ⁩̇."
+    },
+    {
+      "f": "قاعدة الإطار في السرعة النسبية",
+      "b": "عبّر عن المتجهات في المحاور نفسها قبل طرح سرعة الراصد."
+    },
+    {
+      "f": "المقذوف، أفقيًا",
+      "b": "⁦x = v₀ cos θ · t,  aₓ = 0⁩"
+    },
+    {
+      "f": "المقذوف، رأسيًا",
+      "b": "⁦y = v₀ sin θ · t − ½gt²⁩"
+    },
+    {
+      "f": "العودة إلى ارتفاع الإطلاق",
+      "b": "في طيران بلا مقاومة هواء يعود إلى ارتفاعه الابتدائي، يستغرق الصعود والهبوط زمنين متساويين."
+    },
+    {
+      "f": "أعلى نقطة",
+      "b": "⁦h = (v₀ sin θ)² / (2g)⁩"
+    },
+    {
+      "f": "المدى على أرض مستوية",
+      "b": "⁦R = v₀² sin 2θ / g⁩، أكبر ما يكون عند ⁦45°⁩ دون مقاومة هواء"
+    },
+    {
+      "f": "شكل مسار المقذوف",
+      "b": "تحت جاذبية منتظمة إلى أسفل وبسرعة أفقية غير صفرية، يكون المسار قطعًا مكافئًا."
+    },
+    {
+      "f": "التسارع المماسي",
+      "b": "⁦a<sub>t</sub> = dv/dt⁩"
+    },
+    {
+      "f": "التسارع العمودي",
+      "b": "⁦a<sub>n</sub> = v²/ρ⁩، نحو مركز الانحناء"
+    },
+    {
+      "f": "التسارع الكلي (n–t)",
+      "b": "⁦|a| = √(a<sub>t</sub>² + a<sub>n</sub>²)⁩"
+    },
+    {
+      "f": "التسارع الشعاعي (قطبية)",
+      "b": "⁦a<sub>r</sub> = r̈ − rθ̇²⁩"
+    },
+    {
+      "f": "التسارع العرضي (قطبية)",
+      "b": "⁦a_θ = rθ̈ + 2ṙθ̇⁩"
+    },
+    {
+      "f": "حد كوريوليس",
+      "b": "2ṙθ̇: يظهر عندما يتغير r وθ كلاهما"
+    },
+    {
+      "f": "السرعة على دائرة",
+      "b": "⁦v = ωr⁩"
+    },
+    {
+      "f": "إطار مرجعي ينتقل بسرعة ثابتة",
+      "b": "يتفق التسارعان في الإطارين؛ أما المواضع والسرعات فلا تتفق عمومًا."
+    }
+  ]
+}

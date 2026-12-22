@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "La unidad SI del trabajo es el…",
+      "opts": [
+        "pascal",
+        "vatio",
+        "newton",
+        "julio"
+      ],
+      "ok": 3,
+      "why": "N·m = J.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem",
+      "srcName": "OpenStax University Physics Volume 1, 7.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "Duplicar la rapidez multiplica la energía cinética por…",
+      "opts": [
+        "2",
+        "4",
+        "√2",
+        "8"
+      ],
+      "ok": 1,
+      "why": "½mv².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem",
+      "srcName": "OpenStax University Physics Volume 1, 7.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "La energía mecánica se conserva cuando…",
+      "opts": [
+        "solo trabajan fuerzas conservativas",
+        "siempre",
+        "actúa el rozamiento",
+        "la rapidez es constante"
+      ],
+      "ok": 0,
+      "why": "Definición.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem",
+      "srcName": "OpenStax University Physics Volume 1, 7.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "La potencia es igual a…",
+      "opts": [
+        "mgh",
+        "F·v",
+        "F/v",
+        "mv"
+      ],
+      "ok": 1,
+      "why": "Ritmo de trabajo.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem",
+      "srcName": "OpenStax University Physics Volume 1, 7.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "Una fuerza de 10 N tira de una caja 5,0 m a 60° por encima de la dirección del movimiento. El trabajo realizado es…",
+      "ok": 3,
+      "why": "U = Fd cos θ = 10 × 5,0 × 0,5 = 25 J",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-1-work",
+      "srcName": "OpenStax University Physics Volume 1, 7.1",
+      "opts": [
+        "43,3 J",
+        "50 J",
+        "2,5 J",
+        "25 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "Un coche de 1 500 kg que va a 20 m/s tiene una energía cinética de…",
+      "ok": 2,
+      "why": "T = ½ × 1 500 × 20² = 300 000 J",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-2-kinetic-energy",
+      "srcName": "OpenStax University Physics Volume 1, 7.2",
+      "opts": [
+        "600 kJ",
+        "30 kJ",
+        "300 kJ",
+        "15 kJ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "¿Cuánto trabajo hacen los frenos para detener ese coche?",
+      "ok": 0,
+      "why": "U = ΔT = 0 − 300 kJ; los frenos quitan la energía.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem",
+      "srcName": "OpenStax University Physics Volume 1, 7.3",
+      "opts": [
+        "−300 kJ",
+        "0",
+        "−600 kJ",
+        "+300 kJ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "Un resorte con k = 400 N/m se comprime 0,10 m. Almacena…",
+      "ok": 2,
+      "why": "V<sub>e</sub> = ½kx² = ½ × 400 × 0,01 = 2,0 J",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/8-1-potential-energy-of-a-system",
+      "srcName": "OpenStax University Physics Volume 1, 8.1",
+      "opts": [
+        "20 J",
+        "4,0 J",
+        "2,0 J",
+        "40 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "Ese resorte lanza una pelota de 0,10 kg sobre una superficie horizontal lisa. La rapidez de la pelota es…",
+      "ok": 1,
+      "why": "½mv² = 2,0 J: v = √(40) = 6,32 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+      "srcName": "OpenStax University Physics Volume 1, 8.3",
+      "opts": [
+        "4,47 m/s",
+        "6,32 m/s",
+        "20 m/s",
+        "2,0 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "Una caja se desliza sobre un suelo horizontal inmóvil. ¿Cuánto trabajo hace la reacción normal?",
+      "ok": 3,
+      "why": "La normal es perpendicular al desplazamiento.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-1-work",
+      "srcName": "OpenStax University Physics Volume 1, 7.1",
+      "opts": [
+        "Trabajo negativo proporcional a la distancia",
+        "El mismo trabajo que el rozamiento",
+        "Trabajo positivo proporcional a la distancia",
+        "Cero"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "Una montaña rusa parte del reposo 30 m por encima del fondo de una bajada (sin rozamiento). Su rapidez abajo es…",
+      "ok": 2,
+      "why": "v = √(2gh) = √(2 × 9,81 × 30) = 24,3 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+      "srcName": "OpenStax University Physics Volume 1, 8.3",
+      "opts": [
+        "17,1 m/s",
+        "588 m/s",
+        "24,3 m/s",
+        "30 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "Una persona de 60 kg sube 3,0 m de escaleras en 4,0 s. Su potencia media es de unos…",
+      "ok": 0,
+      "why": "P = mgh/t = 60 × 9,81 × 3,0/4,0 = 441 W",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power",
+      "srcName": "OpenStax University Physics Volume 1, 7.4",
+      "opts": [
+        "441 W",
+        "180 W",
+        "1 766 W",
+        "45 W"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "El motor de un coche empuja con 2 000 N a 25 m/s constantes. La potencia entregada es…",
+      "ok": 1,
+      "why": "P = Fv = 2 000 × 25 = 50 000 W",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power",
+      "srcName": "OpenStax University Physics Volume 1, 7.4",
+      "opts": [
+        "2 kW",
+        "50 kW",
+        "5 kW",
+        "80 W"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "Un carrito de 4 kg tiene una velocidad de −3 m/s. ¿Cuál es su energía cinética?",
+      "ok": 0,
+      "why": "½mv² = ½×4×9 = 18 J; el sentido del movimiento no hace negativa la energía cinética.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-2-kinetic-energy",
+      "srcName": "OpenStax University Physics Volume 1, 7.2",
+      "opts": [
+        "18 J",
+        "−18 J",
+        "6 J",
+        "−6 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "El trabajo de la gravedad sobre una pelota de 3,0 kg que cae 2,0 m y luego sube 2,0 m de vuelta a su punto de partida es…",
+      "ok": 0,
+      "why": "La gravedad es conservativa: su trabajo en cualquier camino cerrado es cero.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/8-2-conservative-and-non-conservative-forces",
+      "srcName": "OpenStax University Physics Volume 1, 8.2",
+      "opts": [
+        "0 J",
+        "−58,9 J",
+        "58,9 J",
+        "117,7 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "Una fuerza F = 3x² N (x en m) mueve una partícula de x = 0 a x = 2 m. El trabajo es…",
+      "ok": 3,
+      "why": "U = ∫₀² 3x² dx = x³ de 0 a 2 = 8 J",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-1-work",
+      "srcName": "OpenStax University Physics Volume 1, 7.1",
+      "opts": [
+        "6 J",
+        "24 J",
+        "12 J",
+        "8 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "Un motor consume 4,0 kW y levanta una carga de 200 kg a 1,5 m/s. Su eficiencia es de alrededor de…",
+      "ok": 1,
+      "why": "P<sub>out</sub> = mgv = 200 × 9,81 × 1,5 = 2 943 W; η = 2 943/4 000 = 73,6%",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power",
+      "srcName": "OpenStax University Physics Volume 1, 7.4",
+      "opts": [
+        "30%",
+        "73,6%",
+        "7,4%",
+        "100%"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "Una caja se desliza hacia la derecha sobre un suelo inmóvil. ¿Qué signo tiene el trabajo del rozamiento cinético sobre la caja?",
+      "ok": 2,
+      "why": "El rozamiento cinético actúa hacia la izquierda, opuesto al desplazamiento de la caja. La hipótesis de suelo inmóvil es importante.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+      "srcName": "OpenStax University Physics Volume 1, 8.3",
+      "opts": [
+        "Indeterminado sin la masa de la caja",
+        "Positivo",
+        "Negativo",
+        "Cero"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "Los kilovatios hora miden…",
+      "ok": 2,
+      "why": "1 kWh = 1 000 W × 3 600 s = 3,6 × 10⁶ J, una energía.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power",
+      "srcName": "OpenStax University Physics Volume 1, 7.4",
+      "opts": [
+        "la fuerza",
+        "la potencia",
+        "la energía",
+        "la rapidez"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Trabajo, energía y potencia",
+      "q": "La masa de un péndulo pasa por su punto más bajo a 3,0 m/s. Sube hasta una altura de…",
+      "ok": 3,
+      "why": "h = v²/(2g) = 9,0/19,62 = 0,459 m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+      "srcName": "OpenStax University Physics Volume 1, 8.3",
+      "opts": [
+        "0,306 m",
+        "0,918 m",
+        "3,0 m",
+        "0,459 m"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Prueba del trabajo perpendicular",
+      "b": "Una componente de fuerza perpendicular a la velocidad local aporta potencia instantánea nula."
+    },
+    {
+      "f": "Energía cinética y signo de la velocidad",
+      "b": "Invertir la velocidad sin cambiar su módulo no cambia ½mv²."
+    },
+    {
+      "f": "Trabajo–energía",
+      "b": "T₁ + ΣU = T₂."
+    },
+    {
+      "f": "Elección del cero de energía potencial",
+      "b": "Sumar una constante a una función de energía potencial no cambia sus diferencias."
+    },
+    {
+      "f": "Potencia instantánea",
+      "b": "Toma el producto escalar de la fuerza y la velocidad de su punto de aplicación."
+    },
+    {
+      "f": "Eficiencia",
+      "b": "P<sub>out</sub>/P<sub>in</sub>."
+    },
+    {
+      "f": "Trabajo de una fuerza constante",
+      "b": "U = Fd cos θ"
+    },
+    {
+      "f": "Trabajo de una fuerza variable",
+      "b": "U = ∫ F · dr"
+    },
+    {
+      "f": "Trabajo negativo de la gravedad",
+      "b": "En un desplazamiento hacia arriba, la gravedad hace trabajo negativo; la energía potencial gravitatoria aumenta."
+    },
+    {
+      "f": "Cambio de altura y trabajo de la gravedad",
+      "b": "Cerca de la Tierra, el trabajo de la gravedad es menos mg por el cambio de altura, positivo hacia arriba."
+    },
+    {
+      "f": "Energía potencial elástica",
+      "b": "V<sub>e</sub> = ½kx², con x medida desde la longitud sin estirar"
+    },
+    {
+      "f": "Fuerza conservativa",
+      "b": "Su trabajo depende solo de los extremos, no del camino: gravedad, resortes"
+    },
+    {
+      "f": "Fuerza no conservativa",
+      "b": "Su trabajo depende del camino, como el rozamiento"
+    },
+    {
+      "f": "Ecuación de la energía con rozamiento",
+      "b": "T₁ + V₁ + U<sub>nc</sub> = T₂ + V₂"
+    },
+    {
+      "f": "Rapidez después de una bajada (sin rozamiento)",
+      "b": "v = √(2gh)"
+    },
+    {
+      "f": "Potencia media",
+      "b": "P<sub>avg</sub> = ΔU/Δt"
+    },
+    {
+      "f": "Vatio",
+      "b": "1 W = 1 J/s"
+    },
+    {
+      "f": "Kilovatio hora",
+      "b": "1 kWh = 3,6 × 10⁶ J"
+    },
+    {
+      "f": "Conversión del kilovatio-hora",
+      "b": "Un kilovatio-hora equivale a 3,6 megajulios."
+    },
+    {
+      "f": "Dimensiones de la energía",
+      "b": "El julio es el newton metro; los vatios son julios por segundo."
+    }
+  ]
+}
