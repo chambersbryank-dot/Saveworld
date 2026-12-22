@@ -168,7 +168,7 @@ def build_page(lang, course, videos):
         for j, (title, publisher, url) in enumerate(videos[str(n)], left.count('class="crs-cap-n"') + 1):
             sid = last + 1 + len(srcrows)
             t, p, u = map(escape, (title, publisher, url))
-            lines.append(f'<li><strong>{ui["video"]} <bdi dir="ltr">{n}.{j}</bdi>.</strong> <bdi lang="en" dir="ltr">{t}</bdi> (<bdi lang="en" dir="ltr">{p}</bdi>)'
+            lines.append(f'<li><strong>{ui["video"]} <bdi dir="ltr">{n}.{j}</bdi>.</strong> <bdi lang="en" dir="ltr">{t} ({p})</bdi>'
                          f'<sup class="crs-cite"><a href="#src-{sid}" id="ref-{sid}" role="doc-noteref" aria-label="{ui["src"].format(n=sid)}">{sid}</a></sup></li>')
             srcrows.append(f'<li id="src-{sid}" class="crs-srcitem"><span class="crs-bib"><bdi lang="en" dir="ltr">{p}. ({ui["nd"]}). <i>{t}</i> {ui["vid"]}. '
                            f'<a href="{u}" rel="noopener">{u}</a></bdi></span> <span class="crs-srcnote">{ui["srcnote"].replace(" ;", "&nbsp;;")} '
