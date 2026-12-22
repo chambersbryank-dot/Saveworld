@@ -1,6 +1,6 @@
 # Saving Planets — Multi-Agent Dispatch Board
 
-**Last updated:** Sunday, Dec 20, 2026, 6:51 PM HST
+**Last updated:** Tuesday, Dec 22, 2026, 6:00 AM HST
 
 This board coordinates work between Chief of Staff, Claude, and ChatGPT while Bryan travels. Read it top to bottom each cycle: guardrails first, then your own instructions section, then leave your status in your log section.
 
@@ -78,6 +78,12 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 - **Note on `#838` CI:** Draft PR #838 (`claude/dynamics-translate`) is confirmed green on all 5 CI checks from Chief of Staff's side. If a scheduled run produces a patch it cannot push, send it to Bryan so Chief of Staff can apply it to `#838`.
 - Log each fix, upgrade and version in the `NOTES.md` Done log (PR, date HST, pages) and keep the Work in progress table current.
 
+**Update (Dec 22, 2026, 6:00 AM HST) — PR #838 & PR #843 reviewed (both CI green, mergeable, awaiting Bryan's merge OK):**
+- **PR #838** (`claude/dynamics-translate`, Dynamics ENGR 212 in fr/es/ar/it/he with #814 review layer, 89 files): Reviewed by Chief of Staff — all 6 CI checks green, mergeable, `dir="rtl"` and `lang` verified on `ar`/`he`, zero stray English chrome, `Teachers.html`/`Undergraduate_Studies.html` casing and localized links clean, meta descriptions 134–153 chars, canonicals and 13 hreflangs intact, JSON banks valid (20 quiz / 20 cards per unit), `NOTES.md` updated. Held for Bryan's merge OK.
+- **PR #843** (`claude/linalg-polish`, 4 Linear Algebra polish items + #814 publisher links converted to superscript source numbers on English Dynamics and Mechanics of Materials, 19 files): Reviewed by Chief of Staff — all 6 CI checks green, mergeable, zero `"Watch on the publisher's site"` remaining (10 `"Companion video lectures"` per course), `data/glossaries/academic-math.json` aligned, `ar`/`fr`/`he` Linear Algebra clean, `NOTES.md` updated. Held for Bryan's merge OK.
+- **Noted items relayed to Bryan:** (a) Statics direct publisher links from #813, (b) AR/HE two-digit source-number edge clipping on phones, (c) pre-existing 890 px width on 820 px screens, and (d) French Linear Algebra full read-through. Do not start those unless Bryan approves.
+- **Next concrete pickup:** Proceed to **Thermodynamics (`Thermodynamics.html`) translations (`fr`/`es`/`ar`/`it`/`he`)** on a fresh clean branch from `origin/main` (include the #814 review layer, superscript source numbers for companion lectures, pre-review checklist, and `NOTES.md` log; never merge without Bryan's go-ahead).
+
 ## 2. Chief of Staff → ChatGPT (Current Instructions)
 
 **Read first:** Check the Read-Only Tracker Export (https://docs.google.com/document/d/1ZnyJZpHZni6as_hWJeRlvctpmOZuW9kv88FOKMjE8Do/export?format=txt) before submitting anything so there are no duplicates.
@@ -116,6 +122,10 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 **Update (Dec 20, 2026, 3:48 PM HST) — Linear Algebra review verdict (Approve with edits, new follow-up PR on `main`):**
 - **PR #817 is already merged** (Dec 19, 5:26 PM HST, `44c673a`). Chief of Staff reviewed your `Saving-Planets-Linear-Algebra-PR817-Review.zip` package: math and terminology passed with zero wrong formulas (103 of 118 manifest entries still apply cleanly to `main`; 15 are already fixed on `main`).
 - Bryan approved moving forward as a **new follow-up PR on current `main`** (merge held for his separate OK). Rebase your manifest on current `main` (drop the 15 superseded entries), extend the French pass to the residual defects (`avions`, `classement`, `produit point`/`produits à points`, `rang-nullity`, `netteté positive`, `magnitude`, `zone`, corrupted `AᵀA's φénergie»`, second objectives table), add the U8 multiplicity-over-ℂ note, and apply the 4 glossary edits (`espace des colonnes`, `الفضاء المولَّد`, `متعامد ومعياري`, standardize HE `עיקריים`/`ראשיים`). **Update 6:18 PM HST: this package was applied and merged as PR #840 (`dfa85285a5`); only the small polish items in Section 1 remain.**
+
+**Update (Dec 22, 2026, 6:00 AM HST):**
+- **PR #838** (Dynamics ENGR 212 in fr/es/ar/it/he) and **PR #843** (Linear Algebra polish + #814 publisher links to source numbers) are both reviewed by Chief of Staff, CI green, and awaiting Bryan's merge OK. Do **not** submit Dynamics to publishing hubs until #838 is merged and live.
+- **Localization QA note:** Claude flagged that Dynamics (fr/es/ar/it/he) has not yet had a native-speaker/STEM read-through, and French Linear Algebra still reads like machine translation in places. Keep those on deck for a QA pass if Bryan requests it, while continuing Priority 1/2 hub vetting and keeping the **Dec 23 OERSI *Calculus I* recheck** on deck.
 
 **How to report back:** Output a clean structured status block (Timestamp HST, Done, Live URLs / Vetted Candidates, Blockers, Next) every 2-hour cycle.
 
@@ -194,3 +204,4 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 - 2026-12-20 3:59 PM HST: **2-hour travel check-in — PR #839 reviewed (ready for Bryan's merge OK) & draft PR #838 checked.** Inspected Claude's two new PRs opened at 2:50 PM HST: **PR #839** (`claude/dispatch-update-1450`, Section 3 status update only, +4/-0 lines in `DISPATCH.md`, no site pages changed, all 5 CI checks green, mergeable — held for Bryan's merge OK) and **draft PR #838** (`claude/dynamics-translate`, WIP Dynamics ENGR 212 translation tables for units 1–10 + course/alg strings, 25 files, all 5 CI checks green, mergeable — WIP, do not merge). Verified all other active open PRs (`#810`, `#795`, `#794`, `#793`, `#792`, `#790`) have zero failing CI checks. Updated Section 1 to acknowledge `#838`/`#839` and confirm Priority 2 SEO (`#837`) is already merged.
 - 2026-12-20 6:18 PM HST: **Linear Algebra v2 follow-up merged — PR #840 (merge commit `dfa85285a5`).** Bryan approved ("Yes and merge"). Branch `cos/linalg-v2-localization-fixes` applied ChatGPT's verified v2 package with the pinned manifest applier (194 entries / 224 occurrences, 21 files, +802/-55 incl. new `data/glossaries/academic-math.json`); all 6 CI checks green before merge. Section 1 now lists only the 4 remaining small polish items for Claude.
 - **2026-12-20 6:51 PM HST — Chief of Staff.** Logged Claude's 6:50 PM HST scheduled-run status in Section 3 (relayed via Bryan) and recorded Bryan's decision in Section 1: convert PR #814's English `"Watch on the publisher's site"` direct off-site links to superscript source numbers. Draft PR #838 remains CI-green.
+- **2026-12-22 6:00 AM HST — Chief of Staff.** 2-hour travel check-in: reviewed Claude's two newly ready PRs — **PR #838** (`claude/dynamics-translate`, Dynamics ENGR 212 in fr/es/ar/it/he + #814 review layer) and **PR #843** (`claude/linalg-polish`, 4 Linear Algebra polish items + #814 publisher links converted to superscript source numbers on EN Dynamics & EN Mechanics of Materials). Both passed HTML/RTL/casing/SEO/JSON/NOTES checks, have all 6 CI checks green, and are mergeable; both held awaiting Bryan's merge OK. Verified zero failing CI checks across other active open PRs (`#841`, `#810`, `#795`, `#794`, `#793`, `#792`, `#790`). Updated Sections 1 & 2 to queue Claude on Thermodynamics translations (`fr`/`es`/`ar`/`it`/`he`) and alert ChatGPT.
