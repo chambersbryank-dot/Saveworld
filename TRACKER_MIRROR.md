@@ -2,7 +2,7 @@
 
 > **Read-only mirror of the Saving Planets Master Listings Tracker.** Owned and updated exclusively by **Chief of Staff**. ChatGPT and Claude must **never edit this file directly**; report new live URLs, status changes, discrepancies, or anything that needs updating to Chief of Staff via `DISPATCH.md` or a structured results report.
 
-**Last synced:** Tue Dec 22, 2026, 6:38 AM HST
+**Last synced:** Tue Dec 22, 2026, 9:10 AM HST
 
 Source: the Master Listings Tracker kept by Chief of Staff (last updated Dec 21, 2026, about 3:00 AM HST), mirrored alongside the Google Doc mirror. This public copy carries only public-safe listing inventory fields: organization, resource, language, status, public URL, license, date, and short public-safe notes. Contact details, account details, and internal notes are intentionally left out.
 
@@ -12,15 +12,15 @@ All times are Pacific/Honolulu (HST).
 
 | Status | Rows |
 | :---- | ----: |
-| Published | 58 |
-| Pending | 55 |
+| Published | 59 |
+| Pending | 58 |
 | To submit | 8 |
 | On hold | 6 |
 | Kept for later | 12 |
 | Other use | 4 |
-| **Total rows** | **143** |
+| **Total rows** | **147** |
 
-Headline: **58 Published**, **55 Pending**, **143 total rows**. "Pending" in the headline means submitted and waiting; "To submit", "On hold", "Kept for later" and "Other use" are listed separately.
+Headline: **59 Published**, **58 Pending**, **147 total rows**. "Pending" in the headline means submitted and waiting; "To submit", "On hold", "Kept for later" and "Other use" are listed separately.
 
 ## Overview by organization
 
@@ -46,7 +46,7 @@ Headline: **58 Published**, **55 Pending**, **143 total rows**. "Pending" in the
 | Copernicus (EU) | 1 | 0 | 0 | 1 Other use | EN |
 | Curriki | 1 | 0 | 0 | 1 Kept for later | EN |
 | Didactalia | 14 | 14 | 0 | — | ES |
-| eCampusOntario Open Library | 7 | 0 | 7 | — | All 6 |
+| eCampusOntario Open Library | 11 | 0 | 11 | — | All 6 |
 | edge.il (Israel, Hebrew) | 1 | 0 | 0 | 1 Kept for later | HE |
 | eduki Italy (eduki.com/it) | 7 | 4 | 3 | — | IT |
 | eduki Spain (eduki.com/es) | 7 | 4 | 3 | — | ES |
@@ -74,7 +74,7 @@ Headline: **58 Published**, **55 Pending**, **143 total rows**. "Pending" in the
 | National Library of Israel (NLI) | 1 | 0 | 1 | — | HE |
 | NCASE (National Coalition for Aviation and Space Education) | 1 | 1 | 0 | — | EN |
 | NCGE (National Council for Geographic Education) | 1 | 0 | 1 | — | EN |
-| OER Commons | 9 | 6 | 1 | 2 To submit | All 6 |
+| OER Commons | 9 | 7 | 0 | 2 To submit | All 6 |
 | OER World Map | 1 | 1 | 0 | — | EN |
 | OER.Directory (English) | 1 | 0 | 1 | — | EN |
 | OERSI | 1 | 0 | 1 | — | EN |
@@ -251,6 +251,10 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | 59 | General Chemistry I (CHEM 110) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 16, 2026, about 1:51 PM HST (pending review) | Submitted; pending review (3 to 6 weeks). |
 | 60 | Engineering Graphics & CAD (ENGR 120) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 16, 2026, about 1:52 PM HST (pending review) | Submitted; pending review (3 to 6 weeks). |
 | 61 | Intro to Programming for Engineers (ENGR 130) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 16, 2026, about 1:54 PM HST (pending review) | Submitted; pending review (3 to 6 weeks). |
+| 144 | Statics (ENGR 211) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 22, 2026, 6:44 AM HST (pending review) | Submitted; pending review (3 to 6 weeks). Confirmation ID 1662. |
+| 145 | Circuits (ENGR 214 + ENGR 214L) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 22, 2026, 6:46 AM HST (pending review) | Submitted; pending review (3 to 6 weeks). Confirmation ID 1663. |
+| 146 | Mechanics of Materials (ENGR 213) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 22, 2026, 6:47 AM HST (pending review) | Submitted; pending review (3 to 6 weeks). Confirmation ID 1664. |
+| 147 | Dynamics (ENGR 212) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 22, 2026, 6:48 AM HST (pending review) | Submitted; pending review (3 to 6 weeks). Confirmation ID 1665. |
 
 ### edge.il (Israel, Hebrew)
 
@@ -454,7 +458,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | 18 | Calculus II (MATH 111) | All 6 | Published | https://oercommons.org/courses/calculus-ii-math-111-integration-and-series | CC BY-NC-SA 4.0 | Published Dec 17, 2026, 3:29 AM HST (submitted Dec 16, about 8:04 AM HST) | — |
 | 19 | Calculus III | All 6 | Published | https://oercommons.org/courses/calculus-iii-math-210-multivariable-calculus | CC BY-NC-SA 4.0 | Accepted Dec 17, 2026, 8:01 AM HST (submitted Dec 17, 6:16 AM HST) | — |
 | 20 | Physics I + Lab (PHYS 110): Calculus-Based Mechanics | All 6 | Published | https://oercommons.org/courses/physics-i-lab-phys-110-calculus-based-mechanics | CC BY-NC-SA 4.0 | Published Dec 17, 2026, 2:49 PM HST (submitted Dec 17, ~9:07 AM HST) | — |
-| 21 | General Chemistry I + Lab (CHEM 110/110L) | All 6 | Pending | https://oercommons.org/courses/general-chemistry-i-lab-chem-110-110l | CC BY-NC-SA 4.0 | Submitted Dec 18, 2026 (pending review) | Pending curation review. OER Commons takes one course at a time. |
+| 21 | General Chemistry I + Lab (CHEM 110/110L) | All 6 | Published | https://oercommons.org/courses/general-chemistry-i-lab-chem-110-110l | CC BY-NC-SA 4.0 | Published Dec 21, 2026, 9:37 AM HST (submitted Dec 18) | Published; OER Commons acceptance email received Dec 21, 2026, 9:37 AM HST. OER Commons takes one course at a time. |
 | 22 | Flight Dynamics & Controls | All 6 | To submit | — | CC BY-NC-SA 4.0 | Projected Jan 13, 2027 | Queued after General Chemistry I is accepted. |
 | 23 | Engineering Graphics & CAD | All 6 | To submit | — | CC BY-NC-SA 4.0 | Projected Jan 20, 2027 | Queued after Flight Dynamics & Controls. |
 
@@ -642,5 +646,5 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 - **International exclusions:** keep **Physics II** and **AERO 410** out of international organizations; keep **AERO 410** out of **eCampusOntario**.
 - **Teacher-sheet re-upload threshold:** re-upload static teacher sheets across registered organizations only for a material change: (1) a factual, scientific, or data correction; (2) a broken or replaced source or extension link; (3) a new or materially revised classroom activity, rubric, or standards alignment; or (4) a template, compliance, or license change. Never for minor grammar, spelling, or cosmetic wording tweaks. Courses update worldwide automatically when savingplanets.com updates.
 - **Known QA item — OpenStuff (Israel):** the live Hebrew **Coral Reef Watch** teacher sheet (https://openstuff.co.il/25226/) shows **CC BY-NC-SA 4.0** in its credit line instead of the required **CC BY-SA 4.0**. Correct the item-specific license credit without reposting the sheet; course licenses stay CC BY-NC-SA 4.0.
-- **Dynamics (ENGR 212):** live on savingplanets.com in all 6 languages since Dec 22, 2026 (PRs #838 and #843 merged) and cleared for publishing submissions. No Dynamics listing rows are on the tracker yet; report any Dynamics submission to Chief of Staff so it can be added.
+- **Dynamics (ENGR 212):** live on savingplanets.com in all 6 languages since Dec 22, 2026 (PRs #838 and #843 merged) and cleared for publishing submissions. eCampusOntario Open Library received Dynamics on Dec 22, 2026 (confirmation ID 1665), recorded above. Other Dynamics submissions reported by ChatGPT on Dec 22 (Pavillon REN, OER.Directory, ComPADRE, Smithsonian Learning Lab) are not yet recorded; their receipts and statuses are still being confirmed. Do not resubmit Dynamics to any of these organizations.
 - **Before submitting:** check this mirror (or the Google Doc mirror) for duplicates, then send Chief of Staff a structured results report (organization, resource, language, live or submission URL, status, required license, profile URL, date, blockers).
