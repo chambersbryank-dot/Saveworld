@@ -1,0 +1,646 @@
+# TRACKER_MIRROR.md — Saving Planets Master Listings Tracker (Read-Only Mirror)
+
+> **Read-only mirror of the Saving Planets Master Listings Tracker.** Owned and updated exclusively by **Chief of Staff**. ChatGPT and Claude must **never edit this file directly**; report new live URLs, status changes, discrepancies, or anything that needs updating to Chief of Staff via `DISPATCH.md` or a structured results report.
+
+**Last synced:** Tue Dec 22, 2026, 6:38 AM HST
+
+Source: the Master Listings Tracker kept by Chief of Staff (last updated Dec 21, 2026, about 3:00 AM HST), mirrored alongside the Google Doc mirror. This public copy carries only public-safe listing inventory fields: organization, resource, language, status, public URL, license, date, and short public-safe notes. Contact details, account details, and internal notes are intentionally left out.
+
+All times are Pacific/Honolulu (HST).
+
+## Summary counts
+
+| Status | Rows |
+| :---- | ----: |
+| Published | 58 |
+| Pending | 55 |
+| To submit | 8 |
+| On hold | 6 |
+| Kept for later | 12 |
+| Other use | 4 |
+| **Total rows** | **143** |
+
+Headline: **58 Published**, **55 Pending**, **143 total rows**. "Pending" in the headline means submitted and waiting; "To submit", "On hold", "Kept for later" and "Other use" are listed separately.
+
+## Overview by organization
+
+| Organization | Rows | Published | Pending | Other statuses | Languages |
+| :---- | ----: | ----: | ----: | :---- | :---- |
+| Abacore ("Condividi", Italy, Italian) | 1 | 0 | 0 | 1 On hold | IT |
+| Al Akhawayn University CTL (Morocco) | 1 | 0 | 1 | — | EN · FR · AR |
+| ALG Commons | 1 | 0 | 0 | 1 Kept for later | EN |
+| AMSER (Applied Math and Science Education Repository) | 1 | 0 | 1 | — | EN |
+| ANITeL (Italy, Italian) | 1 | 0 | 0 | 1 On hold | IT |
+| Arab Educators (المعلّمون العرب, Jordan, Arabic) | 1 | 1 | 0 | — | AR |
+| ASE Evaluated (UK) | 1 | 0 | 0 | 1 Kept for later | EN |
+| astroEDU | 1 | 0 | 0 | 1 Kept for later | EN |
+| AUF North Africa / APPRENDRE (Morocco) | 1 | 0 | 1 | — | FR · AR · EN |
+| BCcampus | 1 | 0 | 0 | 1 Kept for later | EN |
+| Civil Air Patrol | 1 | 0 | 0 | 1 Other use | EN |
+| CLEAN Network | 1 | 0 | 1 | — | EN |
+| ClimateEd Hub (Arizona State University, English) | 1 | 0 | 1 | — | EN |
+| CNDE (Morocco — UM6P / Fondation OCP / MESRSI) | 1 | 0 | 1 | — | FR · AR · EN |
+| ComPADRE (AAPT/APS) | 1 | 0 | 1 | — | EN |
+| Comparte Idea (Universidad Iberoamericana, Mexico, Spanish) | 1 | 0 | 1 | — | ES |
+| Contacto Maestro (Colombia Aprende, Colombia, Spanish) | 1 | 0 | 0 | 1 To submit | ES |
+| Copernicus (EU) | 1 | 0 | 0 | 1 Other use | EN |
+| Curriki | 1 | 0 | 0 | 1 Kept for later | EN |
+| Didactalia | 14 | 14 | 0 | — | ES |
+| eCampusOntario Open Library | 7 | 0 | 7 | — | All 6 |
+| edge.il (Israel, Hebrew) | 1 | 0 | 0 | 1 Kept for later | HE |
+| eduki Italy (eduki.com/it) | 7 | 4 | 3 | — | IT |
+| eduki Spain (eduki.com/es) | 7 | 4 | 3 | — | ES |
+| EGU Educational Resources | 1 | 0 | 1 | — | EN |
+| ESA EcoEdDL (Ecological Society of America) | 1 | 0 | 1 | — | EN |
+| ESA Education / ESERO | 1 | 0 | 0 | 1 Other use | EN |
+| FRELIP (Free eLibrary Portal, Nigeria, English) | 1 | 0 | 1 | — | EN |
+| GeoGebra | 2 | 1 | 0 | 1 On hold | EN |
+| Geographical Association (UK) | 1 | 0 | 0 | 1 Kept for later | EN |
+| GLOBE (NASA-led) | 1 | 0 | 0 | 1 Other use | EN |
+| Infiniscope (ASU) | 1 | 0 | 1 | — | EN |
+| Internet Archive | 3 | 3 | 0 | — | EN / EN · IT · ES |
+| Ireland National Resource Hub (National Forum for the Enhancement of Teaching and Learning in Higher Education) | 1 | 0 | 1 | — | EN |
+| Israel Ministry of Education — Pedagogical Space (Hebrew) | 1 | 0 | 1 | — | HE |
+| Israeli outreach, Dec 19 (emails sent) | 1 | 0 | 1 | — | HE |
+| Israeli outreach, Wave 1 (emails sent) | 1 | 0 | 1 | — | HE |
+| Israeli outreach, Wave 3 (emails sent) | 1 | 0 | 1 | — | HE |
+| jenseigne.fr (France, French) | 1 | 0 | 1 | — | FR |
+| Jordan Teachers Library (مكتبة معلمي الأردن, Jordan, Arabic) | 1 | 0 | 1 | — | AR |
+| Kuricula | 1 | 0 | 0 | 1 Kept for later | EN |
+| LibreTexts | 1 | 0 | 0 | 1 Kept for later | EN |
+| MAOR (מאו"ר, IUCC, Israel; via MERLOT login) | 1 | 0 | 0 | 1 On hold | HE |
+| MERLOT | 13 | 13 | 0 | — | EN |
+| NAAEE eePRO | 4 | 2 | 2 | — | EN |
+| National Library of Israel (NLI) | 1 | 0 | 1 | — | HE |
+| NCASE (National Coalition for Aviation and Space Education) | 1 | 1 | 0 | — | EN |
+| NCGE (National Council for Geographic Education) | 1 | 0 | 1 | — | EN |
+| OER Commons | 9 | 6 | 1 | 2 To submit | All 6 |
+| OER World Map | 1 | 1 | 0 | — | EN |
+| OER.Directory (English) | 1 | 0 | 1 | — | EN |
+| OERSI | 1 | 0 | 1 | — | EN |
+| OERTX | 1 | 0 | 0 | 1 Kept for later | EN |
+| OpenLearn Create (The Open University) | 1 | 0 | 1 | — | EN |
+| OpenNJ | 1 | 0 | 0 | 1 Kept for later | EN |
+| OpenStuff (חומר פתוח, Israel, Hebrew) | 2 | 1 | 1 | — | HE |
+| OSF (Open Science Framework) | 1 | 0 | 0 | 1 Kept for later | EN · ES · AR |
+| Pagestec (France, French technology teachers' association) | 1 | 0 | 1 | — | FR |
+| Pavillon REN (Campus numérique Québec, French) | 1 | 0 | 1 | — | FR |
+| pdfmath (Morocco) | 1 | 0 | 0 | 1 On hold | FR |
+| Procomún (INTEF, Spain) | 1 | 0 | 0 | 1 On hold | ES |
+| QUBES Hub | 2 | 2 | 0 | — | EN |
+| Reboot the Future (Reboot Education) | 1 | 0 | 1 | — | EN |
+| Resources for Rethinking (Learning for a Sustainable Future, Canada) | 1 | 0 | 1 | — | EN |
+| SERC Teach the Earth (Carleton College, English) | 1 | 0 | 1 | — | EN |
+| Share My Lesson (AFT) | 3 | 0 | 0 | 3 To submit | EN |
+| SIREC — Convenio Andrés Bello (Latin America, Spanish) | 1 | 0 | 1 | — | ES |
+| Smithsonian Learning Lab | 2 | 0 | 2 | — | EN |
+| Teach Earth (University Geoscience UK) | 1 | 0 | 1 | — | EN |
+| Teachers Pay Teachers (TpT) | 1 | 0 | 1 | — | EN |
+| Tes | 5 | 3 | 1 | 1 To submit | EN |
+| UC Santa Cruz Climate Teaching Resource Library | 1 | 0 | 1 | — | EN |
+| UNESCO-IOC Ocean Literacy Portal | 1 | 0 | 1 | — | EN |
+| Université Cadi Ayyad (Morocco) | 1 | 0 | 1 | — | FR · AR · EN |
+| Wikimedia Commons / Wikiversity | 1 | 0 | 0 | 1 To submit | EN |
+| Zenodo (CERN) | 2 | 2 | 0 | — | EN · ES · AR / EN · IT · ES |
+
+## Listings by organization
+
+Rows are grouped by organization (A to Z). The `#` column is the row number in the master tracker order, for easy cross-reference.
+
+### Abacore ("Condividi", Italy, Italian)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 101 | Italian teacher sheets / materials (not submitted) | IT | On hold | https://abacore.it/condividi/ | Sheets CC BY-SA 4.0 | Unreachable / On hold (checked in browser & curl Dec 17, 2026, about 9:21 AM HST) | On hold (site unreachable). |
+
+### Al Akhawayn University CTL (Morocco)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 37 | English, French & Arabic STEM study guides and teacher sheets | EN · FR · AR | Pending | — | Courses CC BY-NC-SA 4.0; sheets CC BY-SA 4.0 | Sent Dec 18, 2026, ~10:54 AM HST | Institutional outreach sent; awaiting reply. |
+
+### ALG Commons
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 82 | Ruled out as a listing target | EN | Kept for later | — | — | Ruled out (recorded Dec 16, 2026) | Ruled out as a listing target. No submission planned. |
+
+### AMSER (Applied Math and Science Education Repository)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 40 | Undergraduate STEM study guides and teacher sheets | EN | Pending | — | Courses CC BY-NC-SA 4.0; sheets CC BY-SA 4.0 | Sent Dec 18, 2026, ~11:07 AM HST | Catalog suggestion sent; awaiting reply. |
+
+### ANITeL (Italy, Italian)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 99 | Italian teacher sheets and course links (not submitted) | IT | On hold | — | Sheets CC BY-SA 4.0; courses CC BY-NC-SA 4.0 | Blocked Dec 17, 2026, about 9:19 AM HST | On hold (registration blocked). |
+
+### Arab Educators (المعلّمون العرب, Jordan, Arabic)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 96 | 4 Arabic teacher sheets: Sargassum Watch, Coral Reef Watch, James Webb / 2024 YR4, Copernicus Marine | AR | Published | https://arabeducators.com/<br>https://arabeducators.com/#/resource/48<br>https://arabeducators.com/#/resource/49<br>https://arabeducators.com/#/resource/50<br>https://arabeducators.com/#/resource/51 | CC BY-SA 4.0 | Published; verified live Dec 18, 2026, about 7:45 AM HST | — |
+
+### ASE Evaluated (UK)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 45 | Quality mark and evaluation | EN | Kept for later | https://www.ase.org.uk/ase-evaluated | Not recorded | — | Kept for later. |
+
+### astroEDU
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 81 | Ruled out as a listing target | EN | Kept for later | — | — | Ruled out (recorded Dec 16, 2026) | Ruled out as a listing target. No submission planned. |
+
+### AUF North Africa / APPRENDRE (Morocco)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 38 | French, Arabic & English STEM teacher sheets and study guides | FR · AR · EN | Pending | — | Courses CC BY-NC-SA 4.0; sheets CC BY-SA 4.0 | Sent Dec 18, 2026, ~10:54 AM HST | Institutional outreach sent; awaiting reply. |
+
+### BCcampus
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 79 | Ruled out as a listing target | EN | Kept for later | — | — | Ruled out (recorded Dec 16, 2026) | Ruled out as a listing target. No submission planned. |
+
+### Civil Air Patrol
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 77 | Reference or source we use | EN | Other use | — | — | Dec 14, 2026 | Reference or source we cite; not a listing target. |
+
+### CLEAN Network
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 135 | 3 teacher sheets: NOAA Coral Reef Watch, Sargassum Watch, Copernicus Marine Service | EN | Pending | — | CC BY-SA 4.0 | Submitted Dec 19, 2026 | Submitted; awaiting review. |
+
+### ClimateEd Hub (Arizona State University, English)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 102 | 3 teacher sheets + Educators Hub: Sargassum Seaweed Belt, NOAA Coral Reef Watch, Copernicus Marine, Educators Hub (Teachers.html) | EN | Pending | savingplanets.com pages: Sargassum_Watch, Coral_Reef_Watch, Copernicus_Marine, Teachers.html | Sheets CC BY-SA 4.0 | Submitted Dec 17, 2026, about 9:43 AM HST (pending review) | Submitted; pending. |
+
+### CNDE (Morocco — UM6P / Fondation OCP / MESRSI)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 36 | French, Arabic & English STEM study guides and teacher sheets | FR · AR · EN | Pending | — | Courses CC BY-NC-SA 4.0; sheets CC BY-SA 4.0 | Sent Dec 18, 2026, ~10:54 AM HST | Institutional outreach sent; awaiting reply. |
+
+### ComPADRE (AAPT/APS)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 48 | Physics I (+ Lab), the Webb sheet (Astronomy), Circuits (ENGR 214 + ENGR 214L), Differential Equations (MATH 220) | EN | Pending | https://www.compadre.org/portal/ | Courses CC BY-NC-SA 4.0; Webb sheet CC BY-SA 4.0 | Submitted Dec 14, 2026, about 5:25 PM HST (2 suggestions) and Dec 20, 2026 (2 suggestions) | Suggestion IDs: 17445 (Physics I), 17446 (Webb), 17454 (Circuits), 17455 (Differential Equations). Pending in the editor queue. |
+
+### Comparte Idea (Universidad Iberoamericana, Mexico, Spanish)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 93 | 12 Spanish items (8 courses + 4 teacher sheets) | ES | Pending | https://idea.ibero.mx/comparte/ | Courses CC BY-NC-SA 4.0; sheets CC BY-SA 4.0 | All 12 submitted by Dec 16, 2026, 9:39 PM HST (pending publication) | All 12 submitted; pending review. |
+
+### Contacto Maestro (Colombia Aprende, Colombia, Spanish)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 94 | 12 Spanish items (8 courses + 4 teacher sheets) | ES | To submit | — | Courses CC BY-NC-SA 4.0; sheets CC BY-SA 4.0 | Not submitted yet (Dec 16, 2026) | Not submitted yet. |
+
+### Copernicus (EU)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 71 | Reference or source we use | EN | Other use | — | — | Dec 14, 2026 | Reference or source we cite; not a listing target. |
+
+### Curriki
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 46 | Resource repository | EN | Kept for later | https://www.curriki.org/ | Author chooses CC licence | — | Kept for later. |
+
+### Didactalia
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 121 | Cálculo I (MATH 110) (pilot course, Spanish) | ES | Published | https://didactalia.net/en/community/materialeducativo/profile/bryan-chambe/ | CC BY-NC-SA 4.0 | Account and pilot live Dec 19, 2026 | — |
+| 122 | Estática (ENGR 211) (Spanish) | ES | Published | https://didactalia.net/en/community/materialeducativo/resource/estatica-engr-211-curso-gratuito-de-autoestudio/a9f55375-2f14-4cdb-b7c4-78d428cd2dc9 | CC BY-NC-SA 4.0 | Live Dec 19, 2026 | — |
+| 123 | Cálculo II (MATH 111) (Spanish) | ES | Published | https://didactalia.net/en/community/materialeducativo/resource/calculo-ii-math-111-curso-gratuito-de-autoestudio/8ad2546a-d37f-415a-a7a6-ce318f207661 | CC BY-NC-SA 4.0 | Live Dec 19, 2026 | — |
+| 124 | Física I + Laboratorio (PHYS 110/110L) (Spanish) | ES | Published | https://didactalia.net/en/community/materialeducativo/resource/fisica-i-laboratorio-phys-110110l-curso-gratuito/fab6be2d-1477-4dda-b396-c1a248e5d88e | CC BY-NC-SA 4.0 | Live Dec 19, 2026 | — |
+| 125 | Química General I + Lab (CHEM 110/110L) (Spanish) | ES | Published | https://didactalia.net/en/community/materialeducativo/resource/quimica-general-i-lab-chem-110110l-curso-gratuito/537cdbdb-174e-44ff-a58f-6fb09f350d43 | CC BY-NC-SA 4.0 | Live Dec 19, 2026 | — |
+| 126 | Aerodinámica I (AERO 310) (Spanish) | ES | Published | https://didactalia.net/en/community/materialeducativo/resource/aerodinamica-i-aero-310-curso-gratuito-de/dddd20cb-6dd4-4719-b82c-b5a065e4c453 | CC BY-NC-SA 4.0 | Live Dec 19, 2026 | — |
+| 127 | Circuitos (ENGR 214 + ENGR 214L) (Spanish) | ES | Published | https://didactalia.net/comunidad/materialeducativo/recurso/circuitos-engr-214-engr-214l-curso-gratuito-de/6f5ecb46-1e10-4b87-98ec-133e61159d27<br>https://didactalia.net/en/community/materialeducativo/resource/circuitos-engr-214-engr-214l-curso-gratuito-de/6f5ecb46-1e10-4b87-98ec-133e61159d27 | CC BY-NC-SA 4.0 | Live Dec 19, 2026 | — |
+| 128 | Álgebra Lineal (MATH 230) (Spanish) | ES | Published | https://didactalia.net/comunidad/materialeducativo/recurso/algebra-lineal-math-230-curso-universitario/2662f865-20fb-4bdc-96db-7a555b7a2941 | CC BY-NC-SA 4.0 | Live Dec 20, 2026, 9:51 AM HST | — |
+| 129 | Ecuaciones Diferenciales (Spanish) | ES | Published | https://didactalia.net/comunidad/materialeducativo/recurso/ecuaciones-diferenciales-curso-universitario/cb13949a-8610-400e-9c97-082c574536d6 | CC BY-NC-SA 4.0 | Live Dec 20, 2026, 9:51 AM HST | — |
+| 130 | Cálculo III (MATH 210) (Spanish) | ES | Published | https://didactalia.net/comunidad/materialeducativo/recurso/calculo-iii-math-210-curso-universitario-gratuito/d6811c95-870d-42b1-966f-1536985dc92d | CC BY-NC-SA 4.0 | Live Dec 20, 2026, 12:50 PM HST | — |
+| 131 | Introducción a la Ingeniería Aeroespacial (AERO 101) (Spanish) | ES | Published | https://didactalia.net/comunidad/materialeducativo/recurso/introduccion-a-la-ingenieria-aeroespacial-aero/14c8aad4-04b6-4c9b-947d-f77c3e063002 | CC BY-NC-SA 4.0 | Live Dec 20, 2026, 12:50 PM HST | — |
+| 132 | Gráficos de Ingeniería y CAD (ENGR 120) (Spanish) | ES | Published | https://didactalia.net/comunidad/materialeducativo/recurso/graficos-de-ingenieria-y-cad-engr-120-curso/b89f661c-b906-4327-8ef8-69b47f953f48 | CC BY-NC-SA 4.0 | Live Dec 20, 2026, 12:50 PM HST | — |
+| 133 | Introducción a la Programación (ENGR 130) (Spanish) | ES | Published | https://didactalia.net/comunidad/materialeducativo/recurso/introduccion-a-la-programacion-engr-130-curso/0995c63e-47ac-44b0-b101-5f75051fae37 | CC BY-NC-SA 4.0 | Live Dec 20, 2026, 12:50 PM HST | — |
+| 134 | Mecánica de Materiales (ENGR 213) (Spanish) | ES | Published | https://didactalia.net/comunidad/materialeducativo/recurso/mecanica-de-materiales-engr-213-curso/d90eb2a2-4471-4c8a-8aae-96c13ad4009e | CC BY-NC-SA 4.0 | Live Dec 20, 2026, 12:50 PM HST | — |
+
+### eCampusOntario Open Library
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 55 | AERO 101 (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 16, 2026, about 8:30 AM HST (pending review) | Submitted; pending review (3 to 6 weeks). |
+| 56 | Calculus I (MATH 110) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 16, 2026, about 1:46 PM HST (pending review) | Submitted; pending review (3 to 6 weeks). |
+| 57 | Calculus II (MATH 111) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 16, 2026, about 1:49 PM HST (pending review) | Submitted; pending review (3 to 6 weeks). |
+| 58 | Physics I + Lab (PHYS 110) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 16, 2026, about 1:50 PM HST (pending review) | Submitted; pending review (3 to 6 weeks). |
+| 59 | General Chemistry I (CHEM 110) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 16, 2026, about 1:51 PM HST (pending review) | Submitted; pending review (3 to 6 weeks). |
+| 60 | Engineering Graphics & CAD (ENGR 120) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 16, 2026, about 1:52 PM HST (pending review) | Submitted; pending review (3 to 6 weeks). |
+| 61 | Intro to Programming for Engineers (ENGR 130) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 16, 2026, about 1:54 PM HST (pending review) | Submitted; pending review (3 to 6 weeks). |
+
+### edge.il (Israel, Hebrew)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 85 | Ruled out as a listing target | HE | Kept for later | https://edge.il | — | Ruled out (checked in browser Dec 17, 2026) | Ruled out as a listing target. No submission planned. |
+
+### eduki Italy (eduki.com/it)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 104 | Copernicus Marine (teacher sheet, Italian) | IT | Published | https://eduki.com/it/materiale/2642259/copernicus-marine-come-si-legge-una-previsione-oceanica-gratuita-11-14-anni-60-minuti | CC BY-SA 4.0 | Published Dec 20, 2026, 11:59 PM HST | — |
+| 105 | James Webb Space Telescope (teacher sheet, Italian) | IT | Pending | — | CC BY-SA 4.0 | Submitted Dec 18, 2026 (In fase di verifica… = under review) | Under eduki review. |
+| 106 | Coral Reef Watch (teacher sheet, Italian) | IT | Pending | — | CC BY-SA 4.0 | Submitted Dec 18, 2026 (In fase di verifica… = under review) | Under eduki review. |
+| 107 | Sargassum / Sargasso (teacher sheet, Italian) | IT | Pending | — | CC BY-SA 4.0 | Submitted Dec 18, 2026 (In fase di verifica… = under review) | Under eduki review. |
+| 108 | Global Fishing Watch (teacher sheet, Italian) | IT | Published | https://eduki.com/it/materiale/2649402/global-fishing-watch-75-nascosto-11-14-anni-60-minuti | CC BY-SA 4.0 | Published Dec 19, 2026, ~11:15 AM HST (Materiale sbloccato) | — |
+| 109 | International Coastal Cleanup (teacher sheet, Italian) | IT | Published | https://eduki.com/it/materiale/2649483/pulizia-delle-coste-e-plastica-in-mare-11-14-anni | CC BY-SA 4.0 | Published Dec 19, 2026, ~11:15 AM HST (Materiale sbloccato) | — |
+| 110 | Billion Oyster Project (teacher sheet, Italian) | IT | Published | eduki material #2649538 (URL not recorded) | CC BY-SA 4.0 | Live Dec 19, 2026 | — |
+
+### eduki Spain (eduki.com/es)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 111 | Copernicus Marine (teacher sheet, Spanish) | ES | Pending | https://eduki.com/es/material/2642459/copernicus-marine-como-se-lee-un-pronostico-oceanico-gratuito-11-14-anos-60-minutos | CC BY-SA 4.0 | Submitted Dec 18, 2026 (Estamos revisando tu material) | Under eduki review. |
+| 112 | Coral Reef Watch (teacher sheet, Spanish) | ES | Published | https://eduki.com/es/material/2642483/coral-reef-watch-blanqueamiento-del-coral-y-alertas-de-calor-desde-el-satelite-11-14-anos | CC BY-SA 4.0 | Published Dec 21, 2026, 1:44 AM HST | — |
+| 113 | Sargassum / Sargazo (teacher sheet, Spanish) | ES | Pending | https://eduki.com/es/material/2642525/sargazo-seguir-desde-el-espacio-un-cinturon-de-algas-11-14-anos-clase-de-60-minutos | CC BY-SA 4.0 | Submitted Dec 18, 2026 (Estamos revisando tu material) | Under eduki review. |
+| 114 | James Webb Space Telescope (teacher sheet, Spanish) | ES | Pending | https://eduki.com/es/material/2642553/telescopio-james-webb-infrarrojo-asteroides-y-luz-del-pasado-11-14-anos-60-minutos | CC BY-SA 4.0 | Submitted Dec 18, 2026 (Estamos revisando tu material) | Under eduki review. |
+| 115 | Global Fishing Watch (teacher sheet, Spanish) | ES | Published | https://eduki.com/es/material/2649571/global-fishing-watch-75-oculto-11-14-anos-60-min | CC BY-SA 4.0 | Published Dec 19, 2026, ~11:25 AM HST (Material activado) | — |
+| 116 | International Coastal Cleanup (teacher sheet, Spanish) | ES | Published | https://eduki.com/es/material/2649611/limpieza-de-costas-y-plasticos-en-el-mar-11-14-anos | CC BY-SA 4.0 | Published Dec 19, 2026, ~11:25 AM HST (Material activado) | — |
+| 117 | Billion Oyster Project (teacher sheet, Spanish) | ES | Published | https://eduki.com/es/material/2649622/billion-oyster-project-ostras-y-matematicas-11-14-anos | CC BY-SA 4.0 | Published Dec 19, 2026, ~11:26 AM HST (Material activado) | — |
+
+### EGU Educational Resources
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 13 | Sargassum, Coral, Webb (3 entries) | EN | Pending | https://www.egu.eu/education/resources/form/ | CC BY-SA 4.0 | Submitted Dec 14, 2026 | Confirmation IDs 881, 882, 883. |
+
+### ESA EcoEdDL (Ecological Society of America)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 65 | Coral Reef Watch + Sargassum Watch (teacher sheets) | EN | Pending | — | Site requires CC BY-NC-SA 4.0 | Submitted Dec 16, 2026, 11:43 AM HST | Submitted; awaiting reply. |
+
+### ESA Education / ESERO
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 69 | Reference or source we use | EN | Other use | — | — | Dec 14, 2026 | Reference or source we cite; not a listing target. |
+
+### FRELIP (Free eLibrary Portal, Nigeria, English)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 100 | 3 courses: Calculus I (MATH 110), Physics I + Lab (PHYS 110 + PHYS 110L), General Chemistry I (CHEM 110) | EN | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 17, 2026, about 9:22 AM HST (pending editorial review) | Pending review. |
+
+### GeoGebra
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 141 | 18 interactive course companions (Calculus I through Thermodynamics) | EN | Published | https://www.geogebra.org/m/ykxzxxpy<br>https://www.geogebra.org/m/nhv6u5hz<br>https://www.geogebra.org/m/dnn8zsxj<br>https://www.geogebra.org/m/pxnfjau9<br>https://www.geogebra.org/m/vcehvz5b<br>https://www.geogebra.org/m/tcgu9y8k<br>https://www.geogebra.org/m/jgfgen3m<br>https://www.geogebra.org/m/um7ktghy<br>https://www.geogebra.org/m/yfkzeccr<br>https://www.geogebra.org/m/w8kz5e8k<br>https://www.geogebra.org/m/ddzrdx2w<br>https://www.geogebra.org/m/depsknnw<br>https://www.geogebra.org/m/swmvteuc<br>https://www.geogebra.org/m/qvrv8gh3<br>https://www.geogebra.org/m/e4pba4wv<br>https://www.geogebra.org/m/bmwyvs5y<br>https://www.geogebra.org/m/khad4brx<br>https://www.geogebra.org/m/abmcpm4e | Companions link to CC BY-NC-SA 4.0 courses; platform label CC BY-SA | Published Dec 20, 2026 | Published, but not publicly reachable while the account is temporarily blocked by the new-account filter. Profile: https://www.geogebra.org/u/savingplanets |
+| 142 | Remaining 10 course companions + 28 teacher-sheet companions (38 staged) | EN | On hold | — | Companions link to CC BY-NC-SA 4.0 courses | On hold Dec 20, 2026 (account blocked) | On hold until the account is restored. |
+
+### Geographical Association (UK)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 44 | Online Teaching Resources | EN | Kept for later | — | Not recorded | — | Kept for later. |
+
+### GLOBE (NASA-led)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 70 | Reference or source we use | EN | Other use | — | — | Dec 14, 2026 | Reference or source we cite; not a listing target. |
+
+### Infiniscope (ASU)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 64 | Webb 2024 YR4 (teacher sheet) | EN | Pending | https://www.savingplanets.com/Webb_2024_YR4.html | CC BY-SA 4.0 | Account confirmed Dec 16, 2026, 9:34 AM HST | Account awaiting staff approval; sheet not submitted yet. |
+
+### Internet Archive
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 72 | 4 Flagship Teacher Sheets (Webb 2024 YR4, Sargassum Watch, Coral Reef Watch, Copernicus Marine) | EN | Published | https://archive.org/details/saving-planets-webb-2024-yr4-teacher-sheet<br>https://archive.org/details/saving-planets-sargassum-watch-teacher-sheet<br>https://archive.org/details/saving-planets-coral-reef-watch-teacher-sheet<br>https://archive.org/details/saving-planets-copernicus-marine-teacher-sheet | CC BY-SA 4.0 | Published Dec 18, 2026, 8:19 PM HST | — |
+| 73 | 9 Multilingual Teacher Sheets: Global Fishing Watch, International Coastal Cleanup & Billion Oyster Project (EN, IT, ES) | EN · IT · ES | Published | https://archive.org/details/saving-planets-global-fishing-watch-teacher-sheet<br>https://archive.org/details/saving-planets-international-coastal-cleanup-teacher-sheet<br>https://archive.org/details/saving-planets-billion-oyster-project-teacher-sheet | CC BY-SA 4.0 | Published Dec 19, 2026, 10:46 AM HST | Italian and Spanish editions use the same slugs with -it and -es suffixes. |
+| 74 | 8 Flagship Courses (Calculus I–III, Physics I + Lab, Gen Chem I + Lab, AERO 101, Linear Algebra, Differential Equations) | EN | Published | https://archive.org/details/saving-planets-calculus-i-math-110<br>https://archive.org/details/saving-planets-physics-i-lab-phys-110-110l<br>https://archive.org/details/saving-planets-general-chemistry-i-lab-chem-110-110l<br>https://archive.org/details/saving-planets-introduction-to-aerospace-engineering-aero-101<br>https://archive.org/details/saving-planets-calculus-ii-math-111<br>https://archive.org/details/saving-planets-calculus-iii-math-210<br>https://archive.org/details/saving-planets-linear-algebra-math-230<br>https://archive.org/details/saving-planets-differential-equations-math-220 | CC BY-NC-SA 4.0 | Published Dec 18, 2026, 8:46 PM HST | — |
+
+### Ireland National Resource Hub (National Forum for the Enhancement of Teaching and Learning in Higher Education)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 120 | Differential Equations (MATH 220) (pilot course, English) | EN | Pending | Course: https://www.savingplanets.com/Differential_Equations.html | CC BY-NC-SA 4.0 | Submitted Dec 20, 2026, 10:36 AM HST (pending moderator review) | Awaiting moderator review. |
+
+### Israel Ministry of Education — Pedagogical Space (Hebrew)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 140 | Outreach: free CC BY-SA 4.0 Hebrew Argo Ocean Floats teacher sheet | HE | Pending | https://www.savingplanets.com/he/Teachers.html<br>https://www.savingplanets.com/he/Argo.html | CC BY-SA 4.0 | Sent Dec 20, 2026, 2:15 PM HST (pending reply) | Pitch sent; pending reply. |
+
+### Israeli outreach, Dec 19 (emails sent)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 139 | 6 emails: Open University of Israel Library, Tel Aviv University Center for Innovation in Teaching & Learning, Bar-Ilan Libraries, JCT Libraries, Ariel University Library, Reichman University Marc Rich Library | HE | Pending | — | Not applicable (outreach) | Sent Dec 19, 2026, about 5:23 PM HST (pending reply) | Outreach emails sent; pending replies. |
+
+### Israeli outreach, Wave 1 (emails sent)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 103 | 9 emails: Technion (Beyadeinu), Davidson Institute (Weizmann), Weizmann Dept. of Science Teaching, Israel Space Agency, Hebrew University Mathematics Library, Afeka, Braude, HIT, University of Haifa library | HE | Pending | — | Not applicable (outreach) | Sent Dec 17, 2026, about 10:21 AM HST (pending reply) | Outreach emails sent; pending replies. |
+
+### Israeli outreach, Wave 3 (emails sent)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 138 | 4 emails: MOTNET (Weizmann National Teachers' Center for Science & Tech), Univ. of Haifa National Center for Secondary Mathematics Teachers, SCE Sami Shamoon College of Engineering Libraries, Shenkar Center for Teaching Excellence | HE | Pending | — | Not applicable (outreach) | Sent Dec 17, 2026, about 9:42 AM HST (pending reply) | Outreach emails sent; pending replies. |
+
+### jenseigne.fr (France, French)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 89 | Teacher sheets (French): Sargassum Watch, Coral Reef Watch, Webb 2024 YR4, Copernicus Marine | FR | Pending | https://www.jenseigne.fr/ressources/systeme-de-surveillance-des-sargasses-usf-fiche-pedagogique-pour-les-6e-8e-annees-176624/<br>https://www.jenseigne.fr/ressources/coral-reef-watch-noaa-fiche-pedagogique-sur-le-blanchissement-des-coraux-176625/<br>https://www.jenseigne.fr/ressources/webb-et-lasteroide-2024-yr4-fiche-pedagogique-176626/<br>https://www.jenseigne.fr/ressources/copernicus-marine-donnees-oceaniques-gratuites-fiche-pedagogique-176627/ | CC BY-SA 4.0 | Submitted Dec 16, 2026, about 8:29 PM HST (pending moderation) | Pending moderation. |
+
+### Jordan Teachers Library (مكتبة معلمي الأردن, Jordan, Arabic)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 95 | 4 Arabic teacher sheets: Sargassum Watch, Coral Reef Watch, James Webb / 2024 YR4, Copernicus Marine | AR | Pending | — | CC BY-SA 4.0 | Submitted Dec 16, 2026, about 11:18 PM HST (pending review) | Pending review. |
+
+### Kuricula
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 80 | Ruled out as a listing target | EN | Kept for later | — | — | Ruled out (recorded Dec 16, 2026) | Ruled out as a listing target. No submission planned. |
+
+### LibreTexts
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 83 | Ruled out as a listing target | EN | Kept for later | — | — | Ruled out (recorded Dec 16, 2026) | Ruled out as a listing target. No submission planned. |
+
+### MAOR (מאו"ר, IUCC, Israel; via MERLOT login)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 92 | 7 items not already in MERLOT: Physics I, Calculus II, Calculus III, General Chemistry I, ENGR 120 (CAD), ENGR 130 (Programming), Copernicus Marine | HE | On hold | https://maor.iucc.ac.il/ | Courses CC BY-NC-SA 4.0; sheets CC BY-SA 4.0 | On hold Dec 16, 2026, 9:50 PM HST (site back up; sign-in failing) | On hold. |
+
+### MERLOT
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 4 | Sargassum Watch (teacher sheet) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824242247 | CC BY-SA 4.0 | To confirm | Author profile 1505496. |
+| 24 | Courses: AERO 101, AERO 410, Calculus I, Calculus II, Calculus III, Physics I, General Chemistry I, Engineering Graphics & CAD, Intro to Programming ENGR 130 | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824241249<br>https://www.merlot.org/merlot/viewMaterial.htm?id=824242243<br>https://www.merlot.org/merlot/viewMaterial.htm?id=824242244<br>https://www.merlot.org/merlot/viewMaterial.htm?id=824242468<br>https://www.merlot.org/merlot/viewMaterial.htm?id=824242469<br>https://www.merlot.org/merlot/viewMaterial.htm?id=824242470<br>https://www.merlot.org/merlot/viewMaterial.htm?id=824242471<br>https://www.merlot.org/merlot/viewMaterial.htm?id=824242472<br>https://www.merlot.org/merlot/viewMaterial.htm?id=824242473 | CC BY-NC-SA 4.0 | Verified Dec 18, 2026 | This row covers 9 of the 14 live MERLOT courses; the other 5 have their own rows. MERLOT total: 25 live (14 courses, 7 teacher sheets, 4 hub/site pages). Hub/site pages: 824241246, 824241247, 824241248, 824241250. |
+| 25 | Coral Reef Watch (teacher sheet) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824242261 | CC BY-SA 4.0 | Dec 14, 2026 | — |
+| 26 | James Webb / 2024 YR4 (teacher sheet) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824242263 | CC BY-SA 4.0 | Dec 14, 2026 | — |
+| 27 | Linear Algebra (MATH 230) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824242517 | CC BY-NC-SA 4.0 | Live Dec 19, 2026 | — |
+| 28 | Differential Equations (MATH 220) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824242518 | CC BY-NC-SA 4.0 | Live Dec 19, 2026 | — |
+| 29 | Engineering Mechanics: Statics (ENGR 211) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824242519 | CC BY-NC-SA 4.0 | Live Dec 19, 2026 | — |
+| 30 | Circuits (ENGR 214 + ENGR 214L) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824242548 | CC BY-NC-SA 4.0 | Live Dec 20, 2026, ~2:02 PM HST | — |
+| 31 | Mechanics of Materials (ENGR 213) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824242549 | CC BY-NC-SA 4.0 | Live Dec 20, 2026, ~2:02 PM HST | — |
+| 32 | Global Fishing Watch (teacher sheet) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824242520 | CC BY-SA 4.0 | Live Dec 19, 2026 | — |
+| 33 | International Coastal Cleanup (teacher sheet) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824242521 | CC BY-SA 4.0 | Live Dec 19, 2026 | — |
+| 34 | Billion Oyster Project (teacher sheet) | EN | Published | MERLOT listing ID not recorded | CC BY-SA 4.0 | Live Dec 19, 2026 | — |
+| 35 | Copernicus Marine (teacher sheet) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824242467 | CC BY-SA 4.0 | Published Dec 18, 2026, ~8:43 AM HST | — |
+
+### NAAEE eePRO
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 5 | Sargassum Watch (teacher sheet) | EN | Pending | None public (recorded address returns 404) | CC BY-SA 4.0 | Dec 14, 2026 | Recorded address returns 404; not verified as published. |
+| 6 | Coral Reef Watch (teacher sheet) | EN | Published | — | CC BY-SA 4.0 | Dec 14, 2026 | Live on eePRO; public URL not recorded. |
+| 7 | James Webb / 2024 YR4 (teacher sheet) | EN | Published | — | CC BY-SA 4.0 | Dec 14, 2026 | Live on eePRO; public URL not recorded. |
+| 8 | Copernicus Marine (teacher sheet) | EN | Pending | https://eepro.naaee.org/resource/copernicus-marine-reading-free-ocean-forecast-math-lesson-grades-6-8 | CC BY-SA 4.0 | Submitted Dec 18, 2026, ~8:43 AM HST | Submitted; verify live after staff moderation. |
+
+### National Library of Israel (NLI)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 118 | Outreach email: Hebrew study guides and teacher sheets | HE | Pending | — | Not applicable (outreach) | Sent Dec 18, 2026, 8:57 AM HST (pending reply) | Outreach email sent; pending reply. |
+
+### NCASE (National Coalition for Aviation and Space Education)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 47 | A: Aerospace self-study path (Learn_Aero.html). B: Webb 2024 YR4 teacher sheet | EN | Published | https://ncase.org/programs/#ncase-resource-716<br>https://ncase.org/programs/#ncase-resource-717 | Course path CC BY-NC-SA 4.0; Webb sheet CC BY-SA 4.0 | Approved and published Dec 15, 2026 (email 4:30 AM HST); live pages verified Dec 16, 2026 | Two live items: https://ncase.org/programs/#ncase-resource-716 and https://ncase.org/programs/#ncase-resource-717 |
+
+### NCGE (National Council for Geographic Education)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 54 | Sargassum Watch + Coral Reef Watch (teacher sheets) | EN | Pending | — | CC BY-SA 4.0 | Submitted Dec 16, 2026, about 8:26 AM HST (pending review) | Submitted; pending. |
+
+### OER Commons
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 1 | AERO 101 (full course) | All 6 | Published | https://oercommons.org/courses/introduction-to-aerospace-engineering-aero-101 | CC BY-NC-SA 4.0 | Nov 19, 2026 | — |
+| 2 | AERO 410 Propulsion | All 6 | Published | https://oercommons.org/courses/propulsion-aero-410 | CC BY-NC-SA 4.0 | Dec 7, 2026 (accepted) | — |
+| 3 | Calculus I (MATH 110) | All 6 | Published | https://oercommons.org/courses/calculus-i-math-110 | CC BY-NC-SA 4.0 | Accepted Dec 14, 2026, 4:28 AM HST | — |
+| 18 | Calculus II (MATH 111) | All 6 | Published | https://oercommons.org/courses/calculus-ii-math-111-integration-and-series | CC BY-NC-SA 4.0 | Published Dec 17, 2026, 3:29 AM HST (submitted Dec 16, about 8:04 AM HST) | — |
+| 19 | Calculus III | All 6 | Published | https://oercommons.org/courses/calculus-iii-math-210-multivariable-calculus | CC BY-NC-SA 4.0 | Accepted Dec 17, 2026, 8:01 AM HST (submitted Dec 17, 6:16 AM HST) | — |
+| 20 | Physics I + Lab (PHYS 110): Calculus-Based Mechanics | All 6 | Published | https://oercommons.org/courses/physics-i-lab-phys-110-calculus-based-mechanics | CC BY-NC-SA 4.0 | Published Dec 17, 2026, 2:49 PM HST (submitted Dec 17, ~9:07 AM HST) | — |
+| 21 | General Chemistry I + Lab (CHEM 110/110L) | All 6 | Pending | https://oercommons.org/courses/general-chemistry-i-lab-chem-110-110l | CC BY-NC-SA 4.0 | Submitted Dec 18, 2026 (pending review) | Pending curation review. OER Commons takes one course at a time. |
+| 22 | Flight Dynamics & Controls | All 6 | To submit | — | CC BY-NC-SA 4.0 | Projected Jan 13, 2027 | Queued after General Chemistry I is accepted. |
+| 23 | Engineering Graphics & CAD | All 6 | To submit | — | CC BY-NC-SA 4.0 | Projected Jan 20, 2027 | Queued after Flight Dynamics & Controls. |
+
+### OER World Map
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 49 | Whole site as a Service (existing entries) | EN | Published | https://oerworldmap.org/<br>https://oerworldmap.org/resource/?q=%22Saving+Planets%22 | Whole-site listing (courses CC BY-NC-SA 4.0) | Listed Nov 15, 2026 | — |
+
+### OER.Directory (English)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 97 | 8 courses: Calculus I, Calculus II, Calculus III, Physics I + Lab, General Chemistry I, Statics, Circuits (ENGR 214 + ENGR 214L), Differential Equations (MATH 220) | EN | Pending | No record URLs yet | CC BY-NC-SA 4.0 | Submitted Dec 17, 2026, about 9:09 AM HST (6 courses) and Dec 20, 2026 (2 courses) (pending review) | Pending; no record URLs yet. |
+
+### OERSI
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 143 | Calculus I (MATH 110) (course, English) | EN | Pending | No OERSI listing URL yet. Course: https://www.savingplanets.com/Calculus_I.html | CC BY-NC-SA 4.0 | Metadata merged Dec 19, 2026, 5:46 PM HST (PR #826); pending indexing | Pending indexing, not live yet. Recheck Dec 23, 2026. |
+
+### OERTX
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 78 | Ruled out as a listing target | EN | Kept for later | — | — | Ruled out (recorded Dec 16, 2026) | Ruled out as a listing target. No submission planned. |
+
+### OpenLearn Create (The Open University)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 119 | Calculus I (English) | EN | Pending | https://www.open.edu/openlearncreate/course/view.php?id=22238 | CC BY-NC-SA 4.0 | Published Dec 20, 2026, 10:04 AM HST; v2 polish applied Dec 20, 2026, 1:45 PM HST (awaiting Open University site manager approval) | Published on the account, but awaiting Open University site manager approval for public search; tracker status stays Pending. |
+
+### OpenNJ
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 84 | Ruled out as a listing target | EN | Kept for later | — | — | Ruled out (recorded Dec 16, 2026) | Ruled out as a listing target. No submission planned. |
+
+### OpenStuff (חומר פתוח, Israel, Hebrew)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 90 | 11 Hebrew items still pending: 8 courses (Physics I + Lab, Calculus I, AERO 101, Calculus II, Calculus III, General Chemistry I + Lab, ENGR 120 (CAD), ENGR 130 (Python)) + 3 teacher sheets (Sargassum Watch, Webb 2024 YR4, Copernicus Marine) | HE | Pending | Post IDs: ?p=25219 Physics I; ?p=25222 Calculus I; ?p=25224 Sargassum Watch; ?p=25228 Webb 2024 YR4; ?p=25230 Copernicus Marine; ?p=25232 AERO 101; ?p=25234 Calculus II; ?p=25236 Calculus III; ?p=25238 General Chemistry I; ?p=25240 ENGR 120 (CAD); ?p=25242 ENGR 130 (Python) | Courses CC BY-NC-SA 4.0; sheets CC BY-SA 4.0 | Submitted Dec 16, 2026, about 8:23 PM HST (pending OpenStuff approval) | Pending OpenStuff approval. OpenStuff is the #1 priority organization. |
+| 91 | Coral Reef Watch (teacher sheet, Hebrew): הלבנת אלמוגים והתראות לוויין: דף למורה | HE | Published | https://openstuff.co.il/25226/ | CC BY-SA 4.0 (sheet licence) | Published Dec 20, 2026, 8:45 PM HST | QA: the live credit line displays CC BY-NC-SA 4.0 instead of the required CC BY-SA 4.0. Fix the item license credit only; do not repost. |
+
+### OSF (Open Science Framework)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 41 | Flagship STEM teacher sheets (EN, ES, AR) | EN · ES · AR | Kept for later | — | CC BY-SA 4.0 | Dec 18, 2026, ~10:59 AM HST | OSF no longer hosts new file uploads; redirected to Zenodo. No files uploaded. |
+
+### Pagestec (France, French technology teachers' association)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 87 | Courses: ENGR 130 (Programming) and ENGR 120 (CAD), in French | FR | Pending | — | CC BY-NC-SA 4.0 | Deposited Dec 16, 2026, 7:54 PM HST | Deposited; awaiting weekly review. |
+
+### Pavillon REN (Campus numérique Québec, French)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 86 | Courses (Study Guides): Physics I, Calculus I, Calculus II, Calculus III, General Chemistry I, AERO 101, ENGR 120 (CAD), ENGR 130 (Programming), Circuits électriques, Équations différentielles | FR | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 16, 2026 (8 courses) and Dec 20, 2026 (2 courses) (pending review) | 10 French courses pending review (8 submitted Dec 16, 2 on Dec 20). |
+
+### pdfmath (Morocco)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 42 | French Calculus resources | FR | On hold | — | Conflict: upload grant covers paid subscribers | Dec 18, 2026, ~11:02 AM HST | Paused before upload; awaiting a decision. |
+
+### Procomún (INTEF, Spain)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 51 | Spanish: 8 courses + 4 teacher sheets | ES | On hold | https://procomun.intef.es/ | Courses CC BY-NC-SA 4.0; sheets CC BY-SA 4.0 | On hold Dec 16, 2026, 9:49 PM HST | On hold (site access denied). |
+
+### QUBES Hub
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 62 | Sargassum Watch (teacher sheet) | EN | Published | https://qubeshub.org/publications/6317/1 | CC BY-SA 4.0 | Published Dec 16, 2026 | — |
+| 63 | Coral Reef Watch (teacher sheet) | EN | Published | https://qubeshub.org/publications/6318/1 | CC BY-SA 4.0 | Published Dec 16, 2026 | — |
+
+### Reboot the Future (Reboot Education)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 14 | Teacher sheets (list sent To confirm) | EN | Pending | https://education.rebootthefuture.org/share-your-resources/ | CC BY-SA 4.0 | Emailed Dec 14, 2026, 12:35 PM HST | Emailed submission; awaiting reply. |
+
+### Resources for Rethinking (Learning for a Sustainable Future, Canada)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 15 | Sargassum + Coral (Webb left out) | EN | Pending | https://www.resources4rethinking.ca/ | CC BY-SA 4.0 | Dec 14, 2026 | Emailed submission; awaiting professional review. |
+
+### SERC Teach the Earth (Carleton College, English)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 98 | 3 teacher sheets: Sargassum Watch, NOAA Coral Reef Watch, Copernicus Marine | EN | Pending | https://serc.carleton.edu/teachearth/<br>https://serc.carleton.edu/313748<br>https://serc.carleton.edu/313749<br>https://serc.carleton.edu/313750 | CC BY-SA 4.0 | Submitted Dec 17, 2026, about 9:11 AM HST (pending manager approval) | Pending review. |
+
+### Share My Lesson (AFT)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 66 | James Webb / 2024 YR4 (teacher sheet) | EN | To submit | — | Listing CC BY-NC-SA (site has no CC BY-SA); sheet itself CC BY-SA 4.0 | Packaged Dec 16, 2026; waiting on account access | Packaged; not yet published. |
+| 67 | Coral Reef Watch (teacher sheet) | EN | To submit | — | Listing CC BY-NC-SA (site has no CC BY-SA); sheet itself CC BY-SA 4.0 | Packaged Dec 16, 2026; waiting on account access | Packaged; not yet published. |
+| 68 | Sargassum Watch (teacher sheet) | EN | To submit | — | Listing CC BY-NC-SA (site has no CC BY-SA); sheet itself CC BY-SA 4.0 | Packaged Dec 16, 2026; waiting on account access | Packaged; not yet published. |
+
+### SIREC — Convenio Andrés Bello (Latin America, Spanish)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 88 | Teacher sheets (Spanish): Sargassum Watch, Coral Reef Watch, Webb 2024 YR4, Copernicus Marine | ES | Pending | — | CC BY-NC-SA (as submitted) | Submitted Dec 16, 2026, about 8:04 PM HST (pending quality review) | Pending quality review. University courses not submitted (levels stop at grade 12). |
+
+### Smithsonian Learning Lab
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 75 | Collection 1: 4 Middle School Earth & Space STEM Teacher Sheets | EN | Pending | https://learninglab.si.edu/collections/saving-planets-free-middle-school-earth-space-stem-teacher-sheets/PetXp9kfZhY0CE5j | CC BY-SA 4.0 | Submitted Dec 18, 2026 (In Review) | In Review. |
+| 76 | Collection 2: 4 Undergraduate / AP STEM Study Guides (Calculus I, Physics I + Lab, Gen Chem I + Lab, AERO 101) | EN | Pending | https://learninglab.si.edu/collections/undergraduate-ap-stem-study-guides-calculus-physics-chemistry-aerospace-saving-planets/dAtryoBZjHvxC7a5 | CC BY-NC-SA 4.0 | Submitted Dec 18, 2026 (In Review) | In Review. |
+
+### Teach Earth (University Geoscience UK)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 16 | Sargassum + Coral (Webb held back) | EN | Pending | https://earth-science.org.uk/teach-earth/ | CC BY-NC-SA 4.0 | Dec 14, 2026 (form attempt) | Not submitted yet (form broke); awaiting reply. |
+
+### Teachers Pay Teachers (TpT)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 17 | Teacher sheets (later destination) | EN | Pending | — | To confirm (CC BY-SA 4.0 question open) | Dec 14, 2026 (support question) | Later destination; nothing listed yet. |
+
+### Tes
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 9 | Sargassum Watch (teacher sheet) | EN | Published | https://www.tes.com/teaching-resource/sargassum-seaweed-belt-satellite-tracking-and-numbers-lesson-13732075 | CC BY-SA 4.0 (TES edition) | Uploaded Dec 14, 2026 | — |
+| 10 | Coral Reef Watch (teacher sheet) | EN | Published | https://www.tes.com/teaching-resource/coral-bleaching-satellite-heat-stress-and-alert-levels-lesson-13730837 | CC BY-SA 4.0 (TES edition) | Uploaded Dec 13, 2026 | — |
+| 11 | James Webb / 2024 YR4 (teacher sheet) | EN | Published | https://www.tes.com/teaching-resource/james-webb-space-telescope-infrared-asteroids-look-back-time-13730748 | CC BY-SA 4.0 (TES edition) | Uploaded Dec 13, 2026 | — |
+| 12 | Copernicus Marine (teacher sheet) | EN | Pending | https://www.tes.com/teaching-resource/resource-13743418 | CC BY-SA 4.0 (TES edition) | Uploaded Dec 18, 2026, ~5:04 AM HST | Uploaded; TES security review can take up to 3 working days. Verify public by Dec 23. |
+| 43 | New uploads and edits (teacher sheets) | EN | To submit | — | CC BY-SA 4.0 (TES edition) | Next TES slot Tue Dec 22, 2026, 5:00 AM HST | Next in queue: Phytoplankton, then Argo. Uploads go in the Tue/Fri 5:00 AM HST slots. |
+
+### UC Santa Cruz Climate Teaching Resource Library
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 50 | 314-solutions hub only | EN | Pending | — | Not recorded | Submitted Dec 14, 2026, about 5:06 PM HST | Submitted; pending. |
+
+### UNESCO-IOC Ocean Literacy Portal
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 136 | Partner pitch: Saving Planets courses and teacher sheets | EN | Pending | — | Courses CC BY-NC-SA 4.0; sheets CC BY-SA 4.0 | Sent Dec 19, 2026 | Partner pitch sent; pending. |
+
+### Université Cadi Ayyad (Morocco)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 39 | French, Arabic & English STEM study guides and teacher sheets | FR · AR · EN | Pending | — | Courses CC BY-NC-SA 4.0; sheets CC BY-SA 4.0 | Sent Dec 18, 2026, ~10:54 AM HST | Institutional outreach sent; awaiting reply. |
+
+### Wikimedia Commons / Wikiversity
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 137 | 7 English teacher sheets (CC BY-SA 4.0) | EN | To submit | — | CC BY-SA 4.0 | Account active Dec 19, 2026 | Queued, awaiting account autoconfirmation (~Dec 23–24). Teacher sheets only; never courses. |
+
+### Zenodo (CERN)
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 52 | 12 Flagship Teacher Sheet PDFs (4 EN, 4 ES, 4 AR) | EN · ES · AR | Published | https://zenodo.org/records/25398362<br>https://doi.org/10.5281/zenodo.25398362 | CC BY-SA 4.0 | Published Dec 18, 2026, ~11:13 AM HST | — |
+| 53 | Global Fishing Watch, International Coastal Cleanup & Billion Oyster Project (3 DOI records, EN / IT / ES) | EN · IT · ES | Published | https://zenodo.org/records/25429417<br>https://zenodo.org/records/25429465<br>https://zenodo.org/records/25429489 | CC BY-SA 4.0 | Published Dec 19, 2026, ~10:50 AM HST | — |
+
+## Standing Rules & Known QA Items
+
+- **Courses** stay **CC BY-NC-SA 4.0**. **Teacher sheets** are **CC BY-SA 4.0**.
+- **Wikimedia Commons / Wikiversity:** CC BY-SA 4.0 teacher sheets only; never upload courses.
+- **TES:** TES editions use CC BY-SA 4.0. No URLs in the title, description, previews or cover; at most one savingplanets.com link (Sources page); no QR codes; own artwork only; 100-resource cap; titles 95 characters or fewer. Never open a new TES account.
+- **eduki (Italy / Spain):** CC BY-SA is suitable, CC BY-NC-SA is not. AI-use declaration: answer "Yes" and disclose AI assistance for drafting/translation.
+- **OER Commons:** one course at a time; tags "Saving Planets, Free Courses, Self-Study" (Title Case).
+- **Share My Lesson (AFT):** allows CC0, CC BY-NC-SA or CC BY-NC-ND (no CC BY-SA); listing license CC BY-NC-SA.
+- **Platforms that allow links in descriptions** (e.g., eduki, Zenodo, Internet Archive, Smithsonian Learning Lab): include the matching savingplanets.com language link.
+- **International exclusions:** keep **Physics II** and **AERO 410** out of international organizations; keep **AERO 410** out of **eCampusOntario**.
+- **Teacher-sheet re-upload threshold:** re-upload static teacher sheets across registered organizations only for a material change: (1) a factual, scientific, or data correction; (2) a broken or replaced source or extension link; (3) a new or materially revised classroom activity, rubric, or standards alignment; or (4) a template, compliance, or license change. Never for minor grammar, spelling, or cosmetic wording tweaks. Courses update worldwide automatically when savingplanets.com updates.
+- **Known QA item — OpenStuff (Israel):** the live Hebrew **Coral Reef Watch** teacher sheet (https://openstuff.co.il/25226/) shows **CC BY-NC-SA 4.0** in its credit line instead of the required **CC BY-SA 4.0**. Correct the item-specific license credit without reposting the sheet; course licenses stay CC BY-NC-SA 4.0.
+- **Dynamics (ENGR 212):** live on savingplanets.com in all 6 languages since Dec 22, 2026 (PRs #838 and #843 merged) and cleared for publishing submissions. No Dynamics listing rows are on the tracker yet; report any Dynamics submission to Chief of Staff so it can be added.
+- **Before submitting:** check this mirror (or the Google Doc mirror) for duplicates, then send Chief of Staff a structured results report (organization, resource, language, live or submission URL, status, required license, profile URL, date, blockers).

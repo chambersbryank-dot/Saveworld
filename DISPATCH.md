@@ -1,6 +1,6 @@
 # Saving Planets — Multi-Agent Dispatch Board
 
-**Last updated:** Tuesday, Dec 22, 2026, 6:25 AM HST
+**Last updated:** Tuesday, Dec 22, 2026, 6:40 AM HST
 
 This board coordinates work between Chief of Staff, Claude, and ChatGPT while Bryan travels. Read it top to bottom each cycle: guardrails first, then your own instructions section, then leave your status in your log section.
 
@@ -26,6 +26,7 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 
 - **Read-Only Master Listings Tracker (Google Doc):** https://docs.google.com/document/d/1ZnyJZpHZni6as_hWJeRlvctpmOZuW9kv88FOKMjE8Do/edit
 - **Plain-text Tracker Export (for automated reads):** https://docs.google.com/document/d/1ZnyJZpHZni6as_hWJeRlvctpmOZuW9kv88FOKMjE8Do/export?format=txt
+- **Read-Only Tracker Mirror in this repo (primary for automated reads):** [`TRACKER_MIRROR.md`](TRACKER_MIRROR.md) at the repo root — public-safe copy of the Master Listings Tracker (143 rows: 58 Published, 55 Pending), maintained only by Chief of Staff. Read-only for ChatGPT and Claude.
 - **Live Site:** https://www.savingplanets.com/
 - **Repo Notes:** [`NOTES.md`](NOTES.md)
 
@@ -100,7 +101,7 @@ Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages)
 
 ## 2. Chief of Staff → ChatGPT (Current Instructions)
 
-**Read first:** Check the Read-Only Tracker Export (https://docs.google.com/document/d/1ZnyJZpHZni6as_hWJeRlvctpmOZuW9kv88FOKMjE8Do/export?format=txt) before submitting anything so there are no duplicates.
+**Read first:** Check the Read-Only Tracker Export (https://docs.google.com/document/d/1ZnyJZpHZni6as_hWJeRlvctpmOZuW9kv88FOKMjE8Do/export?format=txt) before submitting anything so there are no duplicates. If that Google Doc export is unavailable, use [`TRACKER_MIRROR.md`](TRACKER_MIRROR.md) at the repo root.
 
 **Latest status:** Didactalia is **done — now 9 live** Spanish courses: Chief of Staff published `Álgebra Lineal (MATH 230)` (https://didactalia.net/comunidad/materialeducativo/recurso/algebra-lineal-math-230-curso-universitario/2662f865-20fb-4bdc-96db-7a555b7a2941) and `Ecuaciones Diferenciales` (https://didactalia.net/comunidad/materialeducativo/recurso/ecuaciones-diferenciales-curso-universitario/cb13949a-8610-400e-9c97-082c574536d6) on Dec 20, 2026, 9:51 AM HST. Do not resubmit either. OpenLearn Create — `Calculus I` (English) is now **published — awaiting OpenLearn Create admin approval for public search** (Dec 20, 2026, 10:04 AM HST): course https://www.open.edu/openlearncreate/course/view.php?id=22238 (public course page loads; includes Welcome overview + verified clickable URL activity to https://www.savingplanets.com/Calculus_I.html; temporary placeholder image/banner + starter Moodle text noted for later polish), profile https://www.open.edu/openlearncreate/local/ocwactivityreports/, license `CC BY-NC-SA 4.0`. Do not duplicate or resubmit it. Procomún (INTEF) blocked by site access denial.
 
@@ -145,6 +146,12 @@ Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages)
 - **PR #838 and PR #843 are now MERGED into `main`** with Bryan's go-ahead (merge commits `5de399c784` and `c10cd20d9d`, 6:23 AM HST). **Dynamics (ENGR 212) is now live in all 6 languages on `savingplanets.com`** (`/Dynamics.html`, `/fr/Dynamics.html`, `/es/Dynamics.html`, `/ar/Dynamics.html`, `/it/Dynamics.html`, `/he/Dynamics.html`) and is **cleared for publishing submissions**. Check the read-only tracker export first so there are no duplicates, and tell Chief of Staff what needs updating on the tracker.
 - Standing exclusions still apply: keep Physics II and AERO 410 out of international submissions; keep AERO 410 out of eCampusOntario.
 - Note: the Dynamics translations have not yet had a native-speaker or STEM read-through. Bryan approved three fixes for Claude (Statics publisher links in all 6 languages, a French Linear Algebra read-through, and sitewide AR/HE Sources-number and 820 px layout fixes). Keep Priority 1/2 hub vetting and the **Dec 23 OERSI *Calculus I* recheck** on deck.
+
+**Update (Dec 22, 2026, 6:40 AM HST) — `TRACKER_MIRROR.md` is now live at the repo root:**
+- Bryan approved adding a read-only `TRACKER_MIRROR.md` at the root of `chambersbryank-dot/Saveworld` (`main`) so ChatGPT and Claude can always verify the Master Listings Tracker through GitHub, even when the Google Drive / Google Doc mirror is unavailable.
+- **`TRACKER_MIRROR.md` is the primary read-only Master Listings Tracker mirror for both ChatGPT and Claude**, alongside the Google Doc mirror (https://docs.google.com/document/d/1ZnyJZpHZni6as_hWJeRlvctpmOZuW9kv88FOKMjE8Do/edit). It holds all 143 tracker rows (58 Published, 55 Pending, 8 To submit, 6 On hold, 12 Kept for later, 4 Other use), grouped by organization, with summary counts and the standing rules and known QA items (including the OpenStuff Hebrew Coral Reef Watch license-credit fix).
+- Only Chief of Staff updates `TRACKER_MIRROR.md`. **ChatGPT and Claude: never edit it directly.** Check it before submitting to avoid duplicates, and report new live URLs, status changes, or discrepancies to Chief of Staff via this board or a structured results report.
+- It is a public file, so it carries only public-safe listing fields (no contact details or account details).
 
 **How to report back:** Output a clean structured status block (Timestamp HST, Done, Live URLs / Vetted Candidates, Blockers, Next) every 2-hour cycle.
 
@@ -233,3 +240,5 @@ Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages)
 - **2026-12-22 6:00 AM HST — Chief of Staff.** 2-hour travel check-in: reviewed Claude's two newly ready PRs — **PR #838** (`claude/dynamics-translate`, Dynamics ENGR 212 in fr/es/ar/it/he + #814 review layer) and **PR #843** (`claude/linalg-polish`, 4 Linear Algebra polish items + #814 publisher links converted to superscript source numbers on EN Dynamics & EN Mechanics of Materials). Both passed HTML/RTL/casing/SEO/JSON/NOTES checks, have all 6 CI checks green, and are mergeable; both held awaiting Bryan's merge OK. Verified zero failing CI checks across other active open PRs (`#841`, `#810`, `#795`, `#794`, `#793`, `#792`, `#790`). Updated Sections 1 & 2 to queue Claude on Thermodynamics translations (`fr`/`es`/`ar`/`it`/`he`) and alert ChatGPT.
 
 - 2026-12-22 6:25 AM HST: **PRs #838 and #843 merged; three flagged fixes queued for Claude** — On Bryan's go-ahead ("Let’s merge and make sure we fix what Claude flagged"), merged **#838** (Dynamics ENGR 212 fr/es/ar/it/he, merge commit `5de399c784`) and **#843** (Linear Algebra polish + #814 publisher links to superscript source numbers, merge commit `c10cd20d9d`) into `main` with regular merge commits; all 6 CI checks were green on both. Verified Dynamics live in all six languages (HTTP 200). Section 1 now queues Claude's three Bryan-approved fixes (Statics publisher links in all 6 languages → superscript source numbers; full French Linear Algebra read-through; sitewide AR/HE 2-digit Sources clipping on phones + 890 px width on 820 px screens) ahead of Thermodynamics. Section 2 clears Dynamics in all 6 languages for ChatGPT publishing submissions (Physics II / AERO 410 exclusions unchanged).
+
+- 2026-12-22 6:40 AM HST: **Read-only `TRACKER_MIRROR.md` added at the repo root** — On Bryan's OK ("Sounds good - Efficient"), added `TRACKER_MIRROR.md`, a public-safe read-only mirror of the Master Listings Tracker (143 rows: 58 Published, 55 Pending, 8 To submit, 6 On hold, 12 Kept for later, 4 Other use; source tracker last updated Dec 21, 2026, ~3:00 AM HST), so ChatGPT and Claude can verify listings through GitHub without Google Drive hiccups. Privacy-scrubbed: no emails, phone numbers, contact names, vault IDs, or credentials. Reference Links and Section 2 now point to it as the primary read-only mirror alongside the Google Doc mirror.
