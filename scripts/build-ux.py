@@ -381,7 +381,9 @@ def page_pass(p, l, n):
     # auto counts in visible text (not inside dates)
     # Oct 16: video transcripts are left alone: they say what the narration says (a11y.json "pinned"), not the live count
     def _cnt(t):
-        t = re.sub(r'(?<![\d,.])[1-9][0-9]{2}(?=\+? (real|sourced|soluciones|solutions|soluzioni|حل|حلًا))', str(n), t)  # Oct 20: any 3-digit count (was 1xx only; count is 231)
+        t = re.sub(r'(?<![\d,.])[1-9][0-9]{2}(?=\+? (real|sourced|soluciones|solutions|soluzioni|حل|حلًا|פתרונות|פתרון))', str(n), t)  # Oct 20: any 3-digit count (was 1xx only; count is 231)
+        t = re.sub(r'(class="imp-num">)[1-9][0-9]{2}(</span>\s*<span class="imp-label">(?:real, sourced solutions|solutions réelles|soluciones reales|soluzioni reali|حلًا حقيقيًا|פתרונות אמיתיים))',
+                   rf'\g<1>{n}\2', t)
         return re.sub(r'(?<![\d,.])[1-9][0-9]{2}(?=\+? (حلول|حلا))', str(n), t)
     # Oct 17: video captions (sp-video-cap) describe the recording ("recorded when we had 120"), so they keep their number too
     s = ''.join(x if x.startswith(('<!-- TRANSCRIPT:START -->', '<span class="sp-video-cap"')) else _cnt(x) for x in re.split(r'(<!-- TRANSCRIPT:START -->.*?<!-- TRANSCRIPT:END -->|<span class="sp-video-cap"[^>]*>.*?</span>)', s, flags=re.S))
