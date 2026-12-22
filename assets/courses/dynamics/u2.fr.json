@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "Pour un projectile sans traînée, a<sub>x</sub> vaut…",
+      "opts": [
+        "0",
+        "v²/r",
+        "−g",
+        "g"
+      ],
+      "ok": 0,
+      "why": "Seule la pesanteur agit, verticalement.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "Dans un virage, l’accélération normale…",
+      "opts": [
+        "0",
+        "v²/ρ",
+        "rθ̈",
+        "dv/dt"
+      ],
+      "ok": 1,
+      "why": "Change la direction.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "Le terme 2ṙθ̇ en coordonnées polaires est le…",
+      "opts": [
+        "terme de Coriolis",
+        "terme tangentiel",
+        "terme centripète",
+        "terme de traînée"
+      ],
+      "ok": 0,
+      "why": "Coriolis.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "Doubler la vitesse dans le même virage multiplie a<sub>n</sub> par…",
+      "opts": [
+        "2",
+        "½",
+        "4",
+        "1"
+      ],
+      "ok": 2,
+      "why": "v².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "Une bille quitte une table de 1,25 m de haut à 3,0 m/s. Elle touche le sol après environ…",
+      "ok": 1,
+      "why": "Elle part sans vitesse verticale : t = √(2h/g) = √(2,5/9,81) = 0,505 s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "0,255 s",
+        "0,505 s",
+        "0,417 s",
+        "1,01 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "À quelle distance de la table cette bille atterrit-elle ?",
+      "ok": 0,
+      "why": "x = vₓ t = 3,0 × 0,505 = 1,51 m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "1,51 m",
+        "3,0 m",
+        "1,25 m",
+        "0,76 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "Un projectile lancé à 15° et un autre lancé à 75° avec la même vitesse sur sol plat ont…",
+      "ok": 0,
+      "why": "sin 30° = sin 150° : des angles complémentaires donnent la même portée (sans traînée).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "la même portée",
+        "des portées dans le rapport 1 : 5",
+        "le même point le plus haut",
+        "la même durée de vol"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "Au point le plus haut de la trajectoire courbe d’une balle dans l’air calme, avec une traînée négligeable, quel mouvement subsiste si elle a été lancée obliquement avec une vitesse horizontale non nulle ?",
+      "ok": 1,
+      "why": "La vitesse verticale s’annule au sommet ; la composante horizontale demeure et la pesanteur agit toujours vers le bas.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "Vitesse nulle et accélération nulle",
+        "Vitesse horizontale non nulle et accélération vers le bas",
+        "Seulement une vitesse verticale",
+        "Vitesse nulle, mais accélération horizontale"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "Une voiture prend un virage de 80 m de rayon à 20 m/s constants. Son accélération vaut…",
+      "ok": 2,
+      "why": "Vitesse constante signifie a<sub>t</sub> = 0 ; a<sub>n</sub> = v²/ρ = 400/80 = 5,0 m/s², vers le centre.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "nulle",
+        "5,0 m/s² en s’éloignant du centre",
+        "5,0 m/s² vers le centre",
+        "0,25 m/s² le long de la trajectoire"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "La même voiture accélère maintenant aussi de 2,0 m/s² dans ce virage. La norme de son accélération vaut…",
+      "ok": 3,
+      "why": "|a| = √(2,0² + 5,0²) = √29 = 5,39 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "7,0 m/s²",
+        "3,0 m/s²",
+        "5,0 m/s²",
+        "5,39 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "En coordonnées normale–tangentielle, l’accélération tangentielle change la…",
+      "ok": 1,
+      "why": "a<sub>t</sub> = dv/dt : elle fait accélérer ou ralentir le point.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "direction seulement",
+        "la vitesse",
+        "rayon de courbure",
+        "masse"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "Un point d’une roue de 0,30 m de rayon tourne à 10 rad/s. Sa vitesse vaut…",
+      "ok": 3,
+      "why": "v = ωr = 10 × 0,30 = 3,0 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "0,03 m/s",
+        "30 m/s",
+        "33 m/s",
+        "3,0 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "Un point situé à 0,30 m de l’axe d’une roue tourne à 10 rad/s. Quelle est son accélération normale vers l’intérieur ?",
+      "ok": 3,
+      "why": "a<sub>n</sub> = ω²r = 100 × 0,30 = 30 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "3,0 m/s²",
+        "300 m/s²",
+        "9,0 m/s²",
+        "30 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "En coordonnées polaires, le terme −rθ̇² de a<sub>r</sub> est l’…",
+      "ok": 2,
+      "why": "Il pointe vers l’origine et existe même quand r ne change pas.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "accélération tangentielle",
+        "accélération de Coriolis",
+        "accélération centripète",
+        "accélération angulaire"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "Une perle glisse le long d’une tige à ṙ = 0,5 m/s pendant que la tige tourne à θ̇ = 2 rad/s, avec θ̈ = 0. a_θ vaut…",
+      "ok": 3,
+      "why": "a_θ = rθ̈ + 2ṙθ̇ = 0 + 2 × 0,5 × 2 = 2,0 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "0,5 m/s²",
+        "1,0 m/s²",
+        "4,0 m/s²",
+        "2,0 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "Un avion vole à 60 m/s vers le nord avec un vent de 20 m/s soufflant vers l’est. Sa vitesse sol vaut environ…",
+      "ok": 3,
+      "why": "√(60² + 20²) = √4 000 = 63,2 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-5-relative-motion-in-one-and-two-dimensions",
+      "srcName": "OpenStax University Physics Volume 1, 4.5",
+      "opts": [
+        "40 m/s",
+        "56,6 m/s",
+        "80 m/s",
+        "63,2 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "Dans le mouvement idéal d’un projectile près de la Terre, avec une traînée négligeable, quelle composante de la vitesse reste constante ?",
+      "ok": 1,
+      "why": "La pesanteur produit une accélération verticale, et non horizontale.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "La composante normale à la trajectoire",
+        "La composante horizontale",
+        "Aucune des deux composantes",
+        "La composante verticale"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "Un projectile atteint 5,10 m à son point le plus haut. Sa vitesse verticale de lancement valait environ…",
+      "ok": 2,
+      "why": "v<sub>y0</sub> = √(2gh) = √(2 × 9,81 × 5,10) = 10,0 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "50,0 m/s",
+        "7,1 m/s",
+        "10,0 m/s",
+        "5,10 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "Un chariot parcourt une piste circulaire à une vitesse v de norme constante. Quelles composantes de l’accélération sont présentes ?",
+      "ok": 0,
+      "why": "La direction de la vitesse change même quand sa norme ne change pas.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "Seulement l’accélération normale vers l’intérieur v²/r",
+        "Seulement l’accélération tangentielle",
+        "Les deux composantes, car la norme de la vitesse est constante",
+        "Aucune des deux composantes"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Mouvement curviligne : projectiles, coordonnées normale–tangentielle et polaires",
+      "q": "Doubler la vitesse de lancement d’un projectile (même angle, sans traînée) multiplie sa portée par…",
+      "ok": 2,
+      "why": "R = v₀² sin 2θ/g, donc R ∝ v₀².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "√2",
+        "8",
+        "4",
+        "2"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Lancer horizontal",
+      "b": "La vitesse verticale initiale est nulle ; sans traînée, la hauteur de chute fixe la durée du vol."
+    },
+    {
+      "f": "Paire d’angles de tir à vitesse égale, sur sol horizontal",
+      "b": "Des angles complémentaires donnent la même portée horizontale idéale."
+    },
+    {
+      "f": "Signe de la composante tangentielle",
+      "b": "Une accélération tangentielle négative signifie que la norme de la vitesse diminue."
+    },
+    {
+      "f": "Vitesse constante en ligne droite",
+      "b": "Les accélérations tangentielle et normale sont toutes deux nulles."
+    },
+    {
+      "f": "Polaire",
+      "b": "a<sub>r</sub> = r̈ − rθ̇², a_θ = rθ̈ + 2ṙθ̇."
+    },
+    {
+      "f": "Règle de repère pour la vitesse relative",
+      "b": "Exprimez les vecteurs dans les mêmes axes avant de soustraire la vitesse de l’observateur."
+    },
+    {
+      "f": "Projectile, horizontal",
+      "b": "x = v₀ cos θ · t,  aₓ = 0"
+    },
+    {
+      "f": "Projectile, vertical",
+      "b": "y = v₀ sin θ · t − ½gt²"
+    },
+    {
+      "f": "Retour à la hauteur de lancement",
+      "b": "Dans un vol sans traînée qui revient à sa hauteur initiale, la montée et la descente durent autant."
+    },
+    {
+      "f": "Point le plus haut",
+      "b": "h = (v₀ sin θ)² / (2g)"
+    },
+    {
+      "f": "Portée sur sol plat",
+      "b": "R = v₀² sin 2θ / g, maximale à 45° sans traînée"
+    },
+    {
+      "f": "Forme de la trajectoire d’un projectile",
+      "b": "Sous une pesanteur uniforme vers le bas, avec une vitesse horizontale non nulle, la trajectoire est une parabole."
+    },
+    {
+      "f": "Accélération tangentielle",
+      "b": "a<sub>t</sub> = dv/dt"
+    },
+    {
+      "f": "Accélération normale",
+      "b": "a<sub>n</sub> = v²/ρ, vers le centre de courbure"
+    },
+    {
+      "f": "Accélération totale (n–t)",
+      "b": "|a| = √(a<sub>t</sub>² + a<sub>n</sub>²)"
+    },
+    {
+      "f": "Accélération radiale (polaires)",
+      "b": "a<sub>r</sub> = r̈ − rθ̇²"
+    },
+    {
+      "f": "Accélération orthoradiale (polaires)",
+      "b": "a_θ = rθ̈ + 2ṙθ̇"
+    },
+    {
+      "f": "Terme de Coriolis",
+      "b": "2ṙθ̇ : apparaît quand r et θ changent tous les deux"
+    },
+    {
+      "f": "Vitesse sur un cercle",
+      "b": "v = ωr"
+    },
+    {
+      "f": "Repère en translation à vitesse constante",
+      "b": "Les accélérations sont les mêmes dans les deux repères ; en général, pas les positions ni les vitesses."
+    }
+  ]
+}

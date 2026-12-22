@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "Fréquence propre d’un système masse-ressort :",
+      "opts": [
+        "k/m",
+        "√(k/m)",
+        "km",
+        "√(m/k)"
+      ],
+      "ok": 1,
+      "why": "ω<sub>n</sub> = √(k/m).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "L’amortissement critique est ζ =",
+      "opts": [
+        "0",
+        "0.5",
+        "1",
+        "2"
+      ],
+      "ok": 2,
+      "why": "Retour le plus rapide sans oscillation.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "Un oscillateur linéaire amorti a un taux d’amortissement ζ = 0,05. Pour une force sinusoïdale exactement à la fréquence propre non amortie, quel est le rapport de l’amplitude du déplacement en régime permanent au déplacement statique ?",
+      "opts": [
+        "10",
+        "5",
+        "0.1",
+        "20"
+      ],
+      "ok": 0,
+      "why": "1/(2ζ).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "Exciter bien au-dessus de ω<sub>n</sub> (r ≫ 1) rend la réponse…",
+      "opts": [
+        "énorme",
+        "petite",
+        "critique",
+        "de fréquence nulle"
+      ],
+      "ok": 1,
+      "why": "X → 0 quand r augmente.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "Une masse de 0,50 kg sur un ressort de k = 200 N/m a ω<sub>n</sub> = …",
+      "ok": 1,
+      "why": "ω<sub>n</sub> = √(200/0,50) = √400 = 20 rad/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "0,05 rad/s",
+        "20 rad/s",
+        "400 rad/s",
+        "10 rad/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "Quelle est la fréquence propre non amortie, en hertz, d’une masse de 0,50 kg fixée à un ressort de 200 N/m ?",
+      "ok": 3,
+      "why": "f = 20/(2π) = 3,18 Hz",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "125,7 Hz",
+        "0,314 Hz",
+        "20 Hz",
+        "3,18 Hz"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "Un oscillateur masse–ressort linéaire garde la même raideur, mais sa masse est multipliée par quatre. Comment change sa fréquence propre non amortie ?",
+      "ok": 3,
+      "why": "La fréquence propre est proportionnelle à √(k/m).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "Elle double",
+        "Elle tombe au quart",
+        "Elle reste la même",
+        "Elle est divisée par deux"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "Quelle est la période approchée, aux petits angles, d’un pendule simple de longueur 2,45 m avec g = 9,81 m/s² ?",
+      "ok": 0,
+      "why": "T = 2π√(2,45/9,81) = 2π × 0,4997 = 3,14 s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums",
+      "srcName": "OpenStax University Physics Volume 1, 15.4",
+      "opts": [
+        "3,14 s",
+        "2,45 s",
+        "1,57 s",
+        "6,28 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "Un système masse–ressort oscille avec une amplitude de 0,05 m à ω<sub>n</sub> = 10 rad/s. Sa vitesse maximale est…",
+      "ok": 0,
+      "why": "v<sub>max</sub> = Aω<sub>n</sub> = 0,05 × 10 = 0,5 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "0,5 m/s",
+        "2,0 m/s",
+        "0,005 m/s",
+        "5,0 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "Un système masse–ressort oscille avec une amplitude de 0,05 m et une pulsation propre de 10 rad/s. Quelle est la norme maximale de son accélération ?",
+      "ok": 3,
+      "why": "a<sub>max</sub> = Aω<sub>n</sub>² = 0,05 × 100 = 5,0 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "9,81 m/s²",
+        "0,5 m/s²",
+        "50 m/s²",
+        "5,0 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "k = 1 000 N/m, m = 10 kg, c = 40 N·s/m. Le taux d’amortissement vaut…",
+      "ok": 2,
+      "why": "ζ = 40/(2√(10 000)) = 40/200 = 0,20",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.5",
+      "opts": [
+        "0,04",
+        "0,40",
+        "0,20",
+        "2,0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "Un système avec ζ = 1,5 est…",
+      "ok": 0,
+      "why": "ζ > 1 correspond à un régime suramorti.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.5",
+      "opts": [
+        "suramorti : il revient lentement sans osciller",
+        "sous-amorti : il oscille",
+        "à amortissement critique",
+        "non amorti"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "Pour un oscillateur faiblement amorti soumis à une force sinusoïdale, où l’amortissement limite-t-il le plus l’amplification du déplacement ?",
+      "ok": 2,
+      "why": "La grande réponse d’un système peu amorti près de la résonance est particulièrement sensible à l’amortissement.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.6",
+      "opts": [
+        "Seulement quand le système n’est pas excité",
+        "Seulement à une fréquence d’excitation nulle",
+        "Près de la résonance",
+        "Seulement bien au-dessus de la fréquence propre"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "Un support de machine à un degré de liberté a une fréquence propre non amortie de 5,0 Hz. La machine tourne à 300 rpm avec un cycle de force par tour. Quel est le rapport de fréquences r ?",
+      "ok": 3,
+      "why": "300 rpm = 5,0 Hz, donc r = 5,0/5,0 = 1,0 : elle tourne à la résonance.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.6",
+      "opts": [
+        "60",
+        "0,0167",
+        "2,0",
+        "1,0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "Pour un support linéaire à un degré de liberté soumis à une force harmonique, au-dessus de quel rapport de fréquences l’amplitude de la force transmise est-elle inférieure à l’amplitude appliquée ?",
+      "ok": 1,
+      "why": "La force transmise au sol n’est plus petite que la force appliquée que si r > √2.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "r < 1",
+        "r > √2",
+        "r = 0",
+        "r = 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "Deux ressorts de k = 300 N/m chacun tiennent une masse côte à côte (en parallèle). La raideur combinée vaut…",
+      "ok": 2,
+      "why": "Les ressorts en parallèle s’additionnent : k = 300 + 300 = 600 N/m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "150 N/m",
+        "90 000 N/m",
+        "600 N/m",
+        "300 N/m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "Les deux mêmes ressorts reliés bout à bout (en série) ont une raideur de…",
+      "ok": 0,
+      "why": "1/k = 1/300 + 1/300, donc k = 150 N/m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "150 N/m",
+        "0 N/m",
+        "300 N/m",
+        "600 N/m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "Doubler le déplacement initial change-t-il la fréquence propre non amortie d’un oscillateur masse–ressort linéaire idéal ?",
+      "ok": 2,
+      "why": "Changer seulement l’amplitude ne modifie pas √(k/m) dans le modèle linéaire.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "Oui ; elle est divisée par deux",
+        "Oui ; elle double",
+        "Non ; la raideur et la masse la déterminent",
+        "Oui ; elle est multipliée par √2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "Après une rafale, le sommet d’un immeuble effectue 8 cycles complets en 20 s. Quelle est la période amortie observée ?",
+      "ok": 1,
+      "why": "T = 20/8 = 2,5 s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "12 s",
+        "2,5 s",
+        "160 s",
+        "0,4 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrations mécaniques",
+      "q": "L’équation mẍ + kx = 0 a des solutions de la forme…",
+      "ok": 3,
+      "why": "ẍ = −ω<sub>n</sub>²x est l’équation du mouvement harmonique simple.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "x = A",
+        "x = A t",
+        "x = Ae^(ω<sub>n</sub> t)",
+        "x = A cos(ω<sub>n</sub> t − φ)"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Dimensions de la fréquence propre",
+      "b": "Pour l’oscillateur linéaire, √(k/m) s’exprime en s⁻¹, par convention en rad/s."
+    },
+    {
+      "f": "Effet de la longueur du pendule",
+      "b": "Aux petits angles, quadrupler la longueur double la période."
+    },
+    {
+      "f": "Normalisation du taux d’amortissement",
+      "b": "Divisez c par la valeur critique 2√(km)."
+    },
+    {
+      "f": "Décrément logarithmique à partir des pics",
+      "b": "Prenez le logarithme népérien du rapport de deux pics successifs de même signe."
+    },
+    {
+      "f": "Rapport de fréquences",
+      "b": "r = ω/ω<sub>n</sub>."
+    },
+    {
+      "f": "Résonance non amortie",
+      "b": "Une excitation sinusoïdale idéale à la fréquence propre non amortie produit un terme résonant non borné dans le modèle linéaire."
+    },
+    {
+      "f": "Équation du mouvement",
+      "b": "mẍ + cẋ + kx = F(t)"
+    },
+    {
+      "f": "Effet de la masse à raideur fixe",
+      "b": "Une masse plus grande signifie une fréquence plus basse et une période plus longue."
+    },
+    {
+      "f": "Fréquence propre (Hz)",
+      "b": "f<sub>n</sub> = ω<sub>n</sub> / (2π)"
+    },
+    {
+      "f": "Période",
+      "b": "T = 1/f<sub>n</sub> = 2π/ω<sub>n</sub>"
+    },
+    {
+      "f": "Condition des petits angles pour le pendule",
+      "b": "La période linéaire habituelle suppose que sin θ est bien approché par θ en radians."
+    },
+    {
+      "f": "Fréquence à partir de l’affaissement statique",
+      "b": "Pour un ressort vertical, l’équilibre donne kδ = mg, donc la pulsation propre vaut √(g/δ)."
+    },
+    {
+      "f": "Amortissement critique",
+      "b": "ζ = 1 : revient le plus vite sans dépassement"
+    },
+    {
+      "f": "Sous-amorti",
+      "b": "ζ < 1 : oscille pendant que l’amplitude s’éteint"
+    },
+    {
+      "f": "Suramorti",
+      "b": "ζ > 1 : revient lentement sans osciller"
+    },
+    {
+      "f": "Vitesse et accélération maximales",
+      "b": "v<sub>max</sub> = Aω<sub>n</sub>,  a<sub>max</sub> = Aω<sub>n</sub>²"
+    },
+    {
+      "f": "Positions des extrêmes en mouvement harmonique simple",
+      "b": "La vitesse est maximale à l’équilibre ; la norme de l’accélération est maximale aux points de rebroussement."
+    },
+    {
+      "f": "Ressorts en série",
+      "b": "1/k = 1/k₁ + 1/k₂"
+    },
+    {
+      "f": "Isolation vibratoire",
+      "b": "Fonctionner avec r = ω/ω<sub>n</sub> > √2, pour que moins de force atteigne la base"
+    },
+    {
+      "f": "Fréquence amortie",
+      "b": "ω<sub>d</sub> = ω<sub>n</sub>√(1 − ζ²)"
+    }
+  ]
+}

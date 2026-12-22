@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "L’unité SI du travail est le…",
+      "opts": [
+        "pascal",
+        "watt",
+        "newton",
+        "joule"
+      ],
+      "ok": 3,
+      "why": "N·m = J.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem",
+      "srcName": "OpenStax University Physics Volume 1, 7.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "Doubler la vitesse multiplie l’énergie cinétique par…",
+      "opts": [
+        "2",
+        "4",
+        "√2",
+        "8"
+      ],
+      "ok": 1,
+      "why": "½mv².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem",
+      "srcName": "OpenStax University Physics Volume 1, 7.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "L’énergie mécanique se conserve quand…",
+      "opts": [
+        "seules des forces conservatives travaillent",
+        "toujours",
+        "le frottement agit",
+        "la vitesse est constante"
+      ],
+      "ok": 0,
+      "why": "Définition.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem",
+      "srcName": "OpenStax University Physics Volume 1, 7.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "La puissance est égale à…",
+      "opts": [
+        "mgh",
+        "F·v",
+        "F/v",
+        "mv"
+      ],
+      "ok": 1,
+      "why": "Débit de travail.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem",
+      "srcName": "OpenStax University Physics Volume 1, 7.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "Une force de 10 N tire une boîte sur 5,0 m à 60° au-dessus de la direction du mouvement. Le travail fourni vaut…",
+      "ok": 3,
+      "why": "U = Fd cos θ = 10 × 5,0 × 0,5 = 25 J",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-1-work",
+      "srcName": "OpenStax University Physics Volume 1, 7.1",
+      "opts": [
+        "43,3 J",
+        "50 J",
+        "2,5 J",
+        "25 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "Une voiture de 1 500 kg roulant à 20 m/s a une énergie cinétique de…",
+      "ok": 2,
+      "why": "T = ½ × 1 500 × 20² = 300 000 J",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-2-kinetic-energy",
+      "srcName": "OpenStax University Physics Volume 1, 7.2",
+      "opts": [
+        "600 kJ",
+        "30 kJ",
+        "300 kJ",
+        "15 kJ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "Quel travail les freins doivent-ils fournir pour arrêter cette voiture ?",
+      "ok": 0,
+      "why": "U = ΔT = 0 − 300 kJ ; les freins retirent l’énergie.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem",
+      "srcName": "OpenStax University Physics Volume 1, 7.3",
+      "opts": [
+        "−300 kJ",
+        "0",
+        "−600 kJ",
+        "+300 kJ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "Un ressort de k = 400 N/m est comprimé de 0,10 m. Il stocke…",
+      "ok": 2,
+      "why": "V<sub>e</sub> = ½kx² = ½ × 400 × 0,01 = 2,0 J",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/8-1-potential-energy-of-a-system",
+      "srcName": "OpenStax University Physics Volume 1, 8.1",
+      "opts": [
+        "20 J",
+        "4,0 J",
+        "2,0 J",
+        "40 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "Ce ressort lance une bille de 0,10 kg sur une surface plane et lisse. La vitesse de la bille vaut…",
+      "ok": 1,
+      "why": "½mv² = 2,0 J: v = √(40) = 6,32 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+      "srcName": "OpenStax University Physics Volume 1, 8.3",
+      "opts": [
+        "4,47 m/s",
+        "6,32 m/s",
+        "20 m/s",
+        "2,0 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "Une caisse glisse sur un sol horizontal immobile. Quel travail fournit la réaction normale ?",
+      "ok": 3,
+      "why": "La réaction normale est perpendiculaire au déplacement.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-1-work",
+      "srcName": "OpenStax University Physics Volume 1, 7.1",
+      "opts": [
+        "Un travail négatif proportionnel à la distance",
+        "Le même travail que le frottement",
+        "Un travail positif proportionnel à la distance",
+        "Zéro"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "Un wagon de montagnes russes part du repos 30 m au-dessus du bas d’un creux (sans frottement). Sa vitesse en bas vaut…",
+      "ok": 2,
+      "why": "v = √(2gh) = √(2 × 9,81 × 30) = 24,3 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+      "srcName": "OpenStax University Physics Volume 1, 8.3",
+      "opts": [
+        "17,1 m/s",
+        "588 m/s",
+        "24,3 m/s",
+        "30 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "Une personne de 60 kg monte 3,0 m d’escalier en 4,0 s. Sa puissance moyenne vaut environ…",
+      "ok": 0,
+      "why": "P = mgh/t = 60 × 9,81 × 3,0/4,0 = 441 W",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power",
+      "srcName": "OpenStax University Physics Volume 1, 7.4",
+      "opts": [
+        "441 W",
+        "180 W",
+        "1 766 W",
+        "45 W"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "Le moteur d’une voiture pousse avec 2 000 N à 25 m/s constants. La puissance fournie vaut…",
+      "ok": 1,
+      "why": "P = Fv = 2 000 × 25 = 50 000 W",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power",
+      "srcName": "OpenStax University Physics Volume 1, 7.4",
+      "opts": [
+        "2 kW",
+        "50 kW",
+        "5 kW",
+        "80 W"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "Un chariot de 4 kg a une vitesse de −3 m/s. Quelle est son énergie cinétique ?",
+      "ok": 0,
+      "why": "½mv² = ½×4×9 = 18 J ; le sens du mouvement ne rend pas l’énergie cinétique négative.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-2-kinetic-energy",
+      "srcName": "OpenStax University Physics Volume 1, 7.2",
+      "opts": [
+        "18 J",
+        "−18 J",
+        "6 J",
+        "−6 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "Le travail de la pesanteur sur une balle de 3,0 kg qui tombe de 2,0 m puis remonte de 2,0 m jusqu’à son point de départ vaut…",
+      "ok": 0,
+      "why": "La pesanteur est conservative : son travail sur tout chemin fermé est nul.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/8-2-conservative-and-non-conservative-forces",
+      "srcName": "OpenStax University Physics Volume 1, 8.2",
+      "opts": [
+        "0 J",
+        "−58,9 J",
+        "58,9 J",
+        "117,7 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "Une force F = 3x² N (x en m) déplace un point de x = 0 à x = 2 m. Le travail vaut…",
+      "ok": 3,
+      "why": "U = ∫₀² 3x² dx = x³ de 0 à 2 = 8 J",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-1-work",
+      "srcName": "OpenStax University Physics Volume 1, 7.1",
+      "opts": [
+        "6 J",
+        "24 J",
+        "12 J",
+        "8 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "Un moteur absorbe 4,0 kW et soulève une charge de 200 kg à 1,5 m/s. Son rendement vaut environ…",
+      "ok": 1,
+      "why": "P<sub>out</sub> = mgv = 200 × 9,81 × 1,5 = 2 943 W; η = 2 943/4 000 = 73,6%",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power",
+      "srcName": "OpenStax University Physics Volume 1, 7.4",
+      "opts": [
+        "30%",
+        "73,6%",
+        "7,4%",
+        "100%"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "Une caisse glisse vers la droite sur un sol immobile. Quel est le signe du travail du frottement cinétique sur la caisse ?",
+      "ok": 2,
+      "why": "Le frottement cinétique agit vers la gauche, à l’opposé du déplacement de la caisse. L’hypothèse d’un sol immobile est importante.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+      "srcName": "OpenStax University Physics Volume 1, 8.3",
+      "opts": [
+        "Indéterminé sans la masse de la caisse",
+        "Positif",
+        "Négatif",
+        "Zéro"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "Les kilowattheures mesurent…",
+      "ok": 2,
+      "why": "1 kWh = 1 000 W × 3 600 s = 3,6 × 10⁶ J, une énergie.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power",
+      "srcName": "OpenStax University Physics Volume 1, 7.4",
+      "opts": [
+        "la force",
+        "la puissance",
+        "l’énergie",
+        "la vitesse"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Travail, énergie et puissance",
+      "q": "La masse d’un pendule passe à son point le plus bas à 3,0 m/s. Elle remonte jusqu’à une hauteur de…",
+      "ok": 3,
+      "why": "h = v²/(2g) = 9,0/19,62 = 0,459 m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+      "srcName": "OpenStax University Physics Volume 1, 8.3",
+      "opts": [
+        "0,306 m",
+        "0,918 m",
+        "3,0 m",
+        "0,459 m"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Test du travail d’une force perpendiculaire",
+      "b": "Une composante de force perpendiculaire à la vitesse locale fournit une puissance instantanée nulle."
+    },
+    {
+      "f": "Énergie cinétique et signe de la vitesse",
+      "b": "Inverser la vitesse sans changer sa norme ne modifie pas ½mv²."
+    },
+    {
+      "f": "Travail–énergie",
+      "b": "T₁ + ΣU = T₂."
+    },
+    {
+      "f": "Choix du zéro de l’énergie potentielle",
+      "b": "Ajouter une constante à une fonction d’énergie potentielle ne change pas ses différences."
+    },
+    {
+      "f": "Puissance instantanée",
+      "b": "Prenez le produit scalaire de la force et de la vitesse de son point d’application."
+    },
+    {
+      "f": "Rendement",
+      "b": "P<sub>out</sub>/P<sub>in</sub>."
+    },
+    {
+      "f": "Travail d’une force constante",
+      "b": "U = Fd cos θ"
+    },
+    {
+      "f": "Travail d’une force variable",
+      "b": "U = ∫ F · dr"
+    },
+    {
+      "f": "Travail négatif de la pesanteur",
+      "b": "Pour un déplacement vers le haut, la pesanteur fournit un travail négatif ; l’énergie potentielle de pesanteur augmente."
+    },
+    {
+      "f": "Variation de hauteur et travail de la pesanteur",
+      "b": "Près de la Terre, le travail de la pesanteur est l’opposé de mg multiplié par la variation de hauteur, comptée positive vers le haut."
+    },
+    {
+      "f": "Énergie potentielle élastique",
+      "b": "V<sub>e</sub> = ½kx², x mesuré depuis la longueur à vide"
+    },
+    {
+      "f": "Force conservative",
+      "b": "Son travail ne dépend que des extrémités, pas du chemin : pesanteur, ressorts"
+    },
+    {
+      "f": "Force non conservative",
+      "b": "Son travail dépend du chemin, comme le frottement"
+    },
+    {
+      "f": "Équation de l’énergie avec frottement",
+      "b": "T₁ + V₁ + U<sub>nc</sub> = T₂ + V₂"
+    },
+    {
+      "f": "Vitesse après une descente (sans frottement)",
+      "b": "v = √(2gh)"
+    },
+    {
+      "f": "Puissance moyenne",
+      "b": "P<sub>avg</sub> = ΔU/Δt"
+    },
+    {
+      "f": "Watt",
+      "b": "1 W = 1 J/s"
+    },
+    {
+      "f": "Kilowattheure",
+      "b": "1 kWh = 3,6 × 10⁶ J"
+    },
+    {
+      "f": "Conversion du kilowattheure",
+      "b": "Un kilowattheure vaut 3,6 mégajoules."
+    },
+    {
+      "f": "Dimensions de l’énergie",
+      "b": "Le joule est le newton-mètre ; les watts sont des joules par seconde."
+    }
+  ]
+}

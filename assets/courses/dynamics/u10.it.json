@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "Frequenza propria di un sistema massa-molla:",
+      "opts": [
+        "k/m",
+        "√(k/m)",
+        "km",
+        "√(m/k)"
+      ],
+      "ok": 1,
+      "why": "ω<sub>n</sub> = √(k/m).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "Lo smorzamento critico è ζ =",
+      "opts": [
+        "0",
+        "0.5",
+        "1",
+        "2"
+      ],
+      "ok": 2,
+      "why": "Ritorno più rapido senza oscillazione.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "Un oscillatore lineare smorzato ha rapporto di smorzamento ζ = 0,05. Per una forza sinusoidale esattamente alla frequenza naturale non smorzata, qual è il rapporto tra l’ampiezza dello spostamento a regime e lo spostamento statico?",
+      "opts": [
+        "10",
+        "5",
+        "0.1",
+        "20"
+      ],
+      "ok": 0,
+      "why": "1/(2ζ).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "Forzare molto al di sopra di ω<sub>n</sub> (r ≫ 1) rende la risposta…",
+      "opts": [
+        "enorme",
+        "piccola",
+        "critica",
+        "a frequenza zero"
+      ],
+      "ok": 1,
+      "why": "X → 0 al crescere di r.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "Una massa di 0,50 kg su una molla con k = 200 N/m ha ω<sub>n</sub> = …",
+      "ok": 1,
+      "why": "ω<sub>n</sub> = √(200/0,50) = √400 = 20 rad/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "0,05 rad/s",
+        "20 rad/s",
+        "400 rad/s",
+        "10 rad/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "Qual è la frequenza naturale non smorzata, in hertz, di una massa di 0,50 kg fissata a una molla da 200 N/m?",
+      "ok": 3,
+      "why": "f = 20/(2π) = 3,18 Hz",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "125,7 Hz",
+        "0,314 Hz",
+        "20 Hz",
+        "3,18 Hz"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "Un oscillatore lineare massa–molla mantiene la stessa rigidezza, ma la sua massa viene moltiplicata per quattro. Come cambia la sua frequenza naturale non smorzata?",
+      "ok": 3,
+      "why": "La frequenza naturale è proporzionale a √(k/m).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "Raddoppia",
+        "Scende a un quarto",
+        "Resta la stessa",
+        "Si dimezza"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "Qual è il periodo approssimato, per piccoli angoli, di un pendolo semplice lungo 2,45 m con g = 9,81 m/s²?",
+      "ok": 0,
+      "why": "T = 2π√(2,45/9,81) = 2π × 0,4997 = 3,14 s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums",
+      "srcName": "OpenStax University Physics Volume 1, 15.4",
+      "opts": [
+        "3,14 s",
+        "2,45 s",
+        "1,57 s",
+        "6,28 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "Un sistema massa–molla oscilla con ampiezza 0,05 m a ω<sub>n</sub> = 10 rad/s. La sua velocità massima è…",
+      "ok": 0,
+      "why": "v<sub>max</sub> = Aω<sub>n</sub> = 0,05 × 10 = 0,5 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "0,5 m/s",
+        "2,0 m/s",
+        "0,005 m/s",
+        "5,0 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "Un sistema massa–molla oscilla con ampiezza 0,05 m e pulsazione naturale di 10 rad/s. Qual è il modulo massimo della sua accelerazione?",
+      "ok": 3,
+      "why": "a<sub>max</sub> = Aω<sub>n</sub>² = 0,05 × 100 = 5,0 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "9,81 m/s²",
+        "0,5 m/s²",
+        "50 m/s²",
+        "5,0 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "k = 1.000 N/m, m = 10 kg, c = 40 N·s/m. Il rapporto di smorzamento è…",
+      "ok": 2,
+      "why": "ζ = 40/(2√(10.000)) = 40/200 = 0,20",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.5",
+      "opts": [
+        "0,04",
+        "0,40",
+        "0,20",
+        "2,0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "Un sistema con ζ = 1,5 è…",
+      "ok": 0,
+      "why": "ζ > 1 è sovrasmorzato.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.5",
+      "opts": [
+        "sovrasmorzato: torna lentamente senza oscillare",
+        "sottosmorzato: oscilla",
+        "a smorzamento critico",
+        "non smorzato"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "In un oscillatore poco smorzato eccitato da una forza sinusoidale, dove lo smorzamento limita di più l’amplificazione dello spostamento?",
+      "ok": 2,
+      "why": "L’ampia risposta di un sistema poco smorzato vicino alla risonanza è particolarmente sensibile allo smorzamento.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.6",
+      "opts": [
+        "Solo quando il sistema non è forzato",
+        "Solo a frequenza di eccitazione nulla",
+        "Vicino alla risonanza",
+        "Solo molto al di sopra della frequenza naturale"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "Un supporto di macchina a un grado di libertà ha frequenza naturale non smorzata di 5,0 Hz. La macchina gira a 300 rpm con un ciclo di forza per giro. Qual è il rapporto di frequenze r?",
+      "ok": 3,
+      "why": "300 rpm = 5,0 Hz, quindi r = 5,0/5,0 = 1,0: lavora in risonanza.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations",
+      "srcName": "OpenStax University Physics Volume 1, 15.6",
+      "opts": [
+        "60",
+        "0,0167",
+        "2,0",
+        "1,0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "Per un supporto lineare a un grado di libertà soggetto a una forza armonica, oltre quale rapporto di frequenze l’ampiezza della forza trasmessa è minore di quella applicata?",
+      "ok": 1,
+      "why": "La forza trasmessa al pavimento è minore della forza applicata solo quando r > √2.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "r < 1",
+        "r > √2",
+        "r = 0",
+        "r = 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "Due molle da k = 300 N/m ciascuna reggono una massa affiancate (in parallelo). La rigidezza combinata è…",
+      "ok": 2,
+      "why": "Le molle in parallelo si sommano: k = 300 + 300 = 600 N/m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "150 N/m",
+        "90.000 N/m",
+        "600 N/m",
+        "300 N/m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "Le stesse due molle unite una dopo l’altra (in serie) hanno una rigidezza di…",
+      "ok": 0,
+      "why": "1/k = 1/300 + 1/300, quindi k = 150 N/m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "150 N/m",
+        "0 N/m",
+        "300 N/m",
+        "600 N/m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "Raddoppiare lo spostamento iniziale cambia la frequenza naturale non smorzata di un oscillatore lineare ideale massa–molla?",
+      "ok": 2,
+      "why": "Cambiare solo l’ampiezza non modifica √(k/m) nel modello lineare.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "Sì; si dimezza",
+        "Sì; raddoppia",
+        "No; la determinano la rigidezza e la massa",
+        "Sì; aumenta di un fattore √2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "Dopo una raffica, la sommità di un edificio compie 8 cicli completi in 20 s. Qual è il periodo smorzato osservato?",
+      "ok": 1,
+      "why": "T = 20/8 = 2,5 s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "12 s",
+        "2,5 s",
+        "160 s",
+        "0,4 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vibrazioni meccaniche",
+      "q": "L’equazione mẍ + kx = 0 ha soluzioni della forma…",
+      "ok": 3,
+      "why": "ẍ = −ω<sub>n</sub>²x è l’equazione del moto armonico semplice.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "srcName": "OpenStax University Physics Volume 1, 15.1",
+      "opts": [
+        "x = A",
+        "x = A t",
+        "x = Ae^(ω<sub>n</sub> t)",
+        "x = A cos(ω<sub>n</sub> t − φ)"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Dimensioni della frequenza naturale",
+      "b": "Per l’oscillatore lineare, √(k/m) ha unità s⁻¹, per convenzione rad/s."
+    },
+    {
+      "f": "Effetto della lunghezza del pendolo",
+      "b": "Per piccoli angoli, quadruplicare la lunghezza raddoppia il periodo."
+    },
+    {
+      "f": "Normalizzazione del rapporto di smorzamento",
+      "b": "Dividi c per il valore critico 2√(km)."
+    },
+    {
+      "f": "Decremento logaritmico dai picchi",
+      "b": "Prendi il logaritmo naturale del rapporto tra due picchi successivi dello stesso segno."
+    },
+    {
+      "f": "Rapporto di frequenza",
+      "b": "r = ω/ω<sub>n</sub>."
+    },
+    {
+      "f": "Risonanza non smorzata",
+      "b": "Una forzante sinusoidale ideale alla frequenza naturale non smorzata produce un termine risonante illimitato nel modello lineare."
+    },
+    {
+      "f": "Equazione del moto",
+      "b": "mẍ + cẋ + kx = F(t)"
+    },
+    {
+      "f": "Effetto della massa a rigidezza fissa",
+      "b": "Più massa significa frequenza più bassa e periodo più lungo."
+    },
+    {
+      "f": "Frequenza naturale (Hz)",
+      "b": "f<sub>n</sub> = ω<sub>n</sub> / (2π)"
+    },
+    {
+      "f": "Periodo",
+      "b": "T = 1/f<sub>n</sub> = 2π/ω<sub>n</sub>"
+    },
+    {
+      "f": "Condizione di piccolo angolo per il pendolo",
+      "b": "Il periodo lineare consueto presuppone che sin θ sia ben approssimato da θ in radianti."
+    },
+    {
+      "f": "Frequenza a partire dal cedimento statico",
+      "b": "Per una molla verticale, l’equilibrio dà kδ = mg, quindi la pulsazione naturale è √(g/δ)."
+    },
+    {
+      "f": "Smorzamento critico",
+      "b": "ζ = 1: torna nel modo più rapido senza superare l’equilibrio"
+    },
+    {
+      "f": "Sottosmorzato",
+      "b": "ζ < 1: oscilla mentre l’ampiezza si spegne"
+    },
+    {
+      "f": "Sovrasmorzato",
+      "b": "ζ > 1: torna lentamente senza oscillare"
+    },
+    {
+      "f": "Velocità e accelerazione massime",
+      "b": "v<sub>max</sub> = Aω<sub>n</sub>,  a<sub>max</sub> = Aω<sub>n</sub>²"
+    },
+    {
+      "f": "Posizioni degli estremi nel moto armonico semplice",
+      "b": "La velocità è massima all’equilibrio; il modulo dell’accelerazione è massimo nei punti di inversione."
+    },
+    {
+      "f": "Molle in serie",
+      "b": "1/k = 1/k₁ + 1/k₂"
+    },
+    {
+      "f": "Isolamento dalle vibrazioni",
+      "b": "Lavorare con r = ω/ω<sub>n</sub> > √2, così alla base arriva meno forza"
+    },
+    {
+      "f": "Frequenza smorzata",
+      "b": "ω<sub>d</sub> = ω<sub>n</sub>√(1 − ζ²)"
+    }
+  ]
+}

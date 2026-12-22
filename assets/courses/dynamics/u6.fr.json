@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "Le centre de masse d’un système est mis en mouvement par…",
+      "opts": [
+        "les deux",
+        "les forces extérieures",
+        "aucun des deux",
+        "les forces intérieures"
+      ],
+      "ok": 1,
+      "why": "ΣF<sub>ext</sub> = m a<sub>G</sub>.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "Le Δv idéal d’une fusée dépend de v<sub>e</sub> et…",
+      "opts": [
+        "de la durée de combustion seulement",
+        "de la masse volumique de l’air",
+        "du rapport de masse",
+        "de la couleur"
+      ],
+      "ok": 2,
+      "why": "ln(m₀/m<sub>f</sub>).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "La poussée augmente avec…",
+      "opts": [
+        "l’altitude seulement",
+        "la longueur de la fusée",
+        "la charge utile",
+        "le débit massique et la vitesse d’éjection"
+      ],
+      "ok": 3,
+      "why": "F = ṁv<sub>e</sub> + terme de pression.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "Pourquoi une fusée a-t-elle des étages ?",
+      "opts": [
+        "pour ralentir",
+        "pour être plus jolie",
+        "pour ajouter de la traînée",
+        "pour larguer la masse vide"
+      ],
+      "ok": 3,
+      "why": "Meilleur rapport de masse par étage.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "Des masses de 2,0 kg en x = 0 et de 3,0 kg en x = 5,0 m. Le centre de masse se trouve en…",
+      "ok": 0,
+      "why": "x<sub>G</sub> = (2,0 × 0 + 3,0 × 5,0)/5,0 = 3,0 m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+      "srcName": "OpenStax University Physics Volume 1, 9.6",
+      "opts": [
+        "x = 3,0 m",
+        "x = 2,0 m",
+        "x = 7,5 m",
+        "x = 2,5 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "Pour un ensemble fixe de points matériels, qu’est-ce qui peut modifier la vitesse du centre de masse ?",
+      "ok": 0,
+      "why": "Les forces intérieures s’annulent dans le bilan de quantité de mouvement totale de l’ensemble.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+      "srcName": "OpenStax University Physics Volume 1, 9.6",
+      "opts": [
+        "Une force extérieure résultante non nulle",
+        "Calculer la position depuis une autre origine fixe",
+        "Les seules forces intérieures d’action–réaction",
+        "Redistribuer les points sans force extérieure"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "Un obus explose en plein vol (sans traînée). Son centre de masse ensuite…",
+      "ok": 1,
+      "why": "Seule la pesanteur agit de l’extérieur, donc a<sub>G</sub> = g comme avant.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+      "srcName": "OpenStax University Physics Volume 1, 9.6",
+      "opts": [
+        "tombe à la verticale",
+        "continue de suivre la même parabole",
+        "va plus vite",
+        "s’arrête"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "De l’eau (1 000 kg/m³) circule dans un tuyau de 0,002 m² à 5,0 m/s. Le débit massique vaut…",
+      "ok": 0,
+      "why": "ṁ = ρAv = 1 000 × 0,002 × 5,0 = 10 kg/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "10 kg/s",
+        "2,5 kg/s",
+        "0,01 kg/s",
+        "50 kg/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "Ce jet frappe un mur et s’arrête. La force sur le mur vaut…",
+      "ok": 1,
+      "why": "F = ṁv = 10 × 5,0 = 50 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "10 N",
+        "50 N",
+        "5 N",
+        "250 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "Un turboréacteur aspire 100 kg/s d’air à 250 m/s et le rejette à 600 m/s (négligez la masse du carburant). Sa poussée vaut…",
+      "ok": 3,
+      "why": "F = ṁ(v<sub>out</sub> − v<sub>in</sub>) = 100 × 350 = 35 000 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "350 N",
+        "85 kN",
+        "60 kN",
+        "35 kN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "Une fusée idéale avec v<sub>e</sub> = 2 500 m/s a m₀/m<sub>f</sub> = e (environ 2,72). Son Δv vaut…",
+      "ok": 0,
+      "why": "Δv = v<sub>e</sub> ln e = v<sub>e</sub> × 1 = 2 500 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "2 500 m/s",
+        "920 m/s",
+        "6 800 m/s",
+        "1 250 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "Pour doubler le Δv d’une fusée idéale avec le même v<sub>e</sub>, le rapport de masse doit être…",
+      "ok": 2,
+      "why": "Δv ∝ ln(m₀/m<sub>f</sub>), et 2 ln R = ln R².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "divisé par deux",
+        "augmenté de 1",
+        "élevé au carré",
+        "doublé"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "Une fusée brûle 1 500 kg/s avec v<sub>e</sub> = 3 000 m/s. Sa poussée vaut…",
+      "ok": 2,
+      "why": "Poussée = ṁ v<sub>e</sub> = 1 500 × 3 000 = 4,5 × 10⁶ N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "45 MN",
+        "0,5 MN",
+        "4,5 MN",
+        "1,5 MN"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "Dans une démonstration idéale isolée, un élève debout sur un chariot à faible frottement lance une balle vers l’avant. Pourquoi le chariot recule-t-il ?",
+      "ok": 0,
+      "why": "Sans impulsion horizontale extérieure, la quantité de mouvement horizontale totale reste nulle.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "La balle gagne une quantité de mouvement vers l’avant et le chariot une quantité égale vers l’arrière",
+        "La quantité de mouvement totale augmente",
+        "La balle doit s’appuyer sur l’air",
+        "La piste exerce une force de frottement vers l’arrière"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "Pourquoi les fusées larguent-elles leurs étages vides ?",
+      "ok": 1,
+      "why": "Un réservoir vide doit quand même être accéléré ; le larguer rend chaque poussée suivante plus efficace.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "Pour diminuer v<sub>e</sub>",
+        "Pour ne plus accélérer une masse inutile, ce qui augmente le rapport de masse de ce qui reste",
+        "Parce que le règlement l’exige",
+        "Pour diminuer la poussée"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "Une personne de 60 kg marche de 4,0 m vers l’avant d’un radeau de 240 kg au repos sur une eau calme (sans frottement de l’eau). Le radeau se déplace de…",
+      "ok": 3,
+      "why": "Le centre de masse reste en place : 60(4,0 − d) = 240d, donc d = 240/300 = 0,80 m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+      "srcName": "OpenStax University Physics Volume 1, 9.6",
+      "opts": [
+        "1,0 m vers l’arrière",
+        "0 m",
+        "4,0 m vers l’arrière",
+        "0,80 m vers l’arrière"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "Où se trouve le centre de masse d’un anneau circulaire mince et homogène ?",
+      "ok": 3,
+      "why": "Deux axes de symétrie perpendiculaires se croisent au centre.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+      "srcName": "OpenStax University Physics Volume 1, 9.6",
+      "opts": [
+        "N’importe où sur l’anneau",
+        "Sur la circonférence, au plus près de l’origine",
+        "À l’extérieur du rayon externe de l’anneau",
+        "Au centre géométrique vide"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "Une lance d’incendie projette 20 kg/s d’eau à 30 m/s. Le pompier doit la retenir avec environ…",
+      "ok": 2,
+      "why": "F = ṁv = 20 × 30 = 600 N",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "20 N",
+        "18 000 N",
+        "600 N",
+        "1,5 N"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "La poussée d’une fusée au décollage vaut 1,5 fois son poids. Son accélération initiale vaut…",
+      "ok": 1,
+      "why": "a = (1,5mg − mg)/m = 0,5g = 4,9 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "1,5 m/s² vers le haut",
+        "4,9 m/s² vers le haut",
+        "14,7 m/s² vers le haut",
+        "9,81 m/s² vers le haut"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes de points et masse variable : jets et fusées",
+      "q": "Dans l’équation de la fusée Δv = v<sub>e</sub> ln(m₀/m<sub>f</sub>), m<sub>f</sub> est la…",
+      "ok": 2,
+      "why": "La masse finale : structure, moteurs et charge utile, une fois le carburant épuisé.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7",
+      "opts": [
+        "masse de carburant",
+        "débit massique",
+        "masse à l’extinction",
+        "masse de la charge utile seule"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Centre de masse",
+      "b": "Σm x/Σm."
+    },
+    {
+      "f": "Vitesse du centre de masse",
+      "b": "Pour un ensemble fixe de points matériels, divisez la quantité de mouvement totale par la masse totale."
+    },
+    {
+      "f": "Bilan d’un écoulement permanent",
+      "b": "Quand la quantité de mouvement contenue dans un volume de contrôle fixe est constante, la force résultante est égale au flux de quantité de mouvement sortant moins le flux entrant."
+    },
+    {
+      "f": "Poussée",
+      "b": "ṁv<sub>e</sub> + (p<sub>e</sub> − p<sub>a</sub>)A<sub>e</sub>."
+    },
+    {
+      "f": "Équation de la fusée",
+      "b": "Δv = v<sub>e</sub> ln(m₀/m<sub>f</sub>)."
+    },
+    {
+      "f": "Étagement",
+      "b": "Larguer les réservoirs vides pour améliorer le rapport de masse."
+    },
+    {
+      "f": "Centre de masse hors de la matière",
+      "b": "Par symétrie, le centre de masse d’un anneau homogène est en son centre vide."
+    },
+    {
+      "f": "Départ du repos",
+      "b": "Un réarrangement interne ne peut pas déplacer le centre de masse d’un système isolé qui part du repos."
+    },
+    {
+      "f": "Quantité de mouvement d’un système",
+      "b": "L = Σmᵢvᵢ = m v<sub>G</sub>"
+    },
+    {
+      "f": "Quand les forces intérieures s’annulent",
+      "b": "Elles s’annulent par paires quand on additionne les équations de tout l’ensemble ; elles restent dans le bilan d’un sous-système."
+    },
+    {
+      "f": "Dimensions du débit massique",
+      "b": "Le débit massique s’exprime en kg/s ; la masse volumique multipliée par le débit volumique donne le débit massique."
+    },
+    {
+      "f": "Dimensions du flux de quantité de mouvement",
+      "b": "Multiplier le débit massique par la vitesse donne des kg·m/s², c’est-à-dire des newtons."
+    },
+    {
+      "f": "Jet frappant de face un mur plan",
+      "b": "F = ṁv = ρAv²"
+    },
+    {
+      "f": "Personne marchant sur un radeau",
+      "b": "Sans force extérieure horizontale, le centre de masse reste en place pendant que la personne marche"
+    },
+    {
+      "f": "Reconnaître un système ouvert",
+      "b": "Un volume de contrôle échange de la masse à travers sa frontière ; un système matériel fixe suit les mêmes points matériels."
+    },
+    {
+      "f": "Rapport de masse",
+      "b": "m₀/m<sub>f</sub> = e^(Δv/v<sub>e</sub>)"
+    },
+    {
+      "f": "Impulsion extérieure avec plusieurs corps",
+      "b": "Les forces intérieures peuvent modifier les vitesses individuelles, mais la quantité de mouvement totale ne change que par une impulsion extérieure."
+    },
+    {
+      "f": "Sens du transport de quantité de mouvement",
+      "b": "Utilisez des composantes de vitesse avec une même convention de signe pour soustraire le flux de quantité de mouvement entrant du flux sortant."
+    },
+    {
+      "f": "Moyenne pondérée par les masses pour deux corps",
+      "b": "Le corps le plus lourd attire le centre de masse vers sa position."
+    },
+    {
+      "f": "Lest coulissant dans un modèle isolé",
+      "b": "Quand le lest se déplace d’un côté, le chariot va de l’autre, et le centre de masse du système reste fixe."
+    }
+  ]
+}

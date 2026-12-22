@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "לקליע ללא גרר, a<sub>x</sub> הוא…",
+      "opts": [
+        "0",
+        "⁦v²/r⁩",
+        "−g",
+        "g"
+      ],
+      "ok": 0,
+      "why": "רק הכבידה פועלת, אנכית.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "התאוצה הנורמלית בעקומה…",
+      "opts": [
+        "0",
+        "⁦v²/ρ⁩",
+        "rθ̈",
+        "⁦dv/dt⁩"
+      ],
+      "ok": 1,
+      "why": "משנה כיוון.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "האיבר 2ṙθ̇ בקואורדינטות קוטביות הוא…",
+      "opts": [
+        "איבר קוריוליס",
+        "האיבר המשיקי",
+        "האיבר הצנטריפטלי",
+        "איבר הגרר"
+      ],
+      "ok": 0,
+      "why": "קוריוליס.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "הכפלת המהירות באותה עקומה מכפילה את a<sub>n</sub> ב…",
+      "opts": [
+        "2",
+        "½",
+        "4",
+        "1"
+      ],
+      "ok": 2,
+      "why": "v².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "כדור מתגלגל מקצה שולחן בגובה ⁦1.25 m⁩ ב־⁦3.0 m/s⁩. הוא פוגע ברצפה אחרי בערך…",
+      "ok": 1,
+      "why": "הוא מתחיל בלי מהירות אנכית: ⁦t = √(2h/g) = √(2.5/9.81) = 0.505 s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "⁦0.255 s⁩",
+        "⁦0.505 s⁩",
+        "⁦0.417 s⁩",
+        "⁦1.01 s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "באיזה מרחק מהשולחן נוחת הכדור הזה?",
+      "ok": 0,
+      "why": "⁦x = vₓ t = 3.0 × 0.505 = 1.51 m⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "⁦1.51 m⁩",
+        "⁦3.0 m⁩",
+        "⁦1.25 m⁩",
+        "⁦0.76 m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "לקליע ששוגר ב־⁦15°⁩ ולקליע ששוגר ב־⁦75°⁩ באותה מהירות על קרקע מישורית יש…",
+      "ok": 0,
+      "why": "⁦sin 30° = sin 150°⁩: זוויות משלימות ל־⁦90°⁩ נותנות אותו טווח (בלי גרר).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "אותו טווח",
+        "טווחים ביחס 1 : 5",
+        "אותה נקודה גבוהה ביותר",
+        "אותו זמן מעוף"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "בנקודה הגבוהה ביותר במעופו העקום של כדור באוויר עומד ובגרר זניח, איזו תנועה נשארת אם הוא נזרק באלכסון עם מהירות אופקית שונה מאפס?",
+      "ok": 1,
+      "why": "המהירות האנכית מתאפסת בשיא; הרכיב האופקי נשאר והכבידה ממשיכה לפעול כלפי מטה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "מהירות אפס ותאוצה אפס",
+        "מהירות אופקית שונה מאפס ותאוצה כלפי מטה",
+        "מהירות אנכית בלבד",
+        "מהירות אפס אבל תאוצה אופקית"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "מכונית עוברת עיקול ברדיוס ⁦80 m⁩ במהירות קבועה של ⁦20 m/s⁩. התאוצה שלה היא…",
+      "ok": 2,
+      "why": "מהירות קבועה פירושה ⁦a<sub>t</sub> = 0⁩; ‏⁦a<sub>n</sub> = v²/ρ = 400/80 = 5.0 m/s²⁩, לכיוון המרכז.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "אפס",
+        "‏⁦5.0 m/s²⁩ הרחק מהמרכז",
+        "‏⁦5.0 m/s²⁩ לכיוון המרכז",
+        "‏⁦0.25 m/s²⁩ לאורך המסלול"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "אותה מכונית מאיצה עכשיו גם ב־⁦2.0 m/s²⁩ באותו עיקול. גודל התאוצה שלה הוא…",
+      "ok": 3,
+      "why": "⁦|a| = √(2.0² + 5.0²) = √29 = 5.39 m/s²⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "⁦7.0 m/s²⁩",
+        "⁦3.0 m/s²⁩",
+        "⁦5.0 m/s²⁩",
+        "⁦5.39 m/s²⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "בקואורדינטות נורמלית–משיקית, התאוצה המשיקית משנה את…",
+      "ok": 1,
+      "why": "⁦a<sub>t</sub> = dv/dt⁩: היא מאיצה או מאטה את החלקיק.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "הכיוון בלבד",
+        "מהירות",
+        "רדיוס העקמומיות",
+        "המסה"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "נקודה על גלגל ברדיוס ⁦0.30 m⁩ מסתובבת ב־⁦10 rad/s⁩. המהירות שלה היא…",
+      "ok": 3,
+      "why": "⁦v = ωr = 10 × 0.30 = 3.0 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "⁦0.03 m/s⁩",
+        "⁦30 m/s⁩",
+        "⁦33 m/s⁩",
+        "⁦3.0 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "נקודה במרחק ⁦0.30 m⁩ מציר של גלגל מסתובבת ב־⁦10 rad/s⁩. מהי התאוצה הנורמלית שלה פנימה?",
+      "ok": 3,
+      "why": "⁦a<sub>n</sub> = ω²r = 100 × 0.30 = 30 m/s²⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "⁦3.0 m/s²⁩",
+        "⁦300 m/s²⁩",
+        "⁦9.0 m/s²⁩",
+        "⁦30 m/s²⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "בקואורדינטות קוטביות, האיבר ⁦−rθ⁩̇² ב־a<sub>r</sub> הוא…",
+      "ok": 2,
+      "why": "הוא מכוון לראשית וקיים גם כש־r לא משתנה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "תאוצה משיקית",
+        "תאוצת קוריוליס",
+        "תאוצה צנטריפטלית",
+        "תאוצה זוויתית"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "חרוז מחליק החוצה לאורך מוט ב־⁦ṙ = 0.5 m/s⁩ בזמן שהמוט מסתובב ב־θ̇ ⁦= 2 rad/s⁩, עם θ̈ ⁦= 0⁩. ‏a_θ הוא…",
+      "ok": 3,
+      "why": "⁦a_θ = rθ̈ + 2ṙθ̇ = 0 + 2 × 0.5 × 2 = 2.0 m/s²⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "⁦0.5 m/s²⁩",
+        "⁦1.0 m/s²⁩",
+        "⁦4.0 m/s²⁩",
+        "⁦2.0 m/s²⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "מטוס טס ב־⁦60 m/s⁩ צפונה ברוח של ⁦20 m/s⁩ הנושבת מזרחה. מהירות הקרקע שלו היא בערך…",
+      "ok": 3,
+      "why": "⁦√(60² + 20²) = √4,000 = 63.2 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-5-relative-motion-in-one-and-two-dimensions",
+      "srcName": "OpenStax University Physics Volume 1, 4.5",
+      "opts": [
+        "⁦40 m/s⁩",
+        "⁦56.6 m/s⁩",
+        "⁦80 m/s⁩",
+        "⁦63.2 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "בתנועה אידיאלית של קליע ליד כדור הארץ, בגרר זניח, איזה רכיב של המהירות נשאר קבוע?",
+      "ok": 1,
+      "why": "הכבידה יוצרת תאוצה אנכית, לא אופקית.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "הניצב למסלול",
+        "האופקי",
+        "אף אחד משני הרכיבים",
+        "האנכי"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "קליע מגיע ל־⁦5.10 m⁩ בנקודה הגבוהה ביותר. מהירות השיגור האנכית שלו הייתה בערך…",
+      "ok": 2,
+      "why": "⁦v<sub>y0</sub> = √(2gh) = √(2 × 9.81 × 5.10) = 10.0 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "⁦50.0 m/s⁩",
+        "⁦7.1 m/s⁩",
+        "⁦10.0 m/s⁩",
+        "⁦5.10 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "עגלה נעה במסלול מעגלי במהירות v שגודלה קבוע. אילו רכיבי תאוצה קיימים?",
+      "ok": 0,
+      "why": "כיוון המהירות משתנה גם כשהגודל שלה אינו משתנה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "רק התאוצה הנורמלית פנימה ⁦v²/r⁩",
+        "רק התאוצה המשיקית",
+        "שני הרכיבים, כי גודל המהירות קבוע",
+        "אף אחד משני הרכיבים"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "תנועה עקומה: קליעים, קואורדינטות נורמלית–משיקית וקוטביות",
+      "q": "הכפלת מהירות השיגור של קליע (אותה זווית, בלי גרר) מכפילה את הטווח שלו פי…",
+      "ok": 2,
+      "why": "⁦R = v₀² sin 2θ/g⁩, ולכן R ∝ ⁦v₀²⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "⁦√2⁩",
+        "⁦8⁩",
+        "⁦4⁩",
+        "⁦2⁩"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "זריקה אופקית",
+      "b": "המהירות האנכית ההתחלתית היא אפס; כשמזניחים גרר, גובה הנפילה קובע את זמן המעוף."
+    },
+    {
+      "f": "זוג זוויות שיגור באותה מהירות על קרקע מישורית",
+      "b": "זוויות משלימות ל־⁦90°⁩ נותנות אותו טווח אופקי אידיאלי."
+    },
+    {
+      "f": "סימן הרכיב המשיקי",
+      "b": "תאוצה משיקית שלילית פירושה שגודל המהירות קטן."
+    },
+    {
+      "f": "מהירות קבועה במסלול ישר",
+      "b": "התאוצה המשיקית והתאוצה הנורמלית שתיהן מתאפסות."
+    },
+    {
+      "f": "קוטבי",
+      "b": "⁦a<sub>r</sub> = r⁩̈ ⁦− rθ⁩̇⁦², a_θ = rθ⁩̈ ⁦+ 2ṙθ⁩̇."
+    },
+    {
+      "f": "כלל המערכת במהירות יחסית",
+      "b": "רושמים את הווקטורים באותם צירים לפני שמחסרים את מהירות הצופה."
+    },
+    {
+      "f": "קליע, אופקי",
+      "b": "⁦x = v₀ cos θ · t,  aₓ = 0⁩"
+    },
+    {
+      "f": "קליע, אנכי",
+      "b": "⁦y = v₀ sin θ · t − ½gt²⁩"
+    },
+    {
+      "f": "חזרה לגובה השיגור",
+      "b": "במעוף בלי גרר שחוזר לגובה ההתחלתי, העלייה והירידה נמשכות אותו זמן."
+    },
+    {
+      "f": "הנקודה הגבוהה ביותר",
+      "b": "⁦h = (v₀ sin θ)² / (2g)⁩"
+    },
+    {
+      "f": "טווח על קרקע מישורית",
+      "b": "⁦R = v₀² sin 2θ / g⁩, מרבי ב־⁦45°⁩ בלי גרר"
+    },
+    {
+      "f": "צורת המסלול של קליע",
+      "b": "תחת כבידה אחידה כלפי מטה ועם מהירות אופקית שונה מאפס, המסלול הוא פרבולה."
+    },
+    {
+      "f": "תאוצה משיקית",
+      "b": "⁦a<sub>t</sub> = dv/dt⁩"
+    },
+    {
+      "f": "תאוצה נורמלית",
+      "b": "⁦a<sub>n</sub> = v²/ρ⁩, לכיוון מרכז העקמומיות"
+    },
+    {
+      "f": "תאוצה כוללת (n–t)",
+      "b": "⁦|a| = √(a<sub>t</sub>² + a<sub>n</sub>²)⁩"
+    },
+    {
+      "f": "תאוצה רדיאלית (קוטביות)",
+      "b": "⁦a<sub>r</sub> = r̈ − rθ̇²⁩"
+    },
+    {
+      "f": "תאוצה רוחבית (קוטביות)",
+      "b": "⁦a_θ = rθ̈ + 2ṙθ̇⁩"
+    },
+    {
+      "f": "איבר קוריוליס",
+      "b": "2ṙθ̇: מופיע כש־r ו־θ משתנים שניהם"
+    },
+    {
+      "f": "מהירות על מעגל",
+      "b": "⁦v = ωr⁩"
+    },
+    {
+      "f": "מערכת ייחוס שנעה בהזזה במהירות קבועה",
+      "b": "התאוצות זהות בשתי המערכות; המיקומים והמהירויות בדרך כלל לא."
+    }
+  ]
+}

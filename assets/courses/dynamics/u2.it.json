@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "Per un proiettile senza resistenza, a<sub>x</sub> è…",
+      "opts": [
+        "0",
+        "v²/r",
+        "−g",
+        "g"
+      ],
+      "ok": 0,
+      "why": "Agisce solo la gravità, verticalmente.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "L’accelerazione normale in curva…",
+      "opts": [
+        "0",
+        "v²/ρ",
+        "rθ̈",
+        "dv/dt"
+      ],
+      "ok": 1,
+      "why": "Cambia la direzione.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "Il termine 2ṙθ̇ in coordinate polari è il…",
+      "opts": [
+        "termine di Coriolis",
+        "termine tangenziale",
+        "termine centripeto",
+        "termine di resistenza"
+      ],
+      "ok": 0,
+      "why": "Coriolis.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "Raddoppiare la velocità sulla stessa curva moltiplica a<sub>n</sub> per…",
+      "opts": [
+        "2",
+        "½",
+        "4",
+        "1"
+      ],
+      "ok": 2,
+      "why": "v².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "Una pallina rotola giù da un tavolo alto 1,25 m a 3,0 m/s. Tocca il pavimento dopo circa…",
+      "ok": 1,
+      "why": "Parte senza velocità verticale: t = √(2h/g) = √(2,5/9,81) = 0,505 s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "0,255 s",
+        "0,505 s",
+        "0,417 s",
+        "1,01 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "A che distanza dal tavolo atterra quella pallina?",
+      "ok": 0,
+      "why": "x = vₓ t = 3,0 × 0,505 = 1,51 m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "1,51 m",
+        "3,0 m",
+        "1,25 m",
+        "0,76 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "Un proiettile lanciato a 15° e uno lanciato a 75° con la stessa velocità su terreno piano hanno…",
+      "ok": 0,
+      "why": "sin 30° = sin 150°: angoli complementari danno la stessa gittata (senza resistenza).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "la stessa gittata",
+        "gittate nel rapporto 1 : 5",
+        "lo stesso punto più alto",
+        "lo stesso tempo di volo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "Nel punto più alto della traiettoria curva di una palla in aria ferma e con resistenza trascurabile, quale moto rimane se è stata lanciata obliquamente con velocità orizzontale non nulla?",
+      "ok": 1,
+      "why": "La velocità verticale si annulla al vertice; la componente orizzontale rimane e la gravità agisce ancora verso il basso.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "Velocità nulla e accelerazione nulla",
+        "Velocità orizzontale non nulla e accelerazione verso il basso",
+        "Solo velocità verticale",
+        "Velocità nulla ma accelerazione orizzontale"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "Un’auto percorre una curva di raggio 80 m a 20 m/s costanti. La sua accelerazione è…",
+      "ok": 2,
+      "why": "Velocità costante significa a<sub>t</sub> = 0; a<sub>n</sub> = v²/ρ = 400/80 = 5,0 m/s², verso il centro.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "nulla",
+        "5,0 m/s² in allontanamento dal centro",
+        "5,0 m/s² verso il centro",
+        "0,25 m/s² lungo la traiettoria"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "La stessa auto ora accelera anche di 2,0 m/s² in quella curva. Il modulo della sua accelerazione è…",
+      "ok": 3,
+      "why": "|a| = √(2,0² + 5,0²) = √29 = 5,39 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "7,0 m/s²",
+        "3,0 m/s²",
+        "5,0 m/s²",
+        "5,39 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "In coordinate normale–tangenziale, l’accelerazione tangenziale cambia la…",
+      "ok": 1,
+      "why": "a<sub>t</sub> = dv/dt: fa accelerare o rallentare il punto.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "solo la direzione",
+        "la velocità",
+        "raggio di curvatura",
+        "massa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "Un punto di una ruota di raggio 0,30 m gira a 10 rad/s. La sua velocità è…",
+      "ok": 3,
+      "why": "v = ωr = 10 × 0,30 = 3,0 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "0,03 m/s",
+        "30 m/s",
+        "33 m/s",
+        "3,0 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "Un punto a 0,30 m dall’asse di una ruota gira a 10 rad/s. Qual è la sua accelerazione normale verso l’interno?",
+      "ok": 3,
+      "why": "a<sub>n</sub> = ω²r = 100 × 0,30 = 30 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "3,0 m/s²",
+        "300 m/s²",
+        "9,0 m/s²",
+        "30 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "In coordinate polari, il termine −rθ̇² di a<sub>r</sub> è l’…",
+      "ok": 2,
+      "why": "Punta verso l’origine ed è presente anche quando r non cambia.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "accelerazione tangenziale",
+        "accelerazione di Coriolis",
+        "accelerazione centripeta",
+        "accelerazione angolare"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "Una perlina scivola verso l’esterno lungo un’asta a ṙ = 0,5 m/s mentre l’asta ruota a θ̇ = 2 rad/s, con θ̈ = 0. a_θ vale…",
+      "ok": 3,
+      "why": "a_θ = rθ̈ + 2ṙθ̇ = 0 + 2 × 0,5 × 2 = 2,0 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "0,5 m/s²",
+        "1,0 m/s²",
+        "4,0 m/s²",
+        "2,0 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "Un aereo vola a 60 m/s verso nord con un vento di 20 m/s che soffia verso est. La sua velocità rispetto al suolo è circa…",
+      "ok": 3,
+      "why": "√(60² + 20²) = √4.000 = 63,2 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-5-relative-motion-in-one-and-two-dimensions",
+      "srcName": "OpenStax University Physics Volume 1, 4.5",
+      "opts": [
+        "40 m/s",
+        "56,6 m/s",
+        "80 m/s",
+        "63,2 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "Nel moto ideale di un proiettile vicino alla Terra, con resistenza trascurabile, quale componente della velocità resta costante?",
+      "ok": 1,
+      "why": "La gravità produce un’accelerazione verticale, non orizzontale.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "Quella normale alla traiettoria",
+        "Quella orizzontale",
+        "Nessuna delle due componenti",
+        "Quella verticale"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "Un proiettile raggiunge 5,10 m nel punto più alto. La sua velocità verticale di lancio era circa…",
+      "ok": 2,
+      "why": "v<sub>y0</sub> = √(2gh) = √(2 × 9,81 × 5,10) = 10,0 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "50,0 m/s",
+        "7,1 m/s",
+        "10,0 m/s",
+        "5,10 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "Un carrello percorre una pista circolare con velocità v di modulo costante. Quali componenti dell’accelerazione sono presenti?",
+      "ok": 0,
+      "why": "La direzione della velocità cambia anche quando il suo modulo non cambia.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.4",
+      "opts": [
+        "Solo l’accelerazione normale verso l’interno v²/r",
+        "Solo l’accelerazione tangenziale",
+        "Entrambe le componenti, perché il modulo della velocità è costante",
+        "Nessuna delle due componenti"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Moto curvilineo: proiettili, coordinate normale–tangenziale e polari",
+      "q": "Raddoppiare la velocità di lancio di un proiettile (stesso angolo, senza resistenza) moltiplica la gittata per…",
+      "ok": 2,
+      "why": "R = v₀² sin 2θ/g, quindi R ∝ v₀².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "srcName": "OpenStax University Physics Volume 1, 4.3",
+      "opts": [
+        "√2",
+        "8",
+        "4",
+        "2"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Lancio orizzontale",
+      "b": "La velocità verticale iniziale è nulla; trascurando la resistenza, il dislivello di caduta fissa il tempo di volo."
+    },
+    {
+      "f": "Coppia di angoli di lancio a pari velocità su terreno piano",
+      "b": "Angoli complementari danno la stessa gittata orizzontale ideale."
+    },
+    {
+      "f": "Segno della componente tangenziale",
+      "b": "Un’accelerazione tangenziale negativa significa che il modulo della velocità diminuisce."
+    },
+    {
+      "f": "Velocità costante su traiettoria rettilinea",
+      "b": "Le accelerazioni tangenziale e normale sono entrambe nulle."
+    },
+    {
+      "f": "Polare",
+      "b": "a<sub>r</sub> = r̈ − rθ̇², a_θ = rθ̈ + 2ṙθ̇."
+    },
+    {
+      "f": "Regola degli assi per la velocità relativa",
+      "b": "Esprimi i vettori negli stessi assi prima di sottrarre la velocità dell’osservatore."
+    },
+    {
+      "f": "Proiettile, orizzontale",
+      "b": "x = v₀ cos θ · t,  aₓ = 0"
+    },
+    {
+      "f": "Proiettile, verticale",
+      "b": "y = v₀ sin θ · t − ½gt²"
+    },
+    {
+      "f": "Ritorno alla quota di lancio",
+      "b": "In un volo senza resistenza che torna alla quota iniziale, salita e discesa durano lo stesso tempo."
+    },
+    {
+      "f": "Punto più alto",
+      "b": "h = (v₀ sin θ)² / (2g)"
+    },
+    {
+      "f": "Gittata su terreno piano",
+      "b": "R = v₀² sin 2θ / g, massima a 45° senza resistenza"
+    },
+    {
+      "f": "Forma della traiettoria di un proiettile",
+      "b": "Con gravità uniforme verso il basso e velocità orizzontale non nulla, la traiettoria è una parabola."
+    },
+    {
+      "f": "Accelerazione tangenziale",
+      "b": "a<sub>t</sub> = dv/dt"
+    },
+    {
+      "f": "Accelerazione normale",
+      "b": "a<sub>n</sub> = v²/ρ, verso il centro di curvatura"
+    },
+    {
+      "f": "Accelerazione totale (n–t)",
+      "b": "|a| = √(a<sub>t</sub>² + a<sub>n</sub>²)"
+    },
+    {
+      "f": "Accelerazione radiale (polari)",
+      "b": "a<sub>r</sub> = r̈ − rθ̇²"
+    },
+    {
+      "f": "Accelerazione trasversale (polari)",
+      "b": "a_θ = rθ̈ + 2ṙθ̇"
+    },
+    {
+      "f": "Termine di Coriolis",
+      "b": "2ṙθ̇: compare quando r e θ cambiano entrambi"
+    },
+    {
+      "f": "Velocità su un cerchio",
+      "b": "v = ωr"
+    },
+    {
+      "f": "Sistema di riferimento in traslazione a velocità costante",
+      "b": "Le accelerazioni coincidono nei due sistemi; posizioni e velocità in genere no."
+    }
+  ]
+}
