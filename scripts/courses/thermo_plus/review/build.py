@@ -3,6 +3,8 @@
 
 Usage from Saveworld: python3 scripts/courses/thermo_plus/review/build.py
 No shared CSS, scripts, other page, or language file is written.
+
+After a rebuild, commit, set BASE in ../wrapup.py to that commit and run it: it adds the films, captions and refreshers.
 """
 from collections import Counter
 from html import escape, unescape
