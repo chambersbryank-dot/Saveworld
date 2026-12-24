@@ -41,6 +41,7 @@ from calc2_plus.toolkit import PANELS as C2  # noqa: E402
 from chem1_plus.course import CFG as CHEM  # noqa: E402
 from chem1_plus.toolkit import PANELS as CH1  # noqa: E402
 from dynamics_plus.review.build_i18n import UI  # noqa: E402
+from glossary_dl import regroup  # noqa: E402
 from kx_external import externalize  # noqa: E402
 from phys1_plus.course import CFG as PHYS, FILM_META  # noqa: E402
 from phys1_plus.toolkit import PANELS as P1  # noqa: E402
@@ -520,6 +521,7 @@ def main():
     pages = externalize(pages, PAGE)
     for lang, s in pages.items():
         assert '\x04' not in s and '\x01' not in s
+        s = regroup(s)   # course glossary with letter headers and rows; the English one was a bare list (Dec 24 2026)
         if lang == 'fr':
             s = s.replace('Pour approfondir dans le manuel:</strong>', 'Pour approfondir dans le manuel&nbsp;:</strong>')
         s = s.replace('COP<sub>H</sub>P', 'COP<sub>HP</sub>')   # the subscript is HP (heat pump); it showed as COP_H P, 8 places per page

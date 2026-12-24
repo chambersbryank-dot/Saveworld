@@ -174,6 +174,8 @@ def main():
     BANK.mkdir(parents=True,exist_ok=True)
     for n,bank in banks.items():
         (BANK/f'u{n}.en.json').write_text(json.dumps(bank,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    gl=importlib.util.spec_from_file_location("gl",ROOT/"scripts/glossary_dl.py");g=importlib.util.module_from_spec(gl);gl.loader.exec_module(g)
+    s=g.regroup(s)
     PAGE.write_text(s,encoding='utf-8')
     print("10 units · 30 Try-its · 200 four-choice questions · 200 distinct flashcards · 20 verified video links")
 if __name__=="__main__":main()
