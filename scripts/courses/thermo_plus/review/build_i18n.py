@@ -11,6 +11,8 @@
    Translations: i18n/uN.txt, one line per English string in strings() order: number|fr|es|ar|it|he.
 3. Every off-site link in the course text becomes a source number, numbered as on the English page, with the same Sources list.
 The English page and banks are read, never written. --draft leaves units without a table out (test builds only).
+
+After a rebuild, commit, set BASE in ../wrapup.py to that commit and run it: it adds the films, captions and refreshers.
 """
 import argparse
 from html import escape, unescape
