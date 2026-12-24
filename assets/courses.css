@@ -177,6 +177,8 @@ html body.pranjay.crs-page:has(#bs-aero) .crs-sticky.is-stuck .crs-track-d{displ
 .crs-film-poster{position:absolute;inset:0;display:block;color:inherit;text-decoration:none}
 .crs-film-poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .crs-film-play{position:absolute;inset-inline-start:50%;top:50%;display:flex;align-items:center;justify-content:center;width:4.25rem;height:4.25rem;margin:-2.125rem 0 0 -2.125rem;border-radius:50%;background:rgba(8,20,36,.55);border:1px solid rgba(255,255,255,.7);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+/* styles.css has body.toc-sub .btn{position:static}, which put the play circle in the top corner above 767px (Dec 24 2026) */
+body.toc-sub .btn.crs-film-play{position:absolute}
 .crs-film-poster-label{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .crs-film-poster:focus-visible,.crs-film-unmute:focus-visible,.crs-film-tools button:focus-visible,.crs-film-tools summary:focus-visible,.crs-film-lines button:focus-visible,.crs-film-chapters button:focus-visible,.crs-film-tools select:focus-visible{outline:3px solid #ffd54a;outline-offset:2px}
 .crs-film-frame .plyr,.crs-film-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
