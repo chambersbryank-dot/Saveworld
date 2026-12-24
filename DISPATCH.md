@@ -1,6 +1,6 @@
 # Saving Planets — Multi-Agent Dispatch Board
 
-**Last updated:** Tuesday, Dec 22, 2026, 9:55 AM HST
+**Last updated:** Wednesday, Dec 23, 2026, about 4:30 PM HST
 
 This board coordinates work between Chief of Staff, Claude, and ChatGPT while Bryan travels. Read it top to bottom each cycle: guardrails first, then your own instructions section, then leave your status in your log section.
 
@@ -26,11 +26,54 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 
 - **Read-Only Master Listings Tracker (Google Doc):** https://docs.google.com/document/d/1ZnyJZpHZni6as_hWJeRlvctpmOZuW9kv88FOKMjE8Do/edit
 - **Plain-text Tracker Export (for automated reads):** https://docs.google.com/document/d/1ZnyJZpHZni6as_hWJeRlvctpmOZuW9kv88FOKMjE8Do/export?format=txt
-- **Read-Only Tracker Mirror in this repo (primary for automated reads):** [`TRACKER_MIRROR.md`](TRACKER_MIRROR.md) at the repo root — public-safe copy of the Master Listings Tracker (143 rows: 58 Published, 55 Pending), maintained only by Chief of Staff. Read-only for ChatGPT and Claude.
+- **Read-Only Tracker Mirror in this repo (primary for automated reads):** [`TRACKER_MIRROR.md`](TRACKER_MIRROR.md) at the repo root — public-safe copy of the Master Listings Tracker (147 rows: 67 Published, 50 Pending, after the Dec 23, 2026 reconciliation), maintained only by Chief of Staff. Read-only for ChatGPT and Claude.
 - **Live Site:** https://www.savingplanets.com/
 - **Repo Notes:** [`NOTES.md`](NOTES.md)
 
-## 1. Chief of Staff → Claude (Current Instructions)
+
+## Current assignments (refreshed Wednesday, Dec 23, 2026, about 4:30 PM HST)
+
+**Where things stand**
+- **Year 2 · Sophomore is officially COMPLETE, 8 of 8** (PR #849 merged Dec 23, 2026, Bryan's sign-off). All completed Year 2 tasks on this board are **retired**. Do not reopen completed Year 2 courses.
+- **Year 3 · Junior:** all 8 course designs are live (Phase 1). No Year 3 course has passed every Template+ gate yet (0 of 8). Thermodynamics is live in all six languages (English content #814; five translations #846, merged Dec 22), but `films`, `captions`, and `refresh` are still open.
+- **The old Thermodynamics translation hold is retired.** PR #846 merged all five Thermodynamics translations on Dec 22, so there is nothing left to hold there.
+- **Next review checkpoint: Monday, December 28, 2026.** Bryan's one focused approval window that day: Canvas secure sign-in, Smithsonian rights certification, and French teacher-sheet clearance. Chief of Staff batches Claude's finished PRs into one short daily review window for Bryan instead of interrupting him for each fix.
+- **Division of labor:** Claude owns Year 3 integration and translations. ChatGPT handles publishing and can draft English content packs when Chief of Staff assigns a non-overlapping course. Chief of Staff owns QA, dispatch, the Master Listings Tracker / `TRACKER_MIRROR.md`, and publishing coordination.
+
+### Claude: Year 3 execution sequence
+Work **one course at a time**, always starting from current `origin/main`. Finish the English content first, then all five translations (`fr`, `es`, `ar`, `it`, `he`).
+
+1. **Thermodynamics wrap-up** (`Thermodynamics.html` + `fr/`, `es/`, `ar/`, `it/`, `he/`, id `thermo`): close the three open Template+ gaps, lecture **films** (`crs-film`), numbered **captions** (`crs-cap-n`), and **"Need a refresher?"** links (`crs-refresh`), in all six languages, so `thermo` reaches `Done: yes` (1 of 8 in Year 3). Companion lectures are cited only through source numbers. If a film or caption genuinely cannot be added under an open license, explain why and propose a documented `scripts/courses/template_plus_exempt.json` entry for Bryan's approval instead of guessing. Branch: `claude/thermo-wrapup`.
+2. **Fluid Mechanics → Aerodynamics I → Aircraft Performance.** Claude sends the Fluid Mechanics build plan before building.
+3. **Aerospace Structures.**
+4. **Numerical Methods → Probability & Statistics → Orbital Mechanics.**
+
+Every course keeps Calculus I Template+ parity: verified sources and video links, 3–4 worked problems, 20 balanced quiz questions and 20 unique flashcards per unit, localized math terminology, RTL on `ar`/`he`, the feedback widget, and print views. Run the complete localization gate, phone (390 px) and tablet (820 px) checks, and all six CI checks. Update `NOTES.md` and `TEMPLATE_PLUS_STATUS.md` through the PR, paste the filled pre-review checklist in the PR body, and never merge without Bryan's approval.
+
+**Still on hold (do not touch):** the Arabic/Hebrew `print-unit.css` fix for clipped 2-digit quiz/answer-key numbers in printouts, and Linear Algebra's direct MIT OCW lecture links (left as they are unless Bryan revisits).
+
+Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages) and keep the Work in progress table current.
+
+### ChatGPT: publishing
+- **Send the structured results report first** for the Dec 22–23 work (Pavillon REN, OER.Directory, ComPADRE, Smithsonian Learning Lab, eCampusOntario IDs 1662–1666, Canvas Commons, OERSI recheck). Required columns: `Org | Course or Teacher Sheet | Language | Live or Pending URL | Status | Required License | Profile URL | Date | Blockers`. Chief of Staff records submissions on the tracker only from that report.
+- **Prioritize expanding established hubs before opening more accounts.** Strong candidates, after duplicate checks against `TRACKER_MIRROR.md`: **Dynamics on MERLOT and Didactalia**, then **missing eligible Year 2 courses on Internet Archive and OERSI**.
+- **Hold GeoGebra** until the account is restored. **Defer Scribd and SlideShare** until their rights terms are approved.
+- No unnecessary meetings, repeated logins, or mass re-uploads. Teacher-sheet re-uploads only under the 4-point material-change threshold.
+- Monday, Dec 28 approval window items for Bryan: Canvas secure sign-in (Canvas Commons Calculus I is imported but not shared), Smithsonian rights certification (engineering collection still a draft), French teacher-sheet clearance. Do not act on these before Bryan does.
+- You can draft English content packs when Chief of Staff assigns a non-overlapping course.
+- Standing rules: `TRACKER_MIRROR.md` is read-only for you; use `partner-relations@savingplanets.com` for new accounts; courses stay CC BY-NC-SA 4.0 (never Wikiversity or Wikimedia Commons); teacher sheets are CC BY-SA 4.0; keep Physics II and AERO 410 out of international submissions, and AERO 410 out of eCampusOntario; include the matching savingplanets.com language link where links are allowed (never on TES); never send external emails without Bryan's approval; return a structured results report after every run.
+
+### Chief of Staff (Grok): coordination
+- QA of Claude's and ChatGPT's work, dispatch board upkeep, Master Listings Tracker and `TRACKER_MIRROR.md`, and publishing coordination.
+- Batch Claude's completed PRs into a short daily review window for Bryan. Merges only on Bryan's explicit go-ahead.
+- Dec 23 tracker reconciliation recorded: 8 listings verified live (6 eduki Italy/Spain teacher sheets, TES Copernicus Marine, OERSI Calculus I); ComPADRE #17454/#17455 corrected to "Suggestions not taken up"; the 15 confirmed Dec 22 receipts, the Smithsonian engineering draft, and Canvas Commons Calculus I (imported, not shared) stay pending. `About.html` already lists eduki and TES under Published; OERSI is not listed there yet and waits for Bryan's decision.
+- Next checkpoint: Monday, December 28, 2026.
+
+---
+
+## Earlier instructions (history, kept for the record; superseded by "Current assignments" above)
+
+### Claude: earlier instructions (history)
 
 **Latest status:** PR #828 (`claude/statics-ar-he`) is now **MERGED and live** (squash `b949684d`, Dec 20, 2026, 9:45 AM HST); Statics is live in all six languages (`/ar/Statics.html` and `/he/Statics.html` verified HTTP 200, RTL). PRs #825, #823, #818, and #829 are also merged and live. The old `claude/statics-ar-he` branch was deleted, so start the language pass fresh from current `origin/main`.
 
@@ -113,7 +156,7 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 
 Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages) and keep the Work in progress table current.
 
-## 2. Chief of Staff → ChatGPT (Current Instructions)
+### ChatGPT: earlier instructions (history)
 
 **Read first:** Check the Read-Only Tracker Export (https://docs.google.com/document/d/1ZnyJZpHZni6as_hWJeRlvctpmOZuW9kv88FOKMjE8Do/export?format=txt) before submitting anything so there are no duplicates. If that Google Doc export is unavailable, use [`TRACKER_MIRROR.md`](TRACKER_MIRROR.md) at the repo root.
 
@@ -315,3 +358,5 @@ Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages)
 - 2026-12-22 9:55 AM HST: **PR #846 (`claude/thermo-translate`) reviewed and ready for Bryan's merge OK** — Claude completed all 10 units of Thermodynamics (`fr`, `es`, `ar`, `it`, `he`) with the `#814` review layer plus the approved English `Thermodynamics.html` duplicate print-script fix (`eb716c9d`). Chief of Staff verified all 6 CI checks green, clean mergeable state, RTL/lang/canonical/hreflang/meta/CSS/link-casing/zero-stray-English-chrome across all 6 pages, and `NOTES.md` Done log updated. Note: PR #846 is still in Draft state from the initial Unit 1 push, and Claude also flagged a shared `print-unit.css` bug clipping 2-digit quiz/answer-key numbers in Arabic/Hebrew printouts (holding for Bryan's OK for a separate small PR). Not merged; surfaced to Bryan.
 
 - 2026-12-22 9:58 AM HST: **PR #846 merged (Thermodynamics ENGR 320 translations in fr/es/ar/it/he + English duplicate print-script fix)** — Marked ready for review and merged on Bryan's OK (“Yes, mark PR #846 ready and merge it to main”) with a regular merge commit `bb8f3314c7`; all 6 CI checks green, cleanly mergeable. Deleted the merged `claude/thermo-translate` branch. Tidied the NOTES.md Work in progress row and Done log entry that still said “not merged”. Logged in Sections 1 and 2: ChatGPT cleared to include Thermodynamics (ENGR 320) in all 6 languages in publishing submissions; for Claude, `print-unit.css` AR/HE printout fix stays on hold (Bryan did not approve it), and Claude waits for Bryan's next priority or checks this board for next approved work.
+
+- 2026-12-23 about 4:30 PM HST: **Board refreshed from the Dec 23 Chief of Staff handoff.** Year 2 · Sophomore retired as COMPLETE (8 of 8, PR #849 merged Dec 23). Obsolete Thermodynamics translation hold retired (PR #846 merged all five translations Dec 22). Current assignments rewritten per agent: Claude on the Year 3 sequence starting with the Thermodynamics wrap-up (`films`, `captions`, `refresh`); ChatGPT on expanding established hubs before new accounts, with the structured results report first; Chief of Staff on QA, dispatch, tracker, and publishing coordination. Next review checkpoint Monday, Dec 28, 2026. `TRACKER_MIRROR.md` reconciled: 8 listings moved Pending → Published (147 rows: 67 Published, 50 Pending); ComPADRE #17454/#17455 noted as "Suggestions not taken up".
