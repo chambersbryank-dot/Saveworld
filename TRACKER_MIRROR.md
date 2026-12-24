@@ -2,9 +2,9 @@
 
 > **Read-only mirror of the Saving Planets Master Listings Tracker.** Owned and updated exclusively by **Chief of Staff**. ChatGPT and Claude must **never edit this file directly**; report new live URLs, status changes, discrepancies, or anything that needs updating to Chief of Staff via `DISPATCH.md` or a structured results report.
 
-**Last synced:** Tue Dec 22, 2026, 9:10 AM HST
+**Last synced:** Wed Dec 23, 2026, about 4:30 PM HST
 
-Source: the Master Listings Tracker kept by Chief of Staff (last updated Dec 21, 2026, about 3:00 AM HST), mirrored alongside the Google Doc mirror. This public copy carries only public-safe listing inventory fields: organization, resource, language, status, public URL, license, date, and short public-safe notes. Contact details, account details, and internal notes are intentionally left out.
+Source: the Master Listings Tracker kept by Chief of Staff (reconciled Dec 23, 2026, about 4:30 PM HST), mirrored alongside the Google Doc mirror. This public copy carries only public-safe listing inventory fields: organization, resource, language, status, public URL, license, date, and short public-safe notes. Contact details, account details, and internal notes are intentionally left out.
 
 All times are Pacific/Honolulu (HST).
 
@@ -12,15 +12,15 @@ All times are Pacific/Honolulu (HST).
 
 | Status | Rows |
 | :---- | ----: |
-| Published | 59 |
-| Pending | 58 |
+| Published | 67 |
+| Pending | 50 |
 | To submit | 8 |
 | On hold | 6 |
 | Kept for later | 12 |
 | Other use | 4 |
 | **Total rows** | **147** |
 
-Headline: **59 Published**, **58 Pending**, **147 total rows**. "Pending" in the headline means submitted and waiting; "To submit", "On hold", "Kept for later" and "Other use" are listed separately.
+Headline: **67 Published**, **50 Pending**, **147 total rows**. Dec 23, 2026 reconciliation: 8 listings verified live and moved from Pending to Published (6 eduki Italy/Spain teacher sheets, TES Copernicus Marine, OERSI Calculus I). "Pending" in the headline means submitted and waiting; "To submit", "On hold", "Kept for later" and "Other use" are listed separately.
 
 ## Overview by organization
 
@@ -48,8 +48,8 @@ Headline: **59 Published**, **58 Pending**, **147 total rows**. "Pending" in the
 | Didactalia | 14 | 14 | 0 | — | ES |
 | eCampusOntario Open Library | 11 | 0 | 11 | — | All 6 |
 | edge.il (Israel, Hebrew) | 1 | 0 | 0 | 1 Kept for later | HE |
-| eduki Italy (eduki.com/it) | 7 | 4 | 3 | — | IT |
-| eduki Spain (eduki.com/es) | 7 | 4 | 3 | — | ES |
+| eduki Italy (eduki.com/it) | 7 | 7 | 0 | — | IT |
+| eduki Spain (eduki.com/es) | 7 | 7 | 0 | — | ES |
 | EGU Educational Resources | 1 | 0 | 1 | — | EN |
 | ESA EcoEdDL (Ecological Society of America) | 1 | 0 | 1 | — | EN |
 | ESA Education / ESERO | 1 | 0 | 0 | 1 Other use | EN |
@@ -77,7 +77,7 @@ Headline: **59 Published**, **58 Pending**, **147 total rows**. "Pending" in the
 | OER Commons | 9 | 7 | 0 | 2 To submit | All 6 |
 | OER World Map | 1 | 1 | 0 | — | EN |
 | OER.Directory (English) | 1 | 0 | 1 | — | EN |
-| OERSI | 1 | 0 | 1 | — | EN |
+| OERSI | 1 | 1 | 0 | — | EN |
 | OERTX | 1 | 0 | 0 | 1 Kept for later | EN |
 | OpenLearn Create (The Open University) | 1 | 0 | 1 | — | EN |
 | OpenNJ | 1 | 0 | 0 | 1 Kept for later | EN |
@@ -96,7 +96,7 @@ Headline: **59 Published**, **58 Pending**, **147 total rows**. "Pending" in the
 | Smithsonian Learning Lab | 2 | 0 | 2 | — | EN |
 | Teach Earth (University Geoscience UK) | 1 | 0 | 1 | — | EN |
 | Teachers Pay Teachers (TpT) | 1 | 0 | 1 | — | EN |
-| Tes | 5 | 3 | 1 | 1 To submit | EN |
+| Tes | 5 | 4 | 0 | 1 To submit | EN |
 | UC Santa Cruz Climate Teaching Resource Library | 1 | 0 | 1 | — | EN |
 | UNESCO-IOC Ocean Literacy Portal | 1 | 0 | 1 | — | EN |
 | Université Cadi Ayyad (Morocco) | 1 | 0 | 1 | — | FR · AR · EN |
@@ -195,7 +195,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 
 | # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| 48 | Physics I (+ Lab), the Webb sheet (Astronomy), Circuits (ENGR 214 + ENGR 214L), Differential Equations (MATH 220) | EN | Pending | https://www.compadre.org/portal/ | Courses CC BY-NC-SA 4.0; Webb sheet CC BY-SA 4.0 | Submitted Dec 14, 2026, about 5:25 PM HST (2 suggestions) and Dec 20, 2026 (2 suggestions) | Suggestion IDs: 17445 (Physics I), 17446 (Webb), 17454 (Circuits), 17455 (Differential Equations). Pending in the editor queue. |
+| 48 | Physics I (+ Lab), the Webb sheet (Astronomy), Circuits (ENGR 214 + ENGR 214L), Differential Equations (MATH 220) | EN | Pending | https://www.compadre.org/portal/ | Courses CC BY-NC-SA 4.0; Webb sheet CC BY-SA 4.0 | Submitted Dec 14, 2026, about 5:25 PM HST (2 suggestions) and Dec 20, 2026 (2 suggestions) | Suggestion IDs: 17445 (Physics I), 17446 (Webb), 17454 (Circuits), 17455 (Differential Equations). Pending in the editor queue. Dec 23, 2026 correction: 17454 (Circuits) and 17455 (Differential Equations) are "Suggestions not taken up". |
 
 ### Comparte Idea (Universidad Iberoamericana, Mexico, Spanish)
 
@@ -267,9 +267,9 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | 104 | Copernicus Marine (teacher sheet, Italian) | IT | Published | https://eduki.com/it/materiale/2642259/copernicus-marine-come-si-legge-una-previsione-oceanica-gratuita-11-14-anni-60-minuti | CC BY-SA 4.0 | Published Dec 20, 2026, 11:59 PM HST | — |
-| 105 | James Webb Space Telescope (teacher sheet, Italian) | IT | Pending | — | CC BY-SA 4.0 | Submitted Dec 18, 2026 (In fase di verifica… = under review) | Under eduki review. |
-| 106 | Coral Reef Watch (teacher sheet, Italian) | IT | Pending | — | CC BY-SA 4.0 | Submitted Dec 18, 2026 (In fase di verifica… = under review) | Under eduki review. |
-| 107 | Sargassum / Sargasso (teacher sheet, Italian) | IT | Pending | — | CC BY-SA 4.0 | Submitted Dec 18, 2026 (In fase di verifica… = under review) | Under eduki review. |
+| 105 | James Webb Space Telescope (teacher sheet, Italian) | IT | Published | https://eduki.com/it/materiale/2642308/telescopio-james-webb-infrarosso-asteroidi-e-luce-dal-passato-11-14-anni-60-minuti | CC BY-SA 4.0 | Submitted Dec 18, 2026; Verified live Dec 23, 2026 (public listing checked by Chief of Staff). | Live and free on eduki Italy (eduki material #2642308). |
+| 106 | Coral Reef Watch (teacher sheet, Italian) | IT | Published | https://eduki.com/it/materiale/2642345/coral-reef-watch-sbiancamento-dei-coralli-e-allarmi-di-calore-dal-satellite-11-14-anni | CC BY-SA 4.0 | Submitted Dec 18, 2026; Verified live Dec 23, 2026 (public listing checked by Chief of Staff). | Live and free on eduki Italy (eduki material #2642345). |
+| 107 | Sargassum / Sargasso (teacher sheet, Italian) | IT | Published | https://eduki.com/it/materiale/2642377/sargasso-seguire-dallo-spazio-una-fascia-di-alghe-11-14-anni-lezione-di-60-minuti | CC BY-SA 4.0 | Submitted Dec 18, 2026; Verified live Dec 23, 2026 (public listing checked by Chief of Staff). | Live and free on eduki Italy (eduki material #2642377). |
 | 108 | Global Fishing Watch (teacher sheet, Italian) | IT | Published | https://eduki.com/it/materiale/2649402/global-fishing-watch-75-nascosto-11-14-anni-60-minuti | CC BY-SA 4.0 | Published Dec 19, 2026, ~11:15 AM HST (Materiale sbloccato) | — |
 | 109 | International Coastal Cleanup (teacher sheet, Italian) | IT | Published | https://eduki.com/it/materiale/2649483/pulizia-delle-coste-e-plastica-in-mare-11-14-anni | CC BY-SA 4.0 | Published Dec 19, 2026, ~11:15 AM HST (Materiale sbloccato) | — |
 | 110 | Billion Oyster Project (teacher sheet, Italian) | IT | Published | eduki material #2649538 (URL not recorded) | CC BY-SA 4.0 | Live Dec 19, 2026 | — |
@@ -278,10 +278,10 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 
 | # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| 111 | Copernicus Marine (teacher sheet, Spanish) | ES | Pending | https://eduki.com/es/material/2642459/copernicus-marine-como-se-lee-un-pronostico-oceanico-gratuito-11-14-anos-60-minutos | CC BY-SA 4.0 | Submitted Dec 18, 2026 (Estamos revisando tu material) | Under eduki review. |
+| 111 | Copernicus Marine (teacher sheet, Spanish) | ES | Published | https://eduki.com/es/material/2642459/copernicus-marine-como-se-lee-un-pronostico-oceanico-gratuito-11-14-anos-60-minutos | CC BY-SA 4.0 | Submitted Dec 18, 2026; Verified live Dec 23, 2026 (public listing checked by Chief of Staff). | Live and free on eduki Spain. |
 | 112 | Coral Reef Watch (teacher sheet, Spanish) | ES | Published | https://eduki.com/es/material/2642483/coral-reef-watch-blanqueamiento-del-coral-y-alertas-de-calor-desde-el-satelite-11-14-anos | CC BY-SA 4.0 | Published Dec 21, 2026, 1:44 AM HST | — |
-| 113 | Sargassum / Sargazo (teacher sheet, Spanish) | ES | Pending | https://eduki.com/es/material/2642525/sargazo-seguir-desde-el-espacio-un-cinturon-de-algas-11-14-anos-clase-de-60-minutos | CC BY-SA 4.0 | Submitted Dec 18, 2026 (Estamos revisando tu material) | Under eduki review. |
-| 114 | James Webb Space Telescope (teacher sheet, Spanish) | ES | Pending | https://eduki.com/es/material/2642553/telescopio-james-webb-infrarrojo-asteroides-y-luz-del-pasado-11-14-anos-60-minutos | CC BY-SA 4.0 | Submitted Dec 18, 2026 (Estamos revisando tu material) | Under eduki review. |
+| 113 | Sargassum / Sargazo (teacher sheet, Spanish) | ES | Published | https://eduki.com/es/material/2642525/sargazo-seguir-desde-el-espacio-un-cinturon-de-algas-11-14-anos-clase-de-60-minutos | CC BY-SA 4.0 | Submitted Dec 18, 2026; Verified live Dec 23, 2026 (public listing checked by Chief of Staff). | Live and free on eduki Spain. |
+| 114 | James Webb Space Telescope (teacher sheet, Spanish) | ES | Published | https://eduki.com/es/material/2642553/telescopio-james-webb-infrarrojo-asteroides-y-luz-del-pasado-11-14-anos-60-minutos | CC BY-SA 4.0 | Submitted Dec 18, 2026; Verified live Dec 23, 2026 (public listing checked by Chief of Staff). | Live and free on eduki Spain. |
 | 115 | Global Fishing Watch (teacher sheet, Spanish) | ES | Published | https://eduki.com/es/material/2649571/global-fishing-watch-75-oculto-11-14-anos-60-min | CC BY-SA 4.0 | Published Dec 19, 2026, ~11:25 AM HST (Material activado) | — |
 | 116 | International Coastal Cleanup (teacher sheet, Spanish) | ES | Published | https://eduki.com/es/material/2649611/limpieza-de-costas-y-plasticos-en-el-mar-11-14-anos | CC BY-SA 4.0 | Published Dec 19, 2026, ~11:25 AM HST (Material activado) | — |
 | 117 | Billion Oyster Project (teacher sheet, Spanish) | ES | Published | https://eduki.com/es/material/2649622/billion-oyster-project-ostras-y-matematicas-11-14-anos | CC BY-SA 4.0 | Published Dec 19, 2026, ~11:26 AM HST (Material activado) | — |
@@ -478,7 +478,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 
 | # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| 143 | Calculus I (MATH 110) (course, English) | EN | Pending | No OERSI listing URL yet. Course: https://www.savingplanets.com/Calculus_I.html | CC BY-NC-SA 4.0 | Metadata merged Dec 19, 2026, 5:46 PM HST (PR #826); pending indexing | Pending indexing, not live yet. Recheck Dec 23, 2026. |
+| 143 | Calculus I (MATH 110) (course, English) | EN | Published | https://oersi.org/resources/aHR0cHM6Ly93d3cuc2F2aW5ncGxhbmV0cy5jb20vQ2FsY3VsdXNfSS5odG1s (course: https://www.savingplanets.com/Calculus_I.html) | CC BY-NC-SA 4.0 | Metadata merged Dec 19, 2026, 5:46 PM HST (PR #826); indexed, verified Dec 23, 2026 | Live in the OERSI index (record "Calculus I (MATH 110)", creator Saving Planets, provider GitHub), verified Dec 23, 2026. |
 
 ### OERTX
 
@@ -579,7 +579,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | 75 | Collection 1: 4 Middle School Earth & Space STEM Teacher Sheets | EN | Pending | https://learninglab.si.edu/collections/saving-planets-free-middle-school-earth-space-stem-teacher-sheets/PetXp9kfZhY0CE5j | CC BY-SA 4.0 | Submitted Dec 18, 2026 (In Review) | In Review. |
-| 76 | Collection 2: 4 Undergraduate / AP STEM Study Guides (Calculus I, Physics I + Lab, Gen Chem I + Lab, AERO 101) | EN | Pending | https://learninglab.si.edu/collections/undergraduate-ap-stem-study-guides-calculus-physics-chemistry-aerospace-saving-planets/dAtryoBZjHvxC7a5 | CC BY-NC-SA 4.0 | Submitted Dec 18, 2026 (In Review) | In Review. |
+| 76 | Collection 2: 4 Undergraduate / AP STEM Study Guides (Calculus I, Physics I + Lab, Gen Chem I + Lab, AERO 101) | EN | Pending | https://learninglab.si.edu/collections/undergraduate-ap-stem-study-guides-calculus-physics-chemistry-aerospace-saving-planets/dAtryoBZjHvxC7a5 | CC BY-NC-SA 4.0 | Submitted Dec 18, 2026 (In Review) | In Review. Dec 23, 2026: the Smithsonian engineering collection is still a draft, awaiting the rights certification (Monday, Dec 28 approval window). Not live. |
 
 ### Teach Earth (University Geoscience UK)
 
@@ -600,7 +600,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | 9 | Sargassum Watch (teacher sheet) | EN | Published | https://www.tes.com/teaching-resource/sargassum-seaweed-belt-satellite-tracking-and-numbers-lesson-13732075 | CC BY-SA 4.0 (TES edition) | Uploaded Dec 14, 2026 | — |
 | 10 | Coral Reef Watch (teacher sheet) | EN | Published | https://www.tes.com/teaching-resource/coral-bleaching-satellite-heat-stress-and-alert-levels-lesson-13730837 | CC BY-SA 4.0 (TES edition) | Uploaded Dec 13, 2026 | — |
 | 11 | James Webb / 2024 YR4 (teacher sheet) | EN | Published | https://www.tes.com/teaching-resource/james-webb-space-telescope-infrared-asteroids-look-back-time-13730748 | CC BY-SA 4.0 (TES edition) | Uploaded Dec 13, 2026 | — |
-| 12 | Copernicus Marine (teacher sheet) | EN | Pending | https://www.tes.com/teaching-resource/resource-13743418 | CC BY-SA 4.0 (TES edition) | Uploaded Dec 18, 2026, ~5:04 AM HST | Uploaded; TES security review can take up to 3 working days. Verify public by Dec 23. |
+| 12 | Copernicus Marine (teacher sheet) | EN | Published | https://www.tes.com/teaching-resource/resource-13743418 | CC BY-SA 4.0 (TES edition) | Uploaded Dec 18, 2026, ~5:04 AM HST; verified public Dec 23, 2026 | Live and public on TES (author savingplanets), verified Dec 23, 2026. |
 | 43 | New uploads and edits (teacher sheets) | EN | To submit | — | CC BY-SA 4.0 (TES edition) | Next TES slot Tue Dec 22, 2026, 5:00 AM HST | Next in queue: Phytoplankton, then Argo. Uploads go in the Tue/Fri 5:00 AM HST slots. |
 
 ### UC Santa Cruz Climate Teaching Resource Library
@@ -648,3 +648,5 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 - **Known QA item — OpenStuff (Israel):** the live Hebrew **Coral Reef Watch** teacher sheet (https://openstuff.co.il/25226/) shows **CC BY-NC-SA 4.0** in its credit line instead of the required **CC BY-SA 4.0**. Correct the item-specific license credit without reposting the sheet; course licenses stay CC BY-NC-SA 4.0.
 - **Dynamics (ENGR 212):** live on savingplanets.com in all 6 languages since Dec 22, 2026 (PRs #838 and #843 merged) and cleared for publishing submissions. eCampusOntario Open Library received Dynamics on Dec 22, 2026 (confirmation ID 1665), recorded above. Other Dynamics submissions reported by ChatGPT on Dec 22 (Pavillon REN, OER.Directory, ComPADRE, Smithsonian Learning Lab) are not yet recorded; their receipts and statuses are still being confirmed. Do not resubmit Dynamics to any of these organizations.
 - **Before submitting:** check this mirror (or the Google Doc mirror) for duplicates, then send Chief of Staff a structured results report (organization, resource, language, live or submission URL, status, required license, profile URL, date, blockers).
+- **Dec 23, 2026 reconciliation (Chief of Staff):** 8 listings verified live and moved from Pending to Published: eduki Italy James Webb (#2642308), Coral Reef Watch (#2642345) and Sargassum (#2642377); eduki Spain Copernicus Marine (#2642459), Sargassum (#2642525) and James Webb (#2642553); TES Copernicus Marine (#13743418); OERSI Calculus I (MATH 110). eduki Italy and eduki Spain now have 7 of 7 teacher sheets live each. ComPADRE suggestions 17454 (Circuits) and 17455 (Differential Equations) are corrected to "Suggestions not taken up".
+- **Still pending, not counted as live (Dec 23, 2026):** the 15 confirmed Dec 22 submission receipts stay pending until each listing is verified live; eCampusOntario Open Library confirmation ID 1666 (Thermodynamics, Dec 22) is a pending receipt not yet recorded as its own row. The Smithsonian engineering collection is a draft awaiting the rights certification. Canvas Commons: Calculus I is imported but not shared; sharing waits on the Monday, Dec 28 secure sign-in.
