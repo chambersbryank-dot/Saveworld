@@ -1,32 +1,427 @@
-"@context": https://schema.org/
-creativeWorkStatus: Published
-type: LearningResource
-name: Calculus I (MATH 110)
-description: >-
-  Free, no-login university-level self-study in single-variable calculus, with
-  worked examples, interactive quizzes, flashcards, and a print-friendly course
-  view. Learn limits, derivatives, and integrals, and connect rates of change to
-  the Mauna Loa atmospheric CO₂ record. This course does not award academic
-  credit. The license covers Saving Planets' original course materials;
-  third-party resources retain their own terms.
-license: https://creativecommons.org/licenses/by-nc-sa/4.0/
-id: https://www.savingplanets.com/Calculus_I.html
-creator:
-  - type: Organization
-    name: Saving Planets
-keywords:
-  - single-variable calculus
-  - limits
-  - derivatives
-  - integrals
-  - rates of change
-  - Mauna Loa atmospheric carbon dioxide
-  - self-study
-inLanguage:
-  - en
-about:
-  - https://w3id.org/kim/hochschulfaechersystematik/n105
-learningResourceType:
-  - https://w3id.org/kim/hcrt/course
-educationalLevel:
-  - https://w3id.org/kim/educationalLevel/level_A
+- "@context": https://schema.org/
+  creativeWorkStatus: Published
+  type: LearningResource
+  name: Calculus I (MATH 110)
+  description: >-
+    Free, no-login university-level self-study in single-variable calculus, with
+    worked examples, interactive quizzes, flashcards, and a print-friendly course
+    view. Learn limits, derivatives, and integrals, and connect rates of change to
+    the Mauna Loa atmospheric CO₂ record. This course does not award academic
+    credit. The license covers Saving Planets' original course materials;
+    third-party resources retain their own terms.
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  id: https://www.savingplanets.com/Calculus_I.html
+  creator:
+    - type: Organization
+      name: Saving Planets
+  keywords:
+    - single-variable calculus
+    - limits
+    - derivatives
+    - integrals
+    - rates of change
+    - Mauna Loa atmospheric carbon dioxide
+    - self-study
+  inLanguage:
+    - en
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n105
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/course
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  image: https://raw.githubusercontent.com/chambersbryank-dot/Saveworld/main/assets/og/share/calculus-i-en-20261217.jpg
+
+- "@context": https://schema.org/
+  creativeWorkStatus: Published
+  type: LearningResource
+  name: "Calculus II (MATH 111)"
+  description: >-
+    Free, no-login university-level self-study. Learn integration methods, applications, improper integrals, differential equations, sequences and series, and parametric and polar curves. Includes worked examples, practice, quizzes and flashcards. No academic credit. The license covers Saving Planets' original course materials; third-party resources retain their own terms. https://www.savingplanets.com/Calculus_II.html
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  id: https://www.savingplanets.com/Calculus_II.html
+  creator:
+    - type: Organization
+      name: Saving Planets
+  keywords:
+    - "integration techniques"
+    - "applications of integration"
+    - "improper integrals"
+    - "sequences and series"
+    - "polar curves"
+    - "differential equations"
+    - "self-study"
+    - "Saving Planets"
+  inLanguage:
+    - en
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n105
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/course
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  image: https://raw.githubusercontent.com/chambersbryank-dot/Saveworld/main/assets/og/share/calculus-ii-en-20261217.jpg
+
+- "@context": https://schema.org/
+  creativeWorkStatus: Published
+  type: LearningResource
+  name: "Calculus III (MATH 210)"
+  description: >-
+    Free, no-login university-level self-study. Learn vectors, partial derivatives, gradients, constrained optimization, multiple integrals, vector fields, and the Green, Stokes and divergence theorems. Includes worked examples, practice, quizzes and flashcards. No academic credit. The license covers Saving Planets' original course materials; third-party resources retain their own terms. https://www.savingplanets.com/Calculus_III.html
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  id: https://www.savingplanets.com/Calculus_III.html
+  creator:
+    - type: Organization
+      name: Saving Planets
+  keywords:
+    - "multivariable calculus"
+    - "partial derivatives"
+    - "gradients"
+    - "multiple integrals"
+    - "vector fields"
+    - "Green's theorem"
+    - "Stokes' theorem"
+    - "self-study"
+    - "Saving Planets"
+  inLanguage:
+    - en
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n105
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/course
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  image: https://raw.githubusercontent.com/chambersbryank-dot/Saveworld/main/assets/og/share/calculus-iii-en-20261217.jpg
+
+- "@context": https://schema.org/
+  creativeWorkStatus: Published
+  type: LearningResource
+  name: "Differential Equations (MATH 220)"
+  description: >-
+    Free, no-login university-level self-study. Explore first-order ordinary differential equations, oscillations, resonance, Laplace transforms, systems, eigenvalues, stability, numerical methods and Fourier series. Includes worked examples, practice, quizzes and flashcards. No academic credit. The license covers Saving Planets' original course materials; third-party resources retain their own terms. https://www.savingplanets.com/Differential_Equations.html
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  id: https://www.savingplanets.com/Differential_Equations.html
+  creator:
+    - type: Organization
+      name: Saving Planets
+  keywords:
+    - "ordinary differential equations"
+    - "first-order equations"
+    - "oscillations"
+    - "resonance"
+    - "Laplace transforms"
+    - "systems"
+    - "stability"
+    - "Fourier series"
+    - "self-study"
+    - "Saving Planets"
+  inLanguage:
+    - en
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n105
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/course
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+
+- "@context": https://schema.org/
+  creativeWorkStatus: Published
+  type: LearningResource
+  name: "General Chemistry I + Lab (CHEM 110/110L)"
+  description: >-
+    Free, no-login university-level self-study. Study atoms, chemical reactions, bonding, gases and energy, with three laboratory activities. Includes worked examples, practice, quizzes and flashcards. No academic credit. The license covers Saving Planets' original course materials; third-party resources retain their own terms. https://www.savingplanets.com/General_Chemistry_I.html
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  id: https://www.savingplanets.com/General_Chemistry_I.html
+  creator:
+    - type: Organization
+      name: Saving Planets
+  keywords:
+    - "atoms"
+    - "chemical reactions"
+    - "bonding"
+    - "gases"
+    - "energy"
+    - "chemistry laboratory"
+    - "self-study"
+    - "Saving Planets"
+  inLanguage:
+    - en
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n032
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/course
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+
+- "@context": https://schema.org/
+  creativeWorkStatus: Published
+  type: LearningResource
+  name: "Physics I + Lab (PHYS 110 + PHYS 110L)"
+  description: >-
+    Free, no-login university-level self-study. Study calculus-based mechanics: motion, forces, energy, momentum, rotation, gravity and oscillations, with laboratory activities. Includes worked examples, practice, quizzes and flashcards. No academic credit. The license covers Saving Planets' original course materials; third-party resources retain their own terms. https://www.savingplanets.com/Physics_I.html
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  id: https://www.savingplanets.com/Physics_I.html
+  creator:
+    - type: Organization
+      name: Saving Planets
+  keywords:
+    - "calculus-based mechanics"
+    - "motion"
+    - "forces"
+    - "energy"
+    - "momentum"
+    - "physics laboratory"
+    - "self-study"
+    - "Saving Planets"
+  inLanguage:
+    - en
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n0128
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/course
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+  image: https://raw.githubusercontent.com/chambersbryank-dot/Saveworld/main/assets/og/share/physics-i-en-20261217.jpg
+
+- "@context": https://schema.org/
+  creativeWorkStatus: Published
+  type: LearningResource
+  name: "Intro to Aerospace Engineering (AERO 101)"
+  description: >-
+    Free, no-login university-level self-study. Explore the atmosphere, lift and drag, airfoils, aircraft performance, stability, propulsion, orbits and sustainable aviation. Includes worked examples, practice, quizzes and flashcards. No academic credit. The license covers Saving Planets' original course materials; third-party resources retain their own terms. https://www.savingplanets.com/Intro_to_Aerospace_Engineering.html
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  id: https://www.savingplanets.com/Intro_to_Aerospace_Engineering.html
+  creator:
+    - type: Organization
+      name: Saving Planets
+  keywords:
+    - "aerospace engineering"
+    - "atmosphere"
+    - "lift and drag"
+    - "airfoils"
+    - "performance"
+    - "stability"
+    - "sustainable aviation"
+    - "self-study"
+    - "Saving Planets"
+  inLanguage:
+    - en
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n057
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/course
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+
+- "@context": https://schema.org/
+  creativeWorkStatus: Published
+  type: LearningResource
+  name: "Engineering Graphics & CAD (ENGR 120)"
+  description: >-
+    Free, no-login university-level self-study. Learn sketching, projection, section views, geometric dimensioning and tolerancing, fits, Onshape and FreeCAD modeling, and 3D printing. Includes worked examples, practice, quizzes and flashcards. No academic credit. The license covers Saving Planets' original course materials; third-party resources retain their own terms. https://www.savingplanets.com/Engineering_Graphics_CAD.html
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  id: https://www.savingplanets.com/Engineering_Graphics_CAD.html
+  creator:
+    - type: Organization
+      name: Saving Planets
+  keywords:
+    - "engineering drawing"
+    - "projection"
+    - "sections"
+    - "GD&T"
+    - "fits"
+    - "CAD"
+    - "Onshape"
+    - "FreeCAD"
+    - "3D printing"
+    - "self-study"
+    - "Saving Planets"
+  inLanguage:
+    - en
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n104
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/course
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+
+- "@context": https://schema.org/
+  creativeWorkStatus: Published
+  type: LearningResource
+  name: "Programming for Engineers (ENGR 130)"
+  description: >-
+    Free, no-login university-level self-study. Learn Python control flow, functions, CSV data, NumPy, Matplotlib, testing and algorithms, with NASA, NOAA and USGS data examples. Includes worked examples, practice, quizzes and flashcards. No academic credit. The license covers Saving Planets' original course materials; third-party resources retain their own terms. https://www.savingplanets.com/Intro_to_Programming.html
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  id: https://www.savingplanets.com/Intro_to_Programming.html
+  creator:
+    - type: Organization
+      name: Saving Planets
+  keywords:
+    - "Python"
+    - "control flow"
+    - "functions"
+    - "CSV"
+    - "NumPy"
+    - "Matplotlib"
+    - "testing"
+    - "algorithms"
+    - "self-study"
+    - "Saving Planets"
+  inLanguage:
+    - en
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n079
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/course
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+
+- "@context": https://schema.org/
+  creativeWorkStatus: Published
+  type: LearningResource
+  name: "Statics (ENGR 211)"
+  description: >-
+    Free, no-login university-level self-study. Explore forces and moments, equilibrium, structures and friction, with engineering applications to bridges, dams and wind power. Includes worked examples, practice, quizzes and flashcards. No academic credit. The license covers Saving Planets' original course materials; third-party resources retain their own terms. https://www.savingplanets.com/Statics.html
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  id: https://www.savingplanets.com/Statics.html
+  creator:
+    - type: Organization
+      name: Saving Planets
+  keywords:
+    - "engineering mechanics"
+    - "forces"
+    - "moments"
+    - "equilibrium"
+    - "structures"
+    - "bridges"
+    - "wind power"
+    - "self-study"
+    - "Saving Planets"
+  inLanguage:
+    - en
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n104
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/course
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+
+- "@context": https://schema.org/
+  creativeWorkStatus: Published
+  type: LearningResource
+  name: "Dynamics (ENGR 212)"
+  description: >-
+    Free, no-login university-level self-study. Study particle and rigid-body kinematics and kinetics, work and energy, impulse and momentum, and vibration, with engineering applications. Includes worked examples, practice, quizzes and flashcards. No academic credit. The license covers Saving Planets' original course materials; third-party resources retain their own terms. https://www.savingplanets.com/Dynamics.html
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  id: https://www.savingplanets.com/Dynamics.html
+  creator:
+    - type: Organization
+      name: Saving Planets
+  keywords:
+    - "engineering mechanics"
+    - "kinematics"
+    - "particles"
+    - "rigid bodies"
+    - "work and energy"
+    - "momentum"
+    - "vibration"
+    - "self-study"
+    - "Saving Planets"
+  inLanguage:
+    - en
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n104
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/course
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+
+- "@context": https://schema.org/
+  creativeWorkStatus: Published
+  type: LearningResource
+  name: "Mechanics of Materials (ENGR 213)"
+  description: >-
+    Free, no-login university-level self-study. Study stress, strain, bending, torsion and failure, with engineering applications to wind blades, hydrogen tanks and bridges. Includes worked examples, practice, quizzes and flashcards. No academic credit. The license covers Saving Planets' original course materials; third-party resources retain their own terms. https://www.savingplanets.com/Mechanics_of_Materials.html
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  id: https://www.savingplanets.com/Mechanics_of_Materials.html
+  creator:
+    - type: Organization
+      name: Saving Planets
+  keywords:
+    - "solid mechanics"
+    - "stress"
+    - "strain"
+    - "bending"
+    - "torsion"
+    - "structural failure"
+    - "materials"
+    - "self-study"
+    - "Saving Planets"
+  inLanguage:
+    - en
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n104
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/course
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+
+- "@context": https://schema.org/
+  creativeWorkStatus: Published
+  type: LearningResource
+  name: "Linear Algebra (MATH 230)"
+  description: >-
+    Free, no-login university-level self-study. Learn vectors, matrices, systems of equations, linear transformations and eigenvalues, with applications to GPS and Landsat. Includes worked examples, practice, quizzes and flashcards. No academic credit. The license covers Saving Planets' original course materials; third-party resources retain their own terms. https://www.savingplanets.com/Linear_Algebra.html
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  id: https://www.savingplanets.com/Linear_Algebra.html
+  creator:
+    - type: Organization
+      name: Saving Planets
+  keywords:
+    - "vectors"
+    - "matrices"
+    - "systems of equations"
+    - "linear algebra"
+    - "eigenvalues"
+    - "GPS"
+    - "Landsat"
+    - "self-study"
+    - "Saving Planets"
+  inLanguage:
+    - en
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n105
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/course
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
+
+- "@context": https://schema.org/
+  creativeWorkStatus: Published
+  type: LearningResource
+  name: "Circuits (ENGR 214 + ENGR 214L)"
+  description: >-
+    Free, no-login university-level self-study. Learn DC and AC circuit analysis, with safe low-voltage laboratory activities and applications to solar energy, electric vehicles and the grid. Includes worked examples, practice, quizzes and flashcards. No academic credit. The license covers Saving Planets' original course materials; third-party resources retain their own terms. https://www.savingplanets.com/Circuits.html
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  id: https://www.savingplanets.com/Circuits.html
+  creator:
+    - type: Organization
+      name: Saving Planets
+  keywords:
+    - "electrical engineering"
+    - "DC circuits"
+    - "AC circuits"
+    - "low-voltage labs"
+    - "solar energy"
+    - "electric vehicles"
+    - "power grid"
+    - "self-study"
+    - "Saving Planets"
+  inLanguage:
+    - en
+  about:
+    - https://w3id.org/kim/hochschulfaechersystematik/n048
+  learningResourceType:
+    - https://w3id.org/kim/hcrt/course
+  educationalLevel:
+    - https://w3id.org/kim/educationalLevel/level_A
