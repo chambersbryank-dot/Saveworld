@@ -5,10 +5,12 @@ REPORT ONLY. Prints one line per checklist item: ✔ or a note, ready to paste w
     python3 scripts/pre-review-check.py <Page.html> <data-course id> [--langs en] [--no-browser]
 
 Items: styling vs Calc I at 390/820 px · course id in Calc I's courses.css and mobile-fix.css rules · ?v= versions match
-Calc I · glossary table · formulas render and banner formulas link · no underscore subscripts · quiz answer positions
+Calc I · glossary table (letter headers and a row per term) · formulas render and banner formulas link · no underscore subscripts · quiz answer positions
 spread · no duplicate flashcards · films, links and print · six languages and RTL. (Branch with green CI is read from GitHub.)
 """
 import collections, glob, html, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from glossary_dl import key as glossary_key  # noqa: E402
 
 LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
 RTL = ('ar', 'he')
@@ -76,8 +78,14 @@ def main():
         dup = [t for t, n in collections.Counter(x.lower() for x in terms).items() if n > 1]
         if dup: notes.append(f'{l}: repeated terms {dup}')
         if not terms: notes.append(f'{l}: empty')
+        # Dec 24 2026: a bare <dt>/<dd> list passed on English Thermodynamics; every term needs its row, under a letter header
+        g = m.group(1)
+        rows = len(re.findall(r'<div class="crs-gl-row"><dt>.*?</dt>\s*<dd>.*?</dd></div>', g, re.S)); ltrs = len(re.findall(r'<div class="crs-gl-ltr">[^<]+</div>', g))
+        n_dt, need = len(re.findall(r'<dt\b', g)), len({glossary_key(t)[:1] for t in terms})
+        if rows != n_dt: notes.append(f'{l}: {rows} .crs-gl-row wrappers for {n_dt} terms')
+        if ltrs != need: notes.append(f'{l}: {ltrs} .crs-gl-ltr letter headers, {need} expected')
     if len(set(counts.values())) > 1: notes.append('term counts differ ' + str(counts))
-    item(f'Glossary table (AERO 101 form, {counts.get("en", 0)} terms in en)', notes)
+    item(f'Glossary table (AERO 101 form, letter headers and a row per term, {counts.get("en", 0)} terms in en)', notes)
 
     # underscores
     notes = []

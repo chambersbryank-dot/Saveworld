@@ -1,7 +1,7 @@
 """Course glossary in the AERO 101 form (Dec 14 2026): <dl class="crs-gl"> with a letter header before each group and each
 term in a row, sorted without regard to case or accents ("f-string" under F, "أ" with "ا").
   glossary_dl(pairs)  pairs of (term html, definition html), any order -> the <dl> markup
-  regroup(page)       the page with its <dl class="crs-gl"> rebuilt from the terms it holds (flat or grouped); idempotent
+  regroup(page)       the page with its #glossary <dl class="crs-gl"> rebuilt from the terms it holds (flat or grouped); idempotent
 Used by scripts/build-courses.py, scripts/tplus.py and scripts/courses/prog101_ux.py.
 """
 import re
@@ -25,7 +25,8 @@ def glossary_dl(pairs):
 
 
 def regroup(s):
-    a = s.index('<dl class="crs-gl">')
+    # the course glossary, not the first list on the page: units can have their own small glossary above it (Dec 24 2026)
+    a = s.index('<dl class="crs-gl">', max(s.find('<section id="glossary"'), 0))
     b = s.index('</dl>', a) + len('</dl>')
     pairs = re.findall(r'<dt>(.*?)</dt>\s*<dd>(.*?)</dd>', s[a:b], re.S)
     assert pairs
