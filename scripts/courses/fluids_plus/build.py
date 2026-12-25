@@ -359,6 +359,9 @@ def build():
     s = regroup(sub_page(tplus.sub_html(tplus.lazy_katex(s))))
     s = externalize({'en': s}, PAGE)['en']
     assert '\x04' not in s and '\x01' not in s
+    # Sources goes inside the .crs container, as on Calculus I: outside it the shared text rules miss it and it shows in bold.
+    s, k = re.subn(r'(<!-- CRSREL:END -->)</div>(<section class="sp-hub sp-stick crs-sources".*?</section>)', r'\1\2</div>', s, flags=re.S)
+    assert k == 1
     (ROOT / PAGE).write_text(s, encoding='utf-8')
     (ROOT / f'assets/courses/{CID}').mkdir(exist_ok=True)
     for n, d in banks.items():
