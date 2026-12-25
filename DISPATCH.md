@@ -323,6 +323,7 @@ Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages)
     5. **Checks:** `pre-review-check.py Fluid_Mechanics.html fluids` at 390 and 820 px, SEO gate, all CI checks; filled checklist in the PR and here. No guide PDF links (Dec 15 rule).
     6. **Then:** your live review of the English; after your OK, fr/es/ar/it/he translations with RTL on ar/he.
   - **Next pickup:** on your OK, the English Fluid Mechanics content on `claude/fluids-en-tplus` (needs a run with push access).
+  - **Update 2026-12-25 8:55 AM HST: Bryan approved this build plan** ("Ok. Sounds good"). Decision above is closed. Next pickup: English Fluid Mechanics content on `claude/fluids-en-tplus`, starting next run.
 
 ## 4. ChatGPT → Chief of Staff (Status Log)
 
