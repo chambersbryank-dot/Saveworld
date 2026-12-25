@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "A boundary layer is the region where…",
+      "opts": [
+        "the flow is always turbulent",
+        "the pressure is zero",
+        "the fluid leaves the surface",
+        "viscous effects near a wall matter"
+      ],
+      "ok": 3,
+      "why": "The speed rises from zero at the wall to almost the outside speed.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "By the usual definition, the edge of a boundary layer is where u reaches…",
+      "opts": [
+        "the speed of sound",
+        "zero",
+        "99% of the outside speed",
+        "50% of the outside speed"
+      ],
+      "ok": 2,
+      "why": "u approaches the outside speed gradually, so 99% is an agreed cut-off.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "A laminar boundary layer on a flat plate grows with distance x from the front edge as…",
+      "opts": [
+        "x",
+        "√x",
+        "1/x",
+        "x²"
+      ],
+      "ok": 1,
+      "why": "δ = 5x/√Re<sub>x</sub>, and Re<sub>x</sub> is proportional to x.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "A boundary layer on a smooth flat plate usually turns turbulent near Re<sub>x</sub> of about…",
+      "opts": [
+        "5 × 10⁹",
+        "2300",
+        "1",
+        "5 × 10⁵"
+      ],
+      "ok": 3,
+      "why": "2300 is for pipes. For plates the usual engineering value is about 5 × 10⁵.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "Flow separation is caused by…",
+      "opts": [
+        "zero viscosity",
+        "a perfectly smooth surface",
+        "pressure rising in the flow direction",
+        "pressure falling in the flow direction"
+      ],
+      "ok": 2,
+      "why": "Slow fluid near the wall cannot push far into an adverse pressure gradient.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "The drag on a flat plate held square to the flow is almost all…",
+      "opts": [
+        "buoyancy",
+        "pressure drag",
+        "wave drag",
+        "friction drag"
+      ],
+      "ok": 1,
+      "why": "The low-pressure wake behind the plate causes it.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "The drag on a thin flat plate lined up with the flow is almost all…",
+      "opts": [
+        "wave drag",
+        "pressure drag",
+        "friction drag",
+        "induced drag"
+      ],
+      "ok": 2,
+      "why": "There is hardly any frontal area, so wall shear is all that is left.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "Dimples on a golf ball reduce drag because they…",
+      "opts": [
+        "make the boundary layer turbulent, so it separates later",
+        "raise the pressure in front of the ball",
+        "make the ball lighter in flight",
+        "keep the boundary layer laminar"
+      ],
+      "ok": 0,
+      "why": "Later separation means a narrower wake and less pressure drag.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "A body’s speed doubles at a constant C<sub>D</sub>. The power needed to overcome drag becomes…",
+      "opts": [
+        "4 times as large",
+        "16 times as large",
+        "8 times as large",
+        "2 times as large"
+      ],
+      "ok": 2,
+      "why": "P = F<sub>D</sub> V is proportional to V³.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "The lift coefficient C<sub>L</sub> is the lift divided by…",
+      "opts": [
+        "μVL",
+        "½ρV²A",
+        "ρgV",
+        "the drag"
+      ],
+      "ok": 1,
+      "why": "It has the same form as the drag coefficient.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "Terminal speed is reached when…",
+      "opts": [
+        "the body stops falling",
+        "drag is zero",
+        "the Reynolds number is 1",
+        "drag and buoyancy together balance weight"
+      ],
+      "ok": 3,
+      "why": "The net force is then zero, so the speed stays constant.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "For Stokes flow past a sphere, the drag coefficient is…",
+      "opts": [
+        "64/Re",
+        "24/Re",
+        "1.328/√Re",
+        "0.47"
+      ],
+      "ok": 1,
+      "why": "Writing F = 3πμVD in terms of ½ρV²A gives C<sub>D</sub> = 24/Re.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "A particle’s diameter triples. Its Stokes settling speed becomes…",
+      "opts": [
+        "9 times as large",
+        "the same",
+        "3 times as large",
+        "27 times as large"
+      ],
+      "ok": 0,
+      "why": "V<sub>s</sub> is proportional to D².",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "Wind speed rises from 6 m/s to 9 m/s. The power in the wind becomes about…",
+      "opts": [
+        "2.25 times as large",
+        "5.1 times as large",
+        "3.4 times as large",
+        "1.5 times as large"
+      ],
+      "ok": 2,
+      "why": "(9/6)³ = 3.375.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "A wind turbine cannot take all of the wind’s energy because…",
+      "opts": [
+        "wind direction is always changing",
+        "air has no viscosity",
+        "the blades are always too heavy",
+        "the air must still move away behind the rotor"
+      ],
+      "ok": 3,
+      "why": "If the air stopped, no more could come through. The best case is 16/27 of the power.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "At the Betz limit, the speed of the air far behind the rotor is what fraction of the wind speed?",
+      "opts": [
+        "1/3",
+        "1/2",
+        "0",
+        "2/3"
+      ],
+      "ok": 0,
+      "why": "The speed is 2/3 at the rotor and 1/3 far downstream.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "A wing “stalls” when…",
+      "opts": [
+        "the flow separates from its upper surface",
+        "its speed passes Mach 1",
+        "the engine loses power",
+        "its boundary layer is laminar"
+      ],
+      "ok": 0,
+      "why": "Beyond a certain angle of attack the lift falls and the drag jumps.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "Regular swirls shed from alternate sides of a cylinder are called a…",
+      "opts": [
+        "von Kármán vortex street",
+        "Couette flow",
+        "hydraulic jump",
+        "boundary layer"
+      ],
+      "ok": 0,
+      "why": "They can make cables hum and chimneys sway.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "Streamlining a body mostly reduces…",
+      "opts": [
+        "its weight",
+        "friction drag",
+        "the fluid’s viscosity",
+        "pressure drag"
+      ],
+      "ok": 3,
+      "why": "A gentle taper at the back delays separation, at the price of a little more skin friction.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "External Flow: Boundary Layers, Drag and Lift",
+      "q": "A wind turbine’s rotor diameter grows from 100 m to 150 m. At the same wind speed the available power becomes…",
+      "opts": [
+        "5.1 times as large",
+        "2.25 times as large",
+        "1.5 times as large",
+        "3.4 times as large"
+      ],
+      "ok": 1,
+      "why": "The area is proportional to D², and 1.5² = 2.25.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Drag force",
+      "b": "F<sub>D</sub> = C<sub>D</sub> ½ρV²A"
+    },
+    {
+      "f": "Lift force",
+      "b": "F<sub>L</sub> = C<sub>L</sub> ½ρV²A"
+    },
+    {
+      "f": "Dynamic pressure",
+      "b": "½ρV²"
+    },
+    {
+      "f": "Friction drag",
+      "b": "Drag from shear stress along the surface."
+    },
+    {
+      "f": "Pressure drag",
+      "b": "Drag from high pressure in front and low pressure in the wake."
+    },
+    {
+      "f": "Laminar boundary-layer thickness on a flat plate",
+      "b": "δ = 5x/√Re<sub>x</sub>"
+    },
+    {
+      "f": "Average friction coefficient, laminar flat plate",
+      "b": "C<sub>f</sub> = 1.328/√Re<sub>L</sub>"
+    },
+    {
+      "f": "Transition on a smooth flat plate",
+      "b": "Near Re<sub>x</sub> = 5 × 10⁵."
+    },
+    {
+      "f": "Adverse pressure gradient",
+      "b": "Pressure that rises in the flow direction and can cause separation."
+    },
+    {
+      "f": "Flow separation",
+      "b": "The boundary layer leaves the surface and a wake forms."
+    },
+    {
+      "f": "Drag crisis",
+      "b": "Sudden fall in a sphere’s C<sub>D</sub> near Re = 3 × 10⁵, when its boundary layer turns turbulent."
+    },
+    {
+      "f": "C<sub>D</sub> of a smooth sphere for Re from 10³ to 2 × 10⁵",
+      "b": "About 0.47"
+    },
+    {
+      "f": "Stokes’ law for drag on a sphere",
+      "b": "F = 3πμVD, for Re below about 1."
+    },
+    {
+      "f": "Stokes settling speed",
+      "b": "V<sub>s</sub> = (ρ<sub>p</sub> − ρ)gD²/(18μ)"
+    },
+    {
+      "f": "Terminal speed",
+      "b": "The constant speed at which drag and buoyancy balance weight."
+    },
+    {
+      "f": "Power in a wind or water stream",
+      "b": "P = ½ρAV³"
+    },
+    {
+      "f": "Betz limit",
+      "b": "C<sub>P</sub> can be at most 16/27, or 59.3%."
+    },
+    {
+      "f": "Power coefficient of a turbine",
+      "b": "C<sub>P</sub> = power taken out divided by ½ρAV³."
+    },
+    {
+      "f": "Stall",
+      "b": "Loss of lift when the flow separates from a wing’s upper surface."
+    },
+    {
+      "f": "Vortex shedding",
+      "b": "Swirls leaving alternate sides of a bluff body at a regular frequency."
+    }
+  ]
+}

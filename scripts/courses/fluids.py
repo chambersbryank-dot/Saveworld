@@ -341,7 +341,7 @@ LABS.append(
 {'id': 'labA', 'title': 'Lab A: Density and buoyancy by weighing', 'week': 'Week 3',
  'goal': 'Find an object’s volume and density from its weight in air and its apparent weight in water, using Archimedes’ principle.',
  'eq': ('V=\\frac{m_{air}-m_{water}}{\\rho_w},\\ \\ \\rho=\\frac{m_{air}}{V}', 'Archimedes’ principle'),
- 'steps': ['Explore PhET Buoyancy: change object density and fluid density and watch the forces.', 'Home: weigh a small dense object (a stone or metal spoon) on a kitchen scale.', 'Hang it by a thread fully under water in a jug resting on the scale (tare first), or use a hanging luggage scale; record the apparent mass.', 'Compute volume and density.'],
+ 'steps': ['Explore PhET Buoyancy: change object density and fluid density and watch the forces.', 'Home: weigh a small dense object (a stone or metal spoon) on a kitchen scale.', 'Hang it from a luggage scale, fully under water, and read the apparent mass. With only a kitchen scale: put a jug of water on it, press tare, and hang the object in the water by a thread without touching the jug. The reading is the mass of displaced water; subtract it from the mass in air to get the apparent mass.', 'Compute volume and density.'],
  'table': (['Quantity', 'Value'], [['Mass in air', '200 g'], ['Apparent mass in water', '120 g'], ['Volume', '80 cm³'], ['Density', '2500 kg/m³']]),
  'note': 'Sample values (typical of stone or glass).',
  'calc': ['V = (200 − 120)/1.00 = 80 cm³.', 'ρ = 200/80 = 2.50 g/cm³ = 2500 kg/m³.'],
@@ -421,7 +421,7 @@ EXAMS = [('Midterm practice set (Units 1–5)', [
   ('A 1:25 ship model is Froude-scaled. Full speed 10 m/s. Model speed?', ['10/5.'], '2 m/s.'),
   ('Find h_L in 200 m of 0.1 m pipe with f = 0.02 at 1.5 m/s.', ['0.02 × 2000 × 2.25/19.62.'], '4.59 m.'),
   ('A pump at 1200 rpm gives 25 m head. Head at 1500 rpm?', ['25 × (1.25)².'], '39.1 m.'),
-  ('Find the wind power through a 80 m rotor at 8 m/s (ρ = 1.225).', ['½ × 1.225 × π × 40² × 512.'], '1.58 MW.'),
+  ('Find the wind power through an 80 m rotor at 8 m/s (ρ = 1.225).', ['½ × 1.225 × π × 40² × 512.'], '1.58 MW.'),
   ('Find Fr for 4 m/s flow 0.4 m deep.', ['4/√(9.81 × 0.4).'], '2.02, supercritical.'),
   ('Find y_c for q = 3 m²/s.', ['(9/9.81)^(1/3).'], '0.972 m.')])]
 FORMULAS = ['\\tau=\\mu\\,du/dy,\\ \\nu=\\mu/\\rho', 'p=p_0+\\rho gh,\\ F=\\rho gh_cA,\\ F_B=\\rho gV', 'Q=AV,\\ p/\\rho g+V^2/2g+z=\\text{const}', 'P=\\eta\\rho gQH,\\ V=\\sqrt{2gh}',

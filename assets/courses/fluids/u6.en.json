@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "Every physically correct equation must be…",
+      "opts": [
+        "linear in every variable",
+        "free of constants",
+        "dimensionally homogeneous",
+        "written in SI units"
+      ],
+      "ok": 2,
+      "why": "All terms added together must have the same dimensions, in any set of units.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "A problem has 7 variables and 3 basic dimensions. How many independent Pi groups does it have?",
+      "opts": [
+        "10",
+        "3",
+        "4",
+        "7"
+      ],
+      "ok": 2,
+      "why": "n − k = 7 − 3 = 4.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "The Reynolds number compares inertia with…",
+      "opts": [
+        "gravity forces",
+        "surface tension",
+        "elastic forces",
+        "viscous forces"
+      ],
+      "ok": 3,
+      "why": "Re = ρVL/μ.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "The Weber number matters most for…",
+      "opts": [
+        "small droplets and bubbles",
+        "flow in a full water main",
+        "air flow past an aircraft",
+        "large ships in deep water"
+      ],
+      "ok": 0,
+      "why": "It compares inertia with surface tension, which matters at small sizes.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "The Mach number is the flow speed divided by the…",
+      "opts": [
+        "mean pipe speed",
+        "speed of sound",
+        "speed of a surface wave",
+        "speed of light"
+      ],
+      "ok": 1,
+      "why": "It shows how much compressibility matters.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "The dimensions of dynamic viscosity are…",
+      "opts": [
+        "L² T⁻¹",
+        "M L⁻¹ T⁻¹",
+        "M L⁻³",
+        "M L T⁻²"
+      ],
+      "ok": 1,
+      "why": "kg/(m·s) in SI units. L² T⁻¹ belongs to kinematic viscosity.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "A spillway model is best scaled with the…",
+      "opts": [
+        "Froude number",
+        "Euler number alone",
+        "Weber number",
+        "Mach number"
+      ],
+      "ok": 0,
+      "why": "Gravity drives a flow with a free surface.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "A 1:16 Froude model runs at what fraction of the full-size speed?",
+      "opts": [
+        "4",
+        "1/2",
+        "1/16",
+        "1/4"
+      ],
+      "ok": 3,
+      "why": "V<sub>m</sub>/V<sub>p</sub> = √(1/16) = 1/4.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "With Froude scaling and the same fluid, power scales with the length ratio to the power…",
+      "opts": [
+        "3.5",
+        "2",
+        "2.5",
+        "3"
+      ],
+      "ok": 0,
+      "why": "Force goes as L³ and speed as L^0.5, so their product goes as L^3.5.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "A 1:10 model must match Re in the same fluid as the full-size body. Its speed must be…",
+      "opts": [
+        "the same",
+        "√10 times lower",
+        "10 times higher",
+        "10 times lower"
+      ],
+      "ok": 2,
+      "why": "VL must stay the same, so a smaller L needs a larger V.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "Geometric similarity means the model and prototype have the same…",
+      "opts": [
+        "Reynolds number",
+        "surface material",
+        "speed at every point",
+        "shape, with one length ratio"
+      ],
+      "ok": 3,
+      "why": "Every length is scaled by the same factor and all angles are kept.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "Dynamic similarity requires…",
+      "opts": [
+        "equal values of the governing groups",
+        "equal forces on both bodies",
+        "equal speeds in both flows",
+        "equal sizes for both bodies"
+      ],
+      "ok": 0,
+      "why": "If the shape and the governing groups match, the force coefficients match.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "Why is it so hard to match Re and Fr together on a small model?",
+      "opts": [
+        "It would need a larger gravity on Earth.",
+        "The two groups are the same number.",
+        "It would need a model made of ice.",
+        "It would need a fluid of much lower ν."
+      ],
+      "ok": 3,
+      "why": "Fr sets the speed as √L. Matching Re then needs ν to fall as L^1.5, and no common liquid does that.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "A “scale effect” is…",
+      "opts": [
+        "rust on the model surface",
+        "the weight of the model",
+        "an error from a group that was not matched",
+        "a mistake in reading the ruler"
+      ],
+      "ok": 2,
+      "why": "Froude-scaled models, for example, have a Reynolds number that is too low.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "The drag coefficient is dimensionless because drag is divided by…",
+      "opts": [
+        "ρgA",
+        "μVD²",
+        "ρVD",
+        "½ρV²A"
+      ],
+      "ok": 3,
+      "why": "Dynamic pressure times area is a force.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "A sensible set of repeating variables for flow past a sphere is…",
+      "opts": [
+        "V, V² and D",
+        "F, ρ and V²",
+        "ρ, V and D",
+        "μ, F and D"
+      ],
+      "ok": 2,
+      "why": "They contain M, L and T between them and cannot form a dimensionless group by themselves.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "Which group is a pressure difference divided by ρV²?",
+      "opts": [
+        "Mach number",
+        "Euler number",
+        "Froude number",
+        "Weber number"
+      ],
+      "ok": 1,
+      "why": "Eu = Δp/(ρV²). The pressure coefficient is twice as large.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "A full-size tidal turbine turns more slowly than its Froude-scaled model. If the length ratio is 25, times are scaled by…",
+      "opts": [
+        "125",
+        "5",
+        "1/5",
+        "25"
+      ],
+      "ok": 1,
+      "why": "Time = length/speed, so it scales as L/√L = √L = 5.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "Making an equation nondimensional is useful because it…",
+      "opts": [
+        "shows which groups control the answer",
+        "makes every flow laminar",
+        "turns it into a linear equation",
+        "removes the need for boundary conditions"
+      ],
+      "ok": 0,
+      "why": "Terms with very small coefficients can then be spotted and often dropped.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Dimensional Analysis, Similitude and Model Testing",
+      "q": "Two spheres of different size in different fluids have the same Re (no free surface, low speed). Their drag coefficients are…",
+      "opts": [
+        "unrelated",
+        "equal",
+        "in the ratio of the densities",
+        "in the ratio of their diameters"
+      ],
+      "ok": 1,
+      "why": "C<sub>D</sub> depends only on Re here. That is why one curve covers all smooth spheres.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Dimensional homogeneity",
+      "b": "Every term added in a correct equation has the same dimensions."
+    },
+    {
+      "f": "Buckingham Pi theorem",
+      "b": "n variables with k basic dimensions give n − k independent dimensionless groups."
+    },
+    {
+      "f": "Reynolds number",
+      "b": "Re = ρVL/μ = VL/ν: inertia over viscous forces."
+    },
+    {
+      "f": "Froude number for a ship",
+      "b": "Fr = V/√(gL): inertia over gravity."
+    },
+    {
+      "f": "Mach number",
+      "b": "Ma = V/a: flow speed over the speed of sound."
+    },
+    {
+      "f": "Weber number",
+      "b": "We = ρV²L/σ: inertia over surface tension."
+    },
+    {
+      "f": "Euler number",
+      "b": "Eu = Δp/(ρV²): pressure over inertia."
+    },
+    {
+      "f": "Pressure coefficient",
+      "b": "C<sub>p</sub> = (p − p<sub>∞</sub>)/(½ρV²)"
+    },
+    {
+      "f": "Repeating variables",
+      "b": "Variables that together hold all the basic dimensions and are used to build each Pi group."
+    },
+    {
+      "f": "Geometric similarity",
+      "b": "Same shape: every length has the same scale ratio."
+    },
+    {
+      "f": "Kinematic similarity",
+      "b": "Velocities at matching points are in one constant ratio."
+    },
+    {
+      "f": "Dynamic similarity",
+      "b": "Forces at matching points are in one constant ratio, so the governing groups are equal."
+    },
+    {
+      "f": "Froude scaling of speed",
+      "b": "V<sub>m</sub>/V<sub>p</sub> = √(L<sub>m</sub>/L<sub>p</sub>)"
+    },
+    {
+      "f": "Froude scaling of force, same fluid",
+      "b": "Proportional to length cubed."
+    },
+    {
+      "f": "Froude scaling of power, same fluid",
+      "b": "Proportional to length to the power 3.5."
+    },
+    {
+      "f": "Froude scaling of time",
+      "b": "Proportional to the square root of length."
+    },
+    {
+      "f": "Reynolds scaling of speed, same fluid",
+      "b": "V<sub>m</sub>/V<sub>p</sub> = L<sub>p</sub>/L<sub>m</sub>: a smaller model needs a higher speed."
+    },
+    {
+      "f": "Scale effect",
+      "b": "Error in a model result caused by a dimensionless group that was not matched."
+    },
+    {
+      "f": "Dimensions of force in M, L, T",
+      "b": "M L T⁻²"
+    },
+    {
+      "f": "Which group for a ship’s waves, and which for its skin friction?",
+      "b": "Froude for the waves, Reynolds for the friction."
+    }
+  ]
+}
