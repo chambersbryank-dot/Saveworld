@@ -56,14 +56,14 @@
         "uniform"
       ],
       "ok": 1,
-      "why": "The water moves faster than the wave speed √(gy).",
+      "why": "The water moves faster than the wave speed √(gy<sub>h</sub>), where y<sub>h</sub> = A/T is the hydraulic depth.",
       "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
       "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
     },
     {
       "type": "mc",
       "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
-      "q": "Water 1.0 m deep moves at 2.0 m/s. The Froude number is about…",
+      "q": "Water 1.0 m deep moves at 2.0 m/s in a rectangular channel. The Froude number is about…",
       "opts": [
         "2.0",
         "1.57",
@@ -78,7 +78,7 @@
     {
       "type": "mc",
       "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
-      "q": "The speed of a small surface wave in water of depth y is…",
+      "q": "The speed of a small, long surface wave in a rectangular channel of depth y is…",
       "opts": [
         "y/g",
         "gy",
@@ -243,7 +243,7 @@
     {
       "type": "mc",
       "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
-      "q": "A hydraulic jump has Fr₁ = 3.0. The ratio y₂/y₁ is about…",
+      "q": "A hydraulic jump in a horizontal rectangular channel has Fr₁ = 3.0. The ratio y₂/y₁ is about…",
       "opts": [
         "1.5",
         "3.0",
@@ -308,11 +308,11 @@
     },
     {
       "f": "Hydraulic radius",
-      "b": "R<sub>h</sub> = A/P, flow area over wetted perimeter."
+      "b": "R<sub>h</sub> = A/P, flow area over wetted perimeter. Used in Manning’s equation."
     },
     {
-      "f": "Froude number in a channel of depth y",
-      "b": "Fr = V/√(gy)"
+      "f": "Froude number in an open channel",
+      "b": "Fr = V/√(gy<sub>h</sub>), with hydraulic depth y<sub>h</sub> = A/T. In a rectangular channel y<sub>h</sub> = y."
     },
     {
       "f": "Subcritical flow",
@@ -355,11 +355,11 @@
       "b": "The depth of uniform flow for a given Q, slope, shape and roughness."
     },
     {
-      "f": "Hydraulic jump depth ratio",
+      "f": "Hydraulic jump depth ratio, rectangular channel",
       "b": "y₂/y₁ = ½(√(1 + 8Fr₁²) − 1)"
     },
     {
-      "f": "Head loss in a hydraulic jump",
+      "f": "Head loss in a hydraulic jump, rectangular channel",
       "b": "h<sub>L</sub> = (y₂ − y₁)³/(4y₁y₂)"
     },
     {

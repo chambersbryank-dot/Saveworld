@@ -16,6 +16,7 @@ Fluid Machines: NPTEL now lists S. Chakraborty (2021 rerun), but the 2016 videos
 YouTube thumbnail and on the earlier runs' course pages), so he is the author cited.
 """
 import html
+import importlib.util
 import json
 import random
 import re
@@ -23,6 +24,7 @@ import subprocess
 import sys
 from collections import Counter
 from pathlib import Path
+from urllib.parse import urlparse
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
@@ -147,13 +149,79 @@ READ = {1: (UP + '14-7-viscosity-and-turbulence', 'OpenStax University Physics V
         9: ('https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html', 'NASA Glenn: Boundary layer'),
         10: ('https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/', 'MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)')}
 
-# ---------------------------------------------------------------- small corrections to the page's own text (listed in the PR)
-FIXES = [
-    # a jug on the scale, tared, reads the buoyant force, not the object's apparent mass
-    ('Hang it by a thread fully under water in a jug resting on the scale (tare first), or use a hanging luggage scale; record the apparent mass.',
-     'Hang it from a luggage scale, fully under water, and read the apparent mass. With only a kitchen scale: put a jug of water on it, press tare, and hang the object in the water by a thread without touching the jug. The reading is the mass of displaced water; subtract it from the mass in air to get the apparent mass.'),
-    ('Find the wind power through a 80 m rotor', 'Find the wind power through an 80 m rotor'),
-]
+# ---------------------------------------------------------------- the page's own text follows scripts/courses/fluids.py
+def sync(s):
+    """Every string, table and formula that differs between fluids.py at BASE and fluids.py now, carried onto the page,
+    so the source and the page cannot drift apart. Asserts that each old piece is found exactly once in its section."""
+    import fluids as new
+    from types import SimpleNamespace
+    ns = {}
+    exec(W.git('scripts/courses/fluids.py'), ns)
+    old = SimpleNamespace(**{k: ns[k] for k in ('UNITS', 'LABS', 'EXAMS', 'FORMULAS', 'GLOSSARY')})
+    spec = importlib.util.spec_from_file_location('tex_plain_mod', ROOT / 'scripts/tex-plain.py')
+    tp = importlib.util.module_from_spec(spec); spec.loader.exec_module(tp)
+    lis = lambda xs: ''.join(f'<li>{E(x)}</li>' for x in xs)  # noqa: E731
+    math = lambda t: f'<div class="crs-math">{tplus.tex_slot(t)}</div>'  # noqa: E731
+    figs = lambda eqs: ''.join(f'<figure class="crs-eq">{math(t)}<p class="crs-eqtext" dir="ltr">{E(tp.tex_plain(t))}</p><figcaption>{E(c)}</figcaption></figure>' for t, c in eqs)  # noqa: E731
+    rows = lambda t: ('<thead><tr>' + ''.join(f'<th scope="col">{E(h)}</th>' for h in t[0]) + '</tr></thead><tbody>'  # noqa: E731
+                      + ''.join('<tr>' + ''.join(f'<td>{E(c)}</td>' for c in r) + '</tr>' for r in t[1]) + '</tbody>')
+
+    def section(start, end, f):
+        nonlocal s
+        a = s.index(start); b = s.index(end, a)
+        s = s[:a] + f(s[a:b]) + s[b:]
+
+    def swap(x, a, b, wrap='{}'):
+        if a == b:
+            return x
+        a, b = wrap.format(a), wrap.format(b)
+        assert x.count(a) == 1, (x.count(a), a[:120])
+        return x.replace(a, b)
+
+    def between(x, a, b, body):
+        i = x.index(a) + len(a)
+        return x[:i] + body + x[x.index(b, i):]
+
+    for o, u in zip(old.UNITS, new.UNITS, strict=True):
+        def unit(x):
+            x = swap(x, lis(o['concepts']), lis(u['concepts']))
+            if o['eqs'] != u['eqs']:
+                x = between(x, '<h3>Key equations</h3>', '<h3>Worked examples', figs(u['eqs']))
+            for p, q in zip(o['worked'], u['worked'], strict=True):
+                x = swap(x, E(p['q']), E(q['q']), '</strong> {}</p>')
+                x = swap(x, lis(p['steps']), lis(q['steps']), '<ol>{}</ol>')
+                x = swap(x, E(p['a']), E(q['a']), '</strong> {}</p>')
+            for p, q in zip(o['practice'], u['practice'], strict=True):
+                x = swap(x, E(p[0]), E(q[0]), '<li><p>{}</p>')
+                x = swap(x, E(p[1]), E(q[1]), '</summary><p>{}</p>')
+            for p, q in zip(o['misc'], u['misc'], strict=True):
+                x = swap(x, E(p[1]), E(q[1]), '</span> {}</p>')
+            for p, q in zip(o['planet']['text'], u['planet']['text'], strict=True):
+                x = swap(x, E(p), E(q), '<p>{}</p>')
+            return x
+        assert all(o[k] == u[k] for k in ('title', 'weeks', 'summary', 'objectives', 'res')), o['id']
+        section(f'<section class="crs-unit" id="{u["id"]}"', '</section></details>', unit)
+    for o, u in zip(old.LABS, new.LABS, strict=True):
+        def lab(x):
+            x = swap(x, E(o['goal']), E(u['goal']), '</strong> {}</p>')
+            if o['eq'] != u['eq']:
+                x = between(x, '</p><figure', '<h4>Procedure</h4>', '\x02').replace('<figure\x02', figs([u['eq']]))
+            x = swap(x, lis(o['steps']), lis(u['steps']), '<ol>{}</ol>')
+            x = swap(x, rows(o['table']), rows(u['table']))
+            x = swap(x, E(o['note']), E(u['note']), '<p class="crs-note">{}</p>')
+            return swap(x, lis(o['calc']), lis(u['calc']), '<ol>{}</ol>')
+        assert all(o[k] == u[k] for k in ('title', 'week', 'safety', 'home', 'sims', 'planet')), o['id']
+        section(f'<div class="crs-card crs-lab" id="{u["id"]}"', '<p class="crs-planet-s">', lab)
+    for (_, o), (_, u) in zip(old.EXAMS, new.EXAMS, strict=True):
+        for p, q in zip(o, u, strict=True):
+            assert p[1:] == q[1:]
+            section('<section id="exam"', '</section>', lambda x, p=p, q=q: swap(x, E(p[0]), E(q[0]), '<li><p>{}</p>'))
+    if old.FORMULAS != new.FORMULAS:
+        section('<section id="formulas">', '</section>', lambda x: between(x, '<div class="crs-fs">', '</div><h3>Constants</h3>', ''.join(map(math, new.FORMULAS))))
+    for p, q in zip(old.GLOSSARY, new.GLOSSARY, strict=True):
+        assert p[0] == q[0]
+        section('<section id="glossary">', '</section>', lambda x, p=p, q=q: swap(x, E(p[1]), E(q[1]), '<dd>{}</dd>'))
+    return s
 
 
 def one(pat, rep, s, n=1, flags=re.S):
@@ -274,9 +342,7 @@ def content(n, extra):
 
 def build():
     s, extra, PAN = W.git(PAGE), {}, panels()
-    for a, b in FIXES:
-        assert s.count(a) == 1, a
-        s = s.replace(a, b)
+    s = sync(s)
     # shared files at Calculus I's versions; film player, quiz app and its styles; no video-text.css (not on Calculus I)
     calc = W.rd('Calculus_I.html')
     for name in ('courses.css', 'mobile-fix.css', 'courses.js', 'course-ux.css', 'course-ux.js', 'print-unit.css', 'print-unit.js'):
@@ -340,9 +406,10 @@ def build():
         if 'crs-film-poster' in m[0]:
             return m[0]
         url, words = html.unescape(m[1]), m[2]
-        if url.startswith('https://www.savingplanets.com'):
+        parsed = urlparse(url)
+        if parsed.scheme == 'https' and parsed.hostname == 'www.savingplanets.com':
             return m[0]
-        if 'creativecommons.org' in url:
+        if parsed.hostname in ('creativecommons.org', 'www.creativecommons.org'):
             return words
         extra['web:' + url] = lambda lang, u=url: web_entry(u)
         lang = '' if '<bdi' in words else ' lang="en"'

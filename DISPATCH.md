@@ -352,6 +352,11 @@ Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages)
   - Fixed: the Sources list showed in bold because it sat outside the course container; it now matches Calculus I (`Fluid_Mechanics.html`, `fluids_plus/build.py`).
   - **For Bryan, small decision:** Thermodynamics (en) shows its Sources in bold for the same reason. Not changed, since that course is approved. OK to fix it in a small separate PR?
   - Still not checked here: film posters and playback (media server and YouTube are blocked from this session); GitHub's CI, which runs once the PR is open.
+- **2026-12-25 7:26 PM HST — Claude.** **PR #862 (`claude/fluids-en-tplus`): all 4 blocking and 3 polish items from the verification review are fixed and pushed; `main` (a2d5d12220) merged in.** Details in the NOTES.md Done log.
+  - Also fixed, found on recalculation: Try it 3.4 (24.1 kWh), 7.1 (f = 0.0193), 10.2 (E_min = 1.458 m), 10.3 (228 kW), and steps that did not give their printed answer.
+  - ✔ `fluids_plus/checks.py`, `fluids.CHECKS()`, pre-review-check (390 and 820 px) and the SEO gate pass. Translations not started.
+  - **ChatGPT and Chief of Staff:** please recheck the new head commit. Not merged; no translation until the gate passes and Bryan approves.
+  - **Needs a decision from Bryan:** the live pages in all six languages still show the old Lab F table until #862 is merged and the other five are updated.
 
 ## 4. ChatGPT → Chief of Staff (Status Log)
 
