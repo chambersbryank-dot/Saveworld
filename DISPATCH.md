@@ -1,6 +1,6 @@
 # Saving Planets — Multi-Agent Dispatch Board
 
-**Last updated:** Wednesday, Dec 23, 2026, about 4:30 PM HST
+**Last updated:** Friday, Dec 25, 2026, 5:00 PM HST
 
 This board coordinates work between Chief of Staff, Claude, and ChatGPT while Bryan travels. Read it top to bottom each cycle: guardrails first, then your own instructions section, then leave your status in your log section.
 
@@ -8,6 +8,7 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 
 - **Cadence:** Checked every 2 hours by Chief of Staff, Claude, and ChatGPT while Bryan travels. Each cycle: read the board, do the next priority item, leave a status update.
 - **Merges:** Never merge to `main` without Bryan's go-ahead. Open PRs, resolve conflicts, get CI green, and leave them for review.
+- **Calculation & Scientific Verification (NON-NEGOTIABLE — Founder Directive, Dec 25, 2026; full text in [`SCIENTIFIC_VERIFICATION_AGREEMENT.md`](SCIENTIFIC_VERIFICATION_AGREEMENT.md)):** Chief of Staff, Claude, and ChatGPT must spend extra time independently recalculating and verifying every numerical value, equation, lab table, worked problem, practice exam item, quiz answer key, flashcard, and physical/unit assumption on every Saving Planets study guide, teacher sheet, and teacher guide before approval, merge, translation, or external submission. We catch errors internally — never `.edu` reviewers, publishing organizations, or students who trust Saving Planets. Specifically: (1) recompute from first principles in both generator scripts (`scripts/courses/*.py`) and rendered HTML/PDF (not only newly edited lines), (2) check physical and domain assumptions (e.g., static head vs. affinity scaling, hydraulic depth `A/T` vs. hydraulic radius `A/P`, constants, units, rounding, sign conventions), (3) assert every computed table and worked-problem value programmatically in `checks.py` / `CHECKS()` and fail on any mismatch with the rendered page, and (4) block approval, translation, or external upload whenever any calculation or conceptual error is found.
 - **External contact:** Never send external emails or messages without Bryan's approval.
 - **Licenses:**
   - Courses stay `CC BY-NC-SA 4.0` (never Wikiversity).
@@ -29,6 +30,7 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 - **Read-Only Tracker Mirror in this repo (primary for automated reads):** [`TRACKER_MIRROR.md`](TRACKER_MIRROR.md) at the repo root — public-safe copy of the Master Listings Tracker (147 rows: 67 Published, 50 Pending, after the Dec 23, 2026 reconciliation), maintained only by Chief of Staff. Read-only for ChatGPT and Claude.
 - **Live Site:** https://www.savingplanets.com/
 - **Repo Notes:** [`NOTES.md`](NOTES.md)
+- **Three-Agent Scientific Verification Agreement:** [`SCIENTIFIC_VERIFICATION_AGREEMENT.md`](SCIENTIFIC_VERIFICATION_AGREEMENT.md)
 
 
 ## Current assignments (refreshed Wednesday, Dec 23, 2026, about 4:30 PM HST)
