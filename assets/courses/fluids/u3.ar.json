@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "يتدفق ماء بسرعة ⁦2.0 m/s⁩ في أنبوب قطره ⁦100 mm⁩ يضيق إلى ⁦50 mm⁩. السرعة في الجزء الضيق تساوي…",
+      "opts": [
+        "⁦8.0 m/s⁩",
+        "⁦0.50 m/s⁩",
+        "⁦1.0 m/s⁩",
+        "⁦4.0 m/s⁩"
+      ],
+      "ok": 0,
+      "why": "تقل المساحة بمقدار 4 مرات، لذا تجعل الاستمرارية السرعة 4 أضعاف.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "أي مجموعة شروط تحتاجها معادلة برنولي الأساسية؟",
+      "opts": [
+        "أي تدفق بوجود مضخة بين النقطتين",
+        "تدفق مضطرب مع انتقال حرارة",
+        "تدفق مستقر عديم اللزوجة غير قابل للانضغاط على طول خط انسياب",
+        "تدفق غير مستقر ولزج عبر خطوط الانسياب"
+      ],
+      "ok": 2,
+      "why": "أما الاحتكاك والمضخات والتوربينات فتحتاج إلى معادلة الطاقة.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "وحدات كل حد في ⁦p/(ρg) + V²/(2g) + z⁩ هي…",
+      "opts": [
+        "الأمتار",
+        "الباسكال",
+        "الجول",
+        "الواط"
+      ],
+      "ok": 0,
+      "why": "كل حد هو علو، أي طاقة لكل وحدة وزن من المائع.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "في أنبوب أفقي يتسارع التدفق عبر تضيّق. وفي التدفق المثالي، ضغطه الساكن…",
+      "opts": [
+        "يبقى كما هو",
+        "ينخفض",
+        "يرتفع",
+        "يصبح صفرًا"
+      ],
+      "ok": 1,
+      "why": "عند ارتفاع ثابت، لا بد أن تأتي زيادة علو السرعة من علو الضغط.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "يخرج نفث من ثقب على عمق ⁦3.2 m⁩ تحت سطح خزان مفتوح. ما السرعة المثالية للنفث؟",
+      "opts": [
+        "⁦7.9 m/s⁩",
+        "⁦31 m/s⁩",
+        "⁦63 m/s⁩",
+        "⁦5.6 m/s⁩"
+      ],
+      "ok": 0,
+      "why": "⁦V = √(2gh) = √(2 × 9.81 × 3.2) = 7.9 m/s.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "جُعل عمق الثقب تحت السطح أربعة أضعاف. السرعة المثالية للنفث تصبح…",
+      "opts": [
+        "ضعفين (2)",
+        "4 أضعاف",
+        "16 ضعفًا",
+        "كما كانت"
+      ],
+      "ok": 0,
+      "why": "⁦V = √(2gh)⁩، إذن تتناسب V مع الجذر التربيعي لـ h.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "يزيد الضغط عند نقطة الركود على الضغط الساكن بمقدار…",
+      "opts": [
+        "⁦2ρV²⁩",
+        "⁦½ρV²⁩",
+        "⁦ρV⁩",
+        "⁦ρgz⁩"
+      ],
+      "ok": 1,
+      "why": "إيقاف التدفق يحوّل كل طاقته الحركية لكل وحدة حجم إلى ضغط.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "تدفق مستقر فيه مضخة بين النقطتين 1 و2. في معادلة الطاقة، علو المضخة…",
+      "opts": [
+        "يُستبعد من المعادلة",
+        "يُضاف إلى الطاقة عند النقطة 1",
+        "يُطرح من الطاقة عند النقطة 1",
+        "يُضاف إلى فاقد العلو"
+      ],
+      "ok": 1,
+      "why": "تعطي المضخة المائع طاقة قبل أن يصل إلى النقطة 2.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "خط الطاقة لتدفق حقيقي في أنبوب دون مضخة…",
+      "opts": [
+        "يتبع ارتفاع الأنبوب",
+        "يرتفع دائمًا في اتجاه التدفق",
+        "أفقي دائمًا",
+        "ينخفض دائمًا في اتجاه التدفق"
+      ],
+      "ok": 3,
+      "why": "يستمر الاحتكاك في إنقاص العلو الكلي. ولا يرفع الخط إلا مضخة.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "يقع الخط الهيدروليكي تحت خط الطاقة بمقدار…",
+      "opts": [
+        "علو الارتفاع",
+        "فاقد العلو",
+        "علو الضغط",
+        "علو السرعة"
+      ],
+      "ok": 3,
+      "why": "الخط الهيدروليكي هو ⁦p/(ρg) + z⁩، إذن الناقص هو ⁦V²/(2g)⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "محطة لها ⁦Q = 10 m³/s⁩ و⁦H = 20 m⁩ و⁦η = 0.90 (ρ = 1000 kg/m³)⁩. قدرتها نحو…",
+      "opts": [
+        "⁦177 kW⁩",
+        "⁦2.18 MW⁩",
+        "⁦1.77 MW⁩",
+        "⁦17.7 MW⁩"
+      ],
+      "ok": 2,
+      "why": "⁦P = 0.90 × 1000 × 9.81 × 10 × 20 = 1.77 MW.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "تنخفض كفاءة مضخة بينما يبقى Q والعلو كما هما. القدرة الداخلة…",
+      "opts": [
+        "يبقى كما هو",
+        "تنقص",
+        "تنخفض إلى الصفر",
+        "تزداد"
+      ],
+      "ok": 3,
+      "why": "⁦P = ρgQh/η⁩، لذا تحتاج η الأصغر إلى قدرة داخلة أكبر.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "علو السرعة لماء سرعته ⁦4.0 m/s⁩ يساوي نحو…",
+      "opts": [
+        "⁦0.41 m⁩",
+        "⁦8.0 m⁩",
+        "⁦1.63 m⁩",
+        "⁦0.82 m⁩"
+      ],
+      "ok": 3,
+      "why": "⁦V²/(2g) = 16/19.62 = 0.82 m.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "في التدفق المستقر غير القابل للانضغاط داخل أنبوب، التدفق الحجمي Q…",
+      "opts": [
+        "أكبر ما يكون حيث الأنبوب أضيق",
+        "ينخفض بفعل الاحتكاك",
+        "واحد عند كل مقطع",
+        "أكبر ما يكون حيث الأنبوب أوسع"
+      ],
+      "ok": 2,
+      "why": "الكتلة محفوظة والكثافة ثابتة، إذن AV ثابت.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "خط الانسياب هو خط يكون في كل موضع…",
+      "opts": [
+        "عند سرعة ثابتة",
+        "مماسًا للسرعة",
+        "عند ضغط ثابت",
+        "عموديًا على السرعة"
+      ],
+      "ok": 1,
+      "why": "بحكم التعريف، لا يعبر أي مائع خط انسياب.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "في أي تدفق تتطابق خطوط الانسياب وخطوط المسار وخطوط الأثر؟",
+      "opts": [
+        "التدفق المضطرب فقط",
+        "التدفق المستقر",
+        "التدفق غير المستقر",
+        "التدفق القابل للانضغاط فقط"
+      ],
+      "ok": 1,
+      "why": "عندما لا يتغير شيء مع الزمن، تتبع كل جسيمة تمر بنقطة ما المسار نفسه.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "ضغط قدره ⁦150 kPa⁩ في الماء ⁦(ρ = 1000 kg/m³)⁩ يقابل علو ضغط قدره نحو…",
+      "opts": [
+        "⁦1.53 m⁩",
+        "⁦153 m⁩",
+        "⁦15.3 m⁩",
+        "⁦150 m⁩"
+      ],
+      "ok": 2,
+      "why": "⁦150,000/(1000 × 9.81) = 15.3 m.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "تطبيق برنولي مباشرةً عبر توربين يعطي إجابة خاطئة لأن…",
+      "opts": [
+        "تدفق الكتلة يتغير عبره",
+        "الجاذبية لا تؤثر بداخله",
+        "الماء يصبح قابلًا للانضغاط في التوربين",
+        "التوربين يأخذ طاقة من التدفق"
+      ],
+      "ok": 3,
+      "why": "تضيف معادلة الطاقة علو التوربين لحساب الطاقة المأخوذة.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "التدفق الحقيقي عبر مقياس فنتوري أقل قليلًا مما تعطيه الصيغة المثالية. ويسمى التصحيح…",
+      "opts": [
+        "معامل التصريف",
+        "حد بيتز",
+        "معامل السحب",
+        "سرعة الاحتكاك"
+      ],
+      "ok": 0,
+      "why": "C<sub>d</sub> هو التدفق الفعلي مقسومًا على التدفق المثالي، وهو أقل من 1 بقليل في مقياس فنتوري جيد.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "برنولي وعلو الضغط ومعادلة الطاقة",
+      "q": "يتضاعف العلو المتاح في موقع كهرومائي مع بقاء التدفق والكفاءة كما هما. القدرة…",
+      "opts": [
+        "يبقى كما هو",
+        "تصبح 8 أضعاف",
+        "تتضاعف",
+        "تصبح 4 أضعاف"
+      ],
+      "ok": 2,
+      "why": "⁦P = ηρgQH⁩ تتناسب طرديًا مع H.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "الاستمرارية لتدفق غير قابل للانضغاط في أنبوب",
+      "b": "⁦Q = A₁V₁ = A₂V₂⁩"
+    },
+    {
+      "f": "معادلة برنولي بصيغة العلو",
+      "b": "⁦p/(ρg) + V²/(2g) + z =⁩ ثابت على طول خط انسياب."
+    },
+    {
+      "f": "أربعة شروط لبرنولي",
+      "b": "مستقر، عديم اللزوجة، غير قابل للانضغاط، وعلى طول خط انسياب."
+    },
+    {
+      "f": "علو السرعة",
+      "b": "⁦V²/(2g)⁩، بالأمتار."
+    },
+    {
+      "f": "علو الضغط",
+      "b": "⁦p/(ρg)⁩، بالأمتار."
+    },
+    {
+      "f": "قانون تورشيلي",
+      "b": "⁦V = √(2gh)⁩ لنفث على عمق h تحت سطح مفتوح."
+    },
+    {
+      "f": "ضغط الركود",
+      "b": "⁦p + ½ρV²⁩: الضغط حيث يتوقف التدفق."
+    },
+    {
+      "f": "السرعة من أنبوب بيتو الساكن",
+      "b": "⁦V = √(2Δp/ρ)⁩"
+    },
+    {
+      "f": "معادلة الطاقة مع الآلات والفواقد",
+      "b": "⁦p₁/(ρg) + V₁²/(2g) + z₁ + h<sub>pump</sub> = p₂/(ρg) + V₂²/(2g) + z₂ + h<sub>turbine</sub> + h<sub>L</sub>⁩"
+    },
+    {
+      "f": "خط الطاقة",
+      "b": "رسم للعلو الكلي: علو الضغط وعلو السرعة وعلو الارتفاع معًا."
+    },
+    {
+      "f": "الخط الهيدروليكي",
+      "b": "رسم للمقدار ⁦p/(ρg) + z⁩. ويقع تحت خط الطاقة بمقدار علو السرعة."
+    },
+    {
+      "f": "القدرة الكهرومائية الناتجة",
+      "b": "⁦P = ηρgQH⁩"
+    },
+    {
+      "f": "القدرة الداخلة للمضخة من التدفق والعلو",
+      "b": "⁦P = ρgQh/η⁩"
+    },
+    {
+      "f": "ما الذي يقيسه مقياس فنتوري",
+      "b": "معدل التدفق، من هبوط الضغط بين مقطع واسع وعنق ضيق."
+    },
+    {
+      "f": "معامل التصريف",
+      "b": "التدفق الفعلي مقسومًا على التدفق المثالي."
+    },
+    {
+      "f": "خط الانسياب",
+      "b": "خط مماس للسرعة في كل موضع عند لحظة واحدة."
+    },
+    {
+      "f": "خط المسار",
+      "b": "المسار الذي تتبعه جسيمة مائع واحدة مع الزمن."
+    },
+    {
+      "f": "خط الأثر",
+      "b": "خط جميع الجسيمات التي مرت بنقطة واحدة، مثل الصبغة الخارجة من إبرة."
+    },
+    {
+      "f": "صافي العلو عند التوربين",
+      "b": "فرق الارتفاع الإجمالي ناقص فواقد العلو في مجرى الماء."
+    },
+    {
+      "f": "لماذا نستخدم معادلة الطاقة بدلًا من برنولي؟",
+      "b": "لأنها تراعي المضخات والتوربينات والاحتكاك."
+    }
+  ]
+}

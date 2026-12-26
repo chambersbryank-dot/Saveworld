@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "La puissance hydraulique fournie par une pompe vaut…",
+      "opts": [
+        "ρQ²h<sub>p</sub>",
+        "½ρV²",
+        "ρgQ/h<sub>p</sub>",
+        "ρgQh<sub>p</sub>"
+      ],
+      "ok": 3,
+      "why": "Débit en poids ρgQ multiplié par la charge ajoutée.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "Une pompe débite 0.040 m³/s sous 25 m de charge et absorbe 14 kW (ρ = 1000 kg/m³). Son rendement est d’environ…",
+      "opts": [
+        "85 %",
+        "70 %",
+        "98 %",
+        "50 %"
+      ],
+      "ok": 1,
+      "why": "Puissance hydraulique = 1000 × 9.81 × 0.040 × 25 = 9.81 kW, et 9.81/14 = 0.70.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "On ferme partiellement une vanne en aval d’une pompe. Le point de fonctionnement se déplace vers…",
+      "opts": [
+        "moins de débit et plus de charge",
+        "plus de débit et moins de charge",
+        "moins de débit et moins de charge",
+        "plus de débit et plus de charge"
+      ],
+      "ok": 0,
+      "why": "La courbe de réseau devient plus raide et croise la courbe de pompe plus à gauche, là où la charge est plus élevée.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "La charge à débit nul sur une courbe de pompe s’appelle…",
+      "opts": [
+        "la charge de vitesse",
+        "la charge nette absolue à l’aspiration (NPSH)",
+        "la charge à vanne fermée",
+        "la hauteur statique"
+      ],
+      "ok": 2,
+      "why": "La pompe tourne alors contre une vanne fermée.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "La hauteur statique dans une courbe de réseau est la charge nécessaire…",
+      "opts": [
+        "pour vaincre le frottement",
+        "pour atteindre la pression de vapeur",
+        "seulement au débit maximal",
+        "même à débit nul"
+      ],
+      "ok": 3,
+      "why": "Elle vient de la différence d’altitude ou de pression entre les réservoirs.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "Une pompe passe de 1000 à 1200 tr/min. Son débit au point homologue devient…",
+      "opts": [
+        "1.44 fois plus grand",
+        "1.2 fois plus grand",
+        "identique",
+        "1.73 fois plus grand"
+      ],
+      "ok": 1,
+      "why": "Loi de similitude : Q est proportionnel à N.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "On réduit de moitié la vitesse d’une pompe. Au point homologue, la charge vaut…",
+      "opts": [
+        "identique",
+        "un quart",
+        "la moitié",
+        "un huitième"
+      ],
+      "ok": 1,
+      "why": "Loi de similitude : H est proportionnelle à N².",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "On réduit la vitesse d’une pompe à 90 %. Au point homologue, la puissance est d’environ…",
+      "opts": [
+        "73 %",
+        "66 %",
+        "81 %",
+        "90 %"
+      ],
+      "ok": 0,
+      "why": "0.90³ = 0.729.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "Deux pompes identiques fonctionnent en parallèle sur un réseau avec frottement. Le débit total est…",
+      "opts": [
+        "inférieur à celui d’une pompe",
+        "le même que celui d’une pompe",
+        "supérieur à celui d’une pompe, mais inférieur au double",
+        "exactement le double de celui d’une pompe"
+      ],
+      "ok": 2,
+      "why": "Plus de débit signifie plus de pertes par frottement, donc chaque pompe débite moins que si elle était seule.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "On place des pompes en série surtout pour…",
+      "opts": [
+        "augmenter le débit à charge égale",
+        "réduire la puissance",
+        "augmenter la charge",
+        "éviter l’amorçage"
+      ],
+      "ok": 2,
+      "why": "À débit égal, les charges s’additionnent.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "Quel changement augmente le NPSH disponible ?",
+      "opts": [
+        "Élever la pompe au-dessus du puisard",
+        "Chauffer l’eau",
+        "Placer la pompe plus bas",
+        "Utiliser une conduite d’aspiration plus longue"
+      ],
+      "ok": 2,
+      "why": "Une pompe placée plus bas a une pression d’entrée plus élevée. Les autres changements réduisent la marge.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "La cavitation dans une pompe risque de provoquer…",
+      "opts": [
+        "du bruit, des piqûres et une perte de charge",
+        "un meilleur rendement",
+        "plus de débit à charge égale",
+        "des paliers plus froids"
+      ],
+      "ok": 0,
+      "why": "Les bulles qui implosent martèlent la roue et perturbent l’écoulement.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "Un site a 400 m de chute et un petit débit. Le meilleur type de turbine est…",
+      "opts": [
+        "Pelton",
+        "Francis à très basse vitesse",
+        "Kaplan",
+        "un rotor éolien"
+      ],
+      "ok": 0,
+      "why": "Une haute chute et un petit débit conviennent à une turbine à action.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "Une turbine Kaplan convient à…",
+      "opts": [
+        "de la vapeur au-dessus de 500 °C",
+        "un écoulement d’air seulement",
+        "une haute chute et un petit débit",
+        "une basse chute et un grand débit"
+      ],
+      "ok": 3,
+      "why": "C’est une turbine à hélice, souvent à pales orientables.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "Le point de meilleur rendement d’une pompe est…",
+      "opts": [
+        "le débit où sa charge est nulle",
+        "le débit où son rendement est maximal",
+        "le point où NPSH<sub>A</sub> est nul",
+        "sa vitesse maximale possible"
+      ],
+      "ok": 1,
+      "why": "Il est conseillé de choisir une pompe dont le point de fonctionnement en est proche.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "Une pompe centrifuge ne peut pas élever l’eau quand son corps est plein d’air, car…",
+      "opts": [
+        "le moteur ne peut pas tourner dans l’air",
+        "l’air n’a pas de viscosité",
+        "l’air ne peut pas s’écouler du tout",
+        "l’air est trop léger pour donner une hausse de pression utile"
+      ],
+      "ok": 3,
+      "why": "La charge en mètres est semblable, mais des mètres d’air ne donnent presque aucune pression. Il faut amorcer la pompe.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "Dans un réseau à forte hauteur statique, trop ralentir une pompe peut…",
+      "opts": [
+        "doubler le débit",
+        "inverser la pesanteur",
+        "augmenter la hauteur statique",
+        "arrêter complètement le débit"
+      ],
+      "ok": 3,
+      "why": "Si la charge à vanne fermée tombe sous la hauteur statique, l’eau ne passe plus.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "La vitesse spécifique aide à choisir…",
+      "opts": [
+        "le matériau des conduites",
+        "la température de l’eau",
+        "le type de pompe ou de turbine",
+        "la couleur du corps de pompe"
+      ],
+      "ok": 2,
+      "why": "Elle combine vitesse, débit ou puissance, et charge pour indiquer quelle forme sera efficace.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "Fermer une vanne pour réduire le débit d’une pompe gaspille de l’énergie, car la vanne…",
+      "opts": [
+        "abaisse la hauteur statique",
+        "transforme la charge en chaleur",
+        "stocke l’énergie sous forme de pression",
+        "augmente le rendement de la pompe"
+      ],
+      "ok": 1,
+      "why": "La charge supplémentaire produite par la pompe se perd en turbulence dans la vanne.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompes, turbines et réseaux de pompage",
+      "q": "Une pompe-turbine réversible dans une centrale de pompage-turbinage…",
+      "opts": [
+        "pompe dans un sens et produit dans l’autre",
+        "a un rendement supérieur à 100 %",
+        "n’a pas besoin de chute pour produire",
+        "pompe seulement, sans jamais produire"
+      ],
+      "ok": 0,
+      "why": "La même roue élève l’eau ou en tire de l’énergie à la descente.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Puissance hydraulique",
+      "b": "ρgQh<sub>p</sub> : puissance fournie au fluide par une pompe."
+    },
+    {
+      "f": "Puissance sur l’arbre d’une pompe",
+      "b": "ρgQh<sub>p</sub>/η"
+    },
+    {
+      "f": "Courbe caractéristique d’une pompe",
+      "b": "Charge en fonction du débit à une vitesse donnée. La charge diminue en général quand le débit augmente."
+    },
+    {
+      "f": "Courbe de réseau",
+      "b": "H = H<sub>static</sub> + kQ²"
+    },
+    {
+      "f": "Point de fonctionnement",
+      "b": "Là où la courbe de pompe et la courbe de réseau se croisent."
+    },
+    {
+      "f": "Charge à vanne fermée",
+      "b": "Charge de la pompe à débit nul."
+    },
+    {
+      "f": "Point de meilleur rendement",
+      "b": "Le débit auquel le rendement d’une pompe est maximal."
+    },
+    {
+      "f": "Loi de similitude pour le débit",
+      "b": "Q₂/Q₁ = N₂/N₁, entre points homologues."
+    },
+    {
+      "f": "Loi de similitude pour la charge",
+      "b": "H₂/H₁ = (N₂/N₁)², entre points homologues."
+    },
+    {
+      "f": "Loi de similitude pour la puissance",
+      "b": "P₂/P₁ = (N₂/N₁)³, entre points homologues à rendement égal."
+    },
+    {
+      "f": "Pompes identiques en série",
+      "b": "Les charges s’additionnent à débit égal."
+    },
+    {
+      "f": "Pompes identiques en parallèle",
+      "b": "Les débits s’additionnent à charge égale."
+    },
+    {
+      "f": "NPSH disponible depuis un puisard ouvert",
+      "b": "(p<sub>atm</sub> − p<sub>v</sub>)/(ρg) − hauteur d’aspiration − pertes à l’aspiration"
+    },
+    {
+      "f": "Condition pour éviter la cavitation dans une pompe",
+      "b": "NPSH<sub>A</sub> supérieur à NPSH<sub>R</sub>, avec une marge."
+    },
+    {
+      "f": "Turbine Pelton",
+      "b": "Turbine à action pour haute chute et petit débit."
+    },
+    {
+      "f": "Turbine Francis",
+      "b": "Turbine à réaction pour chute moyenne, à écoulement centripète mixte."
+    },
+    {
+      "f": "Turbine Kaplan",
+      "b": "Turbine à hélice pour basse chute et grand débit."
+    },
+    {
+      "f": "Amorçage",
+      "b": "Remplir de liquide une pompe et sa conduite d’aspiration avant le démarrage."
+    },
+    {
+      "f": "Variateur de vitesse",
+      "b": "Adapte la vitesse de la pompe à la demande, au lieu de fermer une vanne."
+    },
+    {
+      "f": "Volute",
+      "b": "Le corps en spirale évasé qui transforme en pression la vitesse d’une pompe centrifuge."
+    }
+  ]
+}

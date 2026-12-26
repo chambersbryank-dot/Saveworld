@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "La derivata materiale D/Dt dà la variazione nel tempo vista da…",
+      "opts": [
+        "un osservatore lontano dal flusso",
+        "un osservatore che si muove con una particella di fluido",
+        "uno strumento fissato alla parete del condotto",
+        "una telecamera sopra il flusso"
+      ],
+      "ok": 1,
+      "why": "Somma la variazione locale nel tempo a quella dovuta allo spostamento in un altro punto.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "Un flusso stazionario accelera in un ugello. L’accelerazione di una particella di fluido è…",
+      "opts": [
+        "solo convettiva",
+        "solo locale",
+        "zero",
+        "sia locale sia convettiva"
+      ],
+      "ok": 0,
+      "why": "In regime stazionario ∂V/∂t = 0, ma (V·∇)V non è nullo dove la velocità cambia lungo il percorso.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "Per un flusso incomprimibile, la conservazione della massa in un punto si scrive…",
+      "opts": [
+        "∇×V = 0",
+        "∇²V = 0",
+        "∇p = 0",
+        "∇·V = 0"
+      ],
+      "ok": 3,
+      "why": "La divergenza della velocità è la rapidità di espansione del volume, che deve essere nulla.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "Un flusso incomprimibile 2D ha u = 4x. Quale v è possibile?",
+      "opts": [
+        "v = 0",
+        "v = −4y",
+        "v = 4x",
+        "v = 4y"
+      ],
+      "ok": 1,
+      "why": "∂u/∂x = 4, quindi ∂v/∂y deve essere −4.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "Le linee su cui la funzione di corrente ψ è costante sono…",
+      "opts": [
+        "linee di corrente",
+        "linee a pressione costante",
+        "perpendicolari al flusso",
+        "linee a velocità costante"
+      ],
+      "ok": 0,
+      "why": "Lungo una linea di corrente dψ = 0, per come è definita ψ.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "In 2D la differenza di ψ tra due linee di corrente è uguale…",
+      "opts": [
+        "alla distanza tra esse",
+        "alla differenza di pressione tra esse",
+        "allo sforzo di taglio tra esse",
+        "alla portata per unità di profondità tra esse"
+      ],
+      "ok": 3,
+      "why": "Per questo linee di corrente ravvicinate indicano un flusso veloce.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "Un flusso con vorticità nulla ovunque si dice…",
+      "opts": [
+        "completamente sviluppato",
+        "non viscoso",
+        "incomprimibile",
+        "irrotazionale"
+      ],
+      "ok": 3,
+      "why": "La vorticità è il rotore della velocità, il doppio della velocità di rotazione locale.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "Le equazioni di Navier–Stokes sono la seconda legge di Newton per un fluido…",
+      "opts": [
+        "non viscoso",
+        "non newtoniano",
+        "newtoniano",
+        "in quiete"
+      ],
+      "ok": 2,
+      "why": "Il loro termine viscoso usa il legame lineare tra sforzo e velocità di deformazione.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "Togliendo il termine viscoso dalle equazioni di Navier–Stokes si ottiene…",
+      "opts": [
+        "l’equazione di continuità",
+        "l’equazione di Laplace",
+        "l’equazione di Darcy",
+        "le equazioni di Eulero"
+      ],
+      "ok": 3,
+      "why": "Le equazioni di Eulero descrivono il flusso non viscoso.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "Quale termine delle equazioni di Navier–Stokes le rende non lineari?",
+      "opts": [
+        "∇p",
+        "ρ(V·∇)V",
+        "ρg",
+        "μ∇²V"
+      ],
+      "ok": 1,
+      "why": "La velocità moltiplica il proprio gradiente, ed è per questo che le soluzioni esatte sono rare.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "Il flusso di Couette piano senza gradiente di pressione ha un profilo di velocità…",
+      "opts": [
+        "lineare",
+        "logaritmico",
+        "parabolico",
+        "uniforme"
+      ],
+      "ok": 0,
+      "why": "Senza gradiente di pressione d²u/dy² = 0, e l’aderenza a entrambe le piastre impone una retta.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "Un flusso laminare completamente sviluppato tra piastre fisse, mosso da un gradiente di pressione, ha un profilo…",
+      "opts": [
+        "parabolico",
+        "lineare",
+        "triangolare",
+        "uniforme"
+      ],
+      "ok": 0,
+      "why": "μ d²u/dy² è uguale alla costante dp/dx, quindi u è quadratica in y.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "Nel moto laminare in un condotto la caduta di pressione raddoppia. La portata…",
+      "opts": [
+        "diventa 4 volte più grande",
+        "resta la stessa",
+        "raddoppia",
+        "aumenta di un fattore √2"
+      ],
+      "ok": 2,
+      "why": "Hagen–Poiseuille: Q è direttamente proporzionale a Δp.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "Il raggio di un tubo cresce del 10% a parità di gradiente di pressione e il moto resta laminare. Q aumenta di circa…",
+      "opts": [
+        "46%",
+        "33%",
+        "21%",
+        "10%"
+      ],
+      "ok": 0,
+      "why": "1.10⁴ = 1.46.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "Nel moto laminare in un condotto, la velocità sull’asse è…",
+      "opts": [
+        "4 volte la velocità media",
+        "uguale alla velocità media",
+        "il doppio della velocità media",
+        "1.5 volte la velocità media"
+      ],
+      "ok": 2,
+      "why": "Per un paraboloide il massimo è il doppio della media sull’area.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "Nel flusso di Hagen–Poiseuille lo sforzo di taglio sull’asse è…",
+      "opts": [
+        "metà del valore alla parete",
+        "uguale al valore alla parete",
+        "massimo",
+        "zero"
+      ],
+      "ok": 3,
+      "why": "Il profilo è piatto al centro per simmetria, quindi lì du/dr = 0.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "Un flusso in condotta «completamente sviluppato» significa che…",
+      "opts": [
+        "la pressione non cambia più lungo il condotto",
+        "il profilo di velocità non cambia più lungo il condotto",
+        "il moto è diventato turbolento",
+        "la velocità è la stessa a ogni raggio"
+      ],
+      "ok": 1,
+      "why": "La pressione continua a scendere con regolarità; equilibra l’attrito alla parete.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "All’acqua su una superficie libera a contatto con aria ferma si assegna di solito la condizione al contorno di…",
+      "opts": [
+        "densità nulla",
+        "pressione infinita",
+        "sforzo di taglio quasi nullo",
+        "velocità nulla"
+      ],
+      "ok": 2,
+      "why": "L’aria è così meno viscosa dell’acqua che trascina pochissimo la superficie.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "Perché ψ soddisfa automaticamente la continuità incomprimibile 2D?",
+      "opts": [
+        "Non dipende né da x né da y.",
+        "È sempre uguale a zero.",
+        "Le sue derivate seconde miste si annullano.",
+        "È la stessa cosa della pressione."
+      ],
+      "ok": 2,
+      "why": "∂²ψ/∂x∂y − ∂²ψ/∂y∂x = 0 per ogni ψ regolare.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi differenziale: continuità, Navier–Stokes e flussi esatti",
+      "q": "Una perdita lenta passa per un minuscolo foro circolare in moto laminare. Se il raggio del foro raddoppia, la perdita diventa…",
+      "opts": [
+        "4 volte più grande",
+        "16 volte più grande",
+        "2 volte più grande",
+        "8 volte più grande"
+      ],
+      "ok": 1,
+      "why": "Q è proporzionale a R⁴, e 2⁴ = 16, finché il moto resta laminare.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Derivata materiale",
+      "b": "D/Dt = ∂/∂t + V·∇"
+    },
+    {
+      "f": "Accelerazione locale",
+      "b": "∂V/∂t: variazione nel tempo in un punto fisso."
+    },
+    {
+      "f": "Accelerazione convettiva",
+      "b": "(V·∇)V: variazione dovuta al fatto che la particella si sposta dove la velocità è diversa."
+    },
+    {
+      "f": "Descrizione euleriana",
+      "b": "Si osservano punti fissi dello spazio mentre il fluido passa."
+    },
+    {
+      "f": "Descrizione lagrangiana",
+      "b": "Si seguono singole particelle di fluido."
+    },
+    {
+      "f": "Equazione di continuità incomprimibile",
+      "b": "∂u/∂x + ∂v/∂y + ∂w/∂z = 0"
+    },
+    {
+      "f": "Velocità dalla funzione di corrente 2D",
+      "b": "u = ∂ψ/∂y e v = −∂ψ/∂x"
+    },
+    {
+      "f": "Vorticità",
+      "b": "Il rotore della velocità: il doppio della velocità di rotazione locale."
+    },
+    {
+      "f": "Equazione di Navier–Stokes, incomprimibile",
+      "b": "ρ DV/Dt = −∇p + ρg + μ∇²V"
+    },
+    {
+      "f": "Significato del termine μ∇²V",
+      "b": "Forza viscosa netta per unità di volume."
+    },
+    {
+      "f": "Equazione del moto di Eulero",
+      "b": "ρ DV/Dt = −∇p + ρg: Navier–Stokes senza viscosità."
+    },
+    {
+      "f": "Profilo del flusso di Couette",
+      "b": "u = Uy/h: una retta dalla piastra fissa a quella mobile."
+    },
+    {
+      "f": "Portata di Hagen–Poiseuille",
+      "b": "Q = πR⁴Δp/(8μL)"
+    },
+    {
+      "f": "Profilo di velocità laminare in un condotto",
+      "b": "u = u<sub>max</sub>(1 − r²/R²)"
+    },
+    {
+      "f": "Velocità massima su velocità media, moto laminare tra piastre",
+      "b": "1.5"
+    },
+    {
+      "f": "Velocità massima su velocità media, moto laminare in un condotto circolare",
+      "b": "2"
+    },
+    {
+      "f": "Sforzo di taglio alla parete nel flusso completamente sviluppato in condotta",
+      "b": "τ<sub>w</sub> = ΔpR/(2L)"
+    },
+    {
+      "f": "Flusso completamente sviluppato",
+      "b": "Flusso il cui profilo di velocità non cambia più nella direzione del flusso."
+    },
+    {
+      "f": "Condizione al contorno usuale sulla superficie libera di un liquido",
+      "b": "La pressione è uguale a quella esterna e lo sforzo di taglio è circa zero."
+    },
+    {
+      "f": "Numero di Reynolds massimo per Hagen–Poiseuille in pratica",
+      "b": "Circa 2300."
+    }
+  ]
+}

@@ -357,6 +357,9 @@ Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages)
   - ✔ `fluids_plus/checks.py`, `fluids.CHECKS()`, pre-review-check (390 and 820 px) and the SEO gate pass. Translations not started.
   - **ChatGPT and Chief of Staff:** please recheck the new head commit. Not merged; no translation until the gate passes and Bryan approves.
   - **Needs a decision from Bryan:** the live pages in all six languages still show the old Lab F table until #862 is merged and the other five are updated.
+- **2026-12-26 6:30 AM HST — Claude.** **Fluid Mechanics (ENGR 330) in fr, es, ar, it, he is built on `claude/fluids-i18n-tplus` (this PR), from `main` at `5af6438bbf`.** Do not merge, and keep `years.json` as it is, until Bryan's final six-language sign-off.
+  - ✔ `fluids_plus/checks.py` (now also compares the five pages and 50 banks with the English), pre-review check in six languages at 390 and 820 px, SEO gate. Details in the NOTES.md Done log; verification table in the PR.
+  - **ChatGPT and Chief of Staff:** please verify the PR's head commit. No native speaker has read the translations. Film posters and playback could not be checked here.
 
 ## 4. ChatGPT → Chief of Staff (Status Log)
 

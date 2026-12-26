@@ -4,7 +4,9 @@ Run after build.py: python3 scripts/courses/fluids_plus/checks.py   exits 1 if
   - a printed value is not the computed value rounded to the digits shown, or is missing from its unit's text;
   - Lab F (pump and system curves, throttling) differs from its own solution, in fluids.py or in Fluid_Mechanics.html;
   - any text of fluids.py, a Try it card, a quiz question or key, or a flashcard is not on the page or in the banks;
-  - a printed "expression = value" step does not give the value shown (source and page)."""
+  - a printed "expression = value" step does not give the value shown (source and page);
+  - one of the five translated pages or their 50 banks differs from the English in a number, symbol, formula, unit exponent, answer key,
+    printed equation or scope word, or in its head, share links or Classroom slots (checks_i18n.py)."""
 import html
 import json
 import re
@@ -200,6 +202,9 @@ def value(e):
         return None
 
 
+PAIRS = []   # the equations read by steps_in, as printed
+
+
 def steps_in(text):
     n = 0
     for seg in re.split(r'[;]|, (?=[A-Za-zΑ-Ωα-ω])|\. (?=[A-Z])|: |, so ', text):
@@ -212,6 +217,7 @@ def steps_in(text):
             if a is None or b is None or not re.search(r'[×/+−√^(]|[²³⁴]', ea):
                 continue
             n += 1
+            PAIRS.append(f'{ea} = {eb}')
             if ub and ub[0].rstrip(',.)') in SCALE and not .9 < abs(a / b) < 1.1:
                 a /= SCALE[ub[0].rstrip(',.)')]
             m = re.search(r'[\d,]*\.?\d+', eb)[0]
@@ -238,5 +244,16 @@ def strings(o):
 n_steps = sum(steps_in(t) for o in (FL.UNITS, FL.LABS, FL.EXAMS, A, B) for t in strings(o))
 rows = FL.CHECKS()
 bad += [f'fluids.CHECKS {n}: computed {x:.6g}, printed {y}' for n, x, y in rows if abs(x - y) > .006 * abs(y)]
-print('\n'.join(bad) or f'{len(C)} + {len(rows)} numbers recomputed, {n_steps} printed steps evaluated, Lab F solved, {n_text} texts, 200 keys and 200 flashcards match the built page and banks')
+# ---------------------------------------------------------------- the five translated pages and their banks
+from fluids_plus import checks_i18n  # noqa: E402
+plain_page = re.sub(r'\s', '', PAGE.replace(',', ''))
+EQ = {'page': sorted({q for q in PAIRS if re.sub(r'\s', '', q.replace(',', '')) in plain_page})}   # a quiz-only equation is looked for in its bank
+for n, d in {**A, **B}.items():
+    PAIRS.clear()
+    for z in d['quiz']:
+        steps_in(z[-1])
+    EQ[n] = sorted(set(PAIRS))
+assert len(EQ['page']) > 80 and sum(len(v) for k, v in EQ.items() if k != 'page') >= 30, {k: len(v) for k, v in EQ.items()}
+i18n = checks_i18n.run(bad, EQ, want)
+print('\n'.join(bad) or f'{len(C)} + {len(rows)} numbers recomputed, {n_steps} printed steps evaluated, Lab F solved, {n_text} texts, 200 keys and 200 flashcards match the built page and banks\n{i18n}')
 sys.exit(bool(bad))

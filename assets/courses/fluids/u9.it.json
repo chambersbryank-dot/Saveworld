@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "Uno strato limite è la regione in cui…",
+      "opts": [
+        "il moto è sempre turbolento",
+        "la pressione è nulla",
+        "il fluido lascia la superficie",
+        "contano gli effetti viscosi vicino a una parete"
+      ],
+      "ok": 3,
+      "why": "La velocità sale da zero alla parete fin quasi alla velocità esterna.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "Secondo la definizione usuale, il bordo di uno strato limite è dove u raggiunge…",
+      "opts": [
+        "la velocità del suono",
+        "lo zero",
+        "il 99% della velocità esterna",
+        "il 50% della velocità esterna"
+      ],
+      "ok": 2,
+      "why": "u si avvicina gradualmente alla velocità esterna, quindi il 99% è un limite convenzionale.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "Uno strato limite laminare su una piastra piana cresce con la distanza x dal bordo d’attacco come…",
+      "opts": [
+        "x",
+        "√x",
+        "1/x",
+        "x²"
+      ],
+      "ok": 1,
+      "why": "δ = 5x/√Re<sub>x</sub>, e Re<sub>x</sub> è proporzionale a x.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "Su una piastra piana liscia lo strato limite diventa di solito turbolento intorno a Re<sub>x</sub> pari a circa…",
+      "opts": [
+        "5 × 10⁹",
+        "2300",
+        "1",
+        "5 × 10⁵"
+      ],
+      "ok": 3,
+      "why": "2300 vale per i condotti. Per le piastre il valore ingegneristico usuale è circa 5 × 10⁵.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "Il distacco del flusso è causato da…",
+      "opts": [
+        "una viscosità nulla",
+        "una superficie perfettamente liscia",
+        "una pressione che cresce nel verso del flusso",
+        "una pressione che cala nel verso del flusso"
+      ],
+      "ok": 2,
+      "why": "Il fluido lento vicino alla parete non riesce ad avanzare molto contro un gradiente di pressione avverso.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "La resistenza di una piastra piana posta perpendicolare al flusso è quasi tutta…",
+      "opts": [
+        "spinta di Archimede",
+        "resistenza di pressione",
+        "resistenza d’onda",
+        "resistenza d’attrito"
+      ],
+      "ok": 1,
+      "why": "La causa la scia a bassa pressione dietro la piastra.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "La resistenza di una piastra piana sottile allineata al flusso è quasi tutta…",
+      "opts": [
+        "resistenza d’onda",
+        "resistenza di pressione",
+        "resistenza d’attrito",
+        "resistenza indotta"
+      ],
+      "ok": 2,
+      "why": "L’area frontale è quasi nulla, quindi resta solo lo sforzo di taglio alla parete.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "Le fossette di una pallina da golf riducono la resistenza perché…",
+      "opts": [
+        "rendono turbolento lo strato limite, che così si stacca più tardi",
+        "aumentano la pressione davanti alla pallina",
+        "alleggeriscono la pallina in volo",
+        "mantengono laminare lo strato limite"
+      ],
+      "ok": 0,
+      "why": "Un distacco più tardivo significa scia più stretta e meno resistenza di pressione.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "La velocità di un corpo raddoppia a C<sub>D</sub> costante. La potenza necessaria per vincere la resistenza diventa…",
+      "opts": [
+        "4 volte più grande",
+        "16 volte più grande",
+        "8 volte più grande",
+        "2 volte più grande"
+      ],
+      "ok": 2,
+      "why": "P = F<sub>D</sub> V è proporzionale a V³.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "Il coefficiente di portanza C<sub>L</sub> è la portanza divisa per…",
+      "opts": [
+        "μVL",
+        "½ρV²A",
+        "ρgV",
+        "la resistenza"
+      ],
+      "ok": 1,
+      "why": "Ha la stessa forma del coefficiente di resistenza.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "La velocità limite si raggiunge quando…",
+      "opts": [
+        "il corpo smette di cadere",
+        "la resistenza è nulla",
+        "il numero di Reynolds è 1",
+        "resistenza e spinta di Archimede insieme equilibrano il peso"
+      ],
+      "ok": 3,
+      "why": "La forza netta è allora nulla, quindi la velocità resta costante.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "Per il moto di Stokes attorno a una sfera, il coefficiente di resistenza è…",
+      "opts": [
+        "64/Re",
+        "24/Re",
+        "1.328/√Re",
+        "0.47"
+      ],
+      "ok": 1,
+      "why": "Scrivendo F = 3πμVD in termini di ½ρV²A si ottiene C<sub>D</sub> = 24/Re.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "Il diametro di una particella triplica. La sua velocità di sedimentazione di Stokes diventa…",
+      "opts": [
+        "9 volte più grande",
+        "uguale a prima",
+        "3 volte più grande",
+        "27 volte più grande"
+      ],
+      "ok": 0,
+      "why": "V<sub>s</sub> è proporzionale a D².",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "La velocità del vento passa da 6 m/s a 9 m/s. La potenza del vento diventa circa…",
+      "opts": [
+        "2.25 volte più grande",
+        "5.1 volte più grande",
+        "3.4 volte più grande",
+        "1.5 volte più grande"
+      ],
+      "ok": 2,
+      "why": "(9/6)³ = 3.375.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "Una turbina eolica non può prendere tutta l’energia del vento perché…",
+      "opts": [
+        "la direzione del vento cambia sempre",
+        "l’aria non ha viscosità",
+        "le pale sono sempre troppo pesanti",
+        "l’aria deve ancora allontanarsi dietro il rotore"
+      ],
+      "ok": 3,
+      "why": "Se l’aria si fermasse, non ne passerebbe altra. Il caso migliore è 16/27 della potenza.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "Al limite di Betz, la velocità dell’aria lontano dietro il rotore è quale frazione della velocità del vento?",
+      "opts": [
+        "1/3",
+        "1/2",
+        "0",
+        "2/3"
+      ],
+      "ok": 0,
+      "why": "La velocità è 2/3 al rotore e 1/3 molto a valle.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "Un’ala «stalla» quando…",
+      "opts": [
+        "il flusso si stacca dalla superficie superiore",
+        "la sua velocità supera Mach 1",
+        "il motore perde potenza",
+        "il suo strato limite è laminare"
+      ],
+      "ok": 0,
+      "why": "Oltre un certo angolo d’attacco la portanza cala e la resistenza aumenta bruscamente.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "I vortici regolari che si staccano alternativamente dai lati di un cilindro formano…",
+      "opts": [
+        "una scia di vortici di von Kármán",
+        "un flusso di Couette",
+        "un risalto idraulico",
+        "uno strato limite"
+      ],
+      "ok": 0,
+      "why": "Possono far ronzare i cavi e oscillare le ciminiere.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "Dare una forma aerodinamica a un corpo riduce soprattutto…",
+      "opts": [
+        "il suo peso",
+        "resistenza d’attrito",
+        "la viscosità del fluido",
+        "resistenza di pressione"
+      ],
+      "ok": 3,
+      "why": "Un restringimento graduale nella parte posteriore ritarda il distacco, al prezzo di un po’ più di attrito superficiale.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso esterno: strati limite, resistenza e portanza",
+      "q": "Il diametro del rotore di una turbina eolica passa da 100 m a 150 m. A parità di vento, la potenza disponibile diventa…",
+      "opts": [
+        "5.1 volte più grande",
+        "2.25 volte più grande",
+        "1.5 volte più grande",
+        "3.4 volte più grande"
+      ],
+      "ok": 1,
+      "why": "L’area è proporzionale a D², e 1.5² = 2.25.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Forza di resistenza",
+      "b": "F<sub>D</sub> = C<sub>D</sub> ½ρV²A"
+    },
+    {
+      "f": "Forza di portanza",
+      "b": "F<sub>L</sub> = C<sub>L</sub> ½ρV²A"
+    },
+    {
+      "f": "Pressione dinamica",
+      "b": "½ρV²"
+    },
+    {
+      "f": "Resistenza d’attrito",
+      "b": "Resistenza dovuta allo sforzo di taglio lungo la superficie."
+    },
+    {
+      "f": "Resistenza di pressione",
+      "b": "Resistenza dovuta all’alta pressione davanti e alla bassa pressione nella scia."
+    },
+    {
+      "f": "Spessore dello strato limite laminare su una piastra piana",
+      "b": "δ = 5x/√Re<sub>x</sub>"
+    },
+    {
+      "f": "Coefficiente d’attrito medio, piastra piana laminare",
+      "b": "C<sub>f</sub> = 1.328/√Re<sub>L</sub>"
+    },
+    {
+      "f": "Transizione su una piastra piana liscia",
+      "b": "Intorno a Re<sub>x</sub> = 5 × 10⁵."
+    },
+    {
+      "f": "Gradiente di pressione avverso",
+      "b": "Pressione che cresce nel verso del flusso e può causare il distacco."
+    },
+    {
+      "f": "Distacco del flusso",
+      "b": "Lo strato limite lascia la superficie e si forma una scia."
+    },
+    {
+      "f": "Crisi della resistenza",
+      "b": "Crollo improvviso del C<sub>D</sub> di una sfera intorno a Re = 3 × 10⁵, quando il suo strato limite diventa turbolento."
+    },
+    {
+      "f": "C<sub>D</sub> di una sfera liscia per Re da 10³ a 2 × 10⁵",
+      "b": "Circa 0.47"
+    },
+    {
+      "f": "Legge di Stokes per la resistenza di una sfera",
+      "b": "F = 3πμVD, per Re sotto circa 1."
+    },
+    {
+      "f": "Velocità di sedimentazione di Stokes",
+      "b": "V<sub>s</sub> = (ρ<sub>p</sub> − ρ)gD²/(18μ)"
+    },
+    {
+      "f": "Velocità limite",
+      "b": "La velocità costante a cui resistenza e spinta di Archimede equilibrano il peso."
+    },
+    {
+      "f": "Potenza di una corrente di vento o d’acqua",
+      "b": "P = ½ρAV³"
+    },
+    {
+      "f": "Limite di Betz",
+      "b": "C<sub>P</sub> può essere al massimo 16/27, cioè il 59.3%."
+    },
+    {
+      "f": "Coefficiente di potenza di una turbina",
+      "b": "C<sub>P</sub> = potenza estratta divisa per ½ρAV³."
+    },
+    {
+      "f": "Stallo",
+      "b": "Perdita di portanza quando il flusso si stacca dalla superficie superiore di un’ala."
+    },
+    {
+      "f": "Distacco di vortici",
+      "b": "Vortici che lasciano alternativamente i lati di un corpo tozzo a frequenza regolare."
+    }
+  ]
+}
