@@ -2,9 +2,9 @@
 
 > **Read-only mirror of the Saving Planets Master Listings Tracker.** Owned and updated exclusively by **Chief of Staff**. ChatGPT and Claude must **never edit this file directly**; report new live URLs, status changes, discrepancies, or anything that needs updating to Chief of Staff via `DISPATCH.md` or a structured results report.
 
-**Last synced:** Wed Dec 23, 2026, about 4:30 PM HST
+**Last synced:** Fri Dec 25, 2026, about 6:10 AM HST
 
-Source: the Master Listings Tracker kept by Chief of Staff (reconciled Dec 23, 2026, about 4:30 PM HST), mirrored alongside the Google Doc mirror. This public copy carries only public-safe listing inventory fields: organization, resource, language, status, public URL, license, date, and short public-safe notes. Contact details, account details, and internal notes are intentionally left out.
+Source: the Master Listings Tracker kept by Chief of Staff (reconciled Dec 25, 2026, about 6:10 AM HST, for existing publication IDs named Dec 24; previous reconciliation Dec 23, 2026, about 4:30 PM HST), mirrored alongside the Google Doc mirror. This public copy carries only public-safe listing inventory fields: organization, resource, language, status, public URL, license, date, and short public-safe notes. Contact details, account details, and internal notes are intentionally left out.
 
 All times are Pacific/Honolulu (HST).
 
@@ -12,15 +12,15 @@ All times are Pacific/Honolulu (HST).
 
 | Status | Rows |
 | :---- | ----: |
-| Published | 67 |
-| Pending | 50 |
+| Published | 69 |
+| Pending | 51 |
 | To submit | 8 |
 | On hold | 6 |
 | Kept for later | 12 |
 | Other use | 4 |
-| **Total rows** | **147** |
+| **Total rows** | **150** |
 
-Headline: **67 Published**, **50 Pending**, **147 total rows**. Dec 23, 2026 reconciliation: 8 listings verified live and moved from Pending to Published (6 eduki Italy/Spain teacher sheets, TES Copernicus Marine, OERSI Calculus I). "Pending" in the headline means submitted and waiting; "To submit", "On hold", "Kept for later" and "Other use" are listed separately.
+Headline: **69 Published**, **51 Pending**, **150 total rows**. Dec 25, 2026 reconciliation recorded three existing items that were missing their own rows: Internet Archive Statics (saving-planets-statics-engr-211, published Dec 19), NCASE #674 (older STEM courses directory entry), and eCampusOntario Thermodynamics receipt #1666 (pending, submitted Dec 22). MERLOT Billion Oyster Project listing ID 824242522 and eduki Italy Billion Oyster material #2649538 were filled in on existing published rows. Dec 23, 2026 reconciliation: 8 listings verified live and moved from Pending to Published (6 eduki Italy/Spain teacher sheets, TES Copernicus Marine, OERSI Calculus I). "Pending" in the headline means submitted and waiting; "To submit", "On hold", "Kept for later" and "Other use" are listed separately.
 
 ## Overview by organization
 
@@ -46,7 +46,7 @@ Headline: **67 Published**, **50 Pending**, **147 total rows**. Dec 23, 2026 rec
 | Copernicus (EU) | 1 | 0 | 0 | 1 Other use | EN |
 | Curriki | 1 | 0 | 0 | 1 Kept for later | EN |
 | Didactalia | 14 | 14 | 0 | — | ES |
-| eCampusOntario Open Library | 11 | 0 | 11 | — | All 6 |
+| eCampusOntario Open Library | 12 | 0 | 12 | — | All 6 |
 | edge.il (Israel, Hebrew) | 1 | 0 | 0 | 1 Kept for later | HE |
 | eduki Italy (eduki.com/it) | 7 | 7 | 0 | — | IT |
 | eduki Spain (eduki.com/es) | 7 | 7 | 0 | — | ES |
@@ -58,7 +58,7 @@ Headline: **67 Published**, **50 Pending**, **147 total rows**. Dec 23, 2026 rec
 | Geographical Association (UK) | 1 | 0 | 0 | 1 Kept for later | EN |
 | GLOBE (NASA-led) | 1 | 0 | 0 | 1 Other use | EN |
 | Infiniscope (ASU) | 1 | 0 | 1 | — | EN |
-| Internet Archive | 3 | 3 | 0 | — | EN / EN · IT · ES |
+| Internet Archive | 4 | 4 | 0 | — | EN / EN · IT · ES |
 | Ireland National Resource Hub (National Forum for the Enhancement of Teaching and Learning in Higher Education) | 1 | 0 | 1 | — | EN |
 | Israel Ministry of Education — Pedagogical Space (Hebrew) | 1 | 0 | 1 | — | HE |
 | Israeli outreach, Dec 19 (emails sent) | 1 | 0 | 1 | — | HE |
@@ -72,7 +72,7 @@ Headline: **67 Published**, **50 Pending**, **147 total rows**. Dec 23, 2026 rec
 | MERLOT | 13 | 13 | 0 | — | EN |
 | NAAEE eePRO | 4 | 2 | 2 | — | EN |
 | National Library of Israel (NLI) | 1 | 0 | 1 | — | HE |
-| NCASE (National Coalition for Aviation and Space Education) | 1 | 1 | 0 | — | EN |
+| NCASE (National Coalition for Aviation and Space Education) | 2 | 2 | 0 | — | EN |
 | NCGE (National Council for Geographic Education) | 1 | 0 | 1 | — | EN |
 | OER Commons | 9 | 7 | 0 | 2 To submit | All 6 |
 | OER World Map | 1 | 1 | 0 | — | EN |
@@ -255,6 +255,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | 145 | Circuits (ENGR 214 + ENGR 214L) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 22, 2026, 6:46 AM HST (pending review) | Submitted; pending review (3 to 6 weeks). Confirmation ID 1663. |
 | 146 | Mechanics of Materials (ENGR 213) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 22, 2026, 6:47 AM HST (pending review) | Submitted; pending review (3 to 6 weeks). Confirmation ID 1664. |
 | 147 | Dynamics (ENGR 212) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 22, 2026, 6:48 AM HST (pending review) | Submitted; pending review (3 to 6 weeks). Confirmation ID 1665. |
+| 150 | Thermodynamics (ENGR 320) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 22, 2026 (receipt email) | Submitted; pending review. Confirmation ID 1666. Existing receipt, recorded Dec 25, 2026; not a new submission. |
 
 ### edge.il (Israel, Hebrew)
 
@@ -272,7 +273,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | 107 | Sargassum / Sargasso (teacher sheet, Italian) | IT | Published | https://eduki.com/it/materiale/2642377/sargasso-seguire-dallo-spazio-una-fascia-di-alghe-11-14-anni-lezione-di-60-minuti | CC BY-SA 4.0 | Submitted Dec 18, 2026; Verified live Dec 23, 2026 (public listing checked by Chief of Staff). | Live and free on eduki Italy (eduki material #2642377). |
 | 108 | Global Fishing Watch (teacher sheet, Italian) | IT | Published | https://eduki.com/it/materiale/2649402/global-fishing-watch-75-nascosto-11-14-anni-60-minuti | CC BY-SA 4.0 | Published Dec 19, 2026, ~11:15 AM HST (Materiale sbloccato) | — |
 | 109 | International Coastal Cleanup (teacher sheet, Italian) | IT | Published | https://eduki.com/it/materiale/2649483/pulizia-delle-coste-e-plastica-in-mare-11-14-anni | CC BY-SA 4.0 | Published Dec 19, 2026, ~11:15 AM HST (Materiale sbloccato) | — |
-| 110 | Billion Oyster Project (teacher sheet, Italian) | IT | Published | eduki material #2649538 (URL not recorded) | CC BY-SA 4.0 | Live Dec 19, 2026 | — |
+| 110 | Billion Oyster Project (teacher sheet, Italian) | IT | Published | eduki material #2649538 — https://eduki.com/it/materiale/2649538 | CC BY-SA 4.0 | Live Dec 19, 2026 | Existing publication. Material URL recorded Dec 25, 2026; HTTP 200. |
 
 ### eduki Spain (eduki.com/es)
 
@@ -342,6 +343,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | 72 | 4 Flagship Teacher Sheets (Webb 2024 YR4, Sargassum Watch, Coral Reef Watch, Copernicus Marine) | EN | Published | https://archive.org/details/saving-planets-webb-2024-yr4-teacher-sheet<br>https://archive.org/details/saving-planets-sargassum-watch-teacher-sheet<br>https://archive.org/details/saving-planets-coral-reef-watch-teacher-sheet<br>https://archive.org/details/saving-planets-copernicus-marine-teacher-sheet | CC BY-SA 4.0 | Published Dec 18, 2026, 8:19 PM HST | — |
 | 73 | 9 Multilingual Teacher Sheets: Global Fishing Watch, International Coastal Cleanup & Billion Oyster Project (EN, IT, ES) | EN · IT · ES | Published | https://archive.org/details/saving-planets-global-fishing-watch-teacher-sheet<br>https://archive.org/details/saving-planets-international-coastal-cleanup-teacher-sheet<br>https://archive.org/details/saving-planets-billion-oyster-project-teacher-sheet | CC BY-SA 4.0 | Published Dec 19, 2026, 10:46 AM HST | Italian and Spanish editions use the same slugs with -it and -es suffixes. |
 | 74 | 8 Flagship Courses (Calculus I–III, Physics I + Lab, Gen Chem I + Lab, AERO 101, Linear Algebra, Differential Equations) | EN | Published | https://archive.org/details/saving-planets-calculus-i-math-110<br>https://archive.org/details/saving-planets-physics-i-lab-phys-110-110l<br>https://archive.org/details/saving-planets-general-chemistry-i-lab-chem-110-110l<br>https://archive.org/details/saving-planets-introduction-to-aerospace-engineering-aero-101<br>https://archive.org/details/saving-planets-calculus-ii-math-111<br>https://archive.org/details/saving-planets-calculus-iii-math-210<br>https://archive.org/details/saving-planets-linear-algebra-math-230<br>https://archive.org/details/saving-planets-differential-equations-math-220 | CC BY-NC-SA 4.0 | Published Dec 18, 2026, 8:46 PM HST | — |
+| 148 | Statics (ENGR 211) (course syllabus) | EN | Published | https://archive.org/details/saving-planets-statics-engr-211 | CC BY-NC-SA 4.0 | Published Dec 19, 2026, 12:41 PM HST | Existing publication, recorded Dec 25, 2026. Title: Statics (ENGR 211): Free Self-Study Guide. Do not upload Statics to Internet Archive again. |
 
 ### Ireland National Resource Hub (National Forum for the Enhancement of Teaching and Learning in Higher Education)
 
@@ -418,7 +420,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | 31 | Mechanics of Materials (ENGR 213) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824242549 | CC BY-NC-SA 4.0 | Live Dec 20, 2026, ~2:02 PM HST | — |
 | 32 | Global Fishing Watch (teacher sheet) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824242520 | CC BY-SA 4.0 | Live Dec 19, 2026 | — |
 | 33 | International Coastal Cleanup (teacher sheet) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824242521 | CC BY-SA 4.0 | Live Dec 19, 2026 | — |
-| 34 | Billion Oyster Project (teacher sheet) | EN | Published | MERLOT listing ID not recorded | CC BY-SA 4.0 | Live Dec 19, 2026 | — |
+| 34 | Billion Oyster Project (teacher sheet) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824242522 | CC BY-SA 4.0 | Live Dec 19, 2026 | Existing publication. MERLOT ID 824242522 recorded Dec 25, 2026. |
 | 35 | Copernicus Marine (teacher sheet) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824242467 | CC BY-SA 4.0 | Published Dec 18, 2026, ~8:43 AM HST | — |
 
 ### NAAEE eePRO
@@ -441,6 +443,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | 47 | A: Aerospace self-study path (Learn_Aero.html). B: Webb 2024 YR4 teacher sheet | EN | Published | https://ncase.org/programs/#ncase-resource-716<br>https://ncase.org/programs/#ncase-resource-717 | Course path CC BY-NC-SA 4.0; Webb sheet CC BY-SA 4.0 | Approved and published Dec 15, 2026 (email 4:30 AM HST); live pages verified Dec 16, 2026 | Two live items: https://ncase.org/programs/#ncase-resource-716 and https://ncase.org/programs/#ncase-resource-717 |
+| 149 | Saving Planets STEM Courses: free aerospace and STEM study track | EN | Published | https://ncase.org/programs/#ncase-resource-674 | CC BY-NC-SA 4.0 | Older directory entry (Nov 16, 2026); verified live Dec 25, 2026 | Existing publication, recorded Dec 25, 2026. Links to https://www.savingplanets.com/Courses.html. |
 
 ### NCGE (National Council for Geographic Education)
 
@@ -649,4 +652,4 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 - **Dynamics (ENGR 212):** live on savingplanets.com in all 6 languages since Dec 22, 2026 (PRs #838 and #843 merged) and cleared for publishing submissions. eCampusOntario Open Library received Dynamics on Dec 22, 2026 (confirmation ID 1665), recorded above. Other Dynamics submissions reported by ChatGPT on Dec 22 (Pavillon REN, OER.Directory, ComPADRE, Smithsonian Learning Lab) are not yet recorded; their receipts and statuses are still being confirmed. Do not resubmit Dynamics to any of these organizations.
 - **Before submitting:** check this mirror (or the Google Doc mirror) for duplicates, then send Chief of Staff a structured results report (organization, resource, language, live or submission URL, status, required license, profile URL, date, blockers).
 - **Dec 23, 2026 reconciliation (Chief of Staff):** 8 listings verified live and moved from Pending to Published: eduki Italy James Webb (#2642308), Coral Reef Watch (#2642345) and Sargassum (#2642377); eduki Spain Copernicus Marine (#2642459), Sargassum (#2642525) and James Webb (#2642553); TES Copernicus Marine (#13743418); OERSI Calculus I (MATH 110). eduki Italy and eduki Spain now have 7 of 7 teacher sheets live each. ComPADRE suggestions 17454 (Circuits) and 17455 (Differential Equations) are corrected to "Suggestions not taken up".
-- **Still pending, not counted as live (Dec 23, 2026):** the 15 confirmed Dec 22 submission receipts stay pending until each listing is verified live; eCampusOntario Open Library confirmation ID 1666 (Thermodynamics, Dec 22) is a pending receipt not yet recorded as its own row. The Smithsonian engineering collection is a draft awaiting the rights certification. Canvas Commons: Calculus I is imported but not shared; sharing waits on the Monday, Dec 28 secure sign-in.
+- **Still pending, not counted as live (Dec 23, 2026):** the 15 confirmed Dec 22 submission receipts stay pending until each listing is verified live; eCampusOntario Open Library confirmation ID 1666 (Thermodynamics, Dec 22) is recorded as its own pending row (row 150) as of Dec 25, 2026. The Smithsonian engineering collection is a draft awaiting the rights certification. Canvas Commons: Calculus I is imported but not shared; sharing waits on the Monday, Dec 28 secure sign-in.

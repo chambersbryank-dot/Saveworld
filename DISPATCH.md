@@ -39,6 +39,13 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 - **Year 3 · Junior:** all 8 course designs are live (Phase 1). No Year 3 course has passed every Template+ gate yet (0 of 8). Thermodynamics is live in all six languages (English content #814; five translations #846, merged Dec 22), but `films`, `captions`, and `refresh` are still open.
 - **The old Thermodynamics translation hold is retired.** PR #846 merged all five Thermodynamics translations on Dec 22, so there is nothing left to hold there.
 - **Next review checkpoint: Monday, December 28, 2026.** Bryan's one focused approval window that day: Canvas secure sign-in, Smithsonian rights certification, and French teacher-sheet clearance. Chief of Staff batches Claude's finished PRs into one short daily review window for Bryan instead of interrupting him for each fix.
+
+**Monday, Dec 28, 2026 queue (Bryan, Dec 24, 2026).** Recorded here so the publishing check before that window uses the existing listings, not duplicate uploads.
+1. Secure sign-ins: MERLOT Dynamics, Didactalia Dinámica/CAPTCHA, Internet Archive three-course upload, and OER Commons existing thumbnail/metadata edits. Use final approved course images, not placeholders.
+2. Canvas existing Calculus I pilot; Smithsonian draft copyright certification; French teacher-sheet clearance. No new accounts. TES resumes only when maintenance ends. GeoGebra remains held.
+3. Correct Copernicus Marine's substantive worksheet issue before coordinated re-upload: 50 levels including both endpoints give 49 intervals, approximately 112.24 m, not 110 m. Confirm the actual file's BY-SA license and reviewed edition. The nine newer multilingual Archive PDFs also carry human-review-pending notices; confirm approval before replacing.
+4. OERSI exact-ID harvest recheck at 10 AM HST.
+5. Existing publications, not new uploads: Internet Archive Statics (`saving-planets-statics-engr-211`), MERLOT Billion Oyster Project (`824242522`), eduki Italy Billion Oyster Project (`#2649538`), NCASE `#674`, and eCampusOntario Thermodynamics receipt `#1666` (pending). These are recorded on `TRACKER_MIRROR.md` in this change, pending merge.
 - **Division of labor:** Claude owns Year 3 integration and translations. ChatGPT handles publishing and can draft English content packs when Chief of Staff assigns a non-overlapping course. Chief of Staff owns QA, dispatch, the Master Listings Tracker / `TRACKER_MIRROR.md`, and publishing coordination.
 
 ### Claude: Year 3 execution sequence
