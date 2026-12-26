@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "Water power delivered by a pump is…",
+      "opts": [
+        "ρQ²h<sub>p</sub>",
+        "½ρV²",
+        "ρgQ/h<sub>p</sub>",
+        "ρgQh<sub>p</sub>"
+      ],
+      "ok": 3,
+      "why": "Weight flow rate ρgQ times the head added.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "A pump delivers 0.040 m³/s at 25 m of head and draws 14 kW (ρ = 1000 kg/m³). Its efficiency is about…",
+      "opts": [
+        "85%",
+        "70%",
+        "98%",
+        "50%"
+      ],
+      "ok": 1,
+      "why": "Water power = 1000 × 9.81 × 0.040 × 25 = 9.81 kW, and 9.81/14 = 0.70.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "A valve downstream of a pump is partly closed. The operating point moves to…",
+      "opts": [
+        "less flow and more pump head",
+        "more flow and less pump head",
+        "less flow and less pump head",
+        "more flow and more pump head"
+      ],
+      "ok": 0,
+      "why": "The system curve gets steeper and crosses the pump curve further left, where the head is higher.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "The head at zero flow on a pump curve is called the…",
+      "opts": [
+        "velocity head",
+        "net positive suction head",
+        "shutoff head",
+        "static lift"
+      ],
+      "ok": 2,
+      "why": "The pump is running against a closed valve.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "The static lift in a system curve is the head needed…",
+      "opts": [
+        "to overcome friction",
+        "to reach vapor pressure",
+        "only at the highest flow",
+        "even at zero flow"
+      ],
+      "ok": 3,
+      "why": "It comes from the difference in elevation, or in tank pressure.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "A pump speeds up from 1000 to 1200 rpm. Its flow at the matching point becomes…",
+      "opts": [
+        "1.44 times as large",
+        "1.2 times as large",
+        "the same",
+        "1.73 times as large"
+      ],
+      "ok": 1,
+      "why": "Affinity law: Q is proportional to N.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "A pump’s speed is cut to half. At the matching point the head is…",
+      "opts": [
+        "the same",
+        "one quarter",
+        "one half",
+        "one eighth"
+      ],
+      "ok": 1,
+      "why": "Affinity law: H is proportional to N².",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "A pump’s speed is cut to 90%. At the matching point the power is about…",
+      "opts": [
+        "73%",
+        "66%",
+        "81%",
+        "90%"
+      ],
+      "ok": 0,
+      "why": "0.90³ = 0.729.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "Two identical pumps run in parallel on a system with friction. The total flow is…",
+      "opts": [
+        "less than one pump’s flow",
+        "the same as one pump’s flow",
+        "more than one pump’s flow but less than twice",
+        "exactly twice one pump’s flow"
+      ],
+      "ok": 2,
+      "why": "More flow means more friction head, so each pump gives less than it would alone.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "Pumps are placed in series mainly to…",
+      "opts": [
+        "raise the flow at the same head",
+        "lower the power",
+        "raise the head",
+        "avoid priming"
+      ],
+      "ok": 2,
+      "why": "At the same flow, the heads add.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "Which change raises the available NPSH?",
+      "opts": [
+        "Raising the pump above the sump",
+        "Heating the water",
+        "Placing the pump lower",
+        "Using a longer suction pipe"
+      ],
+      "ok": 2,
+      "why": "A lower pump has a higher inlet pressure. The other changes lower the margin.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "Cavitation in a pump is likely to cause…",
+      "opts": [
+        "noise, pitting and lost head",
+        "higher efficiency",
+        "more flow at the same head",
+        "cooler bearings"
+      ],
+      "ok": 0,
+      "why": "Collapsing bubbles hammer the impeller and disturb the flow.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "A site has 400 m of head and a small flow. The best turbine type is…",
+      "opts": [
+        "Pelton",
+        "Francis at very low speed",
+        "Kaplan",
+        "a wind rotor"
+      ],
+      "ok": 0,
+      "why": "High head and low flow suit an impulse turbine.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "A Kaplan turbine is suited to…",
+      "opts": [
+        "steam above 500 °C",
+        "air flow only",
+        "high head and small flow",
+        "low head and large flow"
+      ],
+      "ok": 3,
+      "why": "It is a propeller turbine, often with adjustable blades.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "A pump’s best efficiency point is…",
+      "opts": [
+        "the flow at which its head is zero",
+        "the flow at which its efficiency peaks",
+        "the point where NPSH<sub>A</sub> is zero",
+        "its highest possible speed"
+      ],
+      "ok": 1,
+      "why": "Good practice is to choose a pump whose operating point is close to it.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "A centrifugal pump will not lift water when its casing is full of air because…",
+      "opts": [
+        "the motor cannot turn in air",
+        "air has no viscosity",
+        "air cannot flow at all",
+        "air is too light to give a useful pressure rise"
+      ],
+      "ok": 3,
+      "why": "The head in metres is similar, but metres of air make almost no pressure. The pump must be primed.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "In a system with a lot of static lift, slowing a pump too much can…",
+      "opts": [
+        "double the flow",
+        "reverse gravity",
+        "raise the static lift",
+        "stop the flow completely"
+      ],
+      "ok": 3,
+      "why": "If the shutoff head falls below the static lift, no water gets through.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "Specific speed helps an engineer to choose…",
+      "opts": [
+        "the pipe material",
+        "the water temperature",
+        "the type of pump or turbine",
+        "the color of the casing"
+      ],
+      "ok": 2,
+      "why": "It combines speed, flow or power, and head to show which shape will be efficient.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "Throttling a valve to cut a pump’s flow wastes energy because the valve…",
+      "opts": [
+        "lowers the static lift",
+        "turns head into heat",
+        "stores the energy as pressure",
+        "raises the pump’s efficiency"
+      ],
+      "ok": 1,
+      "why": "The extra head the pump makes is lost in turbulence at the valve.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pumps, Turbines and Pump Systems",
+      "q": "A reversible pump-turbine in a pumped-storage plant…",
+      "opts": [
+        "pumps in one direction and generates in the other",
+        "has an efficiency above 100%",
+        "needs no head to generate",
+        "only pumps, and never generates"
+      ],
+      "ok": 0,
+      "why": "The same runner moves water uphill or takes energy from it coming down.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Water power",
+      "b": "ρgQh<sub>p</sub>: power given to the fluid by a pump."
+    },
+    {
+      "f": "Shaft power of a pump",
+      "b": "ρgQh<sub>p</sub>/η"
+    },
+    {
+      "f": "Pump performance curve",
+      "b": "Head against flow at one speed. The head usually falls as the flow rises."
+    },
+    {
+      "f": "System curve",
+      "b": "H = H<sub>static</sub> + kQ²"
+    },
+    {
+      "f": "Operating point",
+      "b": "Where the pump curve and system curve cross."
+    },
+    {
+      "f": "Shutoff head",
+      "b": "Pump head at zero flow."
+    },
+    {
+      "f": "Best efficiency point",
+      "b": "The flow at which a pump’s efficiency is highest."
+    },
+    {
+      "f": "Affinity law for flow",
+      "b": "Q₂/Q₁ = N₂/N₁, between homologous points."
+    },
+    {
+      "f": "Affinity law for head",
+      "b": "H₂/H₁ = (N₂/N₁)², between homologous points."
+    },
+    {
+      "f": "Affinity law for power",
+      "b": "P₂/P₁ = (N₂/N₁)³, between homologous points at equal efficiency."
+    },
+    {
+      "f": "Identical pumps in series",
+      "b": "Heads add at the same flow."
+    },
+    {
+      "f": "Identical pumps in parallel",
+      "b": "Flows add at the same head."
+    },
+    {
+      "f": "NPSH available from an open sump",
+      "b": "(p<sub>atm</sub> − p<sub>v</sub>)/(ρg) − suction lift − suction losses"
+    },
+    {
+      "f": "Condition for no pump cavitation",
+      "b": "NPSH<sub>A</sub> greater than NPSH<sub>R</sub>, with a margin."
+    },
+    {
+      "f": "Pelton turbine",
+      "b": "Impulse turbine for high head and small flow."
+    },
+    {
+      "f": "Francis turbine",
+      "b": "Reaction turbine for medium head, with mixed inward flow."
+    },
+    {
+      "f": "Kaplan turbine",
+      "b": "Propeller turbine for low head and large flow."
+    },
+    {
+      "f": "Priming",
+      "b": "Filling a pump and its suction pipe with liquid before starting."
+    },
+    {
+      "f": "Variable-speed drive",
+      "b": "Changes the pump’s speed to match demand, in place of throttling a valve."
+    },
+    {
+      "f": "Volute",
+      "b": "The widening casing that turns a centrifugal pump’s velocity into pressure."
+    }
+  ]
+}

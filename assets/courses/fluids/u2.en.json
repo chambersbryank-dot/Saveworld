@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "Gauge pressure 4.0 m below the surface of fresh water (ρ = 1000 kg/m³) is about…",
+      "opts": [
+        "140.5 kPa",
+        "392 kPa",
+        "39.2 kPa",
+        "3.92 kPa"
+      ],
+      "ok": 2,
+      "why": "p = ρgh = 1000 × 9.81 × 4.0 = 39.2 kPa. Adding the atmosphere would give the absolute value.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "Absolute pressure equals…",
+      "opts": [
+        "atmospheric pressure minus gauge pressure",
+        "gauge pressure plus atmospheric pressure",
+        "gauge pressure times atmospheric pressure",
+        "gauge pressure minus atmospheric pressure"
+      ],
+      "ok": 1,
+      "why": "Gauge pressure is measured from the local atmosphere, absolute pressure from a vacuum.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "Three open vessels of different shapes are filled to the same depth with the same liquid. The pressure on their bottoms is…",
+      "opts": [
+        "greatest in the widest vessel",
+        "greatest in the narrowest vessel",
+        "the same in all three",
+        "set by the total weight of liquid"
+      ],
+      "ok": 2,
+      "why": "Hydrostatic pressure depends only on depth and density. This is the hydrostatic paradox.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "In a fluid at rest, how does the pressure at one point depend on direction?",
+      "opts": [
+        "It is largest downward.",
+        "It is equal in all directions.",
+        "It acts only sideways.",
+        "It is zero upward."
+      ],
+      "ok": 1,
+      "why": "With no shear stress, a force balance on a tiny wedge gives the same pressure on every face.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "The resultant force on a submerged plane surface equals the area times the pressure at its…",
+      "opts": [
+        "top edge",
+        "bottom edge",
+        "center of pressure",
+        "centroid"
+      ],
+      "ok": 3,
+      "why": "F = ρg h<sub>c</sub> A uses the depth of the centroid. The force acts at a different, lower point.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "For an inclined or vertical submerged plate, the center of pressure lies…",
+      "opts": [
+        "above the centroid",
+        "at the free surface",
+        "at the centroid",
+        "below the centroid"
+      ],
+      "ok": 3,
+      "why": "Pressure grows with depth, so the lower part of the plate carries more of the load.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "A rectangular dam face has its top at the water surface. If the water depth doubles, the force per metre of width becomes…",
+      "opts": [
+        "4 times as large",
+        "2 times as large",
+        "8 times as large",
+        "the same"
+      ],
+      "ok": 0,
+      "why": "F = ρg(h/2)(h) per metre of width, so it is proportional to h².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "The buoyant force on a fully submerged body depends on…",
+      "opts": [
+        "its weight and shape",
+        "its density alone",
+        "its volume and the fluid density",
+        "its depth and surface area"
+      ],
+      "ok": 2,
+      "why": "Archimedes: F<sub>B</sub> = ρ<sub>fluid</sub> g V.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "A stone weighs 20 N in air and 12 N in water. The buoyant force on it is…",
+      "opts": [
+        "20 N",
+        "32 N",
+        "12 N",
+        "8 N"
+      ],
+      "ok": 3,
+      "why": "The apparent loss of weight equals the buoyant force, 20 − 12 = 8 N.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "An object floats with 70% of its volume under fresh water. Its specific gravity is…",
+      "opts": [
+        "0.70",
+        "1.43",
+        "0.30",
+        "1.00"
+      ],
+      "ok": 0,
+      "why": "Weight equals buoyancy, so ρ<sub>object</sub>/ρ<sub>water</sub> equals the submerged fraction.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "A floating body is stable against tilting when its metacenter is…",
+      "opts": [
+        "above its center of gravity",
+        "below its center of gravity",
+        "at its center of buoyancy",
+        "at the waterline"
+      ],
+      "ok": 0,
+      "why": "Tilting then creates a moment that turns the body back upright.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "Moving through a manometer, you add ρgh when you go…",
+      "opts": [
+        "toward the open end",
+        "left",
+        "up",
+        "down"
+      ],
+      "ok": 3,
+      "why": "Pressure rises with depth in a static fluid and falls with height.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "Two points at the same level in the same connected liquid at rest have…",
+      "opts": [
+        "pressures that add to zero",
+        "the same pressure",
+        "pressures set by the tube diameters",
+        "zero gauge pressure"
+      ],
+      "ok": 1,
+      "why": "With no change in height there is no change in hydrostatic pressure.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "A water column gives the same pressure as 0.10 m of mercury (SG = 13.6). How tall is it?",
+      "opts": [
+        "0.10 m",
+        "1.36 m",
+        "0.136 m",
+        "13.6 m"
+      ],
+      "ok": 1,
+      "why": "h<sub>water</sub> = SG × h<sub>mercury</sub> = 13.6 × 0.10 = 1.36 m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "The horizontal force on a curved submerged surface equals the force on its…",
+      "opts": [
+        "vertical projection",
+        "horizontal projection",
+        "full curved area",
+        "highest point"
+      ],
+      "ok": 0,
+      "why": "Sideways forces balance on the block of fluid between the curve and its vertical projection.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "The vertical force on a curved surface with liquid above it equals the…",
+      "opts": [
+        "weight of the liquid above it",
+        "force on its vertical projection",
+        "weight of the surface itself",
+        "atmospheric pressure times depth"
+      ],
+      "ok": 0,
+      "why": "The surface must hold up the column of liquid resting on it.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "A hydraulic lift has pistons of 0.010 m² and 0.50 m² at the same level. A 100 N push on the small one supports…",
+      "opts": [
+        "500 N",
+        "100 N",
+        "2 N",
+        "5000 N"
+      ],
+      "ok": 3,
+      "why": "The pressure is equal on both sides, so F₂ = F₁ × A₂/A₁ = 100 × 50 = 5000 N.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "An ice cube floats in a full glass of fresh water. When it melts, the water level…",
+      "opts": [
+        "rises and overflows",
+        "falls clearly",
+        "stays the same",
+        "rises, then falls"
+      ],
+      "ok": 2,
+      "why": "The cube displaces its own weight of water, which is just the volume it melts into.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "The hydrostatic equation dp/dz = −ρg (z upward) shows that pressure…",
+      "opts": [
+        "is constant with height",
+        "rises as you go up",
+        "falls as you go up",
+        "depends on velocity"
+      ],
+      "ok": 2,
+      "why": "The minus sign means the pressure decreases with height.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Statics, Manometers and Buoyancy",
+      "q": "A pressure of 55 kPa absolute where the atmosphere is 101 kPa is a gauge pressure of…",
+      "opts": [
+        "156 kPa",
+        "−46 kPa",
+        "−55 kPa",
+        "46 kPa"
+      ],
+      "ok": 1,
+      "why": "55 − 101 = −46 kPa, which is a partial vacuum.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "srcName": "OpenStax University Physics Volume 1, 14.4 Archimedes’ Principle and Buoyancy"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Hydrostatic equation",
+      "b": "dp/dz = −ρg, with z measured upward."
+    },
+    {
+      "f": "Pressure at depth h in a liquid of constant density",
+      "b": "p = p₀ + ρgh"
+    },
+    {
+      "f": "Gauge pressure",
+      "b": "Pressure measured relative to the local atmosphere."
+    },
+    {
+      "f": "Absolute pressure",
+      "b": "Gauge pressure plus atmospheric pressure."
+    },
+    {
+      "f": "Rule for reading a manometer",
+      "b": "Add ρgh going down, subtract ρgh going up, and keep the pressure at equal levels in one liquid."
+    },
+    {
+      "f": "Force on a submerged plane surface",
+      "b": "F = ρg h<sub>c</sub> A, where h<sub>c</sub> is the depth of the centroid."
+    },
+    {
+      "f": "Center of pressure on a vertical plate",
+      "b": "y<sub>cp</sub> = y<sub>c</sub> + I<sub>xc</sub>/(y<sub>c</sub> A)"
+    },
+    {
+      "f": "Second moment of area of a b × h rectangle about its centroid",
+      "b": "I<sub>xc</sub> = bh³/12, with h in the depth direction."
+    },
+    {
+      "f": "Center of pressure on a rectangular wall wet from the surface down",
+      "b": "Two-thirds of the depth below the surface."
+    },
+    {
+      "f": "Horizontal force on a curved surface",
+      "b": "Equal to the force on its vertical projection."
+    },
+    {
+      "f": "Vertical force on a curved surface",
+      "b": "Equal to the weight of the fluid above it, real or imaginary."
+    },
+    {
+      "f": "Archimedes’ principle",
+      "b": "The buoyant force equals the weight of the displaced fluid."
+    },
+    {
+      "f": "Condition for floating",
+      "b": "Weight equals buoyant force, so the displaced mass equals the body’s mass."
+    },
+    {
+      "f": "Submerged fraction of a floating body",
+      "b": "ρ<sub>body</sub>/ρ<sub>fluid</sub>"
+    },
+    {
+      "f": "Center of buoyancy",
+      "b": "The centroid of the displaced volume of fluid."
+    },
+    {
+      "f": "Metacenter",
+      "b": "The point where the line of the buoyant force crosses the body’s centerline at a small tilt."
+    },
+    {
+      "f": "Stability of a floating body",
+      "b": "Stable when the metacenter is above the center of gravity."
+    },
+    {
+      "f": "Hydrostatic paradox",
+      "b": "Pressure at the bottom depends on depth, not on the vessel’s shape or the amount of liquid."
+    },
+    {
+      "f": "Pascal’s principle",
+      "b": "A pressure change applied to an enclosed fluid at rest is passed on equally to every point."
+    },
+    {
+      "f": "How water load on a dam grows with depth h",
+      "b": "In proportion to h² for each metre of width."
+    }
+  ]
+}

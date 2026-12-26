@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "The material derivative D/Dt gives the rate of change seen by…",
+      "opts": [
+        "an observer far from the flow",
+        "an observer moving with a fluid particle",
+        "a gauge fixed to the pipe wall",
+        "a camera above the flow"
+      ],
+      "ok": 1,
+      "why": "It adds the local change in time to the change caused by moving to a new place.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "A steady flow speeds up through a nozzle. A fluid particle’s acceleration is…",
+      "opts": [
+        "convective only",
+        "local only",
+        "zero",
+        "both local and convective"
+      ],
+      "ok": 0,
+      "why": "In steady flow ∂V/∂t = 0, but (V·∇)V is not zero where the speed changes along the path.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "For incompressible flow, conservation of mass at a point reads…",
+      "opts": [
+        "∇×V = 0",
+        "∇²V = 0",
+        "∇p = 0",
+        "∇·V = 0"
+      ],
+      "ok": 3,
+      "why": "The divergence of the velocity is the rate of volume expansion, which must be zero.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "A 2D incompressible flow has u = 4x. Which v is possible?",
+      "opts": [
+        "v = 0",
+        "v = −4y",
+        "v = 4x",
+        "v = 4y"
+      ],
+      "ok": 1,
+      "why": "∂u/∂x = 4, so ∂v/∂y must be −4.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "Lines of constant stream function ψ are…",
+      "opts": [
+        "streamlines",
+        "lines of constant pressure",
+        "at right angles to the flow",
+        "lines of constant speed"
+      ],
+      "ok": 0,
+      "why": "Along a streamline dψ = 0, by the way ψ is defined.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "The difference in ψ between two streamlines in 2D equals the…",
+      "opts": [
+        "distance between them",
+        "pressure difference between them",
+        "shear stress between them",
+        "flow rate per unit depth between them"
+      ],
+      "ok": 3,
+      "why": "That makes closely spaced streamlines a sign of fast flow.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "A flow with zero vorticity everywhere is called…",
+      "opts": [
+        "fully developed",
+        "inviscid",
+        "incompressible",
+        "irrotational"
+      ],
+      "ok": 3,
+      "why": "Vorticity is the curl of the velocity, twice the local rate of rotation.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "The Navier–Stokes equations are Newton’s second law for a fluid that is…",
+      "opts": [
+        "inviscid",
+        "non-Newtonian",
+        "Newtonian",
+        "at rest"
+      ],
+      "ok": 2,
+      "why": "Their viscous term uses the linear link between stress and strain rate.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "Dropping the viscous term from the Navier–Stokes equations gives the…",
+      "opts": [
+        "continuity equation",
+        "Laplace equation",
+        "Darcy equation",
+        "Euler equations"
+      ],
+      "ok": 3,
+      "why": "The Euler equations describe inviscid flow.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "Which term of the Navier–Stokes equations makes them nonlinear?",
+      "opts": [
+        "∇p",
+        "ρ(V·∇)V",
+        "ρg",
+        "μ∇²V"
+      ],
+      "ok": 1,
+      "why": "The velocity multiplies its own gradient, which is why exact solutions are rare.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "Plane Couette flow with no pressure gradient has a velocity profile that is…",
+      "opts": [
+        "linear",
+        "logarithmic",
+        "parabolic",
+        "uniform"
+      ],
+      "ok": 0,
+      "why": "With no pressure gradient d²u/dy² = 0, and no slip at both plates fixes a straight line.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "Fully developed laminar flow between fixed plates driven by a pressure gradient has a profile that is…",
+      "opts": [
+        "parabolic",
+        "linear",
+        "triangular",
+        "uniform"
+      ],
+      "ok": 0,
+      "why": "μ d²u/dy² equals the constant dp/dx, so u is quadratic in y.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "In laminar pipe flow the pressure drop doubles. The flow rate…",
+      "opts": [
+        "becomes 4 times as large",
+        "stays the same",
+        "doubles",
+        "rises by √2"
+      ],
+      "ok": 2,
+      "why": "Hagen–Poiseuille: Q is directly proportional to Δp.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "A tube’s radius grows by 10% at the same pressure gradient, and the flow stays laminar. Q rises by about…",
+      "opts": [
+        "46%",
+        "33%",
+        "21%",
+        "10%"
+      ],
+      "ok": 0,
+      "why": "1.10⁴ = 1.46.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "In laminar pipe flow the speed on the centerline is…",
+      "opts": [
+        "4 times the mean speed",
+        "equal to the mean speed",
+        "twice the mean speed",
+        "1.5 times the mean speed"
+      ],
+      "ok": 2,
+      "why": "For a paraboloid the maximum is twice the average over the area.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "In Hagen–Poiseuille flow the shear stress on the centerline is…",
+      "opts": [
+        "half the wall value",
+        "equal to the wall value",
+        "at its maximum",
+        "zero"
+      ],
+      "ok": 3,
+      "why": "The profile is flat at the center by symmetry, so du/dr = 0 there.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "“Fully developed” pipe flow means that…",
+      "opts": [
+        "the pressure no longer changes along the pipe",
+        "the velocity profile no longer changes along the pipe",
+        "the flow has turned turbulent",
+        "the speed is the same at every radius"
+      ],
+      "ok": 1,
+      "why": "The pressure still falls steadily; it balances the wall friction.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "Water at a free surface next to still air is usually given the boundary condition of…",
+      "opts": [
+        "zero density",
+        "infinite pressure",
+        "nearly zero shear stress",
+        "zero velocity"
+      ],
+      "ok": 2,
+      "why": "Air is so much less viscous than water that it drags very little on the surface.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "Why does ψ satisfy 2D incompressible continuity automatically?",
+      "opts": [
+        "It does not depend on x or y.",
+        "It is always equal to zero.",
+        "Its mixed second derivatives cancel.",
+        "It is the same as the pressure."
+      ],
+      "ok": 2,
+      "why": "∂²ψ/∂x∂y − ∂²ψ/∂y∂x = 0 for any smooth ψ.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Differential Analysis: Continuity, Navier–Stokes and Exact Flows",
+      "q": "A slow leak passes through a tiny round hole as laminar flow. If the hole’s radius doubles, the leak becomes…",
+      "opts": [
+        "4 times as large",
+        "16 times as large",
+        "2 times as large",
+        "8 times as large"
+      ],
+      "ok": 1,
+      "why": "Q is proportional to R⁴, and 2⁴ = 16, as long as the flow stays laminar.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Material derivative",
+      "b": "D/Dt = ∂/∂t + V·∇"
+    },
+    {
+      "f": "Local acceleration",
+      "b": "∂V/∂t: change with time at a fixed point."
+    },
+    {
+      "f": "Convective acceleration",
+      "b": "(V·∇)V: change because the particle moves to a place with a different velocity."
+    },
+    {
+      "f": "Eulerian description",
+      "b": "Watch fixed points in space as fluid passes."
+    },
+    {
+      "f": "Lagrangian description",
+      "b": "Follow individual fluid particles."
+    },
+    {
+      "f": "Incompressible continuity equation",
+      "b": "∂u/∂x + ∂v/∂y + ∂w/∂z = 0"
+    },
+    {
+      "f": "Velocity from the 2D stream function",
+      "b": "u = ∂ψ/∂y and v = −∂ψ/∂x"
+    },
+    {
+      "f": "Vorticity",
+      "b": "The curl of the velocity: twice the local rate of rotation."
+    },
+    {
+      "f": "Navier–Stokes equation, incompressible",
+      "b": "ρ DV/Dt = −∇p + ρg + μ∇²V"
+    },
+    {
+      "f": "Meaning of the term μ∇²V",
+      "b": "Net viscous force per unit volume."
+    },
+    {
+      "f": "Euler’s equation of motion",
+      "b": "ρ DV/Dt = −∇p + ρg: Navier–Stokes with no viscosity."
+    },
+    {
+      "f": "Couette flow profile",
+      "b": "u = Uy/h: a straight line from the fixed plate to the moving one."
+    },
+    {
+      "f": "Hagen–Poiseuille flow rate",
+      "b": "Q = πR⁴Δp/(8μL)"
+    },
+    {
+      "f": "Laminar pipe velocity profile",
+      "b": "u = u<sub>max</sub>(1 − r²/R²)"
+    },
+    {
+      "f": "Maximum over mean speed, laminar flow between plates",
+      "b": "1.5"
+    },
+    {
+      "f": "Maximum over mean speed, laminar flow in a round pipe",
+      "b": "2"
+    },
+    {
+      "f": "Wall shear stress in fully developed pipe flow",
+      "b": "τ<sub>w</sub> = ΔpR/(2L)"
+    },
+    {
+      "f": "Fully developed flow",
+      "b": "Flow whose velocity profile no longer changes in the flow direction."
+    },
+    {
+      "f": "Usual boundary condition at a free liquid surface",
+      "b": "Pressure equals the outside pressure, and the shear stress is about zero."
+    },
+    {
+      "f": "Upper Reynolds number for Hagen–Poiseuille in practice",
+      "b": "About 2300."
+    }
+  ]
+}

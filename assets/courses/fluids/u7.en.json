@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "Water (ν = 1.0 × 10⁻⁶ m²/s) moves at 0.10 m/s in a 10 mm tube. The flow is…",
+      "opts": [
+        "turbulent, with Re = 100,000",
+        "turbulent, with Re = 10,000",
+        "transitional, with Re = 3000",
+        "laminar, with Re = 1000"
+      ],
+      "ok": 3,
+      "why": "Re = VD/ν = 0.10 × 0.010/10⁻⁶ = 1000, below about 2300.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "The Darcy friction factor for laminar pipe flow at Re = 800 is…",
+      "opts": [
+        "0.080",
+        "0.0080",
+        "0.020",
+        "0.125"
+      ],
+      "ok": 0,
+      "why": "f = 64/Re = 64/800 = 0.080.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "In laminar pipe flow, the friction factor depends on…",
+      "opts": [
+        "pipe length",
+        "roughness only",
+        "Re only",
+        "both Re and roughness"
+      ],
+      "ok": 2,
+      "why": "Wall roughness has almost no effect while the flow is laminar.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "In the fully rough region of the Moody chart, f depends on…",
+      "opts": [
+        "fluid density only",
+        "Re only",
+        "pipe length only",
+        "relative roughness only"
+      ],
+      "ok": 3,
+      "why": "The curves turn flat: raising Re no longer changes f.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "Relative roughness is…",
+      "opts": [
+        "εD",
+        "ε/D",
+        "D/ε",
+        "ε/L"
+      ],
+      "ok": 1,
+      "why": "It compares the height of the wall bumps with the pipe diameter.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "The Darcy friction factor is how many times the Fanning friction factor?",
+      "opts": [
+        "1",
+        "64",
+        "2",
+        "4"
+      ],
+      "ok": 3,
+      "why": "Some books use Fanning’s, so check which one a chart gives before using it.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "A pipe’s flow rate doubles at a constant friction factor. The head loss becomes…",
+      "opts": [
+        "2 times as large",
+        "4 times as large",
+        "8 times as large",
+        "16 times as large"
+      ],
+      "ok": 1,
+      "why": "h<sub>L</sub> is proportional to V², and V is proportional to Q.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "For a fixed flow rate and friction factor, halving the pipe diameter makes the head loss…",
+      "opts": [
+        "8 times as large",
+        "4 times as large",
+        "2 times as large",
+        "32 times as large"
+      ],
+      "ok": 3,
+      "why": "h<sub>L</sub> is proportional to Q²/D⁵, and 2⁵ = 32.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "A turbulent pipe profile, compared with a laminar one, is…",
+      "opts": [
+        "exactly the same",
+        "more pointed in the middle",
+        "zero at the center",
+        "flatter in the middle and steeper at the wall"
+      ],
+      "ok": 3,
+      "why": "Turbulent mixing evens out the speed across most of the pipe.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "A globe valve with K = 10 passes water at 2.0 m/s. Its head loss is about…",
+      "opts": [
+        "20 m",
+        "0.20 m",
+        "2.0 m",
+        "1.0 m"
+      ],
+      "ok": 2,
+      "why": "h<sub>m</sub> = KV²/(2g) = 10 × 4/19.62 = 2.0 m.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "Water leaves a pipe into a large tank. The exit loss coefficient is about…",
+      "opts": [
+        "0.5",
+        "1.0",
+        "10",
+        "0.0"
+      ],
+      "ok": 1,
+      "why": "All the velocity head is lost to mixing in the tank.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "How can the loss at a pipe entrance be reduced?",
+      "opts": [
+        "Round the edge of the inlet",
+        "Roughen the inlet wall",
+        "Push the pipe further into the tank",
+        "Sharpen the edge of the inlet"
+      ],
+      "ok": 0,
+      "why": "A well-rounded entrance avoids separation and has a K of only a few hundredths.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "Pipes in series have the same…",
+      "opts": [
+        "Reynolds number",
+        "head loss",
+        "flow rate",
+        "velocity"
+      ],
+      "ok": 2,
+      "why": "All the water goes through each pipe in turn, and the losses add.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "The hydraulic diameter of a square duct with side a is…",
+      "opts": [
+        "a",
+        "a/4",
+        "2a",
+        "4a"
+      ],
+      "ok": 0,
+      "why": "D<sub>h</sub> = 4a²/(4a) = a.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "A pipe 1 km long loses 20 m of head. If only the length doubles, the loss becomes…",
+      "opts": [
+        "80 m",
+        "40 m",
+        "10 m",
+        "20 m"
+      ],
+      "ok": 1,
+      "why": "h<sub>L</sub> is directly proportional to L.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "Why is the Haaland formula often used in place of Colebrook’s?",
+      "opts": [
+        "It is exact for every pipe.",
+        "It works only for laminar flow.",
+        "It gives f directly, with no iteration.",
+        "It does not need the roughness."
+      ],
+      "ok": 2,
+      "why": "Colebrook’s has f on both sides. Haaland’s agrees with it to within about 2%.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "In the entrance region of a pipe, the wall shear stress is…",
+      "opts": [
+        "higher than further downstream",
+        "zero",
+        "lower than further downstream",
+        "the same as further downstream"
+      ],
+      "ok": 0,
+      "why": "The boundary layer is thin near the entrance, so the velocity gradient at the wall is steep.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "Water pipes gather scale over many years. At the same flow, the pumping power needed…",
+      "opts": [
+        "stays the same",
+        "falls",
+        "rises",
+        "drops to zero"
+      ],
+      "ok": 2,
+      "why": "Scale makes the wall rougher and the bore smaller, and both raise the loss.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "At junctions in a pipe network, the solution must satisfy…",
+      "opts": [
+        "flow in equals flow out",
+        "equal velocity in all pipes",
+        "equal diameter in all pipes",
+        "zero pressure at every node"
+      ],
+      "ok": 0,
+      "why": "It must also give a net head loss of zero around every closed loop.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pipe Flow: Friction, the Moody Chart and Minor Losses",
+      "q": "Saving a gallon of leaked water also saves energy because the water was…",
+      "opts": [
+        "turned into steam",
+        "pumped against head and friction",
+        "compressed to a higher density",
+        "heated by the leak itself"
+      ],
+      "ok": 1,
+      "why": "Every litre delivered has already used pumping energy.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Laminar, transitional and turbulent pipe flow",
+      "b": "Re below about 2300, between about 2300 and 4000, and above about 4000."
+    },
+    {
+      "f": "Darcy–Weisbach equation",
+      "b": "h<sub>L</sub> = f(L/D)V²/(2g)"
+    },
+    {
+      "f": "Laminar Darcy friction factor",
+      "b": "f = 64/Re"
+    },
+    {
+      "f": "Haaland formula",
+      "b": "1/√f = −1.8 log₁₀[(ε/D/3.7)^1.11 + 6.9/Re]"
+    },
+    {
+      "f": "Moody chart",
+      "b": "Friction factor against Reynolds number, with one curve for each relative roughness."
+    },
+    {
+      "f": "Relative roughness",
+      "b": "ε/D: average wall bump height over the pipe diameter."
+    },
+    {
+      "f": "Minor loss",
+      "b": "h<sub>m</sub> = KV²/(2g)"
+    },
+    {
+      "f": "K for a sharp-edged pipe entrance",
+      "b": "About 0.5"
+    },
+    {
+      "f": "K for a pipe discharging into a tank",
+      "b": "About 1.0"
+    },
+    {
+      "f": "Hydraulic diameter",
+      "b": "D<sub>h</sub> = 4A/P, with P the wetted perimeter."
+    },
+    {
+      "f": "Hydraulic diameter of a rectangular duct a × b",
+      "b": "2ab/(a + b)"
+    },
+    {
+      "f": "Rule for pipes in series",
+      "b": "Same flow rate; head losses add."
+    },
+    {
+      "f": "Rule for pipes in parallel",
+      "b": "Same head loss; flow rates add."
+    },
+    {
+      "f": "How head loss varies with diameter at fixed Q and f",
+      "b": "As 1/D⁵"
+    },
+    {
+      "f": "Entrance length in laminar pipe flow",
+      "b": "About 0.06 Re D"
+    },
+    {
+      "f": "Head loss to pressure drop in a level pipe of constant diameter",
+      "b": "Δp = ρg h<sub>L</sub>"
+    },
+    {
+      "f": "Fully rough flow",
+      "b": "High-Re flow in which f depends only on ε/D."
+    },
+    {
+      "f": "Darcy against Fanning friction factor",
+      "b": "f<sub>Darcy</sub> = 4 f<sub>Fanning</sub>"
+    },
+    {
+      "f": "Equivalent length",
+      "b": "Length of straight pipe that gives the same loss as a fitting: L<sub>eq</sub> = KD/f."
+    },
+    {
+      "f": "Two ways to cut friction loss at a given flow",
+      "b": "Use a wider pipe or a smoother, shorter one."
+    }
+  ]
+}

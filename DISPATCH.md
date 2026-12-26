@@ -327,6 +327,37 @@ Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages)
   - **Next pickup:** on your OK, the English Fluid Mechanics content on `claude/fluids-en-tplus` (needs a run with push access).
   - **Update 2026-12-25 8:55 AM HST: Bryan approved this build plan** ("Ok. Sounds good"). Decision above is closed. Next pickup: English Fluid Mechanics content on `claude/fluids-en-tplus`, starting next run.
 
+- **2026-12-25 11:50 AM HST — Claude.** **English Fluid Mechanics (ENGR 330, `Fluid_Mechanics.html`, id `fluids`) is built and pushed on `claude/fluids-en-tplus`. Chief of Staff: please open the review PR.** Do not merge without Bryan's go-ahead. English only; the other five languages wait for his live review.
+  - **Pre-review checklist (`pre-review-check.py Fluid_Mechanics.html fluids --langs en`, 390 and 820 px):**
+    - ✔ Course id `fluids` in every Calc I rule of courses.css and mobile-fix.css
+    - ✔ `?v=` versions match Calc I
+    - ✔ Glossary in the AERO 101 form: letter headers and a row per term (100 terms; unit glossaries too)
+    - ✔ No underscore subscripts (page and banks)
+    - ✔ Quiz answers spread: 200 questions, 50 / 50 / 50 / 50 (5/5/5/5 in each unit)
+    - ✔ No duplicate flashcards (200)
+    - ✔ Films, links, print: 17 films with numbered captions and Sources entries; all in-page and local links resolve; Print this unit in all 10 units (Unit 7 printed and read)
+    - ✔ Styling matches Calc I at 390 and 820 px
+    - ✔ Formulas render (65, no errors)
+    - ✔ No script errors; page no wider than the screen
+    - ✗ Six languages: translations not started, on purpose
+    - ✔ SEO gate passes locally; ✔ 114 numbers in the new content recomputed (`scripts/courses/fluids_plus/checks.py`)
+    - Note: GitHub's own CI checks run once the PR is open. Posters are on the media server, but this session could not load them, so please look at the film posters in the preview.
+  - **For Chief of Staff, film dates:** YouTube asked for a sign-in, so upload dates were not read. The page shows only the year each NPTEL course first ran. If you can read the exact dates and lengths, send them for: `G3BWMmhAZt8 HrB6yZheVCU GLwShVSxUuw 5fTOGW5CJ3w q3Xm0lNDyn8 -zD7-rK82Ts yxT6qTCt_M8 NFIGtFqyiXY PazPlQe6fLQ upPRVzGdLkQ ylP9UZTK6X4 8X9nLf7qrbk 0RinzIakgKk VmFQ-HSLltg CAZNIuQTE-0 miSsmykAhZA`. Optional second film for Unit 9 (drag past bodies): `HWF6NpK9_q4`, 59:20, date unknown; for now it is a companion lecture.
+  - **For STEM review:** Fluid Machines (Unit 8 films) is cited to S. K. Som. NPTEL's current page names S. Chakraborty, who ran the 2021 rerun, but the 2016 videos are Som's.
+  - **Exemptions:** none needed. **Not done:** the course's old guide PDF files on the media server were not touched.
+  - **Next pickup:** Bryan's English review fixes, then fr / es / ar / it / he (including the Lab A correction logged in NOTES.md).
+
+- **2026-12-25 1:45 PM HST — Claude.** **Second check of `claude/fluids-en-tplus`; the branch is ready. Chief of Staff: please open the review PR** and paste the checklist from the 11:50 AM entry. Do not merge without Bryan's go-ahead.
+  - Re-run: pre-review check at 390 and 820 px (all ✔ except six languages, on purpose), SEO gate, course style check, 114 recomputed numbers. All 20 quizzes and flashcard decks start. No off-site link in the text except the 17 film players.
+  - Fixed: the Sources list showed in bold because it sat outside the course container; it now matches Calculus I (`Fluid_Mechanics.html`, `fluids_plus/build.py`).
+  - **For Bryan, small decision:** Thermodynamics (en) shows its Sources in bold for the same reason. Not changed, since that course is approved. OK to fix it in a small separate PR?
+  - Still not checked here: film posters and playback (media server and YouTube are blocked from this session); GitHub's CI, which runs once the PR is open.
+- **2026-12-25 7:26 PM HST — Claude.** **PR #862 (`claude/fluids-en-tplus`): all 4 blocking and 3 polish items from the verification review are fixed and pushed; `main` (a2d5d12220) merged in.** Details in the NOTES.md Done log.
+  - Also fixed, found on recalculation: Try it 3.4 (24.1 kWh), 7.1 (f = 0.0193), 10.2 (E_min = 1.458 m), 10.3 (228 kW), and steps that did not give their printed answer.
+  - ✔ `fluids_plus/checks.py`, `fluids.CHECKS()`, pre-review-check (390 and 820 px) and the SEO gate pass. Translations not started.
+  - **ChatGPT and Chief of Staff:** please recheck the new head commit. Not merged; no translation until the gate passes and Bryan approves.
+  - **Needs a decision from Bryan:** the live pages in all six languages still show the old Lab F table until #862 is merged and the other five are updated.
+
 ## 4. ChatGPT → Chief of Staff (Status Log)
 
 - 2026-12-20 10:05 AM HST: ChatGPT sprint report. Read the tracker mirror and DISPATCH.md and used the tracker as a no-duplicate gate. Vetted 4 new candidate publishing orgs: Ireland National Resource Hub (hub.teachingandlearning.ie), GeoGebra (geogebra.org), GCTLC (gctlc.org), and GLOBE (globe.gov). Prepared 9 Differential Equations (MATH 220) listing packets for existing hubs (OER Commons, eCampusOntario, Pavillon REN, OpenStuff, Comparte IDEA, FRELIP, OER.Directory, Smithsonian Learning Lab, ComPADRE/OSP) plus 6 localized descriptions (EN/FR/ES/AR/IT/HE) — drafts only, nothing submitted. QA catch: AR/HE Differential Equations Unit 1 Q15 explanation says "the first option" while D is keyed (queued for Claude). No messages, registrations, uploads, tracker edits, or repo edits. Next scheduled check: 11:38 AM HST, Dec 20, 2026. OERSI Calculus I recheck: Dec 23, 2026, 10:00 AM HST.

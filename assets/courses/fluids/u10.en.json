@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "What drives the flow in an open channel?",
+      "opts": [
+        "The wind only",
+        "Surface tension",
+        "A pressure difference between closed ends",
+        "Gravity along the slope"
+      ],
+      "ok": 3,
+      "why": "The free surface is at atmospheric pressure everywhere, so the slope does the work.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "A rectangular channel 4.0 m wide flows 1.0 m deep. Its hydraulic radius is…",
+      "opts": [
+        "4.0 m",
+        "0.67 m",
+        "0.80 m",
+        "1.0 m"
+      ],
+      "ok": 1,
+      "why": "A = 4.0 m² and P = 4.0 + 2 × 1.0 = 6.0 m, so R<sub>h</sub> = 0.67 m.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "A very wide, shallow river has a hydraulic radius close to its…",
+      "opts": [
+        "depth",
+        "width",
+        "slope",
+        "length"
+      ],
+      "ok": 0,
+      "why": "The banks add little to the wetted perimeter, so A/P is close to y.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "Ripples from a stone cannot travel upstream when the flow is…",
+      "opts": [
+        "laminar",
+        "supercritical",
+        "subcritical",
+        "uniform"
+      ],
+      "ok": 1,
+      "why": "The water moves faster than the wave speed √(gy<sub>h</sub>), where y<sub>h</sub> = A/T is the hydraulic depth.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "Water 1.0 m deep moves at 2.0 m/s in a rectangular channel. The Froude number is about…",
+      "opts": [
+        "2.0",
+        "1.57",
+        "0.20",
+        "0.64"
+      ],
+      "ok": 3,
+      "why": "Fr = 2.0/√(9.81 × 1.0) = 0.64, which is subcritical.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "The speed of a small, long surface wave in a rectangular channel of depth y is…",
+      "opts": [
+        "y/g",
+        "gy",
+        "√(gy)",
+        "√(2gy)"
+      ],
+      "ok": 2,
+      "why": "This is the speed the Froude number compares with.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "For a given flow per unit width, two depths with the same specific energy are called…",
+      "opts": [
+        "alternate depths",
+        "normal depths",
+        "conjugate depths",
+        "hydraulic depths"
+      ],
+      "ok": 0,
+      "why": "One is subcritical and the other is supercritical.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "The depths just before and after a hydraulic jump are called…",
+      "opts": [
+        "normal depths",
+        "alternate depths",
+        "conjugate depths",
+        "critical depths"
+      ],
+      "ok": 2,
+      "why": "They share the same momentum function, not the same energy.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "At critical depth in a rectangular channel, the velocity head equals…",
+      "opts": [
+        "the depth",
+        "half the depth",
+        "zero",
+        "twice the depth"
+      ],
+      "ok": 1,
+      "why": "Fr = 1 gives V² = gy, so V²/(2g) = y/2.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "The minimum specific energy in a rectangular channel is…",
+      "opts": [
+        "0.5y<sub>c</sub>",
+        "2y<sub>c</sub>",
+        "1.5y<sub>c</sub>",
+        "y<sub>c</sub>"
+      ],
+      "ok": 2,
+      "why": "y<sub>c</sub> plus a velocity head of y<sub>c</sub>/2.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "In uniform flow, the depth, area and speed along the channel…",
+      "opts": [
+        "fall steadily",
+        "stay constant",
+        "jump up and down",
+        "grow steadily"
+      ],
+      "ok": 1,
+      "why": "Gravity along the slope exactly balances the friction on the bed.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "In Manning’s equation, the slope is made four times as steep at the same depth. The speed…",
+      "opts": [
+        "stays the same",
+        "becomes 16 times as large",
+        "doubles",
+        "becomes 4 times as large"
+      ],
+      "ok": 2,
+      "why": "V is proportional to S^(1/2).",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "A concrete canal is replaced with a weedy one of twice the n. At the same depth and slope the flow…",
+      "opts": [
+        "doubles",
+        "halves",
+        "stays the same",
+        "falls to one quarter"
+      ],
+      "ok": 1,
+      "why": "V is proportional to 1/n.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "The value of n for a natural stream with weeds is normally…",
+      "opts": [
+        "exactly zero",
+        "lower than for finished concrete",
+        "higher than for finished concrete",
+        "the same as for glass"
+      ],
+      "ok": 2,
+      "why": "Rougher beds and plants slow the water more.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "A hydraulic jump always takes the flow from…",
+      "opts": [
+        "supercritical to subcritical",
+        "subcritical to supercritical",
+        "critical to laminar",
+        "laminar to turbulent"
+      ],
+      "ok": 0,
+      "why": "The reverse would need energy from nowhere.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "Which law gives the depth after a hydraulic jump?",
+      "opts": [
+        "Conservation of momentum",
+        "Hagen–Poiseuille",
+        "Archimedes’ principle",
+        "Bernoulli’s equation"
+      ],
+      "ok": 0,
+      "why": "Mechanical energy is lost in the jump, so Bernoulli cannot be used across it.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "A hydraulic jump in a horizontal rectangular channel has Fr₁ = 3.0. The ratio y₂/y₁ is about…",
+      "opts": [
+        "1.5",
+        "3.0",
+        "9.0",
+        "3.8"
+      ],
+      "ok": 3,
+      "why": "½(√(1 + 8 × 9) − 1) = ½(8.54 − 1) = 3.8.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "A sharp-crested weir is used mainly to…",
+      "opts": [
+        "raise the viscosity",
+        "stop all sediment",
+        "heat the water",
+        "measure the flow in a channel"
+      ],
+      "ok": 3,
+      "why": "The flow follows from the water level above the crest.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "The most efficient rectangular channel for a given area has a depth equal to…",
+      "opts": [
+        "half its width",
+        "one tenth of its width",
+        "its width",
+        "twice its width"
+      ],
+      "ok": 0,
+      "why": "That shape has the smallest wetted perimeter for the area.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Open-Channel Flow: Rivers, Canals and Hydraulic Jumps",
+      "q": "Doubling the head over a rectangular weir raises the flow by a factor of about…",
+      "opts": [
+        "1.4",
+        "2.0",
+        "4.0",
+        "2.8"
+      ],
+      "ok": 3,
+      "why": "Q is proportional to H^(3/2), and 2^1.5 = 2.83.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Open-channel flow",
+      "b": "Flow with a free surface at atmospheric pressure, driven by gravity."
+    },
+    {
+      "f": "Hydraulic radius",
+      "b": "R<sub>h</sub> = A/P, flow area over wetted perimeter. Used in Manning’s equation."
+    },
+    {
+      "f": "Froude number in an open channel",
+      "b": "Fr = V/√(gy<sub>h</sub>), with hydraulic depth y<sub>h</sub> = A/T. In a rectangular channel y<sub>h</sub> = y."
+    },
+    {
+      "f": "Subcritical flow",
+      "b": "Fr below 1: slow and deep. Waves can travel upstream."
+    },
+    {
+      "f": "Supercritical flow",
+      "b": "Fr above 1: fast and shallow. Waves are swept downstream."
+    },
+    {
+      "f": "Specific energy",
+      "b": "E = y + V²/(2g), measured from the channel bed."
+    },
+    {
+      "f": "Critical depth, rectangular channel",
+      "b": "y<sub>c</sub> = (q²/g)^(1/3)"
+    },
+    {
+      "f": "Minimum specific energy, rectangular channel",
+      "b": "E<sub>min</sub> = 1.5y<sub>c</sub>"
+    },
+    {
+      "f": "Flow per unit width",
+      "b": "q = Q/b = Vy"
+    },
+    {
+      "f": "Manning’s equation in SI units",
+      "b": "V = (1/n) R<sub>h</sub>^(2/3) S^(1/2)"
+    },
+    {
+      "f": "Manning’s n for finished concrete",
+      "b": "About 0.013"
+    },
+    {
+      "f": "Uniform flow",
+      "b": "Depth and speed stay the same along the channel."
+    },
+    {
+      "f": "Normal depth",
+      "b": "The depth of uniform flow for a given Q, slope, shape and roughness."
+    },
+    {
+      "f": "Hydraulic jump depth ratio, rectangular channel",
+      "b": "y₂/y₁ = ½(√(1 + 8Fr₁²) − 1)"
+    },
+    {
+      "f": "Head loss in a hydraulic jump, rectangular channel",
+      "b": "h<sub>L</sub> = (y₂ − y₁)³/(4y₁y₂)"
+    },
+    {
+      "f": "Alternate depths",
+      "b": "Two depths with the same specific energy for a given q."
+    },
+    {
+      "f": "Conjugate depths",
+      "b": "The depths before and after a hydraulic jump."
+    },
+    {
+      "f": "Stilling basin",
+      "b": "Structure below a dam that holds a hydraulic jump and protects the bed."
+    },
+    {
+      "f": "Rectangular weir flow",
+      "b": "Q = (2/3)C<sub>d</sub> b√(2g) H^(3/2)"
+    },
+    {
+      "f": "Run-of-river hydropower",
+      "b": "Plant that sends part of a river through a canal or penstock, sometimes with no dam."
+    }
+  ]
+}
