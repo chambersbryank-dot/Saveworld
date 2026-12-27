@@ -202,9 +202,9 @@ U[9] = dict(
    ['F_D = 0.30 × ½ × 1.225 × 30² × 2.2 = 364 N.', 'P = 364 × 30 = 10.9 kW.', 'Saving = 10.9 × (0.30 − 0.25)/0.30.'],
    'F_D = 364 N, P = 10.9 kW, and the smoother shape saves 1.8 kW.'),
   ('A tidal turbine with a 10 m rotor runs in a 2.5 m/s current (seawater, 1025 kg/m³) with a power coefficient of 0.40 (sample value). Find its power. What wind speed would carry the same power through the same area of air (1.225 kg/m³)?',
-   'Use P = C_P ½ρAV³. For the second part set ρV³ equal in water and air.',
-   ['A = π × 5.0² = 78.54 m².', 'P = 0.40 × ½ × 1025 × 78.54 × 2.5³ = 252 kW.', 'V_air = 2.5 × (1025/1.225)^(1/3).'],
-   'P = 252 kW. The power coefficient of 0.40 is below the Betz limit of 0.593. The wind would have to blow at 23.6 m/s.'),
+   'Use P = C_P ½ρAV³. For the second part, set the full power in the wind, ½ρAV³, equal to the power you just found.',
+   ['A = π × 5.0² = 78.54 m².', 'P = 0.40 × ½ × 1025 × 78.54 × 2.5³ = 252 kW.', 'V_air = 2.5 × (0.40 × 1025/1.225)^(1/3) = 17.4 m/s.'],
+   'P = 252 kW. The power coefficient of 0.40 is below the Betz limit of 0.593. The wind would have to blow at 17.4 m/s to carry that 252 kW.'),
  ],
  quiz=[
   ('A boundary layer is the region where…', 'viscous effects near a wall matter', 'the flow is always turbulent', 'the pressure is zero', 'the fluid leaves the surface', 'The speed rises from zero at the wall to almost the outside speed.'),
