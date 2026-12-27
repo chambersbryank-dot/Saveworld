@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "Which three sea-level values define the start of the ISA?",
+      "opts": [
+        "288.15 K, 98,000 Pa and 1.000 kg/m³",
+        "273.15 K, 100,000 Pa and 1.275 kg/m³",
+        "298.15 K, 101,325 Pa and 1.184 kg/m³",
+        "288.15 K, 101,325 Pa and 1.225 kg/m³"
+      ],
+      "ok": 3,
+      "why": "They are 15 °C, one standard atmosphere and the density that follows from p = ρRT.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "In the ISA, the temperature at 4000 m is…",
+      "opts": [
+        "284.15 K",
+        "288.15 K",
+        "248.15 K",
+        "262.15 K"
+      ],
+      "ok": 3,
+      "why": "288.15 − 0.0065 × 4000 = 262.15 K.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "Between 11 and 20 km in the ISA, temperature…",
+      "opts": [
+        "stays at 216.65 K",
+        "falls to about 150 K",
+        "rises 1 K each km",
+        "falls 6.5 K each km"
+      ],
+      "ok": 0,
+      "why": "This layer is isothermal, and pressure and density fall exponentially.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "The speed of sound in air treated as a perfect gas depends only on…",
+      "opts": [
+        "density",
+        "temperature",
+        "humidity and wind",
+        "pressure"
+      ],
+      "ok": 1,
+      "why": "a = √(γRT), and γ and R are constants.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "An airspeed indicator is driven by the difference between…",
+      "opts": [
+        "total and static pressure",
+        "static pressure and sea-level pressure",
+        "cabin and outside pressure",
+        "total pressure and zero"
+      ],
+      "ok": 0,
+      "why": "The pitot tube gives total pressure and the static port gives static pressure.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "Which airspeed is corrected for instrument, position and compressibility errors, but not for density?",
+      "opts": [
+        "Equivalent airspeed",
+        "Calibrated airspeed",
+        "Indicated airspeed",
+        "True airspeed"
+      ],
+      "ok": 0,
+      "why": "True airspeed then follows from V = EAS/√σ.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "At an altitude where σ = 0.25, a true airspeed of 200 m/s is an equivalent airspeed of…",
+      "opts": [
+        "50 m/s",
+        "200 m/s",
+        "100 m/s",
+        "400 m/s"
+      ],
+      "ok": 2,
+      "why": "200 × √0.25 = 100 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "Density altitude is the ISA altitude with the same…",
+      "opts": [
+        "pressure as the actual air",
+        "density as the actual air",
+        "speed of sound as the actual air",
+        "temperature as the actual air"
+      ],
+      "ok": 1,
+      "why": "It is the altitude at which the aircraft “feels” it is flying.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "At a fixed airport and pressure, a hotter day makes the density altitude…",
+      "opts": [
+        "higher",
+        "lower",
+        "zero",
+        "equal to the elevation"
+      ],
+      "ok": 0,
+      "why": "Hot air is less dense, like air found higher up in the ISA.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "Why does high density altitude lengthen the takeoff run?",
+      "opts": [
+        "The wheels grip the runway less",
+        "The aircraft becomes heavier in thin air",
+        "Lift at a given true speed and thrust both fall",
+        "The speed of sound becomes too low"
+      ],
+      "ok": 2,
+      "why": "A higher true liftoff speed and a weaker push both add distance.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "An aircraft flies at 255 m/s where a = 300 m/s. Its Mach number is…",
+      "opts": [
+        "0.45",
+        "1.18",
+        "0.75",
+        "0.85"
+      ],
+      "ok": 3,
+      "why": "M = V/a = 255/300 = 0.85.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "In the troposphere, ISA density varies as (T/T₀) to the power…",
+      "opts": [
+        "5.26",
+        "4.26",
+        "1.40",
+        "3.50"
+      ],
+      "ok": 1,
+      "why": "The pressure exponent is 5.26. Density has one power of T less, because ρ = p/(RT).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "If the static pressure is 70 kPa and T = 260 K, dry-air density is about…",
+      "opts": [
+        "0.728 kg/m³",
+        "1.225 kg/m³",
+        "9.38 kg/m³",
+        "0.938 kg/m³"
+      ],
+      "ok": 3,
+      "why": "ρ = 70,000/(287 × 260) = 0.938 kg/m³.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "Humid air at the same pressure and temperature as dry air is…",
+      "opts": [
+        "twice as dense",
+        "exactly as dense",
+        "slightly less dense",
+        "slightly denser"
+      ],
+      "ok": 2,
+      "why": "Water molecules are lighter than the nitrogen and oxygen molecules they replace.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "Compared with ½ρV², the reading p₀ − p at M = 0.8 is…",
+      "opts": [
+        "zero",
+        "the same",
+        "larger",
+        "smaller"
+      ],
+      "ok": 2,
+      "why": "The air compresses as it stops, so its total pressure is higher than the low-speed formula gives.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "At the same equivalent airspeed, what is the same at every altitude?",
+      "opts": [
+        "Mach number",
+        "True airspeed",
+        "Dynamic pressure ½ρV²",
+        "The speed of sound"
+      ],
+      "ok": 2,
+      "why": "EAS is defined so that ½ρ₀(EAS)² = ½ρV².",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "The ISA speed of sound at 11 km is about 295 m/s. At sea level it is about…",
+      "opts": [
+        "340 m/s",
+        "400 m/s",
+        "270 m/s",
+        "295 m/s"
+      ],
+      "ok": 0,
+      "why": "√(1.4 × 287 × 288.15) = 340.3 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "Pressure altitude at an airport equals its elevation when…",
+      "opts": [
+        "the air there is completely dry",
+        "the pressure there equals the ISA value",
+        "the wind is calm on the runway",
+        "the temperature there is 0 °C"
+      ],
+      "ok": 1,
+      "why": "Pressure altitude depends on pressure alone.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "Why are performance charts given for a stated atmosphere?",
+      "opts": [
+        "Aircraft weight depends on temperature",
+        "Gravity changes from day to day",
+        "The wing area changes with altitude",
+        "Lift, drag and thrust change with air density"
+      ],
+      "ok": 3,
+      "why": "Without a stated density, a takeoff or climb number has no clear meaning.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "The Standard Atmosphere, Airspeeds and Density Altitude",
+      "q": "At 11 km in the ISA, density is about what share of its sea-level value?",
+      "opts": [
+        "10%",
+        "30%",
+        "55%",
+        "75%"
+      ],
+      "ok": 1,
+      "why": "0.364/1.225 = 0.297.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "ISA sea-level temperature",
+      "b": "288.15 K (15 °C)."
+    },
+    {
+      "f": "ISA sea-level pressure",
+      "b": "101,325 Pa."
+    },
+    {
+      "f": "ISA sea-level density",
+      "b": "1.225 kg/m³."
+    },
+    {
+      "f": "Tropospheric lapse rate λ",
+      "b": "0.0065 K/m, from 0 to 11 km."
+    },
+    {
+      "f": "ISA temperature from 11 to 20 km",
+      "b": "216.65 K, constant."
+    },
+    {
+      "f": "Pressure exponent in the troposphere",
+      "b": "g/(λR) = 5.26."
+    },
+    {
+      "f": "Density exponent in the troposphere",
+      "b": "g/(λR) − 1 = 4.26."
+    },
+    {
+      "f": "Density ratio σ",
+      "b": "σ = ρ/ρ₀."
+    },
+    {
+      "f": "Speed of sound formula",
+      "b": "a = √(γRT), T in kelvin."
+    },
+    {
+      "f": "What Mach number compares",
+      "b": "True airspeed with the local speed of sound."
+    },
+    {
+      "f": "Indicated airspeed",
+      "b": "What the instrument shows."
+    },
+    {
+      "f": "Calibrated airspeed",
+      "b": "Indicated airspeed corrected for instrument and position errors."
+    },
+    {
+      "f": "Equivalent airspeed formula",
+      "b": "EAS = V√σ, with V the true airspeed."
+    },
+    {
+      "f": "True airspeed",
+      "b": "The aircraft’s speed through the air around it."
+    },
+    {
+      "f": "When p₀ − p ≈ ½ρV²",
+      "b": "At low Mach number, below about 0.3."
+    },
+    {
+      "f": "Pressure altitude",
+      "b": "The ISA altitude that has the measured pressure."
+    },
+    {
+      "f": "What raises density altitude",
+      "b": "High elevation, heat, low pressure and humidity."
+    },
+    {
+      "f": "Hot-and-high effect",
+      "b": "Longer takeoff and weaker climb."
+    },
+    {
+      "f": "ISA density at 11 km",
+      "b": "0.364 kg/m³, about 30% of sea level."
+    },
+    {
+      "f": "ISA speed of sound at 11 km",
+      "b": "295 m/s."
+    }
+  ]
+}
