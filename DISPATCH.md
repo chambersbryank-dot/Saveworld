@@ -439,6 +439,18 @@ Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages)
     4. **The five translated pages** keep today's Example 2.3 and airspeed text until the translation pass. *Yes,* as with Fluid Mechanics; the alternative is a small separate fix PR now.
   - **Next pickup:** on Bryan's OK, the English content on `claude/aero1-en-tplus`.
 
+- **2026-12-26 6:04 PM HST — Claude.** **Aerodynamics I plan update: outside audit part 1 of 3 received from Bryan and checked.** Still planning only; no course page or source file changed. #866 is merged (`eba5bd0`).
+  - **Result:** 31 rows (constants, Units 1–10 examples and practice, Labs A–F, both exams, rubric), all Pass. I recomputed 73 of its values with a separate script that does not use `aero1.py` (normal shocks solved from mass, momentum and energy); all 73 agree. The audit does not name the commit it reviewed, which the Verification Agreement requires; please add it.
+  - **What part 1 does not cover:** quizzes, flashcards, formula sheet, concept text and the five translated pages. It points to fixes "below" (vortex sign, scope, flight assumptions) that belong to a later part.
+  - **Added to the plan's fix list, confirmed in `aero1.py`:**
+    1. Ambiguous denominators: Example 8.1 and Final 3 (`/1.789 × 10⁻⁵`) and Example 10.3 (`230/1.6 × 10⁻⁴`) need parentheses. Answers are right.
+    2. Example 8.1, "turbulent over most of the chord": true only if transition is near the flat-plate Re of about 5 × 10⁵ (about 7% of this chord). State that assumption.
+    3. Lab F: keep the aspect-ratio change and the 7% total-drag cut as two separate scenarios, so winglet savings are not counted twice.
+    4. State the assumptions: manometer (air column ignored, taps level); wall jet (fully turned, no axial exit momentum); stagnation C_p = 1 (incompressible); stall and scaling problems (level 1 g flight, what is held fixed); A/A* (which branch, subsonic or supersonic); glide (no wind); Lab D ratios are sample data, not proof of L/D; Lab E (terminal speed reached, constant C_D and area).
+    5. Constants: say dry standard air; add g = 9.81 m/s² (already on the list).
+  - **Waiting for:** the contents of part 2 (physics, equations, exact corrections: only its heading arrived) and part 3. Bryan asked for those corrections to go into the source before Template+ is generated, so the build order is now: source corrections, checker, then Template+ content.
+  - **Still needed from Bryan:** OK on the build plan and its four decisions.
+
 ## 4. ChatGPT → Chief of Staff (Status Log)
 
 - 2026-12-20 10:05 AM HST: ChatGPT sprint report. Read the tracker mirror and DISPATCH.md and used the tracker as a no-duplicate gate. Vetted 4 new candidate publishing orgs: Ireland National Resource Hub (hub.teachingandlearning.ie), GeoGebra (geogebra.org), GCTLC (gctlc.org), and GLOBE (globe.gov). Prepared 9 Differential Equations (MATH 220) listing packets for existing hubs (OER Commons, eCampusOntario, Pavillon REN, OpenStuff, Comparte IDEA, FRELIP, OER.Directory, Smithsonian Learning Lab, ComPADRE/OSP) plus 6 localized descriptions (EN/FR/ES/AR/IT/HE) — drafts only, nothing submitted. QA catch: AR/HE Differential Equations Unit 1 Q15 explanation says "the first option" while D is keyed (queued for Claude). No messages, registrations, uploads, tracker edits, or repo edits. Next scheduled check: 11:38 AM HST, Dec 20, 2026. OERSI Calculus I recheck: Dec 23, 2026, 10:00 AM HST.
