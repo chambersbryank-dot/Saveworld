@@ -111,7 +111,7 @@ U[3] = dict(
    'D′ = 12.3 N per metre of span.'),
   ('A 5.0 kg drone hovers at sea level on four rotors, each 0.30 m in diameter. Treat them as four separate ideal disks. Find the total ideal hover power.',
    'Each rotor carries a quarter of the weight. Find v = √(T/(2ρA)) for one rotor.',
-   ['T = 5.0 × 9.81/4 = 12.26 N per rotor.', 'A = π × 0.15² = 0.07069 m².', 'v = √(12.26/(2 × 1.225 × 0.07069)) = 8.41 m/s.', 'P = 4 × 12.26 × 8.41 = 413 W.'],
+   ['T = 5.0 × 9.81/4 = 12.263 N per rotor.', 'A = π × 0.15² = 0.07069 m².', 'v = √(12.263/(2 × 1.225 × 0.07069)) = 8.415 m/s.', 'P = 4 × 12.263 × 8.415 = 413 W.'],
    'About 413 W. A real drone needs more, because of blade drag, motor losses and rotors that disturb one another.'),
   ('Air at 220 K moves at 250 m/s relative to an airplane. Find the total temperature, the temperature a perfect probe would read if no heat were lost.',
    'With no heat or work, h + V²/2 is constant, so T₀ = T + V²/(2c_p).',

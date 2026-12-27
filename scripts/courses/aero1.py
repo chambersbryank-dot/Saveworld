@@ -322,7 +322,7 @@ UNITS.append(
                      'That is the critical-Mach and drag-divergence story from this unit. NASA says the design became the industry standard and saves billions of dollars in fuel a year; less fuel burned at cruise means less CO₂.'],
             'site': [('Intro to Aerospace Engineering', 'Intro_to_Aerospace_Engineering.html'), ('Space Weather', 'Space_Weather.html')],
             'src': [_SC, ('NASA Glenn: Normal shock wave', _G + 'normal.html')]},
- 'res': [('NASA Glenn: Isentropic flow', _G + 'isentrop.html', 'Free NASA page.'), ('NASA Glenn: Normal shock wave', _G + 'normal.html', 'Free NASA page.'), ('NASA Glenn: Mach number', _G + 'mach.html', 'Free NASA page.')]})
+ 'res': [('NASA Glenn: Isentropic flow', _G + 'isentrop.html', 'Free NASA page.'), ('NASA Glenn: Normal shock wave', _G + 'normal.html', 'Free NASA page.'), ('NASA Glenn: Mach number', _G + 'mach.html', 'Free NASA page.'), ('NASA Glenn: Prandtl–Meyer angle', _N + 'prandtl-meyer-angle/', 'Expansion fans.')]})
 UNITS.append(
 {'id': 'u10', 'title': 'Aircraft Performance: Drag Polar, Glide, Range and Endurance', 'weeks': 'Weeks 14–15',
  'summary': 'The drag polar C_D = C_D0 + KC_L², thrust and power required, minimum-drag speed, maximum lift-to-drag ratio, gliding flight, the Breguet range and endurance equations, and how aerodynamic efficiency translates into fuel and emissions.',
@@ -424,8 +424,8 @@ LABS.append(
 LABS.append(
 {'id': 'labG', 'title': 'Lab G: Wind-tunnel data reduction', 'week': 'Week 12',
  'goal': 'Turn sample wind-tunnel pressure readings into C_p, a section lift coefficient, and the Reynolds and Mach numbers of the test.',
- 'eq': ('C_p=\\frac{p-p_\\infty}{q_\\infty},\\ \\ c_n=\\int_0^1(C_{p,l}-C_{p,u})\\,d\\left(\\frac{x}{c}\\right)', 'Pressure coefficient and normal-force coefficient (l lower, u upper surface)'),
- 'steps': ['Sample test: chord 0.15 m, α = 5°, V = 30 m/s, ρ = 1.20 kg/m³, μ = 1.80 × 10⁻⁵ kg/(m·s), a = 343 m/s. Find q∞.', 'Put the table in a spreadsheet and divide each pressure by q∞ to get C_p.', 'Integrate C_p,l − C_p,u over x/c with the trapezoid rule to get c_n. At small angles c_l ≈ c_n cos α.', 'Compare c_l with thin airfoil theory, 2πα, and plot −C_p against x/c.', 'Find Re and M. What speed would a 1/10 scale model of this section need for the same Re in the same air?'],
+ 'eq': ('c_n=\\int_0^1(C_{p,l}-C_{p,u})\\,d\\left(\\frac{x}{c}\\right)', 'Normal-force coefficient (l lower, u upper surface)'),
+ 'steps': ['Sample test: chord 0.15 m, α = 5°, V = 30 m/s, ρ = 1.20 kg/m³, μ = 1.80 × 10⁻⁵ kg/(m·s), a = 343 m/s. Find q∞.', 'Put the table in a spreadsheet and divide each pressure difference by q∞ to get C_p = (p − p∞)/q∞.', 'Integrate C_p,l − C_p,u over x/c with the trapezoid rule to get c_n. At small angles c_l ≈ c_n cos α.', 'Compare c_l with thin airfoil theory, 2πα, and plot −C_p against x/c.', 'Find Re and M. What speed would a 1/10 scale model of this section need for the same Re in the same air?'],
  'table': (['x/c', 'Upper p − p∞ (Pa)', 'Lower p − p∞ (Pa)', 'Upper C_p', 'Lower C_p'], [['0', '0', '0', '0', '0'], ['0.1', '−540', '162', '−1.00', '0.30'], ['0.3', '−432', '54', '−0.80', '0.10'], ['0.5', '−270', '0', '−0.50', '0'], ['0.7', '−162', '0', '−0.30', '0'], ['1.0', '0', '0', '0', '0']]),
  'note': 'Sample data written for this lab, not a real test. Six stations are too few near the leading edge, where real tests put many taps. Real tests also correct for the tunnel walls.',
  'calc': ['q∞ = ½ × 1.20 × 30² = 540 Pa.', 'c_n = 0.065 + 0.220 + 0.140 + 0.080 + 0.045 = 0.550.', 'c_l = 0.550 × cos 5° = 0.548; theory: 2π × 0.08727 = 0.548. The sample data were chosen to match.', 'Re = (1.20 × 30 × 0.15)/(1.80 × 10⁻⁵) = 3.00 × 10⁵; M = 30/343 = 0.087.', 'A 1/10 scale model needs 10 × 30 = 300 m/s, or M = 0.87. That breaks Mach similarity, so tunnels raise the density or lower the temperature instead.'],
@@ -464,6 +464,27 @@ FSHEET = [('p=\\rho RT,\\ a=\\sqrt{\\gamma RT},\\ M=V/a', 'Perfect gas'), ('p+\\
           ('\\left(\\frac{L}{D}\\right)_{max}=\\frac{1}{2\\sqrt{KC_{D0}}}', 'Parabolic drag polar'), ('R=\\left(\\frac{V}{c}\\right)\\left(\\frac{L}{D}\\right)\\ln\\left(\\frac{W_i}{W_f}\\right)', 'Jet at constant V, c and L/D'),
           ('E=\\left(\\frac{1}{c}\\right)\\left(\\frac{L}{D}\\right)\\ln\\left(\\frac{W_i}{W_f}\\right)', 'Jet at constant c and L/D')]
 FORMULAS = [f for f, _ in FSHEET]
+# the line of plain text under each formula, written out where the automatic version could be misread (LaTeX: text)
+EQTEXT = {
+ 'p+\\tfrac12\\rho V^2=p_0': 'p + ½ρV² = p₀', 'q=\\tfrac12\\rho V^2': 'q = ½ρV²', 'V=\\sqrt{\\frac{2(p_0-p)}{\\rho}}': 'V = √(2(p₀ − p)/ρ)', 'V=\\sqrt{2(p_0-p)/\\rho}': 'V = √(2(p₀ − p)/ρ)',
+ 'V_{true}=V_e\\sqrt{\\frac{\\rho_{SL}}{\\rho}}': 'V_true = V_e × √(ρ_SL/ρ)', '\\frac{dp}{dh}=-\\rho g': 'dp/dh = −ρg',
+ 'C_p=\\frac{p-p_\\infty}{q_\\infty}=1-\\left(\\frac{V}{V_\\infty}\\right)^2': 'C_p = (p − p∞)/q∞ = 1 − (V/V∞)²', 'T_0=T+\\frac{V^2}{2c_p}': 'T₀ = T + V²/(2c_p)',
+ 'P_{ideal}=\\frac{T^{3/2}}{\\sqrt{2\\rho A}}': 'P_ideal = T^(3/2)/√(2ρA)', 'V_\\theta=-\\frac{\\Gamma}{2\\pi r}': 'V_θ = −Γ/(2πr)',
+ 'L=\\tfrac12\\rho V^2SC_L': 'L = ½ρV²SC_L', 'D=\\tfrac12\\rho V^2SC_D': 'D = ½ρV²SC_D', 'V_{stall}=\\sqrt{\\frac{2W}{\\rho SC_{L,max}}}': 'V_stall = √(2W/(ρSC_L,max))', 'C_M=\\frac{M}{qSc}': 'C_M = M/(qSc)',
+ 'c_l=2\\pi(\\alpha-\\alpha_{L=0})': 'c_l = 2π(α − α_L=0)', 'c_{m,c/4}=0\\ \\text{(symmetric)}': 'c_m,c/4 = 0 (symmetric)', 'c_{m,LE}=-\\frac{c_l}{4}': 'c_m,LE = −c_l/4', 'x=\\tfrac c2(1-\\cos\\theta)': 'x = (c/2)(1 − cos θ)',
+ 'AR=\\frac{b^2}{S}': 'AR = b²/S', '\\alpha_i=\\frac{C_L}{\\pi AR}': 'α_i = C_L/(πAR)', 'C_{D_i}=\\frac{C_L^2}{\\pi eAR}': 'C_Di = C_L²/(πeAR)', 'a=\\frac{a_0}{1+a_0/(\\pi eAR)}': 'a = a₀/(1 + a₀/(πeAR))',
+ 'Re=\\frac{\\rho VL}{\\mu}': 'Re = ρVL/μ', '\\delta=\\frac{5.0x}{\\sqrt{Re_x}}': 'δ = 5.0x/√(Re_x)', 'C_f=\\frac{1.328}{\\sqrt{Re_L}}': 'C_f = 1.328/√(Re_L)', 'C_f=\\frac{0.074}{Re_L^{0.2}}': 'C_f = 0.074/(Re_L)^0.2',
+ '\\frac{T_0}{T}=1+\\frac{\\gamma-1}{2}M^2': 'T₀/T = 1 + ((γ − 1)/2)M²', '\\frac{p_0}{p}=\\left(\\frac{T_0}{T}\\right)^{\\gamma/(\\gamma-1)}': 'p₀/p = (T₀/T)^(γ/(γ − 1))',
+ '\\frac{A}{A^*}=\\frac1M\\left[\\frac{2}{\\gamma+1}\\left(1+\\frac{\\gamma-1}{2}M^2\\right)\\right]^{\\frac{\\gamma+1}{2(\\gamma-1)}}': 'A/A* = (1/M) × [(2/(γ + 1)) × (1 + ((γ − 1)/2)M²)]^((γ + 1)/(2(γ − 1)))',
+ 'M_2^2=\\frac{1+\\frac{\\gamma-1}{2}M_1^2}{\\gamma M_1^2-\\frac{\\gamma-1}{2}}': 'M₂² = [1 + ((γ − 1)/2)M₁²]/[γM₁² − (γ − 1)/2]', '\\frac{p_2}{p_1}=1+\\frac{2\\gamma}{\\gamma+1}(M_1^2-1)': 'p₂/p₁ = 1 + (2γ/(γ + 1))(M₁² − 1)',
+ '\\tan\\theta=\\frac{2\\cot\\beta\\,(M_1^2\\sin^2\\beta-1)}{M_1^2(\\gamma+\\cos2\\beta)+2}': 'tan θ = 2 cot β (M₁² sin²β − 1)/[M₁²(γ + cos 2β) + 2]',
+ '\\nu(M)=\\sqrt{\\frac{\\gamma+1}{\\gamma-1}}\\,\\tan^{-1}\\sqrt{\\frac{\\gamma-1}{\\gamma+1}(M^2-1)}-\\tan^{-1}\\sqrt{M^2-1}': 'ν(M) = √((γ + 1)/(γ − 1)) × arctan√(((γ − 1)/(γ + 1))(M² − 1)) − arctan√(M² − 1)',
+ 'C_D=C_{D0}+KC_L^2,\\ K=\\frac{1}{\\pi eAR}': 'C_D = C_D0 + KC_L², K = 1/(πeAR)', '\\left(\\frac LD\\right)_{max}=\\frac{1}{2\\sqrt{KC_{D0}}}': '(L/D)max = 1/(2√(KC_D0))', '\\left(\\frac{L}{D}\\right)_{max}=\\frac{1}{2\\sqrt{KC_{D0}}}': '(L/D)max = 1/(2√(KC_D0))',
+ 'C_L^*=\\sqrt{C_{D0}/K}': 'C_L* = √(C_D0/K)', 'R=\\left(\\frac{V}{c}\\right)\\left(\\frac{L}{D}\\right)\\ln\\left(\\frac{W_i}{W_f}\\right)': 'R = (V/c)(L/D) ln(W_i/W_f)', 'E=\\left(\\frac{1}{c}\\right)\\left(\\frac{L}{D}\\right)\\ln\\left(\\frac{W_i}{W_f}\\right)': 'E = (1/c)(L/D) ln(W_i/W_f)',
+ '\\frac LD\\approx\\frac{\\text{distance}}{\\text{height}},\\ \\ AR=\\frac{b^2}{S}': 'L/D ≈ distance/height, AR = b²/S', 'mg=\\tfrac12\\rho V_t^2C_DA': 'mg = ½ρV_t²C_DA', 'C_D=C_{D0}+\\frac{C_L^2}{\\pi eAR}': 'C_D = C_D0 + C_L²/(πeAR)',
+ 'c_n=\\int_0^1(C_{p,l}-C_{p,u})\\,d\\left(\\frac{x}{c}\\right)': 'c_n = ∫(C_p,l − C_p,u) d(x/c) from 0 to 1',
+ 'p+\\tfrac12\\rho V^2=p_0,\\ q=\\tfrac12\\rho V^2': 'p + ½ρV² = p₀, q = ½ρV²', 'C_p=1-(V/V_\\infty)^2': 'C_p = 1 − (V/V∞)²', 'Re=\\frac{\\rho VL}{\\mu},\\ C_f=\\frac{1.328}{\\sqrt{Re_L}}': 'Re = ρVL/μ, C_f = 1.328/√(Re_L)',
+ 'C_{D_i}=\\frac{C_L^2}{\\pi eAR},\\ AR=\\frac{b^2}{S}': 'C_Di = C_L²/(πeAR), AR = b²/S'}
 GLOSSARY = sorted([('Angle of attack', 'Angle between the chord and the oncoming flow.'), ('Aspect ratio', 'b²/S, span squared over wing area.'), ('Boundary layer', 'Thin layer near a surface where viscosity slows the flow.'),
     ('Camber', 'Curvature of an airfoil’s mean line.'), ('Circulation', 'Γ = −∮V·ds around a counterclockwise curve; clockwise flow is positive. It sets the lift.'), ('Critical Mach number', 'Free-stream Mach number at which the flow first reaches M = 1 somewhere on the body.'),
     ('Downwash', 'Downward flow induced by trailing vortices.'), ('Drag polar', 'C_D as a function of C_L.'), ('Dynamic pressure', 'q = ½ρV².'), ('Induced drag', 'Drag from tilting lift by downwash.'),

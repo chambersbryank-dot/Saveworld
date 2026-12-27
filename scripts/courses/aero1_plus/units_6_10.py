@@ -53,7 +53,7 @@ U[7] = dict(
    'AR = 7.47 and C_Di = 0.0085.'),
   ('A straight wing of AR = 10 uses a section with a₀ = 6.0 per radian. Take e = 0.95 for the lift slope. Find the wing’s lift slope.',
    'Use a = a₀/(1 + a₀/(πeAR)).',
-   ['a₀/(πeAR) = 6.0/(π × 0.95 × 10) = 0.2010.', 'a = 6.0/1.2010 = 5.00 per radian.', 'Per degree: 5.00 × π/180 = 0.0873.'],
+   ['a₀/(πeAR) = 6.0/(π × 0.95 × 10) = 0.2010.', 'a = 6.0/1.2010 = 4.996 per radian.', 'Per degree: 4.996 × π/180 = 0.0872.'],
    'a = 5.00 per radian, or 0.087 per degree, about 17% below the section value.'),
   ('A wing with elliptic loading and AR = 6 flies at C_L = 0.90. Find the induced angle and C_Di.',
    'For elliptic loading α_i = C_L/(πAR), and C_Di = C_L α_i.',
