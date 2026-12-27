@@ -4,7 +4,7 @@
 
 **Moving files to R2:** add a job file to `.github/r2-jobs/` (one line per file or folder: `<repo path> <bucket>/<key prefix>`) in a PR. When it merges, the *Upload files to R2* workflow copies the files and checks the sizes. It only uploads and never deletes. Remove files from the repo in a separate PR, after the upload run passes.
 
-The full house rules are in `AGENTS.md`. In short: the owner assigns pages to each assistant, nobody edits a page another assistant is on, every change is a PR that is squash-merged after CI passes, and every change is checked live in all six languages after deploy.
+The full house rules are in `AGENTS.md`. In short: the owner assigns pages to each assistant, nobody edits a page another assistant is on, every change is a PR that is squash-merged, and every change is checked live in all six languages after deploy. A squash-merge is not automatic once CI passes: a routine PR is merged only under the Dec 27, 2026 routine-merge gate (CI green with no conflicts, ChatGPT and Chief of Staff both giving a scientific GO on that exact commit, and the PR staying inside its assigned files), and any other PR only with Bryan's go-ahead. Each review is pinned to the exact head SHA and the base SHA it was reviewed against, and the merge uses `--match-head-commit` with that reviewed head SHA. When `main` has not moved since the review, the resulting squash commit's tree must match the reviewed head's tree.
 
 Builders do not log their assigned pages in this file. They supply their Work in progress status when they start, and their Done log entry (PR, date HST, pages) when the PR is ready, in the PR description (or alongside a git bundle if they cannot push). Chief of Staff writes those entries here.
 
