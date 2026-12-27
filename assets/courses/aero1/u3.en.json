@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "For incompressible flow, the continuity equation becomes…",
+      "opts": [
+        "∇×V = 0",
+        "∇·V = 0",
+        "dp/dx = 0",
+        "∇²p = 0"
+      ],
+      "ok": 1,
+      "why": "With constant density, as much volume leaves a point as enters it.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "A wake survey finds drag from…",
+      "opts": [
+        "the loss of momentum in the wake",
+        "the lift on the body",
+        "the weight of the body",
+        "the temperature of the wake"
+      ],
+      "ok": 0,
+      "why": "The momentum the air loses each second equals the drag, once the pressure has recovered.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "At fixed density and disk area, ideal hover power grows with thrust as…",
+      "opts": [
+        "T²",
+        "T^1.5",
+        "√T",
+        "T"
+      ],
+      "ok": 1,
+      "why": "P = T^(3/2)/√(2ρA).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "Euler’s equation applies Newton’s second law to a fluid particle that has…",
+      "opts": [
+        "no mass",
+        "no pressure forces",
+        "no acceleration",
+        "no viscous forces"
+      ],
+      "ok": 3,
+      "why": "Only pressure and gravity act on it.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "Air at 1.2 kg/m³ flows at 10 m/s through 0.5 m². The mass flow is…",
+      "opts": [
+        "0.6 kg/s",
+        "6.0 kg/s",
+        "12 kg/s",
+        "5.0 kg/s"
+      ],
+      "ok": 1,
+      "why": "ṁ = ρAV = 1.2 × 0.5 × 10 = 6.0 kg/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "A control volume is…",
+      "opts": [
+        "the volume of the wing",
+        "a chosen region that fluid can flow through",
+        "a region where pressure is zero",
+        "a fixed lump of the same fluid"
+      ],
+      "ok": 1,
+      "why": "We add up what crosses its surface.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "Doubling the disk area at the same thrust and density changes ideal hover power by a factor of…",
+      "opts": [
+        "1.41",
+        "2.00",
+        "0.71",
+        "0.50"
+      ],
+      "ok": 2,
+      "why": "P goes as 1/√A, and 1/√2 = 0.707.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "A 3 kg/s jet at 20 m/s hits a flat plate square on and leaves along the plate. The force on the plate is…",
+      "opts": [
+        "6.7 N",
+        "30 N",
+        "60 N",
+        "120 N"
+      ],
+      "ok": 2,
+      "why": "All the jet’s forward momentum is lost: F = ṁV = 3 × 20 = 60 N.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "With no heat or work in steady flow, which quantity stays constant along the flow (level)?",
+      "opts": [
+        "V²/2 alone",
+        "h − V²/2",
+        "p + V",
+        "h + V²/2"
+      ],
+      "ok": 3,
+      "why": "This is the steady-flow energy equation.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "Air speeds up with no heat or work. Its static temperature…",
+      "opts": [
+        "falls",
+        "rises",
+        "doubles",
+        "stays the same"
+      ],
+      "ok": 0,
+      "why": "T₀ = T + V²/(2c<sub>p</sub>) stays constant, so T drops as V grows.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "Air at 280 K moves at 100 m/s (c<sub>p</sub> = 1004.5 J/(kg·K)). Its total temperature is about…",
+      "opts": [
+        "280 K",
+        "290 K",
+        "330 K",
+        "285 K"
+      ],
+      "ok": 3,
+      "why": "100²/(2 × 1004.5) = 4.98 K, so T₀ = 285 K.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "Is the 2D flow V = (2x, −2y) incompressible?",
+      "opts": [
+        "No, ∇·V = 4",
+        "Only at the origin",
+        "Yes, ∇·V = 0",
+        "No, ∇·V = 2"
+      ],
+      "ok": 2,
+      "why": "∂(2x)/∂x + ∂(−2y)/∂y = 2 − 2 = 0.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "The simple wake formula D′ = ρ∫u(V∞ − u)dy needs a survey station where…",
+      "opts": [
+        "the body touches the probe",
+        "the flow is supersonic",
+        "the pressure has returned to ambient",
+        "the wake speed is zero"
+      ],
+      "ok": 2,
+      "why": "Closer to the body, pressure forces must be added to the momentum balance.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "In steady flow, a fluid particle…",
+      "opts": [
+        "can still accelerate as it moves",
+        "never changes speed",
+        "always moves in a straight line",
+        "has no momentum"
+      ],
+      "ok": 0,
+      "why": "The speed at each point is fixed, but it can differ from point to point.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "The figure of merit of a rotor compares…",
+      "opts": [
+        "tip speed and sound speed",
+        "lift and drag in cruise",
+        "battery and motor weight",
+        "ideal and actual shaft power in hover"
+      ],
+      "ok": 3,
+      "why": "It is ideal hover power divided by the actual shaft power.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "Ideal momentum theory for hover assumes the rotor is…",
+      "opts": [
+        "alone and away from the ground",
+        "inside a duct",
+        "climbing fast",
+        "very close to the ground"
+      ],
+      "ok": 0,
+      "why": "Ground effect and nearby rotors change the induced flow.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "At the same thrust and disk area, ideal hover power in air with 1/4 of the density is…",
+      "opts": [
+        "4 times as large",
+        "the same",
+        "half as large",
+        "2 times as large"
+      ],
+      "ok": 3,
+      "why": "P goes as 1/√ρ, and √4 = 2.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "The ideal induced speed at a hovering rotor disk is…",
+      "opts": [
+        "√(T/(2ρA))",
+        "√(2T/(ρA))",
+        "2T/(ρA)",
+        "T/(2ρA)"
+      ],
+      "ok": 0,
+      "why": "It follows from T = 2ρAv².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "In steady flow, the net force on the fluid in a control volume equals…",
+      "opts": [
+        "the energy flowing in",
+        "the net momentum flowing out each second",
+        "the mass inside it",
+        "the pressure at its center"
+      ],
+      "ok": 1,
+      "why": "This is the momentum equation in integral form.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Conservation Laws: Mass, Momentum and Energy; Control Volumes and Momentum Theory",
+      "q": "The substantial derivative D/Dt gives the rate of change…",
+      "opts": [
+        "averaged over a year",
+        "seen at a fixed point only",
+        "seen while moving with a fluid particle",
+        "of the wing’s position"
+      ],
+      "ok": 2,
+      "why": "It adds the change at a point to the change caused by moving to a new place.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Mass flow rate",
+      "b": "ṁ = ρAV, with V averaged over the section."
+    },
+    {
+      "f": "Incompressible continuity",
+      "b": "∇·V = 0."
+    },
+    {
+      "f": "Steady momentum equation",
+      "b": "ΣF = net momentum flowing out each second."
+    },
+    {
+      "f": "Euler’s equation",
+      "b": "ρ DV/Dt = −∇p + ρg, with no viscosity."
+    },
+    {
+      "f": "Wake drag per span",
+      "b": "D′ = ρ∫u(V∞ − u)dy, where the wake pressure is back to ambient."
+    },
+    {
+      "f": "Steady-flow energy equation",
+      "b": "q − w<sub>s</sub> = Δ(h + V²/2 + gz), per unit mass."
+    },
+    {
+      "f": "Total temperature",
+      "b": "T₀ = T + V²/(2c<sub>p</sub>)."
+    },
+    {
+      "f": "c<sub>p</sub> of air",
+      "b": "1004.5 J/(kg·K), from 3.5R."
+    },
+    {
+      "f": "Induced speed in hover",
+      "b": "v = √(T/(2ρA))."
+    },
+    {
+      "f": "Ideal hover power",
+      "b": "P = T^(3/2)/√(2ρA)."
+    },
+    {
+      "f": "Thrust doubled in hover",
+      "b": "Ideal power is 2.83 times as large."
+    },
+    {
+      "f": "Figure of merit",
+      "b": "Ideal hover power divided by actual shaft power."
+    },
+    {
+      "f": "Control volume",
+      "b": "A chosen region with flow through its surface."
+    },
+    {
+      "f": "Eulerian view",
+      "b": "Watch what happens at fixed points."
+    },
+    {
+      "f": "Lagrangian view",
+      "b": "Follow each particle."
+    },
+    {
+      "f": "Substantial derivative",
+      "b": "Rate of change seen by a moving particle."
+    },
+    {
+      "f": "Jet on a flat plate",
+      "b": "F = ρAV², when the jet leaves along the plate."
+    },
+    {
+      "f": "Convective acceleration",
+      "b": "Speed change from moving to a new place, even in steady flow."
+    },
+    {
+      "f": "Stream tube",
+      "b": "A tube of streamlines; no flow crosses its sides."
+    },
+    {
+      "f": "Bigger rotor, same thrust",
+      "b": "Less induced power."
+    }
+  ]
+}
