@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "La potenza idraulica fornita da una pompa è…",
+      "opts": [
+        "ρQ²h<sub>p</sub>",
+        "½ρV²",
+        "ρgQ/h<sub>p</sub>",
+        "ρgQh<sub>p</sub>"
+      ],
+      "ok": 3,
+      "why": "Portata in peso ρgQ per la prevalenza aggiunta.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "Una pompa fornisce 0.040 m³/s con 25 m di prevalenza e assorbe 14 kW (ρ = 1000 kg/m³). Il suo rendimento è circa…",
+      "opts": [
+        "85%",
+        "70%",
+        "98%",
+        "50%"
+      ],
+      "ok": 1,
+      "why": "Potenza idraulica = 1000 × 9.81 × 0.040 × 25 = 9.81 kW, e 9.81/14 = 0.70.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "Si chiude in parte una valvola a valle di una pompa. Il punto di funzionamento si sposta verso…",
+      "opts": [
+        "meno portata e più prevalenza",
+        "più portata e meno prevalenza",
+        "meno portata e meno prevalenza",
+        "più portata e più prevalenza"
+      ],
+      "ok": 0,
+      "why": "La curva dell’impianto diventa più ripida e incrocia la curva della pompa più a sinistra, dove la prevalenza è maggiore.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "La prevalenza a portata nulla su una curva di pompa si chiama…",
+      "opts": [
+        "carico cinetico",
+        "carico netto positivo in aspirazione (NPSH)",
+        "prevalenza a mandata chiusa",
+        "dislivello statico"
+      ],
+      "ok": 2,
+      "why": "La pompa lavora contro una valvola chiusa.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "Il dislivello statico in una curva d’impianto è la prevalenza necessaria…",
+      "opts": [
+        "per vincere l’attrito",
+        "per raggiungere la tensione di vapore",
+        "solo alla portata massima",
+        "anche a portata nulla"
+      ],
+      "ok": 3,
+      "why": "Deriva dalla differenza di quota o di pressione tra i serbatoi.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "Una pompa passa da 1000 a 1200 giri/min. La sua portata nel punto omologo diventa…",
+      "opts": [
+        "1.44 volte quella iniziale",
+        "1.2 volte quella iniziale",
+        "uguale a prima",
+        "1.73 volte quella iniziale"
+      ],
+      "ok": 1,
+      "why": "Legge di affinità: Q è proporzionale a N.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "La velocità di una pompa viene dimezzata. Nel punto omologo la prevalenza è…",
+      "opts": [
+        "uguale a prima",
+        "un quarto",
+        "la metà",
+        "un ottavo"
+      ],
+      "ok": 1,
+      "why": "Legge di affinità: H è proporzionale a N².",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "La velocità di una pompa viene ridotta al 90%. Nel punto omologo la potenza è circa…",
+      "opts": [
+        "73%",
+        "66%",
+        "81%",
+        "90%"
+      ],
+      "ok": 0,
+      "why": "0.90³ = 0.729.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "Due pompe identiche lavorano in parallelo su un impianto con attrito. La portata totale è…",
+      "opts": [
+        "meno di quella di una pompa",
+        "uguale a quella di una pompa",
+        "più di quella di una pompa, ma meno del doppio",
+        "esattamente il doppio di quella di una pompa"
+      ],
+      "ok": 2,
+      "why": "Più portata significa più perdite per attrito, quindi ogni pompa dà meno di quanto darebbe da sola.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "Si mettono pompe in serie soprattutto per…",
+      "opts": [
+        "aumentare la portata a parità di prevalenza",
+        "ridurre la potenza",
+        "aumentare la prevalenza",
+        "evitare l’adescamento"
+      ],
+      "ok": 2,
+      "why": "A parità di portata, le prevalenze si sommano.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "Quale modifica aumenta l’NPSH disponibile?",
+      "opts": [
+        "Alzare la pompa sopra il pozzetto",
+        "Riscaldare l’acqua",
+        "Mettere la pompa più in basso",
+        "Usare una condotta di aspirazione più lunga"
+      ],
+      "ok": 2,
+      "why": "Una pompa più in basso ha una pressione d’ingresso maggiore. Le altre modifiche riducono il margine.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "La cavitazione in una pompa può causare…",
+      "opts": [
+        "rumore, vaiolatura e calo di prevalenza",
+        "un rendimento maggiore",
+        "più portata a parità di prevalenza",
+        "cuscinetti più freddi"
+      ],
+      "ok": 0,
+      "why": "Le bolle che collassano martellano la girante e disturbano il flusso.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "Un sito ha 400 m di salto e una piccola portata. Il tipo di turbina migliore è…",
+      "opts": [
+        "Pelton",
+        "Francis a velocità molto bassa",
+        "Kaplan",
+        "un rotore eolico"
+      ],
+      "ok": 0,
+      "why": "Un salto alto e una piccola portata sono adatti a una turbina ad azione.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "Una turbina Kaplan è adatta a…",
+      "opts": [
+        "vapore sopra 500 °C",
+        "solo flusso d’aria",
+        "salto alto e piccola portata",
+        "salto basso e grande portata"
+      ],
+      "ok": 3,
+      "why": "È una turbina a elica, spesso con pale regolabili.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "Il punto di massimo rendimento di una pompa è…",
+      "opts": [
+        "la portata a cui la prevalenza è nulla",
+        "la portata a cui il rendimento è massimo",
+        "il punto in cui NPSH<sub>A</sub> è nullo",
+        "la sua massima velocità possibile"
+      ],
+      "ok": 1,
+      "why": "È buona norma scegliere una pompa il cui punto di funzionamento gli sia vicino.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "Una pompa centrifuga non solleva acqua quando il corpo è pieno d’aria perché…",
+      "opts": [
+        "il motore non può girare in aria",
+        "l’aria non ha viscosità",
+        "l’aria non può scorrere affatto",
+        "l’aria è troppo leggera per dare un aumento di pressione utile"
+      ],
+      "ok": 3,
+      "why": "La prevalenza in metri è simile, ma metri d’aria non danno quasi pressione. La pompa va adescata.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "In un impianto con grande dislivello statico, rallentare troppo una pompa può…",
+      "opts": [
+        "raddoppiare la portata",
+        "invertire la gravità",
+        "aumentare il dislivello statico",
+        "fermare del tutto il flusso"
+      ],
+      "ok": 3,
+      "why": "Se la prevalenza a mandata chiusa scende sotto il dislivello statico, l’acqua non passa.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "La velocità specifica aiuta a scegliere…",
+      "opts": [
+        "il materiale dei tubi",
+        "la temperatura dell’acqua",
+        "il tipo di pompa o di turbina",
+        "il colore del corpo pompa"
+      ],
+      "ok": 2,
+      "why": "Combina velocità, portata o potenza, e prevalenza per indicare quale forma sarà efficiente.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "Strozzare una valvola per ridurre la portata di una pompa spreca energia perché la valvola…",
+      "opts": [
+        "riduce il dislivello statico",
+        "trasforma la prevalenza in calore",
+        "immagazzina l’energia come pressione",
+        "aumenta il rendimento della pompa"
+      ],
+      "ok": 1,
+      "why": "La prevalenza in più prodotta dalla pompa si perde in turbolenza nella valvola.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Pompe, turbine e impianti di pompaggio",
+      "q": "Una pompa-turbina reversibile in un impianto di pompaggio…",
+      "opts": [
+        "pompa in un verso e genera nell’altro",
+        "ha un rendimento superiore al 100%",
+        "non ha bisogno di salto per generare",
+        "pompa soltanto e non genera mai"
+      ],
+      "ok": 0,
+      "why": "La stessa girante solleva l’acqua o ne ricava energia quando scende.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Potenza idraulica",
+      "b": "ρgQh<sub>p</sub>: potenza data al fluido da una pompa."
+    },
+    {
+      "f": "Potenza all’albero di una pompa",
+      "b": "ρgQh<sub>p</sub>/η"
+    },
+    {
+      "f": "Curva caratteristica di una pompa",
+      "b": "Prevalenza in funzione della portata a una data velocità. Di solito cala al crescere della portata."
+    },
+    {
+      "f": "Curva dell’impianto",
+      "b": "H = H<sub>static</sub> + kQ²"
+    },
+    {
+      "f": "Punto di funzionamento",
+      "b": "Dove si incrociano la curva della pompa e quella dell’impianto."
+    },
+    {
+      "f": "Prevalenza a mandata chiusa",
+      "b": "Prevalenza della pompa a portata nulla."
+    },
+    {
+      "f": "Punto di massimo rendimento",
+      "b": "La portata a cui il rendimento di una pompa è massimo."
+    },
+    {
+      "f": "Legge di affinità per la portata",
+      "b": "Q₂/Q₁ = N₂/N₁, tra punti omologhi."
+    },
+    {
+      "f": "Legge di affinità per la prevalenza",
+      "b": "H₂/H₁ = (N₂/N₁)², tra punti omologhi."
+    },
+    {
+      "f": "Legge di affinità per la potenza",
+      "b": "P₂/P₁ = (N₂/N₁)³, tra punti omologhi a parità di rendimento."
+    },
+    {
+      "f": "Pompe identiche in serie",
+      "b": "Le prevalenze si sommano a parità di portata."
+    },
+    {
+      "f": "Pompe identiche in parallelo",
+      "b": "Le portate si sommano a parità di prevalenza."
+    },
+    {
+      "f": "NPSH disponibile da un pozzetto aperto",
+      "b": "(p<sub>atm</sub> − p<sub>v</sub>)/(ρg) − altezza di aspirazione − perdite in aspirazione"
+    },
+    {
+      "f": "Condizione per non avere cavitazione nella pompa",
+      "b": "NPSH<sub>A</sub> maggiore di NPSH<sub>R</sub>, con un margine."
+    },
+    {
+      "f": "Turbina Pelton",
+      "b": "Turbina ad azione per salto alto e piccola portata."
+    },
+    {
+      "f": "Turbina Francis",
+      "b": "Turbina a reazione per salto medio, con flusso misto verso l’interno."
+    },
+    {
+      "f": "Turbina Kaplan",
+      "b": "Turbina a elica per salto basso e grande portata."
+    },
+    {
+      "f": "Adescamento",
+      "b": "Riempire di liquido una pompa e la sua condotta di aspirazione prima dell’avvio."
+    },
+    {
+      "f": "Azionamento a velocità variabile",
+      "b": "Varia la velocità della pompa secondo la richiesta, invece di strozzare una valvola."
+    },
+    {
+      "f": "Voluta",
+      "b": "Il corpo che si allarga e trasforma in pressione la velocità di una pompa centrifuga."
+    }
+  ]
+}

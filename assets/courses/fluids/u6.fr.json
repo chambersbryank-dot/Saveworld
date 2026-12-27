@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "Toute équation physiquement correcte doit être…",
+      "opts": [
+        "linéaire en chaque variable",
+        "dépourvue de constantes",
+        "dimensionnellement homogène",
+        "écrite en unités SI"
+      ],
+      "ok": 2,
+      "why": "Tous les termes additionnés doivent avoir les mêmes dimensions, quel que soit le système d’unités.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "Un problème a 7 variables et 3 dimensions de base. Combien de nombres Pi indépendants a-t-il ?",
+      "opts": [
+        "10",
+        "3",
+        "4",
+        "7"
+      ],
+      "ok": 2,
+      "why": "n − k = 7 − 3 = 4.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "Le nombre de Reynolds compare l’inertie…",
+      "opts": [
+        "aux forces de pesanteur",
+        "à la tension superficielle",
+        "aux forces élastiques",
+        "aux forces visqueuses"
+      ],
+      "ok": 3,
+      "why": "Re = ρVL/μ.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "Le nombre de Weber compte surtout pour…",
+      "opts": [
+        "les petites gouttes et bulles",
+        "l’écoulement dans une grande conduite d’eau pleine",
+        "l’écoulement d’air autour d’un avion",
+        "les grands navires en eau profonde"
+      ],
+      "ok": 0,
+      "why": "Il compare l’inertie à la tension superficielle, qui compte aux petites tailles.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "Le nombre de Mach est la vitesse de l’écoulement divisée par…",
+      "opts": [
+        "la vitesse moyenne dans la conduite",
+        "la vitesse du son",
+        "la vitesse d’une onde de surface",
+        "la vitesse de la lumière"
+      ],
+      "ok": 1,
+      "why": "Il indique l’importance de la compressibilité.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "Les dimensions de la viscosité dynamique sont…",
+      "opts": [
+        "L² T⁻¹",
+        "M L⁻¹ T⁻¹",
+        "M L⁻³",
+        "M L T⁻²"
+      ],
+      "ok": 1,
+      "why": "kg/(m·s) en unités SI. L² T⁻¹ correspond à la viscosité cinématique.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "Pour une maquette d’évacuateur de crues, la meilleure similitude est celle…",
+      "opts": [
+        "du nombre de Froude",
+        "du seul nombre d’Euler",
+        "du nombre de Weber",
+        "du nombre de Mach"
+      ],
+      "ok": 0,
+      "why": "La pesanteur entraîne un écoulement à surface libre.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "Une maquette de Froude au 1:16 fonctionne à quelle fraction de la vitesse en vraie grandeur ?",
+      "opts": [
+        "4",
+        "1/2",
+        "1/16",
+        "1/4"
+      ],
+      "ok": 3,
+      "why": "V<sub>m</sub>/V<sub>p</sub> = √(1/16) = 1/4.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "En similitude de Froude avec le même fluide, la puissance varie comme le rapport des longueurs à la puissance…",
+      "opts": [
+        "3.5",
+        "2",
+        "2.5",
+        "3"
+      ],
+      "ok": 0,
+      "why": "La force varie comme L³ et la vitesse comme L^0.5, donc leur produit varie comme L^3.5.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "Une maquette au 1:10 doit respecter Re dans le même fluide que l’objet réel. Sa vitesse doit être…",
+      "opts": [
+        "la même",
+        "√10 fois plus faible",
+        "10 fois plus élevée",
+        "10 fois plus faible"
+      ],
+      "ok": 2,
+      "why": "VL doit rester le même, donc un L plus petit exige un V plus grand.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "La similitude géométrique signifie que la maquette et le prototype ont…",
+      "opts": [
+        "le même nombre de Reynolds",
+        "le même matériau de surface",
+        "la même vitesse en chaque point",
+        "la même forme, avec un seul rapport de longueurs"
+      ],
+      "ok": 3,
+      "why": "Toutes les longueurs sont multipliées par le même facteur et tous les angles sont conservés.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "La similitude dynamique exige…",
+      "opts": [
+        "des valeurs égales des nombres sans dimension déterminants",
+        "des forces égales sur les deux corps",
+        "des vitesses égales dans les deux écoulements",
+        "des tailles égales pour les deux corps"
+      ],
+      "ok": 0,
+      "why": "Si la forme et les nombres déterminants coïncident, les coefficients de force coïncident.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "Pourquoi est-il si difficile de respecter à la fois Re et Fr sur une petite maquette ?",
+      "opts": [
+        "Il faudrait une pesanteur plus forte sur Terre.",
+        "Les deux nombres sont identiques.",
+        "Il faudrait une maquette en glace.",
+        "Il faudrait un fluide de ν bien plus faible."
+      ],
+      "ok": 3,
+      "why": "Fr impose une vitesse en √L. Respecter Re exige alors que ν diminue comme L^1.5, ce qu’aucun liquide courant ne permet.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "Un « effet d’échelle » est…",
+      "opts": [
+        "de la rouille à la surface de la maquette",
+        "le poids de la maquette",
+        "une erreur due à un nombre qui n’a pas été respecté",
+        "une erreur de lecture de la règle"
+      ],
+      "ok": 2,
+      "why": "Les maquettes en similitude de Froude, par exemple, ont un nombre de Reynolds trop faible.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "Le coefficient de traînée est sans dimension parce que la traînée est divisée par…",
+      "opts": [
+        "ρgA",
+        "μVD²",
+        "ρVD",
+        "½ρV²A"
+      ],
+      "ok": 3,
+      "why": "Une pression dynamique multipliée par une aire est une force.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "Un choix judicieux de variables répétées pour l’écoulement autour d’une sphère est…",
+      "opts": [
+        "V, V² et D",
+        "F, ρ et V²",
+        "ρ, V et D",
+        "μ, F et D"
+      ],
+      "ok": 2,
+      "why": "Elles contiennent à elles trois M, L et T et ne peuvent former seules un nombre sans dimension.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "Quel nombre est une différence de pression divisée par ρV² ?",
+      "opts": [
+        "du nombre de Mach",
+        "Nombre d’Euler",
+        "du nombre de Froude",
+        "du nombre de Weber"
+      ],
+      "ok": 1,
+      "why": "Eu = Δp/(ρV²). Le coefficient de pression est deux fois plus grand.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "Une hydrolienne en vraie grandeur tourne plus lentement que sa maquette en similitude de Froude. Si le rapport des longueurs est 25, les temps sont multipliés par…",
+      "opts": [
+        "125",
+        "5",
+        "1/5",
+        "25"
+      ],
+      "ok": 1,
+      "why": "Temps = longueur/vitesse, il varie donc comme L/√L = √L = 5.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "Il est utile de rendre une équation adimensionnelle, car cela…",
+      "opts": [
+        "montre quels nombres déterminent le résultat",
+        "rend tout écoulement laminaire",
+        "la transforme en équation linéaire",
+        "supprime le besoin de conditions aux limites"
+      ],
+      "ok": 0,
+      "why": "On repère alors les termes à très petit coefficient, que l’on peut souvent négliger.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse dimensionnelle, similitude et essais sur maquette",
+      "q": "Deux sphères de tailles différentes dans des fluides différents ont le même Re (sans surface libre, à basse vitesse). Leurs coefficients de traînée sont…",
+      "opts": [
+        "sans rapport entre eux",
+        "égaux",
+        "dans le rapport des masses volumiques",
+        "dans le rapport de leurs diamètres"
+      ],
+      "ok": 1,
+      "why": "Ici, C<sub>D</sub> ne dépend que de Re. C’est pourquoi une seule courbe vaut pour toutes les sphères lisses.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Homogénéité dimensionnelle",
+      "b": "Tous les termes additionnés dans une équation correcte ont les mêmes dimensions."
+    },
+    {
+      "f": "Théorème Pi de Buckingham",
+      "b": "n variables avec k dimensions de base donnent n − k nombres sans dimension indépendants."
+    },
+    {
+      "f": "le même nombre de Reynolds",
+      "b": "Re = ρVL/μ = VL/ν : inertie sur forces visqueuses."
+    },
+    {
+      "f": "Nombre de Froude pour un navire",
+      "b": "Fr = V/√(gL) : inertie sur pesanteur."
+    },
+    {
+      "f": "du nombre de Mach",
+      "b": "Ma = V/a : vitesse de l’écoulement sur vitesse du son."
+    },
+    {
+      "f": "du nombre de Weber",
+      "b": "We = ρV²L/σ : inertie sur tension superficielle."
+    },
+    {
+      "f": "Nombre d’Euler",
+      "b": "Eu = Δp/(ρV²) : pression sur inertie."
+    },
+    {
+      "f": "Coefficient de pression",
+      "b": "C<sub>p</sub> = (p − p<sub>∞</sub>)/(½ρV²)"
+    },
+    {
+      "f": "Variables répétées",
+      "b": "Variables qui contiennent ensemble toutes les dimensions de base et servent à construire chaque nombre Pi."
+    },
+    {
+      "f": "Similitude géométrique",
+      "b": "Même forme : toutes les longueurs ont le même rapport d’échelle."
+    },
+    {
+      "f": "Similitude cinématique",
+      "b": "Les vitesses aux points homologues sont dans un rapport constant."
+    },
+    {
+      "f": "Similitude dynamique",
+      "b": "Les forces aux points homologues sont dans un rapport constant, donc les nombres déterminants sont égaux."
+    },
+    {
+      "f": "Similitude de Froude : la vitesse",
+      "b": "V<sub>m</sub>/V<sub>p</sub> = √(L<sub>m</sub>/L<sub>p</sub>)"
+    },
+    {
+      "f": "Similitude de Froude : la force, même fluide",
+      "b": "Proportionnelle au cube de la longueur."
+    },
+    {
+      "f": "Similitude de Froude : la puissance, même fluide",
+      "b": "Proportionnelle à la longueur à la puissance 3.5."
+    },
+    {
+      "f": "Similitude de Froude : le temps",
+      "b": "Proportionnel à la racine carrée de la longueur."
+    },
+    {
+      "f": "Similitude de Reynolds : la vitesse, même fluide",
+      "b": "V<sub>m</sub>/V<sub>p</sub> = L<sub>p</sub>/L<sub>m</sub> : une maquette plus petite exige une vitesse plus élevée."
+    },
+    {
+      "f": "Effet d’échelle",
+      "b": "Erreur dans un résultat de maquette causée par un nombre sans dimension non respecté."
+    },
+    {
+      "f": "Dimensions de la force en M, L, T",
+      "b": "M L T⁻²"
+    },
+    {
+      "f": "Quel nombre pour les vagues d’un navire, et lequel pour son frottement de coque ?",
+      "b": "Froude pour les vagues, Reynolds pour le frottement."
+    }
+  ]
+}

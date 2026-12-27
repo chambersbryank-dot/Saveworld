@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "With a parabolic drag polar, drag in level flight is lowest where…",
+      "opts": [
+        "the wing stalls",
+        "parasite drag is zero",
+        "induced drag is zero",
+        "parasite drag equals induced drag"
+      ],
+      "ok": 3,
+      "why": "One falls with speed as the other rises, and the sum is least where they are equal.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "In a steady glide in still air with no thrust, the glide ratio equals…",
+      "opts": [
+        "L/D",
+        "W/S",
+        "D/L",
+        "C<sub>L</sub>"
+      ],
+      "ok": 0,
+      "why": "tan γ = D/L, so distance over height is L/D.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "With V and c fixed, Breguet range for a jet is proportional to…",
+      "opts": [
+        "D/L",
+        "(L/D)²",
+        "L/D",
+        "C<sub>D0</sub>"
+      ],
+      "ok": 2,
+      "why": "R = (V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "In the drag polar, K equals…",
+      "opts": [
+        "πeAR",
+        "1/(πeAR)",
+        "C<sub>D0</sub>/C<sub>L</sub>",
+        "e/(πAR)"
+      ],
+      "ok": 1,
+      "why": "It multiplies C<sub>L</sub>² to give the drag due to lift.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "With C<sub>D0</sub> = 0.02 and K = 0.05, C<sub>D</sub> at C<sub>L</sub> = 0.6 is…",
+      "opts": [
+        "0.020",
+        "0.038",
+        "0.032",
+        "0.050"
+      ],
+      "ok": 1,
+      "why": "0.02 + 0.05 × 0.36 = 0.038.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "At the speed for least drag, C<sub>D</sub> equals…",
+      "opts": [
+        "2C<sub>D0</sub>",
+        "4C<sub>D0</sub>",
+        "C<sub>D0</sub>",
+        "C<sub>D0</sub>/2"
+      ],
+      "ok": 0,
+      "why": "The induced part equals C<sub>D0</sub>, so the total is twice that.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "With C<sub>D0</sub> = 0.0225 and K = 0.04, (L/D)max is about…",
+      "opts": [
+        "8.3",
+        "33.3",
+        "16.7",
+        "30.0"
+      ],
+      "ok": 2,
+      "why": "1/(2√(0.04 × 0.0225)) = 1/(2 × 0.03) = 16.7.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "A glider with L/D = 30 starts from 1000 m in still air. It can reach…",
+      "opts": [
+        "33 km",
+        "30 km",
+        "3 km",
+        "300 km"
+      ],
+      "ok": 1,
+      "why": "1000 × 30 = 30,000 m.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "A jet’s endurance is greatest when it flies at…",
+      "opts": [
+        "maximum C<sub>L</sub>",
+        "maximum speed",
+        "zero lift",
+        "maximum L/D"
+      ],
+      "ok": 3,
+      "why": "E = (1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>), with c constant.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "In steady level flight, power required equals…",
+      "opts": [
+        "weight times speed",
+        "drag times speed",
+        "drag divided by speed",
+        "lift times speed"
+      ],
+      "ok": 1,
+      "why": "P = DV.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "Compared with the minimum-drag speed, the minimum-power speed is…",
+      "opts": [
+        "supersonic",
+        "the same",
+        "higher",
+        "lower"
+      ],
+      "ok": 3,
+      "why": "It is lower by a factor of 3^(−1/4), about 0.76.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "A jet flies at 200 m/s with c = 2 × 10⁻⁴ s⁻¹, L/D = 15 and ln(W<sub>i</sub>/W<sub>f</sub>) = 0.2. Its range is…",
+      "opts": [
+        "3000 km",
+        "6000 km",
+        "300 km",
+        "1500 km"
+      ],
+      "ok": 0,
+      "why": "(200/(2 × 10⁻⁴)) × 15 × 0.2 = 3,000,000 m.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "In the Breguet equation for a jet, c is the…",
+      "opts": [
+        "chord of the wing",
+        "weight of fuel burned per second per newton of thrust",
+        "total weight of fuel",
+        "speed of sound"
+      ],
+      "ok": 1,
+      "why": "Its units are s⁻¹.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "Raising L/D from 16 to 18 with everything else fixed changes Breguet range by about…",
+      "opts": [
+        "+12.5%",
+        "+2%",
+        "+26.6%",
+        "−12.5%"
+      ],
+      "ok": 0,
+      "why": "18/16 = 1.125.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "Cutting total drag by 5% at the same lift raises L/D by about…",
+      "opts": [
+        "2.5%",
+        "5.0%",
+        "10%",
+        "5.3%"
+      ],
+      "ok": 3,
+      "why": "1/0.95 = 1.053.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "At speeds well below the minimum-drag speed, most of the drag is…",
+      "opts": [
+        "parasite drag",
+        "engine drag",
+        "induced drag",
+        "wave drag"
+      ],
+      "ok": 2,
+      "why": "C<sub>L</sub> is high there, and C<sub>Di</sub> goes as C<sub>L</sub>².",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "A headwind changes how far a glider travels over the ground from a given height. The distance is…",
+      "opts": [
+        "longer",
+        "the same",
+        "shorter",
+        "zero"
+      ],
+      "ok": 2,
+      "why": "The rule distance = h × L/D is for still air.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "In steady level flight, thrust required equals…",
+      "opts": [
+        "weight",
+        "lift divided by drag",
+        "lift",
+        "drag"
+      ],
+      "ok": 3,
+      "why": "There is no acceleration, so the forces along the path balance.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "The Breguet range formula assumes that during cruise…",
+      "opts": [
+        "V, c and L/D stay constant",
+        "the weight stays constant",
+        "the thrust is zero",
+        "the air has no density"
+      ],
+      "ok": 0,
+      "why": "The weight falls as fuel burns; that is what the logarithm accounts for.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
+      "q": "With W<sub>i</sub>/W<sub>f</sub> = 1.25, ln(W<sub>i</sub>/W<sub>f</sub>) is about…",
+      "opts": [
+        "1.250",
+        "0.097",
+        "0.223",
+        "0.250"
+      ],
+      "ok": 2,
+      "why": "ln 1.25 = 0.2231. The value 0.097 is log base 10.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Parabolic drag polar",
+      "b": "C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>²."
+    },
+    {
+      "f": "Induced-drag factor",
+      "b": "K = 1/(πeAR)."
+    },
+    {
+      "f": "Best L/D",
+      "b": "1/(2√(KC<sub>D0</sub>))."
+    },
+    {
+      "f": "C<sub>L</sub> at best L/D",
+      "b": "√(C<sub>D0</sub>/K)."
+    },
+    {
+      "f": "C<sub>D</sub> at best L/D",
+      "b": "2C<sub>D0</sub>."
+    },
+    {
+      "f": "C<sub>L</sub> at least power",
+      "b": "√(3C<sub>D0</sub>/K)."
+    },
+    {
+      "f": "Thrust required",
+      "b": "Equals drag in steady level flight."
+    },
+    {
+      "f": "Power required",
+      "b": "P = DV."
+    },
+    {
+      "f": "Glide distance",
+      "b": "h × L/D, steady and in still air."
+    },
+    {
+      "f": "Glide angle",
+      "b": "tan γ = D/L."
+    },
+    {
+      "f": "Breguet range, jet",
+      "b": "R = (V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "Breguet endurance, jet",
+      "b": "E = (1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "c in the Breguet equations",
+      "b": "Weight of fuel per second per newton of thrust, in s⁻¹."
+    },
+    {
+      "f": "What Breguet range assumes",
+      "b": "Constant V, c and L/D."
+    },
+    {
+      "f": "Least power and least drag",
+      "b": "The least-power speed is 0.76 of the least-drag speed."
+    },
+    {
+      "f": "Low-speed drag",
+      "b": "Mostly induced."
+    },
+    {
+      "f": "High-speed drag, below shocks",
+      "b": "Mostly parasite."
+    },
+    {
+      "f": "Total drag cut by 7%",
+      "b": "L/D rises by 1/0.93 = 1.075."
+    },
+    {
+      "f": "Range and L/D",
+      "b": "Proportional, if V, c and the weights are fixed."
+    },
+    {
+      "f": "Best endurance for a jet",
+      "b": "Fly at maximum L/D."
+    }
+  ]
+}

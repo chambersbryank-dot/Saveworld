@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "Qu’est-ce qui distingue un fluide d’un solide ?",
+      "opts": [
+        "Il remplit toujours tout le récipient.",
+        "Il continue de se déformer sous toute contrainte de cisaillement, si petite soit-elle.",
+        "Il ne peut supporter aucune contrainte de compression.",
+        "Il n’a pas de masse par unité de volume au repos."
+      ],
+      "ok": 1,
+      "why": "Un solide peut supporter une contrainte de cisaillement au repos. Un fluide continue de se déformer tant que le cisaillement agit.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "Dans un fluide newtonien, la contrainte de cisaillement est proportionnelle…",
+      "opts": [
+        "à la déformation de cisaillement elle-même",
+        "au taux de cisaillement, du/dy",
+        "à la pression statique",
+        "au carré de la vitesse"
+      ],
+      "ok": 1,
+      "why": "La loi de Newton de la viscosité est τ = μ du/dy.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "Un fluide de μ = 0.020 kg/(m·s) remplit un interstice de 1.0 mm. Une paroi est fixe et l’autre se déplace à 3.0 m/s. Quelle est la contrainte de cisaillement ?",
+      "opts": [
+        "60 Pa",
+        "6.0 Pa",
+        "0.060 Pa",
+        "600 Pa"
+      ],
+      "ok": 0,
+      "why": "du/dy = 3.0/0.0010 = 3000 s⁻¹, donc τ = 0.020 × 3000 = 60 Pa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "Quelle est l’unité SI de la viscosité cinématique ?",
+      "opts": [
+        "kg/(m·s)",
+        "m²/s",
+        "N·s/m²",
+        "kg/m³"
+      ],
+      "ok": 1,
+      "why": "ν = μ/ρ, et [kg/(m·s)] ÷ [kg/m³] = m²/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "Une huile a une densité SG = 0.85, prise par rapport à l’eau à 998 kg/m³. Sa masse volumique est d’environ…",
+      "opts": [
+        "848 kg/m³",
+        "850 g/m³",
+        "998 kg/m³",
+        "1174 kg/m³"
+      ],
+      "ok": 0,
+      "why": "ρ = SG × ρ<sub>water</sub> = 0.85 × 998 = 848 kg/m³.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "On divise par deux le diamètre intérieur d’un tube. L’ascension capillaire du même liquide…",
+      "opts": [
+        "reste la même",
+        "est divisée par deux",
+        "double",
+        "devient quatre fois plus grande"
+      ],
+      "ok": 2,
+      "why": "h = 4σ cos θ/(ρgD), donc h est proportionnelle à 1/D.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "Un liquide dont l’angle de contact dépasse 90°…",
+      "opts": [
+        "bout au contact de la paroi du tube",
+        "reste exactement au même niveau dans tous les tubes",
+        "monte au-dessus du niveau extérieur dans un tube fin",
+        "descend sous le niveau extérieur dans un tube fin"
+      ],
+      "ok": 3,
+      "why": "cos θ est négatif, donc h est négative : c’est la dépression capillaire, comme avec le mercure dans le verre.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "La cavitation commence quand la pression absolue locale tombe à peu près à la…",
+      "opts": [
+        "pression dynamique de l’écoulement",
+        "pression atmosphérique",
+        "pression relative nulle",
+        "pression de vapeur du liquide"
+      ],
+      "ok": 3,
+      "why": "À la pression de vapeur, le liquide bout sans aucun chauffage et des bulles se forment.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "Quand la température augmente, la viscosité d’un liquide comme l’eau, en général,…",
+      "opts": [
+        "reste constante",
+        "augmente",
+        "devient nulle à 50 °C",
+        "diminue"
+      ],
+      "ok": 3,
+      "why": "Des molécules plus chaudes glissent plus facilement les unes sur les autres : les liquides deviennent plus fluides en chauffant.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "Quand la température augmente, la viscosité d’un gaz comme l’air, en général,…",
+      "opts": [
+        "change de signe",
+        "reste constante",
+        "augmente",
+        "diminue"
+      ],
+      "ok": 2,
+      "why": "Dans un gaz, la viscosité vient des molécules qui transportent de la quantité de mouvement entre les couches, et des molécules plus rapides en transportent davantage.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "Une peinture devient d’autant plus fluide qu’on la brosse vite. Ce comportement s’appelle…",
+      "opts": [
+        "rhéofluidifiant",
+        "non visqueux",
+        "newtonien",
+        "rhéoépaississant"
+      ],
+      "ok": 0,
+      "why": "Sa viscosité apparente diminue quand le taux de cisaillement augmente : c’est un fluide non newtonien rhéofluidifiant.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "L’hypothèse du milieu continu est raisonnable quand…",
+      "opts": [
+        "l’écoulement est beaucoup plus grand que la distance entre molécules",
+        "la pression est la même partout",
+        "l’écoulement est laminaire et non turbulent",
+        "le fluide est un liquide et non un gaz"
+      ],
+      "ok": 0,
+      "why": "Les propriétés en un point sont alors des moyennes sur un nombre énorme de molécules.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "L’eau a un μ plus grand que l’air mais un ν plus petit. Pourquoi ?",
+      "opts": [
+        "L’eau n’a pas de tension superficielle.",
+        "L’eau est bien moins dense que l’air.",
+        "L’eau est bien plus dense que l’air.",
+        "L’air est un fluide non newtonien."
+      ],
+      "ok": 2,
+      "why": "ν = μ/ρ. La masse volumique de l’eau est environ 800 fois celle de l’air, ce qui l’emporte sur son μ plus grand.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "La condition de non-glissement dit qu’à une paroi solide le fluide a…",
+      "opts": [
+        "sa vitesse la plus élevée",
+        "une contrainte de cisaillement nulle",
+        "la même vitesse que la paroi",
+        "une pression nulle"
+      ],
+      "ok": 2,
+      "why": "Le fluide au contact de la paroi se déplace avec elle. C’est ce qui crée le gradient de vitesse à cet endroit.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "On divise par deux l’épaisseur d’un film entre deux plaques, à la même vitesse de plaque. La contrainte de cisaillement…",
+      "opts": [
+        "est divisée par deux",
+        "reste la même",
+        "double",
+        "tombe au quart"
+      ],
+      "ok": 2,
+      "why": "τ = μU/h, donc elle est proportionnelle à 1/h.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "Quel est le saut de pression à travers la surface d’une gouttelette d’eau sphérique de 1.0 mm de diamètre (σ = 0.0728 N/m) ?",
+      "opts": [
+        "72.8 Pa",
+        "0.291 Pa",
+        "29.1 kPa",
+        "291 Pa"
+      ],
+      "ok": 3,
+      "why": "Pour une gouttelette, Δp = 4σ/D = 4 × 0.0728/0.0010 = 291 Pa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "Quel liquide est dense sans être particulièrement visqueux ?",
+      "opts": [
+        "Le miel",
+        "Le mercure",
+        "L’huile moteur",
+        "La glycérine"
+      ],
+      "ok": 1,
+      "why": "Masse volumique et viscosité sont deux propriétés distinctes. Le mercure est 13.6 fois plus dense que l’eau et pourtant il s’écoule facilement.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "Dans les régions polaires, l’eau de mer de surface plonge surtout parce qu’elle devient…",
+      "opts": [
+        "plus froide et plus salée, donc plus dense",
+        "saturée d’air",
+        "plus visqueuse que l’eau profonde",
+        "plus chaude et plus douce, donc plus légère"
+      ],
+      "ok": 0,
+      "why": "La glace de mer laisse son sel derrière elle. L’eau restante, froide et salée, est plus dense et plonge.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "La contrainte de cisaillement a la même unité que…",
+      "opts": [
+        "la viscosité dynamique",
+        "la pression",
+        "la force",
+        "le gradient de vitesse"
+      ],
+      "ok": 1,
+      "why": "Toutes deux sont une force par unité de surface, N/m² = Pa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides : masse volumique, viscosité et tension superficielle",
+      "q": "Un petit insecte peut se tenir sur un étang surtout grâce à…",
+      "opts": [
+        "la poussée d’Archimède",
+        "la pression de vapeur",
+        "la viscosité",
+        "la tension superficielle"
+      ],
+      "ok": 3,
+      "why": "La surface est creusée mais pas percée, et sa tension fournit une force vers le haut.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Qu’est-ce qu’un fluide ?",
+      "b": "Une substance qui se déforme continûment sous toute contrainte de cisaillement, si petite soit-elle."
+    },
+    {
+      "f": "Hypothèse du milieu continu",
+      "b": "On traite le fluide comme continu, de sorte que masse volumique, vitesse et pression existent en chaque point."
+    },
+    {
+      "f": "Loi de Newton de la viscosité",
+      "b": "τ = μ du/dy"
+    },
+    {
+      "f": "Viscosité dynamique : symbole et unité SI",
+      "b": "μ, en kg/(m·s), identique au Pa·s."
+    },
+    {
+      "f": "Viscosité cinématique : formule et unité SI",
+      "b": "ν = μ/ρ, en m²/s."
+    },
+    {
+      "f": "Densité",
+      "b": "SG = ρ/ρ<sub>water</sub>. Elle est sans unité."
+    },
+    {
+      "f": "Masse volumique de l’eau à 20 °C",
+      "b": "998 kg/m³"
+    },
+    {
+      "f": "Masse volumique de l’air à 15 °C et à la pression du niveau de la mer",
+      "b": "1.225 kg/m³"
+    },
+    {
+      "f": "Ascension capillaire dans un tube rond",
+      "b": "h = 4σ cos θ/(ρgD)"
+    },
+    {
+      "f": "Quand l’ascension capillaire est-elle négative ?",
+      "b": "Quand l’angle de contact dépasse 90°, comme pour le mercure sur le verre."
+    },
+    {
+      "f": "Saut de pression à travers la surface d’une gouttelette",
+      "b": "Δp = 4σ/D : la pression intérieure est plus élevée."
+    },
+    {
+      "f": "Pression de vapeur",
+      "b": "La pression absolue à laquelle un liquide bout à sa température actuelle."
+    },
+    {
+      "f": "La cavitation en une phrase",
+      "b": "Des bulles de vapeur se forment là où la pression tombe à la pression de vapeur, puis elles implosent et peuvent endommager le métal."
+    },
+    {
+      "f": "Condition de non-glissement",
+      "b": "Le fluide au contact d’une paroi se déplace à la vitesse de la paroi."
+    },
+    {
+      "f": "Fluide rhéofluidifiant",
+      "b": "Sa viscosité apparente diminue quand le taux de cisaillement augmente, comme dans beaucoup de peintures."
+    },
+    {
+      "f": "Fluide rhéoépaississant",
+      "b": "Sa viscosité apparente augmente avec le taux de cisaillement, comme dans un mélange épais de fécule de maïs et d’eau."
+    },
+    {
+      "f": "Comment le chauffage modifie-t-il la viscosité d’un liquide ?",
+      "b": "Il la diminue."
+    },
+    {
+      "f": "Comment le chauffage modifie-t-il la viscosité d’un gaz ?",
+      "b": "Il l’augmente."
+    },
+    {
+      "f": "Contrainte de cisaillement dans un film mince entre deux plaques",
+      "b": "τ = μU/h, pour un profil de vitesse linéaire."
+    },
+    {
+      "f": "Qu’est-ce qui entraîne le grand tapis roulant des océans profonds ?",
+      "b": "Des différences de masse volumique dues à la température et à la salinité."
+    }
+  ]
+}

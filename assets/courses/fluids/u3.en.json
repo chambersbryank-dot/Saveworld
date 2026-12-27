@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "Water flows at 2.0 m/s in a 100 mm pipe that narrows to 50 mm. The speed in the narrow part is…",
+      "opts": [
+        "8.0 m/s",
+        "0.50 m/s",
+        "1.0 m/s",
+        "4.0 m/s"
+      ],
+      "ok": 0,
+      "why": "The area falls by a factor of 4, so continuity makes the speed 4 times as large.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "Which set of conditions does the basic Bernoulli equation need?",
+      "opts": [
+        "Any flow with a pump between the two points",
+        "Turbulent flow with heat transfer",
+        "Steady, inviscid, incompressible flow along a streamline",
+        "Unsteady, viscous flow across streamlines"
+      ],
+      "ok": 2,
+      "why": "Friction, pumps and turbines need the energy equation instead.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "Each term in p/(ρg) + V²/(2g) + z has units of…",
+      "opts": [
+        "metres",
+        "pascals",
+        "joules",
+        "watts"
+      ],
+      "ok": 0,
+      "why": "Each term is a head, which is energy per unit weight of fluid.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "In a horizontal pipe the flow speeds up through a contraction. For ideal flow its static pressure…",
+      "opts": [
+        "stays the same",
+        "falls",
+        "rises",
+        "becomes zero"
+      ],
+      "ok": 1,
+      "why": "At constant height, a rise in velocity head must come from the pressure head.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "A jet leaves a hole 3.2 m below the surface of an open tank. Ideal jet speed?",
+      "opts": [
+        "7.9 m/s",
+        "31 m/s",
+        "63 m/s",
+        "5.6 m/s"
+      ],
+      "ok": 0,
+      "why": "V = √(2gh) = √(2 × 9.81 × 3.2) = 7.9 m/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "The depth of the hole below the surface is made four times as large. The ideal jet speed becomes…",
+      "opts": [
+        "2 times as large",
+        "4 times as large",
+        "16 times as large",
+        "the same"
+      ],
+      "ok": 0,
+      "why": "V = √(2gh), so V is proportional to the square root of h.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "The pressure at a stagnation point is higher than the static pressure by…",
+      "opts": [
+        "2ρV²",
+        "½ρV²",
+        "ρV",
+        "ρgz"
+      ],
+      "ok": 1,
+      "why": "Bringing the flow to rest turns all its kinetic energy per unit volume into pressure.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "A steady flow has a pump between points 1 and 2. In the energy equation the pump head is…",
+      "opts": [
+        "left out of the equation",
+        "added to the energy at point 1",
+        "subtracted from the energy at point 1",
+        "added to the head loss"
+      ],
+      "ok": 1,
+      "why": "The pump gives energy to the fluid before it reaches point 2.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "The energy grade line of a real pipe flow with no pump…",
+      "opts": [
+        "follows the pipe’s elevation",
+        "always rises in the flow direction",
+        "is always horizontal",
+        "always falls in the flow direction"
+      ],
+      "ok": 3,
+      "why": "Friction keeps reducing the total head. Only a pump can raise the line.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "The hydraulic grade line lies below the energy grade line by the…",
+      "opts": [
+        "elevation head",
+        "head loss",
+        "pressure head",
+        "velocity head"
+      ],
+      "ok": 3,
+      "why": "The hydraulic grade line is p/(ρg) + z, so V²/(2g) is what is missing.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "A plant has Q = 10 m³/s, H = 20 m and η = 0.90 (ρ = 1000 kg/m³). Its power is about…",
+      "opts": [
+        "177 kW",
+        "2.18 MW",
+        "1.77 MW",
+        "17.7 MW"
+      ],
+      "ok": 2,
+      "why": "P = 0.90 × 1000 × 9.81 × 10 × 20 = 1.77 MW.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "A pump’s efficiency drops while Q and the head stay the same. The input power…",
+      "opts": [
+        "stays the same",
+        "goes down",
+        "falls to zero",
+        "goes up"
+      ],
+      "ok": 3,
+      "why": "P = ρgQh/η, so a smaller η needs more input.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "Water at 4.0 m/s has a velocity head of about…",
+      "opts": [
+        "0.41 m",
+        "8.0 m",
+        "1.63 m",
+        "0.82 m"
+      ],
+      "ok": 3,
+      "why": "V²/(2g) = 16/19.62 = 0.82 m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "In steady incompressible pipe flow, the volume flow rate Q…",
+      "opts": [
+        "is largest where the pipe is narrowest",
+        "falls as friction acts",
+        "is the same at every section",
+        "is largest where the pipe is widest"
+      ],
+      "ok": 2,
+      "why": "Mass is conserved and the density is constant, so AV is constant.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "A streamline is a line that is everywhere…",
+      "opts": [
+        "at constant speed",
+        "tangent to the velocity",
+        "at constant pressure",
+        "at right angles to the velocity"
+      ],
+      "ok": 1,
+      "why": "By definition no fluid crosses a streamline.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "For which flow do streamlines, pathlines and streaklines coincide?",
+      "opts": [
+        "Turbulent flow only",
+        "Steady flow",
+        "Unsteady flow",
+        "Compressible flow only"
+      ],
+      "ok": 1,
+      "why": "When nothing changes in time, every particle through a point follows the same path.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "A pressure of 150 kPa in water (ρ = 1000 kg/m³) is a pressure head of about…",
+      "opts": [
+        "1.53 m",
+        "153 m",
+        "15.3 m",
+        "150 m"
+      ],
+      "ok": 2,
+      "why": "150,000/(1000 × 9.81) = 15.3 m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "Applying Bernoulli directly across a turbine gives a wrong answer because…",
+      "opts": [
+        "the mass flow changes across it",
+        "gravity does not act inside it",
+        "water becomes compressible in a turbine",
+        "the turbine removes energy from the flow"
+      ],
+      "ok": 3,
+      "why": "The energy equation adds the turbine head to account for the energy taken out.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "Real flow through a Venturi meter is a little less than the ideal formula says. The correction is called the…",
+      "opts": [
+        "discharge coefficient",
+        "Betz limit",
+        "drag coefficient",
+        "friction velocity"
+      ],
+      "ok": 0,
+      "why": "C<sub>d</sub> is the actual flow divided by the ideal flow, and it is just below 1 for a good Venturi.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, Heads and the Energy Equation",
+      "q": "The available head at a hydropower site doubles at the same flow and efficiency. The power…",
+      "opts": [
+        "stays the same",
+        "becomes 8 times as large",
+        "doubles",
+        "becomes 4 times as large"
+      ],
+      "ok": 2,
+      "why": "P = ηρgQH is directly proportional to H.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Continuity for incompressible pipe flow",
+      "b": "Q = A₁V₁ = A₂V₂"
+    },
+    {
+      "f": "Bernoulli’s equation in heads",
+      "b": "p/(ρg) + V²/(2g) + z = constant along a streamline."
+    },
+    {
+      "f": "Four conditions for Bernoulli",
+      "b": "Steady, inviscid, incompressible, and along a streamline."
+    },
+    {
+      "f": "Velocity head",
+      "b": "V²/(2g), in metres."
+    },
+    {
+      "f": "Pressure head",
+      "b": "p/(ρg), in metres."
+    },
+    {
+      "f": "Torricelli’s law",
+      "b": "V = √(2gh) for a jet a depth h below an open surface."
+    },
+    {
+      "f": "Stagnation pressure",
+      "b": "p + ½ρV²: the pressure where the flow is brought to rest."
+    },
+    {
+      "f": "Speed from a Pitot-static tube",
+      "b": "V = √(2Δp/ρ)"
+    },
+    {
+      "f": "Energy equation with machines and losses",
+      "b": "p₁/(ρg) + V₁²/(2g) + z₁ + h<sub>pump</sub> = p₂/(ρg) + V₂²/(2g) + z₂ + h<sub>turbine</sub> + h<sub>L</sub>"
+    },
+    {
+      "f": "Energy grade line",
+      "b": "A plot of total head: pressure, velocity and elevation heads together."
+    },
+    {
+      "f": "Hydraulic grade line",
+      "b": "A plot of p/(ρg) + z. It lies one velocity head below the energy grade line."
+    },
+    {
+      "f": "Hydropower output",
+      "b": "P = ηρgQH"
+    },
+    {
+      "f": "Pump input power from flow and head",
+      "b": "P = ρgQh/η"
+    },
+    {
+      "f": "What a Venturi meter measures",
+      "b": "Flow rate, from the pressure drop between a wide section and a narrow throat."
+    },
+    {
+      "f": "Discharge coefficient",
+      "b": "Actual flow divided by ideal flow."
+    },
+    {
+      "f": "Streamline",
+      "b": "A line everywhere tangent to the velocity at one instant."
+    },
+    {
+      "f": "Pathline",
+      "b": "The path one fluid particle follows over time."
+    },
+    {
+      "f": "Streakline",
+      "b": "The line of all particles that passed through one point, such as dye from a needle."
+    },
+    {
+      "f": "Net head at a turbine",
+      "b": "Gross elevation drop minus the head losses in the waterway."
+    },
+    {
+      "f": "Why use the energy equation instead of Bernoulli?",
+      "b": "Because it allows for pumps, turbines and friction."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "The Reynolds transport theorem links…",
+      "opts": [
+        "laminar flow to turbulent flow",
+        "a system’s rate of change to a control volume",
+        "viscosity to temperature",
+        "pressure to depth in a static fluid"
+      ],
+      "ok": 1,
+      "why": "It restates laws written for a fixed mass so they can be used on a fixed region of space.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "In steady flow the momentum stored inside a control volume…",
+      "opts": [
+        "does not change in time",
+        "equals the mass flow",
+        "grows at a constant rate",
+        "is always zero"
+      ],
+      "ok": 0,
+      "why": "Steady means no time dependence, so only the flow across the surface matters.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "A jet with ρ = 1000 kg/m³, Q = 0.020 m³/s and V = 15 m/s hits a fixed flat plate head-on. The force is…",
+      "opts": [
+        "4500 N",
+        "3000 N",
+        "30 N",
+        "300 N"
+      ],
+      "ok": 3,
+      "why": "F = ρQV = 1000 × 0.020 × 15 = 300 N.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "A fixed vane turns the same jet through 180°. Compared with the flat plate, the force is…",
+      "opts": [
+        "the same",
+        "zero",
+        "half as large",
+        "twice as large"
+      ],
+      "ok": 3,
+      "why": "1 − cos 180° = 2. The water leaves with its momentum reversed.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "Which quantity is a vector?",
+      "opts": [
+        "Kinetic energy",
+        "Pressure",
+        "Momentum flux",
+        "Volume flow rate"
+      ],
+      "ok": 2,
+      "why": "Momentum has a direction, so solve the momentum equation one component at a time.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "Which pressure should you use for the forces on a bend open to air outside?",
+      "opts": [
+        "Zero pressure",
+        "Gauge pressure",
+        "Vapor pressure",
+        "Stagnation pressure"
+      ],
+      "ok": 1,
+      "why": "The atmosphere acts all around the bend and cancels, which leaves the gauge pressure.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "A 30 m/s jet meets a vane moving away at 10 m/s. The speed of the water relative to the vane is…",
+      "opts": [
+        "30 m/s",
+        "20 m/s",
+        "10 m/s",
+        "40 m/s"
+      ],
+      "ok": 1,
+      "why": "V − U = 30 − 10 = 20 m/s.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "An ideal Pelton wheel gives its greatest power when the bucket speed is…",
+      "opts": [
+        "twice the jet speed",
+        "half the jet speed",
+        "equal to the jet speed",
+        "zero"
+      ],
+      "ok": 1,
+      "why": "The power goes as (V − U)U, which peaks at U = V/2.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "A Pelton bucket held at rest under a jet feels a large force but gives…",
+      "opts": [
+        "half the maximum power",
+        "maximum power",
+        "zero power",
+        "negative power"
+      ],
+      "ok": 2,
+      "why": "Power is force times bucket speed, and the speed is zero.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "The torque in the Euler turbomachine equation comes from a change in…",
+      "opts": [
+        "angular momentum",
+        "elevation head",
+        "surface tension",
+        "fluid density"
+      ],
+      "ok": 0,
+      "why": "T = ṁ(r₂V<sub>θ2</sub> − r₁V<sub>θ1</sub>), with V<sub>θ</sub> the tangential velocity.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "Water enters a pump impeller with no swirl. The Euler equation for the torque becomes…",
+      "opts": [
+        "T = ṁ r₂V<sub>θ2</sub>",
+        "T = 0",
+        "T = ṁ r₁V<sub>θ1</sub>",
+        "T = ṁ V<sub>θ2</sub>/r₂"
+      ],
+      "ok": 0,
+      "why": "With V<sub>θ1</sub> = 0 only the outlet term is left.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "A jet’s speed doubles while its area stays the same. The force on a fixed flat plate becomes…",
+      "opts": [
+        "the same",
+        "2 times as large",
+        "8 times as large",
+        "4 times as large"
+      ],
+      "ok": 3,
+      "why": "F = ρAV², because the flow and the speed both double.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "A jet is turned through 60° by a fixed vane. The force along the jet, as a fraction of ρQV, is…",
+      "opts": [
+        "1.50",
+        "1.00",
+        "0.50",
+        "0.87"
+      ],
+      "ok": 2,
+      "why": "1 − cos 60° = 0.50.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "Water leaves a nozzle faster than it enters. The momentum equation says the net force on the water points…",
+      "opts": [
+        "straight down",
+        "nowhere, because it is zero",
+        "in the flow direction",
+        "against the flow direction"
+      ],
+      "ok": 2,
+      "why": "The water gains momentum along the flow, so the net force on it points that way.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "Why are anchor blocks built at bends in large water pipelines?",
+      "opts": [
+        "To stop the water from freezing",
+        "To raise the flow rate",
+        "To resist pressure and momentum forces",
+        "To reduce the viscosity of the water"
+      ],
+      "ok": 2,
+      "why": "Changing the direction of the flow needs a force, which the soil and block supply.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "In a control-volume analysis, the forces you add up act on…",
+      "opts": [
+        "only the inlet surface",
+        "the fluid far downstream",
+        "only the pipe wall",
+        "the material inside the control volume"
+      ],
+      "ok": 3,
+      "why": "ΣF includes weight, pressure on the cut faces and the support force.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "A lawn sprinkler turns because the water leaving the arms carries away…",
+      "opts": [
+        "angular momentum",
+        "vapor",
+        "surface tension",
+        "static pressure"
+      ],
+      "ok": 0,
+      "why": "The reaction to that change is a torque on the arms.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "The mass flow rate for ρ = 1000 kg/m³, A = 0.010 m² and V = 3.0 m/s is…",
+      "opts": [
+        "0.030 kg/s",
+        "30 kg/s",
+        "3.0 kg/s",
+        "300 kg/s"
+      ],
+      "ok": 1,
+      "why": "ṁ = ρAV = 1000 × 0.010 × 3.0 = 30 kg/s.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "A real Pelton bucket turns the jet about 165°, not 180°, so that the water…",
+      "opts": [
+        "clears the next bucket",
+        "stays at rest",
+        "gains viscosity",
+        "reaches vapor pressure"
+      ],
+      "ok": 0,
+      "why": "A full reversal would throw the water onto the back of the following bucket.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Integral Momentum: Jets, Vanes, Bends and Turbines",
+      "q": "By DOE’s description, pumped storage works like a battery because it…",
+      "opts": [
+        "stores electric charge in the reservoir",
+        "keeps hot water in insulated tanks",
+        "splits water into hydrogen and oxygen",
+        "pumps water uphill to store energy for later"
+      ],
+      "ok": 3,
+      "why": "Water goes up when demand is low and comes down through turbines when demand is high.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Reynolds transport theorem in words",
+      "b": "System rate of change = rate of change inside the control volume + net outflow through its surface."
+    },
+    {
+      "f": "Steady linear momentum equation",
+      "b": "ΣF = Σ(ṁV)<sub>out</sub> − Σ(ṁV)<sub>in</sub>"
+    },
+    {
+      "f": "Mass flow rate",
+      "b": "ṁ = ρAV = ρQ"
+    },
+    {
+      "f": "Force of a jet on a flat plate head-on",
+      "b": "F = ρQV = ρAV²"
+    },
+    {
+      "f": "Force of a jet turned through θ by a fixed vane",
+      "b": "F = ρQV(1 − cos θ), along the jet."
+    },
+    {
+      "f": "Force of a jet on a wheel of moving vanes",
+      "b": "F = ρQ(V − U)(1 − cos β)"
+    },
+    {
+      "f": "Relative speed at a moving vane",
+      "b": "V − U: jet speed minus vane speed."
+    },
+    {
+      "f": "Best Pelton bucket speed",
+      "b": "U = V/2"
+    },
+    {
+      "f": "Power from a moving vane",
+      "b": "P = F × U"
+    },
+    {
+      "f": "Power carried by a jet",
+      "b": "½ρQV²"
+    },
+    {
+      "f": "Euler turbomachine equation",
+      "b": "T = ṁ(r₂V<sub>θ2</sub> − r₁V<sub>θ1</sub>)"
+    },
+    {
+      "f": "Shaft power from torque",
+      "b": "P = Tω, with ω in rad/s."
+    },
+    {
+      "f": "Forces in a pipe-bend balance",
+      "b": "Pressure on the inlet and outlet faces, weight, and the support force."
+    },
+    {
+      "f": "Why use gauge pressure on a pipe bend?",
+      "b": "Atmospheric pressure acts all around and cancels."
+    },
+    {
+      "f": "Control volume",
+      "b": "A chosen region of space that fluid can flow through."
+    },
+    {
+      "f": "Control surface",
+      "b": "The boundary of a control volume."
+    },
+    {
+      "f": "Impulse turbine",
+      "b": "A turbine driven by jets at atmospheric pressure, such as a Pelton wheel."
+    },
+    {
+      "f": "Reaction turbine",
+      "b": "A turbine whose runner is full of water under pressure, such as a Francis or Kaplan."
+    },
+    {
+      "f": "Turning a jet through 180°",
+      "b": "Doubles the force compared with a flat plate: 2ρQV."
+    },
+    {
+      "f": "First step in every momentum problem",
+      "b": "Draw the control volume and mark every force and every flow across it."
+    }
+  ]
+}

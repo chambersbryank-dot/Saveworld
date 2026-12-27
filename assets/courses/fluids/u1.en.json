@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "What sets a fluid apart from a solid?",
+      "opts": [
+        "It always fills the whole container.",
+        "It keeps deforming under any shear stress, however small.",
+        "It cannot carry any compressive stress.",
+        "It has no mass per unit volume at rest."
+      ],
+      "ok": 1,
+      "why": "A solid can hold a shear stress at rest. A fluid keeps deforming as long as the shear acts.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "In a Newtonian fluid the shear stress is proportional to…",
+      "opts": [
+        "the shear strain itself",
+        "the rate of shear strain, du/dy",
+        "the static pressure",
+        "the square of the velocity"
+      ],
+      "ok": 1,
+      "why": "Newton’s law of viscosity is τ = μ du/dy.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "A fluid with μ = 0.020 kg/(m·s) fills a 1.0 mm gap. One wall is fixed and the other moves at 3.0 m/s. What is the shear stress?",
+      "opts": [
+        "60 Pa",
+        "6.0 Pa",
+        "0.060 Pa",
+        "600 Pa"
+      ],
+      "ok": 0,
+      "why": "du/dy = 3.0/0.0010 = 3000 s⁻¹, so τ = 0.020 × 3000 = 60 Pa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "What are the SI units of kinematic viscosity?",
+      "opts": [
+        "kg/(m·s)",
+        "m²/s",
+        "N·s/m²",
+        "kg/m³"
+      ],
+      "ok": 1,
+      "why": "ν = μ/ρ, and [kg/(m·s)] ÷ [kg/m³] = m²/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "An oil has SG = 0.85, taken relative to water at 998 kg/m³. Its density is about…",
+      "opts": [
+        "848 kg/m³",
+        "850 g/m³",
+        "998 kg/m³",
+        "1174 kg/m³"
+      ],
+      "ok": 0,
+      "why": "ρ = SG × ρ<sub>water</sub> = 0.85 × 998 = 848 kg/m³.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "A tube’s bore is halved. The capillary rise of the same liquid…",
+      "opts": [
+        "stays the same",
+        "halves",
+        "doubles",
+        "becomes four times as large"
+      ],
+      "ok": 2,
+      "why": "h = 4σ cos θ/(ρgD), so h is proportional to 1/D.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "A liquid whose contact angle is greater than 90° will…",
+      "opts": [
+        "boil at the tube wall",
+        "stay exactly level in every tube",
+        "rise above the outside level in a thin tube",
+        "drop below the outside level in a thin tube"
+      ],
+      "ok": 3,
+      "why": "cos θ is negative, so h is negative: capillary depression, as with mercury in glass.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "Cavitation starts when the local absolute pressure falls to about the…",
+      "opts": [
+        "dynamic pressure of the flow",
+        "atmospheric pressure",
+        "gauge pressure of zero",
+        "vapor pressure of the liquid"
+      ],
+      "ok": 3,
+      "why": "At the vapor pressure the liquid boils without any heating, and bubbles form.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "As the temperature rises, the viscosity of a liquid such as water usually…",
+      "opts": [
+        "stays constant",
+        "rises",
+        "becomes zero at 50 °C",
+        "falls"
+      ],
+      "ok": 3,
+      "why": "Warmer molecules slip past one another more easily, so liquids thin as they warm.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "As the temperature rises, the viscosity of a gas such as air usually…",
+      "opts": [
+        "changes sign",
+        "stays constant",
+        "rises",
+        "falls"
+      ],
+      "ok": 2,
+      "why": "In a gas, viscosity comes from molecules carrying momentum between layers, and faster molecules carry more.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "A paint gets thinner the faster it is brushed. This behavior is called…",
+      "opts": [
+        "shear thinning",
+        "inviscid",
+        "Newtonian",
+        "shear thickening"
+      ],
+      "ok": 0,
+      "why": "Its apparent viscosity falls as the shear rate rises, so it is a non-Newtonian, shear-thinning fluid.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "The continuum assumption is reasonable when…",
+      "opts": [
+        "the flow is much larger than the molecular spacing",
+        "the pressure is the same everywhere",
+        "the flow is laminar and not turbulent",
+        "the fluid is a liquid and not a gas"
+      ],
+      "ok": 0,
+      "why": "Properties at a point then average over a huge number of molecules.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "Water has a higher μ than air but a lower ν. Why?",
+      "opts": [
+        "Water has no surface tension.",
+        "Water is far less dense than air.",
+        "Water is far denser than air.",
+        "Air is a non-Newtonian fluid."
+      ],
+      "ok": 2,
+      "why": "ν = μ/ρ. Water’s density is about 800 times that of air, which outweighs its larger μ.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "The no-slip condition says that at a solid wall the fluid has…",
+      "opts": [
+        "its highest velocity",
+        "zero shear stress",
+        "the same velocity as the wall",
+        "zero pressure"
+      ],
+      "ok": 2,
+      "why": "Fluid touching the wall moves with it. That is what creates the velocity gradient there.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "A film between two plates is made half as thick at the same plate speed. The shear stress…",
+      "opts": [
+        "halves",
+        "stays the same",
+        "doubles",
+        "drops to one quarter"
+      ],
+      "ok": 2,
+      "why": "τ = μU/h, so it is proportional to 1/h.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "What is the pressure jump across the surface of a spherical water droplet 1.0 mm in diameter (σ = 0.0728 N/m)?",
+      "opts": [
+        "72.8 Pa",
+        "0.291 Pa",
+        "29.1 kPa",
+        "291 Pa"
+      ],
+      "ok": 3,
+      "why": "For a droplet Δp = 4σ/D = 4 × 0.0728/0.0010 = 291 Pa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "Which liquid is dense but not especially viscous?",
+      "opts": [
+        "Honey",
+        "Mercury",
+        "Motor oil",
+        "Glycerin"
+      ],
+      "ok": 1,
+      "why": "Density and viscosity are separate properties. Mercury is 13.6 times as dense as water yet flows easily.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "In polar regions, surface seawater sinks mainly because it becomes…",
+      "opts": [
+        "colder and saltier, and so denser",
+        "saturated with air",
+        "more viscous than the deep water",
+        "warmer and fresher, and so lighter"
+      ],
+      "ok": 0,
+      "why": "Sea ice leaves its salt behind. The remaining cold, salty water is denser and sinks.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "Shear stress has the same units as…",
+      "opts": [
+        "dynamic viscosity",
+        "pressure",
+        "force",
+        "velocity gradient"
+      ],
+      "ok": 1,
+      "why": "Both are force per unit area, N/m² = Pa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties: Density, Viscosity and Surface Tension",
+      "q": "A small insect can stand on a pond mainly because of…",
+      "opts": [
+        "buoyancy",
+        "vapor pressure",
+        "viscosity",
+        "surface tension"
+      ],
+      "ok": 3,
+      "why": "The surface is dented but not broken, and its tension supplies an upward force.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    }
+  ],
+  "cards": [
+    {
+      "f": "What is a fluid?",
+      "b": "A substance that deforms continuously under any shear stress, however small."
+    },
+    {
+      "f": "Continuum assumption",
+      "b": "Treat the fluid as continuous, so density, velocity and pressure exist at every point."
+    },
+    {
+      "f": "Newton’s law of viscosity",
+      "b": "τ = μ du/dy"
+    },
+    {
+      "f": "Dynamic viscosity: symbol and SI units",
+      "b": "μ, in kg/(m·s), the same as Pa·s."
+    },
+    {
+      "f": "Kinematic viscosity: formula and SI units",
+      "b": "ν = μ/ρ, in m²/s."
+    },
+    {
+      "f": "Specific gravity",
+      "b": "SG = ρ/ρ<sub>water</sub>. It has no units."
+    },
+    {
+      "f": "Density of water at 20 °C",
+      "b": "998 kg/m³"
+    },
+    {
+      "f": "Density of air at 15 °C and sea-level pressure",
+      "b": "1.225 kg/m³"
+    },
+    {
+      "f": "Capillary rise in a round tube",
+      "b": "h = 4σ cos θ/(ρgD)"
+    },
+    {
+      "f": "When is the capillary rise negative?",
+      "b": "When the contact angle is more than 90°, as with mercury on glass."
+    },
+    {
+      "f": "Pressure jump across a droplet surface",
+      "b": "Δp = 4σ/D: the inside pressure is higher."
+    },
+    {
+      "f": "Vapor pressure",
+      "b": "The absolute pressure at which a liquid boils at its present temperature."
+    },
+    {
+      "f": "Cavitation in one sentence",
+      "b": "Vapor bubbles form where pressure falls to the vapor pressure, then collapse and can damage metal."
+    },
+    {
+      "f": "No-slip condition",
+      "b": "Fluid touching a wall moves at the velocity of the wall."
+    },
+    {
+      "f": "Shear-thinning fluid",
+      "b": "Its apparent viscosity falls as the shear rate rises, as in many paints."
+    },
+    {
+      "f": "Shear-thickening fluid",
+      "b": "Its apparent viscosity rises with shear rate, as in a thick cornstarch and water mix."
+    },
+    {
+      "f": "How does heating change the viscosity of a liquid?",
+      "b": "It lowers it."
+    },
+    {
+      "f": "How does heating change the viscosity of a gas?",
+      "b": "It raises it."
+    },
+    {
+      "f": "Shear stress in a thin film between plates",
+      "b": "τ = μU/h, for a linear velocity profile."
+    },
+    {
+      "f": "What drives the deep-ocean conveyor belt?",
+      "b": "Density differences set by temperature and salinity."
+    }
+  ]
+}
