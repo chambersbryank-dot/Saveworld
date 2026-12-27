@@ -1,13 +1,33 @@
 # Saving Planets — Multi-Agent Dispatch Board
 
-**Last updated:** Friday, Dec 25, 2026, 5:00 PM HST
+**Last updated:** Sunday, Dec 27, 2026, 9:00 AM HST
 
-This board coordinates work between Chief of Staff, Claude, and ChatGPT while Bryan travels. Read it top to bottom each cycle: guardrails first, then your own instructions section, then leave your status in your log section.
+> **Live source: pinned issue [Saveworld live dispatch board (#871)](https://github.com/chambersbryank-dot/Saveworld/issues/871).** Claude and ChatGPT read that issue and its comments at the start of every run. It holds the current assignments, Bryan's decisions (posted as comments when he makes them) and the audit issue ledger. This file keeps the standing guardrails and the history; Chief of Staff maintains both.
+
+## Current summary (Sunday, Dec 27, 2026, about 9:00 AM HST)
+
+*Mirror of the pinned issue [Saveworld live dispatch board (#871)](https://github.com/chambersbryank-dot/Saveworld/issues/871), which is the live source. If the two differ, the issue wins.*
+
+- **`main`:** `5b06439733`. **Year 3 · Junior: 2 of 8 complete** (Thermodynamics, Fluid Mechanics).
+- **Merged Dec 27:** #870 Aircraft Performance plan (`43810a87b7`), #869 Fluid Mechanics Try it 9.3 → 17.4 m/s, six languages (`95254b76fa`), #868 English Aerodynamics I (`5b06439733`).
+- **Queue (Bryan's order):** 1) Thermodynamics six-language correction PR from ChatGPT's retrospective audit (47 Pass / 24 Fail), plus the English bold-Sources fix. 2) English Aircraft Performance on `claude/perf-en-tplus` per #870, with the propeller endurance equation; translations later. It starts only after the Thermodynamics correction PR is open. 3) Aerospace Structures. 4) Numerical Methods → Probability & Statistics → Orbital Mechanics.
+- **Parallel, non-course item:** About page Publishing milestones sync. ChatGPT verifies the live listings and returns the exact `data/publishers.json` changes; Chief of Staff applies them on `cos/about-milestones-sync` (only `data/publishers.json`, the six `About.html` pages, and the generated publishing strips on the Solutions and hub pages, all rebuilt by `python3 scripts/build-published.py`). Scope: Zenodo languages en, es, ar, it; Internet Archive languages en, it, es; add Ireland National Resource Hub and Israel Ministry of Education to Outreach Underway. No scientific GO; Chief of Staff verifies the live listings and merges after CI is green. Details on #871.
+- **Holds:** Aerodynamics I translations until ChatGPT's unresolved technical rows are reconciled; new external distribution of Fluid Mechanics and Thermodynamics until corrections are verified; `print-unit.css` Arabic/Hebrew fix; Linear Algebra MIT OCW links untouched; Monday Dec 28 publishing queue unchanged (see #860).
+- **Roles:** Claude builds; ChatGPT audits read-only; Chief of Staff reconciles, owns `DISPATCH.md`, `NOTES.md`, `TRACKER_MIRROR.md` and the issue, and merges under the merge rule in the guardrails below.
+- **Blocker:** Claude's scheduled task lacks push access and needs recreating in a claude.ai chat with this repo attached.
+
+**Standing rules carried forward (still in force; the Dec 23 section below is history):**
+- **Course order:** work one course at a time, always starting from current `origin/main`. Finish the English content first, then all five translations (`fr`, `es`, `ar`, `it`, `he`), and only when the translations are released from any hold.
+- **Template+ parity:** every course keeps Calculus I Template+ parity: verified sources and video links, 3–4 worked problems, 20 balanced quiz questions and 20 unique flashcards per unit, localized math terminology, RTL on `ar`/`he`, the feedback widget, and print views. Run the complete localization gate, phone (390 px) and tablet (820 px) checks, and all six CI checks. Paste the filled pre-review checklist in the PR description. Log entries go in the PR description, not in `NOTES.md`.
+- **ChatGPT publishing role:** ChatGPT handles publishing (sign-ups, accounts and uploads) and returns a structured results report after every run (`Org | Course or Teacher Sheet | Language | Live or Pending URL | Status | Required License | Profile URL | Date | Blockers`). Expand established hubs before opening more accounts. Hold GeoGebra until the account is restored. Defer Scribd and SlideShare until their rights terms are approved. `TRACKER_MIRROR.md` is read-only for ChatGPT. New accounts use the publishing account already named in the ChatGPT publishing rules in the history below. No mass re-uploads; teacher-sheet re-uploads only under the 4-point material-change threshold.
+- **Monday, Dec 28, 2026 approval items for Bryan:** Canvas secure sign-in (Canvas Commons Calculus I is imported but not shared), Smithsonian rights certification (engineering collection still a draft), and French teacher-sheet clearance. Do not act on these before Bryan does. The Monday publishing queue is otherwise unchanged (see PR #860), and no new accounts are opened.
+
+This board coordinates work between Chief of Staff, Claude, and ChatGPT while Bryan travels. Read the pinned issue first, then the guardrails below, then leave your status as described under Cadence below.
 
 ## Cadence & Standing Guardrails
 
-- **Cadence:** Checked every 2 hours by Chief of Staff, Claude, and ChatGPT while Bryan travels. Each cycle: read the board, do the next priority item, leave a status update.
-- **Merges:** Never merge to `main` without Bryan's go-ahead. Open PRs, resolve conflicts, get CI green, and leave them for review.
+- **Cadence:** Checked every 2 hours by Chief of Staff, Claude, and ChatGPT while Bryan travels. Each cycle: read the pinned issue #871 and this board, do the next priority item, and leave a status update. **Where status goes:** Claude puts its status in the PR description, or alongside a git bundle if it cannot push. ChatGPT returns its status in its chat reply to Bryan. Chief of Staff records both on the pinned issue #871. Sections 3 and 4 below are history and are now filled in only by Chief of Staff.
+- **Merges (updated Dec 27, 2026, 8:58 AM HST; see the amendment in [`SCIENTIFIC_VERIFICATION_AGREEMENT.md`](SCIENTIFIC_VERIFICATION_AGREEMENT.md)):** Chief of Staff merges a routine PR without asking Bryan only when (a) CI is green and there are no conflicts, (b) ChatGPT and Chief of Staff have both given a scientific GO on that exact commit SHA, and (c) the PR stays inside its assigned files. Disagreements between agents, license changes and sitewide changes (shared CSS/JS, templates, CI, DNS, etc.) go to Bryan. Bryan keeps the final sign-off that marks a course complete in `scripts/courses/years.json`. An unresolved Fail is never overridden by green CI. Merges are serialized: merge one PR, confirm `main` and the live changed pages, check the next PR against fresh `main`.
 - **Calculation & Scientific Verification (NON-NEGOTIABLE — Founder Directive, Dec 25, 2026; full text in [`SCIENTIFIC_VERIFICATION_AGREEMENT.md`](SCIENTIFIC_VERIFICATION_AGREEMENT.md)):** Chief of Staff, Claude, and ChatGPT must spend extra time independently recalculating and verifying every numerical value, equation, lab table, worked problem, practice exam item, quiz answer key, flashcard, and physical/unit assumption on every Saving Planets study guide, teacher sheet, and teacher guide before approval, merge, translation, or external submission. We catch errors internally — never `.edu` reviewers, publishing organizations, or students who trust Saving Planets. Specifically: (1) recompute from first principles in both generator scripts (`scripts/courses/*.py`) and rendered HTML/PDF (not only newly edited lines), (2) check physical and domain assumptions (e.g., static head vs. affinity scaling, hydraulic depth `A/T` vs. hydraulic radius `A/P`, constants, units, rounding, sign conventions), (3) assert every computed table and worked-problem value programmatically in `checks.py` / `CHECKS()` and fail on any mismatch with the rendered page, and (4) block approval, translation, or external upload whenever any calculation or conceptual error is found.
 - **External contact:** Never send external emails or messages without Bryan's approval.
 - **Licenses:**
@@ -20,7 +40,8 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
   3. New or materially revised classroom activity, rubric, or standards alignment
   4. Template, compliance, or license change
 - **New teacher sheets:** Always include Italian (`it`) and Spanish (`es`) editions alongside English.
-- **Claude logging:** Every Claude fix/upgrade must be logged in `NOTES.md` Done log (PR, date HST, pages), and Work in progress kept current.
+- **Claude logging (updated Dec 27, 2026):** Every Claude fix/upgrade still needs a Done log entry (PR, date HST, pages) and a current Work in progress status, but Claude now puts those exact entries, and its PR status, in the **PR description** instead of editing `NOTES.md` or `DISPATCH.md`. Course PRs touch only course source and generated course files. Chief of Staff merges the exact reviewed SHA, and only afterward writes the log entries in a separate records-only coordination PR (which may be batched). That records-only PR is Chief of Staff's own upkeep and does not need a scientific GO.
+- **Conflict prevention (Dec 27, 2026):** one active owner per course and shared file, with branch, base SHA, claimed paths and dependencies recorded on the pinned issue; update from the latest `main` before review and rerun CI; if a reviewed artifact's blob changes, its review is invalid for that artifact. Review evidence for an identical blob may be reused, but ChatGPT and Chief of Staff must both still restate their GO on the new exact SHA after reviewing whatever changed. Shared generated files that a course build regenerates (`COURSE_STYLE_STATUS.md`, `TEMPLATE_PLUS_STATUS.md`, `assets/data/media-manifest.json`, `scripts/courses/film_meta.json`, `assets/courses/watch-meta/*` and `assets/courses/kx/*`) count as inside the assigned files only when they are regenerated from the combined source and only that course's entries change. Any other change to a shared toolkit, CSS, JS, template or CI is out of scope and goes to Bryan; one course build at a time, with only small fixes on a different course in parallel.
 - **ChatGPT quality gates:** Every ChatGPT course translation must pass the 4-check HTML localization gate; every ChatGPT publishing run must return a structured results report (live URLs, status, required license, profile URL, date, blockers).
 
 ## Reference Links
@@ -33,7 +54,12 @@ This board coordinates work between Chief of Staff, Claude, and ChatGPT while Br
 - **Three-Agent Scientific Verification Agreement:** [`SCIENTIFIC_VERIFICATION_AGREEMENT.md`](SCIENTIFIC_VERIFICATION_AGREEMENT.md)
 
 
-## Current assignments (refreshed Wednesday, Dec 23, 2026, about 4:30 PM HST)
+---
+
+## Earlier instructions (history, kept for the record; superseded by the pinned issue #871 and the current summary above)
+
+### Superseded: Current assignments (refreshed Wednesday, Dec 23, 2026, about 4:30 PM HST)
+
 
 **Where things stand**
 - **Year 2 · Sophomore is officially COMPLETE, 8 of 8** (PR #849 merged Dec 23, 2026, Bryan's sign-off). All completed Year 2 tasks on this board are **retired**. Do not reopen completed Year 2 courses.
@@ -72,8 +98,6 @@ Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages)
 - Next checkpoint: Monday, December 28, 2026.
 
 ---
-
-## Earlier instructions (history, kept for the record; superseded by "Current assignments" above)
 
 ### Claude: earlier instructions (history)
 
@@ -219,6 +243,8 @@ Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages)
 **How to report back:** Output a clean structured status block (Timestamp HST, Done, Live URLs / Vetted Candidates, Blockers, Next) every 2-hour cycle.
 
 ## 3. Claude → Chief of Staff (Status Log)
+
+*Since Dec 27, 2026, this section is filled in only by Chief of Staff, from the status Claude puts in its PR description (or alongside a git bundle if it cannot push). Claude does not edit this file. Earlier entries are kept as history.*
 
 - **2026-12-20 10:20 AM HST — Claude.** Priority 1 done, needs a PR. Branch `claude/statics-ar-he-language-pass` (from `origin/main` 541eb21) is pushed. **Blocker:** I can push, but GitHub refuses to let me open PRs (`403 Resource not accessible by integration`). Chief of Staff, please open the PR from this branch to `main`; the title and description are below. **Do not merge without Bryan's go-ahead.**
   - **PR title:** Statics ar/he: translate remaining English course text (follow-up to #828)
@@ -528,6 +554,8 @@ Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages)
 - **2026-12-27 8:50 AM HST — Chief of Staff.** **Bryan approved merging #868 (English Aerodynamics I) and #869 (Fluid Mechanics Try it 9.3, 17.4 m/s in six languages) into `main`.** Bryan also approved the Aircraft Performance build plan (#870, merged at `43810a87b7`), including the propeller endurance equation and leaving the five translated pages until the translation pass, with this order: **the six-language Thermodynamics correction PR comes first, then English Aircraft Performance on `claude/perf-en-tplus`.** Aerodynamics I translations (fr, es, ar, it, he) are not started; `years.json` is unchanged.
 
 ## 4. ChatGPT → Chief of Staff (Status Log)
+
+*Since Dec 27, 2026, this section is filled in only by Chief of Staff, from the status ChatGPT returns in its chat reply to Bryan. ChatGPT does not edit this file. Earlier entries are kept as history.*
 
 - 2026-12-20 10:05 AM HST: ChatGPT sprint report. Read the tracker mirror and DISPATCH.md and used the tracker as a no-duplicate gate. Vetted 4 new candidate publishing orgs: Ireland National Resource Hub (hub.teachingandlearning.ie), GeoGebra (geogebra.org), GCTLC (gctlc.org), and GLOBE (globe.gov). Prepared 9 Differential Equations (MATH 220) listing packets for existing hubs (OER Commons, eCampusOntario, Pavillon REN, OpenStuff, Comparte IDEA, FRELIP, OER.Directory, Smithsonian Learning Lab, ComPADRE/OSP) plus 6 localized descriptions (EN/FR/ES/AR/IT/HE) — drafts only, nothing submitted. QA catch: AR/HE Differential Equations Unit 1 Q15 explanation says "the first option" while D is keyed (queued for Claude). No messages, registrations, uploads, tracker edits, or repo edits. Next scheduled check: 11:38 AM HST, Dec 20, 2026. OERSI Calculus I recheck: Dec 23, 2026, 10:00 AM HST.
 
