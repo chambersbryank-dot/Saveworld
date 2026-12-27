@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "ما الذي يميّز المائع عن الجسم الصلب؟",
+      "opts": [
+        "يملأ الوعاء كله دائمًا.",
+        "يستمر في التشوه تحت أي إجهاد قص مهما صغر.",
+        "لا يستطيع تحمّل أي إجهاد ضغط.",
+        "ليس له كتلة لكل وحدة حجم عند السكون."
+      ],
+      "ok": 1,
+      "why": "يستطيع الجسم الصلب تحمّل إجهاد قص وهو ساكن. أما المائع فيستمر في التشوه ما دام القص مؤثرًا.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "في المائع النيوتوني يتناسب إجهاد القص مع…",
+      "opts": [
+        "انفعال القص نفسه",
+        "معدل انفعال القص، ⁦du/dy⁩",
+        "الضغط الساكن",
+        "مربع السرعة"
+      ],
+      "ok": 1,
+      "why": "قانون نيوتن للزوجة هو ⁦τ = μ du/dy⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "مائع لزوجته ⁦μ = 0.020 kg/(m·s)⁩ يملأ فجوة سمكها ⁦1.0 mm⁩. أحد الجدارين ثابت والآخر يتحرك بسرعة ⁦3.0 m/s⁩. ما إجهاد القص؟",
+      "opts": [
+        "⁦60 Pa⁩",
+        "⁦6.0 Pa⁩",
+        "⁦0.060 Pa⁩",
+        "⁦600 Pa⁩"
+      ],
+      "ok": 0,
+      "why": "⁦du/dy = 3.0/0.0010 = 3000 s⁻¹⁩، إذن ⁦τ = 0.020 × 3000 = 60 Pa⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "ما وحدات اللزوجة الكينماتيكية في النظام الدولي SI؟",
+      "opts": [
+        "⁦kg/(m·s)⁩",
+        "⁦m²/s⁩",
+        "⁦N·s/m²⁩",
+        "⁦kg/m³⁩"
+      ],
+      "ok": 1,
+      "why": "ν ⁦=⁩ μ/ρ، ولدينا ⁦[kg/(m·s)] ÷ [kg/m³] = m²/s⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "زيت وزنه النوعي ⁦SG = 0.85⁩ نسبةً إلى ماء كثافته ⁦998 kg/m³⁩. كثافته تساوي نحو…",
+      "opts": [
+        "⁦848 kg/m³⁩",
+        "⁦850 g/m³⁩",
+        "⁦998 kg/m³⁩",
+        "⁦1174 kg/m³⁩"
+      ],
+      "ok": 0,
+      "why": "⁦ρ = SG × ρ<sub>water</sub> = 0.85 × 998 = 848 kg/m³.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "نُصِّف القطر الداخلي لأنبوب. الارتفاع الشعري للسائل نفسه…",
+      "opts": [
+        "يبقى كما هو",
+        "ينخفض إلى النصف",
+        "يتضاعف",
+        "يصبح أربعة أضعاف"
+      ],
+      "ok": 2,
+      "why": "⁦h = 4σ cos θ/(ρgD)⁩، إذن تتناسب h مع ⁦1/D⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "السائل الذي تزيد زاوية تماسه على ⁦90°⁩…",
+      "opts": [
+        "يغلي عند جدار الأنبوب",
+        "يبقى عند المستوى نفسه تمامًا في كل أنبوب",
+        "يرتفع فوق المستوى الخارجي في أنبوب رفيع",
+        "ينخفض تحت المستوى الخارجي في أنبوب رفيع"
+      ],
+      "ok": 3,
+      "why": "cos θ سالب، إذن h سالبة: انخفاض شعري، كما في الزئبق داخل الزجاج.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "يبدأ التكهف عندما ينخفض الضغط المطلق الموضعي إلى ما يقارب…",
+      "opts": [
+        "الضغط الديناميكي للتدفق",
+        "الضغط الجوي",
+        "ضغط مقياسي يساوي الصفر",
+        "ضغط بخار السائل"
+      ],
+      "ok": 3,
+      "why": "عند ضغط البخار يغلي السائل دون أي تسخين وتتكوّن فقاعات.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "مع ارتفاع درجة الحرارة، فإن لزوجة سائل مثل الماء عادةً…",
+      "opts": [
+        "تبقى ثابتة",
+        "ترتفع",
+        "تصبح صفرًا عند ⁦50 °C⁩",
+        "تنخفض"
+      ],
+      "ok": 3,
+      "why": "تنزلق الجزيئات الأسخن بعضها على بعض بسهولة أكبر، لذا تصبح السوائل أقل لزوجة عند تسخينها.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "مع ارتفاع درجة الحرارة، فإن لزوجة غاز مثل الهواء عادةً…",
+      "opts": [
+        "تتغير إشارتها",
+        "تبقى ثابتة",
+        "ترتفع",
+        "تنخفض"
+      ],
+      "ok": 2,
+      "why": "في الغاز تنشأ اللزوجة من جزيئات تنقل كمية الحركة بين الطبقات، والجزيئات الأسرع تنقل قدرًا أكبر.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "يصبح طلاء أقل لزوجة كلما زادت سرعة فرده بالفرشاة. يسمى هذا السلوك…",
+      "opts": [
+        "ترقق بالقص",
+        "عديم اللزوجة",
+        "نيوتوني",
+        "تثخن بالقص"
+      ],
+      "ok": 0,
+      "why": "تنخفض لزوجته الظاهرية مع ارتفاع معدل القص، فهو مائع غير نيوتوني يترقق بالقص.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "فرضية الوسط المتصل معقولة عندما…",
+      "opts": [
+        "يكون التدفق أكبر بكثير من المسافات بين الجزيئات",
+        "يكون الضغط واحدًا في كل مكان",
+        "يكون التدفق طباقيًا لا مضطربًا",
+        "يكون المائع سائلًا لا غازًا"
+      ],
+      "ok": 0,
+      "why": "عندئذ تكون الخواص عند نقطة متوسطًا لعدد هائل من الجزيئات.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "للماء قيمة μ أكبر مما للهواء، لكن قيمة ν أصغر. لماذا؟",
+      "opts": [
+        "ليس للماء توتر سطحي.",
+        "الماء أقل كثافة بكثير من الهواء.",
+        "الماء أكثف بكثير من الهواء.",
+        "الهواء مائع غير نيوتوني."
+      ],
+      "ok": 2,
+      "why": "ν ⁦=⁩ μ/ρ. كثافة الماء تساوي نحو 800 مرة كثافة الهواء، وهذا يغلب كبر قيمة μ له.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "ينص شرط عدم الانزلاق على أن للمائع عند الجدار الصلب…",
+      "opts": [
+        "أعلى سرعة له",
+        "إجهاد قص يساوي الصفر",
+        "سرعة الجدار نفسها",
+        "ضغطًا يساوي الصفر"
+      ],
+      "ok": 2,
+      "why": "المائع الملامس للجدار يتحرك معه. وهذا ما ينشئ تدرج السرعة هناك.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "نُصِّف سمك غشاء بين لوحين مع بقاء سرعة اللوح نفسها. إجهاد القص…",
+      "opts": [
+        "ينخفض إلى النصف",
+        "يبقى كما هو",
+        "يتضاعف",
+        "ينخفض إلى الربع"
+      ],
+      "ok": 2,
+      "why": "⁦τ = μU/h⁩، لذا يتناسب مع ⁦1/h⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "ما فرق الضغط عبر سطح قطرة ماء كروية قطرها ⁦1.0 mm (σ = 0.0728 N/m)⁩؟",
+      "opts": [
+        "⁦72.8 Pa⁩",
+        "⁦0.291 Pa⁩",
+        "⁦29.1 kPa⁩",
+        "⁦291 Pa⁩"
+      ],
+      "ok": 3,
+      "why": "للقطرة: ⁦Δp = 4σ/D = 4 × 0.0728/0.0010 = 291 Pa⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "أي سائل كثيف لكنه ليس لزجًا بصورة خاصة؟",
+      "opts": [
+        "العسل",
+        "الزئبق",
+        "زيت المحركات",
+        "الغليسرين"
+      ],
+      "ok": 1,
+      "why": "الكثافة واللزوجة خاصيتان منفصلتان. كثافة الزئبق 13.6 مرة كثافة الماء، ومع ذلك يتدفق بسهولة.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "في المناطق القطبية تهبط مياه البحر السطحية أساسًا لأنها تصبح…",
+      "opts": [
+        "أبرد وأكثر ملوحة، وبالتالي أكثف",
+        "مشبعة بالهواء",
+        "أكثر لزوجة من المياه العميقة",
+        "أدفأ وأقل ملوحة، وبالتالي أخف"
+      ],
+      "ok": 0,
+      "why": "يترك الجليد البحري ملحه خلفه. والماء البارد المالح المتبقي أكثف فيهبط.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "لإجهاد القص الوحدات نفسها التي لـ…",
+      "opts": [
+        "اللزوجة الديناميكية",
+        "الضغط",
+        "القوة",
+        "تدرج السرعة"
+      ],
+      "ok": 1,
+      "why": "كلاهما قوة لكل وحدة مساحة، ⁦N/m² = Pa⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "خواص الموائع: الكثافة واللزوجة والتوتر السطحي",
+      "q": "تستطيع حشرة صغيرة الوقوف على سطح بركة أساسًا بسبب…",
+      "opts": [
+        "الطفو",
+        "ضغط البخار",
+        "اللزوجة",
+        "التوتر السطحي"
+      ],
+      "ok": 3,
+      "why": "ينبعج السطح دون أن ينكسر، ويوفر توتره قوة إلى أعلى.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    }
+  ],
+  "cards": [
+    {
+      "f": "ما المائع؟",
+      "b": "مادة تتشوه باستمرار تحت أي إجهاد قص مهما صغر."
+    },
+    {
+      "f": "فرضية الوسط المتصل",
+      "b": "يُعامل المائع كأنه متصل، فتكون للكثافة والسرعة والضغط قيم عند كل نقطة."
+    },
+    {
+      "f": "قانون نيوتن للزوجة",
+      "b": "⁦τ = μ du/dy⁩"
+    },
+    {
+      "f": "اللزوجة الديناميكية: الرمز ووحدات SI",
+      "b": "μ، بوحدة ⁦kg/(m·s)⁩، وهي نفسها Pa·s."
+    },
+    {
+      "f": "اللزوجة الكينماتيكية: الصيغة ووحدات SI",
+      "b": "ν ⁦=⁩ μ/ρ، بوحدة ⁦m²/s⁩."
+    },
+    {
+      "f": "الوزن النوعي",
+      "b": "⁦SG = ρ/ρ<sub>water</sub>⁩. وليس له وحدات."
+    },
+    {
+      "f": "كثافة الماء عند ⁦20 °C⁩",
+      "b": "⁦998 kg/m³⁩"
+    },
+    {
+      "f": "كثافة الهواء عند ⁦15 °C⁩ وضغط مستوى سطح البحر",
+      "b": "⁦1.225 kg/m³⁩"
+    },
+    {
+      "f": "الارتفاع الشعري في أنبوب دائري",
+      "b": "⁦h = 4σ cos θ/(ρgD)⁩"
+    },
+    {
+      "f": "متى يكون الارتفاع الشعري سالبًا؟",
+      "b": "عندما تزيد زاوية التماس على ⁦90°⁩، كما في الزئبق على الزجاج."
+    },
+    {
+      "f": "فرق الضغط عبر سطح قطرة",
+      "b": "⁦Δp = 4σ/D⁩: الضغط الداخلي أعلى."
+    },
+    {
+      "f": "ضغط البخار",
+      "b": "الضغط المطلق الذي يغلي عنده السائل في درجة حرارته الحالية."
+    },
+    {
+      "f": "التكهف في جملة واحدة",
+      "b": "تتكوّن فقاعات بخار حيث ينخفض الضغط إلى ضغط البخار، ثم تنهار وقد تتلف المعدن."
+    },
+    {
+      "f": "شرط عدم الانزلاق",
+      "b": "المائع الملامس للجدار يتحرك بسرعة الجدار."
+    },
+    {
+      "f": "مائع يترقق بالقص",
+      "b": "تنخفض لزوجته الظاهرية مع ارتفاع معدل القص، كما في كثير من الطلاءات."
+    },
+    {
+      "f": "مائع يتثخن بالقص",
+      "b": "ترتفع لزوجته الظاهرية مع معدل القص، كما في خليط كثيف من نشا الذرة والماء."
+    },
+    {
+      "f": "كيف يغيّر التسخين لزوجة السائل؟",
+      "b": "يخفضها."
+    },
+    {
+      "f": "كيف يغيّر التسخين لزوجة الغاز؟",
+      "b": "يرفعها."
+    },
+    {
+      "f": "إجهاد القص في غشاء رقيق بين لوحين",
+      "b": "⁦τ = μU/h⁩، لمقطع سرعة خطي."
+    },
+    {
+      "f": "ما الذي يحرك الحزام الناقل في أعماق المحيط؟",
+      "b": "فروق الكثافة الناتجة عن درجة الحرارة والملوحة."
+    }
+  ]
+}

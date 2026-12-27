@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "Il teorema del trasporto di Reynolds collega…",
+      "opts": [
+        "il moto laminare al moto turbolento",
+        "la variazione nel tempo di un sistema a un volume di controllo",
+        "la viscosità alla temperatura",
+        "la pressione alla profondità in un fluido in quiete"
+      ],
+      "ok": 1,
+      "why": "Riformula leggi scritte per una massa fissa in modo che si possano usare su una regione fissa dello spazio.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "In regime stazionario, la quantità di moto contenuta in un volume di controllo…",
+      "opts": [
+        "non cambia nel tempo",
+        "è uguale alla portata in massa",
+        "cresce a ritmo costante",
+        "è sempre nulla"
+      ],
+      "ok": 0,
+      "why": "Stazionario significa indipendente dal tempo, quindi conta solo il flusso attraverso la superficie.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "Un getto con ρ = 1000 kg/m³, Q = 0.020 m³/s e V = 15 m/s colpisce frontalmente una piastra piana fissa. La forza è…",
+      "opts": [
+        "4500 N",
+        "3000 N",
+        "30 N",
+        "300 N"
+      ],
+      "ok": 3,
+      "why": "F = ρQV = 1000 × 0.020 × 15 = 300 N.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "Una pala fissa devia lo stesso getto di 180°. Rispetto alla piastra piana, la forza è…",
+      "opts": [
+        "la stessa",
+        "nulla",
+        "la metà",
+        "doppia"
+      ],
+      "ok": 3,
+      "why": "1 − cos 180° = 2. L’acqua esce con la quantità di moto invertita.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "Quale grandezza è un vettore?",
+      "opts": [
+        "L’energia cinetica",
+        "La pressione",
+        "Il flusso di quantità di moto",
+        "La portata volumetrica"
+      ],
+      "ok": 2,
+      "why": "La quantità di moto ha una direzione, quindi risolvi l’equazione una componente alla volta.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "Quale pressione conviene usare per le forze su una curva circondata dall’aria esterna?",
+      "opts": [
+        "Pressione nulla",
+        "La pressione relativa",
+        "La tensione di vapore",
+        "La pressione di ristagno"
+      ],
+      "ok": 1,
+      "why": "L’atmosfera agisce tutto intorno alla curva e si annulla, quindi resta la pressione relativa.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "Un getto a 30 m/s incontra una pala che si allontana a 10 m/s. La velocità dell’acqua rispetto alla pala è…",
+      "opts": [
+        "30 m/s",
+        "20 m/s",
+        "10 m/s",
+        "40 m/s"
+      ],
+      "ok": 1,
+      "why": "V − U = 30 − 10 = 20 m/s.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "Una ruota Pelton ideale dà la potenza massima quando la velocità delle pale è…",
+      "opts": [
+        "il doppio della velocità del getto",
+        "metà della velocità del getto",
+        "uguale alla velocità del getto",
+        "nulla"
+      ],
+      "ok": 1,
+      "why": "La potenza varia come (V − U)U, che è massima per U = V/2.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "Una pala Pelton tenuta ferma sotto un getto subisce una grande forza ma dà…",
+      "opts": [
+        "metà della potenza massima",
+        "la potenza massima",
+        "potenza nulla",
+        "potenza negativa"
+      ],
+      "ok": 2,
+      "why": "La potenza è la forza per la velocità della pala, e quella velocità è zero.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "Nell’equazione di Eulero delle turbomacchine, la variazione di quale grandezza produce la coppia?",
+      "opts": [
+        "il momento angolare",
+        "il carico geodetico",
+        "la tensione superficiale",
+        "la densità del fluido"
+      ],
+      "ok": 0,
+      "why": "T = ṁ(r₂V<sub>θ2</sub> − r₁V<sub>θ1</sub>), con V<sub>θ</sub> la velocità tangenziale.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "L’acqua entra nella girante di una pompa senza rotazione. L’equazione di Eulero per la coppia diventa…",
+      "opts": [
+        "T = ṁ r₂V<sub>θ2</sub>",
+        "T = 0",
+        "T = ṁ r₁V<sub>θ1</sub>",
+        "T = ṁ V<sub>θ2</sub>/r₂"
+      ],
+      "ok": 0,
+      "why": "Con V<sub>θ1</sub> = 0 resta solo il termine di uscita.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "La velocità di un getto raddoppia a parità di area. La forza su una piastra piana fissa diventa…",
+      "opts": [
+        "la stessa",
+        "2 volte più grande",
+        "8 volte più grande",
+        "4 volte più grande"
+      ],
+      "ok": 3,
+      "why": "F = ρAV², perché portata e velocità raddoppiano entrambe.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "Un getto viene deviato di 60° da una pala fissa. La forza lungo il getto, come frazione di ρQV, è…",
+      "opts": [
+        "1.50",
+        "1.00",
+        "0.50",
+        "0.87"
+      ],
+      "ok": 2,
+      "why": "1 − cos 60° = 0.50.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "L’acqua esce da un ugello più veloce di come entra. L’equazione della quantità di moto dice che la forza netta sull’acqua è diretta…",
+      "opts": [
+        "dritto verso il basso",
+        "da nessuna parte, perché è nulla",
+        "nel verso del flusso",
+        "in verso opposto al flusso"
+      ],
+      "ok": 2,
+      "why": "L’acqua acquista quantità di moto lungo il flusso, quindi la forza netta punta in quel verso.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "Perché si costruiscono blocchi di ancoraggio nelle curve delle grandi condotte idriche?",
+      "opts": [
+        "Per impedire all’acqua di gelare",
+        "Per aumentare la portata",
+        "Per resistere alle forze di pressione e di quantità di moto",
+        "Per ridurre la viscosità dell’acqua"
+      ],
+      "ok": 2,
+      "why": "Cambiare la direzione del flusso richiede una forza, fornita dal terreno e dal blocco.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "In un’analisi con volume di controllo, le forze che si sommano agiscono…",
+      "opts": [
+        "solo sulla superficie d’ingresso",
+        "sul fluido molto a valle",
+        "solo sulla parete del condotto",
+        "sulla materia dentro il volume di controllo"
+      ],
+      "ok": 3,
+      "why": "ΣF comprende il peso, la pressione sulle sezioni tagliate e la reazione del supporto.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "Un irrigatore da giardino gira. Che cosa porta via con sé l’acqua che esce dai bracci perché ciò accada?",
+      "opts": [
+        "il momento angolare",
+        "il vapore",
+        "la tensione superficiale",
+        "la pressione statica"
+      ],
+      "ok": 0,
+      "why": "La reazione a quella variazione è una coppia sui bracci.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "La portata in massa per ρ = 1000 kg/m³, A = 0.010 m² e V = 3.0 m/s è…",
+      "opts": [
+        "0.030 kg/s",
+        "30 kg/s",
+        "3.0 kg/s",
+        "300 kg/s"
+      ],
+      "ok": 1,
+      "why": "ṁ = ρAV = 1000 × 0.010 × 3.0 = 30 kg/s.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "Una pala Pelton reale devia il getto di circa 165°, non 180°, in modo che l’acqua…",
+      "opts": [
+        "eviti la pala successiva",
+        "resti ferma",
+        "acquisti viscosità",
+        "raggiunga la tensione di vapore"
+      ],
+      "ok": 0,
+      "why": "Un’inversione completa getterebbe l’acqua sul dorso della pala seguente.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantità di moto integrale: getti, pale, curve e turbine",
+      "q": "Secondo la descrizione del DOE, l’accumulo per pompaggio funziona come una batteria perché…",
+      "opts": [
+        "immagazzina carica elettrica nel bacino",
+        "conserva acqua calda in serbatoi isolati",
+        "separa l’acqua in idrogeno e ossigeno",
+        "pompa acqua in salita per conservare energia per dopo"
+      ],
+      "ok": 3,
+      "why": "L’acqua sale quando la domanda è bassa e scende attraverso le turbine quando è alta.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Il teorema del trasporto di Reynolds a parole",
+      "b": "Variazione nel tempo del sistema = variazione dentro il volume di controllo + flusso netto uscente dalla sua superficie."
+    },
+    {
+      "f": "Equazione della quantità di moto in regime stazionario",
+      "b": "ΣF = Σ(ṁV)<sub>out</sub> − Σ(ṁV)<sub>in</sub>"
+    },
+    {
+      "f": "Portata in massa",
+      "b": "ṁ = ρAV = ρQ"
+    },
+    {
+      "f": "Forza di un getto che colpisce frontalmente una piastra piana",
+      "b": "F = ρQV = ρAV²"
+    },
+    {
+      "f": "Forza di un getto deviato di un angolo θ da una pala fissa",
+      "b": "F = ρQV(1 − cos θ), lungo il getto."
+    },
+    {
+      "f": "Forza di un getto su una ruota di pale mobili",
+      "b": "F = ρQ(V − U)(1 − cos β)"
+    },
+    {
+      "f": "Velocità relativa su una pala mobile",
+      "b": "V − U: velocità del getto meno velocità della pala."
+    },
+    {
+      "f": "Velocità ottimale delle pale Pelton",
+      "b": "U = V/2"
+    },
+    {
+      "f": "Potenza di una pala mobile",
+      "b": "P = F × U"
+    },
+    {
+      "f": "Potenza trasportata da un getto",
+      "b": "½ρQV²"
+    },
+    {
+      "f": "Equazione di Eulero delle turbomacchine",
+      "b": "T = ṁ(r₂V<sub>θ2</sub> − r₁V<sub>θ1</sub>)"
+    },
+    {
+      "f": "Potenza all’albero dalla coppia",
+      "b": "P = Tω, con ω in rad/s."
+    },
+    {
+      "f": "Forze nel bilancio di una curva di condotta",
+      "b": "Pressione sulle facce d’ingresso e di uscita, peso e reazione del supporto."
+    },
+    {
+      "f": "Perché usare la pressione relativa su una curva di condotta?",
+      "b": "La pressione atmosferica agisce tutto intorno e si annulla."
+    },
+    {
+      "f": "Volume di controllo",
+      "b": "Una regione scelta dello spazio che il fluido può attraversare."
+    },
+    {
+      "f": "Superficie di controllo",
+      "b": "Il contorno di un volume di controllo."
+    },
+    {
+      "f": "Turbina ad azione",
+      "b": "Una turbina mossa da getti a pressione atmosferica, come una ruota Pelton."
+    },
+    {
+      "f": "Turbina a reazione",
+      "b": "Una turbina la cui girante è piena d’acqua in pressione, come una Francis o una Kaplan."
+    },
+    {
+      "f": "Deviare un getto di 180°",
+      "b": "Raddoppia la forza rispetto a una piastra piana: 2ρQV."
+    },
+    {
+      "f": "Primo passo in ogni problema di quantità di moto",
+      "b": "Disegna il volume di controllo e segna ogni forza e ogni flusso che lo attraversa."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "El teorema del transporte de Reynolds relaciona…",
+      "opts": [
+        "el flujo laminar con el turbulento",
+        "la tasa de cambio de un sistema con un volumen de control",
+        "la viscosidad con la temperatura",
+        "la presión con la profundidad en un fluido estático"
+      ],
+      "ok": 1,
+      "why": "Reformula leyes escritas para una masa fija de modo que puedan usarse en una región fija del espacio.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "En flujo estacionario, la cantidad de movimiento almacenada en un volumen de control…",
+      "opts": [
+        "no cambia con el tiempo",
+        "es igual al flujo másico",
+        "crece a ritmo constante",
+        "siempre es cero"
+      ],
+      "ok": 0,
+      "why": "Estacionario significa que no depende del tiempo, así que solo importa el flujo a través de la superficie.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "Un chorro con ρ = 1000 kg/m³, Q = 0.020 m³/s y V = 15 m/s choca de frente con una placa plana fija. La fuerza es de…",
+      "opts": [
+        "4500 N",
+        "3000 N",
+        "30 N",
+        "300 N"
+      ],
+      "ok": 3,
+      "why": "F = ρQV = 1000 × 0.020 × 15 = 300 N.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "Un álabe fijo desvía el mismo chorro 180°. Comparada con la placa plana, la fuerza es…",
+      "opts": [
+        "la misma",
+        "cero",
+        "la mitad",
+        "el doble"
+      ],
+      "ok": 3,
+      "why": "1 − cos 180° = 2. El agua sale con su cantidad de movimiento invertida.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "¿Qué magnitud es un vector?",
+      "opts": [
+        "La energía cinética",
+        "La presión",
+        "El flujo de cantidad de movimiento",
+        "El caudal volumétrico"
+      ],
+      "ok": 2,
+      "why": "La cantidad de movimiento tiene dirección, así que resuelve la ecuación componente a componente.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "¿Qué presión debes usar para las fuerzas sobre un codo rodeado de aire exterior?",
+      "opts": [
+        "Presión cero",
+        "La presión manométrica",
+        "La presión de vapor",
+        "La presión de estancamiento"
+      ],
+      "ok": 1,
+      "why": "La atmósfera actúa alrededor de todo el codo y se cancela, por lo que queda la presión manométrica.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "Un chorro de 30 m/s alcanza un álabe que se aleja a 10 m/s. La velocidad del agua respecto al álabe es de…",
+      "opts": [
+        "30 m/s",
+        "20 m/s",
+        "10 m/s",
+        "40 m/s"
+      ],
+      "ok": 1,
+      "why": "V − U = 30 − 10 = 20 m/s.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "Una rueda Pelton ideal da su máxima potencia cuando la velocidad de las cucharas es…",
+      "opts": [
+        "el doble de la velocidad del chorro",
+        "la mitad de la velocidad del chorro",
+        "igual a la velocidad del chorro",
+        "cero"
+      ],
+      "ok": 1,
+      "why": "La potencia varía como (V − U)U, que es máxima en U = V/2.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "Una cuchara Pelton inmóvil bajo un chorro recibe una fuerza grande pero da…",
+      "opts": [
+        "la mitad de la potencia máxima",
+        "la potencia máxima",
+        "potencia nula",
+        "potencia negativa"
+      ],
+      "ok": 2,
+      "why": "La potencia es la fuerza por la velocidad de la cuchara, y esa velocidad es cero.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "En la ecuación de Euler de las turbomáquinas, ¿el cambio de qué magnitud produce el par?",
+      "opts": [
+        "el momento angular",
+        "la altura de elevación",
+        "la tensión superficial",
+        "la densidad del fluido"
+      ],
+      "ok": 0,
+      "why": "T = ṁ(r₂V<sub>θ2</sub> − r₁V<sub>θ1</sub>), con V<sub>θ</sub> la velocidad tangencial.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "El agua entra sin rotación en el rodete de una bomba. La ecuación de Euler para el par queda…",
+      "opts": [
+        "T = ṁ r₂V<sub>θ2</sub>",
+        "T = 0",
+        "T = ṁ r₁V<sub>θ1</sub>",
+        "T = ṁ V<sub>θ2</sub>/r₂"
+      ],
+      "ok": 0,
+      "why": "Con V<sub>θ1</sub> = 0 solo queda el término de salida.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "La velocidad de un chorro se duplica con la misma área. La fuerza sobre una placa plana fija se hace…",
+      "opts": [
+        "la misma",
+        "2 veces mayor",
+        "8 veces mayor",
+        "4 veces mayor"
+      ],
+      "ok": 3,
+      "why": "F = ρAV², porque el caudal y la velocidad se duplican ambos.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "Un álabe fijo desvía un chorro 60°. La fuerza a lo largo del chorro, como fracción de ρQV, es…",
+      "opts": [
+        "1.50",
+        "1.00",
+        "0.50",
+        "0.87"
+      ],
+      "ok": 2,
+      "why": "1 − cos 60° = 0.50.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "El agua sale de una boquilla más rápido de lo que entra. La ecuación de cantidad de movimiento dice que la fuerza neta sobre el agua apunta…",
+      "opts": [
+        "directamente hacia abajo",
+        "a ninguna parte, porque es cero",
+        "en el sentido del flujo",
+        "en sentido contrario al flujo"
+      ],
+      "ok": 2,
+      "why": "El agua gana cantidad de movimiento en el sentido del flujo, así que la fuerza neta apunta en ese sentido.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "¿Por qué se construyen bloques de anclaje en los codos de las grandes tuberías de agua?",
+      "opts": [
+        "Para evitar que el agua se congele",
+        "Para aumentar el caudal",
+        "Para resistir las fuerzas de presión y de cantidad de movimiento",
+        "Para reducir la viscosidad del agua"
+      ],
+      "ok": 2,
+      "why": "Cambiar la dirección del flujo requiere una fuerza, que aportan el terreno y el bloque.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "En un análisis con volumen de control, las fuerzas que se suman actúan sobre…",
+      "opts": [
+        "solo la superficie de entrada",
+        "el fluido muy aguas abajo",
+        "solo la pared de la tubería",
+        "el material dentro del volumen de control"
+      ],
+      "ok": 3,
+      "why": "ΣF incluye el peso, la presión en las caras cortadas y la fuerza de soporte.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "Un aspersor de jardín gira. ¿Qué se lleva consigo el agua que sale de los brazos para que eso ocurra?",
+      "opts": [
+        "el momento angular",
+        "el vapor",
+        "la tensión superficial",
+        "la presión estática"
+      ],
+      "ok": 0,
+      "why": "La reacción a ese cambio es un par sobre los brazos.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "El flujo másico para ρ = 1000 kg/m³, A = 0.010 m² y V = 3.0 m/s es de…",
+      "opts": [
+        "0.030 kg/s",
+        "30 kg/s",
+        "3.0 kg/s",
+        "300 kg/s"
+      ],
+      "ok": 1,
+      "why": "ṁ = ρAV = 1000 × 0.010 × 3.0 = 30 kg/s.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "Una cuchara Pelton real desvía el chorro unos 165°, no 180°, para que el agua…",
+      "opts": [
+        "no golpee la cuchara siguiente",
+        "quede en reposo",
+        "gane viscosidad",
+        "alcance la presión de vapor"
+      ],
+      "ok": 0,
+      "why": "Una inversión completa lanzaría el agua contra el dorso de la cuchara siguiente.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Cantidad de movimiento integral: chorros, álabes, codos y turbinas",
+      "q": "Según la descripción del DOE, el almacenamiento por bombeo funciona como una batería porque…",
+      "opts": [
+        "almacena carga eléctrica en el embalse",
+        "guarda agua caliente en tanques aislados",
+        "separa el agua en hidrógeno y oxígeno",
+        "bombea agua cuesta arriba para guardar energía para después"
+      ],
+      "ok": 3,
+      "why": "El agua sube cuando la demanda es baja y baja por las turbinas cuando la demanda es alta.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "El teorema del transporte de Reynolds en palabras",
+      "b": "Tasa de cambio del sistema = tasa de cambio dentro del volumen de control + flujo neto saliente a través de su superficie."
+    },
+    {
+      "f": "Ecuación de cantidad de movimiento lineal estacionaria",
+      "b": "ΣF = Σ(ṁV)<sub>out</sub> − Σ(ṁV)<sub>in</sub>"
+    },
+    {
+      "f": "Flujo másico",
+      "b": "ṁ = ρAV = ρQ"
+    },
+    {
+      "f": "Fuerza de un chorro que choca de frente con una placa plana",
+      "b": "F = ρQV = ρAV²"
+    },
+    {
+      "f": "Fuerza de un chorro desviado un ángulo θ por un álabe fijo",
+      "b": "F = ρQV(1 − cos θ), a lo largo del chorro."
+    },
+    {
+      "f": "Fuerza de un chorro sobre una rueda de álabes móviles",
+      "b": "F = ρQ(V − U)(1 − cos β)"
+    },
+    {
+      "f": "Velocidad relativa en un álabe móvil",
+      "b": "V − U: velocidad del chorro menos velocidad del álabe."
+    },
+    {
+      "f": "Mejor velocidad de las cucharas Pelton",
+      "b": "U = V/2"
+    },
+    {
+      "f": "Potencia de un álabe móvil",
+      "b": "P = F × U"
+    },
+    {
+      "f": "Potencia que lleva un chorro",
+      "b": "½ρQV²"
+    },
+    {
+      "f": "Ecuación de Euler de las turbomáquinas",
+      "b": "T = ṁ(r₂V<sub>θ2</sub> − r₁V<sub>θ1</sub>)"
+    },
+    {
+      "f": "Potencia en el eje a partir del par",
+      "b": "P = Tω, con ω en rad/s."
+    },
+    {
+      "f": "Fuerzas en el balance de un codo de tubería",
+      "b": "Presión en las caras de entrada y salida, el peso y la fuerza de soporte."
+    },
+    {
+      "f": "¿Por qué usar la presión manométrica en un codo de tubería?",
+      "b": "La presión atmosférica actúa alrededor y se cancela."
+    },
+    {
+      "f": "Volumen de control",
+      "b": "Una región del espacio elegida por la que puede pasar fluido."
+    },
+    {
+      "f": "Superficie de control",
+      "b": "La frontera de un volumen de control."
+    },
+    {
+      "f": "Turbina de acción (impulso)",
+      "b": "Una turbina movida por chorros a presión atmosférica, como una rueda Pelton."
+    },
+    {
+      "f": "Turbina de reacción",
+      "b": "Una turbina cuyo rodete está lleno de agua a presión, como una Francis o una Kaplan."
+    },
+    {
+      "f": "Desviar un chorro 180°",
+      "b": "Duplica la fuerza respecto a una placa plana: 2ρQV."
+    },
+    {
+      "f": "Primer paso en todo problema de cantidad de movimiento",
+      "b": "Dibuja el volumen de control y marca cada fuerza y cada flujo que lo cruza."
+    }
+  ]
+}

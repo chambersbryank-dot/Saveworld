@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "La potencia hidráulica que entrega una bomba es…",
+      "opts": [
+        "ρQ²h<sub>p</sub>",
+        "½ρV²",
+        "ρgQ/h<sub>p</sub>",
+        "ρgQh<sub>p</sub>"
+      ],
+      "ok": 3,
+      "why": "Caudal en peso ρgQ por la altura añadida.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "Una bomba entrega 0.040 m³/s a 25 m de altura y consume 14 kW (ρ = 1000 kg/m³). Su eficiencia es de aproximadamente…",
+      "opts": [
+        "85 %",
+        "70 %",
+        "98 %",
+        "50 %"
+      ],
+      "ok": 1,
+      "why": "Potencia hidráulica = 1000 × 9.81 × 0.040 × 25 = 9.81 kW, y 9.81/14 = 0.70.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "Se cierra en parte una válvula aguas abajo de una bomba. El punto de operación se desplaza hacia…",
+      "opts": [
+        "menos caudal y más altura",
+        "más caudal y menos altura",
+        "menos caudal y menos altura",
+        "más caudal y más altura"
+      ],
+      "ok": 0,
+      "why": "La curva del sistema se vuelve más empinada y corta la curva de la bomba más a la izquierda, donde la altura es mayor.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "La altura a caudal nulo en la curva de una bomba se llama…",
+      "opts": [
+        "altura de velocidad",
+        "altura neta positiva de succión",
+        "altura a válvula cerrada",
+        "elevación estática"
+      ],
+      "ok": 2,
+      "why": "La bomba funciona contra una válvula cerrada.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "La elevación estática en una curva del sistema es la altura necesaria…",
+      "opts": [
+        "para vencer la fricción",
+        "para alcanzar la presión de vapor",
+        "solo al caudal máximo",
+        "incluso a caudal nulo"
+      ],
+      "ok": 3,
+      "why": "Proviene de la diferencia de elevación o de presión entre los tanques.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "Una bomba pasa de 1000 a 1200 rpm. Su caudal en el punto homólogo se hace…",
+      "opts": [
+        "1.44 veces mayor",
+        "1.2 veces mayor",
+        "igual",
+        "1.73 veces mayor"
+      ],
+      "ok": 1,
+      "why": "Ley de afinidad: Q es proporcional a N.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "La velocidad de una bomba se reduce a la mitad. En el punto homólogo, la altura es…",
+      "opts": [
+        "igual",
+        "un cuarto",
+        "la mitad",
+        "un octavo"
+      ],
+      "ok": 1,
+      "why": "Ley de afinidad: H es proporcional a N².",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "La velocidad de una bomba se reduce al 90 %. En el punto homólogo, la potencia es de aproximadamente…",
+      "opts": [
+        "73 %",
+        "66 %",
+        "81 %",
+        "90 %"
+      ],
+      "ok": 0,
+      "why": "0.90³ = 0.729.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "Dos bombas idénticas funcionan en paralelo en un sistema con fricción. El caudal total es…",
+      "opts": [
+        "menos que el de una bomba",
+        "igual que el de una bomba",
+        "más que el de una bomba, pero menos del doble",
+        "exactamente el doble del de una bomba"
+      ],
+      "ok": 2,
+      "why": "Más caudal significa más pérdida por fricción, así que cada bomba da menos de lo que daría sola.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "Las bombas se ponen en serie sobre todo para…",
+      "opts": [
+        "aumentar el caudal a la misma altura",
+        "reducir la potencia",
+        "aumentar la altura",
+        "evitar el cebado"
+      ],
+      "ok": 2,
+      "why": "Con el mismo caudal, las alturas se suman.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "¿Qué cambio aumenta el NPSH disponible?",
+      "opts": [
+        "Elevar la bomba por encima del pozo de succión",
+        "Calentar el agua",
+        "Colocar la bomba más abajo",
+        "Usar una tubería de succión más larga"
+      ],
+      "ok": 2,
+      "why": "Una bomba más baja tiene mayor presión de entrada. Los otros cambios reducen el margen.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "La cavitación en una bomba puede causar…",
+      "opts": [
+        "ruido, picaduras y pérdida de altura",
+        "mayor eficiencia",
+        "más caudal a la misma altura",
+        "cojinetes más fríos"
+      ],
+      "ok": 0,
+      "why": "Las burbujas al colapsar golpean el rodete y perturban el flujo.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "Un sitio tiene 400 m de altura y un caudal pequeño. El mejor tipo de turbina es…",
+      "opts": [
+        "Pelton",
+        "Francis a velocidad muy baja",
+        "Kaplan",
+        "un rotor eólico"
+      ],
+      "ok": 0,
+      "why": "Mucha altura y poco caudal convienen a una turbina de acción (impulso).",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "Una turbina Kaplan es adecuada para…",
+      "opts": [
+        "vapor a más de 500 °C",
+        "solo flujo de aire",
+        "mucha altura y poco caudal",
+        "poca altura y mucho caudal"
+      ],
+      "ok": 3,
+      "why": "Es una turbina de hélice, a menudo con palas orientables.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "El punto de máxima eficiencia de una bomba es…",
+      "opts": [
+        "el caudal en el que su altura es cero",
+        "el caudal en el que su eficiencia es máxima",
+        "el punto donde NPSH<sub>A</sub> es cero",
+        "su velocidad máxima posible"
+      ],
+      "ok": 1,
+      "why": "Conviene elegir una bomba cuyo punto de operación esté cerca de él.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "Una bomba centrífuga no eleva agua cuando su carcasa está llena de aire porque…",
+      "opts": [
+        "el motor no puede girar en el aire",
+        "el aire no tiene viscosidad",
+        "el aire no puede fluir en absoluto",
+        "el aire es demasiado ligero para dar un aumento de presión útil"
+      ],
+      "ok": 3,
+      "why": "La altura en metros es similar, pero metros de aire apenas producen presión. Hay que cebar la bomba.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "En un sistema con mucha elevación estática, frenar demasiado una bomba puede…",
+      "opts": [
+        "duplicar el caudal",
+        "invertir la gravedad",
+        "aumentar la elevación estática",
+        "detener por completo el flujo"
+      ],
+      "ok": 3,
+      "why": "Si la altura a válvula cerrada baja por debajo de la elevación estática, no pasa agua.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "La velocidad específica ayuda a elegir…",
+      "opts": [
+        "el material de las tuberías",
+        "la temperatura del agua",
+        "el tipo de bomba o turbina",
+        "el color de la carcasa"
+      ],
+      "ok": 2,
+      "why": "Combina velocidad, caudal o potencia, y altura para indicar qué forma será eficiente.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "Estrangular una válvula para reducir el caudal de una bomba desperdicia energía porque la válvula…",
+      "opts": [
+        "reduce la elevación estática",
+        "convierte la altura en calor",
+        "almacena la energía como presión",
+        "aumenta la eficiencia de la bomba"
+      ],
+      "ok": 1,
+      "why": "La altura extra que produce la bomba se pierde en turbulencia en la válvula.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Bombas, turbinas y sistemas de bombeo",
+      "q": "Una bomba-turbina reversible en una central de almacenamiento por bombeo…",
+      "opts": [
+        "bombea en un sentido y genera en el otro",
+        "tiene una eficiencia superior al 100 %",
+        "no necesita altura para generar",
+        "solo bombea y nunca genera"
+      ],
+      "ok": 0,
+      "why": "El mismo rodete sube el agua o extrae energía de ella al bajar.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Potencia hidráulica",
+      "b": "ρgQh<sub>p</sub>: potencia que una bomba da al fluido."
+    },
+    {
+      "f": "Potencia en el eje de una bomba",
+      "b": "ρgQh<sub>p</sub>/η"
+    },
+    {
+      "f": "Curva característica de una bomba",
+      "b": "Altura frente a caudal a una velocidad. La altura suele bajar al subir el caudal."
+    },
+    {
+      "f": "Curva del sistema",
+      "b": "H = H<sub>static</sub> + kQ²"
+    },
+    {
+      "f": "Punto de operación",
+      "b": "Donde se cruzan la curva de la bomba y la del sistema."
+    },
+    {
+      "f": "Altura a válvula cerrada",
+      "b": "Altura de la bomba a caudal nulo."
+    },
+    {
+      "f": "Punto de máxima eficiencia",
+      "b": "El caudal al que la eficiencia de una bomba es máxima."
+    },
+    {
+      "f": "Ley de afinidad para el caudal",
+      "b": "Q₂/Q₁ = N₂/N₁, entre puntos homólogos."
+    },
+    {
+      "f": "Ley de afinidad para la altura",
+      "b": "H₂/H₁ = (N₂/N₁)², entre puntos homólogos."
+    },
+    {
+      "f": "Ley de afinidad para la potencia",
+      "b": "P₂/P₁ = (N₂/N₁)³, entre puntos homólogos con igual eficiencia."
+    },
+    {
+      "f": "Bombas idénticas en serie",
+      "b": "Las alturas se suman al mismo caudal."
+    },
+    {
+      "f": "Bombas idénticas en paralelo",
+      "b": "Los caudales se suman a la misma altura."
+    },
+    {
+      "f": "NPSH disponible desde un pozo de succión abierto",
+      "b": "(p<sub>atm</sub> − p<sub>v</sub>)/(ρg) − altura de succión − pérdidas de succión"
+    },
+    {
+      "f": "Condición para que no haya cavitación en la bomba",
+      "b": "NPSH<sub>A</sub> mayor que NPSH<sub>R</sub>, con un margen."
+    },
+    {
+      "f": "Turbina Pelton",
+      "b": "Turbina de acción (impulso) para mucha altura y poco caudal."
+    },
+    {
+      "f": "Turbina Francis",
+      "b": "Turbina de reacción para altura media, con flujo mixto hacia dentro."
+    },
+    {
+      "f": "Turbina Kaplan",
+      "b": "Turbina de hélice para poca altura y mucho caudal."
+    },
+    {
+      "f": "Cebado",
+      "b": "Llenar de líquido una bomba y su tubería de succión antes de arrancar."
+    },
+    {
+      "f": "Variador de velocidad",
+      "b": "Cambia la velocidad de la bomba según la demanda, en vez de estrangular una válvula."
+    },
+    {
+      "f": "Voluta",
+      "b": "La carcasa que se ensancha y convierte en presión la velocidad de una bomba centrífuga."
+    }
+  ]
+}
