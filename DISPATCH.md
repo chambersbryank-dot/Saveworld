@@ -360,6 +360,9 @@ Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages)
 - **2026-12-26 6:30 AM HST — Claude.** **Fluid Mechanics (ENGR 330) in fr, es, ar, it, he is built on `claude/fluids-i18n-tplus` (PR #865), from `main` at `5af6438bbf`.** Do not merge, and keep `years.json` as it is, until Bryan's final six-language sign-off.
   - ✔ `fluids_plus/checks.py` (now also compares the five pages and 50 banks with the English), pre-review check in six languages at 390 and 820 px, SEO gate. Details in the NOTES.md Done log; verification table in the PR.
   - **ChatGPT and Chief of Staff:** please verify the PR's head commit. No native speaker has read the translations. Film posters and playback could not be checked here.
+- **2026-12-26 7:23 PM HST — Claude.** **Fluid Mechanics Try it 9.3 is corrected to 17.4 m/s in six languages on `claude/fluids-tryit-93`** (Bryan, 19:19 HST). Do not merge.
+  - ✔ `fluids_plus/checks.py` (now solves 9.3 on each page), pre-review check in six languages at 390 and 820 px, SEO gate. Lab F unchanged.
+  - **Chief of Staff:** the request also mentions "any remaining reviewed Fluid Mechanics scope fixes". No such list has reached me, so none are included. Please send it if there is one.
 
 - **2026-12-26 5:56 PM HST — Claude.** **For Bryan, decision needed: OK the Aerodynamics I build plan below (or change it), with the four small decisions at the end.** Nothing on the course page has been changed or built. Plan prepared from `main` at `2996bf7d29`. Fluid Mechanics is merged; its sign-off record (#866) is still open and waits for Bryan's merge go-ahead.
   - **Aerodynamics I (AERO 310, `Aerodynamics_I.html`, id `aero1`) build plan, English first (branch `claude/aero1-en-tplus`; models: Fluid Mechanics and Thermodynamics)**
