@@ -74,7 +74,7 @@ c(8, 1000 * g * .04 * 25 / 14000, .70, '70%'); c(8, .9 ** 3, .729, '0.729')
 Re = ra * 3 * .5 / mua; Cf = 1.328 / sqrt(Re)
 c(9, Re / 1e5, 1.03, '1.03 × 10⁵'); c(9, 2500 / sqrt(Re), 7.8, '7.8 mm'); c(9, Cf, .00414, '0.00414'); c(9, Cf * .5 * ra * 9, .023, '0.023 N')
 F = .3 * .5 * ra * 900 * 2.2; c(9, F, 364, '364 N'); c(9, F * 30 / 1e3, 10.9, '10.9 kW'); c(9, F * 30 / 6e3, 1.8, '1.8 kW')
-c(9, .4 * .5 * 1025 * pi * 25 * 2.5 ** 3 / 1e3, 252, '252 kW'); c(9, 2.5 * (1025 / 1.225) ** (1 / 3), 23.6, '23.6 m/s'); c(9, 1.5 ** 3, 3.375, '3.375'); c(9, 1.5 ** 2, 2.25, '2.25')
+c(9, .4 * .5 * 1025 * pi * 25 * 2.5 ** 3 / 1e3, 252, '252 kW'); c(9, 2.5 * (.4 * 1025 / 1.225) ** (1 / 3), 17.4, '= 17.4 m/s'); c(9, (2 * 251572.849 / (1.225 * pi * 25)) ** (1 / 3), 17.4, 'at 17.4 m/s'); c(9, 1.5 ** 3, 3.375, '3.375'); c(9, 1.5 ** 2, 2.25, '2.25')
 # Unit 10
 A_, P_ = 5.4 * 1.2, 3 + 2.4 * sqrt(5); R = A_ / P_; V = R ** (2 / 3) * .02 / .025
 c(10, A_, 6.48, '6.48 m²'); c(10, P_, 8.37, '8.37 m'); c(10, R, .775, '0.775 m'); c(10, V, .675, '0.675 m/s'); c(10, V * A_, 4.37, '4.37 m³/s')
@@ -244,6 +244,24 @@ def strings(o):
 n_steps = sum(steps_in(t) for o in (FL.UNITS, FL.LABS, FL.EXAMS, A, B) for t in strings(o))
 rows = FL.CHECKS()
 bad += [f'fluids.CHECKS {n}: computed {x:.6g}, printed {y}' for n, x, y in rows if abs(x - y) > .006 * abs(y)]
+# Try it 9.3 on each of the six pages: the 252 kW and the wind speed that carries it, solved here from ½ρAV³ = P (Dec 26 2026: 23.6 m/s was
+# the wind that carries the whole power of the water stream, not the turbine's 252 kW)
+def try93(html_, where):
+    x = plain(html_[(i := html_.index('id="u9-try3"')):html_.index('</div>', i)]); out = []
+    area_ = pi * 5.0 ** 2; P_ = .40 * .5 * 1025 * area_ * 2.5 ** 3; lo, hi = 1., 60.
+    for _ in range(80):
+        m_ = (lo + hi) / 2
+        lo, hi = (m_, hi) if .5 * 1.225 * area_ * m_ ** 3 < P_ else (lo, m_)
+    speeds, powers = re.findall(r'([\d.]+) m/s', x), re.findall(r'([\d.]+) kW', x)
+    if speeds != ['2.5', f'{lo:.1f}', f'{lo:.1f}'] or set(powers) != {f'{P_ / 1e3:.0f}'} or len(powers) != 3:
+        out.append(f'{where} Try it 9.3: speeds {speeds}, powers {powers}, computed {lo:.1f} m/s and {P_ / 1e3:.0f} kW')
+    return out
+
+
+for lang in ('en', 'fr', 'es', 'ar', 'it', 'he'):
+    h_ = (ROOT / ('' if lang == 'en' else lang) / FL.PAGE).read_text(encoding='utf-8')
+    bad += try93(h_, lang)
+    assert try93(h_.replace('17.4 m/s', '23.6 m/s'), lang) and try93(h_.replace('252 kW', '629 kW'), lang), 'Try it 9.3 check does not catch a planted error'
 # ---------------------------------------------------------------- the five translated pages and their banks
 from fluids_plus import checks_i18n  # noqa: E402
 plain_page = re.sub(r'\s', '', PAGE.replace(',', ''))
@@ -255,5 +273,5 @@ for n, d in {**A, **B}.items():
     EQ[n] = sorted(set(PAIRS))
 assert len(EQ['page']) > 80 and sum(len(v) for k, v in EQ.items() if k != 'page') >= 30, {k: len(v) for k, v in EQ.items()}
 i18n = checks_i18n.run(bad, EQ, want)
-print('\n'.join(bad) or f'{len(C)} + {len(rows)} numbers recomputed, {n_steps} printed steps evaluated, Lab F solved, {n_text} texts, 200 keys and 200 flashcards match the built page and banks\n{i18n}')
+print('\n'.join(bad) or f'{len(C)} + {len(rows)} numbers recomputed, {n_steps} printed steps evaluated, Lab F solved, {n_text} texts, Try it 9.3 solved on six pages, 200 keys and 200 flashcards match the built page and banks\n{i18n}')
 sys.exit(bool(bad))
