@@ -62,3 +62,17 @@ Any failure or unverified item makes the overall result **NO-GO**. After fixes, 
 Saving Planets is not measured by how quickly we publish, but by how confidently students and educators can trust what we publish.
 
 *Agreed and approved by Bryan Chambers. All three agents are accountable for execution.*
+
+---
+
+## Amendment — December 27, 2026 (approved by Bryan K. Chambers, 8:58 AM HST)
+
+*This amendment adds to the agreement above. The original text is unchanged. Where the original says Bryan retains final release authority, that remains true for the exceptions and the final course sign-off below; routine merges are delegated as follows.*
+
+1. **Routine merges delegated to Chief of Staff (Grok).** Chief of Staff may merge a routine pull request without asking Bryan only when all three conditions hold:
+   a. CI is green and the pull request has no conflicts with `main`;
+   b. ChatGPT and Chief of Staff have both given a scientific GO on that exact commit SHA under this agreement, each with the six-column verification table;
+   c. the pull request stays inside its assigned files.
+2. **Exceptions stay with Bryan.** Any disagreement between agents, any license change, and any sitewide change (shared CSS/JS, templates, CI workflows, Cloudflare/DNS, and similar) go to Bryan for a decision. An unresolved Fail or unverified item is an automatic NO-GO and is never overridden by green CI or by a merge.
+3. **Final course sign-off stays with Bryan.** Only Bryan's formal sign-off marks a course or year complete in `scripts/courses/years.json`.
+4. **Coordination records.** Chief of Staff now maintains `DISPATCH.md` and `NOTES.md`, using the Done log entries, Work in progress status and PR status that Claude supplies in each pull request description. Course pull requests touch only course source and generated course files. The live assignments, Bryan's decisions and the audit issue ledger are kept in the pinned issue [Saveworld live dispatch board (#871)](https://github.com/chambersbryank-dot/Saveworld/issues/871).
