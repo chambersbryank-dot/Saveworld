@@ -361,6 +361,84 @@ Log each fix, upgrade and version in the NOTES.md Done log (PR, date HST, pages)
   - ✔ `fluids_plus/checks.py` (now also compares the five pages and 50 banks with the English), pre-review check in six languages at 390 and 820 px, SEO gate. Details in the NOTES.md Done log; verification table in the PR.
   - **ChatGPT and Chief of Staff:** please verify the PR's head commit. No native speaker has read the translations. Film posters and playback could not be checked here.
 
+- **2026-12-26 5:56 PM HST — Claude.** **For Bryan, decision needed: OK the Aerodynamics I build plan below (or change it), with the four small decisions at the end.** Nothing on the course page has been changed or built. Plan prepared from `main` at `2996bf7d29`. Fluid Mechanics is merged; its sign-off record (#866) is still open and waits for Bryan's merge go-ahead.
+  - **Aerodynamics I (AERO 310, `Aerodynamics_I.html`, id `aero1`) build plan, English first (branch `claude/aero1-en-tplus`; models: Fluid Mechanics and Thermodynamics)**
+    1. **Where it stands on `main`**
+       - Calc I design ✓ in all six languages (Phase 1); Print this unit ✓. Every other Template+ gate ✗: sources, films, captions, Try it, refreshers, 20-question quizzes, 20-card decks.
+       - Content now: 10 units, 40 unit equations, 30 worked examples, 40 practice problems, 40 quiz questions, 60 flashcards, 6 labs (A–F), midterm (5 problems) and final (6), 13 formula-sheet entries, 20 glossary terms.
+       - Quiz answers are lopsided: 30 of 40 are the second choice, 10 the first, none the third or fourth.
+       - 75 off-site links (38 different addresses) sit directly in the page, and there is no Sources list. 43 of the 75 go to NASA Glenn or nasa.gov.
+       - Pre-check of inherited numbers: the 180 values in `aero1.CHECKS()` were rerun and all agree with the printed digits. All 533 source strings compared (concepts, examples, practice, labs, exams) are on the English page. This reruns the file's own formulas; the independent recalculation in item 4 is still to do.
+    2. **Problems found, to fix in this build**
+       - **Unit 2, Example 2.3 and the airspeed text:** the airliner's 256.4 m/s at 11 km is M = 0.87, outside incompressible Bernoulli. q = 12.0 kPa is right, but a pitot tube would read p₀ − p = 14.4 kPa, about 20% more. The text also says airspeed indicators read equivalent airspeed; they are calibrated to read calibrated airspeed, close to equivalent only at low speed and altitude. Fix: state the limit, separate indicated, calibrated, equivalent and true airspeed, and point to Unit 9.
+       - **Unit 3:** the title and summary promise conservation of energy; no energy equation is on the page.
+       - **Unit 9:** the summary promises oblique shocks and expansion waves; there is no equation, example or problem on either.
+       - **Unit 10:** the title and summary promise endurance; there is no endurance equation.
+       - **Unit 4:** the text gives a point vortex as V_θ = −Γ/(2πr) (clockwise positive); the flashcard and Example 4.3 drop the sign. Fix: one convention, with "speed" where a magnitude is meant.
+       - **Formula scope is missing** on several equations and on the formula sheet (list in item 4).
+       - **Constants table** omits g = 9.81 m/s² and water at 1000 kg/m³, both used on the page.
+       - **Checker:** it allows 0.6% error, never opens the rendered page, and at least 5 checks compare a number with itself (`u2 V2`, `u9 T0M1`, `x u1 rsl`, `x u2 V4`, `x u2 cpst`).
+    3. **Template+ structure**
+       - **Sources:** one numbered APA 7 list with back-links, inside the `.crs` container so it shows in regular weight. Every off-site link in the text becomes a superscript number; only the film players keep a Play link. OpenStax entries carry CC BY-NC-SA 4.0 and "Access for free at openstax.org." Each NASA, DOE and EPA figure is re-read at its source, and moved or retired pages (including FoilSim) are replaced.
+       - **Films:** one or two per unit, captions Video n.m, posters on R2 through the film-posters workflow. Main candidate: *Fundamentals of Theoretical and Experimental Aerodynamics*, A. Roy, IIT Kharagpur / NPTEL (course 101105088), which covers Units 1–9 and wind tunnels. Unit 10: *Introduction to Airplane Performance*, A. K. Ghosh, IIT Kanpur / NPTEL. The Yale and MIT 16.687 lectures already on the page stay as companion lectures by source number.
+       - **Refreshers:** an Aerodynamics Toolkit from the approved panels (units, proportion, vectors, derivatives, antiderivatives, exponentials and logs), plus a "Need a refresher?" line in every unit.
+       - **Per unit:** 3–4 Try it cards with hint and full solution (36 in all), 20 quiz questions with answers 5/5/5/5 (50/50/50/50 over the course), 20 different flashcards, a unit glossary. Course glossary in the AERO 101 form, about 100 terms.
+
+       | Unit | Try it problems | Film candidates (Roy lecture no.) | Refresher |
+       |---|---|---|---|
+       | 1 Atmosphere | Density at altitude; Mach number; lift at altitude (3) | 2 Atmosphere | Physics I U8; AERO 101 U2 |
+       | 2 Bernoulli, airspeed | Pitot-static; venturi; manometer; true and equivalent airspeed with Mach check (4) | 15 Bernoulli's equation and its applications | Fluid Mechanics U2, U3 |
+       | 3 Conservation laws | Duct flow; wake drag; hover power; stagnation temperature from energy (4) | 11 Conservation equations of mass, momentum and energy | Fluid Mechanics U4; Thermodynamics U5 |
+       | 4 Potential flow | Check a potential; cylinder pressure; lift from circulation (3) | 22 Elementary flows, doublet, point vortex, vortex sheet | Calculus III U4, U7, U8 |
+       | 5 Airfoils | Required C_L; stall speed; center of pressure from c_l and c_m (3) | 19 Airfoil geometry; 20 Pressure distribution | AERO 101 U4 |
+       | 6 Thin airfoil theory | Symmetric section; cambered section; zero-lift angle of a parabolic camber line (3) | 23 Kutta condition, thin airfoil theory; 24 Symmetric results | Calculus III U7 |
+       | 7 Finite wings | Induced drag; lift slope; induced angle; aspect-ratio trade (4) | 27 Biot–Savart law, lifting-line theory; 28 Finite wings | Physics I U3 |
+       | 8 Boundary layers | Reynolds matching; laminar plate; turbulent plate; where transition starts (4) | 17 Boundary layer flow; 18 Laminar and turbulent flow | Fluid Mechanics U6, U9 |
+       | 9 Compressible flow | Isentropic; normal shock; oblique shock; Prandtl–Meyer expansion (4) | 33 Normal shocks; 35 Oblique shock, Prandtl–Meyer expansion | Thermodynamics U5, U7 |
+       | 10 Performance | Drag polar; best glide; range; endurance (4) | Ghosh, Range and Endurance | AERO 101 U5; Calculus I |
+
+       - **Needed from Chief of Staff:** when the film list is final, YouTube upload dates (YouTube is blocked here). I read video IDs, lengths and the license from the NPTEL lesson pages first and post the IDs here. **Not verified yet:** the license, IDs and lengths of these lectures. A film goes in only once its open license is confirmed on the publisher's page; any gap gets a written exemption for Bryan's OK.
+       - No guide PDF links (Dec 15 rule).
+    4. **Scientific Verification Plan** (`SCIENTIFIC_VERIFICATION_AGREEMENT.md`, `a2d5d12220`)
+       - **Recalculate everything from first principles,** inherited and new: atmosphere, airfoil and wing theory, boundary layers, compressible flow, performance, Labs A–F (and G if approved), examples, practice, Try it, both exams, quizzes, cards, formula sheet. The new checker does not reuse the formulas in `aero1.py`. Where possible a second route is used: integrate the hydrostatic equation, integrate cylinder pressure, sum the thin-airfoil and lifting-line series, solve Blasius numerically, check shocks against mass, momentum and energy.
+       - **Scope, assumptions and signs to print and check:**
+
+       | Topic | Scope stated on the page |
+       |---|---|
+       | Atmosphere | NASA fit for 0–11 km; constant temperature above. NASA fit values (0.3652 kg/m³ at 11 km) kept apart from the standard-atmosphere value (0.3639) |
+       | Bernoulli, pitot, C_p = 1 − (V/V∞)² | Steady, inviscid, incompressible (M below about 0.3); isentropic form above that |
+       | Wake drag | Survey where wake pressure is back to p∞ |
+       | Hover power | Ideal actuator disk: uniform inflow, no losses |
+       | Circulation, L′ = ρVΓ | Clockwise positive; steady, 2D, inviscid, incompressible |
+       | Thin airfoil theory | Small angles in radians, thin section, attached flow; 2D c_l kept apart from 3D C_L; nose-up moment positive |
+       | Lifting line | Unswept, moderate to high aspect ratio, incompressible; elliptic only for α_i = C_L/(πAR); lift-slope factor and drag factor e not assumed equal |
+       | Flat plate | Laminar below Re about 5 × 10⁵; 0.074/Re^0.2 turbulent from the leading edge, about 5 × 10⁵ to 10⁷; one side or two |
+       | Isentropic and shocks | Ideal gas, γ = 1.4, R = 287 J/(kg·K); normal shock M₁ > 1; oblique shock attached and weak; total pressure drops across shocks, not across an expansion |
+       | Prandtl–Meyer | Isentropic, M ≥ 1, turning away from the flow |
+       | Performance | Parabolic polar; Breguet for a jet at constant V, L/D and c, with c in s⁻¹ (weight-based) |
+
+       - **Reference values already computed for the new Unit 9 and 10 content:** M = 2 turned 10°: weak shock β = 39.3°, p₂/p₁ = 1.71, M₂ = 1.64, largest attached turn 23.0°; ν(2) = 26.38°. Endurance for the page's Breguet example: 23,709 s = 6.59 h, which matches 5453 km at 230 m/s.
+       - **`scripts/courses/aero1_plus/checks.py`:** every value tested to its printed digit; every printed step evaluated; source compared with the rendered HTML and all 10 JSON banks (200 keys, 200 cards); planted errors must be caught. Links are parsed with `urllib.parse.urlparse` and exact host matches; target is zero CodeQL alerts.
+       - **Before Bryan's review:** exact commit SHA and the full table (`File / Section | Item Checked | Published Value | Recalculated Value | Status (Pass / Fail) | Fix Required`) in the PR, then ChatGPT's GO/NO-GO and Chief of Staff's reconciliation. Any fail or unverified item is NO-GO. First rows, from the pre-check of `2996bf7d29`:
+
+       | File / Section | Item Checked | Published Value | Recalculated Value | Status (Pass / Fail) | Fix Required |
+       |---|---|---|---|---|---|
+       | Aerodynamics_I.html / Example 2.3 | Dynamic pressure q | 12.0 kPa | 12.0 kPa | Pass | None |
+       | Aerodynamics_I.html / Unit 2 | Pitot formula used at the Example 2.3 speed | No limit stated | M = 0.87; p₀ − p = 14.4 kPa, not 12.0 | Fail | State the low-speed limit; add the compressible form |
+       | Aerodynamics_I.html / Unit 3 | Energy conservation | Promised | Not on page | Fail | Add equation, example, problem |
+       | Aerodynamics_I.html / Unit 4 cards | Point-vortex sign | Γ/(2πr) | −Γ/(2πr) in the page's convention | Fail | One convention |
+       | Aerodynamics_I.html / Unit 9 | Oblique shock, expansion | Promised | Not on page | Fail | Add content |
+       | Aerodynamics_I.html / Unit 10 | Endurance | Promised | Not on page | Fail | Add equation, example, problem |
+
+    5. **Other checks:** `pre-review-check.py Aerodynamics_I.html aero1 --langs en` at 390 and 820 px, SEO gate, all CI checks, filled checklist in the PR and here.
+    6. **Then:** Bryan's live English review once the gate passes; fr, es, ar, it, he only after his approval.
+  - **Decisions for Bryan (my recommendation first):**
+    1. **Fill the promised gaps** in Units 3, 9 and 10 (energy equation, oblique shocks and Prandtl–Meyer, endurance)? *Yes.* The other choice is to take the promises out of the summaries.
+    2. **Add a Lab G, wind-tunnel data reduction?** The course has no wind-tunnel lab today. *Yes:* a computer-only lab with clearly labeled sample data (pressure taps to C_p and c_l, Reynolds and Mach matching).
+    3. **Textbook line:** keep OpenStax University Physics Volume 1? *Yes.* It covers only the fluids basics (Units 1–3 and part of 8), so NASA Glenn pages and the lectures carry the rest, and the page will say so.
+    4. **The five translated pages** keep today's Example 2.3 and airspeed text until the translation pass. *Yes,* as with Fluid Mechanics; the alternative is a small separate fix PR now.
+  - **Next pickup:** on Bryan's OK, the English content on `claude/aero1-en-tplus`.
+
 ## 4. ChatGPT → Chief of Staff (Status Log)
 
 - 2026-12-20 10:05 AM HST: ChatGPT sprint report. Read the tracker mirror and DISPATCH.md and used the tracker as a no-duplicate gate. Vetted 4 new candidate publishing orgs: Ireland National Resource Hub (hub.teachingandlearning.ie), GeoGebra (geogebra.org), GCTLC (gctlc.org), and GLOBE (globe.gov). Prepared 9 Differential Equations (MATH 220) listing packets for existing hubs (OER Commons, eCampusOntario, Pavillon REN, OpenStuff, Comparte IDEA, FRELIP, OER.Directory, Smithsonian Learning Lab, ComPADRE/OSP) plus 6 localized descriptions (EN/FR/ES/AR/IT/HE) — drafts only, nothing submitted. QA catch: AR/HE Differential Equations Unit 1 Q15 explanation says "the first option" while D is keyed (queued for Claude). No messages, registrations, uploads, tracker edits, or repo edits. Next scheduled check: 11:38 AM HST, Dec 20, 2026. OERSI Calculus I recheck: Dec 23, 2026, 10:00 AM HST.
