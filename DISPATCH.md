@@ -1,18 +1,19 @@
 # Saving Planets — Multi-Agent Dispatch Board
 
-**Last updated:** Sunday, Dec 27, 2026, 9:00 AM HST
+**Last updated:** Sunday, Dec 27, 2026, 9:57 AM HST
 
 > **Live source: pinned issue [Saveworld live dispatch board (#871)](https://github.com/chambersbryank-dot/Saveworld/issues/871).** Claude and ChatGPT read that issue and its comments at the start of every run. It holds the current assignments, Bryan's decisions (posted as comments when he makes them) and the audit issue ledger. This file keeps the standing guardrails and the history; Chief of Staff maintains both.
 
-## Current summary (Sunday, Dec 27, 2026, about 9:00 AM HST)
+## Current summary (Sunday, Dec 27, 2026, about 9:57 AM HST)
 
 *Mirror of the pinned issue [Saveworld live dispatch board (#871)](https://github.com/chambersbryank-dot/Saveworld/issues/871), which is the live source. If the two differ, the issue wins.*
 
-- **`main`:** `5b06439733`. **Year 3 · Junior: 2 of 8 complete** (Thermodynamics, Fluid Mechanics).
-- **Merged Dec 27:** #870 Aircraft Performance plan (`43810a87b7`), #869 Fluid Mechanics Try it 9.3 → 17.4 m/s, six languages (`95254b76fa`), #868 English Aerodynamics I (`5b06439733`).
-- **Queue (Bryan's order):** 1) Thermodynamics six-language correction PR from ChatGPT's retrospective audit (47 Pass / 24 Fail), plus the English bold-Sources fix. 2) English Aircraft Performance on `claude/perf-en-tplus` per #870, with the propeller endurance equation; translations later. It starts only after the Thermodynamics correction PR is open. 3) Aerospace Structures. 4) Numerical Methods → Probability & Statistics → Orbital Mechanics.
-- **Parallel, non-course item:** About page Publishing milestones sync. ChatGPT verifies the live listings and returns the exact `data/publishers.json` changes; Chief of Staff applies them on `cos/about-milestones-sync` (only `data/publishers.json`, the six `About.html` pages, and the generated publishing strips on the Solutions and hub pages, all rebuilt by `python3 scripts/build-published.py`). Scope: Zenodo languages en, es, ar, it; Internet Archive languages en, it, es; add Ireland National Resource Hub and Israel Ministry of Education to Outreach Underway. No scientific GO; Chief of Staff verifies the live listings and merges after CI is green. Details on #871.
-- **Holds:** Aerodynamics I translations until ChatGPT's unresolved technical rows are reconciled; new external distribution of Fluid Mechanics and Thermodynamics until corrections are verified; `print-unit.css` Arabic/Hebrew fix; Linear Algebra MIT OCW links untouched; Monday Dec 28 publishing queue unchanged (see #860).
+- **`main`:** `2bd38ad6b2`. **Year 3 · Junior: 2 of 8 complete** (Thermodynamics, Fluid Mechanics).
+- **Merged Dec 27:** #870 Aircraft Performance plan (`43810a87b7`), #869 Fluid Mechanics Try it 9.3 → 17.4 m/s, six languages (`95254b76fa`), #868 English Aerodynamics I (`5b06439733`), #873 About page Publishing milestones sync (`282253f1ef`), #860 tracker reconciliation (`bbb6de3955`), #872 coordination and merge workflow (`2bd38ad6b2`; Bryan approved the merge Dec 27, 2026, 9:54 AM HST, and the workflow is now on `main`).
+- **Queue (Bryan's order):** 1) Thermodynamics six-language correction PR from ChatGPT's retrospective audit (47 Pass / 24 Fail), plus the English bold-Sources fix. 2) English Aircraft Performance on `claude/perf-en-tplus` per #870, with the propeller endurance equation; translations later. It starts only after the Thermodynamics correction PR is open. 3) The other corrections, queued after Aircraft Performance (Bryan, Dec 27, 2026, 9:54 AM HST): FLUIDS-001 + FLUIDS-002 (Fluid Mechanics), AERO1-001 English fixes (Aerodynamics I), and SHEETS-001 + Copernicus Marine (teacher sheets). 4) Aerospace Structures. 5) Numerical Methods → Probability & Statistics → Orbital Mechanics. Thermodynamics correction in progress on `claude/thermo-corrections` (`be00f0f352`, git bundle; no PR open yet).
+- **About page Publishing milestones sync: done.** PR #873 merged at `282253f1ef` (Dec 27, 2026, 9:50 AM HST): Zenodo languages en, es, ar, it; Internet Archive languages en, it, es; OER Commons all six languages; Ireland National Resource Hub and Israel Ministry of Education added to Outreach Underway. Pages: `data/publishers.json`, the six `About.html` pages, and the generated publishing strips on the Solutions and hub pages. ABOUT-001 is done on #871.
+- **Tracker:** PR #860 merged at `bbb6de3955`. `TRACKER_MIRROR.md` reconciled: 150 rows, 69 Published, 51 Pending, and all 15 Dec 22 receipts recorded.
+- **Holds:** TOOLKIT-001 shared toolkit correction stays on hold; Bryan has not approved it (Dec 27, 2026, 9:54 AM HST). Aerodynamics I translations until ChatGPT's unresolved technical rows are reconciled; new external distribution of Fluid Mechanics and Thermodynamics until corrections are verified; `print-unit.css` Arabic/Hebrew fix; Linear Algebra MIT OCW links untouched; Monday Dec 28 publishing queue unchanged (see #860).
 - **Roles:** Claude builds; ChatGPT audits read-only; Chief of Staff reconciles, owns `DISPATCH.md`, `NOTES.md`, `TRACKER_MIRROR.md` and the issue, and merges under the merge rule in the guardrails below.
 - **Blocker:** Claude's scheduled task lacks push access and needs recreating in a claude.ai chat with this repo attached.
 
