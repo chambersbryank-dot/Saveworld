@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "Corrected weight flow is…",
-   "opts": [
-    "ẇ √θ / δ",
-    "ẇ × δ",
-    "θ / δ",
-    "Mach number"
-   ],
-   "ok": 0,
-   "why": "NASA Glenn.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "The surge line is…",
-   "opts": [
-    "the design pressure ratio",
-    "the fan bypass",
-    "ambient pressure",
-    "an unstable boundary"
-   ],
-   "ok": 3,
-   "why": "NASA Glenn map.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Three stages at 1.5 give…",
-   "opts": [
-    "1.5",
-    "2.25",
-    "3.375",
-    "4.5"
-   ],
-   "ok": 2,
-   "why": "Product.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Lecture 30 names…",
-   "opts": [
-    "the rocket equation",
-    "film cooling",
-    "grain design",
-    "jet noise"
-   ],
-   "ok": 1,
-   "why": "16.50 calendar.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "Corrected flow is the raw mass flow.",
-   "ok": false,
-   "why": "NASA multiplies by √θ and divides by δ so the Mach-number function stays the same.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "Surge is the best efficiency point.",
-   "ok": false,
-   "why": "Surge is the unstable boundary on the map.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "Turbine cooling is only regenerative rocket cooling.",
-   "ok": false,
-   "why": "The 16.50 calendar names internal, film and impingement cooling of turbine blades.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "NASA Glenn defines the corrected weight flow as weight flow times the square root of theta, divided by delta. Theta is total temperature over the sea-level reference temperature (518 R on that page) and delta is total pressure over the reference pressure. The corrected flow per unit area is then a function of Mach number.",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "A 2018 NASA Glenn compressor-map paper (AIAA 2018-5010) describes a map with an operating line, a surge line, and speed lines. Efficiency, corrected mass flow and pressure ratio are read from corrected shaft speed and an R-line. The operating line moves toward surge when power is taken from the machine.",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "NASA Glenn’s centrifugal-compressor page says each blade produces a pressure variation like an airfoil, and that designers use test and computation because the flow is three-dimensional, unsteady and viscous. Performance is described by pressure ratio, shaft speed and efficiency.",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "If each stage multiplies pressure by the same ratio, the overall ratio is the product. Three sample stages at 1.5 give 1.5³ = 3.375. Those stage ratios are sample values, not a published engine.",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "tf",
-   "q": "The MIT 16.50 syllabus calendar (CC BY-NC-SA) titles lecture 28 “Turbine solidity; mass flow limits; blade temperature,” lecture 29 “Turbine cooling; general trends and systems; internal cooling,” and lecture 30 “Film cooling; thermal stresses; impingement cooling.” Solidity, blade temperature, and those three cooling methods are the turbine topics this unit names. The notes themselves stay on MIT OpenCourseWare.",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Corrected flow”?",
-   "opts": [
-    "ẇ √θ / δ.",
-    "T_t / T_ref.",
-    "Unstable boundary on a map.",
-    "A corrected-speed curve."
-   ],
-   "ok": 0,
-   "why": "Corrected flow: ẇ √θ / δ.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Theta”?",
-   "opts": [
-    "Unstable boundary on a map.",
-    "A corrected-speed curve.",
-    "Coolant laid on the blade surface.",
-    "T_t / T_ref."
-   ],
-   "ok": 3,
-   "why": "Theta: T_t / T_ref.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Surge line”?",
-   "opts": [
-    "A corrected-speed curve.",
-    "Coolant laid on the blade surface.",
-    "Unstable boundary on a map.",
-    "Overall ratio is the product."
-   ],
-   "ok": 2,
-   "why": "Surge line: Unstable boundary on a map.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Speed line”?",
-   "opts": [
-    "Coolant laid on the blade surface.",
-    "A corrected-speed curve.",
-    "Overall ratio is the product.",
-    "ẇ √θ / δ."
-   ],
-   "ok": 1,
-   "why": "Speed line: A corrected-speed curve.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Film cooling”?",
-   "opts": [
-    "Coolant laid on the blade surface.",
-    "Overall ratio is the product.",
-    "ẇ √θ / δ.",
-    "T_t / T_ref."
-   ],
-   "ok": 0,
-   "why": "Film cooling: Coolant laid on the blade surface.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Stage stack”?",
-   "opts": [
-    "ẇ √θ / δ.",
-    "T_t / T_ref.",
-    "Unstable boundary on a map.",
-    "Overall ratio is the product."
-   ],
-   "ok": 3,
-   "why": "Stage stack: Overall ratio is the product.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Which term matches “ẇ √θ / δ.”?",
-   "opts": [
-    "Theta",
-    "Corrected flow",
-    "Surge line",
-    "Speed line"
-   ],
-   "ok": 1,
-   "why": "Corrected flow: ẇ √θ / δ.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  },
-  {
-   "type": "mc",
-   "q": "Which term matches “T_t / T_ref.”?",
-   "opts": [
-    "Theta",
-    "Surge line",
-    "Speed line",
-    "Film cooling"
-   ],
-   "ok": 0,
-   "why": "Theta: T_t / T_ref.",
-   "topic": "Compressor Maps, Blading and Turbine Cooling",
-   "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-  }
- ],
- "cards": [
-  {
-   "f": "Corrected flow",
-   "b": "ẇ √θ / δ."
-  },
-  {
-   "f": "Theta",
-   "b": "T_t / T_ref."
-  },
-  {
-   "f": "Surge line",
-   "b": "Unstable boundary on a map."
-  },
-  {
-   "f": "Speed line",
-   "b": "A corrected-speed curve."
-  },
-  {
-   "f": "Film cooling",
-   "b": "Coolant laid on the blade surface."
-  },
-  {
-   "f": "Stage stack",
-   "b": "Overall ratio is the product."
-  },
-  {
-   "f": "Corrected flow is the raw mass flow.",
-   "b": "NASA multiplies by √θ and divides by δ so the Mach-number function stays the same."
-  },
-  {
-   "f": "Surge is the best efficiency point.",
-   "b": "Surge is the unstable boundary on the map."
-  },
-  {
-   "f": "Turbine cooling is only regenerative rocket cooling.",
-   "b": "The 16.50 calendar names internal, film and impingement cooling of turbine blades."
-  },
-  {
-   "f": "Corrected weight flow is…",
-   "b": "ẇ √θ / δ"
-  },
-  {
-   "f": "The surge line is…",
-   "b": "an unstable boundary"
-  },
-  {
-   "f": "Three stages at 1.5 give…",
-   "b": "3.375"
-  },
-  {
-   "f": "Lecture 30 names…",
-   "b": "film cooling"
-  },
-  {
-   "f": "A sample weight flow is 100 lb/s at a total temperature of 576 R, with delta = 1. NASA’s reference temperature on the corrected-airflow page is 518 R. Find the corrected weight flow.",
-   "b": "W_c = 105.4 lb/s."
-  },
-  {
-   "f": "Three compressor stages each have a sample pressure ratio of 1.5. Find the overall ratio.",
-   "b": "3.375."
-  },
-  {
-   "f": "Which turbine-cooling methods does the MIT 16.50 calendar name?",
-   "b": "Internal, film and impingement cooling."
-  },
-  {
-   "f": "Corrected weight flow if the same 100 lb/s is at 518 R and delta = 1?",
-   "b": "100 lb/s, because θ = 1."
-  },
-  {
-   "f": "What does the surge line mark on that NASA Glenn map?",
-   "b": "The boundary the operating line must not cross; flow there is unstable."
-  },
-  {
-   "f": "Why does NASA Glenn say centrifugal-compressor blades are not sized from one formula?",
-   "b": "The flow is three-dimensional, unsteady and viscous, so designers use test and computation."
-  },
-  {
-   "f": "Name one film-cooling lecture on the 16.50 calendar.",
-   "b": "Lecture 30."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "A compressor map plots pressure ratio against…",
+      "opts": [
+        "blade length",
+        "corrected flow",
+        "altitude",
+        "fuel flow"
+      ],
+      "ok": 1,
+      "why": "Lines of constant corrected speed cross it.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "Corrected flow is…",
+      "opts": [
+        "ṁ/(θδ)",
+        "ṁ√θ/δ",
+        "ṁδ/√θ",
+        "ṁθδ"
+      ],
+      "ok": 1,
+      "why": "It keeps the Mach numbers inside the machine comparable.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "θ in the corrected-flow formula is a ratio of…",
+      "opts": [
+        "temperatures",
+        "pressures",
+        "speeds",
+        "areas"
+      ],
+      "ok": 0,
+      "why": "It is the stagnation temperature over a reference temperature.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "Beyond the surge line, the flow…",
+      "opts": [
+        "becomes most efficient",
+        "breaks down and can reverse",
+        "stops needing work",
+        "turns supersonic everywhere"
+      ],
+      "ok": 1,
+      "why": "Surge can damage an engine in moments.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "Why do engineers use corrected values?",
+      "opts": [
+        "They remove the need to test the engine at any other speed",
+        "They change the blade shape",
+        "They make engines lighter",
+        "One map then covers many altitudes and temperatures"
+      ],
+      "ok": 3,
+      "why": "Only the corrected speed and flow set the working point.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "Four stages with a ratio of 1.4 each give…",
+      "opts": [
+        "3.84",
+        "1.40",
+        "2.74",
+        "5.60"
+      ],
+      "ok": 0,
+      "why": "1.4⁴ = 3.8416.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "An axial compressor has many stages because…",
+      "opts": [
+        "air flows against rising pressure and separates easily",
+        "each stage cools the air",
+        "the fuel must mix with the air one stage at a time in each row",
+        "the shaft needs balance"
+      ],
+      "ok": 0,
+      "why": "Each stage can add only a modest pressure rise.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "Turbines need fewer stages than compressors because…",
+      "opts": [
+        "they handle no heat",
+        "their flow goes toward lower pressure",
+        "they spin faster",
+        "their blades are made of a lighter metal"
+      ],
+      "ok": 1,
+      "why": "Falling pressure keeps the flow attached, so each stage can do more.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "A stator row…",
+      "opts": [
+        "burns fuel",
+        "adds work to the flow from the shaft",
+        "turns the flow and slows it",
+        "spins with the shaft"
+      ],
+      "ok": 2,
+      "why": "Rotors add work. Stators turn swirl into pressure.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "Blade speed is 250 m/s and the added swirl is 100 m/s. The work per kilogram is…",
+      "opts": [
+        "2.5 kJ/kg",
+        "10 kJ/kg",
+        "25 kJ/kg",
+        "350 kJ/kg"
+      ],
+      "ok": 2,
+      "why": "250 × 100 = 25,000 J/kg.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "Film cooling protects a blade with…",
+      "opts": [
+        "a coat of paint",
+        "water inside the shaft",
+        "a thin layer of cooler air on its surface",
+        "a thicker wall"
+      ],
+      "ok": 2,
+      "why": "The air leaves through small holes in the blade.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "Impingement cooling uses…",
+      "opts": [
+        "a heat pipe in the disk",
+        "a layer of paint that carries heat to the disk",
+        "jets of air hitting the inside of the wall",
+        "cold fuel"
+      ],
+      "ok": 2,
+      "why": "The jets carry heat away from the inner surface.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "A cooling effectiveness of 0 means that the metal is…",
+      "opts": [
+        "at room temperature",
+        "halfway between",
+        "as cold as the coolant",
+        "as hot as the gas"
+      ],
+      "ok": 3,
+      "why": "(T<sub>gas</sub> − T<sub>metal</sub>) is zero.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "NASA Glenn says designers of centrifugal compressors rely on tests and computation because the flow is…",
+      "opts": [
+        "always supersonic",
+        "free of friction",
+        "three-dimensional, unsteady and viscous",
+        "simple and steady"
+      ],
+      "ok": 2,
+      "why": "No single formula covers it.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "A centrifugal compressor sends the air…",
+      "opts": [
+        "outward",
+        "along the shaft only",
+        "into the turbine first",
+        "backward"
+      ],
+      "ok": 0,
+      "why": "It gives a large pressure rise in one stage, but a wide engine.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "Surge margin is…",
+      "opts": [
+        "the distance from the working point to the surge line",
+        "the speed of the shaft",
+        "the time it takes the compressor to reach its full speed",
+        "the weight of the compressor"
+      ],
+      "ok": 0,
+      "why": "Engines keep a margin for gusts, wear and quick throttle changes.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "The operating line shows…",
+      "opts": [
+        "the fuel price",
+        "the flight path",
+        "the largest stress that each blade can carry",
+        "where the engine really runs on the map"
+      ],
+      "ok": 3,
+      "why": "It must stay clear of the surge line.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "Opening bleed valves during starting helps to…",
+      "opts": [
+        "save fuel",
+        "raise the thrust",
+        "send more air through the turbine cooling holes",
+        "keep the compressor away from surge"
+      ],
+      "ok": 3,
+      "why": "They let extra air out of the front stages.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "At 288.15 K and 101.325 kPa, corrected flow equals…",
+      "opts": [
+        "twice the actual flow",
+        "zero",
+        "half the actual flow",
+        "the actual flow"
+      ],
+      "ok": 3,
+      "why": "θ = δ = 1 at the reference condition used here.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressor Maps, Blading and Turbine Cooling",
+      "q": "Three stages at 1.5 give an overall ratio of…",
+      "opts": [
+        "2.25",
+        "3.375",
+        "1.5",
+        "4.5"
+      ],
+      "ok": 1,
+      "why": "1.5³ = 3.375.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Corrected mass flow",
+      "b": "ṁ√θ/δ."
+    },
+    {
+      "f": "Corrected speed",
+      "b": "N/√θ."
+    },
+    {
+      "f": "θ and δ",
+      "b": "Stagnation temperature and pressure, each divided by a reference value."
+    },
+    {
+      "f": "Compressor map axes",
+      "b": "Pressure ratio against corrected flow, with lines of corrected speed."
+    },
+    {
+      "f": "Surge",
+      "b": "Breakdown of the flow through the whole compressor."
+    },
+    {
+      "f": "Rotating stall",
+      "b": "Patches of stalled flow that travel around a blade row."
+    },
+    {
+      "f": "Euler work for axial flow",
+      "b": "U × Δv, blade speed times added swirl."
+    },
+    {
+      "f": "Rotor and stator",
+      "b": "The rotor adds work. The stator turns swirl into pressure."
+    },
+    {
+      "f": "Overall ratio of N equal stages",
+      "b": "(stage ratio)^N."
+    },
+    {
+      "f": "Number of stages from a target ratio",
+      "b": "ln(overall)/ln(stage), rounded up."
+    },
+    {
+      "f": "Why compressors stall",
+      "b": "The flow climbs against rising pressure."
+    },
+    {
+      "f": "Cooling effectiveness",
+      "b": "(T<sub>gas</sub> − T<sub>metal</sub>)/(T<sub>gas</sub> − T<sub>coolant</sub>)."
+    },
+    {
+      "f": "Three ways to cool a blade",
+      "b": "Internal passages, impingement jets and film cooling."
+    },
+    {
+      "f": "Thermal barrier coating",
+      "b": "A ceramic layer that keeps heat out of the metal."
+    },
+    {
+      "f": "Axial or centrifugal",
+      "b": "Axial: slim, many stages. Centrifugal: wide, big rise in one stage."
+    },
+    {
+      "f": "Solidity",
+      "b": "Blade chord divided by blade spacing."
+    },
+    {
+      "f": "Three stages at 1.5",
+      "b": "Overall ratio 3.375."
+    },
+    {
+      "f": "Two-spool engine",
+      "b": "Two shafts at different speeds, each driving part of the compressor."
+    },
+    {
+      "f": "Variable stators",
+      "b": "Stator blades that turn to keep good flow angles at part speed."
+    },
+    {
+      "f": "100 lb/s at 576 °R, δ = 1, with NASA’s 518 °R reference",
+      "b": "105.4 lb/s corrected."
+    }
+  ]
 }
