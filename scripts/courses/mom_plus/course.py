@@ -84,7 +84,7 @@ WEB.update({
     SB14: (*_SBW, 'Chapter 14: Combined loads', SBT, 'ccncsa'),
     SB15: (*_SBW, 'Chapter 15: Columns', SBT, 'ccncsa'),
     # the other sources the Mechanics of Materials page already links (titles from each page or its link text, Dec 17 2026)
-    'https://www.energy.gov/eere/vehicles/lightweight-materials-cars-and-trucks': ('U.S. Department of Energy', 'n.d.', 'Lightweight materials for cars and trucks', '', ''),
+    'https://www.energy.gov/sites/prod/files/2015/12/f27/06%20-%20Lightweight%20Materials.pdf': ('U.S. Department of Energy, Vehicle Technologies Office', '2015', 'Lightweight materials (2015 annual merit review)', '', ''),
     'https://www.energy.gov/eere/articles/wind-turbines-bigger-better': ('U.S. Department of Energy', 'n.d.', 'Wind turbines: The bigger, the better', '', ''),
     'https://www.energy.gov/eere/fuelcells/hydrogen-storage': ('U.S. Department of Energy', 'n.d.', 'Hydrogen storage', '', ''),
     'https://docs.nlr.gov/docs/fy12osti/53581.pdf': ('National Renewable Energy Laboratory', '2012', 'Building state-of-the-art wind technology testing facilities', '(NREL/FS-5000-53581) [Fact sheet]', ''),
