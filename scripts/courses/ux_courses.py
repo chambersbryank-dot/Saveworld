@@ -54,3 +54,14 @@ UX['struct'] = dict(Y3, base='f1e5a0860983cb371d0dd138ad0999d015963aea', page='A
 UX['numerics'] = dict(Y3, base='f1e5a0860983cb371d0dd138ad0999d015963aea', page='Numerical_Methods.html', book=('OpenStax Calculus Volume 2', 'https://openstax.org/details/books/calculus-volume-2'))
 # batch 3 (owner go Dec 20 2026 10:13 HST)
 UX['probstat'] = dict(Y3, base='56db6a2b404ce33e9d324a8dc3a5bab53595c3e4', page='Probability_Statistics.html', book=('OpenStax Introductory Statistics 2e', 'https://openstax.org/details/books/introductory-statistics-2e'))
+
+# Senior Year, Phase 1 design pass, batch 1 (approved by Bryan Dec 27 2026 10:19 PM HST, board #871 item 5; Calculus I master). No guide PDFs; Print this unit.
+# base = the stage A commit (course shell, scripts/apply-course-shell.py)
+Y4 = dict(no_guide_pdfs=True, print_unit=True, year=4)   # no 'review': the page keeps its own CAO review date, since a design pass reviews no content
+_Y4B1 = '46bee02d1059ecd633deea3a3e08f784eb6f421e'
+_SEHB = ('NASA Systems Engineering Handbook', 'https://www.nasa.gov/reference/systems-engineering-handbook/')
+UX['scdesign'] = dict(Y4, base=_Y4B1, page='Spacecraft_Design.html', book=('NASA State-of-the-Art Small Spacecraft Technology', 'https://www.nasa.gov/smallsat-institute/sst-soa/'))
+UX['heat'] = dict(Y4, base=_Y4B1, page='Heat_Transfer.html', book=('A Heat Transfer Textbook, 6th edition', 'https://ahtt.mit.edu/'))
+UX['avionics'] = dict(Y4, base=_Y4B1, page='Avionics_Systems_Engineering.html', book=_SEHB)
+UX['sustain'] = dict(Y4, base='b53537ecac33f2376a6fb4e42d11bb52c55bc5bb', page='Sustainable_Aviation.html', book=None)   # no single textbook: its free sources are listed under Course readings
+UX['capstone'] = dict(Y4, base=_Y4B1, page='Capstone_Design.html', book=_SEHB)

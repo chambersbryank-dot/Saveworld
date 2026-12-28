@@ -1045,3 +1045,77 @@ COURSES['probstat'] = _y2('Probability_Statistics.html', 'MATH 350',
     T('Applied Mathematics', 'Mathématiques appliquées', 'Matemáticas aplicadas', 'الرياضيات التطبيقية', 'Matematica applicata', 'מתמטיקה שימושית'),
     T('probability and statistics', 'en probabilités et statistique', 'por la probabilidad y la estadística', 'في الاحتمالات والإحصاء', 'nella probabilità e nella statistica', 'בהסתברות ובסטטיסטיקה'),
     stats2e_book)
+
+
+# ---------------------------------------------------------------------------------------------
+# Senior Year, Phase 1 design pass, batch 1 (approved by Bryan Dec 27 2026 10:19 PM HST, board #871 item 5; Calculus I master; design only).
+# Same builder as the Junior pages. Books: the free source each page already leans on, checked Dec 28 2026:
+#   A Heat Transfer Textbook, 6th ed. (Lienhard & Lienhard, Phlogiston Press, version 6.00, Apr 2024): copyrighted, free for personal
+#   and nonprofit teaching use (ahtt.mit.edu), so it is not called an open textbook here;
+#   NASA Systems Engineering Handbook, NASA/SP-2016-6105 Rev 2 (NTRS 20170001761, Feb 2017); State-of-the-Art Small Spacecraft
+#   Technology, NASA/TP-20260003140 (May 2026): U.S. government works. Sustainable Aviation has no single textbook, so it names its free sources.
+# Banner formulas are written here with their brackets: the plain-text equation lines on these pages drop some of them.
+# ---------------------------------------------------------------------------------------------
+CREDIT_ORGS.update({'landsat.gsfc.nasa.gov': 'NASA Goddard Space Flight Center', 'ahtt.mit.edu': 'John H. Lienhard V and John H. Lienhard IV', 'ceres.larc.nasa.gov': 'NASA Langley Research Center', 'energystar.gov': 'ENERGY STAR (U.S. EPA)',
+                    'afdc.energy.gov': 'U.S. Department of Energy', 'earthobservatory.nasa.gov': 'NASA Earth Observatory'})
+
+
+def sehb_book(lang, lic_w, free_w):
+    return book_line(lang, lic_w, free_w, 'https://www.nasa.gov/reference/systems-engineering-handbook/', 'NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev 2)',
+                     ['National Aeronautics and Space Administration'], 'Published 2017', publisher=None, lic=(None, _PD[lang]), lic_url='https://www.usa.gov/government-copyright')
+
+
+def soa_book(lang, lic_w, free_w):
+    return book_line(lang, lic_w, free_w, 'https://www.nasa.gov/smallsat-institute/sst-soa/', 'State-of-the-Art Small Spacecraft Technology (NASA/TP-20260003140)',
+                     ['NASA Ames Research Center'], 'Published 2026', publisher=None, lic=(None, _PD[lang]), lic_url='https://www.usa.gov/government-copyright')
+
+
+def heat_book(lang, lic_w, free_w):
+    lic = T('© the authors; free to download for personal or nonprofit teaching use', '© les auteurs ; téléchargement gratuit pour un usage personnel ou un enseignement à but non lucratif',
+            '© los autores; descarga gratuita para uso personal o para enseñanza sin fines de lucro', '© المؤلفان؛ التنزيل مجاني للاستخدام الشخصي أو للتعليم غير الربحي',
+            '© gli autori; download gratuito per uso personale o per la didattica senza scopo di lucro', '© המחברים; הורדה חינם לשימוש אישי או להוראה ללא מטרת רווח')[lang]
+    s = book_line(lang, lic_w, '', 'https://ahtt.mit.edu/', 'A Heat Transfer Textbook, 6th edition', ['John H. Lienhard V', 'John H. Lienhard IV'], 'Published 2024',
+                  publisher='Phlogiston Press', lic=(None, lic), lic_url='https://ahtt.mit.edu/')
+    return s.replace('. </p>', '.</p>')
+
+
+def sustain_book(lang, lic_w, free_w):
+    lead = T('Free sources used throughout this course: ', 'Sources gratuites utilisées tout au long du cours : ', 'Fuentes gratuitas usadas a lo largo del curso: ',
+             'مصادر مجانية تُستخدم في المقرر كله: ', 'Fonti gratuite usate in tutto il corso: ', 'מקורות חינמיים שבהם משתמשים לאורך הקורס: ')[lang]
+    return ('<p>' + lead + _LI('https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/', 'NASA Aeronautics: Sustainable Flight National Partnership') + '; '
+            + _LI('https://afdc.energy.gov/fuels/sustainable-aviation-fuel', 'U.S. DOE Alternative Fuels Data Center: Sustainable aviation fuel') + '; '
+            + _LI('https://www.eia.gov/environment/emissions/co2_vol_mass.php', 'U.S. EIA: Carbon dioxide emissions coefficients') + '.</p>')
+
+
+def _y4(page, code, line1, field, book, sticks, **kw):
+    """as _y2, with the banner formulas given: unit number -> formula as it should read"""
+    c = _y2(page, code, line1, field, book)
+    out = []
+    for u, eq in sticks.items():
+        title = {l: html.unescape(re.sub(r'<[^>]+>', '', re.search(rf'<h2 id="u{u}-h">(.*?)</h2>', _page(l, page), re.S).group(1))).strip() for l in LANGS}
+        out.append({'id': f'{page[:-5].lower()}-u{u}', 'stick': eq, 'title': title, 'href': f'#u{u}'})
+    c['formulas'] = out
+    return {**c, **kw}
+
+
+COURSES['scdesign'] = _y4('Spacecraft_Design.html', 'AERO 430',
+    T('Astronautics', 'Astronautique', 'Astronáutica', 'الملاحة الفضائية', 'Astronautica', 'אסטרונאוטיקה'),
+    T('spacecraft design', 'en conception d’engins spatiaux', 'por el diseño de naves espaciales', 'في تصميم المركبات الفضائية', 'nella progettazione di veicoli spaziali', 'בתכנון חלליות'),
+    soa_book, {2: 'T = 2π√(a³/μ)', 3: 'P = SηA cos θ', 4: 'Ah = Wh/V', 5: 'Q = εσAT⁴', 7: 'vₑ = Iₛₚg₀', 9: 'λ = c/f'})
+COURSES['heat'] = _y4('Heat_Transfer.html', 'AERO 440',
+    T('Thermal Engineering', 'Génie thermique', 'Ingeniería térmica', 'الهندسة الحرارية', 'Ingegneria termica', 'הנדסה תרמית'),
+    T('heat transfer', 'en transfert de chaleur', 'por la transferencia de calor', 'في انتقال الحرارة', 'nella trasmissione del calore', 'במעבר חום'),
+    heat_book, {1: 'q = kAΔT/L', 2: 'R = 1/(hA)', 4: 'τ = ρcV/(hA)', 6: 'q = UAΔT', 8: 'E = εσT⁴', 9: 'A₁F₁₂ = A₂F₂₁'})
+COURSES['avionics'] = _y4('Avionics_Systems_Engineering.html', 'AERO 450',
+    T('Aerospace Engineering', 'Génie aérospatial', 'Ingeniería aeroespacial', 'هندسة الطيران والفضاء', 'Ingegneria aerospaziale', 'הנדסת אווירונאוטיקה וחלל'),
+    T('avionics and systems engineering', 'en avionique et ingénierie des systèmes', 'por la aviónica y la ingeniería de sistemas', 'في إلكترونيات الطيران وهندسة النظم', 'nell’avionica e nell’ingegneria dei sistemi', 'באוויוניקה ובהנדסת מערכות'),
+    sehb_book, {2: 'I = n(n − 1)/2', 3: 'R(t) = e^(−λt)', 5: 'L = 2ᴺ', 7: 'K = P/(P + R)', 8: 'λ = c/f', 9: 'f = 1/T'})
+COURSES['sustain'] = _y4('Sustainable_Aviation.html', 'AERO 470',
+    T('Aerospace Engineering', 'Génie aérospatial', 'Ingeniería aeroespacial', 'هندسة الطيران والفضاء', 'Ingegneria aerospaziale', 'הנדסת אווירונאוטיקה וחלל'),
+    T('sustainable aviation', 'en aviation durable', 'por la aviación sostenible', 'في الطيران المستدام', 'nell’aviazione sostenibile', 'בתעופה בת־קיימא'),
+    sustain_book, {3: 'AR = b²/S', 4: 'ηₚ = 2/(1 + Vₑ/V₀)', 5: 's = b × r', 8: 'V = E/eᵥ', 9: 'ΔL = 20 log₁₀(r₂/r₁)', 10: 'Tₙ = T₀(1 + g)ⁿ'},
+    book_lbl=T('Free sources', 'Sources libres', 'Fuentes gratuitas', 'مصادر مجانية', 'Fonti gratuite', 'מקורות חינמיים'))
+COURSES['capstone'] = _y4('Capstone_Design.html', 'AERO 490',
+    T('Aerospace Engineering', 'Génie aérospatial', 'Ingeniería aeroespacial', 'هندسة الطيران والفضاء', 'Ingegneria aerospaziale', 'הנדסת אווירונאוטיקה וחלל'),
+    T('aircraft or CubeSat design', 'en conception d’un avion ou d’un CubeSat', 'por el diseño de un avión o un CubeSat', 'في تصميم طائرة أو قمر CubeSat', 'nella progettazione di un velivolo o di un CubeSat', 'בתכנון מטוס או CubeSat'),
+    sehb_book, {2: 'S = Σwᵢsᵢ', 3: 'W = mg', 4: 'q = ½ρV²', 5: 'n = 1440/T', 6: 'P = SηA cos θ', 8: 'CPI = EV/AC'})
