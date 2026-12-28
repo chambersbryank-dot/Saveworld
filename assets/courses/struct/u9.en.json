@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "Fatigue is…",
+      "opts": [
+        "failure from repeated loads, often below yield",
+        "slow flow at high temperature",
+        "loss of material by rust",
+        "failure from one very large load"
+      ],
+      "ok": 0,
+      "why": "Small cracks start and grow with each cycle.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "An S-N curve plots…",
+      "opts": [
+        "speed against load factor",
+        "stress against cycles to failure",
+        "strain against temperature",
+        "crack length against pressure"
+      ],
+      "ok": 1,
+      "why": "It comes from many tests at different stress levels.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "By Miner’s rule, failure is predicted when the damage sum reaches…",
+      "opts": [
+        "10",
+        "0.5",
+        "0",
+        "1"
+      ],
+      "ok": 3,
+      "why": "D = Σ n/N = 1.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "A part has used 3000 of 12,000 cycles at one level and 20,000 of 80,000 at another. Its Miner damage is…",
+      "opts": [
+        "0.25",
+        "0.75",
+        "0.50",
+        "1.00"
+      ],
+      "ok": 2,
+      "why": "0.25 + 0.25 = 0.50.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "A part with Miner damage of 0.6 is then loaded only at a level whose life is 50,000 cycles. The cycles left are…",
+      "opts": [
+        "30,000",
+        "20,000",
+        "50,000",
+        "83,000"
+      ],
+      "ok": 1,
+      "why": "(1 − 0.6) × 50,000 = 20,000.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "Miner’s rule leaves out…",
+      "opts": [
+        "the number of cycles",
+        "more than one stress level",
+        "the order in which loads are applied",
+        "the life at each stress level"
+      ],
+      "ok": 2,
+      "why": "Real lives depend on the order, so the rule is an estimate.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "In K = σ√(πa) for a central through crack in a wide sheet, a is…",
+      "opts": [
+        "the sheet width",
+        "the sheet thickness",
+        "half the crack length",
+        "the full crack length"
+      ],
+      "ok": 2,
+      "why": "The crack is 2a long from tip to tip.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "A central crack 40 mm long from tip to tip is in a wide sheet at 100 MPa. K is about…",
+      "opts": [
+        "12.5 MPa√m",
+        "25.1 MPa√m",
+        "50.1 MPa√m",
+        "35.4 MPa√m"
+      ],
+      "ok": 1,
+      "why": "100 × √(π × 0.020) = 25.1 MPa√m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "A crack runs suddenly when K reaches…",
+      "opts": [
+        "the yield strength",
+        "the fracture toughness",
+        "the density",
+        "the elastic modulus"
+      ],
+      "ok": 1,
+      "why": "For thick sections in plane strain that value is K<sub>IC</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "Doubling the stress changes the critical crack length by a factor of…",
+      "opts": [
+        "2",
+        "4",
+        "1/2",
+        "1/4"
+      ],
+      "ok": 3,
+      "why": "a<sub>c</sub> goes as (K<sub>IC</sub>/σ)².",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "A material with twice the fracture toughness has, at the same stress, a critical crack length that is…",
+      "opts": [
+        "half as large",
+        "2 times as large",
+        "the same",
+        "4 times as large"
+      ],
+      "ok": 3,
+      "why": "a<sub>c</sub> = (K<sub>IC</sub>/σ)²/π.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "The Paris law relates crack growth per cycle to…",
+      "opts": [
+        "the color of the oxide",
+        "the range of stress intensity ΔK",
+        "the average temperature",
+        "the total number of cycles only"
+      ],
+      "ok": 1,
+      "why": "da/dN = C(ΔK)^m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "With m = 3 in the Paris law, doubling ΔK makes the crack grow…",
+      "opts": [
+        "2 times faster",
+        "6 times faster",
+        "3 times faster",
+        "8 times faster"
+      ],
+      "ok": 3,
+      "why": "2³ = 8.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "A damage-tolerant structure is designed to…",
+      "opts": [
+        "never have any crack",
+        "fail at the first crack",
+        "stay safe with a crack until inspection finds it",
+        "be replaced after each flight"
+      ],
+      "ok": 2,
+      "why": "Crack growth is predicted, and inspections are planned from it.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "A fail-safe design has…",
+      "opts": [
+        "more than one load path",
+        "one very thick part",
+        "no need for inspection",
+        "no joints"
+      ],
+      "ok": 0,
+      "why": "If one part breaks, others carry the load.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "A safe-life part is…",
+      "opts": [
+        "retired after a set number of cycles",
+        "never loaded",
+        "kept until a crack is seen",
+        "inspected only once a century"
+      ],
+      "ok": 0,
+      "why": "It leaves service well before cracks are expected.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "Inspection intervals are set so that a crack…",
+      "opts": [
+        "can be found before it becomes critical",
+        "can never start",
+        "is always longer than the critical size",
+        "grows as fast as possible"
+      ],
+      "ok": 0,
+      "why": "There should be more than one chance to find it.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "Rivet holes are common places for fatigue cracks because…",
+      "opts": [
+        "no load passes near them",
+        "they are painted",
+        "stress is concentrated at their edges",
+        "the metal there has a lower density"
+      ],
+      "ok": 2,
+      "why": "Fretting and small scratches add to the effect.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "Compared with a smooth part, a notched part at the same nominal stress range usually has…",
+      "opts": [
+        "no fatigue at all",
+        "a longer fatigue life",
+        "the same fatigue life",
+        "a shorter fatigue life"
+      ],
+      "ok": 3,
+      "why": "The local stress range at the notch is higher.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, Fracture and Damage Tolerance",
+      "q": "Unit check: stress intensity is measured in…",
+      "opts": [
+        "MPa√m",
+        "MPa/m",
+        "MPa",
+        "N·m"
+      ],
+      "ok": 0,
+      "why": "It is a stress times the square root of a length.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fatigue",
+      "b": "Crack growth and failure under repeated loads."
+    },
+    {
+      "f": "S-N curve",
+      "b": "Stress level against cycles to failure."
+    },
+    {
+      "f": "Miner’s rule",
+      "b": "Failure is predicted when Σ n/N = 1."
+    },
+    {
+      "f": "Limit of Miner’s rule",
+      "b": "It ignores the order of the loads."
+    },
+    {
+      "f": "Stress intensity, wide sheet",
+      "b": "K = σ√(πa), for a central through crack of length 2a."
+    },
+    {
+      "f": "Meaning of a for a central crack",
+      "b": "Half the crack length."
+    },
+    {
+      "f": "Fracture toughness K<sub>IC</sub>",
+      "b": "The critical K for thick sections in plane strain."
+    },
+    {
+      "f": "Critical half-length",
+      "b": "a<sub>c</sub> = (K<sub>IC</sub>/σ)²/π."
+    },
+    {
+      "f": "Paris law",
+      "b": "da/dN = C(ΔK)^m."
+    },
+    {
+      "f": "ΔK",
+      "b": "The range of stress intensity in one cycle."
+    },
+    {
+      "f": "Damage-tolerant design",
+      "b": "Stays safe with a crack until inspection finds it."
+    },
+    {
+      "f": "Safe-life design",
+      "b": "Parts are retired after a set number of cycles."
+    },
+    {
+      "f": "Fail-safe design",
+      "b": "Other load paths take over if one part breaks."
+    },
+    {
+      "f": "Twice the stress",
+      "b": "One quarter of the critical crack length."
+    },
+    {
+      "f": "Where fatigue cracks often start",
+      "b": "At holes, notches and scratches."
+    },
+    {
+      "f": "Unit of stress intensity",
+      "b": "MPa√m."
+    },
+    {
+      "f": "Geometry factor",
+      "b": "A number that adapts K = σ√(πa) to a real shape."
+    },
+    {
+      "f": "Inspection interval",
+      "b": "Set so that a crack is found before it is critical."
+    },
+    {
+      "f": "Sample critical half-length",
+      "b": "43.6 mm at 100 MPa and 37 MPa√m."
+    },
+    {
+      "f": "Thin sheets and toughness",
+      "b": "They often show a higher toughness than K<sub>IC</sub>."
+    }
+  ]
+}
