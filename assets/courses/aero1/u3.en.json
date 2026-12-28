@@ -304,7 +304,7 @@
   "cards": [
     {
       "f": "Mass flow rate",
-      "b": "ṁ = ρAV, with V averaged over the section."
+      "b": "ṁ = ρAV, for uniform density and V the average speed square to the section. In general ṁ = ∫ρV<sub>n</sub> dA."
     },
     {
       "f": "Incompressible continuity",
@@ -320,7 +320,7 @@
     },
     {
       "f": "Wake drag per span",
-      "b": "D′ = ρ∫u(V∞ − u)dy, where the wake pressure is back to ambient."
+      "b": "D′ = ρ∫u(V∞ − u)dy, for steady, incompressible 2D flow, wake pressure back to ambient and no net force on the far sides."
     },
     {
       "f": "Steady-flow energy equation",

@@ -161,7 +161,7 @@
         "the Mach number also matters"
       ],
       "ok": 3,
-      "why": "At high speed both Re and M must match.",
+      "why": "At high speed both Re and M must match, along with the shape and the flow conditions.",
       "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
       "srcName": "NASA Glenn: Boundary layer"
     },
@@ -360,7 +360,7 @@
     },
     {
       "f": "Similarity",
-      "b": "Same shape, attitude, roughness, Re and M give the same coefficients."
+      "b": "Same shape, attitude, roughness, gas properties, wall and stream conditions, and equal governing groups (mainly Re and M) give the same coefficients."
     },
     {
       "f": "Navier–Stokes equations",

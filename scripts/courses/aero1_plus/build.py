@@ -10,7 +10,8 @@ Then run: python3 scripts/build-critical.py --only Aerodynamics_I.html, and scri
 
 Film facts (read Dec 26 2026): titles, lengths, video IDs and license ("Creative Commons Attribution-NonCommercial-ShareAlike", no
 version) from nptel.ac.in/courses/101105088 and its lesson pages; the IDs were checked against the YouTube titles by the film-posters
-workflow (oEmbed). NPTEL gives no upload day, so only the year of the course's first run (Jan-Apr 2022) is shown. An exact day is
+workflow (oEmbed). NPTEL gives no upload day, so the year of the course's first run (Jan-Apr 2022) is shown, except where the YouTube
+upload date is known (AERO1-002): Lecture 11, uploaded 2021-12-10, and MIT Lecture 12, uploaded 2020-04-27. An exact day is
 never guessed. MIT 16.687 Lecture 12 is already on AERO 101 (aero101_watch.py), which gives its length.
 """
 import html
@@ -47,7 +48,7 @@ NPTEL = {FTA[0]: FTA}
 FILMS = {
     'WghPUtJ0KlA': ('Lecture 02: Atmosphere', FTA[0], '2022', '32:46'),
     'Q5TwpGaEjWc': ("Lecture 15: Bernoulli's equation and its applications", FTA[0], '2022', '31:26'),
-    'buUHYy2azQs': ('Lecture 11: Conservation equations of mass, momentum and energy', FTA[0], '2022', '29:15'),
+    'buUHYy2azQs': ('Lecture 11: Conservation equations of mass, momentum and energy', FTA[0], '2021', '29:15'),
     'GT9DeUi1OPI': ('Lecture 22: Elementary flows- Doublet and Point Vortex; Vortex sheet', FTA[0], '2022', '39:14'),
     'iFoeOORkAe0': ('Lecture 19: Airfoil Geometry, forces and moments acting on an airfoil', FTA[0], '2022', '32:23'),
     'B6Y7iyDXs88': ("Lecture 23: Kutta condition; Kelvin's circulation theorem; Introduction to thin airfoil theory", FTA[0], '2022', '31:23'),
@@ -55,7 +56,7 @@ FILMS = {
     'yzGU_K1NsDA': ('Lecture 17: Boundary layer flow', FTA[0], '2022', '29:57'),
     'VTK2CiOaxGE': ('Lecture 33: Normal shocks', FTA[0], '2022', '35:09'),
     'QoZiv3dYouY': ('Lecture 35: Oblique shock; Prandtl Meyer expansion', FTA[0], '2022', '33:20'),
-    '3sB64Au76h0': ('Lecture 12: Aircraft Performance', MIT, '2019', '1:05:32'),
+    '3sB64Au76h0': ('Lecture 12: Aircraft Performance', MIT, '2020', '1:05:32'),
 }
 SAME = lambda s: {k: s for k in W.LANGS}  # noqa: E731  English pass: the other languages come with the translation
 UNIT_FILMS = {

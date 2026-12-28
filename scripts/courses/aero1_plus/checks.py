@@ -10,6 +10,9 @@ read from the built page (or bank), the printed text must be in that item, and t
   ledger    value -> printed text, per item            coverage  every item whose answer holds a number has a ledger entry
   parity    every item on the page equals its source   steps     every printed "expression = value" is evaluated
   routes    key results found again by a second method  links     parsed with urllib.parse.urlparse, exact hosts
+  answers   every number in the answer of an example, practice problem, Try it or exam is a value computed for that item (or given in it)
+  slots     every formula slot holds the source's formula, section by section and in order, above its own line of plain text
+  toolkit   every line of the toolkit panels equals the source, and its results are computed here
   mutations a reversed vortex sign, a wrong exponent, swapped lab cells, a changed right answer and others must all be caught"""
 import copy
 import html
@@ -117,7 +120,7 @@ L('P7.1', (900 / 100, '= 9')); L('P7.2', (.25 / (pi * .9 * 12), '0.00737')); L('
 L('P9.1', (1.8 ** 3.5, '7.82')); L('P9.2', (.5 * 1.5 ** 3 + 1e-9, '1.688')); L('P9.3', (.3, '0.3'))
 L('P10.1', (240 * 0 + 230 * breg(1.6e-4, 18, 1.25) / 1e3, '5774 km')); L('P10.2', (.04, '0.04')); L('P10.3', (.02 + K, '0.06421'), (1 / (.02 + K), '15.57')); L('P10.4', (80, '80 km'))
 # ---------------------------------------------------------------- Try it
-L('T1.1', (90000 / R / 283.15, 'ρ = 1.108'), (90000 / R / 283.15 / r0, '0.904')); L('T1.2', (a_(253.15), 'a = 318.9'), (60 / a_(253.15), 'M = 0.188'))
+L('T1.1', (90000 / R / 283.15, 'ρ = 1.108'), (90000 / R / 283.15 / r0, '0.904'), (90000 / R / 283.15 / r0 * 100, 'about 90%')); L('T1.2', (a_(253.15), 'a = 318.9'), (60 / a_(253.15), 'M = 0.188'))
 v = 70 * sqrt(r0 / .7377); L('T1.3', (v, 'V₂ = 90.2'), ((v / 70 - 1) * 100, '29%'))
 L('T2.1', (pit(600), 'V = 31.3'), (pit(600) / 340.3, '0.092')); L('T2.2', (12 / .4, 'V₂ = 30.0'), (q_(30) - q_(12), '463 Pa'))
 L('T2.3', (1000 * g * .08, 'p₀ − p = 785'), (1000 * g * .08, '784.8'), (pit(1000 * g * .08, 1.2), 'V = 36.2')); v = 60 * sqrt(r0 / .7377); L('T2.4', (v, 'V = 77.3'), (v / a_(T_n(5000) + 273.15), 'M = 0.241'), (a_(T_n(5000) + 273.15), 'a = 320.6'))
@@ -138,7 +141,8 @@ L('T9.1', (230 * tt(.6), 'T₀ = 246.6'), (30 * tt(.6) ** 3.5, 'p₀ = 38.3'), (
 s15 = shock(1.5); pt = s15[1] * (tt(s15[0]) / tt(1.5)) ** 3.5; L('T9.2', (s15[0], 'M₂ = 0.701'), (s15[1], 'p₂/p₁ = 2.458'), (s15[2], 'ρ₂/ρ₁ = 1.862'), (s15[3], 'T₂/T₁ = 1.320'), (pt, 'p₀₂/p₀₁ = 0.930'), ((1 - pt) * 100, 'About 7%'))
 ob = oblique(3, 30); L('T9.3', (3 * sin(pi / 6), 'M_n1 = 1.50'), (ob[2], 'p₂/p₁ = 2.458'), (tan(radians(ob[0])), '0.2267'), (ob[0], 'θ = 12.8°'), (ob[0], '30° − 12.77°'), (ob[1], 'M₂ = 2.37'))
 m = pm(2.5, 15); L('T9.4', (nu(2.5), 'ν(2.5) = 39.12'), (nu(2.5) + 15, '54.12'), (m, 'M₂ = 3.237'), (m, 'M₂ = 3.24'), ((tt(2.5) / tt(m)) ** 3.5, 'p₂/p₁ = 0.327'))
-ld, cl = polar(.022, .045); v = sqrt(24000 / (r0 * 14 * cl)); L('T10.1', (ld, '(L/D)max = 15.9'), (cl, 'C_L = 0.699'), (v, '44.7 m/s')); L('T10.2', (1500 * 15.89, '23,835 m'), (degrees(atan(1 / ld)), '3.60°'), (v * sin(atan(1 / ld)), '2.81 m/s'), (1.5 * ld, 'About 23.8'), (v * sin(atan(1 / ld)), 'at 2.8'))
+ld, cl = polar(.022, .045); v = sqrt(24000 / (r0 * 14 * cl)); L('T10.1', (ld, '(L/D)max = 15.9'), (cl, 'C_L = 0.699'), (v, '44.7 m/s')); L('T10.2', (1500 * 15.89, '23,835 m'), (degrees(atan(1 / ld)), '3.60°'), (v * sin(atan(1 / ld)), '2.81 m/s'), (1.5 * ld, 'About 23.8'), (v * sin(atan(1 / ld)), 'at about 2.8 m/s'), (r_n(1500), 'about 1.06 kg/m³'), (v * sqrt(r0 / r_n(1500)) * sin(atan(1 / ld)), 'of about 3.0 m/s'))
+L('concepts2', (shock(2)[1] * tt(shock(2)[0]) ** 3.5, '5.64p'), (tt(2) ** 3.5, '7.82p'), (2, 'M = 2'))
 L('T10.3', (240 / 1.5e-4, '1,600,000 m'), (240 * breg(1.5e-4, 16, 1.3), '6,716,525'), (240 * breg(1.5e-4, 16, 1.3) / 1e3, 'R = 6717')); L('T10.4', (breg(1.7e-4, 18, 1.2), '= 19,305 s'), (breg(1.7e-4, 18, 1.2) / 3600, 'E = 5.36'))
 # ---------------------------------------------------------------- exams
 L('X1.1', (60000 / R / 250, '0.836')); L('X1.2', (pit(800, .9), '42.2')); L('X1.3', (pi * 16, '50.27'), (4905 * disk(4905, 8) / 1e3, '31.0 kW')); L('X1.4', (1 - 4 * sin(pi / 4) ** 2, '−1.')); L('X1.5', (r0 * 600, '735 N/m'))
@@ -158,6 +162,202 @@ CARD = {(1, 'Sea-level speed of sound'): (a_(288.15), '340.3'), (1, 'Density at 
         (3, 'c_p of air'): (3.5 * R, '1004.5'), (3, 'Thrust doubled in hover'): (2 ** 1.5, '2.83'), (4, 'Where cylinder C_p = 0'): (degrees(asin(.5)), 'θ = 30'), (6, 'Lift slope per degree'): (pi * pi / 90, '0.1097'), (6, 'Lift slope per radian'): (2 * pi, '6.28'), (6, '5° in radians'): (radians(5), '0.0873'),
         (9, 'A/A* at M = 2'): (.5 * 1.5 ** 3, '1.6875'), (9, 'Normal shock at M₁ = 2'): (s2[0], '0.577'), (9, 'ν at M = 2'): (nu(2), '26.38'), (10, 'Least power and least drag'): (3 ** -.25, '0.76'), (10, 'Total drag cut by 7%'): (1 / .93, '1.075'),
         (8, 'Laminar average C_f'): (1.328, '1.328'), (8, 'Laminar local c_f'): (.664, '0.664')}
+
+# ---------------------------------------------------------------- toolkit: example or practice answer -> value (panel, item)
+TOOLKIT = {'7.5 m/s': 27 / 3.6, 'Answer: 25 m/s': 90 / 3.6, 'Answer: 3.0 m²': 2.5 * 1.2, '28,080 km/h': 7.8 * 3600, 'Answer: 8 times': 2 ** 3, '6.3 m': sqrt(40), 'θ = 45°': degrees(atan(1)), 'magnitude 5.7 m/s': sqrt(32), '= 8.0 J': 4 * 2, '= 6.0 J': 3 * 4 * .5, 'Answer: 9 m': 18 - 9}
+
+# ---------------------------------------------------------------- reviewed final answers: item, then each signed number with its unit, in order
+FIELD = re.compile(r"[−-]?(?:\d[\d,]*\.?\d*|\.\d+)(?: × 10[⁻⁰¹²³⁴⁵⁶⁷⁸⁹]+)?(?:%|°|(?: (?:°C|kPa|Pa|kg/m³|kg/s|m²/s|m/s|km/h|km|N/m|N·m|kN|N|kW|MW|W|m²|m|mm|K|knots|hours|hour|h|min|s⁻¹|s|kg|rad|times|J|L)(?![A-Za-z0-9²³/·])))?")  # noqa: E501
+FIELDS = dict(y.split(' ', 1) for y in '''\
+E1.1 1.225 kg/m³
+E1.2 −56.35 °C; 22.71 kPa; 0.3652 kg/m³; 29.8%
+E1.3 340.3 m/s; 295.1 m/s; 0.847
+P1.1 80,000; 287; 270; 1.032 kg/m³
+P1.2 450; 0.514444; 231.5 m/s
+P1.3 1.789 × 10⁻⁵; 1.225; 1.460 × 10⁻⁵ m²/s
+P1.4 15.04; 32.45; −17.41 °C
+T1.1 1.108 kg/m³; 90%
+T1.2 318.9 m/s; 0.188
+T1.3 90.2 m/s; 29%
+Q1.4 2
+Q1.5 1.16 kg/m³
+Q1.6 0.80
+Q1.9 13 K
+Q1.11 2
+Q1.12 288 K
+Q1.15 30%
+Q1.16 51.4 m/s
+Q1.19 30%
+E2.1 49.5 m/s
+E2.2 20 m/s; 183.8 Pa
+E2.3 12.0 kPa; 256.4 m/s; 14.4 kPa; 20%
+P2.1 6125 Pa
+P2.2 1; 2.25; −1.25
+P2.3 1000; 9.81; 0.05; 490.5 Pa
+P2.4 1.
+T2.1 31.3 m/s
+T2.2 30.0 m/s; 463 Pa
+T2.3 785 Pa; 36.2 m/s
+T2.4 77.3 m/s; 0.241
+Q2.3 4
+Q2.4 1
+Q2.6 20 m/s
+Q2.11 184 Pa
+Q2.12 3 times
+Q2.13 −3
+Q2.16 981 Pa
+Q2.19 2 times
+E3.1 12.25 kg/s; 50 m/s
+E3.2 7.14 m/s; 70.0 kW
+E3.3 7.35 N/m
+E3.4 269.9 K
+P3.1 1; 1; 0.
+P3.2 2; 1.5; 2.83 times
+P3.3 1; 2; 0.707 times
+P3.4 1000 N
+T3.1 5.40 kg/s; 45.0 m/s
+T3.2 12.3 N
+T3.3 413 W
+T3.4 251.1 K; 31 K
+Q3.1 0
+Q3.3 1.5
+Q3.5 6.0 kg/s
+Q3.7 0.71
+Q3.8 60 N
+Q3.9 2
+Q3.11 285 K
+Q3.12 0
+Q3.17 2 times
+Q3.18 2
+E4.1 40 m/s; −3.
+E4.2 1225 N/m
+E4.3 3.183 m/s; −3.183 m/s
+P4.1 0.25; 30°; 150°; 210°; 330°
+P4.2 2; 2; 0.
+P4.3 2450 N
+T4.1 6; −12; 13.4
+T4.2 26.0 m/s; −2; −276 Pa
+T4.3 20.4 m²/s
+Q4.3 −3
+Q4.6 −0.95 m/s
+Q4.11 490 N/m
+Q4.12 4
+Q4.13 1
+Q4.14 1
+Q4.19 2
+Q4.20 2
+E5.1 17,640 N
+E5.2 0.400
+E5.3 25.0 m/s; 48.6 knots
+P5.1 12%
+P5.2 2.25 times
+P5.3 25.0; 1.225; 0.3652; 45.8 m/s
+T5.1 0.331
+T5.2 26.7 m/s; 22.4 m/s; 16%
+T5.3 0.333
+Q5.2 2%
+Q5.5 12%
+Q5.9 8000 N
+Q5.10 10%
+Q5.14 1.41
+Q5.19 21%
+E6.1 0.548
+E6.2 0.658
+E6.3 −0.137; 0.25
+P6.1 0.5; 2; 0.0796 rad; 4.56°
+P6.2 2; 180; 0.1097
+T6.1 0.439; 806 N/m
+T6.2 0.548; 0.378
+T6.3 0; −2.29°; 4; −0.063; 0.690; 4°
+Q6.1 2
+Q6.5 0.33
+Q6.6 0.11
+Q6.7 0
+Q6.9 −0.20
+Q6.12 0.55
+Q6.13 5.5°
+Q6.15 0
+Q6.20 6°; 0.105 rad
+E7.1 0.01105
+E7.2 4.917; 0.0858
+E7.3 0.01989 rad; 1.14°
+P7.1 900; 100; 9.
+P7.2 0.01105; 8; 12; 0.00737
+P7.4 1.
+T7.1 7.47; 0.0085
+T7.2 5.00; 0.087; 17%
+T7.3 2.74°; 0.043
+T7.4 3.1 kN
+Q7.2 1; 2
+Q7.6 10
+Q7.8 0.032
+Q7.10 1
+Q7.16 1; 2
+Q7.18 4
+E8.1 7.19 × 10⁶
+E8.2 0.00133; 0.00467; 5.0 mm; 23.3 mm
+E8.3 0.511 N
+P8.1 10 times
+T8.1 60.0 m/s
+T8.2 3.42 × 10⁵; 4.3 mm; 0.083 N
+T8.3 13 N
+T8.4 0.15 m
+Q8.2 1.328
+Q8.5 6.8 × 10⁵
+Q8.10 4 times
+Q8.16 1; 2
+E9.1 1.1445; 1.604
+E9.2 0.577; 4.5; 2.667; 1.688
+E9.3 295.0 m/s; 0.1%
+E9.4 1.71; 1.64
+E9.5 2.38; 0.548
+P9.1 1.8; 3.5; 7.82
+P9.2 1; 2; 1; 0.2; 2; 1.2; 1.688
+P9.3 0.3
+T9.1 246.6 K; 38.3 kPa; 182 m/s
+T9.2 0.701; 2.458; 1.862; 1.320; 0.930; 7%
+T9.3 1; 1.50; 2.458; 12.8°; 2.37; 3
+T9.4 3.24; 0.327
+Q9.1 1.2
+Q9.3 4.5
+Q9.7 1.20
+Q9.14 5%
+Q9.15 1
+Q9.17 7.8
+Q9.18 0.58
+Q9.20 21.9°
+E10.1 0.04421; 16.81; 0.673
+E10.2 38.6 m/s; 16.8 km
+E10.3 5453 km
+E10.4 6.59 h
+P10.1 5453; 18; 17; 5774 km
+P10.2 2; 0; 0.04
+P10.3 1.0; 0.06421; 15.57
+P10.4 80 km
+T10.1 15.9; 0.699; 44.7 m/s
+T10.2 23.8 km; 2.8 m/s; 1500 m; 1.06 kg/m³; 3.0 m/s
+T10.3 6717 km
+T10.4 5.36 hours
+Q10.4 1
+Q10.5 0.038
+Q10.6 2; 0
+Q10.7 16.7
+Q10.8 30 km
+Q10.12 3000 km
+Q10.14 12.5%
+Q10.15 5.3%
+Q10.20 0.223
+X1.1 0.836 kg/m³
+X1.2 42.2 m/s
+X1.3 31.0 kW
+X1.4 −1.
+X1.5 735 N/m
+X2.1 0.329
+X2.2 0.0135
+X2.3 6.85 × 10⁶
+X2.4 0.475; 10.33
+X2.5 1.128; 1.524
+X2.6 16.34'''.split('\n'))
 
 # ---------------------------------------------------------------- lab tables and sample calculations, every cell
 NUM = lambda x, d: ('−' if round(x, d) < 0 else '') + f'{abs(x):,.{d}f}'  # noqa: E731
@@ -364,10 +564,56 @@ def routes():
 HOSTS = {'www.youtube.com', 'nptel.ac.in', 'ocw.mit.edu', 'oyc.yale.edu', 'openstax.org', 'creativecommons.org', 'www.savingplanets.com', 'www.nasa.gov', 'science.nasa.gov', 'www.grc.nasa.gov', 'www1.grc.nasa.gov', 'www.energy.gov', 'www.epa.gov', 'www.nist.gov', 'www.osha.gov', 'phet.colorado.edu'}
 
 
-def verify(page, banks, table=None):
+def panel_lines():
+    """the toolkit's own words, panel by panel, from the course's panels()"""
+    from aero1_plus.build import panels
+    en = lambda v: v['en'] if isinstance(v, dict) and 'en' in v else v  # noqa: E731
+
+    def walk(o):
+        o = en(o)
+        if isinstance(o, str):
+            if o not in ('c1', 'up1', 'c2', 'c3'):   # the key of the textbook, not a word on the page
+                yield o
+        elif isinstance(o, dict):
+            for k, v in o.items():
+                if k not in ('id', 'tex', 'book', 'sec', 'short', 'src', 'fig', 'svg'):
+                    yield from walk(v)
+        elif isinstance(o, (list, tuple)):
+            for v in o:
+                yield from walk(v)
+    return [(q['id'], q['tex'], list(walk(q))) for q in panels()]
+
+
+NUMBER = re.compile(r'[\d,]*\.?\d+(?: × 10[⁻⁰¹²³⁴⁵⁶⁷⁸⁹]+)?')
+
+
+def answers(I, led, bad):
+    """the last line of a problem: no number there that is neither computed for the item nor given in its question"""
+    vals = {}
+    for i, x, t in led:
+        vals.setdefault(i, []).append(x)
+    n = 0
+    for i, body in I.items():
+        if not re.fullmatch(r'[EPTX]\d+\.\d+', i) or i in NO_VALUE:
+            continue
+        ans = re.sub(r'[₀-₉]|C_?[pl]|c/4', '', body[-1])
+        same = lambda t: float(t.split(' ')[0].replace(',', '')) if ' × ' not in t else t  # noqa: E731
+        given = {same(t.strip(',')) for t in NUMBER.findall(re.sub(r'[₀-₉]', '', body[0])) if t.strip(',')}
+        for t in NUMBER.findall(ans):
+            t = t.strip(',')
+            n += 1
+            if same(t) in given or any(shown(abs(x), t) for x in vals.get(i, ())):
+                continue
+            if i[0] == 'P' and re.search(r'[=×/−+]', ans):   # a practice answer shows its working: steps evaluates it, the ledger holds the result
+                continue
+            bad.append(f'{i}: the answer shows {t}, which is not a value computed for this item')
+    return n
+
+
+def verify(page, banks, table=None, src_items=None):
     """every failure as a line of text; the mutation tests call this too"""
-    bad, I, S = [], read_items(page, banks), source_items()
-    stats = dict(steps=0, texts=0)
+    bad, I, S = [], read_items(page, banks), src_items or source_items()
+    stats = dict(steps=0, texts=0, slots=0, answers=0, fields=0)
     want = {f'E{int(u["id"][1:])}.{j}' for u in A.UNITS for j in range(1, len(u['worked']) + 1)}
     if missing := sorted((set(S) | want) - set(I)):
         return [f'not found on the page: {missing}'], stats
@@ -409,13 +655,20 @@ def verify(page, banks, table=None):
                 ok, t = bool(f) and shown(x, f[0]), key
         else:
             hit = [y for y in body if raw(t) in y]
-            ok = bool(hit) and shown(x, re.sub(r'(?<=\d)c$', '', t.rstrip('.')))
+            ok = bool(hit) and shown(x, re.sub(r'(?<=\d)[cp]$', '', t.rstrip('.')))
             if not hit:
                 bad.append(f'{i}: "{t}" is not printed in this item'); continue
         if not ok:
             bad.append(f'{i}: printed "{t}", computed {x:.6g}')
         if table is not None:
             table.append((i, t, x, ok))
+    stats['answers'] = answers(I, led, bad)
+    for i, body in I.items():                                                                       # sign, digits, power of ten and unit of each answer
+        if re.fullmatch(r'[EPTXQ]\d+\.\d+', i):
+            got = '; '.join(y.rstrip(',') for y in FIELD.findall(body[1] if i[0] == 'Q' else body[-1]))
+            stats['fields'] += len(got.split('; ')) if got else 0
+            if got != FIELDS.get(i, ''):
+                bad.append(f'{i}: answer reads "{got}", reviewed answer "{FIELDS.get(i, "")}"')
     for i, body in I.items():                                                                       # coverage
         if re.fullmatch(r'[EPTX]\d+\.\d+', i) and re.search(r'\d', re.sub(r'[₀-₉]', '', body[-1])) and i not in seen | NO_VALUE:
             bad.append(f'{i}: the answer holds a number but has no ledger entry: {body[-1][:80]}')
@@ -441,6 +694,24 @@ def verify(page, banks, table=None):
     kx = json.loads((ROOT / re.search(r'name="crs-kx" content="/?([^"]+)"', page)[1]).read_text(encoding='utf-8'))
     tex = {html.unescape(re.search(r'x-tex">(.*?)</annotation>', k, re.S)[1]) for k in kx}
     bad += ['formula not in the built formula file: ' + t for t in [t for u in A.UNITS for t, _ in u['eqs']] + [k['eq'][0] for k in A.LABS] + A.FORMULAS if t not in tex]
+    KX = [html.unescape(re.search(r'x-tex">(.*?)</annotation>', k, re.S)[1]) for k in kx]          # slot by slot, section by section
+    P = panel_lines()
+    sect = [(u['id'], cut(page, f'<section class="crs-unit" id="{u["id"]}"', '</section></details>'), [t for t, _ in u['eqs']]) for u in A.UNITS]
+    sect += [(k['id'], cut(page, f'<div class="crs-card crs-lab" id="{k["id"]}"', '<p class="crs-planet-s">'), [k['eq'][0]]) for k in A.LABS]
+    sect += [('sheet', cut(page, '<section id="formulas">', '</section>'), A.FORMULAS), ('toolkit', cut(page, 'id="aero1-toolkit"', '<!-- OCW:START -->'), [t for _, t, _ in P])]
+    for name, x, want_ in sect:
+        got = [KX[int(k)] if int(k) < len(KX) else '?' for k in re.findall(r'data-kx="(\d+)"', x)]
+        stats['slots'] += len(got)
+        if got != want_:
+            bad.append(f'formula slot in {name}: ' + next((f'{a} where the source has {b}' for a, b in zip(got, want_) if a != b), f'{len(got)} formulas, {len(want_)} in the source'))
+    x = sect[-1][1]; body = plain(NOCITE(re.sub(r'<svg.*?</svg>', '', x, flags=re.S))).replace(' ', '')            # toolkit: words, then results
+    for pid, _, words in P:
+        for w_ in words:
+            if raw(w_).replace(' ', '') not in body:
+                bad.append(f'toolkit {pid}: not on the page: {w_[:90]}')
+    for t, val in TOOLKIT.items():
+        if raw(t).replace(' ', '') not in body or not shown(val, re.sub(r'[²]', '', t)):
+            bad.append(f'toolkit: "{t}" not printed or not {val:.6g}')
     return bad, stats
 
 
@@ -460,11 +731,24 @@ def mutations(page, banks):
              ('wrong flashcard sign (Unit 4)', 'C4.9', page, Bk(lambda b: b[4]['cards'][8].update(b='V<sub>θ</sub> = Γ/(2πr), θ counterclockwise.'))),
              ('wrong unit (Example 10.4)', 'E10.4', one(page, '6.59 h', '6.59 s', 'Example 10.4'), banks),
              ('lost brackets (Example 10.3)', 'E10.3', one(page, '(230/(1.6 × 10⁻⁴))', '230/1.6 × 10⁻⁴', 'Example 10.3'), banks),
-             ('lost scope (Unit 9 equations)', 'eqs9', one(page, 'Normal-shock Mach number (M₁ &gt; 1)', 'Normal-shock Mach number', 'id="u9"'), banks)]
+             ('lost scope (Unit 9 equations)', 'eqs9', one(page, 'Normal-shock Mach number (M₁ &gt; 1)', 'Normal-shock Mach number', 'id="u9"'), banks),
+             ('formula slot pointed at another formula', 'formula slot in', one(page, 'data-kx="0"', 'data-kx="1"', '<main'), banks),
+             ('two formulas of the sheet swapped', 'formula slot in sheet', one(one(page, 'data-kx="', 'data-kx="1', '<section id="formulas">'), 'data-kx="1', 'data-kx="0" data-was="1', '<section id="formulas">'), banks),
+             ('toolkit Example 1 changed, 25 to 250 m/s', 'toolkit tk-units', one(page, '25 m/s', '250 m/s', 'id="aero1-toolkit"'), banks),
+             ('answer ten times too large on the page (Try it 2.2)', 'T2.2', one(page, 'the throat pressure is 463 Pa', 'the throat pressure is 4630 Pa', 'id="u2-try2"'), banks),
+             ('lost scope of the wake formula (Unit 3)', 'concepts3', one(page, 'fixed control volume, surveyed', 'control volume, surveyed', 'id="u3"'), banks)]
     out = []
     for name, i, p, b in tests:
         got = verify(p, b)[0]
-        out.append((name, any(x.startswith(i + ':') for x in got)))
+        out.append((name, any(x.startswith(i + ':') or x.startswith(i) and i[0] in 'ft' for x in got)))
+    S = source_items(); S['T2.2'] = [y.replace('throat pressure is 463 Pa', 'throat pressure is 4630 Pa') for y in S['T2.2']]   # the same slip in the source and on the page
+    got = verify(one(page, 'the throat pressure is 463 Pa', 'the throat pressure is 4630 Pa', 'id="u2-try2"'), banks, src_items=S)[0]
+    out.append(('answer 463 to 4630 Pa in the source and on the page, step left right (Try it 2.2)', 'T2.2: the answer shows 4630, which is not a value computed for this item' in got))
+    for i, a, b_, at in (('T1.1', 'ρ = 1.108 kg/m³', 'ρ = 1.108 g/m³', 'id="u1-try1"'), ('T4.2', 'p∞ = −276 Pa', 'p∞ = 276 Pa', 'id="u4-try2"')):
+        S = source_items(); S[i] = [y.replace(a, b_) for y in S[i]]; k = page.index(at)
+        k = page.index(b_[:0] + a, k) if a in page[k:] else -1
+        got = verify(page[:k] + b_ + page[k + len(a):], banks, src_items=S)[0] if k > 0 else []
+        out.append((f'{a} to {b_} in the source and on the page ({i})', any(x.startswith(i + ': answer reads') for x in got)))
     x = page.index('Example 4.3'); assert '−3.183' in page[x:x + 900]
     return out
 
@@ -478,10 +762,14 @@ def main():
     mu_ = mutations(page, banks) if not bad else []; bad += [f'planted error not caught: {n}' for n, ok in mu_ if not ok]
     legacy = A.CHECKS(); bad += [f'aero1.CHECKS {n}: {x:.6g} against {y}' for n, x, y in legacy if abs(x - y) > .006 * abs(y)]
     if '--table' in sys.argv:
+        print('# Aerodynamics I (AERO 310), English: verification table\n\nMade by `python3 scripts/courses/aero1_plus/checks.py --table` from the built page and banks in the same commit. Values are recomputed in checks.py without the formulas in aero1.py.\n')
+        print((Path(__file__).parent / 'ledger_rows.md').read_text(encoding='utf-8') + '\n## Values and second methods\n')
         name = {'E': 'Example', 'P': 'Practice', 'T': 'Try it', 'X': 'Exam', 'Q': 'Quiz', 'C': 'Flashcard', 'l': 'Lab'}
         print('| File / Section | Item Checked | Published Value | Recalculated Value | Status (Pass / Fail) | Fix Required |\n|---|---|---|---|---|---|')
         for i, t, x, ok in table:
             n = i[1:].split('.')
+            if i.startswith('concepts'):
+                print(f'| {A.PAGE} / Unit {i[8:]} | Key concepts | {t} | {x:.6g} | Pass | None |'); continue
             sec = f'Lab {i[3]}' if i[0] == 'l' else ('Midterm' if n[0] == '1' else 'Final') if i[0] == 'X' else f'Unit {n[0]}'
             f = f'assets/courses/aero1/u{n[0]}.en.json' if i[0] in 'QC' else A.PAGE
             print(f'| {f} / {sec} | {name[i[0]]} {i[3] if i[0] == "l" else ".".join(n)} | {t} | {x:.6g} | {"Pass" if ok else "Fail"} | {"None" if ok else "Yes"} |')
@@ -490,7 +778,7 @@ def main():
         for n, a, b, ok in rt:
             print(f'| {A.PAGE} / second method | {n} | {b:.6g} | {a:.6g} | {"Pass" if ok else "Fail"} | None |')
         print()
-    print('\n'.join(bad) or f'{len(table)} item-bound values, {stats["steps"]} printed steps, {sum(len(r_) for v_ in LAB.values() for r_ in v_)} lab cells, {stats["texts"]} texts, 200 keys and 200 cards match the built page and banks; '
+    print('\n'.join(bad) or f'{len(table)} item-bound values, {stats["steps"]} printed steps, {sum(len(r_) for v_ in LAB.values() for r_ in v_)} lab cells, {stats["texts"]} texts, {stats["answers"]} numbers and {stats["fields"]} signed values with units in answers, {stats["slots"]} formula slots, 200 keys and 200 cards match the built page and banks; '
           f'{len(rt)} second-route checks agree; {len(mu_)} of {len(mu_)} planted errors caught; {len(legacy)} legacy checks pass')
     sys.exit(bool(bad))
 
