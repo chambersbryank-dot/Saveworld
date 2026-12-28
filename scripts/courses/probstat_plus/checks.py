@@ -519,6 +519,9 @@ def main():
         name = {'E': 'Example', 'P': 'Practice', 'T': 'Try it', 'X': 'Exam', 'Q': 'Quiz', 'C': 'Flashcard', 'l': 'Lab'}
         print('| File / Section | Item Checked | Published Value | Recalculated Value | Status (Pass / Fail) | Fix Required |\n|---|---|---|---|---|---|')
         for i, t, x, ok in table:
+            if i == 'K' or i.startswith('planet'):
+                print(f'| {A.PAGE} / {"Constants" if i == "K" else "Unit " + i[6:]} | {"Constants table" if i == "K" else "How this helps save the planet"} | {t} | {x:.6g} | {"Pass" if ok else "Fail"} | {"None" if ok else "Yes"} |')
+                continue
             n = i[1:].split('.')
             sec = f'Lab {i[3]}' if i[0] == 'l' else ('Midterm' if n[0] == '1' else 'Final') if i[0] == 'X' else f'Unit {n[0]}'
             f = f'assets/courses/probstat/u{n[0]}.en.json' if i[0] in 'QC' else A.PAGE

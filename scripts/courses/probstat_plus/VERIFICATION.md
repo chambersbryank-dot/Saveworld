@@ -2,7 +2,7 @@
 
 First-principles check by Claude, Dec 28 2026, under SCIENTIFIC_VERIFICATION_AGREEMENT.md. Made with `python3 scripts/courses/probstat_plus/checks.py --table`; the commit reviewed is the head of the pull request.
 
-Result: | Probability_Statistics.html / Final | Exam 2.6 | 0.779 | 0.778801 | Pass | None |
+Result: 457 item-bound values, 151 printed steps, 73 formula slots, 42 lab cells, 2770 texts, 200 keys and 200 cards match the built page and banks; 29 second-route checks agree; 20 of 20 planted errors caught; 172 legacy checks pass
 
 Not checked here: playing the ten films. Their IDs, titles and posters were confirmed by the film-posters workflow, run 52352056589. Lengths were read on YouTube; upload years were worked out from the ages it shows.
 
@@ -31,7 +31,7 @@ Not checked here: playing the ten films. Their IDs, titles and posters were conf
 | USGS flood link | Old address | Current address | The old one redirects |
 | New Examples 1.4, 2.4, 5.4, 10.4, 10.5 | Named in the unit summaries, never worked | Quartiles and outliers, counting, normal areas, Weibull life, risk | Coverage |
 
-## 2. Every checked value (287 rows)
+## 2. Every checked value (492 rows)
 
 | File / Section | Item Checked | Published Value | Recalculated Value | Status (Pass / Fail) | Fix Required |
 |---|---|---|---|---|---|
@@ -322,3 +322,208 @@ Not checked here: playing the ten films. Their IDs, titles and posters were conf
 | Probability_Statistics.html / Final | Exam 2.4 | t = 2.0 | 2 | Pass | None |
 | Probability_Statistics.html / Final | Exam 2.4 | below 2.131 | 2.13145 | Pass | None |
 | Probability_Statistics.html / Final | Exam 2.5 | 0.815 | 0.814506 | Pass | None |
+| Probability_Statistics.html / Final | Exam 2.6 | 0.779 | 0.778801 | Pass | None |
+| Probability_Statistics.html / Constants | Constants table | Φ(1) = 0.8413 | 0.841345 | Pass | None |
+| Probability_Statistics.html / Constants | Constants table | Φ(1.96) = 0.975 | 0.975002 | Pass | None |
+| Probability_Statistics.html / Constants | Constants table | Φ(−2) = 0.9545 | 0.9545 | Pass | None |
+| Probability_Statistics.html / Constants | Constants table | t₀.₉₇₅ = 2.776 | 2.77645 | Pass | None |
+| Probability_Statistics.html / Constants | Constants table | 2.718281828 | 2.71828 | Pass | None |
+| Probability_Statistics.html / Unit 1 | How this helps save the planet | average 2.628 | 2.628 | Pass | None |
+| Probability_Statistics.html / Unit 1 | How this helps save the planet | deviation of 0.564 | 0.564243 | Pass | None |
+| Probability_Statistics.html / Unit 1 | How this helps save the planet | from 414.21 | 414.21 | Pass | None |
+| Probability_Statistics.html / Unit 1 | How this helps save the planet | to 427.35 | 427.35 | Pass | None |
+| Probability_Statistics.html / Unit 2 | How this helps save the planet | about a 26 | 26.03 | Pass | None |
+| Probability_Statistics.html / Unit 3 | How this helps save the planet | are about 4 | 4.15445 | Pass | None |
+| Probability_Statistics.html / Unit 3 | How this helps save the planet | region and 3 | 3.00813 | Pass | None |
+| Probability_Statistics.html / Unit 8 | How this helps save the planet | (71 | 70.9677 | Pass | None |
+| Probability_Statistics.html / Unit 8 | How this helps save the planet | (16 | 16.129 | Pass | None |
+| Probability_Statistics.html / Unit 8 | How this helps save the planet | (13 | 12.9032 | Pass | None |
+| Probability_Statistics.html / Unit 8 | How this helps save the planet | of 31 | 31 | Pass | None |
+| Probability_Statistics.html / Lab A | Lab A | 1.2735 | 1.27348 | Pass | None |
+| Probability_Statistics.html / Lab A | Lab A | = 0.564 | 0.564243 | Pass | None |
+| Probability_Statistics.html / Lab B | Lab B | = 1.732 | 1.73205 | Pass | None |
+| Probability_Statistics.html / Lab B | Lab B | = 924 | 924 | Pass | None |
+| Probability_Statistics.html / Lab B | Lab B | = 0.2256 | 0.225586 | Pass | None |
+| Probability_Statistics.html / Lab C | Lab C | = 0.0139 | 0.013876 | Pass | None |
+| Probability_Statistics.html / Lab C | Lab C | − 0.0278 | 0.027752 | Pass | None |
+| Probability_Statistics.html / Lab C | Lab C | = 0.2325 | 0.232548 | Pass | None |
+| Probability_Statistics.html / Lab C | Lab C | = 0.2881 | 0.288052 | Pass | None |
+| Probability_Statistics.html / Lab D | Lab D | = 1.708 | 1.70783 | Pass | None |
+| Probability_Statistics.html / Lab D | Lab D | = 0.342 | 0.341565 | Pass | None |
+| Probability_Statistics.html / Lab E | Lab E | 4516.9 | 4516.9 | Pass | None |
+| Probability_Statistics.html / Lab E | Lab E | /2800 | 2800 | Pass | None |
+| Probability_Statistics.html / Lab E | Lab E | = 1.6132 | 1.61318 | Pass | None |
+| Probability_Statistics.html / Lab E | Lab E | (310.150 | 310.15 | Pass | None |
+| Probability_Statistics.html / Lab E | Lab E | = 7.27 | 7.26893 | Pass | None |
+| Probability_Statistics.html / Lab F | Lab F | = 0.9703 | 0.970299 | Pass | None |
+| Probability_Statistics.html / Lab F | Lab F | = 0.891 | 0.891 | Pass | None |
+| assets/courses/probstat/u1.en.json / Unit 1 | Quiz 1.1 | 6 | 6 | Pass | None |
+| assets/courses/probstat/u1.en.json / Unit 1 | Quiz 1.2 | 4 | 4 | Pass | None |
+| assets/courses/probstat/u1.en.json / Unit 1 | Quiz 1.7 | 32 | 32 | Pass | None |
+| assets/courses/probstat/u1.en.json / Unit 1 | Quiz 1.14 | 13.14 ppm | 13.14 | Pass | None |
+| assets/courses/probstat/u1.en.json / Unit 1 | Quiz 1.20 | 5 and 4 | 5 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Quiz 2.1 | 0.65 | 0.65 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Quiz 2.4 | 0.2 | 0.2 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Quiz 2.5 | 0.8 | 0.8 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Quiz 2.7 | 2% | 2 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Quiz 2.8 | 1% | 1 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Quiz 2.11 | 210 | 210 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Quiz 2.12 | 120 | 120 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Quiz 2.15 | 1/6 | 0.166667 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Quiz 2.16 | 1 | 1 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Quiz 2.18 | 0.9604 | 0.9604 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Quiz 2.20 | 0.2% | 0.2 | Pass | None |
+| assets/courses/probstat/u3.en.json / Unit 3 | Quiz 3.1 | 0.3 | 0.3 | Pass | None |
+| assets/courses/probstat/u3.en.json / Unit 3 | Quiz 3.7 | 0.90 | 0.9 | Pass | None |
+| assets/courses/probstat/u3.en.json / Unit 3 | Quiz 3.8 | 0.083 | 0.0833333 | Pass | None |
+| assets/courses/probstat/u3.en.json / Unit 3 | Quiz 3.14 | 39.3% | 39.3469 | Pass | None |
+| assets/courses/probstat/u3.en.json / Unit 3 | Quiz 3.15 | −ln(0.4)/30 | 0.030543 | Pass | None |
+| assets/courses/probstat/u3.en.json / Unit 3 | Quiz 3.17 | 60% | 60 | Pass | None |
+| assets/courses/probstat/u3.en.json / Unit 3 | Quiz 3.18 | 1/2 | 0.5 | Pass | None |
+| assets/courses/probstat/u3.en.json / Unit 3 | Quiz 3.19 | 4/52 × 3/51 | 0.00452489 | Pass | None |
+| assets/courses/probstat/u4.en.json / Unit 4 | Quiz 4.1 | 0.3 | 0.3 | Pass | None |
+| assets/courses/probstat/u4.en.json / Unit 4 | Quiz 4.3 | 3.5 | 3.5 | Pass | None |
+| assets/courses/probstat/u4.en.json / Unit 4 | Quiz 4.4 | 6 | 6 | Pass | None |
+| assets/courses/probstat/u4.en.json / Unit 4 | Quiz 4.5 | 4.2 | 4.2 | Pass | None |
+| assets/courses/probstat/u4.en.json / Unit 4 | Quiz 4.7 | 3 | 3 | Pass | None |
+| assets/courses/probstat/u4.en.json / Unit 4 | Quiz 4.8 | 0.135 | 0.135335 | Pass | None |
+| assets/courses/probstat/u4.en.json / Unit 4 | Quiz 4.9 | 1 | 1 | Pass | None |
+| assets/courses/probstat/u4.en.json / Unit 4 | Quiz 4.13 | 20 years | 20 | Pass | None |
+| assets/courses/probstat/u4.en.json / Unit 4 | Quiz 4.17 | 9 Var(X) | 9 | Pass | None |
+| assets/courses/probstat/u4.en.json / Unit 4 | Quiz 4.18 | 3/8 | 0.375 | Pass | None |
+| assets/courses/probstat/u4.en.json / Unit 4 | Quiz 4.19 | 2.6% | 2.60123 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Quiz 5.1 | 0 | 0 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Quiz 5.2 | 1 | 1 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Quiz 5.5 | 0.25 | 0.25 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Quiz 5.6 | 6 | 6 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Quiz 5.7 | 2 | 2 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Quiz 5.8 | 2.3% | 2.27501 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Quiz 5.9 | 0.1587 | 0.158655 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Quiz 5.10 | 68% | 68.2689 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Quiz 5.11 | 5 days | 5 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Quiz 5.12 | 0.135 | 0.135335 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Quiz 5.16 | 25 years | 25 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Quiz 5.17 | 0.1% | 0.1 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Quiz 5.19 | 2 hours | 2 | Pass | None |
+| assets/courses/probstat/u6.en.json / Unit 6 | Quiz 6.3 | 2 | 2 | Pass | None |
+| assets/courses/probstat/u6.en.json / Unit 6 | Quiz 6.4 | 9 | 9 | Pass | None |
+| assets/courses/probstat/u6.en.json / Unit 6 | Quiz 6.9 | 0.004 | 0.004 | Pass | None |
+| assets/courses/probstat/u6.en.json / Unit 6 | Quiz 6.12 | 0.854 | 0.853913 | Pass | None |
+| assets/courses/probstat/u6.en.json / Unit 6 | Quiz 6.13 | 29% | 29.2893 | Pass | None |
+| assets/courses/probstat/u6.en.json / Unit 6 | Quiz 6.16 | 0.03 | 0.03 | Pass | None |
+| assets/courses/probstat/u6.en.json / Unit 6 | Quiz 6.17 | 2500 | 2500 | Pass | None |
+| assets/courses/probstat/u6.en.json / Unit 6 | Quiz 6.19 | 1 | 1 | Pass | None |
+| assets/courses/probstat/u7.en.json / Unit 7 | Quiz 7.2 | 37 to 43 | 37 | Pass | None |
+| assets/courses/probstat/u7.en.json / Unit 7 | Quiz 7.5 | 14 | 14 | Pass | None |
+| assets/courses/probstat/u7.en.json / Unit 7 | Quiz 7.6 | falls toward 1.96 | 1.95996 | Pass | None |
+| assets/courses/probstat/u7.en.json / Unit 7 | Quiz 7.7 | 2.48 | 2.48333 | Pass | None |
+| assets/courses/probstat/u7.en.json / Unit 7 | Quiz 7.11 | 0.5 | 0.5 | Pass | None |
+| assets/courses/probstat/u7.en.json / Unit 7 | Quiz 7.12 | 385 | 385 | Pass | None |
+| assets/courses/probstat/u7.en.json / Unit 7 | Quiz 7.14 | 3 times in 10 | 3 | Pass | None |
+| assets/courses/probstat/u7.en.json / Unit 7 | Quiz 7.15 | 10 | 10 | Pass | None |
+| assets/courses/probstat/u7.en.json / Unit 7 | Quiz 7.16 | 2.63 | 2.63 | Pass | None |
+| assets/courses/probstat/u7.en.json / Unit 7 | Quiz 7.19 | 1.645 | 1.64485 | Pass | None |
+| assets/courses/probstat/u8.en.json / Unit 8 | Quiz 8.2 | data this extreme have a 3% chance if H₀ is true | 3 | Pass | None |
+| assets/courses/probstat/u8.en.json / Unit 8 | Quiz 8.6 | 0.8 | 0.8 | Pass | None |
+| assets/courses/probstat/u8.en.json / Unit 8 | Quiz 8.9 | 2.0 | 2 | Pass | None |
+| assets/courses/probstat/u8.en.json / Unit 8 | Quiz 8.11 | 0.05 | 0.05 | Pass | None |
+| assets/courses/probstat/u8.en.json / Unit 8 | Quiz 8.12 | 5 | 5 | Pass | None |
+| assets/courses/probstat/u8.en.json / Unit 8 | Quiz 8.15 | 10.3 | 10.3333 | Pass | None |
+| assets/courses/probstat/u9.en.json / Unit 9 | Quiz 9.4 | 3 | 3 | Pass | None |
+| assets/courses/probstat/u9.en.json / Unit 9 | Quiz 9.5 | 4 | 4 | Pass | None |
+| assets/courses/probstat/u9.en.json / Unit 9 | Quiz 9.7 | 0.64 | 0.64 | Pass | None |
+| assets/courses/probstat/u9.en.json / Unit 9 | Quiz 9.8 | 3 below the line | 3 | Pass | None |
+| assets/courses/probstat/u9.en.json / Unit 9 | Quiz 9.11 | 0 | 0 | Pass | None |
+| assets/courses/probstat/u9.en.json / Unit 9 | Quiz 9.15 | too low by about 12 ppm | 12.343 | Pass | None |
+| assets/courses/probstat/u10.en.json / Unit 10 | Quiz 10.1 | 0.72 | 0.72 | Pass | None |
+| assets/courses/probstat/u10.en.json / Unit 10 | Quiz 10.2 | 0.98 | 0.98 | Pass | None |
+| assets/courses/probstat/u10.en.json / Unit 10 | Quiz 10.4 | 5000 h | 5000 | Pass | None |
+| assets/courses/probstat/u10.en.json / Unit 10 | Quiz 10.5 | 37% | 36.7879 | Pass | None |
+| assets/courses/probstat/u10.en.json / Unit 10 | Quiz 10.6 | 0.905 | 0.904837 | Pass | None |
+| assets/courses/probstat/u10.en.json / Unit 10 | Quiz 10.12 | $1,000 | 1000 | Pass | None |
+| assets/courses/probstat/u10.en.json / Unit 10 | Quiz 10.13 | 0.992 | 0.992 | Pass | None |
+| assets/courses/probstat/u10.en.json / Unit 10 | Quiz 10.14 | 0.904 | 0.904382 | Pass | None |
+| assets/courses/probstat/u10.en.json / Unit 10 | Quiz 10.18 | 5% | 5 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Quiz 2.6 | 0.5 = 0.3 | 0.3 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Quiz 2.14 | Both are 36 | 36 | Pass | None |
+| assets/courses/probstat/u3.en.json / Unit 3 | Quiz 3.16 | gives 4.24 | 4.24322 | Pass | None |
+| assets/courses/probstat/u3.en.json / Unit 3 | Quiz 3.19 | about 0.0045 | 0.00452489 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Quiz 5.8 | About 4.6 | 4.55003 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Quiz 5.10 | It is 68.3 | 68.2689 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Quiz 5.15 | is 0.693 | 0.693147 | Pass | None |
+| assets/courses/probstat/u8.en.json / Unit 8 | Quiz 8.11 | 0.05 | 0.0499958 | Pass | None |
+| assets/courses/probstat/u9.en.json / Unit 9 | Quiz 9.14 | 1960 | 1960 | Pass | None |
+| assets/courses/probstat/u9.en.json / Unit 9 | Quiz 9.15 | predicts 415.0 | 415.007 | Pass | None |
+| assets/courses/probstat/u1.en.json / Unit 1 | Flashcard 1.17 | 5 | 5 | Pass | None |
+| assets/courses/probstat/u1.en.json / Unit 1 | Flashcard 1.18 | 6.5 | 6.5 | Pass | None |
+| assets/courses/probstat/u1.en.json / Unit 1 | Flashcard 1.19 | 2.628 | 2.628 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Flashcard 2.11 | 56 | 56 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Flashcard 2.12 | 336 | 336 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Flashcard 2.13 | About 26 | 26.03 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Flashcard 2.14 | About 63.4 | 63.3968 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Flashcard 2.15 | About 50.7 | 50.7297 | Pass | None |
+| assets/courses/probstat/u2.en.json / Unit 2 | Flashcard 2.16 | 10 | 10 | Pass | None |
+| assets/courses/probstat/u3.en.json / Unit 3 | Flashcard 3.16 | 0.0424 | 0.0424322 | Pass | None |
+| assets/courses/probstat/u3.en.json / Unit 3 | Flashcard 3.17 | 0.0305 | 0.030543 | Pass | None |
+| assets/courses/probstat/u3.en.json / Unit 3 | Flashcard 3.18 | 27.9 | 27.9412 | Pass | None |
+| assets/courses/probstat/u4.en.json / Unit 4 | Flashcard 4.19 | 3.5 | 3.5 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Flashcard 5.9 | 0.8413 | 0.841345 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Flashcard 5.10 | 0.95 | 0.950015 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Flashcard 5.13 | 0.693 | 0.693147 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Flashcard 5.16 | 23.6 | 23.567 | Pass | None |
+| assets/courses/probstat/u5.en.json / Unit 5 | Flashcard 5.17 | = 0.368 | 0.367879 | Pass | None |
+| assets/courses/probstat/u6.en.json / Unit 6 | Flashcard 6.14 | 100 | 100 | Pass | None |
+| assets/courses/probstat/u6.en.json / Unit 6 | Flashcard 6.16 | = 1.708 | 1.70783 | Pass | None |
+| assets/courses/probstat/u6.en.json / Unit 6 | Flashcard 6.19 | 0.171 | 0.170783 | Pass | None |
+| assets/courses/probstat/u7.en.json / Unit 7 | Flashcard 7.5 | 1.96 | 1.95996 | Pass | None |
+| assets/courses/probstat/u7.en.json / Unit 7 | Flashcard 7.6 | 1.645 | 1.64485 | Pass | None |
+| assets/courses/probstat/u7.en.json / Unit 7 | Flashcard 7.7 | 2.576 | 2.57583 | Pass | None |
+| assets/courses/probstat/u7.en.json / Unit 7 | Flashcard 7.8 | 2.776 | 2.77645 | Pass | None |
+| assets/courses/probstat/u7.en.json / Unit 7 | Flashcard 7.9 | 2.262 | 2.26216 | Pass | None |
+| assets/courses/probstat/u7.en.json / Unit 7 | Flashcard 7.17 | 2.63 ± 0.70 | 0.7006 | Pass | None |
+| assets/courses/probstat/u7.en.json / Unit 7 | Flashcard 7.19 | 385 | 385 | Pass | None |
+| assets/courses/probstat/u8.en.json / Unit 8 | Flashcard 8.15 | About 64 | 64.1514 | Pass | None |
+| assets/courses/probstat/u8.en.json / Unit 8 | Flashcard 8.18 | 2.49 | 2.48873 | Pass | None |
+| assets/courses/probstat/u8.en.json / Unit 8 | Flashcard 8.19 | or 71 | 70.9677 | Pass | None |
+| assets/courses/probstat/u9.en.json / Unit 9 | Flashcard 9.16 | 1.613 | 1.61318 | Pass | None |
+| assets/courses/probstat/u9.en.json / Unit 9 | Flashcard 9.17 | 2.225 | 2.225 | Pass | None |
+| assets/courses/probstat/u10.en.json / Unit 10 | Flashcard 10.6 | 36.8 | 36.7879 | Pass | None |
+| assets/courses/probstat/u10.en.json / Unit 10 | Flashcard 10.9 | which 63.2 | 63.2121 | Pass | None |
+| assets/courses/probstat/u10.en.json / Unit 10 | Flashcard 10.14 | 0.9703 | 0.970299 | Pass | None |
+| assets/courses/probstat/u10.en.json / Unit 10 | Flashcard 10.15 | 0.99 | 0.99 | Pass | None |
+| assets/courses/probstat/u10.en.json / Unit 10 | Flashcard 10.16 | 0.999 | 0.999 | Pass | None |
+| Probability_Statistics.html / Lab A | Data table, 8 cells | Mean, 2.628; Median, 2.55; Range, 1.41; Standard deviation, 0.564 | the same, cell by cell | Pass | None |
+| Probability_Statistics.html / Lab B | Data table, 6 cells | Mean bin, 6; Standard deviation, 1.732; P(bin 6), 0.2256 | the same, cell by cell | Pass | None |
+| Probability_Statistics.html / Lab C | Data table, 6 cells | Exact probability, 0.260; Monte Carlo SE, N = 1000, 0.0139; Expected range (±2 SE), 0.233 to 0.288 | the same, cell by cell | Pass | None |
+| Probability_Statistics.html / Lab D | Data table, 6 cells | 1, 1.708; 25, 0.342; 100, 0.171 | the same, cell by cell | Pass | None |
+| Probability_Statistics.html / Lab E | Data table, 8 cells | Slope, 1.613 ppm/yr; Intercept, 310.15 ppm; r, 0.990; Residuals 1960 / 2000 / 2020, +6.76 / −4.97 / +7.27 ppm | the same, cell by cell | Pass | None |
+| Probability_Statistics.html / Lab F | Data table, 8 cells | Three parts in series (0.99 each), 0.9703; Two redundant units (0.9 each), 0.99; 0.9 part + redundant 0.9 pair, 0.891; 1000 h at MTBF 50,000 h, 0.980 | the same, cell by cell | Pass | None |
+| Probability_Statistics.html / second method | Φ(1): area under the density against the error function | 0.841345 | 0.841345 | Pass | None |
+| Probability_Statistics.html / second method | Φ(1.25): area under the density against the error function | 0.89435 | 0.89435 | Pass | None |
+| Probability_Statistics.html / second method | Φ(1.645): area under the density against the error function | 0.950015 | 0.950015 | Pass | None |
+| Probability_Statistics.html / second method | Φ(1.9): area under the density against the error function | 0.971283 | 0.971283 | Pass | None |
+| Probability_Statistics.html / second method | Φ(1.96): area under the density against the error function | 0.975002 | 0.975002 | Pass | None |
+| Probability_Statistics.html / second method | t value for 4 degrees of freedom: integrated against its closed form | 0.975 | 0.975 | Pass | None |
+| Probability_Statistics.html / second method | variance of the CO₂ increases from sums of squares | 0.564243 | 0.564243 | Pass | None |
+| Probability_Statistics.html / second method | mean CO₂ increase from the end points only | 2.628 | 2.628 | Pass | None |
+| Probability_Statistics.html / second method | 22 or more of 31: binomial formula against trial-by-trial build | 2.06115e-05 | 2.06115e-05 | Pass | None |
+| Probability_Statistics.html / second method | exactly 6 of 9 inside: count all 2⁹ patterns | 0.273129 | 0.273129 | Pass | None |
+| Probability_Statistics.html / second method | 30-year flood chance by adding the year of the first flood | 0.2603 | 0.2603 | Pass | None |
+| Probability_Statistics.html / second method | birthday match: exp of summed logarithms | 0.507297 | 0.507297 | Pass | None |
+| Probability_Statistics.html / second method | fault given a flag, by counting 100,000 units | 0.279412 | 0.279412 | Pass | None |
+| Probability_Statistics.html / second method | fault given two flags, by counting | 0.880488 | 0.880488 | Pass | None |
+| Probability_Statistics.html / second method | Bay Area rate from many tiny steps: chance in 30 years | 0.72 | 0.720001 | Pass | None |
+| Probability_Statistics.html / second method | mean wait by integrating e^(−λt) | 23.567 | 23.567 | Pass | None |
+| Probability_Statistics.html / second method | Poisson P(more than 2), mean 3, as the limit of a binomial | 0.57681 | 0.57681 | Pass | None |
+| Probability_Statistics.html / second method | 60 or more heads: whole-number count | 0.028444 | 0.028444 | Pass | None |
+| Probability_Statistics.html / second method | CO₂ slope from sums of deviations | 1.61318 | 1.61318 | Pass | None |
+| Probability_Statistics.html / second method | CO₂ correlation from Sxy/√(Sxx Syy) | 0.989584 | 0.989584 | Pass | None |
+| Probability_Statistics.html / second method | CO₂ intercept by search for the least sum of squares | 310.15 | 310.15 | Pass | None |
+| Probability_Statistics.html / second method | four-point fit: residuals carry no slope | 1 | 1 | Pass | None |
+| Probability_Statistics.html / second method | z test for 22 of 31 from counts | 4.445 | 4.445 | Pass | None |
+| Probability_Statistics.html / second method | one-sided p for t = 2.49 from the closed form for 4 degrees of freedom | 0.0337879 | 0.0337879 | Pass | None |
+| Probability_Statistics.html / second method | power: chance above the cutoff by integrating the N(55, 2) density | 0.803765 | 0.803765 | Pass | None |
+| Probability_Statistics.html / second method | part and redundant pair: all eight working patterns | 0.891 | 0.891 | Pass | None |
+| Probability_Statistics.html / second method | Weibull: survival at the B10 life | 0.9 | 0.9 | Pass | None |
+| Probability_Statistics.html / second method | share failed by η for any shape | 0.632121 | 0.632121 | Pass | None |
+| Probability_Statistics.html / second method | σ of a die from E[X²] − μ² | 1.70783 | 1.70783 | Pass | None |
