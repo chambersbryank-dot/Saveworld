@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "Golden-section search needs a function that, inside the bracket, has…",
+      "opts": [
+        "no curvature",
+        "only positive values",
+        "a known derivative",
+        "a single minimum"
+      ],
+      "ok": 3,
+      "why": "With several minima it may settle on the wrong one.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "Each golden-section step keeps what share of the bracket?",
+      "opts": [
+        "About 50%",
+        "About 38.2%",
+        "About 61.8%",
+        "About 10%"
+      ],
+      "ok": 2,
+      "why": "The factor is (√5 − 1)/2.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "Gradient descent moves in the direction of…",
+      "opts": [
+        "the positive gradient",
+        "the largest coordinate",
+        "the negative gradient",
+        "the starting point"
+      ],
+      "ok": 2,
+      "why": "The gradient points uphill.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "f(x) = x², x = 4 and α = 0.25. One gradient-descent step gives…",
+      "opts": [
+        "2",
+        "−4",
+        "3",
+        "0"
+      ],
+      "ok": 0,
+      "why": "4 − 0.25 × 8 = 2.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "f(x) = x² and α = 1.5. What does gradient descent do?",
+      "opts": [
+        "It converges in one step",
+        "It converges slowly",
+        "It diverges",
+        "It stays where it is"
+      ],
+      "ok": 2,
+      "why": "Each step multiplies x by 1 − 2 × 1.5 = −2.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "Newton’s method for a minimum solves…",
+      "opts": [
+        "f = 0",
+        "f = 1",
+        "∇f = 0",
+        "the Hessian = 0"
+      ],
+      "ok": 2,
+      "why": "At a smooth minimum the gradient is zero.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "A point has f′ = 0 and f″ > 0. It is…",
+      "opts": [
+        "a local maximum",
+        "a local minimum",
+        "never a solution",
+        "always the lowest point of all"
+      ],
+      "ok": 1,
+      "why": "The curve bends upward there.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "The power method finds the eigenvalue that is…",
+      "opts": [
+        "closest to zero",
+        "largest in size",
+        "closest to 1",
+        "the average of them all"
+      ],
+      "ok": 1,
+      "why": "Repeated multiplication makes that part of the vector win.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "A matrix has eigenvalues 5 and 1. In the power method, the unwanted part shrinks each step by about…",
+      "opts": [
+        "1/2",
+        "1/5",
+        "1/25",
+        "5"
+      ],
+      "ok": 1,
+      "why": "The ratio is |λ₂/λ₁|.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "For A = [[2, 0], [0, 7]], the power method from (1, 1) approaches the eigenvalue…",
+      "opts": [
+        "7",
+        "2",
+        "9",
+        "14"
+      ],
+      "ok": 0,
+      "why": "It is the largest in size.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "v = (1, 1) and A = [[2, 1], [1, 2]]. The Rayleigh quotient is…",
+      "opts": [
+        "6",
+        "1.5",
+        "2",
+        "3"
+      ],
+      "ok": 3,
+      "why": "vᵀAv = 6 and vᵀv = 2.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "A job needs 6 × 10¹⁵ flops and runs at a sustained 2 × 10¹⁵ flops per second. It takes…",
+      "opts": [
+        "30 s",
+        "12 s",
+        "3 s",
+        "0.33 s"
+      ],
+      "ok": 2,
+      "why": "6/2 = 3.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "What does Amdahl’s law describe?",
+      "opts": [
+        "How serial work limits parallel speedup",
+        "How many digits a float holds",
+        "How rounding error grows with n",
+        "How memory prices fall"
+      ],
+      "ok": 0,
+      "why": "The part that cannot be split sets a ceiling.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "A program is 10% serial. However many processors you add, its speedup stays below…",
+      "opts": [
+        "10",
+        "100",
+        "1.1",
+        "90"
+      ],
+      "ok": 0,
+      "why": "1/0.10 = 10.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "Half of a program is serial. On 2 processors its best speedup is about…",
+      "opts": [
+        "4.00",
+        "2.00",
+        "1.50",
+        "1.33"
+      ],
+      "ok": 3,
+      "why": "1/(0.5 + 0.25) = 1.33.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "Checking a code against a problem with a known exact answer is…",
+      "opts": [
+        "extrapolation",
+        "optimization",
+        "validation",
+        "verification"
+      ],
+      "ok": 3,
+      "why": "It asks whether the equations are solved correctly.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "Comparing a climate model with measured temperatures is…",
+      "opts": [
+        "compilation",
+        "normalization",
+        "verification",
+        "validation"
+      ],
+      "ok": 3,
+      "why": "It asks whether the equations describe the real world well enough.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "One petaflop is…",
+      "opts": [
+        "10¹⁸ operations per second",
+        "10¹⁵ operations per second",
+        "10¹² operations per second",
+        "10⁹ operations per second"
+      ],
+      "ok": 1,
+      "why": "NOAA’s twin computers are rated at 14.5 petaflops each.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "Why do real programs run well below a computer’s rated speed?",
+      "opts": [
+        "Programs run in single precision",
+        "Moving data takes time too",
+        "The rating counts only additions",
+        "The clock stops between steps"
+      ],
+      "ok": 1,
+      "why": "Processors often wait for memory and for each other.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Optimization, Eigenvalues and Computing at Scale",
+      "q": "Gradient descent and Newton’s method can both stop at…",
+      "opts": [
+        "a local minimum that is not the lowest",
+        "the edge of the computer’s memory",
+        "a point where f is undefined",
+        "any point with a large gradient"
+      ],
+      "ok": 0,
+      "why": "Try several starting points.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Golden-section factor",
+      "b": "(√5 − 1)/2 ≈ 0.618."
+    },
+    {
+      "f": "Golden-section shrink in 10 steps",
+      "b": "To about 0.0081 of the width."
+    },
+    {
+      "f": "Gradient descent step",
+      "b": "x − α∇f(x)."
+    },
+    {
+      "f": "Step α too large",
+      "b": "The iteration overshoots and can diverge."
+    },
+    {
+      "f": "Newton’s method for a minimum",
+      "b": "Solve ∇f = 0 with the Hessian as the derivative."
+    },
+    {
+      "f": "Hessian",
+      "b": "The matrix of second derivatives."
+    },
+    {
+      "f": "Test for a local minimum in one variable",
+      "b": "f′ = 0 and f″ > 0."
+    },
+    {
+      "f": "Power method",
+      "b": "Multiply by A again and again; the vector lines up with the dominant eigenvector."
+    },
+    {
+      "f": "Speed of the power method",
+      "b": "The error shrinks by about |λ₂/λ₁| each step."
+    },
+    {
+      "f": "Rayleigh quotient",
+      "b": "vᵀAv/(vᵀv), an estimate of the eigenvalue."
+    },
+    {
+      "f": "Run time estimate",
+      "b": "Flops divided by the sustained flop rate."
+    },
+    {
+      "f": "Amdahl’s law",
+      "b": "S = 1/(s + (1 − s)/N)."
+    },
+    {
+      "f": "Largest possible speedup",
+      "b": "1/s, for a serial fraction s."
+    },
+    {
+      "f": "Verification",
+      "b": "Are the equations solved correctly?"
+    },
+    {
+      "f": "Validation",
+      "b": "Are they the right equations for the real world?"
+    },
+    {
+      "f": "Petaflop",
+      "b": "10¹⁵ floating-point operations per second."
+    },
+    {
+      "f": "Rated speed of Dogwood and Cactus",
+      "b": "14.5 petaflops each, 29 together."
+    },
+    {
+      "f": "NOAA’s total capacity in August 2023",
+      "b": "49 petaflops."
+    },
+    {
+      "f": "Local minimum",
+      "b": "Lower than everything nearby, but maybe not the lowest of all."
+    },
+    {
+      "f": "GISTEMP updates",
+      "b": "About the 10th of every month."
+    }
+  ]
+}
