@@ -21,7 +21,7 @@ U = {
 'tryit': dict(q=T('A simply supported beam spans 6 m and carries 4 kN/m along its whole length. It is a 100 mm × 300 mm rectangle (on edge). Find M_max and σ_max.'),
   given=['M_max = wL²/8', 'S = bh²/6 = 100 × 300²/6 mm³'],
   hint=T('Put M in N·mm and S in mm³ so σ comes out in MPa.'),
-  sol=['M_max = 4 × 6²/8 = 18 kN·m = 18 × 10⁶ N·mm', 'S = 1.5 × 10⁶ mm³', 'σ_max = 18 × 10⁶/1.5 × 10⁶ = 12 MPa'],
+  sol=['M_max = 4 × 6²/8 = 18 kN·m = 18 × 10⁶ N·mm', 'S = 1.5 × 10⁶ mm³', 'σ_max = 18 × 10⁶/(1.5 × 10⁶) = 12 MPa'],
   a=T('M_max = 18 kN·m at midspan; σ_max = 12 MPa (tension at the bottom, compression at the top)')),
 'hints': [
  T('For a cantilever the moment is largest at the wall: P × L.'),
@@ -33,7 +33,7 @@ U = {
  Q(T('A simply supported 6 m beam carries 4 kN/m. M_max is…'), ['18 kN·m', '36 kN·m', '12 kN·m', '24 kN·m'], 0, T('wL²/8 = 4 × 36/8'), L5),
  Q(T('…and the largest shear in that beam is…'), ['12 kN', '24 kN', '6 kN', '18 kN'], 0, T('V_max = wL/2 at each support'), L5),
  Q(T('A 100 × 300 mm rectangle on edge has a section modulus of…'), ['1.5 × 10⁶ mm³', '2.25 × 10⁸ mm³', '5 × 10⁵ mm³', '3 × 10⁴ mm³'], 0, T('bh²/6 = 100 × 300²/6'), L18),
- Q(T('That beam with M = 18 kN·m has σ_max of…'), ['12 MPa', '1.2 MPa', '120 MPa', '24 MPa'], 0, T('18 × 10⁶/1.5 × 10⁶'), L18),
+ Q(T('A beam with a section modulus of 1.5 × 10⁶ mm³ carries M = 18 kN·m. Its σ_max is…'), ['12 MPa', '1.2 MPa', '120 MPa', '24 MPa'], 0, T('18 × 10⁶/(1.5 × 10⁶)'), L18),
  Q(T('A 3 m cantilever carries 5 kN at its tip. The largest moment is…'), ['15 kN·m', '7.5 kN·m', '5 kN·m', '45 kN·m'], 0, T('M = PL at the wall'), L5),
  Q(T('A section must carry 15 kN·m with σ_allow = 165 MPa. The smallest S is about…'), ['90,900 mm³', '9,090 mm³', '2.5 × 10⁶ mm³', '0.09 mm³'], 0, T('S = M/σ = 15 × 10⁶/165'), L18),
  Q(T('A simply supported 4 m beam with 20 kN at midspan has M_max of…'), ['20 kN·m', '40 kN·m', '80 kN·m', '10 kN·m'], 0, T('PL/4 = 20 × 4/4'), L5),

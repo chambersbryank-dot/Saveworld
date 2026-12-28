@@ -33,7 +33,7 @@ U = {
    ['6.0 kg·m/s', '120 kg·m/s', '0.6 kg·m/s', '267 kg·m/s'], 0, T('p = mv = 0.15 × 40 = 6.0 kg·m/s'), '9.1'),
  Q(T('A 0.15 kg ball comes in at 40 m/s and leaves in the opposite direction at 30 m/s. The impulse on it is…'),
    ['10.5 N·s', '1.5 N·s', '6.0 N·s', '70 N·s'], 0, T('J = m(v₂ − v₁) = 0.15(30 − (−40)) = 10.5 N·s'), '9.2'),
- Q(T('If that contact lasts 0.010 s, the average force is…'),
+ Q(T('A ball receives an impulse of 10.5 N·s in a contact that lasts 0.010 s. The average force is…'),
    ['1,050 N', '105 N', '10.5 N', '10,500 N'], 0, T('F = J/Δt = 10.5/0.010 = 1,050 N'), '9.2'),
  Q(T('A 1,000 kg car at 20 m/s hits a 2,000 kg truck at rest, and they lock together. Their speed afterward is…'),
    ['6.67 m/s', '10 m/s', '20 m/s', '13.3 m/s'], 0, T('v = 1,000 × 20/3,000 = 6.67 m/s'), '9.4'),

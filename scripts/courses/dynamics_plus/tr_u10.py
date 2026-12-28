@@ -189,12 +189,12 @@ TR = {
  'النوابض على التوازي تُجمع: k = 300 + 300 = 600 N/m',
  'Le molle in parallelo si sommano: k = 300 + 300 = 600 N/m',
  'קפיצים במקביל מתחברים: k = 300 + 300 = 600 N/m'),
-'The same two springs joined end to end (in series) have a stiffness of…': (
- 'Les deux mêmes ressorts reliés bout à bout (en série) ont une raideur de…',
- 'Los mismos dos resortes unidos uno tras otro (en serie) tienen una rigidez de…',
- 'النابضان نفساهما موصولين طرفًا بطرف (على التوالي) صلابتهما…',
- 'Le stesse due molle unite una dopo l’altra (in serie) hanno una rigidezza di…',
- 'אותם שני קפיצים מחוברים קצה לקצה (בטור) הם בעלי קשיחות של…'),
+'Two springs of k = 300 N/m each, joined end to end (in series), have a combined stiffness of…': (
+ 'Deux ressorts de k = 300 N/m chacun, reliés bout à bout (en série), ont une raideur combinée de…',
+ 'Dos resortes de k = 300 N/m cada uno, unidos uno tras otro (en serie), tienen una rigidez combinada de…',
+ 'نابضان لكل منهما k = 300 N/m موصولان طرفًا بطرف (على التوالي). صلابتهما المكافئة…',
+ 'Due molle da k = 300 N/m ciascuna, unite una dopo l’altra (in serie), hanno una rigidezza combinata di…',
+ 'שני קפיצים עם k = 300 N/m כל אחד, מחוברים קצה לקצה (בטור), הם בעלי קשיחות משולבת של…'),
 '1/k = 1/300 + 1/300, so k = 150 N/m': (
  '1/k = 1/300 + 1/300, donc k = 150 N/m',
  '1/k = 1/300 + 1/300, así que k = 150 N/m',

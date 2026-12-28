@@ -150,12 +150,12 @@ TR = {
  'I = mR²، إذن a = g sin θ/2 = 2.45 m/s²',
  'I = mR², quindi a = g sin θ/2 = 2.45 m/s²',
  'I = mR², ולכן a = g sin θ/2 = 2.45 m/s²'),
-'What friction force acts on that rolling solid cylinder (m = 2.0 kg)?': (
- 'Quelle force de frottement agit sur ce cylindre plein qui roule (m = 2.0 kg) ?',
- '¿Qué fuerza de rozamiento actúa sobre ese cilindro macizo que rueda (m = 2.0 kg)?',
- 'ما قوة الاحتكاك المؤثرة في تلك الأسطوانة المصمتة المتدحرجة (m = 2.0 kg)؟',
- 'Quale forza d’attrito agisce su quel cilindro pieno che rotola (m = 2.0 kg)?',
- 'איזה כוח חיכוך פועל על הגליל המלא המתגלגל הזה (m = 2.0 kg)?'),
+'A 2.0 kg solid cylinder rolls without slipping down a 30° slope. What friction force acts on it?': (
+ 'Un cylindre plein de 2.0 kg roule sans glisser sur une pente de 30°. Quelle force de frottement agit sur lui ?',
+ 'Un cilindro macizo de 2.0 kg rueda sin deslizar por una pendiente de 30°. ¿Qué fuerza de rozamiento actúa sobre él?',
+ 'أسطوانة مصمتة كتلتها 2.0 kg تتدحرج دون انزلاق على منحدر 30°. ما قوة الاحتكاك المؤثرة فيها؟',
+ 'Un cilindro pieno da 2.0 kg rotola senza strisciare lungo un pendio di 30°. Quale forza d’attrito agisce su di esso?',
+ 'גליל מלא של 2.0 kg מתגלגל בלי להחליק במורד מדרון של 30°. איזה כוח חיכוך פועל עליו?'),
 'mg sin θ − F = ma: F = 2.0(4.905 − 3.27) = 3.27 N, up the slope. (It also equals ½ma.)': (
  'mg sin θ − F = ma : F = 2.0(4,905 − 3.27) = 3.27 N, vers le haut de la pente. (Elle vaut aussi ½ma.)',
  'mg sin θ − F = ma: F = 2.0(4,905 − 3.27) = 3.27 N, pendiente arriba. (También es igual a ½ma.)',

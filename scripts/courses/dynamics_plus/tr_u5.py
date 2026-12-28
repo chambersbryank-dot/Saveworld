@@ -114,12 +114,12 @@ TR = {
  'كرة كتلتها 0.15 kg تأتي بسرعة 40 m/s وترتد في الاتجاه المعاكس بسرعة 30 m/s. الدفع عليها…',
  'Una palla da 0.15 kg arriva a 40 m/s e riparte in verso opposto a 30 m/s. L’impulso su di essa è…',
  'כדור של 0.15 kg מגיע ב־40 m/s ויוצא בכיוון ההפוך ב־30 m/s. המתקף עליו הוא…'),
-'If that contact lasts 0.010 s, the average force is…': (
- 'Si ce contact dure 0.010 s, la force moyenne vaut…',
- 'Si ese contacto dura 0.010 s, la fuerza media es…',
- 'إذا دام ذلك التلامس 0.010 s، تكون القوة المتوسطة…',
- 'Se quel contatto dura 0.010 s, la forza media è…',
- 'אם המגע הזה נמשך 0.010 s, הכוח הממוצע הוא…'),
+'A ball receives an impulse of 10.5 N·s in a contact that lasts 0.010 s. The average force is…': (
+ 'Une balle reçoit une impulsion de 10.5 N·s pendant un contact de 0.010 s. La force moyenne vaut…',
+ 'Una pelota recibe un impulso de 10.5 N·s en un contacto que dura 0.010 s. La fuerza media es…',
+ 'تتلقى كرة دفعًا مقداره 10.5 N·s في تلامس يدوم 0.010 s. القوة المتوسطة…',
+ 'Una palla riceve un impulso di 10.5 N·s in un contatto che dura 0.010 s. La forza media è…',
+ 'כדור מקבל מתקף של 10.5 N·s במגע שנמשך 0.010 s. הכוח הממוצע הוא…'),
 'A 1,000 kg car at 20 m/s hits a 2,000 kg truck at rest, and they lock together. Their speed afterward is…': (
  'Une voiture de 1,000 kg à 20 m/s percute un camion de 2,000 kg à l’arrêt, et ils restent encastrés. Leur vitesse ensuite vaut…',
  'Un coche de 1,000 kg a 20 m/s choca con un camión de 2,000 kg en reposo y quedan enganchados. Su rapidez después es…',

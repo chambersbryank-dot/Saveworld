@@ -85,8 +85,8 @@ TR = {
  'Tre resistenze da 9.0 Ω in serie danno…', 'שלושה נגדים של 9.0 Ω בטור נותנים…'),
 'In series, resistances add: 9.0 × 3 = 27 Ω': ('En série, les résistances s’additionnent : 9.0 × 3 = 27 Ω', 'En serie, las resistencias se suman: 9.0 × 3 = 27 Ω',
  'على التوالي تُجمع المقاومات: 9.0 × 3 = 27 Ω', 'In serie, le resistenze si sommano: 9.0 × 3 = 27 Ω', 'בטור, ההתנגדויות מתחברות: 9.0 × 3 = 27 Ω'),
-'The same three resistors in parallel give…': ('Les trois mêmes résistances en parallèle donnent…', 'Las mismas tres resistencias en paralelo dan…', 'المقاومات الثلاث نفسها على التوازي تعطي…',
- 'Le stesse tre resistenze in parallelo danno…', 'אותם שלושה נגדים במקביל נותנים…'),
+'Three 9.0 Ω resistors in parallel give…': ('Trois résistances de 9,0 Ω en parallèle donnent…', 'Tres resistencias de 9,0 Ω en paralelo dan…', 'ثلاث مقاومات قيمة كل منها 9.0 Ω على التوازي تعطي…',
+ 'Tre resistenze da 9,0 Ω in parallelo danno…', 'שלושה נגדים של 9.0 Ω במקביל נותנים…'),
 '1/R = 3/9.0, so R = 3.0 Ω': ('1/R = 3/9.0, donc R = 3.0 Ω', '1/R = 3/9.0, así que R = 3.0 Ω', '1/R = 3/9.0، إذن R = 3.0 Ω', '1/R = 3/9.0, quindi R = 3.0 Ω', '1/R = 3/9.0, ולכן R = 3.0 Ω'),
 'A wire’s diameter is doubled and its length kept the same. Its resistance becomes…': (
  'On double le diamètre d’un fil sans changer sa longueur. Sa résistance devient…', 'Se duplica el diámetro de un cable sin cambiar su longitud. Su resistencia pasa a ser…',

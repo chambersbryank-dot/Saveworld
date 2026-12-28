@@ -217,7 +217,7 @@ U[10] = dict(
  ],
  quiz=[
   ('Two independent parts in series have R = 0.9 and 0.8. The system has R =…', '0.72', '0.98', '0.85', '0.80', '0.9 × 0.8 = 0.72.'),
-  ('The same two parts in parallel give R =…', '0.98', '0.72', '1.70', '0.90', '1 − 0.1 × 0.2 = 0.98.'),
+  ('Two independent parts in parallel have R = 0.9 and 0.8. The system has R =…', '0.98', '0.72', '1.70', '0.90', '1 − 0.1 × 0.2 = 0.98.'),
   ('Adding another part in series makes the system…', 'less reliable, or at best the same', 'more reliable', 'exactly as reliable', 'fully redundant', 'Every extra part is one more thing that must work.'),
   ('A constant failure rate of 0.0002 per hour gives an MTBF of…', '5000 h', '2000 h', '500 h', '20,000 h', '1/0.0002 = 5000.'),
   ('A part with a constant failure rate runs for a time equal to its MTBF. It survives with chance…', '37%', '50%', '63%', '100%', 'e⁻¹ = 0.368.'),

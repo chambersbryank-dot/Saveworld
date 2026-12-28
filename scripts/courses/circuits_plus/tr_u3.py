@@ -162,12 +162,12 @@ TR = {
  '6i₁ − 4i₂ = 12 و−4i₁ + 8i₂ = 0، إذن i₂ = i₁/2 و4i₁ = 12',
  '6i₁ − 4i₂ = 12 e −4i₁ + 8i₂ = 0, quindi i₂ = i₁/2 e 4i₁ = 12',
  '6i₁ − 4i₂ = 12 ו־−4i₁ + 8i₂ = 0, ולכן i₂ = i₁/2 ו־4i₁ = 12'),
-'…and the current in the shared 4 Ω resistor is…': (
- '…et le courant dans la résistance commune de 4 Ω vaut…',
- '…y la corriente en la resistencia compartida de 4 Ω es…',
- '…والتيار في المقاومة المشتركة 4 Ω يساوي…',
- '…e la corrente nel resistore condiviso da 4 Ω è…',
- '…והזרם בנגד המשותף של 4 Ω הוא…'),
+'Two meshes share a 4 Ω resistor. Their clockwise mesh currents are i₁ = 3 A and i₂ = 1.5 A. The current in the shared resistor is…': (
+ 'Deux mailles ont en commun une résistance de 4 Ω. Leurs courants de maille, dans le sens horaire, sont i₁ = 3 A et i₂ = 1,5 A. Le courant dans la résistance commune vaut…',
+ 'Dos mallas comparten una resistencia de 4 Ω. Sus corrientes de malla, en sentido horario, son i₁ = 3 A e i₂ = 1,5 A. La corriente en la resistencia compartida es…',
+ 'تشترك عروتان في مقاومة 4 Ω. تيارا العروتين مع عقارب الساعة i₁ = 3 A وi₂ = 1.5 A. التيار في المقاومة المشتركة يساوي…',
+ 'Due maglie condividono un resistore da 4 Ω. Le loro correnti di maglia, in senso orario, sono i₁ = 3 A e i₂ = 1,5 A. La corrente nel resistore condiviso è…',
+ 'לשתי לולאות יש נגד משותף של 4 Ω. זרמי הלולאות, בכיוון השעון, הם i₁ = 3 A ו־i₂ = 1.5 A. הזרם בנגד המשותף הוא…'),
 'In the node-voltage method, the reference node is defined to be at 0 V.': (
  'Dans la méthode des potentiels de nœuds, le nœud de référence est par définition à 0 V.',
  'En el método de tensiones de nodo, el nodo de referencia está, por definición, a 0 V.',

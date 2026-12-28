@@ -32,7 +32,7 @@ U = {
 'quiz_add': [
  Q(T('A 0.50 T field passes straight through a 0.040 m² loop. The flux is…'),
    ['0.020 Wb', '0.080 Wb', '12.5 Wb', '0'], 0, T('Φ = BA = (0.50)(0.040) = 0.020 Wb')),
- Q(T('That loop turns until its plane is parallel to B. The flux becomes…'),
+ Q(T('A 0.040 m² loop sits in a 0.50 T field with its plane parallel to B. The flux through it is…'),
    ['0', '0.020 Wb', '0.010 Wb', '0.040 Wb'], 0, T('No field lines cross the loop now: cos 90° = 0.')),
  Q(T('The flux through a 10-turn coil drops from 0.060 Wb to 0 in 0.30 s. The average EMF is…'),
    ['2.0 V', '0.20 V', '0.18 V', '20 V'], 0, T('|ε| = N|ΔΦ|/Δt = (10)(0.060)/0.30 = 2.0 V')),

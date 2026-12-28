@@ -31,7 +31,7 @@ U = {
 'quiz_add': [
  Q(T('A ball rolls off a 1.25 m high table at 3.0 m/s. It hits the floor after about…'),
    ['0.505 s', '0.255 s', '0.417 s', '1.01 s'], 0, T('It starts with no vertical speed: t = √(2h/g) = √(2.5/9.81) = 0.505 s'), '4.3'),
- Q(T('How far from the table does that ball land?'),
+ Q(T('A ball rolls off a 1.25 m high table at 3.0 m/s. How far from the table does it land?'),
    ['1.51 m', '3.0 m', '0.76 m', '1.25 m'], 0, T('x = vₓ t = 3.0 × 0.505 = 1.51 m'), '4.3'),
  Q(T('A projectile launched at 15° and one launched at 75° with the same speed on level ground have…'),
    ['the same range', 'ranges in the ratio 1 : 5', 'the same flight time', 'the same highest point'], 0,
@@ -41,7 +41,7 @@ U = {
  Q(T('A car takes a curve of radius 80 m at a steady 20 m/s. Its acceleration is…'),
    ['5.0 m/s² toward the center', 'zero', '0.25 m/s² along the path', '5.0 m/s² away from the center'], 0,
    T('Steady speed means a_t = 0; a_n = v²/ρ = 400/80 = 5.0 m/s², toward the center.'), '4.4'),
- Q(T('The same car now also speeds up at 2.0 m/s² on that curve. The size of its acceleration is…'),
+ Q(T('A car at 20 m/s in a curve of radius 80 m also speeds up at 2.0 m/s². The size of its acceleration is…'),
    ['5.39 m/s²', '7.0 m/s²', '3.0 m/s²', '5.0 m/s²'], 0, T('|a| = √(2.0² + 5.0²) = √29 = 5.39 m/s²'), '4.4'),
  Q(T('In normal–tangential coordinates, the tangential acceleration changes the…'),
    ['speed', 'direction only', 'radius of curvature', 'mass'], 0, T('a_t = dv/dt: it speeds the particle up or slows it down.'), '4.4'),

@@ -101,7 +101,7 @@
   {
    "type": "num",
    "topic": "Portance et traînée",
-   "q": "Avec C_L,max = 1.6, trouvez la vitesse de décrochage de cet avion au niveau de la mer. Donnez la réponse en m/s.",
+   "q": "Un avion de 1100 kg a une aile de 16.2 m² et C_L,max = 1.6. Trouvez sa vitesse de décrochage au niveau de la mer (ρ = 1.227 kg/m³). Donnez la réponse en m/s.",
    "why": "V_s ≈ 26.1 m/s (environ 51 nœuds).",
    "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
    "srcName": "NASA Glenn",
@@ -156,8 +156,8 @@
   {
    "type": "tf",
    "topic": "Portance et traînée",
-   "q": "Portance ∝ V², donc elle quadruple.",
-   "why": "C’est écrit dans l’unité. Si la vitesse double au même C_L, comment la portance change-t-elle ?",
+   "q": "Si la vitesse double au même C_L, comment la portance change-t-elle ? Portance ∝ V², donc elle quadruple.",
+   "why": "C’est écrit dans l’unité.",
    "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
    "srcName": "NASA Glenn",
    "ok": true

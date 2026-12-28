@@ -120,12 +120,12 @@ TR = {
  'دائرة RL فيها L = 0.2 H وR = 4 Ω. ثابتها الزمني…',
  'Un circuito RL ha L = 0.2 H e R = 4 Ω. La sua costante di tempo è…',
  'במעגל RL יש L = 0.2 H ו־R = 4 Ω. קבוע הזמן שלו הוא…'),
-'That RL circuit is switched onto 12 V. The final current is…': (
- 'Ce circuit RL est branché sur 12 V. Le courant final vaut…',
- 'Ese circuito RL se conecta a 12 V. La corriente final es…',
- 'تُوصَل دائرة RL هذه على 12 V. التيار النهائي…',
- 'Quel circuito RL viene collegato a 12 V. La corrente finale è…',
- 'מעגל ה־RL הזה מחובר ל־12 V. הזרם הסופי הוא…'),
+'An RL circuit with L = 0.2 H and R = 4 Ω is switched onto 12 V. The final current is…': (
+ 'Un circuit RL avec L = 0,2 H et R = 4 Ω est branché sur 12 V. Le courant final vaut…',
+ 'Un circuito RL con L = 0,2 H y R = 4 Ω se conecta a 12 V. La corriente final es…',
+ 'تُوصَل دائرة RL فيها L = 0.2 H وR = 4 Ω على 12 V. التيار النهائي…',
+ 'Un circuito RL con L = 0,2 H e R = 4 Ω viene collegato a 12 V. La corrente finale è…',
+ 'מעגל RL עם L = 0.2 H ו־R = 4 Ω מחובר ל־12 V. הזרם הסופי הוא…'),
 'At steady state the inductor is a short: i = 12/4 = 3 A': (
  'En régime établi, la bobine est un court-circuit : i = 12/4 = 3 A',
  'En régimen permanente la bobina es un cortocircuito: i = 12/4 = 3 A',
@@ -198,12 +198,12 @@ TR = {
  'ملف',
  'un induttore',
  'סליל'),
-'…so the initial current from a 9 V source through 3 kΩ is…': (
- '…donc le courant initial fourni par une source de 9 V à travers 3 kΩ vaut…',
- '…así que la corriente inicial de una fuente de 9 V a través de 3 kΩ es…',
- '…لذا يكون التيار الابتدائي من مصدر 9 V عبر 3 kΩ…',
- '…quindi la corrente iniziale da una sorgente da 9 V attraverso 3 kΩ è…',
- '…ולכן הזרם ההתחלתי ממקור של 9 V דרך 3 kΩ הוא…'),
+'A switch connects an uncharged capacitor to a 9 V source through 3 kΩ. The initial current is…': (
+ 'Un interrupteur relie un condensateur non chargé à une source de 9 V à travers 3 kΩ. Le courant initial vaut…',
+ 'Un interruptor conecta un condensador descargado a una fuente de 9 V a través de 3 kΩ. La corriente inicial es…',
+ 'يوصل مفتاح مكثفًا غير مشحون بمصدر 9 V عبر 3 kΩ. التيار الابتدائي…',
+ 'Un interruttore collega un condensatore scarico a una sorgente da 9 V attraverso 3 kΩ. La corrente iniziale è…',
+ 'מפסק מחבר קבל לא טעון למקור של 9 V דרך 3 kΩ. הזרם ההתחלתי הוא…'),
 'An RL circuit with τ = 2 ms reaches 99% of its final current after about…': (
  'Un circuit RL avec τ = 2 ms atteint 99 % de son courant final après environ…',
  'Un circuito RL con τ = 2 ms alcanza el 99 % de su corriente final después de unos…',

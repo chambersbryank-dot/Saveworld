@@ -55,7 +55,7 @@ U = {
    ['r > √2', 'r = 1', 'r < 1', 'r = 0'], 0, T('Force sent to the floor is smaller than the applied force only when r > √2.')),
  Q(T('Two springs of k = 300 N/m each hold one mass side by side (in parallel). The combined stiffness is…'),
    ['600 N/m', '150 N/m', '300 N/m', '90,000 N/m'], 0, T('Springs in parallel add: k = 300 + 300 = 600 N/m'), '15.1'),
- Q(T('The same two springs joined end to end (in series) have a stiffness of…'),
+ Q(T('Two springs of k = 300 N/m each, joined end to end (in series), have a combined stiffness of…'),
    ['150 N/m', '600 N/m', '300 N/m', '0 N/m'], 0, T('1/k = 1/300 + 1/300, so k = 150 N/m'), '15.1'),
  TF(T('The natural frequency of a spring–mass system depends on how far it is pulled before release.'), False,
     T('For a linear spring, ω_n = √(k/m) has no amplitude in it.'), '15.1'),

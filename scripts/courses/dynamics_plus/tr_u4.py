@@ -108,12 +108,12 @@ TR = {
  'سيارة كتلتها 1,500 kg تسير بسرعة 20 m/s طاقتها الحركية…',
  'Un’auto da 1,500 kg a 20 m/s ha un’energia cinetica di…',
  'למכונית של 1,500 kg שנוסעת ב־20 m/s יש אנרגיה קינטית של…'),
-'How much work do the brakes do to stop that car?': (
- 'Quel travail les freins doivent-ils fournir pour arrêter cette voiture ?',
- '¿Cuánto trabajo hacen los frenos para detener ese coche?',
- 'ما الشغل الذي تبذله المكابح لإيقاف تلك السيارة؟',
- 'Quanto lavoro compiono i freni per fermare quell’auto?',
- 'כמה עבודה מבצעים הבלמים כדי לעצור את המכונית הזאת?'),
+'A 1,500 kg car moves at 20 m/s. How much work do the brakes do to stop it?': (
+ 'Une voiture de 1 500 kg roule à 20 m/s. Quel travail les freins doivent-ils fournir pour l’arrêter ?',
+ 'Un coche de 1 500 kg va a 20 m/s. ¿Cuánto trabajo hacen los frenos para detenerlo?',
+ 'سيارة كتلتها 1,500 kg تسير بسرعة 20 m/s. ما الشغل الذي تبذله المكابح لإيقافها؟',
+ 'Un’auto da 1.500 kg viaggia a 20 m/s. Quanto lavoro compiono i freni per fermarla?',
+ 'מכונית של 1,500 kg נוסעת ב־20 m/s. כמה עבודה מבצעים הבלמים כדי לעצור אותה?'),
 'U = ΔT = 0 − 300 kJ; the brakes take the energy out.': (
  'U = ΔT = 0 − 300 kJ ; les freins retirent l’énergie.',
  'U = ΔT = 0 − 300 kJ; los frenos quitan la energía.',
@@ -126,12 +126,12 @@ TR = {
  'نابض k = 400 N/m مضغوط 0.10 m. يخزن…',
  'Una molla con k = 400 N/m è compressa di 0.10 m. Immagazzina…',
  'קפיץ עם k = 400 N/m נדחס 0.10 m. הוא אוגר…'),
-'That spring launches a 0.10 kg ball on a smooth level surface. The ball’s speed is…': (
- 'Ce ressort lance une bille de 0.10 kg sur une surface plane et lisse. La vitesse de la bille vaut…',
- 'Ese resorte lanza una pelota de 0.10 kg sobre una superficie horizontal lisa. La rapidez de la pelota es…',
- 'يطلق ذلك النابض كرة كتلتها 0.10 kg على سطح أفقي أملس. سرعة الكرة…',
- 'Quella molla lancia una pallina da 0.10 kg su una superficie piana e liscia. La velocità della pallina è…',
- 'הקפיץ הזה משגר כדור של 0.10 kg על משטח אופקי חלק. המהירות של הכדור היא…'),
+'A spring that stores 2.0 J launches a 0.10 kg ball on a smooth level surface. The ball’s speed is…': (
+ 'Un ressort qui stocke 2.0 J lance une bille de 0.10 kg sur une surface plane et lisse. La vitesse de la bille vaut…',
+ 'Un resorte que almacena 2.0 J lanza una pelota de 0.10 kg sobre una superficie horizontal lisa. La rapidez de la pelota es…',
+ 'نابض يخزن 2.0 J يطلق كرة كتلتها 0.10 kg على سطح أفقي أملس. سرعة الكرة…',
+ 'Una molla che immagazzina 2.0 J lancia una pallina da 0.10 kg su una superficie piana e liscia. La velocità della pallina è…',
+ 'קפיץ שאוגר 2.0 J משגר כדור של 0.10 kg על משטח אופקי חלק. המהירות של הכדור היא…'),
 'The normal force on a block sliding along a level floor does no work.': (
  'La réaction normale sur un bloc qui glisse sur un sol plat ne travaille pas.',
  'La fuerza normal sobre un bloque que se desliza por un suelo horizontal no hace trabajo.',

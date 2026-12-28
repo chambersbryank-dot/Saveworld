@@ -156,12 +156,12 @@ TR = {
  'يجري ماء (1,000 kg/m³) في أنبوب مساحته 0.002 m² بسرعة 5.0 m/s. معدل تدفق الكتلة…',
  'Acqua (1,000 kg/m³) scorre in un tubo da 0.002 m² a 5.0 m/s. La portata in massa è…',
  'מים (1,000 kg/m³) זורמים בצינור של 0.002 m² במהירות 5.0 m/s. ספיקת המסה היא…'),
-'That jet hits a wall and stops. The force on the wall is…': (
- 'Ce jet frappe un mur et s’arrête. La force sur le mur vaut…',
- 'Ese chorro choca con una pared y se detiene. La fuerza sobre la pared es…',
- 'يصطدم ذلك النفاث بجدار ويتوقف. القوة على الجدار…',
- 'Quel getto colpisce un muro e si ferma. La forza sul muro è…',
- 'הסילון הזה פוגע בקיר ונעצר. הכוח על הקיר הוא…'),
+'A water jet of 10 kg/s at 5.0 m/s hits a wall and stops. The force on the wall is…': (
+ 'Un jet d’eau de 10 kg/s à 5,0 m/s frappe un mur et s’arrête. La force sur le mur vaut…',
+ 'Un chorro de agua de 10 kg/s a 5,0 m/s choca con una pared y se detiene. La fuerza sobre la pared es…',
+ 'نفاث ماء معدله 10 kg/s وسرعته 5.0 m/s يصطدم بجدار ويتوقف. القوة على الجدار…',
+ 'Un getto d’acqua di 10 kg/s a 5,0 m/s colpisce un muro e si ferma. La forza sul muro è…',
+ 'סילון מים של 10 kg/s ב־5.0 m/s פוגע בקיר ונעצר. הכוח על הקיר הוא…'),
 'A jet engine takes in 100 kg/s of air at 250 m/s and sends it out at 600 m/s (ignore the fuel’s mass). Its thrust is…': (
  'Un turboréacteur aspire 100 kg/s d’air à 250 m/s et le rejette à 600 m/s (négligez la masse du carburant). Sa poussée vaut…',
  'Un motor a reacción toma 100 kg/s de aire a 250 m/s y lo expulsa a 600 m/s (desprecia la masa del combustible). Su empuje es…',

@@ -134,7 +134,7 @@
   {
    "type": "num",
    "topic": "Alas",
-   "q": "Si AR sube de 7.5 a 15 (mismos e y C_D0), ¿cómo cambia (L/D)max?",
+   "q": "Un ala tiene e = 0.8 y C_D0 = 0.025. Su AR sube de 7.5 a 15. ¿Cuál es la nueva (L/D)max?",
    "why": "K se reduce a la mitad, así que (L/D)max crece en √2 hasta ≈ 19.4.",
    "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
    "srcName": "NASA Glenn",
@@ -145,8 +145,8 @@
   {
    "type": "tf",
    "topic": "Alas",
-   "q": "4.92 por rad ≈ 0.086 por grado, un 22% por debajo del valor 2D.",
-   "why": "Esto está escrito en la unidad. Halla la pendiente de sustentación de un ala con AR = 8 y e = 0.9.",
+   "q": "Halla la pendiente de sustentación de un ala con AR = 8 y e = 0.9. 4.92 por rad ≈ 0.086 por grado, un 22% por debajo del valor 2D.",
+   "why": "Esto está escrito en la unidad.",
    "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
    "srcName": "NASA Glenn",
    "ok": true
@@ -154,8 +154,8 @@
   {
    "type": "tf",
    "topic": "Alas",
-   "q": "(L/D)max ≈ 13.7 con C_L ≈ 0.69.",
-   "why": "Esto está escrito en la unidad. Con C_D0 = 0.025, e = 0.8 y AR = 7.5, halla (L/D)max y el C_L en que ocurre.",
+   "q": "Con C_D0 = 0.025, e = 0.8 y AR = 7.5, halla (L/D)max y el C_L en que ocurre. (L/D)max ≈ 13.7 con C_L ≈ 0.69.",
+   "why": "Esto está escrito en la unidad.",
    "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
    "srcName": "NASA Glenn",
    "ok": true

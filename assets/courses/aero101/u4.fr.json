@@ -134,7 +134,7 @@
   {
    "type": "num",
    "topic": "Ailes",
-   "q": "Si AR passe de 7.5 à 15 (mêmes e et C_D0), comment (L/D)max évolue-t-elle ?",
+   "q": "Une aile a e = 0.8 et C_D0 = 0.025. Son AR passe de 7.5 à 15. Que vaut la nouvelle (L/D)max ?",
    "why": "K est divisé par deux, donc (L/D)max est multipliée par √2, soit ≈ 19.4.",
    "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
    "srcName": "NASA Glenn",
@@ -145,8 +145,8 @@
   {
    "type": "tf",
    "topic": "Ailes",
-   "q": "4.92 par rad ≈ 0.086 par degré, 22% sous la valeur 2D.",
-   "why": "C’est écrit dans l’unité. Trouvez la pente de portance d’une aile avec AR = 8 et e = 0.9.",
+   "q": "Trouvez la pente de portance d’une aile avec AR = 8 et e = 0.9. 4.92 par rad ≈ 0.086 par degré, 22% sous la valeur 2D.",
+   "why": "C’est écrit dans l’unité.",
    "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
    "srcName": "NASA Glenn",
    "ok": true
@@ -154,8 +154,8 @@
   {
    "type": "tf",
    "topic": "Ailes",
-   "q": "(L/D)max ≈ 13.7 à C_L ≈ 0.69.",
-   "why": "C’est écrit dans l’unité. Avec C_D0 = 0.025, e = 0.8 et AR = 7.5, trouvez (L/D)max et le C_L correspondant.",
+   "q": "Avec C_D0 = 0.025, e = 0.8 et AR = 7.5, trouvez (L/D)max et le C_L correspondant. (L/D)max ≈ 13.7 à C_L ≈ 0.69.",
+   "why": "C’est écrit dans l’unité.",
    "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
    "srcName": "NASA Glenn",
    "ok": true
