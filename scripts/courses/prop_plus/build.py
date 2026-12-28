@@ -35,7 +35,7 @@ from kx_external import externalize  # noqa: E402
 
 W, E, CC, one, bib = O.W, tplus.E, O.CC, O.one, O.bib
 PAGE, CID = 'Propulsion.html', 'prop'
-BASE = '6199ef6c'   # origin/main, Dec 28 2026 (after #925)
+BASE = '4ac7a9ed6d70'   # origin/main, Dec 28 2026 (after #927)
 UNITS = {OLD[n]: d for n, d in {**UA, **UB}.items()}   # keyed by the published number
 SAME = O.SAME
 
@@ -103,7 +103,7 @@ def web_entry(url):
     lic = f'License: <a href="{CC}" rel="noopener license"><bdi dir="ltr">CC BY-NC-SA 4.0</bdi></a>'
     if a == OCW:
         note = f'{lic} · <a href="{W.AW.OCW_TERMS}" rel="noopener">Terms of use</a>. Linked for free study only; Saving Planets is not affiliated with or endorsed by MIT.'
-    elif 'oyc.yale.edu' in url:
+    elif urlparse(url).hostname == 'oyc.yale.edu':
         note = f'License: <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/us/" rel="noopener license"><bdi dir="ltr">CC BY-NC-SA 3.0 US</bdi></a> · <a href="{YALE_T}" rel="noopener">Terms of use</a>. Linked for free study only; Saving Planets is not affiliated with or endorsed by this university.'
     elif url.startswith(TUD):
         note = f'{lic}. Linked for free study only; Saving Planets is not affiliated with or endorsed by this university.'

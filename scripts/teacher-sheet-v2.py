@@ -12,6 +12,7 @@ sheets) keeps working unchanged.
 Usage: python3 scripts/teacher-sheet-v2.py [Page.html ...]   (default: every file in data/teacher-sheets/en)
 Idempotent."""
 import json, re, sys, os, html, glob
+from teacher_sheet_release import pdf_release_state
 E = lambda s: html.escape(str(s), quote=True)
 _CITE = re.compile(r'\s*((?:\[\d+\])+)')
 _SEEN = {}   # citation number -> times cited so far in this render (ids ts-r<n>-<k>, for the back links in Sources)
@@ -451,11 +452,15 @@ def hub_block():
     for f in sorted(glob.glob('data/teacher-sheets/en/*.json')):
         d = json.load(open(f, encoding='utf8')); pg = d['page']
         if not os.path.exists(pg): continue
-        items.append((d['title'], pg, pdf_path(pg) if os.path.exists(pdf_path(pg)) else None))
+        pdf = pdf_path(pg)
+        if not os.path.exists(pdf): continue  # only actual full-PDF editions in this collection
+        items.append((d['title'], pg, pdf, pdf_release_state(pdf)))
     items.sort(key=lambda x: x[0].lower())
-    lis = ''.join(f'<li><a href="{E(pg)}#teachers">{E(t)}</a>' + (f' <span class="ts-hub-pdf">(<a href="{E(pdf)}">PDF</a>)</span>' if pdf else '') + '</li>' for t, pg, pdf in items)
+    labels = {'draft': 'Draft — review pending', 'legacy_in_review': 'Existing edition — curriculum review in progress', 'reviewed': 'Reviewed edition'}
+    lis = ''.join(f'<li><a href="{E(pg)}#teachers">{E(t)}</a> <span class="ts-hub-pdf">(<a href="{E(pdf)}">PDF</a>)</span> <span class="ts-hub-status">{E(labels[state])}</span></li>' for t, pg, pdf, state in items)
+    drafts = sum(state == 'draft' for _, _, _, state in items)
     return ('<!-- TS-INDEX:START --><section class="sp-hub ts-hub" id="teacher-sheets" aria-labelledby="ts-hub-h"><style>.ts-hub{max-width:62rem;margin:1.5rem auto;padding:0 1rem}.ts-hub ul{columns:2 22rem;column-gap:2rem;padding-inline-start:1.2rem;margin:.6rem 0}.ts-hub li{break-inside:avoid;margin:.25rem 0;line-height:1.4}.ts-hub a{display:inline-block;padding:.2rem 0;min-height:44px;box-sizing:border-box}.ts-hub .ts-hub-pdf{white-space:nowrap}</style>'
-            f'<h2 id="ts-hub-h">New teacher sheets</h2><p>{len(items)} sheets so far. Each is a 60-minute lesson for grades 6 to 8 with a numbered source list, an Answer Key and a downloadable PDF. More are added regularly.</p>'
+            f'<h2 id="ts-hub-h">Full teacher sheets</h2><p>{len(items)} 60-minute lessons for grades 6 to 8, with numbered sources, an Answer Key and PDF. {drafts} draft lessons remain available for review, not as approved classroom editions. Check each review status before classroom use.</p>'
             f'<ul>{lis}</ul></section><!-- TS-INDEX:END -->')
 def update_hub(path='Teachers.html'):
     s = open(path, encoding='utf8').read()

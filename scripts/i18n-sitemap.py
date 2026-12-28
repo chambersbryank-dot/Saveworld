@@ -9,6 +9,7 @@ other generators may still append entries, this one runs last. The Pages deploy 
 import glob, os, re, subprocess, datetime, hashlib, json
 from functools import lru_cache
 from contextlib import contextmanager
+from teacher_sheet_release import pdf_sitemap_eligible
 SITE = 'https://www.savingplanets.com/'; LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
 SKIP = re.compile(r'^(?:(?:google|yandex_)[0-9a-f]+|404|offline|GLOBE_Review|Style_Options)\.html$')
 DATE_RE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
@@ -256,9 +257,11 @@ def main():
         index.append(f'  <sitemap><loc>{SITE}{name}</loc></sitemap>\n')
         n += nloc
         print(f'  {name} {nloc} urls')
-    # Teacher sheet PDFs (Dec 2026 SEO pass for sheets): every downloadable PDF is its own crawlable URL, listed with lastmod
-    # (committer date, or today when the file is new or modified). The sheet pages themselves are already in sitemap-en.xml.
-    pdfs = sorted(glob.glob('assets/teacher-sheets/*.pdf'))
+    # Teacher PDFs are separate URLs. Include only eligible releases, not publicly reachable drafts.
+    # Direct PDF links remain available for review. Exclusion here alone does not prohibit indexing.
+    all_pdfs = sorted(glob.glob('assets/teacher-sheets/*.pdf'))
+    pdfs = [f for f in all_pdfs if pdf_sitemap_eligible(f)]
+    print(f'  teacher PDFs: {len(pdfs)} listed, {len(all_pdfs)-len(pdfs)} draft/unverified excluded')
     if pdfs:
         st = subprocess.run(['git', 'status', '--porcelain', '--', 'assets/teacher-sheets'], capture_output=True, text=True).stdout
         dirty_pdf = {ln[3:].strip() for ln in st.splitlines()}
@@ -273,6 +276,8 @@ def main():
         if doc != old: open(name, 'w', encoding='utf8').write(doc)
         index.append(f'  <sitemap><loc>{SITE}{name}</loc></sitemap>\n')
         print(f'  {name} {len(pdfs)} PDFs lastmod {last}')
+    elif os.path.exists('sitemap-teacher-sheets.xml'):
+        os.remove('sitemap-teacher-sheets.xml')
     index.append('</sitemapindex>\n')
     idx = ''.join(index)
     old = open('sitemap.xml', encoding='utf8').read() if os.path.exists('sitemap.xml') else ''
