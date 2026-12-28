@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "Euler’s method moves forward along…",
+      "opts": [
+        "the slope at the start of the step",
+        "a parabola through three points",
+        "the slope at the end of the step",
+        "the average of four slopes"
+      ],
+      "ok": 0,
+      "why": "y + h f(t, y) uses only the starting slope.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "Halving the step in Euler’s method cuts the global error by about…",
+      "opts": [
+        "16",
+        "2",
+        "4",
+        "8"
+      ],
+      "ok": 1,
+      "why": "It is first order.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "Halving the step in RK4 cuts the global error by about…",
+      "opts": [
+        "64",
+        "2",
+        "16",
+        "4"
+      ],
+      "ok": 2,
+      "why": "It is fourth order: 2⁴ = 16.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "Halving the step in Heun’s method cuts the global error by about…",
+      "opts": [
+        "2",
+        "8",
+        "16",
+        "4"
+      ],
+      "ok": 3,
+      "why": "It is second order: 2² = 4.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "y′ = 2t, y(0) = 1. One Euler step of h = 0.5 gives…",
+      "opts": [
+        "2",
+        "1.25",
+        "1.5",
+        "1"
+      ],
+      "ok": 3,
+      "why": "The slope at t = 0 is 0, so y does not change.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "y′ = −3y, y(0) = 2. One Euler step of h = 0.1 gives…",
+      "opts": [
+        "2.6",
+        "1.7",
+        "1.4",
+        "0.6"
+      ],
+      "ok": 2,
+      "why": "2 + 0.1 × (−6) = 1.4.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "For y′ = −10y, explicit Euler is stable when h is below…",
+      "opts": [
+        "0.02",
+        "2",
+        "10",
+        "0.2"
+      ],
+      "ok": 3,
+      "why": "2/λ = 2/10.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "Explicit Euler on y′ = −λy gives values that flip sign but shrink. The step is…",
+      "opts": [
+        "above 2/λ",
+        "between 1/λ and 2/λ",
+        "exactly 0",
+        "below 1/λ"
+      ],
+      "ok": 1,
+      "why": "The factor 1 − hλ is then between −1 and 0.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "What makes a problem stiff?",
+      "opts": [
+        "More than one unknown",
+        "Very fast and very slow changes together",
+        "A large starting value",
+        "A very long time span"
+      ],
+      "ok": 1,
+      "why": "The fast part limits an explicit step long after it has died away.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "For stiff problems, the usual choice is…",
+      "opts": [
+        "the trapezoidal rule for data",
+        "explicit Euler with a big step",
+        "an implicit method",
+        "bisection"
+      ],
+      "ok": 2,
+      "why": "It stays stable with large steps.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "What is the price of an implicit step?",
+      "opts": [
+        "The step must be smaller",
+        "An equation must be solved each time",
+        "The result is never accurate",
+        "The time must run backward"
+      ],
+      "ok": 1,
+      "why": "The new value appears on both sides.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "One backward Euler step on y′ = −4y, y(0) = 1 with h = 0.25 gives…",
+      "opts": [
+        "0.5",
+        "0.75",
+        "0",
+        "2"
+      ],
+      "ok": 0,
+      "why": "1/(1 + 0.25 × 4) = 0.5.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "To solve y″ = −9y with Euler or RK4, first write…",
+      "opts": [
+        "y = −9v",
+        "v = y² and v′ = y",
+        "y′ = v and v′ = −9y",
+        "y′ = −9y"
+      ],
+      "ok": 2,
+      "why": "A second-order equation becomes two first-order ones.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "In RK4, the weights of k₁, k₂, k₃ and k₄ are…",
+      "opts": [
+        "1, 4, 2, 4, divided by 11",
+        "1, 1, 1, 1, divided by 4",
+        "1, 4, 1, 4, divided by 10",
+        "1, 2, 2, 1, divided by 6"
+      ],
+      "ok": 3,
+      "why": "The middle slopes count twice.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "The local error of one Euler step is proportional to h². Why is the global error proportional to h?",
+      "opts": [
+        "The slope is always 1",
+        "Rounding cancels one power",
+        "The number of steps grows as 1/h",
+        "The first step is always exact"
+      ],
+      "ok": 2,
+      "why": "About 1/h steps, each with an error like h², add up to h.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "A simulation of a decaying quantity grows without limit. What should you try first?",
+      "opts": [
+        "A larger step",
+        "A smaller step or an implicit method",
+        "A different starting time",
+        "More digits in the output"
+      ],
+      "ok": 1,
+      "why": "Growth where the truth decays is the sign of an unstable step.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "How many times per step does RK4 evaluate the slope?",
+      "opts": [
+        "4",
+        "1",
+        "2",
+        "6"
+      ],
+      "ok": 0,
+      "why": "k₁, k₂, k₃ and k₄.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "Coffee cools by T′ = −0.1(T − 20) from 90 °C, with t in minutes. The first Euler step of 1 min gives…",
+      "opts": [
+        "81 °C",
+        "63 °C",
+        "89 °C",
+        "83 °C"
+      ],
+      "ok": 3,
+      "why": "90 − 0.1 × 70 = 83.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "A model needs 6 hours of computing for each forecast day. It runs how many times faster than real time?",
+      "opts": [
+        "4",
+        "0.25",
+        "24",
+        "6"
+      ],
+      "ok": 0,
+      "why": "24/6 = 4.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ordinary Differential Equations: Euler, Runge–Kutta and Stability",
+      "q": "How can you check the step size when the exact answer is unknown?",
+      "opts": [
+        "Halve the step and compare the results",
+        "Run it again with the same step",
+        "Plot only the first value",
+        "Double the starting value"
+      ],
+      "ok": 0,
+      "why": "If the results barely change, the step is small enough.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Euler step",
+      "b": "y + h f(t, y)."
+    },
+    {
+      "f": "Global error of Euler",
+      "b": "Proportional to h."
+    },
+    {
+      "f": "Global error of Heun’s method",
+      "b": "Proportional to h²."
+    },
+    {
+      "f": "Global error of RK4",
+      "b": "Proportional to h⁴."
+    },
+    {
+      "f": "RK4 step",
+      "b": "y + (h/6)(k₁ + 2k₂ + 2k₃ + k₄)."
+    },
+    {
+      "f": "Euler factor for y′ = −λy",
+      "b": "1 − hλ."
+    },
+    {
+      "f": "Backward Euler factor for y′ = −λy",
+      "b": "1/(1 + hλ)."
+    },
+    {
+      "f": "Explicit Euler stability limit",
+      "b": "h < 2/λ, for y′ = −λy with λ > 0."
+    },
+    {
+      "f": "Explicit Euler without sign flips",
+      "b": "h < 1/λ, for y′ = −λy."
+    },
+    {
+      "f": "Stiff problem",
+      "b": "Very fast and very slow changes in one problem."
+    },
+    {
+      "f": "Implicit method",
+      "b": "The new value appears on both sides, so each step solves an equation."
+    },
+    {
+      "f": "Higher-order ODE",
+      "b": "Rewrite it as a system of first-order ODEs."
+    },
+    {
+      "f": "Euler for y′ = −y to t = 1, h = 0.1",
+      "b": "0.34868, against 0.36788."
+    },
+    {
+      "f": "Local error",
+      "b": "The error made in a single step."
+    },
+    {
+      "f": "Global error",
+      "b": "The error built up over the whole run."
+    },
+    {
+      "f": "Heun’s method",
+      "b": "Average the slopes at the start and at the Euler end point."
+    },
+    {
+      "f": "Checking the step size",
+      "b": "Halve it and see whether the answer changes."
+    },
+    {
+      "f": "Initial-value problem",
+      "b": "An ODE with the starting state given."
+    },
+    {
+      "f": "GFS forecast length",
+      "b": "Up to 16 days, four runs a day."
+    },
+    {
+      "f": "Euler stability limit for y′ = −50y",
+      "b": "h < 0.04."
+    }
+  ]
+}
