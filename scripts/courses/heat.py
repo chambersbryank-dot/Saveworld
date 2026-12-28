@@ -170,7 +170,7 @@ UNITS.append(
               'Correlations are fits to theory and experiments; use them inside their stated ranges, with fluid properties at the average (film) temperature.'],
  'eqs': [('Re_L=\\frac{VL}{\\nu}', 'Reynolds number'), ('Nu_L=\\frac{\\bar hL}{k}', 'Nusselt number'), ('\\overline{Nu}_L=0.664Re_L^{1/2}Pr^{1/3}', 'Laminar flat plate (average)'), ('\\overline{Nu}_L=0.037Re_L^{4/5}Pr^{1/3}', 'Turbulent from the leading edge (average)')],
  'worked': [
-  _w('Air (ν = 1.5 × 10⁻⁵, k = 0.026, Pr = 0.71) flows at 5 m/s over a 0.5 m plate. Find Re.', ['Re = 5 × 0.5/1.5 × 10⁻⁵.'], '166,667, laminar.'),
+  _w('Air (ν = 1.5 × 10⁻⁵, k = 0.026, Pr = 0.71) flows at 5 m/s over a 0.5 m plate. Find Re.', ['Re = 5 × 0.5/(1.5 × 10⁻⁵).'], '166,667, laminar.'),
   _w('Find the average Nu and h.', ['Nu = 0.664 × 166,667^½ × 0.71^⅓ = 0.664 × 408.2 × 0.892 = 241.8.', 'h = 241.8 × 0.026/0.5.'], '12.6 W/(m²·K).'),
   _w('Heat from a 0.5 × 1 m plate 30 K above the air?', ['q = 12.58 × 0.5 × 30.'], '189 W.'),
   _w('Air at 10 m/s flows over a 3.0 m plate. A strip at the front edge makes the flow turbulent from the start. Use the air properties of Example 5.1. Find Re and the average h.', ['Re = 10 × 3.0/(1.5 × 10⁻⁵) = 2.0 × 10⁶.', 'Nu = 0.037 × (2.0 × 10⁶)^0.8 × 0.71^(1/3) = 3626.', 'h = 3626 × 0.026/3.0 = 31.4 W/(m²·K).'], '31.4 W/(m²·K), more than twice the laminar value of Example 5.2.'),
@@ -200,7 +200,7 @@ UNITS.append(
   _w('Water (k = 0.6, Pr = 7, textbook values) flows at Re = 20,000 in a 20 mm tube. Find h.', ['Nu = 0.023 × 20,000^0.8 × 7^0.4 = 138.2.', 'h = 138.2 × 0.6/0.02.'], 'About 4150 W/(m²·K).'),
   _w('Counterflow: hot 90 → 50 °C, cold 20 → 40 °C. Find the LMTD.', ['ΔT₁ = 90 − 40 = 50 K; ΔT₂ = 50 − 20 = 30 K.', 'LMTD = 20/ln(50/30).'], '39.15 K.'),
   _w('With U = 500 W/(m²·K) and A = 2 m², find q.', ['q = 500 × 2 × 39.15.'], '39.2 kW.'),
-  _w('Check Example 6.3 by the effectiveness–NTU method. The hot stream cools by 40 K and the cold stream warms by 20 K.', ['C_hot = 39,150/40 = 978.8 W/K and C_cold = 39,150/20 = 1957.5 W/K, so C_r = 0.50.', 'NTU = UA/C_min = 500 × 2/978.8 = 1.022.', 'Counterflow: ε = (1 − e^(−NTU(1 − C_r)))/(1 − C_r e^(−NTU(1 − C_r))).', 'ε = (1 − e^(−0.511))/(1 − 0.50 × e^(−0.511)) = 0.571.', 'q = εC_min(90 − 20) = 0.571 × 978.8 × 70 = 39,123 W.'], '39.1 kW, the same as before to within rounding. The two methods always agree.'),
+  _w('Check Example 6.3 by the effectiveness–NTU method. The hot stream cools by 40 K and the cold stream warms by 20 K.', ['C_hot = 39,150/40 = 978.8 W/K and C_cold = 39,150/20 = 1957.5 W/K, so C_r = 0.50.', 'NTU = UA/C_min = 500 × 2/978.8 = 1.022.', 'Counterflow: ε = (1 − e^(−NTU(1 − C_r)))/(1 − C_r e^(−NTU(1 − C_r))).', 'ε = (1 − e^(−0.5109))/(1 − 0.50 × e^(−0.5109)) = 0.571.', 'q = εC_min(90 − 20) = 0.571 × 978.8 × 70 = 39,123 W.'], '39.1 kW, the same as before to within rounding. The two methods always agree.'),
   _w('Water at 0.314 kg/s enters the 20 mm tube of Example 6.1 at 20 °C. The tube is 3.0 m long with walls held at 60 °C (h = 4150 W/(m²·K), c = 4180 J/(kg·K)). Find the outlet temperature.', ['hA = 4150 × π × 0.020 × 3.0 = 782 W/K.', 'ṁc = 0.314 × 4180 = 1313 W/K.', 'T = 60 − 40 × e^(−782/1313) = 38.0 °C.'], '38 °C. The gap to the wall shrinks exponentially along the tube.')],
  'practice': [('ε for NTU = 2 when one stream condenses (C_r = 0)?', '1 − e⁻² = 0.865.'), ('Laminar Nu for constant wall temperature?', '3.66.'),
               ('Why prefer counterflow?', 'More even ΔT, more heat per area.'), ('Dittus–Boelter Nu for Pr = 0.7, Re = 20,000?', '55.0.')],
@@ -253,7 +253,7 @@ UNITS.append(
  'eqs': [('\\lambda_{max}T=2898\\ \\mu m\\cdot K', 'Wien’s displacement law'), ('E_b=\\sigma T^4', 'Stefan–Boltzmann'), ('E=\\varepsilon\\sigma T^4', 'Real surface'), ('T_e=\\left(\\frac{\\bar S(1-a)}{\\sigma}\\right)^{1/4}', 'Effective temperature')],
  'worked': [
   _w('NASA gives the Sun about 5,800 K. Find its peak wavelength.', ['2898/5800.'], '0.500 µm, visible light.'),
-  _w('Earth absorbs about 240 W/m² (NASA). Find its effective temperature.', ['T = (240/5.670374419 × 10⁻⁸)^¼.'], '255.1 K, about −18 °C (NASA rounds to about −20 °C).'),
+  _w('Earth absorbs about 240 W/m² (NASA). Find its effective temperature.', ['T = (240/(5.670374419 × 10⁻⁸))^(1/4).'], '255.1 K, about −18 °C (NASA rounds to about −20 °C).'),
   _w('Blackbody emission from a 288 K surface?', ['σ × 288⁴.'], '390 W/m².'),
   _w('Sunlight of 800 W/m² falls on two roofs. A white one absorbs 25% of it and a dark one 90%; both have ε = 0.90 in the infrared (sample values). Compare the heat absorbed, and explain how α can differ from ε.', ['White: 0.25 × 800 = 200 W/m².', 'Dark: 0.90 × 800 = 720 W/m².'], '200 or 720 W/m². Kirchhoff’s law compares the same wavelength. Sunlight peaks near 0.5 µm and a roof emits near 10 µm, so the two numbers may differ. White paint uses that to stay cool.'),
   _w('Use Planck’s law, E_λ = C₁/(λ⁵(e^(C₂/(λT)) − 1)), to find a blackbody’s emission at 300 K at its peak wavelength. C₁ = 3.742 × 10⁸ W·µm⁴/m² and C₂ = 14,388 µm·K.', ['Peak: 2898/300 = 9.66 µm.', 'C₂/(λT) = 14,388/2898 = 4.965.', 'E_λ = 3.742 × 10⁸/(9.66⁵ × (e^4.965 − 1)) = 31.3 W/(m²·µm).'], '31.3 W/m² for each micrometer of wavelength. Adding up all wavelengths gives σT⁴ = 459 W/m².')],
@@ -362,7 +362,7 @@ LABS.append(
  'steps': ['Enter air properties: ν = 1.5 × 10⁻⁵, k = 0.026, Pr = 0.71.', 'Compute Re and h at 1, 5 and 10 m/s.', 'Check each Re is below 5 × 10⁵.', 'Plot h against √V.'],
  'table': (['V (m/s)', 'Re', 'h (W/(m²·K))'], [['1', '33,333', '5.62'], ['5', '166,667', '12.58'], ['10', '333,333', '17.78']]),
  'note': 'Computed sample values.',
- 'calc': ['Re(1) = 1 × 0.5/1.5 × 10⁻⁵ = 33,333.', 'h(10) = 0.664 × 577.4 × 0.892 × 0.052 = 17.78.'],
+ 'calc': ['Re(1) = 1 × 0.5/(1.5 × 10⁻⁵) = 33,333.', 'h(10) = 0.664 × 577.4 × 0.892 × 0.052 = 17.78.'],
  'safety': ['Computer only.'], 'home': ['Any spreadsheet works.'],
  'sims': [],
  'planet': 'NASA: convection carries about 5% of incoming solar energy from the surface.', 'planet_src': [_EB]})
@@ -400,7 +400,7 @@ EXAMS = [('Midterm practice set (Units 1–5)', [
   ('Heat flux through 0.15 m of insulation (k = 0.04) plus 0.3079 m²·K/W of other layers at ΔT = 20 K?', ['R″ = 0.3079 + 3.75 = 4.058.', '20/4.058.'], '4.93 W/m².'),
   ('Critical radius for k = 0.1 and h = 10?', ['k/h.'], '10 mm.'),
   ('τ for a 20 mm aluminum sphere, h = 50?', ['2700 × 900 × (0.02/6)/50.'], '162 s.'),
-  ('Re for air at 2 m/s over 0.5 m?', ['2 × 0.5/1.5 × 10⁻⁵.'], '66,667.')]),
+  ('Re for air at 2 m/s over 0.5 m?', ['2 × 0.5/(1.5 × 10⁻⁵).'], '66,667.')]),
  ('Final practice set (Units 1–10)', [
   ('LMTD for ΔT₁ = 60 K and ΔT₂ = 20 K?', ['40/ln 3.'], '36.4 K.'),
   ('ε for NTU = 1, C_r = 0?', ['1 − e⁻¹.'], '0.632.'),

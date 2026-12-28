@@ -162,7 +162,7 @@ U[4] = dict(
    'About 10.5 s, or a bit under five time constants.'),
   ('A steel ball 40 mm across (k = 45 W/(m·K), ρ = 7800 kg/m³, c = 470 J/(kg·K)) leaves an oven at 850 °C and cools in 30 °C air with h = 60 W/(m²·K) (sample values). When does it reach 100 °C?',
    'Check Bi, find τ, then use the logarithm.',
-   ['L_c = 0.040/6 = 0.00667 m.', 'Bi = 60 × 0.00667/45 = 0.0089, so lumped works.', 'τ = 7800 × 470 × 0.00667/60 = 407 s.', 't = 407 × ln(820/70) = 1002 s.'],
+   ['L_c = 0.040/6 = 0.006667 m.', 'Bi = 60 × 0.006667/45 = 0.0089, so lumped works.', 'τ = 7800 × 470 × 0.006667/60 = 407 s.', 't = 407 × ln(820/70) = 1002 s.'],
    'About 1000 s, or 17 minutes. Keep hands well away: at this point the ball is still as hot as boiling water.'),
   ('A roast is like a slab 80 mm thick, heated on both sides, with k = 0.50 W/(m·K) and h = 20 W/(m²·K) (sample values). Can you use the lumped model?',
    'For a slab heated on both sides, V/A is half the thickness.',

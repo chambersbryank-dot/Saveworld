@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "The view factor F₁₂ is…",
+      "opts": [
+        "the temperature ratio",
+        "the share of radiation leaving surface 1 that reaches surface 2",
+        "the distance between two surfaces",
+        "the emissivity of surface 2"
+      ],
+      "ok": 1,
+      "why": "It depends only on geometry.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "Surface 1 has 2 m² and F₁₂ = 0.6. Surface 2 has 4 m². F₂₁ is…",
+      "opts": [
+        "0.60",
+        "0.15",
+        "0.30",
+        "1.2"
+      ],
+      "ok": 2,
+      "why": "2 × 0.6/4 = 0.30.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "In a closed room, the view factors from one wall to every surface add up to…",
+      "opts": [
+        "the wall’s area",
+        "0",
+        "4",
+        "1"
+      ],
+      "ok": 3,
+      "why": "All the radiation that leaves must land somewhere.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "The view factor of a flat plate to itself is…",
+      "opts": [
+        "0",
+        "0.5",
+        "1",
+        "its emissivity"
+      ],
+      "ok": 0,
+      "why": "Straight rays from a flat surface never come back to it.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "A small object sits inside a large closed room. Its view factor to the room is…",
+      "opts": [
+        "0",
+        "very small",
+        "0.5",
+        "1"
+      ],
+      "ok": 3,
+      "why": "Every ray that leaves it hits a wall.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "Two large plates have ε = 0.5 each. Compared with black plates, their exchange is…",
+      "opts": [
+        "the same",
+        "one third",
+        "one quarter",
+        "one half"
+      ],
+      "ok": 1,
+      "why": "1/(2 + 2 − 1) = 1/3.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "A good radiation shield should have a…",
+      "opts": [
+        "high emissivity",
+        "thick, dark coating",
+        "low emissivity",
+        "high density"
+      ],
+      "ok": 2,
+      "why": "Low ε makes a large surface resistance.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "What does multilayer insulation use to slow heat in space?",
+      "opts": [
+        "Trapped air",
+        "Many thin reflective layers in vacuum",
+        "One thick metal plate",
+        "Flowing water"
+      ],
+      "ok": 1,
+      "why": "Each layer adds resistance to radiation, and vacuum stops convection.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "Multilayer insulation loses much of its power in air because…",
+      "opts": [
+        "gas between the layers conducts heat",
+        "gravity bends it",
+        "air is black",
+        "the layers melt"
+      ],
+      "ok": 0,
+      "why": "It is made for vacuum.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "A gray surface has ε = 0.2 and an area of 2 m². Its surface resistance (1 − ε)/(εA) is…",
+      "opts": [
+        "2 m⁻²",
+        "0.5 m⁻²",
+        "5 m⁻²",
+        "0.4 m⁻²"
+      ],
+      "ok": 0,
+      "why": "0.8/(0.2 × 2) = 2.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "A black surface has a surface resistance of…",
+      "opts": [
+        "0",
+        "infinity",
+        "1",
+        "σ"
+      ],
+      "ok": 0,
+      "why": "With ε = 1, the top of the fraction is zero.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "Shields with the same ε as the plates are placed between them. How many are needed to cut the exchange to one third?",
+      "opts": [
+        "2",
+        "1",
+        "3",
+        "9"
+      ],
+      "ok": 0,
+      "why": "N shields divide the flux by N + 1.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "NASA says Parker Solar Probe’s shield is how thick?",
+      "opts": [
+        "4.5 meters",
+        "4.5 inches (11.43 cm)",
+        "1 mm",
+        "45 inches"
+      ],
+      "ok": 1,
+      "why": "It is a carbon-composite shield.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "How do Parker Solar Probe’s instruments stay cool behind its heat shield?",
+      "opts": [
+        "They sit in flowing air",
+        "They are switched off near the Sun",
+        "They sit in the shield’s shadow",
+        "They are packed in ice"
+      ],
+      "ok": 2,
+      "why": "The shield takes the sunlight and radiates its heat away.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "Radiosity is the total radiation that…",
+      "opts": [
+        "is absorbed",
+        "arrives at a surface",
+        "passes through a surface",
+        "leaves a surface, emitted plus reflected"
+      ],
+      "ok": 3,
+      "why": "It is the “voltage” inside a radiation network.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "Two surfaces at the same temperature face each other. The net radiation between them is…",
+      "opts": [
+        "half of σT⁴",
+        "σT⁴",
+        "2σT⁴",
+        "zero"
+      ],
+      "ok": 3,
+      "why": "Both emit, but the flows cancel.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "Why is a rescue blanket shiny?",
+      "opts": [
+        "It makes heat",
+        "It conducts heat to the ground",
+        "It reflects body heat and emits little",
+        "It absorbs sunlight"
+      ],
+      "ok": 2,
+      "why": "Low ε cuts radiation, and a dry layer stops wind.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "A sphere of 1 m² sits inside a shell of 5 m². The share of the shell’s radiation that hits the sphere is…",
+      "opts": [
+        "0.80",
+        "5",
+        "1",
+        "0.20"
+      ],
+      "ok": 3,
+      "why": "F₂₁ = 1 × 1/5 = 0.20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "Halve the emissivity of both facing plates from 0.10 to 0.05. The exchange…",
+      "opts": [
+        "drops to a sixteenth",
+        "does not change",
+        "drops to about half",
+        "doubles"
+      ],
+      "ok": 2,
+      "why": "1/ε + 1/ε − 1 goes from 19 to 39.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Exchange and Shields",
+      "q": "In a radiation network, the “current” is the…",
+      "opts": [
+        "wavelength",
+        "heat flow",
+        "view factor",
+        "temperature"
+      ],
+      "ok": 1,
+      "why": "It is driven by differences in σT⁴.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Reciprocity rule",
+      "b": "A₁F₁₂ = A₂F₂₁."
+    },
+    {
+      "f": "Summation rule",
+      "b": "View factors from one surface to a whole enclosure add to 1."
+    },
+    {
+      "f": "F₁₁ of a flat surface",
+      "b": "0."
+    },
+    {
+      "f": "Small body in a large room",
+      "b": "F₁₂ = 1."
+    },
+    {
+      "f": "Exchange between two large parallel plates",
+      "b": "σ(T₁⁴ − T₂⁴)/(1/ε₁ + 1/ε₂ − 1)."
+    },
+    {
+      "f": "Surface resistance",
+      "b": "(1 − ε)/(εA)."
+    },
+    {
+      "f": "Space resistance",
+      "b": "1/(A₁F₁₂)."
+    },
+    {
+      "f": "Radiosity in one line",
+      "b": "Emitted plus reflected radiation leaving a surface."
+    },
+    {
+      "f": "Adding N equal shields",
+      "b": "Divides the flux by N + 1, if every ε is the same."
+    },
+    {
+      "f": "Plates at 400 and 300 K, ε = 0.8",
+      "b": "662 W/m²."
+    },
+    {
+      "f": "The same plates with one ε = 0.05 shield",
+      "b": "24.5 W/m², 27 times less."
+    },
+    {
+      "f": "Multilayer insulation",
+      "b": "Stacked thin reflective sheets for use in vacuum."
+    },
+    {
+      "f": "Why MLI needs vacuum",
+      "b": "Gas between the layers would conduct heat."
+    },
+    {
+      "f": "Parker Solar Probe’s shield",
+      "b": "Carbon composite, 4.5 inches (11.43 cm) thick."
+    },
+    {
+      "f": "Parker’s closest approach",
+      "b": "About 3.9 million miles (6.2 million km), says NASA."
+    },
+    {
+      "f": "Black surface in a network",
+      "b": "Zero surface resistance."
+    },
+    {
+      "f": "Vacuum flask",
+      "b": "Vacuum stops conduction and convection; silvering cuts radiation."
+    },
+    {
+      "f": "Two surfaces, same temperature",
+      "b": "No net exchange."
+    },
+    {
+      "f": "Driving difference in a radiation network",
+      "b": "σT₁⁴ − σT₂⁴."
+    },
+    {
+      "f": "Concave surface",
+      "b": "It can see itself, so F₁₁ is above 0."
+    }
+  ]
+}

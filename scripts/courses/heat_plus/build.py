@@ -49,7 +49,7 @@ FILMS = {
     'meYBsM6A6M4': ('NASA eCryo Team Strives to Keep Cool in Glenn Test Facility', 'NASA’s Marshall Space Flight Center', '2016', None),
     'iYQqtDsHNOo': ('Mod-01 Lec-36 Fin heat transfer- I', MR[0], '2012', None),
     'bNmQuDXdipw': ('Lecture 27 : Transient Conduction : Lumped Parameter Approach', KC[0], '2019', None),
-    '-p5QhVZnUYw': ('Turbulent Boundary Layer Separation', 'NASA Langley CRGIS', '2016', None),
+    'RegpA4JHbb4': ('Lecture 28: Energy Equation and Thermal Boundary Layer', 'Conduction and Convection Heat Transfer', '2016', None),
     'YL4tDjyi-yU': ('Mod-07 Lec-31 Effectiveness-NTU, method of heat exchanger analysis', GH[0], '2012', None),
     'xDZdNxPFits': ('Flow Boiling and Condensation Experiment', 'NASA Video', '2013', None),
     'zmiU5tJRJd4': ('NASA | Exploring Energy: Infrared', 'NASA Goddard', '2010', None),
@@ -64,7 +64,7 @@ UNIT_FILMS = {
     2: [('meYBsM6A6M4', 'A time-lapse of engineers at NASA Glenn changing the samples in a rig that measures the thermal properties of multilayer insulation blankets.')],
     3: [('iYQqtDsHNOo', 'The first of a set of lectures on fins from IIT Madras. A full-length class; watch it after the worked examples.')],
     4: [('bNmQuDXdipw', 'The lumped model, built up from the energy balance, in a class from IIT Kharagpur.')],
-    5: [('-p5QhVZnUYw', 'Archive film of a 1980 test at NASA Ames: a turbulent boundary layer breaks away from a curved surface. The same thin layer controls heat transfer.')],
+    5: [('RegpA4JHbb4', 'A class that builds up the energy equation for a flow and then the thermal boundary layer over a flat plate. Harder than this unit; watch it after the worked examples.')],
     6: [('YL4tDjyi-yU', 'The effectiveness–NTU method in full, from IIT Guwahati. A full-length class; watch it after the worked examples.')],
     7: [('xDZdNxPFits', 'NASA introduces an experiment on boiling and condensation without the help of gravity.')],
     8: [('zmiU5tJRJd4', 'NASA Goddard explains what infrared energy is and how satellites use it to study Earth.')],
@@ -79,8 +79,8 @@ MORE = {
     3: _N(KC, 'Lecture 15 : Critical Insulation Thickness', 87811, '2019'),
     4: _N(KH, 'Lecture 13 : Transient Conduction - Heisler Chart', 286360, '2018'),
     5: _N(KH, 'Lecture 23 : The Flat Plate in Parallel Flow - Heat Transfer', 333163, '2018'),
-    6: _N(KC, 'Lecture 60 : Heat Exchangers - I', 87856, '2019'),
-    7: _N(KC, 'Lecture 53 : Natural Convection-1', 87849, '2019'),
+    6: _N(KC, 'Lecture 60: Heat Exchangers - I', 87856, '2019'),
+    7: _N(KC, 'Lecture 53: Natural Convection-1', 87849, '2019'),
     8: _N(KH, "Lecture 51 : Kirchhoff's Law", 370801, '2018'),
     9: _N(KH, 'Lecture 59 : Radiation Shields', 370809, '2018'),
 }
@@ -243,11 +243,16 @@ def web_entry(url):
 
 def nptel_note(course):
     name, _, url = NPTEL[course]
+    if url.endswith('.pdf'):   # this course's own page names no license
+        return (f'From <bdi lang="en" dir="ltr">{E(name)}</bdi> (<a href="{url}" rel="noopener">course outline</a>). '
+                'Linked for free study only; Saving Planets is not affiliated with or endorsed by NPTEL or ' + INST(NPTEL[course]) + '.')
     return (f'From <bdi lang="en" dir="ltr">{E(name)}</bdi>. License, as stated on the course page: <a href="{url}" rel="noopener license"><bdi dir="ltr">CC BY-NC-SA</bdi></a>. '
             'Linked for free study only; Saving Planets is not affiliated with or endorsed by NPTEL or ' + INST(NPTEL[course]) + '.')
 
 
 def nasa_note(series):
+    if 'NASA' not in series and not series.startswith('U.S.'):
+        return f'Published on the YouTube channel <bdi lang="en" dir="ltr">{E(series)}</bdi>. Linked for free study only; its makers do not endorse Saving Planets.'
     body = series if series.startswith('U.S.') else 'NASA'
     return f'Published by <bdi lang="en" dir="ltr">{E(series)}</bdi>. Linked for free study only; {"the " if body != "NASA" else ""}{body} does not endorse Saving Planets.'
 
@@ -317,8 +322,8 @@ def pre(t):
 def sub(t):
     """raw underscore subscripts that the shared rule leaves alone: x_(ab), V_θ2, C_p,max, (ṁV)_out"""
     t = re.sub(r'(?<=[A-Za-zΑ-ω)])_\(([^()<>]{1,12})\)', r'<sub>\1</sub>', t)
-    t = re.sub(r'(?<=[A-Za-zΑ-ω])_(θ\d?|∞)', r'<sub>\1</sub>', t)
-    return re.sub(r'(?<=[)\u0307ṁ])_(out|in)\b', r'<sub>\1</sub>', t)
+    t = re.sub(r'(?<=[A-Za-zΑ-ω])_(θ\d?|∞|λ)', r'<sub>\1</sub>', t)
+    return re.sub(r'(?<=[)\u0307ṁĖ])_(out|in|st|g)\b', r'<sub>\1</sub>', t)
 
 
 def sub_page(s, f=sub):
@@ -372,7 +377,7 @@ def render(s):
     r = subprocess.run(['node', 'scripts/katex-render.cjs'], cwd=ROOT, input=json.dumps(tplus.TEX), capture_output=True, text=True, check=True)
     out = []
     for t, x in zip(tplus.TEX, json.loads(r.stdout), strict=True):
-        x = re.sub(r'(class="(?:[^"]* )?)(base|strut|sizing|accent|vbox|thinbox|inner|fix)(?=[ "])', r'\1katex-\2', x)
+        x = re.sub(r'(class="(?:[^"]* )?)(base|strut|sizing|accent|vbox|thinbox|inner|fix|overline)(?=[ "])', r'\1katex-\2', x)
         new = {c for v in re.findall(r'class="([^"]*)"', x) for c in v.split()} - known
         assert not new, (new, t)
         out.append(x)

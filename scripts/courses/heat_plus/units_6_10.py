@@ -153,7 +153,7 @@ U[9] = dict(
    'F₂₁ = 0.50 and F₂₂ = 0.50. A curved surface can see itself.'),
   ('A vacuum flask has silvered walls with ε = 0.03. The inner wall is at 95 °C and the outer at 25 °C (sample values). Treat them as parallel plates. Find the radiation flux, and compare it with black walls.',
    'Change to kelvin: 368.15 K and 298.15 K.',
-   ['Denominator: 2/0.03 − 1 = 65.7.', 'σ(T₁⁴ − T₂⁴) = 5.6704 × 10⁻⁸ × (368.15⁴ − 298.15⁴) = 593.6 W/m².', '593.6/65.7 = 9.04 W/m².'],
+   ['Denominator: 2/0.03 − 1 = 65.7.', 'σ(T₁⁴ − T₂⁴) = 5.6704 × 10⁻⁸ × (368.15⁴ − 298.15⁴) = 594 W/m².', '594/65.7 = 9.04 W/m².'],
    'About 9.0 W/m², 66 times less than the 594 W/m² of black walls.'),
   ('One shield with ε = 0.10 on both sides goes between two plates of ε = 0.90. By what factor does it cut the exchange?',
    'Add the resistance terms with and without the shield. The temperatures cancel.',
