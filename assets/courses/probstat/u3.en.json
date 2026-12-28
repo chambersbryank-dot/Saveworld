@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "P(A and B) = 0.12 and P(B) = 0.4. Then P(A | B) is…",
+      "opts": [
+        "0.048",
+        "0.52",
+        "0.28",
+        "0.3"
+      ],
+      "ok": 3,
+      "why": "0.12/0.4 = 0.3.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "In P(A | B), the bar is read as…",
+      "opts": [
+        "“and”",
+        "“given”",
+        "“divided by”",
+        "“or”"
+      ],
+      "ok": 1,
+      "why": "It is the chance of A once B is known to have happened.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "If A and B are independent, P(A | B) equals…",
+      "opts": [
+        "1",
+        "P(B)",
+        "P(A)",
+        "P(A)P(B)"
+      ],
+      "ok": 2,
+      "why": "Knowing B changes nothing about A.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "The multiplication rule for any two events is P(A and B) =…",
+      "opts": [
+        "P(A)P(B)",
+        "P(A | B)/P(B)",
+        "P(A) + P(B)",
+        "P(A | B)P(B)"
+      ],
+      "ok": 3,
+      "why": "P(A)P(B) needs independence. This form does not.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "On a tree diagram, the chance of one full path is found by…",
+      "opts": [
+        "taking the largest branch",
+        "adding along its branches",
+        "multiplying along its branches",
+        "averaging its branches"
+      ],
+      "ok": 2,
+      "why": "Then add the paths that end in the event you want.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "The law of total probability finds P(A) by…",
+      "opts": [
+        "adding P(A | B)P(B) over all the cases of B",
+        "dividing by the number of cases",
+        "choosing the most likely case",
+        "multiplying the chances of all the cases"
+      ],
+      "ok": 0,
+      "why": "The cases must cover everything and not overlap.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "A test catches 90% of faults and gives false alarms on 10% of good units. With a base rate of 50%, P(fault | flag) is…",
+      "opts": [
+        "0.50",
+        "0.90",
+        "0.10",
+        "0.81"
+      ],
+      "ok": 1,
+      "why": "0.45/(0.45 + 0.05) = 0.90.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "The same test is used where only 1% of units are faulty. P(fault | flag) becomes about…",
+      "opts": [
+        "0.083",
+        "0.90",
+        "0.010",
+        "0.50"
+      ],
+      "ok": 0,
+      "why": "0.009/(0.009 + 0.099) = 0.083.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "Why does a rare fault give many false alarms?",
+      "opts": [
+        "There are far more good units to misflag",
+        "The test becomes less sensitive",
+        "The flags are not independent",
+        "The faults cancel out"
+      ],
+      "ok": 0,
+      "why": "A small false-alarm rate times a large group can swamp the true flags.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "In Bayes’ theorem, the prior is…",
+      "opts": [
+        "the false-alarm rate",
+        "the chance of the evidence",
+        "the probability before the new evidence",
+        "the probability after the evidence"
+      ],
+      "ok": 2,
+      "why": "The evidence turns the prior into the posterior.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "The share of real faults that a test flags is called its…",
+      "opts": [
+        "base rate",
+        "specificity",
+        "predictive value",
+        "sensitivity"
+      ],
+      "ok": 3,
+      "why": "Specificity is the share of good units it leaves alone.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "What best raises P(fault | flag) for a rare fault?",
+      "opts": [
+        "Testing more good units",
+        "Ignoring the base rate",
+        "A slightly higher detection rate",
+        "Fewer false alarms"
+      ],
+      "ok": 3,
+      "why": "The false alarms dominate the flagged group.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "P(A | B) and P(B | A) are equal when…",
+      "opts": [
+        "A and B are independent",
+        "P(A) = P(B), if both can happen together",
+        "both are above 0.5",
+        "always"
+      ],
+      "ok": 1,
+      "why": "Bayes’ theorem gives their ratio as P(A)/P(B).",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "A constant rate of 0.05 events per year gives what chance of at least one in 10 years?",
+      "opts": [
+        "5%",
+        "60.7%",
+        "50%",
+        "39.3%"
+      ],
+      "ok": 3,
+      "why": "1 − e^(−0.5) = 0.393.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "The chance of at least one event in 30 years is 60%. The yearly rate is…",
+      "opts": [
+        "−ln(0.4)/30",
+        "0.4/30",
+        "ln(0.6)/30",
+        "0.6/30"
+      ],
+      "ok": 0,
+      "why": "Solve 1 − e^(−30λ) = 0.6 for λ.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "Dividing a 30-year chance of 72% by 30 gives 2.4% a year. That is…",
+      "opts": [
+        "exactly right",
+        "too low",
+        "right only for floods",
+        "too high"
+      ],
+      "ok": 1,
+      "why": "The rate formula gives 4.24% a year. Large chances do not add up year by year.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "The USGS 30-year chance of a magnitude 6.7 or larger earthquake in the Los Angeles region is…",
+      "opts": [
+        "72%",
+        "60%",
+        "7%",
+        "31%"
+      ],
+      "ok": 1,
+      "why": "The figure for the San Francisco region is 72%.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "A card is drawn from 52 and is known to be red. The chance it is a heart is…",
+      "opts": [
+        "1/26",
+        "1/13",
+        "1/2",
+        "1/4"
+      ],
+      "ok": 2,
+      "why": "13 of the 26 red cards are hearts.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "Two cards are drawn without putting the first back. The chance that both are aces is…",
+      "opts": [
+        "4/52 × 3/51",
+        "4/52 × 4/52",
+        "4/52 + 3/51",
+        "2/52"
+      ],
+      "ok": 0,
+      "why": "The second chance depends on the first draw. The product is about 0.0045.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Conditional Probability and Bayes’ Theorem",
+      "q": "A witness is right 80% of the time. Before trusting the report you also need…",
+      "opts": [
+        "a normal distribution",
+        "the standard deviation of the report",
+        "how common the reported thing is",
+        "the name of the witness"
+      ],
+      "ok": 2,
+      "why": "Without the base rate, 80% does not tell you the chance that the report is true.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Definition of P(A | B)",
+      "b": "P(A and B)/P(B), when P(B) is not 0."
+    },
+    {
+      "f": "General multiplication rule",
+      "b": "P(A and B) = P(A | B)P(B)."
+    },
+    {
+      "f": "Law of total probability",
+      "b": "P(A) = Σ P(A | Bᵢ)P(Bᵢ) over cases that cover everything and do not overlap."
+    },
+    {
+      "f": "Bayes’ theorem in words",
+      "b": "Posterior = likelihood × prior/chance of the evidence."
+    },
+    {
+      "f": "Prior",
+      "b": "Probability before the new evidence."
+    },
+    {
+      "f": "Posterior",
+      "b": "Probability after the new evidence."
+    },
+    {
+      "f": "Base rate",
+      "b": "How common something is before any test."
+    },
+    {
+      "f": "Base-rate neglect",
+      "b": "Judging a flag by the test’s accuracy and forgetting how rare the condition is."
+    },
+    {
+      "f": "Sensitivity",
+      "b": "P(flag | fault)."
+    },
+    {
+      "f": "Specificity",
+      "b": "P(no flag | no fault)."
+    },
+    {
+      "f": "False-alarm rate",
+      "b": "P(flag | no fault), which is 1 − specificity."
+    },
+    {
+      "f": "Positive predictive value",
+      "b": "P(fault | flag)."
+    },
+    {
+      "f": "Rules for a tree diagram",
+      "b": "Multiply along a path. Add the paths you want."
+    },
+    {
+      "f": "Chance over t years at a constant rate",
+      "b": "1 − e^(−λt)."
+    },
+    {
+      "f": "Rate from a t-year chance",
+      "b": "λ = −ln(1 − P)/t."
+    },
+    {
+      "f": "Yearly rate from 72% in 30 years",
+      "b": "0.0424 per year."
+    },
+    {
+      "f": "Yearly rate from 60% in 30 years",
+      "b": "0.0305 per year."
+    },
+    {
+      "f": "Fault chance after one flag (Example 3.1)",
+      "b": "27.9%, up from 2%."
+    },
+    {
+      "f": "When P(A | B) = P(A)",
+      "b": "When A and B are independent."
+    },
+    {
+      "f": "A frequent mix-up",
+      "b": "Taking P(A | B) for P(B | A)."
+    }
+  ]
+}
