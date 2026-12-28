@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "In the simplest model, one half of a wing is…",
+      "opts": [
+        "a cantilever clamped at the fuselage",
+        "a beam pinned at both ends",
+        "a cable in pure tension",
+        "a column loaded along its length"
+      ],
+      "ok": 0,
+      "why": "It is fixed at the root and free at the tip.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "Where along a simple cantilever wing in steady flight is the bending moment largest?",
+      "opts": [
+        "At the middle",
+        "It is the same everywhere",
+        "At the tip",
+        "At the root"
+      ],
+      "ok": 3,
+      "why": "All the lift outboard adds to the moment there.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "A uniform lift of 3 kN/m acts on a 6 m semispan. The root moment is…",
+      "opts": [
+        "9 kN·m",
+        "54 kN·m",
+        "18 kN·m",
+        "108 kN·m"
+      ],
+      "ok": 1,
+      "why": "3 × 6²/2 = 54 kN·m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "A uniform lift of 4 kN/m acts on a 5 m semispan. The root shear is…",
+      "opts": [
+        "10 kN",
+        "20 kN",
+        "0.8 kN",
+        "50 kN"
+      ],
+      "ok": 1,
+      "why": "4 × 5 = 20 kN.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "At the wing tip, the shear force and bending moment from distributed lift are…",
+      "opts": [
+        "both at their largest",
+        "both zero",
+        "equal to the root values",
+        "equal to the weight"
+      ],
+      "ok": 1,
+      "why": "There is no lift outboard of the tip.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "The centroid of an elliptical half-span lift distribution is what fraction of the semispan from the root?",
+      "opts": [
+        "0.785",
+        "0.500",
+        "0.333",
+        "0.424"
+      ],
+      "ok": 3,
+      "why": "4/(3π) = 0.424.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "For the same half-lift, elliptical lift gives a root moment that is what fraction of the uniform-lift value?",
+      "opts": [
+        "0.849",
+        "1.178",
+        "0.667",
+        "1.000"
+      ],
+      "ok": 0,
+      "why": "8/(3π) = 0.849.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "Fuel in the wings lowers the root bending moment in flight because…",
+      "opts": [
+        "it lowers the air density",
+        "it makes the wing skins thicker",
+        "its weight acts against the lift",
+        "it moves the lift toward the tip"
+      ],
+      "ok": 2,
+      "why": "This is called bending relief.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "An airliner has fuel in the wings and in a center tank inside the fuselage. For the lowest root bending moment, which fuel should be burned first?",
+      "opts": [
+        "It makes no difference",
+        "All of the wing fuel",
+        "The wing fuel nearest the tips",
+        "The center-tank fuel"
+      ],
+      "ok": 3,
+      "why": "Fuel left in the wings keeps relieving the root.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "At a load factor of 2, with the same lift shape and mass, the root moment compared with 1 g is…",
+      "opts": [
+        "the same",
+        "four times as large",
+        "twice as large",
+        "half as large"
+      ],
+      "ok": 2,
+      "why": "Both the lift and the relief scale with n.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "With the lift per metre fixed, doubling the semispan changes the root moment by a factor of…",
+      "opts": [
+        "8",
+        "2",
+        "1",
+        "4"
+      ],
+      "ok": 3,
+      "why": "M = ws²/2 grows with the square of s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "With the total lift fixed, doubling the semispan of a uniformly loaded wing changes the root moment by a factor of…",
+      "opts": [
+        "2",
+        "1",
+        "8",
+        "4"
+      ],
+      "ok": 0,
+      "why": "The half-lift is the same and its arm s/2 doubles.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "The slope of the shear diagram at a point along the wing equals, in size, …",
+      "opts": [
+        "the total weight",
+        "the bending moment there",
+        "the lift per metre there",
+        "the skin thickness"
+      ],
+      "ok": 2,
+      "why": "dV/dy = −w when y runs outward from the root.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "The slope of the bending moment diagram equals, in size, …",
+      "opts": [
+        "the lift per metre",
+        "the load factor",
+        "the shear force",
+        "the wing area"
+      ],
+      "ok": 2,
+      "why": "dM/dy = −V when y runs outward from the root.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "A 20 kN engine hangs on the wing 4 m from the root. In 1 g flight its weight lowers the root moment by…",
+      "opts": [
+        "20 kN·m",
+        "5 kN·m",
+        "40 kN·m",
+        "80 kN·m"
+      ],
+      "ok": 3,
+      "why": "20 × 4 = 80 kN·m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "Halfway out on a uniformly loaded wing, the bending moment is what fraction of the root value?",
+      "opts": [
+        "1/4",
+        "1/8",
+        "1/2",
+        "3/4"
+      ],
+      "ok": 0,
+      "why": "M goes as the square of the distance from the tip.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "A strut from the fuselage to the middle of the wing mainly…",
+      "opts": [
+        "raises the lift at the tip",
+        "lowers the bending moment at the root",
+        "doubles the wing’s weight",
+        "removes the shear at the tip"
+      ],
+      "ok": 1,
+      "why": "It gives the wing a second support, so less load is carried in bending.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "A half-lift of 60 kN acts 4 m from the root. The root moment is…",
+      "opts": [
+        "240 kN·m",
+        "120 kN·m",
+        "64 kN·m",
+        "15 kN·m"
+      ],
+      "ok": 0,
+      "why": "60 × 4 = 240 kN·m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "Why does an elliptical distribution give a lower root moment than a uniform one with the same lift?",
+      "opts": [
+        "The wing is shorter",
+        "The total lift is smaller",
+        "More of the lift acts near the root",
+        "The lift acts downward at the tip"
+      ],
+      "ok": 2,
+      "why": "The resultant moves inboard, so its arm is shorter.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Wing Shear and Bending Loads",
+      "q": "A wing is on the ground with full tanks and makes no lift. The weight of the wing and fuel then…",
+      "opts": [
+        "bends the wing upward",
+        "bends the wing downward",
+        "only twists the wing",
+        "causes no bending"
+      ],
+      "ok": 1,
+      "why": "Without lift there is nothing to relieve, so the weight itself loads the wing.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Wing as a beam",
+      "b": "A cantilever clamped at the root."
+    },
+    {
+      "f": "Root shear in level flight",
+      "b": "Half the lift, before relief."
+    },
+    {
+      "f": "Root moment, uniform lift",
+      "b": "M = ws²/2."
+    },
+    {
+      "f": "Root moment, elliptical lift",
+      "b": "M = (L/2) × 4s/(3π)."
+    },
+    {
+      "f": "Centroid of a uniform half-lift",
+      "b": "s/2 from the root."
+    },
+    {
+      "f": "Centroid of an elliptical half-lift",
+      "b": "4s/(3π) = 0.424s from the root."
+    },
+    {
+      "f": "Centroid of a triangular half-lift",
+      "b": "s/3 from the root, if it is largest at the root."
+    },
+    {
+      "f": "Elliptical to uniform moment ratio",
+      "b": "8/(3π) = 0.849."
+    },
+    {
+      "f": "Bending relief",
+      "b": "Weight in the wing acts against the lift and lowers the root moment."
+    },
+    {
+      "f": "Center-tank fuel first",
+      "b": "Keeps fuel in the wings, where it relieves the root."
+    },
+    {
+      "f": "Wing loads and load factor",
+      "b": "Lift and inertia relief both scale with n."
+    },
+    {
+      "f": "Shear at a cut",
+      "b": "The total load outboard of the cut."
+    },
+    {
+      "f": "Moment at a cut",
+      "b": "The moment of all loads outboard of the cut."
+    },
+    {
+      "f": "Shear at the tip",
+      "b": "Zero."
+    },
+    {
+      "f": "Moment halfway out, uniform lift",
+      "b": "One quarter of the root value."
+    },
+    {
+      "f": "Fixed w, longer wing",
+      "b": "M grows as s²."
+    },
+    {
+      "f": "Fixed lift, longer wing",
+      "b": "M grows as s."
+    },
+    {
+      "f": "Strut-braced wing",
+      "b": "A strut lowers the root bending moment."
+    },
+    {
+      "f": "Sample airliner root moment at 1 g",
+      "b": "2.50 MN·m with uniform lift."
+    },
+    {
+      "f": "Sample airliner ultimate root moment",
+      "b": "9.38 MN·m with uniform lift."
+    }
+  ]
+}

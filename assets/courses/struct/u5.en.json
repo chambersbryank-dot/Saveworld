@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "In τ = VQ/(It), Q is…",
+      "opts": [
+        "the shear flow",
+        "the second moment of the whole area",
+        "the torque on the section",
+        "the first moment of the area beyond the cut"
+      ],
+      "ok": 3,
+      "why": "It is taken about the neutral axis.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "The shear stress in a solid rectangular beam is largest…",
+      "opts": [
+        "at the neutral axis",
+        "at the bottom face",
+        "at the top face",
+        "at the four corners"
+      ],
+      "ok": 0,
+      "why": "Q is largest there, and the width is constant.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "A solid rectangle of area 2000 mm² carries V = 8 kN. Its largest shear stress is…",
+      "opts": [
+        "12 MPa",
+        "6 MPa",
+        "8 MPa",
+        "4 MPa"
+      ],
+      "ok": 1,
+      "why": "1.5 × 8000/2000 = 6 MPa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "In an open thin-walled section under shear, the shear flow at a free edge is…",
+      "opts": [
+        "zero",
+        "equal to the average",
+        "at its largest",
+        "equal to V/h"
+      ],
+      "ok": 0,
+      "why": "There is no wall beyond the edge to pass load to.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "The shear center is the point where a transverse load causes…",
+      "opts": [
+        "no stress at all",
+        "twist without bending",
+        "only direct tension",
+        "bending without twist"
+      ],
+      "ok": 3,
+      "why": "That is its definition.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "For a doubly symmetric I-beam, the shear center is…",
+      "opts": [
+        "at a free edge",
+        "at the upper flange",
+        "outside the web",
+        "at the centroid"
+      ],
+      "ok": 3,
+      "why": "It must lie on both axes of symmetry.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "For a channel section, the shear center lies…",
+      "opts": [
+        "inside the lower flange",
+        "outside the web, away from the flanges",
+        "at the centroid",
+        "at the tips of the flanges"
+      ],
+      "ok": 1,
+      "why": "The flange shear flows make a couple that this offset must balance.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "A channel loaded through its web, not its shear center, will…",
+      "opts": [
+        "bend without twist",
+        "twist as it bends",
+        "only stretch",
+        "stay straight"
+      ],
+      "ok": 1,
+      "why": "The offset from the shear center gives a torque.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "A web 2 mm thick has a shear flow of 90 N/mm. Its shear stress is…",
+      "opts": [
+        "45 MPa",
+        "4.5 MPa",
+        "180 MPa",
+        "90 MPa"
+      ],
+      "ok": 0,
+      "why": "90/2 = 45 MPa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "A two-boom spar of depth 0.30 m carries V = 45 kN. The shear flow in its web is…",
+      "opts": [
+        "75 kN/m",
+        "13.5 kN/m",
+        "150 kN/m",
+        "300 kN/m"
+      ],
+      "ok": 2,
+      "why": "45/0.30 = 150 kN/m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "Shear lag means that in a wide flange…",
+      "opts": [
+        "the direct stress is uneven, higher near the webs",
+        "the flange is always too thick",
+        "the shear stress is zero",
+        "the load arrives later in time"
+      ],
+      "ok": 0,
+      "why": "Load enters the flange from the webs, so the middle carries less.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "The effective width of a wide flange is…",
+      "opts": [
+        "the width of one stringer",
+        "always twice the real width",
+        "the smaller width that would carry the same load at the peak stress",
+        "the full width plus the web"
+      ],
+      "ok": 2,
+      "why": "It is a simple way to account for shear lag.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "Doubling the web thickness, with V, Q and I nearly unchanged, changes the web’s shear stress by a factor of…",
+      "opts": [
+        "1/2",
+        "1",
+        "1/4",
+        "2"
+      ],
+      "ok": 0,
+      "why": "τ = VQ/(It).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "In a thin I-beam under vertical shear, most of the vertical force is carried by…",
+      "opts": [
+        "the upper flange",
+        "the lower flange",
+        "the fillets",
+        "the web"
+      ],
+      "ok": 3,
+      "why": "The flanges’ shear flow runs sideways.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "A section has V = 30 kN, Q = 40,000 mm³ and I = 24 × 10⁶ mm⁴. Its shear flow is…",
+      "opts": [
+        "500 N/mm",
+        "5 N/mm",
+        "50 N/mm",
+        "32 N/mm"
+      ],
+      "ok": 2,
+      "why": "30,000 × 40,000/(24 × 10⁶) = 50 N/mm.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "For a singly symmetric section, the shear center lies…",
+      "opts": [
+        "always at the centroid",
+        "at the widest point",
+        "on the axis of symmetry",
+        "always at the web"
+      ],
+      "ok": 2,
+      "why": "Symmetry of the shear flow requires it.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "Why can a load a little away from the shear center matter so much for an open section?",
+      "opts": [
+        "The material becomes weaker",
+        "Open sections have very low torsional stiffness",
+        "Open sections have no bending stiffness",
+        "The shear force becomes zero"
+      ],
+      "ok": 1,
+      "why": "A small torque causes large twist and stress.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "A 5 kN load acts 20 mm from the shear center. The torque it causes is…",
+      "opts": [
+        "250 N·m",
+        "1000 N·m",
+        "100 N·m",
+        "10 N·m"
+      ],
+      "ok": 2,
+      "why": "5000 × 0.020 = 100 N·m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "In a solid rectangle the shear stress varies through the depth as…",
+      "opts": [
+        "a constant",
+        "a parabola",
+        "a straight line",
+        "a step"
+      ],
+      "ok": 1,
+      "why": "Q varies as the square of the distance from the neutral axis.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Shear in Open Sections and the Shear Center",
+      "q": "A channel’s flanges become very narrow compared with its web (b much smaller than h). Its shear center then moves…",
+      "opts": [
+        "to the flange tips",
+        "to the upper flange",
+        "far away from the web",
+        "toward the web"
+      ],
+      "ok": 3,
+      "why": "e = 3b²/(h + 6b) tends to zero.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Beam shear stress",
+      "b": "τ = VQ/(It)."
+    },
+    {
+      "f": "Shear flow in an open section",
+      "b": "q = VQ/I, for bending about a principal axis."
+    },
+    {
+      "f": "First moment of area Q",
+      "b": "Q = ∫y dA over the area beyond the cut."
+    },
+    {
+      "f": "Shear flow at a free edge",
+      "b": "Zero."
+    },
+    {
+      "f": "Largest shear stress in a solid rectangle",
+      "b": "3V/(2A), at the neutral axis."
+    },
+    {
+      "f": "Shear center",
+      "b": "The point where a transverse load bends without twisting."
+    },
+    {
+      "f": "Shear center, doubly symmetric section",
+      "b": "At the centroid."
+    },
+    {
+      "f": "Shear center of a channel",
+      "b": "Outside the web, away from the flanges."
+    },
+    {
+      "f": "Channel offset, uniform thickness",
+      "b": "e = 3b²/(h + 6b)."
+    },
+    {
+      "f": "Load away from the shear center",
+      "b": "Adds a torque equal to force times offset."
+    },
+    {
+      "f": "J of a thin open section",
+      "b": "Σ (length × t³)/3."
+    },
+    {
+      "f": "Shear stress from torsion, open section",
+      "b": "τ = Tt/J, in the thickest wall."
+    },
+    {
+      "f": "Web shear flow, two booms",
+      "b": "q = V/h."
+    },
+    {
+      "f": "Shear lag",
+      "b": "Uneven direct stress in a wide flange."
+    },
+    {
+      "f": "Effective width",
+      "b": "A reduced flange width used to account for shear lag."
+    },
+    {
+      "f": "What a web carries",
+      "b": "Most of the transverse shear."
+    },
+    {
+      "f": "Shear stress shape in a rectangle",
+      "b": "A parabola, zero at the faces."
+    },
+    {
+      "f": "Average shear stress",
+      "b": "V/A."
+    },
+    {
+      "f": "Why open sections twist easily",
+      "b": "No shear flow can run around a closed loop."
+    },
+    {
+      "f": "Symmetry and the shear center",
+      "b": "It lies on any axis of symmetry."
+    }
+  ]
+}

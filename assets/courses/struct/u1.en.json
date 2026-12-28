@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "Which path does lift usually take from the wing skin to the fuselage?",
+      "opts": [
+        "Skin, stringers and ribs, spars, wing box",
+        "Ribs, windows, doors, frames",
+        "Spars, propeller, tail, frames",
+        "Skin, engine, landing gear, floor"
+      ],
+      "ok": 0,
+      "why": "Each part passes the load on to a stiffer one until it reaches the wing root.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "An aircraft weighs 200 kN and its wings make 500 kN of lift. Its load factor is…",
+      "opts": [
+        "300",
+        "0.4",
+        "1.5",
+        "2.5"
+      ],
+      "ok": 3,
+      "why": "n = L/W = 500/200 = 2.5.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "The limit load is…",
+      "opts": [
+        "1.5 times the ultimate load",
+        "the load in steady level flight",
+        "the largest load expected in service",
+        "the load at which the part breaks"
+      ],
+      "ok": 2,
+      "why": "The structure must carry it without harmful permanent deformation.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "With the usual aviation safety factor, a limit load of 80 kN gives an ultimate load of…",
+      "opts": [
+        "53 kN",
+        "160 kN",
+        "120 kN",
+        "80 kN"
+      ],
+      "ok": 2,
+      "why": "1.5 × 80 = 120 kN.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "A part has an allowable stress of 450 MPa and carries 360 MPa. Its margin of safety is…",
+      "opts": [
+        "0.80",
+        "1.25",
+        "0.25",
+        "−0.20"
+      ],
+      "ok": 2,
+      "why": "MS = 450/360 − 1 = 0.25.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "A margin of safety of exactly zero means the part…",
+      "opts": [
+        "just meets the requirement",
+        "fails the requirement",
+        "carries no load at all",
+        "has twice the strength it needs"
+      ],
+      "ok": 0,
+      "why": "The actual stress equals the allowable stress.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "Specific stiffness is…",
+      "opts": [
+        "E × ρ",
+        "ρ/E",
+        "E/ρ",
+        "σ/E"
+      ],
+      "ok": 2,
+      "why": "It measures stiffness per unit of mass density.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "A material has E = 110 GPa and ρ = 4400 kg/m³. Its specific stiffness is…",
+      "opts": [
+        "484 MJ/kg",
+        "25 MJ/kg",
+        "2.5 MJ/kg",
+        "40 MJ/kg"
+      ],
+      "ok": 1,
+      "why": "110 × 10⁹/4400 = 25 × 10⁶ J/kg.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "Which statement about 7075 aluminum, Ti-6Al-4V and 4130 steel is right?",
+      "opts": [
+        "Titanium has the lowest strength",
+        "Steel has by far the highest E/ρ",
+        "Aluminum has the highest density",
+        "Their E/ρ values are nearly equal"
+      ],
+      "ok": 3,
+      "why": "All three are close to 26 MJ/kg.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "Why do designers avoid a very large margin of safety?",
+      "opts": [
+        "It makes the part yield sooner",
+        "It makes inspection impossible",
+        "It lowers the limit load factor",
+        "It adds weight that is carried on every flight"
+      ],
+      "ok": 3,
+      "why": "Extra strength that is never used still costs fuel.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "In steady level flight, the load factor is…",
+      "opts": [
+        "1.5",
+        "1",
+        "0",
+        "2.5"
+      ],
+      "ok": 1,
+      "why": "Lift equals weight, so n = L/W = 1.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "Ribs in a wing mainly…",
+      "opts": [
+        "hold the airfoil shape and support the stringers",
+        "make the lift on their own",
+        "carry all of the bending moment",
+        "store the fuel under pressure"
+      ],
+      "ok": 0,
+      "why": "They also pass air loads and concentrated loads into the spars.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "A stress of 300 MPa at limit load becomes what stress at ultimate load, if the part stays elastic?",
+      "opts": [
+        "600 MPa",
+        "200 MPa",
+        "300 MPa",
+        "450 MPa"
+      ],
+      "ok": 3,
+      "why": "1.5 × 300 = 450 MPa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "Which property matters most for the least mass of a tie that must not yield?",
+      "opts": [
+        "Thermal conductivity",
+        "Density alone",
+        "Specific stiffness E/ρ",
+        "Specific strength σ/ρ"
+      ],
+      "ok": 3,
+      "why": "Its mass is FLρ/σ for a force F and length L.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "Titanium is often chosen over aluminum near hot engine parts because it…",
+      "opts": [
+        "keeps its strength at higher temperature",
+        "has a much higher E/ρ",
+        "has a lower density",
+        "is always cheaper to machine"
+      ],
+      "ok": 0,
+      "why": "Aluminum alloys lose strength at lower temperatures than titanium alloys do.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "What must the structure do at the ultimate load in a static test?",
+      "opts": [
+        "Carry it with no strain at all",
+        "Carry it for a short time without failing",
+        "Carry it for the whole life of the aircraft",
+        "Return exactly to its first shape"
+      ],
+      "ok": 1,
+      "why": "Permanent deformation is allowed there, but failure is not.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "A part has MS = −0.10. Its actual stress is…",
+      "opts": [
+        "larger than the allowable stress",
+        "10% of the allowable stress",
+        "zero",
+        "equal to the allowable stress"
+      ],
+      "ok": 0,
+      "why": "A negative margin means the requirement is not met.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "The sample laminate has E = 70 GPa and ρ = 1600 kg/m³. Its E/ρ is about…",
+      "opts": [
+        "87.5 MJ/kg",
+        "43.8 MJ/kg",
+        "11.2 MJ/kg",
+        "25.5 MJ/kg"
+      ],
+      "ok": 1,
+      "why": "70 × 10⁹/1600 = 43.75 × 10⁶ J/kg.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "A 4 kg aluminum part is resized in a material with 1.25 times the specific strength. Sized by strength in tension, the new part weighs…",
+      "opts": [
+        "4.0 kg",
+        "3.2 kg",
+        "2.5 kg",
+        "5.0 kg"
+      ],
+      "ok": 1,
+      "why": "4/1.25 = 3.2 kg.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flight Loads, Safety Factors and Materials",
+      "q": "Which part is the main spanwise beam of a wing?",
+      "opts": [
+        "Rib",
+        "Aileron",
+        "Spar",
+        "Frame"
+      ],
+      "ok": 2,
+      "why": "Spars carry most of the bending and shear along the span.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Load factor formula",
+      "b": "n = L/W."
+    },
+    {
+      "f": "Limit load",
+      "b": "The largest load expected in service."
+    },
+    {
+      "f": "Ultimate load",
+      "b": "1.5 × limit load, with the usual aviation safety factor."
+    },
+    {
+      "f": "Margin of safety",
+      "b": "MS = allowable/actual − 1."
+    },
+    {
+      "f": "Negative margin of safety",
+      "b": "The part does not meet the requirement."
+    },
+    {
+      "f": "Specific stiffness",
+      "b": "E/ρ."
+    },
+    {
+      "f": "Specific strength",
+      "b": "σ/ρ."
+    },
+    {
+      "f": "E/ρ of common airframe metals",
+      "b": "About 26 MJ/kg for aluminum, titanium and steel."
+    },
+    {
+      "f": "E/ρ of the sample carbon laminate",
+      "b": "43.75 MJ/kg."
+    },
+    {
+      "f": "Spar",
+      "b": "Main spanwise beam of a wing."
+    },
+    {
+      "f": "Rib",
+      "b": "Chordwise member that holds the airfoil shape and supports stringers."
+    },
+    {
+      "f": "Stringer",
+      "b": "Spanwise stiffener attached to the skin."
+    },
+    {
+      "f": "Frame",
+      "b": "Ring-shaped member that holds the fuselage cross-section."
+    },
+    {
+      "f": "Load path",
+      "b": "The route a load takes to its supports."
+    },
+    {
+      "f": "Density of 7075 aluminum",
+      "b": "2810 kg/m³."
+    },
+    {
+      "f": "Density of Ti-6Al-4V",
+      "b": "4430 kg/m³."
+    },
+    {
+      "f": "Yield strength of 7075-T6",
+      "b": "503 MPa (textbook value)."
+    },
+    {
+      "f": "What limit load must not cause",
+      "b": "Harmful permanent deformation."
+    },
+    {
+      "f": "What ultimate load must not cause",
+      "b": "Failure, during a short static test."
+    },
+    {
+      "f": "Why weight matters",
+      "b": "Extra structure is carried on every flight."
+    }
+  ]
+}
