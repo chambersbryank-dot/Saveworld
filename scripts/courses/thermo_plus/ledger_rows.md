@@ -20,5 +20,5 @@
 | THERMO-003f | Lab E | Rated COP | Carnot against any rating | Rated heating COP at a stated outdoor temperature; seasonal ratings excluded; ideal reservoir model named | Pass | None |
 | THERMO-003g | Lab F | State selection | h₄ supplied | Four states defined; x₄ = 0.88614, h₄ = 2403.0 kJ/kg, η = 26.024% → 26.0% (NISTIR 5078 Tables 2 and 3) | Pass | None |
 | THERMO-003h | Toolkit | Log, integral, heat, scaling scope | No domains or limits | Not changed: shared text held for TOOLKIT-001 (Bryan’s decision, Dec 27, 2026) | Fail (open, held) | Fix under TOOLKIT-001 once approved |
-| THERMO-003i | Unit 3, planet text | Dish/engine size | 5 to 25 kilowatts each | Range removed; described as much smaller units | Pass | None |
+| THERMO-003i | Unit 3, planet text; Source #28 | Dish/engine size and source | 5 to 25 kilowatts each; source address returns 404 | Range removed; the sentence says only what DOE's current page says (three system types; dish/engine smaller, suited to modular use); Source #28 links to that page, read Dec 27, 2026 | Pass | None |
 | THERMO-004a | scripts/courses/thermo_plus/checks.py | Checks read the rendered pages | 174 literal pairs, 0.6% | 337 values in 228 items on six pages and 60 banks, to the printed digit; planted errors all caught | Pass | None |

@@ -10,7 +10,7 @@ git, so a rerun gives the same result. Then run scripts/build-critical.py --only
 2. Steady-flow equation (key equation and formula sheet): the kinetic term is written as the change in V squared, Δ(V²)/2.
 3. Formula sheet: one note says when the formulas apply.
 4. Display faults, see display().
-5. Sources: the list moves inside the .crs container, as on Calculus I, so it is not bold.
+5. Sources: the list moves inside the .crs container, as on Calculus I, so it is not bold. Source #28 gets DOE's current address and title.
 The course source (thermo.py, i18n/courses/thermo.json) carries the same new text. The Toolkit is not touched (TOOLKIT-001).
 """
 import html
@@ -32,6 +32,9 @@ RTL = ('ar', 'he')
 LEAF = re.compile(r'<(p|li|dd|dt|figcaption|td)\b[^>]*>')
 GAP = r'(?:\s|&nbsp;|\u00a0|\u200e|\u200f|_|<(?:bdi|/bdi|sub|/sub)[^>]*>)*'
 TEX = {r'\frac{\Delta V^2}{2}': r'\frac{\Delta(V^2)}{2}', r'\Delta V^2/2': r'\Delta(V^2)/2'}
+# Source #28: DOE moved the page and the old address returns 404 (THERMO-003i, read Dec 27 2026)
+SRC28 = [('Concentrating solar-thermal power basics', 'Concentrating solar-thermal technology basics'),
+         ('https://www.energy.gov/eere/solar/concentrating-solar-thermal-power-basics', 'https://www.energy.gov/cmei/systems/concentrating-solar-thermal-technology-basics')]
 EQTEXT = ('(Δ V²)/2', '(Δ(V²))/2')   # the plain-text line under the key equation
 
 
@@ -150,6 +153,9 @@ def main():
         s, k = re.subn(r'(<!-- CRSREL:END -->)</div>((?:<!-- SP-THERMO:SOURCES:START -->)?<section class="sp-hub sp-stick crs-sources".*?</section>(?:<!-- SP-THERMO:SOURCES:END -->)?)',
                        r'\1\2</div>', s, flags=re.S)
         assert k == 1, lang
+        for old, new in SRC28:
+            assert s.count(old) == 2, (lang, old, s.count(old))
+            s = s.replace(old, new)
         pages[lang] = display(s)
     pages = formulas(pages)
     for lang, s in pages.items():

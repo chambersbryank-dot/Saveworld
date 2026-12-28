@@ -359,6 +359,13 @@ def verify(pages, banks, rows=None):
         src = set(re.findall(r'<li id="src-(\d+)"', s)); cited = set(re.findall(r'href="#src-(\d+)"', s))
         if src != cited:
             bad.append(f'{lang}: sources and citations differ: {sorted(src ^ cited)}')
+        # THERMO-003i: Source #28 is DOE's current page, in the link and in the text shown, and Unit 3 cites it
+        li = re.search(r'<li id="src-28".*?</li>', s, re.S)[0]; (t, u), (t0, u0) = [x[1] for x in CO.SRC28], [x[0] for x in CO.SRC28]
+        if f'href="{u}"' not in li or f'>{u}</a>' not in li or f'<i>U.S. DOE: {t}</i>' not in li or t0 in s or u0 in s:
+            bad.append(f'{lang} THERMO-003i: Source #28 is not the current DOE page')
+        new = CO.render(next(c for c in DATA['corrections'] if c['rows'] == ['THERMO-003i'])['new'][lang], lang)
+        if 'href="#src-28"' not in s[s.index(new):][:len(new) + 400]:
+            bad.append(f'{lang} THERMO-003i: the Unit 3 text does not cite Source #28')
     return bad, n
 
 
@@ -411,6 +418,8 @@ def mutations(pages, banks):
     page('Sources moved out of the course container', 'en', '<!-- CRSREL:END --><!-- SP-THERMO:SOURCES:START -->', '<!-- CRSREL:END --></div><!-- SP-THERMO:SOURCES:START -->', 'not directly inside')
     page('old kinetic term in the text line', 'en', '(Δ(V²))/2', '(Δ V²)/2', 'steady-flow equation')
     page('dotted Q outside its equation (ar)', 'ar', '<bdi dir="ltr">Q\u0307 ', 'Q\u0307 <bdi dir="ltr">', 'display fault')
+    for lang in ('en', 'ar'):
+        page(f'dead DOE address back in Source #28 ({lang})', lang, f'href="{CO.SRC28[1][1]}"', f'href="{CO.SRC28[1][0]}"', 'THERMO-003i')
     b = copy.deepcopy(banks); q = b['en'][7]['quiz'][9]; q['ok'] = (q['ok'] + 1) % 4
     out.append(('changed right answer, Q7.10', any('Q7.10' in x for x in verify(pages, b)[0])))
     b = copy.deepcopy(banks); q = b['ar'][3]['quiz'][11]; q['opts'][q['ok']] = q['opts'][q['ok']].replace('754', '745')

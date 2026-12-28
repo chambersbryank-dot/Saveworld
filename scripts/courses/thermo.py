@@ -19,7 +19,7 @@ _MITU = ('MIT OpenCourseWare 16.01–16.04 Unified Engineering (2005–2006)', '
 _NIST = ('NIST Chemistry WebBook: Thermophysical properties of fluid systems', 'https://webbook.nist.gov/chemistry/fluid/')
 _EIA = ('U.S. EIA: What is the efficiency of different types of power plants?', 'https://www.eia.gov/tools/faqs/faq.php?id=107&t=3')
 _NUC = ('U.S. DOE: Nuclear 101: How does a nuclear reactor work? (May 2025)', 'https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work')
-_CSP = ('U.S. DOE: Concentrating solar-thermal power basics', 'https://www.energy.gov/eere/solar/concentrating-solar-thermal-power-basics')
+_CSP = ('U.S. DOE: Concentrating solar-thermal technology basics', 'https://www.energy.gov/cmei/systems/concentrating-solar-thermal-technology-basics')
 _HP = ('U.S. DOE: Pump up your savings with heat pumps (May 30, 2023)', 'https://www.energy.gov/articles/pump-your-savings-heat-pumps')
 _CHP = ('U.S. DOE: Combined heat and power basics', 'https://www.energy.gov/eere/amo/combined-heat-and-power-basics')
 _GEO = ('U.S. DOE: Geothermal basics', 'https://www.energy.gov/eere/geothermal/geothermal-basics')
@@ -135,7 +135,7 @@ UNITS.append(
           {'q': 'Conduction heat rate is proportional to…', 'opts': ['1/k', 'L', 'ΔT/L', 'T⁴'], 'ok': 2, 'why': 'kAΔT/L.'}],
  'cards': [('Sign convention', 'Q in, W out positive.'), ('Boundary work', '∫p dV.'), ('Isothermal', 'mRT ln(V₂/V₁).'), ('Polytropic', '(p₂V₂ − p₁V₁)/(1 − n).'), ('Shaft power', '2πṅT.'), ('Conduction', 'kAΔT/L.')],
  'planet': {'text': ['The U.S. Department of Energy explains that concentrating solar-thermal power uses mirrors to concentrate sunlight onto a receiver, heating a high-temperature fluid. That heat spins a turbine or powers an engine to make electricity, and it can also serve industry, from desalination to food processing and chemical production.',
-                     'DOE notes that utility-scale plants use power towers or rows of linear mirrors, while single dish/engine systems are much smaller units that suit local power needs. Every one of them is a heat-transfer and work problem: absorb concentrated radiation, limit conduction and convection losses from the receiver, and turn the heat into shaft work.'],
+                     'DOE describes power towers, rows of linear mirrors, and single dish/engine systems, which are smaller units suited to modular use. Every one of them is a heat-transfer and work problem: absorb concentrated radiation, limit conduction and convection losses from the receiver, and turn the heat into shaft work.'],
             'site': [('Solutions', 'Solutions.html'), ('Physics II', 'Physics_II.html')],
             'src': [_CSP]},
  'res': [('OpenStax UP2, 3.2 Work, heat and internal energy', _O + '3-2-work-heat-and-internal-energy', 'Free textbook section.'), ('OpenStax UP2, 1.6 Mechanisms of heat transfer', _O + '1-6-mechanisms-of-heat-transfer', 'Free textbook section.'),
