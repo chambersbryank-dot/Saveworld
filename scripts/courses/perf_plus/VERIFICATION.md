@@ -448,4 +448,4 @@
 | Aircraft_Performance.html / second method | electric range from energy divided by drag, per kilogram (m) | 330275 | 330275 | Pass | None |
 | Aircraft_Performance.html / second method | CO₂ for each kilogram of CH₂ fuel, 44.01/14.027 (textbook 3.16) | 3.16 | 3.13752 | Pass | None |
 
-422 item-bound values, 226 printed steps, 81 formula slots, 64 lab cells, 2827 texts, 200 keys and 200 cards match the built page and banks; 19 second-route checks agree; 15 of 15 planted errors caught; 186 legacy checks pass
+422 item-bound values, 226 printed steps, 81 formula slots, 64 lab cells, 2827 texts, 200 keys and 200 cards match the built page and banks; 19 second-route checks agree; 16 of 16 planted errors caught; 186 legacy checks pass

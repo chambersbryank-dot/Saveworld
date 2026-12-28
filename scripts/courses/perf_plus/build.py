@@ -315,7 +315,7 @@ def panels():
     put('tk-antideriv', 'explain', 0, 'Going the other way', 'Going the other way, v(t) = v₀ + ∫a dt and x(t) = x₀ + ∫v dt, both from time 0 to t; the starting values fix the constant of integration. The area under a velocity–time graph is the displacement.')
     put('tk-antideriv', 'explain', 1, 'Work is the integral', 'For motion along a line, the work of a force is W = ∫Fₓ dx, with Fₓ the part of the force along the line. An outside force that slowly stretches an ideal spring from 0 to x is F = kx, so its work is ½kx².')
     pick['tk-antideriv']['explain'].append(SAME('The power rule ∫tⁿ dt = tⁿ⁺¹/(n + 1) + C holds for every power except n = −1. The integral of 1/t is ln|t| + C, and that is where the logarithm in the Breguet equation comes from.'))
-    put('tk-antideriv', 'tex', None, 'v=v_0', 'v=v_0+\\int_0^t a\\,dt,\\quad x=x_0+\\int_0^t v\\,dt,\\quad \\int t^n\\,dt=\\frac{t^{n+1}}{n+1}+C,\\quad W=\\int F_x\\,dx')
+    put('tk-antideriv', 'tex', None, 'v=v_0', 'v=v_0+\\int_0^t a\\,dt,\\quad x=x_0+\\int_0^t v\\,dt,\\quad \\int t^n\\,dt=\\frac{t^{n+1}}{n+1}+C\\;(n\\neq -1),\\quad W=\\int F_x\\,dx')
     put('tk-antideriv', 'textx', None, 'v = v₀', 'v = v₀ + ∫a dt, x = x₀ + ∫v dt, ∫tⁿ dt = tⁿ⁺¹/(n + 1) + C (n ≠ −1), W = ∫Fₓ dx')
     item('tk-antideriv', 'practice', 2, 0, 'Find the work to stretch a spring (k = 50 N/m) from 0 to 0.20 m.', 'Find the work done by an outside force that slowly stretches an ideal spring (k = 50 N/m) from 0 to 0.20 m.')
     pick['tk-explog']['explain'] = [
@@ -325,7 +325,7 @@ def panels():
     return [pick[k] for k in ('tk-units', 'tk-prop', 'tk-vec', 'tk-derivs', 'tk-antideriv', 'tk-explog')]
 
 
-LONG = re.compile(r'([A-Za-zηγ])_(L(?=/C_D)|L,max|s,turn|limit|lim|glide|elec|max|min|avail|req|LOF|app|fuel)(?![A-Za-z0-9])')
+LONG = re.compile(r'([A-Za-zηγ])_(L(?=/C_D)|D(?=/C_L)|L,max|s,turn|limit|lim|glide|elec|max|min|avail|req|LOF|app|fuel)(?![A-Za-z0-9])')
 
 
 def pre(t):
@@ -384,10 +384,11 @@ def content(n, extra):
 
 
 def render(s):
-    """formulas in the markup of the site's KaTeX 0.17 stylesheet: KaTeX 0.16 class names base, strut, sizing and accent get their
-    katex- prefix, and every class must be in the stylesheet or already used by another course's formula file"""
+    """formulas in the markup of the site's KaTeX 0.17 stylesheet: KaTeX 0.16 class names base, strut, sizing, accent and the
+    four that place the stroke of ≠ get their katex- prefix, and every class must be in the stylesheet or already used by another course's formula file"""
     import subprocess
     known = set(re.findall(r'\.([A-Za-z][\w-]*)', W.rd('assets/vendor/katex/katex.min.css')))
+    known.add('nobreak')   # part of ≠; carries no style in KaTeX
     for f in (ROOT / 'assets/courses/kx').glob('*.json'):
         x = f.read_text(encoding='utf-8')
         if 'katex-base' in x and not f.name.startswith(PAGE[:-5]):
@@ -395,7 +396,7 @@ def render(s):
     r = subprocess.run(['node', 'scripts/katex-render.cjs'], cwd=ROOT, input=json.dumps(tplus.TEX), capture_output=True, text=True, check=True)
     out = []
     for t, x in zip(tplus.TEX, json.loads(r.stdout), strict=True):
-        x = re.sub(r'(class="(?:[^"]* )?)(base|strut|sizing|accent)(?=[ "])', r'\1katex-\2', x)
+        x = re.sub(r'(class="(?:[^"]* )?)(base|strut|sizing|accent|vbox|thinbox|inner|fix)(?=[ "])', r'\1katex-\2', x)
         new = {c for v in re.findall(r'class="([^"]*)"', x) for c in v.split()} - known
         assert not new, (new, t)
         out.append(x)

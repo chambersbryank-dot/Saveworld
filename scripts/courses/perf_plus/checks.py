@@ -454,7 +454,11 @@ def verify(page, banks, table=None):
         want_ = raw(A.EQTEXT[t]) if t in A.EQTEXT else next((raw(y) for x_, y in KXTK.items() if t.startswith(x_)), None)
         if plain(line) != want_:
             bad.append(f'formula slot {num}: {t} stands above "{plain(line)}"')
+        if '\\int t^n' in t and '+C\\;(n\\neq -1)' not in t:
+            bad.append(f'formula slot {num}: the power rule is shown without n ≠ −1')
         stats['slots'] = stats.get('slots', 0) + 1
+    for where, x in [('page', main)] + [(f'u{n} bank', json.dumps(b, ensure_ascii=False)) for n, b in banks.items()]:   # C_D/C_L is two subscripts with the slash between them
+        bad += [f'subscript in {where}: {m_}' for m_ in re.findall(r'<sub>[^<]*/[^<]*</sub>', x)]
     return bad, stats
 
 
@@ -476,6 +480,7 @@ def mutations(page, banks):
              ('changed right answer (Unit 5)', 'Q5.3', page, Bk(lambda b: b[5]['quiz'][2].update(ok=(b[5]['quiz'][2]['ok'] + 1) % 4))),
              ('changed explanation (Unit 9)', 'Q9.12', page, Bk(lambda b: b[9]['quiz'][11].update(why='40 × √3.8 = 87.0 m/s.'))),
              ('wrong flashcard (Unit 3)', 'C3.5', page, Bk(lambda b: b[3]['cards'][4].update(b='V<sub>mp</sub> = V<sub>md</sub>/3^¼ = 0.670V<sub>md</sub>.'))),
+             ('C_D/C_L subscript cut in the wrong place (Unit 2)', 'subscript in u2 bank', page, Bk(lambda b: b[2]['quiz'][2].update(why=b[2]['quiz'][2]['why'].replace('C<sub>D</sub>/C<sub>L</sub>', 'C<sub>D/C</sub><sub>L</sub>')))),
              ('lost scope (Unit 4 equations)', 'eqs4', one(page, 'Rate of climb (constant true airspeed)', 'Rate of climb', 'id="u4"'), banks),
              ('formula slot pointed at another formula', 'formula slot', one(page, 'data-kx="0"', 'data-kx="1"', '<main'), banks),
              ('formula slot in a unit pointed at another formula', 'formula slot', one(page, 'data-kx="20"', 'data-kx="21"', '<main'), banks)]
