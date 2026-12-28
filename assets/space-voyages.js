@@ -27,6 +27,7 @@
   function validRange(n){return typeof n==='number'&&Number.isFinite(n)&&n>=0;}
   function km(n){
     if(n<1000000)return Math.round(n).toLocaleString('en-US')+' km';
+    if(n>=1000000000)return (n/1000000000).toLocaleString('en-US',{maximumFractionDigits:2})+' billion km';
     return (n/1000000).toLocaleString('en-US',{maximumFractionDigits:n>=100000000?1:2})+' million km';
   }
   function updateHash(m){
@@ -85,7 +86,7 @@
     if(!m)return;
     selected=m;
     if(changeHash)updateHash(m);
-    Array.from(tabs.querySelectorAll('button')).forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.mission===m.id));});
+    Array.from(tabs.querySelectorAll('button')).forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.svId===m.id));});
     render(m);
   }
   function setGroup(id,preferred,changeHash){
@@ -94,7 +95,7 @@
     var available=missions.filter(function(m){return group==='all'||m.group===group;});
     tabs.replaceChildren();
     available.forEach(function(m){
-      var b=node('button',m.name);b.type='button';b.dataset.mission=m.id;b.setAttribute('aria-pressed','false');
+      var b=node('button',m.name);b.type='button';b.dataset.svId=m.id;b.setAttribute('aria-pressed','false');
       b.addEventListener('click',function(){choose(m,true);});tabs.append(b);
     });
     choose(available.find(function(m){return preferred&&m.id===preferred.id;})||available[0],changeHash);
