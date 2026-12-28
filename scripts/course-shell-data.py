@@ -1113,7 +1113,7 @@ COURSES['avionics'] = _y4('Avionics_Systems_Engineering.html', 'AERO 450',
 COURSES['sustain'] = _y4('Sustainable_Aviation.html', 'AERO 470',
     T('Aerospace Engineering', 'Génie aérospatial', 'Ingeniería aeroespacial', 'هندسة الطيران والفضاء', 'Ingegneria aerospaziale', 'הנדסת אווירונאוטיקה וחלל'),
     T('sustainable aviation', 'en aviation durable', 'por la aviación sostenible', 'في الطيران المستدام', 'nell’aviazione sostenibile', 'בתעופה בת־קיימא'),
-    sustain_book, {3: 'AR = b²/S', 4: 'ηₚ = 2/(1 + Vₑ/V₀)', 7: '1 Wh = 3600 J', 8: 'V = E/eᵥ', 9: 'ΔL = 20 log₁₀(r₂/r₁)', 10: 'Tₙ = T₀(1 + g)ⁿ'},
+    sustain_book, {3: 'AR = b²/S', 4: 'ηₚ = 2/(1 + Vₑ/V₀)', 5: 's = b × r', 8: 'V = E/eᵥ', 9: 'ΔL = 20 log₁₀(r₂/r₁)', 10: 'Tₙ = T₀(1 + g)ⁿ'},
     book_lbl=T('Free sources', 'Sources libres', 'Fuentes gratuitas', 'مصادر مجانية', 'Fonti gratuite', 'מקורות חינמיים'))
 COURSES['capstone'] = _y4('Capstone_Design.html', 'AERO 490',
     T('Aerospace Engineering', 'Génie aérospatial', 'Ingeniería aeroespacial', 'هندسة الطيران والفضاء', 'Ingegneria aerospaziale', 'הנדסת אווירונאוטיקה וחלל'),
