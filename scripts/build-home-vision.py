@@ -201,10 +201,31 @@ _EXTRA = {
  'diff_3': DIFF_3, 'diff_2a': DIFF_2A, 'diff_2d': DIFF_2D,
 }
 
+# Approved English homepage copy (Dec 28). Other languages and the About page retain
+# their existing copy pending a separate localization review.
+HOME_IMPACT_EN = 'From the ocean floor to the stars, people are making a difference. Discover real solutions, learn the science behind them, and find your own way to make our world better.'
+HOME_VISION_H_EN = 'Our Vision'
+HOME_VISION_P1_EN = 'To inspire a generation that turns knowledge into action. Imagine cleaner oceans, thriving rivers and lakes, forests growing back, and discoveries that help us protect our planet. Whether you remove plastic, plant three trees for every one taken, teach a lesson or develop the next breakthrough, your passion matters.'
+HOME_VISION_P2_EN = 'Saving Planets exists to make that journey possible: free education, real solutions and meaningful ways to help, accessible to everyone in six languages.'
+HOME_VISION_FINAL_EN = 'The next solution could begin with you.'
+
+def patch_english_hero(s):
+    pattern = r'(<p class="hero-example">).*?(</p>)'
+    s, n = re.subn(pattern, lambda m: m.group(1) + E(HOME_IMPACT_EN) + m.group(2), s, count=1, flags=re.S)
+    if n != 1:
+        raise SystemExit('No English homepage impact paragraph')
+    return s
+
 def class_inner(l):
     return E(CLASS_A[l]) + f'<a href="Undergraduate_Studies.html">{E(COURSES[l])}</a>' + E(CLASS_B[l])
 
 def class_block(l, about=False):
+    if l == 'en' and not about:
+        p2 = E(HOME_VISION_P2_EN).replace('free education', '<a href="Undergraduate_Studies.html">free education</a>', 1)
+        return ('<!-- HV-CLASS:START -->'
+                f'<p class="hv-p">{p2}</p>'
+                f'<p class="hv-p"><strong>{E(HOME_VISION_FINAL_EN)}</strong></p>'
+                '<!-- HV-CLASS:END -->')
     p = f'<p>{class_inner(l)}</p>' if about else f'<p class="hv-p">{class_inner(l)}</p>'
     mark = 'ABOUT-CLASS' if about else 'HV-CLASS'
     return f'<!-- {mark}:START -->{p}<!-- {mark}:END -->'
@@ -235,6 +256,15 @@ def patch_home(s, l):
     """Insert the classroom paragraph after the live vision paragraph.
     Does not rewrite <!-- VISION:START --> (that marker holds the parked formula scatter)."""
     anchor = re.compile(r'<section class="home-vision" id="vision"[\s\S]*?<p class="hv-p">[\s\S]*?</p>')
+    if l == 'en':
+        s, n = anchor.subn(lambda m: re.sub(r'(<h2 id="vision-h">).*?(</h2>)',
+                                            lambda h: h.group(1) + E(HOME_VISION_H_EN) + h.group(2),
+                                            re.sub(r'(<p class="hv-p">).*?(</p>)',
+                                                   lambda p: p.group(1) + E(HOME_VISION_P1_EN) + p.group(2),
+                                                   m.group(0), count=1, flags=re.S),
+                                            count=1, flags=re.S), s, count=1)
+        if n != 1:
+            raise SystemExit('No English homepage vision paragraph')
     return splice(s, 'HV-CLASS', class_block(l, about=False), anchor)
 
 def patch_about(s, l):
@@ -244,14 +274,18 @@ def patch_about(s, l):
     return splice(s, 'ABOUT-DIFF', diff_block(l), re.compile(r'<!-- ABOUT-CLASS:START -->.*?<!-- ABOUT-CLASS:END -->', re.S))
 
 def block(l):
+    heading = HOME_VISION_H_EN if l == 'en' else T['h'][l]
+    first = HOME_VISION_P1_EN if l == 'en' else T['p'][l]
     note = f'<p class="hv-mt" role="note"><small>\U0001f916 {E(MT[l])}</small></p>' if MT[l] else ''
     return ('<!-- VISION:START -->' + CSS +
-            f'<section class="home-vision" id="vision" aria-labelledby="vision-h"><h2 id="vision-h">{E(T["h"][l])}</h2>'
-            f'<p class="hv-p">{E(T["p"][l])}</p>'
+            f'<section class="home-vision" id="vision" aria-labelledby="vision-h"><h2 id="vision-h">{E(heading)}</h2>'
+            f'<p class="hv-p">{E(first)}</p>'
             + class_block(l) +
             f'<p class="hv-chips"><a class="hv-chip" href="Solutions.html">{E(T["explore"][l])}</a></p>{note}</section><!-- VISION:END -->')
 
 def put(s, l):
+    if l == 'en':
+        s = patch_english_hero(s)
     # The live vision is the home-vision section inside the hero. Keep it, and only add the
     # classroom paragraph. Replacing <!-- VISION:START --> would wipe the parked formula scatter.
     if 'id="vision"' in s and 'class="home-vision"' in s:
@@ -363,8 +397,11 @@ HA = restamp('About.html')
 # The parked formula scatter inside VISION:START stays put.
 page = open('index.html', encoding='utf8').read()
 about = open('About.html', encoding='utf8').read()
-assert '314 solutions in 11 hubs' in page
-assert 'Every solution on Saving Planets began in a classroom' in page
+assert HOME_IMPACT_EN in page
+assert '<h2 id="vision-h">Our Vision</h2>' in page
+assert HOME_VISION_P1_EN in page
+assert E(HOME_VISION_P2_EN).replace('free education', '<a href="Undergraduate_Studies.html">free education</a>', 1) in page
+assert '<strong>' + E(HOME_VISION_FINAL_EN) + '</strong>' in page
 assert page.count('HV-CLASS:START') == 1
 assert 'af-note' in page and 'VISION:START' in page
 assert 'beforesavingplanets.com' not in page
