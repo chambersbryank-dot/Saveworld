@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "Flow in a round pipe is usually laminar when its Reynolds number is below about…",
+      "opts": [
+        "100,000",
+        "5 × 10⁵",
+        "2300",
+        "10⁹"
+      ],
+      "ok": 2,
+      "why": "The larger value belongs to a flat plate.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "A tube has Nu = 100, D = 0.02 m and k = 0.6 W/(m·K). Its h is…",
+      "opts": [
+        "12 W/(m²·K)",
+        "1200 W/(m²·K)",
+        "3000 W/(m²·K)",
+        "300 W/(m²·K)"
+      ],
+      "ok": 2,
+      "why": "100 × 0.6/0.02 = 3000.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "Which arrangement gives the highest LMTD for the same four temperatures?",
+      "opts": [
+        "Parallel flow",
+        "Both are equal",
+        "Counterflow",
+        "Neither has an LMTD"
+      ],
+      "ok": 2,
+      "why": "The gap between the streams stays more even.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "The two ends of an exchanger have ΔT of 40 K and 10 K. Its LMTD is…",
+      "opts": [
+        "30 K",
+        "4 K",
+        "21.6 K",
+        "25 K"
+      ],
+      "ok": 2,
+      "why": "30/ln 4 = 21.6. The plain average, 25 K, is always too high.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "An exchanger has U = 400 W/(m²·K), A = 5 m² and an LMTD of 20 K. It moves…",
+      "opts": [
+        "40 kW",
+        "100 kW",
+        "4 kW",
+        "2 kW"
+      ],
+      "ok": 0,
+      "why": "400 × 5 × 20 = 40,000 W.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "Effectiveness is the actual heat moved divided by…",
+      "opts": [
+        "the most that could be moved",
+        "the area",
+        "the flow rate",
+        "the heat lost to the room"
+      ],
+      "ok": 0,
+      "why": "The most possible is C<sub>min</sub> times the difference between the inlet temperatures.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "A stream has ṁ = 0.5 kg/s and c = 4000 J/(kg·K). Its heat capacity rate is…",
+      "opts": [
+        "4000 W/K",
+        "800 W/K",
+        "8000 W/K",
+        "2000 W/K"
+      ],
+      "ok": 3,
+      "why": "0.5 × 4000 = 2000.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "An exchanger has UA = 3000 W/K and C<sub>min</sub> = 1500 W/K. Its NTU is…",
+      "opts": [
+        "0.5",
+        "2",
+        "1.5",
+        "4500"
+      ],
+      "ok": 1,
+      "why": "3000/1500 = 2.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "Fouling in a heat exchanger…",
+      "opts": [
+        "lowers the pumping power",
+        "adds thermal resistance",
+        "adds useful area",
+        "raises U"
+      ],
+      "ok": 1,
+      "why": "Scale and dirt are poor conductors.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "Which method suits you best when both outlet temperatures are unknown?",
+      "opts": [
+        "Fin efficiency",
+        "Lumped capacitance",
+        "LMTD",
+        "Effectiveness–NTU"
+      ],
+      "ok": 3,
+      "why": "It needs only the inlets, the flow rates and UA.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "A steam condenser has NTU = 1 and C<sub>r</sub> = 0. Its effectiveness is…",
+      "opts": [
+        "100%",
+        "37%",
+        "63%",
+        "50%"
+      ],
+      "ok": 2,
+      "why": "1 − e⁻¹ = 0.632.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "Water enters a hot tube at 20 °C and leaves at 40 °C, at 0.1 kg/s with c = 4180 J/(kg·K). It picks up…",
+      "opts": [
+        "8.36 kW",
+        "16.7 kW",
+        "83.6 kW",
+        "4.18 kW"
+      ],
+      "ok": 0,
+      "why": "0.1 × 4180 × 20 = 8360 W.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "In fully developed laminar pipe flow, doubling the speed (still laminar) changes h by a factor of…",
+      "opts": [
+        "1",
+        "1.41",
+        "0.5",
+        "2"
+      ],
+      "ok": 0,
+      "why": "Nu is a constant there.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "In turbulent pipe flow, doubling the speed multiplies h by about…",
+      "opts": [
+        "1.19",
+        "1.41",
+        "2",
+        "1.74"
+      ],
+      "ok": 3,
+      "why": "2^0.8 = 1.74. The pumping power rises much faster than that.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "A car radiator is a heat exchanger between…",
+      "opts": [
+        "exhaust and seats",
+        "coolant and air",
+        "fuel and oil",
+        "two streams of water"
+      ],
+      "ok": 1,
+      "why": "Fins sit on the air side, where h is low.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "Can the cold stream leave hotter than the hot stream leaves?",
+      "opts": [
+        "Only in a vacuum",
+        "Never",
+        "Yes, in parallel flow",
+        "Yes, in counterflow"
+      ],
+      "ok": 3,
+      "why": "In counterflow the cold outlet meets the hot inlet.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "U in q = UA ΔT<sub>lm</sub> includes…",
+      "opts": [
+        "only the hot side",
+        "only radiation",
+        "only the wall",
+        "both convection films and the wall between them"
+      ],
+      "ok": 3,
+      "why": "It is the overall coefficient: one over the total resistance per area.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "A clean exchanger has 1/U = 0.0020 m²·K/W. Dirt adds 0.0005 m²·K/W. The new U is…",
+      "opts": [
+        "400 W/(m²·K)",
+        "2500 W/(m²·K)",
+        "667 W/(m²·K)",
+        "500 W/(m²·K)"
+      ],
+      "ok": 0,
+      "why": "1/0.0025 = 400.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "What is the bulk temperature of a fluid in a pipe?",
+      "opts": [
+        "The highest temperature",
+        "The average temperature that carries its energy",
+        "The temperature of the wall",
+        "The outdoor temperature"
+      ],
+      "ok": 1,
+      "why": "You would measure it if you caught the flow in a cup and stirred it.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Internal Flow and Heat Exchangers",
+      "q": "In a cold climate, a ventilation heat recovery unit saves energy by…",
+      "opts": [
+        "cooling the outgoing air with ice",
+        "warming fresh air with outgoing stale air",
+        "closing all windows",
+        "burning stale air"
+      ],
+      "ok": 1,
+      "why": "It is a heat exchanger between two streams of air.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Laminar pipe, constant wall temperature",
+      "b": "Nu = 3.66."
+    },
+    {
+      "f": "Dittus–Boelter for heating",
+      "b": "Nu = 0.023 Re^0.8 Pr^0.4."
+    },
+    {
+      "f": "Range of Dittus–Boelter",
+      "b": "Turbulent flow, Re above about 10,000 and Pr from 0.6 to 160."
+    },
+    {
+      "f": "Laminar limit in a pipe",
+      "b": "Re about 2300."
+    },
+    {
+      "f": "Log-mean temperature difference",
+      "b": "(ΔT₁ − ΔT₂)/ln(ΔT₁/ΔT₂)."
+    },
+    {
+      "f": "Heat moved by an exchanger",
+      "b": "q = UA ΔT<sub>lm</sub>."
+    },
+    {
+      "f": "Heat capacity rate",
+      "b": "C = ṁc, in W/K."
+    },
+    {
+      "f": "NTU formula",
+      "b": "UA/C<sub>min</sub>."
+    },
+    {
+      "f": "Effectiveness formula",
+      "b": "ε = q/(C<sub>min</sub>(T<sub>h</sub>,in − T<sub>c</sub>,in))."
+    },
+    {
+      "f": "Condenser or evaporator",
+      "b": "C<sub>r</sub> = 0 and ε = 1 − e^(−NTU)."
+    },
+    {
+      "f": "Counterflow in one line",
+      "b": "Streams run in opposite directions and need less area."
+    },
+    {
+      "f": "Parallel flow in one line",
+      "b": "Streams run the same way; the gap shrinks quickly."
+    },
+    {
+      "f": "Fouling in one line",
+      "b": "Dirt that adds resistance; clean it or allow for it."
+    },
+    {
+      "f": "LMTD or ε–NTU?",
+      "b": "Sizing: LMTD. Predicting outlets: ε–NTU."
+    },
+    {
+      "f": "90 → 50 °C against 20 → 40 °C, counterflow",
+      "b": "LMTD = 39.15 K."
+    },
+    {
+      "f": "Water at Re = 20,000 in a 20 mm tube",
+      "b": "h is about 4150 W/(m²·K)."
+    },
+    {
+      "f": "Overall coefficient U",
+      "b": "One over the sum of the resistances per area."
+    },
+    {
+      "f": "ε at NTU = 2, C<sub>r</sub> = 0",
+      "b": "0.865."
+    },
+    {
+      "f": "Bulk temperature",
+      "b": "The mixed average temperature of a flow."
+    },
+    {
+      "f": "Tube with constant wall temperature",
+      "b": "The gap to the wall shrinks exponentially."
+    }
+  ]
+}

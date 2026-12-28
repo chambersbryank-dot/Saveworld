@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "The Reynolds number compares…",
+      "opts": [
+        "conduction with radiation",
+        "pressure with gravity",
+        "inertia with viscosity",
+        "buoyancy with viscosity"
+      ],
+      "ok": 2,
+      "why": "A high Re means that viscosity cannot keep the flow smooth.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "Air at 3 m/s with ν = 1.5 × 10⁻⁵ m²/s flows over a 1 m plate. Its Reynolds number is…",
+      "opts": [
+        "20,000",
+        "200,000",
+        "5 × 10⁵",
+        "45,000"
+      ],
+      "ok": 1,
+      "why": "3 × 1/(1.5 × 10⁻⁵) = 2 × 10⁵.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "A plate has Nu = 200, L = 0.4 m and k = 0.026 W/(m·K). Its h is…",
+      "opts": [
+        "80 W/(m²·K)",
+        "130 W/(m²·K)",
+        "13 W/(m²·K)",
+        "3.1 W/(m²·K)"
+      ],
+      "ok": 2,
+      "why": "200 × 0.026/0.4 = 13.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "The Nusselt number uses the thermal conductivity of the…",
+      "opts": [
+        "insulation",
+        "air gap",
+        "solid",
+        "fluid"
+      ],
+      "ok": 3,
+      "why": "Heat crosses the slow layer of fluid at the wall by conduction.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "In laminar flow over a plate, doubling the speed multiplies the average h by…",
+      "opts": [
+        "4",
+        "1.41",
+        "2",
+        "1.15"
+      ],
+      "ok": 1,
+      "why": "h grows with the square root of speed.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "Air has a Prandtl number of about…",
+      "opts": [
+        "0.7",
+        "70",
+        "7",
+        "0.007"
+      ],
+      "ok": 0,
+      "why": "Heat and momentum spread at nearly the same rate in air.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "Why is h highest at the front edge of a plate in laminar flow?",
+      "opts": [
+        "The air is fastest there",
+        "Radiation is strongest there",
+        "The boundary layer is thinnest there",
+        "The plate is thickest there"
+      ],
+      "ok": 2,
+      "why": "A thin layer is a small resistance.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "On a smooth flat plate, flow usually turns turbulent near a Reynolds number of…",
+      "opts": [
+        "5 × 10⁵",
+        "10⁹",
+        "100",
+        "2300"
+      ],
+      "ok": 0,
+      "why": "2300 is the value for flow in a pipe.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "Turbulence raises heat transfer because it…",
+      "opts": [
+        "cools the solid by itself",
+        "makes the fluid denser",
+        "stops the flow",
+        "mixes fast, fresh fluid toward the wall"
+      ],
+      "ok": 3,
+      "why": "Eddies carry heat across most of the layer.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "What happens at the wall itself in a viscous flow?",
+      "opts": [
+        "The fluid moves fastest",
+        "The pressure is zero",
+        "The fluid boils",
+        "The fluid sticks and has zero speed relative to the wall"
+      ],
+      "ok": 3,
+      "why": "This is the no-slip condition.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "A 0.5 m² plate is 40 K above the air and h = 15 W/(m²·K). It loses…",
+      "opts": [
+        "30 W",
+        "1200 W",
+        "600 W",
+        "300 W"
+      ],
+      "ok": 3,
+      "why": "15 × 0.5 × 40 = 300.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "A fluid with a high Prandtl number, such as oil, has a thermal boundary layer that is…",
+      "opts": [
+        "thicker than its velocity layer",
+        "missing",
+        "thinner than its velocity layer",
+        "exactly as thick as its velocity layer"
+      ],
+      "ok": 2,
+      "why": "Heat spreads more slowly than momentum in oil.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "A correlation says it is valid for Re from 40 to 4000. At Re = 50,000 you should…",
+      "opts": [
+        "find another correlation",
+        "double the answer",
+        "use it anyway",
+        "set Re to 4000"
+      ],
+      "ok": 0,
+      "why": "Outside its range, a fit can be badly wrong.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "Fluid properties in most correlations are taken at the…",
+      "opts": [
+        "room temperature, always",
+        "film temperature, halfway between surface and stream",
+        "melting point",
+        "surface temperature"
+      ],
+      "ok": 1,
+      "why": "It is a fair average across the layer.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "A surface is at 80 °C and the air at 20 °C. The film temperature is…",
+      "opts": [
+        "30 °C",
+        "60 °C",
+        "100 °C",
+        "50 °C"
+      ],
+      "ok": 3,
+      "why": "(80 + 20)/2 = 50.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "For the same speed and size, water cools a plate much better than air mainly because of its…",
+      "opts": [
+        "higher k and lower ν",
+        "lower density",
+        "lower heat capacity",
+        "color"
+      ],
+      "ok": 0,
+      "why": "Both raise h.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "NASA says convection carries about what share of incoming solar energy from Earth’s surface to the air?",
+      "opts": [
+        "25%",
+        "5%",
+        "90%",
+        "48%"
+      ],
+      "ok": 1,
+      "why": "Evaporation carries about five times as much.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "Wind chill makes you feel colder because wind…",
+      "opts": [
+        "raises h, so skin loses heat faster",
+        "raises radiation",
+        "lowers the air temperature",
+        "removes oxygen"
+      ],
+      "ok": 0,
+      "why": "A thermometer in the same wind reads the plain air temperature.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "In turbulent flow over a plate, average h grows with speed to the power…",
+      "opts": [
+        "0.5",
+        "0.25",
+        "0.8",
+        "2"
+      ],
+      "ok": 2,
+      "why": "Nu ∝ Re^0.8.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "External Forced Convection",
+      "q": "Which of these is the thermal boundary layer?",
+      "opts": [
+        "The space between two plates",
+        "The thin region where the fluid’s temperature changes from the wall’s to the stream’s",
+        "The first layer of insulation",
+        "The paint on the wall"
+      ],
+      "ok": 1,
+      "why": "Almost all of the fluid’s thermal resistance lies in it.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Reynolds number, flat plate",
+      "b": "Re = VL/ν."
+    },
+    {
+      "f": "Nusselt number, flat plate",
+      "b": "Nu = hL/k, with the k of the fluid."
+    },
+    {
+      "f": "Prandtl number in symbols",
+      "b": "Pr = ν/α."
+    },
+    {
+      "f": "Laminar plate, average",
+      "b": "Nu = 0.664 Re^(1/2) Pr^(1/3)."
+    },
+    {
+      "f": "Turbulent plate, average",
+      "b": "Nu = 0.037 Re^(4/5) Pr^(1/3)."
+    },
+    {
+      "f": "Transition on a flat plate",
+      "b": "Re ≈ 5 × 10⁵."
+    },
+    {
+      "f": "Pr of air and of water",
+      "b": "About 0.7 and about 7 near room temperature."
+    },
+    {
+      "f": "Laminar h and speed",
+      "b": "h ∝ √V."
+    },
+    {
+      "f": "Turbulent h and speed",
+      "b": "h ∝ V^0.8."
+    },
+    {
+      "f": "Film temperature",
+      "b": "(T<sub>s</sub> + T<sub>∞</sub>)/2."
+    },
+    {
+      "f": "No-slip condition",
+      "b": "Fluid at the wall moves with the wall."
+    },
+    {
+      "f": "Local h along a plate",
+      "b": "Highest at the front edge, then falls as the layer grows."
+    },
+    {
+      "f": "Correlation in one line",
+      "b": "A formula fitted to theory or tests, good only in its range."
+    },
+    {
+      "f": "Steps to find h",
+      "b": "Re, then flow type, then Nu, then h = Nu k/L."
+    },
+    {
+      "f": "Air at 5 m/s over 0.5 m",
+      "b": "Re = 166,667 and h = 12.6 W/(m²·K)."
+    },
+    {
+      "f": "Air at 10 m/s over 0.5 m",
+      "b": "h = 17.8 W/(m²·K)."
+    },
+    {
+      "f": "Pipe across a flow",
+      "b": "Use the diameter in Re and Nu."
+    },
+    {
+      "f": "Why wind feels cold",
+      "b": "It raises h at your skin."
+    },
+    {
+      "f": "Air or water cooling?",
+      "b": "Water: higher k and lower ν, so a far higher h."
+    },
+    {
+      "f": "Heat leaving Earth’s surface by convection",
+      "b": "About 5% of incoming solar energy, says NASA."
+    }
+  ]
+}

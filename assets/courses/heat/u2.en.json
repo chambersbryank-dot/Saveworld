@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "Three layers in series have resistances of 0.5, 2.0 and 0.5 K/W. The total is…",
+      "opts": [
+        "0.5 K/W",
+        "0.22 K/W",
+        "1.0 K/W",
+        "3.0 K/W"
+      ],
+      "ok": 3,
+      "why": "Series resistances add.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "A wall has a total resistance of 4 m²·K/W and 20 K across it. Its heat flux is…",
+      "opts": [
+        "5 W/m²",
+        "80 W/m²",
+        "0.2 W/m²",
+        "24 W/m²"
+      ],
+      "ok": 0,
+      "why": "20/4 = 5.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "In the electrical analogy for heat flow, temperature difference plays the part of…",
+      "opts": [
+        "power",
+        "voltage",
+        "current",
+        "charge"
+      ],
+      "ok": 1,
+      "why": "Heat flow is like current: q = ΔT/R.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "Which layer of a composite wall has the largest temperature drop at steady state?",
+      "opts": [
+        "The one with the largest resistance",
+        "The thickest one",
+        "They all have the same drop",
+        "The one nearest the warm side"
+      ],
+      "ok": 0,
+      "why": "The same flux crosses every layer, so ΔT follows R.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "A 0.05 m layer has k = 0.025 W/(m·K). Its resistance per m² is…",
+      "opts": [
+        "0.5 m²·K/W",
+        "20 m²·K/W",
+        "0.00125 m²·K/W",
+        "2.0 m²·K/W"
+      ],
+      "ok": 3,
+      "why": "0.05/0.025 = 2.0.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "A window has U = 2.5 W/(m²·K). Its resistance per m² is…",
+      "opts": [
+        "4 m²·K/W",
+        "0.4 m²·K/W",
+        "0.25 m²·K/W",
+        "2.5 m²·K/W"
+      ],
+      "ok": 1,
+      "why": "1/2.5 = 0.4.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "Why does fluffy insulation work?",
+      "opts": [
+        "It conducts well",
+        "It traps small pockets of still air",
+        "It makes its own heat",
+        "It is heavy"
+      ],
+      "ok": 1,
+      "why": "Still air conducts very little, and small pockets stop it from circulating.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "At steady state in a plane wall with constant k and no heat source, the temperature profile is…",
+      "opts": [
+        "a parabola",
+        "a straight line",
+        "a logarithm",
+        "an exponential"
+      ],
+      "ok": 1,
+      "why": "The flux is the same everywhere, so the slope is too.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "Two equal resistances of 2 K/W act in parallel. Together they make…",
+      "opts": [
+        "2 K/W",
+        "4 K/W",
+        "1 K/W",
+        "0.5 K/W"
+      ],
+      "ok": 2,
+      "why": "1/R = 1/2 + 1/2 = 1.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "What causes contact resistance between two bolted plates?",
+      "opts": [
+        "Magnetism",
+        "The weight of the bolts",
+        "Radiation from the bolts",
+        "Tiny gaps where the rough surfaces do not touch"
+      ],
+      "ok": 3,
+      "why": "Trapped air in the gaps conducts poorly.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "A film of air has h = 10 W/(m²·K). Its resistance per m² is…",
+      "opts": [
+        "10 m²·K/W",
+        "0.01 m²·K/W",
+        "0.1 m²·K/W",
+        "1 m²·K/W"
+      ],
+      "ok": 2,
+      "why": "1/h = 1/10.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "A wall already has 20 cm of insulation. Adding 10 cm more saves…",
+      "opts": [
+        "as much heat as the first 10 cm did",
+        "no heat",
+        "more heat than the first 10 cm did",
+        "less heat than the first 10 cm did"
+      ],
+      "ok": 3,
+      "why": "The flux goes as 1/R, so each extra layer helps less.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "A steel bolt runs right through a foam wall. The bolt is called a…",
+      "opts": [
+        "radiation shield",
+        "boundary layer",
+        "thermal bridge",
+        "heat pump"
+      ],
+      "ok": 2,
+      "why": "It offers an easy parallel path for heat.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "A wall loses 200 W with R = 0.1 K/W. The temperature difference across it is…",
+      "opts": [
+        "2 K",
+        "20 K",
+        "2000 K",
+        "200 K"
+      ],
+      "ok": 1,
+      "why": "200 × 0.1 = 20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "A house wall has U = 0.30 W/(m²·K) and an area of 100 m². At a 20 K difference it loses…",
+      "opts": [
+        "1500 W",
+        "6000 W",
+        "60 W",
+        "600 W"
+      ],
+      "ok": 3,
+      "why": "0.30 × 100 × 20 = 600.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "Doubling the area of a wall changes its thermal resistance R = L/(kA) to…",
+      "opts": [
+        "half",
+        "the same value",
+        "double",
+        "four times"
+      ],
+      "ok": 0,
+      "why": "A wider path carries more heat.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "Which term in the heat equation stands for heat made inside the material?",
+      "opts": [
+        "q̇",
+        "k",
+        "ρ",
+        "∇T"
+      ],
+      "ok": 0,
+      "why": "Electric current or a chemical reaction can make heat inside a solid.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "Which quantity stays the same through every layer of a steady plane wall?",
+      "opts": [
+        "The conductivity",
+        "The temperature",
+        "The heat flux",
+        "The temperature gradient"
+      ],
+      "ok": 2,
+      "why": "Heat cannot pile up anywhere at steady state.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "ENERGY STAR says heating and cooling take about what share of a typical U.S. home energy bill?",
+      "opts": [
+        "About 5%",
+        "About one tenth",
+        "Almost half",
+        "Nearly all"
+      ],
+      "ok": 2,
+      "why": "So insulation is often the first thing to improve.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Steady Conduction and Thermal Resistance",
+      "q": "Insulation of R″ = 2.0 is added to a wall of R″ = 0.5 m²·K/W. The heat loss falls to what share of its old value?",
+      "opts": [
+        "20%",
+        "25%",
+        "50%",
+        "80%"
+      ],
+      "ok": 0,
+      "why": "0.5/2.5 = 0.20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Conduction resistance",
+      "b": "R = L/(kA)."
+    },
+    {
+      "f": "Convection resistance",
+      "b": "R = 1/(hA)."
+    },
+    {
+      "f": "Resistances in series",
+      "b": "Add them."
+    },
+    {
+      "f": "Resistances in parallel",
+      "b": "Add their inverses: 1/R = 1/R₁ + 1/R₂."
+    },
+    {
+      "f": "Heat flow through a network",
+      "b": "Overall ΔT divided by total R."
+    },
+    {
+      "f": "U-value",
+      "b": "U = 1/R″, in W/(m²·K)."
+    },
+    {
+      "f": "Plane-wall profile",
+      "b": "A straight line, if k is constant and no heat is made inside."
+    },
+    {
+      "f": "Contact resistance in one line",
+      "b": "Extra resistance where two solids meet."
+    },
+    {
+      "f": "Thermal paste",
+      "b": "Fills tiny gaps, so contact resistance drops."
+    },
+    {
+      "f": "Thermal bridge",
+      "b": "An easy path for heat through an insulated wall."
+    },
+    {
+      "f": "Why insulation works",
+      "b": "Small pockets of still air conduct very little."
+    },
+    {
+      "f": "Largest resistance in a wall",
+      "b": "Has the largest temperature drop and controls the heat flow."
+    },
+    {
+      "f": "Heat equation in words",
+      "b": "Conduction in + heat made = heat stored."
+    },
+    {
+      "f": "Diminishing returns",
+      "b": "Each extra layer of insulation saves less than the one before."
+    },
+    {
+      "f": "Air film, h = 8",
+      "b": "R″ = 0.125 m²·K/W."
+    },
+    {
+      "f": "0.1 m of insulation, k = 0.04",
+      "b": "R″ = 2.5 m²·K/W."
+    },
+    {
+      "f": "Sample wall with insulation",
+      "b": "R″ = 2.808 m²·K/W; 7.12 W/m² at 20 K."
+    },
+    {
+      "f": "Sample wall without insulation",
+      "b": "R″ = 0.308 m²·K/W; 65.0 W/m² at 20 K."
+    },
+    {
+      "f": "Inside surface temperature",
+      "b": "T<sub>room</sub> − q″/h."
+    },
+    {
+      "f": "Electrical analogy",
+      "b": "ΔT is like voltage, q like current."
+    }
+  ]
+}
