@@ -27,7 +27,7 @@ G0 = 9.80665
 SUPS = '⁻⁰¹²³⁴⁵⁶⁷⁸⁹'
 SUP = str.maketrans(SUPS, '-0123456789')
 NUM = re.compile(r'[−+-]?\d[\d,]*\.?\d*(?: × 10[' + SUPS + r']+)?')
-HOSTS = {'www.youtube.com', 'openstax.org', 'www1.grc.nasa.gov', 'ocw.mit.edu', 'archive.nptel.ac.in', 'nptel.ac.in', 'www.nist.gov', 'www.nasa.gov', 'science.nasa.gov', 'phet.colorado.edu', 'www.osha.gov', 'creativecommons.org', 'www.savingplanets.com'}
+HOSTS = {'www.youtube.com', 'openstax.org', 'www1.grc.nasa.gov', 'ocw.mit.edu', 'nptel.ac.in', 'www.nist.gov', 'www.nasa.gov', 'science.nasa.gov', 'phet.colorado.edu', 'www.osha.gov', 'creativecommons.org', 'www.savingplanets.com'}
 
 
 def plain(x):

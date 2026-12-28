@@ -36,7 +36,12 @@ SWAP = [
     ('<p>Max K for s³ + 3s² + 2s + K?</p>', '<p>For which gains K is s³ + 3s² + 2s + K = 0 stable?</p>'),
     ('<li>3 × 2 &gt; K.</li>', '<li>3 × 2 &gt; K, and K &gt; 0.</li>'),
     ('<p>Step response of 4/(s + 4) at t = 0.25 s?</p>', '<p>Unit-step response of 4/(s + 4) at t = 0.25 s?</p>'),
+    # toolkit panels borrowed from the calculus courses named units of those courses (Chief of Staff note, Dec 28 2026)
+    ('The cross product in Unit 1, the second-derivative test in Unit 4 and the Jacobian in Unit 6 are all computed as determinants.', 'This course uses one in Unit 5, where det(sI − A) = 0 gives the modes, and in Unit 9, for the Routh array.'),
+    ('which is how you solve every growth and decay equation in Unit 4.', 'which is how you find a time constant in Units 4 to 6 and a damping ratio from an overshoot in Unit 7.'),
+    ('Oscillations in Unit 8 need this.', 'The oscillating modes in Units 5 and 7 need this.'),
 ]
+LINKS = {'https://archive.nptel.ac.in/courses/101/106/101106042/': 'https://nptel.ac.in/courses/101106042'}   # the old address is a 404 (Dec 28 2026)
 # plain-text line under each formula: unit (or lab) -> its lines in order. The old ones lost letters, bars and brackets.
 EQ = {
     'u1': ['x_cg = Σmᵢxᵢ/Σmᵢ', 'M = Fd', 'L, M, N', 'ψ → θ → φ'],
@@ -96,6 +101,9 @@ def build():
         if a == b:
             continue
         assert s.count(a) == 1, (s.count(a), a)
+        s = s.replace(a, b)
+    for a, b in LINKS.items():
+        assert a in s
         s = s.replace(a, b)
     for key, lines in EQ.items():
         a = s.index(f'<section class="crs-unit" id="{key}"' if key[0] == 'u' else f'id="{key}"')

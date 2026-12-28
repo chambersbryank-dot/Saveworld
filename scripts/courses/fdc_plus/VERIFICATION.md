@@ -16,6 +16,8 @@ Every number in the examples, Try it problems, practice answers, labs, exams and
 | Quizzes | The right answer was first in all 166 multiple-choice questions; 34 were true/false; several were fragments such as "Example cg…" | 79 of 200 questions replaced; five right answers in each position in every unit |
 | Quizzes | Five questions leaned on the one before ("At that limit…"), but the quiz app shuffles them | Each question stands on its own, and the checker now looks for this |
 | Flashcards | Eight repeated another card | Replaced |
+| Units 2, 4 and 8, Go Deeper | The NPTEL course link was dead (404) | The live course page on nptel.ac.in |
+| Toolkit, three lines | Named units of the calculus courses, such as "the Jacobian in Unit 6" | Name the units of this course |
 
 **For the translation pass:** the five translated pages and their question banks still have all of the above.
 
