@@ -54,7 +54,7 @@ TR = {
 'A simply supported 6 m beam carries 4 kN/m. M_max is…': (
  'Une poutre de 6 m sur deux appuis porte 4 kN/m. M_max vaut…', 'Una viga simplemente apoyada de 6 m soporta 4 kN/m. M_max es…', 'عارضة بسيطة الارتكاز طولها 6 m تحمل 4 kN/m. ‏M_max…',
  'Una trave appoggiata di 6 m porta 4 kN/m. M_max vale…', 'קורה פשוטה בתמיכה באורך 6 m נושאת 4 kN/m. ‏M_max…'),
-'…and the largest shear in that beam is…': ('…et le plus grand effort tranchant dans cette poutre est…', '…y el mayor cortante en esa viga es…', '…وأكبر قص في تلك العارضة…', '…e il taglio massimo in quella trave è…', '…וכוח הגזירה הגדול ביותר בקורה הזו…'),
+'…and the largest shear in that beam is…': ('Une poutre de 6 m sur deux appuis porte 4 kN/m. Son plus grand effort tranchant vaut…', 'Una viga de 6 m simplemente apoyada soporta 4 kN/m. Su mayor cortante es…', 'عارضة طولها 6 m بسيطة الارتكاز تحمل 4 kN/m. أكبر قص فيها…', 'Una trave di 6 m semplicemente appoggiata porta 4 kN/m. Il suo taglio massimo è…', 'קורה באורך 6 m על שני סמכים נושאת 4 kN/m. כוח הגזירה הגדול ביותר בה הוא…'),
 'V_max = wL/2 at each support': ('V_max = wL/2 à chaque appui', 'V_max = wL/2 en cada apoyo', 'V_max = wL/2 عند كل مسند', 'V_max = wL/2 a ogni appoggio', 'V_max = wL/2 בכל תמיכה'),
 'A 100 × 300 mm rectangle on edge has a section modulus of…': (
  'Un rectangle de 100 × 300 mm sur chant a un module de flexion de…', 'Un rectángulo de 100 × 300 mm de canto tiene un módulo resistente de…', 'مستطيل 100 × 300 mm على حافته معامل مقطعه…',

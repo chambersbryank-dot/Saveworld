@@ -144,12 +144,12 @@ TR = {
  'معادلة واحدة',
  '1 equazione',
  'משוואה אחת'),
-'In the Try it circuit (12 V and 2 Ω into node 1; 4 Ω, 2 Ω and 2 Ω), the current from the source is…': (
- 'Dans le circuit de « À vous » (12 V et 2 Ω vers le nœud 1 ; 4 Ω, 2 Ω et 2 Ω), le courant fourni par la source vaut…',
- 'En el circuito de «Tu turno» (12 V y 2 Ω hacia el nodo 1; 4 Ω, 2 Ω y 2 Ω), la corriente de la fuente es…',
- 'في دائرة «جرّب بنفسك» (12 V و2 Ω إلى العقدة 1؛ و4 Ω و2 Ω و2 Ω)، التيار الصادر من المصدر يساوي…',
- 'Nel circuito di «Prova tu» (12 V e 2 Ω verso il nodo 1; 4 Ω, 2 Ω e 2 Ω), la corrente della sorgente è…',
- 'במעגל של ״נסו בעצמכם״ (12 V ו־2 Ω אל צומת 1; \u200f4 Ω, \u200f2 Ω ו־2 Ω), הזרם מהמקור הוא…'),
+'A 12 V source feeds node 1 through 2 Ω. From node 1, 4 Ω goes to ground, and 2 Ω in series with 2 Ω also goes to ground. The current from the source is…': (
+ 'Une source de 12 V alimente le nœud 1 à travers 2 Ω. Du nœud 1, 4 Ω va à la masse, et 2 Ω en série avec 2 Ω va aussi à la masse. Le courant fourni par la source vaut…',
+ 'Una fuente de 12 V alimenta el nodo 1 a través de 2 Ω. Del nodo 1, 4 Ω va a tierra, y 2 Ω en serie con 2 Ω también va a tierra. La corriente de la fuente es…',
+ 'مصدر 12 V يغذي العقدة 1 عبر 2 Ω. من العقدة 1 تصل 4 Ω إلى الأرضي، وتصل 2 Ω على التوالي مع 2 Ω إلى الأرضي أيضًا. التيار الصادر من المصدر يساوي…',
+ 'Una sorgente da 12 V alimenta il nodo 1 attraverso 2 Ω. Dal nodo 1, 4 Ω va a massa, e anche 2 Ω in serie con 2 Ω va a massa. La corrente della sorgente è…',
+ 'מקור של 12 V מזין את צומת 1 דרך 2 Ω. מצומת 1 מחובר 4 Ω לאדמה, וגם 2 Ω בטור עם 2 Ω לאדמה. הזרם מהמקור הוא…'),
 'Mesh 1 has a 12 V source, 2 Ω and a 4 Ω resistor it shares with mesh 2, which also has 4 Ω. Mesh current i₁ is…': (
  'La maille 1 comporte une source de 12 V, 2 Ω et une résistance de 4 Ω commune avec la maille 2, qui comporte aussi 4 Ω. Le courant de maille i₁ vaut…',
  'La malla 1 tiene una fuente de 12 V, 2 Ω y una resistencia de 4 Ω que comparte con la malla 2, que también tiene 4 Ω. La corriente de malla i₁ es…',

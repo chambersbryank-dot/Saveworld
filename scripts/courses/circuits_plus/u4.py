@@ -31,7 +31,7 @@ U = {
  T('Power goes as the square of current, and (a + b)² is not a² + b².'),
 ],
 'quiz_add': [
- Q(T('For the Try it circuit (V_Th = 9 V, R_Th = 3 Ω), the largest power any load can take is…'), ['6.75 W', '27 W', '9 W', '3 W'], 0,
+ Q(T('A circuit has V_Th = 9 V and R_Th = 3 Ω. The largest power any load can take is…'), ['6.75 W', '27 W', '9 W', '3 W'], 0,
    T('P_max = V_Th²/(4R_Th) = 81/12 = 6.75 W, with R_L = 3 Ω'), L3),
  Q(T('A circuit has V_Th = 9 V and R_Th = 3 Ω. Its Norton current is…'), ['3 A', '9 A', '0.33 A', '27 A'], 0, T('I_N = V_Th/R_Th = 9/3 = 3 A'), L3),
  Q(T('To find R_Th, independent current sources are replaced by…'), ['open circuits', 'short circuits', 'a 1 Ω resistor', 'voltage sources'], 0,

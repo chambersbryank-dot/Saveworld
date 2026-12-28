@@ -31,7 +31,7 @@ U = {
 ],
 'quiz_add': [
  Q(T('A circuit has 6 nodes. The node-voltage method needs…'), ['5 equations', '6 equations', '3 equations', '1 equation'], 0, T('n − 1 = 5: one node is the reference.'), '10.3'),
- Q(T('In the Try it circuit (12 V and 2 Ω into node 1; 4 Ω, 2 Ω and 2 Ω), the current from the source is…'), ['3 A', '6 A', '1.5 A', '12 A'], 0,
+ Q(T('A 12 V source feeds node 1 through 2 Ω. From node 1, 4 Ω goes to ground, and 2 Ω in series with 2 Ω also goes to ground. The current from the source is…'), ['3 A', '6 A', '1.5 A', '12 A'], 0,
    T('(12 − v₁)/2 = (12 − 6)/2 = 3 A'), '10.3'),
  Q(T('Mesh 1 has a 12 V source, 2 Ω and a 4 Ω resistor it shares with mesh 2, which also has 4 Ω. Mesh current i₁ is…'), ['3 A', '1.5 A', '2 A', '6 A'], 0,
    T('6i₁ − 4i₂ = 12 and −4i₁ + 8i₂ = 0, so i₂ = i₁/2 and 4i₁ = 12'), '10.3'),

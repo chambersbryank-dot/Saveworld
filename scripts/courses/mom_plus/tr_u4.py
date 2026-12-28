@@ -58,7 +58,7 @@ TR = {
  'Un arbre plein de 50 mm transmet 1.5 kN·m. τ_max vaut environ…', 'Un eje macizo de 50 mm transmite 1.5 kN·m. τ_max es de unos…', 'عمود مصمت قطره 50 mm ينقل 1.5 kN·m. ‏τ_max نحو…',
  'Un albero pieno da 50 mm trasmette 1.5 kN·m. τ_max è circa…', 'ציר מלא בקוטר 50 mm נושא 1.5 kN·m. ‏τ_max בערך…'),
 '…and over 1.2 m (G = 80 GPa) it twists about…': (
- '…et sur 1.2 m (G = 80 GPa), il tourne d’environ…', '…y en 1.2 m (G = 80 GPa) gira unos…', '…وعلى طول 1.2 m ‏(G = 80 GPa) يلتوي نحو…', '…e su 1.2 m (G = 80 GPa) ruota di circa…', '…ולאורך 1.2 m ‏(G = 80 GPa) הוא מתפתל בערך…'),
+ 'Un arbre plein de 50 mm de diamètre et de 1.2 m de long transmet 1.5 kN·m (G = 80 GPa). Il tourne d’environ…', 'Un eje macizo de 50 mm de diámetro y 1.2 m de longitud transmite 1.5 kN·m (G = 80 GPa). Gira unos…', 'عمود مصمت قطره 50 mm وطوله 1.2 m ينقل 1.5 kN·m ‏(G = 80 GPa). يلتوي نحو…', 'Un albero pieno di 50 mm di diametro e lungo 1.2 m trasmette 1.5 kN·m (G = 80 GPa). Ruota di circa…', 'גל מלא בקוטר 50 mm ובאורך 1.2 m מעביר 1.5 kN·m ‏(G = 80 GPa). הוא מתפתל בערך…'),
 'A motor delivers 30 kW at 1800 rpm. The shaft torque is about…': (
  'Un moteur fournit 30 kW à 1800 tr/min. Le couple sur l’arbre vaut environ…', 'Un motor entrega 30 kW a 1800 rpm. El par en el eje es de unos…', 'محرك يعطي 30 kW عند 1800 rpm. عزم العمود نحو…',
  'Un motore eroga 30 kW a 1800 giri/min. La coppia sull’albero è circa…', 'מנוע מספק 30 kW ב-1800 rpm. המומנט בציר בערך…'),

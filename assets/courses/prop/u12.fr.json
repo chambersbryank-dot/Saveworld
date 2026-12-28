@@ -89,7 +89,7 @@
     },
     {
       "type": "tf",
-      "q": "Le mémorandum NASA TM X-52393 (Lewis Research Center) indique qu’un grain solide est un mélange de combustible et de comburant qui brûle sans oxydant injecté séparément. Les grains sont classés en combustion en bout ou en combustion interne, selon la surface autorisée à brûler. Le même rapport donne la loi de vitesse de combustion r = a P^n, l’exposant n valant typiquement de 0,4 à presque 1,0. Le coefficient a et l’exposant appartiennent à ce propergol ; les chiffres ci-dessous sont des exemples, pas une formule publiée pour un moteur nommé. Le même rapport indique qu’un régime permanent est atteint lorsque le gaz produit égale le gaz qui quitte la chambre, et que le concepteur fixe cette pression avec le propergol, la taille de la tuyère et l’aire de surface de combustion. La leçon 9 du MIT 16.50 s’intitule “Solid propellant gas generators; stability; grain designs.”",
+      "q": "Un grain solide est un mélange de combustible et de comburant qui brûle sans oxydant injecté séparément. Sa vitesse de combustion suit r = a Pⁿ, où a et n dépendent du propergol.",
       "ok": true,
       "why": "C’est écrit dans l’unité.",
       "topic": "Grains solides, tuyères réactives, enveloppes et contrôle vectoriel de poussée",
@@ -116,7 +116,7 @@
     },
     {
       "type": "tf",
-      "q": "Ce rapport indique que l’enveloppe d’un moteur à propergol solide est généralement un cylindre, que la contrainte principale de paroi est la contrainte de cerclage, et que les pressions de chambre typiques vont de 400 à 1000 psi. OpenStax définit la contrainte comme une force sur une aire. Une coupe diamétrale d’un cylindre égalise la force de pression P × 2 R_c × L aux deux forces de paroi 2 × S × t_w × L, d’où S = P R_c / t_w. Des parois plus minces exigent un matériau plus résistant, ce qui est le point de conception énoncé dans ce rapport.",
+      "q": "L’enveloppe d’un moteur à propergol solide est en général un cylindre dont la contrainte principale de paroi est la contrainte de cerclage S = P R<sub>c</sub> / t<sub>w</sub>. Une paroi plus mince exige donc un matériau plus résistant.",
       "ok": true,
       "why": "C’est écrit dans l’unité.",
       "topic": "Grains solides, tuyères réactives, enveloppes et contrôle vectoriel de poussée",
@@ -125,7 +125,7 @@
     },
     {
       "type": "tf",
-      "q": "Le même rapport indique qu’un revêtement ablatif (plastique ou caoutchouc avec fibres réfractaires) dégage des gaz de décomposition et s’érode, et qu’il est utilisé lorsque l’élargissement du col est acceptable. Un revêtement réfractaire est utilisé lorsque le contour ne doit pas changer. Une isolation entre le grain et l’enveloppe empêche le gaz chaud d’atteindre la paroi. Le contrôle vectoriel de poussée consiste à changer la direction de la poussée : les moteurs à propergol liquide font souvent pivoter le moteur sur un cardan ; les solides déplacent la tuyère, ou utilisent des ailettes de jet, ou injectent un fluide à travers la paroi de la tuyère. Une poussée F tournée d’un petit angle δ a une composante latérale F sin δ.",
+      "q": "Le contrôle vectoriel de poussée change la direction de la poussée : une poussée F tournée d’un petit angle δ a une composante latérale F sin δ.",
       "ok": true,
       "why": "C’est écrit dans l’unité.",
       "topic": "Grains solides, tuyères réactives, enveloppes et contrôle vectoriel de poussée",

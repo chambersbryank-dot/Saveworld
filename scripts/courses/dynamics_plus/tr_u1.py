@@ -108,12 +108,12 @@ TR = {
  'يتحرك جسيم وفق x(t) = 4t² − 3t \u200f(x بالمتر وt بالثانية). سرعته عند t = 2 s تساوي…',
  'Un punto si muove con x(t) = 4t² − 3t (x in m, t in s). La sua velocità a t = 2 s è…',
  'חלקיק נע לפי x(t) = 4t² − 3t \u200f(x במטרים, t בשניות). המהירות שלו ב־t = 2 s היא…'),
-'For the same x(t) = 4t² − 3t, the acceleration is…': (
- 'Pour le même x(t) = 4t² − 3t, l’accélération vaut…',
- 'Para el mismo x(t) = 4t² − 3t, la aceleración es…',
- 'لنفس x(t) = 4t² − 3t، التسارع يساوي…',
- 'Per lo stesso x(t) = 4t² − 3t, l’accelerazione è…',
- 'עבור אותו x(t) = 4t² − 3t, התאוצה היא…'),
+'A particle moves with x(t) = 4t² − 3t (x in m, t in s). Its acceleration is…': (
+ 'Un point se déplace selon x(t) = 4t² − 3t (x en m, t en s). Son accélération vaut…',
+ 'Una partícula se mueve con x(t) = 4t² − 3t (x en m, t en s). Su aceleración es…',
+ 'يتحرك جسيم وفق x(t) = 4t² − 3t ‏(x بالمتر وt بالثانية). تسارعه يساوي…',
+ 'Un punto si muove con x(t) = 4t² − 3t (x in m, t in s). La sua accelerazione è…',
+ 'חלקיק נע לפי x(t) = 4t² − 3t ‏(x במטרים, t בשניות). התאוצה שלו היא…'),
 '8 m/s², constant': (
  '8 m/s², constante',
  '8 m/s², constante',
@@ -276,12 +276,12 @@ TR = {
  'v = ∫₀² 6t dt = 3t² من 0 إلى 2 = 12 m/s',
  'v = ∫₀² 6t dt = 3t² da 0 a 2 = 12 m/s',
  'v = ∫₀² 6t dt = 3t² מ־0 עד 2 = 12 m/s'),
-'With that same a = 6t from rest at x = 0, the position at t = 2 s is…': (
- 'Avec le même a = 6t à partir du repos en x = 0, la position à t = 2 s vaut…',
- 'Con el mismo a = 6t desde el reposo en x = 0, la posición en t = 2 s es…',
- 'مع a = 6t نفسه بدءًا من السكون عند x = 0، الموضع عند t = 2 s…',
- 'Con lo stesso a = 6t partendo da fermo in x = 0, la posizione a t = 2 s è…',
- 'עם אותו a = 6t החל ממנוחה ב־x = 0, המיקום ב־t = 2 s הוא…'),
+'A particle has a = 6t (m/s², t in s) and starts from rest at x = 0. Its position at t = 2 s is…': (
+ 'Un point a a = 6t (m/s², t en s) et part du repos en x = 0. Sa position à t = 2 s vaut…',
+ 'Una partícula tiene a = 6t (m/s², t en s) y parte del reposo en x = 0. Su posición en t = 2 s es…',
+ 'لجسيم a = 6t ‏(m/s²، وt بالثانية) ويبدأ من السكون عند x = 0. موضعه عند t = 2 s…',
+ 'Un punto ha a = 6t (m/s², t in s) e parte da fermo in x = 0. La sua posizione a t = 2 s è…',
+ 'לחלקיק יש a = 6t ‏(m/s², ‏t בשניות) והוא מתחיל ממנוחה ב־x = 0. המיקום שלו ב־t = 2 s הוא…'),
 'A ball is thrown up at 20 m/s. It comes back to the thrower’s hand after about…': (
  'On lance une balle vers le haut à 20 m/s. Elle revient dans la main du lanceur après environ…',
  'Se lanza una pelota hacia arriba a 20 m/s. Vuelve a la mano de quien la lanzó después de unos…',

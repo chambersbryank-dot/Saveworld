@@ -299,7 +299,7 @@ UNITS.append(
  'quiz': [{'q': 'In the heat equation, higher modes decay…', 'opts': ['slower', 'faster', 'not at all', 'linearly'], 'ok': 1, 'why': 'Rate ∝ n².'},
           {'q': 'An odd function’s Fourier series has only…', 'opts': ['cosines', 'sines', 'constants', 'exponentials'], 'ok': 1, 'why': 'Odd × even integrals vanish.'},
           {'q': 'Doubling the period of a surface temperature cycle changes the damping depth by…', 'opts': ['2', '√2', '1/2', '4'], 'ok': 1, 'why': 'd ∝ 1/√ω.'},
-          {'q': 'b₁ for the square wave is…', 'opts': ['1', '4/π', '2/π', 'π/4'], 'ok': 1, 'why': '4/(1·π).'}],
+          {'q': 'A square wave is 1 on (0, π) and −1 on (−π, 0). Its Fourier coefficient b₁ is…', 'opts': ['1', '4/π', '2/π', 'π/4'], 'ok': 1, 'why': '4/(1·π).'}],
  'cards': [('Power-series method', 'Substitute Σaₙxⁿ; get a recurrence.'), ('Fourier series', 'Sum of sines and cosines.'), ('Fourier coefficient', 'bₙ = (2/π)∫₀^π f sin nx dx.'),
            ('Heat equation', 'u_t = α u_xx.'), ('Separation of variables', 'u = X(x)T(t).'), ('Damping depth', '√(2α/ω).')],
  'planet': {'text': ['Permafrost in the Northern Hemisphere holds about 1,672 billion tons of organic carbon, according to NASA. How fast surface warming reaches it is a heat-equation problem, and the damping depth shows why deeper layers respond slowly but keep responding long after the surface warms.'],

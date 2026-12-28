@@ -89,7 +89,7 @@
     },
     {
       "type": "tf",
-      "q": "El memorando NASA TM X-52393 (Lewis Research Center) dice que un grano sólido es una mezcla de combustible y oxidante que arde sin un oxidante inyectado por separado. Los granos se clasifican como de combustión frontal o de combustión interna, según qué superficie se deja arder. El mismo informe da la ley de velocidad de combustión r = a P^n, con el exponente n típicamente entre 0,4 y casi 1,0. El coeficiente a y el exponente pertenecen a ese propergol; las cifras de abajo son ejemplos, no una fórmula publicada para un motor concreto. El mismo informe dice que se alcanza un régimen estacionario cuando el gas producido iguala al gas que sale de la cámara, y que el diseñador fija esa presión con el propergol, el tamaño de la tobera y el área de la superficie de combustión. La lección 9 del MIT 16.50 se titula “Solid propellant gas generators; stability; grain designs.”",
+      "q": "Un grano sólido es una mezcla de combustible y oxidante que arde sin un oxidante inyectado aparte. Su velocidad de combustión sigue r = a Pⁿ, donde a y n dependen del propergol.",
       "ok": true,
       "why": "Esto está escrito en la unidad.",
       "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
@@ -116,7 +116,7 @@
     },
     {
       "type": "tf",
-      "q": "Ese informe dice que la carcasa de un motor de propergol sólido suele ser un cilindro, que la tensión principal en la pared es la tensión circunferencial, y que las presiones de cámara típicas son de 400 a 1000 psi. OpenStax define la tensión como fuerza sobre área. Un corte diametral de un cilindro iguala la fuerza de presión P × 2 R_c × L a las dos fuerzas de pared 2 × S × t_w × L, de modo que S = P R_c / t_w. Paredes más delgadas necesitan un material más resistente, que es el punto de diseño que afirma ese informe.",
+      "q": "La carcasa de un motor de propergol sólido suele ser un cilindro cuya tensión principal en la pared es la circunferencial, S = P R<sub>c</sub> / t<sub>w</sub>. Por eso, una pared más delgada necesita un material más resistente.",
       "ok": true,
       "why": "Esto está escrito en la unidad.",
       "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
@@ -125,7 +125,7 @@
     },
     {
       "type": "tf",
-      "q": "El mismo informe dice que un revestimiento ablativo (plástico o caucho con fibras refractarias) desprende gases de descomposición y se erosiona, y se usa donde es aceptable el crecimiento de la garganta. Un revestimiento refractario se usa donde el contorno no debe cambiar. El aislamiento entre el grano y la carcasa mantiene el gas caliente alejado de la pared. El control vectorial de empuje significa cambiar la dirección del empuje: los motores de líquidos a menudo articulan el motor; los sólidos mueven la tobera, o usan aletas de chorro, o inyectan fluido a través de la pared de la tobera. Un empuje F girado un ángulo pequeño δ tiene una componente lateral F sin δ.",
+      "q": "El control vectorial de empuje cambia la dirección del empuje: un empuje F girado un ángulo pequeño δ tiene una componente lateral F sin δ.",
       "ok": true,
       "why": "Esto está escrito en la unidad.",
       "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
