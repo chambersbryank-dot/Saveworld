@@ -86,7 +86,7 @@
         "1.73 veces mayor"
       ],
       "ok": 1,
-      "why": "Ley de afinidad: Q es proporcional a N.",
+      "why": "Ley de afinidad entre puntos homólogos: Q es proporcional a N. El propio punto de operación solo se desplaza así cuando no hay elevación estática.",
       "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
       "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
     },
@@ -101,14 +101,14 @@
         "un octavo"
       ],
       "ok": 1,
-      "why": "Ley de afinidad: H es proporcional a N².",
+      "why": "Ley de afinidad entre puntos homólogos: H es proporcional a N². Con elevación estática hay que volver a hallar el punto de operación.",
       "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
       "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
     },
     {
       "type": "mc",
       "topic": "Bombas, turbinas y sistemas de bombeo",
-      "q": "La velocidad de una bomba se reduce al 90 %. En el punto homólogo, la potencia es de aproximadamente…",
+      "q": "La velocidad de una bomba se reduce al 90 %. En el punto homólogo, con la misma eficiencia, la potencia es de aproximadamente…",
       "opts": [
         "73 %",
         "66 %",
@@ -355,8 +355,8 @@
       "b": "(p<sub>atm</sub> − p<sub>v</sub>)/(ρg) − altura de succión − pérdidas de succión"
     },
     {
-      "f": "Condición para que no haya cavitación en la bomba",
-      "b": "NPSH<sub>A</sub> mayor que NPSH<sub>R</sub>, con un margen."
+      "f": "Condición de succión que necesita una bomba",
+      "b": "NPSH<sub>A</sub> mayor que NPSH<sub>R</sub>, con un margen adecuado a la bomba y a su uso. Limita la cavitación, pero no la descarta."
     },
     {
       "f": "Turbina Pelton",
