@@ -298,6 +298,12 @@ LEVEL3 = T('Free self-study, third-year university level. Not for credit or a de
            'تعلّم ذاتي مجاني بمستوى السنة الجامعية الثالثة. لا يمنح ساعات معتمدة ولا شهادة.',
            'Autoapprendimento gratuito, livello terzo anno di università. Non dà crediti né titoli.',
            'לימוד עצמי חינמי ברמת שנה שלישית באוניברסיטה. לא מקנה נקודות זכות או תואר.')
+LEVEL4 = T('Free self-study, fourth-year university level. Not for credit or a degree.',
+           'Autoformation gratuite, niveau quatrième année d’université. Ne donne ni crédits ni diplôme.',
+           'Autoestudio gratuito, nivel de cuarto año universitario. No otorga créditos ni título.',
+           'تعلّم ذاتي مجاني بمستوى السنة الجامعية الرابعة. لا يمنح ساعات معتمدة ولا شهادة.',
+           'Autoapprendimento gratuito, livello quarto anno di università. Non dà crediti né titoli.',
+           'לימוד עצמי חינמי ברמת שנה רביעית באוניברסיטה. לא מקנה נקודות זכות או תואר.')
 
 def apply(s, lang, cfg, titles=None):
     """One page (one language) of a Template+ course, before this step -> the page with the course design."""
@@ -381,7 +387,7 @@ def apply(s, lang, cfg, titles=None):
     has_f = bool(m)
     # 3. course at a glance
     t = re.search(r'\(CAO\)(?:&nbsp;| )?:\s*<time datetime="([^"]+)">(.*?)</time>', s)
-    lv = LEVEL3[lang] if cfg.get('year') == 3 else LEVEL2[lang] if cfg.get('year') == 2 else L['level_v']  # Sophomore courses (Dec 16 2026); junior when year is 3
+    lv = LEVEL4[lang] if cfg.get('year') == 4 else LEVEL3[lang] if cfg.get('year') == 3 else LEVEL2[lang] if cfg.get('year') == 2 else L['level_v']  # Sophomore courses (Dec 16 2026); junior when year is 3
     rows = (f'<dt>{L["level"]}</dt><dd>{lv}</dd>'
             f'<dt>{L["length"]}</dt><dd>{L["length_v"].format(u=len(ranges), w=weeks_total)}</dd>')
     if cfg.get('book'):
