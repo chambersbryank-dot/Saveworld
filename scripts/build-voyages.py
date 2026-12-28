@@ -102,7 +102,21 @@ def main_html(lang, ui, title, subtitle):
 '''
 
 
+def english_redirect():
+    """English Voyages is now a native Space section. Keep old mission fragments valid."""
+    space = open('Space.html', encoding='utf-8').read()
+    if '<!-- SPACE-VOYAGES:START -->' not in space:
+        raise SystemExit('English Space voyage section missing; refusing to replace the old page')
+    ids = json.dumps([m['id'] for m in MISSIONS], separators=(',', ':'))
+    page = "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Voyages Beyond Earth | Saving Planets</title>\n<meta name=\"robots\" content=\"noindex, follow\">\n<link rel=\"canonical\" href=\"https://www.savingplanets.com/Space.html#voyages\">\n<meta http-equiv=\"refresh\" content=\"0; url=Space.html#voyages\">\n<script>(function(){var ids=__MISSION_IDS__;var h=location.hash.slice(1);var dest=ids.indexOf(h)>=0?\"voyage-\"+h:\"voyages\";var u=\"Space.html#\"+dest;var m=document.querySelector('meta[http-equiv=\"refresh\"]');if(m)m.setAttribute(\"content\",\"0; url=\"+u);location.replace(u);})();</script>\n<link rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">\n</head>\n<body><p>Voyages Beyond Earth is now part of the Space hub. <a href=\"Space.html#voyages\">Explore the missions.</a></p></body>\n</html>\n".replace('__MISSION_IDS__', ids)
+    open('Voyages.html', 'w', encoding='utf-8').write(page)
+    print('en redirect')
+
+
 def build(lang):
+    if lang == 'en':
+        english_redirect()
+        return
     src = 'Space.html' if lang == 'en' else f'{lang}/Space.html'
     t = open(src, encoding='utf-8').read()
     for code in LANGS:
