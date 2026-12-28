@@ -278,7 +278,7 @@ U[6] = dict(
   ('An open rotor is…', 'a fan without a duct', 'a rocket stage', 'a helicopter', 'a turbine without blades', 'It reaches very high bypass ratios without a heavy nacelle.'),
   ('A turboprop gets most of its thrust from…', 'the propeller', 'the exhaust jet', 'the afterburner', 'the inlet', 'Its turbine takes nearly all the useful energy out of the gas.'),
   ('Core 100 kg/s, bpr = 5, V_e = 450, V_f = 300, V₀ = 250 m/s. The thrust is…', '45 kN', '70 kN', '20 kN', '25 kN', '100 × 200 + 500 × 50 = 45,000 N.'),
-  ('What does each extra unit of bypass ratio add in that engine?', '5 kN', '20 kN', '50 kN', '0.5 kN', '100 × (300 − 250) = 5000 N.'),
+  ('A core passes 100 kg/s. The fan stream leaves at 300 m/s in flight at 250 m/s. Each extra unit of bypass ratio adds…', '5 kN', '20 kN', '50 kN', '0.5 kN', '100 × (300 − 250) = 5000 N.'),
   ('Why does the fan take power from a turbine?', 'It must do work on the bypass air', 'It cools the turbine', 'It starts the engine', 'It feeds the fuel pump', 'Fan power comes from the low-pressure turbine through the shaft.'),
   ('A mixed-flow turbofan…', 'mixes the fan and core streams before the nozzle', 'burns two fuels', 'has two cores', 'flies in air and water', 'Mixing evens out the speeds.'),
   ('The low-pressure spool usually carries…', 'the fan', 'the burner', 'the fuel tank', 'the high-pressure compressor', 'It turns more slowly than the high-pressure spool.'),
