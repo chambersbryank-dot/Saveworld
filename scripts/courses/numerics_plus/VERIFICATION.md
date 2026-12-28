@@ -2,15 +2,16 @@
 
 First-principles check by Claude, Dec 28 2026, under SCIENTIFIC_VERIFICATION_AGREEMENT.md. Made with `python3 scripts/courses/numerics_plus/checks.py --table`; the commit reviewed is the head of the pull request.
 
-Result: 462 item-bound values, 164 printed steps, 78 formula slots, 47 lab cells, 2813 texts, 200 keys and 200 cards match the built page and banks; 28 second-route checks agree; 18 of 18 planted errors caught; 172 legacy checks pass
+Result: 462 item-bound values, 164 printed steps, 78 formula slots, 47 lab cells, 2813 texts, 200 keys and 200 cards match the built page and banks; 28 second-route checks agree; 19 of 19 planted errors caught; 172 legacy checks pass
 
-Not checked here: playing the ten films from start to end. Their IDs, titles and posters were confirmed by the film-posters workflow, run 52345992579. Lengths and upload years were read on YouTube.
+Not checked here: playing the ten films. Their IDs, titles and posters were confirmed by the film-posters workflow, run 52345992579. Lengths were read on YouTube; the exact upload days of eight films come from the review of #921.
 
 ## 1. Corrections to inherited content
 
 | File / Section | Item Checked | Published Value (before) | Recalculated Value / Correction | Status (Pass / Fail) | Fix Required |
 |---|---|---|---|---|---|
 | Unit 1, Example 1.2 | √(10⁸ + 1) − √(10⁸) | 4.99999999875 × 10⁻⁵ | 4.9999999875 × 10⁻⁵ (one 9 too many). The old check allowed 0.6% and passed it | Fail, fixed | Done (English); translations later |
+| Unit 1, Practice 1.2 | Which term is added | "Add the 0.1³/6 term", answer 1.71 × 10⁻⁴ | That answer belongs to 0.1²/2. The question now says "Add the next term, 0.1²/2". Found in the review of #921 | Fail, fixed | Done (English); translations later |
 | Final exam 4 | Largest explicit heat step | 0.5 × 0.005²/2 × 10⁻⁵ | Brackets were missing: 0.5 × 0.005²/(2 × 10⁻⁵) = 0.625 s. Practice 10.1 had the same fault | Fail, fixed | Done |
 | Unit 5 and Lab C | Mauna Loa monthly means | 426.07 ppm (September 2026), 424.37 ppm (September 2025) | The cited NOAA page now shows November: 429.18 ppm (2026) and 426.46 ppm (2025), read Dec 28 2026 | Fail, fixed | Done |
 | Banner | Euler formula | "yₙ₊₁ = yₙ+hf(tₙ", cut off | yₙ₊₁ = yₙ + h f(tₙ, yₙ); four others rewritten so that they read correctly as plain text | Fail, fixed | Done |

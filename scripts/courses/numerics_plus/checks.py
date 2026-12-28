@@ -219,7 +219,8 @@ for _ in range(5):
     v = [2 * v[0] + v[1], v[0] + 2 * v[1]]
 w = [2 * v[0] + v[1], v[0] + 2 * v[1]]; assert v == [122, 121] and w == [365, 364]; L('E10.3', (F(v[0] * w[0] + v[1] * w[1], v[0] ** 2 + v[1] ** 2), 'λ ≈ 2.99997')); L('E10.4', (amdahl(.05, 100), 'About 16.8'), (amdahl(.05, 1e12), 'more than 20'))
 # ---------------------------------------------------------------- practice
-L('P1.1', (-log10(float(EPS)), 'About 16'), (EPS, '2.22 × 10⁻¹⁶')); L('P1.2', (D('.1').exp() - D('1.105'), '1.71 × 10⁻⁴')); L('P1.3', (.1 + .2 - .3, '5.55 × 10⁻¹⁷')); L('P1.4', (EPS32, '1.19 × 10⁻⁷'))
+# Practice 1.2: the term is read from the question, so question and answer must agree
+L('P1.1', (-log10(float(EPS)), 'About 16'), (EPS, '2.22 × 10⁻¹⁶')); term = re.search(r'0\.1([²³])/(\d+)', A.UNITS[0]['practice'][1][0]); L('P1.2', (D('.1').exp() - D('1.1') - D('.1') ** '²³'.index(term[1]) * D('.01') / int(term[2]), '1.71 × 10⁻⁴')); L('P1.3', (.1 + .2 - .3, '5.55 × 10⁻¹⁷')); L('P1.4', (EPS32, '1.19 × 10⁻⁷'))
 L('P2.1', (newton(cub, lambda x: 3 * x * x - 1, F(3, 2), 1)[0], '1.52174')); S = secant(lambda x: x * x - 2, F(1), F(2), 3); L('P2.2', (S[0], '1.3333'), (S[1], '1.4000'), (S[2], '1.4146')); L('P2.3', ((1 + sqrt(5)) / 2, '1.618'))
 flops = lambda n: sum((n - k) + 2 * (n - k) ** 2 for k in range(1, n))  # noqa: E731  multipliers, then a multiply and a subtract for each entry of the trailing block
 L('P3.1', (flops(4000) / flops(2000), '8')); L('P3.2', (2 * 27 / 3, '18.'), (flops(3), 'takes 13')); L('P3.4', (8, 'about 8')); L('P4.1', (4, '4 >'), (3, '3 >'))
@@ -604,6 +605,7 @@ def mutations(page, banks):
     Bk = lambda f: (lambda b: (f(b), b)[1])(copy.deepcopy(banks))  # noqa: E731
     tests = [('wrong scientific exponent (Example 1.1)', 'E1.1', one(page, 'error = 4.02 × 10⁻⁴', 'error = 4.02 × 10⁻³', 'Example 1.1'), banks),
              ('lost brackets (final exam 4)', 'X2.4', one(page, '0.005²/(2 × 10⁻⁵)', '0.005²/2 × 10⁻⁵', 'id="exam"'), banks),
+             ('wrong term named in the question (Practice 1.2)', 'P1.2', one(page, 'the next term, 0.1²/2, to', 'the 0.1³/6 term to', 'id="u1"'), banks),
              ('sign of an error (Example 6.1)', 'E6.1', one(page, 'error −0.0429', 'error 0.0429', 'Example 6.1'), banks),
              ('changed answer, steps left right (Try it 2.1)', 'T2.1', one(page, 'x₂ = 2.1545. The', 'x₂ = 2.1455. The', 'id="u2-try1"'), banks),
              ('changed step, answer left right (Try it 9.1)', 'T9.1', one(page, '= 465.6 steps', '= 456.6 steps', 'id="u9-try1"'), banks),

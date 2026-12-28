@@ -11,7 +11,7 @@ Then run: python3 scripts/build-critical.py --only Numerical_Methods.html, and s
 Film facts (read Dec 28 2026): titles, lecturers and licenses from the lecture pages on nptel.ac.in/courses/127106019 ("Creative Commons
 Attribution-NonCommercial-ShareAlike", no version) and ocw.mit.edu (CC BY-NC-SA 4.0); IDs checked against the YouTube titles by the
 film-posters workflow (oEmbed, run 52345992579). Lengths and upload years were read on each film's YouTube page. YouTube gave the exact day
-for the films of Units 1 and 2 (June 8 2021) and an age for the others: 5 years (2021), 7 years (2019) and 9 years (2017).
+for the films of Units 1 and 2 (June 8 2021) and an age for the others; the exact days of those eight come from the review of #921.
 The NPTEL course first ran in July 2019 (its statistics page).
 """
 import html
@@ -62,7 +62,8 @@ FILMS = {
 }
 WHO = {'UZiEFO3J8mE': 'Green, W.', 'SejxqXAlSec': 'Swan, J.'}   # MIT lecturers, by film; NPTEL films use the course's lecturer
 who = lambda fid: WHO.get(fid) or NPTEL[FILMS[fid][1]][1]  # noqa: E731
-EXACT = {'V47ZaeafhyY': '2021-06-08', 'd_EIF3gU2Vk': '2021-06-08'}   # the two exact upload days read on YouTube
+EXACT = {'V47ZaeafhyY': '2021-06-08', 'd_EIF3gU2Vk': '2021-06-08', 'p87RngYBt-o': '2021-06-08', 'qWuiOkO9-AA': '2019-08-09', 'qK3G4Ve-kwE': '2019-08-30',
+         'DiRB0nz7ZLs': '2019-09-12', 'DyOS2BuHL3A': '2021-06-08', 'RAURKRDB3Ic': '2019-09-26', 'UZiEFO3J8mE': '2017-08-17', 'SejxqXAlSec': '2017-08-17'}   # the first two read on YouTube; the other eight are the uploadDate values from the review of #921
 SAME = lambda s: {k: s for k in W.LANGS}  # noqa: E731  English pass: the other languages come with the translation
 UNIT_FILMS = {
     1: [('V47ZaeafhyY', 'The two kinds of error in this unit, side by side.')],
@@ -510,7 +511,7 @@ def build():
 
 
 def film_meta():
-    """lengths and the two exact upload days, read on YouTube, into film_meta.json (the poster run reads only the title)"""
+    """lengths and exact upload days into film_meta.json (the poster run reads only the title)"""
     p = ROOT / 'scripts/courses/film_meta.json'
     m = json.loads(p.read_text(encoding='utf-8'))
     for fid, (_, series, _, length) in FILMS.items():
