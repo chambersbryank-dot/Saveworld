@@ -762,6 +762,7 @@ def main():
     mu_ = mutations(page, banks) if not bad else []; bad += [f'planted error not caught: {n}' for n, ok in mu_ if not ok]
     legacy = A.CHECKS(); bad += [f'aero1.CHECKS {n}: {x:.6g} against {y}' for n, x, y in legacy if abs(x - y) > .006 * abs(y)]
     if '--table' in sys.argv:
+        print('# Aerodynamics I (AERO 310), English: verification table\n\nMade by `python3 scripts/courses/aero1_plus/checks.py --table` from the built page and banks in the same commit. Values are recomputed in checks.py without the formulas in aero1.py.\n')
         print((Path(__file__).parent / 'ledger_rows.md').read_text(encoding='utf-8') + '\n## Values and second methods\n')
         name = {'E': 'Example', 'P': 'Practice', 'T': 'Try it', 'X': 'Exam', 'Q': 'Quiz', 'C': 'Flashcard', 'l': 'Lab'}
         print('| File / Section | Item Checked | Published Value | Recalculated Value | Status (Pass / Fail) | Fix Required |\n|---|---|---|---|---|---|')

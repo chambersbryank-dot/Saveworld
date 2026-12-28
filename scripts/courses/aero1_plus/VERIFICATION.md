@@ -1,3 +1,7 @@
+# Aerodynamics I (AERO 310), English: verification table
+
+Made by `python3 scripts/courses/aero1_plus/checks.py --table` from the built page and banks in the same commit. Values are recomputed in checks.py without the formulas in aero1.py.
+
 ## Correction ledger: AERO1-001 and AERO1-002 (English)
 
 | File / Section | Item Checked | Published Value | Recalculated Value | Status | Fix Required |
