@@ -221,7 +221,7 @@
         "el aire aún debe alejarse detrás del rotor"
       ],
       "ok": 3,
-      "why": "Si el aire se detuviera, no podría pasar más. En el mejor caso se obtienen 16/27 de la potencia.",
+      "why": "Si el aire se detuviera, no podría pasar más. En el mejor caso, un rotor ideal en una corriente libre y sin confinar obtiene 16/27 de la potencia.",
       "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
       "srcName": "NASA Glenn: Boundary layer"
     },
@@ -352,7 +352,7 @@
     },
     {
       "f": "Ley de Stokes para el arrastre de una esfera",
-      "b": "F = 3πμVD, para Re por debajo de aproximadamente 1."
+      "b": "F = 3πμVD, para flujo reptante: Re muy por debajo de 1. Cerca de Re = 1 es solo una estimación aproximada."
     },
     {
       "f": "Velocidad de sedimentación de Stokes",
@@ -368,7 +368,7 @@
     },
     {
       "f": "Límite de Betz",
-      "b": "C<sub>P</sub> puede ser como máximo 16/27, es decir, el 59.3 %."
+      "b": "Para un rotor ideal en una corriente libre y sin confinar, C<sub>P</sub> puede ser como máximo 16/27, es decir, el 59.3 %."
     },
     {
       "f": "Coeficiente de potencia de una turbina",

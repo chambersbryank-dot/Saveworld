@@ -204,6 +204,7 @@ def sync(s, lang):
                 g = [m for m in figs if r'\Pi\text{ groups}=n-k' in m[0]]
                 assert len(g) == 1
                 x = x.replace(g[0][0], eq_figure(r'N_\Pi=n-k', t(TR.PI_CAP)))
+                x = B.more_sources(x, *(next(u for u in q if u['id'] == uid) for q in (old_source().UNITS, FL.UNITS)))
             return x
         section(f'<section class="crs-unit" id="{uid}"', '</section></details>', f)
     for uid in sorted({k[0] for k in TR.SYNC} | set(TR.EQS) | {'u6'}):
@@ -215,6 +216,19 @@ def sync(s, lang):
     section('id="labA"', 'crs-planet-s', lab_a)
     for lid, (line, v) in TR.LAB_CALC.items():
         section(f'id="{lid}"', 'crs-planet-s', lambda x, line=line, v=v: x[:x.rindex('<ol>')] + nth(x[x.rindex('<ol>'):], r'<li>(.*?)</li>', line, t(v)))
+
+    for lid, spec in TR.LAB_LINES.items():
+        def lab_lines(x, spec=spec):
+            x = nth(x, r'<p><strong>[^<]*</strong> (.*?)</p><figure', 0, t(spec['goal'])) if 'goal' in spec else x
+            a = x.index('<ol>'); b = x.index('</ol>', a); steps = x[a:b]
+            for j, v in spec['steps'].items():
+                steps = nth(steps, r'<li>(.*?)</li>', j, t(v))
+            x = x[:a] + steps + x[b:]
+            for j, v in spec.get('cells', {}).items():
+                a = x.index('<tbody>')
+                x = x[:a] + nth(x[a:], r'<td>(.*?)</td>', j, t(v))
+            return nth(x, r'<p class="crs-note">(.*?)</p>', 0, t(spec['note'])) if 'note' in spec else x
+        section(f'id="{lid}"', 'crs-planet-s', lab_lines)
 
     def lab_f(x):
         L, F = TR.LAB_F, next(q for q in FL.LABS if q['id'] == 'labF')
@@ -496,7 +510,7 @@ def main():
     PAN, pages, orders, banks = panels(), {}, {}, {}
     for lang in LANGS:
         pages[lang], orders[lang], banks[lang] = build(lang, PAN)
-    pages = {k: finish(s, k) for k, s in W.render(pages).items()}
+    pages = {k: finish(s, k) for k, s in B.overlay(W.render(pages)).items()}
     pages = formulas_out(pages)
     urls = lambda s: re.findall(r'<li id="src-\d+" class="crs-srcitem">.*?href="([^"]+)"', s)  # noqa: E731
     want = urls(W.rd(PAGE))

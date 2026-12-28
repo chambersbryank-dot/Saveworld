@@ -86,7 +86,7 @@
         "1.73 fois plus grand"
       ],
       "ok": 1,
-      "why": "Loi de similitude : Q est proportionnel à N.",
+      "why": "Loi de similitude entre points homologues : Q est proportionnel à N. Le point de fonctionnement lui-même ne se déplace ainsi que sans hauteur statique.",
       "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
       "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
     },
@@ -101,14 +101,14 @@
         "un huitième"
       ],
       "ok": 1,
-      "why": "Loi de similitude : H est proportionnelle à N².",
+      "why": "Loi de similitude entre points homologues : H est proportionnelle à N². Avec une hauteur statique, il faut chercher de nouveau le point de fonctionnement.",
       "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
       "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
     },
     {
       "type": "mc",
       "topic": "Pompes, turbines et réseaux de pompage",
-      "q": "On réduit la vitesse d’une pompe à 90 %. Au point homologue, la puissance est d’environ…",
+      "q": "On réduit la vitesse d’une pompe à 90 %. Au point homologue, à rendement égal, la puissance est d’environ…",
       "opts": [
         "73 %",
         "66 %",
@@ -355,8 +355,8 @@
       "b": "(p<sub>atm</sub> − p<sub>v</sub>)/(ρg) − hauteur d’aspiration − pertes à l’aspiration"
     },
     {
-      "f": "Condition pour éviter la cavitation dans une pompe",
-      "b": "NPSH<sub>A</sub> supérieur à NPSH<sub>R</sub>, avec une marge."
+      "f": "Condition d’aspiration nécessaire à une pompe",
+      "b": "NPSH<sub>A</sub> supérieur à NPSH<sub>R</sub>, avec une marge adaptée à la pompe et à son usage. Cela limite la cavitation sans l’exclure."
     },
     {
       "f": "Turbine Pelton",

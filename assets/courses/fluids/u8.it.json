@@ -86,7 +86,7 @@
         "1.73 volte quella iniziale"
       ],
       "ok": 1,
-      "why": "Legge di affinità: Q è proporzionale a N.",
+      "why": "Legge di affinità tra punti omologhi: Q è proporzionale a N. Il punto di funzionamento stesso si sposta così solo senza dislivello statico.",
       "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
       "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
     },
@@ -101,14 +101,14 @@
         "un ottavo"
       ],
       "ok": 1,
-      "why": "Legge di affinità: H è proporzionale a N².",
+      "why": "Legge di affinità tra punti omologhi: H è proporzionale a N². Con un dislivello statico il punto di funzionamento va trovato di nuovo.",
       "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
       "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
     },
     {
       "type": "mc",
       "topic": "Pompe, turbine e impianti di pompaggio",
-      "q": "La velocità di una pompa viene ridotta al 90%. Nel punto omologo la potenza è circa…",
+      "q": "La velocità di una pompa viene ridotta al 90%. Nel punto omologo, a parità di rendimento, la potenza è circa…",
       "opts": [
         "73%",
         "66%",
@@ -355,8 +355,8 @@
       "b": "(p<sub>atm</sub> − p<sub>v</sub>)/(ρg) − altezza di aspirazione − perdite in aspirazione"
     },
     {
-      "f": "Condizione per non avere cavitazione nella pompa",
-      "b": "NPSH<sub>A</sub> maggiore di NPSH<sub>R</sub>, con un margine."
+      "f": "Condizione di aspirazione necessaria a una pompa",
+      "b": "NPSH<sub>A</sub> maggiore di NPSH<sub>R</sub>, con un margine adatto alla pompa e al suo uso. Limita la cavitazione, ma non la esclude."
     },
     {
       "f": "Turbina Pelton",

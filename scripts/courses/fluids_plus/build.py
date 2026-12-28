@@ -121,6 +121,7 @@ WEB = {
     'https://www.energy.gov/eere/water/types-hydropower-plants': (DOE, 'n.d.', 'Types of hydropower plants'),
     'https://www.energy.gov/eere/water/pumped-storage-hydropower': (DOE, 'n.d.', 'Pumped storage hydropower'),
     'https://www.energy.gov/eere/water/marine-energy-basics': (DOE, 'n.d.', 'Marine energy basics'),
+    'https://www.energy.gov/cmei/water/marine-energy-resource-assessment-and-characterization': (DOE, 'n.d.', 'Marine energy resource assessment and characterization'),
     'https://www.energy.gov/eere/iedo/pump-systems': (DOE, 'n.d.', 'Pump systems'),
     'https://www.energy.gov/eere/wind/how-do-wind-turbines-work': (DOE, 'n.d.', 'How do wind turbines work?'),
     'https://www.epa.gov/watersense/fix-leak-week': ('U.S. Environmental Protection Agency', 'n.d.', 'Fix a Leak Week'),
@@ -148,6 +149,17 @@ READ = {1: (UP + '14-7-viscosity-and-turbulence', 'OpenStax University Physics V
         8: ('https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/', 'MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)'),
         9: ('https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html', 'NASA Glenn: Boundary layer'),
         10: ('https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/', 'MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)')}
+
+def more_sources(x, o, u):
+    """sources added after BASE to a unit's planet card: one more link at the end of its Sources line (English and translations)"""
+    old, new = o['planet']['src'], u['planet']['src']
+    assert new[:len(old)] == old, u['id']
+    for title, url in new[len(old):]:
+        last = f'href="{E(old[-1][1])}"'
+        a = x.index('crs-planet'); i = x.index(last, a); i = x.index('</a>', i) + 4
+        x = x[:i] + f' · <a href="{E(url)}" rel="noopener">{E(title)}</a>' + x[i:]
+    return x
+
 
 # ---------------------------------------------------------------- the page's own text follows scripts/courses/fluids.py
 def sync(s):
@@ -198,6 +210,7 @@ def sync(s):
                 x = swap(x, E(p[1]), E(q[1]), '</span> {}</p>')
             for p, q in zip(o['planet']['text'], u['planet']['text'], strict=True):
                 x = swap(x, E(p), E(q), '<p>{}</p>')
+            x = more_sources(x, o, u)
             return x
         assert all(o[k] == u[k] for k in ('title', 'weeks', 'summary', 'objectives', 'res')), o['id']
         section(f'<section class="crs-unit" id="{u["id"]}"', '</section></details>', unit)
@@ -294,6 +307,11 @@ def panels():
         SAME('To solve for a quantity raised to a power, take the matching root of both sides: y³ = q²/g gives y = (q²/g)^(1/3). Fractional powers such as R^(2/3) in Manning’s equation follow the same rules.')]
     pick['tk-vec']['explain'][1] = SAME('The dot product A · B = AₓBₓ + A_yB_y = AB cos θ is a single number. Here it gives work, W = F · d, and the flow through a surface, V · n times the area.')
     return [pick[k] for k in ('tk-units', 'tk-prop', 'tk-vec', 'tk-derivs', 'tk-antideriv', 'tk-explog')]
+
+
+def overlay(pages):
+    """KaTeX 0.16 writes class overlay (the strokes of \\not and accents); the site's 0.17 stylesheet names it katex-overlay"""
+    return {k: s.replace('<span class="overlay"', '<span class="katex-overlay"') for k, s in pages.items()}
 
 
 def sub(t):
@@ -422,7 +440,7 @@ def build():
     s, order, gone = W.renumber(s, 'en', extra)
     assert not gone
 
-    s = W.render({'en': s})['en']
+    s = overlay(W.render({'en': s}))['en']
     s = regroup(sub_page(tplus.sub_html(tplus.lazy_katex(s))))
     s = externalize({'en': s}, PAGE)['en']
     assert '\x04' not in s and '\x01' not in s
