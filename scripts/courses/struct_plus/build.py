@@ -10,7 +10,8 @@ Then run: python3 scripts/build-critical.py --only Aerospace_Structures.html, an
 
 Film facts (read Dec 28 2026): titles and license ("Creative Commons Attribution-NonCommercial-ShareAlike", no version) from the four
 course pages on nptel.ac.in, video IDs from their lesson pages; the IDs were checked against the YouTube titles by the film-posters
-workflow (oEmbed, run 52340508434). NPTEL gives no upload day, so the year is that of each course's first run, from its statistics page:
+workflow (oEmbed, run 52340508434). The year cited for each film is that of its YouTube upload date,
+read by Chief of Staff in the review of PR #919 (issue #871, Dec 28 2026) and kept in film_meta.json. The year after a course name is its first run:
 101105084 Sep-Nov 2020, 101105332 Feb-Apr 2024, 113105106 Jul-Oct 2022, 112103308 Jan-Apr 2022. Lengths are shown only for 112103308,
 the one course whose page lists them.
 """
@@ -56,9 +57,9 @@ FILMS = {
     'lAi4BFjBKLA': ('Lecture 24: Shear Center', ASA[0], '2024', None),
     'ZhIkeCI7WN4': ('Lecture 36: Buckling of Column', ASA[0], '2024', None),
     'VZ0UrXLWb6U': ('Lecture 58: Failure Analysis-Case Study-Comet', FFF[0], '2022', None),
-    'X08j9Wl7AMI': ('Lec 11: Evaluation of Elastic Moduli', FRP[0], '2022', '51:33'),
+    'X08j9Wl7AMI': ('Lec 11: Evaluation of Elastic Moduli', FRP[0], '2023', '51:33'),
     'jEQzybt5M_k': ('Lecture 42: Fatigue Crack Propagation', FFF[0], '2022', None),
-    '5Huoj62ulcg': ('Lec 27: Design Example I', FRP[0], '2022', '1:10:01'),
+    '5Huoj62ulcg': ('Lec 27: Design Example I', FRP[0], '2023', '1:10:01'),
 }
 SAME = lambda s: {k: s for k in W.LANGS}  # noqa: E731  English pass: the other languages come with the translation
 UNIT_FILMS = {

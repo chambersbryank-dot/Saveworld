@@ -2,7 +2,7 @@
 
 First-principles check by Claude, Dec 28 2026, under SCIENTIFIC_VERIFICATION_AGREEMENT.md. Made with `python3 scripts/courses/struct_plus/checks.py --table`; the commit reviewed is the head of the pull request.
 
-Result: 346 item-bound values, 115 printed steps, 80 formula slots, 45 lab cells, 2783 texts, 200 keys and 200 cards match the built page and banks; 19 second-route checks agree; 18 of 18 planted errors caught; 172 legacy checks pass
+Result: 348 item-bound values, 115 printed steps, 80 formula slots, 45 lab cells, 2783 texts, 200 keys and 200 cards match the built page and banks; 19 second-route checks agree; 18 of 18 planted errors caught; 172 legacy checks pass
 
 Not checked here: playing the ten films (YouTube is blocked in Claude's workspace). Their IDs, titles and posters were confirmed by the film-posters workflow, run 52340508434.
 
@@ -23,8 +23,10 @@ Not checked here: playing the ten films (YouTube is blocked in Claude's workspac
 | Unit 4 | Constant shear flow, Bredt–Batho, twist rate | Stated without scope; multi-cell boxes named in the summary but not taught | Limited to a single closed cell in one material; multi-cell concept, equation and a worked Try it added | Fail, fixed | Done |
 | Unit 6 | Buckling | "High-strength materials do not help"; skins "are allowed to buckle" | Limited to elastic, slender columns, with a check against yield; only some thin metal panels are designed to buckle | Fail, fixed | Done |
 | Units 1, 2, 3, 5, 8, 10 | Scope wording | See the diff of scripts/courses/struct.py | Conditions added (no bending relief, principal axis, same lift shape, solid rectangle, first estimate, constant V, c and L/D) | Fail, fixed | Done |
+| Unit 9, Try it 9.1 (review of `6ea265a5b1`) | Life in flights, three figures | 46,100, from the rounded damage 2.167 × 10⁻⁵ | 1/(1/60,000 + 10/2,000,000) = 600,000/13 = 46,154, or 46,200 | Fail, fixed | Done |
+| Units 8 and 10, Sources, APA, MLA (review of `6ea265a5b1`) | Year of films `X08j9Wl7AMI` and `5Huoj62ulcg` | 2022, the course's first run | 2023: YouTube upload date 2023-02-02, read by Chief of Staff. All ten upload dates are now in `film_meta.json` | Fail, fixed | Done |
 
-## 2. Every checked value (371 rows)
+## 2. Every checked value (373 rows)
 
 | File / Section | Item Checked | Published Value | Recalculated Value | Status (Pass / Fail) | Fix Required |
 |---|---|---|---|---|---|
@@ -227,7 +229,9 @@ Not checked here: playing the ten films (YouTube is blocked in Claude's workspac
 | Aerospace_Structures.html / Unit 9 | Try it 9.1 | 1.667 × 10⁻⁵ | 1.66667e-05 | Pass | None |
 | Aerospace_Structures.html / Unit 9 | Try it 9.1 | 5.0 × 10⁻⁶ | 5e-06 | Pass | None |
 | Aerospace_Structures.html / Unit 9 | Try it 9.1 | flight = 2.167 × 10⁻⁵ | 2.16667e-05 | Pass | None |
-| Aerospace_Structures.html / Unit 9 | Try it 9.1 | About 46 | 46.1538 | Pass | None |
+| Aerospace_Structures.html / Unit 9 | Try it 9.1 | = 46,154 flights | 46153.8 | Pass | None |
+| Aerospace_Structures.html / Unit 9 | Try it 9.1 | or 46,200 to | 46200 | Pass | None |
+| Aerospace_Structures.html / Unit 9 | Try it 9.1 | About 46,200 | 46200 | Pass | None |
 | Aerospace_Structures.html / Unit 9 | Try it 9.2 | 0.005 m | 0.005 | Pass | None |
 | Aerospace_Structures.html / Unit 9 | Try it 9.2 | = 15.04 | 15.0398 | Pass | None |
 | Aerospace_Structures.html / Unit 9 | Try it 9.2 | K = 15.0 | 15.0398 | Pass | None |

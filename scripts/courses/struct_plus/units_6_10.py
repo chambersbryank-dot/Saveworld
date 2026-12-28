@@ -152,8 +152,8 @@ U[9] = dict(
  tryit=[
   ('On each flight a wing part sees 1 large cycle, with a life of 60,000 cycles at that level, and 10 smaller cycles, with a life of 2 × 10⁶ cycles at theirs. Use Miner’s rule to estimate its life in flights.',
    'Add the damage from one flight. The life is 1 divided by that sum.',
-   ['Large cycle: 1/60,000 = 1.667 × 10⁻⁵.', 'Smaller cycles: 10/(2 × 10⁶) = 5.0 × 10⁻⁶.', 'Damage per flight = 2.167 × 10⁻⁵.', 'Life = 1/(2.167 × 10⁻⁵) = 46,100 flights, to three figures.'],
-   'About 46,000 flights. A real program divides such an estimate by a safety factor and tests the part.'),
+   ['Large cycle: 1/60,000 = 1.667 × 10⁻⁵.', 'Smaller cycles: 10/(2 × 10⁶) = 5.0 × 10⁻⁶.', 'Damage per flight = 2.167 × 10⁻⁵.', 'Life = 1/(1/60,000 + 10/2,000,000) = 46,154 flights, or 46,200 to three figures.'],
+   'About 46,200 flights. A real program divides such an estimate by a safety factor and tests the part.'),
   ('A wide sheet has a central through crack 10 mm long from tip to tip, under 120 MPa. Find K and compare it with a fracture toughness of 37 MPa√m (sample value).',
    'In K = σ√(πa), a is half the crack length.',
    ['a = 10/2 = 5 mm = 0.005 m.', 'K = 120 × √(π × 0.005) = 15.04 MPa√m.', 'Ratio = 37/15.04 = 2.46.'],
