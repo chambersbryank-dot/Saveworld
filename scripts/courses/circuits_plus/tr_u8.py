@@ -100,7 +100,7 @@ TR = {
  'Une pulsation propre ω₀ = 10 000 rad/s correspond à environ combien de hertz ?',
  'Una frecuencia natural ω₀ = 10 000 rad/s equivale aproximadamente a ¿cuántos hercios?',
  'التردد الطبيعي ω₀ = 10,000 rad/s يساوي نحو كم هرتز؟',
- 'Una pulsazione naturale ω₀ = 10.000 rad/s equivale a circa quanti hertz?',
+ 'Una pulsazione naturale ω₀ = 10,000 rad/s equivale a circa quanti hertz?',
  'תדירות טבעית ω₀ = 10,000 rad/s שווה בערך לכמה הרץ?'),
 'A series RLC has L = 10 mH and C = 1 µF. Its critical resistance is…': (
  'Un RLC série a L = 10 mH et C = 1 µF. Sa résistance critique vaut…',

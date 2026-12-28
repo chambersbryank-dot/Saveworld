@@ -112,7 +112,7 @@ TR = {
  'Une charge a S = 4 800 VA et P = 3 840 W. Son facteur de puissance vaut…',
  'Una carga tiene S = 4 800 VA y P = 3 840 W. Su factor de potencia es…',
  'لحمل S = 4,800 VA وP = 3,840 W. معامل قدرته…',
- 'Un carico ha S = 4.800 VA e P = 3.840 W. Il suo fattore di potenza è…',
+ 'Un carico ha S = 4,800 VA e P = 3,840 W. Il suo fattore di potenza è…',
  'לעומס יש S = 4,800 VA ו־P = 3,840 W. גורם ההספק שלו הוא…'),
 'Adding a parallel capacitor to an inductive load changes its real power.': (
  'Ajouter un condensateur en parallèle à une charge inductive change sa puissance active.',
@@ -142,7 +142,7 @@ TR = {
  'Un RLC série a ω₀ = 1 000 rad/s et Q = 10. Sa bande passante vaut…',
  'Un RLC en serie tiene ω₀ = 1 000 rad/s y Q = 10. Su ancho de banda es…',
  'دائرة RLC توالٍ فيها ω₀ = 1,000 rad/s وQ = 10. عرض نطاقها…',
- 'Un RLC serie ha ω₀ = 1.000 rad/s e Q = 10. La sua larghezza di banda è…',
+ 'Un RLC serie ha ω₀ = 1,000 rad/s e Q = 10. La sua larghezza di banda è…',
  'ל־RLC טורי יש ω₀ = 1,000 rad/s ו־Q = 10. רוחב הפס שלו הוא…'),
 'At resonance, a series RLC circuit’s impedance is…': (
  'À la résonance, l’impédance d’un circuit RLC série vaut…',

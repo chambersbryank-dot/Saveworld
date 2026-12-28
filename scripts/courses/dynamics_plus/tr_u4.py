@@ -112,7 +112,7 @@ TR = {
  'Une voiture de 1 500 kg roule à 20 m/s. Quel travail les freins doivent-ils fournir pour l’arrêter ?',
  'Un coche de 1 500 kg va a 20 m/s. ¿Cuánto trabajo hacen los frenos para detenerlo?',
  'سيارة كتلتها 1,500 kg تسير بسرعة 20 m/s. ما الشغل الذي تبذله المكابح لإيقافها؟',
- 'Un’auto da 1.500 kg viaggia a 20 m/s. Quanto lavoro compiono i freni per fermarla?',
+ 'Un’auto da 1,500 kg viaggia a 20 m/s. Quanto lavoro compiono i freni per fermarla?',
  'מכונית של 1,500 kg נוסעת ב־20 m/s. כמה עבודה מבצעים הבלמים כדי לעצור אותה?'),
 'U = ΔT = 0 − 300 kJ; the brakes take the energy out.': (
  'U = ΔT = 0 − 300 kJ ; les freins retirent l’énergie.',
