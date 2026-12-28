@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "Shear flow q in a thin wall is…",
+      "opts": [
+        "shear stress times wall thickness",
+        "direct stress times area",
+        "torque divided by length",
+        "shear stress divided by thickness"
+      ],
+      "ok": 0,
+      "why": "q = τt, in newtons per metre.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "A wall 2 mm thick carries a shear stress of 40 MPa. Its shear flow is…",
+      "opts": [
+        "8 kN/m",
+        "80 kN/m",
+        "20 kN/m",
+        "80 N/m"
+      ],
+      "ok": 1,
+      "why": "40 × 10⁶ × 0.002 = 80,000 N/m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "In pure torsion of a single closed cell, the shear flow around the wall is…",
+      "opts": [
+        "zero at the corners",
+        "largest where the wall is thick",
+        "constant",
+        "largest at the top"
+      ],
+      "ok": 2,
+      "why": "Equilibrium of any piece of the wall requires it.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "In pure torsion of a single closed cell, the shear stress is largest where the wall is…",
+      "opts": [
+        "thinnest",
+        "longest",
+        "thickest",
+        "curved"
+      ],
+      "ok": 0,
+      "why": "τ = q/t, with the same q everywhere.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "A closed section encloses 0.10 m² and carries 30 kN·m. Its shear flow is…",
+      "opts": [
+        "150 kN/m",
+        "600 kN/m",
+        "300 kN/m",
+        "3 kN/m"
+      ],
+      "ok": 0,
+      "why": "30,000/(2 × 0.10) = 150,000 N/m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "In the Bredt–Batho formula, A<sub>e</sub> is…",
+      "opts": [
+        "the area of one skin",
+        "the cross-section area of the wall",
+        "the outside surface area",
+        "the area enclosed by the wall’s midline"
+      ],
+      "ok": 3,
+      "why": "It is the area inside the closed loop, not the metal area.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "At the same torque and wall thickness, doubling the enclosed area changes the skin shear stress by a factor of…",
+      "opts": [
+        "2",
+        "1/2",
+        "1/4",
+        "1"
+      ],
+      "ok": 1,
+      "why": "τ = T/(2A<sub>e</sub> t).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "Cutting a slit along a thin closed tube makes its torsional stiffness…",
+      "opts": [
+        "rise slightly",
+        "stay the same",
+        "fall by a very large factor",
+        "fall by exactly half"
+      ],
+      "ok": 2,
+      "why": "It becomes an open section, with no shear flow around a loop.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "Why are wings built around a closed box?",
+      "opts": [
+        "It cannot buckle",
+        "It has no shear stress",
+        "It makes the most lift",
+        "It resists twisting far better than an open section"
+      ],
+      "ok": 3,
+      "why": "The enclosed area gives torsional stiffness.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "A rate of twist of 0.01 rad/m over a 6 m wing section, constant along it, gives a total twist of…",
+      "opts": [
+        "0.6°",
+        "3.4°",
+        "6.0°",
+        "34°"
+      ],
+      "ok": 1,
+      "why": "0.06 rad = 3.44°.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "In a multi-cell box, every cell must have the same…",
+      "opts": [
+        "shear flow",
+        "wall thickness",
+        "enclosed area",
+        "rate of twist"
+      ],
+      "ok": 3,
+      "why": "The section twists as one piece.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "In a web shared by two cells, the shear flow is…",
+      "opts": [
+        "twice the larger flow",
+        "the difference between the two cell flows",
+        "always zero",
+        "the sum of the two cell flows"
+      ],
+      "ok": 1,
+      "why": "The two cell flows run in opposite directions there.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "Raising G with the geometry unchanged makes the rate of twist…",
+      "opts": [
+        "negative",
+        "unchanged",
+        "smaller",
+        "larger"
+      ],
+      "ok": 2,
+      "why": "dθ/dz goes as 1/G.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "A thin tube has r = 50 mm, t = 2 mm and T = 1 kN·m. Its shear stress is about…",
+      "opts": [
+        "63.7 MPa",
+        "15.9 MPa",
+        "31.8 MPa",
+        "3.2 MPa"
+      ],
+      "ok": 2,
+      "why": "1000/(2π × 0.05² × 0.002) = 31.8 × 10⁶ Pa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "Wing torsion arises when the lift acts…",
+      "opts": [
+        "away from the shear center",
+        "exactly at the shear center",
+        "at the wing tip only",
+        "at zero load factor only"
+      ],
+      "ok": 0,
+      "why": "Force times offset is a torque.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "Flutter is…",
+      "opts": [
+        "a growing vibration fed by the airflow",
+        "a slow growth of a fatigue crack",
+        "a buckling of the landing gear",
+        "a kind of paint wear"
+      ],
+      "ok": 0,
+      "why": "Enough torsional stiffness helps keep it outside the flight envelope.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "Aileron reversal can happen when…",
+      "opts": [
+        "the wing has too many ribs",
+        "the shear flow is constant",
+        "the wing twists so much that the aileron loses its effect",
+        "the aileron is too stiff to move"
+      ],
+      "ok": 2,
+      "why": "The twist cancels the lift change from the aileron.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "The integral ∮ds/t for a square box of side 0.5 m and wall 5 mm is…",
+      "opts": [
+        "4",
+        "400",
+        "200",
+        "100"
+      ],
+      "ok": 1,
+      "why": "4 × 0.5/0.005 = 400.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "The J of a thin closed round tube grows with the mean radius as…",
+      "opts": [
+        "r²",
+        "1/r",
+        "r",
+        "r³"
+      ],
+      "ok": 3,
+      "why": "J = 2πr³t.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion and Shear Flow in Closed Sections",
+      "q": "Two boxes have the same perimeter, wall and torque. The one with less shear stress is the one with…",
+      "opts": [
+        "the longer web",
+        "the smaller enclosed area",
+        "the sharper corners",
+        "the larger enclosed area"
+      ],
+      "ok": 3,
+      "why": "τ = T/(2A<sub>e</sub> t).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Shear flow",
+      "b": "q = τt, in N/m."
+    },
+    {
+      "f": "Bredt–Batho formula",
+      "b": "T = 2A<sub>e</sub> q for one closed cell."
+    },
+    {
+      "f": "Rate of twist, one cell",
+      "b": "dθ/dz = T ∮ds/t/(4A<sub>e</sub>²G)."
+    },
+    {
+      "f": "Shear stress in a closed wall",
+      "b": "τ = T/(2A<sub>e</sub> t)."
+    },
+    {
+      "f": "Meaning of A<sub>e</sub>",
+      "b": "The area enclosed by the wall’s midline."
+    },
+    {
+      "f": "Shear flow in pure torsion, one cell",
+      "b": "Constant around the wall."
+    },
+    {
+      "f": "Highest shear stress in a closed cell",
+      "b": "Where the wall is thinnest."
+    },
+    {
+      "f": "J of a thin round tube",
+      "b": "2πr³t."
+    },
+    {
+      "f": "J of a slit round tube",
+      "b": "2πrt³/3."
+    },
+    {
+      "f": "Closed to slit stiffness ratio",
+      "b": "3(r/t)²."
+    },
+    {
+      "f": "Multi-cell torque",
+      "b": "T = 2 Σ A<sub>i</sub> q<sub>i</sub>."
+    },
+    {
+      "f": "Multi-cell condition",
+      "b": "Every cell has the same rate of twist."
+    },
+    {
+      "f": "Web shared by two cells",
+      "b": "Carries the difference of the two shear flows."
+    },
+    {
+      "f": "Torsion box",
+      "b": "Spars and skins joined into a closed section."
+    },
+    {
+      "f": "Source of wing torsion",
+      "b": "Lift acting away from the shear center."
+    },
+    {
+      "f": "Flutter",
+      "b": "A growing vibration fed by the airflow."
+    },
+    {
+      "f": "Aileron reversal",
+      "b": "Wing twist cancels the effect of the aileron."
+    },
+    {
+      "f": "Sample wing box shear flow",
+      "b": "208.3 kN/m at 500 kN·m."
+    },
+    {
+      "f": "Shear modulus of 7075 aluminum",
+      "b": "27 GPa (textbook value)."
+    },
+    {
+      "f": "Unit of dθ/dz",
+      "b": "rad/m."
+    }
+  ]
+}
