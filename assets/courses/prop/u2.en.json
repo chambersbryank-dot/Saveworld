@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "Ideal Brayton η depends on…",
-   "opts": [
-    "pressure ratio",
-    "fuel",
-    "size",
-    "altitude only"
-   ],
-   "ok": 0,
-   "why": "Formula.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "Heat is added at…",
-   "opts": [
-    "constant volume",
-    "constant T",
-    "zero pressure",
-    "constant pressure"
-   ],
-   "ok": 3,
-   "why": "Burner.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "η₀ = …",
-   "opts": [
-    "η_p/η_th",
-    "1",
-    "η_th × η_p",
-    "η_th + η_p"
-   ],
-   "ok": 2,
-   "why": "Chain.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "Compressing air…",
-   "opts": [
-    "liquefies it",
-    "heats it",
-    "cools it",
-    "nothing"
-   ],
-   "ok": 1,
-   "why": "Isentropic.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "Brayton efficiency depends on peak temperature.",
-   "ok": false,
-   "why": "Ideal efficiency depends only on π.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "All compressor work is lost.",
-   "ok": false,
-   "why": "The turbine recovers it from the hot gas.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "Thermal efficiency is the whole story.",
-   "ok": false,
-   "why": "Multiply by propulsive efficiency.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "A gas turbine runs the Brayton cycle: isentropic compression, constant-pressure heat addition, isentropic expansion and heat rejection.",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "Ideal thermal efficiency depends only on the pressure ratio: η_th = 1 − π^(−(γ−1)/γ).",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "Isentropic compression raises temperature by T₂/T₁ = π^((γ−1)/γ).",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "Compressor work per kg is c_p(T₂ − T₁); the turbine must supply it before any is left for the jet.",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "Overall efficiency η₀ = η_th × η_p: heat to useful thrust power.",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Brayton cycle”?",
-   "opts": [
-    "Compress, burn, expand.",
-    "p₂/p₁.",
-    "1 − π^(−0.2857).",
-    "c_pΔT."
-   ],
-   "ok": 0,
-   "why": "Brayton cycle: Compress, burn, expand.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Pressure ratio π”?",
-   "opts": [
-    "1 − π^(−0.2857).",
-    "c_pΔT.",
-    "η_th η_p.",
-    "p₂/p₁."
-   ],
-   "ok": 3,
-   "why": "Pressure ratio π: p₂/p₁.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “η_th”?",
-   "opts": [
-    "c_pΔT.",
-    "η_th η_p.",
-    "1 − π^(−0.2857).",
-    "Reversible and adiabatic."
-   ],
-   "ok": 2,
-   "why": "η_th: 1 − π^(−0.2857).",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Compressor work”?",
-   "opts": [
-    "η_th η_p.",
-    "c_pΔT.",
-    "Reversible and adiabatic.",
-    "Compress, burn, expand."
-   ],
-   "ok": 1,
-   "why": "Compressor work: c_pΔT.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Overall efficiency”?",
-   "opts": [
-    "η_th η_p.",
-    "Reversible and adiabatic.",
-    "Compress, burn, expand.",
-    "p₂/p₁."
-   ],
-   "ok": 0,
-   "why": "Overall efficiency: η_th η_p.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Isentropic”?",
-   "opts": [
-    "Compress, burn, expand.",
-    "p₂/p₁.",
-    "1 − π^(−0.2857).",
-    "Reversible and adiabatic."
-   ],
-   "ok": 3,
-   "why": "Isentropic: Reversible and adiabatic.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "Which term matches “Compress, burn, expand.”?",
-   "opts": [
-    "Pressure ratio π",
-    "Brayton cycle",
-    "η_th",
-    "Compressor work"
-   ],
-   "ok": 1,
-   "why": "Brayton cycle: Compress, burn, expand.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "Which term matches “p₂/p₁.”?",
-   "opts": [
-    "Pressure ratio π",
-    "η_th",
-    "Compressor work",
-    "Overall efficiency"
-   ],
-   "ok": 0,
-   "why": "Pressure ratio π: p₂/p₁.",
-   "topic": "The Brayton Cycle and Thermal Efficiency",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  }
- ],
- "cards": [
-  {
-   "f": "Brayton cycle",
-   "b": "Compress, burn, expand."
-  },
-  {
-   "f": "Pressure ratio π",
-   "b": "p₂/p₁."
-  },
-  {
-   "f": "η_th",
-   "b": "1 − π^(−0.2857)."
-  },
-  {
-   "f": "Compressor work",
-   "b": "c_pΔT."
-  },
-  {
-   "f": "Overall efficiency",
-   "b": "η_th η_p."
-  },
-  {
-   "f": "Isentropic",
-   "b": "Reversible and adiabatic."
-  },
-  {
-   "f": "Brayton efficiency depends on peak temperature.",
-   "b": "Ideal efficiency depends only on π."
-  },
-  {
-   "f": "All compressor work is lost.",
-   "b": "The turbine recovers it from the hot gas."
-  },
-  {
-   "f": "Thermal efficiency is the whole story.",
-   "b": "Multiply by propulsive efficiency."
-  },
-  {
-   "f": "Ideal Brayton η depends on…",
-   "b": "pressure ratio"
-  },
-  {
-   "f": "Heat is added at…",
-   "b": "constant pressure"
-  },
-  {
-   "f": "η₀ = …",
-   "b": "η_th × η_p"
-  },
-  {
-   "f": "Compressing air…",
-   "b": "heats it"
-  },
-  {
-   "f": "Find the ideal Brayton efficiency for pressure ratios 10 and 30 (γ = 1.4).",
-   "b": "48.2% and 62.2%."
-  },
-  {
-   "f": "Air at 288 K is compressed by a ratio of 30. Find T₂.",
-   "b": "T₂ = 761 K."
-  },
-  {
-   "f": "Efficiency at π = 20?",
-   "b": "57.5%."
-  },
-  {
-   "f": "Efficiency at π = 40?",
-   "b": "65.1%."
-  },
-  {
-   "f": "Overall efficiency for η_th = 0.5 and η_p = 0.8?",
-   "b": "0.40."
-  },
-  {
-   "f": "Why not raise π forever?",
-   "b": "Compressor exit gets too hot and heavy; turbine limits."
-  },
-  {
-   "f": "Find the ideal Brayton efficiency for pressure ratios 10 and 30 (γ = 1.4). Find the compressor work per kg.",
-   "b": "w_c = 475 kJ/kg."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "In an ideal Brayton cycle, heat is added at constant…",
+      "opts": [
+        "volume",
+        "pressure",
+        "temperature",
+        "entropy"
+      ],
+      "ok": 1,
+      "why": "Air flows through an open burner.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "For γ = 1.4, the exponent (γ − 1)/γ is…",
+      "opts": [
+        "0.400",
+        "0.714",
+        "3.50",
+        "0.286"
+      ],
+      "ok": 3,
+      "why": "0.4/1.4 = 0.2857.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "Raising π from 10 to 30 raises the ideal efficiency from 48% to about…",
+      "opts": [
+        "144%",
+        "96%",
+        "62%",
+        "55%"
+      ],
+      "ok": 2,
+      "why": "1 − 30^(−0.2857) = 0.622.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "Ideal Brayton efficiency depends on the pressure ratio and…",
+      "opts": [
+        "γ",
+        "the fuel",
+        "the engine size",
+        "the turbine temperature"
+      ],
+      "ok": 0,
+      "why": "η<sub>th</sub> = 1 − π^(−(γ−1)/γ).",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "Compression heats the air because…",
+      "opts": [
+        "fuel is burning",
+        "it touches hot metal",
+        "work is done on it",
+        "it is slowed by friction"
+      ],
+      "ok": 2,
+      "why": "In the ideal case no heat flows in. The work raises the internal energy.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "Air at 288 K is compressed by a ratio of 30. Ideally it leaves at…",
+      "opts": [
+        "761 K",
+        "475 K",
+        "8640 K",
+        "300 K"
+      ],
+      "ok": 0,
+      "why": "288 × 30^0.2857 = 761.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "Compressor work per kilogram is…",
+      "opts": [
+        "c<sub>p</sub> times the temperature rise",
+        "c<sub>p</sub> divided by the temperature rise",
+        "π times the inlet temperature",
+        "pressure times area"
+      ],
+      "ok": 0,
+      "why": "It comes from the steady-flow energy equation.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "Overall efficiency of an engine is thermal efficiency times…",
+      "opts": [
+        "pressure ratio",
+        "bypass ratio",
+        "propulsive efficiency",
+        "fuel flow"
+      ],
+      "ok": 2,
+      "why": "Heat to jet power, then jet power to thrust power.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "With η<sub>th</sub> = 0.50 and η<sub>p</sub> = 0.80, the overall efficiency is…",
+      "opts": [
+        "0.30",
+        "0.65",
+        "1.30",
+        "0.40"
+      ],
+      "ok": 3,
+      "why": "0.50 × 0.80 = 0.40.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "Raising the turbine inlet temperature of an ideal cycle, at the same π, raises…",
+      "opts": [
+        "compressor work",
+        "net work per kilogram",
+        "ideal thermal efficiency",
+        "compressor exit temperature"
+      ],
+      "ok": 1,
+      "why": "More heat goes in and more work comes out, in the same proportion.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "Why not raise π forever?",
+      "opts": [
+        "Air turns liquid",
+        "The air gets so hot that little fuel can be added",
+        "Fuel stops burning at high pressure",
+        "The efficiency starts to fall in the ideal cycle"
+      ],
+      "ok": 1,
+      "why": "If T₂ comes near the turbine limit, there is little room for heat.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "A real engine’s thermal efficiency is…",
+      "opts": [
+        "equal to the ideal value",
+        "above the ideal value",
+        "always one half",
+        "below the ideal value"
+      ],
+      "ok": 3,
+      "why": "Compressors, burners and turbines all have losses.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "An isentropic process is reversible and…",
+      "opts": [
+        "very slow",
+        "adiabatic",
+        "isothermal",
+        "at constant pressure"
+      ],
+      "ok": 1,
+      "why": "No heat crosses the boundary.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "Which step takes work from outside or from the turbine?",
+      "opts": [
+        "Compression",
+        "Expansion",
+        "Heat addition",
+        "Heat rejection"
+      ],
+      "ok": 0,
+      "why": "The compressor must be driven.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "In a jet engine, the heat that the cycle rejects goes…",
+      "opts": [
+        "into the compressor",
+        "into the wing",
+        "out with the exhaust",
+        "back to the fuel tank"
+      ],
+      "ok": 2,
+      "why": "The cycle is open. Hot exhaust leaves and fresh air enters.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "Colder inlet air at the same π means the compressor needs…",
+      "opts": [
+        "the same work per kilogram",
+        "more work per kilogram",
+        "no work",
+        "less work per kilogram"
+      ],
+      "ok": 3,
+      "why": "w<sub>c</sub> = c<sub>p</sub>T₁(π^0.2857 − 1) is proportional to T₁.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "A pressure ratio of 1 gives an ideal efficiency of…",
+      "opts": [
+        "0",
+        "0.5",
+        "1",
+        "0.286"
+      ],
+      "ok": 0,
+      "why": "1 − 1 = 0. Heating air without compressing it does no work.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "NASA’s HyTEC project worked on small engine cores to…",
+      "opts": [
+        "make engines louder",
+        "enable lower fuel burn",
+        "replace the wing",
+        "remove the compressor"
+      ],
+      "ok": 1,
+      "why": "NASA’s page says the project has concluded.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "If η<sub>th</sub> = 0.60, how much of 100 MJ of fuel heat leaves without becoming jet power?",
+      "opts": [
+        "60 MJ",
+        "100 MJ",
+        "6 MJ",
+        "40 MJ"
+      ],
+      "ok": 3,
+      "why": "100 × (1 − 0.60) = 40.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "The Brayton Cycle and Thermal Efficiency",
+      "q": "The compressor and turbine of an ideal cycle have the same…",
+      "opts": [
+        "temperature change",
+        "work",
+        "pressure ratio",
+        "inlet temperature"
+      ],
+      "ok": 2,
+      "why": "Without losses, the burner keeps the pressure constant, so the ratios match.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    }
+  ],
+  "cards": [
+    {
+      "f": "The four ideal Brayton steps",
+      "b": "Compress, add heat, expand, reject heat."
+    },
+    {
+      "f": "Ideal Brayton efficiency formula",
+      "b": "1 − π^(−(γ−1)/γ)."
+    },
+    {
+      "f": "Isentropic temperature ratio",
+      "b": "π^((γ−1)/γ)."
+    },
+    {
+      "f": "(γ − 1)/γ for air",
+      "b": "0.2857, or 2/7."
+    },
+    {
+      "f": "Work to compress 1 kg",
+      "b": "c<sub>p</sub>(T₂ − T₁)."
+    },
+    {
+      "f": "Heat added in the burner per kg",
+      "b": "c<sub>p</sub>(T₃ − T₂), with T₃ the turbine inlet."
+    },
+    {
+      "f": "c<sub>p</sub> of air (textbook value)",
+      "b": "1005 J/(kg·K)."
+    },
+    {
+      "f": "Efficiency at π = 10, 20, 30, 40",
+      "b": "48.2%, 57.5%, 62.2% and 65.1%."
+    },
+    {
+      "f": "T₂ from 288 K at π = 30",
+      "b": "761 K."
+    },
+    {
+      "f": "Compressor work at π = 30 from 288 K",
+      "b": "475 kJ/kg."
+    },
+    {
+      "f": "π for the most net work",
+      "b": "The one that gives T₂ = √(T₁T₃), with T₃ the turbine inlet."
+    },
+    {
+      "f": "What a hotter turbine inlet buys",
+      "b": "More net work per kilogram, so a smaller core."
+    },
+    {
+      "f": "Diminishing returns",
+      "b": "Each step up in π adds less efficiency than the last."
+    },
+    {
+      "f": "Reversible and adiabatic",
+      "b": "Isentropic: entropy stays constant."
+    },
+    {
+      "f": "Heat to thrust power",
+      "b": "η₀ = η<sub>th</sub> × η<sub>p</sub>."
+    },
+    {
+      "f": "Open cycle",
+      "b": "Fresh air in, exhaust out. The atmosphere closes the loop."
+    },
+    {
+      "f": "Why cold air helps",
+      "b": "Less compressor work for the same pressure ratio."
+    },
+    {
+      "f": "Net work of the cycle",
+      "b": "Turbine work minus compressor work."
+    },
+    {
+      "f": "HyTEC",
+      "b": "A NASA project on small-core engine technology, now concluded."
+    },
+    {
+      "f": "Back-work ratio",
+      "b": "The share of turbine work that the compressor takes."
+    }
+  ]
 }

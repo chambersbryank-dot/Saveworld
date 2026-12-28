@@ -1,344 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "Doubling jet speed multiplies acoustic power by…",
-   "opts": [
-    "256",
-    "2",
-    "4",
-    "8"
-   ],
-   "ok": 0,
-   "why": "2⁸.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "A larger mass…",
-   "opts": [
-    "raises it",
-    "does not change it",
-    "sets the thrust",
-    "lowers the natural frequency"
-   ],
-   "ok": 3,
-   "why": "OpenStax.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "At fixed power, higher V_e…",
-   "opts": [
-    "does not change thrust",
-    "raises gamma",
-    "lowers thrust",
-    "raises thrust"
-   ],
-   "ok": 2,
-   "why": "F = 2ηP/V_e.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "MIT 16.522, per the 16.512 syllabus, covers…",
-   "opts": [
-    "only SAF",
-    "electric rockets",
-    "only turbofans",
-    "only wing design"
-   ],
-   "ok": 1,
-   "why": "16.512 syllabus.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "tf",
-   "q": "Jet noise grows only with the square of speed.",
-   "ok": false,
-   "why": "The NASA review reports the eighth power for that scaling.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "tf",
-   "q": "Critical speed is the redline temperature.",
-   "ok": false,
-   "why": "In this model it is the spin rate that matches the natural frequency.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "tf",
-   "q": "More specific impulse always means more thrust.",
-   "ok": false,
-   "why": "Not at fixed power. Thrust is 2 η P / V_e.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "tf",
-   "q": "A 2021 NASA jet-noise review says measured jet sound followed an eighth-power scaling: acoustic power proportional to ρ₀ A V⁸ / a₀⁵, where ρ₀ and a₀ are the ambient density and sound speed, A is the jet area and V is the jet speed. Doubling V multiplies that power by 2⁸ = 256, which is 24.1 dB. The law is the low-speed scaling those authors report, not a full engine-noise prediction.",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "tf",
-   "q": "OpenStax University Physics gives the angular frequency of a mass on a spring as ω = √(k/m), so the frequency in hertz is that value divided by 2π. The MIT 16.50 calendar titles lecture 33 “Critical speeds and vibration” and lecture 38 “Rotordynamics of the jet engine.” The critical speed in this single-mass model is the spin rate that matches that natural frequency. A real engine shaft has more than one frequency; this is the first estimate.",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "tf",
-   "q": "Unit 9 already uses the power-limited thrust F = 2 η P / V_e. The MIT 16.512 syllabus (CC BY-NC-SA) says a companion course, 16.522, covers electric rockets and small chemical rockets for satellite propulsion. At fixed power and efficiency, a higher exhaust speed means less thrust. That is why the electric rockets 16.522 treats are for long, low-thrust burns, not for launch.",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "tf",
-   "q": "The sample specific impulses below (1800 s and 3000 s) are sample values for that comparison. They are not the rating of a named thruster.",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Eighth-power law”?",
-   "opts": [
-    "Acoustic power scales as V⁸.",
-    "10 log₁₀ of a power ratio.",
-    "(1/2π) √(k/m).",
-    "Spin rate matching that frequency."
-   ],
-   "ok": 0,
-   "why": "Eighth-power law: Acoustic power scales as V⁸.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Decibel step”?",
-   "opts": [
-    "(1/2π) √(k/m).",
-    "Spin rate matching that frequency.",
-    "F = 2ηP/V_e.",
-    "10 log₁₀ of a power ratio."
-   ],
-   "ok": 3,
-   "why": "Decibel step: 10 log₁₀ of a power ratio.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Natural frequency”?",
-   "opts": [
-    "Spin rate matching that frequency.",
-    "F = 2ηP/V_e.",
-    "(1/2π) √(k/m).",
-    "MIT electric-rocket course."
-   ],
-   "ok": 2,
-   "why": "Natural frequency: (1/2π) √(k/m).",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Critical speed”?",
-   "opts": [
-    "F = 2ηP/V_e.",
-    "Spin rate matching that frequency.",
-    "MIT electric-rocket course.",
-    "Acoustic power scales as V⁸."
-   ],
-   "ok": 1,
-   "why": "Critical speed: Spin rate matching that frequency.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Power-limited”?",
-   "opts": [
-    "F = 2ηP/V_e.",
-    "MIT electric-rocket course.",
-    "Acoustic power scales as V⁸.",
-    "10 log₁₀ of a power ratio."
-   ],
-   "ok": 0,
-   "why": "Power-limited: F = 2ηP/V_e.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “16.522”?",
-   "opts": [
-    "Acoustic power scales as V⁸.",
-    "10 log₁₀ of a power ratio.",
-    "(1/2π) √(k/m).",
-    "MIT electric-rocket course."
-   ],
-   "ok": 3,
-   "why": "16.522: MIT electric-rocket course.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "Which term matches “Acoustic power scales as V⁸.”?",
-   "opts": [
-    "Decibel step",
-    "Eighth-power law",
-    "Natural frequency",
-    "Critical speed"
-   ],
-   "ok": 1,
-   "why": "Eighth-power law: Acoustic power scales as V⁸.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "Which term matches “10 log₁₀ of a power ratio.”?",
-   "opts": [
-    "Decibel step",
-    "Natural frequency",
-    "Critical speed",
-    "Power-limited"
-   ],
-   "ok": 0,
-   "why": "Decibel step: 10 log₁₀ of a power ratio.",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  },
-  {
-   "type": "mc",
-   "q": "Which term matches “(1/2π) √(k/m).”?",
-   "opts": [
-    "Critical speed",
-    "Power-limited",
-    "16.522",
-    "Natural frequency"
-   ],
-   "ok": 3,
-   "why": "Natural frequency: (1/2π) √(k/m).",
-   "topic": "Engine Noise, Rotordynamics and Electric Rockets",
-   "src": "https://ntrs.nasa.gov/citations/20210021068",
-   "srcName": "NASA: Jet noise review (2021)"
-  }
- ],
- "cards": [
-  {
-   "f": "Eighth-power law",
-   "b": "Acoustic power scales as V⁸."
-  },
-  {
-   "f": "Decibel step",
-   "b": "10 log₁₀ of a power ratio."
-  },
-  {
-   "f": "Natural frequency",
-   "b": "(1/2π) √(k/m)."
-  },
-  {
-   "f": "Critical speed",
-   "b": "Spin rate matching that frequency."
-  },
-  {
-   "f": "Power-limited",
-   "b": "F = 2ηP/V_e."
-  },
-  {
-   "f": "16.522",
-   "b": "MIT electric-rocket course."
-  },
-  {
-   "f": "Jet noise grows only with the square of speed.",
-   "b": "The NASA review reports the eighth power for that scaling."
-  },
-  {
-   "f": "Critical speed is the redline temperature.",
-   "b": "In this model it is the spin rate that matches the natural frequency."
-  },
-  {
-   "f": "More specific impulse always means more thrust.",
-   "b": "Not at fixed power. Thrust is 2 η P / V_e."
-  },
-  {
-   "f": "Doubling jet speed multiplies acoustic power by…",
-   "b": "256"
-  },
-  {
-   "f": "A larger mass…",
-   "b": "lowers the natural frequency"
-  },
-  {
-   "f": "At fixed power, higher V_e…",
-   "b": "lowers thrust"
-  },
-  {
-   "f": "MIT 16.522, per the 16.512 syllabus, covers…",
-   "b": "electric rockets"
-  },
-  {
-   "f": "A sample jet’s speed doubles, and the NASA eighth-power scaling applies. By what factor does acoustic power rise, and by how many decibels?",
-   "b": "256 times, or 24.1 dB."
-  },
-  {
-   "f": "A sample disk has k = 1,000,000 N/m and m = 10 kg. Find the natural frequency.",
-   "b": "f = 50.3 Hz."
-  },
-  {
-   "f": "Acoustic-power factor if speed rises by 10% under the eighth-power law?",
-   "b": "1.1⁸ = 2.14."
-  },
-  {
-   "f": "Does a heavier disk raise or lower the natural frequency?",
-   "b": "It lowers it. Frequency goes as 1/√m."
-  },
-  {
-   "f": "At fixed power, which sample gives more thrust, 1800 s or 3000 s?",
-   "b": "1800 s. Thrust falls as exhaust speed rises."
-  },
-  {
-   "f": "What does the 16.512 syllabus say 16.522 covers?",
-   "b": "Electric rockets, and small chemical rockets for satellite propulsion."
-  },
-  {
-   "f": "A sample jet’s speed doubles, and the NASA eighth-power scaling applies. By what factor does acoustic power rise, and by how many decibels? The same sample power as a small thruster: 2.3 kW and η = 0.6. Compare thrust at sample specific impulses of 1800 s and 3000 s.",
-   "b": "0.156 N at 1800 s, and 0.0938 N at 3000 s."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "Under the V⁸ law, halving jet speed cuts acoustic power to…",
+      "opts": [
+        "1/16",
+        "1/256",
+        "1/8",
+        "1/2"
+      ],
+      "ok": 1,
+      "why": "2⁸ = 256.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "A power ratio of 100 is…",
+      "opts": [
+        "2 dB",
+        "100 dB",
+        "10 dB",
+        "20 dB"
+      ],
+      "ok": 3,
+      "why": "10 log₁₀ 100 = 20.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "Two equal noise sources together are louder than one by…",
+      "opts": [
+        "twice the decibels",
+        "10 dB",
+        "0 dB",
+        "3 dB"
+      ],
+      "ok": 3,
+      "why": "10 log₁₀ 2 = 3.01.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "High-bypass engines are quieter mainly because…",
+      "opts": [
+        "their fans have no blades",
+        "their jets are slower",
+        "they burn less oxygen",
+        "they fly higher"
+      ],
+      "ok": 1,
+      "why": "Jet noise grows with a high power of jet speed.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "Doubling the distance from a small source in open air lowers its level by about…",
+      "opts": [
+        "12 dB",
+        "6 dB",
+        "3 dB",
+        "2 dB"
+      ],
+      "ok": 1,
+      "why": "20 log₁₀ 2 = 6.02.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "Critical speed is the shaft speed that…",
+      "opts": [
+        "melts the blades",
+        "gives the most thrust",
+        "matches a natural frequency",
+        "stops the engine"
+      ],
+      "ok": 2,
+      "why": "Small imbalances then cause large shaking.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "Making a shaft four times stiffer changes its natural frequency by a factor of…",
+      "opts": [
+        "0.5",
+        "2",
+        "16",
+        "4"
+      ],
+      "ok": 1,
+      "why": "f grows as √k.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "A heavier rotor on the same shaft has a critical speed that is…",
+      "opts": [
+        "lower",
+        "the same",
+        "higher",
+        "zero"
+      ],
+      "ok": 0,
+      "why": "f falls as 1/√m.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "A natural frequency of 100 Hz matches a shaft speed of…",
+      "opts": [
+        "600 rpm",
+        "60,000 rpm",
+        "6000 rpm",
+        "100 rpm"
+      ],
+      "ok": 2,
+      "why": "100 × 60.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "Imbalance in a rotor means that…",
+      "opts": [
+        "it spins too slowly",
+        "it has too many blades",
+        "it is too heavy",
+        "its center of mass is off the axis"
+      ],
+      "ok": 3,
+      "why": "The spinning offset shakes the bearings.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "Liners in an engine duct reduce noise by…",
+      "opts": [
+        "speeding up the jet",
+        "adding thrust",
+        "cooling the fan",
+        "absorbing sound"
+      ],
+      "ok": 3,
+      "why": "Small holes over cells turn sound into heat.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "Chevrons on a nozzle edge lower noise by…",
+      "opts": [
+        "mixing the jet more gently",
+        "heating the jet",
+        "blocking the fan",
+        "closing the nozzle"
+      ],
+      "ok": 0,
+      "why": "They change how the fast jet meets the outside air.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "At fixed power, a thruster at 3000 s gives what share of the thrust at 1800 s?",
+      "opts": [
+        "167%",
+        "100%",
+        "60%",
+        "36%"
+      ],
+      "ok": 2,
+      "why": "1800/3000 = 0.60, for the same efficiency.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "Raising speed by 10% raises V⁸ noise power by a factor of about…",
+      "opts": [
+        "2.14",
+        "1.10",
+        "1.80",
+        "8.00"
+      ],
+      "ok": 0,
+      "why": "1.1⁸ = 2.14.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "A 10 dB drop means that the sound power is…",
+      "opts": [
+        "ten percent lower",
+        "half as large",
+        "ten times lower",
+        "a hundred times lower"
+      ],
+      "ok": 2,
+      "why": "10 log₁₀(1/10) = −10.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "Many jet engine shafts run above their first critical speed. They must…",
+      "opts": [
+        "pass through it quickly",
+        "be made heavier in flight",
+        "avoid spinning",
+        "stop at it to rest"
+      ],
+      "ok": 0,
+      "why": "Damping in the bearings limits the shaking.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "Squeeze-film dampers in bearings use…",
+      "opts": [
+        "rubber blocks",
+        "springs of ice",
+        "a thin layer of oil",
+        "compressed fuel"
+      ],
+      "ok": 2,
+      "why": "The oil resists fast motion and takes energy out of it.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "The V⁸ law describes…",
+      "opts": [
+        "sonic booms",
+        "airframe noise",
+        "fan noise",
+        "jet mixing noise at low jet speeds"
+      ],
+      "ok": 3,
+      "why": "Other sources follow other laws.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "Which source often dominates near the ground when a modern airliner lands?",
+      "opts": [
+        "The cabin",
+        "The airframe and fan",
+        "The fuel pump",
+        "The jet alone"
+      ],
+      "ok": 1,
+      "why": "Engines are throttled back, so gear and flaps matter.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Noise, Rotordynamics and Electric Rockets",
+      "q": "Gridded ion thrusters and Hall thrusters both need…",
+      "opts": [
+        "electric power",
+        "an oxidizer",
+        "outside air",
+        "a turbopump"
+      ],
+      "ok": 0,
+      "why": "Solar panels usually supply it.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    }
+  ],
+  "cards": [
+    {
+      "f": "V⁸ law",
+      "b": "Jet mixing noise power grows as the eighth power of jet speed, at low speeds."
+    },
+    {
+      "f": "Change in level from a power ratio",
+      "b": "10 log₁₀(P₂/P₁) decibels."
+    },
+    {
+      "f": "Change in level from a speed ratio under V⁸",
+      "b": "80 log₁₀(V₂/V₁) decibels."
+    },
+    {
+      "f": "Doubling jet speed",
+      "b": "256 times the power, or +24.1 dB."
+    },
+    {
+      "f": "Two equal sources",
+      "b": "+3 dB."
+    },
+    {
+      "f": "Twice the distance",
+      "b": "−6 dB for a small source in open air."
+    },
+    {
+      "f": "How to add decibels",
+      "b": "Turn them into powers, add, turn back."
+    },
+    {
+      "f": "First critical speed, one mass",
+      "b": "√(k/m)/(2π) in hertz."
+    },
+    {
+      "f": "Hertz to rpm",
+      "b": "Multiply by 60."
+    },
+    {
+      "f": "k = 1,000,000 N/m and m = 10 kg",
+      "b": "50.3 Hz."
+    },
+    {
+      "f": "Rotordynamics",
+      "b": "The study of how spinning shafts bend and shake."
+    },
+    {
+      "f": "Balancing",
+      "b": "Removing or adding small masses so the center of mass lies on the axis."
+    },
+    {
+      "f": "Damper",
+      "b": "A part that takes energy out of a vibration."
+    },
+    {
+      "f": "Acoustic liner",
+      "b": "A duct wall that absorbs sound."
+    },
+    {
+      "f": "Chevrons",
+      "b": "Saw-tooth nozzle edges that soften the mixing."
+    },
+    {
+      "f": "Fan noise",
+      "b": "Tones and hiss from blades and vanes."
+    },
+    {
+      "f": "Airframe noise",
+      "b": "Sound from landing gear, flaps and wings."
+    },
+    {
+      "f": "2.3 kW, η = 0.6, 1800 s and 3000 s",
+      "b": "0.156 N and 0.0938 N."
+    },
+    {
+      "f": "Lateral vibration",
+      "b": "Side-to-side bending of a shaft."
+    },
+    {
+      "f": "Why slower jets win twice",
+      "b": "Better propulsive efficiency and much less noise."
+    }
+  ]
 }
