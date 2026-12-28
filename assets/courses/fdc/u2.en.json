@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Longitudinal Static Stability","q":"Pitch stable if C_mα…","opts":["< 0","> 0","= 1","= 0"],"ok":0,"why":"Restoring.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Longitudinal Static Stability","q":"SM example…","opts":["0.10","0.35","0.25","0.60"],"ok":0,"why":"0.35 − 0.25.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Longitudinal Static Stability","q":"Neutral point: C_mα = …","opts":["0","1","−1","∞"],"ok":0,"why":"Definition.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Longitudinal Static Stability","q":"Moving cg aft…","opts":["reduces SM","raises SM","no change","adds lift"],"ok":0,"why":"Margin shrinks.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Longitudinal Static Stability","q":"The neutral point is at 0.40c̄ and the cg at 0.28c̄. The static margin is…","ok":0,"why":"0.40 − 0.28 = 0.12","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["0.12","0.68","0.28","0.40"]},{"type":"mc","topic":"Longitudinal Static Stability","q":"C_Lα = 5.0 per radian and SM = 0.08. C_mα is about…","ok":0,"why":"−5.0 × 0.08 = −0.40 per radian","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["−0.40","0.40","−0.016","−5.08"]},{"type":"mc","topic":"Longitudinal Static Stability","q":"C_mα = −0.60 and C_Lα = 6.0 per radian. The static margin is…","ok":0,"why":"SM = −C_mα/C_Lα = 0.60/6.0 = 0.10","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["0.10","0.60","3.6","−0.10"]},{"type":"tf","topic":"Longitudinal Static Stability","q":"A positive static margin means the cg is ahead of the neutral point.","ok":true,"why":"SM = (x_np − x_cg)/c̄ > 0  ⇔  x_cg < x_np","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Longitudinal Static Stability","q":"c̄ = 2.0 m. The neutral point is 0.90 m and the cg 0.60 m behind the leading edge of c̄. SM is…","ok":0,"why":"(0.90 − 0.60)/2.0 = 0.15","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["0.15","0.30","0.45","0.60"]},{"type":"mc","topic":"Longitudinal Static Stability","q":"ρ = 1.0 kg/m³, V = 60 m/s, S = 20 m², c̄ = 2.0 m and C_m = 0.015. The pitching moment is…","ok":0,"why":"q = ½ × 1.0 × 60² = 1800 Pa;  M = 1800 × 20 × 2.0 × 0.015 = 1080 N·m","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["1080 N·m","−1080 N·m","540 N·m","108 N·m"]},{"type":"mc","topic":"Longitudinal Static Stability","q":"The dynamic pressure at ρ = 1.225 kg/m³ and V = 40 m/s is…","ok":0,"why":"½ × 1.225 × 1600 = 980 Pa","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["980 Pa","49 Pa","1960 Pa","24.5 Pa"]},{"type":"tf","topic":"Longitudinal Static Stability","q":"The neutral point moves when the cg moves.","ok":false,"why":"It is fixed by the aerodynamic layout; moving the cg changes only the margin.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Longitudinal Static Stability","q":"α rises by 0.02 rad and C_mα = −0.50 per radian. The change in C_m is…","ok":0,"why":"−0.50 × 0.02 = −0.010 (nose down: restoring)","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["−0.010","+0.010","−0.025","−0.50"]},{"type":"mc","topic":"Longitudinal Static Stability","q":"SM = 0.12 and the cg moves 0.05c̄ aft. The new SM is…","ok":0,"why":"0.12 − 0.05 = 0.07","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["0.07","0.17","0.12","0.05"]},{"type":"tf","topic":"Longitudinal Static Stability","q":"With the cg exactly at the neutral point, C_mα = 0.","ok":true,"why":"SM = 0  ⇒  C_mα = −C_Lα × 0 = 0","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Longitudinal Static Stability","q":"Which aircraft is stiffer in pitch?","ok":0,"why":"|C_mα| = C_Lα · SM grows with SM.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["SM = 0.15","SM = 0.05","SM = 0","SM = −0.05"]},{"type":"mc","topic":"Longitudinal Static Stability","q":"Enlarging the horizontal tail moves the neutral point…","ok":0,"why":"A bigger tail adds more restoring moment, so the cg can go further aft before C_mα reaches 0.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["aft","forward","nowhere","to the wing tip"]},{"type":"mc","topic":"Longitudinal Static Stability","q":"C_mα = −0.0096 per degree. Per radian it is about…","ok":0,"why":"−0.0096 × 57.3 = −0.550","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["−0.550","−0.000168","−0.0096","−5.50"]},{"type":"mc","topic":"Longitudinal Static Stability","q":"The unit of C_mα in these formulas is…","ok":0,"why":"C_m has no unit and α is in radians.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["per radian","N·m","m/s","kg"]},{"type":"tf","topic":"Longitudinal Static Stability","q":"Aircraft designed with relaxed static stability rely on flight-control computers.","ok":true,"why":"With a small or negative margin, the computer supplies the restoring moment.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"}],"cards":[{"f":"Static stability","b":"First tendency to return."},{"f":"C_mα","b":"Pitch stiffness."},{"f":"Neutral point","b":"cg where C_mα = 0."},{"f":"Static margin","b":"(x_np − x_cg)/c̄."},{"f":"Mean chord c̄","b":"Reference length."},{"f":"Relaxed stability","b":"Small or negative margin with computer help."},{"f":"Pitch-stability test","b":"C_mα < 0"},{"f":"Static margin formula","b":"SM = (x_np − x_cg)/c̄"},{"f":"C_mα from SM","b":"C_mα ≈ −C_Lα · SM"},{"f":"Positive SM","b":"cg ahead of the neutral point: stable"},{"f":"Negative SM","b":"unstable unless a computer stabilizes it"},{"f":"Dynamic pressure","b":"q = ½ρV²"},{"f":"Pitching moment from C_m","b":"M = q S c̄ C_m"},{"f":"Effect of moving the cg aft","b":"smaller SM, lighter controls, less stability"},{"f":"Effect of a bigger tail","b":"neutral point moves aft"},{"f":"Per degree to per radian","b":"× 57.3"},{"f":"Static versus dynamic stability","b":"static: first tendency; dynamic: the whole motion in time"},{"f":"Sign convention in pitch","b":"nose up is positive for α and M"},{"f":"Forward cg limit","b":"set by having enough elevator to trim and to flare"},{"f":"Aft cg limit","b":"set by keeping a positive static margin"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "An aircraft is statically stable in pitch when C<sub>mα</sub> is…",
+      "opts": [
+        "zero",
+        "positive",
+        "equal to 1",
+        "negative"
+      ],
+      "ok": 3,
+      "why": "More angle of attack then makes a nose-down moment.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "The neutral point is at 0.35c̄ and the cg at 0.25c̄. The static margin is…",
+      "opts": [
+        "0.10",
+        "0.25",
+        "0.35",
+        "0.60"
+      ],
+      "ok": 0,
+      "why": "0.35 − 0.25 = 0.10.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "The neutral point is the cg position where…",
+      "opts": [
+        "the drag is lowest",
+        "the elevator stops working",
+        "C<sub>mα</sub> is zero",
+        "the lift is zero"
+      ],
+      "ok": 2,
+      "why": "There the pitching moment does not change with angle of attack.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "Moving the cg aft…",
+      "opts": [
+        "reduces the static margin",
+        "moves the neutral point aft",
+        "raises the static margin",
+        "adds lift"
+      ],
+      "ok": 0,
+      "why": "The cg comes closer to the neutral point.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "The neutral point is at 0.40c̄ and the cg at 0.28c̄. The static margin is…",
+      "opts": [
+        "0.40",
+        "0.28",
+        "0.68",
+        "0.12"
+      ],
+      "ok": 3,
+      "why": "0.40 − 0.28 = 0.12.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "C<sub>Lα</sub> = 5.0 per radian and SM = 0.08. C<sub>mα</sub> is about…",
+      "opts": [
+        "−0.016",
+        "−0.40",
+        "−5.08",
+        "0.40"
+      ],
+      "ok": 1,
+      "why": "−5.0 × 0.08 = −0.40 per radian.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "C<sub>mα</sub> = −0.60 and C<sub>Lα</sub> = 6.0 per radian. The static margin is…",
+      "opts": [
+        "0.10",
+        "−0.10",
+        "3.6",
+        "0.60"
+      ],
+      "ok": 0,
+      "why": "SM = −C<sub>mα</sub>/C<sub>Lα</sub> = 0.60/6.0 = 0.10.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "A positive static margin means that the cg is…",
+      "opts": [
+        "behind the neutral point",
+        "at the neutral point",
+        "ahead of the neutral point",
+        "above the wing"
+      ],
+      "ok": 2,
+      "why": "SM = (x<sub>np</sub> − x<sub>cg</sub>)/c̄ is positive when x<sub>cg</sub> is smaller.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "c̄ = 2.0 m. The neutral point is 0.90 m and the cg 0.60 m behind the leading edge of c̄. SM is…",
+      "opts": [
+        "0.45",
+        "0.15",
+        "0.60",
+        "0.30"
+      ],
+      "ok": 1,
+      "why": "(0.90 − 0.60)/2.0 = 0.15.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "ρ = 1.0 kg/m³, V = 60 m/s, S = 20 m², c̄ = 2.0 m and C<sub>m</sub> = 0.015. The pitching moment is…",
+      "opts": [
+        "540 N·m",
+        "−1080 N·m",
+        "108 N·m",
+        "1080 N·m"
+      ],
+      "ok": 3,
+      "why": "q = ½ × 1.0 × 60² = 1800 Pa;  M = 1800 × 20 × 2.0 × 0.015 = 1080 N·m.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "The dynamic pressure at ρ = 1.225 kg/m³ and V = 40 m/s is…",
+      "opts": [
+        "980 Pa",
+        "1960 Pa",
+        "24.5 Pa",
+        "49 Pa"
+      ],
+      "ok": 0,
+      "why": "½ × 1.225 × 1600 = 980 Pa.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "The cg moves aft by 0.05c̄. The neutral point…",
+      "opts": [
+        "moves forward by 0.05c̄",
+        "moves to the tail",
+        "moves aft by 0.05c̄",
+        "does not move"
+      ],
+      "ok": 3,
+      "why": "It is set by the aerodynamic shape. Only the margin changes.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "α rises by 0.02 rad and C<sub>mα</sub> = −0.50 per radian. The change in C<sub>m</sub> is…",
+      "opts": [
+        "−0.025",
+        "−0.50",
+        "+0.010",
+        "−0.010"
+      ],
+      "ok": 3,
+      "why": "−0.50 × 0.02 = −0.010 (nose down: restoring).",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "SM = 0.12 and the cg moves 0.05c̄ aft. The new SM is…",
+      "opts": [
+        "0.17",
+        "0.07",
+        "0.05",
+        "0.12"
+      ],
+      "ok": 1,
+      "why": "0.12 − 0.05 = 0.07.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "With the cg at the neutral point, a gust that raises α causes…",
+      "opts": [
+        "no change in pitching moment",
+        "a nose-down moment",
+        "a rolling moment",
+        "a nose-up moment"
+      ],
+      "ok": 0,
+      "why": "SM = 0 makes C<sub>mα</sub> = 0: neutral stability.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "Which aircraft is stiffer in pitch?",
+      "opts": [
+        "SM = 0.05",
+        "SM = 0.15",
+        "SM = −0.05",
+        "SM = 0"
+      ],
+      "ok": 1,
+      "why": "|C<sub>mα</sub>| = C<sub>Lα</sub> · SM grows with SM.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "Enlarging the horizontal tail moves the neutral point…",
+      "opts": [
+        "nowhere",
+        "aft",
+        "forward",
+        "to the wing tip"
+      ],
+      "ok": 1,
+      "why": "A bigger tail adds more restoring moment, so the cg can go further aft before C<sub>mα</sub> reaches 0.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "C<sub>mα</sub> = −0.0096 per degree. Per radian it is about…",
+      "opts": [
+        "−0.0096",
+        "−0.000168",
+        "−0.550",
+        "−5.50"
+      ],
+      "ok": 2,
+      "why": "−0.0096 × 57.3 = −0.550.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "The unit of C<sub>mα</sub> in these formulas is…",
+      "opts": [
+        "kg",
+        "N·m",
+        "per radian",
+        "m/s"
+      ],
+      "ok": 2,
+      "why": "C<sub>m</sub> has no unit and α is in radians.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Longitudinal Static Stability",
+      "q": "An aircraft designed with a negative static margin needs…",
+      "opts": [
+        "a larger fuel tank",
+        "no horizontal tail at all",
+        "a computer that stabilizes it",
+        "fixed landing gear"
+      ],
+      "ok": 2,
+      "why": "The flight-control computer supplies the restoring moment.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Static stability",
+      "b": "First tendency to return."
+    },
+    {
+      "f": "C<sub>mα</sub>",
+      "b": "Pitch stiffness."
+    },
+    {
+      "f": "Neutral point",
+      "b": "cg where C<sub>mα</sub> = 0."
+    },
+    {
+      "f": "Static margin",
+      "b": "(x<sub>np</sub> − x<sub>cg</sub>)/c̄."
+    },
+    {
+      "f": "Mean chord c̄",
+      "b": "Reference length."
+    },
+    {
+      "f": "Relaxed stability",
+      "b": "Small or negative margin with computer help."
+    },
+    {
+      "f": "Pitch-stability test",
+      "b": "C<sub>mα</sub> < 0"
+    },
+    {
+      "f": "SM when the cg moves aft by 0.05c̄",
+      "b": "Falls by 0.05."
+    },
+    {
+      "f": "C<sub>mα</sub> from SM",
+      "b": "C<sub>mα</sub> ≈ −C<sub>Lα</sub> · SM"
+    },
+    {
+      "f": "Positive SM",
+      "b": "cg ahead of the neutral point: stable"
+    },
+    {
+      "f": "Negative SM",
+      "b": "unstable unless a computer stabilizes it"
+    },
+    {
+      "f": "Dynamic pressure",
+      "b": "q = ½ρV²"
+    },
+    {
+      "f": "Pitching moment from C<sub>m</sub>",
+      "b": "M = q S c̄ C<sub>m</sub>"
+    },
+    {
+      "f": "Effect of moving the cg aft",
+      "b": "smaller SM, lighter controls, less stability"
+    },
+    {
+      "f": "Effect of a bigger tail",
+      "b": "neutral point moves aft"
+    },
+    {
+      "f": "Per degree to per radian",
+      "b": "× 57.3"
+    },
+    {
+      "f": "Static versus dynamic stability",
+      "b": "static: first tendency; dynamic: the whole motion in time"
+    },
+    {
+      "f": "Sign convention in pitch",
+      "b": "nose up is positive for α and M"
+    },
+    {
+      "f": "Forward cg limit",
+      "b": "set by having enough elevator to trim and to flare"
+    },
+    {
+      "f": "Aft cg limit",
+      "b": "set by keeping a positive static margin"
+    }
+  ]
+}
