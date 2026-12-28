@@ -38,7 +38,7 @@ SWAP = [
     ('<p>Step response of 4/(s + 4) at t = 0.25 s?</p>', '<p>Unit-step response of 4/(s + 4) at t = 0.25 s?</p>'),
     # toolkit panels borrowed from the calculus courses named units of those courses (Chief of Staff note, Dec 28 2026)
     ('The cross product in Unit 1, the second-derivative test in Unit 4 and the Jacobian in Unit 6 are all computed as determinants.', 'This course uses one in Unit 5, where det(sI − A) = 0 gives the modes, and in Unit 9, for the Routh array.'),
-    ('which is how you solve every growth and decay equation in Unit 4.', 'which is how you find a time constant in Units 4 to 6 and a damping ratio from an overshoot in Unit 7.'),
+    ('which is how you solve every growth and decay equation in Unit 4.', 'which is how you find the time to half amplitude in Unit 5 and a damping ratio from an overshoot in Unit 7.'),
     ('Oscillations in Unit 8 need this.', 'The oscillating modes in Units 5 and 7 need this.'),
 ]
 LINKS = {'https://archive.nptel.ac.in/courses/101/106/101106042/': 'https://nptel.ac.in/courses/101106042'}   # the old address is a 404 (Dec 28 2026)
