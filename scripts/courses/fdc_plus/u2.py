@@ -122,7 +122,7 @@ U = {
   T('Why the cg matters for stability, with a calculator for its position.', 'Pourquoi le centre de gravité compte pour la stabilité, avec un calcul de sa position.', 'Por qué importa el centro de gravedad para la estabilidad, con el cálculo de su posición.', 'لماذا يهم مركز الثقل للاستقرار، مع حساب موضعه.', 'Perché il baricentro conta per la stabilità, con il calcolo della sua posizione.', 'למה מרכז הכובד חשוב ליציבות, עם חישוב מיקומו.')),
  ('MIT 16.333 Lecture 2: Static stability', A333 + 'resources/lecture_2/',
   T('Lecture notes deriving wing and tail contributions and the neutral point.', 'Notes de cours qui établissent les contributions de l’aile et de l’empennage, et le point neutre.', 'Apuntes que deducen las contribuciones del ala y la cola, y el punto neutro.', 'ملاحظات محاضرة تشتق إسهامي الجناح والذيل والنقطة المحايدة.', 'Appunti che ricavano i contributi di ala e coda e il punto neutro.', 'רשימות הרצאה שגוזרות את תרומות הכנף והזנב ואת הנקודה הניטרלית.')),
- ('NPTEL: Flight Dynamics II (Stability)', 'https://archive.nptel.ac.in/courses/101/106/101106042/',
+ ('NPTEL: Flight Dynamics II (Stability)', 'https://nptel.ac.in/courses/101106042',
   T('The full IIT Madras course page, with all 41 lectures and transcripts.', 'La page complète du cours de l’IIT Madras, avec les 41 cours et leurs transcriptions.', 'La página completa del curso del IIT Madras, con las 41 clases y sus transcripciones.', 'صفحة المقرر الكاملة من المعهد الهندي للتكنولوجيا في مدراس، مع المحاضرات الـ41 ونصوصها.', 'La pagina completa del corso dell’IIT Madras, con le 41 lezioni e le trascrizioni.', 'דף הקורס המלא של IIT Madras, עם 41 ההרצאות והתמלילים.')),
 ],
 }
