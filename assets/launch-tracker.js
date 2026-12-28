@@ -10,7 +10,8 @@
   if (!nextEl || !listEl || !FEED) return;
   var timer = null;
   var lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
-  var prefix = (location.pathname.indexOf('/' + lang + '/') >= 0) ? '../' : '';
+  /* Solution pages live in each language folder, so stay on the current page's language. */
+  var prefix = '';
 
   if (!document.getElementById('lw-blurb-style')) {
     var st = document.createElement('style'); st.id = 'lw-blurb-style';
