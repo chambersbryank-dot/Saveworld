@@ -19,6 +19,7 @@ QUIZ = {
      8: ('A positive static margin means that the cg is…', 'ahead of the neutral point', 'behind the neutral point', 'at the neutral point', 'above the wing', 'SM = (x_np − x_cg)/c̄ is positive when x_cg is smaller.'),
      12: ('The cg moves aft by 0.05c̄. The neutral point…', 'does not move', 'moves aft by 0.05c̄', 'moves forward by 0.05c̄', 'moves to the tail', 'It is set by the aerodynamic shape. Only the margin changes.'),
      15: ('With the cg at the neutral point, a gust that raises α causes…', 'no change in pitching moment', 'a nose-down moment', 'a nose-up moment', 'a rolling moment', 'SM = 0 makes C_mα = 0: neutral stability.'),
+     19: ('With the angle of attack α in radians, the unit of C_mα is…', 'per radian', 'N·m', 'm/s', 'kg', 'C_m has no unit and α is in radians.'),
      20: ('An aircraft designed with a negative static margin needs…', 'a computer that stabilizes it', 'a larger fuel tank', 'fixed landing gear', 'no horizontal tail at all', 'The flight-control computer supplies the restoring moment.')},
  3: {6: ('C_m0 = 0.06 and C_mα = −0.60 per radian. With no elevator deflection, the aircraft trims at α = …', '0.10 rad', '0.036 rad', '1.0 rad', '0.06 rad', 'α = −C_m0/C_mα = 0.06/0.60 = 0.10 rad.'),
      1: ('An aircraft is trimmed in pitch when…', 'the net pitching moment is zero', 'the lift is zero', 'the elevator is at zero', 'it flies level', 'Trim is about moments, C_m = 0.'),
