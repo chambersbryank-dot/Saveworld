@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "The mean of 3, 5 and 10 is…",
+      "opts": [
+        "5",
+        "6",
+        "18",
+        "9"
+      ],
+      "ok": 1,
+      "why": "(3 + 5 + 10)/3 = 6.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "The median of 7, 1, 4, 9 and 3 is…",
+      "opts": [
+        "4.8",
+        "7",
+        "4",
+        "3"
+      ],
+      "ok": 2,
+      "why": "Sorted: 1, 3, 4, 7, 9. The middle value is 4.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "One reading in a set is entered ten times too large. Which summary changes least?",
+      "opts": [
+        "The range",
+        "The median",
+        "The mean",
+        "The variance"
+      ],
+      "ok": 1,
+      "why": "The median depends on order, not on how far out the end value lies.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "The sample variance divides the sum of squared deviations by…",
+      "opts": [
+        "n − 1",
+        "the mean",
+        "n + 1",
+        "2n"
+      ],
+      "ok": 0,
+      "why": "This corrects for measuring deviations from x̄ and not from the true mean.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "Data are in metres. The variance is in…",
+      "opts": [
+        "no units",
+        "metres per second",
+        "square metres",
+        "metres"
+      ],
+      "ok": 2,
+      "why": "It is built from squared deviations. The standard deviation returns to metres.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "The interquartile range holds about what share of the data?",
+      "opts": [
+        "All of it",
+        "A quarter",
+        "Half",
+        "95%"
+      ],
+      "ok": 2,
+      "why": "It runs from the 25th to the 75th percentile.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "Q1 = 12 and Q3 = 20. The upper fence of the 1.5 IQR rule is…",
+      "opts": [
+        "20",
+        "32",
+        "24",
+        "28"
+      ],
+      "ok": 1,
+      "why": "20 + 1.5 × 8 = 32.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "A value has z = −2. It lies…",
+      "opts": [
+        "two units below the mean",
+        "at the second percentile exactly",
+        "two quartiles below the median",
+        "two standard deviations below the mean"
+      ],
+      "ok": 3,
+      "why": "z counts standard deviations from the mean, with a sign.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "A histogram has a long tail to the right. Usually…",
+      "opts": [
+        "the median is zero",
+        "the mean is below the median",
+        "the mean equals the median",
+        "the mean is above the median"
+      ],
+      "ok": 3,
+      "why": "Large values in the tail pull the mean up.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "What does the box in a box plot show?",
+      "opts": [
+        "The middle half of the data",
+        "The whole range of the data",
+        "The mean and one standard deviation",
+        "The outliers"
+      ],
+      "ok": 0,
+      "why": "The box runs from Q1 to Q3, with a line at the median.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "Every value in a data set goes up by 5. The standard deviation…",
+      "opts": [
+        "goes up by 25",
+        "stays the same",
+        "is multiplied by 5",
+        "goes up by 5"
+      ],
+      "ok": 1,
+      "why": "A shift moves the mean and leaves the spread alone.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "Every value in a data set is doubled. The standard deviation…",
+      "opts": [
+        "is multiplied by 4",
+        "stays the same",
+        "is halved",
+        "doubles"
+      ],
+      "ok": 3,
+      "why": "Deviations double, so s doubles. The variance is multiplied by 4.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "A flagged outlier should be…",
+      "opts": [
+        "deleted at once",
+        "counted twice",
+        "checked before any decision",
+        "replaced by the mean"
+      ],
+      "ok": 2,
+      "why": "It may be a slip or it may be the most important reading in the set.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "NOAA’s Mauna Loa annual mean rose from 414.21 ppm in 2020 to 427.35 ppm in 2025. The rise is…",
+      "opts": [
+        "13.14 ppm",
+        "3.53 ppm",
+        "12.14 ppm",
+        "2.63 ppm"
+      ],
+      "ok": 0,
+      "why": "427.35 − 414.21 = 13.14 ppm over five years.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "Which is a categorical variable?",
+      "opts": [
+        "The depth of a lake",
+        "The speed of the wind",
+        "The type of land cover",
+        "The number of storms"
+      ],
+      "ok": 2,
+      "why": "It sorts items into groups and has no numerical size.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "A data set has a standard deviation of 0. Then…",
+      "opts": [
+        "there is only noise",
+        "the mean is zero",
+        "the median is zero",
+        "all the values are equal"
+      ],
+      "ok": 3,
+      "why": "Every deviation from the mean must be zero.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "The 90th percentile is the value that…",
+      "opts": [
+        "about 90% of the data fall at or below",
+        "is 90% of the mean",
+        "about 10% of the data fall at or below",
+        "is 90% of the maximum"
+      ],
+      "ok": 0,
+      "why": "Percentiles are positions in the sorted data.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "Why plot the data before computing summaries?",
+      "opts": [
+        "Plots give more decimal places",
+        "Different shapes can share the same mean and s",
+        "Plots remove the outliers",
+        "Summaries need a plot to exist"
+      ],
+      "ok": 1,
+      "why": "Gaps, skew and clusters disappear in a single number.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "A sensor always reads 2 °C too high. More readings will…",
+      "opts": [
+        "leave that bias in place",
+        "turn the bias into spread",
+        "halve the bias",
+        "average the bias away"
+      ],
+      "ok": 0,
+      "why": "Averaging shrinks random scatter, not a fixed offset.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Describing Data: Center, Spread and Plots",
+      "q": "For 4, 4, 4, 4 and 9 the mean and median are…",
+      "opts": [
+        "5 and 5",
+        "4 and 4",
+        "4 and 5",
+        "5 and 4"
+      ],
+      "ok": 3,
+      "why": "The sum is 25, so the mean is 5. The middle value is 4.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Sample mean",
+      "b": "x̄ = Σx/n, the balance point of the data."
+    },
+    {
+      "f": "How to find a median",
+      "b": "Sort the values and take the middle one, or the average of the middle two."
+    },
+    {
+      "f": "Sample standard deviation",
+      "b": "√(Σ(x − x̄)²/(n − 1)), in the units of the data."
+    },
+    {
+      "f": "Why n − 1",
+      "b": "Deviations from x̄ run a little small, and n − 1 corrects the variance on average."
+    },
+    {
+      "f": "Range",
+      "b": "Largest value minus smallest value."
+    },
+    {
+      "f": "Interquartile range",
+      "b": "Q3 − Q1, the width of the middle half."
+    },
+    {
+      "f": "Fences for outliers",
+      "b": "Q1 − 1.5 IQR and Q3 + 1.5 IQR."
+    },
+    {
+      "f": "What z tells you",
+      "b": "How many standard deviations a value is from the mean."
+    },
+    {
+      "f": "Skewed to the right",
+      "b": "A long tail of large values. The mean is usually above the median."
+    },
+    {
+      "f": "Skewed to the left",
+      "b": "A long tail of small values. The mean is usually below the median."
+    },
+    {
+      "f": "Histogram",
+      "b": "Bars that show how many values fall in each interval."
+    },
+    {
+      "f": "Box plot",
+      "b": "A box from Q1 to Q3 with a line at the median and whiskers for the rest."
+    },
+    {
+      "f": "Robust statistic",
+      "b": "One that a few extreme values barely change, such as the median."
+    },
+    {
+      "f": "Effect of adding a constant",
+      "b": "The mean shifts and the spread stays the same."
+    },
+    {
+      "f": "Effect of multiplying by a constant",
+      "b": "The mean and s are both multiplied. The variance is multiplied by the square."
+    },
+    {
+      "f": "Bias in a measurement",
+      "b": "A fixed error that more readings do not remove."
+    },
+    {
+      "f": "Mean of 2, 4, 9",
+      "b": "5."
+    },
+    {
+      "f": "Median of 2, 4, 9, 11",
+      "b": "6.5."
+    },
+    {
+      "f": "Mean CO₂ increase, 2021–2025",
+      "b": "2.628 ppm per year at Mauna Loa, from NOAA annual means."
+    },
+    {
+      "f": "First step with any new data",
+      "b": "Plot it."
+    }
+  ]
+}
