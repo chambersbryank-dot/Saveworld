@@ -1,5 +1,7 @@
 """Regression tests for real content changes versus shared chrome; run with python."""
 import datetime
+import hashlib
+import json
 import importlib.util
 import os
 from pathlib import Path
@@ -49,14 +51,17 @@ class EndToEnd(unittest.TestCase):
         self.tmp=tempfile.TemporaryDirectory();self.root=Path(self.tmp.name);self.cwd=Path.cwd()
         os.chdir(self.root)
         self.git('init','-q');self.git('config','user.name','sitemap test');self.git('config','user.email','sitemap@example.invalid')
-        (self.root/'scripts').mkdir();shutil.copy(Path(__file__).resolve().with_name('i18n-sitemap.py'),self.root/'scripts/i18n-sitemap.py')
+        (self.root/'scripts').mkdir();shutil.copy(Path(__file__).resolve().with_name('i18n-sitemap.py'),self.root/'scripts/i18n-sitemap.py');shutil.copy(Path(__file__).resolve().with_name('teacher_sheet_release.py'),self.root/'scripts/teacher_sheet_release.py')
         for l in M.LANGS:
             if l!='en':(self.root/l).mkdir()
         for l in M.LANGS:self.write(M.path(l,'Course.html'),html('Original '+l))
         self.write('index.html',html('Home'))
         self.write('Argo.html',html('Article',robots='noindex, follow'))
         self.write('Redirect.html',html('Moved',extra='<meta http-equiv="refresh" content="0; url=index.html">'))
-        self.write('assets/teacher-sheets/f.pdf','%PDF-1.4\noriginal')
+        self.write('assets/teacher-sheets/Course-teacher-sheet.pdf','%PDF-1.4\noriginal')
+        self.write('data/teacher-sheets/en/Course.json',json.dumps({'page':'Course.html','version':'2.1','license_url':'https://creativecommons.org/licenses/by-sa/4.0/','review_required':['fact_check','founder'],'review':{'fact_check':{'date':'August 1, 2026','who':'Founder'},'founder':{'date':'August 1, 2026','who':'Founder'}},'released_pdf_sha256':hashlib.sha256(b'%PDF-1.4\noriginal').hexdigest()}))
+        self.write('assets/teacher-sheets/Argo-teacher-sheet.pdf','%PDF-1.4\ndraft')
+        self.write('data/teacher-sheets/en/Argo.json',json.dumps({'page':'Argo.html','version':'2.0 (draft)'}))
         self.commit('2026-08-01','original')
         self.original_dates={M.path(l,'Course.html'):'2026-08-01' for l in M.LANGS}
         for l in M.LANGS:self.write(M.path(l,'Course.html'),html('Original '+l,nav='All solutions',version='99',year='2027'))
@@ -87,7 +92,7 @@ class EndToEnd(unittest.TestCase):
             t=ET.fromstring(x[f'sitemap-{l}.xml']);urls={u.find('s:loc',NS).text:u for u in t.findall('s:url',NS)}
             p=M.url(l,'Course.html');u=urls[p];self.assertEqual(u.find('s:lastmod',NS).text,self.original_dates[M.path(l,'Course.html')]);self.assertEqual(len(u.findall('x:link',NS)),7)
             self.assertNotIn(M.url(l,'Argo.html'),urls);self.assertNotIn(M.url(l,'Redirect.html'),urls)
-        pdf=ET.fromstring(x['sitemap-teacher-sheets.xml']);self.assertEqual(pdf.find('s:url/s:lastmod',NS).text,'2026-08-01')
+        pdf=ET.fromstring(x['sitemap-teacher-sheets.xml']);self.assertEqual(pdf.find('s:url/s:lastmod',NS).text,'2026-08-01');self.assertEqual([u.text for u in pdf.findall('s:url/s:loc',NS)], [M.SITE+'assets/teacher-sheets/Course-teacher-sheet.pdf'])
         subprocess.check_call(['python',str(self.root/'scripts/i18n-sitemap.py')]);self.assertEqual(x,{f.name:f.read_bytes() for f in self.root.glob('sitemap*.xml')})
     def test_referenced_bank_edit_is_meaningful_only_for_own_locale(self):
         bn='assets/courses/test/u1.en.json'
@@ -115,6 +120,14 @@ class EndToEnd(unittest.TestCase):
         env=dict(os.environ,GIT_AUTHOR_DATE='2026-11-12T12:00:00Z',GIT_COMMITTER_DATE='2026-11-12T12:00:00Z')
         self.git('merge','--no-ff','-qm','publish topic','topic',env=env)
         self.assertEqual(M.history_dates(['Course.html'],'2026-12-28'),{'Course.html':'2026-11-12'})
+    def test_draft_and_stale_pdf_never_listed(self):
+        self.assertFalse(M.pdf_sitemap_eligible('assets/teacher-sheets/Argo-teacher-sheet.pdf'))
+        self.assertTrue(M.pdf_sitemap_eligible('assets/teacher-sheets/Course-teacher-sheet.pdf'))
+        self.write('assets/teacher-sheets/Course-teacher-sheet.pdf','%PDF-1.4\nstale or changed')
+        self.assertFalse(M.pdf_sitemap_eligible('assets/teacher-sheets/Course-teacher-sheet.pdf'))
+        subprocess.check_call(['python',str(self.root/'scripts/i18n-sitemap.py')])
+        self.assertFalse((self.root/'sitemap-teacher-sheets.xml').exists())
+        self.assertNotIn('sitemap-teacher-sheets.xml',(self.root/'sitemap.xml').read_text())
     def test_unknown_history_never_today(self):
         old=M.MAX_HISTORY_COMMITS;M.MAX_HISTORY_COMMITS=1
         try:
