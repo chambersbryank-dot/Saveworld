@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "Euler buckling of a slender column depends on…",
+      "opts": [
+        "the color of the surface finish",
+        "E, I and the effective length",
+        "the yield strength only",
+        "the density and the length"
+      ],
+      "ok": 1,
+      "why": "P<sub>cr</sub> = π²EI/(KL)².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "A pinned column is made twice as long. Its buckling load becomes…",
+      "opts": [
+        "one quarter as large",
+        "one eighth as large",
+        "half as large",
+        "twice as large"
+      ],
+      "ok": 0,
+      "why": "P<sub>cr</sub> goes as 1/L².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "For ideal ends fixed against rotation and sideways motion, the effective length factor K is…",
+      "opts": [
+        "1",
+        "0.5",
+        "0",
+        "2"
+      ],
+      "ok": 1,
+      "why": "The column then buckles like a pinned one of half the length.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "A column fixed at the base and free at the top has K =…",
+      "opts": [
+        "4",
+        "1",
+        "0.5",
+        "2"
+      ],
+      "ok": 3,
+      "why": "It behaves like half of a pinned column twice as long.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "Changing a column from pinned ends to ideal fixed ends multiplies its buckling load by…",
+      "opts": [
+        "2",
+        "0.25",
+        "4",
+        "16"
+      ],
+      "ok": 2,
+      "why": "1/0.5² = 4.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "Replacing an aluminum alloy with a stronger one that has the same E changes the elastic buckling load of a slender column by…",
+      "opts": [
+        "a factor of two",
+        "the ratio of the densities",
+        "the ratio of the strengths",
+        "nothing"
+      ],
+      "ok": 3,
+      "why": "Elastic buckling depends on stiffness, not strength.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "The elastic buckling stress of a thin flat panel goes as…",
+      "opts": [
+        "b/t",
+        "(b/t)²",
+        "(t/b)²",
+        "t/b"
+      ],
+      "ok": 2,
+      "why": "σ<sub>cr</sub> = kπ²E(t/b)²/(12(1 − ν²)).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "For a long panel in compression with simply supported edges, the buckling coefficient k is about…",
+      "opts": [
+        "0.5",
+        "4",
+        "12",
+        "1"
+      ],
+      "ok": 1,
+      "why": "This is the least value for a long panel.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "A panel buckles at 40 MPa. If its thickness goes up by 50%, it buckles at…",
+      "opts": [
+        "135 MPa",
+        "40 MPa",
+        "60 MPa",
+        "90 MPa"
+      ],
+      "ok": 3,
+      "why": "40 × 1.5² = 90 MPa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "Halving the distance between stringers multiplies the skin’s buckling stress by…",
+      "opts": [
+        "4",
+        "8",
+        "2",
+        "1/2"
+      ],
+      "ok": 0,
+      "why": "It goes as 1/b².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "After a stiffened skin buckles elastically between its stringers, the panel can often…",
+      "opts": [
+        "become stronger than before in every way",
+        "only carry tension",
+        "carry no load at all",
+        "carry more load through the stringers and nearby skin"
+      ],
+      "ok": 3,
+      "why": "This is post-buckling strength.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "The radius of gyration of a section is…",
+      "opts": [
+        "I/A",
+        "√(I/A)",
+        "A/I",
+        "√(A/I)"
+      ],
+      "ok": 1,
+      "why": "It measures how far the area lies from the axis.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "A section has I = 9000 mm⁴ and A = 100 mm². Its radius of gyration is about…",
+      "opts": [
+        "3.0 mm",
+        "95 mm",
+        "90 mm",
+        "9.5 mm"
+      ],
+      "ok": 3,
+      "why": "√(9000/100) = 9.49 mm.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "A column has KL = 0.6 m and r = 6 mm. Its slenderness is…",
+      "opts": [
+        "1000",
+        "10",
+        "100",
+        "3.6"
+      ],
+      "ok": 2,
+      "why": "600/6 = 100.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "Euler’s formula predicts too much strength when the column is…",
+      "opts": [
+        "short and stocky",
+        "loaded slowly",
+        "made of a stiff metal",
+        "long and slender"
+      ],
+      "ok": 0,
+      "why": "Yielding or local buckling then comes first.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "Buckling is best described as…",
+      "opts": [
+        "a loss of stability",
+        "the slow growth of a crack",
+        "melting at the surface",
+        "a chemical change"
+      ],
+      "ok": 0,
+      "why": "The straight shape stops being stable under the load.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "A column buckles about the axis with…",
+      "opts": [
+        "the larger E",
+        "the smaller I, if the ends hold both axes alike",
+        "the larger I",
+        "the longer name"
+      ],
+      "ok": 1,
+      "why": "The lower critical load comes first.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "A pinned column buckles at 12 kN. At half the length it buckles at…",
+      "opts": [
+        "24 kN",
+        "96 kN",
+        "48 kN",
+        "6 kN"
+      ],
+      "ok": 2,
+      "why": "12 × 2² = 48 kN.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "Small initial bends in a real column usually…",
+      "opts": [
+        "raise the load it can carry",
+        "have no effect at all",
+        "lower the load it can carry",
+        "change its density"
+      ],
+      "ok": 2,
+      "why": "The bend grows under load and adds bending stress.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Buckling of Columns, Stringers and Plates",
+      "q": "Why do upper wing covers usually need close stringers?",
+      "opts": [
+        "They are in compression in normal flight",
+        "They must hold the paint",
+        "They are in tension in normal flight",
+        "They carry no load at all"
+      ],
+      "ok": 0,
+      "why": "Compression can buckle thin skin.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Euler buckling load",
+      "b": "P<sub>cr</sub> = π²EI/(KL)²."
+    },
+    {
+      "f": "K for pinned ends",
+      "b": "1."
+    },
+    {
+      "f": "K for ideal fixed ends",
+      "b": "0.5."
+    },
+    {
+      "f": "K for a cantilever column",
+      "b": "2."
+    },
+    {
+      "f": "Effective length",
+      "b": "KL."
+    },
+    {
+      "f": "Slenderness",
+      "b": "KL/r."
+    },
+    {
+      "f": "Radius of gyration",
+      "b": "r = √(I/A)."
+    },
+    {
+      "f": "Euler stress",
+      "b": "π²E/(KL/r)²."
+    },
+    {
+      "f": "Panel buckling stress",
+      "b": "kπ²E(t/b)²/(12(1 − ν²))."
+    },
+    {
+      "f": "k for a long simply supported panel",
+      "b": "About 4 in compression."
+    },
+    {
+      "f": "What elastic buckling does not depend on",
+      "b": "Strength."
+    },
+    {
+      "f": "Half the column length",
+      "b": "Four times the buckling load."
+    },
+    {
+      "f": "Twice the skin thickness",
+      "b": "Four times the panel buckling stress."
+    },
+    {
+      "f": "Post-buckling strength",
+      "b": "Load carried after the skin has buckled."
+    },
+    {
+      "f": "Tension field",
+      "b": "Diagonal tension that lets a buckled web still carry shear."
+    },
+    {
+      "f": "When Euler’s formula fails",
+      "b": "For stocky columns, where yielding comes first."
+    },
+    {
+      "f": "Initial imperfection",
+      "b": "A small bend or offset that lowers the real column strength."
+    },
+    {
+      "f": "Why ribs help stringers",
+      "b": "They shorten the stringer’s effective length."
+    },
+    {
+      "f": "Buckling axis",
+      "b": "The one with the lowest critical load."
+    },
+    {
+      "f": "Sample stringer buckling load",
+      "b": "56.6 kN at 0.5 m, pinned."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "In a fiber composite ply, most of the load along the fibers is carried by…",
+      "opts": [
+        "the matrix",
+        "the paint",
+        "the fibers",
+        "the air between plies"
+      ],
+      "ok": 2,
+      "why": "The fibers are far stiffer, and both stretch by the same strain.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "The matrix of a composite…",
+      "opts": [
+        "is always a metal",
+        "makes the fibers stiffer",
+        "carries most of the load along the fibers",
+        "holds the fibers and passes load between them"
+      ],
+      "ok": 3,
+      "why": "It also protects the fibers and keeps them straight.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "The rule of mixtures for E₁ assumes that fibers and matrix have the same…",
+      "opts": [
+        "strength",
+        "stress along the fibers",
+        "strain along the fibers",
+        "density"
+      ],
+      "ok": 2,
+      "why": "They are bonded side by side, like parallel springs.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "With E<sub>f</sub> = 200 GPa, E<sub>m</sub> = 4 GPa and V<sub>f</sub> = 0.5, E₁ is…",
+      "opts": [
+        "204 GPa",
+        "7.8 GPa",
+        "50 GPa",
+        "102 GPa"
+      ],
+      "ok": 3,
+      "why": "200 × 0.5 + 4 × 0.5 = 102 GPa.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "With E<sub>f</sub> = 200 GPa, E<sub>m</sub> = 4 GPa and V<sub>f</sub> = 0.5, the inverse rule gives E₂ of about…",
+      "opts": [
+        "50 GPa",
+        "102 GPa",
+        "4.0 GPa",
+        "7.8 GPa"
+      ],
+      "ok": 3,
+      "why": "1/(0.5/200 + 0.5/4) = 7.84 GPa.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "The stiffness of a ply across the fibers is governed mainly by…",
+      "opts": [
+        "the matrix",
+        "the fibers",
+        "the ply thickness",
+        "the stacking order"
+      ],
+      "ok": 0,
+      "why": "Fibers and matrix act like springs in series, and the soft one dominates.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "The inverse rule for E₂ is best described as…",
+      "opts": [
+        "an exact law",
+        "a rule for density",
+        "a failure criterion",
+        "a simple first estimate"
+      ],
+      "ok": 3,
+      "why": "Measured values are often somewhat higher.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "A laminate with plies at 0°, ±45° and 90° in equal shares is called…",
+      "opts": [
+        "orthotropic only at 45°",
+        "unidirectional",
+        "quasi-isotropic",
+        "homogeneous"
+      ],
+      "ok": 2,
+      "why": "Its in-plane stiffness is the same in every direction.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "Plies at ±45° are added mainly to carry…",
+      "opts": [
+        "in-plane shear",
+        "load along 0° only",
+        "heat",
+        "pressure through the thickness"
+      ],
+      "ok": 0,
+      "why": "Shear is tension and compression along the ±45° directions.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "Why is a stack of only 0° plies a poor choice for most skins?",
+      "opts": [
+        "It has a high density",
+        "It cannot be cured",
+        "It is too stiff along the fibers",
+        "It is weak and flexible across the fibers"
+      ],
+      "ok": 3,
+      "why": "Real skins are loaded in more than one direction.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "A ply has V<sub>f</sub> = 0.6. With no voids, its matrix volume fraction is…",
+      "opts": [
+        "0.4",
+        "1.6",
+        "0.6",
+        "0.24"
+      ],
+      "ok": 0,
+      "why": "1 − 0.6 = 0.4.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "Fibers of density 1800 kg/m³ fill half the volume of a ply; the matrix is 1200 kg/m³. The ply’s density is…",
+      "opts": [
+        "1440 kg/m³",
+        "1500 kg/m³",
+        "1200 kg/m³",
+        "3000 kg/m³"
+      ],
+      "ok": 1,
+      "why": "1800 × 0.5 + 1200 × 0.5 = 1500 kg/m³.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "At equal bending stiffness, the mass of a flat panel goes as…",
+      "opts": [
+        "E/ρ",
+        "ρE",
+        "ρ/E^(1/3)",
+        "ρ/E"
+      ],
+      "ok": 2,
+      "why": "Bending stiffness goes as Et³, so t goes as E^(−1/3).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "Two materials have the same E, and the second has half the density. A panel of equal bending stiffness in the second has what share of the mass?",
+      "opts": [
+        "25%",
+        "50%",
+        "100%",
+        "71%"
+      ],
+      "ok": 1,
+      "why": "The thickness is the same, so mass follows density.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "Delamination is…",
+      "opts": [
+        "softening of the matrix by cold",
+        "separation of plies from each other",
+        "loss of paint",
+        "breaking of every fiber at once"
+      ],
+      "ok": 1,
+      "why": "It can start at edges or after an impact.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "Voids in a cured laminate usually…",
+      "opts": [
+        "lower its strength",
+        "have no effect",
+        "raise its stiffness",
+        "raise its density"
+      ],
+      "ok": 0,
+      "why": "They are places where cracks and delaminations can start.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "A unidirectional ply is called anisotropic because…",
+      "opts": [
+        "its density changes with load",
+        "its properties depend on direction",
+        "it is made of one material",
+        "it has no strength"
+      ],
+      "ok": 1,
+      "why": "It is stiff along the fibers and soft across them.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "Raising V<sub>f</sub> from 0.5 to 0.6 with E<sub>f</sub> much larger than E<sub>m</sub> raises E₁ by about…",
+      "opts": [
+        "60%",
+        "20%",
+        "2%",
+        "10%"
+      ],
+      "ok": 1,
+      "why": "E₁ is nearly E<sub>f</sub> V<sub>f</sub>, and 0.6/0.5 = 1.2.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "Curing an epoxy matrix…",
+      "opts": [
+        "hardens it by a chemical reaction",
+        "removes the fibers",
+        "turns it into a metal",
+        "melts the fibers"
+      ],
+      "ok": 0,
+      "why": "Heat and pressure are often used, for example in an autoclave.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Composite Materials and Laminates",
+      "q": "A thermoplastic matrix differs from an epoxy because it can be…",
+      "opts": [
+        "stiffer than carbon fiber",
+        "cured only once",
+        "melted again and welded",
+        "used only with glass fibers"
+      ],
+      "ok": 2,
+      "why": "That is why it is of interest for rapid joining.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Rule of mixtures for E₁",
+      "b": "E₁ = E<sub>f</sub> V<sub>f</sub> + E<sub>m</sub> V<sub>m</sub>."
+    },
+    {
+      "f": "Inverse rule for E₂",
+      "b": "1/E₂ = V<sub>f</sub>/E<sub>f</sub> + V<sub>m</sub>/E<sub>m</sub>."
+    },
+    {
+      "f": "Ply density",
+      "b": "ρ = ρ<sub>f</sub> V<sub>f</sub> + ρ<sub>m</sub> V<sub>m</sub>."
+    },
+    {
+      "f": "Volume fractions",
+      "b": "V<sub>f</sub> + V<sub>m</sub> = 1, with no voids."
+    },
+    {
+      "f": "Fiber",
+      "b": "The stiff, strong part of a ply that carries most of the load along its length."
+    },
+    {
+      "f": "Matrix",
+      "b": "The part that holds fibers and passes load between them."
+    },
+    {
+      "f": "Unidirectional ply",
+      "b": "A ply with all its fibers in one direction."
+    },
+    {
+      "f": "Laminate",
+      "b": "Plies stacked and bonded at chosen angles."
+    },
+    {
+      "f": "Quasi-isotropic layup",
+      "b": "Equal shares of 0°, ±45° and 90° plies."
+    },
+    {
+      "f": "0° plies",
+      "b": "Carry load along the main direction."
+    },
+    {
+      "f": "±45° plies",
+      "b": "Carry in-plane shear."
+    },
+    {
+      "f": "90° plies",
+      "b": "Carry load across the main direction."
+    },
+    {
+      "f": "Mass of a panel at equal bending stiffness",
+      "b": "Goes as ρ/E^(1/3)."
+    },
+    {
+      "f": "Anisotropic",
+      "b": "Having properties that depend on direction."
+    },
+    {
+      "f": "Delamination",
+      "b": "Separation of plies."
+    },
+    {
+      "f": "Thermoset",
+      "b": "A polymer that hardens by a chemical reaction and does not melt again."
+    },
+    {
+      "f": "Thermoplastic",
+      "b": "A polymer that can be melted again and welded."
+    },
+    {
+      "f": "Autoclave",
+      "b": "A heated pressure vessel used to cure laminates."
+    },
+    {
+      "f": "Sample carbon ply E₁",
+      "b": "139.4 GPa at V<sub>f</sub> = 0.6."
+    },
+    {
+      "f": "Sample carbon ply E₂",
+      "b": "8.55 GPa at V<sub>f</sub> = 0.6."
+    }
+  ]
+}
