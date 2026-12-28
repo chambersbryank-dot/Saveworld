@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "Far from any planet, a spacecraft’s path is a conic around…",
+      "opts": [
+        "Earth",
+        "the Moon",
+        "its target planet",
+        "the Sun"
+      ],
+      "ok": 3,
+      "why": "The Sun’s gravity dominates there.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "The patched-conic method splits a trip into…",
+      "opts": [
+        "burns of equal size",
+        "parts with one main gravity source each",
+        "straight lines",
+        "equal time steps"
+      ],
+      "ok": 1,
+      "why": "Each part is then a two-body problem.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "Inside a planet’s sphere of influence, a passing spacecraft follows…",
+      "opts": [
+        "a circle",
+        "a straight line",
+        "the planet’s own orbit",
+        "a hyperbola"
+      ],
+      "ok": 3,
+      "why": "It arrives with energy to spare, so it is not captured without a burn.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "C₃ for v∞ = 3 km/s is…",
+      "opts": [
+        "6 km²/s²",
+        "3 km²/s²",
+        "9 km²/s²",
+        "1.5 km²/s²"
+      ],
+      "ok": 2,
+      "why": "C₃ = v∞² = 9.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "A Hohmann transfer to Mars takes about…",
+      "opts": [
+        "2.1 years",
+        "259 days",
+        "687 days",
+        "30 days"
+      ],
+      "ok": 1,
+      "why": "It is half the period of an ellipse with a = 1.262 AU.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "Launch windows to Mars open about every…",
+      "opts": [
+        "2.1 years",
+        "1 year",
+        "259 days",
+        "1.9 years"
+      ],
+      "ok": 0,
+      "why": "This is the synodic period of Earth and Mars.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "Two planets have periods of 1 and 2 years. Their synodic period is…",
+      "opts": [
+        "0.5 years",
+        "3 years",
+        "1 year",
+        "2 years"
+      ],
+      "ok": 3,
+      "why": "1/(1 − 1/2) = 2.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "Why does a departure burn work best close to Earth?",
+      "opts": [
+        "The same Δv adds more energy at high speed",
+        "Gravity is weaker there",
+        "The air helps to push",
+        "It avoids the Moon"
+      ],
+      "ok": 0,
+      "why": "This is the Oberth effect.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "A burn at 8 km/s adds 1 km/s. The kinetic energy per kilogram grows by…",
+      "opts": [
+        "1 MJ",
+        "0.5 MJ",
+        "32 MJ",
+        "8.5 MJ"
+      ],
+      "ok": 3,
+      "why": "(9² − 8²)/2 = 8.5.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "In a gravity assist, the spacecraft’s speed relative to the planet, before and after, is…",
+      "opts": [
+        "zero",
+        "the same",
+        "doubled",
+        "halved"
+      ],
+      "ok": 1,
+      "why": "Only its direction turns. In the Sun’s frame, that changes the speed.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "To gain speed around the Sun, a spacecraft should fly past a planet…",
+      "opts": [
+        "ahead of it",
+        "at any side",
+        "behind it",
+        "over its pole only"
+      ],
+      "ok": 2,
+      "why": "The planet’s pull then drags it forward along the planet’s orbit.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "A spacecraft going to an inner planet must leave Earth…",
+      "opts": [
+        "straight up from the pole",
+        "faster around the Sun than Earth",
+        "slower around the Sun than Earth",
+        "straight at the Sun"
+      ],
+      "ok": 2,
+      "why": "Its orbit then falls inward.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "Mars’s period from T = a^1.5, with a = 1.524 AU, is…",
+      "opts": [
+        "3.54 years",
+        "1.88 years",
+        "1.52 years",
+        "2.13 years"
+      ],
+      "ok": 1,
+      "why": "1.524^1.5 = 1.881.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "A spacecraft on a Hohmann path reaches Mars’s orbit. There it is…",
+      "opts": [
+        "slower than Mars",
+        "faster than Mars",
+        "at rest",
+        "at the same speed as Mars"
+      ],
+      "ok": 0,
+      "why": "It arrives at 21.5 km/s, and Mars moves at 24.1 km/s.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "To stay at Mars, the spacecraft must…",
+      "opts": [
+        "fly behind the Sun",
+        "burn to slow down relative to Mars",
+        "do nothing",
+        "speed up past escape"
+      ],
+      "ok": 1,
+      "why": "Some missions also use the atmosphere to brake.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "A real mission often differs from the Hohmann answer because…",
+      "opts": [
+        "μ of the Sun changes",
+        "Kepler’s laws fail there",
+        "space has air",
+        "planet orbits are tilted and not circular"
+      ],
+      "ok": 3,
+      "why": "Mission planners search over dates for the best path.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "With v∞ = 0, the departure burn from a parking orbit takes the spacecraft to…",
+      "opts": [
+        "the Moon",
+        "zero speed",
+        "escape speed",
+        "circular speed"
+      ],
+      "ok": 2,
+      "why": "√(2μ/r) − √(μ/r) is the escape burn.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "The size of a sphere of influence grows with the planet’s…",
+      "opts": [
+        "number of moons",
+        "temperature",
+        "mass and distance from the Sun",
+        "spin rate"
+      ],
+      "ok": 2,
+      "why": "r = a(m/M)^(2/5).",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "NASA counted DART a success if Dimorphos’s period changed by at least…",
+      "opts": [
+        "73 seconds",
+        "1 second",
+        "32 minutes",
+        "1 day"
+      ],
+      "ok": 0,
+      "why": "The measured change was more than 25 times that.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Interplanetary Transfers and Patched Conics",
+      "q": "NASA states that Dimorphos and Didymos…",
+      "opts": [
+        "posed no hazard to Earth",
+        "were on course for Earth",
+        "orbit Mars",
+        "were destroyed"
+      ],
+      "ok": 0,
+      "why": "They were chosen as a safe place to test the method.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Heliocentric orbit",
+      "b": "An orbit around the Sun."
+    },
+    {
+      "f": "μ of the Sun",
+      "b": "1.327 × 10²⁰ m³/s²."
+    },
+    {
+      "f": "One astronomical unit",
+      "b": "1.496 × 10¹¹ m, about the distance from Earth to the Sun."
+    },
+    {
+      "f": "Hyperbolic excess speed v∞",
+      "b": "Speed left over after escaping a planet."
+    },
+    {
+      "f": "Launch energy C₃",
+      "b": "v∞², in km²/s²."
+    },
+    {
+      "f": "Departure burn from a parking orbit",
+      "b": "√(v∞² + 2μ/r) − √(μ/r)."
+    },
+    {
+      "f": "Oberth effect",
+      "b": "A burn adds more energy when it is made at high speed."
+    },
+    {
+      "f": "Patched-conic method",
+      "b": "Join a planet hyperbola to a Sun ellipse at the sphere of influence."
+    },
+    {
+      "f": "Sphere of influence",
+      "b": "r = a(m/M)^(2/5). For Earth, about 925,000 km."
+    },
+    {
+      "f": "Synodic period formula",
+      "b": "1/|1/T₁ − 1/T₂|."
+    },
+    {
+      "f": "Earth–Mars transfer time",
+      "b": "259 days on a Hohmann ellipse."
+    },
+    {
+      "f": "Earth–Mars departure v∞",
+      "b": "2.95 km/s."
+    },
+    {
+      "f": "Earth–Mars arrival v∞",
+      "b": "2.65 km/s."
+    },
+    {
+      "f": "Time between Mars windows",
+      "b": "About 2.13 years."
+    },
+    {
+      "f": "Earth–Venus transfer time",
+      "b": "146 days on a Hohmann ellipse."
+    },
+    {
+      "f": "How a gravity assist works",
+      "b": "The planet turns the spacecraft’s path. In the Sun’s frame, its speed changes."
+    },
+    {
+      "f": "Who pays for a gravity assist",
+      "b": "The planet, by an amount too small to measure."
+    },
+    {
+      "f": "Speed of Earth around the Sun",
+      "b": "29.78 km/s."
+    },
+    {
+      "f": "Burn from 400 km toward Mars",
+      "b": "3.57 km/s."
+    },
+    {
+      "f": "DART’s success threshold",
+      "b": "A 73-second change in period."
+    }
+  ]
+}
