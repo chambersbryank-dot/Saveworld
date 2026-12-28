@@ -65,3 +65,8 @@ UX['heat'] = dict(Y4, base=_Y4B1, page='Heat_Transfer.html', book=('A Heat Trans
 UX['avionics'] = dict(Y4, base=_Y4B1, page='Avionics_Systems_Engineering.html', book=_SEHB)
 UX['sustain'] = dict(Y4, base='b53537ecac33f2376a6fb4e42d11bb52c55bc5bb', page='Sustainable_Aviation.html', book=None)   # no single textbook: its free sources are listed under Course readings
 UX['capstone'] = dict(Y4, base=_Y4B1, page='Capstone_Design.html', book=_SEHB)
+# batch 2: Flight Dynamics & Controls (base = its stage A commit) and Propulsion (already in the shell; base = main after #923). No single textbook.
+UX['fdc'] = dict(Y4, pre='fdc_ux', base='96dbcd6dabf4151a9c57b56a266019a948889217', page='Flight_Dynamics_Controls.html', book=None, extra_sources={
+    'https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/': ('MIT OpenCourseWare', '2004', '16.333 Aircraft stability and control (Fall 2004)', '[Course materials]', 'ocw'),
+    'https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/': ('MIT OpenCourseWare', '2010', '16.30 Feedback control systems (Fall 2010)', '[Course materials]', 'ocw')})
+UX['prop'] = dict(Y4, base='2160a53386862cbeedea4316f0999cbf958bd3e6', page='Propulsion.html', book=None, pre='prop_ux')

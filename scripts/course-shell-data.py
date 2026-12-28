@@ -1119,3 +1119,22 @@ COURSES['capstone'] = _y4('Capstone_Design.html', 'AERO 490',
     T('Aerospace Engineering', 'Génie aérospatial', 'Ingeniería aeroespacial', 'هندسة الطيران والفضاء', 'Ingegneria aerospaziale', 'הנדסת אווירונאוטיקה וחלל'),
     T('aircraft or CubeSat design', 'en conception d’un avion ou d’un CubeSat', 'por el diseño de un avión o un CubeSat', 'في تصميم طائرة أو قمر CubeSat', 'nella progettazione di un velivolo o di un CubeSat', 'בתכנון מטוס או CubeSat'),
     sehb_book, {2: 'S = Σwᵢsᵢ', 3: 'W = mg', 4: 'q = ½ρV²', 5: 'n = 1440/T', 6: 'P = SηA cos θ', 8: 'CPI = EV/AC'})
+
+
+# ---------------------------------------------------------------------------------------------
+# Senior Year, Phase 1 design pass, batch 2: Flight Dynamics & Controls. It already has its Template+ content (toolkit, films, Try it,
+# Sources), which the shell now carries over. No open textbook: its "book" is the MIT OpenCourseWare notes it already cites.
+# (Propulsion was already in the shell and has its own banner formulas.)
+# ---------------------------------------------------------------------------------------------
+def fdc_book(lang, lic_w, free_w):
+    lead = T('Free lecture notes used throughout this course: ', 'Notes de cours gratuites utilisées tout au long du cours : ', 'Apuntes de clase gratuitos usados a lo largo del curso: ',
+             'ملاحظات محاضرات مجانية تُستخدم في المقرر كله: ', 'Appunti di lezione gratuiti usati in tutto il corso: ', 'סיכומי הרצאות חינמיים שבהם משתמשים לאורך הקורס: ')[lang]
+    return ('<p>' + lead + _LI('https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/', 'MIT OpenCourseWare 16.333: Aircraft Stability and Control') + '; '
+            + _LI('https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/', 'MIT OpenCourseWare 16.30: Feedback Control Systems') + '.</p>')
+
+
+COURSES['fdc'] = _y4('Flight_Dynamics_Controls.html', 'AERO 420',
+    T('Aerospace Engineering', 'Génie aérospatial', 'Ingeniería aeroespacial', 'هندسة الطيران والفضاء', 'Ingegneria aerospaziale', 'הנדסת אווירונאוטיקה וחלל'),
+    T('flight dynamics and controls', 'en dynamique du vol et automatique', 'por la dinámica de vuelo y el control', 'في ديناميكا الطيران والتحكم', 'nella dinamica del volo e nel controllo', 'בדינמיקת טיסה ובבקרה'),
+    fdc_book, {1: 'M = Fd', 4: 'tan φ = V²/(gR)', 5: 'ẋ = Ax + Bu', 6: 'T = G/(1 + GH)', 7: 'tₛ ≈ 4/(ζωₙ)', 10: 'τ = Iα'},
+    book_lbl=T('Free sources', 'Sources libres', 'Fuentes gratuitas', 'مصادر مجانية', 'Fonti gratuite', 'מקורות חינמיים'))
