@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "The null hypothesis usually says that…",
+      "opts": [
+        "there is no effect or no change",
+        "the data are wrong",
+        "the new idea is true",
+        "the sample is too small"
+      ],
+      "ok": 0,
+      "why": "The test asks whether the data would be surprising if it were true.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "p = 0.03 means that…",
+      "opts": [
+        "the effect is 3% in size",
+        "data this extreme have a 3% chance if H₀ is true",
+        "H₀ has a 3% chance of being true",
+        "there is a 97% chance of a repeat"
+      ],
+      "ok": 1,
+      "why": "The p-value is computed by assuming H₀.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "With α = 0.05, a result with p = 0.08 leads you to…",
+      "opts": [
+        "reject H₀",
+        "accept H₀ as proved",
+        "not reject H₀",
+        "raise α to 0.10"
+      ],
+      "ok": 2,
+      "why": "Weak evidence against H₀ is not proof of H₀.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "Rejecting a true null hypothesis is…",
+      "opts": [
+        "the power",
+        "a Type I error",
+        "a Type II error",
+        "a sampling bias"
+      ],
+      "ok": 1,
+      "why": "It is a false alarm.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "A flood warning system stays silent before a real flood. With H₀ “no flood”, this is…",
+      "opts": [
+        "a Type I error",
+        "a p-value",
+        "a Type II error",
+        "an outlier"
+      ],
+      "ok": 2,
+      "why": "It fails to reject a false H₀: a miss.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "A test has β = 0.2. Its power is…",
+      "opts": [
+        "0.8",
+        "0.2",
+        "0.95",
+        "0.05"
+      ],
+      "ok": 0,
+      "why": "1 − β = 0.8.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "Which raises the power without raising the false-alarm rate?",
+      "opts": [
+        "A larger sample",
+        "A smaller effect",
+        "A larger α",
+        "Looking at the data first"
+      ],
+      "ok": 0,
+      "why": "It shrinks the standard error.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "A huge study finds p = 0.001 for a change of 0.01 °C. The result is…",
+      "opts": [
+        "not significant",
+        "proof of a mistake",
+        "statistically significant but tiny",
+        "large and important"
+      ],
+      "ok": 2,
+      "why": "Report the size of an effect along with its p-value.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "x̄ = 52, μ₀ = 50, s = 4 and n = 16. The t statistic is…",
+      "opts": [
+        "2.0",
+        "1.0",
+        "8.0",
+        "0.5"
+      ],
+      "ok": 0,
+      "why": "(52 − 50)/(4/√16) = 2.0.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "A one-sided test should be chosen…",
+      "opts": [
+        "only for proportions",
+        "after seeing the direction",
+        "whenever p is just above 0.05",
+        "before looking at the data"
+      ],
+      "ok": 3,
+      "why": "Choosing after the fact doubles the real false-alarm rate.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "A two-sided z test gives z = 1.96. The p-value is about…",
+      "opts": [
+        "0.025",
+        "0.10",
+        "0.95",
+        "0.05"
+      ],
+      "ok": 3,
+      "why": "2.5% lies in each tail.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "100 true null hypotheses are tested at α = 0.05. About how many are rejected?",
+      "opts": [
+        "50",
+        "0",
+        "5",
+        "95"
+      ],
+      "ok": 2,
+      "why": "0.05 × 100 = 5 false alarms on average.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "A 95% interval for a mean is 1.2 to 3.4. A two-sided test of μ = 0 at the 5% level would…",
+      "opts": [
+        "not reject H₀",
+        "need more data",
+        "give p = 0.95",
+        "reject H₀"
+      ],
+      "ok": 3,
+      "why": "0 is outside the interval.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "A start date is chosen because the data look different after it. The p-value will be…",
+      "opts": [
+        "equal to α",
+        "too small",
+        "exactly right",
+        "too large"
+      ],
+      "ok": 1,
+      "why": "The test does not know that the date was picked to fit.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "If each of 31 seasons had a one-third chance of being above normal, the expected count is…",
+      "opts": [
+        "15.5",
+        "22",
+        "10.3",
+        "3.1"
+      ],
+      "ok": 2,
+      "why": "31/3 = 10.3. NOAA reports 22.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "What does α control?",
+      "opts": [
+        "The sample size",
+        "The size of the effect",
+        "The Type II error rate",
+        "The Type I error rate"
+      ],
+      "ok": 3,
+      "why": "It is the rate of false alarms you accept when H₀ is true.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "“Not significant” in a small study often means…",
+      "opts": [
+        "the effect is negative",
+        "the study could have missed a real effect",
+        "the data are normal",
+        "there is certainly no effect"
+      ],
+      "ok": 1,
+      "why": "Small samples have low power.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "Which question can a hypothesis test not answer?",
+      "opts": [
+        "Is |t| above the cutoff?",
+        "Is this difference large enough to matter?",
+        "Would chance alone often give this?",
+        "Is H₀ hard to square with the data?"
+      ],
+      "ok": 1,
+      "why": "What matters is a judgment about size, cost and safety.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "For five values, the one-sided 5% t cutoff is 2.132. A t of 2.49 leads you to…",
+      "opts": [
+        "collect no data",
+        "accept H₀",
+        "not reject H₀",
+        "reject H₀"
+      ],
+      "ok": 3,
+      "why": "2.49 is above 2.132.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Hypothesis Tests and p-Values",
+      "q": "Making α smaller, with the same data, makes misses…",
+      "opts": [
+        "more likely",
+        "impossible",
+        "less likely",
+        "just as likely"
+      ],
+      "ok": 0,
+      "why": "A stricter test lets more real effects slip by.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Null hypothesis",
+      "b": "H₀, the “no effect” statement that a test tries to rule out."
+    },
+    {
+      "f": "Alternative hypothesis",
+      "b": "H₁, the statement you would turn to if H₀ is rejected."
+    },
+    {
+      "f": "p-value in words",
+      "b": "The chance, if H₀ is true, of a result at least as extreme as yours."
+    },
+    {
+      "f": "What a p-value is not",
+      "b": "The chance that H₀ is true."
+    },
+    {
+      "f": "Significance level α",
+      "b": "The false-alarm rate you accept, chosen before the test."
+    },
+    {
+      "f": "Type II error",
+      "b": "Failing to reject a false H₀: a miss."
+    },
+    {
+      "f": "Power of a test",
+      "b": "1 − β, the chance of detecting a real effect of a given size."
+    },
+    {
+      "f": "t statistic for one mean",
+      "b": "(x̄ − μ₀)/(s/√n)."
+    },
+    {
+      "f": "z statistic for one proportion",
+      "b": "(p̂ − p₀)/√(p₀(1 − p₀)/n)."
+    },
+    {
+      "f": "Rule for rejecting H₀",
+      "b": "Reject when p is below α."
+    },
+    {
+      "f": "Two-sided test",
+      "b": "Counts extreme results in both directions."
+    },
+    {
+      "f": "One-sided test",
+      "b": "Counts extreme results in one direction, chosen in advance."
+    },
+    {
+      "f": "Effect size",
+      "b": "How big a difference is, apart from how sure we are."
+    },
+    {
+      "f": "Many tests, one winner",
+      "b": "False alarms pile up, so report every test."
+    },
+    {
+      "f": "Chance of a false alarm in 20 tests at 5%",
+      "b": "About 64%, when all the nulls are true."
+    },
+    {
+      "f": "Link between intervals and tests",
+      "b": "A 95% interval holds the values a two-sided 5% test would not reject."
+    },
+    {
+      "f": "Three ways to raise power",
+      "b": "More data, less noise or a larger α."
+    },
+    {
+      "f": "t for the CO₂ increases against 2 ppm",
+      "b": "2.49 with 4 degrees of freedom."
+    },
+    {
+      "f": "Seasons above normal since 1995",
+      "b": "22 of 31, or 71%, in NOAA’s August 2026 outlook."
+    },
+    {
+      "f": "“Fail to reject”",
+      "b": "The data do not rule out H₀. That is not proof of H₀."
+    }
+  ]
+}
