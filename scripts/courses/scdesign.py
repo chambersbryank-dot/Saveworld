@@ -166,7 +166,7 @@ UNITS.append(
  'objectives': ['Compute an equilibrium temperature.', 'Size a radiator.', 'Choose coatings by α/ε.', 'Explain heaters and insulation.'],
  'concepts': ['In vacuum, heat leaves mainly by radiation: Q = εσAT⁴.',
               'Absorbed sunlight is αSA_proj; the ratio α/ε of a surface sets its equilibrium temperature.',
-              'A black sphere at 1 AU with α = ε settles near (S/4σ)^¼ ≈ 278 K.',
+              'A black sphere at 1 AU with α = ε settles near (S/(4σ))^¼ ≈ 278 K.',
               'Radiators reject waste heat; white paint and second-surface mirrors (silver behind a clear layer) have low α/ε and stay cool in sunlight.',
               'Multilayer insulation blocks radiation; heaters keep batteries and propellant warm in eclipse.'],
  'eqs': [('Q=\\varepsilon\\sigma AT^4', 'Radiated heat'), ('T=\\left(\\frac{\\alpha S}{4\\varepsilon\\sigma}\\right)^{1/4}', 'Sphere equilibrium'), ('A_r=\\frac{Q}{\\varepsilon\\sigma T^4}', 'Radiator area'), ('Q_{abs}=\\alpha SA_p', 'Absorbed sunlight')],
@@ -228,7 +228,7 @@ UNITS.append(
   _w('What Δv does 50 kg of propellant give?', ['2942 ln(1000/950).'], '150.9 m/s.'),
   _w('Budget: 60 m/s insertion trim, 30 m/s station-keeping, 10 m/s disposal, 20% margin.', ['100 × 1.2.'], '120 m/s.'),
   _w('A 1000 kg spacecraft needs 500 m/s. Compare a monopropellant (Isp 230 s) with electric propulsion (Isp 1600 s) (sample values).', ['v_e = 230 × 9.80665 = 2256 m/s and m_p = 1000(1 − e^(−500/2256)) = 198.8 kg.', 'v_e = 1600 × 9.80665 = 15,691 m/s and m_p = 1000(1 − e^(−500/15,691)) = 31.4 kg.'], '199 kg or 31 kg. The electric system saves propellant but thrusts for weeks and needs far more power.')],
- 'practice': [('Propellant for 120 m/s?', '39.9 kg.'), ('v_e for Isp 220 s?', '2157 m/s.'),
+ 'practice': [('Propellant for 120 m/s?', '40.0 kg.'), ('v_e for Isp 220 s?', '2157 m/s.'),
               ('What does a gravity assist save?', 'Propellant for the same Δv.'), ('Why budget disposal Δv?', 'To leave orbit responsibly.')],
  'misc': [('Double the Δv, double the propellant.', 'For the same dry mass, propellant grows faster than that: it follows e^(Δv/v_e) − 1.'), ('Gravity assists are free energy.', 'Momentum is exchanged with the planet.'), ('Disposal is optional.', 'It protects orbits for others.')],
  'quiz': [_q('m_p for 100 m/s…', ['33.4 kg', '100 kg', '3.3 kg', '334 kg'], 0, 'Formula.'), _q('Δv from 50 kg…', ['151 m/s', '50 m/s', '500 m/s', '15 m/s'], 0, 'Rocket eq.'),
@@ -314,9 +314,9 @@ UNITS.append(
           _q('MTBF…', ['100,000 h', '10⁻⁵ h', '1000 h', '1 h'], 0, '1/λ.'), _q('Landsat underfly purpose…', ['cross-calibration', 'refuel', 'docking', 'disposal'], 0, 'NASA.')],
  'cards': [('Reliability', 'Probability of working.'), ('Failure rate λ', 'Failures per hour.'), ('Redundancy', 'Backup units.'), ('Thermal vacuum test', 'Space conditions on the ground.'), ('Calibration', 'Keeping measurements accurate.'), ('Disposal', 'End-of-life deorbit.')],
  'planet': {'text': ['NASA reports that just after launch, Landsat 9 flew directly below Landsat 8 in a once-in-a-mission “underfly,” collecting 2,396 images from November 12–16, 2021, so calibration experts could compare both satellites’ measurements and ensure data continuity.',
-                     'NASA notes that onboard calibration and redundancy help Landsat 9 collect accurate, reliable data for its mission life: reliability engineering in service of a planetary record.'],
+                     'NASA notes that onboard calibration and redundancy help Landsat 9 collect accurate, reliable data for its mission life: reliability engineering in service of a planetary record. Before launch, the finished satellite spent 42 days in a thermal vacuum chamber.'],
             'site': [('Earth Observation', 'Earth_Observation.html'), ('Solutions', 'Solutions.html')],
-            'src': [_L9]},
+            'src': [_L9, _TVAC]},
  'res': [(_SEH[0], _SEH[1], 'Free NASA handbook.')]})
 LABS = []
 LABS.append(
@@ -348,7 +348,7 @@ LABS.append(
  'steps': ['In PhET Circuit Construction Kit, connect sources in series and in parallel and note voltage and current.', 'In a spreadsheet, compute array area for 500 W with η = 0.30 and f_d = 0.85.', 'Repeat at 1, 1.524 and 5.2 AU.', 'Explain why outer-planet missions need huge arrays.'],
  'table': (['Distance (AU)', 'Area for 500 W (m²)'], [['1', '1.44'], ['1.524', '3.35'], ['5.2', '39.0']]),
  'note': 'Computed sample values.',
- 'calc': ['500/(1361 × 0.3 × 0.85) = 1.44 m².', '1.44 × 5.2² = 39.0 m².'],
+ 'calc': ['500/(1361 × 0.3 × 0.85) = 1.44 m².', 'At 5.2 AU: 500/(50.33 × 0.3 × 0.85) = 39.0 m².'],
  'safety': ['Computer only.'], 'home': ['Any browser and spreadsheet work.'],
  'sims': [('PhET: Circuit Construction Kit: DC', _PH + 'circuit-construction-kit-dc'), (_PWR[0], _PWR[1])],
  'planet': 'NASA: Europa Clipper’s deployed arrays span more than 30 meters.', 'planet_src': [_EC]})
@@ -519,7 +519,7 @@ def CHECKS():
      ('u4 E', 500 * ecl(705) / 60, 294), ('u4 B', 500 * ecl(705) / 60 / .3, 980), ('u4 m', 500 * ecl(705) / 60 / .3 / 150, 6.53), ('u4 Ah', 980 / 28, 35), ('u4 m260', 980 / 260, 3.77), ('u4 cyc', 1440 / per(705), 14.6),
      ('u5 T', teq(1), 278.3), ('u5 A', rad(500, 290), 1.47), ('u5 r', 2 ** .25, 1.189), ('u5 T2', teq(2), 331), ('u5 A260', rad(500, 260), 2.27), ('u5 C', teq(1) - 273.15, 5.2),
      ('u6 F', 6 * 1000 * g0, 58840), ('u6 f', sqrt(1e6 / 100) / (2 * pi), 15.9), ('u6 f2', sqrt(4e6 / 100) / (2 * pi), 31.8), ('u6 fm', sqrt(1e6 / 200) / (2 * pi), 11.3), ('u6 F4', 4 * 500 * g0, 19613),
-     ('u7 ve', 300 * g0, 2942), ('u7 mp', mp(1000, 100, 300), 33.4), ('u7 dv', 300 * g0 * log(1000 / 950), 150.9), ('u7 bud', 100 * 1.2, 120), ('u7 mp120', mp(1000, 120, 300), 39.9), ('u7 ve220', 220 * g0, 2157),
+     ('u7 ve', 300 * g0, 2942), ('u7 mp', mp(1000, 100, 300), 33.4), ('u7 dv', 300 * g0 * log(1000 / 950), 150.9), ('u7 bud', 100 * 1.2, 120), ('u7 mp120', mp(1000, 120, 300), 40.0), ('u7 ve220', 220 * g0, 2157),
      ('u8 th', 30 / 705e3, 4.26e-5), ('u8 as', 30 / 705e3 * 206264.8, 8.78), ('u8 e', 705e3 * radians(.01), 123), ('u8 rad', radians(.01), 1.745e-4), ('u8 qt', per(705) * 60 / 4, 1483), ('u8 H', 1e-5 * per(705) * 60 / 4, .0148),
      ('u8 15', 15 / 705e3 * 206264.8, 4.39), ('u8 e2', 705e3 * radians(.001), 12.3), ('u8 px', 123 / 30, 4.1),
      ('u9 lam', lam, .03659), ('u9 L', fspl(2e6), 176.7), ('u9 G', 10 * log10(.55 * (pi * 3 / lam) ** 2), 45.6), ('u9 d2', 20 * log10(2), 6.02), ('u9 L4', fspl(4e6), 182.8), ('u9 cm', lam * 100, 3.66),

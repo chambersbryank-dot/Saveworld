@@ -77,7 +77,7 @@ UNIT_FILMS = {
 _N = lambda c, t, k, y: (t, c[1], y, c[0], f'{c[2]}/lesson/{k}', 'NPTEL, ' + INST(c))  # noqa: E731
 MORE = {
     1: ('Lecture 21: Systems Engineering for Space Shuttle Payloads', 'Lavoie, A.', '2005', ASE[0], ASE[2] + 'resources/lecture-21/', 'MIT OpenCourseWare'),
-    2: _N(SE, 'Lec. 44: Effects of Space Radiations on Spacecrafts and Space Radiation Risks to Astronauts, Case Studies of ISS', 365902, '2026'),
+    2: _N(SE, 'Lec. 43: Single Event Effects, Single Event Upset (SEU), Single Event Latch-Up (SEL), Single Event Burnout (SEB) and Single Event Gate Rupture (SEGR)', 365902, '2026'),
     4: _N(SE, 'Lec. 9: Satellite Segments, Space segments, Mechanical Main Frames, Mechanisms, Propulsion System, Electrical Main Frame and Power System', 276651, '2026'),
     5: _N(SE, 'Lec. 8: Satellite Segments, Space segments, Mechanical Main Frames, Structures and Thermal Control System', 276650, '2026'),
     7: _N(RP, 'Velocity Requirements', 276426, '2020'),

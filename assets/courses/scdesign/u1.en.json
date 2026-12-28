@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "What turns a mission goal into a requirement?",
+      "opts": [
+        "A measurable value and a way to verify it",
+        "A bigger budget",
+        "A signature from the launch company",
+        "A longer description"
+      ],
+      "ok": 0,
+      "why": "If nobody can test it, it is still only a wish.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "A part is estimated at 250 kg. With a 20% margin, how much mass is allocated?",
+      "opts": [
+        "300 kg",
+        "312.5 kg",
+        "200 kg",
+        "270 kg"
+      ],
+      "ok": 0,
+      "why": "250 × 1.20 = 300.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "A camera must collect 400 scenes a day and collects 740. Its margin over the requirement is…",
+      "opts": [
+        "85%",
+        "54%",
+        "46%",
+        "185%"
+      ],
+      "ok": 0,
+      "why": "(740 − 400)/400 = 0.85.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "Why do design margins usually shrink as a project goes on?",
+      "opts": [
+        "Launch vehicles get smaller",
+        "Gravity gets weaker",
+        "Requirements disappear",
+        "Estimates are replaced by measured hardware"
+      ],
+      "ok": 3,
+      "why": "Less uncertainty needs less reserve.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "In a weighted trade study, the weights should add up to…",
+      "opts": [
+        "the number of options",
+        "1",
+        "100 kg",
+        "10"
+      ],
+      "ok": 1,
+      "why": "Then the final score stays on the same scale as the single scores.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "An option scores 6 with weight 0.7 and 9 with weight 0.3. Its weighted score is…",
+      "opts": [
+        "15",
+        "8.1",
+        "7.5",
+        "6.9"
+      ],
+      "ok": 3,
+      "why": "4.2 + 2.7 = 6.9.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "Which part of a trade study depends most on judgment?",
+      "opts": [
+        "Adding the products",
+        "Choosing the weights",
+        "Multiplying score by weight",
+        "Writing the option names"
+      ],
+      "ok": 1,
+      "why": "Changing the weights can change the winner.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "Which of these is NOT normally tracked with a spacecraft budget?",
+      "opts": [
+        "Power",
+        "Mass",
+        "The color of the logo",
+        "Δv"
+      ],
+      "ok": 2,
+      "why": "Budgets track limited resources.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "A subsystem grows from 90 kg to 108 kg during design. It grew by…",
+      "opts": [
+        "10%",
+        "83%",
+        "20%",
+        "18%"
+      ],
+      "ok": 2,
+      "why": "18/90 = 0.20.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "“The radio shall send at least 100 Mb/s” is a good requirement because it…",
+      "opts": [
+        "is short",
+        "explains how radios work",
+        "has a number, a unit and a pass mark",
+        "names a supplier"
+      ],
+      "ok": 2,
+      "why": "A test can show a clear pass or fail.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "A review at the end of a project phase mainly checks that…",
+      "opts": [
+        "the press release is ready",
+        "the paint is dry",
+        "the design still meets its requirements",
+        "every part is as light as possible"
+      ],
+      "ok": 2,
+      "why": "Problems are cheaper to fix before the next phase starts.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "A launch allows 1200 kg. The estimate is 1000 kg. The margin over the estimate is…",
+      "opts": [
+        "20%",
+        "12%",
+        "200%",
+        "16.7%"
+      ],
+      "ok": 0,
+      "why": "200/1000 = 0.20.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "Verification asks…",
+      "opts": [
+        "Who will launch it?",
+        "Did we build it to the requirements?",
+        "What is its name?",
+        "How much did it cost?"
+      ],
+      "ok": 1,
+      "why": "Test, analysis, inspection and demonstration are the usual methods.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "NASA says Landsat 9 was designed to last at least…",
+      "opts": [
+        "5 years",
+        "1 year",
+        "50 years",
+        "25 years"
+      ],
+      "ok": 0,
+      "why": "It carries fuel for at least 10 years, so it may well last longer.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "Which early estimate deserves the largest margin?",
+      "opts": [
+        "A copy of last year’s antenna",
+        "A new instrument that exists only on paper",
+        "A bracket on the scale",
+        "A flight-proven battery already weighed"
+      ],
+      "ok": 1,
+      "why": "The less you know, the more reserve you need.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "Two options score 7.1 and 7.0 in a trade study. The best next step is to…",
+      "opts": [
+        "pick the 7.1 and stop",
+        "throw away the study",
+        "average the two designs",
+        "check how the result changes with the weights"
+      ],
+      "ok": 3,
+      "why": "A gap that small can flip with a slight change of weight.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "The final phase of a mission’s life cycle is…",
+      "opts": [
+        "launch",
+        "the concept study",
+        "the first review",
+        "closeout and disposal"
+      ],
+      "ok": 3,
+      "why": "A good plan covers what happens to the spacecraft at the end.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "A 500 W estimate with a 30% margin becomes…",
+      "opts": [
+        "715 W",
+        "650 W",
+        "530 W",
+        "350 W"
+      ],
+      "ok": 1,
+      "why": "500 × 1.30 = 650.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "Subsystem masses of 220, 180, 160, 40, 60, 50 and 90 kg add up to…",
+      "opts": [
+        "760 kg",
+        "700 kg",
+        "900 kg",
+        "800 kg"
+      ],
+      "ok": 3,
+      "why": "Add them all: nothing in a mass budget is too small to list.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission Requirements and Systems Engineering",
+      "q": "What is the main reason to write requirements before choosing hardware?",
+      "opts": [
+        "They make parts lighter",
+        "They remove the need for tests",
+        "They tell you what “good enough” means",
+        "They are required by physics"
+      ],
+      "ok": 2,
+      "why": "Without them you cannot tell whether a design has succeeded.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Requirement in one line",
+      "b": "A need written with a number, a unit and a way to check it."
+    },
+    {
+      "f": "Mass with margin",
+      "b": "m<sub>alloc</sub> = m<sub>est</sub> (1 + M)."
+    },
+    {
+      "f": "Performance margin",
+      "b": "(Capability − need)/need."
+    },
+    {
+      "f": "Weighted score",
+      "b": "S = Σ wᵢsᵢ, with the weights adding to 1."
+    },
+    {
+      "f": "Trade study",
+      "b": "A scored comparison of options against weighted criteria."
+    },
+    {
+      "f": "Sensitivity check",
+      "b": "Change the weights a little and see whether the winner changes."
+    },
+    {
+      "f": "Budget (engineering)",
+      "b": "A list that shares out one limited resource among the subsystems."
+    },
+    {
+      "f": "Common spacecraft budgets",
+      "b": "Mass, power, Δv, data, pointing and cost."
+    },
+    {
+      "f": "Early-phase margin",
+      "b": "Often 20–30% (textbook values)."
+    },
+    {
+      "f": "Why margins shrink",
+      "b": "Measured hardware replaces estimates."
+    },
+    {
+      "f": "Verification methods",
+      "b": "Test, analysis, inspection and demonstration."
+    },
+    {
+      "f": "Verification or validation?",
+      "b": "Verification: built to the requirements. Validation: does what the users need."
+    },
+    {
+      "f": "Project life cycle",
+      "b": "Concept, design, build and test, launch, operations, closeout."
+    },
+    {
+      "f": "Purpose of a design review",
+      "b": "To check progress against the requirements before going on."
+    },
+    {
+      "f": "800 kg with 20% margin",
+      "b": "960 kg."
+    },
+    {
+      "f": "Landsat 9 scene requirement and result",
+      "b": "At least 400 a day required; 740 a day collected."
+    },
+    {
+      "f": "Landsat 9 design life and fuel",
+      "b": "Designed for 5 years, with fuel for at least 10."
+    },
+    {
+      "f": "Payload and bus",
+      "b": "The payload does the science; the bus carries it and keeps it working."
+    },
+    {
+      "f": "Mass growth",
+      "b": "The rise in estimated mass as a design gets more detailed."
+    },
+    {
+      "f": "Stakeholder",
+      "b": "Someone who needs, uses, pays for or is affected by the mission."
+    }
+  ]
+}
