@@ -108,10 +108,10 @@ TR = {
  'مجال منتظم مقداره 200 N/C يعبر عموديًا مساحة مستوية قدرها 0.50 m². التدفق…',
  'Un campo uniforme di 200 N/C attraversa perpendicolarmente un’area piana di 0.50 m². Il flusso è…',
  'שדה אחיד של 200 N/C עובר בניצב דרך שטח שטוח של 0.50 m². השטף הוא…'),
-'The same area is tilted so that its normal makes 60° with the field. The flux becomes…': (
- 'On incline la même surface pour que sa normale fasse 60° avec le champ. Le flux devient…', 'Se inclina la misma área para que su normal forme 60° con el campo. El flujo pasa a ser…',
- 'تُمال المساحة نفسها بحيث يصنع العمودي عليها زاوية 60° مع المجال. يصبح التدفق…', 'La stessa area viene inclinata in modo che la sua normale formi 60° con il campo. Il flusso diventa…',
- 'אותו שטח מוטה כך שהנורמל שלו יוצר זווית של 60° עם השדה. השטף נעשה…'),
+'A flat area of 0.50 m² sits in a uniform 200 N/C field. Its normal makes 60° with the field. The flux is…': (
+ 'Une surface plane de 0,50 m² est placée dans un champ uniforme de 200 N/C. Sa normale fait 60° avec le champ. Le flux vaut…', 'Un área plana de 0,50 m² está en un campo uniforme de 200 N/C. Su normal forma 60° con el campo. El flujo es…',
+ 'مساحة مستوية قدرها 0.50 m² موجودة في مجال منتظم مقداره 200 N/C. يصنع العمودي عليها زاوية 60° مع المجال. التدفق…', 'Un’area piana di 0,50 m² si trova in un campo uniforme di 200 N/C. La sua normale forma 60° con il campo. Il flusso è…',
+ 'שטח שטוח של 0.50 m² נמצא בשדה אחיד של 200 N/C. הנורמל שלו יוצר זווית של 60° עם השדה. השטף הוא…'),
 'Gauss’s law holds for every closed surface, whatever its shape.': (
  'Le théorème de Gauss vaut pour toute surface fermée, quelle que soit sa forme.', 'La ley de Gauss se cumple para toda superficie cerrada, sea cual sea su forma.',
  'يصح قانون غاوس لكل سطح مغلق مهما كان شكله.', 'La legge di Gauss vale per ogni superficie chiusa, qualunque sia la sua forma.', 'חוק גאוס תקף לכל משטח סגור, מה שתהיה צורתו.'),
@@ -134,8 +134,8 @@ TR = {
  'Chaque plan donne σ/(2ε₀), et entre les plaques les deux champs ont le même sens.', 'Cada lámina da σ/(2ε₀), y entre las placas los dos campos apuntan en el mismo sentido.',
  'تعطي كل صفيحة σ/(2ε₀)، وبين اللوحين يتجه المجالان في الاتجاه نفسه.', 'Ogni piano dà σ/(2ε₀), e tra le lastre i due campi hanno lo stesso verso.',
  'כל משטח נותן σ/(2ε₀), ובין הלוחות שני השדות מכוונים לאותו כיוון.'),
-'Outside those two plates, the field is…': ('À l’extérieur de ces deux plaques, le champ vaut…', 'Fuera de esas dos placas, el campo es…', 'خارج هذين اللوحين، المجال…',
- 'Fuori da quelle due lastre, il campo è…', 'מחוץ לשני הלוחות האלה, השדה הוא…'),
+'Two large parallel plates carry +σ and −σ. The field outside them is…': ('Deux grandes plaques parallèles portent +σ et −σ. Le champ à l’extérieur des plaques vaut…', 'Dos placas paralelas grandes tienen +σ y −σ. El campo fuera de ellas es…', 'لوحان متوازيان كبيران يحملان +σ و−σ. المجال خارجهما…',
+ 'Due grandi lastre parallele portano +σ e −σ. Il campo fuori da esse è…', 'שני לוחות מקבילים גדולים נושאים +σ ו־−σ. השדה מחוץ להם הוא…'),
 'Outside, the two sheets’ fields point in opposite directions and cancel.': (
  'À l’extérieur, les champs des deux plans sont de sens opposés et s’annulent.', 'Fuera, los campos de las dos láminas apuntan en sentidos opuestos y se anulan.',
  'في الخارج يتجه مجالا الصفيحتين في اتجاهين متعاكسين فيلغي أحدهما الآخر.', 'Fuori, i campi dei due piani hanno versi opposti e si annullano.',
@@ -149,8 +149,8 @@ TR = {
 'The enclosed volume scales as r³, and (½)³ = ⅛.': (
  'Le volume intérieur varie comme r³, et (½)³ = ⅛.', 'El volumen encerrado crece como r³, y (½)³ = ⅛.', 'يتناسب الحجم المحصور مع r³، و(½)³ = ⅛.',
  'Il volume racchiuso va come r³, e (½)³ = ⅛.', 'הנפח הכלוא גדל כמו r³, ו־(½)³ = ⅛.'),
-'Inside that ball, the field grows with r as…': ('À l’intérieur de cette boule, le champ croît avec r comme…', 'Dentro de esa bola, el campo crece con r como…',
- 'داخل تلك الكرة، يزداد المجال مع r بنسبة…', 'Dentro quella sfera, il campo cresce con r come…', 'בתוך הכדור הזה, השדה גדל עם r כמו…'),
+'A solid insulating ball holds a uniform charge. Inside the ball, the field grows with r as…': ('Une boule isolante pleine porte une charge uniforme. À l’intérieur de la boule, le champ croît avec r comme…', 'Una bola aislante maciza tiene una carga uniforme. Dentro de la bola, el campo crece con r como…',
+ 'كرة عازلة مصمتة تحمل شحنة منتظمة. داخل الكرة، يزداد المجال مع r بنسبة…', 'Una sfera isolante piena porta una carica uniforme. Dentro la sfera, il campo cresce con r come…', 'כדור מבודד מלא נושא מטען אחיד. בתוך הכדור, השדה גדל עם r כמו…'),
 'E = kQr/R³: the enclosed charge grows as r³ while the area grows as r².': (
  'E = kQr/R³ : la charge intérieure croît comme r³ tandis que l’aire croît comme r².', 'E = kQr/R³: la carga encerrada crece como r³ mientras el área crece como r².',
  'E = kQr/R³: تزداد الشحنة المحصورة بنسبة r³ بينما تزداد المساحة بنسبة r².', 'E = kQr/R³: la carica racchiusa cresce come r³ mentre l’area cresce come r².',

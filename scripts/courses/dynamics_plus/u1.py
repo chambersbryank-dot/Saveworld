@@ -35,7 +35,7 @@ U = {
    ['8 m/s², constant', '4 m/s², constant', '8t m/s²', '−3 m/s²'], 0, T('a = dv/dt = d(8t − 3)/dt = 8 m/s²'), '3.3'),
  Q(T('A train speeds up from rest at 1.2 m/s² for 20 s. Its speed is then…'),
    ['24 m/s', '12 m/s', '240 m/s', '1.2 m/s'], 0, T('v = v₀ + at = 0 + 1.2 × 20 = 24 m/s')),
- Q(T('How far does that train travel in the 20 s?'),
+ Q(T('A train speeds up from rest at 1.2 m/s² for 20 s. How far does it travel in that time?'),
    ['240 m', '480 m', '24 m', '120 m'], 0, T('x = ½at² = ½ × 1.2 × 20² = 240 m')),
  Q(T('A ball is dropped from rest. Its speed after falling 20 m is about…'),
    ['19.8 m/s', '14.0 m/s', '39.2 m/s', '9.81 m/s'], 0, T('v = √(2gh) = √(2 × 9.81 × 20) = 19.8 m/s'), '3.5'),

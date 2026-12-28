@@ -75,6 +75,35 @@ OBJ_Q = B.S(
     'היחידה הזו מבקשת מכם: {x}')
 
 
+# The quiz app shuffles questions, so these three carry their own subject or numbers: 'unit.question' -> text (Dec 28 2026)
+STANDALONE = {
+    "2.6": {
+        "en": "In the atmosphere, it gets colder all the way up.",
+        "fr": "Dans l’atmosphère, il fait de plus en plus froid tout le long de la montée.",
+        "es": "En la atmósfera, hace cada vez más frío a medida que se sube.",
+        "ar": "في الغلاف الجوي، يزداد البرد طوال الطريق إلى الأعلى.",
+        "it": "Nell’atmosfera fa sempre più freddo salendo.",
+        "he": "באטמוספרה נעשה קר יותר כל הדרך למעלה."
+    },
+    "3.9": {
+        "en": "A 1,100 kg airplane has a 16.2 m² wing and C_L,max = 1.6. Find its stall speed at sea level (ρ = 1.227 kg/m³). Give your answer in m/s.",
+        "fr": "Un avion de 1100 kg a une aile de 16.2 m² et C_L,max = 1.6. Trouvez sa vitesse de décrochage au niveau de la mer (ρ = 1.227 kg/m³). Donnez la réponse en m/s.",
+        "es": "Un avión de 1100 kg tiene un ala de 16.2 m² y C_L,max = 1.6. Halla su velocidad de pérdida a nivel del mar (ρ = 1.227 kg/m³). Da la respuesta en m/s.",
+        "ar": "طائرة كتلتها 1100 kg وجناحها 16.2 m² ومعامل رفعها الأقصى C_L,max = 1.6. أوجد سرعة انهيارها عند مستوى سطح البحر (ρ = 1.227 kg/m³). أعطِ الإجابة بـm/s.",
+        "it": "Un aereo da 1100 kg ha un’ala di 16.2 m² e C_L,max = 1.6. Trova la sua velocità di stallo al livello del mare (ρ = 1.227 kg/m³). Dai la risposta in m/s.",
+        "he": "למטוס במסה 1100 kg יש כנף של 16.2 m² ו-C_L,max = 1.6. מצאו את מהירות ההזדקרות שלו בגובה פני הים (ρ = 1.227 kg/m³). כתבו את התשובה ב-m/s."
+    },
+    "4.12": {
+        "en": "A wing has e = 0.8 and C_D0 = 0.025. Its AR rises from 7.5 to 15. What is the new (L/D)max?",
+        "fr": "Une aile a e = 0.8 et C_D0 = 0.025. Son AR passe de 7.5 à 15. Que vaut la nouvelle (L/D)max ?",
+        "es": "Un ala tiene e = 0.8 y C_D0 = 0.025. Su AR sube de 7.5 a 15. ¿Cuál es la nueva (L/D)max?",
+        "ar": "جناح له e = 0.8 وC_D0 = 0.025. ترتفع AR من 7.5 إلى 15. ما قيمة (L/D)max الجديدة؟",
+        "it": "Un’ala ha e = 0.8 e C_D0 = 0.025. Il suo AR passa da 7.5 a 15. Quanto vale la nuova (L/D)max?",
+        "he": "לכנף יש e = 0.8 ו-C_D0 = 0.025. ה-AR שלה עולה מ-7.5 ל-15. מהו (L/D)max החדש?"
+    }
+}
+
+
 def txt(fragment):
     fragment = re.sub(r'<[^>]+>', '', fragment)
     return html.unescape(re.sub(r'\s+', ' ', fragment)).strip()
@@ -261,11 +290,11 @@ def build_unit(pages, n):
         for i, (q, a) in enumerate(practice[lang]):
             if i in num_idx['p']:
                 continue
-            questions[lang].append(pack_q(lang, 'tf', topic, a, WHY_TRUE[lang] + ' ' + q, src, name, ok=True))
+            questions[lang].append(pack_q(lang, 'tf', topic, q + ' ' + a, WHY_TRUE[lang], src, name, ok=True))   # the quiz app shuffles: the question comes first
         for i, (q, a) in enumerate(worked[lang]):
             if i in num_idx['w']:
                 continue
-            questions[lang].append(pack_q(lang, 'tf', topic, a, WHY_TRUE[lang] + ' ' + q, src, name, ok=True))
+            questions[lang].append(pack_q(lang, 'tf', topic, q + ' ' + a, WHY_TRUE[lang], src, name, ok=True))   # the quiz app shuffles: the question comes first
         for para in planet[lang]:
             if len(questions[lang]) >= 20:
                 break
@@ -284,6 +313,8 @@ def build_unit(pages, n):
             questions[lang].append(pack_q(
                 lang, 'tf', topic, OBJ_Q[lang].replace('{x}', goal), WHY_TRUE[lang], src, name, ok=True))
         questions[lang] = questions[lang][:20]
+        for i, row in enumerate(questions[lang], 1):
+            row['q'] = STANDALONE.get(f'{n}.{i}', {}).get(lang, row['q'])
 
     # Cards: existing text, myths, worked, practice, concept splits, planet sentences.
     cards = {lang: [] for lang in LANGS}

@@ -138,12 +138,12 @@ TR = {
  'v = v₀ + at = 0 + 1.2 × 20 = 24 m/s',
  'v = v₀ + at = 0 + 1.2 × 20 = 24 m/s',
  'v = v₀ + at = 0 + 1.2 × 20 = 24 m/s'),
-'How far does that train travel in the 20 s?': (
- 'Quelle distance ce train parcourt-il pendant ces 20 s ?',
- '¿Qué distancia recorre ese tren en los 20 s?',
- 'ما المسافة التي يقطعها ذلك القطار خلال الـ 20 s؟',
- 'Quanta strada percorre quel treno nei 20 s?',
- 'איזה מרחק עוברת הרכבת הזאת ב־20 השניות?'),
+'A train speeds up from rest at 1.2 m/s² for 20 s. How far does it travel in that time?': (
+ 'Un train accélère depuis le repos à 1,2 m/s² pendant 20 s. Quelle distance parcourt-il pendant ce temps ?',
+ 'Un tren acelera desde el reposo a 1,2 m/s² durante 20 s. ¿Qué distancia recorre en ese tiempo?',
+ 'يتسارع قطار من السكون بمعدل 1.2 m/s² لمدة 20 s. ما المسافة التي يقطعها خلال ذلك؟',
+ 'Un treno accelera da fermo a 1,2 m/s² per 20 s. Quanta strada percorre in quel tempo?',
+ 'רכבת מאיצה ממנוחה ב־1.2 m/s² במשך 20 s. איזה מרחק היא עוברת בזמן הזה?'),
 'A ball is dropped from rest. Its speed after falling 20 m is about…': (
  'On lâche une balle sans vitesse initiale. Sa vitesse après une chute de 20 m vaut environ…',
  'Se suelta una pelota desde el reposo. Su rapidez después de caer 20 m es de unos…',

@@ -108,12 +108,12 @@ TR = {
  'لحمل S = 4,800 VA وP = 3,840 W. قدرته الردية…',
  'Un carico ha S = 4,800 VA e P = 3,840 W. La sua potenza reattiva è…',
  'לעומס יש S = 4,800 VA ו־P = 3,840 W. ההספק העיוור שלו הוא…'),
-'…and its power factor is…': (
- '…et son facteur de puissance vaut…',
- '…y su factor de potencia es…',
- '…ومعامل قدرته…',
- '…e il suo fattore di potenza è…',
- '…וגורם ההספק שלו הוא…'),
+'A load has S = 4,800 VA and P = 3,840 W. Its power factor is…': (
+ 'Une charge a S = 4 800 VA et P = 3 840 W. Son facteur de puissance vaut…',
+ 'Una carga tiene S = 4 800 VA y P = 3 840 W. Su factor de potencia es…',
+ 'لحمل S = 4,800 VA وP = 3,840 W. معامل قدرته…',
+ 'Un carico ha S = 4,800 VA e P = 3,840 W. Il suo fattore di potenza è…',
+ 'לעומס יש S = 4,800 VA ו־P = 3,840 W. גורם ההספק שלו הוא…'),
 'Adding a parallel capacitor to an inductive load changes its real power.': (
  'Ajouter un condensateur en parallèle à une charge inductive change sa puissance active.',
  'Añadir un condensador en paralelo a una carga inductiva cambia su potencia activa.',
@@ -132,18 +132,18 @@ TR = {
  'دائرة RLC توالٍ فيها L = 0.1 H وC = 10 µF ترنّ عند…',
  'Un RLC serie con L = 0.1 H e C = 10 µF risuona a…',
  'RLC טורי עם L = 0.1 H ו־C = 10 µF מהדהד ב…'),
-'With R = 10 Ω, that circuit has Q = …': (
- 'Avec R = 10 Ω, ce circuit a Q = …',
- 'Con R = 10 Ω, ese circuito tiene Q = …',
- 'مع R = 10 Ω، يكون لتلك الدائرة Q = …',
- 'Con R = 10 Ω, quel circuito ha Q = …',
- 'עם R = 10 Ω, למעגל הזה יש Q = …'),
-'…and a bandwidth of…': (
- '…et une bande passante de…',
- '…y un ancho de banda de…',
- '…وعرض نطاق قدره…',
- '…e una larghezza di banda di…',
- '…ורוחב פס של…'),
+'A series RLC with R = 10 Ω, L = 0.1 H and C = 10 µF has Q = …': (
+ 'Un RLC série avec R = 10 Ω, L = 0,1 H et C = 10 µF a Q = …',
+ 'Un RLC en serie con R = 10 Ω, L = 0,1 H y C = 10 µF tiene Q = …',
+ 'دائرة RLC توالٍ فيها R = 10 Ω وL = 0.1 H وC = 10 µF لها Q = …',
+ 'Un RLC serie con R = 10 Ω, L = 0,1 H e C = 10 µF ha Q = …',
+ 'ל־RLC טורי עם R = 10 Ω, L = 0.1 H ו־C = 10 µF יש Q = …'),
+'A series RLC has ω₀ = 1,000 rad/s and Q = 10. Its bandwidth is…': (
+ 'Un RLC série a ω₀ = 1 000 rad/s et Q = 10. Sa bande passante vaut…',
+ 'Un RLC en serie tiene ω₀ = 1 000 rad/s y Q = 10. Su ancho de banda es…',
+ 'دائرة RLC توالٍ فيها ω₀ = 1,000 rad/s وQ = 10. عرض نطاقها…',
+ 'Un RLC serie ha ω₀ = 1,000 rad/s e Q = 10. La sua larghezza di banda è…',
+ 'ל־RLC טורי יש ω₀ = 1,000 rad/s ו־Q = 10. רוחב הפס שלו הוא…'),
 'At resonance, a series RLC circuit’s impedance is…': (
  'À la résonance, l’impédance d’un circuit RLC série vaut…',
  'En resonancia, la impedancia de un circuito RLC en serie es…',

@@ -51,7 +51,7 @@ TR = {
 'An 80 × 200 mm rectangle carries V = 30 kN. τ_max is about…': (
  'Un rectangle de 80 × 200 mm porte V = 30 kN. τ_max vaut environ…', 'Un rectángulo de 80 × 200 mm soporta V = 30 kN. τ_max es de unos…', 'مستطيل 80 × 200 mm يحمل V = 30 kN. ‏τ_max نحو…',
  'Un rettangolo di 80 × 200 mm porta V = 30 kN. τ_max è circa…', 'מלבן 80 × 200 mm נושא V = 30 kN. ‏τ_max בערך…'),
-'For that section, Q at the neutral axis is…': ('Pour cette section, Q sur l’axe neutre vaut…', 'Para esa sección, Q en el eje neutro es…', 'لذلك المقطع، Q عند المحور المحايد…', 'Per quella sezione, Q sull’asse neutro è…', 'לחתך הזה, Q בציר הנייטרלי…'),
+'For an 80 × 200 mm rectangle on edge, Q at the neutral axis is…': ('Pour un rectangle de 80 × 200 mm sur chant, Q sur l’axe neutre vaut…', 'Para un rectángulo de 80 × 200 mm de canto, Q en el eje neutro es…', 'لمستطيل 80 × 200 mm على حافته، Q عند المحور المحايد…', 'Per un rettangolo di 80 × 200 mm di coltello, Q sull’asse neutro è…', 'למלבן 80 × 200 mm על צדו הצר, Q בציר הנייטרלי…'),
 'A built-up beam has V = 6 kN, Q = 4.5 × 10⁵ mm³ and I = 1.2 × 10⁸ mm⁴. The shear flow is…': (
  'Une poutre reconstituée a V = 6 kN, Q = 4.5 × 10⁵ mm³ et I = 1.2 × 10⁸ mm⁴. Le flux de cisaillement vaut…', 'Una viga armada tiene V = 6 kN, Q = 4.5 × 10⁵ mm³ e I = 1.2 × 10⁸ mm⁴. El flujo cortante es…',
  'عارضة مجمّعة فيها V = 6 kN وQ = 4.5 × 10⁵ mm³ وI = 1.2 × 10⁸ mm⁴. تدفق القص…', 'Una trave composta ha V = 6 kN, Q = 4.5 × 10⁵ mm³ e I = 1.2 × 10⁸ mm⁴. Il flusso di taglio è…',

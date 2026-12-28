@@ -128,7 +128,7 @@ U[3] = dict(
   ('On a tree diagram, the chance of one full path is found by…', 'multiplying along its branches', 'adding along its branches', 'taking the largest branch', 'averaging its branches', 'Then add the paths that end in the event you want.'),
   ('The law of total probability finds P(A) by…', 'adding P(A | B)P(B) over all the cases of B', 'multiplying the chances of all the cases', 'choosing the most likely case', 'dividing by the number of cases', 'The cases must cover everything and not overlap.'),
   ('A test catches 90% of faults and gives false alarms on 10% of good units. With a base rate of 50%, P(fault | flag) is…', '0.90', '0.50', '0.10', '0.81', '0.45/(0.45 + 0.05) = 0.90.'),
-  ('The same test is used where only 1% of units are faulty. P(fault | flag) becomes about…', '0.083', '0.90', '0.010', '0.50', '0.009/(0.009 + 0.099) = 0.083.'),
+  ('A test catches 90% of faults and gives false alarms on 10% of good units. Only 1% of units are faulty. P(fault | flag) is about…', '0.083', '0.90', '0.010', '0.50', '0.009/(0.009 + 0.099) = 0.083.'),
   ('Why does a rare fault give many false alarms?', 'There are far more good units to misflag', 'The test becomes less sensitive', 'The flags are not independent', 'The faults cancel out', 'A small false-alarm rate times a large group can swamp the true flags.'),
   ('In Bayes’ theorem, the prior is…', 'the probability before the new evidence', 'the probability after the evidence', 'the false-alarm rate', 'the chance of the evidence', 'The evidence turns the prior into the posterior.'),
   ('The share of real faults that a test flags is called its…', 'sensitivity', 'specificity', 'base rate', 'predictive value', 'Specificity is the share of good units it leaves alone.'),

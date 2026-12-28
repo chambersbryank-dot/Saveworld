@@ -33,7 +33,7 @@ U = {
 'quiz_add': [
  Q(T('A proton moves at 2.0 × 10⁶ m/s perpendicular to a 0.10 T field. The force on it is…'),
    ['3.2 × 10⁻¹⁴ N', '3.2 × 10⁻¹² N', '1.6 × 10⁻¹⁴ N', '0'], 0, T('F = evB = (1.602 × 10⁻¹⁹)(2.0 × 10⁶)(0.10) = 3.2 × 10⁻¹⁴ N')),
- Q(T('The radius of that proton’s circle is…'),
+ Q(T('A proton moves at 2.0 × 10⁶ m/s perpendicular to a 0.10 T field. The radius of its circle is…'),
    ['0.21 m', '2.1 m', '0.021 m', '21 m'], 0, T('r = mv/(eB) = (1.673 × 10⁻²⁷)(2.0 × 10⁶)/((1.602 × 10⁻¹⁹)(0.10)) = 0.21 m')),
  Q(T('A positive charge moves in the +x direction through a field that points in +y. The force on it points in…'),
    ['+z', '−z', '+y', '−x'], 0, T('x̂ × ŷ = ẑ')),
@@ -50,7 +50,7 @@ U = {
    T('f = qB/(2πm): a faster particle makes a bigger circle in the same time.')),
  Q(T('A loop of area 0.020 m² carries 3.0 A. Its magnetic moment is…'),
    ['0.060 A·m²', '0.15 A·m²', '6.7 × 10⁻³ A·m²', '1.5 A·m²'], 0, T('μ = IA = (3.0)(0.020) = 0.060 A·m²'), '11.5'),
- Q(T('That loop sits in a 0.50 T field with its moment perpendicular to B. The torque on it is…'),
+ Q(T('A loop with a magnetic moment of 0.060 A·m² sits in a 0.50 T field, with its moment perpendicular to B. The torque on it is…'),
    ['0.030 N·m', '0.12 N·m', '0', '0.060 N·m'], 0, T('τ = μB sin 90° = (0.060)(0.50) = 0.030 N·m'), '11.5'),
  TF(T('The torque on a current loop is zero when its magnetic moment points along B.'), True, T('τ = μB sin θ, and sin 0 = 0.'), '11.5'),
  Q(T('One tesla equals…'),

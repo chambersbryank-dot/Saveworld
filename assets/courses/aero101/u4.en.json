@@ -134,7 +134,7 @@
   {
    "type": "num",
    "topic": "Wings",
-   "q": "If AR rises from 7.5 to 15 (same e and C_D0), how does (L/D)max change?",
+   "q": "A wing has e = 0.8 and C_D0 = 0.025. Its AR rises from 7.5 to 15. What is the new (L/D)max?",
    "why": "K halves, so (L/D)max grows by √2 to ≈ 19.4.",
    "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
    "srcName": "NASA Glenn",
@@ -145,8 +145,8 @@
   {
    "type": "tf",
    "topic": "Wings",
-   "q": "4.92 per rad ≈ 0.086 per degree, 22% below the 2D value.",
-   "why": "This is stated in the unit. Find the lift slope of a wing with AR = 8 and e = 0.9.",
+   "q": "Find the lift slope of a wing with AR = 8 and e = 0.9. 4.92 per rad ≈ 0.086 per degree, 22% below the 2D value.",
+   "why": "This is stated in the unit.",
    "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
    "srcName": "NASA Glenn",
    "ok": true
@@ -154,8 +154,8 @@
   {
    "type": "tf",
    "topic": "Wings",
-   "q": "(L/D)max ≈ 13.7 at C_L ≈ 0.69.",
-   "why": "This is stated in the unit. With C_D0 = 0.025, e = 0.8 and AR = 7.5, find (L/D)max and the C_L where it occurs.",
+   "q": "With C_D0 = 0.025, e = 0.8 and AR = 7.5, find (L/D)max and the C_L where it occurs. (L/D)max ≈ 13.7 at C_L ≈ 0.69.",
+   "why": "This is stated in the unit.",
    "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
    "srcName": "NASA Glenn",
    "ok": true

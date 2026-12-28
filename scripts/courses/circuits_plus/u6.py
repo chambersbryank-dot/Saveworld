@@ -33,7 +33,7 @@ U = {
  Q(T('A 2 mH inductor carrying 3 A stores…'), ['9 mJ', '6 mJ', '3 mJ', '18 mJ'], 0, T('w = ½Li² = 0.5 × 0.002 × 9 = 0.009 J'), '14.3'),
  Q(T('The voltage on a 10 µF capacitor rises at 1,000 V/s. The current into it is…'), ['10 mA', '10 A', '1 mA', '0.1 A'], 0, T('i = C dv/dt = 10⁻⁵ × 1,000 = 0.01 A'), '8.1'),
  Q(T('2 µF, 3 µF and 6 µF in series give…'), ['1 µF', '11 µF', '3.67 µF', '0.5 µF'], 0, T('1/C = 1/2 + 1/3 + 1/6 = 1, so C = 1 µF'), '8.2'),
- Q(T('The same three capacitors in parallel give…'), ['11 µF', '1 µF', '36 µF', '6 µF'], 0, T('Parallel capacitors add: 2 + 3 + 6 = 11 µF'), '8.2'),
+ Q(T('2 µF, 3 µF and 6 µF in parallel give…'), ['11 µF', '1 µF', '36 µF', '6 µF'], 0, T('Parallel capacitors add: 2 + 3 + 6 = 11 µF'), '8.2'),
  TF(T('A constant (DC) voltage across a capacitor produces no current through it once steady.'), True, T('i = C dv/dt = 0 when v does not change.'), '8.1'),
  Q(T('Which quantity cannot change instantly in an inductor?'), ['its current', 'its voltage', 'its resistance', 'its power'], 0,
    T('A jump in i would need di/dt → ∞, so an infinite voltage.'), '14.2'),

@@ -44,7 +44,7 @@ U = {
    ['3.27 m/s²', '4.91 m/s²', '2.45 m/s²', '3.50 m/s²'], 0, T('a = g sin θ/(1 + ½) = (2/3)(9.81)(0.5) = 3.27 m/s²'), '11.1'),
  Q(T('A hoop rolls without slipping down the same 30° slope. Its acceleration is…'),
    ['2.45 m/s²', '3.27 m/s²', '4.91 m/s²', '9.81 m/s²'], 0, T('I = mR², so a = g sin θ/2 = 2.45 m/s²'), '11.1'),
- Q(T('What friction force acts on that rolling solid cylinder (m = 2.0 kg)?'),
+ Q(T('A 2.0 kg solid cylinder rolls without slipping down a 30° slope. What friction force acts on it?'),
    ['3.27 N up the slope', '9.81 N up the slope', '0 N', '6.54 N down the slope'], 0,
    T('mg sin θ − F = ma: F = 2.0(4.905 − 3.27) = 3.27 N, up the slope. (It also equals ½ma.)'), '11.1'),
  TF(T('A body that rolls without slipping always needs friction to do so on a slope.'), True,

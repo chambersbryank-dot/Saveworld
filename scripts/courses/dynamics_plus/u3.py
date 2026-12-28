@@ -45,7 +45,7 @@ U = {
    ['26.6°', '30.0°', '45.0°', '60.0°'], 0, T('It starts to slide when tan θ = μ_s: θ = tan⁻¹ 0.50 = 26.6°'), '6.2'),
  Q(T('A 1,200 kg car crosses the top of a hill of radius 40 m at 15 m/s. The road’s normal force on it is about…'),
    ['5,020 N', '11,770 N', '18,520 N', '6,750 N'], 0, T('mg − N = mv²/r: N = 1,200(9.81 − 225/40) = 1,200 × 4.185 = 5,022 N'), '6.3'),
- Q(T('At what speed would that car just lose contact at the hilltop?'),
+ Q(T('A car crosses the top of a hill of radius 40 m. At what speed would it just lose contact with the road?'),
    ['19.8 m/s', '15.0 m/s', '9.81 m/s', '392 m/s'], 0, T('N = 0 when v² = gr: v = √(9.81 × 40) = 19.8 m/s'), '6.3'),
  Q(T('A banked curve of radius 100 m is designed for 20 m/s with no friction needed. The bank angle is…'),
    ['22.2°', '11.5°', '45.0°', '78.2°'], 0, T('tan θ = v²/(rg) = 400/981 = 0.408, so θ = 22.2°'), '6.3'),

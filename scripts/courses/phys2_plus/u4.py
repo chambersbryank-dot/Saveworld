@@ -40,7 +40,7 @@ U = {
    ['12.5 A', '0.080 A', '180 A', '1.25 A'], 0, T('I = P/V = 1,500/120 = 12.5 A'), '9.5'),
  Q(T('Three 9.0 Ω resistors in series give…'),
    ['27 Ω', '3.0 Ω', '9.0 Ω', '81 Ω'], 0, T('In series, resistances add: 9.0 × 3 = 27 Ω'), '10.2'),
- Q(T('The same three resistors in parallel give…'),
+ Q(T('Three 9.0 Ω resistors in parallel give…'),
    ['3.0 Ω', '27 Ω', '9.0 Ω', '0.33 Ω'], 0, T('1/R = 3/9.0, so R = 3.0 Ω'), '10.2'),
  Q(T('A wire’s diameter is doubled and its length kept the same. Its resistance becomes…'),
    ['a quarter as large', 'half as large', 'twice as large', 'four times as large'], 0, T('The area grows by 2² = 4, and R = ρL/A.'), '9.3'),

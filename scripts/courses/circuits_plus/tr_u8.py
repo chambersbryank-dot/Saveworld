@@ -96,24 +96,24 @@ TR = {
  'L = 10 mH وC = 1 µF تعطيان ω₀ = …',
  'L = 10 mH e C = 1 µF danno ω₀ = …',
  'L = 10 mH ו־C = 1 µF נותנים ω₀ = …'),
-'…which in hertz is about…': (
- '…ce qui en hertz vaut environ…',
- '…que en hercios es aproximadamente…',
- '…وهو بالهرتز نحو…',
- '…che in hertz è circa…',
- '…שבהרץ הוא בערך…'),
-'The critical resistance of that series RLC is…': (
- 'La résistance critique de ce RLC série vaut…',
- 'La resistencia crítica de ese RLC en serie es…',
- 'المقاومة الحرجة لدائرة RLC التوالي تلك…',
- 'La resistenza critica di quel RLC serie è…',
- 'ההתנגדות הקריטית של ה־RLC הטורי הזה היא…'),
-'With R = 400 Ω instead, the series RLC is…': (
- 'Avec R = 400 Ω à la place, le RLC série est…',
- 'Con R = 400 Ω en su lugar, el RLC en serie es…',
- 'مع R = 400 Ω بدلًا منها، تكون دائرة RLC التوالي…',
- 'Con R = 400 Ω invece, l’RLC serie è…',
- 'עם R = 400 Ω במקום, ה־RLC הטורי הוא…'),
+'A natural frequency of ω₀ = 10,000 rad/s is about how many hertz?': (
+ 'Une pulsation propre ω₀ = 10 000 rad/s correspond à environ combien de hertz ?',
+ 'Una frecuencia natural ω₀ = 10 000 rad/s equivale aproximadamente a ¿cuántos hercios?',
+ 'التردد الطبيعي ω₀ = 10,000 rad/s يساوي نحو كم هرتز؟',
+ 'Una pulsazione naturale ω₀ = 10,000 rad/s equivale a circa quanti hertz?',
+ 'תדירות טבעית ω₀ = 10,000 rad/s שווה בערך לכמה הרץ?'),
+'A series RLC has L = 10 mH and C = 1 µF. Its critical resistance is…': (
+ 'Un RLC série a L = 10 mH et C = 1 µF. Sa résistance critique vaut…',
+ 'Un RLC en serie tiene L = 10 mH y C = 1 µF. Su resistencia crítica es…',
+ 'دائرة RLC توالٍ فيها L = 10 mH وC = 1 µF. مقاومتها الحرجة…',
+ 'Un RLC serie ha L = 10 mH e C = 1 µF. La sua resistenza critica è…',
+ 'ל־RLC טורי יש L = 10 mH ו־C = 1 µF. ההתנגדות הקריטית שלו היא…'),
+'A series RLC with R = 400 Ω, L = 10 mH and C = 1 µF is…': (
+ 'Un RLC série avec R = 400 Ω, L = 10 mH et C = 1 µF est…',
+ 'Un RLC en serie con R = 400 Ω, L = 10 mH y C = 1 µF es…',
+ 'دائرة RLC توالٍ فيها R = 400 Ω وL = 10 mH وC = 1 µF تكون…',
+ 'Un RLC serie con R = 400 Ω, L = 10 mH e C = 1 µF è…',
+ 'RLC טורי עם R = 400 Ω, L = 10 mH ו־C = 1 µF הוא…'),
 'overdamped': (
  'apériodique',
  'sobreamortiguado',

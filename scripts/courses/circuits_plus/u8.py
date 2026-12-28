@@ -31,9 +31,9 @@ U = {
 ],
 'quiz_add': [
  Q(T('L = 10 mH and C = 1 µF give ω₀ = …'), ['10,000 rad/s', '100 rad/s', '1,000 rad/s', '100,000 rad/s'], 0, T('1/√(10⁻²·10⁻⁶) = 1/10⁻⁴ = 10⁴ rad/s'), '14.5'),
- Q(T('…which in hertz is about…'), ['1.59 kHz', '10 kHz', '62.8 kHz', '159 Hz'], 0, T('f₀ = ω₀/(2π) = 10,000/6.283 = 1,592 Hz'), '14.5'),
- Q(T('The critical resistance of that series RLC is…'), ['200 Ω', '100 Ω', '50 Ω', '20 Ω'], 0, T('R = 2√(L/C) = 2√(10⁴) = 200 Ω'), '14.6'),
- Q(T('With R = 400 Ω instead, the series RLC is…'), ['overdamped', 'underdamped', 'critically damped', 'undamped'], 0, T('α = 400/0.02 = 20,000 > ω₀ = 10,000'), '14.6'),
+ Q(T('A natural frequency of ω₀ = 10,000 rad/s is about how many hertz?'), ['1.59 kHz', '10 kHz', '62.8 kHz', '159 Hz'], 0, T('f₀ = ω₀/(2π) = 10,000/6.283 = 1,592 Hz'), '14.5'),
+ Q(T('A series RLC has L = 10 mH and C = 1 µF. Its critical resistance is…'), ['200 Ω', '100 Ω', '50 Ω', '20 Ω'], 0, T('R = 2√(L/C) = 2√(10⁴) = 200 Ω'), '14.6'),
+ Q(T('A series RLC with R = 400 Ω, L = 10 mH and C = 1 µF is…'), ['overdamped', 'underdamped', 'critically damped', 'undamped'], 0, T('α = 400/0.02 = 20,000 > ω₀ = 10,000'), '14.6'),
  TF(T('An ideal LC circuit (R = 0) oscillates forever.'), True, T('With nothing to dissipate energy, it swaps between the capacitor and the inductor without loss.'), '14.5'),
  Q(T('The characteristic equation s² + 5s + 4 = 0 has roots…'), ['−1 and −4', '1 and 4', '−2.5 ± j1.5', '−5 and −4'], 0, T('(s + 1)(s + 4) = 0'), ('a2e', '2.5')),
  Q(T('Two distinct negative real roots mean the response is…'), ['overdamped', 'underdamped', 'critically damped', 'unstable'], 0, T('A sum of two decaying exponentials, with no ringing.'), '14.6'),

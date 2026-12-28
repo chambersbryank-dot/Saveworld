@@ -162,12 +162,12 @@ TR = {
  'سيارة كتلتها 1,200 kg تعبر قمة تلة نصف قطرها 40 m بسرعة 15 m/s. القوة العمودية من الطريق عليها نحو…',
  'Un’auto da 1,200 kg passa sulla cima di un dosso di raggio 40 m a 15 m/s. La reazione normale della strada è circa…',
  'מכונית של 1,200 kg עוברת בפסגת גבעה ברדיוס 40 m ב־15 m/s. הכוח הנורמלי של הכביש עליה הוא בערך…'),
-'At what speed would that car just lose contact at the hilltop?': (
- 'À quelle vitesse cette voiture perdrait-elle tout juste le contact au sommet ?',
- '¿A qué rapidez perdería ese coche justo el contacto en lo alto de la loma?',
- 'عند أي سرعة تفقد تلك السيارة التلامس بالكاد عند القمة؟',
- 'A quale velocità quell’auto perderebbe appena il contatto in cima?',
- 'באיזו מהירות המכונית הזאת בדיוק תאבד מגע בפסגה?'),
+'A car crosses the top of a hill of radius 40 m. At what speed would it just lose contact with the road?': (
+ 'Une voiture franchit le sommet d’une bosse de 40 m de rayon. À quelle vitesse perdrait-elle tout juste le contact avec la route ?',
+ 'Un coche pasa por lo alto de una loma de 40 m de radio. ¿A qué rapidez perdería justo el contacto con la carretera?',
+ 'سيارة تعبر قمة تلة نصف قطرها 40 m. عند أي سرعة تفقد التلامس مع الطريق بالكاد؟',
+ 'Un’auto passa sulla cima di un dosso di raggio 40 m. A quale velocità perderebbe appena il contatto con la strada?',
+ 'מכונית עוברת בפסגת גבעה ברדיוס 40 m. באיזו מהירות היא בדיוק תאבד מגע עם הכביש?'),
 'N = 0 when v² = gr: v = √(9.81 × 40) = 19.8 m/s': (
  'N = 0 quand v² = gr : v = √(9.81 × 40) = 19.8 m/s',
  'N = 0 cuando v² = gr: v = √(9.81 × 40) = 19.8 m/s',

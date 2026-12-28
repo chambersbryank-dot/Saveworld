@@ -75,7 +75,7 @@ TR = {
  'يتحرك بروتون بسرعة 2.0 × 10⁶ m/s عموديًا على مجال مقداره 0.10 T. القوة المؤثرة فيه…', 'Un protone si muove a 2.0 × 10⁶ m/s perpendicolarmente a un campo di 0.10 T. La forza su di esso è…',
  'פרוטון נע במהירות 2.0 × 10⁶ m/s בניצב לשדה של 0.10 T. הכוח הפועל עליו הוא…'),
 'F = evB = (1.602 × 10⁻¹⁹)(2.0 × 10⁶)(0.10) = 3.2 × 10⁻¹⁴ N': S('F = evB = (1.602 × 10⁻¹⁹)(2.0 × 10⁶)(0.10) = 3.2 × 10⁻¹⁴ N'),
-'The radius of that proton’s circle is…': ('Le rayon du cercle de ce proton vaut…', 'El radio del círculo de ese protón es…', 'نصف قطر دائرة ذلك البروتون…', 'Il raggio del cerchio di quel protone è…', 'רדיוס המעגל של הפרוטון הזה הוא…'),
+'A proton moves at 2.0 × 10⁶ m/s perpendicular to a 0.10 T field. The radius of its circle is…': ('Un proton se déplace à 2,0 × 10⁶ m/s perpendiculairement à un champ de 0,10 T. Le rayon de son cercle vaut…', 'Un protón se mueve a 2,0 × 10⁶ m/s perpendicular a un campo de 0,10 T. El radio de su círculo es…', 'يتحرك بروتون بسرعة 2.0 × 10⁶ m/s عموديًا على مجال مقداره 0.10 T. نصف قطر دائرته…', 'Un protone si muove a 2,0 × 10⁶ m/s perpendicolarmente a un campo di 0,10 T. Il raggio del suo cerchio è…', 'פרוטון נע במהירות 2.0 × 10⁶ m/s בניצב לשדה של 0.10 T. רדיוס המעגל שלו הוא…'),
 'A positive charge moves in the +x direction through a field that points in +y. The force on it points in…': (
  'Une charge positive se déplace selon +x dans un champ orienté selon +y. La force sur elle est orientée selon…',
  'Una carga positiva se mueve en el sentido +x en un campo que apunta según +y. La fuerza sobre ella apunta según…',
@@ -116,10 +116,10 @@ TR = {
 'A loop of area 0.020 m² carries 3.0 A. Its magnetic moment is…': ('Une spire d’aire 0.020 m² est parcourue par 3.0 A. Son moment magnétique vaut…',
  'Una espira de área 0.020 m² lleva 3.0 A. Su momento magnético es…', 'حلقة مساحتها 0.020 m² يمر فيها 3.0 A. عزمها المغناطيسي…',
  'Una spira di area 0.020 m² è percorsa da 3.0 A. Il suo momento magnetico è…', 'לולאה בשטח 0.020 m² נושאת 3.0 A. המומנט המגנטי שלה הוא…'),
-'That loop sits in a 0.50 T field with its moment perpendicular to B. The torque on it is…': (
- 'Cette spire est dans un champ de 0.50 T, son moment perpendiculaire à B. Le couple sur elle vaut…', 'Esa espira está en un campo de 0.50 T con su momento perpendicular a B. El par sobre ella es…',
- 'توجد تلك الحلقة في مجال 0.50 T وعزمها عمودي على B. العزم المؤثر فيها…', 'Quella spira si trova in un campo di 0.50 T con il momento perpendicolare a B. Il momento torcente su di essa è…',
- 'הלולאה הזו נמצאת בשדה של 0.50 T והמומנט שלה ניצב ל־B. מומנט הכוח עליה הוא…'),
+'A loop with a magnetic moment of 0.060 A·m² sits in a 0.50 T field, with its moment perpendicular to B. The torque on it is…': (
+ 'Une spire de moment magnétique 0.060 A·m² est dans un champ de 0.50 T, son moment perpendiculaire à B. Le couple sur elle vaut…', 'Una espira con momento magnético de 0.060 A·m² está en un campo de 0.50 T, con su momento perpendicular a B. El par sobre ella es…',
+ 'حلقة عزمها المغناطيسي 0.060 A·m² موجودة في مجال 0.50 T وعزمها عمودي على B. عزم الدوران المؤثر فيها…', 'Una spira con momento magnetico di 0.060 A·m² si trova in un campo di 0.50 T, con il momento perpendicolare a B. Il momento torcente su di essa è…',
+ 'לולאה עם מומנט מגנטי של 0.060 A·m² נמצאת בשדה של 0.50 T והמומנט שלה ניצב ל־B. מומנט הכוח עליה הוא…'),
 'The torque on a current loop is zero when its magnetic moment points along B.': ('Le couple sur une spire de courant est nul quand son moment magnétique est dirigé selon B.',
  'El par sobre una espira de corriente es cero cuando su momento magnético apunta según B.', 'يكون العزم على حلقة تيار صفرًا عندما يتجه عزمها المغناطيسي على امتداد B.',
  'Il momento torcente su una spira è nullo quando il suo momento magnetico è diretto lungo B.', 'מומנט הכוח על לולאת זרם הוא אפס כשהמומנט המגנטי שלה מכוון לאורך B.'),

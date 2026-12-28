@@ -102,12 +102,12 @@ TR = {
  'تبدأ دون سرعة رأسية: t = √(2h/g) = √(2.5/9.81) = 0.505 s',
  'Parte senza velocità verticale: t = √(2h/g) = √(2.5/9.81) = 0.505 s',
  'הוא מתחיל בלי מהירות אנכית: t = √(2h/g) = √(2.5/9.81) = 0.505 s'),
-'How far from the table does that ball land?': (
- 'À quelle distance de la table cette bille atterrit-elle ?',
- '¿A qué distancia de la mesa cae esa bola?',
- 'على أي بعد من الطاولة تهبط تلك الكرة؟',
- 'A che distanza dal tavolo atterra quella pallina?',
- 'באיזה מרחק מהשולחן נוחת הכדור הזה?'),
+'A ball rolls off a 1.25 m high table at 3.0 m/s. How far from the table does it land?': (
+ 'Une bille quitte une table de 1,25 m de haut à 3,0 m/s. À quelle distance de la table atterrit-elle ?',
+ 'Una bola sale rodando de una mesa de 1,25 m de altura a 3,0 m/s. ¿A qué distancia de la mesa cae?',
+ 'تتدحرج كرة عن طاولة ارتفاعها 1.25 m بسرعة 3.0 m/s. على أي بعد من الطاولة تهبط؟',
+ 'Una pallina rotola giù da un tavolo alto 1,25 m a 3,0 m/s. A che distanza dal tavolo atterra?',
+ 'כדור מתגלגל מקצה שולחן בגובה 1.25 m ב־3.0 m/s. באיזה מרחק מהשולחן הוא נוחת?'),
 'A projectile launched at 15° and one launched at 75° with the same speed on level ground have…': (
  'Un projectile lancé à 15° et un autre lancé à 75° avec la même vitesse sur sol plat ont…',
  'Un proyectil lanzado a 15° y otro lanzado a 75° con la misma rapidez en terreno llano tienen…',
@@ -192,12 +192,12 @@ TR = {
  '5.0 m/s² بعيدًا عن المركز',
  '5.0 m/s² in allontanamento dal centro',
  '\u200f5.0 m/s² הרחק מהמרכז'),
-'The same car now also speeds up at 2.0 m/s² on that curve. The size of its acceleration is…': (
- 'La même voiture accélère maintenant aussi de 2.0 m/s² dans ce virage. La norme de son accélération vaut…',
- 'El mismo coche ahora también acelera a 2.0 m/s² en esa curva. El módulo de su aceleración es…',
- 'تتسارع السيارة نفسها الآن أيضًا بمعدل 2.0 m/s² في ذلك المنعطف. مقدار تسارعها…',
- 'La stessa auto ora accelera anche di 2.0 m/s² in quella curva. Il modulo della sua accelerazione è…',
- 'אותה מכונית מאיצה עכשיו גם ב־2.0 m/s² באותו עיקול. גודל התאוצה שלה הוא…'),
+'A car at 20 m/s in a curve of radius 80 m also speeds up at 2.0 m/s². The size of its acceleration is…': (
+ 'Une voiture roulant à 20 m/s dans un virage de 80 m de rayon accélère aussi de 2.0 m/s². La norme de son accélération vaut…',
+ 'Un coche a 20 m/s en una curva de 80 m de radio también acelera a 2.0 m/s². El módulo de su aceleración es…',
+ 'سيارة تسير بسرعة 20 m/s في منعطف نصف قطره 80 m وتتسارع أيضًا بمعدل 2.0 m/s². مقدار تسارعها…',
+ 'Un’auto a 20 m/s in una curva di raggio 80 m accelera anche di 2.0 m/s². Il modulo della sua accelerazione è…',
+ 'מכונית שנוסעת ב־20 m/s בעיקול ברדיוס 80 m מאיצה גם ב־2.0 m/s². גודל התאוצה שלה הוא…'),
 'In normal–tangential coordinates, the tangential acceleration changes the…': (
  'En coordonnées normale–tangentielle, l’accélération tangentielle change la…',
  'En coordenadas normal–tangencial, la aceleración tangencial cambia la…',
