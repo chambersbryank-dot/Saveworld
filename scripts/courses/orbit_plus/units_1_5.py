@@ -77,7 +77,7 @@ U[2] = dict(
   ('The specific energy of an elliptical orbit is…', 'negative', 'zero', 'positive', 'equal to the speed', 'Bound orbits have ε = −μ/(2a), which is below zero.'),
   ('Two orbits around Earth have the same semi-major axis but different eccentricities. They have the same…', 'period and energy', 'perigee', 'angular momentum', 'speed at every point', 'Both depend only on a.'),
   ('An orbit has r_p = 7000 km and r_a = 9000 km. Its semi-major axis is…', '8000 km', '16,000 km', '2000 km', '7937 km', '(7000 + 9000)/2 = 8000.'),
-  ('The eccentricity of the orbit in the last question is…', '0.125', '0.25', '0.78', '0.143', '2000/16,000 = 0.125.'),
+  ('An orbit has r_p = 7000 km and r_a = 9000 km. Its eccentricity is…', '0.125', '0.25', '0.78', '0.143', '2000/16,000 = 0.125.'),
   ('A conic with e = 1 is…', 'a parabola', 'a circle', 'an ellipse', 'a hyperbola', 'It is the border between bound and unbound paths.'),
   ('At apogee, compared with perigee, a satellite is…', 'slower and farther out', 'faster and farther out', 'slower and closer in', 'at the same speed', 'Angular momentum r × v is the same at both ends.'),
   ('A satellite has r_p = 7000 km, v_p = 9 km/s and r_a = 14,000 km. Its apogee speed is…', '4.5 km/s', '9 km/s', '18 km/s', '6.4 km/s', '7000 × 9/14,000 = 4.5.'),

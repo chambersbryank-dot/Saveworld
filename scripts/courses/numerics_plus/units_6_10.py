@@ -31,7 +31,7 @@ U[6] = dict(
   ('For the same values, f(1) = 4, f(2) = 7, f(3) = 12, the second difference for f″(2) is…', '2', '1', '4', '8', '12 − 14 + 4 = 2.'),
   ('Why does the error of a difference formula grow when h is very small?', 'Rounding error is divided by h', 'The Taylor series stops converging', 'The function stops being smooth', 'The order of the formula drops to zero', 'The top of the fraction is a small difference of rounded numbers.'),
   ('In double precision, the best step for a forward difference with f and x near 1 is about…', '10⁻⁸', '10⁻¹⁶', '10⁻²', '1', 'It is about √ε = 1.49 × 10⁻⁸.'),
-  ('For a central difference in the same setting, the best step is about…', '6 × 10⁻⁶', '6 × 10⁻¹²', '6 × 10⁻²', '6 × 10⁻¹⁶', 'It is about the cube root of ε.'),
+  ('In double precision, the best step for a central first difference with f and x near 1 is about…', '6 × 10⁻⁶', '6 × 10⁻¹²', '6 × 10⁻²', '6 × 10⁻¹⁶', 'It is about the cube root of ε.'),
   ('Which formula is exact for every quadratic, apart from rounding?', 'The central difference', 'The forward difference', 'The backward difference', 'None of the three', 'Its error depends on the third derivative, which is 0 for a quadratic.'),
   ('What does Richardson extrapolation do?', 'Cancels the leading error term', 'Removes all rounding error', 'Predicts beyond the data', 'Smooths noisy measurements', 'It combines results at two step sizes.'),
   ('Central differences give D(h) = 2.04 and D(h/2) = 2.01. Richardson extrapolation gives…', '2.00', '2.02', '2.03', '1.98', '(4 × 2.01 − 2.04)/3 = 2.00.'),
