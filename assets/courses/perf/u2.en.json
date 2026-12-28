@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "In steady level flight with thrust along the path…",
+      "opts": [
+        "L = T and W = D",
+        "L = W and T = D",
+        "L = 2W and T = 2D",
+        "L = D and T = W"
+      ],
+      "ok": 1,
+      "why": "Nothing accelerates, so the forces balance in each direction.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "In C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>², the term KC<sub>L</sub>² is…",
+      "opts": [
+        "induced drag",
+        "zero-lift drag",
+        "skin friction",
+        "wave drag"
+      ],
+      "ok": 0,
+      "why": "It is the part that grows with the square of lift.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "For a parabolic polar, (L/D)max occurs where…",
+      "opts": [
+        "KC<sub>L</sub>² = 3C<sub>D0</sub>",
+        "C<sub>L</sub> = C<sub>Lmax</sub>",
+        "C<sub>L</sub> = 0",
+        "KC<sub>L</sub>² = C<sub>D0</sub>"
+      ],
+      "ok": 3,
+      "why": "Setting the derivative of C<sub>D</sub>/C<sub>L</sub> to zero makes the two parts equal.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "At (L/D)max, the total drag coefficient equals…",
+      "opts": [
+        "C<sub>D0</sub>",
+        "4C<sub>D0</sub>",
+        "2C<sub>D0</sub>",
+        "3C<sub>D0</sub>"
+      ],
+      "ok": 2,
+      "why": "Parasite and induced parts are equal there.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "With C<sub>D0</sub> = 0.025 and K = 0.04, (L/D)max is about…",
+      "opts": [
+        "31.6",
+        "7.9",
+        "15.8",
+        "25.0"
+      ],
+      "ok": 2,
+      "why": "1/(2 × √(0.04 × 0.025)) = 15.81.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "With C<sub>D0</sub> = 0.018 and K = 0.05, the C<sub>L</sub> for best L/D is…",
+      "opts": [
+        "0.36",
+        "0.90",
+        "0.60",
+        "1.67"
+      ],
+      "ok": 2,
+      "why": "√(0.018/0.05) = 0.60.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "An aircraft of weight 300 kN has (L/D)max = 15. Its least drag in level flight is…",
+      "opts": [
+        "20 kN",
+        "4500 kN",
+        "45 kN",
+        "15 kN"
+      ],
+      "ok": 0,
+      "why": "D = W/(L/D) = 300/15 = 20 kN.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "Doubling the aspect ratio with e unchanged changes K by a factor of…",
+      "opts": [
+        "1/2",
+        "2",
+        "1/4",
+        "4"
+      ],
+      "ok": 0,
+      "why": "K = 1/(πeAR).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "Why are glider wings long and thin?",
+      "opts": [
+        "A high aspect ratio lowers the weight",
+        "A thin wing cannot stall at all",
+        "A long wing removes skin friction",
+        "A high aspect ratio lowers induced drag"
+      ],
+      "ok": 3,
+      "why": "Gliders fly at fairly high C<sub>L</sub>, where induced drag matters most.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "At a given weight, altitude and wing area, flying slower needs…",
+      "opts": [
+        "zero C<sub>L</sub>",
+        "a lower C<sub>L</sub>",
+        "the same C<sub>L</sub>",
+        "a higher C<sub>L</sub>"
+      ],
+      "ok": 3,
+      "why": "C<sub>L</sub> = W/(qS), and q falls with V².",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "An aircraft has W = 200 kN, S = 50 m² and q = 8 kPa. In level flight its C<sub>L</sub> is…",
+      "opts": [
+        "2.00",
+        "0.50",
+        "0.80",
+        "0.25"
+      ],
+      "ok": 1,
+      "why": "200,000/(8000 × 50) = 0.50.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "Which change lowers C<sub>D0</sub>?",
+      "opts": [
+        "More fuel in the tanks",
+        "A higher angle of attack",
+        "Smoother surfaces and fairings",
+        "A higher lift coefficient"
+      ],
+      "ok": 2,
+      "why": "C<sub>D0</sub> is the drag coefficient at zero lift, mostly friction and form drag.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "The Oswald efficiency factor e in a drag polar is usually…",
+      "opts": [
+        "negative",
+        "less than 1",
+        "larger than AR",
+        "exactly 2"
+      ],
+      "ok": 1,
+      "why": "Real wings and fuselages add more lift-dependent drag than the ideal.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "An airplane flies at half its best-L/D lift coefficient. Compared with parasite drag, its induced drag is…",
+      "opts": [
+        "one quarter as large",
+        "one half as large",
+        "four times as large",
+        "twice as large"
+      ],
+      "ok": 0,
+      "why": "Induced drag goes as C<sub>L</sub>², and the two are equal at C<sub>L</sub>*.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "With C<sub>L</sub> = 0.4 and C<sub>D</sub> = 0.025, L/D is…",
+      "opts": [
+        "16",
+        "0.01",
+        "62.5",
+        "10"
+      ],
+      "ok": 0,
+      "why": "0.4/0.025 = 16.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "The parabolic polar is least reliable…",
+      "opts": [
+        "at the best L/D speed",
+        "near stall and near Mach 1",
+        "at cruise far from stall",
+        "in smooth, attached flow"
+      ],
+      "ok": 1,
+      "why": "Separation near stall and wave drag near Mach 1 are not in the model.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "L/D for a given aircraft in level flight depends mainly on…",
+      "opts": [
+        "the time in the air",
+        "its color",
+        "the engine maker",
+        "its lift coefficient"
+      ],
+      "ok": 3,
+      "why": "Speed, weight and altitude all act through C<sub>L</sub>, apart from Mach and Reynolds effects.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "Cutting both C<sub>D0</sub> and K by half changes (L/D)max by a factor of…",
+      "opts": [
+        "1/2",
+        "2",
+        "√2",
+        "4"
+      ],
+      "ok": 1,
+      "why": "(L/D)max goes as 1/√(KC<sub>D0</sub>).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "A truss-braced wing aims to raise (L/D)max mainly by…",
+      "opts": [
+        "raising the stall speed",
+        "raising the weight of the wing",
+        "removing the need for lift",
+        "lowering K with a longer span"
+      ],
+      "ok": 3,
+      "why": "The strut carries load, so a longer and thinner wing becomes practical.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Forces in Flight and the Drag Polar",
+      "q": "A wing has e = 0.8 and AR = 10. K is about…",
+      "opts": [
+        "0.127",
+        "0.080",
+        "0.040",
+        "0.400"
+      ],
+      "ok": 2,
+      "why": "1/(π × 0.8 × 10) = 0.0398.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Level-flight balance",
+      "b": "L = W and T = D."
+    },
+    {
+      "f": "Level-flight C<sub>L</sub>",
+      "b": "C<sub>L</sub> = W/(qS)."
+    },
+    {
+      "f": "Parabolic drag polar",
+      "b": "C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>²."
+    },
+    {
+      "f": "C<sub>D0</sub>",
+      "b": "Drag coefficient at zero lift: friction and form drag."
+    },
+    {
+      "f": "Induced-drag factor K",
+      "b": "K = 1/(πeAR)."
+    },
+    {
+      "f": "Condition for (L/D)max",
+      "b": "Induced drag equals parasite drag."
+    },
+    {
+      "f": "C<sub>L</sub> for best L/D",
+      "b": "C<sub>L</sub>* = √(C<sub>D0</sub>/K)."
+    },
+    {
+      "f": "C<sub>D</sub> at best L/D",
+      "b": "2C<sub>D0</sub>."
+    },
+    {
+      "f": "Formula for (L/D)max",
+      "b": "1/(2√(KC<sub>D0</sub>))."
+    },
+    {
+      "f": "Least drag in level flight",
+      "b": "D<sub>min</sub> = W/(L/D)max."
+    },
+    {
+      "f": "Dynamic pressure",
+      "b": "q = ½ρV²."
+    },
+    {
+      "f": "Oswald efficiency e",
+      "b": "A factor, usually below 1, for how near the lift-dependent drag is to the ideal."
+    },
+    {
+      "f": "Aspect ratio",
+      "b": "Span squared divided by wing area."
+    },
+    {
+      "f": "Doubling AR at fixed e",
+      "b": "Halves K and raises (L/D)max by √2."
+    },
+    {
+      "f": "Where the parabolic polar fails",
+      "b": "Near stall and in the transonic drag rise."
+    },
+    {
+      "f": "Sample airliner (L/D)max",
+      "b": "16.67 at C<sub>L</sub> = 0.667."
+    },
+    {
+      "f": "Sample airliner least drag",
+      "b": "35.3 kN."
+    },
+    {
+      "f": "L/D as a measure",
+      "b": "Aerodynamic efficiency."
+    },
+    {
+      "f": "Faster than best L/D",
+      "b": "Parasite drag dominates."
+    },
+    {
+      "f": "Slower than best L/D",
+      "b": "Induced drag dominates."
+    }
+  ]
+}
