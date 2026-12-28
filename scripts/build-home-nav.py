@@ -170,25 +170,10 @@ def language_switch(lang, page, s):
         return tag
     return re.sub(r'<a\b[^>]*>', mark, block)
 
-# Every Solutions menu page lives in each language folder. Space.html is also in
-# the Earth & Space Map menu, so that menu keeps its own href rule.
-SOL_PAGES = (
-    'Solutions.html', 'Earth_Observation.html', 'Deforestation.html', 'Lakes.html',
-    'Oceans.html', 'Polar.html', 'Rivers.html', 'Space.html', 'Topics.html',
-)
-
 def nav_href(lang, href):
-    # Courses.html lived in each language folder. Its replacement does too.
-    # From_Classroom_to_Solution.html and the new Forests, Lakes and Polar hub links also stay in the current language.
-    # Donate / Help should preserve language and lead to our central donation hub.
-    if href.split('#')[0] in ('Undergraduate_Studies.html', 'From_Classroom_to_Solution.html', 'Future_Programs.html', 'Deforestation.html', 'Lakes.html', 'Polar.html', 'Ways_to_Help.html'):
-        return href
-    return ('' if lang == 'en' else '../') + href
-
-def sol_href(href):
-    # Dec 28 2026: every Solutions item, and the Solutions trigger, stays in the selected language.
-    if href.split('#')[0] not in SOL_PAGES:
-        raise SystemExit(f'unexpected Solutions href {href}')
+    # Dec 28 2026: the whole top bar stays in the selected language. Every menu
+    # page, including Space.html#satmap and Ways_to_Help.html#donate, lives in
+    # each language folder. Language-switcher links are built separately.
     return href
 
 def sub_label(lang, key):
@@ -228,11 +213,10 @@ def simplify(lang, s, page):
                 lis.append(f'<li><span class="spn-soon">{E(sub_label(lang, lab))}</span></li>')
                 continue
             cur = ' aria-current="page"' if href.split('#')[0] == page else ''
-            link = sol_href(href) if key == 'sol' else nav_href(lang, href)
-            lis.append(f'<li><a href="{link}"{cur}>{E(sub_label(lang, lab))}</a></li>')
+            lis.append(f'<li><a href="{nav_href(lang, href)}"{cur}>{E(sub_label(lang, lab))}</a></li>')
         items.append(
             f'<li class="spn-dd{" is-current" if cur_top else ""}">'
-            f'<a class="spn-trig spn-trig-link" href="{sol_href(head) if key == "sol" else nav_href(lang, head)}" aria-expanded="false" aria-controls="spn-{key}">{E(t[top])}<span class="spn-chev" aria-hidden="true"></span></a>'
+            f'<a class="spn-trig spn-trig-link" href="{nav_href(lang, head)}" aria-expanded="false" aria-controls="spn-{key}">{E(t[top])}<span class="spn-chev" aria-hidden="true"></span></a>'
             f'<ul class="spn-sub" id="spn-{key}">{"".join(lis)}</ul></li>')
     donate_cur = ' aria-current="page"' if page == 'Ways_to_Help.html' else ''
     donate = '' if page == 'Space.html' or not has_donate else f'<li class="spn-cta nav-help"><a href="{nav_href(lang, "Ways_to_Help.html#donate")}"{donate_cur}>{E(t["donate"])}</a></li>'
@@ -244,7 +228,7 @@ def simplify(lang, s, page):
     search_cur = ' aria-current="page"' if page == 'Search.html' else ''
     util = (f'<ul class="spn-util" aria-label="{E(t["util"])}">{sw}'
             f'<li><a href="{search_href}"{search_cur}>{SEARCH_SVG}{E(SEARCH[lang])}</a></li>'
-            f'<li><a href="{pre}index.html#newsletter">{E(t["news"])}</a></li></ul>')
+            f'<li><a href="index.html#newsletter">{E(t["news"])}</a></li></ul>')
     s = replace_ul(s, 'spn-util', util)
     s = re.sub(r'styles\.css\?v=([^"\']+)', lambda m: 'styles.css?v=' + newer(m.group(1), '20261202f'), s)
     s = re.sub(r'site\.js\?v=([^"\']+)', lambda m: 'site.js?v=' + newer(m.group(1), '20261202a'), s)
