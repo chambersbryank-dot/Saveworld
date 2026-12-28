@@ -1,0 +1,56 @@
+/* English Upcoming Launches story page only. Translated launch pages do not load this file. */
+html body.pranjay.ul-page #launch-jumps{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.6rem;margin:1rem auto 0;padding:.2rem 1rem .4rem;max-width:52rem}
+html body.pranjay.ul-page #launch-jumps a{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;width:max-content;max-width:100%;min-height:44px;padding:.7em;white-space:normal;text-align:center;line-height:1.2;border-radius:999px;color:#171717;text-decoration:none;background:rgba(255,255,255,.28);border:1.5px solid rgba(255,255,255,.95);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08);font:inherit;font-size:1.05rem;font-weight:500}
+html body.pranjay.ul-page #launch-jumps a:hover{background:rgba(255,255,255,.42);color:#171717}
+html body.pranjay.ul-page #launch-jumps a:focus-visible{outline:3px solid #0a4f78;outline-offset:3px}
+#launch-story,#launches,#orbit-climb,#how,#hub-formulas,#quiz,#launch-sources,#launch-action{scroll-margin-top:calc(var(--nav-height,96px) + 1rem)}
+#launch-story,#orbit-climb,#launch-sources{width:min(1100px,100% - 3rem);margin:1.2rem auto 1.6rem;box-sizing:border-box}
+#launch-story .launch-chapter{margin:1rem 0;padding:1.05rem 1.15rem 1.15rem;border-radius:22px;background:rgba(255,255,255,.62);border:1.5px solid rgba(255,255,255,.95);box-shadow:0 10px 28px rgba(16,24,40,.08)}
+#launch-story h2,#orbit-climb h2{margin:.1rem 0 .55rem;font-size:clamp(1.35rem,2.6vw,1.85rem)}
+#launch-story p,#orbit-climb p{margin:.45rem 0;line-height:1.55}
+#launch-story .launch-figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.85rem;margin:.8rem 0 .2rem}
+#launch-story figure{margin:0}
+#launch-story figure img{width:100%;height:14rem;object-fit:cover;object-position:center;border-radius:16px;display:block;background:#fff}
+#launch-story figcaption{margin:.35rem 0 0;font-size:.86rem;line-height:1.35}
+#launch-story .learn-cue,#orbit-climb .learn-cue,#hub-formulas .learn-cue{margin:.7rem 0 0;padding:.65rem .8rem;border-radius:14px;background:rgba(10,79,120,.06);border-inline-start:3px solid #0a4f78}
+#launch-story sup a,#launch-sources a{color:#0a4f78}
+.ul-back-space{margin:.6rem auto 0;text-align:center}
+#orbit-climb .climb-steps{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin:.6rem 0}
+#orbit-climb .climb-steps button{min-height:44px;padding:.55em .85em;border-radius:999px;border:1.5px solid rgba(255,255,255,.95);background:rgba(255,255,255,.35);font:inherit;cursor:pointer}
+#orbit-climb .climb-steps button[aria-pressed="true"]{background:#0a4f78;color:#fff;border-color:#0a4f78}
+#orbit-climb .climb-steps button:focus-visible{outline:3px solid #0a4f78;outline-offset:3px}
+#orbit-climb .climb-panel{padding:1rem 1.1rem;border-radius:18px;background:rgba(255,255,255,.7);border:1.5px solid rgba(255,255,255,.95)}
+#orbit-climb .climb-stage{display:block;width:100%;max-width:36rem;height:auto;margin:.4rem auto .2rem}
+#launch-sources ol{padding-left:1.3rem}
+#launch-sources li{margin:.45rem 0;line-height:1.45;overflow-wrap:anywhere}
+html body.pranjay.ul-page main #launch-action{display:block;box-sizing:border-box;width:min(900px,calc(100% - 3rem));max-width:900px;margin:2.8rem auto 2rem;padding:0;text-align:center;color:#171717;background:transparent;border:0;box-shadow:none}
+#launch-action>h2{margin:0 auto .7rem;text-align:center;color:#111}
+#launch-action .launch-action-panel{display:flex;flex-direction:column;align-items:center;gap:.9rem;margin:0 auto;text-align:center}
+#launch-action .launch-action-intro{margin:0 auto;max-width:44rem;line-height:1.55}
+html body.pranjay.ul-page main #launch-action .launch-action-primary{display:inline-flex;flex-direction:column;align-items:center;gap:.25rem;min-height:44px;padding:.35rem;color:#0a4f78;font-weight:700;text-decoration:none;background:transparent;border:0;box-shadow:none}
+#launch-action .launch-action-primary img{display:block;inline-size:clamp(110px,20vw,158px);max-inline-size:100%;height:auto;margin:0 auto}
+#launch-action .launch-action-other-causes{display:block;font-size:.92rem;font-weight:400;line-height:1.35;max-width:30rem;color:#171717}
+#launch-action .launch-action-primary span{text-decoration:underline;text-underline-offset:.18em}
+#launch-action .launch-action-links{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:stretch;gap:.55rem;width:min(100%,35rem);margin:0 auto}
+#launch-action .launch-action-or{align-self:center;font-weight:500}
+html body.pranjay.ul-page main #launch-action .launch-action-link{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:44px;padding:.65em .8em;white-space:normal;text-align:center;line-height:1.25;border-radius:999px;color:#171717;text-decoration:none;background:rgba(255,255,255,.55);border:1.5px solid rgba(255,255,255,.95);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 8px 18px rgba(16,24,40,.08);font:inherit;font-size:1.05rem;font-weight:500}
+#launch-action .launch-action-choice-icon{display:block;font-size:1.3em;line-height:1.15;margin-bottom:.25rem}
+#launch-action .launch-action-link strong,#launch-action .launch-action-share strong{display:block;font-weight:700;line-height:1.15}
+#launch-action .launch-action-link small,#launch-action .launch-action-share small{display:block;font-size:.9em;line-height:1.25;margin-top:.22rem}
+html body.pranjay.ul-page main #launch-action .launch-action-share{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.15rem .4rem;font-weight:600;color:#0a4f78;text-decoration:underline;background:transparent;border:0}
+@media(max-width:600px){
+  #launch-story,#orbit-climb,#launch-sources{width:calc(100% - 2rem)}
+  html body.pranjay.ul-page main #launch-action{width:calc(100% - 2rem)}
+  #launch-action .launch-action-links{gap:.35rem}
+  html body.pranjay.ul-page main #launch-action .launch-action-link{padding:.55em .4em;font-size:1rem}
+  #launch-story figure img{height:12rem}
+}
+@media(prefers-reduced-transparency:reduce){
+  html body.pranjay.ul-page #launch-jumps a,#orbit-climb .climb-steps button{background:#fff}
+}
+@media(forced-colors:active){
+  html body.pranjay.ul-page #launch-jumps a,#orbit-climb .climb-steps button,#launch-action .launch-action-link{border:1px solid ButtonText}
+}
+
+@keyframes launch-action-wobble{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-4px) rotate(-5deg)}50%{transform:translateY(-7px) rotate(5deg)}75%{transform:translateY(-2px) rotate(-3deg)}}
+@media(prefers-reduced-motion:no-preference){#launch-action .launch-action-primary:is(:hover,:focus-visible) img{animation:launch-action-wobble .65s ease-in-out 1}}
