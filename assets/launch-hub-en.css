@@ -74,3 +74,77 @@ html body.pranjay:is(.hub-page,.ul-page) main #launch-action :is(.launch-action-
 @media(max-width:600px){html body.pranjay:is(.hub-page,.ul-page) main #launch-action{width:calc(100% - 2rem)!important;margin-top:2rem!important}#launch-action .launch-action-links{gap:.35rem}html body.pranjay:is(.hub-page,.ul-page) main #launch-action .launch-action-link{padding:.55em .4em!important;font-size:1rem!important}}
 @media(prefers-reduced-transparency:reduce){html body.pranjay:is(.hub-page,.ul-page) main #launch-action .launch-action-link{background:#fff!important;-webkit-backdrop-filter:none;backdrop-filter:none}}
 @media(forced-colors:active){html body.pranjay:is(.hub-page,.ul-page) main #launch-action .launch-action-link{border:1px solid ButtonText!important;box-shadow:none!important;color:LinkText!important}html body.pranjay:is(.hub-page,.ul-page) main #launch-action :is(.launch-action-primary,.launch-action-share){color:LinkText!important}html body.pranjay:is(.hub-page,.ul-page) main #launch-action :is(.launch-action-primary,.launch-action-link,.launch-action-share):focus-visible{outline-color:Highlight!important}}
+
+/* Rivers lower-hub parity. Intentional: scope to English Launches below Science in
+   Action; do not add hub-page/soln-page body classes (hero/tracker are separate). */
+html body.pranjay.ul-page main :is(#hub-spotlight,#hub-formulas,#quiz,#launch-sources,.next-solutions){
+  display:grid!important;grid-template-columns:minmax(0,1fr) max-content;column-gap:.75rem;align-items:center;
+  scroll-margin-top:calc(var(--spn-h,96px) + .6rem);
+  width:min(1150px,calc(100% - 3rem));max-width:none!important;box-sizing:border-box;
+  margin:2.6rem auto 0!important;padding-inline:0!important;
+  font-size:inherit!important;font-family:inherit!important;letter-spacing:normal!important;text-transform:none!important;
+  background:transparent!important;color:#171717!important
+}
+html body.pranjay.ul-page main :is(#hub-spotlight,#hub-formulas,#quiz,#launch-sources,.next-solutions)>h2{
+  grid-area:1/1;min-width:0;margin-top:0!important;color:#111!important;
+  font-family:inherit!important;font-weight:700!important;font-size:clamp(1.6rem,3vw,2.2rem)!important;
+  letter-spacing:normal!important;text-transform:none!important;text-shadow:0 0 1px #fff,0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff!important
+}
+html body.pranjay.ul-page main :is(#hub-spotlight,#hub-formulas,#quiz,#launch-sources,.next-solutions)>.sol-top{
+  grid-area:1/2;margin:0!important;justify-self:end;align-self:center
+}
+html body.pranjay.ul-page main :is(#hub-spotlight,#hub-formulas,#quiz,#launch-sources,.next-solutions)>:not(h2):not(.sol-top){grid-column:1/-1}
+html body.pranjay.ul-page main :is(#hub-spotlight,#hub-formulas,#quiz,#launch-sources,.next-solutions) a.sol-top-a{
+  display:inline-flex;align-items:center;width:max-content;max-width:100%;color:#171717!important;text-shadow:none!important;
+  font-weight:500!important;background:rgba(255,255,255,.55)!important;border:1.5px solid rgba(255,255,255,.95)!important;
+  border-radius:999px!important;padding:.12rem .65rem!important;font-size:.85rem!important;line-height:1.3!important;text-decoration:none!important
+}
+html body.pranjay.ul-page main :is(#hub-spotlight,#hub-formulas) .ws-grid{
+  gap:1.25rem!important;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr))
+}
+html body.pranjay.ul-page main :is(#hub-spotlight,#hub-formulas) .w-card{
+  min-width:0;background:#f1f1f1!important;color:#171717!important;border-color:rgba(23,23,23,.14)!important;overflow-wrap:anywhere
+}
+html body.pranjay.ul-page main :is(#hub-spotlight,#hub-formulas) .w-card h3{
+  color:#171717!important;background:transparent!important;font-family:inherit!important;font-size:1.35rem!important;font-weight:700!important;
+  text-transform:none!important;text-shadow:0 0 1px #fff,0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff!important
+}
+html body.pranjay.ul-page main :is(#hub-spotlight,#hub-formulas) .w-card p{
+  color:#171717!important;background:transparent!important;font-size:1.05rem;line-height:1.6;font-weight:400!important
+}
+html body.pranjay.ul-page main :is(#hub-spotlight,#hub-formulas,#quiz,#launch-sources) a:not(.sol-top-a):not(.share-btn):not(.sp-stick-link){
+  color:#0a4f78!important
+}
+html body.pranjay.ul-page main #hub-formulas .hub-example{font-weight:500!important}
+html body.pranjay.ul-page main #quiz{background:transparent!important;color:#171717!important;max-width:none!important;border-radius:0!important}
+html body.pranjay.ul-page main #quiz>h2{text-shadow:none!important}
+html body.pranjay.ul-page main #quiz :is(.quiz-intro,.quiz-q,.quiz-q legend,.quiz-fb,.quiz-fb p){color:#171717!important;font-weight:400!important}
+html body.pranjay.ul-page main #quiz :is(.quiz-num,.quiz-score){font-weight:700!important;color:#111!important}
+html body.pranjay.ul-page main #quiz .quiz-q{background:#f1f1f1!important;border:1px solid rgba(23,23,23,.14)!important;border-radius:20px!important}
+html body.pranjay.ul-page main #quiz .quiz-opts{gap:.7rem!important}
+html body.pranjay.ul-page main #quiz .quiz-opt.is-right[aria-pressed="true"]{background:#0a4f78!important;color:#fff!important;border-color:#0a4f78!important}
+html body.pranjay.ul-page main #quiz .quiz-opt.is-wrong[aria-pressed="true"]{background:#f1f1f1!important;color:#592626!important;border:2px solid #8a3a3a!important}
+html body.pranjay.ul-page main #launch-sources ol{padding-inline-start:1.3rem}
+html body.pranjay.ul-page main #launch-sources li{color:#171717!important;font-weight:400;line-height:1.6;overflow-wrap:anywhere}
+html body.pranjay.ul-page main .next-solutions li a{
+  display:inline-flex!important;align-items:center;justify-content:center;width:auto!important;max-width:100%;box-sizing:border-box;
+  min-height:44px!important;padding:.7em!important;white-space:normal!important;text-align:center;line-height:1.2!important;
+  border-radius:999px!important;color:#171717!important;text-shadow:none!important;text-decoration:none!important;
+  background:rgba(255,255,255,.28)!important;background-image:none!important;border:1.5px solid rgba(255,255,255,.95)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 20px rgba(16,24,40,.08)!important;
+  -webkit-backdrop-filter:blur(18px) saturate(180%)!important;backdrop-filter:blur(18px) saturate(180%)!important;
+  font-family:inherit!important;font-weight:500!important;font-size:1rem!important;letter-spacing:0!important;text-transform:none!important;filter:none!important
+}
+html body.pranjay.ul-page main .next-solutions li a:hover{background:rgba(255,255,255,.42)!important;color:#171717!important;filter:none!important}
+html body.pranjay.ul-page main .next-solutions li a:focus-visible{outline:3px solid #0a4f78!important;outline-offset:3px}
+@media(max-width:700px){
+  html body.pranjay.ul-page main :is(#hub-spotlight,#hub-formulas,#quiz,#launch-sources,.next-solutions){
+    width:min(1150px,calc(100% - 3rem))!important;margin-top:1.75rem!important
+  }
+}
+@media(prefers-reduced-transparency:reduce){
+  html body.pranjay.ul-page main .next-solutions li a{background:#fff!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+}
+@media(forced-colors:active){
+  html body.pranjay.ul-page main .next-solutions li a{border:1px solid ButtonText!important;box-shadow:none!important;forced-color-adjust:auto}
+}
