@@ -29,7 +29,7 @@ A333 = 'https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2
 A30 = 'https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/'
 S003 = 'https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/'
 A885 = 'https://ocw.mit.edu/courses/16-885j-aircraft-systems-engineering-fall-2005/'
-NPTEL = 'https://archive.nptel.ac.in/courses/101/106/101106042/'
+NPTEL = 'https://nptel.ac.in/courses/101106042'
 GRC = 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/'
 CC = 'ccncsa'
 

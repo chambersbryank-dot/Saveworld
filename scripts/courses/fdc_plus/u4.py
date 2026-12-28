@@ -120,7 +120,7 @@ U = {
   T('How ailerons roll the aircraft, with an interactive diagram.', 'Comment les ailerons font rouler l’avion, avec un schéma interactif.', 'Cómo los alerones hacen alabear el avión, con un diagrama interactivo.', 'كيف تُدحرج الجنيحات الطائرة، مع رسم تفاعلي.', 'Come gli alettoni fanno rollare l’aereo, con uno schema interattivo.', 'איך המאזנות מגלגלות את המטוס, עם תרשים אינטראקטיבי.')),
  ('MIT 16.333 Lecture 8: Lateral dynamics', A333 + 'resources/lecture_8/',
   T('Lecture notes on the spiral, roll and Dutch roll modes.', 'Notes de cours sur les modes spiral, de roulis et de roulis hollandais.', 'Apuntes sobre los modos espiral, de alabeo y de balanceo holandés.', 'ملاحظات محاضرة عن الأنماط الحلزوني والدحرجة والدحرجة الهولندية.', 'Appunti sui modi spirale, di rollio e di dutch roll.', 'רשימות הרצאה על אופני הספירלה, הגלגול והגלגול ההולנדי.')),
- ('NPTEL: Flight Dynamics II (Stability)', 'https://archive.nptel.ac.in/courses/101/106/101106042/',
+ ('NPTEL: Flight Dynamics II (Stability)', 'https://nptel.ac.in/courses/101106042',
   T('Lectures 18–22 cover lateral-directional static stability and control, with worked examples.', 'Les cours 18 à 22 traitent de la stabilité et du contrôle statiques latéraux-directionnels, avec exemples.', 'Las clases 18 a 22 tratan la estabilidad y el control estáticos lateral-direccionales, con ejemplos.', 'تتناول المحاضرات 18–22 الاستقرار والتحكم الاستاتيكيين الجانبيين الاتجاهيين، مع أمثلة محلولة.', 'Le lezioni 18–22 trattano stabilità e controllo statici latero-direzionali, con esempi svolti.', 'הרצאות 18–22 עוסקות ביציבות ובבקרה סטטיות רוחביות־כיווניות, עם דוגמאות פתורות.')),
 ],
 }

@@ -2,7 +2,7 @@
 
 Every film was checked on YouTube on Dec 13 2026 (title, channel, length, upload date, playableInEmbed = true):
 - NPTEL "Flight Dynamics II (Stability)", Prof. Nandan Kumar Sinha, IIT Madras: channel nptelhrd, playlist
-  PL54A4E6BABF2F90B9; course page https://archive.nptel.ac.in/courses/101/106/101106042/ . NPTEL states on
+  PL54A4E6BABF2F90B9; course page https://nptel.ac.in/courses/101106042 . NPTEL states on
   https://nptel.ac.in/aboutus: "Distributed under Creative Commons Attribution-NonCommercial-ShareAlike."
 - MIT OpenCourseWare 6.003 Signals and Systems (Fall 2011), Prof. Dennis Freeman: playlist PLUl4u3cNGP61kdPAOC7CzFjJZ8f1eMUxs.
 - MIT OpenCourseWare 16.885J Aircraft Systems Engineering (Fall 2005), Lecture 16 "Guidance, Navigation and Control"
