@@ -11,7 +11,8 @@ Then run: python3 scripts/build-critical.py --only Aircraft_Performance.html, an
 Film facts (read Dec 27 2026): titles, video IDs and license ("Creative Commons Attribution-NonCommercial-ShareAlike", no version)
 from nptel.ac.in/courses/101104061 and its lesson pages; the IDs were checked against the YouTube titles by the film-posters workflow
 (oEmbed). NPTEL lists no lengths for this course ("not available yet") and no upload day, so no length is shown and the year is that
-of the first run (Jul-Sep 2015). MIT 16.687 Lecture 12 is already on AERO 101 and Aerodynamics I.
+of the first run (Jul-Sep 2015). MIT 16.687 Lecture 12 is already on AERO 101 and Aerodynamics I; it was
+uploaded 2020-04-27 (dispatch board #871, AERO1-002), so it is cited as 2020. The course name keeps IAP 2019, when it was taught.
 """
 import html
 import importlib.util
@@ -54,7 +55,7 @@ FILMS = {
     'KNPxD7bbMP8': ('Take off Performance', FTA[0], '2015', None),
     'oxJPsge6T5w': ('Landing Performance', FTA[0], '2015', None),
     'WCEsOI9m97o': ('V-n Diagram', FTA[0], '2015', None),
-    '3sB64Au76h0': ('Lecture 12: Aircraft Performance', MIT, '2019', '1:05:32'),
+    '3sB64Au76h0': ('Lecture 12: Aircraft Performance', MIT, '2020', '1:05:32'),
 }
 SAME = lambda s: {k: s for k in W.LANGS}  # noqa: E731  English pass: the other languages come with the translation
 UNIT_FILMS = {
