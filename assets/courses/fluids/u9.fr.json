@@ -221,7 +221,7 @@
         "l’air doit encore s’éloigner derrière le rotor"
       ],
       "ok": 3,
-      "why": "Si l’air s’arrêtait, il n’en passerait plus. Au mieux, on obtient 16/27 de la puissance.",
+      "why": "Si l’air s’arrêtait, il n’en passerait plus. Au mieux, un rotor idéal dans un courant libre et non confiné obtient 16/27 de la puissance.",
       "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
       "srcName": "NASA Glenn: Boundary layer"
     },
@@ -352,7 +352,7 @@
     },
     {
       "f": "Loi de Stokes pour la traînée d’une sphère",
-      "b": "F = 3πμVD, pour Re inférieur à environ 1."
+      "b": "F = 3πμVD, pour un écoulement rampant : Re bien inférieur à 1. Près de Re = 1, ce n’est qu’une estimation grossière."
     },
     {
       "f": "Vitesse de sédimentation de Stokes",
@@ -368,7 +368,7 @@
     },
     {
       "f": "Limite de Betz",
-      "b": "C<sub>P</sub> vaut au plus 16/27, soit 59.3 %."
+      "b": "Pour un rotor idéal dans un courant libre et non confiné, C<sub>P</sub> vaut au plus 16/27, soit 59.3 %."
     },
     {
       "f": "Coefficient de puissance d’une turbine",

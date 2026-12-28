@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Recomputes the numbers in the Fluid Mechanics course and compares them with the source and with the built files.
 Run after build.py: python3 scripts/courses/fluids_plus/checks.py   exits 1 if
-  - a printed value is not the computed value rounded to the digits shown, or is missing from its unit's text;
+  - a printed value is not the computed value rounded to the digits shown (sign and power of ten included), or is not in its own field,
+    on one of the six pages or in one of the sixty banks; or a planted error is not caught (checks_fields.py);
   - Lab F (pump and system curves, throttling) differs from its own solution, in fluids.py or in Fluid_Mechanics.html;
   - any text of fluids.py, a Try it card, a quiz question or key, or a flashcard is not on the page or in the banks;
   - a printed "expression = value" step does not give the value shown (source and page);
@@ -17,6 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import fluids as FL  # noqa: E402
 from fluids_plus.units_1_5 import U as A  # noqa: E402
 from fluids_plus.units_6_10 import U as B  # noqa: E402
+from fluids_plus import checks_fields as K  # noqa: E402
 ROOT = Path(__file__).resolve().parents[3]
 g, rw, mu, ra, mua = 9.81, 998, 1.002e-3, 1.225, 1.789e-5
 area = lambda d: pi * d * d / 4  # noqa: E731
@@ -51,13 +53,13 @@ c(4, 20 * 15, 300, '300 N'); c(4, 1 - cos(radians(60)), .5, '0.50'); c(4, 30, 30
 # Unit 5
 c(5, 8 * .1 * 10 * 1e-4 / pi / .01 ** 4 / 1e3, 25.5, '25.5 kPa'); V = 1e-4 / pi / 1e-4; c(5, V, .318, '0.318 m/s'); c(5, 870 * V * .02 / .1, 55, 'Re = 55'); c(5, 1.1 ** 4, 1.46, '1.46')
 # Unit 6
-c(6, 20 * 5 * 1.004e-6 / 1.46e-5, 6.88, '6.88 m/s'); c(6, 1.789e-5 / 1.225 * 1e5, 1.46, '1.460 × 10⁻⁵'); c(6, 30 * 25 ** 3, 468750, '468,750'); c(6, 4.6875, 4.69, '4.69 MW')
+c(6, 20 * 5 * 1.004e-6 / 1.46e-5, 6.88, '6.88 m/s'); c(6, 1.789e-5 / 1.225, 1.460e-5, '1.460 × 10⁻⁵'); c(6, 30 * 25 ** 3, 468750, '468,750'); c(6, 4.6875, 4.69, '4.69 MW')
 # Unit 7
 hal = lambda Re, r: (-1.8 * log10((r / 3.7) ** 1.11 + 6.9 / Re)) ** -2  # noqa: E731
 V = .01 / area(.08); vh = V * V / 2 / g; Re = rw * V * .08 / mu; f = hal(Re, .045 / 80)
-c(7, V, 1.99, '1.99 m/s'); c(7, vh, .202, '0.202 m'); c(7, Re / 1e5, 1.59, '1.59 × 10⁵'); c(7, f, .0193, 'f = 0.0193'); c(7, f * 250 / .08 * vh, 12.2, '12.2 m'); c(7, 6 * vh, 1.2, '1.2 m'); c(7, f * 250 / .08 * vh + 6 * vh, 13.4, '13.4 m')
+c(7, V, 1.99, '1.99 m/s'); c(7, vh, .202, '0.202 m'); c(7, Re, 1.59e5, '1.59 × 10⁵'); c(7, f, .0193, 'f = 0.0193'); c(7, f * 250 / .08 * vh, 12.2, '12.2 m'); c(7, 6 * vh, 1.2, '1.2 m'); c(7, f * 250 / .08 * vh + 6 * vh, 13.4, '13.4 m')
 r = 1.5 ** 2.5; c(7, r, 2.76, '2.76'); c(7, .05 / (1 + r), .0133, '0.0133'); c(7, .05 * r / (1 + r), .0367, '0.0367')
-c(7, 4 * .06 / 1.0, .24, '0.24 m'); c(7, ra * 5 * .24 / mua / 1e4, 8.2, '8.2 × 10⁴'); c(7, .019 * 15 / .24 * .5 * ra * 25, 18.2, '18.2 Pa')
+c(7, 4 * .06 / 1.0, .24, '0.24 m'); c(7, ra * 5 * .24 / mua, 8.2e4, '8.2 × 10⁴'); c(7, .019 * 15 / .24 * .5 * ra * 25, 18.2, '18.2 Pa')
 c(7, .026 * 3 / .015, 5.2, '= 5.2'); c(7, 17.2 * 2.25 / 2 / g, 1.97, '1.97 m'); c(7, 12 / 17.2, .70, '70%'); c(7, round(10 * 4 / 2 / g, 1), 2.0, '2.0 m')
 # the Haaland check against Colebrook quoted in the quiz (2%)
 for Re in (5e3, 1e5, 1e7):
@@ -72,35 +74,23 @@ h = (101300 - 2340) / rw / g; c(8, h, 10.11, '10.11 m'); c(8, h - 4.2, 5.91, '5.
 c(8, 1000 * g * .04 * 25 / 14000, .70, '70%'); c(8, .9 ** 3, .729, '0.729')
 # Unit 9
 Re = ra * 3 * .5 / mua; Cf = 1.328 / sqrt(Re)
-c(9, Re / 1e5, 1.03, '1.03 × 10⁵'); c(9, 2500 / sqrt(Re), 7.8, '7.8 mm'); c(9, Cf, .00414, '0.00414'); c(9, Cf * .5 * ra * 9, .023, '0.023 N')
+c(9, Re, 1.03e5, '1.03 × 10⁵'); c(9, 2500 / sqrt(Re), 7.8, '7.8 mm'); c(9, Cf, .00414, '0.00414'); c(9, Cf * .5 * ra * 9, .023, '0.023 N')
 F = .3 * .5 * ra * 900 * 2.2; c(9, F, 364, '364 N'); c(9, F * 30 / 1e3, 10.9, '10.9 kW'); c(9, F * 30 / 6e3, 1.8, '1.8 kW')
-c(9, .4 * .5 * 1025 * pi * 25 * 2.5 ** 3 / 1e3, 252, '252 kW'); c(9, 2.5 * (.4 * 1025 / 1.225) ** (1 / 3), 17.4, '= 17.4 m/s'); c(9, (2 * 251572.849 / (1.225 * pi * 25)) ** (1 / 3), 17.4, 'at 17.4 m/s'); c(9, 1.5 ** 3, 3.375, '3.375'); c(9, 1.5 ** 2, 2.25, '2.25')
+c(9, .4 * .5 * 1025 * pi * 25 * 2.5 ** 3 / 1e3, 252, '252 kW'); c(9, 2.5 * (.4 * 1025 / 1.225) ** (1 / 3), 17.4, '= 17.4 m/s'); c(9, (2 * 251572.849 / (1.225 * pi * 25)) ** (1 / 3), 17.4, '17.4 m/s'); c(9, 1.5 ** 3, 3.375, '3.375'); c(9, 1.5 ** 2, 2.25, '2.25')
 # Unit 10
 A_, P_ = 5.4 * 1.2, 3 + 2.4 * sqrt(5); R = A_ / P_; V = R ** (2 / 3) * .02 / .025
 c(10, A_, 6.48, '6.48 m²'); c(10, P_, 8.37, '8.37 m'); c(10, R, .775, '0.775 m'); c(10, V, .675, '0.675 m/s'); c(10, V * A_, 4.37, '4.37 m³/s')
-E_ = 2 + 1.5 ** 2 / 2 / g; yc = (9 / g) ** (1 / 3); c(10, 1.5 / sqrt(2 * g), .339, '0.339'); c(10, E_, 2.115, '2.115 m'); c(10, yc, .972, '0.972 m'); c(10, 1.5 * yc, 1.458, '1.458 m'); c(10, E_ - 1.5 * yc, .657, '0.657 m')
+E_ = 2 + 1.5 ** 2 / 2 / g; yc = (9 / g) ** (1 / 3); c(10, 1.5 / sqrt(2 * g), .339, '0.339'); c(10, E_, 2.115, '2.115 m'); c(10, E_, 2.11, '2.11 m'); c(10, yc, .972, '0.972 m'); c(10, 1.5 * yc, 1.458, '1.458 m'); c(10, E_ - 1.5 * yc, .657, '0.657 m')
 Fr = 8 / sqrt(.4 * g); y2 = .2 * (sqrt(1 + 8 * Fr * Fr) - 1); hl = (y2 - .4) ** 3 / (1.6 * y2)
 c(10, Fr, 4.04, '4.04'); c(10, y2, 2.09, '2.09 m'); c(10, y2, 2.093, '2.093 m'); c(10, hl, 1.45, '1.45 m'); c(10, 1000 * g * 16 * hl / 1e3, 228, '228 kW')
 c(10, 2 / 3 * .62 * 1.5 * sqrt(2 * g) * .2 ** 1.5, .246, '0.246 m³/s'); c(10, 2 ** 1.5, 2.8, '2.8'); c(10, 4 / 6, .67, '0.67 m'); c(10, 2 / sqrt(g), .64, '0.64'); c(10, .5 * (sqrt(73) - 1), 3.8, '3.8')
 
-bad, T = [], {n: repr(v) for n, v in {**A, **B}.items()}
+bad = []
 
 
-def shown(x, t):
-    """True if x, rounded to the digits printed in t, is the number printed in t"""
-    m = re.findall(r'[−-]?[\d,]*\.?\d+(?: × 10[⁻⁰¹²³⁴⁵⁶⁷⁸⁹]+)?', t)[-1]
-    d = m.split(' × ')[0].replace(',', '').replace('−', '-')
-    dec = len(d.split('.')[1]) if '.' in d else 0
-    k = 100 if t.endswith('%') else 1
-    return abs(x * k - float(d)) <= .5000001 * 10 ** -dec
-
-
-for u, x, y, t in C:
-    x2 = x if ' × 10' not in t else x / 10 ** round(log10(abs(x / float(re.findall(r'([\d.]+) × 10', t)[-1]))))
-    if not shown(x2, t.split(' × 10')[0]):
+for u, x, y, t in C:   # sign, digits and signed power of ten together: 1.46 × 10⁻⁵ is not 1.46 × 10⁵
+    if not K.exact(x * 100 if t.endswith('%') else x, t):
         bad.append(f'Unit {u}: {t}: computed {x:.6g}')
-    if t not in T[u]:
-        bad.append(f'Unit {u}: "{t}" is not in the text')
 
 # ---------------------------------------------------------------- the built page and banks
 norm = lambda t: re.sub(r'\s+', ' ', t).strip()  # noqa: E731
@@ -244,24 +234,16 @@ def strings(o):
 n_steps = sum(steps_in(t) for o in (FL.UNITS, FL.LABS, FL.EXAMS, A, B) for t in strings(o))
 rows = FL.CHECKS()
 bad += [f'fluids.CHECKS {n}: computed {x:.6g}, printed {y}' for n, x, y in rows if abs(x - y) > .006 * abs(y)]
-# Try it 9.3 on each of the six pages: the 252 kW and the wind speed that carries it, solved here from ½ρAV³ = P (Dec 26 2026: 23.6 m/s was
-# the wind that carries the whole power of the water stream, not the turbine's 252 kW)
-def try93(html_, where):
-    x = plain(html_[(i := html_.index('id="u9-try3"')):html_.index('</div>', i)]); out = []
-    area_ = pi * 5.0 ** 2; P_ = .40 * .5 * 1025 * area_ * 2.5 ** 3; lo, hi = 1., 60.
-    for _ in range(80):
-        m_ = (lo + hi) / 2
-        lo, hi = (m_, hi) if .5 * 1.225 * area_ * m_ ** 3 < P_ else (lo, m_)
-    speeds, powers = re.findall(r'([\d.]+) m/s', x), re.findall(r'([\d.]+) kW', x)
-    if speeds != ['2.5', f'{lo:.1f}', f'{lo:.1f}'] or set(powers) != {f'{P_ / 1e3:.0f}'} or len(powers) != 3:
-        out.append(f'{where} Try it 9.3: speeds {speeds}, powers {powers}, computed {lo:.1f} m/s and {P_ / 1e3:.0f} kW')
-    return out
-
-
-for lang in ('en', 'fr', 'es', 'ar', 'it', 'he'):
-    h_ = (ROOT / ('' if lang == 'en' else lang) / FL.PAGE).read_text(encoding='utf-8')
-    bad += try93(h_, lang)
-    assert try93(h_.replace('17.4 m/s', '23.6 m/s'), lang) and try93(h_.replace('252 kW', '629 kW'), lang), 'Try it 9.3 check does not catch a planted error'
+# every recomputed value in its own field, Labs A to E row by row, Try it 9.3 and the formula slots, on the six pages and in the sixty banks
+from fluids_plus import build as BUILD, tr_course as TR  # noqa: E402
+PAGES = {x: (ROOT / ('' if x == 'en' else x) / FL.PAGE).read_text(encoding='utf-8') for x in K.LANGS}
+BANKS = {x: {n: json.loads((ROOT / f'assets/courses/fluids/u{n}.{x}.json').read_text(encoding='utf-8')) for n in range(1, 11)} for x in K.LANGS}
+swaps = {r'\Pi\text{ groups}=n-k': r'N_\Pi=n-k', **{k: v for k, (v, _) in TR.FORMULA_CAP.items()}}
+slots = K.make_slots(FL.UNITS, FL.LABS, FL.FORMULAS, [t['tex'] for p in BUILD.panels() for t in [p] if t.get('tex')], swaps)
+FIELDS = [K.WHERE[u][t] for u, _, _, t in C]
+bad += K.run(PAGES, BANKS, C, FIELDS, slots)
+planted = K.mutations(PAGES, BANKS, C, FIELDS, slots) if not bad else []
+bad += [f'planted error not caught: {n}' for n, ok in planted if not ok]
 # ---------------------------------------------------------------- the five translated pages and their banks
 from fluids_plus import checks_i18n  # noqa: E402
 plain_page = re.sub(r'\s', '', PAGE.replace(',', ''))
@@ -273,5 +255,8 @@ for n, d in {**A, **B}.items():
     EQ[n] = sorted(set(PAIRS))
 assert len(EQ['page']) > 80 and sum(len(v) for k, v in EQ.items() if k != 'page') >= 30, {k: len(v) for k, v in EQ.items()}
 i18n = checks_i18n.run(bad, EQ, want)
-print('\n'.join(bad) or f'{len(C)} + {len(rows)} numbers recomputed, {n_steps} printed steps evaluated, Lab F solved, {n_text} texts, Try it 9.3 solved on six pages, 200 keys and 200 flashcards match the built page and banks\n{i18n}')
+if '--table' in sys.argv and not bad:
+    K.table(C, planted)
+print('\n'.join(bad) or f'{len(C)} + {len(rows)} numbers recomputed, {n_steps} printed steps evaluated, Lab F solved, {n_text} texts, 200 keys and 200 flashcards match the built page and banks\n'
+      f'{len(C)} + {len(K.V)} values and {sum(map(len, K.CELL.values()))} lab cells in their own fields, Try it 9.3 and the formula slots on six pages; {len(planted)} of {len(planted)} planted errors caught\n{i18n}')
 sys.exit(bool(bad))

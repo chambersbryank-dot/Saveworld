@@ -221,7 +221,7 @@
         "the air must still move away behind the rotor"
       ],
       "ok": 3,
-      "why": "If the air stopped, no more could come through. The best case is 16/27 of the power.",
+      "why": "If the air stopped, no more could come through. The best case for an ideal rotor in an open, unconfined stream is 16/27 of the power.",
       "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
       "srcName": "NASA Glenn: Boundary layer"
     },
@@ -352,7 +352,7 @@
     },
     {
       "f": "Stokes’ law for drag on a sphere",
-      "b": "F = 3πμVD, for Re below about 1."
+      "b": "F = 3πμVD, for creeping flow: Re well below 1. Near Re = 1 it is only a rough estimate."
     },
     {
       "f": "Stokes settling speed",
@@ -368,7 +368,7 @@
     },
     {
       "f": "Betz limit",
-      "b": "C<sub>P</sub> can be at most 16/27, or 59.3%."
+      "b": "For an ideal rotor in an open, unconfined stream, C<sub>P</sub> can be at most 16/27, or 59.3%."
     },
     {
       "f": "Power coefficient of a turbine",
