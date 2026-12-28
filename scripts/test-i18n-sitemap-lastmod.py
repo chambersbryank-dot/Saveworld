@@ -26,6 +26,12 @@ class Signature(unittest.TestCase):
         self.assertNotEqual(self.sig(extra='<script>let speed=1</script>'), self.sig(extra='<script>let speed=2</script>'))
         self.assertEqual(self.sig(extra='<style id="crit">.shared{margin:0}</style>'), self.sig(extra='<style id="crit">.shared{margin:5px}</style>'))
         self.assertEqual(self.sig(extra='<style id="af-gutter">body{padding:0}</style>'), self.sig(extra='<style id="af-gutter">body{padding:5px}</style>'))
+    def test_shared_footer_navigation_but_not_source_or_credit_changes(self):
+        base=html('Original').replace('</footer>','<p class="footer-links"><a href="Press.html">Press</a></p><p>Photo credit: Example</p></footer>').encode()
+        nav=base.replace(b'Press.html',b'Myth_vs_Fact.html').replace(b'>Press<',b'>Myth vs Fact<')
+        self.assertEqual(M.significant_signature(base),M.significant_signature(nav))
+        self.assertNotEqual(M.significant_signature(base),M.significant_signature(base.replace(b'Photo credit: Example',b'Photo credit: Other')))
+        self.assertNotEqual(M.significant_signature(base),M.significant_signature(base.replace(b'example.com/source',b'example.com/other')))
     def test_content_metadata_and_links_retained(self):
         base = html('Original').encode()
         for changed in [html('New').encode(), html('Original',title='Updated').encode(), html('Original',desc='Updated').encode(), html('Original',extra='<script type="application/ld+json">{"name":"A"}</script>').encode(), base.replace(b'example.com/source',b'example.com/other'), base.replace(b'index,follow',b'noindex, follow')]:

@@ -54,6 +54,7 @@ SCRIPT_TAG_RE = re.compile(rb'<script\b[^>]*>', re.I)
 SHARED_SCRIPT_VERSION_RE = re.compile(rb'(\bsrc\s*=\s*["\'](?:\.\./)?site\.js\?v=)[^"\'&#]+', re.I)
 CSS_VERSION_RE = re.compile(rb'(\bhref\s*=\s*["\'][^"\'?#]+\.css\?v=)[^"\'&#]+', re.I)
 FOOTER_RE = re.compile(rb'<footer\b[^>]*>.*?</footer\s*>', re.I | re.S)
+FOOTER_NAV_RE = re.compile(rb'<p\b[^>]*\bclass\s*=\s*(["\'])footer-links\1[^>]*>.*?</p\s*>', re.I | re.S)
 COPYRIGHT_RE = re.compile(rb'(?:\xc2\xa9|&copy;|&#169;)\s*20\d{2}(?=\s+Saving Planets)', re.I)
 MAX_HISTORY_COMMITS = 500
 COURSE_BANK_RE = re.compile(rb'assets/courses/[a-z0-9_-]+/u[0-9]+\.(?:en|fr|es|ar|it|he)\.json')
@@ -73,7 +74,9 @@ def significant_signature(raw):
     # Do not normalize page-specific script URLs or inline lesson code.
     raw = SCRIPT_TAG_RE.sub(lambda m: SHARED_SCRIPT_VERSION_RE.sub(rb'\1VERSION', m.group()), raw)
     raw = SHARED_STYLE_RE.sub(lambda m: m.group().split(b'>', 1)[0] + b'></style>', raw)
-    raw = FOOTER_RE.sub(lambda m: COPYRIGHT_RE.sub(b'COPYRIGHT-YEAR', m.group()), raw)
+    # Only the explicit shared footer-links navigation is non-page content;
+    # leave individual source/credit/rights sections and all other footer prose intact.
+    raw = FOOTER_RE.sub(lambda m: COPYRIGHT_RE.sub(b'COPYRIGHT-YEAR', FOOTER_NAV_RE.sub(b'<p class="footer-links"></p>', m.group())), raw)
     return hashlib.sha256(raw).digest()
 
 
