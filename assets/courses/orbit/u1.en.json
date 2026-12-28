@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "The product GM of a planet is called its…",
+      "opts": [
+        "specific energy",
+        "gravitational parameter",
+        "angular momentum",
+        "escape speed"
+      ],
+      "ok": 1,
+      "why": "It is written μ, and for Earth it is 3.986 × 10¹⁴ m³/s².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "A satellite moves to a circular orbit with 4 times the radius. Its speed becomes…",
+      "opts": [
+        "1/4 of the old value",
+        "2 times the old value",
+        "1/2 of the old value",
+        "the same as before"
+      ],
+      "ok": 2,
+      "why": "v = √(μ/r), and √(1/4) = 1/2.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "A satellite moves to a circular orbit with 4 times the radius. Its period is multiplied by…",
+      "opts": [
+        "4",
+        "2",
+        "16",
+        "8"
+      ],
+      "ok": 3,
+      "why": "T grows as r^1.5, and 4^1.5 = 8.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "Why do astronauts float in low orbit?",
+      "opts": [
+        "Gravity is zero there",
+        "Air pressure holds them up",
+        "The station blocks gravity",
+        "They and the station fall around Earth together"
+      ],
+      "ok": 3,
+      "why": "At 400 km, gravity is still about 89% of its surface value.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "Does a heavier satellite need a different speed for the same circular orbit?",
+      "opts": [
+        "No, its mass cancels",
+        "Yes, a lower speed",
+        "Yes, a higher speed",
+        "Only above the atmosphere"
+      ],
+      "ok": 0,
+      "why": "Gravity and the force needed to turn both grow with its mass.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "A geostationary satellite must orbit…",
+      "opts": [
+        "over the poles",
+        "above the equator",
+        "above its ground station",
+        "at any inclination"
+      ],
+      "ok": 1,
+      "why": "Any other plane would carry it north and south each day.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "A sidereal day is…",
+      "opts": [
+        "one orbit of the Moon",
+        "one turn of Earth against the stars",
+        "exactly 24 hours",
+        "the time from noon to noon"
+      ],
+      "ok": 1,
+      "why": "It lasts 86,164.1 s, about 4 minutes less than a solar day.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "Circular speed at some radius is 5 km/s. Escape speed there is about…",
+      "opts": [
+        "5 km/s",
+        "2.5 km/s",
+        "10 km/s",
+        "7.07 km/s"
+      ],
+      "ok": 3,
+      "why": "√2 × 5 = 7.07.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "In the two-body equation, the acceleration points…",
+      "opts": [
+        "along the velocity",
+        "away from the central body",
+        "toward the central body",
+        "toward the Sun"
+      ],
+      "ok": 2,
+      "why": "Gravity pulls along the line between the two bodies.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "Kepler’s second law says that a satellite’s radius line…",
+      "opts": [
+        "sweeps equal areas in equal times",
+        "turns at a constant rate",
+        "keeps a constant length",
+        "always points north"
+      ],
+      "ok": 0,
+      "why": "This is conservation of angular momentum.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "Two satellites share one circular orbit. One is 100 times heavier. Their periods are…",
+      "opts": [
+        "10 to 1",
+        "1000 to 1",
+        "equal",
+        "100 to 1"
+      ],
+      "ok": 2,
+      "why": "The period depends on μ and r only.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "The altitude of the geostationary orbit is about…",
+      "opts": [
+        "35,786 km",
+        "42,164 km",
+        "705 km",
+        "20,200 km"
+      ],
+      "ok": 0,
+      "why": "42,164 km is the radius, measured from Earth’s center.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "NOAA’s GOES satellites orbit 22,236 miles up. In kilometres that is about…",
+      "opts": [
+        "42,164",
+        "22,236",
+        "35,785",
+        "13,800"
+      ],
+      "ok": 2,
+      "why": "22,236 × 1.609344 = 35,785. That matches the 35,786 km altitude of the geostationary orbit to the nearest mile.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "Which orbit has the shortest period?",
+      "opts": [
+        "20,200 km circular",
+        "300 km circular",
+        "700 km circular",
+        "Geostationary"
+      ],
+      "ok": 1,
+      "why": "Lower orbits are faster and shorter.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "Kepler’s third law compares two orbits only if they…",
+      "opts": [
+        "go around the same body",
+        "have the same speed",
+        "have the same shape",
+        "lie in the same plane"
+      ],
+      "ok": 0,
+      "why": "The constant 4π²/μ depends on the central body.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "A common slip when finding orbital speed is to…",
+      "opts": [
+        "use Earth’s μ",
+        "use seconds for time",
+        "use the satellite’s mass",
+        "use altitude in place of radius"
+      ],
+      "ok": 3,
+      "why": "Radius = Earth’s radius + altitude.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "The period of a circular orbit skimming a planet’s surface depends on the planet’s…",
+      "opts": [
+        "average density",
+        "distance from the Sun",
+        "spin rate",
+        "surface temperature"
+      ],
+      "ok": 0,
+      "why": "T = 2π√(R³/(GM)), and M/R³ is proportional to density.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "At escape speed, a spacecraft’s total energy is…",
+      "opts": [
+        "infinite",
+        "negative",
+        "zero",
+        "equal to its kinetic energy"
+      ],
+      "ok": 2,
+      "why": "Its kinetic energy just balances its potential energy.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "A satellite in a 98.9 min orbit makes about how many orbits in 24 hours?",
+      "opts": [
+        "16",
+        "12",
+        "98.9",
+        "14.6"
+      ],
+      "ok": 3,
+      "why": "1440/98.9 = 14.56.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravity, the Two-Body Problem and Circular Orbits",
+      "q": "Two GOES satellites watch over what share of the globe, according to NOAA?",
+      "opts": [
+        "All of it",
+        "More than half",
+        "About a tenth",
+        "Only North America"
+      ],
+      "ok": 1,
+      "why": "They sit over the Atlantic side and the Pacific side of the Americas.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Newton’s law of gravitation",
+      "b": "F = Gm₁m₂/r²."
+    },
+    {
+      "f": "Gravitational parameter",
+      "b": "μ = GM, in m³/s²."
+    },
+    {
+      "f": "μ of Earth",
+      "b": "3.986 × 10¹⁴ m³/s²."
+    },
+    {
+      "f": "Two-body equation in words",
+      "b": "Acceleration = μ/r², pointing at the central body."
+    },
+    {
+      "f": "Speed on a circular orbit",
+      "b": "√(μ/r)."
+    },
+    {
+      "f": "Period of an orbit",
+      "b": "2π√(a³/μ), with a the semi-major axis."
+    },
+    {
+      "f": "Escape speed at radius r",
+      "b": "√(2μ/r), or √2 times circular speed."
+    },
+    {
+      "f": "Kepler’s first law",
+      "b": "Orbits are ellipses with the central body at one focus."
+    },
+    {
+      "f": "Kepler’s second law",
+      "b": "Equal areas in equal times."
+    },
+    {
+      "f": "Kepler’s third law",
+      "b": "T² is proportional to a³ for orbits around the same body."
+    },
+    {
+      "f": "Speed and period at 400 km",
+      "b": "7.67 km/s and 92.6 min."
+    },
+    {
+      "f": "Speed and period at 705 km",
+      "b": "7.50 km/s and 98.9 min."
+    },
+    {
+      "f": "Geostationary radius",
+      "b": "42,164 km from Earth’s center."
+    },
+    {
+      "f": "Geostationary altitude",
+      "b": "35,786 km, or 22,236 miles."
+    },
+    {
+      "f": "Length of a sidereal day",
+      "b": "86,164.1 s."
+    },
+    {
+      "f": "Low, medium and geostationary orbit",
+      "b": "LEO: up to about 2000 km. MEO: between LEO and GEO. GEO: 35,786 km."
+    },
+    {
+      "f": "Why astronauts float",
+      "b": "They are in free fall together with their spacecraft."
+    },
+    {
+      "f": "Altitude or radius?",
+      "b": "Orbit formulas need the radius: altitude + 6378 km for Earth."
+    },
+    {
+      "f": "Higher orbit: speed and period",
+      "b": "Slower speed and longer period."
+    },
+    {
+      "f": "Role of the satellite’s mass",
+      "b": "None, while it is tiny next to the planet."
+    }
+  ]
+}
