@@ -21,6 +21,9 @@ class Signature(unittest.TestCase):
     def test_global_chrome_ignored(self):
         self.assertEqual(self.sig(), self.sig(nav='Forests Lakes Polar', version='2', year='2027'))
         self.assertEqual(self.sig(version='a'), self.sig(version='xyz'))
+        self.assertEqual(self.sig(extra='<script src="site.js?v=20261215a" defer></script>'), self.sig(extra='<script src="site.js?v=20261215b" defer></script>'))
+        self.assertNotEqual(self.sig(extra='<script src="lesson.js?v=1"></script>'), self.sig(extra='<script src="lesson.js?v=2"></script>'))
+        self.assertNotEqual(self.sig(extra='<script>let speed=1</script>'), self.sig(extra='<script>let speed=2</script>'))
         self.assertEqual(self.sig(extra='<style id="crit">.shared{margin:0}</style>'), self.sig(extra='<style id="crit">.shared{margin:5px}</style>'))
         self.assertEqual(self.sig(extra='<style id="af-gutter">body{padding:0}</style>'), self.sig(extra='<style id="af-gutter">body{padding:5px}</style>'))
     def test_content_metadata_and_links_retained(self):

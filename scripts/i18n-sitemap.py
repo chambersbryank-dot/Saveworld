@@ -1,7 +1,7 @@
 """Rebuild sitemap.xml from the pages on disk (Oct 16 SEO pass; replaces the i18n/pages.txt-only version).
 Every indexable page in en, fr, es, ar, it, he gets a <url> with xhtml:link hreflang alternates for exactly the
 language versions that exist (+ x-default = English). <lastmod> records the last verified substantive
-page change, not shared navigation, stylesheet cache-busting, generated shared critical/layout CSS or copyright-only edits. Unknown dates are omitted.
+page change, not shared navigation, shared stylesheet/runtime cache-busting, generated shared critical/layout CSS or copyright-only edits. Unknown dates are omitted.
 Skipped: redirect stubs (meta refresh), robots
 noindex pages, 404, and Search Console verification files. index.html is listed at its directory URL. Idempotent;
 other generators may still append entries, this one runs last. The Pages deploy workflow runs it before upload
@@ -50,6 +50,8 @@ STYLESHEET_RE = re.compile(rb'<link\b[^>]*>', re.I)
 # These IDs are generated shared layout/critical CSS, never page lesson content.
 SHARED_STYLE_RE = re.compile(rb'<style\b[^>]*\bid\s*=\s*(["\'])(?:crit|af-gutter)\1[^>]*>.*?</style\s*>', re.I | re.S)
 REL_STYLESHEET_RE = re.compile(rb'\brel\s*=\s*(["\'])stylesheet\1', re.I)
+SCRIPT_TAG_RE = re.compile(rb'<script\b[^>]*>', re.I)
+SHARED_SCRIPT_VERSION_RE = re.compile(rb'(\bsrc\s*=\s*["\'](?:\.\./)?site\.js\?v=)[^"\'&#]+', re.I)
 CSS_VERSION_RE = re.compile(rb'(\bhref\s*=\s*["\'][^"\'?#]+\.css\?v=)[^"\'&#]+', re.I)
 FOOTER_RE = re.compile(rb'<footer\b[^>]*>.*?</footer\s*>', re.I | re.S)
 COPYRIGHT_RE = re.compile(rb'(?:\xc2\xa9|&copy;|&#169;)\s*20\d{2}(?=\s+Saving Planets)', re.I)
@@ -67,6 +69,9 @@ def significant_signature(raw):
         tag = m.group()
         return CSS_VERSION_RE.sub(rb'\1VERSION', tag) if REL_STYLESHEET_RE.search(tag) else tag
     raw = STYLESHEET_RE.sub(stylesheet, raw)
+    # The shared site.js newsletter/nav runtime is cache-busted sitewide.
+    # Do not normalize page-specific script URLs or inline lesson code.
+    raw = SCRIPT_TAG_RE.sub(lambda m: SHARED_SCRIPT_VERSION_RE.sub(rb'\1VERSION', m.group()), raw)
     raw = SHARED_STYLE_RE.sub(lambda m: m.group().split(b'>', 1)[0] + b'></style>', raw)
     raw = FOOTER_RE.sub(lambda m: COPYRIGHT_RE.sub(b'COPYRIGHT-YEAR', m.group()), raw)
     return hashlib.sha256(raw).digest()
