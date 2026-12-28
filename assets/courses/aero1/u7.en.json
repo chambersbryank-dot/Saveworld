@@ -123,7 +123,7 @@
     {
       "type": "mc",
       "topic": "Finite Wings and Induced Drag",
-      "q": "In steady level flight at fixed weight, induced drag is largest at…",
+      "q": "For one wing in steady level flight at fixed weight and air density, induced drag is largest at…",
       "opts": [
         "high speed",
         "low speed",
@@ -228,7 +228,7 @@
     {
       "type": "mc",
       "topic": "Finite Wings and Induced Drag",
-      "q": "At a fixed lift, flying at twice the dynamic pressure changes the induced drag force by a factor of…",
+      "q": "With lift, span and e fixed, flying at twice the dynamic pressure changes the induced drag force by a factor of…",
       "opts": [
         "1/4",
         "2",
@@ -273,15 +273,15 @@
     {
       "type": "mc",
       "topic": "Finite Wings and Induced Drag",
-      "q": "Total drag force saved by a higher aspect ratio can be compared fairly only if…",
+      "q": "To see how much induced drag a longer span saves, compare two wings that have the same…",
       "opts": [
-        "lift and dynamic pressure are the same",
-        "both wings are stalled",
-        "the airplanes have no weight",
-        "the wings have the same color"
+        "lift, dynamic pressure and e",
+        "stall speed only",
+        "number of engines",
+        "color and surface finish"
       ],
       "ok": 0,
-      "why": "Otherwise C<sub>L</sub> or q changes the induced drag too.",
+      "why": "Then D<sub>i</sub> = L²/(qπeb²) changes only with the span b. Total drag also depends on friction, form drag and the extra weight of the longer wing.",
       "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
       "srcName": "NASA Glenn: Induced drag coefficient"
     },
@@ -344,11 +344,11 @@
     },
     {
       "f": "Induced drag and speed",
-      "b": "At fixed lift, D<sub>i</sub> goes as 1/V²."
+      "b": "For one wing at fixed lift and air density, D<sub>i</sub> goes as 1/V²."
     },
     {
       "f": "Induced drag force",
-      "b": "D<sub>i</sub> = L²/(qπeb²)."
+      "b": "D<sub>i</sub> = L²/(qπeb²), with b the span."
     },
     {
       "f": "Lifting-line model",

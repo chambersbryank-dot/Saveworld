@@ -3,7 +3,7 @@
     {
       "type": "mc",
       "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
-      "q": "With a parabolic drag polar, drag in level flight is lowest where…",
+      "q": "With a parabolic drag polar and a fixed weight, drag in level flight is lowest where…",
       "opts": [
         "the wing stalls",
         "parasite drag is zero",
@@ -33,7 +33,7 @@
     {
       "type": "mc",
       "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
-      "q": "With V and c fixed, Breguet range for a jet is proportional to…",
+      "q": "With V, c and the weight ratio fixed, Breguet range for a jet is proportional to…",
       "opts": [
         "D/L",
         "(L/D)²",
@@ -123,7 +123,7 @@
     {
       "type": "mc",
       "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
-      "q": "A jet’s endurance is greatest when it flies at…",
+      "q": "With constant c, a jet’s endurance is greatest when it flies at…",
       "opts": [
         "maximum C<sub>L</sub>",
         "maximum speed",
@@ -131,7 +131,7 @@
         "maximum L/D"
       ],
       "ok": 3,
-      "why": "E = (1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>), with c constant.",
+      "why": "E = (1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>), if the wing can reach that C<sub>L</sub> without stalling.",
       "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
       "srcName": "NASA Glenn: Lift to drag ratio"
     },
@@ -153,7 +153,7 @@
     {
       "type": "mc",
       "topic": "Aircraft Performance: Drag Polar, Glide, Range and Endurance",
-      "q": "Compared with the minimum-drag speed, the minimum-power speed is…",
+      "q": "For one airplane at fixed weight and air density, compared with the minimum-drag speed, the minimum-power speed is…",
       "opts": [
         "supersonic",
         "the same",
@@ -348,11 +348,11 @@
     },
     {
       "f": "Breguet endurance, jet",
-      "b": "E = (1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+      "b": "E = (1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>), for constant c and L/D."
     },
     {
       "f": "c in the Breguet equations",
-      "b": "Weight of fuel per second per newton of thrust, in s⁻¹."
+      "b": "Weight of fuel per second per newton of thrust, in s⁻¹. It is not the fuel flow, which falls as the airplane gets lighter."
     },
     {
       "f": "What Breguet range assumes",
@@ -360,7 +360,7 @@
     },
     {
       "f": "Least power and least drag",
-      "b": "The least-power speed is 0.76 of the least-drag speed."
+      "b": "The least-power speed is 0.76 of the least-drag speed, for the same weight, density and parabolic polar."
     },
     {
       "f": "Low-speed drag",
@@ -380,7 +380,7 @@
     },
     {
       "f": "Best endurance for a jet",
-      "b": "Fly at maximum L/D."
+      "b": "Fly at maximum L/D, if c is constant and the wing can reach that C<sub>L</sub>."
     }
   ]
 }

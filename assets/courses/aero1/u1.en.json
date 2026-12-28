@@ -186,12 +186,12 @@
       "q": "Treating air as a continuum is reasonable when…",
       "opts": [
         "the air has no viscosity",
-        "the body is far larger than the molecular spacing",
+        "the mean free path is far smaller than the body",
         "the flow is faster than sound",
         "the temperature is constant"
       ],
       "ok": 1,
-      "why": "Pressure and density at a point are then averages over many molecules.",
+      "why": "The Knudsen number, mean free path over body size, is then much less than 1, and pressure and density are averages over many molecules.",
       "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
       "srcName": "NASA Glenn: Earth atmosphere model"
     },
@@ -296,7 +296,7 @@
         "The weight of the airplane rises"
       ],
       "ok": 2,
-      "why": "At a given speed and lift, induced drag goes as 1/ρ, while parasite drag goes as ρ.",
+      "why": "For the same wing at a given speed and lift, induced drag goes as 1/ρ, while parasite drag goes as ρ.",
       "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
       "srcName": "NASA Glenn: Earth atmosphere model"
     }
@@ -360,7 +360,7 @@
     },
     {
       "f": "Continuum",
-      "b": "Air treated as a smooth material, not separate molecules."
+      "b": "Air treated as a smooth material. Valid when the mean free path is much smaller than the body."
     },
     {
       "f": "Troposphere",
@@ -376,7 +376,7 @@
     },
     {
       "f": "Induced drag and density",
-      "b": "Proportional to 1/ρ at fixed speed and lift."
+      "b": "Proportional to 1/ρ for the same wing at fixed speed and lift."
     },
     {
       "f": "Why pressure falls with height",
