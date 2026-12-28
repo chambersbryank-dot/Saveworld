@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "A 200 kg instrument is designed for 10 g. The design load is about…",
+      "opts": [
+        "2.0 kN",
+        "19.6 kN",
+        "196 kN",
+        "200 N"
+      ],
+      "ok": 1,
+      "why": "10 × 200 × 9.80665 = 19,613 N.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "A quasi-static load factor turns a changing launch load into…",
+      "opts": [
+        "an equivalent steady force",
+        "a frequency",
+        "a mass",
+        "a temperature"
+      ],
+      "ok": 0,
+      "why": "It lets engineers size parts before detailed vibration analysis.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "Doubling a mount’s stiffness multiplies its natural frequency by about…",
+      "opts": [
+        "2",
+        "1.41",
+        "0.71",
+        "4"
+      ],
+      "ok": 1,
+      "why": "√2 = 1.41.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "A spacecraft’s mass rises to 4 times its old value on the same mount. Its natural frequency becomes…",
+      "opts": [
+        "one quarter",
+        "double",
+        "the same",
+        "half"
+      ],
+      "ok": 3,
+      "why": "f is proportional to 1/√m.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "Launch companies set a minimum natural frequency so the spacecraft…",
+      "opts": [
+        "does not resonate with the rocket",
+        "weighs less",
+        "stays warm",
+        "points at Earth"
+      ],
+      "ok": 0,
+      "why": "Matching frequencies would make the vibration grow.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "Honeycomb sandwich panels are used because they are…",
+      "opts": [
+        "good at storing energy",
+        "transparent",
+        "stiff for their mass",
+        "magnetic"
+      ],
+      "ok": 2,
+      "why": "Thin outer sheets are held apart by a light core.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "A margin of safety of 0.25 means the part…",
+      "opts": [
+        "has used 25% of its life",
+        "has 25% more strength than required",
+        "fails by 25%",
+        "is 25% heavy"
+      ],
+      "ok": 1,
+      "why": "The safety factor is already included, and zero is the pass mark.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "A deployable structure is one that…",
+      "opts": [
+        "unfolds after launch",
+        "is thrown away at launch",
+        "holds the propellant",
+        "never moves"
+      ],
+      "ok": 0,
+      "why": "Solar arrays, booms and some antennas unfold in orbit.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "Why does each deployment get special testing?",
+      "opts": [
+        "It uses the most power",
+        "It is the heaviest part",
+        "It is always hot",
+        "If it fails, the whole mission may fail"
+      ],
+      "ok": 3,
+      "why": "There may be no backup and no way to repair it.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "A strut’s stiffness k = EA/L increases if you…",
+      "opts": [
+        "make it longer",
+        "make it shorter",
+        "paint it",
+        "make it thinner"
+      ],
+      "ok": 1,
+      "why": "It also increases with a larger area or a stiffer material.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "A bar carries 14,000 N on 200 mm². The stress is…",
+      "opts": [
+        "2.8 MPa",
+        "700 MPa",
+        "70 MPa",
+        "7 MPa"
+      ],
+      "ok": 2,
+      "why": "14,000/200 = 70 N/mm², which is 70 MPa.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "A “heritage” bus is one that…",
+      "opts": [
+        "belongs to a museum",
+        "is made of wood",
+        "is very old and broken",
+        "has flown successfully before"
+      ],
+      "ok": 3,
+      "why": "Reusing it lowers risk, if the new mission’s needs are similar.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "What do acoustic tests check?",
+      "opts": [
+        "Survival of the intense sound at liftoff",
+        "Radio quality",
+        "Speaker volume in orbit",
+        "Battery noise"
+      ],
+      "ok": 0,
+      "why": "Large, light panels are the most sensitive to sound.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "Shock loads on a spacecraft often come from…",
+      "opts": [
+        "sunlight",
+        "slow heating",
+        "explosive bolts and separation",
+        "radio signals"
+      ],
+      "ok": 2,
+      "why": "They are brief but strong, and can break brittle parts.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "A spring–mass system has k = 9 × 10⁶ N/m and m = 100 kg. Its natural frequency is about…",
+      "opts": [
+        "95.5 Hz",
+        "300 Hz",
+        "47.7 Hz",
+        "4.8 Hz"
+      ],
+      "ok": 2,
+      "why": "√(90,000) = 300 rad/s, and 300/(2π) = 47.7.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "Which design change raises natural frequency?",
+      "opts": [
+        "Making struts longer",
+        "Adding stiffness without mass",
+        "Loosening bolts",
+        "Adding mass without stiffness"
+      ],
+      "ok": 1,
+      "why": "Frequency depends on the ratio k/m.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "Buckling is a danger mainly for…",
+      "opts": [
+        "slender parts in compression",
+        "radio antennas in receive mode",
+        "thick parts in tension",
+        "cold batteries"
+      ],
+      "ok": 0,
+      "why": "A long thin strut can bow sideways well below its material strength.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "For the same stiffness, carbon-fiber composite is attractive because it is…",
+      "opts": [
+        "always cheaper",
+        "a liquid",
+        "heavier than steel",
+        "lighter than aluminum"
+      ],
+      "ok": 3,
+      "why": "It also changes size very little with temperature.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "A design load of 6 g on a spacecraft means its supports must carry…",
+      "opts": [
+        "6 newtons",
+        "6 times its volume",
+        "6 kilograms",
+        "6 times its weight on Earth"
+      ],
+      "ok": 3,
+      "why": "The load is n m g₀.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, Mechanisms and Launch Loads",
+      "q": "Once in orbit, the largest launch loads are…",
+      "opts": [
+        "doubled",
+        "ten times higher",
+        "gone",
+        "the same"
+      ],
+      "ok": 2,
+      "why": "Heating and small motions then matter more. This is why structures are often sized by launch.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Design load from g’s",
+      "b": "F = n m g₀."
+    },
+    {
+      "f": "Natural frequency of a spring and mass",
+      "b": "(1/(2π))√(k/m)."
+    },
+    {
+      "f": "Stiffness for a target frequency",
+      "b": "k = m(2πf)²."
+    },
+    {
+      "f": "Strut stiffness",
+      "b": "k = EA/L."
+    },
+    {
+      "f": "Stress in a strut",
+      "b": "σ = F/A. One N/mm² is one MPa."
+    },
+    {
+      "f": "Margin of safety",
+      "b": "Allowable/(safety factor × stress) − 1. It must not be negative."
+    },
+    {
+      "f": "Four kinds of launch environment",
+      "b": "Steady acceleration, vibration, sound and shock."
+    },
+    {
+      "f": "Resonance",
+      "b": "Large motion when a push matches the natural frequency."
+    },
+    {
+      "f": "Stiffness or strength?",
+      "b": "Stiffness: how little it bends. Strength: how much it takes before failing."
+    },
+    {
+      "f": "Honeycomb panel",
+      "b": "Two thin sheets on a light core: stiff for its mass."
+    },
+    {
+      "f": "Why spacecraft use composites",
+      "b": "High stiffness for low mass and little change with temperature."
+    },
+    {
+      "f": "Deployment",
+      "b": "Unfolding arrays, booms or antennas in orbit."
+    },
+    {
+      "f": "Single point of failure",
+      "b": "One part whose failure ends the mission."
+    },
+    {
+      "f": "Heritage hardware",
+      "b": "A design that has already flown successfully."
+    },
+    {
+      "f": "Limit of heritage",
+      "b": "It only counts if the new conditions are like the old ones."
+    },
+    {
+      "f": "Halving f",
+      "b": "What a mass four times larger does on the same mount."
+    },
+    {
+      "f": "6 g on 1000 kg",
+      "b": "58.8 kN."
+    },
+    {
+      "f": "Vibration table test",
+      "b": "Shakes the spacecraft as launch would."
+    },
+    {
+      "f": "Buckling",
+      "b": "Sideways bowing of a slender part under compression."
+    },
+    {
+      "f": "Landsat 9 bus",
+      "b": "Adapted by Northrop Grumman from the design used for Landsat 8."
+    }
+  ]
+}
