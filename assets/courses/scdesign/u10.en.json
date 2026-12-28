@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "Reliability is…",
+      "opts": [
+        "its mass",
+        "the chance that something works for a stated time",
+        "the number of its parts",
+        "its price"
+      ],
+      "ok": 1,
+      "why": "Always state the time and the conditions.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "A unit has λt = 0.10. Its reliability is about…",
+      "opts": [
+        "0.10",
+        "0.50",
+        "0.99",
+        "0.905"
+      ],
+      "ok": 3,
+      "why": "e^(−0.10) = 0.905.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "Two parts in series have reliabilities 0.9 and 0.8. The system’s reliability is…",
+      "opts": [
+        "0.98",
+        "0.72",
+        "0.85",
+        "1.70"
+      ],
+      "ok": 1,
+      "why": "Both must work: 0.9 × 0.8.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "Two independent units of 0.8 work in parallel. The pair’s reliability is…",
+      "opts": [
+        "0.80",
+        "1.60",
+        "0.96",
+        "0.64"
+      ],
+      "ok": 2,
+      "why": "1 − 0.2² = 0.96.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "Adding more parts in series makes a system…",
+      "opts": [
+        "more reliable",
+        "less reliable",
+        "lighter",
+        "faster"
+      ],
+      "ok": 1,
+      "why": "Every added part is another way to fail.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "Mean time between failures for λ = 2 × 10⁻⁵ per hour is…",
+      "opts": [
+        "5 h",
+        "50,000 h",
+        "200,000 h",
+        "20,000 h"
+      ],
+      "ok": 1,
+      "why": "1/(2 × 10⁻⁵) = 50,000.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "At t = 1/λ, a unit with a constant failure rate has a reliability of about…",
+      "opts": [
+        "37%",
+        "63%",
+        "100%",
+        "50%"
+      ],
+      "ok": 0,
+      "why": "e⁻¹ = 0.368. Most units have failed by then.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "Redundancy helps least when…",
+      "opts": [
+        "one fault can stop both units",
+        "the units are independent",
+        "the mission is long",
+        "each unit is tested"
+      ],
+      "ok": 0,
+      "why": "Engineers call this a common-cause failure.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "Which test copies launch shaking?",
+      "opts": [
+        "Vibration test",
+        "Calibration",
+        "Link budget",
+        "Thermal vacuum test"
+      ],
+      "ok": 0,
+      "why": "The spacecraft is mounted on a large shaker.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "What does “test like you fly” mean?",
+      "opts": [
+        "Test only in an aircraft",
+        "Skip tests that take time",
+        "Test under conditions as close as possible to the mission",
+        "Test after launch"
+      ],
+      "ok": 2,
+      "why": "It finds problems while they can still be fixed.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "Landsat 9 and Landsat 8 flew an “underfly” in 2021 so that scientists could…",
+      "opts": [
+        "refuel Landsat 8",
+        "test their brakes",
+        "swap instruments",
+        "compare the two satellites’ measurements"
+      ],
+      "ok": 3,
+      "why": "Seeing the same scene almost together links the two records.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "An electromagnetic compatibility test checks that…",
+      "opts": [
+        "magnets are strong enough to dock",
+        "the spacecraft floats",
+        "units do not disturb each other electrically",
+        "the paint is conductive"
+      ],
+      "ok": 2,
+      "why": "A noisy motor could upset a sensitive radio.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "Calibration is…",
+      "opts": [
+        "checking a sensor against a known reference",
+        "folding the solar array",
+        "adding propellant",
+        "choosing a launch site"
+      ],
+      "ok": 0,
+      "why": "Without it, a slow drift could look like a change on Earth.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "Early failures in the “bathtub curve” are often reduced by…",
+      "opts": [
+        "using fewer sensors",
+        "launching sooner",
+        "painting parts white",
+        "running units before launch to find weak parts"
+      ],
+      "ok": 3,
+      "why": "Weak units fail on the ground, not in space.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "A responsible end of life for a low-orbit satellite is to…",
+      "opts": [
+        "aim it at another satellite",
+        "split it into pieces",
+        "lower its orbit so it reenters soon",
+        "leave it switched on forever"
+      ],
+      "ok": 2,
+      "why": "Batteries and tanks are also emptied so they cannot burst.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "A unit has reliability 0.95. The chance that it fails is…",
+      "opts": [
+        "0.95",
+        "0.0025",
+        "0.5",
+        "0.05"
+      ],
+      "ok": 3,
+      "why": "1 − 0.95 = 0.05.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "In a series system of 0.99, 0.98 and 0.80, which part should you improve first?",
+      "opts": [
+        "The 0.99 part",
+        "It does not matter",
+        "The 0.80 part",
+        "The 0.98 part"
+      ],
+      "ok": 2,
+      "why": "The weakest part limits the whole system.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "Doubling the mission time turns a reliability of 0.9 (constant failure rate) into…",
+      "opts": [
+        "0.45",
+        "0.81",
+        "0.90",
+        "0.95"
+      ],
+      "ok": 1,
+      "why": "e^(−2λt) = 0.9².",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "A “single point of failure” is…",
+      "opts": [
+        "the center of mass",
+        "a mark on a graph",
+        "the last test before launch",
+        "one part whose failure ends the mission"
+      ],
+      "ok": 3,
+      "why": "Designers remove it, back it up, or test it very hard.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability, Testing and End of Life",
+      "q": "Landsat 9’s full thermal vacuum test lasted…",
+      "opts": [
+        "42 days",
+        "42 minutes",
+        "4 hours",
+        "2 years"
+      ],
+      "ok": 0,
+      "why": "NASA reports cycles between about −20 °C and 65 °C.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Reliability with a constant failure rate",
+      "b": "R = e^(−λt)."
+    },
+    {
+      "f": "Series reliability",
+      "b": "Multiply the reliabilities of all the parts."
+    },
+    {
+      "f": "Parallel pair",
+      "b": "1 − (1 − R)², if the units fail independently."
+    },
+    {
+      "f": "Mean time between failures",
+      "b": "1/λ, for a constant failure rate."
+    },
+    {
+      "f": "Reliability at one MTBF",
+      "b": "About 37%."
+    },
+    {
+      "f": "Bathtub curve",
+      "b": "Failure rate is high early, low in the middle and high at wear-out."
+    },
+    {
+      "f": "Common-cause failure",
+      "b": "One event that stops both a unit and its backup."
+    },
+    {
+      "f": "Hot and cold redundancy",
+      "b": "Hot: the backup is already on. Cold: it is off until needed."
+    },
+    {
+      "f": "Any 2 of 3",
+      "b": "3R²(1 − R) + R³."
+    },
+    {
+      "f": "10⁻⁵ per hour for 5 years",
+      "b": "R = 0.645."
+    },
+    {
+      "f": "Environmental tests before launch",
+      "b": "Vibration, sound, shock, thermal vacuum and electromagnetic."
+    },
+    {
+      "f": "Thermal vacuum test",
+      "b": "Hot and cold cycles in a chamber with the air removed."
+    },
+    {
+      "f": "Landsat 9 chamber test",
+      "b": "42 days, ending in April 2021."
+    },
+    {
+      "f": "Calibration sources on Landsat 9",
+      "b": "Onboard sources, the Sun and the Moon."
+    },
+    {
+      "f": "Cross-calibration",
+      "b": "Two sensors viewing the same target at nearly the same time."
+    },
+    {
+      "f": "Underfly of November 2021",
+      "b": "Landsat 9 passed below Landsat 8 and took 2,396 images."
+    },
+    {
+      "f": "Commissioning",
+      "b": "The checkout period after launch, before regular work begins."
+    },
+    {
+      "f": "Passivation",
+      "b": "Emptying tanks and batteries so a retired satellite cannot burst."
+    },
+    {
+      "f": "Graveyard orbit",
+      "b": "A higher parking orbit for retired geostationary satellites."
+    },
+    {
+      "f": "Reliability block diagram",
+      "b": "A drawing of which parts must work and which are backups."
+    }
+  ]
+}

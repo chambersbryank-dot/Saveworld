@@ -78,7 +78,7 @@ U[2] = dict(
   ('A and B are mutually exclusive and both have positive probability. Are they independent?', 'No: if one happens, the other cannot', 'Yes: they never interfere', 'Only if they add up to 1', 'Only if they are equally likely', 'Knowing A happened makes P(B) zero, so they are strongly dependent.'),
   ('Two independent events have chances 0.5 and 0.4. The chance of both is…', '0.2', '0.9', '0.7', '0.1', '0.5 × 0.4 = 0.2.'),
   ('P(A) = 0.6, P(B) = 0.5 and P(A and B) = 0.3. Then P(A or B) is…', '0.8', '1.1', '0.3', '0.9', '0.6 + 0.5 − 0.3 = 0.8.'),
-  ('In the last question, are A and B independent?', 'Yes, because 0.6 × 0.5 = 0.3', 'No, because they overlap', 'No, because the sum is above 1', 'Yes, because 0.8 is below 1', 'The test is P(A and B) = P(A)P(B).'),
+  ('P(A) = 0.6, P(B) = 0.5 and P(A and B) = 0.3. Are A and B independent?', 'Yes, because 0.6 × 0.5 = 0.3', 'No, because they overlap', 'No, because the sum is above 1', 'Yes, because 0.8 is below 1', 'The test is P(A and B) = P(A)P(B).'),
   ('A 50-year flood has what chance in any one year?', '2%', '50%', '0.5%', '5%', '1/50 = 0.02.'),
   ('A 100-year flood happened last year. In the simple model, the chance this year is…', '1%', '0%', '0.01%', '2%', 'The years are treated as independent, so nothing changes.'),
   ('The chance of at least one success in n independent trials is…', '1 − (1 − p)ⁿ', 'np for any n', 'pⁿ', '(1 − p)ⁿ', 'It is the complement of no successes at all.'),

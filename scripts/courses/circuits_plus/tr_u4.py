@@ -108,12 +108,12 @@ TR = {
  'P_max = V_Th²/(4R_Th) = 81/12 = 6.75 W، مع R_L = 3 Ω',
  'P_max = V_Th²/(4R_Th) = 81/12 = 6.75 W, con R_L = 3 Ω',
  'P_max = V_Th²/(4R_Th) = 81/12 = 6.75 W, עם R_L = 3 Ω'),
-'The Norton current of that circuit is…': (
- 'Le courant de Norton de ce circuit vaut…',
- 'La corriente de Norton de ese circuito es…',
- 'تيار نورتن لتلك الدائرة يساوي…',
- 'La corrente di Norton di quel circuito è…',
- 'זרם נורטון של המעגל הזה הוא…'),
+'A circuit has V_Th = 9 V and R_Th = 3 Ω. Its Norton current is…': (
+ 'Un circuit a V_Th = 9 V et R_Th = 3 Ω. Son courant de Norton est…',
+ 'Un circuito tiene V_Th = 9 V y R_Th = 3 Ω. Su corriente de Norton es…',
+ 'في دائرة V_Th = 9 V وR_Th = 3 Ω. تيار نورتن لها يساوي…',
+ 'Un circuito ha V_Th = 9 V e R_Th = 3 Ω. La sua corrente di Norton è…',
+ 'במעגל נתון V_Th = 9 V, R_Th = 3 Ω. זרם נורטון שלו הוא…'),
 'To find R_Th, independent current sources are replaced by…': (
  'Pour trouver R_Th, les sources de courant indépendantes sont remplacées par…',
  'Para hallar R_Th, las fuentes de corriente independientes se sustituyen por…',

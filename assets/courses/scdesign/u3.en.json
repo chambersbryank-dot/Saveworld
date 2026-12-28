@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "At 1 AU, about how much solar power falls on 1 m² facing the Sun?",
+      "opts": [
+        "5000 W",
+        "1361 W",
+        "100 W",
+        "408 W"
+      ],
+      "ok": 1,
+      "why": "This is the usual value for sunlight above the atmosphere.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "A 25% efficient cell in 1361 W/m² sunlight makes about how much per square meter?",
+      "opts": [
+        "340 W",
+        "1361 W",
+        "1021 W",
+        "54 W"
+      ],
+      "ok": 0,
+      "why": "1361 × 0.25 = 340.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "Move a solar array from 1 AU to 2 AU. The sunlight on it becomes…",
+      "opts": [
+        "one half",
+        "unchanged",
+        "twice as strong",
+        "one quarter"
+      ],
+      "ok": 3,
+      "why": "1/2² = 1/4.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "An array is tilted 60° away from the Sun. Its power falls to what share of the full value?",
+      "opts": [
+        "33%",
+        "60%",
+        "87%",
+        "50%"
+      ],
+      "ok": 3,
+      "why": "cos 60° = 0.50.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "Which law explains why Europa Clipper needs such large arrays?",
+      "opts": [
+        "Hooke’s law",
+        "Kepler’s second law",
+        "The inverse-square law of sunlight",
+        "Ohm’s law"
+      ],
+      "ok": 2,
+      "why": "At 5.2 AU, sunlight is about 27 times weaker than near Earth.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "Why do multi-junction cells beat single-junction silicon?",
+      "opts": [
+        "Each layer uses a different part of the spectrum",
+        "They are always thicker",
+        "They store energy",
+        "They work without light"
+      ],
+      "ok": 0,
+      "why": "Less of the light’s energy is wasted as heat.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "According to NASA’s small-spacecraft survey, the nominal efficiency of multi-junction space cells is…",
+      "opts": [
+        "30%",
+        "87%",
+        "10%",
+        "60%"
+      ],
+      "ok": 0,
+      "why": "The survey lists a high of 34%.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "Solar arrays are sized for end-of-life power because…",
+      "opts": [
+        "the satellite gets lighter",
+        "cells lose power as they age in space",
+        "the Sun fades each year",
+        "launch adds power"
+      ],
+      "ok": 1,
+      "why": "Radiation and contamination slowly reduce output.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "An array loses 3% of its power each year. After 5 years, about how much is left?",
+      "opts": [
+        "86%",
+        "85%",
+        "97%",
+        "59%"
+      ],
+      "ok": 0,
+      "why": "0.97⁵ = 0.859. The loss compounds, so it is not exactly 15%.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "Connecting solar cells in series raises the…",
+      "opts": [
+        "sunlight",
+        "mass only",
+        "voltage",
+        "current"
+      ],
+      "ok": 2,
+      "why": "Parallel strings raise the current.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "At 30 W/kg, a 1500 W array has a mass of about…",
+      "opts": [
+        "5 kg",
+        "50 kg",
+        "45,000 kg",
+        "30 kg"
+      ],
+      "ok": 1,
+      "why": "1500/30 = 50.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "Which change lowers an array’s power?",
+      "opts": [
+        "Adding more cells",
+        "Tilting it away from the Sun",
+        "Turning it to face the Sun",
+        "Using more efficient cells"
+      ],
+      "ok": 1,
+      "why": "Power follows the cosine of the tilt angle.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "Sunlight at Mars, 1.524 AU from the Sun, is about what share of its strength near Earth?",
+      "opts": [
+        "10%",
+        "66%",
+        "152%",
+        "43%"
+      ],
+      "ok": 3,
+      "why": "1/1.524² = 0.43.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "What is “specific power”?",
+      "opts": [
+        "Power per square meter",
+        "Power per hour",
+        "Power per dollar",
+        "Power per kilogram"
+      ],
+      "ok": 3,
+      "why": "It decides how heavy an array will be.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "Why are space arrays often folded for launch?",
+      "opts": [
+        "They must fit inside the rocket’s nose cone",
+        "To save sunlight",
+        "To charge them",
+        "To keep them warm"
+      ],
+      "ok": 0,
+      "why": "A hinge or boom opens them in orbit.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "A solar cell gets hotter. Its voltage and power usually…",
+      "opts": [
+        "double",
+        "stay exactly the same",
+        "drop",
+        "rise"
+      ],
+      "ok": 2,
+      "why": "So arrays are placed where they can radiate heat away.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "The angle in P = SηA cos θ is measured between the sunlight and the…",
+      "opts": [
+        "orbit plane",
+        "array’s edge",
+        "line perpendicular to the array",
+        "horizon"
+      ],
+      "ok": 2,
+      "why": "Facing the Sun directly means θ = 0 and cos θ = 1.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "An array covers 5 m² and makes 1700 W facing the Sun. Its output per square meter is…",
+      "opts": [
+        "8500 W",
+        "34 W",
+        "1700 W",
+        "340 W"
+      ],
+      "ok": 3,
+      "why": "1700/5 = 340.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "One cell in a long series string is shaded. The whole string’s output…",
+      "opts": [
+        "never changes",
+        "rises",
+        "can drop sharply",
+        "becomes alternating current"
+      ],
+      "ok": 2,
+      "why": "The same current must pass through every cell. Bypass diodes limit the damage.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Power Generation: Solar Arrays",
+      "q": "About how far does Europa Clipper stretch with its arrays open, according to NASA?",
+      "opts": [
+        "About 300 m",
+        "More than 30 m",
+        "About 1 m",
+        "About 3 m"
+      ],
+      "ok": 1,
+      "why": "That is more than 100 feet.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Solar array power",
+      "b": "P = S η A cos θ."
+    },
+    {
+      "f": "Sunlight at r astronomical units",
+      "b": "1361/r² watts per square meter."
+    },
+    {
+      "f": "Array area with losses",
+      "b": "A = P/(S η f<sub>d</sub>)."
+    },
+    {
+      "f": "30% cells at 1 AU",
+      "b": "408 W per square meter, facing the Sun."
+    },
+    {
+      "f": "Sunlight at Jupiter",
+      "b": "About 50 W/m², 27 times weaker than near Earth."
+    },
+    {
+      "f": "Sunlight at Mars",
+      "b": "About 586 W/m²."
+    },
+    {
+      "f": "Tilt of 30°",
+      "b": "Power falls to 87%, because cos 30° = 0.866."
+    },
+    {
+      "f": "Tilt of 60°",
+      "b": "Power falls to half."
+    },
+    {
+      "f": "Multi-junction cell",
+      "b": "Stacked layers that each use a different band of light."
+    },
+    {
+      "f": "Efficiency of single-junction silicon",
+      "b": "About 20%, says NASA’s survey."
+    },
+    {
+      "f": "Beginning of life and end of life",
+      "b": "BOL: power when new. EOL: power after aging."
+    },
+    {
+      "f": "Losing 2% a year for 10 years",
+      "b": "0.98¹⁰ = 0.817 of the power is left."
+    },
+    {
+      "f": "Causes of array aging",
+      "b": "Radiation, ultraviolet light, contamination and temperature cycles."
+    },
+    {
+      "f": "Cells in series",
+      "b": "Voltages add."
+    },
+    {
+      "f": "Cells in parallel",
+      "b": "Currents add."
+    },
+    {
+      "f": "Bypass diode",
+      "b": "Lets current go around a shaded or broken cell."
+    },
+    {
+      "f": "Packing factor",
+      "b": "The share of a panel covered by cells."
+    },
+    {
+      "f": "Specific power of small-satellite arrays",
+      "b": "NASA’s survey: missions cluster around 30 W/kg."
+    },
+    {
+      "f": "Solar array drive",
+      "b": "A motor that turns the array to follow the Sun."
+    },
+    {
+      "f": "Hot cells",
+      "b": "Lower voltage and less power."
+    }
+  ]
+}

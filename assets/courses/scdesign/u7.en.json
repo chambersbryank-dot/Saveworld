@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "A Δv budget adds up…",
+      "opts": [
+        "the mass of every part",
+        "the velocity change of every planned maneuver",
+        "the cost of every test",
+        "the power of every load"
+      ],
+      "ok": 1,
+      "why": "Then a margin is applied.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "Exhaust velocity for Isp = 300 s is about…",
+      "opts": [
+        "9807 m/s",
+        "300 m/s",
+        "30.6 m/s",
+        "2942 m/s"
+      ],
+      "ok": 3,
+      "why": "300 × 9.80665 = 2942.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "Spacecraft A and B have the same start mass and Δv. A has twice the Isp of B. A needs…",
+      "opts": [
+        "more propellant",
+        "no propellant",
+        "less propellant",
+        "the same propellant"
+      ],
+      "ok": 2,
+      "why": "A higher exhaust velocity makes each kilogram count for more.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "Burning 100 kg from a 1000 kg spacecraft with v<sub>e</sub> = 3000 m/s gives about…",
+      "opts": [
+        "3000 m/s",
+        "300 m/s",
+        "30 m/s",
+        "316 m/s"
+      ],
+      "ok": 3,
+      "why": "3000 × ln(1000/900) = 316.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "A gravity assist changes a spacecraft’s speed relative to the Sun by…",
+      "opts": [
+        "using solar panels",
+        "trading momentum with a planet",
+        "burning fuel in the planet’s air",
+        "magnetism"
+      ],
+      "ok": 1,
+      "why": "The planet’s own change is far too small to notice.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "NASA’s Europa Clipper flew past which two planets on its way to Jupiter?",
+      "opts": [
+        "Saturn and Mars",
+        "Earth and Venus",
+        "Mars and Earth",
+        "Venus and Mercury"
+      ],
+      "ok": 2,
+      "why": "It passed Mars in March 2025 and Earth on December 3, 2026.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "Station-keeping means…",
+      "opts": [
+        "talking to a ground station",
+        "parking on the launch pad",
+        "small burns that hold the planned orbit",
+        "docking with a space station"
+      ],
+      "ok": 2,
+      "why": "Drag and uneven gravity slowly push satellites away from their orbit.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "A monopropellant thruster is chosen for small satellites mainly because it is…",
+      "opts": [
+        "simple",
+        "the most efficient",
+        "electric",
+        "the most powerful"
+      ],
+      "ok": 0,
+      "why": "One liquid breaks down over a catalyst, with no mixing or ignition system.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "A bipropellant engine burns…",
+      "opts": [
+        "a fuel and an oxidizer",
+        "xenon and electricity",
+        "sunlight",
+        "one liquid only"
+      ],
+      "ok": 0,
+      "why": "It gives a higher Isp than a monopropellant but needs more tanks and valves.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "Electric propulsion has very high Isp but…",
+      "opts": [
+        "very short life in all cases",
+        "very low thrust",
+        "no propellant",
+        "no need for power"
+      ],
+      "ok": 1,
+      "why": "Maneuvers can take weeks.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "Maneuvers of 50, 30 and 20 m/s with a 10% margin give a budget of…",
+      "opts": [
+        "100 m/s",
+        "130 m/s",
+        "90 m/s",
+        "110 m/s"
+      ],
+      "ok": 3,
+      "why": "100 × 1.10 = 110.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "Why should disposal Δv be part of the budget from the start?",
+      "opts": [
+        "To make the launch louder",
+        "To warm the batteries",
+        "To raise the data rate",
+        "So the satellite can leave a busy orbit when it is done"
+      ],
+      "ok": 3,
+      "why": "Dead satellites left in orbit are a collision hazard.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "Propellant for a fixed dry mass grows with Δv…",
+      "opts": [
+        "not at all",
+        "faster than in proportion",
+        "more slowly than in proportion",
+        "exactly in proportion"
+      ],
+      "ok": 1,
+      "why": "m<sub>p</sub> = m<sub>dry</sub>(e^(Δv/v<sub>e</sub>) − 1).",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "A burn uses 5% of a spacecraft’s mass at v<sub>e</sub> = 2942 m/s. The Δv is about…",
+      "opts": [
+        "147 m/s",
+        "15 m/s",
+        "2795 m/s",
+        "151 m/s"
+      ],
+      "ok": 3,
+      "why": "2942 × ln(1/0.95) = 151.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "Which maneuver usually costs a low-orbit satellite the least Δv?",
+      "opts": [
+        "Stepping aside from debris",
+        "Raising its orbit to geostationary",
+        "Leaving for Mars",
+        "Changing its plane by 10°"
+      ],
+      "ok": 0,
+      "why": "Avoidance burns are often well below 1 m/s.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "A thruster of 0.080 N pushes an 800 kg spacecraft. Its acceleration is…",
+      "opts": [
+        "64 m/s²",
+        "10⁴ m/s²",
+        "10⁻⁴ m/s²",
+        "0.08 m/s²"
+      ],
+      "ok": 2,
+      "why": "0.080/800 = 0.0001.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "Leftover propellant at the end of the planned mission can…",
+      "opts": [
+        "be sold in orbit",
+        "extend the mission",
+        "charge the battery",
+        "shorten the orbit period to zero"
+      ],
+      "ok": 1,
+      "why": "NASA says Landsat 9 has fuel for at least 10 years, twice its design life.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "Propellant tanks need heaters mostly to…",
+      "opts": [
+        "boost the Isp to infinity",
+        "light the engine",
+        "keep the propellant from freezing",
+        "make the tank lighter"
+      ],
+      "ok": 2,
+      "why": "Hydrazine, for example, freezes near 2 °C.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "A drag make-up plan of 12 m/s a year for 5 years needs…",
+      "opts": [
+        "60 m/s",
+        "2.4 m/s",
+        "17 m/s",
+        "600 m/s"
+      ],
+      "ok": 0,
+      "why": "12 × 5 = 60, before margin.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion and the Delta-v Budget",
+      "q": "How many close flybys of Europa is Europa Clipper planned to make?",
+      "opts": [
+        "49",
+        "1",
+        "9",
+        "365"
+      ],
+      "ok": 0,
+      "why": "It orbits Jupiter and passes Europa again and again.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Propellant from Δv",
+      "b": "m<sub>p</sub> = m₀(1 − e^(−Δv/v<sub>e</sub>))."
+    },
+    {
+      "f": "Δv from propellant",
+      "b": "v<sub>e</sub> ln(m₀/m<sub>f</sub>)."
+    },
+    {
+      "f": "Effective exhaust velocity",
+      "b": "v<sub>e</sub> = I<sub>sp</sub> g₀."
+    },
+    {
+      "f": "Δv budget with margin",
+      "b": "Add every maneuver, then multiply by 1 + M."
+    },
+    {
+      "f": "Propellant from dry mass",
+      "b": "m<sub>dry</sub>(e^(Δv/v<sub>e</sub>) − 1)."
+    },
+    {
+      "f": "Typical budget lines",
+      "b": "Insertion trim, drag make-up, collision avoidance, disposal and margin."
+    },
+    {
+      "f": "Station-keeping burn",
+      "b": "A small burn that holds the planned orbit."
+    },
+    {
+      "f": "Monopropellant thruster",
+      "b": "One liquid breaks down over a catalyst. Simple; moderate Isp."
+    },
+    {
+      "f": "Bipropellant engine",
+      "b": "Burns fuel with an oxidizer. Higher Isp, more parts."
+    },
+    {
+      "f": "Electric thruster",
+      "b": "Very high Isp and very low thrust."
+    },
+    {
+      "f": "Cold gas thruster",
+      "b": "Releases stored gas. Very simple, with low Isp."
+    },
+    {
+      "f": "Gravity assist in one line",
+      "b": "A flyby that trades momentum with a planet."
+    },
+    {
+      "f": "Europa Clipper’s two assists",
+      "b": "Mars in March 2025 and Earth on December 3, 2026."
+    },
+    {
+      "f": "Europa Clipper’s arrival at Jupiter",
+      "b": "April 2030."
+    },
+    {
+      "f": "Disposal options",
+      "b": "Lower the orbit so drag brings it down, reenter, or climb to a graveyard orbit."
+    },
+    {
+      "f": "100 m/s for 1000 kg at 300 s",
+      "b": "33.4 kg of propellant."
+    },
+    {
+      "f": "Time for a low-thrust burn",
+      "b": "About mΔv/F."
+    },
+    {
+      "f": "Attitude thrusters",
+      "b": "Small thrusters used to turn the spacecraft or unload its wheels."
+    },
+    {
+      "f": "Why keep a margin of Δv?",
+      "b": "Launch errors, extra drag and avoidance burns cannot be predicted exactly."
+    },
+    {
+      "f": "Pressurant",
+      "b": "Gas that pushes propellant out of its tank."
+    }
+  ]
+}
