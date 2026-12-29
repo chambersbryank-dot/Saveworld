@@ -33,7 +33,8 @@ TAGS = 'p|li|td|th|h[1-4]|figcaption|summary|dt|dd'
 
 
 def name_of(cid):
-    b = (ROOT / f'scripts/courses/{cid}_plus/build.py').read_text(encoding='utf-8')
+    d = ROOT / f'scripts/courses/{cid}_plus'
+    b = (d / 'build.py' if (d / 'build.py').exists() else d / 'en_build.py').read_text(encoding='utf-8')
     return re.search(r"([A-Z][A-Za-z_]+\.html)", b[b.index('PAGE'):])[1]
 
 

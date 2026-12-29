@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"קיזוז ובקרת הגה גובה","q":"איזון: ⁦C_m =⁩ …","opts":["0","1","C_L","C_mα"],"ok":0,"why":"אין מומנט נטו.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1"},{"type":"mc","topic":"קיזוז ובקרת הגה גובה","q":"נתון: ⁦C<sub>m0</sub> = 0.05, C<sub>mα</sub> = −0.55⁩ ו־⁦C<sub>mδe</sub> = −1.2⁩ לרדיאן. זווית הגה הגובה שמאזנת את המטוס ב־⁦α = 0.05 rad⁩ היא…","opts":["⁦1.07°⁩","⁦10°⁩","0°","⁦−5°⁩"],"ok":0,"why":"פתור.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1"},{"type":"mc","topic":"קיזוז ובקרת הגה גובה","q":"גרר האיזון נובע מ…","opts":["עילוי נוסף של הכנף","חיכוך בלבד","המנועים","כן הנסע"],"ok":0,"why":"מושרה.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1"},{"type":"mc","topic":"קיזוז ובקרת הגה גובה","q":"C_mδe לזנב הוא…","opts":["שלילי","חיובי","אפס","אינסופית"],"ok":0,"why":"חרטום מטה.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1"},{"type":"mc","topic":"קיזוז ובקרת הגה גובה","q":"⁦C_m0 = 0.06⁩, ‏⁦C_mα = −0.60⁩ ו־⁦C_mδe = −1.0⁩ לרדיאן. ‏δ_e לקיזוז ב־⁦α = 0.05 rad⁩ הוא…","ok":0,"why":"⁦0.06 − 0.030 − δ_e = 0  ⇒  δ_e = 0.030 rad⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["⁦0.030 rad⁩","⁦−0.030 rad⁩","⁦0.090 rad⁩","⁦0.060 rad⁩"]},{"type":"mc","topic":"קיזוז ובקרת הגה גובה","q":"נתון: ⁦C<sub>m0</sub> = 0.06⁩ ו־⁦C<sub>mα</sub> = −0.60⁩ לרדיאן. ועם ⁦δ<sub>e</sub> = 0⁩, זווית ההתקפה המקוזזת היא…","ok":0,"why":"⁦α = −C_m0/C_mα = 0.06/0.60 = 0.10 rad⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["⁦0.10 rad⁩","⁦0.036 rad⁩","⁦1.0 rad⁩","⁦0.06 rad⁩"]},{"type":"mc","topic":"קיזוז ובקרת הגה גובה","q":"⁦C_Lα = 5.0⁩ לרדיאן ב־⁦α = 0.10 rad⁩ נותן ⁦C_L =⁩…","ok":0,"why":"⁦5.0 × 0.10 = 0.50⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["⁦0.50⁩","⁦5.0⁩","⁦0.05⁩","⁦50⁩"]},{"type":"mc","topic":"קיזוז ובקרת הגה גובה","q":"⁦ρ = 1.2 kg/m³⁩, ‏⁦V = 50 m/s⁩, ‏⁦S = 16 m²⁩ ו־⁦C_L = 0.50⁩. העילוי הוא…","ok":0,"why":"⁦½ × 1.2 × 2500 × 16 × 0.50 = 12000 N⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["⁦12000 N⁩","⁦24000 N⁩","⁦6000 N⁩","⁦1200 N⁩"]},{"type":"mc","topic":"קיזוז ובקרת הגה גובה","q":"⁦W = 9000 N⁩, ‏⁦q = 1500 Pa⁩ ו־⁦S = 15 m²⁩. מקדם העילוי בטיסה אופקית הוא…","ok":0,"why":"⁦C_L = W/(q S) = 9000/22500 = 0.40⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["⁦0.40⁩","⁦0.60⁩","⁦2.5⁩","⁦0.04⁩"]},{"type":"tf","topic":"קיזוז ובקרת הגה גובה","q":"בהגה גובה בזנב, שפת זרימה למטה נותנת מומנט מוריד־אף.","ok":true,"why":"יותר עילוי זנב מאחורי מרכז הכובד מוריד את האף, ולכן ⁦C_mδe < 0⁩.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1"},{"type":"tf","topic":"קיזוז ובקרת הגה גובה","q":"מקוזז פירושו שהמטוס טס אופקית.","ok":false,"why":"קיזוז הוא מומנט כולל אפס; מטוס יכול להיות מקוזז בטיפוס או בירידה.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1"},{"type":"mc","topic":"קיזוז ובקרת הגה גובה","q":"⁦W = 10,000 N⁩ והזנב דוחף מטה ב־⁦500 N⁩. בהזנחת כוחות אחרים הכנף צריכה לשאת…","ok":0,"why":"⁦L_wing = W + 500 = 10500 N⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["⁦10500 N⁩","⁦9500 N⁩","⁦10000 N⁩","⁦500 N⁩"]},{"type":"mc","topic":"קיזוז ובקרת הגה גובה","q":"גרר קיזוז הוא סוג של…","ok":0,"why":"העילוי הנוסף שמקזז את העומס כלפי מטה בזנב מביא גרר מושרה נוסף.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["גרר מושרה","חיכוך בלבד","גרר גל","גרר מנוע"]},{"type":"mc","topic":"קיזוז ובקרת הגה גובה","q":"⁦0.020 rad⁩ של הגה גובה הם בערך…","ok":0,"why":"⁦0.020 × 57.3 = 1.15°⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["⁦1.15°⁩","⁦0.35°⁩","⁦11.5°⁩","⁦2.0°⁩"]},{"type":"mc","topic":"קיזוז ובקרת הגה גובה","q":"⁦C_mδe = −1.2⁩ לרדיאן ו־δ_e עולה ב־⁦0.010 rad⁩. השינוי ב־C_m הוא…","ok":0,"why":"⁦−1.2 × 0.010 = −0.012⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["⁦−0.012⁩","⁦+0.012⁩","⁦−0.12⁩","⁦−1.2⁩"]},{"type":"tf","topic":"קיזוז ובקרת הגה גובה","q":"קנרד הוא משטח בקרת עלרוד לפני הכנף.","ok":true,"why":"ל־Wright Flyer משנת 1903 היה כזה.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1"},{"type":"mc","topic":"קיזוז ובקרת הגה גובה","q":"בהשוואה ליציבות במוט נעול, יציבות במוט חופשי היא בדרך כלל…","ok":0,"why":"הגה גובה חופשי צף עם הזרימה, וזה מחליש את המומנט המחזיר של הזנב.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["נמוכה יותר","גבוהה יותר","זהה","אפס"]},{"type":"mc","topic":"קיזוז ובקרת הגה גובה","q":"בטיסה אופקית, קיזוז בזווית התקפה גדולה יותר פירושו…","ok":0,"why":"⁦V = √(2W / (ρ S C_L)): C_L ↑ ⇒ V ↓⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["מהירות נמוכה יותר","מהירות גבוהה יותר","אותה מהירות","עילוי אפס"]},{"type":"mc","topic":"קיזוז ובקרת הגה גובה","q":"לקיזוז ב־α חיובית עם ⁦C_mα < 0⁩ וללא הגה גובה, C_m0 חייב להיות…","ok":0,"why":"⁦C_m0 = −C_mα α > 0⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["חיובי","שלילי","אפס","כל ערך"]},{"type":"tf","topic":"קיזוז ובקרת הגה גובה","q":"הקדמת מרכז הכובד מגדילה את הטיית הגה הגובה הדרושה לקיזוז ב־C_L נתון.","ok":true,"why":"שוליים סטטיים גדולים יותר נותנים נטייה חזקה יותר להוריד אף, שהגה הגובה צריך לאזן.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1"}],"cards":[{"f":"איזון (Trim)","b":"מומנט נטו אפס."},{"f":"C_mδe","b":"יעילות הגובהי."},{"f":"גובהי","b":"משטח היגוי לעלרוד."},{"f":"עומס כלפי מטה של הזנב","b":"עילוי שלילי של הזנב."},{"f":"גרר איזון","b":"גרר הנובע מאיזון."},{"f":"קנרד","b":"משטח גובהי קדמי."},{"f":"תנאי קיזוז","b":"⁦C_m0 + C_mα α + C_mδe δ_e = 0⁩"},{"f":"הגה גובה לקיזוז","b":"⁦δ_e = −(C_m0 + C_mα α)/C_mδe⁩"},{"f":"α מקוזזת בלי הגה גובה","b":"⁦α = −C_m0/C_mα⁩"},{"f":"מקדם עילוי","b":"⁦C_L = C_Lα α⁩"},{"f":"עילוי","b":"⁦L = ½ρV² S C_L⁩"},{"f":"מהירות קיזוז","b":"⁦V = √(2W / (ρ S C_L))⁩"},{"f":"סימן C_m0 לקיזוז","b":"חיובי (עם ⁦C_mα < 0⁩ ו־⁦α > 0⁩)"},{"f":"סימן C_mδe לזנב","b":"שלילי"},{"f":"לשונית קיזוז","b":"משטח קטן שמחזיק את δ_e כך שהטייס אינו צריך להפעיל כוח"},{"f":"מוט נעול","b":"הגה הגובה מוחזק בזווית קבועה"},{"f":"מוט חופשי","b":"הגה הגובה חופשי לצוף; בדרך כלל פחות יציב"},{"f":"עילוי הכנף עם עומס זנב כלפי מטה","b":"⁦L_wing = W + L_tail,down⁩"},{"f":"מרדיאנים למעלות","b":"⁦× 57.3⁩"},{"f":"מרכז כובד קדמי וקיזוז","b":"נדרש יותר הגה גובה"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "מטוס מקוזז בעלרוד כאשר…",
+      "opts": [
+        "מומנט העלרוד השקול הוא אפס",
+        "העילוי הוא אפס",
+        "הוא טס אופקית",
+        "הגה הגובה באפס"
+      ],
+      "ok": 0,
+      "why": "קיזוז עוסק במומנטים: ⁦C<sub>m</sub> = 0⁩.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "נתון: ⁦C<sub>m0</sub> = 0.05⁩ ו־⁦C<sub>mα</sub> = −0.55⁩ ו־⁦C<sub>mδe</sub> = −1.2⁩ לרדיאן. זווית הגה הגובה שמקזזת את המטוס ב־⁦α = 0.05 rad⁩ היא…",
+      "opts": [
+        "⁦2.39°⁩",
+        "⁦1.07°⁩",
+        "⁦0.02°⁩",
+        "⁦−1.07°⁩"
+      ],
+      "ok": 1,
+      "why": "⁦(0.05 − 0.0275)/1.2 = 0.01875 rad = 1.07°.⁩",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "גרר האיזון מופיע כי הכנף חייבת…",
+      "opts": [
+        "לנפנף בזרימת האוויר",
+        "לשאת את המנועים",
+        "להישאר נקייה לגמרי",
+        "לייצר יותר עילוי כדי לקזז את העומס כלפי מטה של הזנב"
+      ],
+      "ok": 3,
+      "why": "העילוי הנוסף מביא איתו גרר מושרה נוסף.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "עבור הגה גובה בזנב, הערך של C<sub>mδe</sub>…",
+      "opts": [
+        "תמיד ⁦−1⁩",
+        "שלילי",
+        "אפס",
+        "חיובי"
+      ],
+      "ok": 1,
+      "why": "שפת זרימה כלפי מטה מרימה את הזנב ומורידה את האף.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "⁦C<sub>m0</sub> = 0.06⁩, ‏⁦C<sub>mα</sub> = −0.60⁩ ו־⁦C<sub>mδe</sub> = −1.0⁩ לרדיאן. ‏δ<sub>e</sub> לקיזוז ב־⁦α = 0.05 rad⁩ הוא…",
+      "opts": [
+        "⁦0.090 rad⁩",
+        "⁦0.030 rad⁩",
+        "⁦0.060 rad⁩",
+        "⁦−0.030 rad⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.06 − 0.030 − δ<sub>e</sub> = 0  ⇒  δ<sub>e</sub> = 0.030 rad⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "נתון: ⁦C<sub>m0</sub> = 0.06⁩ ו־⁦C<sub>mα</sub> = −0.60⁩ לרדיאן. בלי הטיית הגה הגובה, המטוס מקוזז ב־α ⁦=⁩ …",
+      "opts": [
+        "⁦0.036 rad⁩",
+        "⁦1.0 rad⁩",
+        "⁦0.10 rad⁩",
+        "⁦0.06 rad⁩"
+      ],
+      "ok": 2,
+      "why": "⁦α = −C<sub>m0</sub>/C<sub>mα</sub> = 0.06/0.60 = 0.10 rad.⁩",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "⁦C<sub>Lα</sub> = 5.0⁩ לרדיאן ב־⁦α = 0.10 rad⁩ נותן ⁦C<sub>L</sub> =⁩…",
+      "opts": [
+        "⁦0.50⁩",
+        "⁦50⁩",
+        "⁦5.0⁩",
+        "⁦0.05⁩"
+      ],
+      "ok": 0,
+      "why": "⁦5.0 × 0.10 = 0.50⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "⁦ρ = 1.2 kg/m³⁩, ‏⁦V = 50 m/s⁩, ‏⁦S = 16 m²⁩ ו־⁦C<sub>L</sub> = 0.50⁩. העילוי הוא…",
+      "opts": [
+        "⁦1200 N⁩",
+        "⁦24000 N⁩",
+        "⁦12000 N⁩",
+        "⁦6000 N⁩"
+      ],
+      "ok": 2,
+      "why": "⁦½ × 1.2 × 2500 × 16 × 0.50 = 12000 N⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "⁦W = 9000 N⁩, ‏⁦q = 1500 Pa⁩ ו־⁦S = 15 m²⁩. מקדם העילוי בטיסה אופקית הוא…",
+      "opts": [
+        "⁦0.40⁩",
+        "⁦0.04⁩",
+        "⁦0.60⁩",
+        "⁦2.5⁩"
+      ],
+      "ok": 0,
+      "why": "⁦C<sub>L</sub> = W/(q S) = 9000/22500 = 0.40⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "שפת הזרימה של הגה גובה בזנב יורדת. האף…",
+      "opts": [
+        "מסתבסב ימינה",
+        "אינה זזה",
+        "עולה",
+        "יורד"
+      ],
+      "ok": 3,
+      "why": "יותר עילוי מאחורי מרכז הכובד יוצר מומנט שמוריד את האף.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "מטוס מקוזז בנסיקה יציבה. זה…",
+      "opts": [
+        "אפשרי רק בדאון",
+        "אפשרי רק כשהמנוע כבוי",
+        "אפשרי: המומנט השקול שלו הוא אפס",
+        "בלתי אפשרי: קיזוז פירושו טיסה אופקית"
+      ],
+      "ok": 2,
+      "why": "אפשר לקזז כל מצב טיסה יציב.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "⁦W = 10,000 N⁩ והזנב דוחף מטה ב־⁦500 N⁩. בהזנחת כוחות אחרים הכנף צריכה לשאת…",
+      "opts": [
+        "⁦9500 N⁩",
+        "⁦10000 N⁩",
+        "⁦500 N⁩",
+        "⁦10500 N⁩"
+      ],
+      "ok": 3,
+      "why": "⁦L<sub>wing</sub> = W + 500 = 10500 N⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "גרר קיזוז הוא סוג של…",
+      "opts": [
+        "חיכוך בלבד",
+        "גרר מושרה",
+        "גרר מנוע",
+        "גרר גל"
+      ],
+      "ok": 1,
+      "why": "העילוי הנוסף שמקזז את העומס כלפי מטה בזנב מביא גרר מושרה נוסף.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "⁦0.020 rad⁩ של הגה גובה הם בערך…",
+      "opts": [
+        "⁦1.15°⁩",
+        "⁦0.35°⁩",
+        "⁦2.0°⁩",
+        "⁦11.5°⁩"
+      ],
+      "ok": 0,
+      "why": "⁦0.020 × 57.3 = 1.15°⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "⁦C<sub>mδe</sub> = −1.2⁩ לרדיאן ו־δ<sub>e</sub> עולה ב־⁦0.010 rad⁩. השינוי ב־C<sub>m</sub> הוא…",
+      "opts": [
+        "⁦−0.012⁩",
+        "⁦−0.12⁩",
+        "⁦−1.2⁩",
+        "⁦+0.012⁩"
+      ],
+      "ok": 0,
+      "why": "⁦−1.2 × 0.010 = −0.012⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "במטוס רייט פלאייר משנת 1903, משטח בקרת העלרוד היה…",
+      "opts": [
+        "מתחת לטייס",
+        "בקצות הכנפיים",
+        "לפני הכנף",
+        "מאחורי הגה הכיוון"
+      ],
+      "ok": 2,
+      "why": "משטח עלרוד קדמי נקרא קנרד.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "בהשוואה ליציבות במוט נעול, יציבות במוט חופשי היא בדרך כלל…",
+      "opts": [
+        "זהה",
+        "אפס",
+        "נמוכה יותר",
+        "גבוהה יותר"
+      ],
+      "ok": 2,
+      "why": "הגה גובה חופשי צף עם הזרימה, וזה מחליש את המומנט המחזיר של הזנב.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "בטיסה אופקית, קיזוז בזווית התקפה גדולה יותר פירושו…",
+      "opts": [
+        "אותה מהירות",
+        "עילוי אפס",
+        "מהירות גבוהה יותר",
+        "מהירות נמוכה יותר"
+      ],
+      "ok": 3,
+      "why": "⁦V = √(2W / (ρ S C<sub>L</sub>)): C<sub>L</sub> ↑ ⇒ V ↓⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "לקיזוז ב־α חיובית עם ⁦C<sub>mα</sub> < 0⁩ וללא הגה גובה, C<sub>m0</sub> חייב להיות…",
+      "opts": [
+        "שלילי",
+        "חיובי",
+        "כל ערך",
+        "אפס"
+      ],
+      "ok": 1,
+      "why": "⁦C<sub>m0</sub> = −C<sub>mα</sub> α > 0⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "קיזוז ובקרת הגה גובה",
+      "q": "מרכז הכובד זז קדימה. כדי לקזז באותו C<sub>L</sub>, הגה הגובה חייב לנטות…",
+      "opts": [
+        "פחות",
+        "באותה מידה",
+        "רק בפנייה",
+        "יותר"
+      ],
+      "ok": 3,
+      "why": "שוליים סטטיים גדולים יותר נותנים מומנט מוריד־אף חזק יותר שיש לאזן.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    }
+  ],
+  "cards": [
+    {
+      "f": "איזון (Trim)",
+      "b": "מומנט נטו אפס."
+    },
+    {
+      "f": "C<sub>mδe</sub>",
+      "b": "יעילות הגובהי."
+    },
+    {
+      "f": "גובהי",
+      "b": "משטח היגוי לעלרוד."
+    },
+    {
+      "f": "עומס כלפי מטה של הזנב",
+      "b": "עילוי שלילי של הזנב."
+    },
+    {
+      "f": "גרר איזון",
+      "b": "גרר הנובע מאיזון."
+    },
+    {
+      "f": "קנרד",
+      "b": "משטח גובהי קדמי."
+    },
+    {
+      "f": "תנאי קיזוז",
+      "b": "⁦C<sub>m0</sub> + C<sub>mα</sub> α + C<sub>mδe</sub> δ<sub>e</sub> = 0⁩"
+    },
+    {
+      "f": "הגה גובה לקיזוז",
+      "b": "⁦δ<sub>e</sub> = −(C<sub>m0</sub> + C<sub>mα</sub> α)/C<sub>mδe</sub>⁩"
+    },
+    {
+      "f": "α מקוזזת בלי הגה גובה",
+      "b": "⁦α = −C<sub>m0</sub>/C<sub>mα</sub>⁩"
+    },
+    {
+      "f": "מקדם עילוי",
+      "b": "⁦C<sub>L</sub> = C<sub>Lα</sub> α⁩"
+    },
+    {
+      "f": "עילוי",
+      "b": "⁦L = ½ρV² S C<sub>L</sub>⁩"
+    },
+    {
+      "f": "מהירות קיזוז",
+      "b": "⁦V = √(2W / (ρ S C<sub>L</sub>))⁩"
+    },
+    {
+      "f": "סימן C<sub>m0</sub> לקיזוז",
+      "b": "חיובי (עם ⁦C<sub>mα</sub> < 0⁩ ו־⁦α > 0⁩)"
+    },
+    {
+      "f": "סימן C<sub>mδe</sub> לזנב",
+      "b": "שלילי"
+    },
+    {
+      "f": "לשונית קיזוז",
+      "b": "משטח קטן שמחזיק את δ<sub>e</sub> כך שהטייס אינו צריך להפעיל כוח"
+    },
+    {
+      "f": "מוט נעול",
+      "b": "הגה הגובה מוחזק בזווית קבועה"
+    },
+    {
+      "f": "מוט חופשי",
+      "b": "הגה הגובה חופשי לצוף; בדרך כלל פחות יציב"
+    },
+    {
+      "f": "עילוי הכנף עם עומס זנב כלפי מטה",
+      "b": "עילוי הכנף ⁦= W +⁩ העומס כלפי מטה של הזנב"
+    },
+    {
+      "f": "מרדיאנים למעלות",
+      "b": "⁦× 57.3⁩"
+    },
+    {
+      "f": "מרכז כובד קדמי וקיזוז",
+      "b": "נדרש יותר הגה גובה"
+    }
+  ]
+}

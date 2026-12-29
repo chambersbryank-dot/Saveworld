@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Estabilidad estática longitudinal","q":"Estable en cabeceo si C_mα…","opts":["< 0","> 0","= 1","= 0"],"ok":0,"why":"Restaurador.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Estabilidad estática longitudinal","q":"El punto neutro está en 0,35c̄ y el centro de gravedad en 0,25c̄. El margen estático es…","opts":["0.10","0.35","0.25","0.60"],"ok":0,"why":"0.35 − 0.25.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Estabilidad estática longitudinal","q":"Punto neutro: C_mα = …","opts":["0","1","−1","∞"],"ok":0,"why":"Definición.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Estabilidad estática longitudinal","q":"Retrasar el cg…","opts":["reduce el SM","aumenta el SM","ningún cambio","añade sustentación"],"ok":0,"why":"El margen se reduce.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Estabilidad estática longitudinal","q":"El punto neutro está en 0,40c̄ y el centro de gravedad en 0,28c̄. El margen estático es…","ok":0,"why":"0.40 − 0.28 = 0.12","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["0.12","0.68","0.28","0.40"]},{"type":"mc","topic":"Estabilidad estática longitudinal","q":"C_Lα = 5,0 por radián y SM = 0,08. C_mα es aproximadamente…","ok":0,"why":"−5.0 × 0.08 = −0.40 per radian","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["−0.40","0.40","−0.016","−5.08"]},{"type":"mc","topic":"Estabilidad estática longitudinal","q":"C_mα = −0,60 y C_Lα = 6,0 por radián. El margen estático es…","ok":0,"why":"SM = −C_mα/C_Lα = 0.60/6.0 = 0.10","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["0.10","0.60","3.6","−0.10"]},{"type":"tf","topic":"Estabilidad estática longitudinal","q":"Un margen estático positivo significa que el centro de gravedad está delante del punto neutro.","ok":true,"why":"SM = (x_np − x_cg)/c̄ > 0  ⇔  x_cg < x_np","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Estabilidad estática longitudinal","q":"c̄ = 2,0 m. El punto neutro está a 0,90 m y el centro de gravedad a 0,60 m detrás del borde de ataque de c̄. SM es…","ok":0,"why":"(0.90 − 0.60)/2.0 = 0.15","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["0.15","0.30","0.45","0.60"]},{"type":"mc","topic":"Estabilidad estática longitudinal","q":"ρ = 1,0 kg/m³, V = 60 m/s, S = 20 m², c̄ = 2,0 m y C_m = 0,015. El momento de cabeceo es…","ok":0,"why":"q = ½ × 1.0 × 60² = 1800 Pa;  M = 1800 × 20 × 2.0 × 0.015 = 1080 N·m","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["1080 N·m","−1080 N·m","540 N·m","108 N·m"]},{"type":"mc","topic":"Estabilidad estática longitudinal","q":"La presión dinámica con ρ = 1,225 kg/m³ y V = 40 m/s es…","ok":0,"why":"½ × 1.225 × 1600 = 980 Pa","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["980 Pa","49 Pa","1960 Pa","24.5 Pa"]},{"type":"tf","topic":"Estabilidad estática longitudinal","q":"El punto neutro se mueve cuando se mueve el centro de gravedad.","ok":false,"why":"Lo fija la configuración aerodinámica; mover el centro de gravedad solo cambia el margen.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Estabilidad estática longitudinal","q":"α aumenta 0,02 rad y C_mα = −0,50 por radián. El cambio de C_m es…","ok":0,"why":"−0.50 × 0.02 = −0.010 (nose down: restoring)","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["−0.010","+0.010","−0.025","−0.50"]},{"type":"mc","topic":"Estabilidad estática longitudinal","q":"SM = 0,12 y el centro de gravedad se desplaza 0,05c̄ hacia atrás. El nuevo SM es…","ok":0,"why":"0.12 − 0.05 = 0.07","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["0.07","0.17","0.12","0.05"]},{"type":"tf","topic":"Estabilidad estática longitudinal","q":"Con el centro de gravedad justo en el punto neutro, C_mα = 0.","ok":true,"why":"SM = 0  ⇒  C_mα = −C_Lα × 0 = 0","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Estabilidad estática longitudinal","q":"¿Qué avión es más rígido en cabeceo?","ok":0,"why":"|C_mα| = C_Lα · SM crece con SM.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["SM = 0.15","SM = 0.05","SM = 0","SM = −0.05"]},{"type":"mc","topic":"Estabilidad estática longitudinal","q":"Agrandar el estabilizador horizontal desplaza el punto neutro…","ok":0,"why":"Una cola mayor añade más momento restaurador, así que el centro de gravedad puede ir más atrás antes de que C_mα llegue a 0.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["hacia atrás","hacia delante","a ningún sitio","a la punta del ala"]},{"type":"mc","topic":"Estabilidad estática longitudinal","q":"C_mα = −0,0096 por grado. Por radián es aproximadamente…","ok":0,"why":"−0.0096 × 57.3 = −0.550","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["−0.550","−0.000168","−0.0096","−5.50"]},{"type":"mc","topic":"Estabilidad estática longitudinal","q":"Con el ángulo de ataque α en radianes, la unidad de C<sub>mα</sub> es…","ok":0,"why":"C_m no tiene unidad y α está en radianes.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["por radián","N·m","m/s","kg"]},{"type":"tf","topic":"Estabilidad estática longitudinal","q":"Los aviones diseñados con estabilidad estática relajada dependen de computadoras de control de vuelo.","ok":true,"why":"Con un margen pequeño o negativo, la computadora aporta el momento restaurador.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"}],"cards":[{"f":"Estabilidad estática","b":"Primera tendencia a volver."},{"f":"C_mα","b":"Rigidez en cabeceo."},{"f":"Punto neutro","b":"cg donde C_mα = 0."},{"f":"Margen estático","b":"(x_np − x_cg)/c̄."},{"f":"Cuerda media c̄","b":"Longitud de referencia."},{"f":"Estabilidad relajada","b":"Margen pequeño o negativo con ayuda de una computadora."},{"f":"Criterio de estabilidad en cabeceo","b":"C_mα < 0"},{"f":"Fórmula del margen estático","b":"SM = (x_np − x_cg)/c̄"},{"f":"C_mα a partir de SM","b":"C_mα ≈ −C_Lα · SM"},{"f":"SM positivo","b":"centro de gravedad delante del punto neutro: estable"},{"f":"SM negativo","b":"inestable salvo que una computadora lo estabilice"},{"f":"Presión dinámica","b":"q = ½ρV²"},{"f":"Momento de cabeceo a partir de C_m","b":"M = q S c̄ C_m"},{"f":"Efecto de retrasar el centro de gravedad","b":"SM menor, mandos más ligeros, menos estabilidad"},{"f":"Efecto de una cola mayor","b":"el punto neutro se desplaza atrás"},{"f":"De por grado a por radián","b":"× 57.3"},{"f":"Estabilidad estática y dinámica","b":"estática: primera tendencia; dinámica: todo el movimiento en el tiempo"},{"f":"Convención de signos en cabeceo","b":"morro arriba positivo para α y M"},{"f":"Límite delantero del centro de gravedad","b":"la fija tener suficiente timón de profundidad para compensar y para la recogida"},{"f":"Límite trasero del centro de gravedad","b":"lo fija mantener un margen estático positivo"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "Un avión es estáticamente estable en cabeceo cuando C<sub>mα</sub> es…",
+      "opts": [
+        "cero",
+        "positivo",
+        "igual a 1",
+        "negativo"
+      ],
+      "ok": 3,
+      "why": "Un mayor ángulo de ataque crea entonces un momento de picado.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "El punto neutro está en 0.35c̄ y el centro de gravedad en 0.25c̄. El margen estático es…",
+      "opts": [
+        "0.10",
+        "0.25",
+        "0.35",
+        "0.60"
+      ],
+      "ok": 0,
+      "why": "0.35 − 0.25 = 0.10.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "El punto neutro es la posición del centro de gravedad en la que…",
+      "opts": [
+        "la resistencia es mínima",
+        "el timón de profundidad deja de funcionar",
+        "C<sub>mα</sub> es cero",
+        "la sustentación es nula"
+      ],
+      "ok": 2,
+      "why": "Ahí el momento de cabeceo no cambia con el ángulo de ataque.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "Mover el centro de gravedad hacia atrás…",
+      "opts": [
+        "reduce el margen estático",
+        "retrasa el punto neutro",
+        "aumenta el margen estático",
+        "añade sustentación"
+      ],
+      "ok": 0,
+      "why": "El centro de gravedad se acerca al punto neutro.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "El punto neutro está en 0.40c̄ y el centro de gravedad en 0.28c̄. El margen estático es…",
+      "opts": [
+        "0.40",
+        "0.28",
+        "0.68",
+        "0.12"
+      ],
+      "ok": 3,
+      "why": "0.40 − 0.28 = 0.12.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "C<sub>Lα</sub> = 5.0 por radián y SM = 0.08. C<sub>mα</sub> es aproximadamente…",
+      "opts": [
+        "−0.016",
+        "−0.40",
+        "−5.08",
+        "0.40"
+      ],
+      "ok": 1,
+      "why": "−5.0 × 0.08 = −0.40 per radian.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "C<sub>mα</sub> = −0.60 y C<sub>Lα</sub> = 6.0 por radián. El margen estático es…",
+      "opts": [
+        "0.10",
+        "−0.10",
+        "3.6",
+        "0.60"
+      ],
+      "ok": 0,
+      "why": "SM = −C<sub>mα</sub>/C<sub>Lα</sub> = 0.60/6.0 = 0.10.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "Un margen estático positivo significa que el centro de gravedad está…",
+      "opts": [
+        "detrás del punto neutro",
+        "en el punto neutro",
+        "delante del punto neutro",
+        "encima del ala"
+      ],
+      "ok": 2,
+      "why": "SM = (x<sub>np</sub> − x<sub>cg</sub>)/c̄ es positivo cuando x<sub>cg</sub> es menor.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "c̄ = 2.0 m. El punto neutro está a 0.90 m y el centro de gravedad a 0.60 m detrás del borde de ataque de c̄. SM es…",
+      "opts": [
+        "0.45",
+        "0.15",
+        "0.60",
+        "0.30"
+      ],
+      "ok": 1,
+      "why": "(0.90 − 0.60)/2.0 = 0.15.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "ρ = 1.0 kg/m³, V = 60 m/s, S = 20 m², c̄ = 2.0 m y C<sub>m</sub> = 0.015. El momento de cabeceo es…",
+      "opts": [
+        "540 N·m",
+        "−1080 N·m",
+        "108 N·m",
+        "1080 N·m"
+      ],
+      "ok": 3,
+      "why": "q = ½ × 1.0 × 60² = 1800 Pa;  M = 1800 × 20 × 2.0 × 0.015 = 1080 N·m.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "La presión dinámica con ρ = 1.225 kg/m³ y V = 40 m/s es…",
+      "opts": [
+        "980 Pa",
+        "1960 Pa",
+        "24.5 Pa",
+        "49 Pa"
+      ],
+      "ok": 0,
+      "why": "½ × 1.225 × 1600 = 980 Pa.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "El centro de gravedad se retrasa 0.05c̄. El punto neutro…",
+      "opts": [
+        "se adelanta 0.05c̄",
+        "se va a la cola",
+        "se retrasa 0.05c̄",
+        "no se mueve"
+      ],
+      "ok": 3,
+      "why": "Lo fija la forma aerodinámica. Solo cambia el margen.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "α aumenta 0.02 rad y C<sub>mα</sub> = −0.50 por radián. El cambio de C<sub>m</sub> es…",
+      "opts": [
+        "−0.025",
+        "−0.50",
+        "+0.010",
+        "−0.010"
+      ],
+      "ok": 3,
+      "why": "−0.50 × 0.02 = −0.010 (nose down: restoring).",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "SM = 0.12 y el centro de gravedad se desplaza 0.05c̄ hacia atrás. El nuevo SM es…",
+      "opts": [
+        "0.17",
+        "0.07",
+        "0.05",
+        "0.12"
+      ],
+      "ok": 1,
+      "why": "0.12 − 0.05 = 0.07.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "Con el centro de gravedad en el punto neutro, una ráfaga que aumenta α causa…",
+      "opts": [
+        "ningún cambio en el momento de cabeceo",
+        "un momento de picado",
+        "un momento de alabeo",
+        "un momento de encabritado"
+      ],
+      "ok": 0,
+      "why": "SM = 0 hace que C<sub>mα</sub> = 0: estabilidad neutra.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "¿Qué avión es más rígido en cabeceo?",
+      "opts": [
+        "SM = 0.05",
+        "SM = 0.15",
+        "SM = −0.05",
+        "SM = 0"
+      ],
+      "ok": 1,
+      "why": "|C<sub>mα</sub>| = C<sub>Lα</sub> · SM crece con SM.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "Agrandar el estabilizador horizontal desplaza el punto neutro…",
+      "opts": [
+        "a ningún sitio",
+        "hacia atrás",
+        "hacia delante",
+        "a la punta del ala"
+      ],
+      "ok": 1,
+      "why": "Una cola mayor añade más momento restaurador, así que el centro de gravedad puede ir más atrás antes de que C<sub>mα</sub> llegue a 0.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "C<sub>mα</sub> = −0.0096 por grado. Por radián es aproximadamente…",
+      "opts": [
+        "−0.0096",
+        "−0.000168",
+        "−0.550",
+        "−5.50"
+      ],
+      "ok": 2,
+      "why": "−0.0096 × 57.3 = −0.550.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "Con el ángulo de ataque α en radianes, la unidad de C<sub>mα</sub> es…",
+      "opts": [
+        "kg",
+        "N·m",
+        "por radián",
+        "m/s"
+      ],
+      "ok": 2,
+      "why": "C<sub>m</sub> no tiene unidad y α está en radianes.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad estática longitudinal",
+      "q": "Un avión diseñado con un margen estático negativo necesita…",
+      "opts": [
+        "un depósito de combustible más grande",
+        "no llevar ninguna cola horizontal",
+        "una computadora que lo estabilice",
+        "un tren de aterrizaje fijo"
+      ],
+      "ok": 2,
+      "why": "La computadora de control de vuelo aporta el momento restaurador.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Estabilidad estática",
+      "b": "Primera tendencia a volver."
+    },
+    {
+      "f": "C<sub>mα</sub>",
+      "b": "Rigidez en cabeceo."
+    },
+    {
+      "f": "Punto neutro",
+      "b": "cg donde C<sub>mα</sub> = 0."
+    },
+    {
+      "f": "Margen estático",
+      "b": "(x<sub>np</sub> − x<sub>cg</sub>)/c̄."
+    },
+    {
+      "f": "Cuerda media c̄",
+      "b": "Longitud de referencia."
+    },
+    {
+      "f": "Estabilidad relajada",
+      "b": "Margen pequeño o negativo con ayuda de una computadora."
+    },
+    {
+      "f": "Criterio de estabilidad en cabeceo",
+      "b": "C<sub>mα</sub> < 0"
+    },
+    {
+      "f": "SM cuando el centro de gravedad se retrasa 0.05c̄",
+      "b": "Baja en 0.05."
+    },
+    {
+      "f": "C<sub>mα</sub> a partir de SM",
+      "b": "C<sub>mα</sub> ≈ −C<sub>Lα</sub> · SM"
+    },
+    {
+      "f": "SM positivo",
+      "b": "centro de gravedad delante del punto neutro: estable"
+    },
+    {
+      "f": "SM negativo",
+      "b": "inestable salvo que una computadora lo estabilice"
+    },
+    {
+      "f": "Presión dinámica",
+      "b": "q = ½ρV²"
+    },
+    {
+      "f": "Momento de cabeceo a partir de C<sub>m</sub>",
+      "b": "M = q S c̄ C<sub>m</sub>"
+    },
+    {
+      "f": "Efecto de retrasar el centro de gravedad",
+      "b": "SM menor, mandos más ligeros, menos estabilidad"
+    },
+    {
+      "f": "Efecto de una cola mayor",
+      "b": "el punto neutro se desplaza atrás"
+    },
+    {
+      "f": "De por grado a por radián",
+      "b": "× 57.3"
+    },
+    {
+      "f": "Estabilidad estática y dinámica",
+      "b": "estática: primera tendencia; dinámica: todo el movimiento en el tiempo"
+    },
+    {
+      "f": "Convención de signos en cabeceo",
+      "b": "morro arriba positivo para α y M"
+    },
+    {
+      "f": "Límite delantero del centro de gravedad",
+      "b": "la fija tener suficiente timón de profundidad para compensar y para la recogida"
+    },
+    {
+      "f": "Límite trasero del centro de gravedad",
+      "b": "lo fija mantener un margen estático positivo"
+    }
+  ]
+}

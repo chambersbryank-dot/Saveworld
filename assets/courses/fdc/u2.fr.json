@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Stabilité statique longitudinale","q":"Stable en tangage si C_mα…","opts":["< 0","> 0","= 1","= 0"],"ok":0,"why":"Rappel.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Stabilité statique longitudinale","q":"Le point neutre est à 0,35c̄ et le centre de gravité à 0,25c̄. La marge statique vaut…","opts":["0.10","0.35","0.25","0.60"],"ok":0,"why":"0.35 − 0.25.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Stabilité statique longitudinale","q":"Point neutre : C_mα = …","opts":["0","1","−1","∞"],"ok":0,"why":"Définition.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Stabilité statique longitudinale","q":"Reculer le cg…","opts":["réduit la SM","augmente la SM","aucun changement","ajoute de la portance"],"ok":0,"why":"La marge diminue.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Stabilité statique longitudinale","q":"Le point neutre est à 0,40c̄ et le centre de gravité à 0,28c̄. La marge statique vaut…","ok":0,"why":"0.40 − 0.28 = 0.12","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["0.12","0.68","0.28","0.40"]},{"type":"mc","topic":"Stabilité statique longitudinale","q":"C_Lα = 5,0 par radian et SM = 0,08. C_mα vaut environ…","ok":0,"why":"−5.0 × 0.08 = −0.40 per radian","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["−0.40","0.40","−0.016","−5.08"]},{"type":"mc","topic":"Stabilité statique longitudinale","q":"C_mα = −0,60 et C_Lα = 6,0 par radian. La marge statique vaut…","ok":0,"why":"SM = −C_mα/C_Lα = 0.60/6.0 = 0.10","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["0.10","0.60","3.6","−0.10"]},{"type":"tf","topic":"Stabilité statique longitudinale","q":"Une marge statique positive signifie que le centre de gravité est devant le point neutre.","ok":true,"why":"SM = (x_np − x_cg)/c̄ > 0  ⇔  x_cg < x_np","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Stabilité statique longitudinale","q":"c̄ = 2,0 m. Le point neutre est à 0,90 m et le centre de gravité à 0,60 m derrière le bord d’attaque de c̄. SM vaut…","ok":0,"why":"(0.90 − 0.60)/2.0 = 0.15","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["0.15","0.30","0.45","0.60"]},{"type":"mc","topic":"Stabilité statique longitudinale","q":"ρ = 1,0 kg/m³, V = 60 m/s, S = 20 m², c̄ = 2,0 m et C_m = 0,015. Le moment de tangage vaut…","ok":0,"why":"q = ½ × 1.0 × 60² = 1800 Pa;  M = 1800 × 20 × 2.0 × 0.015 = 1080 N·m","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["1080 N·m","−1080 N·m","540 N·m","108 N·m"]},{"type":"mc","topic":"Stabilité statique longitudinale","q":"La pression dynamique à ρ = 1,225 kg/m³ et V = 40 m/s vaut…","ok":0,"why":"½ × 1.225 × 1600 = 980 Pa","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["980 Pa","49 Pa","1960 Pa","24.5 Pa"]},{"type":"tf","topic":"Stabilité statique longitudinale","q":"Le point neutre se déplace quand le centre de gravité se déplace.","ok":false,"why":"Il dépend de la configuration aérodynamique ; déplacer le centre de gravité ne change que la marge.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Stabilité statique longitudinale","q":"α augmente de 0,02 rad et C_mα = −0,50 par radian. La variation de C_m vaut…","ok":0,"why":"−0.50 × 0.02 = −0.010 (nose down: restoring)","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["−0.010","+0.010","−0.025","−0.50"]},{"type":"mc","topic":"Stabilité statique longitudinale","q":"SM = 0,12 et le centre de gravité recule de 0,05c̄. La nouvelle SM vaut…","ok":0,"why":"0.12 − 0.05 = 0.07","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["0.07","0.17","0.12","0.05"]},{"type":"tf","topic":"Stabilité statique longitudinale","q":"Avec le centre de gravité exactement au point neutre, C_mα = 0.","ok":true,"why":"SM = 0  ⇒  C_mα = −C_Lα × 0 = 0","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Stabilité statique longitudinale","q":"Quel avion est le plus raide en tangage ?","ok":0,"why":"|C_mα| = C_Lα · SM croît avec SM.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["SM = 0.15","SM = 0.05","SM = 0","SM = −0.05"]},{"type":"mc","topic":"Stabilité statique longitudinale","q":"Agrandir l’empennage horizontal déplace le point neutre…","ok":0,"why":"Un empennage plus grand ajoute du moment de rappel : le centre de gravité peut reculer davantage avant que C_mα n’atteigne 0.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["vers l’arrière","vers l’avant","nulle part","vers le bout d’aile"]},{"type":"mc","topic":"Stabilité statique longitudinale","q":"C_mα = −0,0096 par degré. Par radian, il vaut environ…","ok":0,"why":"−0.0096 × 57.3 = −0.550","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["−0.550","−0.000168","−0.0096","−5.50"]},{"type":"mc","topic":"Stabilité statique longitudinale","q":"Avec l’incidence α en radians, l’unité de C<sub>mα</sub> est…","ok":0,"why":"C_m est sans unité et α est en radians.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["par radian","N·m","m/s","kg"]},{"type":"tf","topic":"Stabilité statique longitudinale","q":"Les avions conçus avec une stabilité statique réduite dépendent de calculateurs de commandes de vol.","ok":true,"why":"Avec une marge faible ou négative, le calculateur fournit le moment de rappel.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"}],"cards":[{"f":"Stabilité statique","b":"Première tendance à revenir."},{"f":"C_mα","b":"Raideur en tangage."},{"f":"Point neutre","b":"cg où C_mα = 0."},{"f":"Marge statique","b":"(x_np − x_cg)/c̄."},{"f":"Corde moyenne c̄","b":"Longueur de référence."},{"f":"Stabilité relâchée","b":"Marge faible ou négative avec l’aide d’un calculateur."},{"f":"Critère de stabilité en tangage","b":"C_mα < 0"},{"f":"Formule de la marge statique","b":"SM = (x_np − x_cg)/c̄"},{"f":"C_mα à partir de SM","b":"C_mα ≈ −C_Lα · SM"},{"f":"SM positive","b":"centre de gravité devant le point neutre : stable"},{"f":"SM négative","b":"instable sauf si un calculateur le stabilise"},{"f":"Pression dynamique","b":"q = ½ρV²"},{"f":"Moment de tangage à partir de C_m","b":"M = q S c̄ C_m"},{"f":"Effet d’un recul du centre de gravité","b":"SM plus petite, commandes plus légères, moins de stabilité"},{"f":"Effet d’un empennage plus grand","b":"le point neutre recule"},{"f":"De par degré à par radian","b":"× 57.3"},{"f":"Stabilité statique et dynamique","b":"statique : première tendance ; dynamique : tout le mouvement dans le temps"},{"f":"Convention de signe en tangage","b":"nez haut positif pour α et M"},{"f":"Limite avant du centre de gravité","b":"fixée par l’efficacité de la gouverne de profondeur pour équilibrer et arrondir"},{"f":"Limite arrière du centre de gravité","b":"fixée par une marge statique positive"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "Un avion est statiquement stable en tangage quand C<sub>mα</sub> est…",
+      "opts": [
+        "nul",
+        "positif",
+        "égal à 1",
+        "négatif"
+      ],
+      "ok": 3,
+      "why": "Une incidence plus grande crée alors un moment piqueur.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "Le point neutre est à 0.35c̄ et le centre de gravité à 0.25c̄. La marge statique vaut…",
+      "opts": [
+        "0.10",
+        "0.25",
+        "0.35",
+        "0.60"
+      ],
+      "ok": 0,
+      "why": "0.35 − 0.25 = 0.10.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "Le point neutre est la position du centre de gravité où…",
+      "opts": [
+        "la traînée est minimale",
+        "la gouverne de profondeur cesse d’agir",
+        "C<sub>mα</sub> est nul",
+        "la portance est nulle"
+      ],
+      "ok": 2,
+      "why": "À cet endroit, le moment de tangage ne varie pas avec l’incidence.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "Reculer le centre de gravité…",
+      "opts": [
+        "réduit la marge statique",
+        "recule le point neutre",
+        "augmente la marge statique",
+        "ajoute de la portance"
+      ],
+      "ok": 0,
+      "why": "Le centre de gravité se rapproche du point neutre.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "Le point neutre est à 0.40c̄ et le centre de gravité à 0.28c̄. La marge statique vaut…",
+      "opts": [
+        "0.40",
+        "0.28",
+        "0.68",
+        "0.12"
+      ],
+      "ok": 3,
+      "why": "0.40 − 0.28 = 0.12.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "C<sub>Lα</sub> = 5.0 par radian et SM = 0.08. C<sub>mα</sub> vaut environ…",
+      "opts": [
+        "−0.016",
+        "−0.40",
+        "−5.08",
+        "0.40"
+      ],
+      "ok": 1,
+      "why": "−5.0 × 0.08 = −0.40 per radian.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "C<sub>mα</sub> = −0.60 et C<sub>Lα</sub> = 6.0 par radian. La marge statique vaut…",
+      "opts": [
+        "0.10",
+        "−0.10",
+        "3.6",
+        "0.60"
+      ],
+      "ok": 0,
+      "why": "SM = −C<sub>mα</sub>/C<sub>Lα</sub> = 0.60/6.0 = 0.10.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "Une marge statique positive signifie que le centre de gravité est…",
+      "opts": [
+        "derrière le point neutre",
+        "au point neutre",
+        "devant le point neutre",
+        "au-dessus de l’aile"
+      ],
+      "ok": 2,
+      "why": "SM = (x<sub>np</sub> − x<sub>cg</sub>)/c̄ est positive quand x<sub>cg</sub> est plus petit.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "c̄ = 2.0 m. Le point neutre est à 0.90 m et le centre de gravité à 0.60 m derrière le bord d’attaque de c̄. SM vaut…",
+      "opts": [
+        "0.45",
+        "0.15",
+        "0.60",
+        "0.30"
+      ],
+      "ok": 1,
+      "why": "(0.90 − 0.60)/2.0 = 0.15.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "ρ = 1.0 kg/m³, V = 60 m/s, S = 20 m², c̄ = 2.0 m et C<sub>m</sub> = 0.015. Le moment de tangage vaut…",
+      "opts": [
+        "540 N·m",
+        "−1080 N·m",
+        "108 N·m",
+        "1080 N·m"
+      ],
+      "ok": 3,
+      "why": "q = ½ × 1.0 × 60² = 1800 Pa;  M = 1800 × 20 × 2.0 × 0.015 = 1080 N·m.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "La pression dynamique à ρ = 1.225 kg/m³ et V = 40 m/s vaut…",
+      "opts": [
+        "980 Pa",
+        "1960 Pa",
+        "24.5 Pa",
+        "49 Pa"
+      ],
+      "ok": 0,
+      "why": "½ × 1.225 × 1600 = 980 Pa.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "Le centre de gravité recule de 0.05c̄. Le point neutre…",
+      "opts": [
+        "avance de 0.05c̄",
+        "passe à l’empennage",
+        "recule de 0.05c̄",
+        "ne bouge pas"
+      ],
+      "ok": 3,
+      "why": "Il est fixé par la forme aérodynamique. Seule la marge change.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "α augmente de 0.02 rad et C<sub>mα</sub> = −0.50 par radian. La variation de C<sub>m</sub> vaut…",
+      "opts": [
+        "−0.025",
+        "−0.50",
+        "+0.010",
+        "−0.010"
+      ],
+      "ok": 3,
+      "why": "−0.50 × 0.02 = −0.010 (nose down: restoring).",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "SM = 0.12 et le centre de gravité recule de 0.05c̄. La nouvelle SM vaut…",
+      "opts": [
+        "0.17",
+        "0.07",
+        "0.05",
+        "0.12"
+      ],
+      "ok": 1,
+      "why": "0.12 − 0.05 = 0.07.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "Avec le centre de gravité au point neutre, une rafale qui augmente α cause…",
+      "opts": [
+        "aucune variation du moment de tangage",
+        "un moment piqueur",
+        "un moment de roulis",
+        "un moment cabreur"
+      ],
+      "ok": 0,
+      "why": "SM = 0 donne C<sub>mα</sub> = 0 : stabilité neutre.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "Quel avion est le plus raide en tangage ?",
+      "opts": [
+        "SM = 0.05",
+        "SM = 0.15",
+        "SM = −0.05",
+        "SM = 0"
+      ],
+      "ok": 1,
+      "why": "|C<sub>mα</sub>| = C<sub>Lα</sub> · SM croît avec SM.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "Agrandir l’empennage horizontal déplace le point neutre…",
+      "opts": [
+        "nulle part",
+        "vers l’arrière",
+        "vers l’avant",
+        "vers le bout d’aile"
+      ],
+      "ok": 1,
+      "why": "Un empennage plus grand ajoute du moment de rappel : le centre de gravité peut reculer davantage avant que C<sub>mα</sub> n’atteigne 0.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "C<sub>mα</sub> = −0.0096 par degré. Par radian, il vaut environ…",
+      "opts": [
+        "−0.0096",
+        "−0.000168",
+        "−0.550",
+        "−5.50"
+      ],
+      "ok": 2,
+      "why": "−0.0096 × 57.3 = −0.550.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "Avec l’incidence α en radians, l’unité de C<sub>mα</sub> est…",
+      "opts": [
+        "kg",
+        "N·m",
+        "par radian",
+        "m/s"
+      ],
+      "ok": 2,
+      "why": "C<sub>m</sub> est sans unité et α est en radians.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité statique longitudinale",
+      "q": "Un avion conçu avec une marge statique négative a besoin…",
+      "opts": [
+        "d’un plus grand réservoir",
+        "d’aucun empennage horizontal",
+        "d’un calculateur qui le stabilise",
+        "d’un train d’atterrissage fixe"
+      ],
+      "ok": 2,
+      "why": "Le calculateur de commandes de vol fournit le moment de rappel.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Stabilité statique",
+      "b": "Première tendance à revenir."
+    },
+    {
+      "f": "C<sub>mα</sub>",
+      "b": "Raideur en tangage."
+    },
+    {
+      "f": "Point neutre",
+      "b": "cg où C<sub>mα</sub> = 0."
+    },
+    {
+      "f": "Marge statique",
+      "b": "(x<sub>np</sub> − x<sub>cg</sub>)/c̄."
+    },
+    {
+      "f": "Corde moyenne c̄",
+      "b": "Longueur de référence."
+    },
+    {
+      "f": "Stabilité relâchée",
+      "b": "Marge faible ou négative avec l’aide d’un calculateur."
+    },
+    {
+      "f": "Critère de stabilité en tangage",
+      "b": "C<sub>mα</sub> < 0"
+    },
+    {
+      "f": "SM quand le centre de gravité recule de 0.05c̄",
+      "b": "Diminue de 0.05."
+    },
+    {
+      "f": "C<sub>mα</sub> à partir de SM",
+      "b": "C<sub>mα</sub> ≈ −C<sub>Lα</sub> · SM"
+    },
+    {
+      "f": "SM positive",
+      "b": "centre de gravité devant le point neutre : stable"
+    },
+    {
+      "f": "SM négative",
+      "b": "instable sauf si un calculateur le stabilise"
+    },
+    {
+      "f": "Pression dynamique",
+      "b": "q = ½ρV²"
+    },
+    {
+      "f": "Moment de tangage à partir de C<sub>m</sub>",
+      "b": "M = q S c̄ C<sub>m</sub>"
+    },
+    {
+      "f": "Effet d’un recul du centre de gravité",
+      "b": "SM plus petite, commandes plus légères, moins de stabilité"
+    },
+    {
+      "f": "Effet d’un empennage plus grand",
+      "b": "le point neutre recule"
+    },
+    {
+      "f": "De par degré à par radian",
+      "b": "× 57.3"
+    },
+    {
+      "f": "Stabilité statique et dynamique",
+      "b": "statique : première tendance ; dynamique : tout le mouvement dans le temps"
+    },
+    {
+      "f": "Convention de signe en tangage",
+      "b": "nez haut positif pour α et M"
+    },
+    {
+      "f": "Limite avant du centre de gravité",
+      "b": "fixée par l’efficacité de la gouverne de profondeur pour équilibrer et arrondir"
+    },
+    {
+      "f": "Limite arrière du centre de gravité",
+      "b": "fixée par une marge statique positive"
+    }
+  ]
+}

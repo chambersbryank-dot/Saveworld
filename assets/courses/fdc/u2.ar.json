@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"الاستقرار الاستاتيكي الطولي","q":"مستقر في الانحدار إذا كان C_mα…","opts":["⁦< 0⁩","⁦> 0⁩","⁦= 1⁩","⁦= 0⁩"],"ok":0,"why":"مُعيد.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"الاستقرار الاستاتيكي الطولي","q":"النقطة المحايدة عند ⁦0.35c⁩̄ ومركز الثقل عند ⁦0.25c⁩̄. الهامش الساكن هو…","opts":["0.10","0.35","0.25","0.60"],"ok":0,"why":"⁦0.35 − 0.25⁩.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"الاستقرار الاستاتيكي الطولي","q":"النقطة المحايدة: ⁦C_mα =⁩ …","opts":["0","1","⁦−1⁩","∞"],"ok":0,"why":"التعريف.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"الاستقرار الاستاتيكي الطولي","q":"تحريك مركز الثقل إلى الخلف…","opts":["يقلل SM","يرفع SM","لا تغيير","يضيف رفعًا"],"ok":0,"why":"يتقلص الهامش.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"الاستقرار الاستاتيكي الطولي","q":"النقطة المحايدة عند ⁦0.40c⁩̄ ومركز الثقل عند ⁦0.28c⁩̄. الهامش الاستاتيكي…","ok":0,"why":"⁦0.40 − 0.28 = 0.12⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["⁦0.12⁩","⁦0.68⁩","⁦0.28⁩","⁦0.40⁩"]},{"type":"mc","topic":"الاستقرار الاستاتيكي الطولي","q":"⁦C_Lα = 5.0⁩ لكل راديان و⁦SM = 0.08⁩. قيمة C_mα تقريبًا…","ok":0,"why":"⁦−5.0 × 0.08 = −0.40 per radian⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["⁦−0.40⁩","⁦0.40⁩","⁦−0.016⁩","⁦−5.08⁩"]},{"type":"mc","topic":"الاستقرار الاستاتيكي الطولي","q":"⁦C_mα = −0.60⁩ و⁦C_Lα = 6.0⁩ لكل راديان. الهامش الاستاتيكي…","ok":0,"why":"⁦SM = −C_mα/C_Lα = 0.60/6.0 = 0.10⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["⁦0.10⁩","⁦0.60⁩","⁦3.6⁩","⁦−0.10⁩"]},{"type":"tf","topic":"الاستقرار الاستاتيكي الطولي","q":"الهامش الاستاتيكي الموجب يعني أن مركز الثقل أمام النقطة المحايدة.","ok":true,"why":"⁦SM = (x_np − x_cg)/c̄ > 0  ⇔  x_cg < x_np⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"الاستقرار الاستاتيكي الطولي","q":"c̄ ⁦= 2.0 m⁩. النقطة المحايدة على بُعد ⁦0.90 m⁩ ومركز الثقل على بُعد ⁦0.60 m⁩ خلف حافة الهجوم لـ c̄. قيمة SM…","ok":0,"why":"⁦(0.90 − 0.60)/2.0 = 0.15⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["⁦0.15⁩","⁦0.30⁩","⁦0.45⁩","⁦0.60⁩"]},{"type":"mc","topic":"الاستقرار الاستاتيكي الطولي","q":"⁦ρ = 1.0 kg/m³⁩ و⁦V = 60 m/s⁩ و⁦S = 20 m²⁩ وc̄ ⁦= 2.0 m⁩ و⁦C_m = 0.015⁩. عزم الانحدار…","ok":0,"why":"⁦q = ½ × 1.0 × 60² = 1800 Pa;  M = 1800 × 20 × 2.0 × 0.015 = 1080 N·m⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["⁦1080 N·m⁩","⁦−1080 N·m⁩","⁦540 N·m⁩","⁦108 N·m⁩"]},{"type":"mc","topic":"الاستقرار الاستاتيكي الطولي","q":"الضغط الديناميكي عند ⁦ρ = 1.225 kg/m³⁩ و⁦V = 40 m/s⁩…","ok":0,"why":"⁦½ × 1.225 × 1600 = 980 Pa⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["⁦980 Pa⁩","⁦49 Pa⁩","⁦1960 Pa⁩","⁦24.5 Pa⁩"]},{"type":"tf","topic":"الاستقرار الاستاتيكي الطولي","q":"تتحرك النقطة المحايدة عندما يتحرك مركز الثقل.","ok":false,"why":"تحددها الهيئة الديناميكية الهوائية؛ وتحريك مركز الثقل يغيّر الهامش فقط.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"الاستقرار الاستاتيكي الطولي","q":"تزداد α بمقدار ⁦0.02 rad⁩ و⁦C_mα = −0.50⁩ لكل راديان. التغير في C_m…","ok":0,"why":"⁦−0.50 × 0.02 = −0.010 (nose down: restoring)⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["⁦−0.010⁩","⁦+0.010⁩","⁦−0.025⁩","⁦−0.50⁩"]},{"type":"mc","topic":"الاستقرار الاستاتيكي الطولي","q":"⁦SM = 0.12⁩ وتحرك مركز الثقل ⁦0.05c⁩̄ إلى الخلف. قيمة SM الجديدة…","ok":0,"why":"⁦0.12 − 0.05 = 0.07⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["⁦0.07⁩","⁦0.17⁩","⁦0.12⁩","⁦0.05⁩"]},{"type":"tf","topic":"الاستقرار الاستاتيكي الطولي","q":"إذا كان مركز الثقل عند النقطة المحايدة تمامًا فإن ⁦C_mα = 0⁩.","ok":true,"why":"⁦SM = 0  ⇒  C_mα = −C_Lα × 0 = 0⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"الاستقرار الاستاتيكي الطولي","q":"أي الطائرتين أكثر صلابة في الانحدار؟","ok":0,"why":"⁦|C_mα| = C_Lα · SM⁩ يزداد مع SM.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["⁦SM = 0.15⁩","⁦SM = 0.05⁩","⁦SM = 0⁩","⁦SM = −0.05⁩"]},{"type":"mc","topic":"الاستقرار الاستاتيكي الطولي","q":"تكبير الذيل الأفقي يُزيح النقطة المحايدة…","ok":0,"why":"الذيل الأكبر يضيف عزمًا مُعيدًا أكبر، فيمكن لمركز الثقل أن يتأخر أكثر قبل أن يبلغ C_mα الصفر.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["إلى الخلف","إلى الأمام","لا يتحرك","إلى طرف الجناح"]},{"type":"mc","topic":"الاستقرار الاستاتيكي الطولي","q":"⁦C_mα = −0.0096⁩ لكل درجة. وقيمته لكل راديان تقريبًا…","ok":0,"why":"⁦−0.0096 × 57.3 = −0.550⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["⁦−0.550⁩","⁦−0.000168⁩","⁦−0.0096⁩","⁦−5.50⁩"]},{"type":"mc","topic":"الاستقرار الاستاتيكي الطولي","q":"مع زاوية الهجوم α بالراديان، وحدة C<sub>mα</sub> هي…","ok":0,"why":"C_m بلا وحدة وα بالراديان.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["لكل راديان","⁦N·m⁩","⁦m/s⁩","⁦kg⁩"]},{"type":"tf","topic":"الاستقرار الاستاتيكي الطولي","q":"الطائرات المصممة باستقرار استاتيكي مُخفَّف تعتمد على حواسيب التحكم في الطيران.","ok":true,"why":"مع هامش صغير أو سالب يوفّر الحاسوب العزم المُعيد.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"}],"cards":[{"f":"الاستقرار الساكن","b":"الميل الأول للعودة."},{"f":"C_mα","b":"صلابة الانحدار."},{"f":"النقطة المحايدة","b":"مركز الثقل حيث ⁦C_mα = 0⁩."},{"f":"الهامش الساكن","b":"⁦(x_np − x_cg)/c⁩̄."},{"f":"الوتر المتوسط c̄","b":"طول مرجعي."},{"f":"الاستقرار المخفَّف","b":"هامش صغير أو سالب بمساعدة حاسوب."},{"f":"اختبار الاستقرار في الانحدار","b":"⁦C_mα < 0⁩"},{"f":"صيغة الهامش الاستاتيكي","b":"⁦SM = (x_np − x_cg)/c̄⁩"},{"f":"C_mα من SM","b":"⁦C_mα ≈ −C_Lα · SM⁩"},{"f":"SM موجب","b":"مركز الثقل أمام النقطة المحايدة: مستقرة"},{"f":"SM سالب","b":"غير مستقرة ما لم يُثبّتها حاسوب"},{"f":"الضغط الديناميكي","b":"⁦q = ½ρV²⁩"},{"f":"عزم الانحدار من C_m","b":"⁦M = q S c̄ C_m⁩"},{"f":"أثر تأخير مركز الثقل","b":"SM أصغر، وتحكم أخف، واستقرار أقل"},{"f":"أثر ذيل أكبر","b":"تتأخر النقطة المحايدة"},{"f":"من لكل درجة إلى لكل راديان","b":"⁦× 57.3⁩"},{"f":"الاستقرار الاستاتيكي والديناميكي","b":"الاستاتيكي: النزعة الأولى؛ الديناميكي: الحركة كلها عبر الزمن"},{"f":"اصطلاح الإشارة في الانحدار","b":"رفع المقدمة موجب لـ α وM"},{"f":"الحد الأمامي لمركز الثقل","b":"يحدده توافر رافع كافٍ للموازنة والتسوية قبل الهبوط"},{"f":"الحد الخلفي لمركز الثقل","b":"يحدده الحفاظ على هامش استاتيكي موجب"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "تكون الطائرة مستقرة استقرارًا ساكنًا في الانحدار عندما تكون قيمة C<sub>mα</sub>…",
+      "opts": [
+        "صفرًا",
+        "موجبة",
+        "مساوية 1",
+        "سالبة"
+      ],
+      "ok": 3,
+      "why": "عندها تولّد زيادة زاوية الهجوم عزمًا يخفض المقدمة.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "النقطة المحايدة عند ⁦0.35c⁩̄ ومركز الثقل عند ⁦0.25c⁩̄. الهامش الساكن يساوي…",
+      "opts": [
+        "⁦0.10⁩",
+        "⁦0.25⁩",
+        "⁦0.35⁩",
+        "⁦0.60⁩"
+      ],
+      "ok": 0,
+      "why": "⁦0.35 − 0.25 = 0.10.⁩",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "النقطة المحايدة هي موضع مركز الثقل الذي عنده…",
+      "opts": [
+        "يكون السحب في أدنى قيمة",
+        "يتوقف الرافع عن العمل",
+        "تكون قيمة C<sub>mα</sub> صفرًا",
+        "يكون الرفع صفرًا"
+      ],
+      "ok": 2,
+      "why": "هناك لا يتغير عزم الانحدار مع زاوية الهجوم.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "تحريك مركز الثقل إلى الخلف…",
+      "opts": [
+        "يقلل الهامش الساكن",
+        "يحرك النقطة المحايدة إلى الخلف",
+        "يزيد الهامش الساكن",
+        "يضيف رفعًا"
+      ],
+      "ok": 0,
+      "why": "يقترب مركز الثقل من النقطة المحايدة.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "النقطة المحايدة عند ⁦0.40c⁩̄ ومركز الثقل عند ⁦0.28c⁩̄. الهامش الاستاتيكي…",
+      "opts": [
+        "⁦0.40⁩",
+        "⁦0.28⁩",
+        "⁦0.68⁩",
+        "⁦0.12⁩"
+      ],
+      "ok": 3,
+      "why": "⁦0.40 − 0.28 = 0.12⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "⁦C<sub>Lα</sub> = 5.0⁩ لكل راديان و⁦SM = 0.08⁩. قيمة C<sub>mα</sub> تقريبًا…",
+      "opts": [
+        "⁦−0.016⁩",
+        "⁦−0.40⁩",
+        "⁦−5.08⁩",
+        "⁦0.40⁩"
+      ],
+      "ok": 1,
+      "why": "⁦−5.0 × 0.08 = −0.40 per radian⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "⁦C<sub>mα</sub> = −0.60⁩ و⁦C<sub>Lα</sub> = 6.0⁩ لكل راديان. الهامش الاستاتيكي…",
+      "opts": [
+        "⁦0.10⁩",
+        "⁦−0.10⁩",
+        "⁦3.6⁩",
+        "⁦0.60⁩"
+      ],
+      "ok": 0,
+      "why": "⁦SM = −C<sub>mα</sub>/C<sub>Lα</sub> = 0.60/6.0 = 0.10⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "الهامش الساكن الموجب يعني أن مركز الثقل يقع…",
+      "opts": [
+        "خلف النقطة المحايدة",
+        "عند النقطة المحايدة",
+        "أمام النقطة المحايدة",
+        "فوق الجناح"
+      ],
+      "ok": 2,
+      "why": "⁦SM = (x<sub>np</sub> − x<sub>cg</sub>)/c⁩̄ يكون موجبًا عندما تكون x<sub>cg</sub> أصغر.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "c̄ ⁦= 2.0 m⁩. النقطة المحايدة على بُعد ⁦0.90 m⁩ ومركز الثقل على بُعد ⁦0.60 m⁩ خلف حافة الهجوم لـ c̄. قيمة SM…",
+      "opts": [
+        "⁦0.45⁩",
+        "⁦0.15⁩",
+        "⁦0.60⁩",
+        "⁦0.30⁩"
+      ],
+      "ok": 1,
+      "why": "⁦(0.90 − 0.60)/2.0 = 0.15⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "⁦ρ = 1.0 kg/m³⁩ و⁦V = 60 m/s⁩ و⁦S = 20 m²⁩ وc̄ ⁦= 2.0 m⁩ و⁦C<sub>m</sub> = 0.015⁩. عزم الانحدار…",
+      "opts": [
+        "⁦540 N·m⁩",
+        "⁦−1080 N·m⁩",
+        "⁦108 N·m⁩",
+        "⁦1080 N·m⁩"
+      ],
+      "ok": 3,
+      "why": "⁦q = ½ × 1.0 × 60² = 1800 Pa;  M = 1800 × 20 × 2.0 × 0.015 = 1080 N·m⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "الضغط الديناميكي عند ⁦ρ = 1.225 kg/m³⁩ و⁦V = 40 m/s⁩…",
+      "opts": [
+        "⁦980 Pa⁩",
+        "⁦1960 Pa⁩",
+        "⁦24.5 Pa⁩",
+        "⁦49 Pa⁩"
+      ],
+      "ok": 0,
+      "why": "⁦½ × 1.225 × 1600 = 980 Pa⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "يتحرك مركز الثقل إلى الخلف بمقدار ⁦0.05c⁩̄. النقطة المحايدة…",
+      "opts": [
+        "تتحرك إلى الأمام بمقدار ⁦0.05c⁩̄",
+        "تنتقل إلى الذيل",
+        "تتحرك إلى الخلف بمقدار ⁦0.05c⁩̄",
+        "لا تتحرك"
+      ],
+      "ok": 3,
+      "why": "يحددها الشكل الأيرودينامي. الهامش وحده يتغير.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "تزداد α بمقدار ⁦0.02 rad⁩ و⁦C<sub>mα</sub> = −0.50⁩ لكل راديان. التغير في C<sub>m</sub>…",
+      "opts": [
+        "⁦−0.025⁩",
+        "⁦−0.50⁩",
+        "⁦+0.010⁩",
+        "⁦−0.010⁩"
+      ],
+      "ok": 3,
+      "why": "⁦−0.50 × 0.02 = −0.010 (nose down: restoring)⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "⁦SM = 0.12⁩ وتحرك مركز الثقل ⁦0.05c⁩̄ إلى الخلف. قيمة SM الجديدة…",
+      "opts": [
+        "⁦0.17⁩",
+        "⁦0.07⁩",
+        "⁦0.05⁩",
+        "⁦0.12⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.12 − 0.05 = 0.07⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "عندما يكون مركز الثقل عند النقطة المحايدة، هبّة ريح تزيد α تسبب…",
+      "opts": [
+        "عدم تغير عزم الانحدار",
+        "عزمًا يخفض المقدمة",
+        "عزم دحرجة",
+        "عزمًا يرفع المقدمة"
+      ],
+      "ok": 0,
+      "why": "⁦SM = 0⁩ تجعل ⁦C<sub>mα</sub> = 0⁩: استقرار محايد.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "أي الطائرتين أكثر صلابة في الانحدار؟",
+      "opts": [
+        "⁦SM = 0.05⁩",
+        "⁦SM = 0.15⁩",
+        "⁦SM = −0.05⁩",
+        "⁦SM = 0⁩"
+      ],
+      "ok": 1,
+      "why": "⁦|C<sub>mα</sub>| = C<sub>Lα</sub> · SM⁩ يزداد مع SM.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "تكبير الذيل الأفقي يُزيح النقطة المحايدة…",
+      "opts": [
+        "لا يتحرك",
+        "إلى الخلف",
+        "إلى الأمام",
+        "إلى طرف الجناح"
+      ],
+      "ok": 1,
+      "why": "الذيل الأكبر يضيف عزمًا مُعيدًا أكبر، فيمكن لمركز الثقل أن يتأخر أكثر قبل أن يبلغ C<sub>mα</sub> الصفر.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "⁦C<sub>mα</sub> = −0.0096⁩ لكل درجة. وقيمته لكل راديان تقريبًا…",
+      "opts": [
+        "⁦−0.0096⁩",
+        "⁦−0.000168⁩",
+        "⁦−0.550⁩",
+        "⁦−5.50⁩"
+      ],
+      "ok": 2,
+      "why": "⁦−0.0096 × 57.3 = −0.550⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "مع زاوية الهجوم α بالراديان، وحدة C<sub>mα</sub> هي…",
+      "opts": [
+        "⁦kg⁩",
+        "⁦N·m⁩",
+        "لكل راديان",
+        "⁦m/s⁩"
+      ],
+      "ok": 2,
+      "why": "C<sub>m</sub> بلا وحدة وα بالراديان.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "الاستقرار الاستاتيكي الطولي",
+      "q": "الطائرة المصممة بهامش ساكن سالب تحتاج إلى…",
+      "opts": [
+        "خزان وقود أكبر",
+        "الاستغناء عن الذيل الأفقي تمامًا",
+        "حاسوب يثبّتها",
+        "عجلات هبوط ثابتة"
+      ],
+      "ok": 2,
+      "why": "يوفر حاسوب التحكم في الطيران العزم المُعيد.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    }
+  ],
+  "cards": [
+    {
+      "f": "الاستقرار الساكن",
+      "b": "الميل الأول للعودة."
+    },
+    {
+      "f": "C<sub>mα</sub>",
+      "b": "صلابة الانحدار."
+    },
+    {
+      "f": "النقطة المحايدة",
+      "b": "مركز الثقل حيث ⁦C<sub>mα</sub> = 0⁩."
+    },
+    {
+      "f": "الهامش الساكن",
+      "b": "⁦(x<sub>np</sub> − x<sub>cg</sub>)/c⁩̄."
+    },
+    {
+      "f": "الوتر المتوسط c̄",
+      "b": "طول مرجعي."
+    },
+    {
+      "f": "الاستقرار المخفَّف",
+      "b": "هامش صغير أو سالب بمساعدة حاسوب."
+    },
+    {
+      "f": "اختبار الاستقرار في الانحدار",
+      "b": "⁦C<sub>mα</sub> < 0⁩"
+    },
+    {
+      "f": "SM عندما يتحرك مركز الثقل إلى الخلف بمقدار ⁦0.05c⁩̄",
+      "b": "ينخفض بمقدار 0.05."
+    },
+    {
+      "f": "C<sub>mα</sub> من SM",
+      "b": "⁦C<sub>mα</sub> ≈ −C<sub>Lα</sub> · SM⁩"
+    },
+    {
+      "f": "SM موجب",
+      "b": "مركز الثقل أمام النقطة المحايدة: مستقرة"
+    },
+    {
+      "f": "SM سالب",
+      "b": "غير مستقرة ما لم يُثبّتها حاسوب"
+    },
+    {
+      "f": "الضغط الديناميكي",
+      "b": "⁦q = ½ρV²⁩"
+    },
+    {
+      "f": "عزم الانحدار من C<sub>m</sub>",
+      "b": "⁦M = q S c̄ C<sub>m</sub>⁩"
+    },
+    {
+      "f": "أثر تأخير مركز الثقل",
+      "b": "SM أصغر، وتحكم أخف، واستقرار أقل"
+    },
+    {
+      "f": "أثر ذيل أكبر",
+      "b": "تتأخر النقطة المحايدة"
+    },
+    {
+      "f": "من لكل درجة إلى لكل راديان",
+      "b": "⁦× 57.3⁩"
+    },
+    {
+      "f": "الاستقرار الاستاتيكي والديناميكي",
+      "b": "الاستاتيكي: النزعة الأولى؛ الديناميكي: الحركة كلها عبر الزمن"
+    },
+    {
+      "f": "اصطلاح الإشارة في الانحدار",
+      "b": "رفع المقدمة موجب لـ α وM"
+    },
+    {
+      "f": "الحد الأمامي لمركز الثقل",
+      "b": "يحدده توافر رافع كافٍ للموازنة والتسوية قبل الهبوط"
+    },
+    {
+      "f": "الحد الخلفي لمركز الثقل",
+      "b": "يحدده الحفاظ على هامش استاتيكي موجب"
+    }
+  ]
+}

@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"تصبح التغذية الراجعة الوحدوية حول ⁦K/((s + 1)(s + 2)(s + 3))⁩ غير مستقرة عندما يتجاوز K…","opts":["60","6","11","66"],"ok":0,"why":"روث.","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2"},{"type":"mc","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"التغذية الراجعة الوحدوية حول ⁦K/((s + 1)(s + 2)(s + 3))⁩ عند حد استقرارها، ⁦K = 60⁩. تتذبذب بتردد…","opts":["⁦3.317 rad/s⁩","⁦6 rad/s⁩","⁦1 rad/s⁩","⁦60 rad/s⁩"],"ok":0,"why":"⁦√11⁩.","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2"},{"type":"mc","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"هامش الطور للنظام ⁦16/(s(s + 2))⁩ نحو…","opts":["⁦28°⁩","⁦45°⁩","⁦90°⁩","0°"],"ok":0,"why":"محلول.","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2"},{"type":"mc","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"القاعدة التقريبية التي تربط نسبة التخميد بهامش الطور PM (بالدرجات) هي ζ ≈ …","opts":["⁦PM/100⁩","PM","⁦1/PM⁩","GM"],"ok":0,"why":"القاعدة.","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2"},{"type":"mc","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"التغذية الراجعة الواحدية حول ⁦K/(s(s + 1)(s + 2))⁩ مستقرة عندما…","ok":0,"why":"⁦s³ + 3s² + 2s + K: 3 × 2 > K⁩","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2","opts":["⁦0 < K < 6⁩","⁦0 < K < 2⁩","⁦0 < K < 3⁩","كل ⁦K > 0⁩"]},{"type":"mc","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"التغذية الراجعة الأحادية حول ⁦K/(s(s + 1)(s + 2))⁩ عند حد استقرارها ⁦K = 6⁩. تتذبذب عند…","ok":0,"why":"⁦3s² + 6 = 0  ⇒  ω = √2⁩","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2","opts":["⁦1.414 rad/s⁩","⁦2 rad/s⁩","⁦3 rad/s⁩","⁦6 rad/s⁩"]},{"type":"mc","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"التغذية الراجعة الأحادية حول ⁦K/(s(s + 1)(s + 2))⁩ مستقرة حتى ⁦K = 6⁩. عند ⁦K = 2⁩ يكون هامش الكسب…","ok":0,"why":"⁦6/2 = 3⁩","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2","opts":["⁦3⁩","⁦2⁩","⁦6⁩","⁦0.33⁩"]},{"type":"mc","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"كم جذرًا في نصف المستوى الأيمن للمعادلة ⁦s³ + 2s² + 3s + 10⁩؟","ok":0,"why":"العمود الأول 1، 2، ⁦(6 − 10)/2 = −2⁩، 10: تغيّران في الإشارة.","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2","opts":["⁦2⁩","⁦0⁩","⁦1⁩","⁦3⁩"]},{"type":"tf","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"اختبار روث يعطي المواقع الدقيقة للأقطاب.","ok":false,"why":"يعدّ فقط الأقطاب في نصف المستوى الأيمن.","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2"},{"type":"mc","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"عند ⁦K = 0⁩ يبدأ محل الجذور عند…","ok":0,"why":"⁦K = 0: closed-loop poles = open-loop poles⁩","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2","opts":["أقطاب الحلقة المفتوحة","أصفار الحلقة المفتوحة","نقطة الأصل","اللانهاية"]},{"type":"mc","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"عندما ⁦K → ∞⁩ تنتهي الفروع عند…","ok":0,"why":"⁦K → ∞: KG = −1 needs G → 0⁩","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2","opts":["أصفار الحلقة المفتوحة أو اللانهاية","أقطاب الحلقة المفتوحة","نقطة الأصل","⁦s = −1⁩"]},{"type":"mc","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"هامش طور ⁦45°⁩ يشير إلى نسبة تخميد تقارب…","ok":0,"why":"⁦ζ ≈ PM/100⁩","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2","opts":["⁦0.45⁩","⁦0.045⁩","⁦4.5⁩","⁦0.9⁩"]},{"type":"mc","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"كم ديسيبل يساوي هامش كسب قدره 2؟","ok":0,"why":"⁦20 log₁₀ 2 = 6.02⁩","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2","opts":["⁦6.0 dB⁩","⁦2.0 dB⁩","⁦3.0 dB⁩","⁦20 dB⁩"]},{"type":"mc","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"طور ⁦1/(s + 1)⁩ عند ⁦ω = 1 rad/s⁩…","ok":0,"why":"⁦−tan⁻¹(1/1)⁩","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2","opts":["⁦−45°⁩","⁦−90°⁩","⁦0°⁩","⁦−180°⁩"]},{"type":"mc","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"مقدار ⁦1/(s + 1)⁩ عند ⁦ω = 1 rad/s⁩…","ok":0,"why":"⁦1/√(1 + 1)⁩","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2","opts":["⁦0.707 (−3 dB)⁩","⁦1 (0 dB)⁩","⁦0.5 (−6 dB)⁩","⁦0.1 (−20 dB)⁩"]},{"type":"mc","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"ميل المكامل ⁦1/s⁩ على مخطط بود للمقدار…","ok":0,"why":"⁦|1/(jω)| falls by 10× per decade = −20 dB⁩","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2","opts":["⁦−20 dB/decade⁩","⁦+20 dB/decade⁩","⁦−40 dB/decade⁩","⁦0 dB/decade⁩"]},{"type":"tf","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"الحلقة ذات هامش طور ⁦30°⁩ تميل إلى تجاوز أكبر من حلقة ذات ⁦60°⁩.","ok":true,"why":"⁦ζ ≈ 0.3 versus ζ ≈ 0.6⁩","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2"},{"type":"tf","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"عدد فروع محل الجذور يساوي عدد أقطاب الحلقة المفتوحة.","ok":true,"why":"كل قطب في الحلقة المغلقة يرسم فرعًا.","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2"},{"type":"mc","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"للدالة ⁦K/(s(s + 2))⁩ أي جزء من المحور الحقيقي يقع على محل الجذور؟","ok":0,"why":"تقع نقطة على المحور الحقيقي على المحل إذا كان على يمينها عدد فردي من الأقطاب والأصفار الحقيقية.","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2","opts":["بين ⁦−2⁩ و0","يسار ⁦−2⁩","يمين 0","لا شيء منه"]},{"type":"mc","topic":"تحليل الاستقرار: روث ومحل الجذور والهوامش","q":"للدالة ⁦K/(s(s + 2))⁩ يفترق الفرعان عن المحور الحقيقي عند…","ok":0,"why":"⁦K = −s(s + 2);  dK/ds = −(2s + 2) = 0  ⇒  s = −1 (K = 1)⁩","src":"https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/","srcName":"MIT OpenCourseWare lecture notes, 16.30 L2","opts":["⁦s = −1⁩","⁦s = −2⁩","⁦s = 0⁩","⁦s = −0.5⁩"]}],"cards":[{"f":"اختبار روث","b":"يعدّ أقطاب نصف المستوى الأيمن."},{"f":"محل الجذور","b":"مسارات الأقطاب مع الكسب."},{"f":"مخطط بود","b":"الكسب والطور مقابل التردد."},{"f":"هامش الكسب","b":"عامل الكسب حتى عدم الاستقرار."},{"f":"هامش الطور","b":"الطور حتى عدم الاستقرار."},{"f":"العبور","b":"⁦|G| = 1⁩."},{"f":"العمود الأول لروث","b":"تغيّرات الإشارة ⁦=⁩ عدد الأقطاب في نصف المستوى الأيمن"},{"f":"اختبار استقرار التكعيبية","b":"⁦a₂a₁ > a₃a₀,  all aᵢ > 0⁩"},{"f":"حد الكسب","b":"قيمة K التي تجعل عنصرًا في العمود الأول صفرًا"},{"f":"بداية المحل ⁦(K = 0)⁩","b":"أقطاب الحلقة المفتوحة"},{"f":"نهاية المحل ⁦(K → ∞)⁩","b":"أصفار الحلقة المفتوحة أو اللانهاية"},{"f":"قاعدة المحور الحقيقي","b":"عدد فردي من الأقطاب والأصفار إلى اليمين"},{"f":"نقطة الافتراق","b":"⁦dK/ds = 0⁩"},{"f":"تردد عبور الكسب ω_c","b":"⁦|G(jω_c)| = 1 (0 dB)⁩"},{"f":"عبور الطور","b":"⁦∠G = −180°⁩"},{"f":"هامش الكسب بالديسيبل","b":"⁦20 log₁₀ GM⁩"},{"f":"المكامل على مخطط بود","b":"⁦−20 dB/decade, −90°⁩"},{"f":"قطب من الرتبة الأولى عند تردد الانكسار","b":"⁦−3 dB, −45°⁩"},{"f":"قاعدة تقريبية لهامش الطور","b":"⁦ζ ≈ PM/100⁩"},{"f":"أهداف تصميم نموذجية","b":"⁦GM ≥ 6 dB, PM ≈ 45°–60°⁩"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "تصبح التغذية الراجعة الوحدوية حول ⁦K/((s + 1)(s + 2)(s + 3))⁩ غير مستقرة عندما يتجاوز K…",
+      "opts": [
+        "⁦60⁩",
+        "⁦11⁩",
+        "⁦6⁩",
+        "⁦36⁩"
+      ],
+      "ok": 0,
+      "why": "روث: ⁦6 × 11 > 6 + K⁩.",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "التغذية الراجعة الوحدوية حول ⁦K/((s + 1)(s + 2)(s + 3))⁩ عند حد استقرارها، ⁦K = 60⁩. تتذبذب بتردد…",
+      "opts": [
+        "⁦3.32 rad/s⁩",
+        "⁦1.83 rad/s⁩",
+        "⁦11.0 rad/s⁩",
+        "⁦6.00 rad/s⁩"
+      ],
+      "ok": 0,
+      "why": "⁦6s² + 66 = 0⁩ تعطي ⁦ω = √11⁩.",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "هامش الطور للنظام ⁦16/(s(s + 2))⁩ نحو…",
+      "opts": [
+        "⁦45°⁩",
+        "⁦62°⁩",
+        "⁦28°⁩",
+        "⁦14°⁩"
+      ],
+      "ok": 2,
+      "why": "⁦90° − tan⁻¹(3.758/2) = 28.0°.⁩",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "حلقة هامش طورها ⁦60°⁩. تعطي القاعدة التقريبية نسبة تخميد قدرها نحو…",
+      "opts": [
+        "⁦0.3⁩",
+        "⁦1.7⁩",
+        "⁦0.6⁩",
+        "⁦0.06⁩"
+      ],
+      "ok": 2,
+      "why": "⁦ζ ≈ PM/100.⁩",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "التغذية الراجعة الواحدية حول ⁦K/(s(s + 1)(s + 2))⁩ مستقرة عندما…",
+      "opts": [
+        "⁦0 < K < 2⁩",
+        "⁦0 < K < 6⁩",
+        "⁦0 < K < 3⁩",
+        "كل ⁦K > 0⁩"
+      ],
+      "ok": 1,
+      "why": "⁦s³ + 3s² + 2s + K: 3 × 2 > K⁩..",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "التغذية الراجعة الوحدوية حول ⁦K/(s(s + 1)(s + 2))⁩ عند حد استقرارها، ⁦K = 6⁩. تتذبذب بتردد…",
+      "opts": [
+        "⁦2.00 rad/s⁩",
+        "⁦1.41 rad/s⁩",
+        "⁦6.00 rad/s⁩",
+        "⁦3.00 rad/s⁩"
+      ],
+      "ok": 1,
+      "why": "⁦3s² + 6 = 0⁩ تعطي ⁦ω = √2⁩.",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "التغذية الراجعة الوحدوية حول ⁦K/(s(s + 1)(s + 2))⁩ مستقرة حتى ⁦K = 6⁩. عند ⁦K = 2⁩ يكون هامش الكسب…",
+      "opts": [
+        "⁦2⁩",
+        "⁦6⁩",
+        "⁦0.33⁩",
+        "⁦3⁩"
+      ],
+      "ok": 3,
+      "why": "⁦6/2 = 3.⁩",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "كم جذرًا في نصف المستوى الأيمن للمعادلة ⁦s³ + 2s² + 3s + 10⁩؟",
+      "opts": [
+        "⁦2⁩",
+        "⁦0⁩",
+        "⁦3⁩",
+        "⁦1⁩"
+      ],
+      "ok": 0,
+      "why": "العمود الأول 1، 2، ⁦(6 − 10)/2 = −2⁩، 10: تغيّران في الإشارة.",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "يخبرك اختبار روث بـ…",
+      "opts": [
+        "الموضع الدقيق لكل قطب",
+        "هامش الطور بالدرجات",
+        "عدد الأقطاب الواقعة في نصف المستوى الأيمن",
+        "زمن الاستقرار"
+      ],
+      "ok": 2,
+      "why": "تغيرات الإشارة في العمود الأول تعطي عددها.",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "عند ⁦K = 0⁩ يبدأ محل الجذور عند…",
+      "opts": [
+        "اللانهاية",
+        "أقطاب الحلقة المفتوحة",
+        "نقطة الأصل",
+        "أصفار الحلقة المفتوحة"
+      ],
+      "ok": 1,
+      "why": "⁦K = 0: closed-loop poles = open-loop poles⁩..",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "عندما ⁦K → ∞⁩ تنتهي الفروع عند…",
+      "opts": [
+        "نقطة الأصل",
+        "أصفار الحلقة المفتوحة أو اللانهاية",
+        "⁦s = −1⁩",
+        "أقطاب الحلقة المفتوحة"
+      ],
+      "ok": 1,
+      "why": "⁦K → ∞: KG = −1 needs G → 0⁩..",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "هامش طور ⁦45°⁩ يشير إلى نسبة تخميد تقارب…",
+      "opts": [
+        "⁦0.45⁩",
+        "⁦4.5⁩",
+        "⁦0.045⁩",
+        "⁦0.9⁩"
+      ],
+      "ok": 0,
+      "why": "⁦ζ ≈ PM/100⁩..",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "كم ديسيبل يساوي هامش كسب قدره 2؟",
+      "opts": [
+        "⁦2.0 dB⁩",
+        "⁦3.0 dB⁩",
+        "⁦6.0 dB⁩",
+        "⁦20 dB⁩"
+      ],
+      "ok": 2,
+      "why": "⁦20 log₁₀ 2 = 6.02⁩..",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "طور ⁦1/(s + 1)⁩ عند ⁦ω = 1 rad/s⁩…",
+      "opts": [
+        "⁦−45°⁩",
+        "⁦−180°⁩",
+        "⁦0°⁩",
+        "⁦−90°⁩"
+      ],
+      "ok": 0,
+      "why": "⁦−tan⁻¹(1/1)⁩..",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "مقدار ⁦1/(s + 1)⁩ عند ⁦ω = 1 rad/s⁩…",
+      "opts": [
+        "⁦1 (0 dB)⁩",
+        "⁦0.1 (−20 dB)⁩",
+        "⁦0.707 (−3 dB)⁩",
+        "⁦0.5 (−6 dB)⁩"
+      ],
+      "ok": 2,
+      "why": "⁦1/√(1 + 1)⁩..",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "ميل المكامل ⁦1/s⁩ على مخطط بود للمقدار…",
+      "opts": [
+        "⁦+20 dB/decade⁩",
+        "⁦−40 dB/decade⁩",
+        "⁦0 dB/decade⁩",
+        "⁦−20 dB/decade⁩"
+      ],
+      "ok": 3,
+      "why": "⁦|1/(jω)| falls by 10× per decade = −20 dB⁩..",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "أي حلقة يُرجَّح أن يكون تجاوزها الأكبر؟",
+      "opts": [
+        "هامش طور ⁦60°⁩",
+        "هامش طور ⁦70°⁩",
+        "هامش طور ⁦45°⁩",
+        "هامش طور ⁦30°⁩"
+      ],
+      "ok": 3,
+      "why": "هامش الطور الأصغر يعني تخميدًا أقل.",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "حلقة لها 3 أقطاب للحلقة المفتوحة و1 صفر. لمحل جذورها…",
+      "opts": [
+        "4 فروع",
+        "2 فرع",
+        "1 فرع",
+        "3 فروع"
+      ],
+      "ok": 3,
+      "why": "يرسم كل قطب من أقطاب الحلقة المغلقة فرعًا واحدًا، وعددها مساوٍ لعدد أقطاب الحلقة المفتوحة.",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "للدالة ⁦K/(s(s + 2))⁩ أي جزء من المحور الحقيقي يقع على محل الجذور؟",
+      "opts": [
+        "يسار ⁦−2⁩",
+        "يمين 0",
+        "لا شيء منه",
+        "بين ⁦−2⁩ و0"
+      ],
+      "ok": 3,
+      "why": "تقع نقطة على المحور الحقيقي على المحل إذا كان على يمينها عدد فردي من الأقطاب والأصفار الحقيقية.",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "تحليل الاستقرار: روث ومحل الجذور والهوامش",
+      "q": "للدالة ⁦K/(s(s + 2))⁩ يفترق الفرعان عن المحور الحقيقي عند…",
+      "opts": [
+        "⁦s = 0⁩",
+        "⁦s = −1⁩",
+        "⁦s = −0.5⁩",
+        "⁦s = −2⁩"
+      ],
+      "ok": 1,
+      "why": "⁦K = −s(s + 2);  dK/ds = −(2s + 2) = 0  ⇒  s = −1 (K = 1)⁩..",
+      "src": "https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/resources/mit16_30f10_lec02/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.30 L2"
+    }
+  ],
+  "cards": [
+    {
+      "f": "اختبار روث",
+      "b": "يعدّ أقطاب نصف المستوى الأيمن."
+    },
+    {
+      "f": "محل الجذور",
+      "b": "مسارات الأقطاب مع الكسب."
+    },
+    {
+      "f": "مخطط بود",
+      "b": "الكسب والطور مقابل التردد."
+    },
+    {
+      "f": "هامش الكسب",
+      "b": "عامل الكسب حتى عدم الاستقرار."
+    },
+    {
+      "f": "هامش الطور",
+      "b": "الطور حتى عدم الاستقرار."
+    },
+    {
+      "f": "العبور",
+      "b": "⁦|G| = 1⁩."
+    },
+    {
+      "f": "العمود الأول لروث",
+      "b": "تغيّرات الإشارة ⁦=⁩ عدد الأقطاب في نصف المستوى الأيمن"
+    },
+    {
+      "f": "اختبار استقرار التكعيبية",
+      "b": "⁦a₂a₁ > a₃a₀,  all aᵢ > 0⁩"
+    },
+    {
+      "f": "حد الكسب",
+      "b": "قيمة K التي تجعل عنصرًا في العمود الأول صفرًا"
+    },
+    {
+      "f": "بداية المحل ⁦(K = 0)⁩",
+      "b": "أقطاب الحلقة المفتوحة"
+    },
+    {
+      "f": "نهاية المحل ⁦(K → ∞)⁩",
+      "b": "أصفار الحلقة المفتوحة أو اللانهاية"
+    },
+    {
+      "f": "قاعدة المحور الحقيقي",
+      "b": "عدد فردي من الأقطاب والأصفار إلى اليمين"
+    },
+    {
+      "f": "نقطة الافتراق",
+      "b": "⁦dK/ds = 0⁩"
+    },
+    {
+      "f": "تردد عبور الكسب ω<sub>c</sub>",
+      "b": "⁦|G(jω<sub>c</sub>)| = 1 (0 dB)⁩"
+    },
+    {
+      "f": "عبور الطور",
+      "b": "⁦∠G = −180°⁩"
+    },
+    {
+      "f": "هامش الكسب بالديسيبل",
+      "b": "⁦20 log₁₀ GM⁩"
+    },
+    {
+      "f": "المكامل على مخطط بود",
+      "b": "⁦−20 dB/decade, −90°⁩"
+    },
+    {
+      "f": "قطب من الرتبة الأولى عند تردد الانكسار",
+      "b": "⁦−3 dB, −45°⁩"
+    },
+    {
+      "f": "قاعدة تقريبية لهامش الطور",
+      "b": "⁦ζ ≈ PM/100⁩"
+    },
+    {
+      "f": "أهداف تصميم نموذجية",
+      "b": "⁦GM ≥ 6 dB, PM ≈ 45°–60°⁩"
+    }
+  ]
+}
