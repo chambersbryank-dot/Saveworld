@@ -57,8 +57,8 @@ TR = {
  'عارضة مجمّعة فيها V = 6 kN وQ = 4.5 × 10⁵ mm³ وI = 1.2 × 10⁸ mm⁴. تدفق القص…', 'Una trave composta ha V = 6 kN, Q = 4.5 × 10⁵ mm³ e I = 1.2 × 10⁸ mm⁴. Il flusso di taglio è…',
  'לקורה מורכבת V = 6 kN, ‏Q = 4.5 × 10⁵ mm³ ו-I = 1.2 × 10⁸ mm⁴. זרם הגזירה…'),
 '…so nails that each carry 900 N can be spaced at most…': (
- '…donc des clous portant chacun 900 N peuvent être espacés d’au plus…', '…así que clavos que soportan 900 N cada uno pueden separarse como máximo…',
- '…لذا يمكن أن تتباعد مسامير يحمل كل منها 900 N بمسافة أقصاها…', '…quindi chiodi che portano 900 N ciascuno si possono distanziare al massimo di…', '…ולכן מסמרים שכל אחד נושא 900 N אפשר לרווח לכל היותר…'),
+ 'Le flux de cisaillement entre deux planches clouées vaut 22,5 N/mm. Des clous portant chacun 900 N peuvent être espacés d’au plus…', 'El flujo cortante entre dos tablas clavadas es de 22,5 N/mm. Clavos que soportan 900 N cada uno pueden separarse como máximo…',
+ 'تدفق القص بين لوحين مسمّرين 22.5 N/mm. مسامير يحمل كل منها 900 N يمكن أن تتباعد بمسافة أقصاها…', 'Il flusso di taglio tra due tavole chiodate è 22,5 N/mm. Chiodi che portano 900 N ciascuno si possono distanziare al massimo di…', 'זרימת הגזירה בין שני קרשים ממוסמרים היא 22.5 N/mm. מסמרים שכל אחד נושא 900 N אפשר לרווח לכל היותר…'),
 'A solid 60 mm round bar carries V = 15 kN. τ_max is about…': (
  'Une barre ronde pleine de 60 mm porte V = 15 kN. τ_max vaut environ…', 'Una barra redonda maciza de 60 mm soporta V = 15 kN. τ_max es de unos…', 'قضيب دائري مصمت قطره 60 mm يحمل V = 15 kN. ‏τ_max نحو…',
  'Una barra tonda piena da 60 mm porta V = 15 kN. τ_max è circa…', 'מוט עגול מלא בקוטר 60 mm נושא V = 15 kN. ‏τ_max בערך…'),
@@ -87,7 +87,7 @@ TR = {
  'مضاعفة قوة القص (المقطع نفسه) تغيّر التباعد اللازم بين المسامير بمعامل…', 'Raddoppiare il taglio (stessa sezione) moltiplica il passo necessario dei chiodi per…', 'הכפלת כוח הגזירה (אותו חתך) משנה את מרווח המסמרים הנדרש פי…'),
 'q doubles, so s = F/q halves.': ('q double, donc s = F/q est divisé par deux.', 'q se duplica, así que s = F/q se reduce a la mitad.', 'يتضاعف q، فينخفض s = F/q إلى النصف.', 'q raddoppia, quindi s = F/q si dimezza.', 'q מוכפל, ולכן s = F/q קטן בחצי.'),
 'The ratio τ_max/τ_avg for a rectangle is…': ('Le rapport τ_max/τ_avg pour un rectangle vaut…', 'La razón τ_max/τ_avg para un rectángulo es…', 'النسبة τ_max/τ_avg للمستطيل…', 'Il rapporto τ_max/τ_avg per un rettangolo è…', 'היחס τ_max/τ_avg למלבן…'),
-'…and for a solid circle it is…': ('…et pour un cercle plein, il vaut…', '…y para un círculo macizo es…', '…وللدائرة المصمتة…', '…e per un cerchio pieno è…', '…ולעיגול מלא…'),
+'…and for a solid circle it is…': ('Pour une section circulaire pleine, le rapport τ_max/τ_avg vaut…', 'Para una sección circular maciza, la relación τ_max/τ_avg es…', 'لمقطع دائري مصمت، النسبة τ_max/τ_avg هي…', 'Per una sezione circolare piena, il rapporto τ_max/τ_avg è…', 'לחתך עגול מלא, היחס τ_max/τ_avg הוא…'),
 'In long, slender beams bending stress usually governs over transverse shear stress.': (
  'Dans les poutres longues et élancées, la contrainte de flexion l’emporte en général sur le cisaillement transversal.', 'En vigas largas y esbeltas la tensión de flexión suele dominar sobre la cortante transversal.',
  'في العوارض الطويلة النحيلة يكون إجهاد الانحناء عادةً هو الحاكم لا إجهاد القص العرضي.', 'Nelle travi lunghe e snelle di solito la tensione di flessione prevale sul taglio.', 'בקורות ארוכות ותמירות מאמץ הכפיפה בדרך כלל קובע ולא מאמץ הגזירה הרוחבי.'),
