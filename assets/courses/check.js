@@ -92,9 +92,58 @@
     for (var k in o) s = s.split('{' + k + '}').join(o[k]);
     return s;
   }
+  // Dec 28 2026: in Arabic and Hebrew text every formula, number and Latin word is kept whole, left to right.
+  // runs(s) returns [text, isLtr] pieces. A <sub>/<sup> with its content always travels with the formula it belongs to.
+  var LETTER = /[\u05d0-\u05f2\u0620-\u064a\u066e-\u06d3\u06d5\u06fa-\u06ff]/;
+  var SCRIPT = /[\u0590-\u05ff\u0610-\u061a\u0620-\u065f\u066e-\u06ef\u06fa-\u06ff]/;
+  function runs(s) {
+    var toks = String(s).replace(/[\u200e\u200f\u2066-\u2069]/g, '').match(/<(su[bp])>.*?<\/\1>|[\s\S]/g) || [];
+    var out = [], i = 0;
+    function push(from, to, ltr) {
+      if (to <= from) return;
+      var t = toks.slice(from, to).join(''), last = out[out.length - 1];
+      if (last && !last[1] && !ltr) last[0] += t; else out.push([t, ltr]);
+    }
+    function is(k, re) { return k >= 0 && k < toks.length && re.test(toks[k]); }
+    function piece(a, b) {   // trim what belongs to the sentence, not to the formula
+      var x = a, y = b, moved = true;
+      while (moved && x < y) {
+        moved = false;
+        if (is(x, /^[\s.,:;?!…،؛؟)\]}"“”«»—–\/·×=≈≠<>≤≥→⇒]$/) && !(is(x, /^[≈≠<>≤≥.]$/) && is(x + 1, /^[\d.]$/))) { x++; moved = true; }
+        else if (is(x, /^[-−+±*']$/) && (x + 1 >= y || is(x + 1, /^\s$/) || (toks[x] === '-' && is(x - 1, SCRIPT)))) { x++; moved = true; }
+        else if (x === a && toks[x].charAt(0) === '<' && toks[x].length > 1) { x++; moved = true; }
+      }
+      moved = true;
+      while (moved && x < y) {
+        moved = false;
+        if (is(y - 1, /^[\s.,:;?!…،؛؟(\[{"“”«»—–\/·×=≈≠<>≤≥→⇒\-−+±*]$/)
+            && !(is(y - 1, /^[+−]$/) && y - 2 >= x && !is(y - 2, /^\s$/))) { y--; moved = true; }
+        else if (is(y - 1, /^'$/) && !is(y - 2, /^[A-Za-zα-ω']$/)) { y--; moved = true; }
+      }
+      push(a, x, false);
+      push(x, y, /[A-Za-z\u00aa-\u024f\u0370-\u03ff\d\u0660-\u0669√∫∑∏∂∇∞]/.test(toks.slice(x, y).join('').replace(/<[^>]+>/g, '')));
+      push(y, b, false);
+    }
+    while (i < toks.length) {
+      if (SCRIPT.test(toks[i]) && toks[i].length === 1) { push(i, i + 1, false); i++; continue; }
+      var j = i, open = [], cuts = [], seps = [];
+      while (j < toks.length && !(toks[j].length === 1 && SCRIPT.test(toks[j]))) {
+        if (/^[(\[{]$/.test(toks[j])) open.push(j);
+        else if (/^[)\]}]$/.test(toks[j])) { if (open.length) open.pop(); else cuts.push(j); }
+        else if (/^[،؛؟]$/.test(toks[j]) || (/^[,;:.?!—–]$/.test(toks[j]) && is(j + 1, /^\s$/))) seps.push([j, open.slice()]);
+        j++;
+      }
+      cuts = cuts.concat(open);   // a bracket whose partner lies in the words around it
+      seps.forEach(function (p) { if (p[1].every(function (o) { return open.indexOf(o) >= 0; })) cuts.push(p[0]); });
+      cuts.sort(function (p, q) { return p - q; });
+      cuts.forEach(function (c) { piece(i, c); push(c, c + 1, false); i = c + 1; });
+      piece(i, j);
+      i = j;
+    }
+    return out;
+  }
   // Dec 16 2026: quiz and card text may hold <sub>/<sup> (e.g. X<sub>L</sub>); only those two tags are turned into elements, everything else stays text
-  function rich(n, s) {
-    n.textContent = '';
+  function tags(n, s) {
     var cur = n, stk = [];
     String(s).split(/(<\/?su[bp]>)/).forEach(function (p) {
       var m = /^<(\/?)(su[bp])>$/.exec(p);
@@ -102,6 +151,19 @@
         if (m[1]) { if (stk.length) cur = stk.pop(); }
         else { var e = document.createElement(m[2] === 'sub' ? 'sub' : 'sup'); cur.appendChild(e); stk.push(cur); cur = e; }
       } else if (p) cur.appendChild(document.createTextNode(p));
+    });
+  }
+  function rich(n, s) {
+    n.textContent = '';
+    if (!rtl) { tags(n, s); return n; }
+    // no Arabic or Hebrew letter outside a subscript: the whole text is one formula
+    var list = LETTER.test(String(s).replace(/<(su[bp])>.*?<\/\1>/g, '')) ? runs(s) : [[String(s), true]];
+    list.forEach(function (r) {
+      if (!r[1]) { tags(n, r[0]); return; }
+      var b = document.createElement('bdi');
+      b.dir = 'ltr';
+      tags(b, r[0]);
+      n.appendChild(b);
     });
     return n;
   }
@@ -175,9 +237,9 @@
     wrap.appendChild(lab);
     return wrap;
   }
-  // Arabic and Hebrew text that starts with a formula: dir="auto" would read the formula and lay the sentence out left to right
+  // A sentence with Arabic or Hebrew letters always reads right to left, also when it starts with a formula; Arabic punctuation alone does not count
   function way(node) {
-    return rtl && /[\u0590-\u06ff]/.test(node.textContent) ? 'rtl' : 'auto';
+    return rtl && LETTER.test(node.textContent) ? 'rtl' : 'auto';
   }
   function focus(node) {
     if (!node) return;
