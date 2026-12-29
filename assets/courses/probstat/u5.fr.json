@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "Pour une variable continue, P(X = 5 exactement) vaut…",
+      "opts": [
+        "0.5",
+        "f(5)",
+        "0",
+        "1"
+      ],
+      "ok": 2,
+      "why": "La probabilité est une aire, et un seul point n’a pas de largeur.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "L’aire totale sous une courbe de densité est…",
+      "opts": [
+        "1",
+        "0.5",
+        "la moyenne",
+        "cela dépend des unités"
+      ],
+      "ok": 0,
+      "why": "Une valeur doit bien se produire.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "Une densité f(x) peut-elle dépasser 1 ?",
+      "opts": [
+        "Non, c’est une probabilité",
+        "Oui, sur un intervalle étroit",
+        "Seulement pour la loi normale",
+        "Seulement quand x est négatif"
+      ],
+      "ok": 1,
+      "why": "Une densité uniforme sur [0, 0.5] vaut 2. L’aire reste 1.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "La CDF F(x) donne…",
+      "opts": [
+        "P(X ≤ x)",
+        "P(X > x)",
+        "la densité en x",
+        "P(X = x)"
+      ],
+      "ok": 0,
+      "why": "Elle monte de 0 à 1.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "X suit une loi uniforme sur [2, 10]. P(X < 4) vaut…",
+      "opts": [
+        "0.4",
+        "0.5",
+        "0.25",
+        "0.2"
+      ],
+      "ok": 2,
+      "why": "(4 − 2)/(10 − 2) = 0.25.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "X suit une loi uniforme sur [2, 10]. Sa moyenne est…",
+      "opts": [
+        "6",
+        "4",
+        "8",
+        "5"
+      ],
+      "ok": 0,
+      "why": "(2 + 10)/2 = 6.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "Une loi normale a une moyenne 50 et σ = 4. Le score z de 58 est…",
+      "opts": [
+        "1.16",
+        "0.5",
+        "8",
+        "2"
+      ],
+      "ok": 3,
+      "why": "(58 − 50)/4 = 2.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "Quelle part d’une loi normale se trouve à peu près à plus de 2σ au-dessus de la moyenne ?",
+      "opts": [
+        "2.3 %",
+        "5 %",
+        "16 %",
+        "0.1 %"
+      ],
+      "ok": 0,
+      "why": "1 − Φ(2) = 0.023. Environ 4.6 % se trouvent hors de ±2σ, les deux côtés réunis.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "Φ(−1) vaut…",
+      "opts": [
+        "0.8413",
+        "0.3413",
+        "0.1587",
+        "−0.8413"
+      ],
+      "ok": 2,
+      "why": "Par symétrie, c’est 1 − Φ(1) = 1 − 0.8413.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "Quelle part d’une loi normale se trouve à peu près dans ±1σ ?",
+      "opts": [
+        "50 %",
+        "34 %",
+        "68 %",
+        "95 %"
+      ],
+      "ok": 2,
+      "why": "C’est 68.3 %.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "Une attente exponentielle a un taux de 0.2 par jour. L’attente moyenne est…",
+      "opts": [
+        "5 jours",
+        "1.39 jour",
+        "0.2 jour",
+        "2 jours"
+      ],
+      "ok": 0,
+      "why": "1/0.2 = 5.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "Une attente exponentielle a une moyenne de 10 h. P(T > 20 h) vaut…",
+      "opts": [
+        "0.865",
+        "0.135",
+        "0.368",
+        "0.5"
+      ],
+      "ok": 1,
+      "why": "e⁻² = 0.135.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "« Sans mémoire » signifie que…",
+      "opts": [
+        "l’attente est toujours la même",
+        "les données n’ont pas été enregistrées",
+        "les longues attentes sont impossibles",
+        "le temps déjà attendu ne change pas les probabilités restantes"
+      ],
+      "ok": 3,
+      "why": "P(T > s + t | T > s) = P(T > t).",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "À quoi un modèle exponentiel convient-il mal ?",
+      "opts": [
+        "Le temps jusqu’à la prochaine désintégration radioactive",
+        "Les attentes entre tempêtes rares et indépendantes",
+        "Les intervalles entre appels aléatoires",
+        "La durée de vie d’une pièce qui s’use"
+      ],
+      "ok": 3,
+      "why": "L’usure rend la défaillance plus probable avec l’âge : il y a donc une mémoire.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "Pour une loi exponentielle, la médiane est…",
+      "opts": [
+        "supérieure à la moyenne",
+        "inférieure à la moyenne",
+        "égale à la moyenne",
+        "nulle"
+      ],
+      "ok": 1,
+      "why": "La médiane vaut 0.693 fois la moyenne, à cause de la longue queue à droite.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "Une probabilité annuelle de dépassement de 0.04 correspond à une période de retour de…",
+      "opts": [
+        "40 ans",
+        "4 ans",
+        "96 ans",
+        "25 ans"
+      ],
+      "ok": 3,
+      "why": "1/0.04 = 25.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "Quelle est la probabilité d’une crue de 1 000 ans au cours d’une année quelconque ?",
+      "opts": [
+        "10 %",
+        "0.1 %",
+        "1 %",
+        "0.01 %"
+      ],
+      "ok": 1,
+      "why": "1/1000 = 0.001.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "Pourquoi le niveau officiel de la crue de 100 ans peut-il changer ?",
+      "opts": [
+        "Il est remis à zéro tous les 100 ans",
+        "La définition de 1 % change",
+        "De nouveaux relevés et des changements du bassin modifient l’estimation",
+        "Chaque crue abaisse la suivante"
+      ],
+      "ok": 2,
+      "why": "L’USGS indique que ce niveau est estimé à partir de données qui ne cessent d’augmenter.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "Une attente dure déjà depuis 3 heures, dans un modèle exponentiel de moyenne 2 heures. L’attente supplémentaire attendue est de…",
+      "opts": [
+        "0 heure",
+        "1 heure",
+        "5 heures",
+        "2 heures"
+      ],
+      "ok": 3,
+      "why": "Pas de mémoire : l’avenir ressemble à ce qu’il était au début.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Lois continues : normale, exponentielle et extrêmes",
+      "q": "Les cumuls de pluie sont très asymétriques. Un modèle normal, le plus probablement,…",
+      "opts": [
+        "rendrait positifs tous les cumuls",
+        "évaluerait mal les extrêmes",
+        "représenterait bien les extrêmes",
+        "ne donnerait pas de moyenne"
+      ],
+      "ok": 1,
+      "why": "La courbe normale est symétrique, à queues fines, et autorise même des cumuls négatifs.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fonction de densité",
+      "b": "Une courbe f(x) ≥ 0 d’aire totale 1. Les aires sont des probabilités."
+    },
+    {
+      "f": "Fonction de répartition",
+      "b": "F(x) = P(X ≤ x)."
+    },
+    {
+      "f": "P(a < X < b) à partir d’une CDF",
+      "b": "F(b) − F(a)."
+    },
+    {
+      "f": "Densité uniforme sur [a, b]",
+      "b": "1/(b − a)."
+    },
+    {
+      "f": "Moyenne de la loi uniforme sur [a, b]",
+      "b": "(a + b)/2."
+    },
+    {
+      "f": "La règle 68–95–99.7",
+      "b": "Parts d’une loi normale à moins de 1, 2 et 3 écarts-types."
+    },
+    {
+      "f": "Centrage-réduction",
+      "b": "z = (x − μ)/σ."
+    },
+    {
+      "f": "Retour de z à x",
+      "b": "x = μ + zσ."
+    },
+    {
+      "f": "Φ(1)",
+      "b": "0.8413."
+    },
+    {
+      "f": "Φ(1.645)",
+      "b": "0.95."
+    },
+    {
+      "f": "Symétrie de la courbe normale",
+      "b": "Φ(−z) = 1 − Φ(z)."
+    },
+    {
+      "f": "Survie exponentielle",
+      "b": "P(T > t) = e^(−λt)."
+    },
+    {
+      "f": "Médiane de la loi exponentielle",
+      "b": "ln 2/λ, soit environ 0.693 fois la moyenne."
+    },
+    {
+      "f": "Absence de mémoire",
+      "b": "P(T > s + t | T > s) = P(T > t)."
+    },
+    {
+      "f": "Période de retour",
+      "b": "1/(probabilité annuelle de dépassement)."
+    },
+    {
+      "f": "Attente moyenne à 0.0424 événement par an",
+      "b": "23.6 ans."
+    },
+    {
+      "f": "P(T > moyenne) pour une loi exponentielle",
+      "b": "e⁻¹ = 0.368."
+    },
+    {
+      "f": "Comment vérifier que des données sont normales",
+      "b": "Regarder un histogramme ou un graphique de normalité."
+    },
+    {
+      "f": "Lien entre Poisson et exponentielle",
+      "b": "Poisson compte les événements. Les intervalles entre eux sont exponentiels."
+    },
+    {
+      "f": "Durée minimale de relevés de l’USGS pour analyser les crues",
+      "b": "Dix ans de données ou plus ; des relevés plus longs méritent plus de confiance."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "Per una variabile continua, P(X = 5 esattamente) è…",
+      "opts": [
+        "0.5",
+        "f(5)",
+        "0",
+        "1"
+      ],
+      "ok": 2,
+      "why": "La probabilità è un’area, e un singolo punto non ha larghezza.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "L’area totale sotto una curva di densità è…",
+      "opts": [
+        "1",
+        "0.5",
+        "la media",
+        "dipende dalle unità"
+      ],
+      "ok": 0,
+      "why": "Qualche valore deve verificarsi.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "Una densità f(x) può essere maggiore di 1?",
+      "opts": [
+        "No, è una probabilità",
+        "Sì, su un intervallo stretto",
+        "Solo per la normale",
+        "Solo quando x è negativo"
+      ],
+      "ok": 1,
+      "why": "Una densità uniforme su [0, 0.5] è 2. L’area resta 1.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "La CDF F(x) dà…",
+      "opts": [
+        "P(X ≤ x)",
+        "P(X > x)",
+        "la densità in x",
+        "P(X = x)"
+      ],
+      "ok": 0,
+      "why": "Sale da 0 a 1.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "X è uniforme su [2, 10]. P(X < 4) è…",
+      "opts": [
+        "0.4",
+        "0.5",
+        "0.25",
+        "0.2"
+      ],
+      "ok": 2,
+      "why": "(4 − 2)/(10 − 2) = 0.25.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "X è uniforme su [2, 10]. La sua media è…",
+      "opts": [
+        "6",
+        "4",
+        "8",
+        "5"
+      ],
+      "ok": 0,
+      "why": "(2 + 10)/2 = 6.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "Una normale ha media 50 e σ = 4. Il punteggio z di 58 è…",
+      "opts": [
+        "1.16",
+        "0.5",
+        "8",
+        "2"
+      ],
+      "ok": 3,
+      "why": "(58 − 50)/4 = 2.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "Quale quota di una normale sta all’incirca oltre 2σ sopra la media?",
+      "opts": [
+        "2.3%",
+        "5%",
+        "16%",
+        "0.1%"
+      ],
+      "ok": 0,
+      "why": "1 − Φ(2) = 0.023. Circa il 4.6% sta fuori da ±2σ sommando i due lati.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "Φ(−1) è uguale a…",
+      "opts": [
+        "0.8413",
+        "0.3413",
+        "0.1587",
+        "−0.8413"
+      ],
+      "ok": 2,
+      "why": "Per simmetria è 1 − Φ(1) = 1 − 0.8413.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "Quale quota di una normale sta all’incirca entro ±1σ?",
+      "opts": [
+        "50%",
+        "34%",
+        "68%",
+        "95%"
+      ],
+      "ok": 2,
+      "why": "È il 68.3%.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "Un’attesa esponenziale ha tasso 0.2 al giorno. L’attesa media è…",
+      "opts": [
+        "5 giorni",
+        "1.39 giorni",
+        "0.2 giorni",
+        "2 giorni"
+      ],
+      "ok": 0,
+      "why": "1/0.2 = 5.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "Un’attesa esponenziale ha media 10 h. P(T > 20 h) è…",
+      "opts": [
+        "0.865",
+        "0.135",
+        "0.368",
+        "0.5"
+      ],
+      "ok": 1,
+      "why": "e⁻² = 0.135.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "«Senza memoria» significa che…",
+      "opts": [
+        "l’attesa è sempre la stessa",
+        "i dati non sono stati registrati",
+        "le attese lunghe sono impossibili",
+        "il tempo già atteso non cambia le probabilità restanti"
+      ],
+      "ok": 3,
+      "why": "P(T > s + t | T > s) = P(T > t).",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "A che cosa si adatta male un modello esponenziale?",
+      "opts": [
+        "Il tempo fino al prossimo decadimento radioattivo",
+        "Le attese tra tempeste rare e indipendenti",
+        "Gli intervalli tra chiamate casuali",
+        "La vita di un pezzo che si usura"
+      ],
+      "ok": 3,
+      "why": "L’usura rende il guasto più probabile con l’età, quindi c’è memoria.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "Per una distribuzione esponenziale, la mediana è…",
+      "opts": [
+        "maggiore della media",
+        "minore della media",
+        "uguale alla media",
+        "zero"
+      ],
+      "ok": 1,
+      "why": "La mediana è 0.693 della media, per la lunga coda destra.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "Una probabilità annua di superamento di 0.04 corrisponde a un tempo di ritorno di…",
+      "opts": [
+        "40 anni",
+        "4 anni",
+        "96 anni",
+        "25 anni"
+      ],
+      "ok": 3,
+      "why": "1/0.04 = 25.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "Che probabilità ha un’alluvione di 1 000 anni in un anno qualsiasi?",
+      "opts": [
+        "10%",
+        "0.1%",
+        "1%",
+        "0.01%"
+      ],
+      "ok": 1,
+      "why": "1/1000 = 0.001.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "Perché il livello ufficiale dell’alluvione di 100 anni può cambiare?",
+      "opts": [
+        "Si azzera ogni 100 anni",
+        "La definizione di 1% cambia",
+        "Nuovi dati e cambiamenti nel bacino aggiornano la stima",
+        "Ogni alluvione abbassa la successiva"
+      ],
+      "ok": 2,
+      "why": "L’USGS dice che il livello è stimato da dati che continuano a crescere.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "Un’attesa dura già da 3 ore in un modello esponenziale con media di 2 ore. L’attesa ulteriore attesa in media è di…",
+      "opts": [
+        "0 ore",
+        "1 ora",
+        "5 ore",
+        "2 ore"
+      ],
+      "ok": 3,
+      "why": "Nessuna memoria: il futuro è uguale a com’era all’inizio.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuzioni continue: normale, esponenziale ed estremi",
+      "q": "I totali di pioggia sono molto asimmetrici. Un modello normale, molto probabilmente,…",
+      "opts": [
+        "renderebbe positivi tutti i totali",
+        "valuterebbe male gli estremi",
+        "rappresenterebbe bene gli estremi",
+        "non darebbe una media"
+      ],
+      "ok": 1,
+      "why": "La curva normale è simmetrica, con code sottili, e ammette perfino totali negativi.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Funzione di densità di probabilità",
+      "b": "Una curva f(x) ≥ 0 con area totale 1. Le aree sono probabilità."
+    },
+    {
+      "f": "Funzione di ripartizione",
+      "b": "F(x) = P(X ≤ x)."
+    },
+    {
+      "f": "P(a < X < b) da una CDF",
+      "b": "F(b) − F(a)."
+    },
+    {
+      "f": "Densità uniforme su [a, b]",
+      "b": "1/(b − a)."
+    },
+    {
+      "f": "Media dell’uniforme su [a, b]",
+      "b": "(a + b)/2."
+    },
+    {
+      "f": "La regola 68–95–99.7",
+      "b": "Quote di una normale entro 1, 2 e 3 deviazioni standard."
+    },
+    {
+      "f": "Standardizzazione",
+      "b": "z = (x − μ)/σ."
+    },
+    {
+      "f": "Tornare da z a x",
+      "b": "x = μ + zσ."
+    },
+    {
+      "f": "Φ(1)",
+      "b": "0.8413."
+    },
+    {
+      "f": "Φ(1.645)",
+      "b": "0.95."
+    },
+    {
+      "f": "Simmetria della curva normale",
+      "b": "Φ(−z) = 1 − Φ(z)."
+    },
+    {
+      "f": "Sopravvivenza esponenziale",
+      "b": "P(T > t) = e^(−λt)."
+    },
+    {
+      "f": "Mediana dell’esponenziale",
+      "b": "ln 2/λ, cioè circa 0.693 della media."
+    },
+    {
+      "f": "Assenza di memoria",
+      "b": "P(T > s + t | T > s) = P(T > t)."
+    },
+    {
+      "f": "Tempo di ritorno",
+      "b": "1/(probabilità annua di superamento)."
+    },
+    {
+      "f": "Attesa media con 0.0424 eventi all’anno",
+      "b": "23.6 anni."
+    },
+    {
+      "f": "P(T > media) per un’esponenziale",
+      "b": "e⁻¹ = 0.368."
+    },
+    {
+      "f": "Come controllare se i dati sono normali",
+      "b": "Guardare un istogramma o un grafico di probabilità normale."
+    },
+    {
+      "f": "Legame tra Poisson ed esponenziale",
+      "b": "Poisson conta gli eventi. Gli intervalli tra essi sono esponenziali."
+    },
+    {
+      "f": "Durata minima dei dati USGS per un’analisi delle alluvioni",
+      "b": "Dieci o più anni di dati; serie più lunghe meritano più fiducia."
+    }
+  ]
+}

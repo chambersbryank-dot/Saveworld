@@ -90,8 +90,38 @@ def tidy(s, lang):
     return s
 
 
+PWORDS = re.compile('(P\\((?=[^()]*[\u0590-\u06ff])(?:[^()]|\\([^()]*\\))*\\))')
+
+
+def p_words(s, iso, a, b):
+    """P(A or B) with a right-to-left word inside: the whole sum runs right to left, so P stands alone, its brackets hold plain text,
+    the signs beside it are bare and only the other formulas are isolated; iso marks one ordinary piece, a and b are the marks"""
+    out = PWORDS.split(s)
+    for i in range(1, len(out), 2):
+        out[i] = f'{a}P{b}{E(out[i][1:]) if a[0] == "<" else out[i][1:]}'
+    for i in range(0, len(out), 2):
+        x, pre, post = out[i], '', ''
+        if i and (m := re.match(r'\s*[×+−=≈<>≤≥/]\s*', x)):
+            pre, x = m[0], x[m.end():]
+        if i + 1 < len(out) and (m := re.search(r'\s*(?:(?<=\s)[×+−=≈<>≤≥]|(?<=[)\d])/)\s*$', x)):
+            post, x = m[0], x[:m.start()]
+            k = max((j.end() for j in re.finditer('[\u0590-\u06ff][\u0590-\u06ff،؛:,;.]*\\s*', x)), default=0)
+            x = (iso(x[:k]) if k else '') + ''.join(y if j % 2 or not y else a + (E(y) if a[0] == '<' else y) + b for j, y in enumerate(re.split(r'(\s+[×+−=≈]\s+)', x[k:])))
+        elif re.search(r'\w', x):
+            if not re.search('[\u0590-\u06ff]', x) and (m := re.search(r'[.,;:،؛؟?…]+\s*$', x)):
+                x, post = x[:m.start()], m[0]
+            # a chain of equals signs is cut at each one, so a line that wraps does not show "= ="
+            x = iso(x) if re.search('[\u0590-\u06ff]', x) else ' = '.join(iso(y) if y else '' for y in x.split(' = '))
+        elif a[0] == '<':
+            x = E(x)
+        out[i] = pre + x + post
+    return ''.join(out)
+
+
 def H(s, lang):
     """plain text -> page markup (left-to-right isolates around formulas in ar and he); subscripts are set at the end"""
+    if lang in RTL and PWORDS.search(s):
+        return p_words(s, lambda x: tplus.bidi_html(f'<i>{E(x)}</i>')[3:-4], '<bdi dir="ltr">', '</bdi>').replace('\u00a0', '&nbsp;')
     h = f'<i>{E(s)}</i>'
     if lang in RTL:
         h = tplus.bidi_html(h)
@@ -282,7 +312,8 @@ def bank(n, lang, topic):
     en = json.loads((ROOT / f'assets/courses/{B.CID}/u{n}.en.json').read_text(encoding='utf-8'))
     pre = getattr(B, 'pre', lambda t: t)
     fe = lambda t: B.sub(tplus.sub_text(pre(t)))  # noqa: E731
-    f = lambda t: B.sub(tplus.sub_text(tplus.iso(pre(look(t, lang, n)), lang)))  # noqa: E731
+    one_iso = lambda x: tplus.iso(x, lang)  # noqa: E731
+    f = lambda t: B.sub(tplus.sub_text((lambda x: p_words(x, one_iso, '\u2066', '\u2069') if lang in RTL and PWORDS.search(x) else one_iso(x))(pre(look(t, lang, n)))))  # noqa: E731
     quiz = []
     for z, (q, key, a, b, c, why) in zip(en['quiz'], UNITS[n]['quiz'], strict=True):
         by = {fe(x): x for x in (key, a, b, c)}
@@ -407,6 +438,8 @@ EDGE_A = re.compile(rf'(\s*)((?:[{ARITH}]|&[lg]t;)(?=\s|$)|/)(\s*)')
 COUNT = re.compile(r'(\d+)(: )(?=.*[=≈])')   # "row 1: 2y + z = 5": the number belongs to the word before it
 EDGE_B = re.compile(rf'(\s*)((?<!\S)(?:[{ARITH}]|&[lg]t;)|/|\()(\s*)$')
 
+AFTER_P = re.compile('P\\([^()<>]*[\u0590-\u06ff][^()<>]*\\)\\s*[=≈]\\s*$')
+
 
 def word_sums(s, a, b, stop):
     """a sum written partly in words, such as "old value − 2 × (left)": between right-to-left words its operators run right to left too,
@@ -427,7 +460,12 @@ def word_sums(s, a, b, stop):
             post, x = t[0] + post, x[:t.start()]
             t = EDGE_B.search(x)
         parts = re.split(rf'(\s+[{ARITH}]\s+)', x) if tail else [x]
-        return pre + ''.join(q if i % 2 or not q else a + q + b for i, q in enumerate(parts)) + post if lead or tail else m[0]
+        if any(q.count('(') != q.count(')') for q in parts):   # a bracket stays whole: cut at the equals signs only
+            parts = re.split(r'(\s+[=≈]\s+)', x)
+        chain = not tail and AFTER_P.search(s[:m.start()] + pre)   # "P(word) = a = b": cut at each equals sign, so a wrapped line does not show "= ="
+        if chain:
+            parts = re.split(r'(\s+[=≈]\s+)', x)
+        return pre + ''.join(q if i % 2 or not q else a + q + b for i, q in enumerate(parts)) + post if lead or tail or chain else m[0]
     return rx.sub(fix, s)
 
 

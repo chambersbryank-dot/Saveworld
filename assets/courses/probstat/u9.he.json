@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "המתאם r נמצא תמיד בין…",
+      "opts": [
+        "0 ל־100",
+        "0 ל־1",
+        "⁦−1⁩ ל־1",
+        "⁦−100⁩ ל־100"
+      ],
+      "ok": 2,
+      "why": "הסימן נותן את הכיוון והגודל את העוצמה.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "⁦r = −0.95⁩ פירושו…",
+      "opts": [
+        "היעדר קשר",
+        "ירידה ליניארית חזקה",
+        "קשר חלש",
+        "טעות בנתונים"
+      ],
+      "ok": 1,
+      "why": "הסימן מראה רק את הכיוון.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "ממירים גבהים ממטרים לסנטימטרים. המתאם עם המשקל…",
+      "opts": [
+        "מחליף סימן",
+        "מחולק ב־100",
+        "מוכפל ב־100",
+        "נשאר אותו הדבר"
+      ],
+      "ok": 3,
+      "why": "ל־r אין יחידות.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "⁦Sxy = 24⁩ ו־⁦Sxx = 8⁩. השיפוע הוא…",
+      "opts": [
+        "⁦0.33⁩",
+        "⁦192⁩",
+        "⁦3⁩",
+        "⁦16⁩"
+      ],
+      "ok": 2,
+      "why": "⁦24/8 = 3.⁩",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "לישר שיפוע 3, ‏x̄ ⁦= 2⁩ ו־⁦ȳ = 10⁩. החותך שלו הוא…",
+      "opts": [
+        "⁦16⁩",
+        "⁦6⁩",
+        "⁦4⁩",
+        "⁦10⁩"
+      ],
+      "ok": 2,
+      "why": "⁦10 − 3 × 2 = 4.⁩",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "ישר הריבועים הפחותים ממזער…",
+      "opts": [
+        "את סכום ריבועי המרחקים האנכיים",
+        "את סכום המרחקים האופקיים",
+        "את המרחק הגדול ביותר",
+        "את מספר הנקודות מחוץ לישר"
+      ],
+      "ok": 0,
+      "why": "ריבועים מונעים משגיאות חיוביות ושליליות להתבטל.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "⁦r = 0.8. R²⁩ הוא…",
+      "opts": [
+        "⁦0.64⁩",
+        "⁦0.89⁩",
+        "⁦1.60⁩",
+        "⁦0.80⁩"
+      ],
+      "ok": 0,
+      "why": "⁦0.8² = 0.64.⁩",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "שארית של ⁦−3⁩ פירושה שהנקודה היא…",
+      "opts": [
+        "3 משמאל לישר",
+        "חריג",
+        "3 מעל הישר",
+        "3 מתחת לישר"
+      ],
+      "ok": 3,
+      "why": "שארית = נצפה − מותאם.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "תרשים שאריות טוב נראה כמו…",
+      "opts": [
+        "מניפה מתרחבת",
+        "רצועה חסרת צורה סביב אפס",
+        "קו עולה",
+        "צורת U"
+      ],
+      "ok": 1,
+      "why": "כל דפוס ברור פירושו שהמודל החמיץ משהו.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "שאריות שנפתחות כמניפה כש־x גדל מראות…",
+      "opts": [
+        "סימן שגוי",
+        "התאמה מושלמת",
+        "התפלגות נורמלית",
+        "פיזור משתנה"
+      ],
+      "ok": 3,
+      "why": "אומדני השגיאה הרגילים של הישר מטעים אז.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "⁦y = x²⁩ עבור x מ־⁦−3⁩ עד 3 נותן ⁦r =⁩…",
+      "opts": [
+        "⁦−1⁩",
+        "⁦0⁩",
+        "⁦0.5⁩",
+        "⁦1⁩"
+      ],
+      "ok": 1,
+      "why": "הקשר מדויק אבל לא ליניארי, ולכן r מחמיץ אותו.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "מכירות גלידה וטביעות עולות יחד. הסיבה הסבירה:",
+      "opts": [
+        "מזג אוויר חם משפיע על שניהם",
+        "טביעות מגדילות את המכירות",
+        "גלידה גורמת לטביעות",
+        "מקריות בלבד"
+      ],
+      "ok": 0,
+      "why": "משתנה שלישי יכול ליצור מתאם.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "שימוש בישר הרחק מחוץ לטווח הנתונים נקרא…",
+      "opts": [
+        "אקסטרפולציה",
+        "אינטרפולציה",
+        "מתאם",
+        "תקנון"
+      ],
+      "ok": 0,
+      "why": "הדפוס עלול להשתנות במקום שאין בו נתונים.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "בישר של מאונה לואה ⁦1960–2020⁩, השאריות בשני הקצוות הן…",
+      "opts": [
+        "שליליות",
+        "חיוביות",
+        "אפס",
+        "אקראיות"
+      ],
+      "ok": 1,
+      "why": "הנתונים מתעקלים כלפי מעלה, ולכן הישר עובר מתחת לשני הקצוות.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "הישר של ⁦1960–2020⁩ חוזה ⁦415.0 ppm⁩ ל־2025. הערך של NOAA היה ⁦427.35 ppm⁩. התחזית…",
+      "opts": [
+        "נמוכה מדי בכ־⁦2 ppm⁩",
+        "נכונה עד כדי ⁦1 ppm⁩",
+        "נמוכה מדי בכ־⁦12 ppm⁩",
+        "גבוהה מדי בכ־⁦12 ppm⁩"
+      ],
+      "ok": 2,
+      "why": "⁦427.35 − 415.0 = 12.35 ppm⁩, או כ־12.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "היחידות של שיפוע ה־⁦CO₂ (ppm)⁩ מול הזמן (שנים) הן…",
+      "opts": [
+        "ללא יחידות",
+        "⁦ppm⁩",
+        "שנים ל־ppm",
+        "ppm לשנה"
+      ],
+      "ok": 3,
+      "why": "יחידות השיפוע הן יחידות y חלקי יחידות x.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "ישר הריבועים הפחותים עובר תמיד דרך…",
+      "opts": [
+        "⁦(x̄, ȳ)⁩",
+        "הנקודה הראשונה",
+        "ראשית הצירים",
+        "הערך הגדול ביותר"
+      ],
+      "ok": 0,
+      "why": "הציבו x̄ ב־⁦b₀ + b₁x⁩ ותקבלו ȳ.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "נקודה אחת רחוקה מאוד ב־x יכולה…",
+      "opts": [
+        "לשנות רק את היחידות",
+        "לא להשפיע לעולם על הישר",
+        "להטות מאוד את השיפוע",
+        "לשנות רק את החותך"
+      ],
+      "ok": 2,
+      "why": "יש לה מינוף גבוה. התאימו איתה ובלעדיה כדי לראות.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "מה נותן את הראיה הטובה ביותר לסיבתיות?",
+      "opts": [
+        "ערך p נמוך מאוד",
+        "ניסוי מתוכנן עם הקצאה אקראית",
+        "r גבוה מאוד",
+        "סדרת זמן ארוכה"
+      ],
+      "ok": 1,
+      "why": "הקצאה אקראית מאזנת את שאר המשתנים.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "מתאם ורגרסיה ליניארית",
+      "q": "⁦R² = 0.98⁩ עם תרשים שאריות בצורת U. כדאי…",
+      "opts": [
+        "לדווח רק על r",
+        "למחוק את נקודות הקצה",
+        "לקבל את הישר",
+        "לנסות מודל עקום"
+      ],
+      "ok": 3,
+      "why": "R² גבוה אינו מוכיח שהצורה נכונה.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    }
+  ],
+  "cards": [
+    {
+      "f": "נוסחת מקדם המתאם",
+      "b": "⁦r = Sxy/√(Sxx Syy).⁩"
+    },
+    {
+      "f": "⁦Sxy⁩",
+      "b": "⁦Σ(x − x̄)(y − ȳ).⁩"
+    },
+    {
+      "f": "שיפוע הריבועים הפחותים",
+      "b": "⁦b₁ = Sxy/Sxx.⁩"
+    },
+    {
+      "f": "חותך הריבועים הפחותים",
+      "b": "⁦b₀ = ȳ − b₁x̄.⁩"
+    },
+    {
+      "f": "R² להתאמת קו ישר",
+      "b": "r², החלק מהשונות של y שהישר מסביר."
+    },
+    {
+      "f": "הגדרה של שארית",
+      "b": "y הנצפה פחות ŷ המותאם."
+    },
+    {
+      "f": "סכום השאריות",
+      "b": "0 בישר ריבועים פחותים עם חותך."
+    },
+    {
+      "f": "שאריות בצורת U",
+      "b": "הנתונים מתעקלים והמודל לא."
+    },
+    {
+      "f": "שאריות בצורת מניפה",
+      "b": "הפיזור משתנה עם x."
+    },
+    {
+      "f": "ביצוע אקסטרפולציה",
+      "b": "חיזוי מחוץ לטווח הנתונים. מסוכן."
+    },
+    {
+      "f": "ביצוע אינטרפולציה",
+      "b": "חיזוי בתוך טווח הנתונים."
+    },
+    {
+      "f": "משתנה סמוי",
+      "b": "משתנה שלישי שמניע גם את x וגם את y."
+    },
+    {
+      "f": "מינוף",
+      "b": "באיזו עוצמה נקודה רחוקה ב־x יכולה למשוך את הישר."
+    },
+    {
+      "f": "⁦r = 0⁩",
+      "b": "אין קשר ליניארי. קשר עקום עדיין אפשרי."
+    },
+    {
+      "f": "היחידות של r",
+      "b": "אין."
+    },
+    {
+      "f": "השיפוע במאונה לואה, ⁦1960–2020⁩",
+      "b": "⁦1.613 ppm⁩ לשנה, מתוך ערכים לפי עשור."
+    },
+    {
+      "f": "השיפוע במאונה לואה, ⁦2000–2020⁩",
+      "b": "⁦2.225 ppm⁩ לשנה, מתוך שלושה ערכים."
+    },
+    {
+      "f": "מה מתאם אינו יכול להראות",
+      "b": "סיבה ותוצאה, בכוחות עצמו."
+    },
+    {
+      "f": "הגובה של דגימות מאונה לואה",
+      "b": "⁦3400 m⁩, ולכן הן עשויות להיות שונות מהממוצע העולמי בפני השטח."
+    },
+    {
+      "f": "פונקציית גיליון אלקטרוני לקו ישר",
+      "b": "LINEST, או קו מגמה בתרשים."
+    }
+  ]
+}

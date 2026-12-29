@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "Deux pièces indépendantes en série ont R = 0.9 et 0.8. Le système a R =…",
+      "opts": [
+        "0.72",
+        "0.85",
+        "0.98",
+        "0.80"
+      ],
+      "ok": 0,
+      "why": "0.9 × 0.8 = 0.72.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "Deux pièces indépendantes en parallèle ont R = 0.9 et 0.8. Le système a R =…",
+      "opts": [
+        "0.90",
+        "0.72",
+        "1.70",
+        "0.98"
+      ],
+      "ok": 3,
+      "why": "1 − 0.1 × 0.2 = 0.98.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "Ajouter une pièce en série rend le système…",
+      "opts": [
+        "exactement aussi fiable",
+        "moins fiable, ou au mieux aussi fiable",
+        "plus fiable",
+        "entièrement redondant"
+      ],
+      "ok": 1,
+      "why": "Chaque pièce ajoutée est une chose de plus qui doit marcher.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "Un taux de défaillance constant de 0.0002 par heure donne un MTBF de…",
+      "opts": [
+        "500 h",
+        "2000 h",
+        "20 000 h",
+        "5000 h"
+      ],
+      "ok": 3,
+      "why": "1/0.0002 = 5000.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "Une pièce à taux de défaillance constant fonctionne pendant une durée égale à son MTBF. Sa probabilité de survie est…",
+      "opts": [
+        "100 %",
+        "63 %",
+        "50 %",
+        "37 %"
+      ],
+      "ok": 3,
+      "why": "e⁻¹ = 0.368.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "Un MTBF de 8000 h et une mission de 800 h donnent R =…",
+      "opts": [
+        "0.990",
+        "0.905",
+        "0.900",
+        "0.368"
+      ],
+      "ok": 1,
+      "why": "e^(−0.1) = 0.905.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "Une forme de Weibull inférieure à 1 décrit…",
+      "opts": [
+        "l’usure",
+        "l’absence de défaillances",
+        "les défaillances précoces",
+        "un taux de défaillance constant"
+      ],
+      "ok": 2,
+      "why": "Le taux de défaillance baisse à mesure que les unités faibles disparaissent.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "Une forme de Weibull d’exactement 1 équivaut à…",
+      "opts": [
+        "une durée de vie normale",
+        "un comptage binomial",
+        "une durée de vie uniforme",
+        "une durée de vie exponentielle"
+      ],
+      "ok": 3,
+      "why": "Le taux de défaillance est alors constant.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "Le milieu plat de la courbe en baignoire représente…",
+      "opts": [
+        "l’usure",
+        "les défaillances précoces",
+        "les réparations",
+        "des défaillances aléatoires à taux régulier"
+      ],
+      "ok": 3,
+      "why": "C’est là que le modèle exponentiel convient le mieux.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "Deux pompes partagent un même câble électrique. Leurs défaillances sont…",
+      "opts": [
+        "pas entièrement indépendantes",
+        "entièrement indépendantes",
+        "incompatibles",
+        "impossibles"
+      ],
+      "ok": 0,
+      "why": "Un câble coupé arrête les deux : c’est une cause commune.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "La perte annuelle attendue est…",
+      "opts": [
+        "conséquence/probabilité",
+        "probabilité × conséquence",
+        "la plus grande perte possible",
+        "probabilité + conséquence"
+      ],
+      "ok": 1,
+      "why": "C’est une moyenne à long terme, pas la facture de l’an prochain.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "Une probabilité annuelle de 2 % d’une perte de $50 000 donne une perte annuelle attendue de…",
+      "opts": [
+        "$2 000",
+        "$50 000",
+        "$1 000",
+        "$100"
+      ],
+      "ok": 2,
+      "why": "0.02 × 50 000 = 1 000.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "Trois unités indépendantes de 0.8 en parallèle donnent R =…",
+      "opts": [
+        "0.992",
+        "2.400",
+        "0.512",
+        "0.960"
+      ],
+      "ok": 0,
+      "why": "1 − 0.2³ = 0.992.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "Dix pièces indépendantes en série ont chacune R = 0.99. Le système a R d’environ…",
+      "opts": [
+        "0.999",
+        "0.900",
+        "0.904",
+        "0.990"
+      ],
+      "ok": 2,
+      "why": "0.99¹⁰ = 0.904.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "Remplacer les pièces selon un calendrier aide le plus quand les défaillances viennent…",
+      "opts": [
+        "l’usure",
+        "les défaillances précoces",
+        "de la foudre",
+        "d’un taux constant"
+      ],
+      "ok": 0,
+      "why": "À taux constant, une pièce neuve ne vaut pas mieux qu’une ancienne qui marche.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "Deux risques ont la même perte annuelle attendue. En quoi peuvent-ils encore différer ?",
+      "opts": [
+        "la gravité du pire cas",
+        "leurs unités",
+        "leur probabilité multipliée par leur conséquence",
+        "leur coût moyen"
+      ],
+      "ok": 0,
+      "why": "Une catastrophe rare et une gêne fréquente demandent des plans différents.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "Quelle mesure réduit la conséquence et non la probabilité d’une crue ?",
+      "opts": [
+        "Plus de données de pluie",
+        "Des relevés plus longs",
+        "Un système d’alerte précoce",
+        "Une autre période de retour"
+      ],
+      "ok": 2,
+      "why": "La crue arrive quand même, mais on peut déplacer les personnes et le matériel.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "R(t) = 0.95 à 1000 h. La probabilité de défaillance avant 1000 h est…",
+      "opts": [
+        "95 %",
+        "0.95 %",
+        "5 %",
+        "50 %"
+      ],
+      "ok": 2,
+      "why": "1 − 0.95 = 0.05.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "Un groupe électrogène de secours n’est jamais testé. Sa vraie fiabilité est très probablement…",
+      "opts": [
+        "exactement 1",
+        "plus faible que ne le dit la fiche technique",
+        "plus forte que ne le dit la fiche technique",
+        "égale à celle de l’alimentation principale"
+      ],
+      "ok": 1,
+      "why": "Les défauts cachés le restent jusqu’au jour où l’on en a besoin.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et risque",
+      "q": "Après une saison annoncée calme, les communes côtières devraient…",
+      "opts": [
+        "attendre le prochain bulletin",
+        "se préparer quand même chaque année",
+        "se dispenser de préparation",
+        "ne se préparer qu’après une arrivée sur les côtes"
+      ],
+      "ok": 1,
+      "why": "La NOAA rappelle que des catastrophes peuvent survenir même en saison peu active.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fonction de fiabilité",
+      "b": "R(t) = P(une pièce survit au-delà de t)."
+    },
+    {
+      "f": "Système en série",
+      "b": "R = R₁R₂…Rₙ. Toutes les pièces doivent marcher."
+    },
+    {
+      "f": "Système en parallèle",
+      "b": "R = 1 − (1 − R₁)(1 − R₂)…. Une seule unité qui marche suffit."
+    },
+    {
+      "f": "Modèle de durée de vie exponentiel",
+      "b": "R(t) = e^(−λt), à taux de défaillance constant."
+    },
+    {
+      "f": "MTBF pour un taux de défaillance constant",
+      "b": "1/λ."
+    },
+    {
+      "f": "Survie jusqu’au MTBF",
+      "b": "36.8 % à taux de défaillance constant."
+    },
+    {
+      "f": "Fiabilité de Weibull",
+      "b": "R(t) = e^(−(t/η)^β)."
+    },
+    {
+      "f": "Forme β de Weibull",
+      "b": "Inférieure à 1 : défaillances précoces. Égale à 1 : taux constant. Supérieure à 1 : usure."
+    },
+    {
+      "f": "Échelle η de Weibull",
+      "b": "Le temps au bout duquel 63.2 % ont été défaillants."
+    },
+    {
+      "f": "Courbe en baignoire",
+      "b": "Un taux précoce élevé, un milieu plat, puis une hausse avec l’usure."
+    },
+    {
+      "f": "Défaillance de cause commune",
+      "b": "Un événement qui arrête plusieurs unités à la fois."
+    },
+    {
+      "f": "Redondance",
+      "b": "Des unités de réserve qui peuvent prendre le relais."
+    },
+    {
+      "f": "Le risque sous forme de nombre",
+      "b": "Probabilité × conséquence, comme la perte annuelle attendue."
+    },
+    {
+      "f": "Trois pièces de 0.99 en série",
+      "b": "0.9703."
+    },
+    {
+      "f": "Deux unités de 0.9 en parallèle",
+      "b": "0.99."
+    },
+    {
+      "f": "Trois unités de 0.9 en parallèle",
+      "b": "0.999."
+    },
+    {
+      "f": "Durée de vie B10",
+      "b": "Le temps au bout duquel 10 % des unités ont été défaillantes."
+    },
+    {
+      "f": "Première amélioration d’un système en série",
+      "b": "La pièce la moins fiable."
+    },
+    {
+      "f": "Deux façons de réduire un risque",
+      "b": "Rendre l’événement moins probable, ou ses conséquences moins graves."
+    },
+    {
+      "f": "Leçon d’une saison peu active",
+      "b": "Une faible probabilité n’est pas nulle : préparez-vous chaque année."
+    }
+  ]
+}

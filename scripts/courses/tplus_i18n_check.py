@@ -102,6 +102,7 @@ def tex(page, read):
 def english_left(h):
     """a run of four or more English words outside text that is marked as English"""
     h = re.sub(r'YouTube, uploaded by [^<]*', ' ', h)   # the channel's name in a citation
+    h = h.replace('National Institute of Standards and Technology', ' ')   # the name of the institute
     h = re.sub(r'<(bdi|span|em|i|cite|a|div|p|q)\b[^>]*\blang="en"[^>]*>.*?</\1>', ' ', h, flags=re.S)
     m = re.search(r"\b(?:[A-Za-z’']+[ ,]+){3,}[A-Za-z’']+", text(h))
     return m[0] if m and re.search(r'\b(the|of|and|is|are|with|from|to|that|this|an|it|at|on|for)\b', m[0]) and len(re.findall(r'\b(the|of|and|is|are|with|from|this|for|that|by|its)\b', m[0])) >= 2 else ''

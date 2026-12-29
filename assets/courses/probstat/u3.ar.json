@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "⁦P⁩(A و B) = 0.12 و⁦P(B) = 0.4⁩. إذن ⁦P(A | B)⁩ يساوي…",
+      "opts": [
+        "⁦0.048⁩",
+        "⁦0.52⁩",
+        "⁦0.28⁩",
+        "⁦0.3⁩"
+      ],
+      "ok": 3,
+      "why": "⁦0.12/0.4 = 0.3.⁩",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "في ⁦P(A | B)⁩، تُقرأ الشرطة العمودية…",
+      "opts": [
+        "«و»",
+        "«بشرط»",
+        "«مقسومًا على»",
+        "«أو»"
+      ],
+      "ok": 1,
+      "why": "إنه احتمال A عندما يُعلم أن B قد وقع.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "إذا كان A وB مستقلين، فإن ⁦P(A | B)⁩ يساوي…",
+      "opts": [
+        "⁦1⁩",
+        "⁦P(B)⁩",
+        "⁦P(A)⁩",
+        "⁦P(A)P(B)⁩"
+      ],
+      "ok": 2,
+      "why": "معرفة B لا تغير شيئًا بشأن A.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "قاعدة الضرب لأي حدثين هي ⁦P⁩(A و B) =…",
+      "opts": [
+        "⁦P(A)P(B)⁩",
+        "⁦P(A | B)/P(B)⁩",
+        "⁦P(A) + P(B)⁩",
+        "⁦P(A | B)P(B)⁩"
+      ],
+      "ok": 3,
+      "why": "يحتاج ⁦P(A)P(B)⁩ إلى الاستقلال. أما هذه الصيغة فلا.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "في المخطط الشجري، يُوجد احتمال مسار كامل واحد…",
+      "opts": [
+        "بأخذ أكبر فرع",
+        "بالجمع على امتداد فروعه",
+        "بالضرب على امتداد فروعه",
+        "بأخذ متوسط فروعه"
+      ],
+      "ok": 2,
+      "why": "ثم اجمع المسارات التي تنتهي بالحدث المطلوب.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "يوجد قانون الاحتمال الكلي ⁦P(A)⁩…",
+      "opts": [
+        "بجمع ⁦P(A | B)P(B)⁩ على كل حالات B",
+        "بالقسمة على عدد الحالات",
+        "باختيار الحالة الأرجح",
+        "بضرب احتمالات كل الحالات"
+      ],
+      "ok": 0,
+      "why": "يجب أن تغطي الحالات كل شيء دون تقاطع.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "يكشف اختبار ⁦90%⁩ من الأعطال ويعطي إنذارًا كاذبًا في ⁦10%⁩ من الوحدات السليمة. مع معدل أساسي ⁦50%⁩، يكون ⁦P⁩(عطل | تنبيه)…",
+      "opts": [
+        "⁦0.50⁩",
+        "⁦0.90⁩",
+        "⁦0.10⁩",
+        "⁦0.81⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.45/(0.45 + 0.05) = 0.90.⁩",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "يكشف اختبار ⁦90%⁩ من الأعطال ويعطي إنذارًا كاذبًا في ⁦10%⁩ من الوحدات السليمة. 1% فقط من الوحدات معطلة. ⁦P⁩(عطل | تنبيه) نحو…",
+      "opts": [
+        "⁦0.083⁩",
+        "⁦0.90⁩",
+        "⁦0.010⁩",
+        "⁦0.50⁩"
+      ],
+      "ok": 0,
+      "why": "⁦0.009/(0.009 + 0.099) = 0.083.⁩",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "لماذا يعطي عطل نادر إنذارات كاذبة كثيرة؟",
+      "opts": [
+        "هناك وحدات سليمة أكثر بكثير يمكن أن يُنبَّه عنها خطأً",
+        "يصبح الاختبار أقل حساسية",
+        "التنبيهات غير مستقلة",
+        "تلغي الأعطال بعضها بعضًا"
+      ],
+      "ok": 0,
+      "why": "معدل إنذار كاذب صغير على مجموعة كبيرة قد يغمر التنبيهات الصحيحة.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "في مبرهنة بايز، الاحتمال القبلي هو…",
+      "opts": [
+        "معدل الإنذارات الكاذبة",
+        "احتمال الدليل",
+        "الاحتمال قبل الدليل الجديد",
+        "الاحتمال بعد الدليل"
+      ],
+      "ok": 2,
+      "why": "يحوّل الدليل الاحتمال القبلي إلى احتمال بعدي.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "نسبة الأعطال الحقيقية التي ينبه إليها الاختبار تسمى…",
+      "opts": [
+        "المعدل الأساسي",
+        "النوعية",
+        "القيمة التنبؤية",
+        "الحساسية"
+      ],
+      "ok": 3,
+      "why": "النوعية هي نسبة الوحدات السليمة التي لا ينبه عنها.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "ما أفضل ما يرفع ⁦P⁩(عطل | تنبيه) لعطل نادر؟",
+      "opts": [
+        "اختبار وحدات سليمة أكثر",
+        "تجاهل المعدل الأساسي",
+        "معدل كشف أعلى قليلًا",
+        "إنذارات كاذبة أقل"
+      ],
+      "ok": 3,
+      "why": "تهيمن الإنذارات الكاذبة على المجموعة المنبَّه عنها.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "يتساوى ⁦P(A | B)⁩ و⁦P(B | A)⁩… (متى؟)",
+      "opts": [
+        "عندما يكون A وB مستقلين",
+        "عندما ⁦P(A) = P(B)⁩، إذا أمكن وقوعهما معًا",
+        "عندما يكون كلاهما أكبر من 0.5",
+        "دائمًا"
+      ],
+      "ok": 1,
+      "why": "تعطي مبرهنة بايز نسبتهما: ⁦P(A)/P(B)⁩.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "معدل ثابت مقداره 0.05 حدث في السنة، ما احتمال وقوع حدث واحد على الأقل خلال 10 سنوات؟",
+      "opts": [
+        "⁦5%⁩",
+        "⁦60.7%⁩",
+        "⁦50%⁩",
+        "⁦39.3%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1 − e^(−0.5) = 0.393.⁩",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "احتمال وقوع حدث واحد على الأقل خلال 30 سنة هو ⁦60%⁩. المعدل السنوي هو…",
+      "opts": [
+        "⁦−ln(0.4)/30⁩",
+        "⁦0.4/30⁩",
+        "⁦ln(0.6)/30⁩",
+        "⁦0.6/30⁩"
+      ],
+      "ok": 0,
+      "why": "حُلّ ⁦1 − e^(−30λ) = 0.6⁩ لإيجاد λ.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "قسمة احتمال ⁦72%⁩ على 30 سنة على العدد 30 تعطي ⁦2.4%⁩ في السنة. هذا الناتج…",
+      "opts": [
+        "صحيح تمامًا",
+        "أقل من اللازم",
+        "صحيح للفيضانات فقط",
+        "أكبر من اللازم"
+      ],
+      "ok": 1,
+      "why": "تعطي صيغة المعدل ⁦4.24%⁩ في السنة. الاحتمالات الكبيرة لا تُجمع سنة بسنة.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "وفق USGS، احتمال وقوع زلزال بقوة 6.7 أو أكبر في منطقة لوس أنجلوس خلال 30 سنة هو…",
+      "opts": [
+        "⁦72%⁩",
+        "⁦60%⁩",
+        "⁦7%⁩",
+        "⁦31%⁩"
+      ],
+      "ok": 1,
+      "why": "الرقم لمنطقة سان فرانسيسكو هو ⁦72%⁩.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "سُحبت ورقة من 52 وعُلم أنها حمراء. احتمال أن تكون من القلوب هو…",
+      "opts": [
+        "⁦1/26⁩",
+        "⁦1/13⁩",
+        "⁦1/2⁩",
+        "⁦1/4⁩"
+      ],
+      "ok": 2,
+      "why": "13 من الأوراق الحمراء الـ26 قلوب.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "سُحبت ورقتان من رزمة 52 دون إعادة الأولى. احتمال أن تكون كلتاهما آسًا هو…",
+      "opts": [
+        "⁦4/52 × 3/51⁩",
+        "⁦4/52 × 4/52⁩",
+        "⁦4/52 + 3/51⁩",
+        "⁦2/52⁩"
+      ],
+      "ok": 0,
+      "why": "يعتمد الاحتمال الثاني على السحب الأول. حاصل الضرب نحو 0.0045.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاحتمال الشرطي ومبرهنة بايز",
+      "q": "يصيب شاهد ⁦80%⁩ من المرات. قبل الوثوق بإفادته تحتاج أيضًا إلى معرفة…",
+      "opts": [
+        "توزيع طبيعي",
+        "الانحراف المعياري للإفادة",
+        "مدى شيوع الأمر المُبلَّغ عنه",
+        "اسم الشاهد"
+      ],
+      "ok": 2,
+      "why": "من دون المعدل الأساسي لا تخبرك ⁦80%⁩ باحتمال صحة الإفادة.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "تعريف ⁦P(A | B)⁩",
+      "b": "⁦P⁩(A و B)/⁦P(B)⁩، عندما لا يكون ⁦P(B)⁩ مساويًا لـ0."
+    },
+    {
+      "f": "قاعدة الضرب العامة",
+      "b": "⁦P⁩(A و B) = ⁦P(A | B)P(B)⁩."
+    },
+    {
+      "f": "قانون الاحتمال الكلي",
+      "b": "⁦P(A) = Σ P(A | Bᵢ)P(Bᵢ)⁩ على حالات تغطي كل شيء دون تقاطع."
+    },
+    {
+      "f": "مبرهنة بايز بالكلمات",
+      "b": "البعدي = الأرجحية × القبلي/احتمال الدليل."
+    },
+    {
+      "f": "القبلي",
+      "b": "الاحتمال قبل الدليل الجديد."
+    },
+    {
+      "f": "البعدي",
+      "b": "الاحتمال بعد الدليل الجديد."
+    },
+    {
+      "f": "المعدل الأساسي",
+      "b": "مدى شيوع أمر ما قبل أي اختبار."
+    },
+    {
+      "f": "إهمال المعدل الأساسي",
+      "b": "الحكم على التنبيه بدقة الاختبار ونسيان مدى ندرة الحالة."
+    },
+    {
+      "f": "الحساسية",
+      "b": "⁦P⁩(تنبيه | عطل)."
+    },
+    {
+      "f": "النوعية",
+      "b": "⁦P⁩(لا تنبيه | لا عطل)."
+    },
+    {
+      "f": "معدل الإنذارات الكاذبة",
+      "b": "⁦P⁩(تنبيه | لا عطل)، وهو ⁦1⁩ − النوعية."
+    },
+    {
+      "f": "القيمة التنبؤية الموجبة",
+      "b": "⁦P⁩(عطل | تنبيه)."
+    },
+    {
+      "f": "قواعد المخطط الشجري",
+      "b": "اضرب على امتداد المسار. واجمع المسارات المطلوبة."
+    },
+    {
+      "f": "الاحتمال على t سنة بمعدل ثابت",
+      "b": "⁦1 − e^(−λt).⁩"
+    },
+    {
+      "f": "المعدل من احتمال على t سنة",
+      "b": "⁦λ = −ln(1 − P)/t.⁩"
+    },
+    {
+      "f": "المعدل السنوي من ⁦72%⁩ خلال 30 سنة",
+      "b": "0.0424 في السنة."
+    },
+    {
+      "f": "المعدل السنوي من ⁦60%⁩ خلال 30 سنة",
+      "b": "0.0305 في السنة."
+    },
+    {
+      "f": "احتمال العطل بعد تنبيه واحد (المثال 3.1)",
+      "b": "⁦27.9%⁩، بعد أن كان 2%."
+    },
+    {
+      "f": "متى يكون ⁦P(A | B) = P(A)⁩",
+      "b": "عندما يكون A وB مستقلين."
+    },
+    {
+      "f": "خلط شائع",
+      "b": "أخذ ⁦P(A | B)⁩ على أنه ⁦P(B | A)⁩."
+    }
+  ]
+}

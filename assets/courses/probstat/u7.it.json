@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "Un livello di confidenza del 95% descrive…",
+      "opts": [
+        "la probabilità che il campione sia casuale",
+        "quanto spesso il metodo cattura il valore vero",
+        "la quota dei dati dentro l’intervallo",
+        "la probabilità che questo intervallo sia giusto"
+      ],
+      "ok": 1,
+      "why": "Il valore vero è fisso. Gli intervalli variano da un campione all’altro.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "Un intervallo è 40 ± 3. I suoi estremi sono…",
+      "opts": [
+        "40 a 43",
+        "37 a 43",
+        "34 a 46",
+        "38.5 a 41.5"
+      ],
+      "ok": 1,
+      "why": "Sottrai e somma il margine.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "Con gli stessi dati, un intervallo al 99% rispetto a uno al 95% è…",
+      "opts": [
+        "uguale",
+        "più stretto",
+        "centrato altrove",
+        "più largo"
+      ],
+      "ok": 3,
+      "why": "Più confidenza richiede un valore critico più grande.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "Per una media, si usa t al posto di z quando…",
+      "opts": [
+        "σ è nota esattamente",
+        "n supera 1000",
+        "i dati sono proporzioni",
+        "σ è stimata con s"
+      ],
+      "ok": 3,
+      "why": "La differenza conta di più per n piccolo.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "Un campione ha n = 15. Quanti gradi di libertà usa l’intervallo t della sua media?",
+      "opts": [
+        "13",
+        "15",
+        "16",
+        "14"
+      ],
+      "ok": 3,
+      "why": "n − 1 = 14.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "Quando n cresce, il valore critico t al 95%…",
+      "opts": [
+        "sale verso 2.776",
+        "scende verso 0",
+        "scende verso 1.96",
+        "resta lo stesso"
+      ],
+      "ok": 2,
+      "why": "s diventa una stima migliore di σ.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "Il valore t al 95% per 4 gradi di libertà è 2.776. Se s = 2 e n = 5, il margine è circa…",
+      "opts": [
+        "5.55",
+        "1.11",
+        "2.48",
+        "1.75"
+      ],
+      "ok": 2,
+      "why": "2.776 × 2/√5 = 2.48.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "Per dimezzare un margine d’errore, prendi…",
+      "opts": [
+        "quattro volte i dati",
+        "metà dei dati",
+        "dieci volte i dati",
+        "il doppio dei dati"
+      ],
+      "ok": 0,
+      "why": "Il margine diminuisce come 1/√n.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "Un sondaggio trova 52% ± 3% (95%). Qual è la lettura migliore?",
+      "opts": [
+        "il sondaggio è distorto del 3%",
+        "una maggioranza è certa",
+        "la quota vera potrebbe essere sotto il 50%",
+        "è stato intervistato il 95% delle persone"
+      ],
+      "ok": 2,
+      "why": "Da 49% a 55% ci sono valori sotto la metà.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "Che cosa non copre il margine d’errore di un sondaggio?",
+      "opts": [
+        "un campione scelto male",
+        "la dimensione del campione",
+        "l’errore casuale di campionamento",
+        "il livello di confidenza"
+      ],
+      "ok": 0,
+      "why": "Presuppone un campione casuale e risposte oneste.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "Quale p richiede il campione più grande per un dato margine?",
+      "opts": [
+        "0.5",
+        "0.01",
+        "0.1",
+        "0.9"
+      ],
+      "ok": 0,
+      "why": "p(1 − p) è massimo in 0.5.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "Una formula per la dimensione del campione dà n = 384.2. Si deve usare…",
+      "opts": [
+        "384",
+        "384.2",
+        "385",
+        "380"
+      ],
+      "ok": 2,
+      "why": "Arrotondare per difetto lascerebbe il margine un po’ troppo largo.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "L’intervallo semplice per una proporzione, p̂ ± z√(p̂(1 − p̂)/n), non è affidabile quando…",
+      "opts": [
+        "n è grande",
+        "p̂ è vicino a 0.5",
+        "il campione è casuale",
+        "ci sono pochissimi successi o insuccessi"
+      ],
+      "ok": 3,
+      "why": "Una guida comune è almeno 10 di ciascuno.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "La NOAA dà il 70% di probabilità che il conteggio della stagione cada in un intervallo. In stagioni simili, quanto spesso dovrebbe caderne fuori?",
+      "opts": [
+        "mai",
+        "1 volta su 20",
+        "7 volte su 10",
+        "3 volte su 10"
+      ],
+      "ok": 3,
+      "why": "1 − 0.70 = 0.30.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "Si costruisce un intervallo al 95% da ognuno di 200 campioni indipendenti. Quanti all’incirca mancano il valore vero?",
+      "opts": [
+        "190",
+        "10",
+        "5",
+        "95"
+      ],
+      "ok": 1,
+      "why": "Il 5% di 200 è 10.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "Un intervallo al 95% per l’aumento medio della CO₂ va da 1.93 a 3.33 ppm all’anno. Il punto medio è…",
+      "opts": [
+        "1.40",
+        "2.63",
+        "0.70",
+        "3.33"
+      ],
+      "ok": 1,
+      "why": "(1.93 + 3.33)/2 = 2.63, la media campionaria.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "Quale cambiamento restringe un intervallo a parità di confidenza?",
+      "opts": [
+        "Un valore critico più alto",
+        "Misure meno variabili",
+        "Meno letture",
+        "Una s più grande"
+      ],
+      "ok": 1,
+      "why": "Il margine è proporzionale a s.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "Per dati annuali che si seguono da vicino, σ/√n è…",
+      "opts": [
+        "troppo piccolo",
+        "troppo grande",
+        "esattamente giusto",
+        "negativo"
+      ],
+      "ok": 0,
+      "why": "Valori dipendenti portano meno informazione di quanto suggerisca il loro numero.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "Il valore critico di un intervallo z al 90% è…",
+      "opts": [
+        "0.90",
+        "2.576",
+        "1.645",
+        "1.96"
+      ],
+      "ok": 2,
+      "why": "Il 5% sta sopra 1.645 e il 5% sotto −1.645.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalli di confidenza",
+      "q": "Un intervallo di confidenza per una media non dice…",
+      "opts": [
+        "dove sta la maggior parte dei singoli valori",
+        "quanto è precisa la stima",
+        "l’effetto della dimensione del campione",
+        "un intervallo plausibile per la media"
+      ],
+      "ok": 0,
+      "why": "La dispersione dei singoli valori richiede s, non l’errore standard.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Forma di un intervallo di confidenza",
+      "b": "Stima ± valore critico × errore standard."
+    },
+    {
+      "f": "Significato di una confidenza del 95%",
+      "b": "Circa il 95% degli intervalli costruiti così contiene il valore vero."
+    },
+    {
+      "f": "Margine d’errore",
+      "b": "Valore critico × errore standard, cioè metà della larghezza dell’intervallo."
+    },
+    {
+      "f": "Intervallo t per una media",
+      "b": "x̄ ± t s/√n con n − 1 gradi di libertà."
+    },
+    {
+      "f": "z per 95%",
+      "b": "1.96."
+    },
+    {
+      "f": "z per 90%",
+      "b": "1.645."
+    },
+    {
+      "f": "z per 99%",
+      "b": "2.576."
+    },
+    {
+      "f": "t per 95% con 4 gradi di libertà",
+      "b": "2.776."
+    },
+    {
+      "f": "t per 95% con 9 gradi di libertà",
+      "b": "2.262."
+    },
+    {
+      "f": "Intervallo per una proporzione",
+      "b": "p̂ ± z√(p̂(1 − p̂)/n)."
+    },
+    {
+      "f": "Dimensione del campione per una media",
+      "b": "(zσ/E)², arrotondato per eccesso."
+    },
+    {
+      "f": "Dimensione del campione per una proporzione",
+      "b": "z²p(1 − p)/E², arrotondato per eccesso."
+    },
+    {
+      "f": "Ipotesi più sicura per p nella pianificazione",
+      "b": "0.5, che dà il campione più grande."
+    },
+    {
+      "f": "Ipotesi di un intervallo t",
+      "b": "Dati indipendenti, e all’incirca normali quando n è piccolo."
+    },
+    {
+      "f": "Più confidenza, stessi dati",
+      "b": "Un intervallo più largo."
+    },
+    {
+      "f": "Che cosa non copre un intervallo di confidenza",
+      "b": "Distorsioni, misure sbagliate o un cattivo campione."
+    },
+    {
+      "f": "Intervallo per l’aumento medio della CO₂",
+      "b": "2.63 ± 0.70 ppm all’anno al 95%, da cinque anni."
+    },
+    {
+      "f": "Gradi di libertà per una media",
+      "b": "n − 1."
+    },
+    {
+      "f": "Campione per ±5% al 95%, senza idea di p",
+      "b": "385."
+    },
+    {
+      "f": "Leggere un intervallo al 70%",
+      "b": "Dovrebbe valere in circa 7 casi simili su 10."
+    }
+  ]
+}

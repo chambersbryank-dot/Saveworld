@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "La correlazione r è sempre compresa tra…",
+      "opts": [
+        "0 e 100",
+        "0 e 1",
+        "−1 e 1",
+        "−100 e 100"
+      ],
+      "ok": 2,
+      "why": "Il segno dà la direzione e la dimensione dà la forza.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "r = −0.95 significa…",
+      "opts": [
+        "nessuna relazione",
+        "una forte diminuzione lineare",
+        "una relazione debole",
+        "un errore nei dati"
+      ],
+      "ok": 1,
+      "why": "Il segno indica solo la direzione.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "Si convertono delle altezze da metri a centimetri. La correlazione con il peso…",
+      "opts": [
+        "cambia segno",
+        "si divide per 100",
+        "si moltiplica per 100",
+        "resta la stessa"
+      ],
+      "ok": 3,
+      "why": "r non ha unità.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "Sxy = 24 e Sxx = 8. La pendenza è…",
+      "opts": [
+        "0.33",
+        "192",
+        "3",
+        "16"
+      ],
+      "ok": 2,
+      "why": "24/8 = 3.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "Una retta ha pendenza 3, x̄ = 2 e ȳ = 10. La sua intercetta è…",
+      "opts": [
+        "16",
+        "6",
+        "4",
+        "10"
+      ],
+      "ok": 2,
+      "why": "10 − 3 × 2 = 4.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "La retta dei minimi quadrati minimizza…",
+      "opts": [
+        "la somma dei quadrati delle distanze verticali",
+        "la somma delle distanze orizzontali",
+        "la distanza più grande",
+        "il numero di punti fuori dalla retta"
+      ],
+      "ok": 0,
+      "why": "I quadrati impediscono agli errori positivi e negativi di annullarsi.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "r = 0.8. R² è…",
+      "opts": [
+        "0.64",
+        "0.89",
+        "1.60",
+        "0.80"
+      ],
+      "ok": 0,
+      "why": "0.8² = 0.64.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "Un residuo di −3 significa che il punto è…",
+      "opts": [
+        "3 a sinistra della retta",
+        "un valore anomalo",
+        "3 sopra la retta",
+        "3 sotto la retta"
+      ],
+      "ok": 3,
+      "why": "Residuo = osservato − stimato.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "Un buon grafico dei residui somiglia a…",
+      "opts": [
+        "un ventaglio che si allarga",
+        "una banda senza forma attorno a zero",
+        "una retta crescente",
+        "una forma a U"
+      ],
+      "ok": 1,
+      "why": "Qualsiasi schema chiaro significa che al modello è sfuggito qualcosa.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "Residui che si aprono a ventaglio al crescere di x mostrano…",
+      "opts": [
+        "un segno sbagliato",
+        "un adattamento perfetto",
+        "una distribuzione normale",
+        "una dispersione che cambia"
+      ],
+      "ok": 3,
+      "why": "Le solite stime d’errore della retta allora ingannano.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "y = x² per x da −3 a 3 dà r =…",
+      "opts": [
+        "−1",
+        "0",
+        "0.5",
+        "1"
+      ],
+      "ok": 1,
+      "why": "La relazione è esatta ma non lineare, quindi r non la vede.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "Le vendite di gelato e gli annegamenti crescono insieme. Il motivo probabile:",
+      "opts": [
+        "il caldo influisce su entrambi",
+        "gli annegamenti aumentano le vendite",
+        "il gelato causa annegamenti",
+        "puro caso"
+      ],
+      "ok": 0,
+      "why": "Una terza variabile può creare una correlazione.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "Usare una retta ben fuori dall’intervallo dei dati si chiama…",
+      "opts": [
+        "estrapolazione",
+        "interpolazione",
+        "correlazione",
+        "standardizzazione"
+      ],
+      "ok": 0,
+      "why": "Lo schema può cambiare dove non ci sono dati.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "Per la retta di Mauna Loa 1960–2020, i residui ai due estremi sono…",
+      "opts": [
+        "negativi",
+        "positivi",
+        "nulli",
+        "casuali"
+      ],
+      "ok": 1,
+      "why": "I dati curvano verso l’alto, quindi la retta passa sotto entrambi gli estremi.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "La retta 1960–2020 prevede 415.0 ppm per il 2025. Il valore NOAA è stato 427.35 ppm. La previsione è…",
+      "opts": [
+        "troppo bassa di circa 2 ppm",
+        "giusta entro 1 ppm",
+        "troppo bassa di circa 12 ppm",
+        "troppo alta di circa 12 ppm"
+      ],
+      "ok": 2,
+      "why": "427.35 − 415.0 = 12.35 ppm, cioè circa 12.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "L’unità della pendenza della CO₂ (ppm) rispetto al tempo (anni) è…",
+      "opts": [
+        "nessuna unità",
+        "ppm",
+        "anni per ppm",
+        "ppm all’anno"
+      ],
+      "ok": 3,
+      "why": "L’unità della pendenza è quella di y divisa per quella di x.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "La retta dei minimi quadrati passa sempre per…",
+      "opts": [
+        "(x̄, ȳ)",
+        "il primo punto",
+        "l’origine",
+        "il valore più grande"
+      ],
+      "ok": 0,
+      "why": "Metti x̄ in b₀ + b₁x e ottieni ȳ.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "Un punto molto lontano in x può…",
+      "opts": [
+        "cambiare solo le unità",
+        "non influire mai sulla retta",
+        "spostare molto la pendenza",
+        "cambiare solo l’intercetta"
+      ],
+      "ok": 2,
+      "why": "Ha una forte leva. Adatta con e senza di esso per vedere.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "Che cosa dà la prova migliore di una causa?",
+      "opts": [
+        "Un valore p molto basso",
+        "Un esperimento progettato con assegnazione casuale",
+        "Un r molto alto",
+        "Una lunga serie temporale"
+      ],
+      "ok": 1,
+      "why": "L’assegnazione casuale bilancia le altre variabili.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlazione e regressione lineare",
+      "q": "R² = 0.98 con un grafico dei residui a U. Conviene…",
+      "opts": [
+        "riportare solo r",
+        "cancellare i punti agli estremi",
+        "accettare la retta",
+        "provare un modello curvo"
+      ],
+      "ok": 3,
+      "why": "Un R² alto non prova che la forma sia giusta.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formula del coefficiente di correlazione",
+      "b": "r = Sxy/√(Sxx Syy)."
+    },
+    {
+      "f": "Sxy",
+      "b": "Σ(x − x̄)(y − ȳ)."
+    },
+    {
+      "f": "Pendenza ai minimi quadrati",
+      "b": "b₁ = Sxy/Sxx."
+    },
+    {
+      "f": "Intercetta ai minimi quadrati",
+      "b": "b₀ = ȳ − b₁x̄."
+    },
+    {
+      "f": "R² per l’adattamento di una retta",
+      "b": "r², la quota della variazione di y che la retta spiega."
+    },
+    {
+      "f": "Definizione di residuo",
+      "b": "y osservato meno ŷ stimato."
+    },
+    {
+      "f": "Somma dei residui",
+      "b": "0 per una retta ai minimi quadrati con intercetta."
+    },
+    {
+      "f": "Residui a forma di U",
+      "b": "I dati curvano e il modello no."
+    },
+    {
+      "f": "Residui a ventaglio",
+      "b": "La dispersione cambia con x."
+    },
+    {
+      "f": "Estrapolare",
+      "b": "Prevedere fuori dall’intervallo dei dati. Rischioso."
+    },
+    {
+      "f": "Interpolare",
+      "b": "Prevedere dentro l’intervallo dei dati."
+    },
+    {
+      "f": "Variabile nascosta",
+      "b": "Una terza variabile che muove sia x sia y."
+    },
+    {
+      "f": "Leva",
+      "b": "Quanto fortemente un punto lontano in x può tirare la retta."
+    },
+    {
+      "f": "r = 0",
+      "b": "Nessuna relazione lineare. Una curva resta possibile."
+    },
+    {
+      "f": "Unità di r",
+      "b": "Nessuna."
+    },
+    {
+      "f": "Pendenza a Mauna Loa, 1960–2020",
+      "b": "1.613 ppm all’anno da valori decennali."
+    },
+    {
+      "f": "Pendenza a Mauna Loa, 2000–2020",
+      "b": "2.225 ppm all’anno da tre valori."
+    },
+    {
+      "f": "Che cosa la correlazione non può mostrare",
+      "b": "Causa ed effetto da sola."
+    },
+    {
+      "f": "Quota dei campioni di Mauna Loa",
+      "b": "3400 m, quindi possono differire dalla media globale in superficie."
+    },
+    {
+      "f": "Funzione del foglio di calcolo per una retta",
+      "b": "LINEST, o la linea di tendenza di un grafico."
+    }
+  ]
+}

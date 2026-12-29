@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "Para una variable continua, P(X = 5 exactamente) es…",
+      "opts": [
+        "0.5",
+        "f(5)",
+        "0",
+        "1"
+      ],
+      "ok": 2,
+      "why": "La probabilidad es área, y un solo punto no tiene ancho.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "El área total bajo una curva de densidad es…",
+      "opts": [
+        "1",
+        "0.5",
+        "la media",
+        "depende de las unidades"
+      ],
+      "ok": 0,
+      "why": "Algún valor tiene que ocurrir.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "¿Puede una densidad f(x) ser mayor que 1?",
+      "opts": [
+        "No, es una probabilidad",
+        "Sí, en un intervalo estrecho",
+        "Solo para la normal",
+        "Solo cuando x es negativa"
+      ],
+      "ok": 1,
+      "why": "Una densidad uniforme en [0, 0.5] es 2. El área sigue siendo 1.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "La CDF F(x) da…",
+      "opts": [
+        "P(X ≤ x)",
+        "P(X > x)",
+        "la densidad en x",
+        "P(X = x)"
+      ],
+      "ok": 0,
+      "why": "Sube de 0 a 1.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "X es uniforme en [2, 10]. P(X < 4) es…",
+      "opts": [
+        "0.4",
+        "0.5",
+        "0.25",
+        "0.2"
+      ],
+      "ok": 2,
+      "why": "(4 − 2)/(10 − 2) = 0.25.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "X es uniforme en [2, 10]. Su media es…",
+      "opts": [
+        "6",
+        "4",
+        "8",
+        "5"
+      ],
+      "ok": 0,
+      "why": "(2 + 10)/2 = 6.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "Una normal tiene media 50 y σ = 4. La puntuación z de 58 es…",
+      "opts": [
+        "1.16",
+        "0.5",
+        "8",
+        "2"
+      ],
+      "ok": 3,
+      "why": "(58 − 50)/4 = 2.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "¿Qué proporción de una normal queda, más o menos, a más de 2σ por encima de la media?",
+      "opts": [
+        "2.3 %",
+        "5 %",
+        "16 %",
+        "0.1 %"
+      ],
+      "ok": 0,
+      "why": "1 − Φ(2) = 0.023. Cerca del 4.6 % queda fuera de ±2σ sumando ambos lados.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "Φ(−1) es igual a…",
+      "opts": [
+        "0.8413",
+        "0.3413",
+        "0.1587",
+        "−0.8413"
+      ],
+      "ok": 2,
+      "why": "Por simetría es 1 − Φ(1) = 1 − 0.8413.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "¿Qué proporción de una normal queda, más o menos, dentro de ±1σ?",
+      "opts": [
+        "50 %",
+        "34 %",
+        "68 %",
+        "95 %"
+      ],
+      "ok": 2,
+      "why": "Es el 68.3 %.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "Una espera exponencial tiene tasa 0.2 por día. La espera media es…",
+      "opts": [
+        "5 días",
+        "1.39 días",
+        "0.2 días",
+        "2 días"
+      ],
+      "ok": 0,
+      "why": "1/0.2 = 5.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "Una espera exponencial tiene media 10 h. P(T > 20 h) es…",
+      "opts": [
+        "0.865",
+        "0.135",
+        "0.368",
+        "0.5"
+      ],
+      "ok": 1,
+      "why": "e⁻² = 0.135.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "«Sin memoria» significa que…",
+      "opts": [
+        "la espera es siempre la misma",
+        "los datos no se registraron",
+        "no puede haber esperas largas",
+        "el tiempo ya esperado no cambia las probabilidades restantes"
+      ],
+      "ok": 3,
+      "why": "P(T > s + t | T > s) = P(T > t).",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "¿A qué se ajusta mal un modelo exponencial?",
+      "opts": [
+        "El tiempo hasta la próxima desintegración radiactiva",
+        "Las esperas entre tormentas raras independientes",
+        "Los intervalos entre llamadas al azar",
+        "La vida de una pieza que se desgasta"
+      ],
+      "ok": 3,
+      "why": "El desgaste hace más probable la falla con la edad, así que hay memoria.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "En una distribución exponencial, la mediana es…",
+      "opts": [
+        "mayor que la media",
+        "menor que la media",
+        "igual a la media",
+        "cero"
+      ],
+      "ok": 1,
+      "why": "La mediana es 0.693 de la media, por la larga cola derecha.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "Una probabilidad anual de excedencia de 0.04 equivale a un periodo de retorno de…",
+      "opts": [
+        "40 años",
+        "4 años",
+        "96 años",
+        "25 años"
+      ],
+      "ok": 3,
+      "why": "1/0.04 = 25.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "¿Qué probabilidad tiene una inundación de 1 000 años en un año cualquiera?",
+      "opts": [
+        "10 %",
+        "0.1 %",
+        "1 %",
+        "0.01 %"
+      ],
+      "ok": 1,
+      "why": "1/1000 = 0.001.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "¿Por qué puede cambiar el nivel oficial de la inundación de 100 años?",
+      "opts": [
+        "Se reinicia cada 100 años",
+        "La definición de 1 % cambia",
+        "Nuevos registros y cambios en la cuenca actualizan la estimación",
+        "Cada inundación baja la siguiente"
+      ],
+      "ok": 2,
+      "why": "El USGS dice que el nivel se estima con datos que siguen creciendo.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "Una espera ya dura 3 horas en un modelo exponencial con media de 2 horas. La espera adicional esperada es de…",
+      "opts": [
+        "0 horas",
+        "1 hora",
+        "5 horas",
+        "2 horas"
+      ],
+      "ok": 3,
+      "why": "Sin memoria: el futuro se ve igual que al principio.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Distribuciones continuas: normal, exponencial y extremos",
+      "q": "Los totales de lluvia son muy asimétricos. Un modelo normal, lo más probable,…",
+      "opts": [
+        "haría positivos todos los totales",
+        "juzgaría mal los extremos",
+        "representaría bien los extremos",
+        "no daría ninguna media"
+      ],
+      "ok": 1,
+      "why": "La curva normal es simétrica, con colas finas, y hasta permite totales negativos.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Función de densidad de probabilidad",
+      "b": "Una curva f(x) ≥ 0 con área total 1. Las áreas son probabilidades."
+    },
+    {
+      "f": "Función de distribución acumulada",
+      "b": "F(x) = P(X ≤ x)."
+    },
+    {
+      "f": "P(a < X < b) a partir de una CDF",
+      "b": "F(b) − F(a)."
+    },
+    {
+      "f": "Densidad uniforme en [a, b]",
+      "b": "1/(b − a)."
+    },
+    {
+      "f": "Media de la uniforme en [a, b]",
+      "b": "(a + b)/2."
+    },
+    {
+      "f": "La regla 68–95–99.7",
+      "b": "Proporciones de una normal dentro de 1, 2 y 3 desviaciones estándar."
+    },
+    {
+      "f": "Tipificación",
+      "b": "z = (x − μ)/σ."
+    },
+    {
+      "f": "Volver de z a x",
+      "b": "x = μ + zσ."
+    },
+    {
+      "f": "Φ(1)",
+      "b": "0.8413."
+    },
+    {
+      "f": "Φ(1.645)",
+      "b": "0.95."
+    },
+    {
+      "f": "Simetría de la curva normal",
+      "b": "Φ(−z) = 1 − Φ(z)."
+    },
+    {
+      "f": "Supervivencia exponencial",
+      "b": "P(T > t) = e^(−λt)."
+    },
+    {
+      "f": "Mediana de la exponencial",
+      "b": "ln 2/λ, o cerca de 0.693 de la media."
+    },
+    {
+      "f": "Falta de memoria",
+      "b": "P(T > s + t | T > s) = P(T > t)."
+    },
+    {
+      "f": "Periodo de retorno",
+      "b": "1/(probabilidad anual de excedencia)."
+    },
+    {
+      "f": "Espera media con 0.0424 eventos por año",
+      "b": "23.6 años."
+    },
+    {
+      "f": "P(T > media) para una exponencial",
+      "b": "e⁻¹ = 0.368."
+    },
+    {
+      "f": "Cómo comprobar si los datos son normales",
+      "b": "Mirar un histograma o una gráfica de probabilidad normal."
+    },
+    {
+      "f": "Relación entre Poisson y exponencial",
+      "b": "Poisson cuenta los eventos. Los intervalos entre ellos son exponenciales."
+    },
+    {
+      "f": "Registro mínimo del USGS para un análisis de inundaciones",
+      "b": "Diez o más años de datos; los registros más largos merecen más confianza."
+    }
+  ]
+}
