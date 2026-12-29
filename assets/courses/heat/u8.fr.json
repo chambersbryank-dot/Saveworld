@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "Vers quelle longueur d’onde un corps noir à 2000 K a-t-il son pic ?",
+      "opts": [
+        "0.145 µm",
+        "14.5 µm",
+        "1.45 µm",
+        "5.8 µm"
+      ],
+      "ok": 2,
+      "why": "2898/2000 = 1.449.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "Deux corps sont à 300 K et 900 K. L’émission de corps noir du plus chaud est combien de fois plus grande ?",
+      "opts": [
+        "81",
+        "3",
+        "27",
+        "9"
+      ],
+      "ok": 0,
+      "why": "3⁴ = 81.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "Une surface a ε = 0.5 à 400 K. Avec σ = 5.67 × 10⁻⁸ W/(m²·K⁴), elle émet environ…",
+      "opts": [
+        "73 W/m²",
+        "1452 W/m²",
+        "363 W/m²",
+        "726 W/m²"
+      ],
+      "ok": 3,
+      "why": "0.5 × 5.67 × 10⁻⁸ × 400⁴ = 726.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "Qu’est-ce qu’un corps noir ?",
+      "opts": [
+        "Tout objet peint en noir",
+        "Un objet à 0 K",
+        "Un corps qui n’émet rien",
+        "Une surface idéale qui absorbe tout rayonnement"
+      ],
+      "ok": 3,
+      "why": "Il émet aussi le maximum possible à sa température.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "Chauffez un objet et le pic de son rayonnement se déplace vers…",
+      "opts": [
+        "la même longueur d’onde",
+        "des longueurs d’onde plus grandes",
+        "des longueurs d’onde plus courtes",
+        "les ondes radio"
+      ],
+      "ok": 2,
+      "why": "λ<sub>max</sub> est proportionnel à 1/T.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "Une surface réfléchit 70 % de la lumière reçue et n’en laisse passer aucune. Son absorptivité pour cette lumière est de…",
+      "opts": [
+        "0.70",
+        "0.30",
+        "0.49",
+        "1.0"
+      ],
+      "ok": 1,
+      "why": "1 − 0.70 = 0.30.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "La loi de Kirchhoff dit qu’à une même longueur d’onde…",
+      "opts": [
+        "l’absorptivité égale l’émissivité",
+        "la réflectivité égale l’émissivité",
+        "toutes les surfaces sont noires",
+        "l’émissivité est nulle"
+      ],
+      "ok": 0,
+      "why": "Les bons absorbeurs sont de bons émetteurs.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "L’aluminium poli a une faible émissivité infrarouge. Une feuille brillante donc…",
+      "opts": [
+        "émet comme un corps noir",
+        "bloque la conduction",
+        "est toujours froide",
+        "émet et absorbe peu d’infrarouge"
+      ],
+      "ok": 3,
+      "why": "C’est pourquoi on l’utilise dans l’isolation et les couvertures de survie.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "Selon la NASA, la température de surface du Soleil est d’environ…",
+      "opts": [
+        "580 K",
+        "58 000 K",
+        "5800 K",
+        "15 000 000 K"
+      ],
+      "ok": 2,
+      "why": "Son pic est vers 0.5 µm. La dernière valeur est typique du cœur du Soleil.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "La surface de la Terre rayonne surtout dans ce domaine :",
+      "opts": [
+        "ultraviolet",
+        "infrarouge thermique",
+        "domaine des rayons X",
+        "visible"
+      ],
+      "ok": 1,
+      "why": "À 288 K, le pic est vers 10 µm.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "Qu’est-ce qui rend la surface de la Terre plus chaude que sa température effective d’environ 255 K ?",
+      "opts": [
+        "Des gaz qui absorbent et réémettent l’infrarouge",
+        "La chaleur de la Lune",
+        "Le sel des océans",
+        "Les volcans"
+      ],
+      "ok": 0,
+      "why": "NASA : la surface est en moyenne à environ 15 °C, plus de 30 °C de plus que sans atmosphère.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "Une planète absorbe en moyenne 200 W/m². Avec σ = 5.67 × 10⁻⁸ W/(m²·K⁴), sa température effective est d’environ…",
+      "opts": [
+        "288 K",
+        "352 K",
+        "122 K",
+        "244 K"
+      ],
+      "ok": 3,
+      "why": "(200/(5.67 × 10⁻⁸))^(1/4) = 243.7.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "Quelle loi donne l’émission d’un corps noir à chaque longueur d’onde ?",
+      "opts": [
+        "Loi de refroidissement de Newton",
+        "Loi de Planck",
+        "Loi de Fourier",
+        "Loi d’Ohm"
+      ],
+      "ok": 1,
+      "why": "Additionnée sur toutes les longueurs d’onde, elle donne σT⁴.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "Une caméra thermique montre une personne plus claire que le mur parce que la personne…",
+      "opts": [
+        "bouge",
+        "réfléchit plus de lumière solaire",
+        "conduit mieux",
+        "est plus chaude et émet plus d’infrarouge"
+      ],
+      "ok": 3,
+      "why": "La peau et la plupart des murs ont des émissivités élevées et voisines.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "Un toit blanc reste plus frais au soleil qu’un toit noir parce qu’il…",
+      "opts": [
+        "pèse moins",
+        "absorbe moins de lumière solaire",
+        "n’émet pas d’infrarouge",
+        "conduit moins"
+      ],
+      "ok": 1,
+      "why": "Dans l’infrarouge, les deux émettent en général bien.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "Refroidissez une surface rayonnante de 400 K à 200 K. À quelle fraction son émission tombe-t-elle ?",
+      "opts": [
+        "1/2",
+        "1/16",
+        "1/4",
+        "1/8"
+      ],
+      "ok": 1,
+      "why": "(1/2)⁴ = 1/16.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "Selon la NASA, la vapeur d’eau laisse s’échapper une partie de l’infrarouge dans une fenêtre entre environ…",
+      "opts": [
+        "8 et 14 µm",
+        "1 et 2 µm",
+        "100 et 200 µm",
+        "0.4 et 0.7 µm"
+      ],
+      "ok": 0,
+      "why": "La lumière visible va d’environ 0.4 à 0.7 µm.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "Une surface grise est une surface dont…",
+      "opts": [
+        "l’émissivité est la même à toutes les longueurs d’onde",
+        "la couleur paraît grise",
+        "l’émissivité est nulle",
+        "la température est constante"
+      ],
+      "ok": 0,
+      "why": "C’est une simplification utile, pas une couleur de peinture.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "Une étoile a son pic à 0.29 µm. D’après la loi de Wien, sa surface est à environ…",
+      "opts": [
+        "5800 K",
+        "1000 K",
+        "10 000 K",
+        "29 000 K"
+      ],
+      "ok": 2,
+      "why": "2898/0.29 = 9993.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondements du rayonnement",
+      "q": "La constante de Stefan–Boltzmann est proche de…",
+      "opts": [
+        "1.38 × 10⁻²³ J/K",
+        "6.67 × 10⁻¹¹ N·m²/kg²",
+        "5.67 × 10⁻⁸ W/(m²·K⁴)",
+        "8.31 J/(mol·K)"
+      ],
+      "ok": 2,
+      "why": "Les autres concernent la gravitation, les particules isolées et les gaz.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    }
+  ],
+  "cards": [
+    {
+      "f": "La loi de Wien en symboles",
+      "b": "λ<sub>max</sub> = 2898/T, en µm avec T en K."
+    },
+    {
+      "f": "Loi de Stefan–Boltzmann",
+      "b": "E<sub>b</sub> = σT⁴."
+    },
+    {
+      "f": "Valeur de σ",
+      "b": "5.67 × 10⁻⁸ W/(m²·K⁴)."
+    },
+    {
+      "f": "L’émissivité en une phrase",
+      "b": "L’émission réelle divisée par celle du corps noir, de 0 à 1."
+    },
+    {
+      "f": "Absorptivité",
+      "b": "La part du rayonnement reçu qui est absorbée."
+    },
+    {
+      "f": "α + ρ + τ",
+      "b": "Toujours 1 : parts absorbée, réfléchie et transmise."
+    },
+    {
+      "f": "La loi de Kirchhoff en une phrase",
+      "b": "À chaque longueur d’onde, α = ε."
+    },
+    {
+      "f": "Surface grise",
+      "b": "La même émissivité à toutes les longueurs d’onde."
+    },
+    {
+      "f": "Pic de la lumière solaire",
+      "b": "Environ 0.50 µm."
+    },
+    {
+      "f": "Pic du rayonnement de la Terre",
+      "b": "Environ 10 µm."
+    },
+    {
+      "f": "Température effective de la Terre",
+      "b": "Environ 255 K, soit −18 °C."
+    },
+    {
+      "f": "Émission à 288 K",
+      "b": "390 W/m² pour un corps noir."
+    },
+    {
+      "f": "Doubler T en kelvins",
+      "b": "L’émission est multipliée par 16."
+    },
+    {
+      "f": "La loi de Planck en une phrase",
+      "b": "L’émission à chaque longueur d’onde pour une température donnée."
+    },
+    {
+      "f": "Métal brillant",
+      "b": "Faible ε : émet et absorbe peu d’infrarouge."
+    },
+    {
+      "f": "Peinture blanche",
+      "b": "Absorbe peu de lumière solaire mais émet bien l’infrarouge."
+    },
+    {
+      "f": "Pourquoi une plaque de cuisson incandescente est rouge",
+      "b": "Le rouge est la première partie visible de son spectre à apparaître."
+    },
+    {
+      "f": "α solaire ou infrarouge ?",
+      "b": "Ils peuvent différer, car les longueurs d’onde diffèrent."
+    },
+    {
+      "f": "Rayonnement à 300 K",
+      "b": "σT⁴ = 459 W/m²."
+    },
+    {
+      "f": "Fenêtre infrarouge",
+      "b": "D’environ 8 à 14 µm, où une partie de l’infrarouge s’échappe de l’air."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "Vicino a quale lunghezza d’onda ha il picco un corpo nero a 2000 K?",
+      "opts": [
+        "0.145 µm",
+        "14.5 µm",
+        "1.45 µm",
+        "5.8 µm"
+      ],
+      "ok": 2,
+      "why": "2898/2000 = 1.449.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "Due corpi sono a 300 K e 900 K. Quante volte maggiore è l’emissione di corpo nero del più caldo?",
+      "opts": [
+        "81",
+        "3",
+        "27",
+        "9"
+      ],
+      "ok": 0,
+      "why": "3⁴ = 81.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "Una superficie ha ε = 0.5 a 400 K. Con σ = 5.67 × 10⁻⁸ W/(m²·K⁴), emette circa…",
+      "opts": [
+        "73 W/m²",
+        "1452 W/m²",
+        "363 W/m²",
+        "726 W/m²"
+      ],
+      "ok": 3,
+      "why": "0.5 × 5.67 × 10⁻⁸ × 400⁴ = 726.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "Che cos’è un corpo nero?",
+      "opts": [
+        "Qualsiasi oggetto dipinto di nero",
+        "Un oggetto a 0 K",
+        "Un corpo che non emette nulla",
+        "Una superficie ideale che assorbe tutta la radiazione"
+      ],
+      "ok": 3,
+      "why": "Emette anche il massimo possibile alla sua temperatura.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "Scalda un oggetto e il picco della sua radiazione si sposta verso…",
+      "opts": [
+        "la stessa lunghezza d’onda",
+        "lunghezze d’onda maggiori",
+        "lunghezze d’onda minori",
+        "le onde radio"
+      ],
+      "ok": 2,
+      "why": "λ<sub>max</sub> è proporzionale a 1/T.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "Una superficie riflette il 70% della luce che la colpisce e non ne lascia passare. La sua assorbività per quella luce è…",
+      "opts": [
+        "0.70",
+        "0.30",
+        "0.49",
+        "1.0"
+      ],
+      "ok": 1,
+      "why": "1 − 0.70 = 0.30.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "La legge di Kirchhoff dice che, alla stessa lunghezza d’onda,…",
+      "opts": [
+        "l’assorbività è uguale all’emissività",
+        "la riflettività è uguale all’emissività",
+        "tutte le superfici sono nere",
+        "l’emissività è zero"
+      ],
+      "ok": 0,
+      "why": "I buoni assorbitori sono buoni emettitori.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "L’alluminio lucido ha bassa emissività infrarossa. Perciò un foglio lucido…",
+      "opts": [
+        "emette come un corpo nero",
+        "blocca la conduzione",
+        "è sempre freddo",
+        "emette e assorbe poco infrarosso"
+      ],
+      "ok": 3,
+      "why": "Ecco perché si usa nell’isolamento e nelle coperte di emergenza.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "La NASA indica per la superficie del Sole una temperatura di circa…",
+      "opts": [
+        "580 K",
+        "58 000 K",
+        "5800 K",
+        "15 000 000 K"
+      ],
+      "ok": 2,
+      "why": "Il suo picco è vicino a 0.5 µm. L’ultimo valore è tipico del nucleo del Sole.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "La superficie terrestre irraggia soprattutto in questo campo:",
+      "opts": [
+        "ultravioletto",
+        "infrarosso termico",
+        "campo dei raggi X",
+        "visibile"
+      ],
+      "ok": 1,
+      "why": "A 288 K il picco è vicino a 10 µm.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "Che cosa rende la superficie terrestre più calda della sua temperatura effettiva di circa 255 K?",
+      "opts": [
+        "Gas che assorbono e riemettono l’infrarosso",
+        "Il calore della Luna",
+        "Il sale degli oceani",
+        "I vulcani"
+      ],
+      "ok": 0,
+      "why": "NASA: la superficie è in media a circa 15 °C, oltre 30 °C in più che senza atmosfera.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "Un pianeta assorbe in media 200 W/m². Con σ = 5.67 × 10⁻⁸ W/(m²·K⁴), la sua temperatura effettiva è circa…",
+      "opts": [
+        "288 K",
+        "352 K",
+        "122 K",
+        "244 K"
+      ],
+      "ok": 3,
+      "why": "(200/(5.67 × 10⁻⁸))^(1/4) = 243.7.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "Quale legge dà l’emissione di un corpo nero a ogni singola lunghezza d’onda?",
+      "opts": [
+        "Legge di raffreddamento di Newton",
+        "Legge di Planck",
+        "Legge di Fourier",
+        "Legge di Ohm"
+      ],
+      "ok": 1,
+      "why": "Sommandola su tutte le lunghezze d’onda si ottiene σT⁴.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "Una termocamera mostra una persona più luminosa della parete perché la persona…",
+      "opts": [
+        "è in movimento",
+        "riflette più luce solare",
+        "conduce meglio",
+        "è più calda ed emette più infrarosso"
+      ],
+      "ok": 3,
+      "why": "La pelle e la maggior parte delle pareti hanno emissività alte e simili.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "Un tetto bianco resta più fresco al sole di uno nero perché…",
+      "opts": [
+        "pesa meno",
+        "assorbe meno luce solare",
+        "non emette infrarosso",
+        "conduce meno"
+      ],
+      "ok": 1,
+      "why": "Nell’infrarosso di solito entrambi emettono bene.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "Raffredda una superficie radiante da 400 K a 200 K. A quale frazione scende la sua emissione?",
+      "opts": [
+        "1/2",
+        "1/16",
+        "1/4",
+        "1/8"
+      ],
+      "ok": 1,
+      "why": "(1/2)⁴ = 1/16.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "La NASA dice che il vapore acqueo lascia sfuggire un po’ di infrarosso in una finestra tra circa…",
+      "opts": [
+        "8 e 14 µm",
+        "1 e 2 µm",
+        "100 e 200 µm",
+        "0.4 e 0.7 µm"
+      ],
+      "ok": 0,
+      "why": "La luce visibile copre da circa 0.4 a 0.7 µm.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "Una superficie grigia è quella in cui…",
+      "opts": [
+        "l’emissività è la stessa a ogni lunghezza d’onda",
+        "il colore sembra grigio",
+        "l’emissività è zero",
+        "la temperatura è costante"
+      ],
+      "ok": 0,
+      "why": "È una semplificazione utile, non un colore di vernice.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "Una stella ha il picco a 0.29 µm. Per la legge di Wien la sua superficie è vicina a…",
+      "opts": [
+        "5800 K",
+        "1000 K",
+        "10 000 K",
+        "29 000 K"
+      ],
+      "ok": 2,
+      "why": "2898/0.29 = 9993.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dell’irraggiamento",
+      "q": "La costante di Stefan–Boltzmann è vicina a…",
+      "opts": [
+        "1.38 × 10⁻²³ J/K",
+        "6.67 × 10⁻¹¹ N·m²/kg²",
+        "5.67 × 10⁻⁸ W/(m²·K⁴)",
+        "8.31 J/(mol·K)"
+      ],
+      "ok": 2,
+      "why": "Le altre riguardano la gravità, le singole particelle e i gas.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    }
+  ],
+  "cards": [
+    {
+      "f": "La legge di Wien in simboli",
+      "b": "λ<sub>max</sub> = 2898/T, in µm con T in K."
+    },
+    {
+      "f": "Legge di Stefan–Boltzmann",
+      "b": "E<sub>b</sub> = σT⁴."
+    },
+    {
+      "f": "Valore di σ",
+      "b": "5.67 × 10⁻⁸ W/(m²·K⁴)."
+    },
+    {
+      "f": "L’emissività in una riga",
+      "b": "Emissione reale divisa per quella di corpo nero, da 0 a 1."
+    },
+    {
+      "f": "Assorbività",
+      "b": "La quota della radiazione in arrivo che viene assorbita."
+    },
+    {
+      "f": "α + ρ + τ",
+      "b": "Sempre 1: quote assorbita, riflessa e trasmessa."
+    },
+    {
+      "f": "La legge di Kirchhoff in una riga",
+      "b": "A ogni lunghezza d’onda, α = ε."
+    },
+    {
+      "f": "Superficie grigia",
+      "b": "La stessa emissività a ogni lunghezza d’onda."
+    },
+    {
+      "f": "Picco della luce solare",
+      "b": "Circa 0.50 µm."
+    },
+    {
+      "f": "Picco della radiazione terrestre",
+      "b": "Circa 10 µm."
+    },
+    {
+      "f": "Temperatura effettiva della Terra",
+      "b": "Circa 255 K, cioè −18 °C."
+    },
+    {
+      "f": "Emissione a 288 K",
+      "b": "390 W/m² per un corpo nero."
+    },
+    {
+      "f": "Raddoppiare T in kelvin",
+      "b": "L’emissione cresce di 16 volte."
+    },
+    {
+      "f": "La legge di Planck in una riga",
+      "b": "L’emissione a ogni lunghezza d’onda per una data temperatura."
+    },
+    {
+      "f": "Metallo lucido",
+      "b": "ε basso: emette e assorbe poco infrarosso."
+    },
+    {
+      "f": "Vernice bianca",
+      "b": "Assorbe poca luce solare ma emette bene l’infrarosso."
+    },
+    {
+      "f": "Perché una piastra incandescente appare rossa",
+      "b": "La luce rossa è la prima parte visibile del suo spettro a comparire."
+    },
+    {
+      "f": "α solare o infrarosso?",
+      "b": "Possono differire, perché le lunghezze d’onda sono diverse."
+    },
+    {
+      "f": "Irraggiamento a 300 K",
+      "b": "σT⁴ = 459 W/m²."
+    },
+    {
+      "f": "Finestra infrarossa",
+      "b": "Da circa 8 a 14 µm, dove un po’ di infrarosso sfugge all’aria."
+    }
+  ]
+}

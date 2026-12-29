@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "Le facteur de forme F₁₂ est…",
+      "opts": [
+        "le rapport des températures",
+        "la part du rayonnement quittant la surface 1 qui atteint la surface 2",
+        "la distance entre deux surfaces",
+        "l’émissivité de la surface 2"
+      ],
+      "ok": 1,
+      "why": "Il ne dépend que de la géométrie.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "La surface 1 a 2 m² et F₁₂ = 0.6. La surface 2 a 4 m². F₂₁ vaut…",
+      "opts": [
+        "0.60",
+        "0.15",
+        "0.30",
+        "1.2"
+      ],
+      "ok": 2,
+      "why": "2 × 0.6/4 = 0.30.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "Dans une pièce fermée, la somme des facteurs de forme d’un mur vers toutes les surfaces vaut…",
+      "opts": [
+        "la surface du mur",
+        "0",
+        "4",
+        "1"
+      ],
+      "ok": 3,
+      "why": "Tout le rayonnement qui part doit arriver quelque part.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "Le facteur de forme d’une plaque plane vers elle-même vaut…",
+      "opts": [
+        "0",
+        "0.5",
+        "1",
+        "son émissivité"
+      ],
+      "ok": 0,
+      "why": "Les rayons rectilignes issus d’une surface plane n’y reviennent jamais.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "Un petit objet se trouve dans une grande pièce fermée. Son facteur de forme vers la pièce vaut…",
+      "opts": [
+        "0",
+        "très petit",
+        "0.5",
+        "1"
+      ],
+      "ok": 3,
+      "why": "Chaque rayon qui le quitte frappe un mur.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "Deux grandes plaques ont chacune ε = 0.5. Par rapport à des plaques noires, leur échange est…",
+      "opts": [
+        "le même",
+        "un tiers",
+        "un quart",
+        "la moitié"
+      ],
+      "ok": 1,
+      "why": "1/(2 + 2 − 1) = 1/3.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "Un bon écran de rayonnement doit avoir…",
+      "opts": [
+        "une émissivité élevée",
+        "un revêtement épais et sombre",
+        "une faible émissivité",
+        "une masse volumique élevée"
+      ],
+      "ok": 2,
+      "why": "Un faible ε donne une grande résistance de surface.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "Qu’utilise l’isolation multicouche pour ralentir la chaleur dans l’espace ?",
+      "opts": [
+        "De l’air emprisonné",
+        "De nombreuses fines couches réfléchissantes dans le vide",
+        "Une seule plaque de métal épaisse",
+        "De l’eau qui coule"
+      ],
+      "ok": 1,
+      "why": "Chaque couche ajoute une résistance au rayonnement, et le vide supprime la convection.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "L’isolation multicouche perd beaucoup de son efficacité dans l’air parce que…",
+      "opts": [
+        "le gaz entre les couches conduit la chaleur",
+        "la gravité la plie",
+        "l’air est noir",
+        "les couches fondent"
+      ],
+      "ok": 0,
+      "why": "Elle est faite pour le vide.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "Une surface grise a ε = 0.2 et une aire de 2 m². Sa résistance de surface (1 − ε)/(εA) vaut…",
+      "opts": [
+        "2 m⁻²",
+        "0.5 m⁻²",
+        "5 m⁻²",
+        "0.4 m⁻²"
+      ],
+      "ok": 0,
+      "why": "0.8/(0.2 × 2) = 2.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "Une surface noire a une résistance de surface égale à…",
+      "opts": [
+        "0",
+        "l’infini",
+        "1",
+        "σ"
+      ],
+      "ok": 0,
+      "why": "Avec ε = 1, le numérateur est nul.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "On place entre les plaques des écrans de même ε qu’elles. Combien en faut-il pour réduire l’échange à un tiers ?",
+      "opts": [
+        "2",
+        "1",
+        "3",
+        "9"
+      ],
+      "ok": 0,
+      "why": "N écrans divisent le flux par N + 1.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "Selon la NASA, quelle est l’épaisseur du bouclier de Parker Solar Probe ?",
+      "opts": [
+        "4.5 mètres",
+        "4.5 pouces (11.43 cm)",
+        "1 mm",
+        "45 pouces"
+      ],
+      "ok": 1,
+      "why": "C’est un bouclier en composite de carbone.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "Comment les instruments de Parker Solar Probe restent-ils frais derrière son bouclier thermique ?",
+      "opts": [
+        "Ils sont dans un courant d’air",
+        "Ils sont éteints près du Soleil",
+        "Ils sont dans l’ombre du bouclier",
+        "Ils sont emballés dans la glace"
+      ],
+      "ok": 2,
+      "why": "Le bouclier reçoit la lumière solaire et rayonne sa chaleur au loin.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "La radiosité est le rayonnement total qui…",
+      "opts": [
+        "est absorbé",
+        "arrive sur une surface",
+        "traverse une surface",
+        "quitte une surface, émis plus réfléchi"
+      ],
+      "ok": 3,
+      "why": "C’est la « tension » dans un réseau de rayonnement.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "Deux surfaces à la même température se font face. Le rayonnement net entre elles est…",
+      "opts": [
+        "la moitié de σT⁴",
+        "σT⁴",
+        "2σT⁴",
+        "nul"
+      ],
+      "ok": 3,
+      "why": "Les deux émettent, mais les flux se compensent.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "Pourquoi une couverture de survie est-elle brillante ?",
+      "opts": [
+        "Elle produit de la chaleur",
+        "Elle conduit la chaleur vers le sol",
+        "Elle réfléchit la chaleur du corps et émet peu",
+        "Elle absorbe la lumière solaire"
+      ],
+      "ok": 2,
+      "why": "Un faible ε réduit le rayonnement, et une couche sèche arrête le vent.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "Une sphère de 1 m² se trouve dans une coque de 5 m². La part du rayonnement de la coque qui frappe la sphère est de…",
+      "opts": [
+        "0.80",
+        "5",
+        "1",
+        "0.20"
+      ],
+      "ok": 3,
+      "why": "F₂₁ = 1 × 1/5 = 0.20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "Divisez par deux l’émissivité de deux plaques face à face, de 0.10 à 0.05. L’échange…",
+      "opts": [
+        "tombe au seizième",
+        "ne change pas",
+        "tombe à environ la moitié",
+        "double"
+      ],
+      "ok": 2,
+      "why": "1/ε + 1/ε − 1 passe de 19 à 39.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Échanges radiatifs et écrans",
+      "q": "Dans un réseau de rayonnement, le « courant » est…",
+      "opts": [
+        "la longueur d’onde",
+        "le flux de chaleur",
+        "le facteur de forme",
+        "la température"
+      ],
+      "ok": 1,
+      "why": "Il est entraîné par les écarts de σT⁴.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Règle de réciprocité",
+      "b": "A₁F₁₂ = A₂F₂₁."
+    },
+    {
+      "f": "Règle de sommation",
+      "b": "Les facteurs de forme d’une surface vers toute une enceinte ont pour somme 1."
+    },
+    {
+      "f": "F₁₁ d’une surface plane",
+      "b": "0."
+    },
+    {
+      "f": "Petit corps dans une grande pièce",
+      "b": "F₁₂ = 1."
+    },
+    {
+      "f": "Échange entre deux grandes plaques parallèles",
+      "b": "σ(T₁⁴ − T₂⁴)/(1/ε₁ + 1/ε₂ − 1)."
+    },
+    {
+      "f": "Résistance de surface",
+      "b": "(1 − ε)/(εA)."
+    },
+    {
+      "f": "Résistance d’espace",
+      "b": "1/(A₁F₁₂)."
+    },
+    {
+      "f": "La radiosité en une phrase",
+      "b": "Le rayonnement émis plus réfléchi qui quitte une surface."
+    },
+    {
+      "f": "Ajouter N écrans égaux",
+      "b": "Divise le flux par N + 1, si tous les ε sont égaux."
+    },
+    {
+      "f": "Plaques à 400 et 300 K, ε = 0.8",
+      "b": "662 W/m²."
+    },
+    {
+      "f": "Les mêmes plaques avec un écran de ε = 0.05",
+      "b": "24.5 W/m², 27 fois moins."
+    },
+    {
+      "f": "Isolation multicouche",
+      "b": "De fines feuilles réfléchissantes empilées, pour le vide."
+    },
+    {
+      "f": "Pourquoi le MLI a besoin du vide",
+      "b": "Le gaz entre les couches conduirait la chaleur."
+    },
+    {
+      "f": "Bouclier de Parker Solar Probe",
+      "b": "Composite de carbone, 4.5 pouces (11.43 cm) d’épaisseur."
+    },
+    {
+      "f": "Approche la plus proche de Parker",
+      "b": "Environ 3.9 millions de miles (6.2 millions de km), selon la NASA."
+    },
+    {
+      "f": "Surface noire dans un réseau",
+      "b": "Résistance de surface nulle."
+    },
+    {
+      "f": "Bouteille isotherme",
+      "b": "Le vide arrête la conduction et la convection ; l’argenture réduit le rayonnement."
+    },
+    {
+      "f": "Deux surfaces, même température",
+      "b": "Pas d’échange net."
+    },
+    {
+      "f": "Écart moteur dans un réseau de rayonnement",
+      "b": "σT₁⁴ − σT₂⁴."
+    },
+    {
+      "f": "Surface concave",
+      "b": "Elle se voit elle-même : F₁₁ est donc supérieur à 0."
+    }
+  ]
+}

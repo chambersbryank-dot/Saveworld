@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "El número de Reynolds compara…",
+      "opts": [
+        "la conducción con la radiación",
+        "la presión con la gravedad",
+        "la inercia con la viscosidad",
+        "la flotación con la viscosidad"
+      ],
+      "ok": 2,
+      "why": "Un Re alto significa que la viscosidad no puede mantener suave el flujo.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "Aire a 3 m/s con ν = 1.5 × 10⁻⁵ m²/s fluye sobre una placa de 1 m. Su número de Reynolds es…",
+      "opts": [
+        "20 000",
+        "200 000",
+        "5 × 10⁵",
+        "45 000"
+      ],
+      "ok": 1,
+      "why": "3 × 1/(1.5 × 10⁻⁵) = 2 × 10⁵.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "Una placa tiene Nu = 200, L = 0.4 m y k = 0.026 W/(m·K). Su h es…",
+      "opts": [
+        "80 W/(m²·K)",
+        "130 W/(m²·K)",
+        "13 W/(m²·K)",
+        "3.1 W/(m²·K)"
+      ],
+      "ok": 2,
+      "why": "200 × 0.026/0.4 = 13.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "El número de Nusselt usa la conductividad térmica…",
+      "opts": [
+        "del aislante",
+        "de la cámara de aire",
+        "del sólido",
+        "del fluido"
+      ],
+      "ok": 3,
+      "why": "El calor cruza por conducción la capa lenta de fluido junto a la pared.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "En flujo laminar sobre una placa, duplicar la velocidad multiplica el h promedio por…",
+      "opts": [
+        "4",
+        "1.41",
+        "2",
+        "1.15"
+      ],
+      "ok": 1,
+      "why": "h crece con la raíz cuadrada de la velocidad.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "El aire tiene un número de Prandtl de unos…",
+      "opts": [
+        "0.7",
+        "70",
+        "7",
+        "0.007"
+      ],
+      "ok": 0,
+      "why": "El calor y la cantidad de movimiento se difunden casi al mismo ritmo en el aire.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "¿Por qué h es mayor en el borde delantero de una placa en flujo laminar?",
+      "opts": [
+        "El aire es más rápido allí",
+        "La radiación es más fuerte allí",
+        "La capa límite es más delgada allí",
+        "La placa es más gruesa allí"
+      ],
+      "ok": 2,
+      "why": "Una capa delgada es una resistencia pequeña.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "En una placa plana lisa, el flujo suele volverse turbulento cerca de un número de Reynolds de…",
+      "opts": [
+        "5 × 10⁵",
+        "10⁹",
+        "100",
+        "2300"
+      ],
+      "ok": 0,
+      "why": "2300 es el valor para el flujo en una tubería.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "La turbulencia aumenta la transferencia de calor porque…",
+      "opts": [
+        "enfría el sólido por sí sola",
+        "hace más denso el fluido",
+        "detiene el flujo",
+        "mezcla fluido rápido y fresco hacia la pared"
+      ],
+      "ok": 3,
+      "why": "Los remolinos llevan el calor a través de la mayor parte de la capa.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "¿Qué ocurre en la propia pared en un flujo viscoso?",
+      "opts": [
+        "El fluido se mueve más rápido",
+        "La presión es cero",
+        "El fluido hierve",
+        "El fluido se adhiere y tiene velocidad cero respecto a la pared"
+      ],
+      "ok": 3,
+      "why": "Es la condición de no deslizamiento.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "Una placa de 0.5 m² está 40 K por encima del aire y h = 15 W/(m²·K). Pierde…",
+      "opts": [
+        "30 W",
+        "1200 W",
+        "600 W",
+        "300 W"
+      ],
+      "ok": 3,
+      "why": "15 × 0.5 × 40 = 300.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "Un fluido con número de Prandtl alto, como el aceite, tiene una capa límite térmica…",
+      "opts": [
+        "más gruesa que su capa de velocidad",
+        "inexistente",
+        "más delgada que su capa de velocidad",
+        "exactamente igual de gruesa que su capa de velocidad"
+      ],
+      "ok": 2,
+      "why": "En el aceite, el calor se difunde más despacio que la cantidad de movimiento.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "Una correlación dice que vale para Re de 40 a 4000. Con Re = 50 000 conviene…",
+      "opts": [
+        "buscar otra correlación",
+        "duplicar la respuesta",
+        "usarla de todos modos",
+        "fijar Re en 4000"
+      ],
+      "ok": 0,
+      "why": "Fuera de su rango, un ajuste puede fallar mucho.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "En la mayoría de las correlaciones, las propiedades del fluido se toman a la…",
+      "opts": [
+        "temperatura ambiente, siempre",
+        "temperatura de película, a medio camino entre la superficie y la corriente",
+        "temperatura de fusión",
+        "temperatura de la superficie"
+      ],
+      "ok": 1,
+      "why": "Es un promedio razonable a través de la capa.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "Una superficie está a 80 °C y el aire a 20 °C. La temperatura de película es…",
+      "opts": [
+        "30 °C",
+        "60 °C",
+        "100 °C",
+        "50 °C"
+      ],
+      "ok": 3,
+      "why": "(80 + 20)/2 = 50.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "A igual velocidad y tamaño, el agua enfría una placa mucho mejor que el aire sobre todo por su…",
+      "opts": [
+        "k más alto y su ν más bajo",
+        "densidad más baja",
+        "capacidad calorífica más baja",
+        "color"
+      ],
+      "ok": 0,
+      "why": "Ambos aumentan h.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "La NASA dice que la convección lleva de la superficie terrestre al aire ¿qué parte aproximada de la energía solar incidente?",
+      "opts": [
+        "25 %",
+        "5 %",
+        "90 %",
+        "48 %"
+      ],
+      "ok": 1,
+      "why": "La evaporación lleva unas cinco veces más.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "La sensación térmica te hace sentir más frío porque el viento…",
+      "opts": [
+        "aumenta h, así que la piel pierde calor más rápido",
+        "aumenta la radiación",
+        "baja la temperatura del aire",
+        "elimina el oxígeno"
+      ],
+      "ok": 0,
+      "why": "Un termómetro en ese mismo viento marca la temperatura del aire sin más.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "En flujo turbulento sobre una placa, el h promedio crece con la velocidad elevada a…",
+      "opts": [
+        "0.5",
+        "0.25",
+        "0.8",
+        "2"
+      ],
+      "ok": 2,
+      "why": "Nu ∝ Re^0.8.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección forzada externa",
+      "q": "¿Cuál de estas es la capa límite térmica?",
+      "opts": [
+        "El espacio entre dos placas",
+        "La región delgada donde la temperatura del fluido pasa de la de la pared a la de la corriente",
+        "La primera capa de aislante",
+        "La pintura de la pared"
+      ],
+      "ok": 1,
+      "why": "Casi toda la resistencia térmica del fluido está en ella.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Número de Reynolds, placa plana",
+      "b": "Re = VL/ν."
+    },
+    {
+      "f": "Número de Nusselt, placa plana",
+      "b": "Nu = hL/k, con el k del fluido."
+    },
+    {
+      "f": "El número de Prandtl en símbolos",
+      "b": "Pr = ν/α."
+    },
+    {
+      "f": "Placa laminar, promedio",
+      "b": "Nu = 0.664 Re^(1/2) Pr^(1/3)."
+    },
+    {
+      "f": "Placa turbulenta, promedio",
+      "b": "Nu = 0.037 Re^(4/5) Pr^(1/3)."
+    },
+    {
+      "f": "Transición en una placa plana",
+      "b": "Re ≈ 5 × 10⁵."
+    },
+    {
+      "f": "Pr del aire y del agua",
+      "b": "Unos 0.7 y unos 7 cerca de la temperatura ambiente."
+    },
+    {
+      "f": "h laminar y velocidad",
+      "b": "h ∝ √V."
+    },
+    {
+      "f": "h turbulento y velocidad",
+      "b": "h ∝ V^0.8."
+    },
+    {
+      "f": "Temperatura de película",
+      "b": "(T<sub>s</sub> + T<sub>∞</sub>)/2."
+    },
+    {
+      "f": "Condición de no deslizamiento",
+      "b": "El fluido junto a la pared se mueve con ella."
+    },
+    {
+      "f": "h local a lo largo de una placa",
+      "b": "Máximo en el borde delantero, luego baja al crecer la capa."
+    },
+    {
+      "f": "La correlación en una frase",
+      "b": "Una fórmula ajustada a la teoría o a ensayos, válida solo en su rango."
+    },
+    {
+      "f": "Pasos para hallar h",
+      "b": "Re, luego tipo de flujo, luego Nu, luego h = Nu k/L."
+    },
+    {
+      "f": "Aire a 5 m/s sobre 0.5 m",
+      "b": "Re = 166 667 y h = 12.6 W/(m²·K)."
+    },
+    {
+      "f": "Aire a 10 m/s sobre 0.5 m",
+      "b": "h = 17.8 W/(m²·K)."
+    },
+    {
+      "f": "Tubería de través a un flujo",
+      "b": "Usa el diámetro en Re y Nu."
+    },
+    {
+      "f": "Por qué el viento se siente frío",
+      "b": "Aumenta h en la piel."
+    },
+    {
+      "f": "¿Enfriar con aire o con agua?",
+      "b": "Agua: k más alto y ν más bajo, así que un h mucho mayor."
+    },
+    {
+      "f": "Calor que sale de la superficie terrestre por convección",
+      "b": "Cerca del 5 % de la energía solar incidente, dice la NASA."
+    }
+  ]
+}
