@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "Au col bloqué, M = …",
-   "opts": [
-    "1",
-    "0",
-    "2",
-    "0.5"
-   ],
-   "ok": 0,
-   "why": "Sonique.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Un écoulement supersonique accélère dans un…",
-   "opts": [
-    "un convergent",
-    "une conduite de section constante",
-    "aucune",
-    "un divergent"
-   ],
-   "ok": 3,
-   "why": "Section–Mach.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "p*/p₀ pour l’air…",
-   "opts": [
-    "1",
-    "0.1",
-    "0.528",
-    "0.833"
-   ],
-   "ok": 2,
-   "why": "γ = 1.4.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "T₀/T à M = 0.8…",
-   "opts": [
-    "0.8",
-    "1.128",
-    "1.8",
-    "1"
-   ],
-   "ok": 1,
-   "why": "Formule.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "Les tuyères sont toujours convergentes.",
-   "ok": false,
-   "why": "Une sortie supersonique exige une partie divergente.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "Les valeurs statiques et d’arrêt sont identiques.",
-   "ok": false,
-   "why": "Elles diffèrent quand la vitesse est élevée.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "Le blocage arrête tout écoulement.",
-   "ok": false,
-   "why": "Il plafonne le débit massique pour des conditions amont données.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "Température d’arrêt T₀ = T(1 + (γ − 1)M²/2) ; la pression d’arrêt s’en déduit par la puissance isentropique γ/(γ − 1).",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "Au col d’une tuyère bloquée M = 1, avec T*/T₀ = 0.833 et p*/p₀ = 0.528 pour l’air.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "Un écoulement subsonique accélère dans un conduit convergent ; un écoulement supersonique accélère dans un conduit divergent. A/A* donne la section nécessaire pour chaque nombre de Mach.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "Vitesse d’éjection idéale : V_e = √(2c_pT₀(1 − (p_e/p₀)^((γ−1)/γ))).",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "Les entrées d’air ralentissent l’air à une vitesse subsonique pour le compresseur ; les pertes de pression d’arrêt réduisent la poussée et le rendement.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Température d’arrêt » ?",
-   "opts": [
-    "T(1 + 0.2M²) pour l’air.",
-    "M = 1 au col.",
-    "Section pour un nombre de Mach.",
-    "0.528."
-   ],
-   "ok": 0,
-   "why": "Température d’arrêt: T(1 + 0.2M²) pour l’air.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Bloqué » ?",
-   "opts": [
-    "Section pour un nombre de Mach.",
-    "0.528.",
-    "Pour des sorties supersoniques.",
-    "M = 1 au col."
-   ],
-   "ok": 3,
-   "why": "Bloqué: M = 1 au col.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « A/A* » ?",
-   "opts": [
-    "0.528.",
-    "Pour des sorties supersoniques.",
-    "Section pour un nombre de Mach.",
-    "p₀ conservée dans l’entrée d’air."
-   ],
-   "ok": 2,
-   "why": "A/A*: Section pour un nombre de Mach.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « p*/p₀ » ?",
-   "opts": [
-    "Pour des sorties supersoniques.",
-    "0.528.",
-    "p₀ conservée dans l’entrée d’air.",
-    "T(1 + 0.2M²) pour l’air."
-   ],
-   "ok": 1,
-   "why": "p*/p₀: 0.528.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Convergent–divergent » ?",
-   "opts": [
-    "Pour des sorties supersoniques.",
-    "p₀ conservée dans l’entrée d’air.",
-    "T(1 + 0.2M²) pour l’air.",
-    "M = 1 au col."
-   ],
-   "ok": 0,
-   "why": "Convergent–divergent: Pour des sorties supersoniques.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Récupération de pression » ?",
-   "opts": [
-    "T(1 + 0.2M²) pour l’air.",
-    "M = 1 au col.",
-    "Section pour un nombre de Mach.",
-    "p₀ conservée dans l’entrée d’air."
-   ],
-   "ok": 3,
-   "why": "Récupération de pression: p₀ conservée dans l’entrée d’air.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Quel terme correspond à « T(1 + 0.2M²) pour l’air. » ?",
-   "opts": [
-    "Bloqué",
-    "Température d’arrêt",
-    "A/A*",
-    "p*/p₀"
-   ],
-   "ok": 1,
-   "why": "Température d’arrêt: T(1 + 0.2M²) pour l’air.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Quel terme correspond à « M = 1 au col. » ?",
-   "opts": [
-    "Bloqué",
-    "A/A*",
-    "p*/p₀",
-    "Convergent–divergent"
-   ],
-   "ok": 0,
-   "why": "Bloqué: M = 1 au col.",
-   "topic": "Écoulement compressible : entrées d’air et tuyères",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  }
- ],
- "cards": [
-  {
-   "f": "Température d’arrêt",
-   "b": "T(1 + 0.2M²) pour l’air."
-  },
-  {
-   "f": "Bloqué",
-   "b": "M = 1 au col."
-  },
-  {
-   "f": "A/A*",
-   "b": "Section pour un nombre de Mach."
-  },
-  {
-   "f": "p*/p₀",
-   "b": "0.528."
-  },
-  {
-   "f": "Convergent–divergent",
-   "b": "Pour des sorties supersoniques."
-  },
-  {
-   "f": "Récupération de pression",
-   "b": "p₀ conservée dans l’entrée d’air."
-  },
-  {
-   "f": "Les tuyères sont toujours convergentes.",
-   "b": "Une sortie supersonique exige une partie divergente."
-  },
-  {
-   "f": "Les valeurs statiques et d’arrêt sont identiques.",
-   "b": "Elles diffèrent quand la vitesse est élevée."
-  },
-  {
-   "f": "Le blocage arrête tout écoulement.",
-   "b": "Il plafonne le débit massique pour des conditions amont données."
-  },
-  {
-   "f": "Au col bloqué, M = …",
-   "b": "1"
-  },
-  {
-   "f": "Un écoulement supersonique accélère dans un…",
-   "b": "un divergent"
-  },
-  {
-   "f": "p*/p₀ pour l’air…",
-   "b": "0.528"
-  },
-  {
-   "f": "T₀/T à M = 0.8…",
-   "b": "1.128"
-  },
-  {
-   "f": "Trouvez T₀/T et p₀/p à Mach 0.8.",
-   "b": "T₀/T = 1.128; p₀/p = 1.524."
-  },
-  {
-   "f": "Trouvez A/A* pour Mach 2.",
-   "b": "A/A* = 1.6875."
-  },
-  {
-   "f": "Un gaz à T₀ = 1000 K se détend jusqu’à la moitié de sa pression d’arrêt (valeurs d’exemple). Trouvez V_e.",
-   "b": "V_e = 601 m/s."
-  },
-  {
-   "f": "Rapport de pression critique pour l’air ?",
-   "b": "p*/p₀ = 0.528."
-  },
-  {
-   "f": "T*/T₀?",
-   "b": "0.833."
-  },
-  {
-   "f": "A/A* à Mach 1.5 ?",
-   "b": "1.176."
-  },
-  {
-   "f": "A/A* à Mach 3 ?",
-   "b": "4.235."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "Au col d’une tuyère bloquée, le nombre de Mach est…",
+      "opts": [
+        "1",
+        "0.528",
+        "2",
+        "0"
+      ],
+      "ok": 0,
+      "why": "L’écoulement y est exactement sonique.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "T₀/T à Mach 2, pour γ = 1.4, vaut…",
+      "opts": [
+        "1.8",
+        "2.0",
+        "5.0",
+        "1.4"
+      ],
+      "ok": 0,
+      "why": "1 + 0.2 × 2² = 1.8.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "Un écoulement supersonique dans un conduit qui s’élargit…",
+      "opts": [
+        "garde sa vitesse",
+        "s’arrête",
+        "accélère",
+        "ralentit"
+      ],
+      "ok": 2,
+      "why": "Sa masse volumique baisse plus vite que la section ne grandit.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "Un écoulement subsonique dans un conduit qui s’élargit…",
+      "opts": [
+        "devient sonique",
+        "accélère",
+        "ralentit",
+        "garde sa pression"
+      ],
+      "ok": 2,
+      "why": "Le conduit agit comme un diffuseur.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "Pour l’air, une tuyère se bloque quand la pression extérieure descend sous quelle fraction de p₀ ?",
+      "opts": [
+        "83.3 %",
+        "100 %",
+        "52.8 %",
+        "18.9 %"
+      ],
+      "ok": 2,
+      "why": "p*/p₀ = 0.528 pour γ = 1.4.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "Le débit massique d’une tuyère bloquée augmente si vous…",
+      "opts": [
+        "augmentez p₀",
+        "augmentez T₀",
+        "allongez la tuyère",
+        "baissez la pression extérieure"
+      ],
+      "ok": 0,
+      "why": "ṁ est proportionnel à p₀A*/√T₀.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "A/A* est le plus petit, et égal à 1, à…",
+      "opts": [
+        "M = 0.528",
+        "M = 1",
+        "M = 0",
+        "M = 2"
+      ],
+      "ok": 1,
+      "why": "Le point sonique demande la plus petite section.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "A/A* à M = 2, pour γ = 1.4, vaut…",
+      "opts": [
+        "1.18",
+        "2.00",
+        "1.69",
+        "4.23"
+      ],
+      "ok": 2,
+      "why": "La relation section–Mach donne 1.6875.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "À un rapport de sections supérieur à 1 correspondent combien de nombres de Mach ?",
+      "opts": [
+        "Quatre",
+        "Deux",
+        "Un seul",
+        "Aucun"
+      ],
+      "ok": 1,
+      "why": "L’un est subsonique et l’autre supersonique.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "La température d’arrêt est la température…",
+      "opts": [
+        "au col",
+        "de l’air extérieur",
+        "mesurée seulement à la paroi",
+        "si l’écoulement est amené au repos adiabatiquement"
+      ],
+      "ok": 3,
+      "why": "L’énergie cinétique se transforme en énergie interne et en travail d’écoulement.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "L’entrée d’air d’un compresseur subsonique doit…",
+      "opts": [
+        "mélanger du carburant",
+        "chauffer l’air",
+        "accélérer l’air jusqu’à M = 1",
+        "ralentir l’air"
+      ],
+      "ok": 3,
+      "why": "Les compresseurs fonctionnent au mieux avec un Mach d’entrée proche de 0.5.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "Une récupération de pression de 0.95 signifie que l’entrée d’air…",
+      "opts": [
+        "est ouverte à 95 %",
+        "conserve 95 % de la pression d’arrêt",
+        "atteint Mach 0.95",
+        "perd 95 % de l’air"
+      ],
+      "ok": 1,
+      "why": "Les pertes de p₀ coûtent de la poussée.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "T* / T₀ pour γ = 1.4 vaut…",
+      "opts": [
+        "0.833",
+        "1.200",
+        "0.528",
+        "0.634"
+      ],
+      "ok": 0,
+      "why": "1/1.2 = 0.833.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "La vitesse du son dans un gaz dépend de sa température et…",
+      "opts": [
+        "de la taille du conduit",
+        "de la vitesse de vol",
+        "de sa seule pression",
+        "de la nature du gaz"
+      ],
+      "ok": 3,
+      "why": "a = √(γRT), où γ et R sont propres au gaz.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "La vitesse d’éjection augmente quand…",
+      "opts": [
+        "T₀ augmente",
+        "p<sub>e</sub> augmente",
+        "le col s’élargit",
+        "T₀ baisse"
+      ],
+      "ok": 0,
+      "why": "V<sub>e</sub> = √(2c<sub>p</sub>T₀(1 − (p<sub>e</sub>/p₀)^((γ−1)/γ))).",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "Une onde de choc droite…",
+      "opts": [
+        "augmente la pression d’arrêt",
+        "refroidit l’écoulement",
+        "accélère l’écoulement",
+        "réduit la pression d’arrêt"
+      ],
+      "ok": 3,
+      "why": "Elle n’est pas réversible, donc une partie de p₀ est perdue.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "Dans le modèle d’atmosphère standard de la NASA, la pression à 11 km représente environ quelle fraction de sa valeur au niveau de la mer ?",
+      "opts": [
+        "5 %",
+        "22 %",
+        "78 %",
+        "50 %"
+      ],
+      "ok": 1,
+      "why": "22.71/101.40 = 0.224.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "Une tuyère de fusée a un col puis s’élargit parce que…",
+      "opts": [
+        "elle est plus facile à fabriquer",
+        "un écoulement supersonique demande une section croissante",
+        "les gaz doivent ralentir",
+        "le col fondrait"
+      ],
+      "ok": 1,
+      "why": "La partie qui s’élargit porte l’écoulement au-delà de Mach 1.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "p₀/p à Mach 0.8, pour γ = 1.4, vaut…",
+      "opts": [
+        "1.128",
+        "1.893",
+        "1.524",
+        "0.656"
+      ],
+      "ok": 2,
+      "why": "1.128^3.5 = 1.524.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : entrées d’air et tuyères",
+      "q": "Les relations d’écoulement isentropique ne sont plus valables à travers…",
+      "opts": [
+        "un coude doux",
+        "une tuyère lisse",
+        "une entrée d’air bien dessinée",
+        "une onde de choc"
+      ],
+      "ok": 3,
+      "why": "L’entropie augmente à travers un choc.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/isentrop.html",
+      "srcName": "NASA Glenn: Isentropic flow"
+    }
+  ],
+  "cards": [
+    {
+      "f": "T₀/T",
+      "b": "1 + (γ − 1)M²/2."
+    },
+    {
+      "f": "p₀/p à partir de T₀/T",
+      "b": "(T₀/T)^(γ/(γ−1)), soit un exposant de 3.5 pour l’air."
+    },
+    {
+      "f": "Vitesse du son",
+      "b": "√(γRT)."
+    },
+    {
+      "f": "Rapport de pression critique pour l’air",
+      "b": "p*/p₀ = 0.528."
+    },
+    {
+      "f": "Rapport de température critique pour l’air",
+      "b": "T*/T₀ = 0.833."
+    },
+    {
+      "f": "Règle section–vitesse",
+      "b": "Subsonique : plus étroit, plus rapide. Supersonique : plus large, plus rapide."
+    },
+    {
+      "f": "Tuyère convergente–divergente",
+      "b": "Se rétrécit jusqu’à un col sonique, puis s’élargit pour atteindre une vitesse supersonique."
+    },
+    {
+      "f": "Ce que limite le blocage",
+      "b": "Le débit massique, pour p₀, T₀ et un col donnés."
+    },
+    {
+      "f": "Débit massique bloqué de l’air, SI",
+      "b": "Environ 0.0404 p₀A*/√T₀."
+    },
+    {
+      "f": "Vitesse d’éjection idéale à partir de p₀ et T₀",
+      "b": "√(2c<sub>p</sub>T₀(1 − (p<sub>e</sub>/p₀)^((γ−1)/γ)))."
+    },
+    {
+      "f": "A/A* à M = 1.5, 2 et 3",
+      "b": "1.176, 1.688 et 4.235."
+    },
+    {
+      "f": "Récupération de pression",
+      "b": "p₀ après l’entrée d’air divisée par p₀ avant."
+    },
+    {
+      "f": "Diffuseur",
+      "b": "Un conduit qui ralentit l’écoulement et augmente sa pression statique."
+    },
+    {
+      "f": "Choc droit",
+      "b": "Un saut très mince du supersonique au subsonique, avec une perte de p₀."
+    },
+    {
+      "f": "Ce qui reste constant en écoulement adiabatique",
+      "b": "La température d’arrêt."
+    },
+    {
+      "f": "Ce qui reste constant en écoulement isentropique",
+      "b": "La température d’arrêt et la pression d’arrêt."
+    },
+    {
+      "f": "Statique et arrêt",
+      "b": "Statique : en se déplaçant avec l’écoulement. Arrêt : ramené au repos."
+    },
+    {
+      "f": "Deux réponses pour un même rapport de sections",
+      "b": "Un nombre de Mach subsonique et un supersonique."
+    },
+    {
+      "f": "R pour l’air",
+      "b": "287 J/(kg·K)."
+    },
+    {
+      "f": "T₀ à Mach 2 et 288 K",
+      "b": "518 K."
+    }
+  ]
 }

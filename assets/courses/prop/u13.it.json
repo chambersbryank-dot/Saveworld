@@ -2,343 +2,385 @@
   "quiz": [
     {
       "type": "mc",
-      "q": "Raddoppiare la velocità del getto moltiplica la potenza acustica per…",
+      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "q": "Secondo la legge V⁸, dimezzare la velocità del getto riduce la potenza acustica a…",
       "opts": [
-        "256",
+        "1/16",
+        "1/256",
+        "1/8",
+        "1/2"
+      ],
+      "ok": 1,
+      "why": "2⁸ = 256.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "q": "Un rapporto di potenze di 100 è…",
+      "opts": [
+        "2 dB",
+        "100 dB",
+        "10 dB",
+        "20 dB"
+      ],
+      "ok": 3,
+      "why": "10 log₁₀ 100 = 20.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "q": "Due sorgenti di rumore uguali superano una sola di…",
+      "opts": [
+        "il doppio dei decibel",
+        "10 dB",
+        "0 dB",
+        "3 dB"
+      ],
+      "ok": 3,
+      "why": "10 log₁₀ 2 = 3.01.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "q": "I motori ad alto by-pass sono più silenziosi soprattutto perché…",
+      "opts": [
+        "i loro fan non hanno pale",
+        "i loro getti sono più lenti",
+        "bruciano meno ossigeno",
+        "volano più in alto"
+      ],
+      "ok": 1,
+      "why": "Il rumore del getto cresce con una potenza elevata della sua velocità.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "q": "Raddoppiare la distanza da una piccola sorgente all’aperto ne abbassa il livello di circa…",
+      "opts": [
+        "12 dB",
+        "6 dB",
+        "3 dB",
+        "2 dB"
+      ],
+      "ok": 1,
+      "why": "20 log₁₀ 2 = 6.02.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "q": "La velocità critica è la velocità dell’albero che…",
+      "opts": [
+        "fonde le pale",
+        "dà la spinta massima",
+        "coincide con una frequenza propria",
+        "ferma il motore"
+      ],
+      "ok": 2,
+      "why": "Piccoli squilibri causano allora forti vibrazioni.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "q": "Rendere un albero quattro volte più rigido moltiplica la sua frequenza propria per…",
+      "opts": [
+        "0.5",
         "2",
-        "4",
-        "8"
+        "16",
+        "4"
+      ],
+      "ok": 1,
+      "why": "f cresce come √k.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "q": "Un rotore più pesante sullo stesso albero ha una velocità critica…",
+      "opts": [
+        "più bassa",
+        "la stessa",
+        "più alta",
+        "nulla"
       ],
       "ok": 0,
-      "why": "2⁸.",
-      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "why": "f cala come 1/√m.",
       "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
+      "srcName": "NASA: A history of jet noise research"
     },
     {
       "type": "mc",
-      "q": "Una massa più grande…",
-      "opts": [
-        "la aumenta",
-        "non la cambia",
-        "fissa la spinta",
-        "abbassa la frequenza naturale"
-      ],
-      "ok": 3,
-      "why": "OpenStax.",
       "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "mc",
-      "q": "A potenza fissa, un V_e più alto…",
+      "q": "Una frequenza propria di 100 Hz corrisponde a una velocità dell’albero di…",
       "opts": [
-        "non cambia la spinta",
-        "alza gamma",
-        "abbassa la spinta",
-        "alza la spinta"
+        "600 rpm",
+        "60 000 rpm",
+        "6000 rpm",
+        "100 rpm"
       ],
       "ok": 2,
-      "why": "F = 2ηP/V_e.",
-      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "why": "100 × 60.",
       "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
+      "srcName": "NASA: A history of jet noise research"
     },
     {
       "type": "mc",
-      "q": "Il MIT 16.522, secondo il syllabus 16.512, copre…",
+      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "q": "Lo squilibrio di un rotore significa che…",
       "opts": [
-        "solo il SAF",
-        "razzi elettrici",
-        "solo i turbofan",
-        "solo il progetto dell’ala"
-      ],
-      "ok": 1,
-      "why": "Syllabus 16.512.",
-      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "tf",
-      "q": "Il rumore di getto cresce solo con il quadrato della velocità.",
-      "ok": false,
-      "why": "La rassegna NASA riporta la potenza ottava per quella scala.",
-      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "tf",
-      "q": "La velocità critica è la temperatura di linea rossa.",
-      "ok": false,
-      "why": "In questo modello è il regime di rotazione che coincide con la frequenza naturale.",
-      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "tf",
-      "q": "Un impulso specifico più alto significa sempre più spinta.",
-      "ok": false,
-      "why": "Non a potenza fissa. La spinta è 2 η P / V_e.",
-      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "tf",
-      "q": "Una rassegna NASA del 2021 sul rumore di getto dice che il suono di getto misurato seguiva una legge di potenza ottava: potenza acustica proporzionale a ρ₀ A V⁸ / a₀⁵, dove ρ₀ e a₀ sono la densità e la velocità del suono ambiente, A è l’area del getto e V è la velocità del getto. Raddoppiare V moltiplica quella potenza per 2⁸ = 256, cioè 24,1 dB. La legge è la scala a bassa velocità che quegli autori riportano, non una previsione completa del rumore di un motore.",
-      "ok": true,
-      "why": "È scritto nell’unità.",
-      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "tf",
-      "q": "OpenStax University Physics dà la pulsazione di una massa su una molla come ω = √(k/m), quindi la frequenza in hertz è quel valore diviso per 2π. Il calendario MIT 16.50 intitola la lezione 33 “Critical speeds and vibration” e la lezione 38 “Rotordynamics of the jet engine.” La velocità critica in questo modello a una massa è il regime di rotazione che coincide con quella frequenza naturale. L’albero di un motore reale ha più di una frequenza; questa è una prima stima.",
-      "ok": true,
-      "why": "È scritto nell’unità.",
-      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "tf",
-      "q": "A potenza e rendimento fissi, F = 2ηP/V<sub>e</sub>: una velocità di scarico più alta significa meno spinta. Per questo i razzi elettrici servono a lunghe accensioni a bassa spinta, non al lancio.",
-      "ok": true,
-      "why": "È scritto nell’unità.",
-      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "tf",
-      "q": "A pari potenza e rendimento, un propulsore elettrico con impulso specifico di 3000 s spinge meno di uno da 1800 s.",
-      "ok": true,
-      "why": "È scritto nell’unità.",
-      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "mc",
-      "q": "Che cosa corrisponde a «Eighth-power law»?",
-      "opts": [
-        "La potenza acustica scala come V⁸.",
-        "10 log₁₀ di un rapporto di potenze.",
-        "(1/2π) √(k/m).",
-        "Regime di rotazione coincidente con quella frequenza."
-      ],
-      "ok": 0,
-      "why": "Legge di potenza ottava: la potenza acustica scala come V⁸.",
-      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "mc",
-      "q": "Che cosa corrisponde a «Decibel step»?",
-      "opts": [
-        "(1/2π) √(k/m).",
-        "Regime di rotazione coincidente con quella frequenza.",
-        "F = 2ηP/V_e.",
-        "10 log₁₀ di un rapporto di potenze."
+        "gira troppo lentamente",
+        "ha troppe pale",
+        "è troppo pesante",
+        "il suo centro di massa è fuori asse"
       ],
       "ok": 3,
-      "why": "Passo in decibel: 10 log₁₀ di un rapporto di potenze.",
-      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "why": "Lo scostamento in rotazione scuote i cuscinetti.",
       "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
+      "srcName": "NASA: A history of jet noise research"
     },
     {
       "type": "mc",
-      "q": "Che cosa corrisponde a «Pulsazione naturale»?",
+      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "q": "I rivestimenti nel condotto di un motore riducono il rumore…",
       "opts": [
-        "Regime di rotazione coincidente con quella frequenza.",
-        "F = 2ηP/V_e.",
-        "(1/2π) √(k/m).",
-        "Corso MIT sui razzi elettrici."
+        "accelerando il getto",
+        "aggiungendo spinta",
+        "raffreddando il fan",
+        "assorbendo il suono"
+      ],
+      "ok": 3,
+      "why": "Piccoli fori sopra delle celle trasformano il suono in calore.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "q": "I chevron sul bordo di un ugello riducono il rumore…",
+      "opts": [
+        "mescolando il getto più dolcemente",
+        "riscaldando il getto",
+        "bloccando il fan",
+        "chiudendo l’ugello"
+      ],
+      "ok": 0,
+      "why": "Cambiano il modo in cui il getto veloce incontra l’aria esterna.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "q": "A potenza fissa, un propulsore a 3000 s dà quale quota della spinta a 1800 s?",
+      "opts": [
+        "167%",
+        "100%",
+        "60%",
+        "36%"
       ],
       "ok": 2,
-      "why": "Pulsazione naturale: (1/2π) √(k/m).",
-      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "why": "1800/3000 = 0.60, a parità di rendimento.",
       "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
+      "srcName": "NASA: A history of jet noise research"
     },
     {
       "type": "mc",
-      "q": "Che cosa corrisponde a «Critical speed»?",
-      "opts": [
-        "F = 2ηP/V_e.",
-        "Regime di rotazione coincidente con quella frequenza.",
-        "Corso MIT sui razzi elettrici.",
-        "La potenza acustica scala come V⁸."
-      ],
-      "ok": 1,
-      "why": "Velocità critica: regime di rotazione coincidente con quella frequenza.",
       "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "mc",
-      "q": "Che cosa corrisponde a «Limitato dalla potenza»?",
+      "q": "Aumentare la velocità del 10% moltiplica la potenza di rumore V⁸ per circa…",
       "opts": [
-        "F = 2ηP/V_e.",
-        "Corso MIT sui razzi elettrici.",
-        "La potenza acustica scala come V⁸.",
-        "10 log₁₀ di un rapporto di potenze."
+        "2.14",
+        "1.10",
+        "1.80",
+        "8.00"
       ],
       "ok": 0,
-      "why": "Limitato dalla potenza: F = 2ηP/V_e.",
-      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "why": "1.1⁸ = 2.14.",
       "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
+      "srcName": "NASA: A history of jet noise research"
     },
     {
       "type": "mc",
-      "q": "Che cosa corrisponde a «16.522»?",
+      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "q": "Un calo di 10 dB significa che la potenza sonora è…",
       "opts": [
-        "La potenza acustica scala come V⁸.",
-        "10 log₁₀ di un rapporto di potenze.",
-        "(1/2π) √(k/m).",
-        "Corso MIT sui razzi elettrici."
+        "inferiore del dieci per cento",
+        "la metà",
+        "dieci volte minore",
+        "cento volte minore"
       ],
-      "ok": 3,
-      "why": "16.522: corso MIT sui razzi elettrici.",
-      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "ok": 2,
+      "why": "10 log₁₀(1/10) = −10.",
       "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
+      "srcName": "NASA: A history of jet noise research"
     },
     {
       "type": "mc",
-      "q": "Quale termine corrisponde a «Acoustic power scales as V⁸.»?",
-      "opts": [
-        "Passo in decibel",
-        "Legge di potenza ottava",
-        "Pulsazione naturale",
-        "Velocità critica"
-      ],
-      "ok": 1,
-      "why": "Legge di potenza ottava: la potenza acustica scala come V⁸.",
       "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "mc",
-      "q": "Quale termine corrisponde a «10 log₁₀ of a power ratio.»?",
+      "q": "Molti alberi di motori a getto girano sopra la loro prima velocità critica. Devono…",
       "opts": [
-        "Passo in decibel",
-        "Pulsazione naturale",
-        "Velocità critica",
-        "Limitato dalla potenza"
+        "attraversarla rapidamente",
+        "essere appesantiti in volo",
+        "evitare di girare",
+        "fermarsi lì a riposare"
       ],
       "ok": 0,
-      "why": "Passo in decibel: 10 log₁₀ di un rapporto di potenze.",
-      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "why": "Lo smorzamento nei cuscinetti limita le vibrazioni.",
       "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
+      "srcName": "NASA: A history of jet noise research"
     },
     {
       "type": "mc",
-      "q": "Quale termine corrisponde a «(1/2π) √(k/m).»?",
+      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "q": "Gli smorzatori a film d’olio nei cuscinetti usano…",
       "opts": [
-        "Velocità critica",
-        "Limitato dalla potenza",
-        "16.522",
-        "Pulsazione naturale"
+        "blocchi di gomma",
+        "molle di ghiaccio",
+        "un sottile strato d’olio",
+        "carburante compresso"
+      ],
+      "ok": 2,
+      "why": "L’olio si oppone ai moti rapidi e ne sottrae energia.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "q": "La legge V⁸ descrive…",
+      "opts": [
+        "i boom sonici",
+        "il rumore della cellula",
+        "il rumore del fan",
+        "il rumore di miscelazione del getto a basse velocità"
       ],
       "ok": 3,
-      "why": "Pulsazione naturale: (1/2π) √(k/m).",
-      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "why": "Altre sorgenti seguono altre leggi.",
       "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "q": "Quale sorgente domina spesso vicino al suolo quando atterra un moderno aereo di linea?",
+      "opts": [
+        "La cabina",
+        "La cellula e il fan",
+        "La pompa del carburante",
+        "Il solo getto"
+      ],
+      "ok": 1,
+      "why": "I motori sono al minimo, quindi contano carrello e flap.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Rumore del motore, dinamica dei rotori e razzi elettrici",
+      "q": "I propulsori ionici a griglia e quelli Hall hanno entrambi bisogno…",
+      "opts": [
+        "di energia elettrica",
+        "di un ossidante",
+        "di aria esterna",
+        "di una turbopompa"
+      ],
+      "ok": 0,
+      "why": "Di solito la forniscono i pannelli solari.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
     }
   ],
   "cards": [
     {
-      "f": "Legge di potenza ottava",
-      "b": "La potenza acustica scala come V⁸."
+      "f": "Legge V⁸",
+      "b": "La potenza del rumore di miscelazione cresce con l’ottava potenza della velocità del getto, a basse velocità."
     },
     {
-      "f": "Passo in decibel",
-      "b": "10 log₁₀ di un rapporto di potenze."
+      "f": "Variazione di livello da un rapporto di potenze",
+      "b": "10 log₁₀(P₂/P₁) decibel."
     },
     {
-      "f": "Pulsazione naturale",
-      "b": "(1/2π) √(k/m)."
+      "f": "Variazione di livello da un rapporto di velocità secondo V⁸",
+      "b": "80 log₁₀(V₂/V₁) decibel."
     },
     {
-      "f": "Velocità critica",
-      "b": "Regime di rotazione coincidente con quella frequenza."
+      "f": "Raddoppiare la velocità del getto",
+      "b": "256 volte la potenza, cioè +24.1 dB."
     },
     {
-      "f": "Limitato dalla potenza",
-      "b": "F = 2ηP/V_e."
+      "f": "Due sorgenti uguali",
+      "b": "+3 dB."
     },
     {
-      "f": "16.522",
-      "b": "Corso MIT sui razzi elettrici."
+      "f": "Distanza doppia",
+      "b": "−6 dB per una piccola sorgente all’aperto."
     },
     {
-      "f": "Il rumore di getto cresce solo con il quadrato della velocità.",
-      "b": "La rassegna NASA riporta la potenza ottava per quella scala."
+      "f": "Come sommare i decibel",
+      "b": "Trasformali in potenze, somma, riconverti."
     },
     {
-      "f": "La velocità critica è la temperatura di linea rossa.",
-      "b": "In questo modello è il regime di rotazione che coincide con la frequenza naturale."
+      "f": "Prima velocità critica, una massa",
+      "b": "√(k/m)/(2π) in hertz."
     },
     {
-      "f": "Un impulso specifico più alto significa sempre più spinta.",
-      "b": "Non a potenza fissa. La spinta è 2 η P / V_e."
+      "f": "Da hertz a rpm",
+      "b": "Moltiplica per 60."
     },
     {
-      "f": "Raddoppiare la velocità del getto moltiplica la potenza acustica per…",
-      "b": "256"
+      "f": "k = 1 000 000 N/m e m = 10 kg",
+      "b": "50.3 Hz."
     },
     {
-      "f": "Una massa più grande…",
-      "b": "abbassa la frequenza naturale"
+      "f": "Rotodinamica",
+      "b": "Lo studio di come gli alberi in rotazione si flettono e vibrano."
     },
     {
-      "f": "A potenza fissa, un V_e più alto…",
-      "b": "abbassa la spinta"
+      "f": "Bilanciatura",
+      "b": "Togliere o aggiungere piccole masse perché il centro di massa stia sull’asse."
     },
     {
-      "f": "Il MIT 16.522, secondo il syllabus 16.512, copre…",
-      "b": "razzi elettrici"
+      "f": "Smorzatore",
+      "b": "Una parte che sottrae energia a una vibrazione."
     },
     {
-      "f": "La velocità di un getto di esempio raddoppia, e si applica la legge di potenza ottava della NASA. Di che fattore sale la potenza acustica, e di quanti decibel?",
-      "b": "256 volte, ossia 24,1 dB."
+      "f": "Rivestimento acustico",
+      "b": "Una parete del condotto che assorbe il suono."
     },
     {
-      "f": "Un disco di esempio ha k = 1.000.000 N/m e m = 10 kg. Trova la frequenza naturale.",
-      "b": "f = 50.3 Hz."
+      "f": "I chevron",
+      "b": "Bordi dell’ugello a denti di sega che addolciscono la miscelazione."
     },
     {
-      "f": "Fattore di potenza acustica se la velocità sale del 10% secondo la legge di potenza ottava?",
-      "b": "1.1⁸ = 2.14."
+      "f": "Rumore del fan",
+      "b": "Toni e fruscio di pale mobili e fisse."
     },
     {
-      "f": "Un disco più pesante alza o abbassa la frequenza naturale?",
-      "b": "La abbassa. La frequenza va come 1/√m."
+      "f": "Rumore della cellula",
+      "b": "Il suono di carrello, flap e ali."
     },
     {
-      "f": "A potenza fissa, quale esempio dà più spinta, 1800 s o 3000 s?",
-      "b": "1800 s. La spinta scende quando sale la velocità di scarico."
+      "f": "2.3 kW, η = 0.6, 1800 s e 3000 s",
+      "b": "0.156 N e 0.0938 N."
     },
     {
-      "f": "Che cosa dice il syllabus 16.512 che 16.522 copre?",
-      "b": "Razzi elettrici, e piccoli razzi chimici per la propulsione dei satelliti."
+      "f": "Vibrazione laterale",
+      "b": "Flessione di un albero da un lato all’altro."
     },
     {
-      "f": "La velocità di un getto di esempio raddoppia, e si applica la legge di potenza ottava della NASA. Di che fattore sale la potenza acustica, e di quanti decibel? La stessa potenza di esempio di un piccolo propulsore: 2,3 kW e η = 0,6. Confronta la spinta a impulsi specifici di esempio di 1800 s e 3000 s.",
-      "b": "0,156 N a 1800 s, e 0,0938 N a 3000 s."
+      "f": "Perché i getti lenti vincono due volte",
+      "b": "Miglior rendimento propulsivo e molto meno rumore."
     }
   ]
 }

@@ -148,7 +148,7 @@ def bank(n, label):
     return dict(quiz=quiz, cards=cards)
 
 
-def content(n):
+def content(n, extra=None):
     d = UNITS[n]
     o = ['<h3>Unit refresher glossary</h3>' + glossary_dl([(E(a), E(b)) for a, b in d['gloss']])]
     for j, (q, hint, steps, ans) in enumerate(d['tryit'], 1):
@@ -199,7 +199,7 @@ def unit_text(n, x, summary_only=False):
     return x, eqs
 
 
-def films(n, x, extra):
+def films(n, x, lang='en', vid='Video'):
     """the page's own films: caption with a video number and a source number; credit, license and terms move to the Sources list"""
     ids = re.findall(r'<figure class="crs-film[^>]*data-id="([^"]+)"', x)
     for k, fid in enumerate(ids, 1):
@@ -211,12 +211,12 @@ def films(n, x, extra):
         series, who = who, {'Open Yale Courses, PHYS 200 Fundamentals of Physics (Ramamurti Shankar)': 'Shankar, R.', 'TU Delft, Introduction to Aeronautical Engineering': 'Delft-X Aero',
                             'NPTEL, IIT Bombay, Turbomachinery Aerodynamics (Prof. Bhaskar Roy, Prof. A. M. Pradeep)': 'Roy, B., & Pradeep, A. M.'}.get(who, who)
         credit = re.search(r'<span class="crs-film-credit">(.*?)</span></figcaption>', f, re.S)[1]
-        g = one(r'<figcaption>.*?</figcaption>', lambda m: f'<figcaption><span class="crs-film-title"><span class="crs-cap-n">Video <bdi dir="ltr">{n}.{k}</bdi>.</span> {title}\x04film:{fid}\x04</span></figcaption>', f)
+        g = one(r'<figcaption>.*?</figcaption>', lambda m: f'<figcaption><span class="crs-film-title"><span class="crs-cap-n">{vid} <bdi dir="ltr">{n}.{k}</bdi>.</span> {title}\x04film:{fid}\x04</span></figcaption>', f)
         if who != series:
             g = one(r'(id="cite-apa-[^"]*"[^>]*>).*?\.? (?=\((?:19|20)\d\d)', lambda m: m[1] + who + ' ', g)
         x = x[:a] + g + x[b:]
         c = x.index('</figure>', a); d = x.index('<p class="crs-src">', c); e = x.index('</p>', d) + 4
-        tail = re.search(r'Linked for free study only;[^<]*', x[d:e])[0].strip()
+        tail = re.search(r'Linked for free study only;[^<]*', x[d:e])[0].strip() if lang == 'en' else ''
         plain = re.sub(r'<p><a href="https://www\.youtube\.com/watch[^>]*>(.*?)</a>', r'<p><span lang="en" dir="ltr">\1</span>', x[c:d])
         assert plain != x[c:d]
         x = x[:c] + plain + x[e:]
@@ -224,37 +224,19 @@ def films(n, x, extra):
         name = html.unescape(re.sub(r'<[^>]+>', '', title))
         frm = f'From <bdi lang="en" dir="ltr">{series}</bdi>. ' if who != series else ''
         src = f'{bib(who, when, name, url, " [Video]. YouTube")} <span class="crs-srcnote">{frm}{credit.strip()} {tail}</span>'
-        FILM_SRC[fid] = src
+        if lang == 'en':   # the other languages translate the note of this entry
+            FILM_SRC[fid] = src
     return x, len(ids)
 
 
-def build():
-    s, extra, PAN = W.git(PAGE), {}, panels()
-    calc = W.rd('Calculus_I.html')
-    for name in ('courses.css', 'mobile-fix.css', 'courses.js', 'course-ux.css', 'course-ux.js', 'print-unit.css', 'print-unit.js', 'check.js'):
-        m = re.search(r'/' + re.escape(name) + r'\?v=([\w.-]+)', calc)
-        if m and name != 'courses.css':   # courses.css: this page already has the newer version from the senior design pass
-            s = re.sub(r'(/' + re.escape(name) + r'\?v=)[\w.-]+', lambda x: x[1] + m[1], s)
-    import aero101_bank
-    if '.crs-quizapp' not in s[:s.index('<main')]:
-        s = s.replace('<!-- SPFB:START -->', f'<style id="prop-check-style">{aero101_bank.CHECK_CSS}</style><!-- SPFB:START -->', 1)
+def sync(s):
+    """the page at BASE with every correction from text.py; the translations are compared with it (tplus_i18n.py)"""
     for a, b in X.PAGE_SWAP:
         s = swap(s, a, b)
-
-    short = {p['id']: p['short']['en'] for p in PAN}
-    banks, sheet, nf = {}, [], 0
+    sheet = []
     for n in UNITS:
         a = s.index(f'<section class="crs-unit" id="u{n}"'); b = s.index('</section></details>', a)
         x, eqs = unit_text(n, s[a:b]); sheet += eqs
-        label = html.unescape(re.sub(r'<[^>]+>', '', re.search(rf'<h2 id="u{n}-h">(.*?)</h2>', s, re.S)[1])).split(': ', 1)[-1].strip()
-        banks[n] = bank(n, label)
-        x, k = films(n, x, extra); nf += k
-        links = ' and '.join(f'<a href="#{i}">{E(short[i])}</a>' for i in REFRESH[n])
-        back = ' and '.join(f'<a href="{p}#u{u}">{c}, Unit {u}</a>' for (c, p), u in EARLIER[n])
-        ref = f'<p class="crs-refresh">Need a refresher? Review {links} in the Propulsion Toolkit, or go back to {back}.</p>'
-        i = x.index('</p>', x.index('<p class="crs-print-row">')) + 4
-        x = x[:i] + ref + x[i:]
-        x = swap(x, '<h3>Practice problems</h3>', content(n) + '<h3>Practice problems</h3>')
         s = s[:a] + x + s[b:]
         if n in X.SUMMARY:   # the line under the closed unit
             s = one(rf'(<h2 id="u{n}-h">(?:(?!</h2>).)*</h2></div><span class="crs-umeta">).*?(</span></summary>)', lambda m: m[1] + E(X.SUMMARY[n]) + m[2], s)
@@ -280,6 +262,39 @@ def build():
         if key not in seen and 'e_batt' not in key and '120/43' not in key:   # the two sample ratios are not formulas
             seen.add(key); figs.append(figure(t, c))
     s = s[:a] + '<div class="crs-fs">' + ''.join(figs) + '</div>' + s[b:]
+    for a, b in (('Each link is a free public source. Listing a source is not an endorsement.', 'Each one is a free public source, linked in the Sources list. Listing a source is not an endorsement.'),
+                 ('Each free link is a short catch-up:', 'Each of these is a free, short catch-up:')):
+        s = s.replace(a, b)
+    return s
+
+
+def build():
+    s, extra, PAN = W.git(PAGE), {}, panels()
+    calc = W.rd('Calculus_I.html')
+    for name in ('courses.css', 'mobile-fix.css', 'courses.js', 'course-ux.css', 'course-ux.js', 'print-unit.css', 'print-unit.js', 'check.js'):
+        m = re.search(r'/' + re.escape(name) + r'\?v=([\w.-]+)', calc)
+        if m and name != 'courses.css':   # courses.css: this page already has the newer version from the senior design pass
+            s = re.sub(r'(/' + re.escape(name) + r'\?v=)[\w.-]+', lambda x: x[1] + m[1], s)
+    import aero101_bank
+    if '.crs-quizapp' not in s[:s.index('<main')]:
+        s = s.replace('<!-- SPFB:START -->', f'<style id="prop-check-style">{aero101_bank.CHECK_CSS}</style><!-- SPFB:START -->', 1)
+    s = sync(s)
+
+    short = {p['id']: p['short']['en'] for p in PAN}
+    banks, nf = {}, 0
+    for n in UNITS:
+        a = s.index(f'<section class="crs-unit" id="u{n}"'); b = s.index('</section></details>', a)
+        x = s[a:b]
+        label = html.unescape(re.sub(r'<[^>]+>', '', re.search(rf'<h2 id="u{n}-h">(.*?)</h2>', s, re.S)[1])).split(': ', 1)[-1].strip()
+        banks[n] = bank(n, label)
+        x, k = films(n, x); nf += k
+        links = ' and '.join(f'<a href="#{i}">{E(short[i])}</a>' for i in REFRESH[n])
+        back = ' and '.join(f'<a href="{p}#u{u}">{c}, Unit {u}</a>' for (c, p), u in EARLIER[n])
+        ref = f'<p class="crs-refresh">Need a refresher? Review {links} in the Propulsion Toolkit, or go back to {back}.</p>'
+        i = x.index('</p>', x.index('<p class="crs-print-row">')) + 4
+        x = x[:i] + ref + x[i:]
+        x = swap(x, '<h3>Practice problems</h3>', content(n) + '<h3>Practice problems</h3>')
+        s = s[:a] + x + s[b:]
 
     # course glossary: the 30 terms already there plus the unit terms
     a = s.index('<dl class="crs-gl">', s.index('<section id="glossary">')); b = s.index('</dl>', a)
@@ -318,13 +333,11 @@ def build():
     box = ('<section class="sp-hub sp-stick crs-sources" id="sources" role="doc-endnotes" aria-labelledby="sources-h" data-pagefind-ignore><h2 id="sources-h">Sources</h2>'
            '<p>References for this course, in the order they first appear. Linked lectures and readings remain under their own terms. Saving Planets original course material is licensed '
            f'<a rel="license noopener" href="{CC}">CC BY-NC-SA 4.0</a>.</p><ol class="crs-sources-list"></ol></section>')
-    main = main.replace('Each link is a free public source. Listing a source is not an endorsement.', 'Each one is a free public source, linked in the Sources list. Listing a source is not an endorsement.').replace('Each free link is a short catch-up:', 'Each of these is a free, short catch-up:')
     s = s[:a] + main + box + s[b:]
     s, order, gone = W.renumber(s, 'en', extra)
     assert not gone and nf == 16
 
-    O.PAGE = PAGE
-    s = O.render(s)
+    s = render(s)
     s = regroup(O.sub_page(tplus.sub_html(O.sub_page(tplus.lazy_katex(s), O.pre)), sub))
     s = externalize({'en': s}, PAGE)['en']
     assert '\x04' not in s and '\x01' not in s
@@ -336,13 +349,20 @@ def build():
     fronts = Counter(re.sub(r'\W+', ' ', c['f'].lower()).strip() for d in banks.values() for c in d['cards'])
     qs = Counter(q['q'].lower() for d in banks.values() for q in d['quiz'])
     assert max(fronts.values()) == max(qs.values()) == 1, [k for k, v in (fronts + qs).items() if v > 1]
-    print(len(order), 'sources ·', nf, 'films ·', sum(len(u['tryit']) for u in UNITS.values()), 'Try it cards · 260 questions · 260 flashcards ·', len(terms), 'glossary terms ·', len(figs), 'formulas on the sheet')
+    print(len(order), 'sources ·', nf, 'films ·', sum(len(u['tryit']) for u in UNITS.values()), 'Try it cards · 260 questions · 260 flashcards ·', len(terms), 'glossary terms')
 
 
 # the shared toolkit helper, given this course's data
 W.TOOLKIT, W.BASE, W.PAGE = TOOLKIT, BASE, PAGE
 FILM_SRC = {}
-W.film_entry = lambda lang, fid: FILM_SRC[fid]  # noqa: E731
+film_entry = W.film_entry = lambda lang, fid: FILM_SRC[fid]  # noqa: E731
+pre = O.pre
+sub_page = lambda s, f=sub: O.sub_page(s, f)  # noqa: E731
+
+
+def render(s):
+    O.PAGE = PAGE
+    return O.render(s)
 
 if __name__ == '__main__':
     build()

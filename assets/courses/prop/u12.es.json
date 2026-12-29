@@ -2,337 +2,385 @@
   "quiz": [
     {
       "type": "mc",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "En un motor sólido, el combustible y el oxidante están…",
+      "opts": [
+        "bombeados como líquidos",
+        "en dos depósitos",
+        "tomados del aire",
+        "mezclados en un solo grano sólido"
+      ],
+      "ok": 3,
+      "why": "Una vez encendido, el grano arde en su superficie expuesta.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
       "q": "La ley de velocidad de combustión es…",
       "opts": [
-        "r = a P^n",
-        "r = P / a",
-        "r = constant",
-        "r = V_e"
-      ],
-      "ok": 0,
-      "why": "NASA TM X-52393.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "mc",
-      "q": "Una pared más delgada…",
-      "opts": [
-        "baja la tensión circunferencial",
-        "no cambia la tensión",
-        "deja de arder",
-        "sube la tensión circunferencial"
+        "r = nPᵃ",
+        "r = aP + n",
+        "r = P/a",
+        "r = aPⁿ"
       ],
       "ok": 3,
-      "why": "S = P R / t.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "why": "Las constantes a y n pertenecen a un propulsante concreto.",
       "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
     },
     {
       "type": "mc",
-      "q": "Un revestimiento ablativo…",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "Un exponente de combustión mayor que 1 haría el motor…",
       "opts": [
-        "es un refrigerante líquido",
-        "es el ignitor",
-        "se descompone y se erosiona",
-        "nunca cambia de forma"
+        "de presión constante",
+        "imposible de encender",
+        "inestable",
+        "muy seguro"
       ],
       "ok": 2,
-      "why": "NASA TM X-52393.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "why": "Más presión produciría gas más rápido de lo que la tobera podría liberarlo.",
       "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
     },
     {
       "type": "mc",
-      "q": "El control vectorial de empuje…",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "Un grano de combustión frontal da…",
       "opts": [
-        "es el impulso específico",
-        "cambia la dirección del empuje",
-        "solo cambia la presión de cámara",
-        "es la ley de velocidad de combustión"
-      ],
-      "ok": 1,
-      "why": "La definición del informe.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "tf",
-      "q": "El exponente de la velocidad de combustión es universal.",
-      "ok": false,
-      "why": "Ese informe dice que es una propiedad del propergol, típicamente de 0,4 a casi 1.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "tf",
-      "q": "Una pared de carcasa más delgada baja la tensión circunferencial.",
-      "ok": false,
-      "why": "La tensión es la presión por el radio entre el espesor, así que una pared más delgada sube la tensión.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "tf",
-      "q": "La ablación significa que el revestimiento no cambia.",
-      "ok": false,
-      "why": "Ese informe dice que el material ablativo se descompone y se erosiona.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "tf",
-      "q": "Un grano sólido es una mezcla de combustible y oxidante que arde sin un oxidante inyectado aparte. Su velocidad de combustión sigue r = a Pⁿ, donde a y n dependen del propergol.",
-      "ok": true,
-      "why": "Esto está escrito en la unidad.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "tf",
-      "q": "Un informe de análisis de motores de la NASA de 1974 define el espesor de web como el espesor de propergol consumido en la normal a la superficie de combustión. A ritmo constante, el tiempo es el web dividido por r.",
-      "ok": true,
-      "why": "Esto está escrito en la unidad.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "tf",
-      "q": "La fórmula de la NASA Glenn para la velocidad de salida ideal usa una sola relación de calores específicos. El calendario del MIT 16.50 (CC BY-NC-SA) tiene lecciones sobre el flujo en tobera de gases reaccionantes y sobre calores específicos que dependen de la temperatura, porque un escape real no mantiene un solo gamma. Cambiar gamma en la fórmula de la NASA cambia la velocidad. Esa comparación es una comprobación de sensibilidad, no una solución de flujo con reacción.",
-      "ok": true,
-      "why": "Esto está escrito en la unidad.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "tf",
-      "q": "La carcasa de un motor de propergol sólido suele ser un cilindro cuya tensión principal en la pared es la circunferencial, S = P R<sub>c</sub> / t<sub>w</sub>. Por eso, una pared más delgada necesita un material más resistente.",
-      "ok": true,
-      "why": "Esto está escrito en la unidad.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "tf",
-      "q": "El control vectorial de empuje cambia la dirección del empuje: un empuje F girado un ángulo pequeño δ tiene una componente lateral F sin δ.",
-      "ok": true,
-      "why": "Esto está escrito en la unidad.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "mc",
-      "q": "¿Qué corresponde a «Grain»?",
-      "opts": [
-        "La carga sólida de combustible y oxidante.",
-        "Arde en la cara extrema.",
-        "Espesor consumido en la normal a la superficie.",
-        "S = P R_c / t_w."
-      ],
-      "ok": 0,
-      "why": "Grano: la carga sólida de combustible y oxidante.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "mc",
-      "q": "¿Qué corresponde a «End-burning»?",
-      "opts": [
-        "Espesor consumido en la normal a la superficie.",
-        "S = P R_c / t_w.",
-        "Revestimiento que se descompone y se erosiona.",
-        "Arde en la cara extrema."
+        "un empuje muy alto y breve",
+        "un empuje que sube hasta agotarse el motor",
+        "ningún empuje",
+        "un empuje bajo y casi constante"
       ],
       "ok": 3,
-      "why": "Combustión frontal: arde en la cara extrema.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "why": "El área en combustión no cambia y es pequeña.",
       "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
     },
     {
       "type": "mc",
-      "q": "¿Qué corresponde a «Web»?",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "Un grano con un hueco central redondo que arde hacia fuera tiene un área de combustión que…",
       "opts": [
-        "S = P R_c / t_w.",
-        "Revestimiento que se descompone y se erosiona.",
-        "Espesor consumido en la normal a la superficie.",
-        "Dirigir girando el empuje."
+        "disminuye con el tiempo",
+        "crece con el tiempo",
+        "se mantiene constante",
+        "es cero"
+      ],
+      "ok": 1,
+      "why": "El hueco se ensancha. El empuje sube, lo que se llama combustión progresiva.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "Un hueco en forma de estrella sirve para…",
+      "opts": [
+        "aligerar el motor",
+        "enfriar la carcasa",
+        "mantener casi constante el área de combustión",
+        "guiar el cohete"
       ],
       "ok": 2,
-      "why": "Web: espesor consumido en la normal a la superficie.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "why": "Las puntas de la estrella se queman mientras el círculo crece.",
       "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
     },
     {
       "type": "mc",
-      "q": "¿Qué corresponde a «Esfuerzo circunferencial»?",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "El espesor de web es…",
       "opts": [
-        "Revestimiento que se descompone y se erosiona.",
-        "S = P R_c / t_w.",
-        "Dirigir girando el empuje.",
-        "La carga sólida de combustible y oxidante."
+        "la anchura de la tobera en su punto más estrecho",
+        "el espesor de la carcasa metálica",
+        "la profundidad de propulsante quemada",
+        "la longitud del motor"
+      ],
+      "ok": 2,
+      "why": "Se mide en ángulo recto con la superficie de combustión.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "Un web de 120 mm a 10 mm/s arde durante…",
+      "opts": [
+        "1.2 s",
+        "12 s",
+        "120 s",
+        "1200 s"
       ],
       "ok": 1,
-      "why": "Esfuerzo circunferencial: S = P R_c / t_w.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "why": "120/10.",
       "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
     },
     {
       "type": "mc",
-      "q": "¿Qué corresponde a «Ablative»?",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "El esfuerzo circunferencial en un cilindro delgado es…",
       "opts": [
-        "Revestimiento que se descompone y se erosiona.",
-        "Dirigir girando el empuje.",
-        "La carga sólida de combustible y oxidante.",
-        "Arde en la cara extrema."
+        "PR/(2t)",
+        "Pt/R",
+        "PR/t",
+        "P/(Rt)"
+      ],
+      "ok": 2,
+      "why": "Es el doble del esfuerzo longitudinal.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "Duplicar el radio de la carcasa con igual presión y pared multiplica el esfuerzo circunferencial…",
+      "opts": [
+        "por dos",
+        "por un medio",
+        "por cuatro",
+        "por uno"
       ],
       "ok": 0,
-      "why": "Ablativo: revestimiento que se descompone y se erosiona.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "why": "S es proporcional a R.",
       "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
     },
     {
       "type": "mc",
-      "q": "¿Qué corresponde a «TVC»?",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "Un revestimiento ablativo protege la tobera…",
       "opts": [
-        "La carga sólida de combustible y oxidante.",
-        "Arde en la cara extrema.",
-        "Espesor consumido en la normal a la superficie.",
-        "Dirigir girando el empuje."
+        "carbonizándose y desgastándose",
+        "manteniéndose frío",
+        "reflejando la luz",
+        "haciendo circular combustible"
+      ],
+      "ok": 0,
+      "why": "Los gases que desprende también se llevan calor.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "Una vez encendidos, la mayoría de los motores sólidos…",
+      "opts": [
+        "se detienen cuando se les ordena",
+        "no se pueden regular ni apagar con facilidad",
+        "necesitan una turbobomba",
+        "arden durante horas con una presión de cámara muy baja"
+      ],
+      "ok": 1,
+      "why": "La evolución de su empuje la fija la forma del grano.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "Un empuje de 500 kN girado 4° tiene una fuerza lateral de unos…",
+      "opts": [
+        "500 kN",
+        "125 kN",
+        "2 kN",
+        "35 kN"
       ],
       "ok": 3,
-      "why": "CVE: dirigir girando el empuje.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "why": "500 × sin 4° = 34.9.",
       "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
     },
     {
       "type": "mc",
-      "q": "¿Qué término corresponde a «The solid fuel-oxidizer charge.»?",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "El control vectorial de empuje cambia…",
       "opts": [
-        "Combustión frontal",
-        "Grano",
-        "Web",
-        "Esfuerzo circunferencial"
-      ],
-      "ok": 1,
-      "why": "Grano: la carga sólida de combustible y oxidante.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "mc",
-      "q": "¿Qué término corresponde a «Burns on the end face.»?",
-      "opts": [
-        "Combustión frontal",
-        "Web",
-        "Esfuerzo circunferencial",
-        "Ablativo"
+        "la dirección del empuje",
+        "toda la plataforma de lanzamiento",
+        "la velocidad de la bomba que alimenta el motor",
+        "la composición del combustible"
       ],
       "ok": 0,
-      "why": "Combustión frontal: arde en la cara extrema.",
-      "topic": "Granos sólidos, toberas con reacción, carcasas y control vectorial de empuje",
+      "why": "Guía el vehículo.",
       "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "Un cardán permite a un motor…",
+      "opts": [
+        "pivotar",
+        "quemar combustible sólido",
+        "girar como una turbina",
+        "volver a arrancar"
+      ],
+      "ok": 0,
+      "why": "Muchos motores líquidos se guían así.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "En régimen estacionario, en la cámara…",
+      "opts": [
+        "el gas producido es igual al gas que sale",
+        "no sale gas",
+        "la presión es cero",
+        "el grano deja de arder y la presión cae"
+      ],
+      "ok": 0,
+      "why": "Si se produce más del que sale, la presión sube.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "Usar un solo γ para el escape de un cohete real es…",
+      "opts": [
+        "una regla válida solo para sólidos",
+        "una aproximación",
+        "un cálculo exacto",
+        "un método prohibido"
+      ],
+      "ok": 1,
+      "why": "La mezcla y sus calores específicos cambian al enfriarse.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "NASA TM X-52393 da como presión de cámara típica de los motores sólidos…",
+      "opts": [
+        "14.7 psi",
+        "4 a 10 psi",
+        "400 a 1000 psi",
+        "40 000 psi"
+      ],
+      "ok": 2,
+      "why": "El informe es de finales de la década de 1960.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "1000 psi, un radio de 60 in y una pared de 0.5 in dan un esfuerzo circunferencial de…",
+      "opts": [
+        "500 psi",
+        "120 000 psi",
+        "30 000 psi",
+        "60 000 psi"
+      ],
+      "ok": 1,
+      "why": "1000 × 60/0.5.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Granos sólidos, toberas reactivas, carcasas y vectorización de empuje",
+      "q": "El aislante entre el grano y la carcasa sirve para…",
+      "opts": [
+        "sujetar la tobera",
+        "hacer que el grano arda más rápido cerca de la pared",
+        "añadir empuje",
+        "mantener el gas caliente lejos de la pared"
+      ],
+      "ok": 3,
+      "why": "La pared pierde resistencia cuando se calienta.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
     }
   ],
   "cards": [
     {
-      "f": "Grano",
-      "b": "La carga sólida de combustible y oxidante."
+      "f": "Ley de velocidad de combustión",
+      "b": "r = aPⁿ, con a y n de ensayos de ese propulsante."
     },
     {
-      "f": "Combustión frontal",
-      "b": "Arde en la cara extrema."
+      "f": "Gas producido por un grano",
+      "b": "ṁ = ρ A<sub>b</sub> r."
     },
     {
-      "f": "Web",
-      "b": "Espesor consumido en la normal a la superficie."
+      "f": "Tiempo de combustión a velocidad constante",
+      "b": "Web/r."
     },
     {
-      "f": "Esfuerzo circunferencial",
-      "b": "S = P R_c / t_w."
+      "f": "Presión de cámara estacionaria",
+      "b": "Varía como A<sub>b</sub>^(1/(1 − n))."
     },
     {
-      "f": "Ablativo",
-      "b": "Revestimiento que se descompone y se erosiona."
+      "f": "Por qué n debe ser menor que 1",
+      "b": "De lo contrario la presión se dispara."
     },
     {
-      "f": "TVC",
-      "b": "Dirigir girando el empuje."
+      "f": "Grano de combustión frontal",
+      "b": "Arde como una vela: empuje bajo y estable."
     },
     {
-      "f": "El exponente de la velocidad de combustión es universal.",
-      "b": "Ese informe dice que es una propiedad del propergol, típicamente de 0,4 a casi 1."
+      "f": "Grano de combustión interna",
+      "b": "Arde hacia fuera desde un hueco central: más área, más empuje."
     },
     {
-      "f": "Una pared de carcasa más delgada baja la tensión circunferencial.",
-      "b": "La tensión es la presión por el radio entre el espesor, así que una pared más delgada sube la tensión."
+      "f": "Progresiva, neutra, regresiva",
+      "b": "Un empuje que sube, se mantiene o baja."
     },
     {
-      "f": "La ablación significa que el revestimiento no cambia.",
-      "b": "Ese informe dice que el material ablativo se descompone y se erosiona."
+      "f": "Esfuerzo circunferencial de una carcasa delgada",
+      "b": "PR/t."
     },
     {
-      "f": "La ley de velocidad de combustión es…",
-      "b": "r = a P^n"
+      "f": "Esfuerzo longitudinal de una carcasa",
+      "b": "PR/(2t), la mitad del esfuerzo circunferencial."
     },
     {
-      "f": "Una pared más delgada…",
-      "b": "sube la tensión circunferencial"
+      "f": "Ablación",
+      "b": "El material se carboniza, se descompone y se lleva el calor."
     },
     {
-      "f": "Un revestimiento ablativo…",
-      "b": "se descompone y se erosiona"
+      "f": "Refrigeración regenerativa",
+      "b": "El combustible circula por la pared antes de arder, en motores líquidos."
     },
     {
-      "f": "El control vectorial de empuje…",
-      "b": "cambia la dirección del empuje"
+      "f": "Fuerza lateral de un empuje girado",
+      "b": "F sin δ."
     },
     {
-      "f": "Coeficientes de ejemplo, no un propergol concreto: a = 0,05 y n = 0,4, con P = 1000 psi (el extremo alto del intervalo típico de 400 a 1000 psi de ese informe). Halla la velocidad de combustión.",
-      "b": "r = 0.792 in/s."
+      "f": "Formas de girar el empuje",
+      "b": "Motor con cardán, tobera móvil, aletas de chorro o inyección de fluido."
     },
     {
-      "f": "Carcasa de ejemplo: P = 1000 psi, R_c = 60 in, t_w = 0,5 in. Halla la tensión circunferencial.",
-      "b": "S = 120,000 psi."
+      "f": "Encendedor",
+      "b": "Una pequeña carga que enciende el grano."
     },
     {
-      "f": "Un empuje de ejemplo de 1,000,000 lbf se gira 5°. Halla la componente lateral.",
-      "b": "Unos 87,200 lbf."
+      "f": "Puntos fuertes de los motores sólidos",
+      "b": "Simples, listos al instante, empuje muy alto."
     },
     {
-      "f": "¿Velocidad de combustión si n = 0 y a = 0,05, a cualquier presión?",
-      "b": "0,05 in/s. El término de presión desaparece."
+      "f": "Límites de los motores sólidos",
+      "b": "Menor I<sub>sp</sub> y poco control tras el encendido."
     },
     {
-      "f": "¿Sobre qué arde un grano de combustión frontal?",
-      "b": "La cara extrema, no un conducto interno. La clasificación del informe."
+      "f": "1 000 000 lbf giradas 5°",
+      "b": "Unas 87 200 lbf de fuerza lateral."
     },
     {
-      "f": "¿Por qué no basta un solo gamma para una tobera con reacción?",
-      "b": "La composición y la temperatura cambian los calores específicos, así que gamma no es un solo número. El calendario del MIT lo enumera como lecciones propias."
+      "f": "Factor de seguridad",
+      "b": "Resistencia dividida entre el esfuerzo en servicio."
     },
     {
-      "f": "¿Cuándo dice ese informe de la NASA que un revestimiento ablativo de tobera es aceptable?",
-      "b": "Cuando el rendimiento no se ve gravemente afectado por un cambio en el contorno de la tobera o en el área de la garganta."
+      "f": "Comprobación de sensibilidad",
+      "b": "Cambia un dato y mira cuánto se mueve la respuesta."
     }
   ]
 }

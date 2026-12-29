@@ -113,6 +113,29 @@ def english_left(h):
     return m[0] if m and re.search(r'\b(the|of|and|is|are|with|from|to|that|this|an|it|at|on|for)\b', m[0]) and len(re.findall(r'\b(the|of|and|is|are|with|from|this|for|that|by|its)\b', m[0])) >= 2 else ''
 
 
+# titles whose two lines are one name ("Introduzione all’" + "ingegneria aerospaziale"); elsewhere the first line names the field
+ONE_NAME = ('Intro_to_Aerospace_Engineering.html', 'General_Chemistry_I.html')
+
+
+def whole_name(w, page, lang, read):
+    """the name in a review link is exactly the course name in the heading of that page, without its code and without the lab part"""
+    s = read(f'{lang}/{page}')
+    tidy = lambda t: re.sub(r' (I{1,3})\b', lambda m: f' {len(m[1])}', re.sub('[\u200e\u200f\u2066-\u2069]', '', text(t)).replace('\xa0', ' ')).casefold().strip()  # noqa: E731
+    core = lambda t: re.split(r'\s*[(+|]', tidy(t))[0]  # noqa: E731
+    h1 = re.search(r'<h1\b[^>]*>(.*?)</h1>', s, re.S)[1]
+    one = re.search(r'crs-t-line1">(.*?)</span>\s*<span class="crs-t-line', h1, re.S)
+    two = re.search(r'crs-t-line2">(.*)</span>', h1, re.S)
+    if not (one and two):
+        return tidy(w) == core(h1)
+    if page == 'Intro_to_Programming.html':   # its second line only says "for engineers"
+        return tidy(w) == tidy(one[1])
+    if page in ONE_NAME:
+        a = tidy(one[1])
+        return tidy(w) == a + ('' if a.endswith('’') else ' ') + core(two[1])
+    # any other second line must also open the page's title: "العامة 1" under "الكيمياء العامة 1" is half a name, even on a page not listed above
+    return tidy(w) == core(two[1]) and core(re.search(r'<title>(.*?)</title>', s, re.S)[1]).startswith(core(two[1]))
+
+
 def check(cid, read):
     page_name = name_of(cid)
     bad, n = [], Counter()
@@ -147,8 +170,10 @@ def check(cid, read):
         if eqs(s) != eqs(en):   # the small formulas around the title, as shown and as read aloud
             no(f'a formula around the title differs from the English: {[b[1] for a, b in zip(eqs(en), eqs(s)) if a != b]}')
         for p in re.findall(r'<p class="crs-refresh">.*?</p>', s, re.S):   # the name of another course in a review link: all of it, no course number, not in capitals
-            for x in re.findall(r'<a href="\w+\.html[^"]*">(.*?)</a>', p, re.S):
+            for page, x in re.findall(r'<a href="(\w+\.html)[^"]*">(.*?)</a>', p, re.S):
                 w = re.split('[,،]', text(x))[0].strip()
+                if not whole_name(w, page, lang, read):
+                    no(f'not the whole name of {page} in a review link: {text(x)}')
                 if '(' in w or w.isupper() or re.match(r'(pour|para|per) |للمهندسين|למהנדסים', w):
                     no(f'a cut or odd course name in a review link: {text(x)}')
         gl = lambda b: [text(h) for t, h in b if t == 'dd']  # noqa: E731
@@ -284,10 +309,13 @@ def plant(cid, read):
         'a wrong canonical': (f'ar/{name}', S(r'(rel="canonical" href="[^"]*/)ar/', r'\1')),
         'a menu link to the English site': (f'fr/{name}', S(r'(id="topnav".*?href=")(Oceans\.html)', r'\1../\2')),
         'a text link to the English site': (f'he/{name}', S(r'(<main.*?href=")(\w+\.html)', r'\1../\2')),
+        'a course name without its first word': (f'he/{name}', lambda t: re.sub(r'(<p class="crs-refresh">.*?<a href="\w+\.html[^"]*">)[^ <,]+ ', r'\1', t, count=1, flags=re.S)),
         'a course name in capitals': (f'it/{name}', lambda t: re.sub(r'(<p class="crs-refresh">.*?<a href="\w+\.html[^"]*">)([^<,]*)', lambda m: m[1] + m[2].upper(), t, count=1, flags=re.S)),
         'a changed formula beside the title': (f'es/{name}', S(r'(<span aria-hidden="true" data-eq=")([^"]*)', r'\1\2)')),
         'a source number removed': (f'es/{name}', S(r'<sup class="crs-cite">.*?</sup>', '')),
     }
+    if 'data-eq=' not in read(f'es/{name}'):   # a page without formulas beside its title
+        del tests['a changed formula beside the title']
     base = Counter(check(cid, read)[0])
     miss = []
     for what, (f, change) in tests.items():
@@ -296,6 +324,13 @@ def plant(cid, read):
         new = Counter(check(cid, lambda x, f=f, t=t: t if x == f else read(x))[0]) - base
         print('found' if new else 'NOT FOUND', '-', what, '->', (list(new) or [''])[0][:110])
         miss += [] if new else [what]
+    # names in review links, one by one: half names that were once published, and short names that are right
+    for w, page, lang, right in (('ingegneria aerospaziale', 'Intro_to_Aerospace_Engineering.html', 'it', False), ('Ingeniería aeroespacial', 'Intro_to_Aerospace_Engineering.html', 'es', False),
+                                 ('l’ingénierie aérospatiale', 'Intro_to_Aerospace_Engineering.html', 'fr', False), ('العامة 1', 'General_Chemistry_I.html', 'ar', False), ('כללית 1', 'General_Chemistry_I.html', 'he', False),
+                                 ('Introduzione all’ingegneria aerospaziale', 'Intro_to_Aerospace_Engineering.html', 'it', True), ('Circuits', 'Circuits.html', 'fr', True), ('الكيمياء العامة 1', 'General_Chemistry_I.html', 'ar', True)):
+        ok = whole_name(w, page, lang, read) == right
+        print('found' if ok else 'NOT FOUND', '-', 'the right name' if right else 'half a course name', '->', lang, w)
+        miss += [] if ok else [w]
     return miss
 
 
