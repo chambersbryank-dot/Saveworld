@@ -75,7 +75,7 @@ OBJ_Q = B.S(
     'היחידה הזו מבקשת מכם: {x}')
 
 
-# The quiz app shuffles questions, so these three carry their own subject or numbers: 'unit.question' -> text (Dec 28 2026)
+# The quiz app shuffles questions, so these carry their own subject or numbers: 'unit.question' -> text (Dec 28 2026)
 STANDALONE = {
     "2.6": {
         "en": "In the atmosphere, it gets colder all the way up.",
@@ -93,6 +93,22 @@ STANDALONE = {
         "it": "Un aereo da 1100 kg ha un’ala di 16.2 m² e C_L,max = 1.6. Trova la sua velocità di stallo al livello del mare (ρ = 1.227 kg/m³). Dai la risposta in m/s.",
         "he": "למטוס במסה 1100 kg יש כנף של 16.2 m² ו-C_L,max = 1.6. מצאו את מהירות ההזדקרות שלו בגובה פני הים (ρ = 1.227 kg/m³). כתבו את התשובה ב-m/s."
     },
+    "3.12": {
+        "en": "An airplane has a 16.2 m² wing and flies at 55 m/s in air of density 1.227 kg/m³. Find its drag if C_D = 0.032. Give your answer in N.",
+        "fr": "Un avion a une aile de 16.2 m² et vole à 55 m/s dans un air de masse volumique 1.227 kg/m³. Trouvez sa traînée si C_D = 0.032. Donnez la réponse en N.",
+        "es": "Un avión tiene un ala de 16.2 m² y vuela a 55 m/s en aire de densidad 1.227 kg/m³. Halla su resistencia si C_D = 0.032. Da la respuesta en N.",
+        "ar": "لطائرة جناح مساحته 16.2 m² وتطير بسرعة 55 m/s في هواء كثافته 1.227 kg/m³. أوجد سحبها إذا كان C_D = 0.032. أعطِ الإجابة بـN.",
+        "it": "Un aereo ha un’ala di 16.2 m² e vola a 55 m/s in aria di densità 1.227 kg/m³. Trova la sua resistenza se C_D = 0.032. Dai la risposta in N.",
+        "he": "למטוס יש כנף של 16.2 m² והוא טס ב-55 m/s באוויר שצפיפותו 1.227 kg/m³. מצאו את הגרר שלו אם C_D = 0.032. כתבו את התשובה ב-N."
+    },
+    "4.11": {
+        "en": "An airplane has C_D0 = 0.025, e = 0.8 and AR = 7.5. Find C_D at C_L = 0.36.",
+        "fr": "Un avion a C_D0 = 0.025, e = 0.8 et AR = 7.5. Trouvez C_D à C_L = 0.36.",
+        "es": "Un avión tiene C_D0 = 0.025, e = 0.8 y AR = 7.5. Halla C_D con C_L = 0.36.",
+        "ar": "لطائرة C_D0 = 0.025 وe = 0.8 وAR = 7.5. أوجد C_D عند C_L = 0.36.",
+        "it": "Un aereo ha C_D0 = 0.025, e = 0.8 e AR = 7.5. Trova C_D con C_L = 0.36.",
+        "he": "למטוס יש C_D0 = 0.025, e = 0.8 ו-AR = 7.5. מצאו את C_D ב-C_L = 0.36."
+    },
     "4.12": {
         "en": "A wing has e = 0.8 and C_D0 = 0.025. Its AR rises from 7.5 to 15. What is the new (L/D)max?",
         "fr": "Une aile a e = 0.8 et C_D0 = 0.025. Son AR passe de 7.5 à 15. Que vaut la nouvelle (L/D)max ?",
@@ -100,6 +116,94 @@ STANDALONE = {
         "ar": "جناح له e = 0.8 وC_D0 = 0.025. ترتفع AR من 7.5 إلى 15. ما قيمة (L/D)max الجديدة؟",
         "it": "Un’ala ha e = 0.8 e C_D0 = 0.025. Il suo AR passa da 7.5 a 15. Quanto vale la nuova (L/D)max?",
         "he": "לכנף יש e = 0.8 ו-C_D0 = 0.025. ה-AR שלה עולה מ-7.5 ל-15. מהו (L/D)max החדש?"
+    },
+    "5.10": {
+        "en": "An airplane has about 957 N of drag at 55 m/s. What power does level flight require? Give your answer in kW.",
+        "fr": "Un avion a environ 957 N de traînée à 55 m/s. Quelle puissance le vol en palier exige-t-il ? Donnez la réponse en kW.",
+        "es": "Un avión tiene unos 957 N de resistencia a 55 m/s. ¿Qué potencia exige el vuelo nivelado? Da la respuesta en kW.",
+        "ar": "لطائرة سحب نحو 957 N عند 55 m/s. ما القدرة التي يتطلبها الطيران الأفقي؟ أعطِ الإجابة بـkW.",
+        "it": "Un aereo ha circa 957 N di resistenza a 55 m/s. Quale potenza richiede il volo livellato? Dai la risposta in kW.",
+        "he": "למטוס יש כ-957 N גרר ב-55 m/s. איזה הספק דורשת טיסה אופקית? כתבו את התשובה ב-kW."
+    },
+    "5.13": {
+        "en": "A jet flies 5,235 km with L/D = 17. How far does it fly if L/D rises to 20 and nothing else changes? Give your answer in km.",
+        "fr": "Un avion à réaction parcourt 5235 km avec L/D = 17. Quelle distance parcourt-il si L/D passe à 20 et que rien d’autre ne change ? Donnez la réponse en km.",
+        "es": "Un reactor vuela 5235 km con L/D = 17. ¿Qué distancia vuela si L/D sube a 20 y nada más cambia? Da la respuesta en km.",
+        "ar": "تقطع طائرة نفاثة 5235 km مع L/D = 17. ما المسافة التي تقطعها إذا ارتفعت L/D إلى 20 ولم يتغير شيء آخر؟ أعطِ الإجابة بـkm.",
+        "it": "Un jet percorre 5235 km con L/D = 17. Quanta strada percorre se L/D sale a 20 e nient’altro cambia? Dai la risposta in km.",
+        "he": "מטוס סילון טס 5235 km עם L/D = 17. כמה רחוק הוא טס אם L/D עולה ל-20 ושום דבר אחר לא משתנה? כתבו את התשובה ב-km."
+    },
+    "5.14": {
+        "en": "An airplane’s best L/D is 13.7. How far can it glide from 1,500 m in still air? Give your answer in km.",
+        "fr": "La meilleure finesse d’un avion est de 13.7. Jusqu’où peut-il planer depuis 1500 m en air calme ? Donnez la réponse en km.",
+        "es": "El mejor L/D de un avión es 13.7. ¿Hasta dónde puede planear desde 1500 m en aire en calma? Da la respuesta en km.",
+        "ar": "أفضل L/D لطائرة هي 13.7. إلى أي مسافة يمكنها الانزلاق من 1500 m في هواء ساكن؟ أعطِ الإجابة بـkm.",
+        "it": "L’efficienza massima di un aereo è 13.7. Quanto lontano può planare da 1500 m in aria calma? Dai la risposta in km.",
+        "he": "ה-L/D הטוב ביותר של מטוס הוא 13.7. כמה רחוק הוא יכול לדאות מגובה 1500 m באוויר שקט? כתבו את התשובה ב-km."
+    },
+    "6.10": {
+        "en": "A glider’s CG is 11.25 cm from its nose and its neutral point is at 13 cm. Its mean chord is 8 cm. Find its static margin.",
+        "fr": "Le CG d’un planeur est à 11.25 cm du nez et son point neutre à 13 cm. Sa corde moyenne est de 8 cm. Trouvez sa marge statique.",
+        "es": "El CG de un planeador está a 11.25 cm de la nariz y su punto neutro a 13 cm. Su cuerda media es de 8 cm. Halla su margen estático.",
+        "ar": "مركز ثقل طائرة شراعية على بعد 11.25 cm من مقدمتها ونقطتها المحايدة عند 13 cm. وترها المتوسط 8 cm. أوجد هامشها الساكن.",
+        "it": "Il CG di un aliante è a 11.25 cm dal muso e il suo punto neutro a 13 cm. La sua corda media è 8 cm. Trova il suo margine statico.",
+        "he": "ה-CG של דאון נמצא 11.25 cm מהחרטום והנקודה הניטרלית שלו ב-13 cm. המיתר הממוצע שלו 8 cm. מצאו את השוליים הסטטיים שלו."
+    },
+    "6.11": {
+        "en": "A glider has a 50 g wing at x = 10 cm and a 10 g tail at x = 40 cm. How much nose weight m at x = 0 puts the CG at 12 cm? Give your answer in g.",
+        "fr": "Un planeur a une aile de 50 g à x = 10 cm et un empennage de 10 g à x = 40 cm. Quelle masse de lest m à x = 0 place le CG à 12 cm ? Donnez la réponse en g.",
+        "es": "Un planeador tiene un ala de 50 g en x = 10 cm y una cola de 10 g en x = 40 cm. ¿Qué lastre m en x = 0 coloca el CG a 12 cm? Da la respuesta en g.",
+        "ar": "لطائرة شراعية جناح 50 g عند x = 10 cm وذيل 10 g عند x = 40 cm. ما ثقل المقدمة m عند x = 0 الذي يضع CG عند 12 cm؟ أعطِ الإجابة بـg.",
+        "it": "Un aliante ha un’ala di 50 g a x = 10 cm e una coda di 10 g a x = 40 cm. Quale zavorra m a x = 0 porta il CG a 12 cm? Dai la risposta in g.",
+        "he": "לדאון יש כנף של 50 g ב-x = 10 cm וזנב של 10 g ב-x = 40 cm. איזו משקולת אף m ב-x = 0 מציבה את ה-CG ב-12 cm? כתבו את התשובה ב-g."
+    },
+    "7.14": {
+        "en": "Higher propulsive efficiency is a direct fuel and CO₂ saving: every kilogram of jet fuel burned produces about 3.16 kg of CO₂.",
+        "fr": "Un meilleur rendement propulsif économise directement du carburant et du CO₂ : chaque kilogramme de kérosène brûlé produit environ 3.16 kg de CO₂.",
+        "es": "Un mayor rendimiento propulsivo ahorra directamente combustible y CO₂: cada kilogramo de queroseno quemado produce unos 3.16 kg de CO₂.",
+        "ar": "كفاءة الدفع الأعلى توفير مباشر للوقود وCO₂: كل كيلوغرام من وقود الطائرات يُحرق ينتج نحو 3.16 kg من CO₂.",
+        "it": "Un rendimento propulsivo più alto è un risparmio diretto di carburante e di CO₂: ogni chilogrammo di cherosene bruciato produce circa 3.16 kg di CO₂.",
+        "he": "נצילות הנעה גבוהה יותר היא חיסכון ישיר בדלק וב-CO₂: כל קילוגרם דלק סילוני שנשרף מייצר כ-3.16 kg של CO₂."
+    },
+    "7.20": {
+        "en": "The thrust of a jet engine comes from giving the air passing through it more momentum.",
+        "fr": "La poussée d’un moteur à réaction vient de la quantité de mouvement ajoutée à l’air qui le traverse.",
+        "es": "El empuje de un motor a reacción viene de dar más cantidad de movimiento al aire que lo atraviesa.",
+        "ar": "يأتي دفع المحرك النفاث من إعطاء الهواء المار عبره كمية حركة أكبر.",
+        "it": "La spinta di un motore a getto viene dalla quantità di moto data all’aria che lo attraversa.",
+        "he": "הדחף של מנוע סילון נובע מתוספת התנע שהוא נותן לאוויר שעובר דרכו."
+    },
+    "8.14": {
+        "en": "Each extra kilogram of instrument on a satellite needs more propellant to reach orbit, so satellites are built to be light.",
+        "fr": "Chaque kilogramme d’instrument en plus sur un satellite demande plus d’ergols pour atteindre l’orbite ; les satellites sont donc conçus pour être légers.",
+        "es": "Cada kilogramo más de instrumentos en un satélite necesita más propelente para llegar a la órbita, así que los satélites se construyen ligeros.",
+        "ar": "كل كيلوغرام إضافي من الأجهزة على القمر الصناعي يحتاج إلى مزيد من الوقود الدافع لبلوغ المدار، لذلك تُبنى الأقمار الصناعية خفيفة.",
+        "it": "Ogni chilogrammo di strumenti in più su un satellite richiede più propellente per raggiungere l’orbita, perciò i satelliti si costruiscono leggeri.",
+        "he": "כל קילוגרם נוסף של מכשירים בלוויין דורש יותר חומר הודף כדי להגיע למסלול, ולכן לוויינים נבנים קלים."
+    },
+    "8.15": {
+        "en": "A rocket’s Δv depends on its exhaust speed and on the ratio of its starting mass to its final mass.",
+        "fr": "Le Δv d’une fusée dépend de sa vitesse d’éjection et du rapport entre sa masse initiale et sa masse finale.",
+        "es": "El Δv de un cohete depende de su velocidad de escape y de la relación entre su masa inicial y su masa final.",
+        "ar": "يعتمد Δv للصاروخ على سرعة العادم وعلى نسبة كتلته الابتدائية إلى كتلته النهائية.",
+        "it": "Il Δv di un razzo dipende dalla velocità di scarico e dal rapporto tra la massa iniziale e la massa finale.",
+        "he": "ה-Δv של רקטה תלוי במהירות הפליטה וביחס בין המסה ההתחלתית למסה הסופית שלה."
+    },
+    "9.15": {
+        "en": "Debris in orbit threatens satellites, so spacecraft are increasingly designed to be disposed of at the end of their lives.",
+        "fr": "Les débris en orbite menacent les satellites, si bien que les engins spatiaux sont de plus en plus conçus pour être éliminés en fin de vie.",
+        "es": "Los desechos en órbita amenazan a los satélites, así que las naves espaciales se diseñan cada vez más para poder retirarse al final de su vida.",
+        "ar": "يهدد الحطام في المدار الأقمار الصناعية، لذلك تُصمم المركبات الفضائية بشكل متزايد بحيث يمكن التخلص منها في نهاية عمرها.",
+        "it": "I detriti in orbita minacciano i satelliti, perciò i veicoli spaziali sono progettati sempre più spesso per essere smaltiti a fine vita.",
+        "he": "פסולת במסלול מאיימת על לוויינים, ולכן חלליות מתוכננות יותר ויותר כך שאפשר יהיה לסלק אותן בסוף חייהן."
+    },
+    "10.14": {
+        "en": "Less drag, less weight and better engines all cut fuel burn, and less fuel burn means less CO₂.",
+        "fr": "Moins de traînée, moins de masse et de meilleurs moteurs réduisent tous la consommation de carburant, et moins de carburant brûlé signifie moins de CO₂.",
+        "es": "Menos resistencia, menos peso y mejores motores reducen el consumo de combustible, y quemar menos combustible significa menos CO₂.",
+        "ar": "تقليل السحب والوزن وتحسين المحركات كلها تخفض استهلاك الوقود، واستهلاك وقود أقل يعني CO₂ أقل.",
+        "it": "Meno resistenza, meno peso e motori migliori riducono tutti il consumo di carburante, e bruciare meno carburante significa meno CO₂.",
+        "he": "פחות גרר, פחות משקל ומנועים טובים יותר מקטינים כולם את צריכת הדלק, ופחות דלק שנשרף פירושו פחות CO₂."
     }
 }
 

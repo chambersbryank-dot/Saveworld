@@ -89,7 +89,7 @@
     },
     {
       "type": "tf",
-      "q": "Il memorandum NASA TM X-52393 (Lewis Research Center) dice che un grano solido è una miscela di combustibile e ossidante che brucia senza un ossidante iniettato a parte. I grani si classificano a combustione di testa o a combustione interna, a seconda della superficie lasciata bruciare. Lo stesso rapporto dà la legge di velocità di combustione r = a P^n, con l’esponente n in genere da 0,4 a quasi 1,0. Il coefficiente a e l’esponente appartengono a quel propellente; i numeri sotto sono esempi, non una formula pubblicata per un motore nominato. Lo stesso rapporto dice che si raggiunge uno stato stazionario quando il gas prodotto eguaglia il gas che lascia la camera, e che il progettista fissa quella pressione con il propellente, la dimensione dell’ugello e l’area della superficie di combustione. La lezione 9 del MIT 16.50 è intitolata “Solid propellant gas generators; stability; grain designs.”",
+      "q": "Un grano solido è una miscela di combustibile e ossidante che brucia senza un ossidante iniettato a parte. La sua velocità di combustione segue r = a Pⁿ, dove a e n dipendono dal propellente.",
       "ok": true,
       "why": "È scritto nell’unità.",
       "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
@@ -116,7 +116,7 @@
     },
     {
       "type": "tf",
-      "q": "Quel rapporto dice che l’involucro di un motore a propellente solido è di solito un cilindro, che lo sforzo principale di parete è lo sforzo circonferenziale, e che le pressioni di camera tipiche sono da 400 a 1000 psi. OpenStax definisce lo sforzo come forza su area. Un taglio diametrale di un cilindro uguaglia la forza di pressione P × 2 R_c × L alle due forze di parete 2 × S × t_w × L, quindi S = P R_c / t_w. Pareti più sottili richiedono un materiale più resistente, che è il punto di progetto enunciato in quel rapporto.",
+      "q": "L’involucro di un motore a propellente solido è di solito un cilindro il cui sforzo principale di parete è quello circonferenziale, S = P R<sub>c</sub> / t<sub>w</sub>. Una parete più sottile richiede quindi un materiale più resistente.",
       "ok": true,
       "why": "È scritto nell’unità.",
       "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
@@ -125,7 +125,7 @@
     },
     {
       "type": "tf",
-      "q": "Lo stesso rapporto dice che un rivestimento ablativo (plastica o gomma con fibre refrattarie) rilascia gas di decomposizione e si erode, e si usa dove è accettabile l’ingrandimento della gola. Un rivestimento refrattario si usa dove il contorno non deve cambiare. L’isolamento tra grano e involucro tiene il gas caldo lontano dalla parete. Il controllo vettoriale della spinta significa cambiare la direzione della spinta: i motori a liquido spesso articolano il motore; i solidi spostano l’ugello, oppure usano alette a getto, oppure iniettano fluido attraverso la parete dell’ugello. Una spinta F ruotata di un piccolo angolo δ ha una componente laterale F sin δ.",
+      "q": "Il controllo vettoriale della spinta cambia la direzione della spinta: una spinta F ruotata di un piccolo angolo δ ha una componente laterale F sin δ.",
       "ok": true,
       "why": "È scritto nell’unità.",
       "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",

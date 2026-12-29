@@ -104,8 +104,8 @@ TR = {
  'يجب أن يحمل قضيب 90 kN مع σ_allow = 150 MPa. أصغر مساحة هي…', 'Una barra deve portare 90 kN con σ_allow = 150 MPa. L’area minima è…',
  'מוט צריך לשאת 90 kN עם σ_allow = 150 MPa. השטח הקטן ביותר הוא…'),
 '…so the smallest round rod has a diameter of about…': (
- '…donc la plus petite tige ronde a un diamètre d’environ…', '…así que la barra redonda más pequeña tiene un diámetro de unos…',
- '…لذا فأصغر قضيب دائري قطره نحو…', '…quindi la barra tonda più piccola ha un diametro di circa…', '…לכן למוט העגול הקטן ביותר קוטר של בערך…'),
+ 'Une tige ronde doit porter 90 kN avec σ_allow = 150 MPa. Son plus petit diamètre est d’environ…', 'Una barra redonda debe soportar 90 kN con σ_allow = 150 MPa. Su diámetro mínimo es de unos…',
+ 'يجب أن يحمل قضيب دائري 90 kN مع σ_allow = 150 MPa. أصغر قطر له نحو…', 'Una barra tonda deve portare 90 kN con σ_allow = 150 MPa. Il suo diametro minimo è di circa…', 'מוט עגול צריך לשאת 90 kN עם σ_allow = 150 MPa. הקוטר הקטן ביותר שלו הוא בערך…'),
 'A bar in uniaxial tension σ is cut at 45°. The shear stress on that plane is…': (
  'Une barre en traction simple σ est coupée à 45°. La contrainte de cisaillement sur ce plan est…', 'Una barra a tracción uniaxial σ se corta a 45°. La tensión cortante en ese plano es…',
  'يُقطع قضيب تحت شدّ أحادي σ بزاوية 45°. إجهاد القص على ذلك المستوى هو…', 'Una barra a trazione monoassiale σ è tagliata a 45°. La tensione tangenziale su quel piano è…',
