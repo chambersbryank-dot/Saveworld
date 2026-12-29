@@ -1,0 +1,171 @@
+{
+ "sheet": "Phoenix_Islands_Protected_Area",
+ "source": "data/teacher-sheets/en/Phoenix_Islands_Protected_Area.json",
+ "note": "Answer spec for the scientific gate, added with PIPA-002. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong value, units and citations. PIPA-002 changes no printed number; the 3.12 percent share is now also the no-fishing share as of 2022 (IUCN 2025).",
+ "answers": [
+  {
+   "id": "PIPA-AREA-12",
+   "ledger_id": "PIPA-002",
+   "inputs": {
+    "area_km2": 408250,
+    "share": 0.12
+   },
+   "formula": "area_km2 * share",
+   "units": "km2",
+   "expected": 48990,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 48990,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "48,990"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "PIPA-AREA-3.12",
+   "ledger_id": "PIPA-002",
+   "inputs": {
+    "area_km2": 408250,
+    "share": 0.0312
+   },
+   "formula": "area_km2 * share",
+   "units": "km2",
+   "expected": 12737.4,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 12737,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "12,737"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "PIPA-RATIO",
+   "ledger_id": "PIPA-002",
+   "inputs": {
+    "a": 48990,
+    "b": 12737
+   },
+   "formula": "a / b",
+   "units": "ratio",
+   "expected": 3.846274946,
+   "tolerance": 0.0001,
+   "rounding": {
+    "decimals": 2
+   },
+   "rounded_expected": 3.85,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "3\\.85"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "PIPA-DROP",
+   "ledger_id": "PIPA-002",
+   "inputs": {
+    "d2014": 5206,
+    "d2015": 16
+   },
+   "formula": "(d2014 - d2015) / d2014",
+   "units": "fraction",
+   "expected": 0.9969266231,
+   "tolerance": 0.0001,
+   "rounding": {
+    "decimals": 3
+   },
+   "rounded_expected": 0.997,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "99\\.7 percent"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "PIPA-RATE-2014",
+   "ledger_id": "PIPA-002",
+   "inputs": {
+    "days": 5206,
+    "vessels": 155
+   },
+   "formula": "days / vessels",
+   "units": "days per vessel",
+   "expected": 33.5870967742,
+   "tolerance": 0.0001,
+   "rounding": {
+    "decimals": 1
+   },
+   "rounded_expected": 33.6,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "33\\.6"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "PIPA-RATE-2015",
+   "ledger_id": "PIPA-002",
+   "inputs": {
+    "days": 16,
+    "vessels": 12
+   },
+   "formula": "days / vessels",
+   "units": "days per vessel",
+   "expected": 1.3333333333,
+   "tolerance": 0.0001,
+   "rounding": {
+    "decimals": 1
+   },
+   "rounded_expected": 1.3,
+   "wrong_patterns": [],
+   "correct_patterns": [],
+   "require_correct_in_english": false
+  },
+  {
+   "id": "PIPA-SPECIES",
+   "ledger_id": "PIPA-002",
+   "inputs": {
+    "coral": 200,
+    "fish": 500,
+    "mammals": 18,
+    "birds": 44,
+    "listed": 800
+   },
+   "formula": "listed - (coral + fish + mammals + birds)",
+   "units": "species",
+   "expected": 38,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 38,
+   "wrong_patterns": [],
+   "correct_patterns": [],
+   "require_correct_in_english": false
+  },
+  {
+   "id": "PIPA-CURRENCY",
+   "ledger_id": "PIPA-002",
+   "inputs": {
+    "share_as_of_2022": 3.12
+   },
+   "formula": "share_as_of_2022",
+   "units": "percent of PIPA in the no-fishing zone as of 2022",
+   "expected": 3.12,
+   "rounding": {
+    "decimals": 2
+   },
+   "rounded_expected": 3.12,
+   "wrong_patterns": [
+    "has been closed to all commercial fishing"
+   ],
+   "correct_patterns": [
+    "as of 2022"
+   ],
+   "require_correct_in_english": true
+  }
+ ]
+}
