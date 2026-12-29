@@ -45,6 +45,7 @@ DRAFT = '--missing' in sys.argv
 B = importlib.import_module(f'{CID}_plus.build')
 W, PAGE, UNITS, one = B.W, B.PAGE, B.UNITS, B.one
 DIR = HERE / f'{CID}_plus' / 'i18n'
+OWN_FILMS = not hasattr(B, 'UNIT_FILMS')   # Propulsion: its films were on the page before Template+
 
 
 # ---------------------------------------------------------------- tables
@@ -217,8 +218,7 @@ def carry(old, new, tr, lang):
                     if x in mem.block:
                         out.append(mem.block[x])
                         continue
-                    assert not re.search(r'[A-Za-z]{3}', re.sub(r'\x01EQ\d+\x01|<[^>]*>', '', x)), x[:200]
-                    out.append(TAG.sub(lambda m: mem.tag.get(m[0], m[0]), x))
+                    out.append(''.join(mem.tag.get(t, t) if i % 2 else t if re.fullmatch(r'\s*(?:\x01EQ\d+\x01)?\s*', t) else seg(t, lang) for i, t in enumerate(TAG.split(x))))
                 elif 'crs-eqtext' in x[0]:
                     out.append(''.join(x))
                 else:
@@ -235,7 +235,7 @@ def sync(tr, en_old, en_new, lang):
     g = tr[t[1]:t[2]]
     dl = lambda x: dict(re.findall(r'<dt>(.*?)</dt><dd>(.*?)</dd>', x, re.S))  # noqa: E731
     old, new = dl(en_old[o[1]:o[2]]), dl(en_new[n[1]:n[2]])
-    assert list(old) == list(new) and len(dl(g)) == len(old)
+    assert list(old) == list(new) and len(re.findall('<dt>', g)) == len(old)
     for k, v in new.items():
         if v != old[k]:
             term, text = seg('dt:' + k if 'dt:' + k in PAGE_T else k, lang), seg(v, lang)
@@ -332,6 +332,17 @@ def course_name(page, lang):
     return re.split(r'\s\+\s', name)[0]   # "Physics I + Lab (PHYS 110/110L)" is called "Physics I" in a link
 
 
+def players(s, calc):
+    """the film player, the quiz app and its styles, for a page that does not have them yet"""
+    s = one(r'<link rel="preload" as="style" href="[^"]*video-text\.css[^"]*"[^>]*><noscript class="crit-ns"><link rel="stylesheet" href="[^"]*video-text\.css[^"]*"></noscript>', '', s)
+    s = one(r'(assets/courses\.js\?v=[^"]+" defer></script>)', r'\1<script src="../assets/courses/nasa-film.js?v=20261209a" defer></script>', s)
+    ver = re.search(r'/check\.js\?v=([\w.-]+)', calc)[1]
+    s = s.replace('<!-- SPFB-JS:START -->', f'<script src="../assets/courses/check.js?v={ver}" defer></script><!-- SPFB-JS:START -->', 1)
+    s = s.replace('<!-- SPFB:START -->', f'<style id="{B.CID}-check-style">{aero101_bank.CHECK_CSS}</style><!-- SPFB:START -->', 1)
+    assert f'{B.CID}-check-style' in s and 'check.js?v=' in s
+    return s
+
+
 def build(lang, PAN, en_old, en_new):
     extra = {}
     s = sync(W.git(f'{lang}/{PAGE}'), en_old, en_new, lang)
@@ -341,15 +352,14 @@ def build(lang, PAN, en_old, en_new):
     s = one(nav, lambda m: re.search(nav, calc, re.S)[0].replace('Calculus_I', PAGE[:-5]), s)
     s = one(foot, lambda m: re.search(foot, W.rd(f'{lang}/{PAGE}'), re.S)[0], s)
     for name in ('courses.css', 'mobile-fix.css', 'courses.js', 'course-ux.css', 'course-ux.js', 'print-unit.css', 'print-unit.js'):
-        m = re.search(r'/' + re.escape(name) + r'\?v=([\w.-]+)', calc)
+        m = re.search(r'/' + re.escape(name) + r'\?v=([\w.-]+)', EN_PAGE if OWN_FILMS else calc)
         if m:
             s = re.sub(r'(/' + re.escape(name) + r'\?v=)[\w.-]+', lambda x: x[1] + m[1], s)
-    s = one(r'<link rel="preload" as="style" href="[^"]*video-text\.css[^"]*"[^>]*><noscript class="crit-ns"><link rel="stylesheet" href="[^"]*video-text\.css[^"]*"></noscript>', '', s)
-    s = one(r'(assets/courses\.js\?v=[^"]+" defer></script>)', r'\1<script src="../assets/courses/nasa-film.js?v=20261209a" defer></script>', s)
-    ver = re.search(r'/check\.js\?v=([\w.-]+)', calc)[1]
-    s = s.replace('<!-- SPFB-JS:START -->', f'<script src="../assets/courses/check.js?v={ver}" defer></script><!-- SPFB-JS:START -->', 1)
-    s = s.replace('<!-- SPFB:START -->', f'<style id="{B.CID}-check-style">{aero101_bank.CHECK_CSS}</style><!-- SPFB:START -->', 1)
-    assert f'{B.CID}-check-style' in s and 'check.js?v=' in s
+    if OWN_FILMS:   # a page from the senior design pass already has the film player, the quiz app and the banks: only their versions change
+        for name in ('nasa-film.js', 'check.js'):
+            s = one(r'(/' + re.escape(name) + r'\?v=)[\w.-]+', lambda m: m[1] + re.search(r'/' + re.escape(name) + r'\?v=([\w.-]+)', EN_PAGE)[1], s)
+    else:
+        s = players(s, calc)
 
     p = DIR / 'fix.txt'
     for row in p.read_text(encoding='utf-8').splitlines() if p.exists() else []:
@@ -371,7 +381,7 @@ def build(lang, PAN, en_old, en_new):
         banks[n] = bank(n, lang, topic)
         src = f'../assets/courses/{B.CID}/u{n}.{lang}.json'
         go = f'<button type="button" class="btn crs-btn crs-go">{FT.START[lang]}</button></div>'
-        x = one(r'<h3>([^<]*)</h3><div class="crs-fc"[^>]*>.*?</div><h3>([^<]*)</h3><form\b[^>]*>.*?</form>',
+        x = x if OWN_FILMS else one(r'<h3>([^<]*)</h3><div class="crs-fc"[^>]*>.*?</div><h3>([^<]*)</h3><form\b[^>]*>.*?</form>',
                 lambda m: (f'<h3>{m[1]}</h3><div class="crs-deck" data-unit="u{n}" data-src="{src}"><p class="crs-start-lead">{FT.CARDS20[lang]}</p>{go}'
                            f'<h3>{m[2]}</h3><div class="crs-quizapp" data-unit="u{n}" data-src="{src}"><p class="crs-start-lead">{FT.QUEST20[lang]}</p>{go}'), x)
         links = AND.join(f'<a href="#{i}">{E(short[i])}</a>' for i in B.REFRESH[n])
@@ -379,11 +389,14 @@ def build(lang, PAN, en_old, en_new):
         t = look(line, lang).replace('\u00a0', '&nbsp;')
         ref = '<p class="crs-refresh">' + t.replace('{links}', links).replace('{back}', back) + '</p>'
         i = x.index('</p>', x.index('<p class="crs-print-row">')) + 4
-        f = W.films(lang, n).replace('<span class="crs-film-time"><bdi dir="ltr">None</bdi></span>', '')
-        for fid, _ in B.UNIT_FILMS[n]:   # the lecturer, as in the English citation
+        if OWN_FILMS:
+            x = x[:i] + ref + x[i:]
+            x = B.films(n, x, lang, FN.T[lang]['vid'])[0]
+        f = '' if OWN_FILMS else W.films(lang, n).replace('<span class="crs-film-time"><bdi dir="ltr">None</bdi></span>', '')
+        for fid, _ in [] if OWN_FILMS else B.UNIT_FILMS[n]:   # the lecturer, as in the English citation
             w = re.search(r'id="cite-apa-' + re.escape(fid) + r'"[^>]*>([^<]*?) (?=\(\d{4})', EN_PAGE)[1]
             f = one(r'(id="cite-apa-' + re.escape(fid) + r'"[^>]*>)[^<]*?\. (?=\(\d{4})', lambda m: m[1] + w + ' ', f)
-        x = x[:i] + ref + f + x[i:]
+        x = x if OWN_FILMS else x[:i] + ref + f + x[i:]
         k = x.rfind('<h3', 0, x.index('<ol class="crs-prac">'))
         x = x[:k] + content(n, lang, ans, extra) + x[k:]
         s = s[:a] + x + s[b:]
@@ -544,11 +557,14 @@ def main():
     global EN_PAGE
     EN_PAGE = W.rd(PAGE)
     L = lambda en: {'en': en, **{k: look(en, k) for k in LANGS}}  # noqa: E731
-    W.UNIT_FILMS = {n: [(f, L(t)) for f, t in v] for n, v in B.UNIT_FILMS.items()}
+    W.UNIT_FILMS = {n: [(f, L(t)) for f, t in v] for n, v in getattr(B, 'UNIT_FILMS', {}).items()}
     W.TOOLKIT = {'id': B.TOOLKIT['id'], 'title': L(B.TOOLKIT['title']['en']), 'intro': L(B.TOOLKIT['intro']['en'])}
     W.film_entry = lambda lang, fid: note(B.film_entry('en', fid), lang)
     en_old = W.git(PAGE)
     en_new = B.sync(en_old)
+    for n in UNITS if OWN_FILMS else ():   # the source entry of each film
+        a = en_new.index(f'<section class="crs-unit" id="u{n}"')
+        B.films(n, en_new[a:en_new.index('</section></details>', a)])
     PAN, pages, orders, banks = panels(), {}, {}, {}
     for lang in LANGS:
         pages[lang], orders[lang], banks[lang] = build(lang, PAN, en_old, en_new)

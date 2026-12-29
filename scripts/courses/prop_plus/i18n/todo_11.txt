@@ -1,0 +1,170 @@
+blade length
+corrected flow
+altitude
+fuel flow
+A compressor map plots pressure ratio against…
+Lines of constant corrected speed cross it.
+Corrected flow is…
+It keeps the Mach numbers inside the machine comparable.
+temperatures
+pressures
+speeds
+areas
+θ in the corrected-flow formula is a ratio of…
+It is the stagnation temperature over a reference temperature.
+becomes most efficient
+breaks down and can reverse
+stops needing work
+turns supersonic everywhere
+Beyond the surge line, the flow…
+Surge can damage an engine in moments.
+They remove the need to test the engine at any other speed
+They change the blade shape
+They make engines lighter
+One map then covers many altitudes and temperatures
+Why do engineers use corrected values?
+Only the corrected speed and flow set the working point.
+Four stages with a ratio of 1.4 each give…
+air flows against rising pressure and separates easily
+each stage cools the air
+the fuel must mix with the air one stage at a time in each row
+the shaft needs balance
+An axial compressor has many stages because…
+Each stage can add only a modest pressure rise.
+they handle no heat
+their flow goes toward lower pressure
+they spin faster
+their blades are made of a lighter metal
+Turbines need fewer stages than compressors because…
+Falling pressure keeps the flow attached, so each stage can do more.
+burns fuel
+adds work to the flow from the shaft
+turns the flow and slows it
+spins with the shaft
+A stator row…
+Rotors add work. Stators turn swirl into pressure.
+Blade speed is 250 m/s and the added swirl is 100 m/s. The work per kilogram is…
+a coat of paint
+water inside the shaft
+a thin layer of cooler air on its surface
+a thicker wall
+Film cooling protects a blade with…
+The air leaves through small holes in the blade.
+a heat pipe in the disk
+a layer of paint that carries heat to the disk
+jets of air hitting the inside of the wall
+cold fuel
+Impingement cooling uses…
+The jets carry heat away from the inner surface.
+at room temperature
+halfway between
+as cold as the coolant
+as hot as the gas
+A cooling effectiveness of 0 means that the metal is…
+(T_gas − T_metal) is zero.
+always supersonic
+free of friction
+three-dimensional, unsteady and viscous
+simple and steady
+NASA Glenn says designers of centrifugal compressors rely on tests and computation because the flow is…
+No single formula covers it.
+outward
+along the shaft only
+into the turbine first
+backward
+A centrifugal compressor sends the air…
+It gives a large pressure rise in one stage, but a wide engine.
+the distance from the working point to the surge line
+the speed of the shaft
+the time it takes the compressor to reach its full speed
+the weight of the compressor
+Surge margin is…
+Engines keep a margin for gusts, wear and quick throttle changes.
+the fuel price
+the flight path
+the largest stress that each blade can carry
+where the engine really runs on the map
+The operating line shows…
+It must stay clear of the surge line.
+save fuel
+raise the thrust
+send more air through the turbine cooling holes
+keep the compressor away from surge
+Opening bleed valves during starting helps to…
+They let extra air out of the front stages.
+twice the actual flow
+zero
+half the actual flow
+the actual flow
+At 288.15 K and 101.325 kPa, corrected flow equals…
+θ = δ = 1 at the reference condition used here.
+Three stages at 1.5 give an overall ratio of…
+Corrected mass flow
+Corrected speed
+θ and δ
+Stagnation temperature and pressure, each divided by a reference value.
+Compressor map axes
+Pressure ratio against corrected flow, with lines of corrected speed.
+Surge
+Breakdown of the flow through the whole compressor.
+Rotating stall
+Patches of stalled flow that travel around a blade row.
+Euler work for axial flow
+U × Δv, blade speed times added swirl.
+Rotor and stator
+The rotor adds work. The stator turns swirl into pressure.
+Overall ratio of N equal stages
+(stage ratio)^N.
+Number of stages from a target ratio
+ln(overall)/ln(stage), rounded up.
+Why compressors stall
+The flow climbs against rising pressure.
+Cooling effectiveness
+(T_gas − T_metal)/(T_gas − T_coolant).
+Three ways to cool a blade
+Internal passages, impingement jets and film cooling.
+Thermal barrier coating
+A ceramic layer that keeps heat out of the metal.
+Axial or centrifugal
+Axial: slim, many stages. Centrifugal: wide, big rise in one stage.
+Solidity
+Blade chord divided by blade spacing.
+Three stages at 1.5
+Overall ratio 3.375.
+Two-spool engine
+Two shafts at different speeds, each driving part of the compressor.
+Variable stators
+Stator blades that turn to keep good flow angles at part speed.
+100 lb/s at 576 °R, δ = 1, with NASA’s 518 °R reference
+105.4 lb/s corrected.
+Axial compressor
+A compressor whose air flows along the shaft.
+Centrifugal compressor
+A compressor that throws the air outward.
+Compressor map
+A chart of pressure ratio, corrected flow, speed and efficiency.
+How far cooling brings the metal from the gas temperature toward the coolant’s.
+Operating line
+The set of points on a map where the engine runs.
+Rotor
+A row of blades that spins with the shaft.
+Stage
+One rotor row and one stator row.
+Stator
+A row of fixed blades.
+A compressor takes in 50 kg/s at a stagnation temperature of 250 K and pressure of 40 kPa. Find its corrected flow, with 288.15 K and 101.325 kPa as the reference.
+θ = T/T_ref and δ = p/p_ref. Corrected flow is ṁ√θ/δ.
+θ = 250/288.15 = 0.8676 and √θ = 0.9315.
+Corrected flow = 50 × 0.9315/0.3948 = 118.0 kg/s.
+118 kg/s. At altitude the machine works as hard, aerodynamically, as with 118 kg/s at sea level.
+How many compressor stages with a pressure ratio of 1.3 each are needed for an overall ratio of 30?
+Solve 1.3^N = 30 with logarithms, then round up.
+Check: 1.3^13 = 30.3.
+13 stages.
+A rotor’s blade speed is 300 m/s, and it adds 130 m/s of swirl to the air. Find the work per kilogram, the temperature rise and the pressure ratio from 288 K at 88% efficiency.
+Euler’s equation for axial flow at one radius: w = U × Δv, where Δv is the added swirl.
+39 kJ/kg, 38.8 K and a pressure ratio of 1.48.
+Turbine gas is at 1700 K and cooling air at 850 K. The cooling effectiveness is 0.60. Find the metal temperature.
+Effectiveness = (T_gas − T_metal)/(T_gas − T_coolant).
+T_metal = 1700 − 0.60 × (1700 − 850) = 1190 K.
+1190 K, more than 500 K below the gas temperature.

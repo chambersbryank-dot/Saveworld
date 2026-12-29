@@ -1,0 +1,144 @@
+Propulsion Toolkit
+Short refreshers on the units, scaling, vectors, powers and logarithms that Propulsion uses every week, with worked examples and practice you can check on this page. They add to the textbooks and do not replace them: each one names the section to read.
+Each proportion holds only while everything else stays fixed. Wind power ∝ v³ for a fixed air density and rotor area; a spring’s period ∝ √m for an ideal spring. In this course, thrust ∝ ṁ at fixed speeds, ideal exhaust speed ∝ √(T₀/M), with M the molar mass, for the same γ and pressure ratio, and jet noise power ∝ V⁸ for the same jet.
+The dot product A · B = AₓBₓ + A_yB_y = AB cos θ is a single number. In this course, a thrust F turned by a small angle δ keeps F cos δ along the rocket and gains F sin δ sideways.
+eˣ and ln x undo each other. For positive numbers, logarithms turn products into sums and powers into multiples, and ln(a/b) = ln a − ln b. This course uses them in the rocket equation, the Breguet range equation and decibels, which use log₁₀.
+To solve ln(m₀/m_f) = x, use m₀/m_f = e^x. Gas formulas raise a pressure ratio to a power that is not a whole number: for γ = 1.4, 10^((γ − 1)/γ) = 10^0.2857 = 1.93. To undo a power, use its reciprocal: if T₀/T = 1.8, then p₀/p = 1.8^3.5 = 7.82.
+Rusty on any of these? Each of these is a free, short catch-up: ideal gases and the first and second laws (
+Compute a corrected flow and say why engineers use it.
+Read the surge line, speed lines and operating line on a compressor map.
+Find the work, temperature rise and pressure ratio of a stage.
+Describe three ways to cool a turbine blade.
+Compute ideal exit speed at two values of γ.
+Work with decibels from a power ratio.
+Each one is a free public source, linked in the Sources list. Listing a source is not an endorsement.
+The incoming air already carries momentum ṁ₀V₀, called ram drag. Net thrust is gross thrust minus ram drag. On a test stand V₀ = 0, so the thrust is real, but thrust power and propulsive efficiency are zero.
+Momentum grows with speed, but energy grows with speed squared. For the same thrust, a slower and larger jet needs less power. The energy that does not become thrust power is left behind as motion of the air in the wake.
+An engine moves forward because its exhaust pushes on the air behind it.
+Thrust is the reaction to speeding up the flow that goes through the engine.
+In the ideal cycle, a hotter turbine inlet does not change the efficiency at a given π. It does raise the net work per kilogram, so the engine can be smaller. In real engines, with losses, it also helps efficiency.
+Real thermal efficiency is below the ideal value, because the compressor, burner and turbine all have losses. The heat the cycle rejects leaves with the exhaust.
+The air leaves the compressor so hot that little fuel can be added before the turbine limit is reached, and the net work falls.
+Each area ratio above 1 fits two Mach numbers, one subsonic and one supersonic. The pressure at the exit decides which one appears.
+A shock wave slows supersonic flow suddenly. It keeps the stagnation temperature but lowers the stagnation pressure, so isentropic relations do not hold across it. Pressure recovery is the share of the stagnation pressure an inlet keeps.
+Higher turbine inlet temperature gives more specific thrust and, in a real engine with losses, better thermal efficiency. Blade materials and cooling set the limit.
+Turbine blades are cooled mainly with air taken from the compressor (Unit 11). A pressure loss in the burner leaves less pressure for the nozzle and cuts the thrust.
+Hotter gas needs more area to pass the same flow, so an engine with an afterburner needs a nozzle that can open wider.
+How compressor stages do work, corrected flow, what a compressor map shows and why surge matters, and the three ways turbine blades are cooled.
+A compressor stage is a spinning rotor row followed by a fixed stator row. The rotor adds speed and swirl to the air. The stator turns the flow and slows it, which raises the pressure further.
+The work per kilogram in a stage is blade speed times added swirl, w = U Δc_θ. The air’s stagnation temperature rises by w/c_p, and the pressure rises with it. Losses make the pressure rise smaller than the ideal value.
+Air in a compressor flows toward higher pressure, so it separates from the blades easily. Each stage can only raise the pressure a little, and axial compressors need many stages. Their ratios multiply: three sample stages at 1.5 give 1.5³ = 3.375. Turbine flow goes toward lower pressure, so a turbine needs fewer stages.
+Corrected flow is the flow the machine would pass at a standard temperature and pressure: ṁ_corr = ṁ√θ/δ. θ is the inlet stagnation temperature over the reference temperature (NASA Glenn’s page uses 518 °R) and δ is the inlet stagnation pressure over the reference pressure. The corrected flow per unit area depends only on Mach number, so one chart covers many altitudes and temperatures.
+A compressor map plots pressure ratio against corrected flow, with a line for each corrected speed. The operating line shows where the engine really runs. Beyond the surge line the flow breaks down and can reverse. The distance from the operating point to the surge line is the surge margin. Opening bleed valves during starting helps keep that margin.
+A 2018 NASA Glenn paper reads efficiency, corrected flow and pressure ratio from such a map. In its study of an engine that also drives a generator, taking power from the engine moved the high-pressure compressor’s operating line closer to surge.
+A centrifugal compressor throws the air outward, away from the shaft. NASA Glenn says the flow inside is three-dimensional and unsteady, with important viscous effects, so designers rely on tests and computation.
+Turbine gas can be hotter than the blade metal can stand. Air taken from the compressor cools the blades in three ways: internal cooling runs it through passages in the blade, impingement cooling fires small jets at the inside of the wall, and film cooling lays a thin, cooler layer over the outside. Cooling effectiveness φ runs from 0 (metal as hot as the gas) to 1 (metal as cool as the coolant).
+Corrected flow (NASA Glenn’s definition)
+Overall pressure ratio from its stages
+Work per kilogram in one stage
+Pressure ratio of one stage
+Cooling effectiveness
+A compressor takes in a sample flow of 100 lb/s at a stagnation temperature of 576 °R, with δ = 1. Use NASA’s reference temperature of 518 °R. Find the corrected flow.
+Corrected flow = 100 × √1.112/1.
+A rotor’s blade speed is 250 m/s, and it adds 100 m/s of swirl to the air (sample values). Find the work per kilogram and the temperature rise.
+25 kJ/kg and 24.9 K.
+That stage takes in air at 288 K and has an efficiency of 0.88. Find its pressure ratio.
+Ideal share of the temperature rise = 0.88 × 24.9 = 21.9 K.
+π = 1.29. One stage does not raise the pressure much, which is why there are many.
+Turbine gas is at 1600 K and cooling air at 800 K, with a cooling effectiveness of 0.5 (sample values). Find the metal temperature.
+T_metal = T_gas − φ(T_gas − T_coolant).
+Corrected flow if the same 100 lb/s is at 518 R and delta = 1?
+100 lb/s, because θ = 1 and δ = 1.
+What does the surge line mark on a compressor map?
+Why do designers of centrifugal compressors rely on tests and computation?
+NASA Glenn says the flow is three-dimensional and unsteady, with important viscous effects, so no single formula is enough.
+How does film cooling protect a turbine blade?
+Cooler air leaves small holes and spreads over the outside of the blade, between the hot gas and the metal.
+Gas is at 1500 K, coolant at 700 K and φ = 0.55. Find the metal temperature.
+It is multiplied by √θ and divided by δ, so one map works for many inlet conditions.
+Cooling air is free.
+It comes from the compressor, which has already done work on it. Every kilogram used for cooling costs some efficiency.
+NASA Glenn describes how well a compressor works with three numbers: its pressure ratio, its shaft speed and its efficiency.
+A compressor map puts all three on one chart, so engineers can run an engine near its best efficiency and still stay clear of surge. A more efficient core burns less fuel for the same thrust.
+: Lecture notes on turbine cooling (lectures 29 and 30).
+— Free lecture notes on compressors, turbines and turbine cooling. Credit:
+The fan sits on the low-pressure shaft, or spool, and takes its power from the turbine at the back. A gearbox lets the fan turn slower than that turbine, which keeps the blade tips from going too fast. Higher bypass goes with a lower fan pressure ratio.
+A duct around the fan cuts losses at the blade tips. An open rotor has no duct. In a mixed-flow turbofan, the fan and core streams mix before one shared nozzle.
+In the Breguet range equation, range grows with η₀ × LHV × L/D, so a better engine flies farther or burns less fuel. The logarithm means that doubling the fuel load less than doubles the range.
+At a given flight speed, TSFC and overall efficiency carry the same information: η₀ = V₀/(TSFC × LHV). At different speeds TSFC alone is not a fair comparison, because useful power also depends on V₀.
+Burning jet fuel also makes water vapor from the hydrogen in the fuel. NOx forms when the air in the burner gets very hot. Soot and sulfate particles depend on the fuel: NASA flight tests in this unit’s second film found that biofuel blends cut particle emissions by 50 to 70 percent.
+A rocket carries its own oxidizer, so it works where there is no air. Its thrust is highest in vacuum, where no outside pressure pushes back on the nozzle exit. V_eq already includes that pressure term.
+g₀ in the I_sp formula is a fixed constant, the same everywhere. To lift off, the thrust-to-weight ratio must be above 1. As propellant burns at constant thrust, the rocket gets lighter and its acceleration rises.
+The same page notes that during Artemis I in November 2022 the engines produced over 2 million pounds of vacuum thrust. Building on one proven engine design leaves less to design, test and build from scratch.
+Grain shape and the burn-rate law, why one γ is only a first nozzle estimate, case hoop stress, ablative liners, and how a rocket steers. Reading a NASA report, not a plan to mix or fire a motor.
+NASA TM X-52393 (Lewis Research Center) says a solid grain is a mixture of fuel and oxidizer that burns without a separate injected oxidizer. Grains are classed as end-burning or internal-burning, by which surface is allowed to burn. The same report gives the burn-rate law r = a P^n, with the exponent n typically from 0.4 to almost 1.0. The coefficient a and the exponent belong to that propellant; the numbers below are samples, not a published formula for a named motor. The same report says a steady state is reached when the gas produced equals the gas leaving the chamber, and that the designer sets that pressure with the propellant, the nozzle size, and the burning-surface area. If n were 1 or more, a small rise in pressure would feed itself and the motor would be unstable. A round central hole gets wider as it burns, so its burning area grows; a star-shaped hole keeps the area nearly constant. Once lit, most solid motors cannot be throttled or shut down easily.
+A 1972 NASA contractor report on motor analysis defines web thickness as the thickness of propellant consumed normal to the burning surface. At a constant rate, time is web divided by r.
+NASA Glenn’s ideal exit-speed formula uses one ratio of specific heats. A real exhaust does not keep one γ, because its temperature and its chemistry change as it expands. Changing γ in the NASA formula changes the speed. That comparison is a sensitivity check, not a reacting-flow solution.
+A sample exhaust gas has γ = 1.2, a molar mass of 13 g/mol and T₀ = 3500 K, and expands to p_e/p₀ = 0.001. Find its ideal exit speed. Then repeat with γ = 1.4. (Unit 8 uses the same gas.)
+V_e = √((2γ/(γ − 1)) × (R_u T₀/M) × (1 − (p_e/p₀)^((γ − 1)/γ))), with R_u/M = 8.314/0.013 = 639.5 J/(kg·K).
+4286 m/s at γ = 1.2 and 3673 m/s at γ = 1.4. The choice of γ changes the answer by 14%, so it matters.
+Why is one γ not enough for a reacting nozzle?
+Composition and temperature change the specific heats, so γ is not one number.
+The 1968 Lewis report NASA TM X-52393 gives typical solid-motor chamber pressures of 400 to 1000 psi, and names steel, titanium and filament-wound cases on motors of that era, including Minuteman and Polaris stages and the 120-inch Titan boosters.
+NASA: Design and performance analysis of solid-propellant rocket motors (1972)
+: Ideal exit speed, one γ.
+: Lecture notes on reacting gases in nozzles (lectures 11 and 12).
+: A deeper course on chemical rockets.
+Thrust is F = C_F p₀A*: raising the chamber pressure at the same throat raises both the flow and the thrust.
+Two numbers separate the chamber from the nozzle. The characteristic velocity c* = p₀A*/ṁ rates the propellant and combustion. The thrust coefficient C_F = F/(p₀A*) rates the nozzle. Their product is the equivalent exhaust velocity.
+A nozzle is matched when p_e equals the outside pressure, and for that chamber and altitude it then gives the most thrust. Below the outside pressure it is overexpanded, and the flow can separate from the wall. Above it, it is underexpanded, and a larger area ratio would add thrust.
+Propellant choice is a trade. Liquid hydrogen gives light exhaust and high I_sp, but it is cryogenic and takes up a lot of room. Kerosene is dense and easy to store, so it suits many first stages.
+Thrust coefficient and characteristic velocity
+The gas expands less, so less of its heat becomes speed.
+A real launch needs more Δv than the orbit speed alone. While the engines burn, gravity keeps pulling the rocket back (gravity loss), and the air adds drag.
+An ion thruster speeds up charged atoms, often xenon, with electric fields. A Hall thruster also uses a magnetic field. NASA’s Dawn mission used ion propulsion.
+A drop-in fuel works in today’s engines and fuel systems. Fuel standards set a blend limit, the largest share of SAF allowed in the tank. If a fuel’s lifecycle emissions are 70% lower, a 50% blend cuts the total by 35%.
+Lifecycle emissions count making, moving and burning the fuel. SAF can lower them because its carbon was recently taken from the air by plants, or comes from waste.
+Burning hydrogen makes no CO₂, but it makes water vapor and some NOx. A fuel cell turns hydrogen into electricity without a flame. Green hydrogen is made from water with renewable electricity.
+A battery aircraft does not get lighter as it flies, so it lands at its takeoff weight. Hybrid-electric aircraft use both fuel and electric power. More efficient engines also help SAF: the limited supply then covers more flights.
+Why jet noise climbs so fast with speed, how decibels add, a shaft’s natural frequency, and why a higher exhaust speed cuts thrust when electric power is fixed. Unit 9 has the first electric-thruster example.
+OpenStax University Physics gives the angular frequency of a mass on a spring as ω = √(k/m), so the frequency in hertz is that value divided by 2π. A rotor whose center of mass is slightly off its axis shakes the shaft once per turn. The critical speed in this single-mass model is the spin rate that matches that natural frequency. A real engine shaft has more than one frequency; this is the first estimate.
+Unit 9 already uses the power-limited thrust F = 2ηP/V_e. At fixed power and efficiency, a higher exhaust speed means less thrust. That is why ion and Hall thrusters suit long, low-thrust burns in space, not launch.
+Decibels compare powers: ΔL = 10 log₁₀(P₂/P₁). A power ratio of 10 is 10 dB and a ratio of 100 is 20 dB. Two equal sources together carry twice the power of one, which adds 3 dB. In open air, doubling the distance from a small source lowers its level by about 6 dB.
+Slower jets from high bypass are the main reason newer airliners are quieter. Chevrons, saw-tooth edges on a nozzle, mix the jet more gently. Acoustic liners in the engine duct absorb sound. With the jet this quiet, the fan and the airframe often dominate when an airliner lands.
+Many jet engine shafts run above their first critical speed, so they must pass through it quickly. Squeeze-film dampers, a thin layer of oil around the bearings, soak up the vibration.
+Decibels from a power ratio
+Two equal sources each make 90 dB at a listener. What is the total?
+93.0 dB, because twice the power adds 10 log₁₀(2) = 3.0 dB.
+Not at fixed power. Thrust is 2ηP/V_e.
+A high-bypass engine speeds up a lot of air a little (Unit 5). Under the eighth-power scaling that slower jet is also much quieter: half the speed makes 1/256 of the acoustic power for the same jet area. Saving fuel and sparing the neighbors go together.
+In space, the power-limited equation is why electric thrusters trade thrust for exhaust speed. They push gently for a long time and use little propellant, after a chemical rocket has done the launch.
+: Natural frequency.
+: Lecture notes on critical speeds and rotordynamics (lectures 33 and 38).
+: Covers chemical rockets; its companion course, 16.522, covers electric ones.
+OpenStax, CC BY-NC-SA 4.0
+Burn rate
+How fast a solid propellant burns away, r = aPⁿ.
+Corrected flow
+Flow times √θ, divided by δ: the flow at standard inlet conditions.
+Hoop stress
+Stress around the wall of a pressurized case, S = PR/t.
+Need a refresher? Review {links} in the Propulsion Toolkit, or go back to {back}.
+License:
+Linked as a reading; not reproduced here.
+. Linked for free study only; Saving Planets is not affiliated with or endorsed by this university.
+CC BY-NC-SA 3.0 US
+CC BY-NC-SA 4.0
+CC BY 3.0
+NASA images and media guidelines
+(U.S. government work). Linked for free study only; Saving Planets is not affiliated with or endorsed by NASA.
+(U.S. government work). Linked for free study only; Saving Planets is not affiliated with or endorsed by NASA. Music: Epidemic Sound.
+License: Standard YouTube License; shown in YouTube’s own player. Linked for free study only; Saving Planets is not affiliated with or endorsed by EASA.
+Quick refresher:
+University Physics Volume 2, chapter 2
+chapter 3
+chapter 4
+); fluids and Bernoulli (
+University Physics Volume 1, chapter 14
+); compressible flow (
+NASA Glenn: Isentropic Flow Equations
+); lift, drag, thrust and range (
+AERO 101, Units 3–5
+, our own course); and the rocket equation and Δv (
+MIT OpenCourseWare 16.50 syllabus (Spring 2012), CC BY-NC-SA
+MIT OpenCourseWare 16.512 syllabus (Fall 2005), CC BY-NC-SA
