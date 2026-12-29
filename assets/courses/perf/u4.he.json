@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "בטיפוס יציב כשהדחף לאורך המסלול, sin γ שווה ל…",
+      "opts": [
+        "⁦D/L⁩",
+        "⁦T/D⁩",
+        "⁦(T − D)/W⁩",
+        "⁦(L − W)/W⁩"
+      ],
+      "ok": 2,
+      "why": "הדחף העודף נושא את חלק המשקל שלאורך המסלול.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "למטוס ⁦T = 60 kN⁩, ‏⁦D = 40 kN⁩ ו־⁦W = 400 kN⁩. ‏sin γ הוא…",
+      "opts": [
+        "⁦0.10⁩",
+        "⁦0.50⁩",
+        "⁦0.15⁩",
+        "⁦0.05⁩"
+      ],
+      "ok": 3,
+      "why": "⁦(60 − 40)/400 = 0.05.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "במהירות אמיתית קבועה, קצב הטיפוס הוא…",
+      "opts": [
+        "העילוי העודף חלקי המשקל",
+        "הגרר כפול המהירות",
+        "ההספק העודף חלקי המשקל",
+        "הדחף חלקי הגרר"
+      ],
+      "ok": 2,
+      "why": "⁦RC = (T − D)V/W.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "עם ⁦2 MW⁩ של הספק עודף ומשקל של ⁦250 kN⁩, קצב הטיפוס הוא…",
+      "opts": [
+        "⁦125 m/s⁩",
+        "⁦0.8 m/s⁩",
+        "⁦8 m/s⁩",
+        "⁦50 m/s⁩"
+      ],
+      "ok": 2,
+      "why": "⁦2,000,000/250,000 = 8 m/s.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "בטיפוס יציב, העילוי הוא…",
+      "opts": [
+        "אפס",
+        "מעט גדול מהמשקל",
+        "שווה לדחף",
+        "מעט קטן מהמשקל"
+      ],
+      "ok": 3,
+      "why": "⁦L = W cos γ⁩, והדחף עוזר להחזיק את המטוס.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "איזו מהירות נותנת את הטיפוס התלול ביותר?",
+      "opts": [
+        "⁦V<sub>max</sub>⁩",
+        "⁦V<sub>x</sub>⁩",
+        "⁦V<sub>y</sub>⁩",
+        "V<sub>md</sub> בכל מטוס"
+      ],
+      "ok": 1,
+      "why": "V<sub>x</sub> היא מהירות הזווית המיטבית.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "איזו מהירות מביאה לגובה נתון בזמן הקצר ביותר, בהתעלם משינויי מהירות?",
+      "opts": [
+        "⁦V<sub>x</sub>⁩",
+        "⁦V<sub>max</sub>⁩",
+        "⁦V<sub>y</sub>⁩",
+        "⁦V<sub>s</sub>⁩"
+      ],
+      "ok": 2,
+      "why": "V<sub>y</sub> נותנת את קצב הטיפוס הגדול ביותר.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "כדי לעבור מעל עצים מיד אחרי קצה המסלול, הטייס שואף אל…",
+      "opts": [
+        "יחס הדאייה המיטבי",
+        "קצב הטיפוס המיטבי",
+        "זווית הטיפוס המיטבית",
+        "ספיקת הדלק הנמוכה ביותר"
+      ],
+      "ok": 2,
+      "why": "מה שחשוב הוא הגובה שנצבר לכל מטר קרקע.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "היחידות של ההספק העודף הסגולי הן יחידות של…",
+      "opts": [
+        "מהירות ⁦(m/s)⁩",
+        "כוח (N)",
+        "אנרגיה (J)",
+        "הספק (W)"
+      ],
+      "ok": 0,
+      "why": "הספק חלקי משקל הוא ⁦W/N = m/s⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "למטוס ב־⁦5000 m⁩ וב־⁦200 m/s⁩ יש גובה אנרגיה של בערך…",
+      "opts": [
+        "⁦5010 m⁩",
+        "⁦7040 m⁩",
+        "⁦9080 m⁩",
+        "⁦5000 m⁩"
+      ],
+      "ok": 1,
+      "why": "⁦5000 + 200²/(2 × 9.81) = 7039 m.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "אם מטוס משתמש בכל ה־P<sub>s</sub> שלו להאצה בטיסה אופקית, קצב הטיפוס שלו הוא…",
+      "opts": [
+        "שלילי",
+        "אפס",
+        "שווה ל־P<sub>s</sub>",
+        "מחצית P<sub>s</sub>"
+      ],
+      "ok": 1,
+      "why": "אפשר לחלק את P<sub>s</sub> בין טיפוס להאצה.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "בתקרה המוחלטת, קצב הטיפוס הגדול ביותר הוא…",
+      "opts": [
+        "⁦0 m/s⁩",
+        "⁦0.5 m/s⁩",
+        "⁦5 m/s⁩",
+        "⁦2.5 m/s⁩"
+      ],
+      "ok": 0,
+      "why": "ההספק הזמין רק משתווה להספק הנדרש הקטן ביותר.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "קצב טיפוס שמקובל להגדיר בו את תקרת השירות הוא…",
+      "opts": [
+        "⁦0.5 m/s⁩",
+        "⁦0 m/s⁩",
+        "⁦10 m/s⁩",
+        "⁦50 m/s⁩"
+      ],
+      "ok": 0,
+      "why": "זה בערך ⁦100 ft/min⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "מדוע קצב הטיפוס יורד עם הגובה?",
+      "opts": [
+        "ההספק הזמין יורד וההספק הנדרש עולה",
+        "הכבידה נעשית חזקה בהרבה",
+        "המטוס נעשה כבד יותר",
+        "אין עוד צורך בעילוי"
+      ],
+      "ok": 0,
+      "why": "שני השינויים מקטינים את ההספק העודף.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "טיפוס של ⁦6000 m⁩ בקצב ממוצע של ⁦12 m/s⁩ נמשך בערך…",
+      "opts": [
+        "⁦5.0 min⁩",
+        "⁦72 min⁩",
+        "⁦12 min⁩",
+        "⁦8.3 min⁩"
+      ],
+      "ok": 3,
+      "why": "⁦6000/12 = 500 s = 8.33 min.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "קצב טיפוס של ⁦5 m/s⁩ הוא בערך…",
+      "opts": [
+        "⁦984 ft/min⁩",
+        "⁦98 ft/min⁩",
+        "⁦1640 ft/min⁩",
+        "⁦300 ft/min⁩"
+      ],
+      "ok": 0,
+      "why": "⁦5 × 196.85 = 984 ft/min.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "משקל נוסף באותה מהירות ובאותו דחף מקטין את קצב הטיפוס כי…",
+      "opts": [
+        "שטח הכנף קטן",
+        "האוויר נעשה דליל יותר",
+        "המנועים נותנים פחות הספק",
+        "ההספק העודף מתחלק על יותר משקל והגרר עולה"
+      ],
+      "ok": 3,
+      "why": "גם ה־W שבמכנה וגם הגרר המושרה פועלים נגדו.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "ב־⁦γ = 5°⁩, לקיחת ⁦L = W⁩ במקום W cos γ נותנת שגיאה בעילוי של בערך…",
+      "opts": [
+        "⁦10%⁩",
+        "⁦25%⁩",
+        "⁦5%⁩",
+        "⁦0.4%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦cos 5° = 0.9962.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "רוח נגדית משנה את זווית הטיפוס ביחס לקרקע כך שהיא…",
+      "opts": [
+        "מתונה יותר",
+        "תלולה יותר",
+        "תמיד אפס",
+        "ללא שינוי"
+      ],
+      "ok": 1,
+      "why": "קצב הטיפוס זהה אך המהירות מעל הקרקע נמוכה יותר.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי טיפוס",
+      "q": "למטוס סילון ⁦T/W = 0.25⁩ ו־⁦L/D = 12.5⁩. שיפוע הטיפוס שלו sin γ הוא בערך…",
+      "opts": [
+        "⁦0.25⁩",
+        "⁦0.17⁩",
+        "⁦0.33⁩",
+        "⁦0.02⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.25 − 1/12.5 = 0.17.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "מאזן כוחות בטיפוס",
+      "b": "⁦T − D = W sin γ⁩ ו־⁦L = W cos γ⁩."
+    },
+    {
+      "f": "נוסחת זווית הטיפוס",
+      "b": "⁦sin γ = (T − D)/W.⁩"
+    },
+    {
+      "f": "נוסחת קצב הטיפוס",
+      "b": "⁦RC = (T − D)V/W⁩ במהירות אמיתית קבועה."
+    },
+    {
+      "f": "מהירות הזווית המיטבית",
+      "b": "V<sub>x</sub>: הדחף העודף הגדול ביותר."
+    },
+    {
+      "f": "מהירות הקצב המיטבי",
+      "b": "V<sub>y</sub>: ההספק העודף הגדול ביותר."
+    },
+    {
+      "f": "נוסחת ההספק העודף הסגולי",
+      "b": "⁦P<sub>s</sub> = (T − D)V/W.⁩"
+    },
+    {
+      "f": "גובה אנרגיה",
+      "b": "⁦h<sub>E</sub> = h + V²/(2g).⁩"
+    },
+    {
+      "f": "על מה מוציאים את P<sub>s</sub>",
+      "b": "טיפוס ועוד האצה: ⁦dh/dt + (V/g) dV/dt⁩."
+    },
+    {
+      "f": "קצב הטיפוס בתקרה המוחלטת",
+      "b": "אפס."
+    },
+    {
+      "f": "קצב הטיפוס בתקרת השירות",
+      "b": "בדרך כלל ⁦0.5 m/s⁩, כלומר ⁦100 ft/min⁩."
+    },
+    {
+      "f": "⁦1 m/s⁩ ביחידות ⁦ft/min⁩",
+      "b": "⁦196.85.⁩"
+    },
+    {
+      "f": "אומדן טיפוס עם מנוע אחד מושבת",
+      "b": "⁦sin γ ≈ T/W − 1/(L/D).⁩"
+    },
+    {
+      "f": "העילוי בטיפוס",
+      "b": "מעט קטן מהמשקל."
+    },
+    {
+      "f": "טיפוס וגובה",
+      "b": "ההספק העודף מצטמצם ככל שהצפיפות יורדת."
+    },
+    {
+      "f": "טיפוס ומשקל",
+      "b": "משקל גדול יותר מקטין גם את זווית הטיפוס וגם את קצב הטיפוס."
+    },
+    {
+      "f": "רוח נגדית בטיפוס",
+      "b": "מסלול תלול יותר ביחס לקרקע, אותו קצב טיפוס."
+    },
+    {
+      "f": "זמן טיפוס בקצב קבוע",
+      "b": "הגובה שנצבר חלקי קצב הטיפוס."
+    },
+    {
+      "f": "שיפוע טיפוס",
+      "b": "הגובה שנצבר חלקי המרחק האופקי; tan γ."
+    },
+    {
+      "f": "הטיפוס של מטוס הנוסעים לדוגמה בגובה פני הים",
+      "b": "⁦18.2 m/s⁩ ב־⁦130 m/s⁩ עם ⁦120 kN⁩."
+    },
+    {
+      "f": "מתי מספיק ⁦L ≈ W⁩",
+      "b": "זוויות טיפוס קטנות: שגיאה מתחת ל־⁦0.4%⁩ ב־5°."
+    }
+  ]
+}

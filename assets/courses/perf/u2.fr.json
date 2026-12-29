@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "En palier stabilisé, avec la poussée dans l’axe de la trajectoire…",
+      "opts": [
+        "L = T et W = D",
+        "L = W et T = D",
+        "L = 2W et T = 2D",
+        "L = D et T = W"
+      ],
+      "ok": 1,
+      "why": "Rien n’accélère : les forces s’équilibrent donc dans chaque direction.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "Dans C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>², le terme KC<sub>L</sub>² est…",
+      "opts": [
+        "la traînée induite",
+        "la traînée à portance nulle",
+        "le frottement de surface",
+        "la traînée d’onde"
+      ],
+      "ok": 0,
+      "why": "C’est la partie qui croît comme le carré de la portance.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "Avec une polaire parabolique, (L/D)max est atteinte quand…",
+      "opts": [
+        "KC<sub>L</sub>² = 3C<sub>D0</sub>",
+        "C<sub>L</sub> = C<sub>Lmax</sub>",
+        "C<sub>L</sub> = 0",
+        "KC<sub>L</sub>² = C<sub>D0</sub>"
+      ],
+      "ok": 3,
+      "why": "En annulant la dérivée de C<sub>D</sub>/C<sub>L</sub>, on trouve que les deux parties sont égales.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "À (L/D)max, le coefficient de traînée total vaut…",
+      "opts": [
+        "C<sub>D0</sub>",
+        "4C<sub>D0</sub>",
+        "2C<sub>D0</sub>",
+        "3C<sub>D0</sub>"
+      ],
+      "ok": 2,
+      "why": "Les parties parasite et induite y sont égales.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "Avec C<sub>D0</sub> = 0.025 et K = 0.04, (L/D)max vaut environ…",
+      "opts": [
+        "31.6",
+        "7.9",
+        "15.8",
+        "25.0"
+      ],
+      "ok": 2,
+      "why": "1/(2 × √(0.04 × 0.025)) = 15.81.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "Avec C<sub>D0</sub> = 0.018 et K = 0.05, le C<sub>L</sub> de meilleure finesse est…",
+      "opts": [
+        "0.36",
+        "0.90",
+        "0.60",
+        "1.67"
+      ],
+      "ok": 2,
+      "why": "√(0.018/0.05) = 0.60.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "Un avion de poids 300 kN a (L/D)max = 15. Sa plus faible traînée en palier est…",
+      "opts": [
+        "20 kN",
+        "4500 kN",
+        "45 kN",
+        "15 kN"
+      ],
+      "ok": 0,
+      "why": "D = W/(L/D) = 300/15 = 20 kN.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "Doubler l’allongement à e constant multiplie K par…",
+      "opts": [
+        "1/2",
+        "2",
+        "1/4",
+        "4"
+      ],
+      "ok": 0,
+      "why": "K = 1/(πeAR).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "Pourquoi les ailes des planeurs sont-elles longues et fines ?",
+      "opts": [
+        "Un grand allongement réduit le poids",
+        "Une aile mince ne peut pas décrocher",
+        "Une aile longue supprime le frottement",
+        "Un grand allongement réduit la traînée induite"
+      ],
+      "ok": 3,
+      "why": "Les planeurs volent à un C<sub>L</sub> assez élevé, là où la traînée induite compte le plus.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "À poids, altitude et surface alaire donnés, voler plus lentement demande…",
+      "opts": [
+        "un C<sub>L</sub> nul",
+        "un C<sub>L</sub> plus faible",
+        "le même C<sub>L</sub>",
+        "un C<sub>L</sub> plus élevé"
+      ],
+      "ok": 3,
+      "why": "C<sub>L</sub> = W/(qS), et q diminue comme V².",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "Un avion a W = 200 kN, S = 50 m² et q = 8 kPa. En palier, son C<sub>L</sub> est…",
+      "opts": [
+        "2.00",
+        "0.50",
+        "0.80",
+        "0.25"
+      ],
+      "ok": 1,
+      "why": "200 000/(8000 × 50) = 0.50.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "Quel changement réduit C<sub>D0</sub> ?",
+      "opts": [
+        "Plus de carburant dans les réservoirs",
+        "Un angle d’attaque plus grand",
+        "Des surfaces plus lisses et des carénages",
+        "Un coefficient de portance plus élevé"
+      ],
+      "ok": 2,
+      "why": "C<sub>D0</sub> est le coefficient de traînée à portance nulle, surtout du frottement et de la traînée de forme.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "Le coefficient d’Oswald e d’une polaire de traînée est d’ordinaire…",
+      "opts": [
+        "négatif",
+        "inférieur à 1",
+        "supérieur à AR",
+        "exactement 2"
+      ],
+      "ok": 1,
+      "why": "Les ailes et fuselages réels ajoutent plus de traînée due à la portance que le cas idéal.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "Un avion vole à la moitié du coefficient de portance de sa meilleure finesse. Par rapport à la traînée parasite, sa traînée induite est…",
+      "opts": [
+        "quatre fois plus petite",
+        "deux fois plus petite",
+        "quatre fois plus grande",
+        "deux fois plus grande"
+      ],
+      "ok": 0,
+      "why": "La traînée induite varie comme C<sub>L</sub>², et les deux sont égales à C<sub>L</sub>*.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "Avec C<sub>L</sub> = 0.4 et C<sub>D</sub> = 0.025, L/D vaut…",
+      "opts": [
+        "16",
+        "0.01",
+        "62.5",
+        "10"
+      ],
+      "ok": 0,
+      "why": "0.4/0.025 = 16.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "La polaire parabolique est la moins fiable…",
+      "opts": [
+        "à la vitesse de meilleure finesse",
+        "près du décrochage et près de Mach 1",
+        "en croisière, loin du décrochage",
+        "dans un écoulement lisse et attaché"
+      ],
+      "ok": 1,
+      "why": "Le décollement près du décrochage et la traînée d’onde près de Mach 1 ne sont pas dans le modèle.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "Pour un avion donné en palier, L/D dépend surtout…",
+      "opts": [
+        "du temps passé en l’air",
+        "de sa couleur",
+        "du fabricant du moteur",
+        "de son coefficient de portance"
+      ],
+      "ok": 3,
+      "why": "La vitesse, le poids et l’altitude agissent tous par C<sub>L</sub>, hors effets de Mach et de Reynolds.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "Diviser par deux C<sub>D0</sub> et K multiplie (L/D)max par…",
+      "opts": [
+        "1/2",
+        "2",
+        "√2",
+        "4"
+      ],
+      "ok": 1,
+      "why": "(L/D)max varie comme 1/√(KC<sub>D0</sub>).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "Une aile haubanée par une contrefiche vise à augmenter (L/D)max surtout…",
+      "opts": [
+        "en augmentant la vitesse de décrochage",
+        "en alourdissant l’aile",
+        "en supprimant le besoin de portance",
+        "en réduisant K grâce à une plus grande envergure"
+      ],
+      "ok": 3,
+      "why": "La contrefiche porte une partie de la charge : une aile plus longue et plus fine devient réalisable.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Les forces en vol et la polaire de traînée",
+      "q": "Une aile a e = 0.8 et AR = 10. K vaut environ…",
+      "opts": [
+        "0.127",
+        "0.080",
+        "0.040",
+        "0.400"
+      ],
+      "ok": 2,
+      "why": "1/(π × 0.8 × 10) = 0.0398.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Équilibre en palier",
+      "b": "L = W et T = D."
+    },
+    {
+      "f": "C<sub>L</sub> en palier",
+      "b": "C<sub>L</sub> = W/(qS)."
+    },
+    {
+      "f": "Polaire de traînée parabolique",
+      "b": "C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>²."
+    },
+    {
+      "f": "C<sub>D0</sub>",
+      "b": "Coefficient de traînée à portance nulle : frottement et traînée de forme."
+    },
+    {
+      "f": "Facteur de traînée induite K",
+      "b": "K = 1/(πeAR)."
+    },
+    {
+      "f": "Condition de (L/D)max",
+      "b": "La traînée induite égale la traînée parasite."
+    },
+    {
+      "f": "C<sub>L</sub> de meilleure finesse",
+      "b": "C<sub>L</sub>* = √(C<sub>D0</sub>/K)."
+    },
+    {
+      "f": "C<sub>D</sub> à la meilleure finesse",
+      "b": "2C<sub>D0</sub>."
+    },
+    {
+      "f": "Formule de (L/D)max",
+      "b": "1/(2√(KC<sub>D0</sub>))."
+    },
+    {
+      "f": "Plus faible traînée en palier",
+      "b": "D<sub>min</sub> = W/(L/D)max."
+    },
+    {
+      "f": "Pression dynamique",
+      "b": "q = ½ρV²."
+    },
+    {
+      "f": "Efficacité d’Oswald e",
+      "b": "Un facteur, d’ordinaire inférieur à 1, qui dit à quel point la traînée due à la portance est proche de l’idéal."
+    },
+    {
+      "f": "Allongement",
+      "b": "Envergure au carré divisée par la surface alaire."
+    },
+    {
+      "f": "Doubler AR à e constant",
+      "b": "Divise K par deux et multiplie (L/D)max par √2."
+    },
+    {
+      "f": "Où la polaire parabolique est en défaut",
+      "b": "Près du décrochage et dans la hausse de traînée transsonique."
+    },
+    {
+      "f": "(L/D)max de l’avion de ligne d’exemple",
+      "b": "16.67 à C<sub>L</sub> = 0.667."
+    },
+    {
+      "f": "Plus faible traînée de l’avion de ligne d’exemple",
+      "b": "35.3 kN."
+    },
+    {
+      "f": "Ce que mesure L/D",
+      "b": "L’efficacité aérodynamique."
+    },
+    {
+      "f": "Plus vite que la meilleure finesse",
+      "b": "La traînée parasite domine."
+    },
+    {
+      "f": "Moins vite que la meilleure finesse",
+      "b": "La traînée induite domine."
+    }
+  ]
+}
