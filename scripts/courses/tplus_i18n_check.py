@@ -12,7 +12,7 @@ It reads only the published files, never the translation tables. For each langua
   words     no English sentence left outside text marked lang="en"
   banks     answer position, type and source of every question; numbers, symbols and calculations of every question, option, explanation
             and card; four different options; no two cards with the same front
-  page      ids, films, sources, share and Classroom links, canonical, hreflang, text direction, files that exist
+  page      ids, films, sources, share and Classroom links, top menu as on Calculus I, no link that leaves the language, canonical, hreflang, text direction, files that exist
 Lines whose difference is right (a number written as a word, Physics I = Physics 1) are listed, each read, in <course>_plus/i18n/read.txt:
 languages <TAB> start of the English line <TAB> reason.
 """
@@ -211,6 +211,15 @@ def check(cid, read):
         for x in set(re.findall(r'(?:src|href)="((?!https?:|#|mailto:|/|data:)[^"?#]+)', s) + re.findall(r'data-src="([^"]+)"', s)):
             if not (ROOT / lang / x).exists():
                 no(f'missing file: {x}')
+        # a link up to the English site is right only in the language switcher, or where the page has no translation
+        # (three links of the shared share bar and footer do so on every page; they are allowed only as they stand on Calculus I)
+        calc_up = set(re.findall(r'<a\b[^>]*\bhref="\.\./(?:About\.html#licence|Media_Provenance\.html|Spread_the_Word\.html)"[^>]*>', read(f'{lang}/Calculus_I.html')))
+        for m in re.finditer(r'<a\b[^>]*\bhref="\.\./([^"/?#]+\.html)[^"]*"[^>]*>', s):
+            if 'hreflang=' not in m[0] and m[0] not in calc_up and (ROOT / lang / m[1]).exists():
+                no(f'link leaves the {lang} pages: ../{m[1]}')
+        nav = lambda t, x: re.search(r'<nav\b[^>]*id="topnav".*?</nav>', t, re.S)[0].replace(x, 'PAGE')  # noqa: E731
+        if nav(s, page_name[:-5]) != nav(read(f'{lang}/Calculus_I.html'), 'Calculus_I'):
+            no('top menu differs from Calculus I')
         if lang == 'it' and 'autoverifica' in s.lower():
             no('self-check label is not "autovalutazione"')
     for i, (ls, start, _) in enumerate(ok):
@@ -251,6 +260,8 @@ def plant(cid, read):
         'a lost id': (f'it/{name}', S(r' id="u4-try2"', '')),
         'a formula in another place': (f'he/{name}', S(r'data-kx="(\d+)"(.*?)data-kx="(\d+)"', r'data-kx="\3"\2data-kx="\1"')),
         'a wrong canonical': (f'ar/{name}', S(r'(rel="canonical" href="[^"]*/)ar/', r'\1')),
+        'a menu link to the English site': (f'fr/{name}', S(r'(id="topnav".*?href=")(Oceans\.html)', r'\1../\2')),
+        'a text link to the English site': (f'he/{name}', S(r'(<main.*?href=")(\w+\.html)', r'\1../\2')),
         'a source number removed': (f'es/{name}', S(r'<sup class="crs-cite">.*?</sup>', '')),
     }
     base = Counter(check(cid, read)[0])
