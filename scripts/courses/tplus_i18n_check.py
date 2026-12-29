@@ -142,6 +142,9 @@ def check(cid, read):
             t += ''.join(read(f'assets/courses/{cid}/u{u}.{lang}.json') for u in sorted({int(x) for x in re.findall(r'<section class="crs-unit" id="u(\d+)"', s)}))
             for m in re.finditer(r'\w(?:</bdi>|\u2069)″|(?<![A-Za-z])[A-Za-z]″ ?(?:<bdi dir="ltr">|\u2066)(?:[=≈<>(]|&[lg]t;)', t):
                 no(f'a ″ outside its formula: {text(t[max(0, m.start() - 30):m.end() + 20])}')
+        eqs = lambda t: [(m[1], m[3].replace('\u200e', ''), html.unescape(m[2]).startswith(html.unescape(m[3]) + ', ')) for m in re.finditer(r'<a class="sp-stick-link" href="(#u\d+)" aria-label="([^"]*)"[^>]*><span aria-hidden="true" data-eq="([^"]*)"', t)]  # noqa: E731
+        if eqs(s) != eqs(en):   # the small formulas around the title, as shown and as read aloud
+            no(f'a formula around the title differs from the English: {[b[1] for a, b in zip(eqs(en), eqs(s)) if a != b]}')
         for p in re.findall(r'<p class="crs-refresh">.*?</p>', s, re.S):   # the name of another course in a review link: all of it, no course number, not in capitals
             for x in re.findall(r'<a href="\w+\.html[^"]*">(.*?)</a>', p, re.S):
                 w = re.split('[,،]', text(x))[0].strip()
@@ -274,15 +277,18 @@ def plant(cid, read):
         'an English explanation': (Q % 'es', bank(lambda d: d['quiz'][6].update(why='The speed of the aircraft is the same for both of them.'))),
         'a card with a wrong digit': (Q % 'es', bank(lambda d: next(c for c in d['cards'] if re.search(r'\d', c['b'])).update(b='4.44 m/s'))),
         'a wrong number in a Try it': (f'fr/{name}', lambda t: t.replace(first, bump(first), 1)),
-        'an equation with its sign changed': (f'fr/{name}', lambda t: t.replace(' × ', ' + ', 1)),
+        'an equation with its sign changed': (f'fr/{name}', lambda t: t[:t.index('id="u1"')] + t[t.index('id="u1"'):].replace(' × ', ' + ', 1)),
         'a lost id': (f'it/{name}', S(r' id="u4-watch"' if 'id="u4-try2"' not in read(f'it/{name}') else r' id="u4-try2"', '')),
         'a formula in another place': (f'he/{name}', S(r'data-kx="(\d+)"(.*?)data-kx="(\d+)"', r'data-kx="\3"\2data-kx="\1"')),
         'a wrong canonical': (f'ar/{name}', S(r'(rel="canonical" href="[^"]*/)ar/', r'\1')),
         'a menu link to the English site': (f'fr/{name}', S(r'(id="topnav".*?href=")(Oceans\.html)', r'\1../\2')),
         'a text link to the English site': (f'he/{name}', S(r'(<main.*?href=")(\w+\.html)', r'\1../\2')),
         'a course name in capitals': (f'it/{name}', lambda t: re.sub(r'(<p class="crs-refresh">.*?<a href="\w+\.html[^"]*">)([^<,]*)', lambda m: m[1] + m[2].upper(), t, count=1, flags=re.S)),
+        'a changed formula beside the title': (f'es/{name}', S(r'(<span aria-hidden="true" data-eq=")([^"]*)', r'\1\2)')),
         'a source number removed': (f'es/{name}', S(r'<sup class="crs-cite">.*?</sup>', '')),
     }
+    if 'data-eq=' not in read(f'es/{name}'):   # a page without formulas beside its title
+        del tests['a changed formula beside the title']
     base = Counter(check(cid, read)[0])
     miss = []
     for what, (f, change) in tests.items():

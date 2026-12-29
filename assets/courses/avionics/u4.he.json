@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "אופן כשל מקבל חומרה 7, התרחשות 3 וגילוי 4. מספר עדיפות הסיכון שלו הוא…",
+      "opts": [
+        "⁦28⁩",
+        "⁦84⁩",
+        "⁦14⁩",
+        "⁦21⁩"
+      ],
+      "ok": 1,
+      "why": "⁦7 × 3 × 4 = 84.⁩",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "נקודת המוצא של עץ תקלות היא…",
+      "opts": [
+        "תוצאות הבדיקות",
+        "רשימה של כל הרכיבים",
+        "אירוע לא רצוי בפסגה",
+        "הרכיב הזול ביותר"
+      ],
+      "ok": 2,
+      "why": "משם הוא יורד אל הגורמים.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "לשתי תקלות בלתי תלויות יש ⁦p = 0.1⁩ ו־⁦p = 0.2⁩. שתיהן קורות בהסתברות…",
+      "opts": [
+        "⁦0.02⁩",
+        "⁦0.30⁩",
+        "⁦0.28⁩",
+        "⁦0.15⁩"
+      ],
+      "ok": 0,
+      "why": "שער AND מכפיל: ⁦0.1 × 0.2⁩.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "לשתי תקלות בלתי תלויות יש ⁦p = 0.1⁩ ו־⁦p = 0.2⁩. לפחות אחת קורית בהסתברות…",
+      "opts": [
+        "⁦0.02⁩",
+        "⁦0.28⁩",
+        "⁦0.30⁩",
+        "⁦0.15⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1 − 0.9 × 0.8 = 0.28.⁩",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "איזה שער מייצג יתירות בעץ תקלות?",
+      "opts": [
+        "⁦NOT⁩",
+        "⁦AND⁩",
+        "⁦OR⁩",
+        "אף אחד"
+      ],
+      "ok": 1,
+      "why": "כל יחידה יתירה חייבת לכשול לפני שאירוע הפסגה קורה.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "אומרים ש־FMEA עובד מלמטה למעלה כי הדבר הראשון שהוא בוחן הוא…",
+      "opts": [
+        "הדוח הסופי",
+        "התאונה החמורה ביותר",
+        "משאלות הלקוח",
+        "רכיבים בודדים והאופן שבו הם כושלים"
+      ],
+      "ok": 3,
+      "why": "אחר כך הוא שואל מה כל כשל עושה למערכת.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "בסולם המקובל מ־1 עד 10, ציון גילוי גבוה פירושו שהכשל…",
+      "opts": [
+        "נדיר מאוד",
+        "קשה להבחנה בזמן",
+        "חמור מאוד",
+        "קל להבחנה"
+      ],
+      "ok": 1,
+      "why": "כשל סמוי מסוכן יותר, ולכן הציון שלו גבוה יותר.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "חיישן מוסיף בדיקה עצמית, וציון הגילוי שלו יורד מ־8 ל־2. איזה חלק ממספר עדיפות הסיכון שלו נשאר?",
+      "opts": [
+        "רבע",
+        "שמינית",
+        "אפס",
+        "מחצית"
+      ],
+      "ok": 0,
+      "why": "המכפלה משתנה פי ⁦2/8⁩.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "חיבור ההסתברויות הוא אומדן טוב לשער OR כאשר הן…",
+      "opts": [
+        "שליליות",
+        "שוות ל־0.5",
+        "קרובות ל־1",
+        "קטנות"
+      ],
+      "ok": 3,
+      "why": "אז אפשר להתעלם ממכפלות של מספרים קטנים.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "שני קווים הידראוליים עוברים זה לצד זה וצמיג אחד שהתפוצץ חותך את שניהם. זהו…",
+      "opts": [
+        "כשל מגורם משותף",
+        "אזעקת שווא",
+        "כשל בלתי תלוי",
+        "שגיאת אימות"
+      ],
+      "ok": 0,
+      "why": "העברת הקווים רחוק זה מזה מסלקת את הגורם המשותף.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "למה מספר עדיפות סיכון יכול להטעות?",
+      "opts": [
+        "אין לו סולם",
+        "אי אפשר לחשב אותו",
+        "הוא תמיד קטן מדי",
+        "סיכונים שונים מאוד יכולים לתת אותו מספר"
+      ],
+      "ok": 3,
+      "why": "⁦10 × 1 × 5⁩ ו־⁦1 × 10 × 5⁩ נותנים שניהם 50.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "אירוע פסגה צריך A ו־B, או C לבדו. עם ⁦p(A) = p(B) = 0.1⁩ ו־⁦p(C) = 0.001⁩, איזה גורם חשוב ביותר?",
+      "opts": [
+        "כולם שווים",
+        "A לבדו",
+        "C לבדו",
+        "A ו־B יחד"
+      ],
+      "ok": 3,
+      "why": "⁦0.1 × 0.1 = 0.01⁩, פי עשרה מ־0.001.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "מהי קבוצת חתך מינימלית?",
+      "opts": [
+        "ערכת כלים לחיתוך חוטים",
+        "רשימת הרכיבים שלעולם אינם כושלים",
+        "קבוצת כשלים קטנה ככל האפשר שגורמת לאירוע הפסגה",
+        "ערכת חלקי החילוף הזולה ביותר"
+      ],
+      "ok": 2,
+      "why": "קבוצות עם איבר אחד בלבד הן נקודות כשל יחידות.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "שני ערוצים מריצים תוכנות שונות שכתבו צוותים שונים. זה מגן מפני…",
+      "opts": [
+        "אובדן תאורה בתא",
+        "עלות גבוהה יותר",
+        "אותה תקלת תוכנה בשניהם",
+        "כל כשל אפשרי"
+      ],
+      "ok": 2,
+      "why": "זה נקרא יתירות לא־דומה.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "סכנה היא…",
+      "opts": [
+        "בדיקה שהושלמה",
+        "סוג של אפיק נתונים",
+        "העלות של תאונה",
+        "מצב שעלול להוביל לנזק"
+      ],
+      "ok": 3,
+      "why": "סיכון משלב את חומרת הנזק עם הסבירות שלו.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "שלושה מחסומים בלתי תלויים כושלים כל אחד עם ⁦p = 0.01⁩. שלושתם כושלים בהסתברות…",
+      "opts": [
+        "⁦10⁻³⁩",
+        "⁦10⁻⁴⁩",
+        "⁦10⁻⁶⁩",
+        "⁦0.03⁩"
+      ],
+      "ok": 2,
+      "why": "⁦0.01³ = 10⁻⁶.⁩",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "איזה אמצעי מיתון מסלק סכנה ולא רק מזהיר מפניה?",
+      "opts": [
+        "כתיבת רשימת תיוג ארוכה יותר",
+        "הוספת תווית אזהרה",
+        "שינוי התכן כך שזה לא יוכל לקרות",
+        "הכשרת הצוות"
+      ],
+      "ok": 2,
+      "why": "סילוק סכנה עדיף על הגנה מפניה.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "לפי NASA, לקחים מאיזה דוח עזרו לעצב את מדריך הנדסת המערכות שלה?",
+      "opts": [
+        "דוח ועדת החקירה של תאונת קולומביה",
+        "הפטנט הראשון של האחים רייט",
+        "מחקר על תנועה בעיר",
+        "סקר שנתי של חברות תעופה"
+      ],
+      "ok": 0,
+      "why": "NASA מונה אותו יחד עם NASA Integrated Action Team ואחרים.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "איזה חלק מהכשלים שלהן חולקות יחידות יתירות עם מקדם בטא של 0.1?",
+      "opts": [
+        "⁦50%⁩",
+        "⁦10%⁩",
+        "⁦90%⁩",
+        "⁦1%⁩"
+      ],
+      "ok": 1,
+      "why": "בטא הוא חלקו של הגורם המשותף בכל הכשלים.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "ניתוח בטיחות: FMEA ועצי תקלות",
+      "q": "מתי הזמן הטוב ביותר לגלות סכנה?",
+      "opts": [
+        "כל עוד התכן עדיין יכול להשתנות",
+        "אחרי הטיסה הראשונה",
+        "בזמן הדוח הסופי",
+        "כשרכיב נשבר"
+      ],
+      "ok": 0,
+      "why": "שינויים מוקדמים עולים הכי פחות.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "מספר עדיפות סיכון",
+      "b": "חומרה × התרחשות × גילוי."
+    },
+    {
+      "f": "שער OR",
+      "b": "⁦1⁩ − מכפלת ⁦(1 − p)⁩."
+    },
+    {
+      "f": "שער AND",
+      "b": "מכפלת ההסתברויות."
+    },
+    {
+      "f": "הכיוון של FMEA",
+      "b": "מלמטה למעלה, מרכיבים להשפעות."
+    },
+    {
+      "f": "הכיוון של עץ תקלות",
+      "b": "מלמעלה למטה, מהאירוע הלא רצוי."
+    },
+    {
+      "f": "קיצור דרך לאירועים נדירים",
+      "b": "שער OR הוא בערך סכום של הסתברויות קטנות."
+    },
+    {
+      "f": "כשל מגורם משותף",
+      "b": "גורם אחד שמשבית כמה יחידות."
+    },
+    {
+      "f": "מקדם בטא",
+      "b": "חלקם של הכשלים שיש להם גורם משותף."
+    },
+    {
+      "f": "קבוצת חתך מינימלית",
+      "b": "קבוצת כשלים קטנה ככל האפשר שגורמת לאירוע הפסגה."
+    },
+    {
+      "f": "חומרה",
+      "b": "עד כמה ההשפעה חמורה."
+    },
+    {
+      "f": "התרחשות",
+      "b": "באיזו תדירות הגורם צפוי."
+    },
+    {
+      "f": "ציון גילוי",
+      "b": "עד כמה קשה להבחין בכשל בזמן."
+    },
+    {
+      "f": "יתירות לא־דומה",
+      "b": "גיבויים עם חומרה או תוכנה שונה."
+    },
+    {
+      "f": "סוג המיתון הטוב ביותר",
+      "b": "לסלק את הסכנה כבר בתכן."
+    },
+    {
+      "f": "RPN: הסתברות?",
+      "b": "לא. זהו ציון לדירוג."
+    },
+    {
+      "f": "תקלות של ⁦10⁻³⁩ ו־⁦2 × 10⁻³⁩, די באחת",
+      "b": "כ־⁦3 × 10⁻³⁩."
+    },
+    {
+      "f": "תקלות של ⁦10⁻³⁩ ו־⁦2 × 10⁻³⁩, שתיהן נחוצות",
+      "b": "⁦2 × 10⁻⁶.⁩"
+    },
+    {
+      "f": "סכנה",
+      "b": "מצב שעלול להוביל לנזק."
+    },
+    {
+      "f": "סיכון",
+      "b": "חומרת הנזק בשילוב הסבירות שלו."
+    },
+    {
+      "f": "שתי יחידות עם 5% גורם משותף, ⁦p = 10⁻³⁩",
+      "b": "שתיהן כושלות בערך ב־⁦5 × 10⁻⁵⁩, לא ⁦10⁻⁶⁩."
+    }
+  ]
+}

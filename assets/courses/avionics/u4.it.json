@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Un modo di guasto ha gravità 7, occorrenza 3 e rilevabilità 4. Il suo numero di priorità del rischio è…",
+      "opts": [
+        "28",
+        "84",
+        "14",
+        "21"
+      ],
+      "ok": 1,
+      "why": "7 × 3 × 4 = 84.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Un albero dei guasti ha come punto di partenza…",
+      "opts": [
+        "i risultati delle prove",
+        "un elenco di tutte le parti",
+        "un evento indesiderato al vertice",
+        "il componente più economico"
+      ],
+      "ok": 2,
+      "why": "Poi scende verso le cause.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Due guasti indipendenti hanno p = 0.1 e p = 0.2. Accadono entrambi con probabilità…",
+      "opts": [
+        "0.02",
+        "0.30",
+        "0.28",
+        "0.15"
+      ],
+      "ok": 0,
+      "why": "Una porta AND moltiplica: 0.1 × 0.2.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Due guasti indipendenti hanno p = 0.1 e p = 0.2. Almeno uno accade con probabilità…",
+      "opts": [
+        "0.02",
+        "0.28",
+        "0.30",
+        "0.15"
+      ],
+      "ok": 1,
+      "why": "1 − 0.9 × 0.8 = 0.28.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Quale porta rappresenta la ridondanza in un albero dei guasti?",
+      "opts": [
+        "NOT",
+        "AND",
+        "OR",
+        "Nessuna"
+      ],
+      "ok": 1,
+      "why": "Ogni unità ridondante deve guastarsi prima che accada l’evento di vertice.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Si dice che la FMEA va dal basso verso l’alto perché considera per prima cosa…",
+      "opts": [
+        "il rapporto finale",
+        "l’incidente peggiore",
+        "i desideri del cliente",
+        "le singole parti e come si guastano"
+      ],
+      "ok": 3,
+      "why": "Poi chiede che cosa fa ogni guasto al sistema.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Nella scala comune da 1 a 10, un punteggio alto di rilevabilità significa che il guasto è…",
+      "opts": [
+        "molto raro",
+        "difficile da notare in tempo",
+        "molto grave",
+        "facile da notare"
+      ],
+      "ok": 1,
+      "why": "Un guasto nascosto è più pericoloso, quindi ha un punteggio più alto.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Un sensore aggiunge un autotest e il suo punteggio di rilevabilità scende da 8 a 2. Quale quota del suo numero di priorità del rischio resta?",
+      "opts": [
+        "un quarto",
+        "un ottavo",
+        "nullo",
+        "la metà"
+      ],
+      "ok": 0,
+      "why": "Il prodotto cambia di 2/8.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Sommare le probabilità è una buona stima per una porta OR quando sono…",
+      "opts": [
+        "negative",
+        "uguali a 0.5",
+        "vicine a 1",
+        "piccole"
+      ],
+      "ok": 3,
+      "why": "Allora i prodotti di numeri piccoli si possono trascurare.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Due linee idrauliche corrono affiancate e un solo pneumatico scoppiato le taglia entrambe. Questo è…",
+      "opts": [
+        "un guasto di causa comune",
+        "un falso allarme",
+        "un guasto indipendente",
+        "un errore di verifica"
+      ],
+      "ok": 0,
+      "why": "Far passare le linee lontane tra loro elimina la causa comune.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Perché un numero di priorità del rischio può trarre in inganno?",
+      "opts": [
+        "Non ha una scala",
+        "Non si può calcolare",
+        "È sempre troppo piccolo",
+        "Rischi molto diversi possono dare lo stesso numero"
+      ],
+      "ok": 3,
+      "why": "10 × 1 × 5 e 1 × 10 × 5 danno entrambi 50.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Un evento di vertice richiede A e B, oppure C da sola. Con p(A) = p(B) = 0.1 e p(C) = 0.001, quale causa conta di più?",
+      "opts": [
+        "Sono tutte uguali",
+        "A da sola",
+        "C da sola",
+        "A e B insieme"
+      ],
+      "ok": 3,
+      "why": "0.1 × 0.1 = 0.01, dieci volte 0.001.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Che cos’è un insieme di taglio minimo?",
+      "opts": [
+        "Un set di attrezzi per tagliare i cavi",
+        "L’elenco delle parti che non si guastano mai",
+        "Un insieme minimo di guasti che causa l’evento di vertice",
+        "Il set di ricambi più economico"
+      ],
+      "ok": 2,
+      "why": "Gli insiemi con un solo elemento sono singoli punti di guasto.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Due canali eseguono software diversi scritti da team diversi. Questo serve a evitare…",
+      "opts": [
+        "una perdita delle luci di cabina",
+        "un costo più alto",
+        "lo stesso difetto software in entrambi",
+        "ogni guasto possibile"
+      ],
+      "ok": 2,
+      "why": "Si chiama ridondanza dissimile.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Un pericolo è…",
+      "opts": [
+        "una prova completata",
+        "un tipo di bus dati",
+        "il costo di un incidente",
+        "una condizione che potrebbe causare un danno"
+      ],
+      "ok": 3,
+      "why": "Il rischio combina quanto è grave il danno e quanto è probabile.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Tre barriere indipendenti cedono ciascuna con p = 0.01. Tutte e tre cedono con probabilità…",
+      "opts": [
+        "10⁻³",
+        "10⁻⁴",
+        "10⁻⁶",
+        "0.03"
+      ],
+      "ok": 2,
+      "why": "0.01³ = 10⁻⁶.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Quale mitigazione elimina un pericolo invece di limitarsi ad avvertire?",
+      "opts": [
+        "Scrivere una lista di controllo più lunga",
+        "Aggiungere un’etichetta di avvertimento",
+        "Cambiare il progetto perché non possa accadere",
+        "Addestrare l’equipaggio"
+      ],
+      "ok": 2,
+      "why": "Eliminare un pericolo è meglio che proteggersene.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Secondo la NASA, le lezioni di quale rapporto hanno contribuito a formare il suo manuale di ingegneria dei sistemi?",
+      "opts": [
+        "Il rapporto della commissione d’inchiesta sull’incidente del Columbia",
+        "Il primo brevetto dei fratelli Wright",
+        "Uno studio sul traffico cittadino",
+        "Un’indagine annuale sulle compagnie aeree"
+      ],
+      "ok": 0,
+      "why": "La NASA lo cita insieme alla NASA Integrated Action Team e ad altri.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Quale frazione dei loro guasti condividono unità ridondanti con un fattore beta di 0.1?",
+      "opts": [
+        "50%",
+        "10%",
+        "90%",
+        "1%"
+      ],
+      "ok": 1,
+      "why": "Beta è la quota di causa comune su tutti i guasti.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi di sicurezza: FMEA e alberi dei guasti",
+      "q": "Qual è il momento migliore per trovare un pericolo?",
+      "opts": [
+        "Finché il progetto può ancora cambiare",
+        "Dopo il primo volo",
+        "Durante il rapporto finale",
+        "Quando una parte si rompe"
+      ],
+      "ok": 0,
+      "why": "Le modifiche precoci costano meno.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Numero di priorità del rischio",
+      "b": "Gravità × occorrenza × rilevabilità."
+    },
+    {
+      "f": "Porta OR",
+      "b": "1 − prodotto di (1 − p)."
+    },
+    {
+      "f": "Porta AND",
+      "b": "Il prodotto delle probabilità."
+    },
+    {
+      "f": "Direzione della FMEA",
+      "b": "Dal basso verso l’alto, dalle parti agli effetti."
+    },
+    {
+      "f": "Direzione di un albero dei guasti",
+      "b": "Dall’alto verso il basso, dall’evento indesiderato."
+    },
+    {
+      "f": "Scorciatoia degli eventi rari",
+      "b": "Una porta OR vale circa la somma di probabilità piccole."
+    },
+    {
+      "f": "Guasto di causa comune",
+      "b": "Una sola causa che mette fuori uso più unità."
+    },
+    {
+      "f": "Fattore beta",
+      "b": "La quota di guasti con una causa comune."
+    },
+    {
+      "f": "Insieme di taglio minimo",
+      "b": "Un insieme minimo di guasti che causa l’evento di vertice."
+    },
+    {
+      "f": "Gravità",
+      "b": "Quanto è grave l’effetto."
+    },
+    {
+      "f": "Occorrenza",
+      "b": "Quanto spesso ci si aspetta la causa."
+    },
+    {
+      "f": "Punteggio di rilevabilità",
+      "b": "Quanto è difficile notare il guasto in tempo."
+    },
+    {
+      "f": "Ridondanza dissimile",
+      "b": "Riserve con hardware o software diverso."
+    },
+    {
+      "f": "Il miglior tipo di mitigazione",
+      "b": "Eliminare il pericolo già nel progetto."
+    },
+    {
+      "f": "RPN: una probabilità?",
+      "b": "No. È un punteggio per ordinare."
+    },
+    {
+      "f": "Guasti di 10⁻³ e 2 × 10⁻³, ne basta uno",
+      "b": "Circa 3 × 10⁻³."
+    },
+    {
+      "f": "Guasti di 10⁻³ e 2 × 10⁻³, servono entrambi",
+      "b": "2 × 10⁻⁶."
+    },
+    {
+      "f": "Pericolo",
+      "b": "Una condizione che potrebbe causare un danno."
+    },
+    {
+      "f": "Rischio",
+      "b": "Quanto è grave un danno, combinato con quanto è probabile."
+    },
+    {
+      "f": "Due unità con il 5% di causa comune, p = 10⁻³",
+      "b": "Si guastano entrambe con circa 5 × 10⁻⁵, non 10⁻⁶."
+    }
+  ]
+}
