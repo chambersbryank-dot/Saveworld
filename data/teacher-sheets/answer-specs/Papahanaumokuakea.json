@@ -1,0 +1,59 @@
+{
+ "sheet": "Papahanaumokuakea",
+ "source": "data/teacher-sheets/en/Papahanaumokuakea.json",
+ "note": "Answer spec for the scientific gate. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong value, units and citations.",
+ "answers": [
+  {
+   "id": "PAPA-ADD",
+   "ledger_id": "PAPA-001-B",
+   "inputs": {
+    "expanded": 582578,
+    "original": 139818
+   },
+   "formula": "expanded - original",
+   "units": "mi²",
+   "expected": 442760,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 442760,
+   "wrong_patterns": [
+    "139,797",
+    "442,781"
+   ],
+   "correct_patterns": [
+    "139,818"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "PAPA-RATIO",
+   "ledger_id": "PAPA-001-B",
+   "inputs": {
+    "expanded": 582578,
+    "original": 139818
+   },
+   "formula": "expanded / original",
+   "units": "times",
+   "expected": 4.166688123131499,
+   "rounding": {
+    "decimals": 2
+   },
+   "rounded_expected": 4.17,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "4[.,]17"
+   ],
+   "require_correct_in_english": false,
+   "tolerance": 1e-09
+  }
+ ],
+ "citations": [
+  {
+   "id": "noaa-2016",
+   "patterns": [
+    "sanctuaries\\.noaa\\.gov/news/aug16/president-announced-expansion-of-papahanaumokuakea"
+   ]
+  }
+ ]
+}

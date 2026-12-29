@@ -1,0 +1,82 @@
+{
+ "sheet": "Posidonia_Meadows",
+ "source": "data/teacher-sheets/en/Posidonia_Meadows.json",
+ "note": "Answer spec for the scientific gate. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong value, units and citations.",
+ "answers": [
+  {
+   "id": "POS-ACCR",
+   "ledger_id": "AMD-POS-001",
+   "inputs": {
+    "low_mm_yr": 0.44,
+    "high_mm_yr": 5.08,
+    "years": 100
+   },
+   "formula": "high_mm_yr / low_mm_yr",
+   "units": "ratio",
+   "expected": 11.545454545454545,
+   "rounding": {
+    "decimals": 1
+   },
+   "rounded_expected": 11.5,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "11[.,]5"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "POS-SHOOTS",
+   "ledger_id": "AMD-POS-001",
+   "inputs": {
+    "affected": 10,
+    "sampled": 40
+   },
+   "formula": "affected / sampled",
+   "units": "fraction of sample",
+   "expected": 0.25,
+   "rounding": {
+    "decimals": 2
+   },
+   "rounded_expected": 0.25,
+   "wrong_patterns": [],
+   "correct_patterns": [],
+   "require_correct_in_english": false
+  },
+  {
+   "id": "POS-STOCK",
+   "ledger_id": "AMD-POS-001",
+   "inputs": {
+    "a": 1646,
+    "b": 1621
+   },
+   "formula": "a - b",
+   "units": "t CO2-eq/ha",
+   "expected": 25,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 25,
+   "wrong_patterns": [],
+   "correct_patterns": [],
+   "require_correct_in_english": false
+  },
+  {
+   "id": "POS-ACCUM",
+   "ledger_id": "AMD-POS-001",
+   "inputs": {
+    "a": 8.23,
+    "b": 0.72
+   },
+   "formula": "a / b",
+   "units": "ratio",
+   "expected": 11.430555555555555,
+   "rounding": {
+    "decimals": 1
+   },
+   "rounded_expected": 11.4,
+   "wrong_patterns": [],
+   "correct_patterns": [],
+   "require_correct_in_english": false
+  }
+ ]
+}

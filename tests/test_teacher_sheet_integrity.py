@@ -1,0 +1,133 @@
+#!/usr/bin/env python3
+"""Tests for the teacher-sheet single-source rule and the scientific gate.
+
+Run: python3 -m unittest tests/test_teacher_sheet_integrity.py
+"""
+import json
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+from teacher_sheet_source import apply_tes_overlay  # noqa: E402
+
+
+class OverlayCannotWin(unittest.TestCase):
+    def test_stale_overlay_set_does_not_replace_corrected_source(self):
+        source = {
+            "title": "Coral Reef Watch",
+            "answers_blocks": ["Classroom model assumption: daily HotSpot values; the constant-week model gives 9.0 °C-weeks."],
+            "student_pages": ["A", "B"],
+            "version": "2.2",
+        }
+        overlay = {
+            "slug": "coral-reef-watch-satellite-heat-stress-lesson",
+            "replace": [],
+            "drop": [],
+            "set": {
+                "answers_blocks": ["using weekly values here gives the same idea in fewer steps"],
+                "review": ["edition review row"],
+            },
+        }
+        built, notes = apply_tes_overlay(source, overlay)
+        self.assertEqual(built["answers_blocks"], source["answers_blocks"])
+        self.assertNotIn("weekly values here gives the same idea", json.dumps(built))
+        self.assertIn("answers_blocks", notes["ignored_overlay_keys"])
+        self.assertEqual(built["review"], ["edition review row"])
+
+    def test_overlay_may_fill_a_key_the_source_does_not_have(self):
+        source = {"title": "Argo", "tasks": ["Task 1"]}
+        overlay = {"replace": [], "drop": [], "set": {"student_pages": ["Student page A"]}}
+        built, notes = apply_tes_overlay(source, overlay)
+        self.assertEqual(built["student_pages"], ["Student page A"])
+        self.assertIn("student_pages", notes["filled_from_overlay"])
+
+    def test_pr966_coral_reef_watch_overlay_loses_to_source(self):
+        """If the PR #966 commit is available, the real stale overlay must not win."""
+        sha = subprocess.run(["git", "rev-parse", "--verify", "-q", "d2e81305f0^{commit}"],
+                             cwd=ROOT, capture_output=True, text=True).stdout.strip()
+        if not sha:
+            self.skipTest("PR #966 head d2e81305f0 not in this clone")
+        en = json.loads(subprocess.run(["git", "show", "d2e81305f0:data/teacher-sheets/en/Coral_Reef_Watch.json"],
+                                       cwd=ROOT, capture_output=True, text=True).stdout)
+        ov = json.loads(subprocess.run(["git", "show", "d2e81305f0:data/teacher-sheets/tes/Coral_Reef_Watch.json"],
+                                       cwd=ROOT, capture_output=True, text=True).stdout)
+        built, notes = apply_tes_overlay(en, ov)
+        self.assertEqual(built["answers_blocks"], en["answers_blocks"])
+        self.assertIn("answers_blocks", notes["ignored_overlay_keys"])
+
+
+class PlantedStaleValueFails(unittest.TestCase):
+    def _checkout(self):
+        td = Path(tempfile.mkdtemp(prefix="ts-gate-"))
+        for rel in ("scripts", "data/teacher-sheets", "assets/teacher-sheets", "docs/tes"):
+            src = ROOT / rel
+            if src.exists():
+                shutil.copytree(src, td / rel, dirs_exist_ok=True)
+        for p in ROOT.glob("*.html"):
+            shutil.copy2(p, td / p.name)
+        return td
+
+    def run_gate(self, root, *extra):
+        return subprocess.run(
+            [sys.executable, str(root / "scripts/teacher_sheet_numbers_check.py"), "--strict",
+             "--root", str(root), *extra],
+            capture_output=True, text=True)
+
+    def test_planted_stale_copernicus_value_fails_strict_gate(self):
+        """Correct the stale Copernicus answer in a temp source, confirm that source is not
+        flagged, then plant the stale value and prove the strict gate flags it and fails."""
+        td = self._checkout()
+        try:
+            src = td / "data/teacher-sheets/en/Copernicus_Marine.json"
+            raw = src.read_text(encoding="utf-8")
+            raw = raw.replace("5,500 ÷ 50 = 110 m on average", "5,500 ÷ 49 ≈ 112.24 m on average")
+            src.write_text(raw, encoding="utf-8")
+
+            def source_flagged(output):
+                section, hit = None, False
+                for l in output.splitlines():
+                    if l.startswith("[") and "COP-001" in l:
+                        section = "COP-001"
+                    elif l.startswith("["):
+                        section = None
+                    if section == "COP-001" and l.strip().startswith("WRONG") and "data/teacher-sheets/en/Copernicus_Marine.json" in l:
+                        hit = True
+                return hit
+
+            before = self.run_gate(td, "--sheet", "Copernicus_Marine")
+            self.assertFalse(source_flagged(before.stdout), before.stdout[-2000:])
+
+            data = json.loads(src.read_text(encoding="utf-8"))
+            if isinstance(data.get("answers"), list):
+                data["answers"].append("Planted stale value: 5,500 ÷ 50 = 110 m on average.")
+            else:
+                data["lead"] = str(data.get("lead", "")) + " Planted stale value: 5,500 ÷ 50 = 110 m on average."
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Copernicus_Marine")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertTrue(source_flagged(after.stdout), after.stdout[-2000:])
+            self.assertIn("COP-001", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_sheet_filter_runs_one_sheet(self):
+        td = self._checkout()
+        try:
+            r = subprocess.run(
+                [sys.executable, str(td / "scripts/teacher_sheet_numbers_check.py"), "--report",
+                 "--root", str(td), "--sheet", "Argo"],
+                capture_output=True, text=True)
+            self.assertEqual(r.returncode, 0, r.stderr[-800:])
+            self.assertIn("Argo", r.stdout)
+            self.assertNotIn("COP-001 · Copernicus_Marine", r.stdout)
+        finally:
+            shutil.rmtree(td)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,33 @@
+{
+ "sheet": "Coral_Reef_Watch",
+ "source": "data/teacher-sheets/en/Coral_Reef_Watch.json",
+ "note": "Answer spec for the scientific gate. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong value, units and citations.",
+ "answers": [
+  {
+   "id": "CRW-WEEK",
+   "ledger_id": "SHEETS-001f",
+   "inputs": {
+    "a": 1.0,
+    "b": 1.5,
+    "c": 2.0,
+    "d": 2.0,
+    "e": 1.5,
+    "f": 1.0
+   },
+   "formula": "a + b + c + d + e + f",
+   "units": "°C-weeks",
+   "expected": 9.0,
+   "rounding": {
+    "decimals": 1
+   },
+   "rounded_expected": 9.0,
+   "wrong_patterns": [
+    "using weekly values here gives the same idea"
+   ],
+   "correct_patterns": [
+    "9[.,]0\\s*°C-weeks"
+   ],
+   "require_correct_in_english": false
+  }
+ ]
+}
