@@ -96,8 +96,9 @@
   // runs(s) returns [text, isLtr] pieces. A <sub>/<sup> with its content always travels with the formula it belongs to.
   var LETTER = /[\u05d0-\u05f2\u0620-\u064a\u066e-\u06d3\u06d5\u06fa-\u06ff]/;
   var SCRIPT = /[\u0590-\u05ff\u0610-\u061a\u0620-\u065f\u066e-\u06ef\u06fa-\u06ff]/;
+  function pieces(s) { return String(s).replace(/[\u200e\u200f\u2066-\u2069]/g, '').match(/<(su[bp])>.*?<\/\1>|[\s\S]/g) || []; }
   function runs(s) {
-    var toks = String(s).replace(/[\u200e\u200f\u2066-\u2069]/g, '').match(/<(su[bp])>.*?<\/\1>|[\s\S]/g) || [];
+    var toks = pieces(s);
     var out = [], i = 0;
     function push(from, to, ltr) {
       if (to <= from) return;
@@ -121,7 +122,7 @@
         else if (is(y - 1, /^'$/) && !is(y - 2, /^[A-Za-zα-ω']$/)) { y--; moved = true; }
       }
       push(a, x, false);
-      push(x, y, /[A-Za-z\u00aa-\u024f\u0370-\u03ff\d\u0660-\u0669√∫∑∏∂∇∞]/.test(toks.slice(x, y).join('').replace(/<[^>]+>/g, '')));
+      push(x, y, toks.slice(x, y).some(function (t) { return /[A-Za-z\u00aa-\u024f\u0370-\u03ff\d\u0660-\u0669√∫∑∏∂∇∞]/.test(t.length > 1 ? t.slice(5, -6) : t); }));
       push(y, b, false);
     }
     while (i < toks.length) {
@@ -157,7 +158,7 @@
     n.textContent = '';
     if (!rtl) { tags(n, s); return n; }
     // no Arabic or Hebrew letter outside a subscript: the whole text is one formula
-    var list = LETTER.test(String(s).replace(/<(su[bp])>.*?<\/\1>/g, '')) ? runs(s) : [[String(s), true]];
+    var list = pieces(s).some(function (t) { return t.length === 1 && LETTER.test(t); }) ? runs(s) : [[String(s), true]];
     list.forEach(function (r) {
       if (!r[1]) { tags(n, r[0]); return; }
       var b = document.createElement('bdi');
