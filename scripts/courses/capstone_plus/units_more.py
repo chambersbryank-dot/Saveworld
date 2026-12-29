@@ -81,6 +81,15 @@ def tidy(t):
     return t
 
 
+
+def plain_subs(s):
+    """the last raw names such as C_D or m_fixed, outside of formulas, tags and scripts"""
+    a, b = s.index('<main'), s.index('</main>')
+    parts = re.split(r'(<svg.*?</svg>|<annotation.*?</annotation>|<[^>]*>)', s[a:b], flags=re.S)
+    parts[::2] = [re.sub(r'\b(C|V|P|m|f)_(D|L|c|a|p|fixed)\b', r'\1<sub>\2</sub>', x) for x in parts[::2]]
+    return s[:a] + ''.join(parts) + s[b:]
+
+
 def eq(tex, plain, cap):
     return f'<figure class="crs-eq"><div class="crs-math">{tplus.tex_slot(tex)}</div><p class="crs-eqtext" dir="ltr">{E(plain)}</p><figcaption>{E(cap)}</figcaption></figure>'
 
@@ -172,7 +181,7 @@ FIN = [('A drone flies 90 m high. Its camera has pixels of 4.0 µm and a lens of
        ('A drone weighs 50 N and flies at 20 m/s with a lift-to-drag ratio of 10 and an efficiency of 0.5. The avionics take 20 W. How much electric power does it need?', ['Drag: 50/10 = 5.0 N.', '5.0 × 20/0.5 + 20.'], '220 W.'),
        ('A satellite draws 6.0 W during a shadow of 36 minutes. Its battery holds 18 Wh. What is the depth of discharge?', ['6.0 × 0.6 = 3.6 Wh.', '3.6/18.'], '20%.'),
        ('A bracket sees 150 MPa. The metal yields at 276 MPa, and the safety factor is 1.25. What is the margin of safety?', ['276/(1.25 × 150) − 1.'], '0.47.'),
-       ('A drone flies at 15 m/s, waits 4 s after losing its link and turns with a bank of 30°. How far can it stray?', ['Straight on: 60 m.', 'Turn: 15²/(9.80665 × tan 30°) = 39.7 m.'], 'About 100 m.'),
+       ('A drone flies at 15 m/s, waits 4 s after losing its link and turns with a bank of 30°. How far can it stray in still air?', ['Straight on: 60 m.', 'Turn: 15²/(9.80665 × tan 30°) = 39.7 m.'], 'About 100 m.'),
        ('A project was planned at $200k. Work worth $60k is done, and it cost $75k. What is the forecast?', ['CPI = 60/75 = 0.80.', '200/0.80.'], '$250k.'),
        ('Three measurements are 20, 22 and 24. Find the mean and the sample standard deviation.', ['Mean: 66/3 = 22.', '√((4 + 0 + 4)/2).'], '22 and 2.'),
        ('A latch opens in 25 of 25 trials. How reliable is it at least, with 95% confidence?', ['0.05^(1/25).'], '88.7%.'),

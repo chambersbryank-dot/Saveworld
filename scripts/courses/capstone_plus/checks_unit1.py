@@ -112,7 +112,7 @@ if abs(2 * pi * 6878.137 / speed / 60 - T) > 1e-9:
     bad.append('satellite period by the orbital speed')
 
 # requirements: 12 for each project, "shall" once, a number or a named standard, source, reason and a known check; no word that cannot be checked
-req = re.findall(r'<tr><td>([DS]-\d+)</td>(.*?)</tr>', FULL, re.S)
+req = re.findall(r'<tr><td>([DS]-\d+)</td>(.*?)</tr>', FULL.split('id="u2"')[0], re.S)
 for no, r in req:
     q, rest = re.findall(r'<td>(.*?)</td>', r, re.S)
     q = clean(q).strip()
