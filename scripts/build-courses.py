@@ -592,7 +592,7 @@ def course_page(C):
                   '.crs-toc a{display:inline-flex;align-items:center;min-height:44px;padding:0 .9rem;border:1px solid rgba(255,255,255,.28);border-radius:999px;text-decoration:none;color:inherit;background:rgba(255,255,255,.05)}'
                   + AW.CSS + AF.CSS + AR.CSS + NF.CSS + AB.CHECK_CSS + '</style>\n' + AW.JS + '\n'
                   + f'<script src="{pre()}{NF.JS}" defer></script>\n'
-                  + f'<script src="{pre()}assets/courses/check.js?v=20261128d" defer></script>\n')
+                  + f'<script src="{pre()}assets/courses/check.js?v=20261228a" defer></script>\n')
     page = BL.shell(LANG, C.PAGE, _(C.TITLE) + ' (' + C.CODE + ')', _(C.DESC), ''.join(o), extra_head=extra, ld_type='Course', tail=tail())
     return aero_foot(page, C) if quiet else page
 

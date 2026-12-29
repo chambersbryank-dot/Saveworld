@@ -259,7 +259,7 @@ def course_scripts(s, lang):
     pre = '' if lang == 'en' else '../'
     m = re.search(r'assets/courses\.js\?v=[^"]+" defer></script>', s)
     add = (f'<script src="{pre}assets/courses/nasa-film.js?v=20261209a" defer></script>'
-           f'<script src="{pre}assets/courses/check.js?v=20261216d" defer></script>')
+           f'<script src="{pre}assets/courses/check.js?v=20261228a" defer></script>')
     return s[:m.end()] + add + s[m.end():]
 
 
