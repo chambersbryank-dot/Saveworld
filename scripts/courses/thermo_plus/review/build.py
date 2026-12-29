@@ -161,7 +161,7 @@ def main():
     bank_spec.loader.exec_module(bank_style)
     # print-unit.css, print-unit.js and their labels come from course_ux.add_print_unit; a second copy here loaded them twice
     styles=('<style id="thermo-check-style">' + bank_style.CHECK_CSS + '</style>')
-    scripts=('<script src="assets/courses/check.js?v=20261216d" defer></script>')
+    scripts=('<script src="assets/courses/check.js?v=20261228a" defer></script>')
     head_at='<!-- SPFB:START -->' if '<!-- SPFB:START -->' in s else '</head>'
     body_at='<!-- SPFB-JS:START -->' if '<!-- SPFB-JS:START -->' in s else '</body>'
     s=s.replace(head_at,mark("STYLES",styles)+head_at,1)
