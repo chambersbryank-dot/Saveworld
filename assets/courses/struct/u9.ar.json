@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "الكلال هو…",
+      "opts": [
+        "فشل بفعل أحمال متكررة، غالبًا دون إجهاد الخضوع",
+        "انسياب بطيء عند حرارة عالية",
+        "فقدان للمادة بالصدأ",
+        "فشل بفعل حمل واحد كبير جدًا"
+      ],
+      "ok": 0,
+      "why": "تبدأ شقوق صغيرة وتنمو مع كل دورة.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "يرسم منحنى S-N…",
+      "opts": [
+        "السرعة مقابل معامل الحمل",
+        "الإجهاد مقابل الدورات حتى الفشل",
+        "الانفعال مقابل درجة الحرارة",
+        "طول الشق مقابل الضغط"
+      ],
+      "ok": 1,
+      "why": "يأتي من اختبارات كثيرة عند مستويات إجهاد مختلفة.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "بحسب قاعدة Miner، يُتوقع الفشل عندما يبلغ مجموع الضرر…",
+      "opts": [
+        "⁦10⁩",
+        "⁦0.5⁩",
+        "⁦0⁩",
+        "⁦1⁩"
+      ],
+      "ok": 3,
+      "why": "⁦D = Σ n/N = 1.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "استهلك جزء 3000 من 12,000 دورة عند مستوى و20,000 من 80,000 عند آخر. ضرر Miner له…",
+      "opts": [
+        "⁦0.25⁩",
+        "⁦0.75⁩",
+        "⁦0.50⁩",
+        "⁦1.00⁩"
+      ],
+      "ok": 2,
+      "why": "⁦0.25 + 0.25 = 0.50.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "جزء ضرر Miner له 0.6 يُحمَّل بعد ذلك عند مستوى واحد عمره 50,000 دورة. عدد الدورات المتبقية…",
+      "opts": [
+        "⁦30,000⁩",
+        "⁦20,000⁩",
+        "⁦50,000⁩",
+        "⁦83,000⁩"
+      ],
+      "ok": 1,
+      "why": "⁦(1 − 0.6) × 50,000 = 20,000.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "تُهمل قاعدة Miner…",
+      "opts": [
+        "عدد الدورات",
+        "وجود أكثر من مستوى إجهاد واحد",
+        "ترتيب تطبيق الأحمال",
+        "العمر عند كل مستوى إجهاد"
+      ],
+      "ok": 2,
+      "why": "تعتمد الأعمار الحقيقية على الترتيب، فالقاعدة تقدير.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "في ⁦K = σ√(πa)⁩ لشق نافذ مركزي في لوح عريض، a هو…",
+      "opts": [
+        "عرض اللوح",
+        "سماكة اللوح",
+        "نصف طول الشق",
+        "طول الشق الكامل"
+      ],
+      "ok": 2,
+      "why": "طول الشق 2a من طرف إلى طرف.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "شق مركزي طوله ⁦40 mm⁩ من طرف إلى طرف في لوح عريض عند ⁦100 MPa⁩. قيمة K نحو…",
+      "opts": [
+        "⁦12.5 MPa√m⁩",
+        "⁦25.1 MPa√m⁩",
+        "⁦50.1 MPa√m⁩",
+        "⁦35.4 MPa√m⁩"
+      ],
+      "ok": 1,
+      "why": "⁦100 × √(π × 0.020) = 25.1 MPa√m.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "ينطلق الشق فجأة عندما تبلغ K…",
+      "opts": [
+        "إجهاد الخضوع",
+        "متانة الكسر",
+        "الكثافة",
+        "معامل المرونة"
+      ],
+      "ok": 1,
+      "why": "للمقاطع السميكة في حالة الانفعال المستوي تكون هذه القيمة ⁦K<sub>IC</sub>⁩;.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "مضاعفة الإجهاد تضرب طول الشق الحرج في…",
+      "opts": [
+        "⁦2⁩",
+        "⁦4⁩",
+        "⁦1/2⁩",
+        "⁦1/4⁩"
+      ],
+      "ok": 3,
+      "why": "يتناسب a<sub>c</sub> مع ⁦(K<sub>IC</sub>/σ)²⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "مادة متانة كسرها مضاعفة يكون لها، عند الإجهاد نفسه، طول شق حرج…",
+      "opts": [
+        "نصف ما كان",
+        "2 مرة قدر ما كان",
+        "نفسه",
+        "4 مرات قدر ما كان"
+      ],
+      "ok": 3,
+      "why": "⁦a<sub>c</sub> = (K<sub>IC</sub>/σ)²/π.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "يربط قانون باريس نمو الشق في كل دورة مع…",
+      "opts": [
+        "لون الأكسيد",
+        "مدى شدة الإجهاد ΔK",
+        "متوسط درجة الحرارة",
+        "العدد الكلي للدورات فقط"
+      ],
+      "ok": 1,
+      "why": "⁦da/dN = C(ΔK)^m.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "مع ⁦m = 3⁩ في قانون باريس، مضاعفة ΔK تجعل الشق ينمو…",
+      "opts": [
+        "أسرع 2 مرة",
+        "أسرع 6 مرات",
+        "أسرع 3 مرات",
+        "أسرع 8 مرات"
+      ],
+      "ok": 3,
+      "why": "⁦2³ = 8.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "يُصمَّم الهيكل المتحمل للضرر…",
+      "opts": [
+        "كي لا يكون فيه أي شق أبدًا",
+        "كي يفشل عند أول شق",
+        "كي يبقى آمنًا مع وجود شق حتى يكتشفه الفحص",
+        "كي يُستبدل بعد كل رحلة"
+      ],
+      "ok": 2,
+      "why": "يُتوقع نمو الشق وتُخطط الفحوص على أساسه.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "يتميز التصميم الآمن عند العطل (fail-safe) بوجود…",
+      "opts": [
+        "أكثر من مسار حمل واحد",
+        "جزء واحد سميك جدًا",
+        "استغناء عن الفحص",
+        "انعدام الوصلات"
+      ],
+      "ok": 0,
+      "why": "إذا انكسر جزء حملت أجزاء أخرى الحمل.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "الجزء ذو العمر الآمن (safe-life) هو جزء…",
+      "opts": [
+        "يُسحب من الخدمة بعد عدد محدد من الدورات",
+        "لا يُحمَّل أبدًا",
+        "يبقى حتى يُرى فيه شق",
+        "يُفحص مرة واحدة كل قرن"
+      ],
+      "ok": 0,
+      "why": "يخرج من الخدمة قبل توقع ظهور الشقوق بوقت طويل.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "تُحدَّد فترات الفحص بحيث يكون الشق…",
+      "opts": [
+        "قابلًا للاكتشاف قبل أن يصبح حرجًا",
+        "غير قادر على البدء أبدًا",
+        "أطول دائمًا من الحجم الحرج",
+        "ناميًا بأقصى سرعة ممكنة"
+      ],
+      "ok": 0,
+      "why": "يجب أن تكون هناك أكثر من فرصة لاكتشافه.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "ثقوب البرشام مواضع شائعة لشقوق الكلال لأن…",
+      "opts": [
+        "لا يمر حمل بالقرب منها",
+        "هي مطلية",
+        "يتركز الإجهاد عند حوافها",
+        "كثافة المعدن هناك أقل"
+      ],
+      "ok": 2,
+      "why": "يزيد الاحتكاك الدقيق والخدوش الصغيرة من هذا الأثر.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "مقارنةً بجزء أملس، يكون للجزء المحزوز عند مدى الإجهاد الاسمي نفسه عادةً…",
+      "opts": [
+        "بلا كلال إطلاقًا",
+        "عمر كلال أطول",
+        "عمر الكلال نفسه",
+        "عمر كلال أقصر"
+      ],
+      "ok": 3,
+      "why": "مدى الإجهاد الموضعي عند الحز أعلى.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "الكلال والكسر وتحمل الضرر",
+      "q": "تحقق من الوحدات: تُقاس شدة الإجهاد بوحدة…",
+      "opts": [
+        "⁦MPa√m⁩",
+        "⁦MPa/m⁩",
+        "⁦MPa⁩",
+        "⁦N·m⁩"
+      ],
+      "ok": 0,
+      "why": "هي إجهاد مضروب في الجذر التربيعي لطول.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    }
+  ],
+  "cards": [
+    {
+      "f": "الكلال",
+      "b": "نمو الشقوق والفشل تحت أحمال متكررة."
+    },
+    {
+      "f": "منحنى S-N",
+      "b": "مستوى الإجهاد مقابل الدورات حتى الفشل."
+    },
+    {
+      "f": "قاعدة Miner",
+      "b": "يُتوقع الفشل عندما ⁦Σ n/N = 1⁩."
+    },
+    {
+      "f": "حد قاعدة Miner",
+      "b": "تتجاهل ترتيب الأحمال."
+    },
+    {
+      "f": "شدة الإجهاد، لوح عريض",
+      "b": "⁦K = σ√(πa)⁩، لشق نافذ مركزي طوله 2a."
+    },
+    {
+      "f": "معنى a لشق مركزي",
+      "b": "نصف طول الشق."
+    },
+    {
+      "f": "متانة الكسر ⁦K<sub>IC</sub>⁩;",
+      "b": "قيمة K الحرجة للمقاطع السميكة في حالة الانفعال المستوي."
+    },
+    {
+      "f": "نصف الطول الحرج",
+      "b": "⁦a<sub>c</sub> = (K<sub>IC</sub>/σ)²/π.⁩"
+    },
+    {
+      "f": "قانون باريس",
+      "b": "⁦da/dN = C(ΔK)^m.⁩"
+    },
+    {
+      "f": "⁦ΔK⁩",
+      "b": "مدى شدة الإجهاد في دورة واحدة."
+    },
+    {
+      "f": "التصميم المتحمل للضرر",
+      "b": "يبقى آمنًا مع وجود شق حتى يكتشفه الفحص."
+    },
+    {
+      "f": "تصميم العمر الآمن",
+      "b": "تُسحب الأجزاء من الخدمة بعد عدد محدد من الدورات."
+    },
+    {
+      "f": "التصميم الآمن عند العطل",
+      "b": "تتولى مسارات حمل أخرى المهمة إذا انكسر جزء."
+    },
+    {
+      "f": "ضعف الإجهاد",
+      "b": "ربع طول الشق الحرج."
+    },
+    {
+      "f": "أين تبدأ شقوق الكلال غالبًا",
+      "b": "عند الثقوب والحزوز والخدوش."
+    },
+    {
+      "f": "وحدة شدة الإجهاد",
+      "b": "⁦MPa√m.⁩"
+    },
+    {
+      "f": "المعامل الهندسي",
+      "b": "عدد يكيّف ⁦K = σ√(πa)⁩ مع شكل حقيقي."
+    },
+    {
+      "f": "فترة الفحص",
+      "b": "تُحدَّد بحيث يُكتشف الشق قبل أن يصبح حرجًا."
+    },
+    {
+      "f": "نصف الطول الحرج في المثال",
+      "b": "⁦43.6 mm⁩ عند ⁦100 MPa⁩ و⁦37 MPa√m⁩."
+    },
+    {
+      "f": "الألواح الرقيقة ومتانة الكسر",
+      "b": "تُظهر غالبًا متانة كسر أعلى من ⁦K<sub>IC</sub>⁩;."
+    }
+  ]
+}

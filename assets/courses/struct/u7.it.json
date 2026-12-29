@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "In un cilindro sottile pressurizzato, la tensione circonferenziale rispetto a quella assiale è…",
+      "opts": [
+        "il doppio",
+        "la metà",
+        "quattro volte tanto",
+        "la stessa"
+      ],
+      "ok": 0,
+      "why": "σ<sub>h</sub> = Δp r/t e σ<sub>a</sub> = Δp r/(2t).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "Un cilindro ha r = 1.5 m, t = 1.5 mm e Δp = 50 kPa. La sua tensione circonferenziale è…",
+      "opts": [
+        "50 MPa",
+        "25 MPa",
+        "75 MPa",
+        "100 MPa"
+      ],
+      "ok": 0,
+      "why": "50 000 × 1.5/0.0015 = 50 × 10⁶ Pa.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "Una cricca longitudinale della fusoliera è aperta soprattutto da…",
+      "opts": [
+        "la resistenza aerodinamica sul rivestimento",
+        "il peso dei sedili",
+        "la tensione circonferenziale",
+        "la tensione assiale"
+      ],
+      "ok": 2,
+      "why": "La tensione circonferenziale agisce attraverso una cricca longitudinale.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "A parità di raggio, pressione e spessore, la tensione in un guscio sferico rispetto a quella circonferenziale di un cilindro è…",
+      "opts": [
+        "la stessa",
+        "la metà",
+        "un quarto",
+        "il doppio"
+      ],
+      "ok": 1,
+      "why": "Una sfera ha σ = Δp r/(2t) in ogni direzione.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "Perché le paratie di pressione sono spesso bombate?",
+      "opts": [
+        "Una cupola non pesa nulla",
+        "Un guscio curvo porta la pressione soprattutto allungandosi, quindi può essere sottile",
+        "Una piastra piana non può trattenere aria",
+        "Una cupola aumenta la pressione in cabina"
+      ],
+      "ok": 1,
+      "why": "Una piastra piana dovrebbe portare la pressione a flessione.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "A parità di pressione e spessore, una fusoliera con raggio 1.5 volte maggiore ha una tensione circonferenziale pari a…",
+      "opts": [
+        "2.25 volte tanto",
+        "0.67 volte tanto",
+        "la stessa",
+        "1.5 volte tanto"
+      ],
+      "ok": 3,
+      "why": "La tensione circonferenziale va come r.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "Un piccolo foro circolare in una lamiera larga tesa in una direzione porta la tensione massima a circa…",
+      "opts": [
+        "10 volte il valore nominale",
+        "3 volte il valore nominale",
+        "1.1 volte il valore nominale",
+        "metà del valore nominale"
+      ],
+      "ok": 1,
+      "why": "È il risultato elastico classico.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "Gli angoli arrotondati dei finestrini soprattutto…",
+      "opts": [
+        "riducono la tensione circonferenziale lontano da lì",
+        "aumentano la pressione in cabina",
+        "riducono la concentrazione delle tensioni",
+        "rendono più spesso il rivestimento"
+      ],
+      "ok": 2,
+      "why": "Un raggio d’angolo maggiore distribuisce la tensione.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "Un rinforzo (doubler) è…",
+      "opts": [
+        "una seconda ordinata di fusoliera",
+        "uno strato aggiunto che ispessisce localmente il rivestimento",
+        "una coppia di finestrini",
+        "una pompa per l’aria di cabina"
+      ],
+      "ok": 1,
+      "why": "Riduce la tensione nominale intorno a un’apertura.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "Per la fatica del rivestimento della fusoliera, un volo conta soprattutto come…",
+      "opts": [
+        "un rimbalzo del carrello",
+        "un’ora di carico",
+        "nessun carico",
+        "un ciclo di pressione"
+      ],
+      "ok": 3,
+      "why": "La cabina viene pressurizzata e depressurizzata una volta.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "Un rivestimento è dimensionato dalla tensione circonferenziale. Se la tensione ammissibile cala del 20%, lo spessore deve aumentare del…",
+      "opts": [
+        "25%",
+        "50%",
+        "20%",
+        "10%"
+      ],
+      "ok": 0,
+      "why": "1/0.8 = 1.25.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "Le formule dei gusci sottili vanno bene quando…",
+      "opts": [
+        "il raggio è almeno una decina di volte lo spessore",
+        "la pressione è zero",
+        "lo spessore è uguale al raggio",
+        "il guscio è di acciaio"
+      ],
+      "ok": 0,
+      "why": "La tensione è allora quasi uniforme nello spessore.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "Una sfera ha r = 0.5 m, t = 2 mm e Δp = 800 kPa. La tensione nella sua parete è…",
+      "opts": [
+        "50 MPa",
+        "100 MPa",
+        "400 MPa",
+        "200 MPa"
+      ],
+      "ok": 1,
+      "why": "800 000 × 0.5/(2 × 0.002) = 100 × 10⁶ Pa.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "In crociera, il peso della fusoliera e il carico di coda la flettono in modo che la parte superiore sia di solito in…",
+      "opts": [
+        "compressione",
+        "assenza di tensione",
+        "trazione",
+        "taglio puro"
+      ],
+      "ok": 2,
+      "why": "Davanti e dietro l’ala la fusoliera pende verso il basso, e questo tende la parte superiore.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "Le ordinate della fusoliera soprattutto…",
+      "opts": [
+        "contengono il carburante",
+        "generano portanza",
+        "mantengono la forma tonda e trasmettono i carichi al rivestimento",
+        "portano tutta la tensione circonferenziale"
+      ],
+      "ok": 2,
+      "why": "Sostengono anche i pavimenti e distribuiscono i carichi dell’ala.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "Abbassare la quota di cabina (più pressione in cabina) allo stesso livello di volo rende la tensione del rivestimento…",
+      "opts": [
+        "invariata",
+        "più bassa",
+        "nulla",
+        "più alta"
+      ],
+      "ok": 3,
+      "why": "Δp cresce.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "La forza circonferenziale per metro di lunghezza in un cilindro con Δp = 50 kPa e r = 2 m è…",
+      "opts": [
+        "50 kN/m",
+        "25 kN/m",
+        "200 kN/m",
+        "100 kN/m"
+      ],
+      "ok": 3,
+      "why": "Δp r = 50 000 × 2 = 100 000 N/m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "L’origine della tensione assiale in un cilindro chiuso è…",
+      "opts": [
+        "la tensione circonferenziale che sfugge di lato",
+        "il solo peso del rivestimento",
+        "l’attrito dell’aria",
+        "la pressione sui suoi fondi"
+      ],
+      "ok": 3,
+      "why": "La forza sul fondo, Δp πr², è portata dall’area di parete 2πrt.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "Una tensione nominale di 60 MPa con un fattore di concentrazione di 3 dà un massimo di…",
+      "opts": [
+        "180 MPa",
+        "63 MPa",
+        "20 MPa",
+        "90 MPa"
+      ],
+      "ok": 0,
+      "why": "3 × 60 = 180 MPa.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusoliere pressurizzate e gusci sottili",
+      "q": "Perché una tensione circonferenziale molto sotto lo snervamento può comunque fissare lo spessore del rivestimento?",
+      "opts": [
+        "Il rivestimento deve fermare la luce",
+        "La vernice ha bisogno di una base spessa",
+        "Fatica e tolleranza al danno vanno garantite per molti voli",
+        "La tensione circonferenziale non ha effetto sul metallo"
+      ],
+      "ok": 2,
+      "why": "I cicli ripetuti possono far crescere cricche a bassa tensione.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formula della tensione circonferenziale",
+      "b": "Δp r/t."
+    },
+    {
+      "f": "Tensione assiale in un cilindro chiuso",
+      "b": "Δp r/(2t)."
+    },
+    {
+      "f": "Tensione in un guscio sferico",
+      "b": "Δp r/(2t), in ogni direzione."
+    },
+    {
+      "f": "Rapporto circonferenziale su assiale",
+      "b": "2."
+    },
+    {
+      "f": "Spessore del rivestimento dalla tensione circonferenziale",
+      "b": "t = Δp r/σ<sub>allow</sub>."
+    },
+    {
+      "f": "Forza circonferenziale al metro",
+      "b": "Δp r."
+    },
+    {
+      "f": "Limite del guscio sottile",
+      "b": "Raggio almeno una decina di volte lo spessore."
+    },
+    {
+      "f": "Fattore di concentrazione delle tensioni",
+      "b": "Tensione massima divisa per la tensione nominale."
+    },
+    {
+      "f": "Foro circolare, trazione in una direzione",
+      "b": "La tensione massima è 3 volte la nominale."
+    },
+    {
+      "f": "Perché i finestrini sono arrotondati",
+      "b": "Per ridurre la concentrazione delle tensioni."
+    },
+    {
+      "f": "Rinforzo (doubler)",
+      "b": "Uno strato aggiunto che ispessisce localmente il rivestimento."
+    },
+    {
+      "f": "Ordinata di fusoliera",
+      "b": "Mantiene la forma tonda e distribuisce i carichi nel rivestimento."
+    },
+    {
+      "f": "Paratia di pressione",
+      "b": "La parete che chiude l’estremità della cabina pressurizzata."
+    },
+    {
+      "f": "Carico di fatica di un volo",
+      "b": "Soprattutto un ciclo di pressione."
+    },
+    {
+      "f": "Cricche longitudinali",
+      "b": "Aperte dalla tensione circonferenziale."
+    },
+    {
+      "f": "Cricche circonferenziali",
+      "b": "Aperte dalla tensione assiale."
+    },
+    {
+      "f": "Flessione della fusoliera",
+      "b": "Aumenta la tensione assiale da un lato e la riduce dall’altro."
+    },
+    {
+      "f": "Tensione circonferenziale dell’aereo di linea di esempio",
+      "b": "68.75 MPa a 55 kPa."
+    },
+    {
+      "f": "Quota di cabina",
+      "b": "La quota la cui pressione esterna è uguale a quella di cabina."
+    },
+    {
+      "f": "Fusoliera di raggio maggiore",
+      "b": "Aumenta in proporzione la tensione circonferenziale."
+    }
+  ]
+}

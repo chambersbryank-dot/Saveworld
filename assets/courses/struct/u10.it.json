@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "Ad autonomia, velocità, L/D e consumo specifico fissi, il carburante di crociera è proporzionale…",
+      "opts": [
+        "al quadrato dell’autonomia",
+        "alla massa all’atterraggio",
+        "al numero di centine",
+        "alla larghezza della cabina"
+      ],
+      "ok": 1,
+      "why": "m<sub>fuel</sub> = m<sub>land</sub> (e^x − 1), e x è fisso.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "Un fattore di carburante e^x − 1 di 0.40 significa che ogni chilogrammo tolto fa risparmiare…",
+      "opts": [
+        "1.40 kg di carburante per volo",
+        "0.60 kg di carburante per volo",
+        "4.0 kg di carburante per volo",
+        "0.40 kg di carburante per volo"
+      ],
+      "ok": 3,
+      "why": "Il carburante risparmiato è la massa tolta per il fattore.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "L’effetto valanga del peso significa che…",
+      "opts": [
+        "i velivoli pesanti volano più lontano",
+        "il peso non può mai essere ridotto",
+        "una variazione di peso ne porta altre nello stesso senso",
+        "sulle ali si forma sempre ghiaccio"
+      ],
+      "ok": 2,
+      "why": "Una struttura più leggera permette ali, motori e carichi di carburante più piccoli.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "Quando è più forte l’effetto valanga del peso?",
+      "opts": [
+        "Dopo l’entrata in servizio del velivolo",
+        "Solo durante l’atterraggio",
+        "Solo per i velivoli di acciaio",
+        "All’inizio del progetto, finché i pezzi si possono ridimensionare"
+      ],
+      "ok": 3,
+      "why": "Su un velivolo finito gli altri pezzi restano come sono.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "L’indice del materiale per il tirante più leggero di data rigidezza è…",
+      "opts": [
+        "E/ρ",
+        "ρ/E",
+        "E^(1/3)/ρ",
+        "E^(1/2)/ρ"
+      ],
+      "ok": 0,
+      "why": "La sua massa va come ρ/E.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "L’indice del materiale per la trave quadrata piena più leggera di data rigidezza a flessione è…",
+      "opts": [
+        "E/ρ",
+        "E²/ρ",
+        "E^(1/2)/ρ",
+        "E^(1/3)/ρ"
+      ],
+      "ok": 2,
+      "why": "I va come A², quindi A va come E^(−1/2).",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "L’indice del materiale per il pannello piano più leggero di data rigidezza a flessione, con lunghezza e larghezza fisse, è…",
+      "opts": [
+        "E^(1/3)/ρ",
+        "E^(1/2)/ρ",
+        "E/ρ",
+        "E³/ρ"
+      ],
+      "ok": 0,
+      "why": "La rigidezza va come Et³.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "Un longherone ha altezza fissata e può cambiare solo l’area delle solette. Per la rigidezza, l’indice da usare è…",
+      "opts": [
+        "E/ρ",
+        "E^(1/2)/ρ",
+        "solo 1/ρ",
+        "E^(1/3)/ρ"
+      ],
+      "ok": 0,
+      "why": "Allora I va come A, quindi le solette lavorano come tiranti e puntoni.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "Rispetto a E/ρ, l’indice per pannelli premia i materiali che hanno…",
+      "opts": [
+        "un costo alto",
+        "una bassa rigidezza",
+        "una bassa densità",
+        "un’alta densità"
+      ],
+      "ok": 2,
+      "why": "La radice cubica fa contare meno la rigidezza.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "Risparmiare 150 kg per volo su 1200 voli all’anno fa risparmiare quanto carburante all’anno?",
+      "opts": [
+        "180 tonnellate",
+        "1800 tonnellate",
+        "125 tonnellate",
+        "18 tonnellate"
+      ],
+      "ok": 0,
+      "why": "150 × 1200 = 180 000 kg.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "Bruciare 100 tonnellate di carburante per aerei produce circa quanta anidride carbonica, a 3.16 kg per kg?",
+      "opts": [
+        "32 tonnellate",
+        "100 tonnellate",
+        "316 tonnellate",
+        "3160 tonnellate"
+      ],
+      "ok": 2,
+      "why": "3.16 × 100 = 316 tonnellate.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "Perché il carburante bruciato può produrre più anidride carbonica della propria massa?",
+      "opts": [
+        "L’acqua si trasforma in anidride carbonica",
+        "L’ossigeno dell’aria si unisce al carbonio",
+        "Il motore aggiunge metallo al gas",
+        "Il carburante si dilata quando si scalda"
+      ],
+      "ok": 1,
+      "why": "Ogni atomo di carbonio prende due atomi di ossigeno, più pesanti.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "Una visione del ciclo di vita di un materiale comprende…",
+      "opts": [
+        "solo il suo prezzo di oggi",
+        "produzione, uso, riparazione e riciclo",
+        "solo il suo uso in volo",
+        "solo la sua resistenza"
+      ],
+      "ok": 1,
+      "why": "Ogni fase ha il proprio uso di energia e le proprie emissioni.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "I pezzi in carbonio/epossidica sono più difficili da riciclare dell’alluminio soprattutto perché…",
+      "opts": [
+        "i pezzi sono troppo leggeri",
+        "l’alluminio non si usura mai",
+        "la fibra di carbonio non ha valore",
+        "la resina epossidica polimerizzata non si può semplicemente fondere"
+      ],
+      "ok": 3,
+      "why": "Prima bisogna liberare le fibre dalla matrice.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "Realizzare correnti e rivestimento in un pezzo unico può far risparmiare peso perché…",
+      "opts": [
+        "aumenta il fattore di carico",
+        "fa instabilizzare prima il rivestimento",
+        "elimina il bisogno di ispezione",
+        "elimina molti elementi di fissaggio e sovrapposizioni"
+      ],
+      "ok": 3,
+      "why": "Sovrapposizioni e rivetti aggiungono massa.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "Una struttura fa risparmiare il 2% della massa all’atterraggio a parità di autonomia e condizioni di volo. Il carburante di crociera cala di circa il…",
+      "opts": [
+        "20%",
+        "2%",
+        "4%",
+        "1%"
+      ],
+      "ok": 1,
+      "why": "Il carburante è proporzionale alla massa all’atterraggio.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "Aumentare L/D del 10% ad autonomia fissa moltiplica l’esponente di Breguet per…",
+      "opts": [
+        "1/1.21",
+        "1.21",
+        "1.1",
+        "1/1.1"
+      ],
+      "ok": 3,
+      "why": "x = Rc/(V × L/D).",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "Conviene sostituire un pezzo di velivolo con uno più leggero quando…",
+      "opts": [
+        "costa più di tutti",
+        "è più leggero, qualunque sia la sua resistenza",
+        "soddisfa ancora i requisiti di resistenza, rigidezza, fatica e ispezione",
+        "è fatto del materiale più nuovo"
+      ],
+      "ok": 2,
+      "why": "Il peso è solo uno dei requisiti.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "Un fattore di crescita di 1.5 significa che 200 kg risparmiati all’inizio del progetto possono diventare…",
+      "opts": [
+        "200 kg",
+        "300 kg",
+        "133 kg",
+        "450 kg"
+      ],
+      "ok": 1,
+      "why": "200 × 1.5 = 300 kg.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Progettazione leggera e strutture sostenibili",
+      "q": "Usare materiali diversi in punti diversi di una stessa cellula è utile perché…",
+      "opts": [
+        "ogni pezzo può usare l’indice migliore per il suo compito",
+        "elimina il bisogno di analisi",
+        "le giunzioni allora non portano carico",
+        "tutti i materiali hanno la stessa E/ρ"
+      ],
+      "ok": 0,
+      "why": "Le giunzioni tra materiali diversi richiedono comunque attenzione, per esempio contro la corrosione.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Carburante di crociera ad autonomia fissa",
+      "b": "m<sub>fuel</sub> = m<sub>land</sub> (e^x − 1), con x = Rc/(V × L/D)."
+    },
+    {
+      "f": "Carburante risparmiato con una struttura più leggera",
+      "b": "Δm × (e^x − 1) per volo."
+    },
+    {
+      "f": "Esponente di Breguet",
+      "b": "x = Rc/(V × L/D)."
+    },
+    {
+      "f": "Effetto valanga del peso",
+      "b": "Una variazione di peso ne porta altre nello stesso senso."
+    },
+    {
+      "f": "Fattore di crescita",
+      "b": "Variazione totale di peso divisa per la prima variazione."
+    },
+    {
+      "f": "Indice per un tirante rigido e leggero",
+      "b": "E/ρ."
+    },
+    {
+      "f": "Indice per una trave piena rigida e leggera",
+      "b": "E^(1/2)/ρ."
+    },
+    {
+      "f": "Indice per un pannello rigido e leggero",
+      "b": "E^(1/3)/ρ."
+    },
+    {
+      "f": "Indice per solette ad altezza fissata",
+      "b": "E/ρ."
+    },
+    {
+      "f": "CO₂ dal carburante per aerei",
+      "b": "Circa 3.16 kg per kg di carburante (valore da manuale)."
+    },
+    {
+      "f": "Ciclo di vita",
+      "b": "Produzione, uso, riparazione e riciclo."
+    },
+    {
+      "f": "Struttura integrata",
+      "b": "Più pezzi realizzati come uno solo, con meno elementi di fissaggio."
+    },
+    {
+      "f": "Progetto multimateriale",
+      "b": "Ogni pezzo usa il materiale adatto al suo compito."
+    },
+    {
+      "f": "Miglior materiale per pannelli in questo corso",
+      "b": "Il laminato in carbonio di esempio, secondo E^(1/3)/ρ."
+    },
+    {
+      "f": "Riciclo dell’alluminio",
+      "b": "Si può fondere e riusare."
+    },
+    {
+      "f": "Riciclo del carbonio/epossidica",
+      "b": "Più difficile, perché la resina epossidica polimerizzata non fonde."
+    },
+    {
+      "f": "L/D migliore del 10%",
+      "b": "Riduce l’esponente di Breguet di un fattore 1/1.1."
+    },
+    {
+      "f": "Quota della struttura nel peso al decollo",
+      "b": "Da un quarto a un terzo circa per molti aerei di linea (intervallo da manuale)."
+    },
+    {
+      "f": "Quando ridimensionare aiuta di più",
+      "b": "All’inizio del progetto."
+    },
+    {
+      "f": "Più leggero non basta",
+      "b": "I requisiti di resistenza, rigidezza, fatica e ispezione vanno comunque soddisfatti."
+    }
+  ]
+}

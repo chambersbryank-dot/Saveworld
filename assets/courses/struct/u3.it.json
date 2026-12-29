@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "Nella flessione elastica, la tensione normale in una trave varia lungo l’altezza…",
+      "opts": [
+        "con il quadrato dell’altezza",
+        "solo vicino agli appoggi",
+        "per niente",
+        "linearmente con la distanza dall’asse neutro"
+      ],
+      "ok": 3,
+      "why": "σ = My/I, con M e I fissati in una sezione.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "All’asse neutro di una trave in flessione pura, la tensione normale è…",
+      "opts": [
+        "al suo massimo",
+        "uguale alla tensione di snervamento",
+        "uguale a M/A",
+        "zero"
+      ],
+      "ok": 3,
+      "why": "Lì y = 0.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "Un momento di 30 kN·m agisce su due solette distanti 0.25 m. La forza in ciascuna soletta è…",
+      "opts": [
+        "120 kN",
+        "60 kN",
+        "7.5 kN",
+        "240 kN"
+      ],
+      "ok": 0,
+      "why": "F = 30/0.25 = 120 kN.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "Una soletta porta 90 kN su un’area di 300 mm². La sua tensione è…",
+      "opts": [
+        "3.3 MPa",
+        "300 MPa",
+        "270 MPa",
+        "30 MPa"
+      ],
+      "ok": 1,
+      "why": "90 000/300 = 300 MPa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "Un cassone alare viene reso alto il doppio. A parità di momento e tensione ammissibile, l’area della soletta necessaria è…",
+      "opts": [
+        "il doppio",
+        "quattro volte tanto",
+        "la stessa",
+        "la metà"
+      ],
+      "ok": 3,
+      "why": "A = M/(σh).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "Nell’idealizzazione ad aree concentrate e pannelli, rivestimenti e anime portano…",
+      "opts": [
+        "tutta la tensione di flessione",
+        "nessun carico",
+        "solo il flusso di taglio",
+        "solo la pressione del carburante"
+      ],
+      "ok": 2,
+      "why": "La tensione normale è attribuita alle aree concentrate.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "Due aree concentrate di 800 mm² stanno a y = ±50 mm. Il loro momento d’inerzia è…",
+      "opts": [
+        "1.6 × 10⁷ mm⁴",
+        "4.0 × 10⁶ mm⁴",
+        "2.0 × 10⁶ mm⁴",
+        "8.0 × 10⁴ mm⁴"
+      ],
+      "ok": 1,
+      "why": "2 × 800 × 50² = 4.0 × 10⁶ mm⁴.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "Nella flessione positiva dell’ala (estremità in su), il pannello superiore dell’ala è in…",
+      "opts": [
+        "nessuna tensione",
+        "solo taglio puro",
+        "compressione",
+        "trazione"
+      ],
+      "ok": 2,
+      "why": "Il lato superiore si accorcia e quello inferiore si allunga.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "Perché le solette del longherone si mettono distanti quanto il profilo consente?",
+      "opts": [
+        "Aumenta la densità delle solette",
+        "Rende inutile l’anima",
+        "L’area lontana dall’asse neutro contribuisce di più a I",
+        "Riduce la portanza dell’ala"
+      ],
+      "ok": 2,
+      "why": "Ogni area conta come Ay².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "In un rettangolo pieno, raddoppiare l’altezza a larghezza invariata moltiplica I per…",
+      "opts": [
+        "4",
+        "16",
+        "8",
+        "2"
+      ],
+      "ok": 2,
+      "why": "I = bh³/12.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "In un rettangolo pieno, raddoppiare l’altezza a larghezza invariata moltiplica la massima tensione di flessione per…",
+      "opts": [
+        "4",
+        "1/4",
+        "1/8",
+        "1/2"
+      ],
+      "ok": 1,
+      "why": "σ = 6M/(bh²).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "Si ha flessione deviata quando…",
+      "opts": [
+        "la trave è di un solo materiale",
+        "il momento è nullo",
+        "la trave ha due solette uguali",
+        "il momento non agisce attorno a un asse principale"
+      ],
+      "ok": 3,
+      "why": "La trave allora si flette anche attorno all’altro asse principale.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "Perché un’ala sottile è di solito più pesante per lo stesso carico?",
+      "opts": [
+        "Vola a un fattore di carico più alto",
+        "I suoi rivestimenti non portano alcun taglio",
+        "Ha sempre più centine",
+        "Il suo cassone basso richiede forze maggiori nelle solette"
+      ],
+      "ok": 3,
+      "why": "F = M/h aumenta quando h diminuisce.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "Per una soletta, il prodotto σ × A dà la sua…",
+      "opts": [
+        "forza",
+        "momento",
+        "flusso di taglio",
+        "rigidezza"
+      ],
+      "ok": 0,
+      "why": "Tensione per area è forza.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "La formula di flessione σ = My/I presuppone che…",
+      "opts": [
+        "le sezioni piane restano piane e il materiale è elastico",
+        "la trave si è già snervata",
+        "il carico agisce lungo la trave",
+        "la tensione è la stessa ovunque"
+      ],
+      "ok": 0,
+      "why": "Presuppone anche una flessione attorno a un asse principale.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "Una soletta dimensionata per 400 MPa viene rifatta in un materiale con tensione ammissibile di 500 MPa. A quale frazione della vecchia può scendere la sua area?",
+      "opts": [
+        "1.25",
+        "0.64",
+        "0.80",
+        "0.50"
+      ],
+      "ok": 2,
+      "why": "400/500 = 0.80.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "Un cassone ha M = 2.4 MN·m e h = 0.4 m. Con σ = 300 MPa, l’area di ogni soletta è…",
+      "opts": [
+        "0.200 m²",
+        "0.020 m²",
+        "0.0032 m²",
+        "0.012 m²"
+      ],
+      "ok": 1,
+      "why": "2.4 × 10⁶/(300 × 10⁶ × 0.4) = 0.020 m².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "Al carico limite la soletta inferiore del longherone è a 240 MPa. Al carico di rottura, se resta elastica, è a…",
+      "opts": [
+        "360 MPa",
+        "480 MPa",
+        "240 MPa",
+        "160 MPa"
+      ],
+      "ok": 0,
+      "why": "1.5 × 240 = 360 MPa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "I correnti aiutano un pannello alare a flessione…",
+      "opts": [
+        "aggiungendo area lontano dall’asse neutro e irrigidendo il rivestimento",
+        "rendendo più basso il cassone alare",
+        "spostando l’asse neutro sul rivestimento inferiore",
+        "togliendo il taglio dalle anime"
+      ],
+      "ok": 0,
+      "why": "Portano tensione normale e ritardano anche l’instabilità del rivestimento.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flessione delle travi a parete sottile",
+      "q": "L’asse neutro di una sezione elastica simmetrica in flessione pura passa per…",
+      "opts": [
+        "la sua faccia superiore",
+        "il suo baricentro",
+        "la sua faccia inferiore",
+        "solo il suo centro di taglio"
+      ],
+      "ok": 1,
+      "why": "La somma delle forze normali sulla sezione deve essere zero.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formula di flessione",
+      "b": "σ = My/I."
+    },
+    {
+      "f": "Asse neutro",
+      "b": "La linea dove la tensione di flessione è zero."
+    },
+    {
+      "f": "Momento d’inerzia delle aree concentrate",
+      "b": "I = Σ A y²."
+    },
+    {
+      "f": "I di due solette",
+      "b": "Ah²/2, per due solette di area A con baricentri a distanza h."
+    },
+    {
+      "f": "Forza nella soletta",
+      "b": "F = M/h."
+    },
+    {
+      "f": "Area della soletta necessaria",
+      "b": "A = M/(σ<sub>allow</sub> h)."
+    },
+    {
+      "f": "Idealizzazione ad aree concentrate",
+      "b": "Le aree concentrate portano la tensione normale e i rivestimenti il flusso di taglio."
+    },
+    {
+      "f": "Pannello alare superiore in volo",
+      "b": "Soprattutto in compressione."
+    },
+    {
+      "f": "Pannello alare inferiore in volo",
+      "b": "Soprattutto in trazione."
+    },
+    {
+      "f": "I di un rettangolo pieno",
+      "b": "bh³/12."
+    },
+    {
+      "f": "Tensione massima in un rettangolo pieno",
+      "b": "6M/(bh²)."
+    },
+    {
+      "f": "Cassone più alto",
+      "b": "Forza minore nelle solette per lo stesso momento."
+    },
+    {
+      "f": "Flessione deviata",
+      "b": "La flessione attorno a un asse causa anche una deflessione attorno all’altro."
+    },
+    {
+      "f": "Assi principali",
+      "b": "I due assi attorno ai quali la flessione non è accoppiata."
+    },
+    {
+      "f": "Soletta del longherone",
+      "b": "La fascia superiore o inferiore di un longherone."
+    },
+    {
+      "f": "Anima del longherone",
+      "b": "La lamina sottile tra le solette che porta il taglio."
+    },
+    {
+      "f": "Forza nella soletta del cassone alare di esempio",
+      "b": "15.6 MN al carico di rottura."
+    },
+    {
+      "f": "Area della soletta del cassone alare di esempio",
+      "b": "0.0391 m² per 400 MPa."
+    },
+    {
+      "f": "Limiti di σ = My/I",
+      "b": "Materiale elastico, sezioni piane, flessione attorno a un asse principale."
+    },
+    {
+      "f": "Tensione di flessione e carico ammissibile",
+      "b": "In campo elastico, la tensione è proporzionale al momento."
+    }
+  ]
+}

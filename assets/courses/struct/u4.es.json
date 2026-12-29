@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "El flujo de cortante q en una pared delgada es…",
+      "opts": [
+        "el esfuerzo cortante por el espesor de la pared",
+        "el esfuerzo normal por el área",
+        "el par dividido por la longitud",
+        "el esfuerzo cortante dividido por el espesor"
+      ],
+      "ok": 0,
+      "why": "q = τt, en newtons por metro.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "Una pared de 2 mm de espesor lleva un esfuerzo cortante de 40 MPa. Su flujo de cortante es…",
+      "opts": [
+        "8 kN/m",
+        "80 kN/m",
+        "20 kN/m",
+        "80 N/m"
+      ],
+      "ok": 1,
+      "why": "40 × 10⁶ × 0.002 = 80 000 N/m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "En torsión pura de una sola celda cerrada, el flujo de cortante a lo largo de la pared es…",
+      "opts": [
+        "nulo en las esquinas",
+        "mayor donde la pared es gruesa",
+        "constante",
+        "mayor en la parte superior"
+      ],
+      "ok": 2,
+      "why": "Lo exige el equilibrio de cualquier trozo de la pared.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "En torsión pura de una sola celda cerrada, el esfuerzo cortante es mayor donde la pared es…",
+      "opts": [
+        "más delgada",
+        "más larga",
+        "más gruesa",
+        "curva"
+      ],
+      "ok": 0,
+      "why": "τ = q/t, con el mismo q en todas partes.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "Una sección cerrada encierra 0.10 m² y lleva 30 kN·m. Su flujo de cortante es…",
+      "opts": [
+        "150 kN/m",
+        "600 kN/m",
+        "300 kN/m",
+        "3 kN/m"
+      ],
+      "ok": 0,
+      "why": "30 000/(2 × 0.10) = 150 000 N/m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "En la fórmula de Bredt–Batho, A<sub>e</sub> es…",
+      "opts": [
+        "el área de un revestimiento",
+        "el área de la sección de la propia pared",
+        "el área de la superficie exterior",
+        "el área encerrada por la línea media de la pared"
+      ],
+      "ok": 3,
+      "why": "Es el área dentro del lazo cerrado, no el área de metal.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "Con el mismo par y espesor de pared, duplicar el área encerrada multiplica el esfuerzo cortante del revestimiento por…",
+      "opts": [
+        "2",
+        "1/2",
+        "1/4",
+        "1"
+      ],
+      "ok": 1,
+      "why": "τ = T/(2A<sub>e</sub> t).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "Abrir una ranura a lo largo de un tubo delgado cerrado hace que su rigidez torsional…",
+      "opts": [
+        "aumente ligeramente",
+        "se mantenga igual",
+        "baje por un factor muy grande",
+        "baje exactamente a la mitad"
+      ],
+      "ok": 2,
+      "why": "Se convierte en una sección abierta, sin flujo de cortante alrededor de un lazo.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "¿Por qué se construyen las alas alrededor de un cajón cerrado?",
+      "opts": [
+        "No puede pandear",
+        "No tiene esfuerzo cortante",
+        "Genera la mayor sustentación",
+        "Resiste la torsión mucho mejor que una sección abierta"
+      ],
+      "ok": 3,
+      "why": "El área encerrada da rigidez torsional.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "Un ángulo de giro unitario de 0.01 rad/m, constante en un tramo de ala de 6 m, da un giro total de…",
+      "opts": [
+        "0.6°",
+        "3.4°",
+        "6.0°",
+        "34°"
+      ],
+      "ok": 1,
+      "why": "0.06 rad = 3.44°.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "En un cajón de varias celdas, todas las celdas deben tener el mismo…",
+      "opts": [
+        "flujo de cortante",
+        "espesor de pared",
+        "valor de área encerrada",
+        "ángulo de giro unitario"
+      ],
+      "ok": 3,
+      "why": "La sección gira como una sola pieza.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "En un alma compartida por dos celdas, el flujo de cortante es…",
+      "opts": [
+        "el doble del flujo mayor",
+        "la diferencia entre los flujos de las dos celdas",
+        "siempre cero",
+        "la suma de los flujos de las dos celdas"
+      ],
+      "ok": 1,
+      "why": "Los dos flujos van allí en sentidos opuestos.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "Aumentar G sin cambiar la geometría hace que el ángulo de giro unitario sea…",
+      "opts": [
+        "negativo",
+        "igual que antes",
+        "menor",
+        "mayor"
+      ],
+      "ok": 2,
+      "why": "dθ/dz va como 1/G.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "Un tubo delgado tiene r = 50 mm, t = 2 mm y T = 1 kN·m. Su esfuerzo cortante es de unos…",
+      "opts": [
+        "63.7 MPa",
+        "15.9 MPa",
+        "31.8 MPa",
+        "3.2 MPa"
+      ],
+      "ok": 2,
+      "why": "1000/(2π × 0.05² × 0.002) = 31.8 × 10⁶ Pa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "La torsión del ala aparece cuando la sustentación actúa…",
+      "opts": [
+        "lejos del centro de cortante",
+        "exactamente en el centro de cortante",
+        "solo en la punta del ala",
+        "solo con factor de carga cero"
+      ],
+      "ok": 0,
+      "why": "Fuerza por distancia desplazada es un par.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "El flameo es…",
+      "opts": [
+        "una vibración creciente alimentada por el flujo de aire",
+        "el crecimiento lento de una grieta por fatiga",
+        "un pandeo del tren de aterrizaje",
+        "un tipo de desgaste de la pintura"
+      ],
+      "ok": 0,
+      "why": "Suficiente rigidez torsional ayuda a mantenerlo fuera de la envolvente de vuelo.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "La inversión de alerones puede ocurrir cuando…",
+      "opts": [
+        "el ala tiene demasiadas costillas",
+        "el flujo de cortante es constante",
+        "el ala gira tanto que el alerón pierde su efecto",
+        "el alerón es demasiado rígido para moverse"
+      ],
+      "ok": 2,
+      "why": "El giro anula el cambio de sustentación del alerón.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "La integral ∮ds/t para un cajón cuadrado de 0.5 m de lado y pared de 5 mm es…",
+      "opts": [
+        "4",
+        "400",
+        "200",
+        "100"
+      ],
+      "ok": 1,
+      "why": "4 × 0.5/0.005 = 400.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "El J de un tubo redondo delgado cerrado crece con el radio medio como…",
+      "opts": [
+        "r²",
+        "1/r",
+        "r",
+        "r³"
+      ],
+      "ok": 3,
+      "why": "J = 2πr³t.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsión y flujo de cortante en secciones cerradas",
+      "q": "Dos cajones tienen el mismo perímetro, la misma pared y el mismo par. El que tiene menor esfuerzo cortante es el que tiene…",
+      "opts": [
+        "el alma más larga",
+        "la menor área encerrada",
+        "las esquinas más vivas",
+        "la mayor área encerrada"
+      ],
+      "ok": 3,
+      "why": "τ = T/(2A<sub>e</sub> t).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Flujo de cortante",
+      "b": "q = τt, en N/m."
+    },
+    {
+      "f": "Fórmula de Bredt–Batho",
+      "b": "T = 2A<sub>e</sub> q para una celda cerrada."
+    },
+    {
+      "f": "Ángulo de giro unitario, una celda",
+      "b": "dθ/dz = T ∮ds/t/(4A<sub>e</sub>²G)."
+    },
+    {
+      "f": "Esfuerzo cortante en una pared cerrada",
+      "b": "τ = T/(2A<sub>e</sub> t)."
+    },
+    {
+      "f": "Significado de A<sub>e</sub>",
+      "b": "El área encerrada por la línea media de la pared."
+    },
+    {
+      "f": "Flujo de cortante en torsión pura, una celda",
+      "b": "Constante alrededor de la pared."
+    },
+    {
+      "f": "Mayor esfuerzo cortante en una celda cerrada",
+      "b": "Donde la pared es más delgada."
+    },
+    {
+      "f": "J de un tubo redondo delgado",
+      "b": "2πr³t."
+    },
+    {
+      "f": "J de un tubo redondo ranurado",
+      "b": "2πrt³/3."
+    },
+    {
+      "f": "Razón de rigideces, cerrado a ranurado",
+      "b": "3(r/t)²."
+    },
+    {
+      "f": "Par de un cajón de varias celdas",
+      "b": "T = 2 Σ A<sub>i</sub> q<sub>i</sub>."
+    },
+    {
+      "f": "Condición para varias celdas",
+      "b": "Todas las celdas tienen el mismo ángulo de giro unitario."
+    },
+    {
+      "f": "Alma compartida por dos celdas",
+      "b": "Lleva la diferencia de los dos flujos de cortante."
+    },
+    {
+      "f": "Cajón de torsión",
+      "b": "Largueros y revestimientos unidos en una sección cerrada."
+    },
+    {
+      "f": "Origen de la torsión del ala",
+      "b": "La sustentación que actúa lejos del centro de cortante."
+    },
+    {
+      "f": "Flameo",
+      "b": "Una vibración creciente alimentada por el flujo de aire."
+    },
+    {
+      "f": "Inversión de alerones",
+      "b": "El giro del ala anula el efecto del alerón."
+    },
+    {
+      "f": "Flujo de cortante del cajón de ala de ejemplo",
+      "b": "208.3 kN/m con 500 kN·m."
+    },
+    {
+      "f": "Módulo de cortante del aluminio 7075",
+      "b": "27 GPa (valor de libro de texto)."
+    },
+    {
+      "f": "Unidad de dθ/dz",
+      "b": "rad/m."
+    }
+  ]
+}

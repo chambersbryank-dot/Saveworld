@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "Dans le modèle le plus simple, une demi-aile est…",
+      "opts": [
+        "une console encastrée au fuselage",
+        "une poutre articulée aux deux bouts",
+        "un câble en traction pure",
+        "une colonne chargée dans sa longueur"
+      ],
+      "ok": 0,
+      "why": "Elle est encastrée à l’emplanture et libre au bout.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "Où le moment fléchissant est-il le plus grand le long d’une simple aile en console en vol stabilisé ?",
+      "opts": [
+        "Au milieu",
+        "Il est le même partout",
+        "Au bout",
+        "À l’emplanture"
+      ],
+      "ok": 3,
+      "why": "Toute la portance située plus loin vers le bout contribue au moment à cet endroit.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "Une portance uniforme de 3 kN/m agit sur une demi-envergure de 6 m. Le moment à l’emplanture est…",
+      "opts": [
+        "9 kN·m",
+        "54 kN·m",
+        "18 kN·m",
+        "108 kN·m"
+      ],
+      "ok": 1,
+      "why": "3 × 6²/2 = 54 kN·m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "Une portance uniforme de 4 kN/m agit sur une demi-envergure de 5 m. L’effort tranchant à l’emplanture est…",
+      "opts": [
+        "10 kN",
+        "20 kN",
+        "0.8 kN",
+        "50 kN"
+      ],
+      "ok": 1,
+      "why": "4 × 5 = 20 kN.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "Au bout de l’aile, l’effort tranchant et le moment fléchissant dus à la portance répartie sont…",
+      "opts": [
+        "tous deux à leur maximum",
+        "tous deux nuls",
+        "égaux aux valeurs à l’emplanture",
+        "égaux au poids"
+      ],
+      "ok": 1,
+      "why": "Il n’y a pas de portance au-delà du bout.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "Le centre d’une répartition elliptique de portance sur la demi-aile est à quelle fraction de la demi-envergure depuis l’emplanture ?",
+      "opts": [
+        "0.785",
+        "0.500",
+        "0.333",
+        "0.424"
+      ],
+      "ok": 3,
+      "why": "4/(3π) = 0.424.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "À demi-portance égale, la portance elliptique donne un moment à l’emplanture égal à quelle fraction de la valeur en portance uniforme ?",
+      "opts": [
+        "0.849",
+        "1.178",
+        "0.667",
+        "1.000"
+      ],
+      "ok": 0,
+      "why": "8/(3π) = 0.849.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "Le carburant dans les ailes réduit le moment fléchissant à l’emplanture en vol parce que…",
+      "opts": [
+        "il abaisse la masse volumique de l’air",
+        "il épaissit les revêtements de l’aile",
+        "son poids s’oppose à la portance",
+        "il déplace la portance vers le bout"
+      ],
+      "ok": 2,
+      "why": "On appelle cela l’allègement en flexion.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "Un avion de ligne a du carburant dans les ailes et dans un réservoir central du fuselage. Pour le plus faible moment fléchissant à l’emplanture, lequel faut-il brûler d’abord ?",
+      "opts": [
+        "Cela ne change rien",
+        "Tout le carburant des ailes",
+        "Le carburant des ailes le plus proche des bouts",
+        "Le carburant du réservoir central"
+      ],
+      "ok": 3,
+      "why": "Le carburant laissé dans les ailes continue d’alléger l’emplanture.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "À un facteur de charge de 2, à même répartition de portance et même masse, le moment à l’emplanture comparé à 1 g est…",
+      "opts": [
+        "identique",
+        "quatre fois plus grand",
+        "deux fois plus grand",
+        "deux fois plus petit"
+      ],
+      "ok": 2,
+      "why": "La portance et l’allègement varient tous deux comme n.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "À portance par mètre fixe, doubler la demi-envergure multiplie le moment à l’emplanture par…",
+      "opts": [
+        "8",
+        "2",
+        "1",
+        "4"
+      ],
+      "ok": 3,
+      "why": "M = ws²/2 croît comme le carré de s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "À portance totale fixe, doubler la demi-envergure d’une aile uniformément chargée multiplie le moment à l’emplanture par…",
+      "opts": [
+        "2",
+        "1",
+        "8",
+        "4"
+      ],
+      "ok": 0,
+      "why": "La demi-portance est la même et son bras s/2 double.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "La pente du diagramme de l’effort tranchant en un point de l’aile est égale, en valeur absolue, …",
+      "opts": [
+        "au poids total",
+        "au moment fléchissant à cet endroit",
+        "à la portance par mètre à cet endroit",
+        "à l’épaisseur du revêtement"
+      ],
+      "ok": 2,
+      "why": "dV/dy = −w quand y va de l’emplanture vers le bout.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "La pente du diagramme du moment fléchissant est égale, en valeur absolue, …",
+      "opts": [
+        "à la portance par mètre",
+        "au facteur de charge",
+        "à l’effort tranchant",
+        "à la surface alaire"
+      ],
+      "ok": 2,
+      "why": "dM/dy = −V quand y va de l’emplanture vers le bout.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "Un moteur de 20 kN est suspendu à l’aile à 4 m de l’emplanture. En vol à 1 g, son poids réduit le moment à l’emplanture de…",
+      "opts": [
+        "20 kN·m",
+        "5 kN·m",
+        "40 kN·m",
+        "80 kN·m"
+      ],
+      "ok": 3,
+      "why": "20 × 4 = 80 kN·m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "À mi-envergure de la demi-aile, sous charge uniforme, le moment fléchissant est quelle fraction de sa valeur à l’emplanture ?",
+      "opts": [
+        "1/4",
+        "1/8",
+        "1/2",
+        "3/4"
+      ],
+      "ok": 0,
+      "why": "M varie comme le carré de la distance au bout.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "Un hauban allant du fuselage au milieu de l’aile, surtout…",
+      "opts": [
+        "augmente la portance au bout",
+        "réduit le moment fléchissant à l’emplanture",
+        "double le poids de l’aile",
+        "supprime l’effort tranchant au bout"
+      ],
+      "ok": 1,
+      "why": "Il donne à l’aile un second appui : une moindre part de la charge est portée en flexion.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "Une demi-portance de 60 kN agit à 4 m de l’emplanture. Le moment à l’emplanture est…",
+      "opts": [
+        "240 kN·m",
+        "120 kN·m",
+        "64 kN·m",
+        "15 kN·m"
+      ],
+      "ok": 0,
+      "why": "60 × 4 = 240 kN·m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "Pourquoi une répartition elliptique donne-t-elle un moment à l’emplanture plus faible qu’une répartition uniforme de même portance ?",
+      "opts": [
+        "L’aile est plus courte",
+        "La portance totale est plus petite",
+        "Une plus grande part de la portance agit près de l’emplanture",
+        "La portance agit vers le bas au bout"
+      ],
+      "ok": 2,
+      "why": "La résultante se rapproche du fuselage : son bras est donc plus court.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Efforts tranchants et moments de flexion de l’aile",
+      "q": "Au sol, réservoirs pleins et sans portance, le poids de l’aile et du carburant…",
+      "opts": [
+        "fléchit l’aile vers le haut",
+        "fléchit l’aile vers le bas",
+        "ne fait que tordre l’aile",
+        "ne cause aucune flexion"
+      ],
+      "ok": 1,
+      "why": "Sans portance, il n’y a rien à alléger : c’est le poids lui-même qui charge l’aile.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    }
+  ],
+  "cards": [
+    {
+      "f": "L’aile vue comme une poutre",
+      "b": "Une console encastrée à l’emplanture."
+    },
+    {
+      "f": "Effort tranchant à l’emplanture en palier",
+      "b": "La moitié de la portance, avant allègement."
+    },
+    {
+      "f": "Moment à l’emplanture, portance uniforme",
+      "b": "M = ws²/2."
+    },
+    {
+      "f": "Moment à l’emplanture, portance elliptique",
+      "b": "M = (L/2) × 4s/(3π)."
+    },
+    {
+      "f": "Centre d’une demi-portance uniforme",
+      "b": "s/2 depuis l’emplanture."
+    },
+    {
+      "f": "Centre d’une demi-portance elliptique",
+      "b": "4s/(3π) = 0.424s depuis l’emplanture."
+    },
+    {
+      "f": "Centre d’une demi-portance triangulaire",
+      "b": "s/3 depuis l’emplanture, si elle y est maximale."
+    },
+    {
+      "f": "Rapport des moments, elliptique sur uniforme",
+      "b": "8/(3π) = 0.849."
+    },
+    {
+      "f": "Allègement en flexion",
+      "b": "La masse portée dans l’aile s’oppose à la portance et réduit le moment à l’emplanture."
+    },
+    {
+      "f": "Le carburant du réservoir central d’abord",
+      "b": "Garde du carburant dans les ailes, où il allège l’emplanture."
+    },
+    {
+      "f": "Charges de l’aile et facteur de charge",
+      "b": "La portance et l’allègement par inertie varient tous deux comme n."
+    },
+    {
+      "f": "Effort tranchant à une coupe",
+      "b": "La charge totale entre la coupe et le bout."
+    },
+    {
+      "f": "Moment à une coupe",
+      "b": "Le moment de toutes les charges entre la coupe et le bout."
+    },
+    {
+      "f": "Effort tranchant au bout",
+      "b": "Zéro."
+    },
+    {
+      "f": "Moment à mi-longueur, portance uniforme",
+      "b": "Un quart de la valeur à l’emplanture."
+    },
+    {
+      "f": "w fixe, aile plus longue",
+      "b": "M croît comme s²."
+    },
+    {
+      "f": "Portance fixe, aile plus longue",
+      "b": "M croît comme s."
+    },
+    {
+      "f": "Aile à haubans",
+      "b": "Un hauban réduit le moment fléchissant à l’emplanture."
+    },
+    {
+      "f": "Moment à l’emplanture de l’avion de ligne d’exemple à 1 g",
+      "b": "2.50 MN·m en portance uniforme."
+    },
+    {
+      "f": "Moment extrême à l’emplanture de l’avion de ligne d’exemple",
+      "b": "9.38 MN·m en portance uniforme."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "في ⁦τ = VQ/(It)⁩، Q هو…",
+      "opts": [
+        "تدفق القص",
+        "عزم المساحة الثاني للمساحة كلها",
+        "عزم الالتواء على المقطع",
+        "العزم الأول للمساحة الواقعة بعد القطع"
+      ],
+      "ok": 3,
+      "why": "يؤخذ حول محور التعادل.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "يكون إجهاد القص في عتبة مستطيلة مصمتة أكبر…",
+      "opts": [
+        "عند محور التعادل",
+        "عند الوجه السفلي",
+        "عند الوجه العلوي",
+        "عند الأركان الأربعة"
+      ],
+      "ok": 0,
+      "why": "هناك Q أكبر ما يكون، والعرض ثابت.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "مستطيل مصمت مساحته ⁦2000 mm²⁩ يحمل ⁦V = 8 kN⁩. أكبر إجهاد قص فيه…",
+      "opts": [
+        "⁦12 MPa⁩",
+        "⁦6 MPa⁩",
+        "⁦8 MPa⁩",
+        "⁦4 MPa⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1.5 × 8000/2000 = 6 MPa.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "في مقطع مفتوح رقيق الجدران تحت القص، يكون تدفق القص عند الحافة الحرة…",
+      "opts": [
+        "صفرًا",
+        "مساويًا للمتوسط",
+        "في أقصاه",
+        "مساويًا لـ⁦V/h⁩"
+      ],
+      "ok": 0,
+      "why": "لا يوجد جدار بعد الحافة ينتقل إليه الحمل.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "مركز القص هو النقطة التي يسبب عندها الحمل المستعرض…",
+      "opts": [
+        "بلا أي إجهاد",
+        "التواءً بلا انحناء",
+        "شدًا مباشرًا فقط",
+        "انحناءً بلا التواء"
+      ],
+      "ok": 3,
+      "why": "هذا تعريفه.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "لعتبة على شكل I متماثلة حول محورين، يقع مركز القص…",
+      "opts": [
+        "عند حافة حرة",
+        "عند الشفة العليا",
+        "خارج العصب",
+        "عند المركز الهندسي"
+      ],
+      "ok": 3,
+      "why": "يجب أن يقع على محوري التماثل كليهما.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "في المقطع المجرى، يقع مركز القص…",
+      "opts": [
+        "داخل الشفة السفلى",
+        "خارج العصب، بعيدًا عن الشفتين",
+        "عند المركز الهندسي",
+        "عند طرفي الشفتين"
+      ],
+      "ok": 1,
+      "why": "يشكل تدفق القص في الشفتين مزدوجة يجب أن توازنها هذه الإزاحة.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "المقطع المجرى المحمّل عبر عصبه لا عند مركز قصه…",
+      "opts": [
+        "ينحني بلا التواء",
+        "يلتوي أثناء انحنائه",
+        "يستطيل فقط",
+        "يبقى مستقيمًا"
+      ],
+      "ok": 1,
+      "why": "الإزاحة عن مركز القص تعطي عزم التواء.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "عصب سماكته ⁦2 mm⁩ تدفق القص فيه ⁦90 N/mm⁩. إجهاد القص فيه…",
+      "opts": [
+        "⁦45 MPa⁩",
+        "⁦4.5 MPa⁩",
+        "⁦180 MPa⁩",
+        "⁦90 MPa⁩"
+      ],
+      "ok": 0,
+      "why": "⁦90/2 = 45 MPa.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "عارضة بمساحتين مركزتين عمقها ⁦0.30 m⁩ تحمل ⁦V = 45 kN⁩. تدفق القص في عصبها…",
+      "opts": [
+        "⁦75 kN/m⁩",
+        "⁦13.5 kN/m⁩",
+        "⁦150 kN/m⁩",
+        "⁦300 kN/m⁩"
+      ],
+      "ok": 2,
+      "why": "⁦45/0.30 = 150 kN/m.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "تخلف القص يعني أنه في الشفة العريضة…",
+      "opts": [
+        "الإجهاد المباشر غير متساوٍ، وأعلى قرب الأعصاب",
+        "الشفة سميكة أكثر من اللازم دائمًا",
+        "إجهاد القص صفر",
+        "الحمل يصل متأخرًا في الزمن"
+      ],
+      "ok": 0,
+      "why": "يدخل الحمل إلى الشفة من الأعصاب، فيحمل الوسط أقل.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "العرض الفعال لشفة عريضة هو…",
+      "opts": [
+        "عرض مقوٍّ طولي واحد",
+        "ضعف العرض الحقيقي دائمًا",
+        "العرض الأصغر الذي يحمل الحمل نفسه عند الإجهاد الأقصى",
+        "العرض الكامل مضافًا إليه العصب"
+      ],
+      "ok": 2,
+      "why": "هي طريقة بسيطة لحساب أثر تخلف القص.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "مضاعفة سماكة العصب، مع بقاء V وQ وI شبه ثابتة، تضرب إجهاد القص في العصب في…",
+      "opts": [
+        "⁦1/2⁩",
+        "⁦1⁩",
+        "⁦1/4⁩",
+        "⁦2⁩"
+      ],
+      "ok": 0,
+      "why": "⁦τ = VQ/(It).⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "في عتبة I رقيقة تحت قص رأسي، يحمل معظمَ القوة الرأسية…",
+      "opts": [
+        "الشفة العليا",
+        "الشفة السفلى",
+        "حنيات الوصل",
+        "العصب"
+      ],
+      "ok": 3,
+      "why": "يسير تدفق القص في الشفتين جانبيًا.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "مقطع له ⁦V = 30 kN⁩ و⁦Q = 40,000 mm³⁩ و⁦I = 24 × 10⁶ mm⁴⁩. تدفق القص فيه…",
+      "opts": [
+        "⁦500 N/mm⁩",
+        "⁦5 N/mm⁩",
+        "⁦50 N/mm⁩",
+        "⁦32 N/mm⁩"
+      ],
+      "ok": 2,
+      "why": "⁦30,000 × 40,000/(24 × 10⁶) = 50 N/mm.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "في مقطع له محور تماثل واحد، يقع مركز القص…",
+      "opts": [
+        "عند المركز الهندسي دائمًا",
+        "عند أعرض نقطة",
+        "على محور التماثل",
+        "عند العصب دائمًا"
+      ],
+      "ok": 2,
+      "why": "يقتضي ذلك تماثل تدفق القص.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "لماذا يمكن أن يكون لحمل يبعد قليلًا عن مركز القص أثر كبير في مقطع مفتوح؟",
+      "opts": [
+        "تصبح المادة أضعف",
+        "للمقاطع المفتوحة جساءة التواء منخفضة جدًا",
+        "ليس للمقاطع المفتوحة جساءة انحناء",
+        "تصبح قوة القص صفرًا"
+      ],
+      "ok": 1,
+      "why": "عزم التواء صغير يسبب التواءً وإجهادًا كبيرين.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "حمل ⁦5 kN⁩ يؤثر على بعد ⁦20 mm⁩ من مركز القص. عزم الالتواء الذي يسببه…",
+      "opts": [
+        "⁦250 N·m⁩",
+        "⁦1000 N·m⁩",
+        "⁦100 N·m⁩",
+        "⁦10 N·m⁩"
+      ],
+      "ok": 2,
+      "why": "⁦5000 × 0.020 = 100 N·m.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "في مستطيل مصمت يتغير إجهاد القص عبر العمق على شكل…",
+      "opts": [
+        "قيمة ثابتة",
+        "قطع مكافئ",
+        "خط مستقيم",
+        "درجة"
+      ],
+      "ok": 1,
+      "why": "يتغير Q مع مربع البعد عن محور التعادل.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "القص في المقاطع المفتوحة ومركز القص",
+      "q": "تصبح شفتا مقطع مجرى ضيقتين جدًا مقارنةً بعصبه (b أصغر بكثير من h). عندئذ يتحرك مركز قصه…",
+      "opts": [
+        "نحو طرفي الشفتين",
+        "نحو الشفة العليا",
+        "بعيدًا جدًا عن العصب",
+        "نحو العصب"
+      ],
+      "ok": 3,
+      "why": "⁦e = 3b²/(h + 6b)⁩ تقترب من الصفر.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    }
+  ],
+  "cards": [
+    {
+      "f": "إجهاد القص في العتبة",
+      "b": "⁦τ = VQ/(It).⁩"
+    },
+    {
+      "f": "تدفق القص في مقطع مفتوح",
+      "b": "⁦q = VQ/I⁩، للانحناء حول محور رئيسي."
+    },
+    {
+      "f": "العزم الأول للمساحة Q",
+      "b": "⁦Q = ∫y dA⁩ على المساحة الواقعة بعد القطع."
+    },
+    {
+      "f": "تدفق القص عند حافة حرة",
+      "b": "صفر."
+    },
+    {
+      "f": "أكبر إجهاد قص في مستطيل مصمت",
+      "b": "⁦3V/(2A)⁩، عند محور التعادل."
+    },
+    {
+      "f": "مركز القص",
+      "b": "النقطة التي يثني عندها الحمل المستعرض دون لَيّ."
+    },
+    {
+      "f": "مركز القص، مقطع متماثل حول محورين",
+      "b": "عند المركز الهندسي."
+    },
+    {
+      "f": "مركز القص لمقطع مجرى",
+      "b": "خارج العصب، بعيدًا عن الشفتين."
+    },
+    {
+      "f": "إزاحة المقطع المجرى، سماكة منتظمة",
+      "b": "⁦e = 3b²/(h + 6b).⁩"
+    },
+    {
+      "f": "حمل بعيد عن مركز القص",
+      "b": "يضيف عزم التواء يساوي القوة في الإزاحة."
+    },
+    {
+      "f": "J لمقطع مفتوح رقيق",
+      "b": "Σ (الطول ⁦× t³⁩)⁦/3⁩."
+    },
+    {
+      "f": "إجهاد القص من الالتواء، مقطع مفتوح",
+      "b": "⁦τ = Tt/J⁩، في أسمك جدار."
+    },
+    {
+      "f": "تدفق القص في العصب، مساحتان مركزتان",
+      "b": "⁦q = V/h.⁩"
+    },
+    {
+      "f": "تخلف القص",
+      "b": "إجهاد مباشر غير متساوٍ في شفة عريضة."
+    },
+    {
+      "f": "العرض الفعال",
+      "b": "عرض شفة مخفَّض يُستخدم لحساب أثر تخلف القص."
+    },
+    {
+      "f": "ما يحمله العصب",
+      "b": "معظم القص المستعرض."
+    },
+    {
+      "f": "شكل إجهاد القص في مستطيل",
+      "b": "قطع مكافئ، صفر عند الوجهين."
+    },
+    {
+      "f": "متوسط إجهاد القص",
+      "b": "⁦V/A.⁩"
+    },
+    {
+      "f": "لماذا تلتوي المقاطع المفتوحة بسهولة",
+      "b": "لا يمكن لتدفق القص أن يدور في حلقة مغلقة."
+    },
+    {
+      "f": "التماثل ومركز القص",
+      "b": "يقع على أي محور تماثل."
+    }
+  ]
+}

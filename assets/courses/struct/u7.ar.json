@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "في أسطوانة رقيقة مضغوطة، يكون الإجهاد الطوقي مقارنةً بالإجهاد المحوري…",
+      "opts": [
+        "ضعفه",
+        "نصفه",
+        "أربعة أضعافه",
+        "مساويًا له"
+      ],
+      "ok": 0,
+      "why": "⁦σ<sub>h</sub> = Δp r/t⁩ و⁦σ<sub>a</sub> = Δp r/(2t)⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "أسطوانة لها ⁦r = 1.5 m⁩ و⁦t = 1.5 mm⁩ و⁦Δp = 50 kPa⁩. إجهادها الطوقي…",
+      "opts": [
+        "⁦50 MPa⁩",
+        "⁦25 MPa⁩",
+        "⁦75 MPa⁩",
+        "⁦100 MPa⁩"
+      ],
+      "ok": 0,
+      "why": "⁦50,000 × 1.5/0.0015 = 50 × 10⁶ Pa.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "الشق الممتد على طول جسم الطائرة يفتحه أساسًا…",
+      "opts": [
+        "السحب على الكسوة",
+        "وزن المقاعد",
+        "الإجهاد الطوقي",
+        "الإجهاد المحوري"
+      ],
+      "ok": 2,
+      "why": "يؤثر الإجهاد الطوقي عموديًا على الشق الطولي.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "عند نصف القطر والضغط والسماكة نفسها، يكون الإجهاد في قشرة كروية مقارنةً بالإجهاد الطوقي للأسطوانة…",
+      "opts": [
+        "مساويًا له",
+        "نصفه",
+        "ربعه",
+        "ضعفه"
+      ],
+      "ok": 1,
+      "why": "للكرة ⁦σ = Δp r/(2t)⁩ في كل اتجاه.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "لماذا تكون حواجز الضغط مقببة غالبًا؟",
+      "opts": [
+        "القبة لا وزن لها",
+        "تحمل القشرة المنحنية الضغط بالشد أساسًا، فيمكن أن تكون رقيقة",
+        "اللوح المستوي لا يحبس أي هواء",
+        "القبة ترفع ضغط المقصورة"
+      ],
+      "ok": 1,
+      "why": "على اللوح المستوي أن يحمل الضغط بالانحناء.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "عند الضغط وسماكة الكسوة نفسيهما، يكون الإجهاد الطوقي لجسم طائرة نصف قطره 1.5 مرة…",
+      "opts": [
+        "2.25 مرة قدر ما كان",
+        "0.67 مرة قدر ما كان",
+        "مساويًا له",
+        "1.5 مرة قدر ما كان"
+      ],
+      "ok": 3,
+      "why": "يتناسب الإجهاد الطوقي مع r.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "ثقب مستدير صغير في لوح عريض مشدود في اتجاه واحد يرفع الإجهاد الأقصى إلى نحو…",
+      "opts": [
+        "10 أضعاف القيمة الاسمية",
+        "3 أضعاف القيمة الاسمية",
+        "1.1 مرة من القيمة الاسمية",
+        "نصف القيمة الاسمية"
+      ],
+      "ok": 1,
+      "why": "هذه هي النتيجة المرنة الكلاسيكية.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "زوايا النوافذ المستديرة أساسًا…",
+      "opts": [
+        "تخفض الإجهاد الطوقي بعيدًا عنها",
+        "ترفع ضغط المقصورة",
+        "تخفض تركّز الإجهاد",
+        "تزيد سماكة الكسوة"
+      ],
+      "ok": 2,
+      "why": "نصف قطر أكبر للزاوية يوزع الإجهاد.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "لوح التقوية هو…",
+      "opts": [
+        "إطار ثانٍ لجسم الطائرة",
+        "طبقة إضافية تزيد سماكة الكسوة موضعيًا",
+        "زوج من النوافذ",
+        "مضخة لهواء المقصورة"
+      ],
+      "ok": 1,
+      "why": "يخفض الإجهاد الاسمي حول الفتحة.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "في كلال كسوة جسم الطائرة، تُحسب الرحلة الواحدة أساسًا…",
+      "opts": [
+        "ارتداد واحد لعجلات الهبوط",
+        "ساعة واحدة من التحميل",
+        "لا حمل إطلاقًا",
+        "دورة ضغط واحدة"
+      ],
+      "ok": 3,
+      "why": "تُضغط المقصورة ثم يُحرَّر ضغطها مرة واحدة.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "تُحدد سماكة كسوة بالإجهاد الطوقي. إذا انخفض الإجهاد المسموح بنسبة ⁦20%⁩، يجب أن تزيد السماكة بنسبة…",
+      "opts": [
+        "⁦25%⁩",
+        "⁦50%⁩",
+        "⁦20%⁩",
+        "⁦10%⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1/0.8 = 1.25.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "تصلح صيغ القشرة الرقيقة عندما…",
+      "opts": [
+        "يكون نصف القطر نحو عشرة أضعاف السماكة على الأقل",
+        "يكون الضغط صفرًا",
+        "تساوي السماكة نصف القطر",
+        "تكون القشرة من الفولاذ"
+      ],
+      "ok": 0,
+      "why": "عندئذ يكون الإجهاد شبه منتظم عبر الجدار.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "كرة لها ⁦r = 0.5 m⁩ و⁦t = 2 mm⁩ و⁦Δp = 800 kPa⁩. إجهاد جدارها…",
+      "opts": [
+        "⁦50 MPa⁩",
+        "⁦100 MPa⁩",
+        "⁦400 MPa⁩",
+        "⁦200 MPa⁩"
+      ],
+      "ok": 1,
+      "why": "⁦800,000 × 0.5/(2 × 0.002) = 100 × 10⁶ Pa.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "في الطيران الطوافي يثني وزن الجسم وحمل الذيل جسمَ الطائرة بحيث يكون أعلاه عادةً في حالة…",
+      "opts": [
+        "انضغاط",
+        "انعدام الإجهاد",
+        "شد",
+        "قص خالص"
+      ],
+      "ok": 2,
+      "why": "أمام الجناح وخلفه يتدلى الجسم إلى الأسفل فيُشد أعلاه.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "إطارات جسم الطائرة أساسًا…",
+      "opts": [
+        "تحتوي الوقود",
+        "تولد الرفع",
+        "تحفظ الشكل الدائري وتنقل الأحمال إلى الكسوة",
+        "تحمل الإجهاد الطوقي كله"
+      ],
+      "ok": 2,
+      "why": "وهي تسند الأرضيات أيضًا وتوزع أحمال الجناح.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "خفض ارتفاع المقصورة (ضغط أكبر داخلها) عند مستوى الطيران نفسه يجعل إجهاد الكسوة…",
+      "opts": [
+        "دون تغيير",
+        "أقل",
+        "صفرًا",
+        "أعلى"
+      ],
+      "ok": 3,
+      "why": "تزداد Δp.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "القوة الطوقية لكل متر من الطول في أسطوانة لها ⁦Δp = 50 kPa⁩ و⁦r = 2 m⁩ هي…",
+      "opts": [
+        "⁦50 kN/m⁩",
+        "⁦25 kN/m⁩",
+        "⁦200 kN/m⁩",
+        "⁦100 kN/m⁩"
+      ],
+      "ok": 3,
+      "why": "⁦Δp r = 50,000 × 2 = 100,000 N/m.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "مصدر الإجهاد المحوري في أسطوانة مغلقة هو…",
+      "opts": [
+        "الإجهاد الطوقي المتسرب جانبيًا",
+        "وزن الكسوة فقط",
+        "احتكاك الهواء",
+        "الضغط على غطاءي طرفيها"
+      ],
+      "ok": 3,
+      "why": "قوة الطرف ⁦Δp πr²⁩ تحملها مساحة الجدار 2πrt.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "إجهاد اسمي ⁦60 MPa⁩ مع معامل تركّز 3 يعطي قيمة قصوى قدرها…",
+      "opts": [
+        "⁦180 MPa⁩",
+        "⁦63 MPa⁩",
+        "⁦20 MPa⁩",
+        "⁦90 MPa⁩"
+      ],
+      "ok": 0,
+      "why": "⁦3 × 60 = 180 MPa.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "أجسام الطائرات المضغوطة والقشور الرقيقة",
+      "q": "لماذا يمكن لإجهاد طوقي أقل بكثير من الخضوع أن يحدد مع ذلك سماكة الكسوة؟",
+      "opts": [
+        "يجب أن توقف الكسوة الضوء",
+        "يحتاج الطلاء إلى قاعدة سميكة",
+        "يجب تحقيق متطلبات الكلال وتحمل الضرر على مدى رحلات كثيرة",
+        "لا أثر للإجهاد الطوقي في المعدن"
+      ],
+      "ok": 2,
+      "why": "يمكن للدورات المتكررة أن تنمّي الشقوق عند إجهاد منخفض.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    }
+  ],
+  "cards": [
+    {
+      "f": "صيغة الإجهاد الطوقي",
+      "b": "⁦Δp r/t.⁩"
+    },
+    {
+      "f": "الإجهاد المحوري في أسطوانة مغلقة",
+      "b": "⁦Δp r/(2t).⁩"
+    },
+    {
+      "f": "الإجهاد في قشرة كروية",
+      "b": "⁦Δp r/(2t)⁩، في كل اتجاه."
+    },
+    {
+      "f": "نسبة الطوقي إلى المحوري",
+      "b": "⁦2.⁩"
+    },
+    {
+      "f": "سماكة الكسوة من الإجهاد الطوقي",
+      "b": "⁦t = Δp r/σ<sub>allow</sub>.⁩"
+    },
+    {
+      "f": "القوة الطوقية لكل متر",
+      "b": "⁦Δp r.⁩"
+    },
+    {
+      "f": "حد القشرة الرقيقة",
+      "b": "نصف قطر لا يقل عن نحو عشرة أضعاف السماكة."
+    },
+    {
+      "f": "معامل تركّز الإجهاد",
+      "b": "الإجهاد الأقصى مقسومًا على الإجهاد الاسمي."
+    },
+    {
+      "f": "ثقب مستدير، شد في اتجاه واحد",
+      "b": "الإجهاد الأقصى 3 أضعاف الاسمي."
+    },
+    {
+      "f": "لماذا تكون النوافذ مستديرة",
+      "b": "لخفض تركّز الإجهاد."
+    },
+    {
+      "f": "لوح التقوية",
+      "b": "طبقة إضافية تزيد سماكة الكسوة موضعيًا."
+    },
+    {
+      "f": "إطار جسم الطائرة",
+      "b": "يحفظ الشكل الدائري ويوزع الأحمال على الكسوة."
+    },
+    {
+      "f": "حاجز الضغط",
+      "b": "الجدار الذي يغلق طرف مقصورة الضغط."
+    },
+    {
+      "f": "حمل الكلال لرحلة واحدة",
+      "b": "دورة ضغط واحدة أساسًا."
+    },
+    {
+      "f": "الشقوق الطولية",
+      "b": "يفتحها الإجهاد الطوقي."
+    },
+    {
+      "f": "الشقوق المحيطية",
+      "b": "يفتحها الإجهاد المحوري."
+    },
+    {
+      "f": "انحناء جسم الطائرة",
+      "b": "يزيد الإجهاد المحوري في جانب ويخفضه في الآخر."
+    },
+    {
+      "f": "الإجهاد الطوقي لطائرة الركاب المثال",
+      "b": "⁦68.75 MPa⁩ عند ⁦55 kPa⁩."
+    },
+    {
+      "f": "ارتفاع المقصورة",
+      "b": "الارتفاع الذي يساوي ضغطه الخارجي ضغط المقصورة."
+    },
+    {
+      "f": "نصف قطر أكبر لجسم الطائرة",
+      "b": "يرفع الإجهاد الطوقي بالنسبة نفسها."
+    }
+  ]
+}

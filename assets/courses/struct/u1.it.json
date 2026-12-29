@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "Quale percorso segue di solito la portanza dal rivestimento dell’ala alla fusoliera?",
+      "opts": [
+        "Rivestimento, correnti e centine, longheroni, cassone alare",
+        "Centine, finestrini, porte, ordinate",
+        "Longheroni, elica, coda, ordinate",
+        "Rivestimento, motore, carrello, pavimento"
+      ],
+      "ok": 0,
+      "why": "Ogni parte passa il carico a una più rigida, fino alla radice dell’ala.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "Un velivolo pesa 200 kN e le sue ali generano 500 kN di portanza. Il suo fattore di carico è…",
+      "opts": [
+        "300",
+        "0.4",
+        "1.5",
+        "2.5"
+      ],
+      "ok": 3,
+      "why": "n = L/W = 500/200 = 2.5.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "Il carico limite è…",
+      "opts": [
+        "1.5 volte il carico di rottura",
+        "il carico in volo livellato stabilizzato",
+        "il carico più grande previsto in servizio",
+        "il carico a cui il pezzo si rompe"
+      ],
+      "ok": 2,
+      "why": "La struttura deve sopportarlo senza deformazioni permanenti dannose.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "Con il coefficiente di sicurezza usuale in aviazione, un carico limite di 80 kN dà un carico di rottura di…",
+      "opts": [
+        "53 kN",
+        "160 kN",
+        "120 kN",
+        "80 kN"
+      ],
+      "ok": 2,
+      "why": "1.5 × 80 = 120 kN.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "Un pezzo ha una tensione ammissibile di 450 MPa e porta 360 MPa. Il suo margine di sicurezza è…",
+      "opts": [
+        "0.80",
+        "1.25",
+        "0.25",
+        "−0.20"
+      ],
+      "ok": 2,
+      "why": "MS = 450/360 − 1 = 0.25.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "Un margine di sicurezza esattamente zero significa che il pezzo…",
+      "opts": [
+        "soddisfa appena il requisito",
+        "non soddisfa il requisito",
+        "non porta alcun carico",
+        "ha il doppio della resistenza necessaria"
+      ],
+      "ok": 0,
+      "why": "La tensione effettiva è uguale a quella ammissibile.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "La rigidezza specifica è…",
+      "opts": [
+        "E × ρ",
+        "ρ/E",
+        "E/ρ",
+        "σ/E"
+      ],
+      "ok": 2,
+      "why": "Misura la rigidezza per unità di densità.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "Un materiale ha E = 110 GPa e ρ = 4400 kg/m³. La sua rigidezza specifica è…",
+      "opts": [
+        "484 MJ/kg",
+        "25 MJ/kg",
+        "2.5 MJ/kg",
+        "40 MJ/kg"
+      ],
+      "ok": 1,
+      "why": "110 × 10⁹/4400 = 25 × 10⁶ J/kg.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "Quale affermazione è giusta per l’alluminio 7075, il Ti-6Al-4V e l’acciaio 4130?",
+      "opts": [
+        "Il titanio ha la resistenza più bassa",
+        "L’acciaio ha di gran lunga la E/ρ più alta",
+        "L’alluminio ha la densità più alta",
+        "I loro valori di E/ρ sono quasi uguali"
+      ],
+      "ok": 3,
+      "why": "Tutti e tre sono vicini a 26 MJ/kg.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "Perché i progettisti evitano un margine di sicurezza molto grande?",
+      "opts": [
+        "Fa snervare prima il pezzo",
+        "Rende impossibile l’ispezione",
+        "Abbassa il fattore di carico limite",
+        "Aggiunge un peso trasportato a ogni volo"
+      ],
+      "ok": 3,
+      "why": "La resistenza in più che non si usa mai costa comunque carburante.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "In volo livellato stabilizzato, il fattore di carico è…",
+      "opts": [
+        "1.5",
+        "1",
+        "0",
+        "2.5"
+      ],
+      "ok": 1,
+      "why": "La portanza è uguale al peso, quindi n = L/W = 1.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "In un’ala, le centine soprattutto…",
+      "opts": [
+        "mantengono la forma del profilo e sostengono i correnti",
+        "generano la portanza da sole",
+        "portano tutto il momento flettente",
+        "contengono il carburante in pressione"
+      ],
+      "ok": 0,
+      "why": "Trasmettono anche ai longheroni i carichi aerodinamici e quelli concentrati.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "Se il pezzo resta elastico, una tensione di 300 MPa al carico limite quale tensione diventa al carico di rottura?",
+      "opts": [
+        "600 MPa",
+        "200 MPa",
+        "300 MPa",
+        "450 MPa"
+      ],
+      "ok": 3,
+      "why": "1.5 × 300 = 450 MPa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "Quale proprietà conta di più per la minima massa di un tirante che non deve snervarsi?",
+      "opts": [
+        "La conducibilità termica",
+        "La sola densità",
+        "La rigidezza specifica E/ρ",
+        "La resistenza specifica σ/ρ"
+      ],
+      "ok": 3,
+      "why": "La sua massa è FLρ/σ per una forza F e una lunghezza L.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "Vicino alle parti calde del motore si sceglie spesso il titanio al posto dell’alluminio perché…",
+      "opts": [
+        "mantiene la resistenza a temperature più alte",
+        "ha una E/ρ molto più alta",
+        "ha una densità più bassa",
+        "è sempre più economico da lavorare"
+      ],
+      "ok": 0,
+      "why": "Le leghe di alluminio perdono resistenza a temperature più basse di quelle di titanio.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "Che cosa deve fare la struttura al carico di rottura in una prova statica?",
+      "opts": [
+        "Sopportarlo senza alcuna deformazione",
+        "Sopportarlo per breve tempo senza cedere",
+        "Sopportarlo per tutta la vita del velivolo",
+        "Tornare esattamente alla forma iniziale"
+      ],
+      "ok": 1,
+      "why": "Lì la deformazione permanente è ammessa, il cedimento no.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "Un pezzo ha MS = −0.10. La sua tensione effettiva è…",
+      "opts": [
+        "maggiore della tensione ammissibile",
+        "il 10% della tensione ammissibile",
+        "zero",
+        "uguale alla tensione ammissibile"
+      ],
+      "ok": 0,
+      "why": "Un margine negativo significa che il requisito non è soddisfatto.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "Il laminato di esempio ha E = 70 GPa e ρ = 1600 kg/m³. La sua E/ρ è circa…",
+      "opts": [
+        "87.5 MJ/kg",
+        "43.8 MJ/kg",
+        "11.2 MJ/kg",
+        "25.5 MJ/kg"
+      ],
+      "ok": 1,
+      "why": "70 × 10⁹/1600 = 43.75 × 10⁶ J/kg.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "Un pezzo di alluminio da 4 kg viene ridimensionato in un materiale con resistenza specifica 1.25 volte maggiore. Dimensionato a trazione, il nuovo pezzo pesa…",
+      "opts": [
+        "4.0 kg",
+        "3.2 kg",
+        "2.5 kg",
+        "5.0 kg"
+      ],
+      "ok": 1,
+      "why": "4/1.25 = 3.2 kg.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di volo, coefficienti di sicurezza e materiali",
+      "q": "Quale parte è la trave principale di un’ala nel senso dell’apertura?",
+      "opts": [
+        "Centina",
+        "Alettone",
+        "Longherone",
+        "Ordinata"
+      ],
+      "ok": 2,
+      "why": "I longheroni portano la maggior parte della flessione e del taglio lungo l’apertura.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formula del fattore di carico",
+      "b": "n = L/W."
+    },
+    {
+      "f": "Carico limite",
+      "b": "Il carico più grande previsto in servizio."
+    },
+    {
+      "f": "Carico di rottura",
+      "b": "1.5 × il carico limite, con il coefficiente di sicurezza usuale in aviazione."
+    },
+    {
+      "f": "Margine di sicurezza",
+      "b": "MS = ammissibile/effettiva − 1."
+    },
+    {
+      "f": "Margine di sicurezza negativo",
+      "b": "Il pezzo non soddisfa il requisito."
+    },
+    {
+      "f": "Rigidezza specifica",
+      "b": "E/ρ."
+    },
+    {
+      "f": "Resistenza specifica",
+      "b": "σ/ρ."
+    },
+    {
+      "f": "E/ρ dei metalli comuni per cellule",
+      "b": "Circa 26 MJ/kg per alluminio, titanio e acciaio."
+    },
+    {
+      "f": "E/ρ del laminato in carbonio di esempio",
+      "b": "43.75 MJ/kg."
+    },
+    {
+      "f": "Longherone",
+      "b": "Trave principale di un’ala nel senso dell’apertura."
+    },
+    {
+      "f": "Centina",
+      "b": "Elemento nel senso della corda che mantiene la forma del profilo e sostiene i correnti."
+    },
+    {
+      "f": "Corrente",
+      "b": "Irrigidimento nel senso dell’apertura, fissato al rivestimento."
+    },
+    {
+      "f": "Ordinata",
+      "b": "Elemento ad anello che mantiene la sezione della fusoliera."
+    },
+    {
+      "f": "Percorso del carico",
+      "b": "La strada che un carico segue fino ai suoi appoggi."
+    },
+    {
+      "f": "Densità dell’alluminio 7075",
+      "b": "2810 kg/m³."
+    },
+    {
+      "f": "Densità del Ti-6Al-4V",
+      "b": "4430 kg/m³."
+    },
+    {
+      "f": "Tensione di snervamento del 7075-T6",
+      "b": "503 MPa (valore da manuale)."
+    },
+    {
+      "f": "Che cosa il carico limite non deve causare",
+      "b": "Deformazioni permanenti dannose."
+    },
+    {
+      "f": "Che cosa il carico di rottura non deve causare",
+      "b": "Il cedimento, durante una breve prova statica."
+    },
+    {
+      "f": "Perché il peso conta",
+      "b": "La struttura in più viene trasportata a ogni volo."
+    }
+  ]
+}
