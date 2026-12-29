@@ -740,22 +740,22 @@
     {
      "path": "data/teacher-sheets/en/Surfrider_Foundation.json",
      "edition": "English source",
-     "status": "wrong value present"
+     "status": "fixed in PR #971 (pending merge & deploy)"
     },
     {
      "path": "Surfrider_Foundation.html",
      "edition": "English site page",
-     "status": "wrong value present"
+     "status": "fixed in PR #971 (pending merge & deploy)"
     },
     {
      "path": "assets/teacher-sheets/Surfrider_Foundation-teacher-sheet.pdf",
      "edition": "English site PDF",
-     "status": "wrong value present"
+     "status": "fixed in PR #971 (pending merge & deploy)"
     }
    ],
    "hosts": {
-    "source": "not fixed on main (fix in open PR #966)",
-    "site": "wrong value live (site PDF byte-identical to main)",
+    "source": "fixed in PR #971",
+    "site": "fixed in PR #971 (pending merge & deploy)",
     "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows (its 9 OER Commons rows are courses)",
     "MERLOT": "not listed",
     "Zenodo": "not listed",
