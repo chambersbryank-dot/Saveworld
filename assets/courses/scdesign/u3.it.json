@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "A 1 UA, quanta potenza solare arriva circa su 1 m² rivolto al Sole?",
+      "opts": [
+        "5000 W",
+        "1361 W",
+        "100 W",
+        "408 W"
+      ],
+      "ok": 1,
+      "why": "È il valore usuale della luce solare sopra l’atmosfera.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "Una cella con efficienza del 25% sotto 1361 W/m² produce circa quanto per metro quadrato?",
+      "opts": [
+        "340 W",
+        "1361 W",
+        "1021 W",
+        "54 W"
+      ],
+      "ok": 0,
+      "why": "1361 × 0.25 = 340.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "Sposta un pannello solare da 1 UA a 2 UA. La luce solare che riceve diventa…",
+      "opts": [
+        "la metà",
+        "invariata",
+        "due volte più intensa",
+        "un quarto"
+      ],
+      "ok": 3,
+      "why": "1/2² = 1/4.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "Un pannello è inclinato di 60° rispetto al Sole. A quale quota del valore pieno scende la sua potenza?",
+      "opts": [
+        "33%",
+        "60%",
+        "87%",
+        "50%"
+      ],
+      "ok": 3,
+      "why": "cos 60° = 0.50.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "Quale legge spiega perché Europa Clipper ha bisogno di pannelli così grandi?",
+      "opts": [
+        "La legge di Hooke",
+        "La seconda legge di Keplero",
+        "La legge dell’inverso del quadrato per la luce solare",
+        "La legge di Ohm"
+      ],
+      "ok": 2,
+      "why": "A 5.2 UA la luce solare è circa 27 volte più debole che vicino alla Terra.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "Perché le celle multigiunzione battono il silicio a giunzione singola?",
+      "opts": [
+        "Ogni strato usa una parte diversa dello spettro",
+        "Sono sempre più spesse",
+        "Immagazzinano energia",
+        "Funzionano senza luce"
+      ],
+      "ok": 0,
+      "why": "Si spreca in calore meno energia della luce.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "Secondo la rassegna NASA sui piccoli veicoli spaziali, l’efficienza nominale delle celle spaziali multigiunzione è…",
+      "opts": [
+        "30%",
+        "87%",
+        "10%",
+        "60%"
+      ],
+      "ok": 0,
+      "why": "La rassegna riporta un massimo del 34%.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "I pannelli solari si dimensionano per la potenza a fine vita perché…",
+      "opts": [
+        "il satellite diventa più leggero",
+        "le celle perdono potenza invecchiando nello spazio",
+        "il Sole si affievolisce ogni anno",
+        "il lancio aggiunge potenza"
+      ],
+      "ok": 1,
+      "why": "Radiazione e contaminazione riducono lentamente la produzione.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "Un pannello perde il 3% della potenza ogni anno. Dopo 5 anni, quanta ne resta circa?",
+      "opts": [
+        "86%",
+        "85%",
+        "97%",
+        "59%"
+      ],
+      "ok": 0,
+      "why": "0.97⁵ = 0.859. La perdita si accumula, quindi non è esattamente il 15%.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "Collegare celle solari in serie aumenta…",
+      "opts": [
+        "la luce solare",
+        "solo la massa",
+        "la tensione",
+        "la corrente"
+      ],
+      "ok": 2,
+      "why": "Le stringhe in parallelo aumentano la corrente.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "A 30 W/kg, un pannello da 1500 W ha una massa di circa…",
+      "opts": [
+        "5 kg",
+        "50 kg",
+        "45 000 kg",
+        "30 kg"
+      ],
+      "ok": 1,
+      "why": "1500/30 = 50.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "Quale modifica riduce la potenza di un pannello?",
+      "opts": [
+        "Aggiungere altre celle",
+        "Inclinarlo lontano dal Sole",
+        "Girarlo verso il Sole",
+        "Usare celle più efficienti"
+      ],
+      "ok": 1,
+      "why": "La potenza segue il coseno dell’angolo di inclinazione.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "La luce solare su Marte, a 1.524 UA dal Sole, è circa quale quota di quella vicino alla Terra?",
+      "opts": [
+        "10%",
+        "66%",
+        "152%",
+        "43%"
+      ],
+      "ok": 3,
+      "why": "1/1.524² = 0.43.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "Che cos’è la «potenza specifica»?",
+      "opts": [
+        "La potenza per metro quadrato",
+        "La potenza per ora",
+        "La potenza per dollaro",
+        "La potenza per chilogrammo"
+      ],
+      "ok": 3,
+      "why": "Stabilisce quanto peserà un pannello.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "Perché i pannelli spaziali sono spesso ripiegati al lancio?",
+      "opts": [
+        "Devono stare nell’ogiva del razzo",
+        "Per risparmiare luce solare",
+        "Per caricarli",
+        "Per tenerli caldi"
+      ],
+      "ok": 0,
+      "why": "Una cerniera o un braccio li apre in orbita.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "Una cella solare si scalda. Di solito la sua tensione e la sua potenza…",
+      "opts": [
+        "raddoppiano",
+        "restano esattamente uguali",
+        "calano",
+        "aumentano"
+      ],
+      "ok": 2,
+      "why": "Perciò i pannelli si mettono dove possono irraggiare il calore.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "In P = SηA cos θ, l’angolo si misura tra la luce solare e…",
+      "opts": [
+        "il piano dell’orbita",
+        "il bordo del pannello",
+        "la perpendicolare al pannello",
+        "l’orizzonte"
+      ],
+      "ok": 2,
+      "why": "Rivolti direttamente al Sole, θ = 0 e cos θ = 1.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "Un pannello di 5 m² produce 1700 W rivolto al Sole. La sua produzione per metro quadrato è…",
+      "opts": [
+        "8500 W",
+        "34 W",
+        "1700 W",
+        "340 W"
+      ],
+      "ok": 3,
+      "why": "1700/5 = 340.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "Una cella di una lunga stringa in serie è in ombra. La produzione dell’intera stringa…",
+      "opts": [
+        "non cambia mai",
+        "aumenta",
+        "può calare bruscamente",
+        "diventa corrente alternata"
+      ],
+      "ok": 2,
+      "why": "La stessa corrente deve passare per ogni cella. I diodi di bypass limitano il danno.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Generazione di potenza: pannelli solari",
+      "q": "Quanto è larga circa Europa Clipper con i pannelli aperti, secondo la NASA?",
+      "opts": [
+        "Circa 300 m",
+        "Più di 30 m",
+        "Circa 1 m",
+        "Circa 3 m"
+      ],
+      "ok": 1,
+      "why": "Sono più di 100 piedi.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Potenza di un pannello solare",
+      "b": "P = S η A cos θ."
+    },
+    {
+      "f": "Luce solare a r unità astronomiche",
+      "b": "1361/r² watt per metro quadrato."
+    },
+    {
+      "f": "Area del pannello con perdite",
+      "b": "A = P/(S η f<sub>d</sub>)."
+    },
+    {
+      "f": "Celle al 30% a 1 UA",
+      "b": "408 W per metro quadrato, rivolte al Sole."
+    },
+    {
+      "f": "Luce solare a Giove",
+      "b": "Circa 50 W/m², 27 volte più debole che vicino alla Terra."
+    },
+    {
+      "f": "Luce solare a Marte",
+      "b": "Circa 586 W/m²."
+    },
+    {
+      "f": "Inclinazione di 30°",
+      "b": "La potenza scende all’87%, perché cos 30° = 0.866."
+    },
+    {
+      "f": "Inclinazione di 60°",
+      "b": "La potenza si dimezza."
+    },
+    {
+      "f": "Cella multigiunzione",
+      "b": "Strati sovrapposti che usano ciascuno una banda di luce diversa."
+    },
+    {
+      "f": "Efficienza del silicio a giunzione singola",
+      "b": "Circa il 20%, secondo la rassegna NASA."
+    },
+    {
+      "f": "Inizio vita e fine vita",
+      "b": "BOL: potenza da nuovo. EOL: potenza dopo l’invecchiamento."
+    },
+    {
+      "f": "Perdere il 2% all’anno per 10 anni",
+      "b": "Resta 0.98¹⁰ = 0.817 della potenza."
+    },
+    {
+      "f": "Cause dell’invecchiamento dei pannelli",
+      "b": "Radiazione, luce ultravioletta, contaminazione e cicli di temperatura."
+    },
+    {
+      "f": "Celle in serie",
+      "b": "Le tensioni si sommano."
+    },
+    {
+      "f": "Celle in parallelo",
+      "b": "Le correnti si sommano."
+    },
+    {
+      "f": "Diodo di bypass",
+      "b": "Fa aggirare alla corrente una cella in ombra o guasta."
+    },
+    {
+      "f": "Fattore di riempimento",
+      "b": "La quota di un pannello coperta da celle."
+    },
+    {
+      "f": "Potenza specifica dei pannelli di piccoli satelliti",
+      "b": "Rassegna NASA: le missioni si raggruppano attorno a 30 W/kg."
+    },
+    {
+      "f": "Meccanismo di orientamento del pannello solare",
+      "b": "Un motore che ruota il pannello per seguire il Sole."
+    },
+    {
+      "f": "Celle calde",
+      "b": "Tensione più bassa e meno potenza."
+    }
+  ]
+}

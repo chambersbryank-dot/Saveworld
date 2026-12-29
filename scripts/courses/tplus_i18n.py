@@ -492,6 +492,7 @@ def finish(s, lang):
         parts = re.split(r'(<(?:script|style|template|svg|bdi|p class="crs-eqtext")\b.*?</(?:script|style|template|svg|bdi|p)>|<[^>]*>)', s[a:b], flags=re.S)
         x = ''.join(p if i % 2 else re.sub(BARE, lambda m: f'<bdi dir="ltr">{m[0]}</bdi>', p) for i, p in enumerate(parts))
         x = re.sub(r'(>√\w+)</bdi>(<sub>[^<]*</sub>)', r'\1\2</bdi>', x)
+        x = re.sub(r'(?<=\d)</bdi>([″′])', r'\1</bdi>', x)   # 11.6″: the arcsecond sign stays with its number
         x = re.sub(r'(?<=[\u0590-\u06ff]) <bdi dir="ltr">([=≈]) ', r' \1 <bdi dir="ltr">', x)
         s = s[:a] + word_sums(x, '<bdi dir="ltr">', '</bdi>', '<>') + s[b:]
     else:   # 99,600 reads as a decimal on a page that writes 0.0216: thousands get a space, as in the rest of the text

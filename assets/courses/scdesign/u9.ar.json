@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "كم يضيف مضاعفة المسافة من فقد المسار في الفضاء الحر؟",
+      "opts": [
+        "⁦12 dB⁩",
+        "⁦3 dB⁩",
+        "⁦6 dB⁩",
+        "⁦2 dB⁩"
+      ],
+      "ok": 2,
+      "why": "⁦20 log₁₀ 2 = 6.02.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "كسب ⁦20 dB⁩ هو نسبة قدرة قدرها…",
+      "opts": [
+        "⁦2⁩",
+        "⁦1000⁩",
+        "⁦100⁩",
+        "⁦20⁩"
+      ],
+      "ok": 2,
+      "why": "⁦10^(20/10) = 100.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "مرسل ⁦100 W⁩ قدرته بوحدة dBW هي…",
+      "opts": [
+        "⁦100 dBW⁩",
+        "⁦50 dBW⁩",
+        "⁦20 dBW⁩",
+        "⁦2 dBW⁩"
+      ],
+      "ok": 2,
+      "why": "⁦10 log₁₀ 100 = 20.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "الطول الموجي لإشارة ⁦3 GHz⁩ هو…",
+      "opts": [
+        "⁦1 m⁩",
+        "⁦3 m⁩",
+        "⁦1 cm⁩",
+        "⁦10 cm⁩"
+      ],
+      "ok": 3,
+      "why": "⁦3 × 10⁸/(3 × 10⁹) = 0.10 m.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "يتضاعف قطر الطبق. يرتفع كسبه بنحو…",
+      "opts": [
+        "⁦2 dB⁩",
+        "⁦1 dB⁩",
+        "⁦3 dB⁩",
+        "⁦6 dB⁩"
+      ],
+      "ok": 3,
+      "why": "يتبع الكسب المساحة، وهي أكبر 4 مرات.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "للهوائي ذي الكسب الأعلى حزمة…",
+      "opts": [
+        "مرئية",
+        "متساوية في كل الاتجاهات",
+        "أضيق",
+        "أعرض"
+      ],
+      "ok": 2,
+      "why": "لذا يجب توجيهه بعناية أكبر.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "هامش وصلة ⁦+4 dB⁩ يعني أن…",
+      "opts": [
+        "الإشارة أقوى من المطلوب بمقدار ⁦4 dB⁩",
+        "تفشل الوصلة بمقدار ⁦4 dB⁩",
+        "معدل البيانات ⁦4 Mb/s⁩",
+        "عرض الهوائي ⁦4 m⁩"
+      ],
+      "ok": 0,
+      "why": "يغطي الهامش المطر وأخطاء التوجيه والتقادم.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "لماذا يستخدم المهندسون الديسيبل في ميزانيات الوصلات؟",
+      "opts": [
+        "تتحول الجداءات والنسب إلى مجاميع وفروق",
+        "تزيل الضوضاء",
+        "تقيس المسافة",
+        "تجعل الإشارات أقوى"
+      ],
+      "ok": 0,
+      "why": "تغطي قيم الوصلة مدى هائلًا، من الكيلوواط إلى أجزاء من تريليون من الواط أو أقل.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "خفض معدل البيانات إلى الربع يحسّن ⁦E<sub>b</sub>/N₀⁩ بنحو…",
+      "opts": [
+        "⁦3 dB⁩",
+        "⁦0.25 dB⁩",
+        "⁦6 dB⁩",
+        "⁦4 dB⁩"
+      ],
+      "ok": 2,
+      "why": "⁦10 log₁₀ 4 = 6.02.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "كم يستغرق إرسال ⁦60 Gb⁩ بمعدل ⁦200 Mb/s⁩؟",
+      "opts": [
+        "⁦300 s⁩",
+        "⁦12 s⁩",
+        "⁦12,000 s⁩",
+        "⁦30 s⁩"
+      ],
+      "ok": 0,
+      "why": "⁦60,000/200 = 300.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "الغيغابايت الواحد كم غيغابت؟",
+      "opts": [
+        "⁦1⁩",
+        "⁦0.125⁩",
+        "⁦10⁩",
+        "⁦8⁩"
+      ],
+      "ok": 3,
+      "why": "البايت 8 بتات.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "الأوامر ومعالجة البيانات هو النظام الفرعي الذي…",
+      "opts": [
+        "يحرق الوقود الدافع",
+        "يشغّل الحاسوب على المتن ويخزن البيانات",
+        "يمسك الهيكل معًا",
+        "يدير المصفوفة الشمسية"
+      ],
+      "ok": 1,
+      "why": "ينفذ الأوامر ويبلّغ عن حالة المركبة الفضائية.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "لا يستطيع قمر صناعي في مدار منخفض التحدث إلى محطة أرضية واحدة إلا…",
+      "opts": [
+        "مرة في السنة",
+        "عندما يكون فوق أفق تلك المحطة",
+        "عند الظهر",
+        "عندما يكون كلاهما في الظل"
+      ],
+      "ok": 1,
+      "why": "يدوم المرور الجيد نحو عشر دقائق.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "يساعد ضغط البيانات المهمة عن طريق…",
+      "opts": [
+        "تبريد الراديو",
+        "تقليل البتات التي يجب إرسالها",
+        "رفع قدرة المرسل",
+        "تقصير الطول الموجي للهوائي"
+      ],
+      "ok": 1,
+      "why": "البتات الأقل تحتاج إلى زمن اتصال أقل.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "عند المسافة نفسها، الانتقال من ⁦2 GHz⁩ إلى ⁦8 GHz⁩ يغيّر فقد المسار في الفضاء الحر بمقدار…",
+      "opts": [
+        "⁦+4 dB⁩",
+        "⁦−12 dB⁩",
+        "⁦0 dB⁩",
+        "⁦+12 dB⁩"
+      ],
+      "ok": 3,
+      "why": "⁦20 log₁₀ 4 = 12.04.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "القدرة المستقبَلة في ميزانية وصلة بسيطة هي…",
+      "opts": [
+        "قدرة الإرسال + المكاسب − الفقد",
+        "الفقد − المكاسب",
+        "الكسب مقسومًا على المسافة",
+        "قدرة الإرسال × الفقد + المكاسب"
+      ],
+      "ok": 0,
+      "why": "كل حد بالديسيبل.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "تقارن قيمة ⁦G/T⁩ للمحطة كسب هوائيها مع…",
+      "opts": [
+        "ارتفاع برجها",
+        "درجة حرارة الضوضاء لديها",
+        "زمن الانتقال",
+        "سماكتها"
+      ],
+      "ok": 1,
+      "why": "طبق أكبر أو مستقبِل أهدأ يرفع ⁦G/T⁩.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "كم عرض الهوائي عالي الكسب في Europa Clipper؟",
+      "opts": [
+        "⁦30 cm⁩",
+        "⁦100 m⁩",
+        "⁦30 m⁩",
+        "⁦3 m⁩"
+      ],
+      "ok": 3,
+      "why": "تذكر NASA 10 أقدام، أي 3 أمتار.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "لمشهد ⁦3.7 × 10⁷⁩ بكسل بدقة 14 بتًا. حجمه نحو…",
+      "opts": [
+        "⁦518 Mb⁩",
+        "⁦2.6 Mb⁩",
+        "⁦37 Mb⁩",
+        "⁦14 Mb⁩"
+      ],
+      "ok": 0,
+      "why": "⁦3.7 × 10⁷ × 14 = 5.18 × 10⁸⁩ بت، لنطاق واحد.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الاتصالات ومعالجة البيانات",
+      "q": "القياس عن بُعد هو…",
+      "opts": [
+        "رافعة في منصة الإطلاق",
+        "بيانات عن حالة المركبة الفضائية نفسها",
+        "نوع من الوقود الدافع",
+        "اسم نجم"
+      ],
+      "ok": 1,
+      "why": "يشمل درجات الحرارة والجهود وسرعات العجلات.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    }
+  ],
+  "cards": [
+    {
+      "f": "فقد المسار في الفضاء الحر",
+      "b": "⁦20 log₁₀(4πd/λ).⁩"
+    },
+    {
+      "f": "كسب الهوائي الطبقي",
+      "b": "⁦η(πD/λ)²⁩، ثم ⁦10 log₁₀⁩ للحصول على dBi."
+    },
+    {
+      "f": "الطول الموجي من التردد",
+      "b": "⁦λ = c/f.⁩"
+    },
+    {
+      "f": "ميزانية الوصلة بالديسيبل",
+      "b": "القدرة + المكاسب − الفقد."
+    },
+    {
+      "f": "من نسبة القدرة إلى الديسيبل",
+      "b": "⁦10 log₁₀⁩ للنسبة."
+    },
+    {
+      "f": "⁦+3 dB⁩",
+      "b": "نحو ضعف القدرة."
+    },
+    {
+      "f": "⁦+10 dB⁩",
+      "b": "عشرة أمثال القدرة."
+    },
+    {
+      "f": "ضعف المسافة",
+      "b": "فقد مسار إضافي قدره ⁦6 dB⁩."
+    },
+    {
+      "f": "النطاق X",
+      "b": "نحو 8 إلى ⁦12 GHz⁩؛ وكثيرًا ما ترسل الأقمار الصناعية البيانات قرب ⁦8 GHz⁩."
+    },
+    {
+      "f": "⁦8.2 GHz⁩ عبر ⁦2000 km⁩",
+      "b": "فقد مسار قدره ⁦176.7 dB⁩."
+    },
+    {
+      "f": "طبق ⁦3 m⁩ عند ⁦8.2 GHz⁩، ⁦η = 0.55⁩",
+      "b": "⁦45.6 dBi.⁩"
+    },
+    {
+      "f": "هامش الوصلة",
+      "b": "ما تستقبله ناقص ما تحتاجه، بوحدة dB."
+    },
+    {
+      "f": "⁦EIRP⁩",
+      "b": "قدرة الإرسال زائد كسب الهوائي: شدة الحزمة."
+    },
+    {
+      "f": "⁦E<sub>b</sub>/N₀⁩",
+      "b": "طاقة الإشارة لكل بت مقارنة بالضوضاء."
+    },
+    {
+      "f": "ثابت بولتزمان بالديسيبل",
+      "b": "⁦−228.6 dBW/(K·Hz).⁩"
+    },
+    {
+      "f": "زمن الوصلة الهابطة",
+      "b": "البتات مقسومة على معدل البت."
+    },
+    {
+      "f": "البتات والبايتات",
+      "b": "البايت الواحد 8 بتات."
+    },
+    {
+      "f": "الوصلة الصاعدة والوصلة الهابطة",
+      "b": "الصاعدة: أوامر تصعد. الهابطة: بيانات تنزل."
+    },
+    {
+      "f": "حجم البيانات في اليوم",
+      "b": "الصور في اليوم × البكسلات × البتات لكل بكسل × النطاقات."
+    },
+    {
+      "f": "البتات لكل بكسل في Landsat 9",
+      "b": "⁦14.⁩"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "El periodo de una órbita circular depende del cuerpo central y…",
+      "opts": [
+        "del lugar de lanzamiento",
+        "de la masa del satélite",
+        "de la forma del satélite",
+        "del radio de la órbita"
+      ],
+      "ok": 3,
+      "why": "T = 2π√(a³/μ).",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "Un satélite con un periodo de 96 min, ¿cuántas órbitas completa en 24 horas?",
+      "opts": [
+        "15",
+        "24",
+        "4",
+        "96"
+      ],
+      "ok": 0,
+      "why": "1440/96 = 15.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "¿Qué tiene de especial una órbita heliosíncrona?",
+      "opts": [
+        "Permanece sobre una misma ciudad",
+        "Cruza cada latitud casi a la misma hora solar local",
+        "Nunca entra en la sombra de la Tierra",
+        "Gira alrededor del Sol"
+      ],
+      "ok": 1,
+      "why": "Su plano gira una vez al año, al ritmo del Sol.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "Al elevar una órbita baja circular, la velocidad del satélite es…",
+      "opts": [
+        "menor",
+        "igual",
+        "nula",
+        "mayor"
+      ],
+      "ok": 0,
+      "why": "v = √(μ/a) baja cuando a crece.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "¿Qué peligro desgasta poco a poco las superficies de polímero en órbita terrestre baja?",
+      "opts": [
+        "Las ondas sonoras",
+        "El oxígeno atómico",
+        "La humedad",
+        "La lluvia"
+      ],
+      "ok": 1,
+      "why": "La luz solar rompe las moléculas de oxígeno, y el satélite barre los átomos a unos 7.5 km/s.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "Un satélite pasa 0.36 de una órbita de 100 min en la sombra. ¿Cuánto tiempo es?",
+      "opts": [
+        "100 min",
+        "3.6 min",
+        "64 min",
+        "36 min"
+      ],
+      "ok": 3,
+      "why": "0.36 × 100 = 36.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "¿Qué nave tiene el eclipse individual más largo, en minutos?",
+      "opts": [
+        "La que está a 705 km",
+        "La que está a 1000 km",
+        "La que está a 400 km",
+        "La que está en órbita geoestacionaria"
+      ],
+      "ok": 3,
+      "why": "Unos 69 min, porque atraviesa la sombra despacio.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "Al pasar de 400 km a 1000 km, la parte de la órbita en el eclipse más largo…",
+      "opts": [
+        "se reduce",
+        "no cambia",
+        "se hace cero",
+        "aumenta"
+      ],
+      "ok": 0,
+      "why": "Baja de 0.390 a 0.332, porque la Tierra se ve más pequeña desde más lejos.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "Los cinturones de Van Allen son regiones de…",
+      "opts": [
+        "viento fuerte",
+        "nubes densas",
+        "satélites averiados",
+        "partículas cargadas atrapadas"
+      ],
+      "ok": 3,
+      "why": "El campo magnético de la Tierra retiene allí protones y electrones rápidos.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "La franja de Landsat 9 mide 185 km de ancho. «Franja» es…",
+      "opts": [
+        "la longitud del panel solar",
+        "el tiempo en la sombra",
+        "la anchura de terreno captada en una pasada",
+        "la altura de la órbita"
+      ],
+      "ok": 2,
+      "why": "Una franja más ancha cubre el globo en menos pasadas.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "¿Por qué una misión cartográfica suele usar una órbita casi polar?",
+      "opts": [
+        "Evita toda la radiación",
+        "No tiene resistencia aerodinámica",
+        "Es la órbita más barata de alcanzar",
+        "La Tierra gira debajo, así que puede ver casi todo"
+      ],
+      "ok": 3,
+      "why": "Cada pasada cruza una franja de terreno distinta.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "¿Cómo pierde un objeto en órbita la mayor parte de su calor residual?",
+      "opts": [
+        "Por la lluvia",
+        "Por conducción al espacio",
+        "Por radiación",
+        "Por convección al aire"
+      ],
+      "ok": 2,
+      "why": "No hay aire que se lleve el calor.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "La resistencia sobre un satélite a 400 km, comparada con uno a 1000 km, es…",
+      "opts": [
+        "mucho mayor",
+        "mucho menor",
+        "la misma",
+        "nula en ambos casos"
+      ],
+      "ok": 0,
+      "why": "La densidad del aire cae rápido con la altitud.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "Una órbita heliosíncrona amanecer–anochecer es atractiva para la potencia porque…",
+      "opts": [
+        "no tiene gravedad",
+        "está más cerca del Sol",
+        "permanece al sol casi todo el año",
+        "sus paneles están más fríos"
+      ],
+      "ok": 2,
+      "why": "Va cerca de la línea entre el día y la noche.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "Con Landsat 8 y Landsat 9 juntos, un mismo lugar se capta cada…",
+      "opts": [
+        "8 días",
+        "16 días",
+        "30 días",
+        "1 día"
+      ],
+      "ok": 0,
+      "why": "Cada uno repite cada 16 días, y van desfasados medio ciclo.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "¿Qué se obtiene al sumar 6378 km a una altitud?",
+      "opts": [
+        "El periodo de la órbita",
+        "La franja en tierra",
+        "El radio de la órbita desde el centro de la Tierra",
+        "La velocidad del satélite"
+      ],
+      "ok": 2,
+      "why": "Las fórmulas orbitales necesitan la distancia al centro.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "¿A qué altitud vuela Landsat 9, según la NASA?",
+      "opts": [
+        "35 786 km",
+        "705 km",
+        "185 km",
+        "99 km"
+      ],
+      "ok": 1,
+      "why": "Una órbita dura unos 99 minutos.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "Una órbita más alta suele necesitar un telescopio mayor porque…",
+      "opts": [
+        "el satélite pesa más",
+        "el mismo detalle del suelo se ve más pequeño desde más lejos",
+        "el Sol brilla más",
+        "la luz es más lenta allí"
+      ],
+      "ok": 1,
+      "why": "El ángulo que cubre un píxel de terreno se reduce con la distancia.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "¿Cuántas pasadas necesita, aproximadamente, un satélite con una franja de 200 km para cubrir una vez el ecuador de 40 075 km?",
+      "opts": [
+        "20",
+        "200",
+        "40 075",
+        "2000"
+      ],
+      "ok": 1,
+      "why": "40 075/200 = 200.4.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Órbitas y el entorno espacial",
+      "q": "Los efectos de evento único en la electrónica los causan…",
+      "opts": [
+        "un calentamiento lento",
+        "ruidos fuertes",
+        "partículas cargadas rápidas",
+        "solo la baja presión"
+      ],
+      "ok": 2,
+      "why": "Una sola partícula puede invertir un bit de memoria o dañar un circuito.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Periodo de una órbita circular",
+      "b": "T = 2π√(a³/μ)."
+    },
+    {
+      "f": "Velocidad en órbita circular",
+      "b": "v = √(μ/a)."
+    },
+    {
+      "f": "Órbitas por día",
+      "b": "86 400 dividido entre el periodo en segundos."
+    },
+    {
+      "f": "Fracción de eclipse en el peor caso",
+      "b": "arcsin(R<sub>E</sub>/a)/π, con el Sol en el plano orbital."
+    },
+    {
+      "f": "Periodo y velocidad a 705 km",
+      "b": "98.9 min y 7.50 km/s."
+    },
+    {
+      "f": "El eclipse más largo a 705 km",
+      "b": "Unos 35.3 min de una órbita de 98.9 min."
+    },
+    {
+      "f": "El eclipse más largo en órbita geoestacionaria",
+      "b": "Unos 69 min, cerca de los equinoccios."
+    },
+    {
+      "f": "La órbita heliosíncrona en una frase",
+      "b": "El plano gira una vez al año, así que la hora local de cruce no cambia."
+    },
+    {
+      "f": "Inclinación de Landsat 9",
+      "b": "98.2°."
+    },
+    {
+      "f": "Anchura de la franja de Landsat 9",
+      "b": "185 km."
+    },
+    {
+      "f": "El peligro del oxígeno atómico",
+      "b": "Átomos sueltos de oxígeno que erosionan las superficies en órbita baja."
+    },
+    {
+      "f": "Desgasificación",
+      "b": "En el vacío los materiales liberan vapor, que puede depositarse en lentes y paneles."
+    },
+    {
+      "f": "Cinturones de Van Allen",
+      "b": "Zonas de protones y electrones atrapados alrededor de la Tierra."
+    },
+    {
+      "f": "Efecto de evento único",
+      "b": "Un fallo causado por una sola partícula energética."
+    },
+    {
+      "f": "Dosis ionizante total",
+      "b": "La radiación absorbida durante toda la misión."
+    },
+    {
+      "f": "Órbita amanecer–anochecer",
+      "b": "Una órbita heliosíncrona que se mantiene cerca de la línea día–noche."
+    },
+    {
+      "f": "Órbita más alta: ventajas",
+      "b": "Vista más amplia, menos resistencia y una parte menor en eclipse."
+    },
+    {
+      "f": "Órbita más alta: costes",
+      "b": "Ópticas y antenas mayores, y a menudo más radiación."
+    },
+    {
+      "f": "Micrometeoroide",
+      "b": "Una partícula natural diminuta que viaja a muchos kilómetros por segundo."
+    },
+    {
+      "f": "Ciclo de repetición de Landsat 9",
+      "b": "16 días, es decir, 233 órbitas."
+    }
+  ]
+}
