@@ -1,302 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Stabilité",
-   "q": "Les ailerons contrôlent…",
-   "why": "Ils braquent en sens opposés sur chaque aile.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "le tangage",
-    "le roulis",
-    "le lacet",
-    "à la poussée"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Stabilité",
-   "q": "Pour la stabilité en tangage, le CG doit être…",
-   "why": "Marge statique positive.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "derrière le point neutre",
-    "en avant du point neutre",
-    "à l’empennage",
-    "en bout d’aile"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Stabilité",
-   "q": "Une marge statique de 0.15 signifie…",
-   "why": "Marge positive.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "instable",
-    "stable",
-    "neutre",
-    "décroché"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Stabilité",
-   "q": "La stabilité dynamique concerne…",
-   "why": "Le fait que les oscillations s’amortissent ou non.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "la tendance initiale",
-    "le mouvement au fil du temps",
-    "la poussée des moteurs",
-    "la masse uniquement"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "Stabilité",
-   "q": "Statiquement stable signifie que l’oscillation s’amortit.",
-   "why": "C’est la stabilité dynamique ; la stabilité statique est la tendance initiale.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Stabilité",
-   "q": "Plus de stabilité, c’est toujours mieux.",
-   "why": "Trop de stabilité alourdit les commandes et gaspille de la traînée d’équilibrage.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Stabilité",
-   "q": "Le CG peut être n’importe où tant que l’aile porte.",
-   "why": "Un CG trop arrière rend l’avion instable.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Stabilité",
-   "q": "Le point neutre est à 40% de la corde moyenne et le CG à 25%. Trouvez la marge statique.",
-   "why": "0.15, soit 15% : stable.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": 0.15,
-   "tol": 0.02,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "Stabilité",
-   "q": "Un planeur a une aile de 50 g à x = 10 cm, un empennage de 10 g à x = 40 cm et 20 g de lest dans le nez à x = 0. Trouvez le CG.",
-   "why": "x_cg = 11.25 cm depuis le nez.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": 11.25,
-   "tol": 0.05,
-   "unit": "cm"
-  },
-  {
-   "type": "num",
-   "topic": "Stabilité",
-   "q": "Le CG d’un planeur est à 11.25 cm du nez et son point neutre à 13 cm. Sa corde moyenne est de 8 cm. Trouvez sa marge statique.",
-   "why": "SM ≈ 0.22 : stable. Retirez le lest du nez et le CG recule vers l’instabilité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": 0.22,
-   "tol": 0.02,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "Stabilité",
-   "q": "Un planeur a une aile de 50 g à x = 10 cm et un empennage de 10 g à x = 40 cm. Quelle masse de lest m à x = 0 place le CG à 12 cm ? Donnez la réponse en g.",
-   "why": "900/(60 + m) = 12 donne m = 15 g.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": 15,
-   "tol": 0.2,
-   "unit": "g"
-  },
-  {
-   "type": "tf",
-   "topic": "Stabilité",
-   "q": "Quelle gouverne contrôle le tangage ? La gouverne de profondeur, sur l’empennage horizontal.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Stabilité",
-   "q": "CG à 30% de la corde, point neutre à 28%. Stable ? SM = −0.02 < 0 : statiquement instable.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Stabilité",
-   "q": "Pourquoi un avion en papier sans lest dans le nez se cabre-t-il et décroche-t-il ? Son CG est trop en arrière, près du point neutre ou derrière lui.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Stabilité",
-   "q": "Les marges de stabilité coûtent du carburant : un empennage classique pousse généralement vers le bas pour équilibrer l’avion, et l’aile doit produire une portance supplémentaire, avec une traînée supplémentaire, pour le compenser. Réduire cette pénalité fait partie de la voie de l’avion efficace décrite par la NASA.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Stabilité",
-   "q": "Les mêmes notions d’équilibre et de contrôle maintiennent les satellites d’observation de la Terre pointés de manière stable pour que leurs instruments puissent cartographier la planète.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Stabilité",
-   "q": "Un avion tourne autour de son centre de gravité : tangage (gouverne de profondeur), roulis (ailerons), lacet (gouverne de direction).",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Stabilité",
-   "q": "Stabilité statique : après une perturbation, l’avion tend d’abord à revenir. Stabilité dynamique : le mouvement s’amortit réellement au fil du temps.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Stabilité",
-   "q": "La stabilité en tangage exige que le centre de gravité soit en avant du point neutre. La marge statique = (x_np − x_cg)/c̄ doit être positive.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Stabilité",
-   "q": "Un empennage loin derrière le CG agit comme l’empennage d’une flèche : une perturbation à cabrer augmente la portance de l’empennage et ramène le nez vers le bas.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Tangage / roulis / lacet",
-   "b": "Profondeur / ailerons / direction."
-  },
-  {
-   "f": "Stabilité statique",
-   "b": "Tendance initiale à revenir."
-  },
-  {
-   "f": "Stabilité dynamique",
-   "b": "La perturbation s’amortit au fil du temps."
-  },
-  {
-   "f": "Point neutre",
-   "b": "Position du CG donnant une stabilité en tangage neutre."
-  },
-  {
-   "f": "Marge statique",
-   "b": "(x_np − x_cg)/c̄."
-  },
-  {
-   "f": "Équilibrage (trim)",
-   "b": "Équilibré, moment résultant nul."
-  },
-  {
-   "f": "Statiquement stable signifie que l’oscillation s’amortit.",
-   "b": "C’est la stabilité dynamique ; la stabilité statique est la tendance initiale."
-  },
-  {
-   "f": "Plus de stabilité, c’est toujours mieux.",
-   "b": "Trop de stabilité alourdit les commandes et gaspille de la traînée d’équilibrage."
-  },
-  {
-   "f": "Le CG peut être n’importe où tant que l’aile porte.",
-   "b": "Un CG trop arrière rend l’avion instable."
-  },
-  {
-   "f": "Le point neutre est à 40% de la corde moyenne et le CG à 25%. Trouvez la marge statique.",
-   "b": "0.15, soit 15% : stable."
-  },
-  {
-   "f": "Un planeur a une aile de 50 g à x = 10 cm, un empennage de 10 g à x = 40 cm et 20 g de lest dans le nez à x = 0. Trouvez le CG.",
-   "b": "x_cg = 11.25 cm depuis le nez."
-  },
-  {
-   "f": "Pour le planeur de l’exemple 6.2 (corde moyenne 8 cm), le point neutre est à 13 cm. Est-il stable ?",
-   "b": "SM ≈ 0.22 : stable. Retirez le lest du nez et le CG recule vers l’instabilité."
-  },
-  {
-   "f": "Quelle gouverne contrôle le tangage ?",
-   "b": "La gouverne de profondeur, sur l’empennage horizontal."
-  },
-  {
-   "f": "CG à 30% de la corde, point neutre à 28%. Stable ?",
-   "b": "SM = −0.02 < 0 : statiquement instable."
-  },
-  {
-   "f": "Dans l’exemple 6.2, quelle masse de lest m dans le nez place le CG à 12 cm ?",
-   "b": "900/(60 + m) = 12 donne m = 15 g."
-  },
-  {
-   "f": "Pourquoi un avion en papier sans lest dans le nez se cabre-t-il et décroche-t-il ?",
-   "b": "Son CG est trop en arrière, près du point neutre ou derrière lui."
-  },
-  {
-   "f": "Un avion tourne autour de son centre de gravité",
-   "b": "tangage (gouverne de profondeur), roulis (ailerons), lacet (gouverne de direction)."
-  },
-  {
-   "f": "La stabilité en tangage exige que le centre de gravité soit en avant du point neutre. La marge statique = (x_np − x_cg)/c̄ doit être positive.",
-   "b": "C’est écrit dans l’unité."
-  },
-  {
-   "f": "Un empennage loin derrière le CG agit comme l’empennage d’une flèche",
-   "b": "une perturbation à cabrer augmente la portance de l’empennage et ramène le nez vers le bas."
-  },
-  {
-   "f": "Trop de stabilité rend un avion peu maniable et coûte de la traînée d’équilibrage ; certains chasseurs modernes sont conçus instables et pilotés par ordinateur.",
-   "b": "C’est écrit dans l’unité."
-  },
-  {
-   "f": "Les marges de stabilité coûtent du carburant",
-   "b": "un empennage classique pousse généralement vers le bas pour équilibrer l’avion, et l’aile doit produire une portance supplémentaire, avec une traînée supplémentaire, pour le compenser. Réduire cette pénalité fait partie de la voie de l’avion efficace décrite par la NASA."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Commandes",
+      "q": "Les ailerons commandent…",
+      "why": "Ils se déplacent en sens opposés sur les deux ailes.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "le tangage",
+        "le lacet",
+        "la poussée",
+        "le roulis"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité",
+      "q": "Pour qu’un avion soit stable en tangage, son centre de gravité doit être…",
+      "why": "La marge statique est alors positive.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "en arrière du point neutre",
+        "en avant du point neutre",
+        "exactement à la queue",
+        "au-dessus de l’aile"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité",
+      "q": "Un avion a une marge statique de 0.15. Il est…",
+      "why": "Une marge positive signifie que le centre de gravité est en avant du point neutre.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "statiquement stable",
+        "statiquement instable",
+        "neutre en stabilité",
+        "à court de carburant"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité",
+      "q": "La stabilité dynamique décrit…",
+      "why": "Un avion peut être statiquement stable et osciller pourtant de plus en plus.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "seulement la première réaction à une rafale",
+        "si le mouvement s’amortit avec le temps",
+        "la solidité de l’aile",
+        "la vitesse maximale de l’avion"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité",
+      "q": "La stabilité statique signifie qu’après une petite perturbation, l’avion…",
+      "why": "Que l’oscillation s’amortisse ensuite relève de la stabilité dynamique.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "s’écarte d’abord davantage",
+        "arrête tout mouvement d’un coup",
+        "tend d’abord à revenir",
+        "monte jusqu’au décrochage"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité",
+      "q": "Quel est le prix d’un avion beaucoup plus stable que nécessaire ?",
+      "why": "Les concepteurs visent assez de stabilité, pas le maximum.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Un angle de décrochage plus petit et aucune traînée",
+        "Une vitesse du son plus élevée",
+        "Aucun, car plus vaut toujours mieux",
+        "Des commandes lourdes et de la traînée d’équilibrage en plus"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Centrage",
+      "q": "Du fret est chargé de telle sorte que le centre de gravité passe derrière le point neutre. L’avion devient…",
+      "why": "C’est pourquoi les équipages vérifient la masse et le centrage avant chaque vol.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "plus stable en tangage",
+        "plus léger",
+        "incapable de rouler",
+        "instable en tangage"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Commandes",
+      "q": "Quelle gouverne modifie le tangage ?",
+      "why": "Elle se trouve sur l’empennage horizontal et lève ou abaisse le nez.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "La gouverne de direction",
+        "Les ailerons",
+        "La gouverne de profondeur",
+        "Le train d’atterrissage"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Commandes",
+      "q": "Quelle gouverne modifie le lacet ?",
+      "why": "Elle se trouve sur la dérive et fait pivoter le nez à gauche ou à droite.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "La gouverne de profondeur",
+        "La gouverne de direction",
+        "Les ailerons",
+        "Les volets"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité",
+      "q": "Le centre de gravité est à 30 % de la corde et le point neutre à 28 %. La marge statique est…",
+      "why": "0.28 − 0.30 = −0.02.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "−0.02 : l’avion est donc instable",
+        "0.02 : l’avion est donc stable",
+        "0.58 : l’avion est donc stable",
+        "0 : l’avion est donc neutre"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Centrage",
+      "q": "Pourquoi un avion en papier sans lest dans le nez se cabre-t-il souvent avant de décrocher ?",
+      "why": "Un trombone sur le nez déplace le centre de gravité vers l’avant.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Ses ailes ne produisent pas de portance",
+        "Son centre de gravité est trop en arrière",
+        "Son nez est trop lourd",
+        "L’air est trop peu dense à l’intérieur"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité",
+      "q": "Une rafale lève le nez d’un avion. En quoi un empennage placé loin derrière le centre de gravité aide-t-il ?",
+      "why": "Il agit comme les plumes d’une flèche.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Sa portance disparaît, donc le nez continue de monter",
+        "Il fait pousser le moteur plus fort",
+        "Il déplace le centre de gravité vers la queue",
+        "Sa portance augmente et ramène le nez vers le bas"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Centrage",
+      "q": "Un avion est équilibré (compensé) quand…",
+      "why": "Il garde alors son attitude sans effort sur les commandes.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "la somme des moments autour de son centre de gravité est nulle",
+        "ses réservoirs sont vides",
+        "ses moteurs sont coupés",
+        "sa portance est nulle"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Centrage",
+      "q": "Sur beaucoup d’avions, l’empennage pousse vers le bas pour équilibrer l’aile. Quel en est le prix ?",
+      "why": "Une charge d’équilibrage plus faible est une façon d’économiser du carburant.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "L’aile peut porter moins, ce qui économise du carburant",
+        "L’avion perd du poids en vol",
+        "L’aile doit porter davantage, ce qui ajoute de la traînée",
+        "Rien, car l’empennage n’a pas de traînée"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Centrage",
+      "q": "En vol, un avion pivote autour de…",
+      "why": "Le tangage, le roulis et le lacet se mesurent tous autour de lui.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "son nez",
+        "l’extrémité de son aile gauche",
+        "son centre de gravité",
+        "sa roulette de queue"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilité",
+      "q": "Certains chasseurs modernes sont conçus instables. Qu’est-ce qui les maintient en vol ?",
+      "why": "Une faible stabilité les rend vifs en virage.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Des ordinateurs qui bougent les gouvernes de nombreuses fois par seconde",
+        "Un nez très lourd",
+        "Un pilote qui ne touche jamais les commandes",
+        "Du carburant en plus dans la queue"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "num",
+      "topic": "Stabilité",
+      "q": "Le point neutre est à 40 % de la corde moyenne et le centre de gravité à 25 %. Trouvez la marge statique sous forme décimale.",
+      "why": "0.40 − 0.25 = 0.15 : l’avion est donc stable.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "ok": 0.15,
+      "tol": 0.005,
+      "unit": ""
+    },
+    {
+      "type": "num",
+      "topic": "Centrage",
+      "q": "Un planeur a une aile de 50 g à x = 10 cm, une queue de 10 g à x = 40 cm et 20 g de lest de nez à x = 0. Où est son centre de gravité ? Donnez votre réponse en cm.",
+      "why": "(50 × 10 + 10 × 40 + 20 × 0)/80 = 11.25 cm du nez.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "ok": 11.25,
+      "tol": 0.1,
+      "unit": "cm"
+    },
+    {
+      "type": "num",
+      "topic": "Stabilité",
+      "q": "Le centre de gravité d’un planeur est à 11.25 cm de son nez, son point neutre à 13 cm et sa corde moyenne est de 8 cm. Trouvez sa marge statique sous forme décimale.",
+      "why": "(13 − 11.25)/8 = 0.22 : le planeur est donc stable.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "ok": 0.22,
+      "tol": 0.005,
+      "unit": ""
+    },
+    {
+      "type": "num",
+      "topic": "Centrage",
+      "q": "Un planeur a une aile de 50 g à x = 10 cm et une queue de 10 g à x = 40 cm. Quel lest de nez à x = 0 place son centre de gravité à 12 cm ? Donnez votre réponse en g.",
+      "why": "900/(60 + m) = 12 donne m = 15 g.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "ok": 15,
+      "tol": 0.2,
+      "unit": "g"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Tangage",
+      "b": "Le nez monte ou descend. La gouverne de profondeur le commande."
+    },
+    {
+      "f": "Roulis",
+      "b": "Une aile monte, l’autre descend. Les ailerons le commandent."
+    },
+    {
+      "f": "Lacet",
+      "b": "Le nez va à gauche ou à droite. La gouverne de direction le commande."
+    },
+    {
+      "f": "Centre de gravité",
+      "b": "Le point d’équilibre du poids de l’avion. Il pivote autour de ce point."
+    },
+    {
+      "f": "Point neutre",
+      "b": "La position du centre de gravité pour laquelle la stabilité en tangage est tout juste neutre."
+    },
+    {
+      "f": "Marge statique",
+      "b": "(x<sub>np</sub> − x<sub>cg</sub>)/c̄. Elle doit être positive pour la stabilité en tangage."
+    },
+    {
+      "f": "Stabilité statique",
+      "b": "Après une perturbation, l’avion tend d’abord à revenir."
+    },
+    {
+      "f": "Stabilité dynamique",
+      "b": "Après une perturbation, le mouvement s’amortit avec le temps."
+    },
+    {
+      "f": "Équilibrage (compensation)",
+      "b": "La somme de tous les moments autour du centre de gravité est nulle."
+    },
+    {
+      "f": "Trouver le centre de gravité",
+      "b": "Additionner masse × position pour chaque partie, puis diviser par la masse totale."
+    },
+    {
+      "f": "Centre de gravité trop en arrière",
+      "b": "L’avion devient instable en tangage."
+    },
+    {
+      "f": "Centre de gravité très en avant",
+      "b": "Très stable, mais lourd à piloter et avec plus de traînée d’équilibrage."
+    },
+    {
+      "f": "Ce que fait l’empennage après une rafale qui lève le nez",
+      "b": "Sa portance augmente et ramène le nez vers le bas."
+    },
+    {
+      "f": "Pourquoi un avion en papier a besoin de lest dans le nez",
+      "b": "Il place le centre de gravité en avant du point neutre."
+    },
+    {
+      "f": "Marge statique avec CG à 25 % et point neutre à 40 %",
+      "b": "0.40 − 0.25 = 0.15 : stable."
+    },
+    {
+      "f": "Marge statique avec CG à 30 % et point neutre à 28 %",
+      "b": "0.28 − 0.30 = −0.02 : instable."
+    },
+    {
+      "f": "Moment",
+      "b": "Une force multipliée par sa distance au point de rotation."
+    },
+    {
+      "f": "Comment les chasseurs instables restent en l’air",
+      "b": "Des ordinateurs bougent les gouvernes de nombreuses fois par seconde."
+    },
+    {
+      "f": "Traînée d’équilibrage",
+      "b": "Traînée supplémentaire due aux forces qui équilibrent l’avion."
+    },
+    {
+      "f": "Contrôle de la masse et du centrage",
+      "b": "Avant un vol, l’équipage confirme que le centre de gravité est dans ses limites."
+    }
+  ]
 }

@@ -1,312 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Actuaciones",
-   "q": "La relación de planeo es igual a…",
-   "why": "Distancia entre altura = L/D.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "W/D",
-    "L/D",
-    "T/W",
-    "V/a"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Actuaciones",
-   "q": "La potencia necesaria en vuelo nivelado es…",
-   "why": "La resistencia por la velocidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "L × V",
-    "D × V",
-    "W/V",
-    "T/V"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Actuaciones",
-   "q": "El alcance de Breguet crece con…",
-   "why": "R ∝ L/D.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "c",
-    "L/D",
-    "el peso de la estructura",
-    "la resistencia"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Actuaciones",
-   "q": "El ascenso proviene de…",
-   "why": "RC = exceso de potencia/W.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "el exceso de potencia",
-    "solo más sustentación",
-    "solo menos peso",
-    "menor velocidad"
-   ],
-   "ok": 0
-  },
-  {
-   "type": "tf",
-   "topic": "Actuaciones",
-   "q": "Un planeador más pesado planea más lejos.",
-   "why": "La relación de planeo depende de L/D, no del peso; el peso cambia la velocidad óptima.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Actuaciones",
-   "q": "El alcance solo depende de la carga de combustible.",
-   "why": "Depende de la eficiencia del motor, de L/D y de la fracción de peso (Breguet).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Actuaciones",
-   "q": "Volar más rápido siempre da más alcance.",
-   "why": "El mejor alcance se logra a una velocidad moderada ligada al mejor L/D.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Actuaciones",
-   "q": "Un velero con L/D = 20 está a 1000 m de altura. ¿Hasta dónde puede planear en aire en calma y con qué ángulo? Da la respuesta en km.",
-   "why": "20 km, con un ángulo de planeo de unos 2.9°.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": 20,
-   "tol": 0.5,
-   "unit": "km"
-  },
-  {
-   "type": "num",
-   "topic": "Actuaciones",
-   "q": "Un reactor vuela en crucero a 230 m/s con L/D = 17 y un consumo específico c = 0.6 por hora. Al quemar combustible su peso baja de W_i a W_i/1.25. Halla su alcance. Da la respuesta en km.",
-   "why": "≈ 5,235 km.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": 5235,
-   "tol": 60,
-   "unit": "km"
-  },
-  {
-   "type": "num",
-   "topic": "Actuaciones",
-   "q": "Un avión tiene unos 957 N de resistencia a 55 m/s. ¿Qué potencia exige el vuelo nivelado? Da la respuesta en kW.",
-   "why": "≈ 52.6 kW (unos 71 hp).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": 52.6,
-   "tol": 1,
-   "unit": "kW"
-  },
-  {
-   "type": "num",
-   "topic": "Actuaciones",
-   "q": "Un planeador de papel tiene L/D = 5. Lanzado horizontalmente desde 2 m, ¿hasta dónde planea aproximadamente?",
-   "why": "10 m.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": 10,
-   "tol": 0.2,
-   "unit": "m"
-  },
-  {
-   "type": "num",
-   "topic": "Actuaciones",
-   "q": "Un avión que pesa 10800 N tiene 30 kW de exceso de potencia. Halla su tasa de ascenso. Da la respuesta en m/s.",
-   "why": "30,000/10,800 ≈ 2.8 m/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": 2.8,
-   "tol": 0.2,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "Actuaciones",
-   "q": "Un reactor vuela 5235 km con L/D = 17. ¿Qué distancia vuela si L/D sube a 20 y nada más cambia? Da la respuesta en km.",
-   "why": "Alcance ∝ L/D: 5235 × 20/17 ≈ 6159 km.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": 6159,
-   "tol": 50,
-   "unit": "km"
-  },
-  {
-   "type": "num",
-   "topic": "Actuaciones",
-   "q": "El mejor L/D de un avión es 13.7. ¿Hasta dónde puede planear desde 1500 m en aire en calma? Da la respuesta en km.",
-   "why": "1,500 × 13.7 ≈ 20.6 km.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": 20.6,
-   "tol": 0.4,
-   "unit": "km"
-  },
-  {
-   "type": "tf",
-   "topic": "Actuaciones",
-   "q": "La ecuación de Breguet es la ecuación climática de la aviación: para un viaje dado, el combustible quemado baja cuando los motores son más eficientes, las alas tienen mayor L/D o las estructuras son más ligeras. Con los demás términos fijos, el alcance es proporcional a L/D.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Actuaciones",
-   "q": "La NASA estima que, con la flota y las operaciones actuales, el tráfico aéreo mundial en 2050 necesitaría más de 620 millones de toneladas de combustible y emitiría cerca de 2000 millones de toneladas de CO₂; por eso importa cada término de la ecuación.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Actuaciones",
-   "q": "Un planeador con relación sustentación-resistencia L/D avanza L/D metros por cada metro de altura perdido: tan γ = D/L.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Actuaciones",
-   "q": "El empuje necesario en vuelo nivelado es igual a la resistencia; la potencia necesaria es resistencia × velocidad. El exceso de potencia se convierte en ascenso: tasa de ascenso = (P_avail − P_req)/W.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Actuaciones",
-   "q": "Para un reactor, el alcance sigue la ecuación de Breguet: R = (V/c)(L/D) ln(W_i/W_f). Tres palancas: la eficiencia del motor (V/c), la aerodinámica (L/D) y las estructuras (fracción de peso).",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Actuaciones",
-   "q": "La autonomía (tiempo en el aire) se maximiza a una velocidad distinta de la del alcance.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Relación de planeo",
-   "b": "Distancia horizontal por unidad de altura = L/D."
-  },
-  {
-   "f": "Potencia necesaria",
-   "b": "P_R = DV."
-  },
-  {
-   "f": "Tasa de ascenso",
-   "b": "(P_A − P_R)/W."
-  },
-  {
-   "f": "Alcance de Breguet",
-   "b": "R = (V/c)(L/D) ln(W_i/W_f)."
-  },
-  {
-   "f": "TSFC",
-   "b": "Flujo de combustible por unidad de empuje."
-  },
-  {
-   "f": "Autonomía",
-   "b": "Tiempo en el aire."
-  },
-  {
-   "f": "Un planeador más pesado planea más lejos.",
-   "b": "La relación de planeo depende de L/D, no del peso; el peso cambia la velocidad óptima."
-  },
-  {
-   "f": "El alcance solo depende de la carga de combustible.",
-   "b": "Depende de la eficiencia del motor, de L/D y de la fracción de peso (Breguet)."
-  },
-  {
-   "f": "Volar más rápido siempre da más alcance.",
-   "b": "El mejor alcance se logra a una velocidad moderada ligada al mejor L/D."
-  },
-  {
-   "f": "Un velero con L/D = 20 está a 1000 m de altura. ¿Hasta dónde puede planear en aire en calma y con qué ángulo?",
-   "b": "20 km, con un ángulo de planeo de unos 2.9°."
-  },
-  {
-   "f": "Un reactor vuela en crucero a 230 m/s con L/D = 17 y un consumo específico c = 0.6 por hora. Al quemar combustible su peso baja de W_i a W_i/1.25. Halla su alcance.",
-   "b": "≈ 5,235 km."
-  },
-  {
-   "f": "El avión del ejemplo 3.1, con la polar del ejemplo 4.3, tiene unos 957 N de resistencia a 55 m/s. ¿Qué potencia exige el vuelo nivelado?",
-   "b": "≈ 52.6 kW (unos 71 hp)."
-  },
-  {
-   "f": "Un planeador de papel tiene L/D = 5. Lanzado horizontalmente desde 2 m, ¿hasta dónde planea aproximadamente?",
-   "b": "10 m."
-  },
-  {
-   "f": "Un avión que pesa 10800 N tiene 30 kW de exceso de potencia. Halla su tasa de ascenso.",
-   "b": "30,000/10,800 ≈ 2.8 m/s."
-  },
-  {
-   "f": "En el ejemplo 5.2, ¿cómo cambia el alcance si L/D sube de 17 a 20?",
-   "b": "Alcance ∝ L/D: 5235 × 20/17 ≈ 6159 km."
-  },
-  {
-   "f": "¿Hasta dónde puede planear el avión del ejemplo 4.3 desde 1500 m con su mejor L/D de 13.7?",
-   "b": "1,500 × 13.7 ≈ 20.6 km."
-  },
-  {
-   "f": "Un planeador con relación sustentación-resistencia L/D avanza L/D metros por cada metro de altura perdido",
-   "b": "tan γ = D/L."
-  },
-  {
-   "f": "El empuje necesario en vuelo nivelado es igual a la resistencia; la potencia necesaria es resistencia × velocidad. El exceso de potencia se convierte en ascenso",
-   "b": "tasa de ascenso = (P_avail − P_req)/W."
-  },
-  {
-   "f": "Para un reactor, el alcance sigue la ecuación de Breguet",
-   "b": "R = (V/c)(L/D) ln(W_i/W_f). Tres palancas: la eficiencia del motor (V/c), la aerodinámica (L/D) y las estructuras (fracción de peso)."
-  },
-  {
-   "f": "La autonomía (tiempo en el aire) se maximiza a una velocidad distinta de la del alcance.",
-   "b": "Esto está escrito en la unidad."
-  },
-  {
-   "f": "La ecuación de Breguet es la ecuación climática de la aviación",
-   "b": "para un viaje dado, el combustible quemado baja cuando los motores son más eficientes, las alas tienen mayor L/D o las estructuras son más ligeras. Con los demás términos fijos, el alcance es proporcional a L/D."
-  },
-  {
-   "f": "La NASA estima que, con la flota y las operaciones actuales, el tráfico aéreo mundial en ____necesitaría más de 620 millones de toneladas de combustible y emitiría cerca de 2000 millones de toneladas de CO₂; por eso importa cada término de la ecuación.",
-   "b": "La NASA estima que, con la flota y las operaciones actuales, el tráfico aéreo mundial en 2050 necesitaría más de 620 millones de toneladas de combustible y emitiría cerca de 2000 millones de toneladas de CO₂; por eso importa cada término de la ecuación."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Planeo",
+      "q": "En aire en calma, la tasa de planeo de un avión sin motor es igual a…",
+      "why": "Es la distancia recorrida dividida entre la altura perdida.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "L/D",
+        "W/S",
+        "D/L",
+        "T/W"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Potencia",
+      "q": "La potencia necesaria para el vuelo nivelado es…",
+      "why": "La potencia es la fuerza por la velocidad.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "resistencia ÷ velocidad",
+        "sustentación × velocidad",
+        "peso × altura",
+        "resistencia × velocidad"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance",
+      "q": "Con todo lo demás fijo, el alcance de Breguet de un reactor es proporcional a…",
+      "why": "R = (V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "1/(L/D)",
+        "L/D",
+        "la resistencia",
+        "el peso en vacío"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Ascenso",
+      "q": "Un avión asciende de forma constante con…",
+      "why": "La velocidad de ascenso es el exceso de potencia dividido entre el peso.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "su exceso de potencia",
+        "su exceso de peso",
+        "su resistencia inducida",
+        "su presión dinámica"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Planeo",
+      "q": "Dos planeadores tienen el mismo mejor L/D, pero uno pesa más. En aire en calma y desde la misma altura, el más pesado planea…",
+      "why": "La tasa de planeo depende de L/D. El peso solo cambia la mejor velocidad.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "el doble de lejos",
+        "la misma distancia, pero más rápido",
+        "la mitad de lejos",
+        "nada en absoluto"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance",
+      "q": "¿Qué tres cosas fijan el alcance de un reactor en la ecuación de Breguet?",
+      "why": "Llevar más combustible no es la única manera de volar más lejos.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "La pintura, los asientos y el número de ventanillas",
+        "La sustentación, el peso y la longitud de la pista",
+        "La eficiencia del motor, L/D, y la razón entre el peso inicial y el final",
+        "La flecha del ala, el ruido y el precio del billete"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance",
+      "q": "¿Qué efecto tiene volar mucho más rápido que la velocidad de mejor alcance?",
+      "why": "El mejor alcance se logra a una velocidad moderada ligada a L/D.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Siempre aumenta el alcance",
+        "No cambia ni la resistencia ni el alcance",
+        "Elimina la necesidad de combustible",
+        "Reduce el alcance, porque crece la resistencia"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Planeo",
+      "q": "Un planeador de papel con L/D = 5 sale desde 2 m de altura en aire en calma. ¿A qué distancia planea, más o menos?",
+      "why": "2 × 5 = 10 m.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "2.5 m",
+        "7 m",
+        "25 m",
+        "10 m"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance",
+      "q": "Un reactor vuela 5 235 km con L/D = 17. ¿Cuánto vuela con L/D = 20 si no cambia nada más?",
+      "why": "El alcance es proporcional a L/D: 5 235 × 20/17 = 6 159 km.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "5 238 km",
+        "4 450 km",
+        "6 159 km",
+        "7 246 km"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Planeo",
+      "q": "El mejor L/D de un avión es 13.7. ¿Hasta dónde puede planear desde 1 500 m en aire en calma?",
+      "why": "1 500 × 13.7 = 20 550 m, unos 20.6 km.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "1.5 km",
+        "20.6 km",
+        "10.9 km",
+        "109 km"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Planeo",
+      "q": "Un velero planea con L/D = 20. ¿Cuál es su ángulo de planeo?",
+      "why": "tan γ = 1/20, así que γ = 2.9°.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "2.9°",
+        "20°",
+        "5.7°",
+        "0.05°"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomía",
+      "q": "La autonomía de un avión indica…",
+      "why": "La distancia que puede volar es su alcance.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "hasta dónde puede volar un avión",
+        "cuánto tiempo puede permanecer un avión en el aire",
+        "a qué altura puede volar un avión",
+        "cuánto puede llevar un avión"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomía",
+      "q": "En un mismo avión, la velocidad para estar más tiempo en el aire y la de mayor alcance son…",
+      "why": "Una ahorra combustible por hora, la otra ahorra combustible por kilómetro.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "siempre la misma",
+        "ambas iguales a la velocidad de pérdida",
+        "ambas iguales a la velocidad del sonido",
+        "normalmente distintas"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Ascenso",
+      "q": "A cierta altura, la potencia disponible iguala justo a la requerida. El avión puede…",
+      "why": "Sin exceso de potencia, la velocidad de ascenso es cero.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "volar nivelado, pero no ascender de forma constante",
+        "ascender a su ritmo más rápido",
+        "solo descender",
+        "acelerar y ascender a la vez"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Ascenso",
+      "q": "Un avión pesa 10 000 N. Dispone de 120 kW y necesita 90 kW para el vuelo nivelado. ¿Cuál es su velocidad de ascenso?",
+      "why": "(120 000 − 90 000)/10 000 = 3.0 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "12 m/s",
+        "9.0 m/s",
+        "3.0 m/s",
+        "0.3 m/s"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Clima",
+      "q": "Con la flota y las operaciones de hoy, ¿cuánto CO₂ estima la NASA que emitiría el tráfico aéreo mundial en 2050?",
+      "why": "Vendría de quemar más de 620 millones de toneladas de combustible.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "Cerca de 2 millones de toneladas",
+        "Cerca de 20 millones de toneladas",
+        "Cerca de 2 000 millones de toneladas",
+        "Nada en absoluto"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "num",
+      "topic": "Planeo",
+      "q": "Un velero con L/D = 20 está a 1 000 m de altura. ¿Hasta dónde puede planear en aire en calma? Da tu respuesta en km.",
+      "why": "1 000 × 20 = 20 000 m = 20 km.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "ok": 20,
+      "tol": 0.2,
+      "unit": "km"
+    },
+    {
+      "type": "num",
+      "topic": "Alcance",
+      "q": "Un reactor vuela en crucero a 230 m/s con L/D = 17 y c = 0.6 por hora. Su peso baja de W<sub>i</sub> a W<sub>i</sub>/1.25. Halla su alcance con R = (V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>). Da tu respuesta en km.",
+      "why": "c = 0.6/3 600 por segundo, así que R = (230/0.0001667) × 17 × ln 1.25 = 5 235 km.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "ok": 5235,
+      "tol": 40,
+      "unit": "km"
+    },
+    {
+      "type": "num",
+      "topic": "Potencia",
+      "q": "Un avión tiene 957 N de resistencia a 55 m/s. ¿Qué potencia requiere el vuelo nivelado? Da tu respuesta en kW.",
+      "why": "957 × 55 = 52 600 W = 52.6 kW, unos 71 hp.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "ok": 52.6,
+      "tol": 0.5,
+      "unit": "kW"
+    },
+    {
+      "type": "num",
+      "topic": "Ascenso",
+      "q": "Un avión que pesa 10 800 N tiene 30 kW de exceso de potencia. Halla su velocidad de ascenso. Da tu respuesta en m/s.",
+      "why": "30 000/10 800 = 2.8 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+      "srcName": "NASA Glenn",
+      "ok": 2.8,
+      "tol": 0.05,
+      "unit": "m/s"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Tasa de planeo",
+      "b": "Distancia recorrida por unidad de altura perdida. En aire en calma es igual a L/D."
+    },
+    {
+      "f": "Ángulo de planeo",
+      "b": "tan γ = D/L."
+    },
+    {
+      "f": "Potencia requerida en vuelo nivelado",
+      "b": "P = DV: resistencia por velocidad."
+    },
+    {
+      "f": "Exceso de potencia",
+      "b": "Potencia disponible menos potencia requerida."
+    },
+    {
+      "f": "Velocidad de ascenso",
+      "b": "Exceso de potencia dividido entre el peso."
+    },
+    {
+      "f": "Alcance de Breguet de un reactor",
+      "b": "R = (V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "Consumo específico de combustible c",
+      "b": "Flujo de combustible por cada unidad de empuje."
+    },
+    {
+      "f": "Alcance",
+      "b": "Hasta dónde puede volar un avión."
+    },
+    {
+      "f": "Autonomía",
+      "b": "Cuánto tiempo puede permanecer un avión en el aire."
+    },
+    {
+      "f": "Tres palancas de la ecuación de Breguet",
+      "b": "La eficiencia del motor, L/D y la razón de pesos."
+    },
+    {
+      "f": "Por qué todo avión tiene un techo",
+      "b": "Al ascender un avión, el exceso de potencia disminuye hasta que casi no queda."
+    },
+    {
+      "f": "Un planeador más pesado con el mismo L/D",
+      "b": "Planea igual de lejos en aire en calma, pero más rápido."
+    },
+    {
+      "f": "Planeo desde 1 500 m con L/D = 13.7",
+      "b": "1 500 × 13.7 = 20.6 km."
+    },
+    {
+      "f": "L/D subido de 17 a 20",
+      "b": "El alcance crece en un factor de 20/17, cerca de un 18 %."
+    },
+    {
+      "f": "Ángulo de planeo con L/D = 20",
+      "b": "Unos 2.9°."
+    },
+    {
+      "f": "Velocidad de ascenso con 30 kW de sobra a 10 800 N",
+      "b": "30 000/10 800 = 2.8 m/s."
+    },
+    {
+      "f": "Empuje requerido en vuelo nivelado",
+      "b": "Es igual a la resistencia."
+    },
+    {
+      "f": "ln(W<sub>i</sub>/W<sub>f</sub>)",
+      "b": "El logaritmo natural del peso inicial entre el peso final."
+    },
+    {
+      "f": "Cómo ayuda al clima la ecuación de Breguet",
+      "b": "Muestra qué reduce el combustible de un viaje: mejores motores, mayor L/D y estructuras más ligeras."
+    },
+    {
+      "f": "La potencia en vatios",
+      "b": "Un newton de fuerza que se mueve a un metro por segundo necesita un vatio."
+    }
+  ]
 }
