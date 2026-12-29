@@ -522,4 +522,5 @@ def main():
 
 
 if __name__ == '__main__':
+    sys.exit('Stopped: the English bank is now written by hand in aero101_plus/bank_en.py (Dec 28 2026). This generator would bring the old one back.')
     main()

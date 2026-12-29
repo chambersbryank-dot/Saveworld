@@ -32,6 +32,9 @@ WORDS = {
     'ar': r'^\W*…|السؤال السابق|(المثال|مثال|الوحدة|الجدول|الشكل) ?\d|«جرّب بنفسك»|هذه الصفحة|هذه الوحدة|(ذلك|تلك|أولئك) ',
     'he': r'^\W*…|השאלה הקודמת|(דוגמה|יחידה|טבלה|איור|מעבדה) ?\d|״נסו בעצמכם״|בעמוד הזה|ביחידה הזאת|(הזה|הזאת|הזו|האלה|הללו|ההוא|ההיא)(?!\w)'}
 ORDER = 'en fr es ar it he'.split()
+# courses whose English bank was rewritten and whose translations still hold the bank before it: question N is not the same question in both,
+# so the two are not compared (the older translations were compared with their own English in #936). Take a course out when its translations land.
+AHEAD = {'aero101'}
 
 
 def bare(t):
@@ -63,9 +66,9 @@ def sweep():
                 if re.search(r'\d', right(x)) and not re.search(r'\d', re.sub('[₀-₉]', '', q)):
                     # a translation of an English question that gives the same number is read once, in English
                     e = bank['en'][i - 1] if lang != 'en' and i <= len(bank['en']) else None
-                    if not (e and numbers(right(e)) == numbers(right(x)) and not re.search(r'\d', re.sub('[₀-₉]', '', bare(e['q'])))):
+                    if not (lang != 'en' and course in AHEAD) and not (e and numbers(right(e)) == numbers(right(x)) and not re.search(r'\d', re.sub('[₀-₉]', '', bare(e['q'])))):
                         why.append('numbers')
-                if lang != 'en' and i <= len(bank['en']) and sum(numbers(x['q']).values()) < sum(numbers(bank['en'][i - 1]['q']).values()):
+                if lang != 'en' and course not in AHEAD and i <= len(bank['en']) and sum(numbers(x['q']).values()) < sum(numbers(bank['en'][i - 1]['q']).values()):
                     why.append('lost')
                 if why:
                     hits.append(dict(course=course, unit=unit, n=i, lang=lang, why=why, q=q, key=right(x), id=hashlib.sha256(f'{course} {lang} {q}'.encode()).hexdigest()[:16]))
@@ -78,6 +81,8 @@ def main():
     new = [h for h in hits if h['id'] not in seen]
     print(f'{sum(count.values())} questions in {len({c for c, _ in count})} courses: ' + ', '.join(f'{lang} {sum(n for (_, k), n in count.items() if k == lang)}' for lang in ORDER))
     print(f'{len(hits)} pointed out by the tests, {len(hits) - len(new)} read and accepted before, {len(new)} to look at')
+    if AHEAD:
+        print('English rewritten, translations still to come (not compared with English): ' + ', '.join(sorted(AHEAD)))
     if '--courses' in sys.argv:
         print('| Course | ' + ' | '.join(ORDER) + ' | To look at |\n|---|' + '---|' * 7)
         for c in sorted({c for c, _ in count}):
