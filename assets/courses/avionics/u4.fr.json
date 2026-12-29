@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Un mode de défaillance obtient 7 en gravité, 3 en occurrence et 4 en détection. Son indice de priorité de risque est de…",
+      "opts": [
+        "28",
+        "84",
+        "14",
+        "21"
+      ],
+      "ok": 1,
+      "why": "7 × 3 × 4 = 84.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Un arbre de défaillance a pour point de départ…",
+      "opts": [
+        "les résultats d’essai",
+        "une liste de toutes les pièces",
+        "un événement indésirable placé au sommet",
+        "le composant le moins cher"
+      ],
+      "ok": 2,
+      "why": "Il descend ensuite vers les causes.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Deux pannes indépendantes ont p = 0.1 et p = 0.2. Les deux se produisent avec une probabilité de…",
+      "opts": [
+        "0.02",
+        "0.30",
+        "0.28",
+        "0.15"
+      ],
+      "ok": 0,
+      "why": "Une porte ET multiplie : 0.1 × 0.2.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Deux pannes indépendantes ont p = 0.1 et p = 0.2. Au moins une se produit avec une probabilité de…",
+      "opts": [
+        "0.02",
+        "0.28",
+        "0.30",
+        "0.15"
+      ],
+      "ok": 1,
+      "why": "1 − 0.9 × 0.8 = 0.28.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Quelle porte représente la redondance dans un arbre de défaillance ?",
+      "opts": [
+        "NON",
+        "ET",
+        "OU",
+        "Aucune"
+      ],
+      "ok": 1,
+      "why": "Chaque unité redondante doit tomber en panne avant que l’événement sommet ne se produise.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "On dit que l’AMDE va de bas en haut parce qu’elle considère d’abord…",
+      "opts": [
+        "le rapport final",
+        "le pire accident",
+        "les souhaits du client",
+        "les pièces une à une et leurs façons de tomber en panne"
+      ],
+      "ok": 3,
+      "why": "Elle demande ensuite ce que chaque défaillance fait au système.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Sur l’échelle courante de 1 à 10, une note de détection élevée signifie que le problème est…",
+      "opts": [
+        "très rare",
+        "difficile à remarquer à temps",
+        "très grave",
+        "facile à remarquer"
+      ],
+      "ok": 1,
+      "why": "Une défaillance cachée est plus dangereuse : sa note est donc plus élevée.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Un capteur reçoit un autotest, et sa note de détection passe de 8 à 2. Quelle part de son indice de priorité de risque reste-t-il ?",
+      "opts": [
+        "un quart",
+        "un huitième",
+        "nul",
+        "la moitié"
+      ],
+      "ok": 0,
+      "why": "Le produit est multiplié par 2/8.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Additionner les probabilités donne une bonne estimation pour une porte OU quand elles sont…",
+      "opts": [
+        "négatives",
+        "égales à 0.5",
+        "proches de 1",
+        "petites"
+      ],
+      "ok": 3,
+      "why": "Les produits de petits nombres peuvent alors être négligés.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Deux conduites hydrauliques passent côte à côte et un seul pneu éclaté les coupe toutes les deux. C’est…",
+      "opts": [
+        "une défaillance de cause commune",
+        "une fausse alarme",
+        "une défaillance indépendante",
+        "une erreur de vérification"
+      ],
+      "ok": 0,
+      "why": "Faire passer les conduites loin l’une de l’autre supprime la cause commune.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Pourquoi un indice de priorité de risque peut-il induire en erreur ?",
+      "opts": [
+        "Il n’a pas d’échelle",
+        "On ne peut pas le calculer",
+        "Il est toujours trop petit",
+        "Des risques très différents peuvent donner le même nombre"
+      ],
+      "ok": 3,
+      "why": "10 × 1 × 5 et 1 × 10 × 5 donnent tous deux 50.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Un événement sommet demande A et B, ou C seule. Avec p(A) = p(B) = 0.1 et p(C) = 0.001, quelle cause compte le plus ?",
+      "opts": [
+        "Elles sont toutes égales",
+        "A seule",
+        "C seule",
+        "A et B ensemble"
+      ],
+      "ok": 3,
+      "why": "0.1 × 0.1 = 0.01, dix fois 0.001.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Qu’est-ce qu’une coupe minimale ?",
+      "opts": [
+        "Un jeu d’outils pour couper du fil",
+        "La liste des pièces qui ne tombent jamais en panne",
+        "Un plus petit ensemble de défaillances qui provoque l’événement sommet",
+        "Le lot de pièces de rechange le moins cher"
+      ],
+      "ok": 2,
+      "why": "Les ensembles à un seul élément sont des points de défaillance uniques.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Deux voies exécutent des logiciels différents écrits par des équipes différentes. Cela évite…",
+      "opts": [
+        "une perte de l’éclairage de cabine",
+        "un coût plus élevé",
+        "la même faute logicielle dans les deux",
+        "toutes les défaillances possibles"
+      ],
+      "ok": 2,
+      "why": "On parle de redondance dissimilaire.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Un danger est…",
+      "opts": [
+        "un essai terminé",
+        "une sorte de bus de données",
+        "le coût d’un accident",
+        "une condition qui pourrait causer un dommage"
+      ],
+      "ok": 3,
+      "why": "Le risque combine la gravité du dommage et sa probabilité.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Trois barrières indépendantes tombent chacune en panne avec p = 0.01. Les trois cèdent avec une probabilité de…",
+      "opts": [
+        "10⁻³",
+        "10⁻⁴",
+        "10⁻⁶",
+        "0.03"
+      ],
+      "ok": 2,
+      "why": "0.01³ = 10⁻⁶.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Quelle mesure supprime un danger au lieu d’en avertir seulement ?",
+      "opts": [
+        "Écrire une liste de contrôle plus longue",
+        "Ajouter une étiquette d’avertissement",
+        "Changer la conception pour que cela ne puisse pas arriver",
+        "Former l’équipage"
+      ],
+      "ok": 2,
+      "why": "Supprimer un danger vaut mieux que s’en protéger.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Selon la NASA, les leçons de quel rapport ont aidé à façonner son manuel d’ingénierie système ?",
+      "opts": [
+        "Le rapport de la commission d’enquête sur l’accident de Columbia",
+        "Le premier brevet des frères Wright",
+        "Une étude de la circulation urbaine",
+        "Une enquête annuelle sur les compagnies aériennes"
+      ],
+      "ok": 0,
+      "why": "La NASA le cite avec la NASA Integrated Action Team et d’autres.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Quelle fraction de leurs défaillances des unités redondantes de facteur bêta 0.1 partagent-elles ?",
+      "opts": [
+        "50 %",
+        "10 %",
+        "90 %",
+        "1 %"
+      ],
+      "ok": 1,
+      "why": "Bêta est la part de cause commune parmi toutes les défaillances.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse de sécurité : AMDE et arbres de défaillance",
+      "q": "Quel est le meilleur moment pour trouver un danger ?",
+      "opts": [
+        "Tant que la conception peut encore changer",
+        "Après le premier vol",
+        "Pendant le rapport final",
+        "Quand une pièce casse"
+      ],
+      "ok": 0,
+      "why": "Les changements précoces coûtent le moins.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Indice de priorité de risque",
+      "b": "Gravité × occurrence × détection."
+    },
+    {
+      "f": "Porte OU",
+      "b": "1 − produit des (1 − p)."
+    },
+    {
+      "f": "Porte ET",
+      "b": "Le produit des probabilités."
+    },
+    {
+      "f": "Sens de l’AMDE",
+      "b": "De bas en haut, des pièces aux effets."
+    },
+    {
+      "f": "Sens d’un arbre de défaillance",
+      "b": "De haut en bas, à partir de l’événement indésirable."
+    },
+    {
+      "f": "Raccourci des événements rares",
+      "b": "Une porte OU vaut environ la somme des petites probabilités."
+    },
+    {
+      "f": "Défaillance de cause commune",
+      "b": "Une seule cause qui met hors service plusieurs unités."
+    },
+    {
+      "f": "Facteur bêta",
+      "b": "La part des défaillances qui ont une cause commune."
+    },
+    {
+      "f": "Coupe minimale",
+      "b": "Un plus petit ensemble de défaillances qui provoque l’événement sommet."
+    },
+    {
+      "f": "Gravité",
+      "b": "À quel point l’effet est mauvais."
+    },
+    {
+      "f": "Occurrence",
+      "b": "À quelle fréquence on attend la cause."
+    },
+    {
+      "f": "Note de détection",
+      "b": "À quel point la défaillance est difficile à remarquer à temps."
+    },
+    {
+      "f": "Redondance dissimilaire",
+      "b": "Des secours dont le matériel ou le logiciel est différent."
+    },
+    {
+      "f": "La meilleure sorte d’atténuation",
+      "b": "Supprimer le danger dès la conception."
+    },
+    {
+      "f": "Le RPN : une probabilité ?",
+      "b": "Non. C’est une note de classement."
+    },
+    {
+      "f": "Pannes de 10⁻³ et 2 × 10⁻³, une seule suffit",
+      "b": "Environ 3 × 10⁻³."
+    },
+    {
+      "f": "Pannes de 10⁻³ et 2 × 10⁻³, les deux nécessaires",
+      "b": "2 × 10⁻⁶."
+    },
+    {
+      "f": "Danger",
+      "b": "Une condition qui pourrait causer un dommage."
+    },
+    {
+      "f": "Risque",
+      "b": "La gravité d’un dommage combinée à sa probabilité."
+    },
+    {
+      "f": "Deux unités avec 5 % de cause commune, p = 10⁻³",
+      "b": "Les deux tombent en panne avec environ 5 × 10⁻⁵, et non 10⁻⁶."
+    }
+  ]
+}

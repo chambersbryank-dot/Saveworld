@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "Que mesure un gyroscope dans une centrale inertielle ?",
+      "opts": [
+        "La vitesse de rotation",
+        "La température",
+        "L’altitude",
+        "La vitesse air"
+      ],
+      "ok": 0,
+      "why": "Les accéléromètres mesurent la force spécifique.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "Un accéléromètre est immobile sur une table. Il indique environ…",
+      "opts": [
+        "2 g",
+        "1 g",
+        "−9.8 g",
+        "0 g"
+      ],
+      "ok": 1,
+      "why": "Il sent la poussée de la table, pas la pesanteur elle-même.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "Un biais constant d’accéléromètre n’est pas corrigé. Après trois fois plus de temps, l’erreur de position est…",
+      "opts": [
+        "3 fois plus grande",
+        "9 fois plus grande",
+        "la même",
+        "6 fois plus grande"
+      ],
+      "ok": 1,
+      "why": "e = ½bt², donc 3² = 9.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "Un biais d’accéléromètre de 0.02 m/s² dure 100 s. L’erreur de position est de…",
+      "opts": [
+        "2 m",
+        "200 m",
+        "100 m",
+        "1 m"
+      ],
+      "ok": 2,
+      "why": "½ × 0.02 × 100² = 100.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "Un biais de gyroscope de 0.2° par heure dure 5 h. L’erreur de cap est de…",
+      "opts": [
+        "5.2°",
+        "25°",
+        "0.04°",
+        "1.0°"
+      ],
+      "ok": 3,
+      "why": "0.2 × 5 = 1.0.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "Une erreur d’horloge de 10 ns donne une erreur de distance d’environ…",
+      "opts": [
+        "3 m",
+        "0.3 m",
+        "30 m",
+        "300 m"
+      ],
+      "ok": 0,
+      "why": "299 792 458 × 10 × 10⁻⁹ = 3.0.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "De combien de satellites un récepteur a-t-il besoin au minimum pour trouver sa position en trois dimensions et son erreur d’horloge ?",
+      "opts": [
+        "2",
+        "6",
+        "4",
+        "3"
+      ],
+      "ok": 2,
+      "why": "Il y a quatre inconnues : x, y, z et le temps.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "On dit « pseudo » distance parce qu’elle contient encore…",
+      "opts": [
+        "le nom du pilote",
+        "l’erreur d’horloge du récepteur",
+        "la vitesse du vent",
+        "un faux satellite"
+      ],
+      "ok": 1,
+      "why": "La même erreur d’horloge est dans toutes les distances : on peut donc la calculer.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "Une impulsion lidar revient après 1.0 µs. À quelle distance est la cible environ ?",
+      "opts": [
+        "300 m",
+        "1500 m",
+        "15 m",
+        "150 m"
+      ],
+      "ok": 3,
+      "why": "La lumière fait l’aller-retour : 300/2.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "Quel capteur fonctionne sur Titan sans aucun satellite autour ?",
+      "opts": [
+        "Un téléphone portable",
+        "Un récepteur ADS-B",
+        "Une centrale inertielle",
+        "Un récepteur GPS"
+      ],
+      "ok": 2,
+      "why": "Elle n’a besoin d’aucun signal extérieur, mais ses erreurs augmentent.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "Pourquoi utilise-t-on ensemble la navigation inertielle et la navigation par satellite ?",
+      "opts": [
+        "L’une remplace les ailes",
+        "Les deux ont besoin de lumière",
+        "Les deux dérivent de la même façon",
+        "L’une est lisse et rapide, l’autre ne dérive pas"
+      ],
+      "ok": 3,
+      "why": "Chacune compense la faiblesse de l’autre.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "Où la navigation par satellite est-elle la moins utile ?",
+      "opts": [
+        "À 10 km d’altitude",
+        "Dans un tunnel",
+        "Au-dessus d’un désert",
+        "Au-dessus d’un océan"
+      ],
+      "ok": 1,
+      "why": "Les signaux sont faibles et ne traversent pas la roche.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "Qu’utilise le lidar pour mesurer une distance ?",
+      "opts": [
+        "Le temps de trajet de la lumière laser",
+        "La force d’un aimant",
+        "La pression de l’air",
+        "Le bruit du moteur"
+      ],
+      "ok": 0,
+      "why": "La distance est la moitié de c fois le temps de trajet.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "Trouver sa position seulement à partir de la vitesse, du cap et du temps s’appelle…",
+      "opts": [
+        "navigation à l’estime",
+        "échantillonnage",
+        "étalonnage",
+        "triangulation"
+      ],
+      "ok": 0,
+      "why": "Toutes les erreurs s’accumulent en chemin.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "La NASA dit que le lidar de Dragonfly mesure l’altitude et la pente du terrain et, en plus,…",
+      "opts": [
+        "envoie des données à Hubble",
+        "mesure son propre carburant",
+        "repère les dangers",
+        "compte les nuages"
+      ],
+      "ok": 2,
+      "why": "Cela aide le giravion à choisir un site d’atterrissage sûr.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "Une caméra ne voit rien dans un brouillard épais. Pour la navigation, que vaut-il mieux faire ?",
+      "opts": [
+        "augmenter la cadence d’image",
+        "utiliser deux caméras identiques",
+        "voler plus vite",
+        "la combiner avec d’autres sortes de capteurs"
+      ],
+      "ok": 3,
+      "why": "Des capteurs différents échouent dans des conditions différentes.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "Avant le vol, on mesure un accéléromètre dans des positions connues pour trouver son biais. C’est…",
+      "opts": [
+        "étalonnage",
+        "la validation de la mission",
+        "l’intégration du bus",
+        "le chiffrement"
+      ],
+      "ok": 0,
+      "why": "Le biais connu est ensuite soustrait par le logiciel.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "Un cap est faux de 1.0°. Après 100 km, l’aéronef est écarté de sa route d’environ…",
+      "opts": [
+        "0.17 km",
+        "17 km",
+        "10 km",
+        "1.7 km"
+      ],
+      "ok": 3,
+      "why": "100 × sin 1.0° = 1.75.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "Une pente monte de 1.5 m sur 10 m. Son angle est d’environ…",
+      "opts": [
+        "45°",
+        "1.5°",
+        "8.5°",
+        "15°"
+      ],
+      "ok": 2,
+      "why": "arctan 0.15 = 8.5°.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Capteurs de navigation : centrales inertielles, GNSS, caméras et lidar",
+      "q": "Quelle distance environ la lumière parcourt-elle en une nanoseconde ?",
+      "opts": [
+        "3 mm",
+        "30 cm",
+        "300 m",
+        "3 m"
+      ],
+      "ok": 1,
+      "why": "3 × 10⁸ × 10⁻⁹ = 0.30 m.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Ce que mesure une IMU",
+      "b": "La vitesse de rotation et la force spécifique."
+    },
+    {
+      "f": "Erreur de position due à un biais d’accéléromètre",
+      "b": "½bt²."
+    },
+    {
+      "f": "Erreur de cap due à un biais de gyroscope",
+      "b": "Biais × temps."
+    },
+    {
+      "f": "Distance d’après le temps de trajet, aller simple",
+      "b": "c × Δt."
+    },
+    {
+      "f": "Distance lidar",
+      "b": "c × Δt/2, car la lumière fait l’aller-retour."
+    },
+    {
+      "f": "1 µs d’erreur d’horloge",
+      "b": "Environ 300 m de distance."
+    },
+    {
+      "f": "Satellites nécessaires pour un point complet",
+      "b": "Au moins quatre."
+    },
+    {
+      "f": "Point fort d’une IMU",
+      "b": "Rapide, lisse et sans besoin de signal extérieur."
+    },
+    {
+      "f": "Point faible d’une IMU",
+      "b": "Ses erreurs augmentent avec le temps."
+    },
+    {
+      "f": "Point fort de la navigation par satellite",
+      "b": "Son erreur n’augmente pas avec le temps."
+    },
+    {
+      "f": "Point faible de la navigation par satellite",
+      "b": "Des signaux faibles, qui peuvent être bloqués ou brouillés."
+    },
+    {
+      "f": "Indication d’un accéléromètre au repos",
+      "b": "1 g vers le haut."
+    },
+    {
+      "f": "Navigation à l’estime",
+      "b": "La position d’après la vitesse, le cap et le temps."
+    },
+    {
+      "f": "Étalonnage",
+      "b": "La comparaison d’un capteur avec une référence connue."
+    },
+    {
+      "f": "1 milli-g pendant 60 s",
+      "b": "17.7 m d’erreur de position."
+    },
+    {
+      "f": "1 milli-g pendant 600 s",
+      "b": "Environ 1.8 km d’erreur de position."
+    },
+    {
+      "f": "Les capteurs de navigation de Dragonfly",
+      "b": "Des caméras, des centrales inertielles et un lidar."
+    },
+    {
+      "f": "Pente d’après deux hauteurs",
+      "b": "arctan(dénivelé/distance)."
+    },
+    {
+      "f": "84 minutes",
+      "b": "La période de la lente oscillation des erreurs inertielles près de la Terre."
+    },
+    {
+      "f": "Biais ou bruit ?",
+      "b": "Le biais reste le même ; le bruit change d’un échantillon à l’autre."
+    }
+  ]
+}
