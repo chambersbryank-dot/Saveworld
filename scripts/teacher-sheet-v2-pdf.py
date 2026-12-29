@@ -95,8 +95,8 @@ def doc(page, d, variant='web'):
     if variant == 'tes':
         lic = '<p class="lic">' + L['tes_lic'].format(imgs=imgs) + '</p>'
     else:
-        lic = ('<p class="lic">Original text: &copy; Saving Planets, licensed CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/), '
-               f'the same license as the savingplanets.com website. Facts belong to their sources and are credited above.{imgs} '
+        lic = ('<p class="lic">Original text: &copy; Saving Planets, licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). '
+               f'Facts belong to their sources and are credited above.{imgs} '
                f'Online version: {T.E(url)}?sheet=1</p>')
     lg = lang_of(d)
     breaks = [sp['title'] for sp in d.get('student_pages', [])] + ([d['image_cards']['title']] if d.get('image_cards') else []) + [T.answer_key_label(page, d)]
