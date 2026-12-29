@@ -113,6 +113,19 @@ def english_left(h):
     return m[0] if m and re.search(r'\b(the|of|and|is|are|with|from|to|that|this|an|it|at|on|for)\b', m[0]) and len(re.findall(r'\b(the|of|and|is|are|with|from|this|for|that|by|its)\b', m[0])) >= 2 else ''
 
 
+def whole_name(w, page, lang, read):
+    """the name in a review link is all of the course name: the page's own title goes on with a sign, not with another word;
+    or it is the heading of that page (Introduction to Programming: its first line)"""
+    s = read(f'{lang}/{page}')
+    tidy = lambda t: re.sub(r' (I{1,3})\b', lambda m: f' {len(m[1])}', re.sub('[\u200e\u200f\u2066-\u2069]', '', text(t)).replace('\xa0', ' ')).casefold().strip()  # noqa: E731
+    w, title = tidy(w), tidy(re.search(r'<title>(.*?)</title>', s, re.S)[1])
+    if title.startswith(w) and re.match(r'\s*([^\w\s]|$)', title[len(w):]):
+        return True
+    h1 = re.search(r'<h1\b[^>]*>(.*?)</h1>', s, re.S)[1]
+    head = re.split(r'\s*[(+]', tidy(h1))[0]
+    return w in (head, head.replace('’ ', '’')) or page == 'Intro_to_Programming.html' and w == tidy(re.search(r'crs-t-line1">(.*?)</span>', h1, re.S)[1])
+
+
 def check(cid, read):
     page_name = name_of(cid)
     bad, n = [], Counter()
@@ -147,8 +160,10 @@ def check(cid, read):
         if eqs(s) != eqs(en):   # the small formulas around the title, as shown and as read aloud
             no(f'a formula around the title differs from the English: {[b[1] for a, b in zip(eqs(en), eqs(s)) if a != b]}')
         for p in re.findall(r'<p class="crs-refresh">.*?</p>', s, re.S):   # the name of another course in a review link: all of it, no course number, not in capitals
-            for x in re.findall(r'<a href="\w+\.html[^"]*">(.*?)</a>', p, re.S):
+            for page, x in re.findall(r'<a href="(\w+\.html)[^"]*">(.*?)</a>', p, re.S):
                 w = re.split('[,،]', text(x))[0].strip()
+                if not whole_name(w, page, lang, read):
+                    no(f'not the whole name of {page} in a review link: {text(x)}')
                 if '(' in w or w.isupper() or re.match(r'(pour|para|per) |للمهندسين|למהנדסים', w):
                     no(f'a cut or odd course name in a review link: {text(x)}')
         gl = lambda b: [text(h) for t, h in b if t == 'dd']  # noqa: E731
@@ -284,6 +299,7 @@ def plant(cid, read):
         'a wrong canonical': (f'ar/{name}', S(r'(rel="canonical" href="[^"]*/)ar/', r'\1')),
         'a menu link to the English site': (f'fr/{name}', S(r'(id="topnav".*?href=")(Oceans\.html)', r'\1../\2')),
         'a text link to the English site': (f'he/{name}', S(r'(<main.*?href=")(\w+\.html)', r'\1../\2')),
+        'a course name without its first word': (f'he/{name}', lambda t: re.sub(r'(<p class="crs-refresh">.*?<a href="\w+\.html[^"]*">)[^ <,]+ ', r'\1', t, count=1, flags=re.S)),
         'a course name in capitals': (f'it/{name}', lambda t: re.sub(r'(<p class="crs-refresh">.*?<a href="\w+\.html[^"]*">)([^<,]*)', lambda m: m[1] + m[2].upper(), t, count=1, flags=re.S)),
         'a changed formula beside the title': (f'es/{name}', S(r'(<span aria-hidden="true" data-eq=")([^"]*)', r'\1\2)')),
         'a source number removed': (f'es/{name}', S(r'<sup class="crs-cite">.*?</sup>', '')),

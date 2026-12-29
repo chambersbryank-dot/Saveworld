@@ -328,7 +328,10 @@ def bank(n, lang, topic):
 # ---------------------------------------------------------------- page
 def course_name(page, lang):
     h1 = re.search(r'<h1\b[^>]*>(.*?)</h1>', W.rd(f'{lang}/{page}'), re.S)[1]
-    line2 = re.search(r'<span class="crs-t-line crs-t-line2">(.*)</span>', h1, re.S)   # line 1 is the name of the field
+    line2 = re.search(r'<span class="crs-t-line crs-t-line2">(.*)</span>', h1, re.S)   # line 1 is the name of the field, but on these three pages the name runs over both lines
+    if page in ('General_Chemistry_I.html', 'Engineering_Graphics_CAD.html', 'Intro_to_Aerospace_Engineering.html') and line2:
+        h1 = re.sub(r'(?<=’) ', '', plain(h1))
+        line2 = None
     if page == 'Intro_to_Programming.html':   # here the second line only says "for engineers"
         name = plain(re.search(r'<span class="crs-t-line crs-t-line1">(.*?)</span>', h1, re.S)[1])
     else:
