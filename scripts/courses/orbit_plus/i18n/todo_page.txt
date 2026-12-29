@@ -1,0 +1,111 @@
+A NASA primer on orbits made for college physics students, released in 1989. It previews many ideas in this course.
+The classical orbital elements: how six numbers describe an orbit.
+Kepler’s equation, one of several lectures on it in this course from IIT Kharagpur.
+The first of a set of lectures on moving from one orbit to another.
+Transfers between orbits that do not share a plane. Harder than this unit; watch it after the worked examples.
+The rocket equation and why rockets drop their stages.
+Part of a long series on orbit perturbations, the small forces this unit describes. Much harder than this unit.
+Landsat circles Earth every 99 minutes and covers it in 16 days. The film then shows what its image layers reveal.
+The patched-conic method for trips to other planets.
+An animation of human-made objects in orbit, from NASA’s Orbital Debris Program Office. It dates from 2014, so today’s numbers are higher.
+Orbital Mechanics Toolkit
+Short refreshers on the units, scaling, vectors, derivatives and logarithms that Orbital Mechanics uses every week, with worked examples and practice you can check on this page. They add to the textbooks and do not replace them: each one names the section to read.
+Each proportion holds only while everything else stays fixed. Wind power ∝ v³ for a fixed air density and rotor area; gravity ∝ 1/r² outside a planet of fixed mass; a pendulum’s period ∝ √L for small swings; a spring’s period ∝ √m for an ideal spring. In this course, an orbit’s period ∝ a^1.5 around the same central body: make a four times larger and T is eight times longer.
+The dot product A · B = AₓBₓ + A_yB_y = AB cos θ is a single number. In this course, the angle between two velocities sets the cost of a plane change through |A − B|² = A² + B² − 2AB cos θ.
+The derivative f′(x) is the slope of the tangent line. This course uses it in Newton’s method for Kepler’s equation, where the derivative of E − e sin E is 1 − e cos E.
+eˣ and ln x undo each other. For positive numbers, logarithms turn products into sums and powers into multiples, and ln(a/b) = ln a − ln b. This course uses them in the rocket equation.
+To solve for a quantity raised to a power, take the matching root of both sides: r³ = 8 gives r = 8^(1/3) = 2. To solve ln(m_i/m_f) = x, use m_i/m_f = e^x.
+Kepler’s laws for a small body around a much larger one: orbits are ellipses with the central body at a focus; the radius sweeps equal areas in equal times; and T² is proportional to a³ for orbits around the same body.
+A geostationary orbit has a period of one sidereal day (86,164.1 s) and is circular and lies over the equator, so the satellite stays over the same spot.
+v_esc = √2 × 7.669 = 10.85 km/s.
+1440/98.87 = 14.56 orbits.
+17,157 mph.
+Specific angular momentum h = r × v is constant in the two-body problem, so the orbit lies in a fixed plane.
+Find the radius of that orbit where the true anomaly is 90°.
+r = (h²/μ)/(1 + e cos ν), and cos 90° = 0, so r = h²/μ = a(1 − e²).
+r = 11,680 km. This length is called the semi-latus rectum, p.
+Around a given body, it depends only on a.
+On the transfer orbit of Unit 2 (a = 24,471 km, e = 0.723), find the time from perigee to a true anomaly of 120°.
+tan(E/2) = √(0.277/1.723) × tan 60°, so E = 1.214 rad.
+t = 54.2 min.
+1440/92.56 = 15.56 rev/day.
+NASA reports that before DART’s impact, the moonlet Dimorphos took 11 hours and 55 minutes to orbit its parent asteroid Didymos, and that after the impact on September 26, 2022 the period was 11 hours and 23 minutes, a change of 32 minutes (uncertainty about ±2 minutes). NASA later gave the change as 33 minutes.
+Astronomers measured that change by timing the moonlet’s orbit from telescopes on Earth: Kepler’s third law turns a small timing shift into a measured change in the size of the orbit.
+NASA: NASA’s DART Data Validates Kinetic Impact as Planetary Defense Method
+Phasing: to catch a target ahead in the same orbit, enter a slightly smaller orbit for one or more revolutions, then return. For a target behind, use a slightly larger one.
+v_a at the 7078 km end of the 7078 × 6578 km ellipse, from vis-viva.
+A target is 90° ahead in the same 400 km circular orbit (period 5553.5 s). Catch it in 10 revolutions.
+Phasing period = 5553.5 × (1 − 90/3600) = 5415 s.
+a = (μ(5415/(2π))²)^(1/3) = 6665 km, so the perigee altitude is 173 km.
+Each burn is 7.669 − 7.603 = 0.066 km/s, and two are needed.
+About 131 m/s in total. A 173 km perigee meets real drag, so more revolutions would be safer.
+Burn forward and you stay faster.
+Raising a circular orbit leaves you slower than before.
+Not above a radius ratio of about 11.9.
+In September 2022 the U.S. Federal Communications Commission (FCC) adopted a rule requiring the low-Earth-orbit operators it regulates to dispose of their satellites within 5 years of completing their missions (Report and Order FCC-22-74).
+A deorbit burn is one half of a Hohmann-style maneuver: lower the perigee into the upper atmosphere so drag finishes the job. From 700 km, lowering perigee to 200 km takes only about 139 m/s in this unit’s example.
+Lowest direct inclination, launch due east
+Launch azimuth β, Earth’s rotation ignored
+A rocket launches from latitude 28.5° to an orbit inclined 51.6°. Find the launch azimuth, ignoring Earth’s rotation.
+β is measured from north toward east.
+β = 45.0°, toward the northeast. The other solution, 135.0°, points southeast.
+Because Δv grows only with the log of the mass ratio, a single stage to orbit must be mostly propellant at liftoff. Staging drops empty tanks and engines so later stages push less dead mass.
+Propellant share = 1 − 1/15.47 = 0.935.
+Δv = 6.46 km/s. Each mass ratio counts everything the stage has to push, including the stage above it.
+Build a Δv budget for a GEO satellite after it reaches a 400 km orbit: transfer 4.22 km/s (Unit 5), station-keeping 50 m/s a year for 15 years (sample value), disposal 11 m/s (Unit 10) and a 5% margin.
+Station-keeping = 0.050 × 15 = 0.75 km/s.
+Sum = 4.22 + 0.75 + 0.011 = 4.981 km/s.
+With margin: 4.981 × 1.05 = 5.23 km/s.
+Reaching orbit takes only 7.7 km/s.
+Gravity and drag losses add about 1.5–2 km/s.
+i = 98.2°, the inclination NASA lists for Landsat 9.
++0.985° per day, close to the 0.9856° per day the Sun appears to move on average.
+Drag lowers a 400 km circular orbit to 398 km. Find the Δv to go back up.
+For a small change, Δv ≈ (n/2)Δr, with n = 1.131 × 10⁻³ rad/s.
+About 1.1 m/s, repeated for as long as the satellite must stay up.
+It lowers orbits up to several hundred km.
+NASA reports that Landsat’s free, public data contributed an estimated $25.6 billion to the U.S. economy in 2023. The steady morning light that helps make those images comparable comes from J₂ and this unit’s sun-synchronous condition.
+As Earth turns beneath an orbit, each ground track shifts west by Δλ = 360° × T/T_sidereal per orbit, if the orbit plane stays fixed in space. A sun-synchronous plane turns slowly east, so Landsat’s true spacing is slightly smaller: 360° × 16/233 = 24.7°.
+A single GEO satellite can see at most 42% of Earth’s surface, out to its horizon, with poor views near the edges. Three or more spaced around the equator cover all longitudes, but not the poles.
+What share of Earth’s surface lies above the horizon of a GEO satellite?
+The visible cap has the fraction (1 − R/r)/2 of the sphere.
+42%, less in practice, because views near the horizon are too slanted to use.
+At most 42%, and the poles not at all.
+These transfers treat planet orbits as circles in one plane. Far from planets, a spacecraft follows a heliocentric conic with μ_Sun = 1.327 × 10²⁰ m³/s². An Earth–Mars Hohmann transfer is an ellipse from 1 AU to 1.524 AU.
+Launch windows repeat every synodic period, 1/|1/T₁ − 1/T₂|: about 2.1 years for Mars. Gravity assists change a spacecraft’s heliocentric speed with almost no propellant by flying past a planet.
+Find the excess speed on arrival at Mars.
+Mars’s speed √(μ_Sun/1.524 AU) = 24.13 km/s.
+Transfer aphelion speed from vis-viva = 21.48 km/s.
+v∞ = 2.65 km/s. Mars is the faster one, so it catches the spacecraft.
+1/(1 − 1/1.8814) = 2.13 years.
+NASA calls DART the first-ever mission dedicated to demonstrating asteroid deflection by changing an asteroid’s motion through kinetic impact. Before the encounter, NASA defined success as a change in Dimorphos’ orbit period of 73 seconds or more; the measured change of 32 minutes was more than 25 times that.
+Disposal: LEO satellites lower their perigee so drag brings them down; GEO satellites are usually raised to a graveyard orbit about 300 km higher (a textbook value).
+E = 50 kJ from a fragment with about the mass of a paper clip.
+Find the Δv to raise a GEO satellite by 300 km to a graveyard orbit.
+Two Hohmann burns between r = 42,164 km and 42,464 km.
+Each burn is about 5.44 m/s.
+About 10.9 m/s, a small price for keeping the GEO ring clear.
+Within how many years must LEO satellites under the FCC rule be disposed of?
+NASA’s Headquarters Library notes that there are millions of pieces of space junk in low Earth orbit, moving at up to 18,000 miles per hour, and close to 6,000 tons of material there. NASA’s Orbital Debris Program began in 1979 at Johnson Space Center.
+The FCC’s 2022 rule requires the low-Earth-orbit operators it regulates to dispose of satellites within 5 years of completing their missions. Planning that disposal burn from day one is now part of responsible mission design.
+Δv₁(GEO) = 10,066.1 − 7668.6 = 2397.5 m/s = 2.398 km/s.
+The FCC requires the LEO satellites it regulates to be disposed of within 5 years of mission end.
+Computed values; one stage of ratio 9 and two stages of ratio 3 give the same ideal Δv (6.46 km/s), but a single stage of ratio 9 must keep structure and payload together within 1/9 (11%) of its liftoff mass.
+Computed for a 705 km circular orbit with a plane fixed in space. Landsat’s plane turns with the Sun, which makes its true spacing 24.7°.
+Eccentricity of an ellipse
+Kepler’s equation, ellipses, angles in radians
+Plane change, speed unchanged
+Combined burn
+Rocket equation, no gravity or drag loss
+Nodal regression from J₂
+Ground-track shift, orbit plane fixed
+Synodic period, T₁ < T₂
+Need a refresher? Review {links} in the Orbital Mechanics Toolkit, or go back to {back}.
+License:
+The course textbook; linked, not reproduced here.
+Published by
+. Linked for free study only; NASA does not endorse Saving Planets.
+. Linked for free study only; Saving Planets is not affiliated with or endorsed by NPTEL or IIT Madras.
+Linked as a reading; not reproduced here.
+. Linked for free study only; Saving Planets is not affiliated with or endorsed by NPTEL or IIT Kharagpur.
+FCC: FCC Adopts New ‘5-Year Rule’ for Deorbiting Satellites (Report and Order FCC-22-74)
