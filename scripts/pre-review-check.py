@@ -8,7 +8,7 @@ Items: styling vs Calc I at 390/820 px · course id in Calc I's courses.css and 
 Calc I · glossary table (letter headers and a row per term) · formulas render and banner formulas link · no underscore subscripts · quiz answer positions
 spread · no duplicate flashcards · films, links and print · six languages and RTL. (Branch with green CI is read from GitHub.)
 """
-import collections, glob, html, json, os, re, sys
+import collections, glob, html, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from glossary_dl import key as glossary_key  # noqa: E402
 
@@ -56,6 +56,12 @@ def main():
         out_note = f'{os.path.basename(css)} {len(c1) - len(miss)}/{len(c1)}'
         notes_ok = out_note
     item(f'Course-id lists: "{cid}" in every Calc I rule of courses.css and mobile-fix.css (Calc I\'s own watermark and its RTL banner rule left out)', notes)
+
+    # a course's own regression check, if it has one (planted errors included)
+    own = f'scripts/courses/{cid}_plus/marks.py'
+    if os.path.exists(own):
+        r = subprocess.run([sys.executable, own, '--check'], capture_output=True, text=True)
+        item(f'{own} --check', [] if r.returncode == 0 else ((r.stdout + r.stderr).strip().splitlines() or ['failed'])[-1:])
 
     # versions
     notes = []

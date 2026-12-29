@@ -875,6 +875,10 @@ def _tidy(e):
     return re.sub(r'\s+', ' ', e).strip()
 
 
+# formulas the rule below would cut at their own comma, or that lost their brackets in the plain-text line
+STICK_TEXT = {('Differential_Equations.html', 'u1'): 'y′ = f(x, y)', ('Differential_Equations.html', 'u5'): 'L{eᵃᵗ} = 1/(s − a)'}
+
+
 def page_sticks(page, n=6):
     """first key equation of up to n units, spread over the course; title = that unit's title (each language)"""
     en = _page('en', page)
@@ -886,7 +890,7 @@ def page_sticks(page, n=6):
         eqs = [_tidy(html.unescape(re.sub(r'<[^>]+>', '', x)).split(',')[0]) for x in re.findall(r'<p class="crs-eqtext"[^>]*>(.*?)</p>', seg, re.S)]
         eqs = [e for e in eqs if '=' in e and 3 <= len(e) <= 28]
         if eqs:
-            picks.append((u, min(eqs, key=len)))
+            picks.append((u, STICK_TEXT.get((page, u)) or min(eqs, key=len)))
     if len(picks) > n:  # spread over the course
         step = len(picks) / n
         picks = [picks[int(i * step)] for i in range(n)]

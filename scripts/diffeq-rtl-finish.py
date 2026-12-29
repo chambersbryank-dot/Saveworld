@@ -22,6 +22,7 @@ ar/he Calculus_I.html and the English page:
    print config). The Calc I chrome these pages copy says "بطاقات المراجعة" (ar cards) and "בוחן עצמי" (he quiz) in its
    print config while its unit headings say "بطاقات تعليمية" and "בוחן לבדיקה עצמית"; here the print config uses the
    headings. (ar/he Calculus_I.html have the same mismatch; not changed here.)
+5. Title formulas, and the marks in y″ and y′ (Dec 29 2026): scripts/courses/diffeq_plus/marks.py, on all six pages and the ar/he banks.
 """
 import glob
 import hashlib
@@ -66,13 +67,16 @@ def main():
     built = [p for p in glob.glob(f'assets/courses/kx/{STEM}.*.json') if p != en_kx]
     pages = {l: open(f'{l}/{PAGE}', encoding='utf8').read() for l in LANGS}
     refs = {re.search(r'<meta name="crs-kx" content="\.\./(assets/courses/kx/[^"]+)">', s).group(1) for s in pages.values()}
+    if len(refs) == 2:   # each page already has its own translated formula file: only the English page was rebuilt
+        print('ar and he were finished before; nothing to do for their formulas')
+        return
     assert len(refs) == 1, refs
     src = refs.pop()
     if not os.path.exists(en_kx):
         subprocess.run(['git', 'checkout', 'HEAD', '--', en_kx], check=True)
     en_recs = json.load(open(en_kx, encoding='utf8'))
     recs = [kfix(r) for r in json.load(open(src, encoding='utf8'))]
-    assert recs == en_recs, 'ar/he formulas differ from the English cache'
+    assert recs == [kfix(r) for r in en_recs], 'ar/he formulas differ from the English cache'
     i_rate = next(i for i, r in enumerate(recs) if 'application/x-tex">' + RATE_TEX.replace("'", '&#x27;') + '</annotation>' in r)
     for p in built:
         if p != en_kx:
@@ -120,3 +124,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+    subprocess.run([sys.executable, 'scripts/courses/diffeq_plus/marks.py'], check=True)
