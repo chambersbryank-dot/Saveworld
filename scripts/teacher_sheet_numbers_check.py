@@ -91,7 +91,7 @@ def json_strings(obj, out):
             json_strings(v, out)
     elif isinstance(obj, dict):
         for k, v in obj.items():
-            if k in ("review", "sources", "alignment"):
+            if k in ("review", "sources", "alignment", "released_pdf_sha256"):
                 continue
             json_strings(v, out)
     return out
@@ -282,7 +282,7 @@ def parse_number(tok, lang="en"):
         parts = tok.split(",")
         if len(parts) == 2 and parts[0] == "0":
             return float(tok.replace(",", "."))  # 0,264 is a decimal in every language
-        if lang in ("es", "it", "fr") and len(parts) == 2 and len(parts[1]) != 3:
+        if lang in ("es", "it", "fr") and len(parts) == 2:
             return float(tok.replace(",", "."))
         if all(len(x) == 3 for x in parts[1:]) and len(parts[0]) <= 3:
             return float(tok.replace(",", ""))
@@ -291,7 +291,7 @@ def parse_number(tok, lang="en"):
         return float(tok.replace(",", ""))
     if "." in tok:
         parts = tok.split(".")
-        if lang in ("es", "it") and len(parts) > 1 and all(len(x) == 3 for x in parts[1:]) and parts[0] != "0":
+        if lang in ("es", "it", "fr") and len(parts) > 1 and all(len(x) == 3 for x in parts[1:]) and parts[0] != "0":
             return float(tok.replace(".", ""))
         if len(parts) > 2:
             return float(tok.replace(".", ""))
@@ -306,9 +306,9 @@ def decimals(tok, lang="en"):
     if not m:
         return 0
     frac = m.group(1)
-    if len(frac) == 3 and abs(v) >= 1000 and float(frac) == (v % 1000) and "," in tok:
+    if len(frac) == 3 and lang not in ("es", "it", "fr") and abs(v) >= 1000 and float(frac) == (v % 1000) and "," in tok:
         return 0
-    if len(frac) == 3 and lang in ("es", "it") and "." in tok and v >= 1000:
+    if len(frac) == 3 and lang in ("es", "it", "fr") and "." in tok and v >= 1000:
         return 0
     return len(frac)
 

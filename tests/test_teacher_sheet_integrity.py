@@ -129,5 +129,29 @@ class PlantedStaleValueFails(unittest.TestCase):
             shutil.rmtree(td)
 
 
+
+
+class NumbersCheckFalsePositives(unittest.TestCase):
+    def test_json_strings_skips_released_pdf_sha256(self):
+        from teacher_sheet_numbers_check import json_strings
+        obj = {
+            "title": "Sample",
+            "released_pdf_sha256": "84b27b4ea8881234567890abcdef1234567890abcdef1234567890abcdef1234",
+            "nested": {"lead": "Keep 42."},
+        }
+        out = json_strings(obj, [])
+        self.assertIn("Sample", out)
+        self.assertIn("Keep 42.", out)
+        self.assertFalse(any("84b27b4ea888" in s for s in out))
+
+    def test_equation_parser_accepts_decimal_commas_for_es_it_fr(self):
+        from teacher_sheet_numbers_check import parse_number, check_chain, decimals
+        for lang in ("es", "it", "fr"):
+            self.assertAlmostEqual(parse_number("14,649", lang), 14.649)
+            self.assertEqual(decimals("14,649", lang), 3)
+            ok, got = check_chain("1.440 ÷ 98,3", "14,649", False, lang)
+            self.assertTrue(ok, f"expected pass for {lang}, got {got}")
+
+
 if __name__ == "__main__":
     unittest.main()
