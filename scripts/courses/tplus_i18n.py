@@ -75,6 +75,10 @@ def look(en, lang, n=None):
     return tidy(en, lang)
 
 
+def heading(t, n):
+    return 'dt:' + t if 'dt:' + t in UNIT_T[n] else t
+
+
 def tidy(s, lang):
     """number and punctuation spacing of these pages: 0.25, 10 500 and 50 % (fr, es), thousands with a comma in ar and he"""
     if lang not in RTL:
@@ -265,7 +269,7 @@ def content(n, lang, ans, extra):
                     lambda k: f'<strong>{FN.T[lang]["vid"]} <bdi dir="ltr">{k[1]}</bdi>.</strong> <span lang="en" dir="ltr">{k[2]}</span>', m[2])
         assert li != m[2]
         o.append(f'<h3>{ui["watch"]}</h3><p>{seg(m[1], lang)}</p><ul class="crs-how">{li}</ul>')
-    o.append(f'<h3>{ui["glossary"]}</h3>' + B.glossary_dl([(p(a), p(b)) for a, b in d['gloss']]))
+    o.append(f'<h3>{ui["glossary"]}</h3>' + B.glossary_dl([(p(heading(a, n)), p(b)) for a, b in d['gloss']]))
     for j, (q, hint, steps, a) in enumerate(d['tryit'], 1):
         o.append(f'<div id="u{n}-try{j}" class="crs-card crs-worked crs-tryit"><p class="crs-q"><strong>{ui["tryit"]} <bdi dir="ltr">{n}.{j}</bdi>.</strong> {p(q)}</p>'
                  f'<details><summary class="btn">{LAB["hint"][lang]}</summary><p>{p(hint)}</p></details>'
@@ -352,7 +356,7 @@ def build(lang, PAN, en_old, en_new):
         k = x.rfind('<h3', 0, x.index('<ol class="crs-prac">'))
         x = x[:k] + content(n, lang, ans, extra) + x[k:]
         s = s[:a] + x + s[b:]
-        gloss += [(H(look('dt:' + t if 'dt:' + t in UNIT_T[n] else t, lang, n), lang), H(look(m, lang, n), lang)) for t, m in UNITS[n]['gloss']]
+        gloss += [(H(look(heading(t, n), lang, n), lang), H(look(m, lang, n), lang)) for t, m in UNITS[n]['gloss']]
 
     a = s.index('<section id="glossary">'); a = s.index('<dl class="crs-gl">', a); b = s.index('</dl>', a)
     terms = [plain(t).casefold() for t in re.findall(r'<dt>(.*?)</dt>', s[a:b])] + [plain(t).casefold() for t, _ in gloss]
