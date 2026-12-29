@@ -194,7 +194,7 @@ def build():
     a = s.index('<section class="crs-unit" id="u1"'); b = s.index('</section></details>', s.index('<section class="crs-unit" id="u6"'))
     s = s[:a] + A.sub(re.sub(r'<p class="crs-eqtext" dir="ltr">.*?</p>', lambda m: tplus.sub_text(m[0]), s[a:b])) + s[b:]
     b = s.index('</section></details>', s.index('<section class="crs-unit" id="u6"'))
-    s = s[:a] + ''.join(p if k % 2 else M.tidy(p) for k, p in enumerate(re.split(r'(<(?:svg|math|style|script)\b.*?</(?:svg|math|style|script)>)', s[a:b], flags=re.S))) + s[b:]
+    s = s[:a] + ''.join(p if k % 2 else M.tidy(p) for k, p in enumerate(re.split(r'(<(?:svg|math)\b.*?</(?:svg|math)>)', s[a:b], flags=re.S))) + s[b:]
     s = re.sub(r'(<!-- CRSREL:END -->)</div>(<section class="sp-hub sp-stick crs-sources".*?</section>)', r'\1\2</div>', s, flags=re.S)
     assert '\x04' not in s and '\x01' not in s and not gone
     (ROOT / A.PAGE).write_text(s, encoding='utf-8')
