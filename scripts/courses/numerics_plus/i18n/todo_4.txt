@@ -1,0 +1,161 @@
+the newest values available
+the inverse of the matrix
+random starting values
+the values of the previous step
+Jacobi iteration updates each unknown from…
+That is why all its updates can be done at the same time.
+It uses new values as soon as they exist
+It needs the eigenvalues first
+It never needs a starting guess
+It works only for 2 × 2 systems
+How does Gauss–Seidel differ from Jacobi?
+The later unknowns in a sweep already use the improved ones.
+determinant equal to 1
+only positive entries
+spectral radius below 1
+an even number of rows
+An iterative method converges from every start exactly when its iteration matrix has…
+The error is multiplied by that matrix each step.
+Which matrix is strictly diagonally dominant?
+5 > 2 and 3 > 1. The others fail in at least one row.
+required, but not enough
+enough, but not required
+of no use
+the same as symmetry
+Strict diagonal dominance is, for convergence of Jacobi…
+Some matrices without it still converge.
+ρ = 0.1. After 4 steps the error has shrunk by a factor of about…
+A 2 × 2 system has ρ_J = 0.3. Its Gauss–Seidel spectral radius is…
+For 2 × 2 systems, ρ_GS = ρ_J².
+One with only a few rows
+One with no inverse
+One with mostly zero entries
+One with very small entries
+What is a sparse matrix?
+Grid problems give only a few nonzeros in each row.
+They give the exact answer in one step
+They need no computer memory
+They keep only the nonzero entries
+They work for any matrix
+Why do large grid problems use iterative solvers?
+Elimination would fill in many of the zeros.
+One Jacobi step from (0, 0) on 2x + y = 6, x + 3y = 9 gives…
+x = 6/2 and y = 9/3.
+One Gauss–Seidel step from (0, 0) on 2x + y = 6, x + 3y = 9 gives…
+x = 6/2 = 3, then y = (9 − 3)/3 = 2.
+The method has diverged
+The equations are met exactly
+The matrix is singular
+The spectral radius is 1
+The residual is zero. What does that mean?
+1 million
+5 million
+25 million
+A million-unknown grid matrix has 5 nonzeros per row. How many nonzeros does it have?
+Five for each of a million rows.
+The residual never shrinks
+The change is always zero
+Rounding makes every step large
+Slow methods also take small steps
+Why is a small change between two steps not proof of convergence?
+With ρ close to 1 the steps are small while the error is still large.
+a spectral radius above 1
+too many digits in the data
+a residual that is too small
+a starting guess of zero
+Iterations on a linear system grow without limit. The most likely cause is…
+Try reordering the equations or another method.
+Gauss–Seidel
+Back substitution
+Bisection
+Jacobi
+Which method is easiest to run on many processors at once?
+Each unknown needs only old values, so all can be updated together.
+ρ = 0.5. How many steps cut the error by about 1000?
+the first guess
+the number of unknowns
+A good stopping test compares ‖b − Ax‖ with…
+It makes the test independent of the units and size of b.
+3 billion
+103 million
+300 million
+30 million
+A forecast grid has 3 million columns and 100 layers. How many cells does it have?
+New nonzeros created by elimination
+Rounding of the last digit
+Zeros added to pad a matrix
+Extra rows for boundary values
+What is fill-in?
+It is why elimination can need far more memory than the original sparse matrix.
+Jacobi iteration
+Update every unknown from the previous step’s values.
+Gauss–Seidel iteration
+Update with the newest values at once.
+Convergence test for an iterative solver
+Spectral radius ρ < 1.
+Strict diagonal dominance
+|a_ii| is larger than the sum of the other sizes in its row, for every row.
+What strict dominance guarantees
+Jacobi and Gauss–Seidel converge from any start.
+Spectral radius
+The largest size of any eigenvalue.
+Error after k steps
+About ρᵏ times the starting error.
+ρ_GS for a 2 × 2 system
+Residual vector
+Sparse matrix
+Mostly zeros; store only the nonzeros.
+Fill-in
+New nonzeros made during elimination.
+Relative residual test
+‖b − Ax‖/‖b‖ below a tolerance.
+Sweep
+One update of every unknown.
+Why Jacobi suits parallel computers
+All its updates can run at the same time.
+Steps to cut the error by 10⁶ at ρ = 1/12
+About 6.
+If a Jacobi run diverges
+Try reordering the equations so the diagonal dominates.
+GFS vertical layers
+Columns on a 13 km global grid
+About 3.0 million.
+Cells with 127 layers at 13 km
+About 383 million.
+Nonzeros in a full matrix for 383 million unknowns
+About 1.5 × 10¹⁷ entries, which is why sparse methods are used.
+Eigenvalue
+A number λ with Av = λv for some nonzero vector v.
+Nonzero entries that elimination creates where there were zeros.
+Grid
+The set of points where a numerical model stores its values.
+Jacobi method
+An iterative solver that uses only the values of the previous step.
+Residual
+What is left over when an approximate solution is put into the equations.
+A matrix with mostly zero entries.
+The largest size among the eigenvalues of a matrix.
+One pass that updates every unknown once.
+Take two Jacobi steps on 5x + y = 7, x + 4y = 9 from (0, 0). Find the residual after the second step.
+Solve each equation for its own unknown and use only old values on the right.
+Step 1: x = 7/5 = 1.4 and y = 9/4 = 2.25.
+Step 2: x = (7 − 2.25)/5 = 0.95 and y = (9 − 1.4)/4 = 1.9.
+Residual: 7 − 5 × 0.95 − 1.9 = 0.35 and 9 − 0.95 − 4 × 1.9 = 0.45.
+x = 0.95, y = 1.9 and the residual is (0.35, 0.45). The exact solution is (1, 2).
+Repeat with two Gauss–Seidel steps, and compare.
+Use the new x as soon as you have it.
+Step 1: x = 7/5 = 1.4 and y = (9 − 1.4)/4 = 1.9.
+Step 2: x = (7 − 1.9)/5 = 1.02 and y = (9 − 1.02)/4 = 1.995.
+Residual: 7 − 5 × 1.02 − 1.995 = −0.095 and 9 − 1.02 − 4 × 1.995 = 0.
+x = 1.02 and y = 1.995, much closer to (1, 2). The second residual is 0 because that equation was solved last.
+For the same matrix [[5, 1], [1, 4]], find both spectral radii and the number of steps that cut the error by 10⁸.
+For a 2 × 2 matrix, ρ_J² = (a₁₂a₂₁)/(a₁₁a₂₂) and ρ_GS = ρ_J².
+ρ_J = √(1/20) = 0.2236 and ρ_GS = 1/20 = 0.05.
+Jacobi: ln(10⁸)/−ln(0.2236) = 12.3.
+Gauss–Seidel: ln(10⁸)/−ln(0.05) = 6.15.
+ρ_J = 0.224 and ρ_GS = 0.05. Jacobi needs about 13 steps and Gauss–Seidel about 7.
+A student writes the same system in the order x + 4y = 9, 5x + y = 7 and runs Jacobi. What happens, and how do you fix it?
+Find ρ_J for [[1, 4], [5, 1]].
+ρ_J = √(4 × 5/(1 × 1)) = 4.47, which is above 1.
+Swapping the two equations puts 5 and 4 on the diagonal, and ρ_J = √(1/20) = 0.224.
+It diverges: the error grows about 4.47 times each step. Swap the equations so that the matrix is strictly diagonally dominant.

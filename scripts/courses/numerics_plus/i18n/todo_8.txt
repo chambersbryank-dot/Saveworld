@@ -1,0 +1,140 @@
+the slope at the start of the step
+a parabola through three points
+the slope at the end of the step
+the average of four slopes
+Euler’s method moves forward along…
+y + h f(t, y) uses only the starting slope.
+Halving the step in Euler’s method cuts the global error by about…
+It is first order.
+Halving the step in RK4 cuts the global error by about…
+It is fourth order: 2⁴ = 16.
+Halving the step in Heun’s method cuts the global error by about…
+It is second order: 2² = 4.
+y′ = 2t, y(0) = 1. One Euler step of h = 0.5 gives…
+The slope at t = 0 is 0, so y does not change.
+y′ = −3y, y(0) = 2. One Euler step of h = 0.1 gives…
+For y′ = −10y, explicit Euler is stable when h is below…
+above 2/λ
+between 1/λ and 2/λ
+exactly 0
+below 1/λ
+Explicit Euler on y′ = −λy gives values that flip sign but shrink. The step is…
+The factor 1 − hλ is then between −1 and 0.
+More than one unknown
+Very fast and very slow changes together
+A large starting value
+A very long time span
+What makes a problem stiff?
+The fast part limits an explicit step long after it has died away.
+the trapezoidal rule for data
+explicit Euler with a big step
+an implicit method
+bisection
+For stiff problems, the usual choice is…
+It stays stable with large steps.
+The step must be smaller
+An equation must be solved each time
+The result is never accurate
+The time must run backward
+What is the price of an implicit step?
+The new value appears on both sides.
+One backward Euler step on y′ = −4y, y(0) = 1 with h = 0.25 gives…
+v = y² and v′ = y
+y′ = v and v′ = −9y
+To solve y″ = −9y with Euler or RK4, first write…
+A second-order equation becomes two first-order ones.
+1, 4, 2, 4, divided by 11
+1, 1, 1, 1, divided by 4
+1, 4, 1, 4, divided by 10
+1, 2, 2, 1, divided by 6
+In RK4, the weights of k₁, k₂, k₃ and k₄ are…
+The middle slopes count twice.
+The slope is always 1
+Rounding cancels one power
+The number of steps grows as 1/h
+The first step is always exact
+The local error of one Euler step is proportional to h². Why is the global error proportional to h?
+About 1/h steps, each with an error like h², add up to h.
+A larger step
+A smaller step or an implicit method
+A different starting time
+More digits in the output
+A simulation of a decaying quantity grows without limit. What should you try first?
+Growth where the truth decays is the sign of an unstable step.
+How many times per step does RK4 evaluate the slope?
+k₁, k₂, k₃ and k₄.
+Coffee cools by T′ = −0.1(T − 20) from 90 °C, with t in minutes. The first Euler step of 1 min gives…
+A model needs 6 hours of computing for each forecast day. It runs how many times faster than real time?
+Halve the step and compare the results
+Run it again with the same step
+Plot only the first value
+Double the starting value
+How can you check the step size when the exact answer is unknown?
+If the results barely change, the step is small enough.
+Euler step
+Global error of Euler
+Proportional to h.
+Global error of Heun’s method
+Proportional to h².
+Global error of RK4
+Proportional to h⁴.
+RK4 step
+Euler factor for y′ = −λy
+Backward Euler factor for y′ = −λy
+Explicit Euler stability limit
+h < 2/λ, for y′ = −λy with λ > 0.
+Explicit Euler without sign flips
+h < 1/λ, for y′ = −λy.
+Stiff problem
+Very fast and very slow changes in one problem.
+Implicit method
+The new value appears on both sides, so each step solves an equation.
+Higher-order ODE
+Rewrite it as a system of first-order ODEs.
+Euler for y′ = −y to t = 1, h = 0.1
+0.34868, against 0.36788.
+Local error
+The error made in a single step.
+Global error
+The error built up over the whole run.
+Heun’s method
+Average the slopes at the start and at the Euler end point.
+Checking the step size
+Halve it and see whether the answer changes.
+Initial-value problem
+An ODE with the starting state given.
+GFS forecast length
+Up to 16 days, four runs a day.
+Euler stability limit for y′ = −50y
+Backward Euler
+An implicit method that uses the slope at the end of the step.
+Euler’s method
+Stepping an ODE forward along the slope at the start of the step.
+Explicit method
+A method that finds the new value directly from known values.
+The error that has built up by the end of a run.
+A second-order method that averages two slopes.
+A method in which the new value must be solved for.
+A differential equation with a given starting state.
+Stability
+The property that errors do not grow from step to step.
+Solve y′ = −y, y(0) = 1 with two Heun steps of h = 0.2, and compare y(0.4) with the exact value.
+For this equation each Heun step multiplies y by 1 − h + h²/2.
+Factor: 1 − 0.2 + 0.2²/2 = 0.82.
+Exact: e^(−0.4) = 0.6703.
+0.6724, with an error of 0.0021. Euler with the same steps gives 0.8² = 0.64, an error of −0.030.
+Take one RK4 step of h = 0.5 on y′ = −y, y(0) = 1.
+Find the four slopes k₁ to k₄ in order.
+y(0.5) = 0.60677. The exact value is 0.60653, so the error is 2.4 × 10⁻⁴ even with this large step.
+For y′ = −200y, find the largest stable explicit Euler step. Then find the factor per step at h = 0.05 for explicit and for backward Euler.
+Explicit Euler multiplies by 1 − hλ. Backward Euler multiplies by 1/(1 + hλ).
+Limit: h < 2/200 = 0.01.
+Explicit at h = 0.05: 1 − 0.05 × 200 = −9.
+Backward at h = 0.05: 1/(1 + 0.05 × 200) = 0.0909.
+The limit is h < 0.01. At h = 0.05 explicit Euler multiplies by −9 each step and blows up, while backward Euler multiplies by 0.0909 and decays.
+A falling object with drag follows v′ = 9.81 − 0.5v, v(0) = 0 (sample values, SI units). Take two Euler steps of h = 0.5 s and compare with the exact v = 19.62(1 − e^(−0.5t)).
+Find the slope from the current v, then step.
+Step 1: v = 0 + 0.5 × 9.81 = 4.905 m/s.
+Step 2: v = 4.905 + 0.5 × (9.81 − 0.5 × 4.905) = 8.584 m/s.
+Exact at t = 1 s: 19.62 × (1 − e^(−0.5)) = 7.720 m/s.
+Euler gives 8.58 m/s and the exact value is 7.72 m/s. The step is too large for good accuracy: the error is about 11%.

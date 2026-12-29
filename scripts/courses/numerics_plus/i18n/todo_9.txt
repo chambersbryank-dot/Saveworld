@@ -1,0 +1,140 @@
+The pattern of points used in one update
+The list of time steps
+The edge of the grid
+The exact solution on paper
+What is a stencil in a finite-difference method?
+For the heat equation it is a point and its two neighbours.
+In one dimension, the explicit heat scheme is stable when…
+α = 2 × 10⁻⁵ m²/s, Δt = 1 s and Δx = 0.01 m. Then r is…
+9 times as large
+1/27 as large
+1/9 as large
+1/3 as large
+You make Δx three times smaller in the explicit heat scheme. The largest stable Δt becomes…
+Δt is proportional to Δx².
+A point’s four neighbours are at 10, 20, 30 and 40 °C. By the 5-point Laplace stencil, the point is at…
+It is the average of the four.
+a rocket losing mass
+a population growing
+a steady temperature field with no sources
+a wave moving along a string
+Laplace’s equation describes, for example…
+Nothing in it changes with time.
+one grid spacing
+the whole grid
+half the time step
+ten grid spacings
+The CFL condition says that in one time step, a wave should not travel farther than…
+A wave moves at 20 m/s on a grid with Δx = 100 m. The largest step with cΔt/Δx ≤ 1 is…
+It is always more accurate
+It avoids solving any equations
+It stays stable with large time steps
+It needs no grid
+Why use an implicit scheme for the heat equation?
+Stability then no longer limits Δt, though accuracy still does.
+unstable for every Δt
+stable only when r ≤ ½
+explicit and first order
+stable for any Δt, but it can oscillate
+For the heat equation, Crank–Nicolson is…
+Large steps can leave false wiggles that die out slowly.
+A model’s grid spacing is halved in both horizontal directions, with a CFL-limited step. The work grows by about…
+2² times the columns and 2 times the steps.
+A model’s grid spacing is halved in both horizontal directions. The number of columns grows by…
+Twice as many in each of two directions.
+r is below ½
+r is above ½
+α is zero
+The ends are held at 0
+An explicit heat run gives values that flip between positive and negative and grow. What is the cause?
+Reduce Δt or enlarge Δx.
+what happens at the edges
+which language to use
+the exact answer inside
+how fast the computer is
+A boundary condition tells the solver…
+For example, a rod end held at 0 °C.
+With r = 0.25 and values 0, 80, 0, the middle value after one explicit step is…
+The boundary values
+Which part of u_t = αu_xx does the second difference in space replace?
+u_xx ≈ (left − 2 × middle + right)/Δx².
+golden-section search
+Jacobi or Gauss–Seidel iteration
+a Taylor series in time
+a single bisection step
+The inside points of a Laplace grid can be solved with…
+The stencil gives one linear equation for each point.
+With the same number of layers, going from 12 km to 4 km spacing multiplies the number of cells by…
+The equations change with the grid
+Finer grids need fewer steps
+Smaller cells hold less memory in total
+More columns and shorter steps mean more work
+Why did NOAA link a finer GFS grid to a larger computer?
+From 13 km to 9 km the work grows about 3 times.
+Temperature, time and length
+Density, speed and pressure
+Diffusivity, time step and grid spacing
+Wave speed and layer count
+For the explicit heat scheme, what does r combine?
+r = αΔt/Δx² has no units.
+Explicit heat scheme
+u + r(left − 2u + right).
+r in the heat scheme
+Explicit heat stability limit
+r ≤ ½, in one space dimension.
+Halving Δx in the explicit heat scheme
+The largest stable Δt falls to 1/4.
+5-point stencil for Laplace’s equation
+Each inside point is the average of its four neighbours, on a square grid.
+CFL condition formula
+cΔt/Δx ≤ 1 for many explicit wave schemes.
+CFL in words
+A wave should not cross more than one cell in one step.
+Implicit heat scheme
+Stable for any Δt, but needs a linear solve each step.
+Crank–Nicolson scheme
+Second order in time; stable for the heat equation, but can oscillate.
+Cost of refining k times in both horizontal directions
+About k³, with a CFL-limited step.
+13 km to 9 km: columns
+About 2.09 times as many.
+13 km to 9 km: work
+About 3.01 times as much.
+Boundary condition
+What is known at the edges of the region.
+Initial condition
+The state at the starting time.
+Stencil
+The pattern of grid points used in one update.
+Sign of an unstable run
+Values that flip sign and grow.
+Heat equation
+Laplace’s equation
+GFS columns on a 9 km grid
+About 6.3 million, for a surface of 5.1 × 10⁸ km².
+Stable is not the same as
+Accurate.
+What is known at the edge of the region being solved.
+Finite-difference method
+Replacing derivatives by differences on a grid.
+The equation for how temperature spreads by conduction.
+The known state at the starting time.
+The equation of a steady field with no sources inside.
+Partial differential equation
+An equation with derivatives in more than one variable.
+Thermal diffusivity
+How quickly a material evens out temperature differences, in m²/s.
+An aluminum rod has a thermal diffusivity of 9.7 × 10⁻⁵ m²/s (textbook value). With Δx = 5 mm, find the largest stable explicit time step and the number of steps for 60 s.
+Δt = 0.5Δx²/α. Use metres.
+60 s takes 60 × 9.7 × 10⁻⁵/(0.5 × 0.005²) = 465.6 steps. Round up.
+Δt ≤ 0.129 s, so 60 s takes at least 466 steps.
+A rod node is at 100 °C and its neighbours are at 20 °C and 40 °C. Find its value after one explicit step with r = 0.25 and with r = 0.5.
+New value = old value + r(left − 2 × old value + right).
+65 °C with r = 0.25 and 30 °C with r = 0.5. At r = ½ the new value is just the average of the two neighbours.
+Sound travels at about 340 m/s. Use the CFL condition to find the largest time step for an explicit scheme that follows sound waves on a 13 km grid and on a 9 km grid.
+About 38 s on the 13 km grid and 26 s on the 9 km grid. A finer grid needs a shorter step.
+One inside node at 100 °C sits between two ends held at 0 °C. Take one step with r = 0.6 using the explicit scheme and then the backward Euler (implicit) scheme.
+Explicit: u + r(0 − 2u + 0). Implicit: the new value v satisfies v = u + r(0 − 2v + 0).
+Explicit: 100 + 0.6 × (0 − 2 × 100 + 0) = −20 °C.
+Implicit: v = 100/(1 + 2 × 0.6) = 45.5 °C.
+The explicit scheme gives −20 °C, which is impossible because both ends are at 0 °C. The implicit scheme gives 45.5 °C.

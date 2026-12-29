@@ -1,0 +1,134 @@
+a constant
+a parabola
+a straight line
+a cubic spline
+The trapezoidal rule replaces the curve between two points by…
+The area under each piece is a trapezoid.
+For a smooth function, doubling n in Simpson’s rule cuts the error by about…
+The error is proportional to h⁴.
+For a smooth function, tripling n in the trapezoidal rule cuts the error by about…
+The error is proportional to h².
+prime
+even
+a multiple of 3
+odd
+Simpson’s rule needs a number of intervals that is…
+Each parabola covers two intervals.
+Estimate ∫₀² x² dx with Simpson’s rule and n = 2.
+(1/3)(0 + 4 × 1 + 4) = 8/3, which is exact.
+Estimate ∫₀⁴ f dx with the trapezoidal rule from f(0) = 1, f(2) = 3 and f(4) = 5.
+T₂ = 5.0 and T₄ = 4.4. One Romberg step gives…
+2-point Gauss quadrature
+the exact integral
+the midpoint rule
+Simpson’s rule
+The first Romberg step on trapezoidal results gives the same number as…
+0 and 1
+On [−1, 1], the 2-point Gauss points are at…
+They are the roots of a Legendre polynomial.
+How high a degree can 3-point Gauss quadrature integrate exactly?
+Gaussian quadrature
+Trapezoidal rule
+Romberg extrapolation
+You have speed readings at uneven times. Which rule works directly?
+Each trapezoid can have its own width.
+too small
+exact
+negative
+too large
+The trapezoidal rule applied to a curve that bends upward gives an answer that is…
+The straight lines lie above the curve.
+A power of 2 kW is drawn at 1 p.m., 4 kW at 2 p.m. and 2 kW at 3 p.m. By the trapezoidal rule, the energy used is…
+Simpson’s rule integrates exactly every polynomial up to degree…
+It is one degree better than its parabolas suggest.
+It uses only end points
+It ignores the weights
+It adds a new point in every step
+It chooses the points as well as the weights
+Why does Gaussian quadrature need fewer points?
+Two free choices per point give a higher degree of exactness.
+Integral minus (b − a)
+Integral multiplied by (b − a)
+Integral divided by (b − a)
+Integral squared
+How is the mean of f over [a, b] linked to its integral?
+That is the definition of an average over an interval.
+In the composite Simpson’s rule, the first interior points have the weight…
+The pattern is 1, 4, 2, 4, …, 4, 1.
+T₄ has an error of 0.012 on a smooth integral. About what is the error of T₈?
+daily means based on hourly averages
+a yearly mean divided by 12
+a fitted straight line
+one reading per month
+NOAA builds each Mauna Loa monthly mean from…
+Only hours with “background” conditions are used.
+Ignore the points near it
+Use Simpson’s rule across it
+Split the integral at the jump
+Use fewer points
+A function has a sharp jump inside the interval. What is a good plan?
+The error orders hold only where the function is smooth.
+Trapezoidal rule formula
+Simpson’s rule formula
+Trapezoidal error order
+h², for smooth f.
+Simpson error order
+h⁴, for smooth f.
+Romberg’s first step
+2-point Gauss points on [−1, 1]
+±1/√3, each with weight 1.
+Exactness of n-point Gauss
+Degree 2n − 1.
+Exactness of Simpson’s rule
+Degree 3.
+Simpson’s rule needs
+Equal spacing and an even number of intervals.
+Best rule for uneven data
+The trapezoidal rule, one interval at a time.
+Average of f over [a, b]
+The integral divided by (b − a).
+T₄ for ∫₀¹ eˣ dx
+S₄ for ∫₀¹ eˣ dx
+Exact ∫₀¹ eˣ dx
+Composite rule
+A simple rule used on many small intervals.
+Quadrature
+Another name for numerical integration.
+Trapezoidal rule on a curve that bends upward
+Gives too large a value.
+Weights in Simpson’s rule
+Area under a speed–time graph
+Distance traveled.
+Integrating across a jump
+Split the interval at the jump.
+An integration rule applied on many small intervals and added up.
+Interval
+The part of the axis between two points.
+Legendre polynomial
+One of a family of polynomials whose roots are the Gauss points.
+Midpoint rule
+Integration that uses the value at the middle of each interval.
+Numerical integration.
+Romberg integration
+Extrapolating trapezoidal results to cancel their error terms.
+Integration with straight lines between the points.
+Weight
+The factor that multiplies a function value in an integration rule.
+A cart’s speed is 0, 5, 9, 12 and 14 m/s at t = 0, 2, 4, 6 and 8 s (sample values). Estimate the distance with the trapezoidal rule and with Simpson’s rule.
+h = 2 s and n = 4. Simpson’s weights are 1, 4, 2, 4, 1.
+Trapezoidal: 2 × (0/2 + 5 + 9 + 12 + 14/2) = 66 m.
+Simpson: (2/3) × (0 + 4 × 5 + 2 × 9 + 4 × 12 + 14) = 66.7 m.
+66 m with the trapezoidal rule and 66.7 m with Simpson’s rule.
+Estimate ∫₀¹ 4/(1 + x²) dx = π with Simpson’s rule and n = 4.
+The function values at 0, 0.25, 0.5, 0.75 and 1 are 4, 3.764706, 3.2, 2.56 and 2.
+Error = 3.141569 − 3.141593 = −0.000024.
+3.141569, with an error of only −2.4 × 10⁻⁵ from five function values.
+The trapezoidal rule with n = 4 has an error of 0.00894 for ∫₀¹ eˣ dx. About how large must n be for an error below 10⁻⁴?
+The error scales as 1/n², so n grows with the square root of the improvement.
+Round up to a whole number.
+n = 38. Simpson’s rule already has an error of 3.70 × 10⁻⁵ at n = 4.
+Use 2-point Gaussian quadrature on ∫₀² x³ dx and compare with the exact value.
+Map [−1, 1] to [0, 2]: the points are 1 ± 1/√3 and each weight is 1.
+Points: 1 − 0.57735 = 0.42265 and 1 + 0.57735 = 1.57735.
+Sum: 0.42265³ + 1.57735³ = 4.000.
+4.000. The exact value is 2⁴/4 = 4, because 2-point Gauss is exact for cubics.

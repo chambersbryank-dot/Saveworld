@@ -1,0 +1,209 @@
+The two kinds of error in this unit, side by side.
+Newton’s method, called Newton-Raphson in this lecture. Compare it with bisection and the secant method in this unit.
+Gaussian elimination worked through on a small system.
+The Gauss–Seidel method (spelled “Siedel” in the title). Watch how each new value is used at once.
+Fitting a straight line to data by least squares, the method behind this unit’s CO₂ fit.
+Difference formulas for derivatives and how their errors are analyzed.
+Simpson’s rules for integration, the step up from the trapezoidal rule.
+Runge–Kutta methods of higher order, including the idea behind RK4.
+A graduate lecture that introduces partial differential equations and how they are solved numerically. Harder than this unit; watch it after the worked examples.
+A graduate lecture on finding minima without constraints. Harder than this unit; its Newton-Raphson part matches Try it 10.2.
+Numerical Methods Toolkit
+Short refreshers on significant figures, scaling, derivatives, integrals, logarithms and determinants that Numerical Methods uses every week, with worked examples and practice you can check on this page. They add to the textbooks and do not replace them: each one names the section to read.
+Each proportion holds only while everything else stays fixed. Wind power ∝ v³ for a fixed air density and rotor area; gravity ∝ 1/r² outside a planet of fixed mass; a pendulum’s period ∝ √L for small swings; a spring’s period ∝ √m for an ideal spring. In this course, the error of a second-order method ∝ h² once h is small: halve h and the error falls to about 1/4.
+The derivative f′(x) is the slope of the tangent line. This course uses it in Newton’s method, in Taylor series and to find minima, and it is what the difference formulas in Unit 6 estimate.
+For motion along a line, the work of a force is W = ∫Fₓ dx, with Fₓ the part of the force along the line. The integration rules in Unit 7 estimate integrals like this one from separate values. An outside force that slowly stretches an ideal spring from 0 to x is F = kx, so its work is ½kx².
+The power rule ∫tⁿ dt = tⁿ⁺¹/(n + 1) + C holds for every power except n = −1. The integral of 1/t is ln|t| + C, and that is where the logarithm in exponential decay comes from.
+eˣ and ln x undo each other. For positive numbers, logarithms turn products into sums and powers into multiples, and ln(a/b) = ln a − ln b. This course uses them to count iterations and to fit exponential data with a straight line.
+To solve for a quantity raised to a power, take the matching root of both sides: t³ = 8 gives t = 8^(1/3) = 2. To solve for an exponent, take logarithms: 0.5ⁿ = 0.001 gives n = ln 0.001/ln 0.5 = 9.97.
+A 2 × 2 determinant is ad − bc. A square system Ax = b has exactly one solution when the determinant of A is not 0. A small determinant is not a test of accuracy, though: use the condition number for that.
+Absolute error is |approximate − exact|; relative error divides by |exact|. Relative error tells you roughly how many significant digits are right. It is not defined when the exact value is 0.
+Most decimals, like 0.1, have no exact binary form, so 0.1 + 0.2 − 0.3 comes out as about 5.55 × 10⁻¹⁷ in double precision instead of 0. Some spreadsheets hide this and show 0.
+Truncation error comes from cutting off an infinite process, such as a Taylor series. When the terms shrink quickly, the first dropped term estimates the error.
+Relative error, for x ≠ 0
+Both roots are close to 10,000, so direct subtraction cancels most of the digits.
+Use 1/(√(10⁸ + 1) + √(10⁸)) instead. It only adds.
+5.0 × 10⁻⁵ (more exactly 4.9999999875 × 10⁻⁵).
+How many significant digits does double precision store?
+Add the next term, 0.1²/2, to e^0.1 ≈ 1.1. New error?
+Each result is rounded to the nearest floating-point number, unless it happens to fit exactly, as 0.5 + 0.25 does.
+Truncation error shrinks, but in a difference formula the rounding error grows (Unit 6).
+That is this unit’s epsilon choice in practice: single precision (about 7 digits) uses half the memory and usually runs faster. It is a good choice where the error it adds stays below the error the model already has.
+: Free MIT lecture notes. Credit:
+Bisection halves a bracket [a, b] where a continuous f changes sign. It always converges, but it gains only one binary digit per step: n ≥ log₂((b − a)/tol) steps shrink the bracket to tol.
+Newton’s method follows the tangent line: x_(n+1) = x_n − f(x_n)/f′(x_n). Near a simple root of a smooth function it converges quadratically: the number of correct digits roughly doubles each step.
+The secant method replaces f′ with the slope through the last two points. It needs no derivative and, near a simple root, converges with order about 1.618.
+Fixed-point iteration rewrites f(x) = 0 as x = g(x) and repeats x_(n+1) = g(x_n). It converges near the root when |g′| < 1 there; the error shrinks by about |g′| each step.
+Stop when |x_(n+1) − x_n| and |f(x_n)| are both below tolerance, and always cap the number of iterations.
+Steps to shrink a bracket to tol
+Fixed-point iteration, x* the root
+Quadratic convergence, near a simple root
+f(1) = −2 and f(2) = 4, so the root is between them. First midpoint 1.5.
+f(1.5) = −0.125 is negative, so keep [1.5, 2]. Midpoint 1.75.
+f(1.75) = 1.609 is positive, so keep [1.5, 1.75]. Midpoint 1.625.
+Keep halving until the bracket is as narrow as you need.
+Midpoints 1.5, 1.75 and 1.625; the root is x = 1.5214.
+x₃ = 1.414216, within 2.2 × 10⁻⁶ of √2.
+Solve cos x = x by fixed-point iteration, x_(n+1) = cos x_n, from x₀ = 1. Give the first three iterates and the shrink factor near the root 0.7391.
+x₁ = cos 1 = 0.5403, x₂ = cos 0.5403 = 0.8576, x₃ = cos 0.8576 = 0.6543 (radians).
+g′(x) = −sin x, and sin 0.7391 = 0.6736.
+x₃ = 0.6543. The error shrinks by only about 0.674 each step, so Newton’s method is much faster here.
+It gains only one binary digit per step.
+Unconfined aquifers make the equations nonlinear, because the saturated thickness depends on the water level being solved for. Newton’s method from this unit is a standard tool for exactly that kind of problem.
+Gaussian elimination reduces Ax = b to an upper-triangular system, then back-substitutes. Partial pivoting swaps rows so that the entry of largest size in the column becomes the pivot, which keeps rounding error under control.
+LU factorization stores the elimination as A = LU, or PA = LU when rows are swapped. Once factored, each new right-hand side costs only two triangular solves, about 2n² operations.
+For large n, elimination costs about 2n³/3 floating-point operations (flops): doubling n multiplies the work by 8.
+The condition number κ(A) = ‖A‖‖A⁻¹‖ measures sensitivity. You can lose up to about log₁₀ κ digits of accuracy.
+Do not compute A⁻¹ just to solve a system; factor and solve instead.
+Elimination flops, for large n
+Error bound when only b changes
+Row 2 + 1.5 × row 1: 0.5y + 0.5z = 1.
+Row 3 + row 1: 2y + z = 5.
+New row 3 − 4 × new row 2: −z = 1, so z = −1.
+Back-substitute: y = 2 − z = 3, then x = (8 − y + z)/2 = 2.
+The rows are nearly parallel, so expect a large κ.
+κ = σ_max/σ_min, the ratio of the largest to the smallest singular value: 2.00005/(4.99988 × 10⁻⁵).
+What does 2n³/3 give for n = 3, and is it exact?
+18. It is not exact: factoring a 3 × 3 matrix takes 13 flops. The formula is the leading term, meant for large n.
+How many digits can you lose with κ = 10⁸ in double precision?
+Up to about 8 of the 16.
+Not by itself: 0.001 times the identity has a tiny determinant and κ = 1. Use the condition number.
+Its map of depth to the water table across the continental United States came from a parallel simulation of 256 tightly coupled model domains on 256 cores of a USGS supercomputer. Solving groundwater flow on a grid comes down to large linear systems, the subject of this unit and the next.
+The error shrinks each step by about the spectral radius ρ of the iteration matrix. The method converges from any start exactly when ρ < 1. For 2 × 2 systems, and for many matrices that come from grids, ρ_GS = ρ_J².
+Large grids give sparse matrices with only a few nonzeros per row. Iterative methods store only those nonzeros, while elimination fills in many of the zeros.
+Strict diagonal dominance, for every row i
+Convergence rate, after many steps
+The Jacobi matrix is [[0, −1/4], [−1/3, 0]]; its eigenvalues are ±√(1/12).
+For a 2 × 2 system, ρ_GS = ρ_J² = 1/12.
+Is [[4, 1], [1, 3]] strictly diagonally dominant?
+Find the third Gauss–Seidel iterate in Example 4.2.
+Why is plain elimination a poor choice for a grid with a million unknowns?
+NOAA’s GFS divides the atmosphere into 127 vertical layers at about 13 km horizontal spacing. In a grid model, a cell trades heat, air and water mostly with nearby cells, so its equations hold only a few nonzeros per row.
+With a textbook Earth surface area of 5.1 × 10⁸ km², a 13 km grid has about 3.0 million columns and 383 million cells. A full matrix with one unknown per cell would hold about 1.5 × 10¹⁷ entries, so methods that use only the nonzeros are the practical choice.
+Exactly one polynomial of degree n or less passes through n + 1 points with different x values. High degrees on equally spaced points can oscillate wildly near the ends (Runge’s phenomenon).
+The least-squares line solves the normal equations AᵀAc = Aᵀy. The slope is a rate, with units. For high-degree fits these equations are ill-conditioned, so good software uses a QR factorization instead.
+Normal equations, when the columns of A are independent
+2015 is halfway, so y = 390.10 + 0.5 × 24.11 = 402.155.
+Least squares with columns 1, t and t².
+2025 is t = 65: put it into the fitted curve.
+Build the Lagrange polynomial through (0, 1), (1, 3) and (2, 2), and evaluate it at x = 1.5.
+At x = 1.5 the three terms are −0.125, 2.25 and 0.75.
+p(1.5) = 2.875. Check: p(0) = 1, p(1) = 3 and p(2) = 2.
+Should you interpolate or fit noisy lab data?
+Fit. Interpolation would follow the noise.
+NOAA reports that the Mauna Loa record, started by C. David Keeling of Scripps in March 1958, is the longest record of direct CO₂ measurements in the atmosphere. The monthly mean was 429.18 ppm in November 2026, up from 426.46 ppm in November 2025.
+NOAA’s annual means rose from 316.91 ppm in 1960 to 427.35 ppm in 2025. The upward curve shows up in this unit’s residuals: a straight line misses it, and a quadratic follows it closely.
+The forward difference (f(x + h) − f(x))/h has error proportional to h (first order) when f is smooth.
+Rounding error grows like ε/h as h shrinks. When f, its derivatives and x are all of order 1, the best h is about √ε ≈ 1.49 × 10⁻⁸ for forward differences and about ε^(1/3) ≈ 6.06 × 10⁻⁶ for central differences.
+Richardson extrapolation combines two step sizes to cancel the leading error term. For central differences D(h) and D(h/2), use (4D(h/2) − D(h))/3.
+Best forward step, f and x of order 1
+Richardson, D the central difference
+About ε^(1/3) = 6.06 × 10⁻⁶, for f and x of order 1.
+Rounding error, about ε/h = 0.2, would swamp the answer.
+NOAA says the GFS produces hourly forecast output for the first 120 hours, then 3-hourly output for days 5 to 16. Differencing saved output turns it into rates, such as how fast the pressure is falling.
+This unit shows why the time step of saved output matters: when a quantity changes smoothly, a central difference on 3-hourly values is usually much closer than a one-sided difference with the same 3-hour step. Anything that comes and goes within 3 hours is missed by both.
+The trapezoidal rule joins points with straight lines. For a smooth function its error falls like h²: doubling n cuts it by about 4.
+Simpson’s rule fits parabolas through pairs of intervals (n even). For a smooth function its error falls like h⁴: doubling n cuts it by about 16.
+Romberg extrapolation: T₂ₙ + (T₂ₙ − Tₙ)/3 cancels the h² error of the trapezoidal rule. This first step gives exactly Simpson’s rule S₂ₙ.
+Gaussian quadrature picks the best points: on [−1, 1], 2 points at ±1/√3 integrate cubics exactly, and n points integrate degree 2n − 1 exactly.
+For measured data, use the trapezoidal rule directly on the samples, even at uneven spacing. Simpson’s rule needs equal spacing and an even number of intervals.
+Error orders, for smooth f
+h = 0.25. Function values: 1, 1.284025, 1.648721, 2.117000, 2.718282.
+T₄ = 1.727222 and T₈ = 1.720519 for this integral. Apply one Romberg step.
+More points help every rule equally.
+On smooth functions, higher-order rules gain much faster.
+An average over time is an integral divided by the length of the interval. Adding up hourly averages is a composite rule with one value for each hour, and leaving out hours turns the exact sum into an estimate.
+Euler’s method y_(n+1) = y_n + h f(t_n, y_n) has global error proportional to h (first order).
+Heun’s method takes an Euler step, then uses the average of the slopes at both ends. Its global error falls like h².
+For y′ = −λy with λ > 0, explicit Euler decays only if h < 2/λ, and it decays without changing sign only if h < 1/λ. Above 2/λ the numerical solution grows even though the true one decays.
+Stiff problems have very fast and very slow parts. Implicit methods such as backward Euler stay stable with large steps, but the steps must still be small enough for the accuracy you want.
+Euler stability for y′ = −λy, λ > 0
+Heun, k₂ the slope after an Euler step
+Each step multiplies T − 20 by 0.9.
+Exact: 20 + 70e⁻¹.
+Write y″ = −y, y(0) = 1, y′(0) = 0 as a system and take two Euler steps of h = 0.1.
+Let v = y′. Then y′ = v and v′ = −y.
+Step 1: y = 1 + 0.1 × 0 = 1, v = 0 − 0.1 × 1 = −0.1.
+Step 2: y = 1 + 0.1 × (−0.1) = 0.99, v = −0.1 − 0.1 × 1 = −0.2.
+y(0.2) ≈ 0.99 vs exact cos 0.2 = 0.98007.
+Halving the step always makes a run stable.
+Only if the new step is below the stability limit.
+Each step costs more, but on stiff problems they need far fewer steps.
+NOAA says the GFS runs four times a day and forecasts up to 16 days ahead. The EMC page also describes a 3 km coupled research run that took about 40,000 seconds for each 24-hour forecast, using 233 nodes.
+Read as elapsed time, that is about 11.1 hours of computing per forecast day, so the model ran only about 2.16 times faster than real time. A forecast is a time-stepping solution, and the step size it can use is a large part of its cost.
+Replace derivatives with differences on a grid. For u_t = αu_xx, the explicit scheme is new u_i = u_i + r(u_(i+1) − 2u_i + u_(i−1)) with r = αΔt/Δx².
+In one space dimension the explicit heat scheme is stable only if r ≤ ½, so halving Δx cuts the largest stable Δt to a quarter.
+For this equation, implicit and Crank–Nicolson schemes are stable for any Δt but need a linear solve each step. Crank–Nicolson can still show false oscillations when Δt is large.
+Laplace’s equation u_xx + u_yy = 0 on a square grid gives a 5-point stencil: each inside point is the average of its four neighbours. Jacobi or Gauss–Seidel (Unit 4) solve it.
+For waves and flow, many explicit schemes need c Δt/Δx ≤ 1, the CFL condition, which links the time step to the grid spacing. Refining a grid by a factor k in both horizontal directions takes about k² times the columns and k times the steps, so about k³ times the work.
+Explicit heat stability, one space dimension
+Laplace 5-point, square grid
+CFL condition, many explicit wave schemes
+Horizontal refinement by k, CFL-limited step
+Find the largest stable explicit time step for Δx = 0.01 m and α = 1.0 × 10⁻⁴ m²/s (sample values).
+NOAA’s 2023 release describes a move of the GFS from 13 km to 9 km. Estimate the change in horizontal columns.
+Columns scale as 1/spacing²: (13/9)² = 2.086.
+Including a CFL-limited time step and the same number of layers, estimate the total cost increase.
+The step shrinks by 13/9 too: (13/9)³ = 3.014.
+A square plate has its four inside grid points at unknown temperatures. The top edge is at 100 °C and the other three edges at 0 °C. Find the four temperatures with the 5-point stencil.
+By left–right symmetry there are two unknowns: a in the upper row and b in the lower row.
+Upper: 4a = 100 + 0 + a + b. Lower: 4b = 0 + 0 + a + b.
+So 3b = a, and 3a − b = 100 gives 8b = 100.
+a = 37.5 °C and b = 12.5 °C.
+Halve Δx in the explicit heat scheme. What happens to the largest stable Δt?
+It becomes ¼ as large.
+In two horizontal directions plus time it is about 8×.
+When NOAA finished its supercomputer upgrade in August 2023, it said the added power would let the GFS move from a horizontal resolution of 13 kilometres to nine, so that smaller-scale features can be seen and simulated.
+This unit’s scaling shows why finer grids need bigger computers: 2.09 times as many columns and, with a CFL-limited time step, about 3 times the work for every forecast.
+Golden-section search shrinks a bracket around a single minimum to 0.618 of its width each step, with no derivatives and only one new function value.
+Gradient descent steps downhill: x ← x − α∇f. Too large an α diverges; too small an α crawls.
+Newton’s method for minimization solves ∇f = 0 using the Hessian; it converges quadratically near a minimum where the Hessian is positive definite.
+The power method repeatedly multiplies by A. If one eigenvalue is largest in size, the vector lines up with its eigenvector from almost any start, and the Rayleigh quotient gives the eigenvalue.
+Parallel computers split the work over many processors. The part that cannot be split limits the gain: with a serial fraction s, the speedup on N processors is at most 1/(s + (1 − s)/N), called Amdahl’s law.
+Golden-section factor
+Run time, at the sustained rate
+Amdahl’s law, best speedup
+The vectors are (2, 1), (5, 4), (14, 13), (41, 40) and (122, 121).
+Av = (365, 364), so λ ≈ (122 × 365 + 121 × 364)/(122² + 121²).
+A program is 5% serial. What is its best speedup on 100 processors, and on any number of processors?
+With N very large, S approaches 1/0.05.
+About 16.8 on 100 processors, and never more than 20.
+At best, how long does a 10,000-unknown dense solve (2n³/3 flops) take at 14.5 petaflops?
+6.67 × 10¹¹/(1.45 × 10¹⁶) = 4.6 × 10⁻⁵ s. Real programs run well below the rated speed.
+Add NOAA’s 20 petaflops of research machines. What is the total?
+A converged solution is a correct model.
+It still needs validation against observations.
+NASA GISS makes the code of its ModelE Earth system model freely available, and its GISTEMP surface-temperature analysis is updated about the 10th of every month. Open code and data let other people check the numerical methods behind climate science for themselves.
+If your test stops early, near 10⁻¹⁵, your spreadsheet is comparing rounded values. Test whether ((1 + value) − 1), with the outer brackets, is above 0 instead, or use Python.
+Computed values. Most spreadsheets store numbers in double precision, but some round when they compare or display them.
+Computed values, in radians. Bisection needs 20 steps to shrink the bracket below 10⁻⁶; Newton’s third step is already within 2 × 10⁻¹⁰ of the root.
+x₁ = 1 − (cos 1 − 1)/(−sin 1 − 1) = 0.750364, with x in radians.
+The root is 0.7390851.
+NOAA reports the Mauna Loa monthly mean was 429.18 ppm in November 2026.
+S₄ = (π/12)(4 sin π/4 + 2 sin π/2 + 4 sin 3π/4) = 2.00456. The end values sin 0 and sin π are both 0.
+NOAA said its 2023 supercomputer upgrade would let the GFS move from 13 km to 9 km resolution.
+Each step multiplies y by 1 − 2 × 0.1 = 0.8.
+0.64 (exact e^−0.4 = 0.670).
+Relative error, x ≠ 0
+Machine epsilon, double precision
+Elimination flops, large n
+Iterative solver, converges for ρ < 1
+Forward difference, error ∝ h
+Central difference, error ∝ h²
+Second difference, error ∝ h²
+Trapezoidal rule, error ∝ h²
+Simpson’s rule, weights 1, 4, 2, …, 4, 1; n even, error ∝ h⁴
+Euler, first order
+RK4, fourth order
+CFL condition
+Time-step limit cΔt/Δx ≤ 1 for many explicit wave and flow schemes.
+Machine epsilon
+Gap between 1 and the next larger floating-point number.
+Simpson’s rule
+Fourth-order integration with parabolas over pairs of equal intervals.
+Need a refresher? Review {links} in the Numerical Methods Toolkit, or go back to {back}.
+License:
+The course textbook for the calculus behind this subject; linked, not reproduced here.
+. Linked for free study only; Saving Planets is not affiliated with or endorsed by NPTEL or IIT Madras.
+Linked as a reading; not reproduced here.
+NOAA Global Monitoring Laboratory: Trends in atmospheric CO₂ (Mauna Loa)
