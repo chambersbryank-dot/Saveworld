@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "Jet fuel stores about 43 MJ/kg. In Wh/kg, that is about…",
+      "opts": [
+        "11,900",
+        "155",
+        "43,000",
+        "1190"
+      ],
+      "ok": 0,
+      "why": "43,000,000/3600 = 11,944.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "A battery stores 250 Wh/kg. In J/kg, that is…",
+      "opts": [
+        "69",
+        "900,000",
+        "90,000",
+        "250,000"
+      ],
+      "ok": 1,
+      "why": "250 × 3600.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "Why does an electric aircraft lose the range benefit that a jet gets late in its flight?",
+      "opts": [
+        "Its wings get smaller",
+        "Its motors stop at altitude",
+        "Its battery does not get lighter",
+        "Its battery gets heavier"
+      ],
+      "ok": 2,
+      "why": "A jet burns off its fuel and needs less thrust.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "Doubling battery specific energy, with all else the same, makes the range…",
+      "opts": [
+        "half as long",
+        "four times as long",
+        "the same",
+        "twice as long"
+      ],
+      "ok": 3,
+      "why": "Range is proportional to e.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "An electric drivetrain is about 90% efficient and a turbine about 35%. After allowing for this, a 48-to-1 energy gap becomes about…",
+      "opts": [
+        "48 to 1",
+        "123 to 1",
+        "19 to 1",
+        "1 to 1"
+      ],
+      "ok": 2,
+      "why": "48 × 0.35/0.90 = 18.7.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "Which mission suits today’s battery aircraft best?",
+      "opts": [
+        "Supersonic travel",
+        "Heavy long-range cargo",
+        "Short training flights",
+        "Flights across the Pacific"
+      ],
+      "ok": 2,
+      "why": "Range and payload are limited by battery weight.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "What flew in July 2026 at the Farnborough air show, according to NASA?",
+      "opts": [
+        "A megawatt-class hybrid-electric engine on a Saab 340B",
+        "A solar-powered helicopter",
+        "A nuclear-powered jet",
+        "A battery-powered airliner with 200 seats"
+      ],
+      "ok": 0,
+      "why": "GE Aerospace built the engine with NASA as a partner.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "What is a hybrid-electric aircraft?",
+      "opts": [
+        "One with no engines",
+        "One that flies only at night",
+        "One with two pilots",
+        "One that uses both fuel and electric power"
+      ],
+      "ok": 3,
+      "why": "Fuel gives range, and electric power helps when the most power is needed.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "A battery pack holds 200 kWh and supplies 100 kW. It lasts…",
+      "opts": [
+        "20 hours",
+        "2 hours",
+        "20,000 hours",
+        "0.5 hours"
+      ],
+      "ok": 1,
+      "why": "200/100 = 2.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "An electric aircraft uses 50 kWh on a flight. The grid makes 0.4 kg of CO₂ per kWh. Ignoring losses, the CO₂ is…",
+      "opts": [
+        "2 kg",
+        "200 kg",
+        "125 kg",
+        "20 kg"
+      ],
+      "ok": 3,
+      "why": "50 × 0.4 = 20.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "Why must an electric aircraft land with energy still in its battery?",
+      "opts": [
+        "Batteries explode when half full",
+        "Full batteries are lighter",
+        "Motors need cold batteries",
+        "Rules and safety need a reserve"
+      ],
+      "ok": 3,
+      "why": "It may have to wait, turn around or fly to another airport.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "A 5000 kg aircraft carries 1500 kg of batteries. The battery fraction is…",
+      "opts": [
+        "0.43",
+        "0.30",
+        "3.3",
+        "0.70"
+      ],
+      "ok": 1,
+      "why": "1500/5000.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "Raising L/D from 15 to 18 changes the range of an electric aircraft by…",
+      "opts": [
+        "+20%",
+        "−17%",
+        "+3%",
+        "nothing"
+      ],
+      "ok": 0,
+      "why": "Range is proportional to L/D: 18/15 = 1.2.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "Distributed electric propulsion means…",
+      "opts": [
+        "batteries at every airport",
+        "one motor in the tail",
+        "many small motors spread along the wing",
+        "power lines in the sky"
+      ],
+      "ok": 2,
+      "why": "NASA’s X-57 was designed to test the idea. The project ended in 2023 without a flight.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "What decides whether an electric flight is low-carbon?",
+      "opts": [
+        "The color of the cable",
+        "How the electricity was made",
+        "The number of propellers",
+        "The length of the runway"
+      ],
+      "ok": 1,
+      "why": "The emissions move from the aircraft to the power plant.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "A battery must deliver 300 kW. At 750 V, the current is…",
+      "opts": [
+        "400 A",
+        "4000 A",
+        "2.5 A",
+        "225 A"
+      ],
+      "ok": 0,
+      "why": "300,000/750 = 400.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "Why do electric aircraft designers want high voltage?",
+      "opts": [
+        "Lower current means thinner, lighter cables",
+        "It removes the need for insulation",
+        "It raises lift directly",
+        "It makes the battery hold more fuel"
+      ],
+      "ok": 0,
+      "why": "At high altitude, though, insulation gets harder.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "Specific energy is energy per…",
+      "opts": [
+        "passenger",
+        "unit of time",
+        "unit of volume",
+        "unit of mass"
+      ],
+      "ok": 3,
+      "why": "Energy per unit of volume is called energy density.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "Batteries for aircraft need cooling mostly because…",
+      "opts": [
+        "they are painted black",
+        "the sky is hot at cruise height",
+        "some of the energy turns into heat",
+        "cold batteries weigh more"
+      ],
+      "ok": 2,
+      "why": "High power for takeoff makes the most heat.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Electric and Hybrid Propulsion",
+      "q": "Fast charging a 400 kWh pack in half an hour needs a charger of about…",
+      "opts": [
+        "400 kW",
+        "800 kW",
+        "13 kW",
+        "200 kW"
+      ],
+      "ok": 1,
+      "why": "400/0.5 = 800, before losses.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Electric range",
+      "b": "R = (eη/g)(L/D)(m<sub>b</sub>/m)."
+    },
+    {
+      "f": "Wh to J",
+      "b": "Multiply by 3600."
+    },
+    {
+      "f": "Specific energy of jet fuel",
+      "b": "About 43 MJ/kg, or 11,944 Wh/kg."
+    },
+    {
+      "f": "Specific energy of the sample battery",
+      "b": "250 Wh/kg, or 0.9 MJ/kg."
+    },
+    {
+      "f": "Battery fraction",
+      "b": "Battery mass divided by aircraft mass."
+    },
+    {
+      "f": "Why the energy gap shrinks",
+      "b": "Electric drivetrains waste much less than turbines."
+    },
+    {
+      "f": "Battery mass during flight",
+      "b": "Constant. Fuel burns off, batteries do not."
+    },
+    {
+      "f": "Hybrid-electric aircraft",
+      "b": "Uses fuel and electric power together."
+    },
+    {
+      "f": "Power needed in level flight",
+      "b": "Weight × speed ÷ (L/D)."
+    },
+    {
+      "f": "Endurance of a battery",
+      "b": "Energy divided by power."
+    },
+    {
+      "f": "Reserve",
+      "b": "Energy kept for waiting or for another airport."
+    },
+    {
+      "f": "Grid intensity",
+      "b": "kg of CO₂ per kWh of electricity."
+    },
+    {
+      "f": "Best first electric missions",
+      "b": "Training and short regional flights."
+    },
+    {
+      "f": "Distributed propulsion",
+      "b": "Many motors along the wing."
+    },
+    {
+      "f": "NASA’s X-57 Maxwell",
+      "b": "An all-electric test aircraft. The project ended in 2023 without a flight."
+    },
+    {
+      "f": "Hybrid flight in July 2026",
+      "b": "A megawatt-class engine by GE Aerospace and NASA on a Saab 340B."
+    },
+    {
+      "f": "Doubling e",
+      "b": "Doubles the electric range."
+    },
+    {
+      "f": "Specific energy and energy density",
+      "b": "Per kilogram, and per liter."
+    },
+    {
+      "f": "Why high voltage",
+      "b": "Less current, so lighter cables."
+    },
+    {
+      "f": "Charging power",
+      "b": "Energy divided by charging time."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "Burning 1 kg of jet fuel makes about 3.16 kg of CO₂. Why more than 1 kg?",
+      "opts": [
+        "Burning creates new carbon",
+        "The carbon takes up oxygen from the air",
+        "Water in the fuel turns into CO₂",
+        "The fuel contains hidden CO₂"
+      ],
+      "ok": 1,
+      "why": "Two oxygen atoms join each carbon atom.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "EIA lists 9.75 kg of CO₂ per gallon of jet fuel. How much comes from 800 gallons?",
+      "opts": [
+        "82 kg",
+        "780 kg",
+        "78,000 kg",
+        "7800 kg"
+      ],
+      "ok": 3,
+      "why": "800 × 9.75 = 7800.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "An emission factor tells you…",
+      "opts": [
+        "how fast an engine burns fuel",
+        "how much CO₂ each unit of fuel makes",
+        "how many flights an airline makes",
+        "how warm the air gets"
+      ],
+      "ok": 1,
+      "why": "Multiply it by the amount of fuel.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "A flight makes 39,000 kg of CO₂. At 9.75 kg per gallon, how much fuel did it burn?",
+      "opts": [
+        "39,000 gal",
+        "400 gal",
+        "4000 gal",
+        "380,000 gal"
+      ],
+      "ok": 2,
+      "why": "39,000/9.75 = 4000.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "According to DOE’s Alternative Fuels Data Center, aviation makes about what share of all CO₂ worldwide?",
+      "opts": [
+        "12%",
+        "30%",
+        "2%",
+        "0.02%"
+      ],
+      "ok": 2,
+      "why": "Its share of transportation CO₂ is larger: 12%.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "What is the mass of CO₂ divided by the mass of the carbon in it?",
+      "opts": [
+        "32/12",
+        "44/12",
+        "12/44",
+        "16/12"
+      ],
+      "ok": 1,
+      "why": "CO₂ has a molar mass of 44 g/mol, and carbon 12 g/mol.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "Lifecycle CO₂ of a fuel includes…",
+      "opts": [
+        "burning the fuel only",
+        "making, moving and burning the fuel",
+        "only what the engine does not burn",
+        "building the airport only"
+      ],
+      "ok": 1,
+      "why": "It is also called well-to-wake CO₂.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "One US gallon is about…",
+      "opts": [
+        "3.785 L",
+        "1 L",
+        "0.264 L",
+        "4.55 L"
+      ],
+      "ok": 0,
+      "why": "The slightly larger imperial gallon is 4.55 L.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "A pound is 0.4536 kg. Jet fuel makes 21.50 lb of CO₂ per gallon. In kilograms, that is…",
+      "opts": [
+        "9.75 kg",
+        "47.4 kg",
+        "4.88 kg",
+        "21.0 kg"
+      ],
+      "ok": 0,
+      "why": "21.50 × 0.4536 = 9.75.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "Which of these is a non-CO₂ climate effect of aviation?",
+      "opts": [
+        "CO₂ from burning fuel",
+        "The weight of the passengers",
+        "CO₂ from making fuel",
+        "Contrails that spread into thin ice clouds"
+      ],
+      "ok": 3,
+      "why": "They trap outgoing heat for hours, while CO₂ stays for centuries.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "Two reports give different CO₂ totals for the same flight: 40 t and 48 t. What is the most likely honest reason?",
+      "opts": [
+        "One used liters and the other used seats",
+        "One counts combustion only, the other the whole lifecycle",
+        "CO₂ weighs less at altitude",
+        "The flight took place twice"
+      ],
+      "ok": 1,
+      "why": "Always check which stages a number covers.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "A flight burns 12,000 kg of fuel. At 3.16 kg of CO₂ per kg of fuel, how much CO₂ does it make?",
+      "opts": [
+        "117,000 kg",
+        "3800 kg",
+        "37,900 kg",
+        "12,000 kg"
+      ],
+      "ok": 2,
+      "why": "12,000 × 3.16 = 37,920.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "A fuel makes 73 g of CO₂ per MJ when burned and 16 g per MJ when it is made. Its lifecycle value is…",
+      "opts": [
+        "73 g/MJ",
+        "57 g/MJ",
+        "1168 g/MJ",
+        "89 g/MJ"
+      ],
+      "ok": 3,
+      "why": "73 + 16 = 89.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "Why does it matter if a factor is given per gallon, per liter or per kilogram?",
+      "opts": [
+        "The same fuel gives three different numbers",
+        "Only gallons are accurate",
+        "It does not matter",
+        "CO₂ changes with the unit"
+      ],
+      "ok": 0,
+      "why": "Write the unit next to every factor.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "An airport’s flights burn 500,000 gallons a day. At 9.75 kg per gallon, the CO₂ is…",
+      "opts": [
+        "488 t a day",
+        "51 t a day",
+        "48,750 t a day",
+        "4875 t a day"
+      ],
+      "ok": 3,
+      "why": "500,000 × 9.75 = 4,875,000 kg.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "What is a tonne of CO₂?",
+      "opts": [
+        "1000 L of CO₂",
+        "1000 lb of CO₂",
+        "1000 kg of CO₂",
+        "100 kg of CO₂"
+      ],
+      "ok": 2,
+      "why": "It is also written t CO₂ or metric ton.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "EIA lists 8.31 kg of CO₂ per gallon of aviation gasoline and 9.75 kg for jet fuel. A gallon of jet fuel makes…",
+      "opts": [
+        "twice as much",
+        "about 17% less",
+        "about 17% more",
+        "the same"
+      ],
+      "ok": 2,
+      "why": "9.75/8.31 = 1.17.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "Which step comes first in an honest CO₂ estimate?",
+      "opts": [
+        "Decide what is counted, and per what",
+        "Choose the lowest factor",
+        "Round the answer",
+        "Compare it with a car"
+      ],
+      "ok": 0,
+      "why": "The boundary and the unit fix what the number means.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "Two airlines burn the same fuel volume. The CO₂ from burning it is…",
+      "opts": [
+        "about the same",
+        "zero for the newer aircraft",
+        "higher for the larger airline",
+        "lower at night"
+      ],
+      "ok": 0,
+      "why": "Combustion CO₂ follows the fuel, not the airline.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviation and Climate: Counting CO₂",
+      "q": "For CO₂ from burning jet fuel, the best thing to measure is…",
+      "opts": [
+        "the flight time",
+        "the number of engines",
+        "the ticket price",
+        "the fuel used"
+      ],
+      "ok": 3,
+      "why": "Fuel carries all the carbon.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    }
+  ],
+  "cards": [
+    {
+      "f": "CO₂ from fuel volume",
+      "b": "m = EF × V."
+    },
+    {
+      "f": "EIA factor for jet fuel",
+      "b": "9.75 kg of CO₂ per gallon (21.50 lb)."
+    },
+    {
+      "f": "CO₂ per kg of jet fuel",
+      "b": "About 3.16 kg (textbook value)."
+    },
+    {
+      "f": "CO₂ over carbon",
+      "b": "44/12 = 3.67."
+    },
+    {
+      "f": "Combustion CO₂",
+      "b": "What leaves the engine."
+    },
+    {
+      "f": "Lifecycle CO₂",
+      "b": "Making, moving and burning the fuel."
+    },
+    {
+      "f": "Aviation’s share of all CO₂",
+      "b": "2% worldwide (DOE)."
+    },
+    {
+      "f": "Aviation’s share of transportation CO₂",
+      "b": "12% worldwide (DOE)."
+    },
+    {
+      "f": "US gallon",
+      "b": "3.785 L."
+    },
+    {
+      "f": "Tonne",
+      "b": "1000 kg."
+    },
+    {
+      "f": "5000 gallons of jet fuel",
+      "b": "48,750 kg of CO₂."
+    },
+    {
+      "f": "Non-CO₂ effects",
+      "b": "Contrails, nitrogen oxides, water vapor and particles."
+    },
+    {
+      "f": "Aviation gasoline factor (EIA)",
+      "b": "8.31 kg of CO₂ per gallon."
+    },
+    {
+      "f": "Pounds to kilograms",
+      "b": "Multiply by 0.4536."
+    },
+    {
+      "f": "Why two CO₂ totals can both be right",
+      "b": "They may count different stages."
+    },
+    {
+      "f": "Best input for a CO₂ estimate",
+      "b": "The fuel burned."
+    },
+    {
+      "f": "System boundary",
+      "b": "The list of what a number counts."
+    },
+    {
+      "f": "g CO₂ per MJ",
+      "b": "Compares fuels with different energy content."
+    },
+    {
+      "f": "A quick check for any CO₂ claim",
+      "b": "Ask: per what, and which stages?"
+    },
+    {
+      "f": "Jet fuel’s carbon content",
+      "b": "About 86% by mass (textbook value)."
+    }
+  ]
+}

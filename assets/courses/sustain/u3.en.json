@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "In cruise, higher L/D means…",
+      "opts": [
+        "more CO₂ per kg of fuel",
+        "a higher stall speed",
+        "less fuel for the same trip",
+        "more thrust for the same weight"
+      ],
+      "ok": 2,
+      "why": "Thrust in level flight is weight divided by L/D.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "A wing’s induced drag coefficient is C<sub>L</sub>²/(πeAR). Doubling AR…",
+      "opts": [
+        "quarters it",
+        "halves it",
+        "leaves it unchanged",
+        "doubles it"
+      ],
+      "ok": 1,
+      "why": "It goes as 1/AR.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "A wing has a span of 30 m and an area of 100 m². Its aspect ratio is…",
+      "opts": [
+        "3.3",
+        "3000",
+        "0.30",
+        "9.0"
+      ],
+      "ok": 3,
+      "why": "30²/100 = 9.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "What is the main reason to brace a long, thin wing with struts?",
+      "opts": [
+        "To raise its skin friction",
+        "To hold more passengers",
+        "To keep it light and stiff",
+        "To make it noisier"
+      ],
+      "ok": 2,
+      "why": "The strut carries part of the bending load.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "A jet flies with L/D = 18 and weighs 720 kN. The thrust it needs in level cruise is…",
+      "opts": [
+        "720 kN",
+        "13 MN",
+        "40 kN",
+        "18 kN"
+      ],
+      "ok": 2,
+      "why": "720/18 = 40.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "For a jet with x = Rc/(V·L/D) = 0.10, the fuel fraction 1 − e^(−x) is about…",
+      "opts": [
+        "0.095",
+        "0.90",
+        "0.0095",
+        "0.10 exactly"
+      ],
+      "ok": 0,
+      "why": "1 − 0.9048 = 0.0952.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "What did NASA say in April 2025 about its X-66 truss-braced demonstrator?",
+      "opts": [
+        "Under Boeing’s proposal, work on it would pause while the partners look at thin wings",
+        "It had entered airline service",
+        "It had finished its flight tests",
+        "It would fly to the Moon"
+      ],
+      "ok": 0,
+      "why": "The proposal centers on a ground testbed for long, thin wings.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "NASA and Boeing tested a truss-braced wing model in December 2025. Where?",
+      "opts": [
+        "In a wind tunnel",
+        "On a scheduled airline flight",
+        "In orbit",
+        "In a water tank for ships"
+      ],
+      "ok": 0,
+      "why": "The half-aircraft model was set up for takeoff and landing conditions.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "Why not simply give every airliner a very long wing?",
+      "opts": [
+        "Air pressure falls with span",
+        "Weight and airport gate size set limits",
+        "Long wings have more induced drag",
+        "Long wings make no lift"
+      ],
+      "ok": 1,
+      "why": "Folding tips and struts are two ways around the limits.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "L/D rises from 17 to 20. Level-flight thrust for the same weight falls by…",
+      "opts": [
+        "18%",
+        "15%",
+        "85%",
+        "3%"
+      ],
+      "ok": 1,
+      "why": "1 − 17/20 = 0.15.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "At C<sub>L</sub> = 0.5, an airplane has C<sub>D</sub> = 0.025. Its L/D is…",
+      "opts": [
+        "20",
+        "12.5",
+        "0.05",
+        "200"
+      ],
+      "ok": 0,
+      "why": "0.5/0.025 = 20.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "In the Breguet equation, c is the thrust-specific fuel consumption. If c falls by 10%, the fuel for a short trip falls by…",
+      "opts": [
+        "about 1%",
+        "about 10%",
+        "about 50%",
+        "nothing"
+      ],
+      "ok": 1,
+      "why": "For small x, the fuel fraction is close to x, and x is proportional to c.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "A better wing makes the airplane 4% heavier but cuts its fuel fraction by 14%. The net fuel saving is about…",
+      "opts": [
+        "18%",
+        "10% more fuel",
+        "14%",
+        "11%"
+      ],
+      "ok": 3,
+      "why": "1 − 0.86 × 1.04 = 0.106.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "Which part of drag depends on making lift?",
+      "opts": [
+        "Drag of an antenna",
+        "Skin friction",
+        "Induced drag",
+        "Drag of the landing gear"
+      ],
+      "ok": 2,
+      "why": "It comes from the vortices at the wingtips.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "Laminar flow on a wing saves fuel because it…",
+      "opts": [
+        "raises the weight",
+        "raises the angle of attack",
+        "removes gravity",
+        "lowers skin friction"
+      ],
+      "ok": 3,
+      "why": "Smooth layers of air rub less than turbulent ones.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "Why does the fuel saved also save more fuel?",
+      "opts": [
+        "Empty tanks make thrust",
+        "Engines run without fuel",
+        "Fuel gets better with age",
+        "A lighter airplane needs less lift and less drag"
+      ],
+      "ok": 3,
+      "why": "Designers call it a virtuous circle, the reverse of the weight spiral.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "C<sub>Di</sub> is 0.0104 at AR = 9. At AR = 18 with the same C<sub>L</sub> and e, it is…",
+      "opts": [
+        "0.0026",
+        "0.0052",
+        "0.0104",
+        "0.0208"
+      ],
+      "ok": 1,
+      "why": "Double the aspect ratio, half the value.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "Which bird’s wings are the best model for low induced drag?",
+      "opts": [
+        "The sparrow",
+        "The chicken",
+        "The penguin",
+        "The albatross"
+      ],
+      "ok": 3,
+      "why": "Its wings are long and thin.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "The fuel fraction of a flight is…",
+      "opts": [
+        "empty weight divided by fuel",
+        "tank volume divided by wing area",
+        "fuel burned divided by starting weight",
+        "fuel burned divided by distance"
+      ],
+      "ok": 2,
+      "why": "The Breguet equation gives 1 − e^(−Rc/(V·L/D)).",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Aerodynamic Efficiency",
+      "q": "Two flights are alike except that one is twice as long. Its fuel fraction is…",
+      "opts": [
+        "larger, but less than twice as large",
+        "the same",
+        "half as large",
+        "exactly twice as large"
+      ],
+      "ok": 0,
+      "why": "The exponential bends the curve, because the airplane gets lighter as it goes.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fuel fraction for a jet",
+      "b": "1 − e^(−Rc/(V·L/D))."
+    },
+    {
+      "f": "Induced drag coefficient",
+      "b": "C<sub>Di</sub> = C<sub>L</sub>²/(πeAR)."
+    },
+    {
+      "f": "Aspect ratio",
+      "b": "AR = b²/S."
+    },
+    {
+      "f": "Thrust in level cruise",
+      "b": "Weight divided by L/D."
+    },
+    {
+      "f": "Truss-braced wing",
+      "b": "A long, thin wing held by struts."
+    },
+    {
+      "f": "Why bracing helps",
+      "b": "The strut shares the bending load, so the wing can be thin and light."
+    },
+    {
+      "f": "L/D from C<sub>L</sub> and C<sub>D</sub>",
+      "b": "L/D = C<sub>L</sub>/C<sub>D</sub>."
+    },
+    {
+      "f": "Limits on wingspan",
+      "b": "Weight, flutter and gate size."
+    },
+    {
+      "f": "Folding wingtip",
+      "b": "Gives a longer span in the air and a shorter one at the gate."
+    },
+    {
+      "f": "Laminar flow",
+      "b": "Smooth layers of air with low skin friction."
+    },
+    {
+      "f": "Status of NASA’s X-66 (April 2025)",
+      "b": "NASA and Boeing were weighing a plan to pause it and study thin wings on the ground."
+    },
+    {
+      "f": "Small x in 1 − e^(−x)",
+      "b": "The result is close to x."
+    },
+    {
+      "f": "L/D from 17 to 20 on a 3000 km cruise",
+      "b": "About 14% less fuel, with the sample values of this unit."
+    },
+    {
+      "f": "Oswald factor e",
+      "b": "How close a wing comes to the ideal lift distribution."
+    },
+    {
+      "f": "Virtuous circle",
+      "b": "Less fuel means less weight, less drag and still less fuel."
+    },
+    {
+      "f": "Drag at zero lift",
+      "b": "C<sub>D0</sub>: friction and pressure drag."
+    },
+    {
+      "f": "Aspect ratio 9 to 12",
+      "b": "Induced drag coefficient falls by a quarter."
+    },
+    {
+      "f": "Semispan model",
+      "b": "Half an aircraft mounted on a wind-tunnel floor."
+    },
+    {
+      "f": "Added wing weight",
+      "b": "It takes back part of an aerodynamic gain."
+    },
+    {
+      "f": "c in the Breguet equation",
+      "b": "Fuel burned per unit of thrust and time."
+    }
+  ]
+}
