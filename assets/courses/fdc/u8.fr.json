@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Rétroaction et commande PID","q":"Pour K/(s(s + 2)) en boucle unitaire avec K = 16, ζ vaut…","opts":["0.25","0.7","4","1"],"ok":0,"why":"1/√K.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"mc","topic":"Rétroaction et commande PID","q":"L’action intégrale…","opts":["supprime l’erreur statique","ajoute de l’amortissement","ajoute seulement du bruit","rien"],"ok":0,"why":"PID.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"mc","topic":"Rétroaction et commande PID","q":"Le système 1/(s(s + 2)) a K<sub>p</sub> = 16. Quel K<sub>d</sub> donne ζ = 0,7 ?","opts":["3.6","16","0.7","2"],"ok":0,"why":"Résolu.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"mc","topic":"Rétroaction et commande PID","q":"Pour K/(s(s + 2)) en boucle unitaire avec K = 16, l’erreur à une rampe unité vaut…","opts":["0.125","0","1","2"],"ok":0,"why":"2/K.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"mc","topic":"Rétroaction et commande PID","q":"Pour K/(s(s + 2)) avec K = 25, la boucle fermée a…","ok":0,"why":"s² + 2s + 25: ω_n = 5, ζ = 2/(2 × 5)","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["ω_n = 5, ζ = 0.2","ω_n = 25, ζ = 0.04","ω_n = 5, ζ = 0.4","ω_n = 2, ζ = 0.5"]},{"type":"mc","topic":"Rétroaction et commande PID","q":"Pour K/(s(s + 2)), quel K donne ζ = 0,5 ?","ok":0,"why":"1/√K = 0.5  ⇒  K = 4","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["4","2","1","0.5"]},{"type":"mc","topic":"Rétroaction et commande PID","q":"L’erreur de traînage pour K/(s(s + 2)) avec K = 4 vaut…","ok":0,"why":"2/K = 2/4","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["0.5","0.25","2","0"]},{"type":"mc","topic":"Rétroaction et commande PID","q":"Commande PD (K_p + K_d s) sur 1/(s(s + 2)) avec K_p = 25. Quel K_d donne ζ = 0,6 ?","ok":0,"why":"s² + (2 + K_d)s + 25;  2 + K_d = 2 × 0.6 × 5 = 6","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["4","6","3","0.6"]},{"type":"mc","topic":"Rétroaction et commande PID","q":"La boucle K/(s(s + 2)) est de type…","ok":0,"why":"Un intégrateur 1/s.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["1","0","2","3"]},{"type":"mc","topic":"Rétroaction et commande PID","q":"Retour unitaire autour de 4/(s + 2). L’erreur statique à l’échelon unité vaut…","ok":0,"why":"K_pos = G(0) = 2;  1/(1 + 2) = 0.333","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["0.333","0","0.5","2"]},{"type":"tf","topic":"Rétroaction et commande PID","q":"Ajouter une action intégrale augmente le type de la boucle d’une unité.","ok":true,"why":"K_i/s ajoute un intégrateur à la boucle.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"tf","topic":"Rétroaction et commande PID","q":"L’action dérivée annule l’erreur statique à l’échelon.","ok":false,"why":"Une erreur constante a une dérivée nulle : le terme D n’y peut rien.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"mc","topic":"Rétroaction et commande PID","q":"Gain proportionnel K = 10 sur 4/(s + 2) avec retour unitaire. L’erreur à l’échelon unité vaut environ…","ok":0,"why":"K_pos = 10 × 2 = 20;  1/21 = 0.048","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["0.048","0.10","0.20","0"]},{"type":"mc","topic":"Rétroaction et commande PID","q":"Quel terme du PID réagit à la vitesse de variation de l’erreur ?","ok":0,"why":"K_d de/dt","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["D","P","I","aucun"]},{"type":"mc","topic":"Rétroaction et commande PID","q":"Un pilote automatique de tangage subit un moment perturbateur constant. Quel terme ramène l’erreur d’assiette exactement à zéro ?","ok":0,"why":"Seule l’intégrale continue d’ajouter de la commande tant qu’il reste une erreur.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["I","P","D","un P plus grand"]},{"type":"mc","topic":"Rétroaction et commande PID","q":"K_p = 16, K_d = 3,6 sur 1/(s(s + 2)) donne l’équation caractéristique…","ok":0,"why":"s(s + 2) + 3.6s + 16","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["s² + 5.6s + 16","s² + 2s + 16","s² + 3.6s + 16","s² + 5.6s + 19.6"]},{"type":"tf","topic":"Rétroaction et commande PID","q":"Pour K/(s(s + 2)), passer K de 4 à 100 fait baisser ζ de 0,5 à 0,1.","ok":true,"why":"ζ = 1/√K: 1/2 and 1/10","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"mc","topic":"Rétroaction et commande PID","q":"Pour K/(s(s + 2)) avec K = 16, le temps d’établissement à 2 % vaut environ…","ok":0,"why":"ζω_n = 1 pour tout K > 1, donc t_s ≈ 4/1.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["4 s","1 s","0.25 s","16 s"]},{"type":"mc","topic":"Rétroaction et commande PID","q":"La constante d’erreur de vitesse K_v de 16/(s(s + 2)) vaut…","ok":0,"why":"lim s→0 s × 16/(s(s + 2)) = 16/2","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["8","16","2","0.125"]},{"type":"tf","topic":"Rétroaction et commande PID","q":"Le gain dérivé amplifie le bruit de mesure à haute fréquence.","ok":true,"why":"Le gain de K_d s croît avec la fréquence.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"}],"cards":[{"f":"Rétroaction","b":"Agir sur l’erreur mesurée."},{"f":"K_p","b":"Gain proportionnel."},{"f":"K_i","b":"Gain intégral."},{"f":"K_d","b":"Gain dérivé."},{"f":"Classe du système","b":"Nombre d’intégrateurs dans la boucle."},{"f":"Erreur statique","b":"Erreur après les transitoires."},{"f":"Équation caractéristique","b":"1 + C(s)G(s) = 0"},{"f":"Action proportionnelle","b":"réponse plus rapide, souvent moins amortie"},{"f":"Action dérivée","b":"ajoute de l’amortissement"},{"f":"Action intégrale","b":"annule l’erreur statique"},{"f":"PID","b":"u = K_p e + K_i∫e dt + K_d de/dt"},{"f":"Erreur à l’échelon, type 0","b":"1/(1 + K_pos)"},{"f":"Erreur à l’échelon, type 1","b":"0"},{"f":"Erreur à la rampe, type 1","b":"1/K_v"},{"f":"K_pos","b":"lim s→0 CG"},{"f":"K_v","b":"lim s→0 sCG"},{"f":"Gain K sur 1/(s(s + 2))","b":"ω_n = √K,  ζ = 1/√K"},{"f":"Rejet de perturbation","b":"un gain de boucle élevé réduit l’effet des perturbations"},{"f":"Augmentation de stabilité","b":"rétroaction qui amortit un mode de l’avion"},{"f":"Emballement de l’intégrateur","b":"l’intégrale s’accumule pendant la saturation de l’actionneur"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "Pour K/(s(s + 2)) en boucle unitaire avec K = 16, ζ vaut…",
+      "opts": [
+        "0.25",
+        "0.50",
+        "0.125",
+        "4.00"
+      ],
+      "ok": 0,
+      "why": "ω<sub>n</sub> = 4 et 2ζω<sub>n</sub> = 2.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "On ajoute une action intégrale surtout pour…",
+      "opts": [
+        "ajouter de l’amortissement",
+        "supprimer l’erreur statique",
+        "réduire le bruit des capteurs",
+        "accélérer l’actionneur"
+      ],
+      "ok": 1,
+      "why": "Elle continue d’augmenter la commande tant qu’il reste une erreur.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "Le système 1/(s(s + 2)) a K<sub>p</sub> = 16. Quel K<sub>d</sub> donne ζ = 0.7 ?",
+      "opts": [
+        "11.2",
+        "5.6",
+        "3.6",
+        "0.7"
+      ],
+      "ok": 2,
+      "why": "2 + K<sub>d</sub> = 2 × 0.7 × 4 = 5.6.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "Pour K/(s(s + 2)) en boucle unitaire avec K = 16, l’erreur à une rampe unité vaut…",
+      "opts": [
+        "0.0625",
+        "0",
+        "8",
+        "0.125"
+      ],
+      "ok": 3,
+      "why": "2/K = 2/16.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "Pour K/(s(s + 2)) avec K = 25, la boucle fermée a…",
+      "opts": [
+        "ω<sub>n</sub> = 2, ζ = 0.5",
+        "ω<sub>n</sub> = 5, ζ = 0.4",
+        "ω<sub>n</sub> = 5, ζ = 0.2",
+        "ω<sub>n</sub> = 25, ζ = 0.04"
+      ],
+      "ok": 2,
+      "why": "s² + 2s + 25: ω<sub>n</sub> = 5, ζ = 2/(2 × 5).",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "Pour K/(s(s + 2)), quel K donne ζ = 0.5 ?",
+      "opts": [
+        "0.5",
+        "2",
+        "1",
+        "4"
+      ],
+      "ok": 3,
+      "why": "1/√K = 0.5  ⇒  K = 4.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "L’erreur de traînage pour K/(s(s + 2)) avec K = 4 vaut…",
+      "opts": [
+        "0.25",
+        "0.5",
+        "2",
+        "0"
+      ],
+      "ok": 1,
+      "why": "2/K = 2/4.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "Commande PD (K<sub>p</sub> + K<sub>d</sub> s) sur 1/(s(s + 2)) avec K<sub>p</sub> = 25. Quel K<sub>d</sub> donne ζ = 0.6 ?",
+      "opts": [
+        "3",
+        "4",
+        "6",
+        "0.6"
+      ],
+      "ok": 1,
+      "why": "s² + (2 + K<sub>d</sub>)s + 25;  2 + K<sub>d</sub> = 2 × 0.6 × 5 = 6.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "La boucle K/(s(s + 2)) est de type…",
+      "opts": [
+        "0",
+        "1",
+        "3",
+        "2"
+      ],
+      "ok": 1,
+      "why": "Un intégrateur 1/s.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "Retour unitaire autour de 4/(s + 2). L’erreur statique à l’échelon unité vaut…",
+      "opts": [
+        "0.333",
+        "2",
+        "0",
+        "0.5"
+      ],
+      "ok": 0,
+      "why": "K<sub>pos</sub> = G(0) = 2;  1/(1 + 2) = 0.333.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "Ajouter une action intégrale à une boucle de type 0 rend son erreur à l’échelon…",
+      "opts": [
+        "nulle, si la boucle reste stable",
+        "deux fois plus grande",
+        "inchangée",
+        "infinie"
+      ],
+      "ok": 0,
+      "why": "La boucle devient de type 1.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "Une boucle a une erreur constante. Le terme dérivé apporte alors…",
+      "opts": [
+        "la moitié du terme proportionnel",
+        "une oscillation entretenue",
+        "rien",
+        "une correction croissante"
+      ],
+      "ok": 2,
+      "why": "La dérivée d’une constante est nulle.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "Gain proportionnel K = 10 sur 4/(s + 2) avec retour unitaire. L’erreur à l’échelon unité vaut environ…",
+      "opts": [
+        "0.048",
+        "0.10",
+        "0",
+        "0.20"
+      ],
+      "ok": 0,
+      "why": "K<sub>pos</sub> = 10 × 2 = 20;  1/21 = 0.048.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "Quel terme du PID réagit à la vitesse de variation de l’erreur ?",
+      "opts": [
+        "aucun",
+        "I",
+        "P",
+        "D"
+      ],
+      "ok": 3,
+      "why": "K<sub>d</sub> de/dt.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "Un pilote automatique de tangage subit un moment perturbateur constant. Quel terme ramène l’erreur d’assiette exactement à zéro ?",
+      "opts": [
+        "P",
+        "D",
+        "un P plus grand",
+        "I"
+      ],
+      "ok": 3,
+      "why": "Seule l’intégrale continue d’ajouter de la commande tant qu’il reste une erreur.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "K<sub>p</sub> = 16, K<sub>d</sub> = 3.6 sur 1/(s(s + 2)) donne l’équation caractéristique…",
+      "opts": [
+        "s² + 3.6s + 16",
+        "s² + 2s + 16",
+        "s² + 5.6s + 16",
+        "s² + 5.6s + 19.6"
+      ],
+      "ok": 2,
+      "why": "s(s + 2) + 3.6s + 16.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "Pour K/(s(s + 2)), passer K de 4 à 100 fait passer ζ de 0.5 à…",
+      "opts": [
+        "0.1",
+        "0.5, sans changement",
+        "2.5",
+        "0.02"
+      ],
+      "ok": 0,
+      "why": "ζ = 1/√K = 1/10.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "Pour K/(s(s + 2)) avec K = 16, le temps d’établissement à 2 % vaut environ…",
+      "opts": [
+        "1 s",
+        "16 s",
+        "4 s",
+        "0.25 s"
+      ],
+      "ok": 2,
+      "why": "ζω<sub>n</sub> = 1 pour tout K > 1, donc t<sub>s</sub> ≈ 4/1.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "La constante d’erreur de vitesse K<sub>v</sub> de 16/(s(s + 2)) vaut…",
+      "opts": [
+        "2",
+        "0.125",
+        "16",
+        "8"
+      ],
+      "ok": 3,
+      "why": "lim s→0 s × 16/(s(s + 2)) = 16/2.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Rétroaction et commande PID",
+      "q": "Un capteur bruité pose surtout problème pour…",
+      "opts": [
+        "le gain intégral",
+        "le gain dérivé",
+        "le gain proportionnel",
+        "le signal de consigne"
+      ],
+      "ok": 1,
+      "why": "Le gain de K<sub>d</sub> s croît avec la fréquence : le bruit rapide est donc amplifié.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Rétroaction",
+      "b": "Agir sur l’erreur mesurée."
+    },
+    {
+      "f": "K<sub>p</sub>",
+      "b": "Gain proportionnel."
+    },
+    {
+      "f": "K<sub>i</sub>",
+      "b": "Gain intégral."
+    },
+    {
+      "f": "K<sub>d</sub>",
+      "b": "Gain dérivé."
+    },
+    {
+      "f": "Type du système",
+      "b": "Nombre d’intégrateurs dans la boucle."
+    },
+    {
+      "f": "Erreur statique",
+      "b": "Erreur après les transitoires."
+    },
+    {
+      "f": "Pôles en boucle fermée d’une boucle unitaire",
+      "b": "Les racines de 1 + C(s)G(s) = 0."
+    },
+    {
+      "f": "Action proportionnelle",
+      "b": "réponse plus rapide, souvent moins amortie"
+    },
+    {
+      "f": "Action dérivée",
+      "b": "ajoute de l’amortissement"
+    },
+    {
+      "f": "Action intégrale",
+      "b": "annule l’erreur statique"
+    },
+    {
+      "f": "PID",
+      "b": "u = K<sub>p</sub> e + K<sub>i</sub>∫e dt + K<sub>d</sub> de/dt"
+    },
+    {
+      "f": "Erreur à l’échelon, type 0",
+      "b": "1/(1 + K<sub>pos</sub>)"
+    },
+    {
+      "f": "Erreur à l’échelon, type 1",
+      "b": "0"
+    },
+    {
+      "f": "Erreur à la rampe, type 1",
+      "b": "1/K<sub>v</sub>"
+    },
+    {
+      "f": "K<sub>pos</sub>",
+      "b": "lim s→0 CG"
+    },
+    {
+      "f": "K<sub>v</sub>",
+      "b": "lim s→0 sCG"
+    },
+    {
+      "f": "Gain K sur 1/(s(s + 2))",
+      "b": "ω<sub>n</sub> = √K,  ζ = 1/√K"
+    },
+    {
+      "f": "Rejet de perturbation",
+      "b": "un gain de boucle élevé réduit l’effet des perturbations"
+    },
+    {
+      "f": "Augmentation de stabilité",
+      "b": "rétroaction qui amortit un mode de l’avion"
+    },
+    {
+      "f": "Emballement de l’intégrateur",
+      "b": "l’intégrale s’accumule pendant la saturation de l’actionneur"
+    }
+  ]
+}

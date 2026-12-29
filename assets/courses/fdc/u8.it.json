@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Retroazione e controllo PID","q":"Per K/(s(s + 2)) in un anello unitario con K = 16, ζ è…","opts":["0.25","0.7","4","1"],"ok":0,"why":"1/√K.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"mc","topic":"Retroazione e controllo PID","q":"L’azione integrale…","opts":["elimina l’errore a regime","aggiunge smorzamento","aggiunge solo rumore","niente"],"ok":0,"why":"PID.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"mc","topic":"Retroazione e controllo PID","q":"L’impianto 1/(s(s + 2)) ha K<sub>p</sub> = 16. Quale K<sub>d</sub> dà ζ = 0,7?","opts":["3.6","16","0.7","2"],"ok":0,"why":"Svolto.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"mc","topic":"Retroazione e controllo PID","q":"Per K/(s(s + 2)) in un anello unitario con K = 16, l’errore alla rampa unitaria è…","opts":["0.125","0","1","2"],"ok":0,"why":"2/K.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"mc","topic":"Retroazione e controllo PID","q":"Per K/(s(s + 2)) con K = 25, l’anello chiuso ha…","ok":0,"why":"s² + 2s + 25: ω_n = 5, ζ = 2/(2 × 5)","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["ω_n = 5, ζ = 0.2","ω_n = 25, ζ = 0.04","ω_n = 5, ζ = 0.4","ω_n = 2, ζ = 0.5"]},{"type":"mc","topic":"Retroazione e controllo PID","q":"Per K/(s(s + 2)), quale K dà ζ = 0,5?","ok":0,"why":"1/√K = 0.5  ⇒  K = 4","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["4","2","1","0.5"]},{"type":"mc","topic":"Retroazione e controllo PID","q":"L’errore alla rampa unitaria per K/(s(s + 2)) con K = 4 è…","ok":0,"why":"2/K = 2/4","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["0.5","0.25","2","0"]},{"type":"mc","topic":"Retroazione e controllo PID","q":"Controllo PD (K_p + K_d s) su 1/(s(s + 2)) con K_p = 25. Quale K_d dà ζ = 0,6?","ok":0,"why":"s² + (2 + K_d)s + 25;  2 + K_d = 2 × 0.6 × 5 = 6","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["4","6","3","0.6"]},{"type":"mc","topic":"Retroazione e controllo PID","q":"L’anello K/(s(s + 2)) è di tipo…","ok":0,"why":"Un integratore 1/s.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["1","0","2","3"]},{"type":"mc","topic":"Retroazione e controllo PID","q":"Retroazione unitaria attorno a 4/(s + 2). L’errore a regime al gradino unitario è…","ok":0,"why":"K_pos = G(0) = 2;  1/(1 + 2) = 0.333","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["0.333","0","0.5","2"]},{"type":"tf","topic":"Retroazione e controllo PID","q":"Aggiungere azione integrale alza il tipo del sistema di uno.","ok":true,"why":"K_i/s aggiunge un integratore all’anello.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"tf","topic":"Retroazione e controllo PID","q":"L’azione derivativa annulla l’errore a regime al gradino.","ok":false,"why":"Un errore costante ha derivata nulla: il termine D non agisce.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"mc","topic":"Retroazione e controllo PID","q":"Guadagno proporzionale K = 10 su 4/(s + 2) con retroazione unitaria. L’errore al gradino unitario è circa…","ok":0,"why":"K_pos = 10 × 2 = 20;  1/21 = 0.048","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["0.048","0.10","0.20","0"]},{"type":"mc","topic":"Retroazione e controllo PID","q":"Quale termine PID risponde a quanto velocemente cambia l’errore?","ok":0,"why":"K_d de/dt","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["D","P","I","nessuno"]},{"type":"mc","topic":"Retroazione e controllo PID","q":"Un autopilota di beccheggio subisce un momento di disturbo costante. Quale termine riporta l’errore di assetto esattamente a zero?","ok":0,"why":"Solo l’integrale continua ad aggiungere comando finché resta un errore.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["I","P","D","un P maggiore"]},{"type":"mc","topic":"Retroazione e controllo PID","q":"K_p = 16, K_d = 3,6 su 1/(s(s + 2)) dà l’equazione caratteristica…","ok":0,"why":"s(s + 2) + 3.6s + 16","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["s² + 5.6s + 16","s² + 2s + 16","s² + 3.6s + 16","s² + 5.6s + 19.6"]},{"type":"tf","topic":"Retroazione e controllo PID","q":"Per K/(s(s + 2)), portare K da 4 a 100 abbassa ζ da 0,5 a 0,1.","ok":true,"why":"ζ = 1/√K: 1/2 and 1/10","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"mc","topic":"Retroazione e controllo PID","q":"Per K/(s(s + 2)) con K = 16, il tempo di assestamento al 2% è circa…","ok":0,"why":"ζω_n = 1 per ogni K > 1, quindi t_s ≈ 4/1.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["4 s","1 s","0.25 s","16 s"]},{"type":"mc","topic":"Retroazione e controllo PID","q":"La costante di errore di velocità K_v di 16/(s(s + 2)) è…","ok":0,"why":"lim s→0 s × 16/(s(s + 2)) = 16/2","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["8","16","2","0.125"]},{"type":"tf","topic":"Retroazione e controllo PID","q":"Il guadagno derivativo amplifica il rumore del sensore ad alta frequenza.","ok":true,"why":"Il guadagno di K_d s cresce con la frequenza.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"}],"cards":[{"f":"Retroazione","b":"Agire sull’errore misurato."},{"f":"K_p","b":"Guadagno proporzionale."},{"f":"K_i","b":"Guadagno integrale."},{"f":"K_d","b":"Guadagno derivativo."},{"f":"Tipo del sistema","b":"Numero di integratori nell’anello."},{"f":"Errore a regime","b":"Errore dopo i transitori."},{"f":"Equazione caratteristica","b":"1 + C(s)G(s) = 0"},{"f":"Azione proporzionale","b":"risposta più rapida, spesso meno smorzata"},{"f":"Azione derivativa","b":"aggiunge smorzamento"},{"f":"Azione integrale","b":"annulla l’errore a regime"},{"f":"PID","b":"u = K_p e + K_i∫e dt + K_d de/dt"},{"f":"Errore al gradino, tipo 0","b":"1/(1 + K_pos)"},{"f":"Errore al gradino, tipo 1","b":"0"},{"f":"Errore alla rampa, tipo 1","b":"1/K_v"},{"f":"K_pos","b":"lim s→0 CG"},{"f":"K_v","b":"lim s→0 sCG"},{"f":"Guadagno K su 1/(s(s + 2))","b":"ω_n = √K,  ζ = 1/√K"},{"f":"Reiezione dei disturbi","b":"un alto guadagno d’anello riduce l’effetto dei disturbi"},{"f":"Aumento di stabilità","b":"retroazione che smorza un modo del velivolo"},{"f":"Windup dell’integratore","b":"l’integrale cresce mentre l’attuatore è saturo"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "Per K/(s(s + 2)) in un anello unitario con K = 16, ζ è…",
+      "opts": [
+        "0.25",
+        "0.50",
+        "0.125",
+        "4.00"
+      ],
+      "ok": 0,
+      "why": "ω<sub>n</sub> = 4 e 2ζω<sub>n</sub> = 2.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "L’azione integrale si aggiunge soprattutto per…",
+      "opts": [
+        "aggiungere smorzamento",
+        "eliminare l’errore a regime",
+        "ridurre il rumore dei sensori",
+        "velocizzare l’attuatore"
+      ],
+      "ok": 1,
+      "why": "Continua ad aumentare il comando finché resta un errore.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "L’impianto 1/(s(s + 2)) ha K<sub>p</sub> = 16. Quale K<sub>d</sub> dà ζ = 0.7?",
+      "opts": [
+        "11.2",
+        "5.6",
+        "3.6",
+        "0.7"
+      ],
+      "ok": 2,
+      "why": "2 + K<sub>d</sub> = 2 × 0.7 × 4 = 5.6.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "Per K/(s(s + 2)) in un anello unitario con K = 16, l’errore alla rampa unitaria è…",
+      "opts": [
+        "0.0625",
+        "0",
+        "8",
+        "0.125"
+      ],
+      "ok": 3,
+      "why": "2/K = 2/16.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "Per K/(s(s + 2)) con K = 25, l’anello chiuso ha…",
+      "opts": [
+        "ω<sub>n</sub> = 2, ζ = 0.5",
+        "ω<sub>n</sub> = 5, ζ = 0.4",
+        "ω<sub>n</sub> = 5, ζ = 0.2",
+        "ω<sub>n</sub> = 25, ζ = 0.04"
+      ],
+      "ok": 2,
+      "why": "s² + 2s + 25: ω<sub>n</sub> = 5, ζ = 2/(2 × 5).",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "Per K/(s(s + 2)), quale K dà ζ = 0.5?",
+      "opts": [
+        "0.5",
+        "2",
+        "1",
+        "4"
+      ],
+      "ok": 3,
+      "why": "1/√K = 0.5  ⇒  K = 4.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "L’errore alla rampa unitaria per K/(s(s + 2)) con K = 4 è…",
+      "opts": [
+        "0.25",
+        "0.5",
+        "2",
+        "0"
+      ],
+      "ok": 1,
+      "why": "2/K = 2/4.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "Controllo PD (K<sub>p</sub> + K<sub>d</sub> s) su 1/(s(s + 2)) con K<sub>p</sub> = 25. Quale K<sub>d</sub> dà ζ = 0.6?",
+      "opts": [
+        "3",
+        "4",
+        "6",
+        "0.6"
+      ],
+      "ok": 1,
+      "why": "s² + (2 + K<sub>d</sub>)s + 25;  2 + K<sub>d</sub> = 2 × 0.6 × 5 = 6.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "L’anello K/(s(s + 2)) è di tipo…",
+      "opts": [
+        "0",
+        "1",
+        "3",
+        "2"
+      ],
+      "ok": 1,
+      "why": "Un integratore 1/s.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "Retroazione unitaria attorno a 4/(s + 2). L’errore a regime al gradino unitario è…",
+      "opts": [
+        "0.333",
+        "2",
+        "0",
+        "0.5"
+      ],
+      "ok": 0,
+      "why": "K<sub>pos</sub> = G(0) = 2;  1/(1 + 2) = 0.333.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "Aggiungere un’azione integrale a un anello di tipo 0 rende il suo errore al gradino…",
+      "opts": [
+        "nullo, se l’anello resta stabile",
+        "due volte più grande",
+        "uguale a prima",
+        "infinito"
+      ],
+      "ok": 0,
+      "why": "L’anello diventa di tipo 1.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "Un anello ha un errore costante. Il termine derivativo dà allora…",
+      "opts": [
+        "metà del termine proporzionale",
+        "un’oscillazione costante",
+        "nulla",
+        "una correzione crescente"
+      ],
+      "ok": 2,
+      "why": "La derivata di una costante è zero.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "Guadagno proporzionale K = 10 su 4/(s + 2) con retroazione unitaria. L’errore al gradino unitario è circa…",
+      "opts": [
+        "0.048",
+        "0.10",
+        "0",
+        "0.20"
+      ],
+      "ok": 0,
+      "why": "K<sub>pos</sub> = 10 × 2 = 20;  1/21 = 0.048.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "Quale termine PID risponde a quanto velocemente cambia l’errore?",
+      "opts": [
+        "nessuno",
+        "I",
+        "P",
+        "D"
+      ],
+      "ok": 3,
+      "why": "K<sub>d</sub> de/dt.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "Un autopilota di beccheggio subisce un momento di disturbo costante. Quale termine riporta l’errore di assetto esattamente a zero?",
+      "opts": [
+        "P",
+        "D",
+        "un P maggiore",
+        "I"
+      ],
+      "ok": 3,
+      "why": "Solo l’integrale continua ad aggiungere comando finché resta un errore.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "K<sub>p</sub> = 16, K<sub>d</sub> = 3.6 su 1/(s(s + 2)) dà l’equazione caratteristica…",
+      "opts": [
+        "s² + 3.6s + 16",
+        "s² + 2s + 16",
+        "s² + 5.6s + 16",
+        "s² + 5.6s + 19.6"
+      ],
+      "ok": 2,
+      "why": "s(s + 2) + 3.6s + 16.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "Per K/(s(s + 2)), portare K da 4 a 100 cambia ζ da 0.5 a…",
+      "opts": [
+        "0.1",
+        "0.5, invariato",
+        "2.5",
+        "0.02"
+      ],
+      "ok": 0,
+      "why": "ζ = 1/√K = 1/10.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "Per K/(s(s + 2)) con K = 16, il tempo di assestamento al 2% è circa…",
+      "opts": [
+        "1 s",
+        "16 s",
+        "4 s",
+        "0.25 s"
+      ],
+      "ok": 2,
+      "why": "ζω<sub>n</sub> = 1 per ogni K > 1, quindi t<sub>s</sub> ≈ 4/1.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "La costante di errore di velocità K<sub>v</sub> di 16/(s(s + 2)) è…",
+      "opts": [
+        "2",
+        "0.125",
+        "16",
+        "8"
+      ],
+      "ok": 3,
+      "why": "lim s→0 s × 16/(s(s + 2)) = 16/2.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Retroazione e controllo PID",
+      "q": "Un sensore rumoroso è un problema soprattutto per…",
+      "opts": [
+        "il guadagno integrale",
+        "il guadagno derivativo",
+        "il guadagno proporzionale",
+        "il segnale di riferimento"
+      ],
+      "ok": 1,
+      "why": "Il guadagno di K<sub>d</sub> s cresce con la frequenza, quindi il rumore rapido viene amplificato.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Retroazione",
+      "b": "Agire sull’errore misurato."
+    },
+    {
+      "f": "K<sub>p</sub>",
+      "b": "Guadagno proporzionale."
+    },
+    {
+      "f": "K<sub>i</sub>",
+      "b": "Guadagno integrale."
+    },
+    {
+      "f": "K<sub>d</sub>",
+      "b": "Guadagno derivativo."
+    },
+    {
+      "f": "Tipo del sistema",
+      "b": "Numero di integratori nell’anello."
+    },
+    {
+      "f": "Errore a regime",
+      "b": "Errore dopo i transitori."
+    },
+    {
+      "f": "Poli ad anello chiuso di un anello unitario",
+      "b": "Le radici di 1 + C(s)G(s) = 0."
+    },
+    {
+      "f": "Azione proporzionale",
+      "b": "risposta più rapida, spesso meno smorzata"
+    },
+    {
+      "f": "Azione derivativa",
+      "b": "aggiunge smorzamento"
+    },
+    {
+      "f": "Azione integrale",
+      "b": "annulla l’errore a regime"
+    },
+    {
+      "f": "PID",
+      "b": "u = K<sub>p</sub> e + K<sub>i</sub>∫e dt + K<sub>d</sub> de/dt"
+    },
+    {
+      "f": "Errore al gradino, tipo 0",
+      "b": "1/(1 + K<sub>pos</sub>)"
+    },
+    {
+      "f": "Errore al gradino, tipo 1",
+      "b": "0"
+    },
+    {
+      "f": "Errore alla rampa, tipo 1",
+      "b": "1/K<sub>v</sub>"
+    },
+    {
+      "f": "K<sub>pos</sub>",
+      "b": "lim s→0 CG"
+    },
+    {
+      "f": "K<sub>v</sub>",
+      "b": "lim s→0 sCG"
+    },
+    {
+      "f": "Guadagno K su 1/(s(s + 2))",
+      "b": "ω<sub>n</sub> = √K,  ζ = 1/√K"
+    },
+    {
+      "f": "Reiezione dei disturbi",
+      "b": "un alto guadagno d’anello riduce l’effetto dei disturbi"
+    },
+    {
+      "f": "Aumento di stabilità",
+      "b": "retroazione che smorza un modo del velivolo"
+    },
+    {
+      "f": "Windup dell’integratore",
+      "b": "l’integrale cresce mentre l’attuatore è saturo"
+    }
+  ]
+}

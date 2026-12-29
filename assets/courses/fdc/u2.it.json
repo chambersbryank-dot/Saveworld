@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Stabilità statica longitudinale","q":"Stabile in beccheggio se C_mα…","opts":["< 0","> 0","= 1","= 0"],"ok":0,"why":"Di richiamo.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Stabilità statica longitudinale","q":"Il punto neutro è a 0,35c̄ e il baricentro a 0,25c̄. Il margine statico è…","opts":["0.10","0.35","0.25","0.60"],"ok":0,"why":"0.35 − 0.25.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Stabilità statica longitudinale","q":"Punto neutro: C_mα = …","opts":["0","1","−1","∞"],"ok":0,"why":"Definizione.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Stabilità statica longitudinale","q":"Arretrare il cg…","opts":["riduce SM","aumenta SM","nessun cambiamento","aggiunge portanza"],"ok":0,"why":"Il margine si riduce.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Stabilità statica longitudinale","q":"Il punto neutro è a 0,40c̄ e il baricentro a 0,28c̄. Il margine statico è…","ok":0,"why":"0.40 − 0.28 = 0.12","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["0.12","0.68","0.28","0.40"]},{"type":"mc","topic":"Stabilità statica longitudinale","q":"C_Lα = 5,0 per radiante e SM = 0,08. C_mα vale circa…","ok":0,"why":"−5.0 × 0.08 = −0.40 per radian","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["−0.40","0.40","−0.016","−5.08"]},{"type":"mc","topic":"Stabilità statica longitudinale","q":"C_mα = −0,60 e C_Lα = 6,0 per radiante. Il margine statico è…","ok":0,"why":"SM = −C_mα/C_Lα = 0.60/6.0 = 0.10","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["0.10","0.60","3.6","−0.10"]},{"type":"tf","topic":"Stabilità statica longitudinale","q":"Un margine statico positivo significa che il baricentro è davanti al punto neutro.","ok":true,"why":"SM = (x_np − x_cg)/c̄ > 0  ⇔  x_cg < x_np","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Stabilità statica longitudinale","q":"c̄ = 2,0 m. Il punto neutro è 0,90 m e il baricentro 0,60 m dietro il bordo d’attacco di c̄. SM vale…","ok":0,"why":"(0.90 − 0.60)/2.0 = 0.15","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["0.15","0.30","0.45","0.60"]},{"type":"mc","topic":"Stabilità statica longitudinale","q":"ρ = 1,0 kg/m³, V = 60 m/s, S = 20 m², c̄ = 2,0 m e C_m = 0,015. Il momento di beccheggio è…","ok":0,"why":"q = ½ × 1.0 × 60² = 1800 Pa;  M = 1800 × 20 × 2.0 × 0.015 = 1080 N·m","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["1080 N·m","−1080 N·m","540 N·m","108 N·m"]},{"type":"mc","topic":"Stabilità statica longitudinale","q":"La pressione dinamica con ρ = 1,225 kg/m³ e V = 40 m/s è…","ok":0,"why":"½ × 1.225 × 1600 = 980 Pa","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["980 Pa","49 Pa","1960 Pa","24.5 Pa"]},{"type":"tf","topic":"Stabilità statica longitudinale","q":"Il punto neutro si sposta quando si sposta il baricentro.","ok":false,"why":"Lo fissa la configurazione aerodinamica; spostare il baricentro cambia solo il margine.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Stabilità statica longitudinale","q":"α aumenta di 0,02 rad e C_mα = −0,50 per radiante. La variazione di C_m è…","ok":0,"why":"−0.50 × 0.02 = −0.010 (nose down: restoring)","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["−0.010","+0.010","−0.025","−0.50"]},{"type":"mc","topic":"Stabilità statica longitudinale","q":"SM = 0,12 e il baricentro arretra di 0,05c̄. Il nuovo SM è…","ok":0,"why":"0.12 − 0.05 = 0.07","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["0.07","0.17","0.12","0.05"]},{"type":"tf","topic":"Stabilità statica longitudinale","q":"Con il baricentro esattamente nel punto neutro, C_mα = 0.","ok":true,"why":"SM = 0  ⇒  C_mα = −C_Lα × 0 = 0","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"},{"type":"mc","topic":"Stabilità statica longitudinale","q":"Quale aereo è più rigido in beccheggio?","ok":0,"why":"|C_mα| = C_Lα · SM cresce con SM.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["SM = 0.15","SM = 0.05","SM = 0","SM = −0.05"]},{"type":"mc","topic":"Stabilità statica longitudinale","q":"Ingrandire l’impennaggio orizzontale sposta il punto neutro…","ok":0,"why":"Una coda più grande aggiunge momento di richiamo, quindi il baricentro può arretrare di più prima che C_mα arrivi a 0.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["all’indietro","in avanti","da nessuna parte","verso l’estremità alare"]},{"type":"mc","topic":"Stabilità statica longitudinale","q":"C_mα = −0,0096 per grado. Per radiante vale circa…","ok":0,"why":"−0.0096 × 57.3 = −0.550","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["−0.550","−0.000168","−0.0096","−5.50"]},{"type":"mc","topic":"Stabilità statica longitudinale","q":"Con l’angolo d’attacco α in radianti, l’unità di C<sub>mα</sub> è…","ok":0,"why":"C_m è adimensionale e α è in radianti.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2","opts":["per radiante","N·m","m/s","kg"]},{"type":"tf","topic":"Stabilità statica longitudinale","q":"Gli aerei progettati con stabilità statica ridotta dipendono dai computer di controllo del volo.","ok":true,"why":"Con un margine piccolo o negativo, il computer fornisce il momento di richiamo.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L2"}],"cards":[{"f":"Stabilità statica","b":"Prima tendenza a ritornare."},{"f":"C_mα","b":"Rigidezza in beccheggio."},{"f":"Punto neutro","b":"cg in cui C_mα = 0."},{"f":"Margine statico","b":"(x_np − x_cg)/c̄."},{"f":"Corda media c̄","b":"Lunghezza di riferimento."},{"f":"Stabilità rilassata","b":"Margine piccolo o negativo con l’aiuto di un computer."},{"f":"Criterio di stabilità in beccheggio","b":"C_mα < 0"},{"f":"Formula del margine statico","b":"SM = (x_np − x_cg)/c̄"},{"f":"C_mα da SM","b":"C_mα ≈ −C_Lα · SM"},{"f":"SM positivo","b":"baricentro davanti al punto neutro: stabile"},{"f":"SM negativo","b":"instabile se un computer non lo stabilizza"},{"f":"Pressione dinamica","b":"q = ½ρV²"},{"f":"Momento di beccheggio da C_m","b":"M = q S c̄ C_m"},{"f":"Effetto dell’arretramento del baricentro","b":"SM minore, comandi più leggeri, meno stabilità"},{"f":"Effetto di una coda più grande","b":"il punto neutro arretra"},{"f":"Da per grado a per radiante","b":"× 57.3"},{"f":"Stabilità statica e dinamica","b":"statica: prima tendenza; dinamica: tutto il moto nel tempo"},{"f":"Convenzione dei segni in beccheggio","b":"muso in su positivo per α e M"},{"f":"Limite anteriore del baricentro","b":"fissato dall’equilibratore sufficiente per il trim e per la richiamata"},{"f":"Limite posteriore del baricentro","b":"fissato dal mantenere un margine statico positivo"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "Un aereo è staticamente stabile in beccheggio quando C<sub>mα</sub> è…",
+      "opts": [
+        "nullo",
+        "positivo",
+        "uguale a 1",
+        "negativo"
+      ],
+      "ok": 3,
+      "why": "Un angolo d’attacco maggiore crea allora un momento picchiante.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "Il punto neutro è a 0.35c̄ e il baricentro a 0.25c̄. Il margine statico è…",
+      "opts": [
+        "0.10",
+        "0.25",
+        "0.35",
+        "0.60"
+      ],
+      "ok": 0,
+      "why": "0.35 − 0.25 = 0.10.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "Il punto neutro è la posizione del baricentro in cui…",
+      "opts": [
+        "la resistenza è minima",
+        "l’equilibratore smette di funzionare",
+        "C<sub>mα</sub> è nullo",
+        "la portanza è nulla"
+      ],
+      "ok": 2,
+      "why": "Lì il momento di beccheggio non cambia con l’angolo d’attacco.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "Arretrare il baricentro…",
+      "opts": [
+        "riduce il margine statico",
+        "arretra il punto neutro",
+        "aumenta il margine statico",
+        "aggiunge portanza"
+      ],
+      "ok": 0,
+      "why": "Il baricentro si avvicina al punto neutro.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "Il punto neutro è a 0.40c̄ e il baricentro a 0.28c̄. Il margine statico è…",
+      "opts": [
+        "0.40",
+        "0.28",
+        "0.68",
+        "0.12"
+      ],
+      "ok": 3,
+      "why": "0.40 − 0.28 = 0.12.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "C<sub>Lα</sub> = 5.0 per radiante e SM = 0.08. C<sub>mα</sub> vale circa…",
+      "opts": [
+        "−0.016",
+        "−0.40",
+        "−5.08",
+        "0.40"
+      ],
+      "ok": 1,
+      "why": "−5.0 × 0.08 = −0.40 per radian.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "C<sub>mα</sub> = −0.60 e C<sub>Lα</sub> = 6.0 per radiante. Il margine statico è…",
+      "opts": [
+        "0.10",
+        "−0.10",
+        "3.6",
+        "0.60"
+      ],
+      "ok": 0,
+      "why": "SM = −C<sub>mα</sub>/C<sub>Lα</sub> = 0.60/6.0 = 0.10.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "Un margine statico positivo significa che il baricentro è…",
+      "opts": [
+        "dietro il punto neutro",
+        "nel punto neutro",
+        "davanti al punto neutro",
+        "sopra l’ala"
+      ],
+      "ok": 2,
+      "why": "SM = (x<sub>np</sub> − x<sub>cg</sub>)/c̄ è positivo quando x<sub>cg</sub> è minore.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "c̄ = 2.0 m. Il punto neutro è 0.90 m e il baricentro 0.60 m dietro il bordo d’attacco di c̄. SM vale…",
+      "opts": [
+        "0.45",
+        "0.15",
+        "0.60",
+        "0.30"
+      ],
+      "ok": 1,
+      "why": "(0.90 − 0.60)/2.0 = 0.15.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "ρ = 1.0 kg/m³, V = 60 m/s, S = 20 m², c̄ = 2.0 m e C<sub>m</sub> = 0.015. Il momento di beccheggio è…",
+      "opts": [
+        "540 N·m",
+        "−1080 N·m",
+        "108 N·m",
+        "1080 N·m"
+      ],
+      "ok": 3,
+      "why": "q = ½ × 1.0 × 60² = 1800 Pa;  M = 1800 × 20 × 2.0 × 0.015 = 1080 N·m.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "La pressione dinamica con ρ = 1.225 kg/m³ e V = 40 m/s è…",
+      "opts": [
+        "980 Pa",
+        "1960 Pa",
+        "24.5 Pa",
+        "49 Pa"
+      ],
+      "ok": 0,
+      "why": "½ × 1.225 × 1600 = 980 Pa.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "Il baricentro arretra di 0.05c̄. Il punto neutro…",
+      "opts": [
+        "avanza di 0.05c̄",
+        "si sposta alla coda",
+        "arretra di 0.05c̄",
+        "non si sposta"
+      ],
+      "ok": 3,
+      "why": "È fissato dalla forma aerodinamica. Cambia solo il margine.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "α aumenta di 0.02 rad e C<sub>mα</sub> = −0.50 per radiante. La variazione di C<sub>m</sub> è…",
+      "opts": [
+        "−0.025",
+        "−0.50",
+        "+0.010",
+        "−0.010"
+      ],
+      "ok": 3,
+      "why": "−0.50 × 0.02 = −0.010 (nose down: restoring).",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "SM = 0.12 e il baricentro arretra di 0.05c̄. Il nuovo SM è…",
+      "opts": [
+        "0.17",
+        "0.07",
+        "0.05",
+        "0.12"
+      ],
+      "ok": 1,
+      "why": "0.12 − 0.05 = 0.07.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "Con il baricentro nel punto neutro, una raffica che aumenta α causa…",
+      "opts": [
+        "nessuna variazione del momento di beccheggio",
+        "un momento picchiante",
+        "un momento di rollio",
+        "un momento cabrante"
+      ],
+      "ok": 0,
+      "why": "SM = 0 dà C<sub>mα</sub> = 0: stabilità neutra.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "Quale aereo è più rigido in beccheggio?",
+      "opts": [
+        "SM = 0.05",
+        "SM = 0.15",
+        "SM = −0.05",
+        "SM = 0"
+      ],
+      "ok": 1,
+      "why": "|C<sub>mα</sub>| = C<sub>Lα</sub> · SM cresce con SM.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "Ingrandire l’impennaggio orizzontale sposta il punto neutro…",
+      "opts": [
+        "da nessuna parte",
+        "all’indietro",
+        "in avanti",
+        "verso l’estremità alare"
+      ],
+      "ok": 1,
+      "why": "Una coda più grande aggiunge momento di richiamo, quindi il baricentro può arretrare di più prima che C<sub>mα</sub> arrivi a 0.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "C<sub>mα</sub> = −0.0096 per grado. Per radiante vale circa…",
+      "opts": [
+        "−0.0096",
+        "−0.000168",
+        "−0.550",
+        "−5.50"
+      ],
+      "ok": 2,
+      "why": "−0.0096 × 57.3 = −0.550.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "Con l’angolo d’attacco α in radianti, l’unità di C<sub>mα</sub> è…",
+      "opts": [
+        "kg",
+        "N·m",
+        "per radiante",
+        "m/s"
+      ],
+      "ok": 2,
+      "why": "C<sub>m</sub> non ha unità e α è in radianti.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    },
+    {
+      "type": "mc",
+      "topic": "Stabilità statica longitudinale",
+      "q": "Un aereo progettato con un margine statico negativo ha bisogno di…",
+      "opts": [
+        "un serbatoio più grande",
+        "nessuna coda orizzontale",
+        "un computer che lo stabilizzi",
+        "un carrello fisso"
+      ],
+      "ok": 2,
+      "why": "Il computer di controllo del volo fornisce il momento di richiamo.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_2/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L2"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Stabilità statica",
+      "b": "Prima tendenza a ritornare."
+    },
+    {
+      "f": "C<sub>mα</sub>",
+      "b": "Rigidezza in beccheggio."
+    },
+    {
+      "f": "Punto neutro",
+      "b": "cg in cui C<sub>mα</sub> = 0."
+    },
+    {
+      "f": "Margine statico",
+      "b": "(x<sub>np</sub> − x<sub>cg</sub>)/c̄."
+    },
+    {
+      "f": "Corda media c̄",
+      "b": "Lunghezza di riferimento."
+    },
+    {
+      "f": "Stabilità rilassata",
+      "b": "Margine piccolo o negativo con l’aiuto di un computer."
+    },
+    {
+      "f": "Criterio di stabilità in beccheggio",
+      "b": "C<sub>mα</sub> < 0"
+    },
+    {
+      "f": "SM quando il baricentro arretra di 0.05c̄",
+      "b": "Diminuisce di 0.05."
+    },
+    {
+      "f": "C<sub>mα</sub> da SM",
+      "b": "C<sub>mα</sub> ≈ −C<sub>Lα</sub> · SM"
+    },
+    {
+      "f": "SM positivo",
+      "b": "baricentro davanti al punto neutro: stabile"
+    },
+    {
+      "f": "SM negativo",
+      "b": "instabile se un computer non lo stabilizza"
+    },
+    {
+      "f": "Pressione dinamica",
+      "b": "q = ½ρV²"
+    },
+    {
+      "f": "Momento di beccheggio da C<sub>m</sub>",
+      "b": "M = q S c̄ C<sub>m</sub>"
+    },
+    {
+      "f": "Effetto dell’arretramento del baricentro",
+      "b": "SM minore, comandi più leggeri, meno stabilità"
+    },
+    {
+      "f": "Effetto di una coda più grande",
+      "b": "il punto neutro arretra"
+    },
+    {
+      "f": "Da per grado a per radiante",
+      "b": "× 57.3"
+    },
+    {
+      "f": "Stabilità statica e dinamica",
+      "b": "statica: prima tendenza; dinamica: tutto il moto nel tempo"
+    },
+    {
+      "f": "Convenzione dei segni in beccheggio",
+      "b": "muso in su positivo per α e M"
+    },
+    {
+      "f": "Limite anteriore del baricentro",
+      "b": "fissato dall’equilibratore sufficiente per il trim e per la richiamata"
+    },
+    {
+      "f": "Limite posteriore del baricentro",
+      "b": "fissato dal mantenere un margine statico positivo"
+    }
+  ]
+}

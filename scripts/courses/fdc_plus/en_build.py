@@ -56,6 +56,8 @@ EQ = {
     'u10': ['τ = Iα', 't = 2√(θ/α)', 'H = Iω', 'ω_max = αt/2'],
     'labA': ['x_cg = Σmᵢxᵢ/Σmᵢ'], 'labB': ['α_trim = C_m0/(C_Lα SM)'], 'labC': ['ω_n = √(k/m), ζ = c/(2√(km))'], 'labD': ['x_(k+1) = x_k + Δt ẋ_k'], 'labE': ['s² + (2 + K_d)s + K_p = 0'], 'labF': ['t = 2√(θ/α)'],
 }
+# the "Go Deeper" button: the styles of the other courses, which this page did not have (its words broke over three lines on a phone)
+DEEPER = '<style id="fdc-deeper">.crs-deeper{margin:.85rem 0 .15rem;border:1px solid rgba(255,255,255,.24);border-radius:14px;background:rgba(255,255,255,.05)}.crs-deeper>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:.5rem;padding:.15rem .85rem;list-style:none}.crs-deeper>summary::-webkit-details-marker{display:none}.crs-deeper>summary::after{content:"";width:.45rem;height:.45rem;margin-inline-start:auto;flex:none;border-inline-end:2px solid currentColor;border-block-end:2px solid currentColor;transform:translateY(-.08rem) rotate(45deg)}.crs-deeper[open]>summary::after{transform:translateY(.08rem) rotate(225deg)}.crs-deeper>summary h3{margin:0;flex:1;font-size:.92rem;font-weight:750;line-height:1.25}.crs-deeper-i{width:1.15rem;height:1.15rem;flex:none;color:#d7ecff}.crs-deeper .crs-res{margin:.05rem .95rem .8rem;font-size:.92rem}.crs-deeper>summary h3{min-width:0;overflow-wrap:anywhere}</style>'
 CARD_TEXT = {'L_wing = W + L_tail,down': 'L_wing = W + tail download'}
 SUBRX = re.compile(r'(?<=[A-Za-zΑ-Ωα-ω\u0307ẋ])_(\([a-z0-9 +]+\)|δ[ae]|(?:[a-z0-9]{1,6}|[A-Z])(?:δ[ae]|[αβ])?)')
 
@@ -69,6 +71,11 @@ def sub_page(s):
     b = s.index('<main'); c = s.index('</main>')
     parts = re.split(r'(<(?:script|style|template|annotation|svg)\b.*?</(?:script|style|template|annotation|svg)>|<bdi\b[^>]*>[^<]*</bdi>|https?://[^\s<]+|<[^>]*>)', s[b:c], flags=re.S)
     return s[:b] + ''.join(p if i % 2 and not p.startswith('<bdi') else re.sub(r'>([^<]*)<', lambda m: '>' + sub(m[1]) + '<', p) if i % 2 else sub(p) for i, p in enumerate(parts)) + s[c:]
+
+
+def deeper(s):
+    assert 'id="fdc-deeper"' not in s and s.count('</head>') == 1
+    return s.replace('</head>', DEEPER + '</head>')
 
 
 def bank(n):
@@ -112,7 +119,9 @@ def build():
         x, k = re.subn(r'(<p class="crs-eqtext" dir="ltr">).*?(</p>)', lambda m: m[1] + html.escape(next(it), quote=False) + m[2], s[a:b], flags=re.S)
         assert k == len(lines), (key, k)
         s = s[:a] + x + s[b:]
-    s = sub_page(s)
+    s = deeper(sub_page(s))
+    ver = re.search(r'/check\.js\?v=([\w.-]+)', (ROOT / 'Calculus_I.html').read_text(encoding='utf-8'))[1]   # the quiz script has moved on since BASE
+    s = re.sub(r'(/check\.js\?v=)[\w.-]+', lambda m: m[1] + ver, s)
     (ROOT / PAGE).write_text(s, encoding='utf-8')
     banks = {n: bank(n) for n in range(1, 11)}
     for n, d in banks.items():

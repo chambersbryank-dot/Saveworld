@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"תגובת זמן מסדר שני","q":"M_p ב־⁦ζ = 0.35⁩…","opts":["⁦30.9%⁩","⁦4.6%⁩","⁦50%⁩","0%"],"ok":0,"why":"נוסחה.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7"},{"type":"mc","topic":"תגובת זמן מסדר שני","q":"t_s ≈ …","opts":["⁦4/(ζω_n)⁩","⁦π/ω_n⁩","⁦ζ/ω_n⁩","⁦1/ω_n⁩"],"ok":0,"why":"כלל 2%.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7"},{"type":"mc","topic":"תגובת זמן מסדר שני","q":"חריגת יתר ב־⁦ζ = 0.7⁩…","opts":["⁦4.6%⁩","⁦30%⁩","0%","⁦70%⁩"],"ok":0,"why":"נוסחה.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7"},{"type":"mc","topic":"תגובת זמן מסדר שני","q":"חריגת היתר תלויה ב…","opts":["ζ בלבד","ω_n בלבד","הגבר","כניסה"],"ok":0,"why":"נוסחה.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7"},{"type":"mc","topic":"תגובת זמן מסדר שני","q":"חריגת היתר עבור ⁦ζ = 0.5⁩ היא בערך…","ok":0,"why":"⁦exp(−0.5π/√0.75) = exp(−1.814) = 0.163⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7","opts":["⁦16.3%⁩","⁦4.6%⁩","⁦30.9%⁩","⁦50%⁩"]},{"type":"mc","topic":"תגובת זמן מסדר שני","q":"זמן השיא עבור ⁦ω_n = 10 rad/s, ζ = 0.5⁩ הוא…","ok":0,"why":"⁦ω_d = 8.660;  t_p = π/8.660 = 0.363 s⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7","opts":["⁦0.363 s⁩","⁦0.314 s⁩","⁦0.800 s⁩","⁦0.628 s⁩"]},{"type":"mc","topic":"תגובת זמן מסדר שני","q":"זמן ההתייצבות ל־2% עבור ⁦ω_n = 10 rad/s, ζ = 0.5⁩ הוא בערך…","ok":0,"why":"⁦4/(0.5 × 10) = 0.8 s⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7","opts":["⁦0.8 s⁩","⁦0.4 s⁩","⁦2.0 s⁩","⁦8.0 s⁩"]},{"type":"mc","topic":"תגובת זמן מסדר שני","q":"הקטבים עבור ⁦ω_n = 10 rad/s, ζ = 0.6⁩ הם…","ok":0,"why":"⁦−0.6 × 10 = −6;  10√(1 − 0.36) = 8⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7","opts":["⁦−6 ± 8j⁩","⁦−8 ± 6j⁩","⁦−6 ± 10j⁩","⁦−0.6 ± 10j⁩"]},{"type":"mc","topic":"תגובת זמן מסדר שני","q":"קטבים ב־⁦−3 ± 4j⁩ נותנים…","ok":0,"why":"⁦|s| = √(9 + 16) = 5;  ζ = 3/5 = 0.6⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7","opts":["⁦ω_n = 5, ζ = 0.6⁩","⁦ω_n = 4, ζ = 0.75⁩","⁦ω_n = 7, ζ = 0.43⁩","⁦ω_n = 5, ζ = 0.8⁩"]},{"type":"mc","topic":"תגובת זמן מסדר שני","q":"חריגת היתר עבור ⁦ζ = 0.6⁩ היא בערך…","ok":0,"why":"⁦exp(−0.6π/0.8) = exp(−2.356) = 0.095⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7","opts":["⁦9.5%⁩","⁦16.3%⁩","⁦4.6%⁩","⁦1.5%⁩"]},{"type":"tf","topic":"תגובת זמן מסדר שני","q":"הכפלת ω_n ב־ζ קבוע מקצרת בחצי את זמן ההתייצבות.","ok":true,"why":"⁦t_s ≈ 4/(ζω_n)⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7"},{"type":"tf","topic":"תגובת זמן מסדר שני","q":"חריגת היתר תלויה ב־ω_n.","ok":false,"why":"⁦M_p = exp(−ζπ/√(1 − ζ²))⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7"},{"type":"mc","topic":"תגובת זמן מסדר שני","q":"יחס הריסון ל־⁦10%⁩ חריגת יתר הוא בערך…","ok":0,"why":"⁦2.303/√(9.870 + 5.302) = 2.303/3.895 = 0.59⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7","opts":["⁦0.59⁩","⁦0.10⁩","⁦0.45⁩","⁦0.80⁩"]},{"type":"mc","topic":"תגובת זמן מסדר שני","q":"עם ⁦ζ = 0.5⁩, איזה ω_n נותן זמן התייצבות של ⁦2 s⁩?","ok":0,"why":"⁦ω_n = 4/(ζ t_s) = 4/(0.5 × 2) = 4⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7","opts":["⁦4 rad/s⁩","⁦2 rad/s⁩","⁦1 rad/s⁩","⁦8 rad/s⁩"]},{"type":"mc","topic":"תגובת זמן מסדר שני","q":"המחזור המרוסן עבור ⁦ω_n = 4 rad/s, ζ = 0.35⁩ הוא בערך…","ok":0,"why":"⁦ω_d = 3.747;  2π/3.747 = 1.68 s⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7","opts":["⁦1.68 s⁩","⁦1.57 s⁩","⁦0.84 s⁩","⁦2.86 s⁩"]},{"type":"mc","topic":"תגובת זמן מסדר שני","q":"התגובה המהירה ביותר ללא חריגת יתר מתקבלת מ־…","ok":0,"why":"ריסון קריטי: מתחתיו יש חריגת יתר, מעליו התגובה איטית יותר.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7","opts":["⁦ζ = 1⁩","⁦ζ = 2⁩","⁦ζ = 0.5⁩","⁦ζ = 0.1⁩"]},{"type":"mc","topic":"תגובת זמן מסדר שני","q":"לקטבים ב־⁦−1 ± 10j⁩ יחס ריסון של בערך…","ok":0,"why":"⁦1/√(1 + 100) = 0.0995⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7","opts":["⁦0.10⁩","⁦0.01⁩","⁦0.50⁩","⁦1.0⁩"]},{"type":"mc","topic":"תגובת זמן מסדר שני","q":"ב־⁦ζ = 0⁩ תגובת המדרגה…","ok":0,"why":"קטבים על הציר המדומה: החלק הממשי 0, ולכן דבר אינו דועך.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7","opts":["מתנודדת לנצח","לעולם לא חורגת","מתייצבת ב־⁦4/ω_n⁩","גדלה"]},{"type":"mc","topic":"תגובת זמן מסדר שני","q":"חריגת היתר עבור ⁦ζ = 0.8⁩ היא בערך…","ok":0,"why":"⁦exp(−0.8π/0.6) = exp(−4.189) = 0.015⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7","opts":["⁦1.5%⁩","⁦9.5%⁩","⁦0%⁩","⁦4.6%⁩"]},{"type":"tf","topic":"תגובת זמן מסדר שני","q":"הזזת קטבים מרוכבים שמאלה, באותו חלק מדומה, מזרזת את ההתייצבות.","ok":true,"why":"⁦e^(−ζω_n t) decays faster when ζω_n is larger⁩","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L7"}],"cards":[{"f":"חריגת יתר","b":"שיא מעל הערך הסופי."},{"f":"זמן שיא","b":"⁦π/ω_d⁩."},{"f":"זמן התייצבות","b":"⁦≈4/(ζω_n)⁩."},{"f":"ω_d","b":"תדירות מרוסנת."},{"f":"ריסון קריטי","b":"⁦ζ = 1⁩."},{"f":"איכויות טיסה","b":"עד כמה קל לטייסים להטיס כלי."},{"f":"מכנה סטנדרטי מסדר שני","b":"⁦s² + 2ζω_n s + ω_n²⁩"},{"f":"קטבים בתת־ריסון","b":"⁦−ζω_n ± jω_n√(1 − ζ²)⁩"},{"f":"⁦ω_d⁩","b":"⁦ω_n√(1 − ζ²)⁩"},{"f":"⁦M_p⁩","b":"⁦exp(−ζπ/√(1 − ζ²))⁩"},{"f":"זמן שיא","b":"⁦π/ω_d⁩"},{"f":"התייצבות ל־2%","b":"⁦≈ 4/(ζω_n)⁩"},{"f":"ζ מחריגת היתר","b":"⁦−ln M_p / √(π² + ln² M_p)⁩"},{"f":"⁦ζ = 0⁩","b":"לא מרוסן: תנודה אינסופית"},{"f":"⁦0 < ζ < 1⁩","b":"תת־ריסון: תנודה דועכת"},{"f":"⁦ζ > 1⁩","b":"ריסון יתר: שני קטבים ממשיים, ללא חריגת יתר"},{"f":"החלק הממשי של קוטב","b":"קובע את קצב הדעיכה"},{"f":"החלק המדומה של קוטב","b":"קובע את תדר התנודה ω_d"},{"f":"ω_n במישור s","b":"מרחק הקוטב מהראשית"},{"f":"מחזור מרוסן","b":"⁦2π/ω_d⁩"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "חריגת היתר עבור ⁦ζ = 0.35⁩ היא בערך…",
+      "opts": [
+        "⁦65%⁩",
+        "⁦4.6%⁩",
+        "⁦31%⁩",
+        "⁦16%⁩"
+      ],
+      "ok": 2,
+      "why": "⁦exp(−0.35π/√(1 − 0.35²)) = 0.309.⁩",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "זמן ההתייצבות ל־2% הוא בערך…",
+      "opts": [
+        "⁦4ζ/ω<sub>n</sub>⁩",
+        "⁦4/(ζω<sub>n</sub>)⁩",
+        "⁦1/(4ζω<sub>n</sub>)⁩",
+        "⁦π/(ζω<sub>n</sub>)⁩"
+      ],
+      "ok": 1,
+      "why": "המעטפת ⁦e^(−ζω<sub>n</sub> t)⁩ יורדת לכ־2% בתוך ארבעה קבועי זמן.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "איזה יחס ריסון נותן חריגת יתר של כ־5%?",
+      "opts": [
+        "⁦0.35⁩",
+        "⁦0.7⁩",
+        "⁦1.4⁩",
+        "⁦0.1⁩"
+      ],
+      "ok": 1,
+      "why": "⁦exp(−0.7π/√0.51) = 0.046.⁩",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "במערכת סטנדרטית מסדר שני, חריגת היתר תלויה ב…",
+      "opts": [
+        "ω<sub>n</sub> בלבד",
+        "גודל המדרגה",
+        "ζ בלבד",
+        "גם ζ וגם ω<sub>n</sub>"
+      ],
+      "ok": 2,
+      "why": "⁦M<sub>p</sub> = exp(−ζπ/√(1 − ζ²))⁩ אינו מכיל את ω<sub>n</sub>.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "חריגת היתר עבור ⁦ζ = 0.5⁩ היא בערך…",
+      "opts": [
+        "⁦50%⁩",
+        "⁦16.3%⁩",
+        "⁦30.9%⁩",
+        "⁦4.6%⁩"
+      ],
+      "ok": 1,
+      "why": "⁦exp(−0.5π/√0.75) = exp(−1.814) = 0.163⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "זמן השיא עבור ⁦ω<sub>n</sub> = 10 rad/s, ζ = 0.5⁩ הוא…",
+      "opts": [
+        "⁦0.363 s⁩",
+        "⁦0.628 s⁩",
+        "⁦0.800 s⁩",
+        "⁦0.314 s⁩"
+      ],
+      "ok": 0,
+      "why": "⁦ω<sub>d</sub> = 8.660;  t<sub>p</sub> = π/8.660 = 0.363 s⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "זמן ההתייצבות ל־2% עבור ⁦ω<sub>n</sub> = 10 rad/s, ζ = 0.5⁩ הוא בערך…",
+      "opts": [
+        "⁦0.4 s⁩",
+        "⁦2.0 s⁩",
+        "⁦0.8 s⁩",
+        "⁦8.0 s⁩"
+      ],
+      "ok": 2,
+      "why": "⁦4/(0.5 × 10) = 0.8 s⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "הקטבים עבור ⁦ω<sub>n</sub> = 10 rad/s, ζ = 0.6⁩ הם…",
+      "opts": [
+        "⁦−8 ± 6j⁩",
+        "⁦−6 ± 10j⁩",
+        "⁦−6 ± 8j⁩",
+        "⁦−0.6 ± 10j⁩"
+      ],
+      "ok": 2,
+      "why": "⁦−0.6 × 10 = −6;  10√(1 − 0.36) = 8⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "קטבים ב־⁦−3 ± 4j⁩ נותנים…",
+      "opts": [
+        "⁦ω<sub>n</sub> = 4, ζ = 0.75⁩",
+        "⁦ω<sub>n</sub> = 5, ζ = 0.8⁩",
+        "⁦ω<sub>n</sub> = 7, ζ = 0.43⁩",
+        "⁦ω<sub>n</sub> = 5, ζ = 0.6⁩"
+      ],
+      "ok": 3,
+      "why": "⁦|s| = √(9 + 16) = 5;  ζ = 3/5 = 0.6⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "חריגת היתר עבור ⁦ζ = 0.6⁩ היא בערך…",
+      "opts": [
+        "⁦4.6%⁩",
+        "⁦1.5%⁩",
+        "⁦16.3%⁩",
+        "⁦9.5%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦exp(−0.6π/0.8) = exp(−2.356) = 0.095⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "ω<sub>n</sub> מוכפל ו־ζ נשאר זהה. זמן ההתייצבות…",
+      "opts": [
+        "קטן בחצי",
+        "יורד לרבע",
+        "נשאר זהה",
+        "מוכפל"
+      ],
+      "ok": 0,
+      "why": "⁦t<sub>s</sub> ≈ 4/(ζω<sub>n</sub>).⁩",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "לשני חוגים יש ⁦ζ = 0.5⁩, עם ⁦ω<sub>n</sub> = 2⁩ ו־⁦8 rad/s⁩. חריגות היתר שלהם…",
+      "opts": [
+        "שתיהן אפס",
+        "שוות",
+        "גדולות יותר בחוג המהיר",
+        "שונות פי ארבעה"
+      ],
+      "ok": 1,
+      "why": "חריגת היתר תלויה ב־ζ בלבד. החוג המהיר רק מגיע לשם מוקדם יותר.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "יחס הריסון ל־⁦10%⁩ חריגת יתר הוא בערך…",
+      "opts": [
+        "⁦0.80⁩",
+        "⁦0.45⁩",
+        "⁦0.10⁩",
+        "⁦0.59⁩"
+      ],
+      "ok": 3,
+      "why": "⁦2.303/√(9.870 + 5.302) = 2.303/3.895 = 0.59⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "עם ⁦ζ = 0.5⁩, איזה ω<sub>n</sub> נותן זמן התייצבות של ⁦2 s⁩?",
+      "opts": [
+        "⁦1 rad/s⁩",
+        "⁦2 rad/s⁩",
+        "⁦4 rad/s⁩",
+        "⁦8 rad/s⁩"
+      ],
+      "ok": 2,
+      "why": "⁦ω<sub>n</sub> = 4/(ζ t<sub>s</sub>) = 4/(0.5 × 2) = 4⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "המחזור המרוסן עבור ⁦ω<sub>n</sub> = 4 rad/s, ζ = 0.35⁩ הוא בערך…",
+      "opts": [
+        "⁦1.57 s⁩",
+        "⁦1.68 s⁩",
+        "⁦2.86 s⁩",
+        "⁦0.84 s⁩"
+      ],
+      "ok": 1,
+      "why": "⁦ω<sub>d</sub> = 3.747;  2π/3.747 = 1.68 s⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "התגובה המהירה ביותר ללא חריגת יתר מתקבלת מ־…",
+      "opts": [
+        "⁦ζ = 0.5⁩",
+        "⁦ζ = 2⁩",
+        "⁦ζ = 0.1⁩",
+        "⁦ζ = 1⁩"
+      ],
+      "ok": 3,
+      "why": "ריסון קריטי: מתחתיו יש חריגת יתר, מעליו התגובה איטית יותר.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "לקטבים ב־⁦−1 ± 10j⁩ יחס ריסון של בערך…",
+      "opts": [
+        "⁦0.10⁩",
+        "⁦0.01⁩",
+        "⁦0.50⁩",
+        "⁦1.0⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1/√(1 + 100) = 0.0995⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "ב־⁦ζ = 0⁩ תגובת המדרגה…",
+      "opts": [
+        "מתנודדת לנצח",
+        "מתייצבת ב־⁦4/ω<sub>n</sub>⁩",
+        "גדלה",
+        "לעולם לא חורגת"
+      ],
+      "ok": 0,
+      "why": "קטבים על הציר המדומה: החלק הממשי 0, ולכן דבר אינו דועך.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "חריגת היתר עבור ⁦ζ = 0.8⁩ היא בערך…",
+      "opts": [
+        "⁦1.5%⁩",
+        "⁦9.5%⁩",
+        "⁦0%⁩",
+        "⁦4.6%⁩"
+      ],
+      "ok": 0,
+      "why": "⁦exp(−0.8π/0.6) = exp(−4.189) = 0.015⁩..",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    },
+    {
+      "type": "mc",
+      "topic": "תגובת זמן מסדר שני",
+      "q": "קטבים מרוכבים זזים שמאלה יותר באותו גובה. התגובה…",
+      "opts": [
+        "מתנודדת מהר יותר",
+        "מתייצבת לאט יותר",
+        "נעשית לא יציבה",
+        "מתייצבת מהר יותר"
+      ],
+      "ok": 3,
+      "why": "החלק הממשי ⁦−ζω<sub>n</sub>⁩ קובע את קצב הדעיכה. הגובה ω<sub>d</sub> קובע את התנודה.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_7/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L7"
+    }
+  ],
+  "cards": [
+    {
+      "f": "חריגת יתר",
+      "b": "שיא מעל הערך הסופי."
+    },
+    {
+      "f": "מה קובע את זמן השיא?",
+      "b": "התדירות המרוסנת ω<sub>d</sub> בלבד."
+    },
+    {
+      "f": "מה קובע את זמן ההתייצבות?",
+      "b": "החלק הממשי של הקטבים, ζω<sub>n</sub>."
+    },
+    {
+      "f": "חריגת היתר ב־⁦ζ = 0.7⁩",
+      "b": "בערך ⁦4.6%⁩."
+    },
+    {
+      "f": "חריגת היתר ב־⁦ζ = 0.5⁩",
+      "b": "בערך ⁦16%⁩."
+    },
+    {
+      "f": "איכויות טיסה",
+      "b": "עד כמה קל לטייסים להטיס כלי."
+    },
+    {
+      "f": "מכנה סטנדרטי מסדר שני",
+      "b": "⁦s² + 2ζω<sub>n</sub> s + ω<sub>n</sub>²⁩"
+    },
+    {
+      "f": "קטבים בתת־ריסון",
+      "b": "⁦−ζω<sub>n</sub> ± jω<sub>n</sub>√(1 − ζ²)⁩"
+    },
+    {
+      "f": "⁦ω<sub>d</sub>⁩",
+      "b": "⁦ω<sub>n</sub>√(1 − ζ²)⁩"
+    },
+    {
+      "f": "⁦M<sub>p</sub>⁩",
+      "b": "⁦exp(−ζπ/√(1 − ζ²))⁩"
+    },
+    {
+      "f": "זמן שיא",
+      "b": "⁦π/ω<sub>d</sub>⁩"
+    },
+    {
+      "f": "התייצבות ל־2%",
+      "b": "⁦≈ 4/(ζω<sub>n</sub>)⁩"
+    },
+    {
+      "f": "ζ מחריגת היתר",
+      "b": "⁦−ln M<sub>p</sub> / √(π² + ln² M<sub>p</sub>)⁩"
+    },
+    {
+      "f": "⁦ζ = 0⁩",
+      "b": "לא מרוסן: תנודה אינסופית"
+    },
+    {
+      "f": "⁦0 < ζ < 1⁩",
+      "b": "תת־ריסון: תנודה דועכת"
+    },
+    {
+      "f": "⁦ζ > 1⁩",
+      "b": "ריסון יתר: שני קטבים ממשיים, ללא חריגת יתר"
+    },
+    {
+      "f": "החלק הממשי של קוטב",
+      "b": "קובע את קצב הדעיכה"
+    },
+    {
+      "f": "החלק המדומה של קוטב",
+      "b": "קובע את תדר התנודה ω<sub>d</sub>"
+    },
+    {
+      "f": "ω<sub>n</sub> במישור s",
+      "b": "מרחק הקוטב מהראשית"
+    },
+    {
+      "f": "מחזור מרוסן",
+      "b": "⁦2π/ω<sub>d</sub>⁩"
+    }
+  ]
+}

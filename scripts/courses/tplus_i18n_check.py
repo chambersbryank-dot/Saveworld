@@ -33,7 +33,8 @@ TAGS = 'p|li|td|th|h[1-4]|figcaption|summary|dt|dd'
 
 
 def name_of(cid):
-    b = (ROOT / f'scripts/courses/{cid}_plus/build.py').read_text(encoding='utf-8')
+    d = ROOT / f'scripts/courses/{cid}_plus'
+    b = (d / 'build.py' if (d / 'build.py').exists() else d / 'en_build.py').read_text(encoding='utf-8')
     return re.search(r"([A-Z][A-Za-z_]+\.html)", b[b.index('PAGE'):])[1]
 
 
@@ -250,7 +251,7 @@ def plant(cid, read):
         return t[:k] + str((int(t[k]) + 1) % 10) + t[k + 1:]
     Q = f'assets/courses/{cid}/u3.%s.json'
     S = lambda a, b: (lambda t: re.sub(a, b, t, count=1, flags=re.S))  # noqa: E731
-    first = re.search(r'<div id="u2-try1".*?<li>(.*?)</li>', read(f'fr/{name}'), re.S)[1]
+    first = next(x for x in re.findall(r'<li>([^<]*\d[^<]*)</li>', read(f'fr/{name}').split('id="u2"', 1)[1]) if len(x) > 9)   # a printed step of Unit 2
     tests = {
         'a wrong digit in an explanation': (Q % 'fr', bank(lambda d: d['quiz'][i].update(why=bump(d['quiz'][i]['why'])))),
         'a wrong digit in an option': (Q % 'ar', bank(lambda d: d['quiz'][j]['opts'].__setitem__(0, bump(d['quiz'][j]['opts'][0])))),
@@ -260,7 +261,7 @@ def plant(cid, read):
         'a card with a wrong digit': (Q % 'es', bank(lambda d: next(c for c in d['cards'] if re.search(r'\d', c['b'])).update(b='4.44 m/s'))),
         'a wrong number in a Try it': (f'fr/{name}', lambda t: t.replace(first, bump(first), 1)),
         'an equation with its sign changed': (f'fr/{name}', lambda t: t.replace(' × ', ' + ', 1)),
-        'a lost id': (f'it/{name}', S(r' id="u4-try2"', '')),
+        'a lost id': (f'it/{name}', S(r' id="u4-watch"' if 'id="u4-try2"' not in read(f'it/{name}') else r' id="u4-try2"', '')),
         'a formula in another place': (f'he/{name}', S(r'data-kx="(\d+)"(.*?)data-kx="(\d+)"', r'data-kx="\3"\2data-kx="\1"')),
         'a wrong canonical': (f'ar/{name}', S(r'(rel="canonical" href="[^"]*/)ar/', r'\1')),
         'a menu link to the English site': (f'fr/{name}', S(r'(id="topnav".*?href=")(Oceans\.html)', r'\1../\2')),
