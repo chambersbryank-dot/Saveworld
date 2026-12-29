@@ -166,7 +166,7 @@ def build():
 
     def off(m):   # an off-site link in the text becomes its words plus a source number; the film keeps its own Play link
         url = html.unescape(m[1])
-        if 'crs-film-poster' in m[0] or urlparse(url).hostname == 'www.savingplanets.com' or 'youtube.com' in url and 'crs-film' in m[0]:
+        if 'crs-film-poster' in m[0] or urlparse(url).hostname == 'www.savingplanets.com' or urlparse(url).hostname in ('www.youtube.com', 'youtu.be') and 'crs-film' in m[0]:
             return m[0]
         return f'<span lang="en">{m[2]}</span>{c(url)}'
     x = re.sub(r'<a\b(?=[^>]*\bhref="(https?://[^"]+)")[^>]*>(.*?)</a>', off, x, flags=re.S)
