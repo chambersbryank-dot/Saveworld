@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "Pourquoi le profil de température dans la paroi d’un tuyau est-il courbe et non droit ?",
+      "opts": [
+        "k change avec la pression",
+        "La surface de passage de la chaleur augmente avec le rayon",
+        "L’eau pousse la chaleur",
+        "Les tuyaux sont toujours chauds"
+      ],
+      "ok": 1,
+      "why": "La même chaleur s’étale sur une surface plus grande vers l’extérieur : la pente diminue donc.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "La résistance thermique d’une paroi cylindrique contient…",
+      "opts": [
+        "ln(r₂/r₁)",
+        "r₂²",
+        "T⁴",
+        "r₂ − r₁ seulement"
+      ],
+      "ok": 0,
+      "why": "Intégrer 1/r donne un logarithme.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "Un isolant a k = 0.10 W/(m·K) et h = 5 W/(m²·K) à l’extérieur. Le rayon critique est de…",
+      "opts": [
+        "500 mm",
+        "2 mm",
+        "20 mm",
+        "50 mm"
+      ],
+      "ok": 2,
+      "why": "0.10/5 = 0.020 m.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "Ajouter un isolant à un fil plus mince que le rayon critique va d’abord…",
+      "opts": [
+        "réduire la perte de chaleur",
+        "augmenter la perte de chaleur",
+        "ne rien changer",
+        "arrêter le courant"
+      ],
+      "ok": 1,
+      "why": "La plus grande surface extérieure aide la convection plus que la couche ne gêne la conduction.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "Où les ailettes aident-elles le plus ?",
+      "opts": [
+        "Sur des isolants parfaits",
+        "Du côté où h est élevé",
+        "Du côté où h est faible",
+        "Dans une bouteille isotherme"
+      ],
+      "ok": 2,
+      "why": "La surface supplémentaire est rentable là où la convection est le point faible.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "Un rendement d’ailette de 100 % voudrait dire que l’ailette…",
+      "opts": [
+        "est partout à la température de la base",
+        "est infiniment longue",
+        "n’a pas de surface",
+        "ne perd aucune chaleur"
+      ],
+      "ok": 0,
+      "why": "Les ailettes réelles refroidissent vers la pointe : η est donc inférieur à 1.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "Allongez une ailette sans rien changer d’autre. Son rendement…",
+      "opts": [
+        "reste le même",
+        "devient négatif",
+        "augmente",
+        "diminue"
+      ],
+      "ok": 3,
+      "why": "L’extrémité se refroidit et travaille moins.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "Une ailette a η = 0.80 et perdrait 10 W si elle était tout entière à la température de la base. Elle perd en réalité…",
+      "opts": [
+        "18 W",
+        "0.8 W",
+        "12.5 W",
+        "8 W"
+      ],
+      "ok": 3,
+      "why": "0.80 × 10 = 8.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "Pour une ailette aiguille cylindrique, m² vaut…",
+      "opts": [
+        "hk/D",
+        "4h/(kD)",
+        "2h/(kD²)",
+        "kD/(4h)"
+      ],
+      "ok": 1,
+      "why": "hP/(kA<sub>c</sub>) avec P = πD et A<sub>c</sub> = πD²/4.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "Quel matériau d’ailette donne le meilleur rendement à forme et h égaux ?",
+      "opts": [
+        "Le plastique",
+        "L’acier inoxydable",
+        "Le verre",
+        "Le cuivre"
+      ],
+      "ok": 3,
+      "why": "Un k plus élevé donne un m plus petit.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "Une ailette aiguille a 4 mm de diamètre, k = 160 W/(m·K) et h = 40 W/(m²·K). Son m est d’environ…",
+      "opts": [
+        "4.0 m⁻¹",
+        "15.8 m⁻¹",
+        "63 m⁻¹",
+        "250 m⁻¹"
+      ],
+      "ok": 1,
+      "why": "√(4 × 40/(160 × 0.004)) = √250.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "L’isolant d’un tuyau a une résistance de 2.5 K/W par mètre pour un écart de 50 K. La perte par mètre est de…",
+      "opts": [
+        "0.05 W",
+        "125 W",
+        "20 W",
+        "47.5 W"
+      ],
+      "ok": 2,
+      "why": "50/2.5 = 20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "Pourquoi un moteur de moto a-t-il des ailettes à l’extérieur ?",
+      "opts": [
+        "Elles allègent le moteur",
+        "Elles protègent de la pluie",
+        "Elles réchauffent le carburant",
+        "L’air a un h faible, donc plus de surface aide"
+      ],
+      "ok": 3,
+      "why": "Le gaz chaud à l’intérieur n’a pas besoin de cette aide.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "Pour le flux de chaleur à travers une coque sphérique, la résistance contient…",
+      "opts": [
+        "L/A seulement",
+        "1/r₁ − 1/r₂",
+        "r₁ + r₂",
+        "ln(r₂/r₁)"
+      ],
+      "ok": 1,
+      "why": "Intégrer 1/r² donne 1/r.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "Un dissipateur a 10 ailettes qui évacuent chacune 1.5 W. En négligeant la base nue, il évacue…",
+      "opts": [
+        "150 W",
+        "6.7 W",
+        "1.5 W",
+        "15 W"
+      ],
+      "ok": 3,
+      "why": "10 × 1.5 = 15.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "Dans l’équation de l’ailette, que décrit le périmètre P ?",
+      "opts": [
+        "Le bord par lequel la chaleur sort par convection",
+        "La pression de l’air",
+        "Le flux de chaleur à la base",
+        "La masse de l’ailette"
+      ],
+      "ok": 0,
+      "why": "P multiplié par une petite longueur donne la surface au contact du fluide.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "Deux tuyaux ont la même épaisseur d’isolant et le même k. Comparé au tuyau large, le tuyau mince a…",
+      "opts": [
+        "aucune résistance",
+        "la même résistance par mètre",
+        "une résistance plus élevée par mètre",
+        "une résistance plus faible par mètre"
+      ],
+      "ok": 2,
+      "why": "ln(r₂/r₁) est plus grand quand r₁ est petit.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "Sur une ailette, l’excès de température est le plus grand à cet endroit :",
+      "opts": [
+        "base",
+        "bord",
+        "milieu",
+        "pointe"
+      ],
+      "ok": 0,
+      "why": "La chaleur entre par la base et se perd en chemin.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "Doubler h sur une ailette multiplie m par…",
+      "opts": [
+        "4",
+        "2",
+        "1.41",
+        "0.5"
+      ],
+      "ok": 2,
+      "why": "m croît comme la racine carrée de h.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylindres, sphères et ailettes",
+      "q": "Le dissipateur d’une puce a une résistance de 2 K/W et la puce produit 15 W. De combien la base du dissipateur dépasse-t-elle l’air ?",
+      "opts": [
+        "30 K",
+        "17 K",
+        "13 K",
+        "7.5 K"
+      ],
+      "ok": 0,
+      "why": "15 × 2 = 30.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Résistance d’une paroi cylindrique",
+      "b": "R = ln(r₂/r₁)/(2πkL)."
+    },
+    {
+      "f": "Résistance d’une coque sphérique",
+      "b": "R = (1/r₁ − 1/r₂)/(4πk)."
+    },
+    {
+      "f": "Rayon critique d’un cylindre",
+      "b": "r<sub>cr</sub> = k/h."
+    },
+    {
+      "f": "En dessous du rayon critique",
+      "b": "Plus d’isolant veut dire plus de pertes."
+    },
+    {
+      "f": "Paramètre d’ailette",
+      "b": "m = √(hP/(kA<sub>c</sub>))."
+    },
+    {
+      "f": "m pour une aiguille cylindrique",
+      "b": "√(4h/(kD))."
+    },
+    {
+      "f": "m pour une ailette plate et large",
+      "b": "√(2h/(kt))."
+    },
+    {
+      "f": "Rendement d’une ailette",
+      "b": "η = tanh(mL)/(mL)."
+    },
+    {
+      "f": "Chaleur évacuée par une ailette",
+      "b": "q = ηhA<sub>f</sub> θ<sub>b</sub>."
+    },
+    {
+      "f": "θ<sub>b</sub>",
+      "b": "La température de la base moins celle du fluide."
+    },
+    {
+      "f": "Meilleur côté pour les ailettes",
+      "b": "Le côté où h est faible, en général un gaz."
+    },
+    {
+      "f": "Meilleurs matériaux d’ailette",
+      "b": "k élevé : cuivre et aluminium."
+    },
+    {
+      "f": "Ailette plus longue",
+      "b": "Plus de surface, rendement plus faible."
+    },
+    {
+      "f": "Profil dans la paroi d’un tuyau",
+      "b": "Logarithmique."
+    },
+    {
+      "f": "Isolant de tuyau, de 50 à 100 mm, k = 0.04",
+      "b": "2.758 K/W par mètre."
+    },
+    {
+      "f": "Aiguille d’aluminium de 5 mm, longue de 20 mm, h = 50",
+      "b": "η = 0.974."
+    },
+    {
+      "f": "La même ailette avec un excès de 50 K",
+      "b": "Elle évacue 0.765 W."
+    },
+    {
+      "f": "Rayon critique, k = 0.04 et h = 8",
+      "b": "5 mm."
+    },
+    {
+      "f": "Le dissipateur en une phrase",
+      "b": "De nombreuses ailettes sur une même base."
+    },
+    {
+      "f": "Radiateur d’une voiture",
+      "b": "Des ailettes côté air, le liquide de refroidissement dans les tubes."
+    }
+  ]
+}

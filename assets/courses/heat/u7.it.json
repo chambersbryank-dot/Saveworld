@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "Che cosa muove la convezione naturale?",
+      "opts": [
+        "Solo la tensione superficiale",
+        "Differenze di densità in un campo di gravità",
+        "La pressione di radiazione",
+        "Un ventilatore"
+      ],
+      "ok": 1,
+      "why": "Il fluido caldo è più leggero e sale.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "In orbita la convezione naturale quasi scompare perché…",
+      "opts": [
+        "il Sole è troppo luminoso",
+        "l’aria non ha densità",
+        "non c’è gravità effettiva che faccia salire l’aria calda",
+        "i metalli non conducono"
+      ],
+      "ok": 2,
+      "why": "Le cabine dei veicoli spaziali hanno bisogno di ventole per muovere l’aria.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "Raddoppia l’altezza L di una lastra verticale calda. Quante volte più grande diventa il suo numero di Rayleigh?",
+      "opts": [
+        "2",
+        "8",
+        "16",
+        "4"
+      ],
+      "ok": 1,
+      "why": "Ra ∝ L³, e 2³ = 8.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "Per un gas ideale a 250 K, il coefficiente di dilatazione β è…",
+      "opts": [
+        "0.004 K⁻¹",
+        "0.04 K⁻¹",
+        "0.4 K⁻¹",
+        "250 K⁻¹"
+      ],
+      "ok": 0,
+      "why": "1/250 = 0.004.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "Rispetto alla convezione forzata in aria, la convezione naturale ha di solito un h…",
+      "opts": [
+        "più basso",
+        "uguale",
+        "nullo",
+        "più alto"
+      ],
+      "ok": 0,
+      "why": "I valori tipici sono solo di pochi W/(m²·K).",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "Una lastra verticale calda ha Nu = 60, L = 0.5 m e k = 0.026 W/(m·K). Il suo h è…",
+      "opts": [
+        "6.2 W/(m²·K)",
+        "1.6 W/(m²·K)",
+        "31 W/(m²·K)",
+        "3.1 W/(m²·K)"
+      ],
+      "ok": 3,
+      "why": "60 × 0.026/0.5 = 3.12.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "Il calore latente è l’energia che serve per…",
+      "opts": [
+        "scaldare un liquido di 1 K",
+        "cambiare fase senza cambiare temperatura",
+        "scaldare un metallo",
+        "muovere un fluido"
+      ],
+      "ok": 1,
+      "why": "L’acqua bollente resta a 100 °C a livello del mare mentre diventa vapore.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "Quale fase dell’ebollizione trasporta più calore con una piccola differenza di temperatura?",
+      "opts": [
+        "Condensazione",
+        "Ebollizione nucleata",
+        "Convezione naturale",
+        "Ebollizione a film"
+      ],
+      "ok": 1,
+      "why": "File di bolle agitano il liquido alla parete.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "Una goccia d’acqua scivola su una padella molto calda perché…",
+      "opts": [
+        "uno strato di vapore la sostiene",
+        "la padella è scivolosa",
+        "l’acqua respinge il metallo",
+        "la goccia è congelata"
+      ],
+      "ok": 0,
+      "why": "È l’effetto Leidenfrost, una forma di ebollizione a film.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "Che cosa succede appena sopra il flusso termico critico?",
+      "opts": [
+        "L’ebollizione diventa più calma e sicura",
+        "Il liquido congela",
+        "Il vapore copre la superficie, la cui temperatura può balzare",
+        "Il flusso di calore diventa infinito"
+      ],
+      "ok": 2,
+      "why": "Reattori e caldaie sono progettati per restarne ben al di sotto.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "Quanto calore trasforma in vapore 0.10 kg di acqua a 100 °C, se h<sub>fg</sub> = 2.257 × 10⁶ J/kg?",
+      "opts": [
+        "22.6 kJ",
+        "2257 kJ",
+        "226 kJ",
+        "42 kJ"
+      ],
+      "ok": 2,
+      "why": "0.10 × 2.257 × 10⁶ = 2.257 × 10⁵ J.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "Le ustioni da vapore sono peggiori di quelle da acqua a 100 °C soprattutto perché il vapore…",
+      "opts": [
+        "conduce meglio del metallo",
+        "è sempre più caldo",
+        "pesa di più",
+        "rilascia calore latente condensando sulla pelle"
+      ],
+      "ok": 3,
+      "why": "Il calore latente si aggiunge al calore sensibile.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "Un gas ha un numero di Grashof di 1 × 10⁸ e Pr = 0.7. Il suo numero di Rayleigh è…",
+      "opts": [
+        "7 × 10⁷",
+        "7 × 10⁸",
+        "1 × 10⁸",
+        "1.4 × 10⁸"
+      ],
+      "ok": 0,
+      "why": "Ra = Gr × Pr.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "Su una lastra verticale in aria, la convezione naturale di solito diventa turbolenta vicino a un numero di Rayleigh di…",
+      "opts": [
+        "2300",
+        "10⁴",
+        "5 × 10⁵",
+        "10⁹"
+      ],
+      "ok": 3,
+      "why": "Quegli altri limiti riguardano i tubi e il flusso forzato su lastre.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "Perché l’intercapedine di un doppio vetro si tiene stretta?",
+      "opts": [
+        "Perché l’aria all’interno circoli pochissimo",
+        "Per far entrare più luce",
+        "Per facilitare la pulizia",
+        "Per risparmiare vetro"
+      ],
+      "ok": 0,
+      "why": "In un’intercapedine larga l’aria gira in tondo e trasporta calore.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "Secondo la NASA, quale quota circa dell’energia solare in arrivo l’evaporazione porta via dalla superficie terrestre?",
+      "opts": [
+        "48%",
+        "1%",
+        "5%",
+        "25%"
+      ],
+      "ok": 3,
+      "why": "L’energia si libera quando il vapore condensa nelle nuvole.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "Con una differenza di temperatura di 20 K e h = 5 W/(m²·K), una superficie di 2 m² perde per convezione naturale…",
+      "opts": [
+        "400 W",
+        "100 W",
+        "50 W",
+        "200 W"
+      ],
+      "ok": 3,
+      "why": "5 × 2 × 20 = 200.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "La condensazione a gocce trasporta più calore di quella a film perché…",
+      "opts": [
+        "le gocce sono più pesanti",
+        "le gocce sono più fredde",
+        "tra le gocce resta esposto il metallo nudo",
+        "i film sono trasparenti"
+      ],
+      "ok": 2,
+      "why": "Un film continuo di liquido aggiunge resistenza.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "Nell’intervallo laminare, il Nu medio di una lastra verticale cresce con Ra elevato a…",
+      "opts": [
+        "3",
+        "1/4",
+        "1",
+        "1/2"
+      ],
+      "ok": 1,
+      "why": "Nu = 0.59 Ra^(1/4).",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione naturale ed ebollizione",
+      "q": "Una pentola fa evaporare 0.001 kg di acqua al secondo, con h<sub>fg</sub> = 2.257 × 10⁶ J/kg. Il calore che raggiunge l’acqua è circa…",
+      "opts": [
+        "23 kW",
+        "1.0 kW",
+        "2.3 kW",
+        "0.23 kW"
+      ],
+      "ok": 2,
+      "why": "0.001 × 2.257 × 10⁶ = 2257 W.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formula del numero di Rayleigh",
+      "b": "Ra = gβΔTL³/(να)."
+    },
+    {
+      "f": "Grashof e Rayleigh",
+      "b": "Ra = Gr × Pr."
+    },
+    {
+      "f": "β di un gas ideale",
+      "b": "1/T, con T in kelvin."
+    },
+    {
+      "f": "Lastra verticale laminare",
+      "b": "Nu = 0.59 Ra^(1/4), per Ra da circa 10⁴ a 10⁹."
+    },
+    {
+      "f": "Limite laminare della convezione naturale",
+      "b": "Ra circa 10⁹."
+    },
+    {
+      "f": "h tipico della convezione naturale in aria",
+      "b": "Pochi W/(m²·K)."
+    },
+    {
+      "f": "Convezione naturale e irraggiamento",
+      "b": "Di entità simile vicino alla temperatura ambiente. Conta entrambi."
+    },
+    {
+      "f": "Senza gravità",
+      "b": "Niente convezione naturale, quindi i veicoli spaziali usano ventole."
+    },
+    {
+      "f": "Calore latente dell’acqua a 100 °C",
+      "b": "2.257 × 10⁶ J/kg."
+    },
+    {
+      "f": "Ebollizione nucleata",
+      "b": "Le bolle lasciano la parete e agitano il liquido. h molto alto."
+    },
+    {
+      "f": "Ebollizione a film",
+      "b": "Uno strato di vapore isola la parete."
+    },
+    {
+      "f": "Il flusso termico critico in una riga",
+      "b": "Il massimo appena prima che il vapore copra la parete."
+    },
+    {
+      "f": "Effetto Leidenfrost",
+      "b": "Una goccia galleggia sul proprio vapore sopra una superficie molto calda."
+    },
+    {
+      "f": "Stima di Zuber per l’acqua a 100 °C",
+      "b": "Circa 1.1 MW/m²."
+    },
+    {
+      "f": "La condensazione in una riga",
+      "b": "Il vapore diventa liquido su una parete fredda e cede calore latente."
+    },
+    {
+      "f": "Film o gocce?",
+      "b": "Le gocce trasportano più calore, perché lasciano metallo nudo."
+    },
+    {
+      "f": "Lastra di 0.3 m, 30 K sopra l’aria",
+      "b": "Ra = 7.52 × 10⁷ e h = 4.76 W/(m²·K)."
+    },
+    {
+      "f": "Evaporazione dalla superficie terrestre",
+      "b": "Circa il 25% dell’energia solare in arrivo, dice la NASA."
+    },
+    {
+      "f": "Perché i doppi vetri hanno un’intercapedine stretta",
+      "b": "L’aria non può circolare liberamente."
+    },
+    {
+      "f": "Galleggiamento",
+      "b": "La spinta verso l’alto su un fluido più leggero di ciò che lo circonda."
+    }
+  ]
+}

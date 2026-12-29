@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "El factor de vista F₁₂ es…",
+      "opts": [
+        "la relación de temperaturas",
+        "la parte de la radiación que sale de la superficie 1 y llega a la superficie 2",
+        "la distancia entre dos superficies",
+        "la emisividad de la superficie 2"
+      ],
+      "ok": 1,
+      "why": "Solo depende de la geometría.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "La superficie 1 tiene 2 m² y F₁₂ = 0.6. La superficie 2 tiene 4 m². F₂₁ es…",
+      "opts": [
+        "0.60",
+        "0.15",
+        "0.30",
+        "1.2"
+      ],
+      "ok": 2,
+      "why": "2 × 0.6/4 = 0.30.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "En una habitación cerrada, los factores de vista de una pared a todas las superficies suman…",
+      "opts": [
+        "el área de la pared",
+        "0",
+        "4",
+        "1"
+      ],
+      "ok": 3,
+      "why": "Toda la radiación que sale debe llegar a alguna parte.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "El factor de vista de una placa plana hacia sí misma es…",
+      "opts": [
+        "0",
+        "0.5",
+        "1",
+        "su emisividad"
+      ],
+      "ok": 0,
+      "why": "Los rayos rectos de una superficie plana nunca vuelven a ella.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "Un objeto pequeño está dentro de una habitación grande y cerrada. Su factor de vista hacia la habitación es…",
+      "opts": [
+        "0",
+        "muy pequeño",
+        "0.5",
+        "1"
+      ],
+      "ok": 3,
+      "why": "Cada rayo que sale de él choca con una pared.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "Dos placas grandes tienen ε = 0.5 cada una. Comparado con placas negras, su intercambio es…",
+      "opts": [
+        "el mismo",
+        "un tercio",
+        "un cuarto",
+        "la mitad"
+      ],
+      "ok": 1,
+      "why": "1/(2 + 2 − 1) = 1/3.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "Un buen escudo de radiación debe tener…",
+      "opts": [
+        "emisividad alta",
+        "recubrimiento grueso y oscuro",
+        "emisividad baja",
+        "densidad alta"
+      ],
+      "ok": 2,
+      "why": "Un ε bajo da una gran resistencia de superficie.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "¿Qué usa el aislamiento multicapa para frenar el calor en el espacio?",
+      "opts": [
+        "Aire atrapado",
+        "Muchas capas finas reflectantes en vacío",
+        "Una placa gruesa de metal",
+        "Agua que fluye"
+      ],
+      "ok": 1,
+      "why": "Cada capa añade resistencia a la radiación, y el vacío elimina la convección.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "El aislamiento multicapa pierde gran parte de su eficacia en el aire porque…",
+      "opts": [
+        "el gas entre las capas conduce calor",
+        "la gravedad lo dobla",
+        "el aire es negro",
+        "las capas se funden"
+      ],
+      "ok": 0,
+      "why": "Está hecho para el vacío.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "Una superficie gris tiene ε = 0.2 y un área de 2 m². Su resistencia de superficie (1 − ε)/(εA) es…",
+      "opts": [
+        "2 m⁻²",
+        "0.5 m⁻²",
+        "5 m⁻²",
+        "0.4 m⁻²"
+      ],
+      "ok": 0,
+      "why": "0.8/(0.2 × 2) = 2.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "Una superficie negra tiene una resistencia de superficie de…",
+      "opts": [
+        "0",
+        "infinito",
+        "1",
+        "σ"
+      ],
+      "ok": 0,
+      "why": "Con ε = 1, el numerador es cero.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "Entre las placas se colocan escudos con el mismo ε que ellas. ¿Cuántos hacen falta para reducir el intercambio a un tercio?",
+      "opts": [
+        "2",
+        "1",
+        "3",
+        "9"
+      ],
+      "ok": 0,
+      "why": "N escudos dividen el flujo entre N + 1.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "Según la NASA, ¿qué espesor tiene el escudo de Parker Solar Probe?",
+      "opts": [
+        "4.5 metros",
+        "4.5 pulgadas (11.43 cm)",
+        "1 mm",
+        "45 pulgadas"
+      ],
+      "ok": 1,
+      "why": "Es un escudo de compuesto de carbono.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "¿Cómo se mantienen fríos los instrumentos de Parker Solar Probe tras su escudo térmico?",
+      "opts": [
+        "Están en aire en movimiento",
+        "Se apagan cerca del Sol",
+        "Están a la sombra del escudo",
+        "Están envueltos en hielo"
+      ],
+      "ok": 2,
+      "why": "El escudo recibe la luz solar y radia su calor al exterior.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "La radiosidad es la radiación total que…",
+      "opts": [
+        "se absorbe",
+        "llega a una superficie",
+        "atraviesa una superficie",
+        "sale de una superficie, emitida más reflejada"
+      ],
+      "ok": 3,
+      "why": "Es la «tensión» dentro de una red de radiación.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "Dos superficies a la misma temperatura están frente a frente. La radiación neta entre ellas es…",
+      "opts": [
+        "la mitad de σT⁴",
+        "σT⁴",
+        "2σT⁴",
+        "cero"
+      ],
+      "ok": 3,
+      "why": "Ambas emiten, pero los flujos se cancelan.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "¿Por qué brilla una manta de rescate?",
+      "opts": [
+        "Genera calor",
+        "Conduce el calor al suelo",
+        "Refleja el calor del cuerpo y emite poco",
+        "Absorbe la luz solar"
+      ],
+      "ok": 2,
+      "why": "Un ε bajo reduce la radiación, y una capa seca detiene el viento.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "Una esfera de 1 m² está dentro de una carcasa de 5 m². La parte de la radiación de la carcasa que da en la esfera es…",
+      "opts": [
+        "0.80",
+        "5",
+        "1",
+        "0.20"
+      ],
+      "ok": 3,
+      "why": "F₂₁ = 1 × 1/5 = 0.20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "Reduce a la mitad la emisividad de dos placas enfrentadas, de 0.10 a 0.05. El intercambio…",
+      "opts": [
+        "baja a la dieciseisava parte",
+        "no cambia",
+        "baja a cerca de la mitad",
+        "se duplica"
+      ],
+      "ok": 2,
+      "why": "1/ε + 1/ε − 1 pasa de 19 a 39.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Intercambio radiativo y pantallas",
+      "q": "En una red de radiación, la «corriente» es la magnitud llamada…",
+      "opts": [
+        "longitud de onda",
+        "tasa de calor",
+        "factor de vista",
+        "temperatura"
+      ],
+      "ok": 1,
+      "why": "La impulsan las diferencias de σT⁴.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Regla de reciprocidad",
+      "b": "A₁F₁₂ = A₂F₂₁."
+    },
+    {
+      "f": "Regla de la suma",
+      "b": "Los factores de vista de una superficie a todo un recinto suman 1."
+    },
+    {
+      "f": "F₁₁ de una superficie plana",
+      "b": "0."
+    },
+    {
+      "f": "Cuerpo pequeño en una habitación grande",
+      "b": "F₁₂ = 1."
+    },
+    {
+      "f": "Intercambio entre dos grandes placas paralelas",
+      "b": "σ(T₁⁴ − T₂⁴)/(1/ε₁ + 1/ε₂ − 1)."
+    },
+    {
+      "f": "Resistencia de superficie",
+      "b": "(1 − ε)/(εA)."
+    },
+    {
+      "f": "Resistencia espacial",
+      "b": "1/(A₁F₁₂)."
+    },
+    {
+      "f": "La radiosidad en una frase",
+      "b": "Radiación emitida más reflejada que sale de una superficie."
+    },
+    {
+      "f": "Añadir N escudos iguales",
+      "b": "Divide el flujo entre N + 1, si todos los ε son iguales."
+    },
+    {
+      "f": "Placas a 400 y 300 K, ε = 0.8",
+      "b": "662 W/m²."
+    },
+    {
+      "f": "Las mismas placas con un escudo de ε = 0.05",
+      "b": "24.5 W/m², 27 veces menos."
+    },
+    {
+      "f": "Aislamiento multicapa",
+      "b": "Láminas finas reflectantes apiladas para usar en vacío."
+    },
+    {
+      "f": "Por qué el MLI necesita vacío",
+      "b": "El gas entre las capas conduciría calor."
+    },
+    {
+      "f": "Escudo de Parker Solar Probe",
+      "b": "Compuesto de carbono, 4.5 pulgadas (11.43 cm) de espesor."
+    },
+    {
+      "f": "Máximo acercamiento de Parker",
+      "b": "Unos 3.9 millones de millas (6.2 millones de km), dice la NASA."
+    },
+    {
+      "f": "Superficie negra en una red",
+      "b": "Resistencia de superficie nula."
+    },
+    {
+      "f": "Termo",
+      "b": "El vacío detiene la conducción y la convección; el plateado reduce la radiación."
+    },
+    {
+      "f": "Dos superficies, misma temperatura",
+      "b": "Sin intercambio neto."
+    },
+    {
+      "f": "Diferencia impulsora en una red de radiación",
+      "b": "σT₁⁴ − σT₂⁴."
+    },
+    {
+      "f": "Superficie cóncava",
+      "b": "Puede verse a sí misma, así que F₁₁ es mayor que 0."
+    }
+  ]
+}
