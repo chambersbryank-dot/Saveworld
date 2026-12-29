@@ -18,7 +18,7 @@ U = {}
 U[2] = dict(
  title='Concepts and Selection',
  lead='What the system must do, how its parts connect, three different concepts, a fair choice between them, and the first checkpoint: the requirements review.',
- films=[('9AtMQqCBdhw', 'An MIT class on joining a system’s parts and managing the interfaces between them. Full length; watch it after the walk-through.')],
+ films=[('Ki_Af_o9Q9s', 'How do you stop a one-ton rover on Mars? NASA’s engineers explain a landing with a sky crane, an idea that sounded crazy, and why it was the sensible choice.'), ('9AtMQqCBdhw', 'An MIT class on joining a system’s parts and managing the interfaces between them. Full length; watch it after the walk-through.')],
  back=[('Avionics_Systems_Engineering.html#u2', 'Avionics & Systems Engineering, Unit 2'), ('Spacecraft_Design.html#u1', 'Spacecraft Design, Unit 1')],
  objectives=['Break a mission into functions, without naming a part.', 'List what crosses each interface between two parts.', 'Create three concepts that differ, and compare them with what already exists.',
              'Rule out a concept that cannot meet a requirement, with one line of arithmetic.', 'Score the concepts that remain, and test how firm the result is.', 'Hold a requirements review and record what comes out of it.'],
@@ -135,7 +135,7 @@ U[2] = dict(
 U[3] = dict(
  title='First Sizing',
  lead='How heavy the drone becomes and which orbit the satellite needs. You guess, calculate, correct and repeat until the numbers agree.',
- films=[('CkBhPWFM1uk', 'NASA on the physics and design choices behind the electric X-57. The project ended in 2023 without a flight, but its lessons on batteries and motors are public.')],
+ films=[('qMbHE_VXI-8', 'Ingenuity had to fly in air about 1% as dense as ours. Its team made it light enough, and planned for five flights. It made 72.'), ('CkBhPWFM1uk', 'NASA on the physics and design choices behind the electric X-57. The project ended in 2023 without a flight, but its lessons on batteries and motors are public.')],
  back=[('Aircraft_Performance.html#u6', 'Aircraft Performance, Unit 6'), ('Orbital_Mechanics.html#u1', 'Orbital Mechanics, Unit 1'), ('Orbital_Mechanics.html#u7', 'Orbital Mechanics, Unit 7')],
  objectives=['Say which requirement sets the size of your vehicle.', 'Split a mass into parts that grow with the vehicle and parts that do not.', 'Run a sizing loop until it settles, and check it with a direct formula.', 'Choose an orbit that meets three requirements at once.',
              'Compare the result with your Unit 1 budget and update it.', 'Name the assumption that would break your design.'],

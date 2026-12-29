@@ -5,7 +5,7 @@ U = {}
 U[4] = dict(
  title='Performance',
  lead='A wing, a speed and a power budget for the drone. Solar power, shadow and a power budget for the satellite. Then you change the inputs and find out which one matters most.',
- films=[('YDChv27slEE', 'Drone. Thrust required and power required in cruise, the two curves behind this unit.'), ('7sa96nLa5QQ', 'Satellite. Engineers unfold Europa Clipper’s solar arrays in a clean room, one wing at a time.')],
+ films=[('tH4F1juB2jM', 'Satellite. Sunlight at Jupiter is about 25 times weaker than here. How Juno’s engineers made solar power work anyway.'), ('YDChv27slEE', 'Drone. Thrust required and power required in cruise, the two curves behind this unit.')],
  back=[('Aircraft_Performance.html#u3', 'Aircraft Performance, Unit 3'), ('Spacecraft_Design.html#u3', 'Spacecraft Design, Unit 3')],
  objectives=['Turn a landing or lighting condition into a size for the wing or the solar panels.', 'Build a simple model that predicts performance.', 'Replace the first guesses of Unit 3 with calculated values.', 'Vary each input by 10% and rank the inputs by their effect.',
              'Find the point where the design stops working.', 'Decide what to improve, and what to measure first.'],
@@ -109,7 +109,7 @@ U[4] = dict(
 U[5] = dict(
  title='Energy, Data and Coverage',
  lead='A whole flight and a whole day in orbit, on good days and bad days: battery, pictures, radio link, clouds and wind.',
- films=[('ch3xKyjDhy4', 'Both projects. A NASA Glenn researcher on solid-state batteries, one possible successor to today’s lithium-ion cells.'), ('Ri2ZwFK5Uz8', 'Satellite. Dipak Srinivasan, lead communications engineer for Europa Clipper, on keeping in touch with a spacecraft near Jupiter.')],
+ films=[('73rUjrow5pI', 'Drone. In this TED talk, Keller Rinaudo shows how fixed-wing drones bring blood to clinics in Rwanda. A simple plane, a paper parachute and a rethought supply chain.'), ('Ri2ZwFK5Uz8', 'Satellite. Dipak Srinivasan, lead communications engineer for Europa Clipper, on keeping in touch with a spacecraft near Jupiter.')],
  back=[('Spacecraft_Design.html#u4', 'Spacecraft Design, Unit 4'), ('Spacecraft_Design.html#u9', 'Spacecraft Design, Unit 9')],
  objectives=['Follow the energy through a whole mission, phase by phase.', 'Test the energy budget on a bad day, and write a go or no-go rule.', 'Work out how much data the mission makes, and whether it can be stored or sent.', 'Check the accuracy that the final product needs, and pass it down as a new requirement.',
              'Tell the users what the system cannot do.'],
@@ -197,7 +197,7 @@ U[5] = dict(
 U[6] = dict(
  title='Structure and Heat',
  lead='Will it break, and will it get too hot or too cold? Hand checks with named safety factors, and then the second checkpoint: the preliminary design review.',
- films=[('fcdRQKA8Omg', 'Drone. Shear and moment along a wing, in a class from IIT Kharagpur.'), ('xHCMcB5ii3g', 'Satellite. The Global Precipitation Measurement satellite moves into a thermal vacuum chamber in November 2012.')],
+ films=[('ALGI0ex0-ac', 'Satellite. A starshade is a shield that would unfold in space like a flower, so that a telescope can see planets of other stars. Structures do not have to be stiff boxes.'), ('fcdRQKA8Omg', 'Drone. Shear and moment along a wing, in a class from IIT Kharagpur.')],
  back=[('Aerospace_Structures.html#u2', 'Aerospace Structures, Unit 2'), ('Spacecraft_Design.html#u5', 'Spacecraft Design, Unit 5')],
  objectives=['Find the load case that decides the size of a part.', 'Work out the stress in that part, and its margin of safety.', 'Say where your safety factor comes from.', 'Estimate the hottest and the coldest temperature of the vehicle.', 'Change thickness, load or surface, and find the limit.', 'Present a preliminary design with all margins on one page.'],
  concepts=['Start with the load, not with the material. The hardest moment is often short: a pull-up, a gust or the ride on the rocket.', 'A safety factor covers what you do not know: the load, the material, the workmanship. Take it from a standard and name the standard.', 'A margin of safety above zero means that the part holds the load with the safety factor included. Zero is the limit, not the goal.',

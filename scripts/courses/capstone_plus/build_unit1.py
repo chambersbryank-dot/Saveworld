@@ -125,16 +125,20 @@ def bank(label):
 def unit(x, extra):
     head = x[:x.index('<h3>Learning objectives</h3>')]
     tail = x[x.index('<div class="gc-slot"'):]
-    A.UNIT_FILMS = {1: [(FILM, 'Olivier de Weck of MIT on how to write down what a system must do before anyone designs it. A full-length class.')]}
-    W.UNIT_FILMS = {1: [(FILM, A.SAME(A.UNIT_FILMS[1][0][1]))]}
+    A.FILMS.update(M.FILMS)
+    A.UNIT_FILMS = {1: [('FIrgjCNcDBI', 'Drone. In this TED talk, ecologist Lian Pin Koh tells how he and a colleague built cheap drones to watch over forests and orangutans. They started with a need, not with a machine.'),
+                        ('7RrWZJHkREI', 'Satellite. “Honey, I shrunk the satellites!” NASA’s Jet Propulsion Laboratory on what a spacecraft the size of a cereal box can do.')]}
+    W.FILMS.update({k: v[:3] for k, v in A.FILMS.items()})
+    W.UNIT_FILMS = {1: [(f, A.SAME(t)) for f, t in A.UNIT_FILMS[1]]}
     film = W.films('en', 1).replace('<span class="crs-film-time"><bdi dir="ltr">None</bdi></span>', '')
-    film = one(r'(id="cite-apa-' + re.escape(FILM) + r'"[^>]*>)[^<]*?\. (?=\(\d{4})', lambda m: m[1] + A.who(FILM) + ' ', film)
+    for fid, _ in A.UNIT_FILMS[1]:
+        film = one(r'(id="cite-apa-' + re.escape(fid) + r'"[^>]*>)[^<]*?\. (?=\(\d{4})', lambda m: m[1] + A.who(fid) + ' ', film)
     li = lambda xs: ''.join(f'<li>{E(t)}</li>' for t in xs)  # noqa: E731
     eq = lambda t, cap: f'<figure class="crs-eq"><div class="crs-math">{tplus.tex_slot(t)}</div><p class="crs-eqtext" dir="ltr">{E(plain[t])}</p><figcaption>{E(cap)}</figcaption></figure>'  # noqa: E731
     plain = dict(zip([t for t, _ in X.EQS], ['Margin = (A − E)/E', 'GSD = H p/f', 'N = ⌈W/(s(1 − o))⌉ + 1', 't_total = t_flight/(1 − r)'], strict=True))
     work = ''.join(f'<div class="crs-card crs-worked"><p class="crs-q"><strong>Example 1.{i}</strong> {E(q)}</p><details><summary class="btn">Show the steps</summary><ol>{li(st)}</ol><p class="crs-ans"><strong>Answer:</strong> {E(a)}</p></details></div>'
                    for i, (q, st, a) in enumerate(X.WORKED, 1))
-    A.UNITS, A.MORE = {1: dict(tryit=X.TRYIT, gloss=X.GLOSS)}, {}
+    A.UNITS, A.MORE = {1: dict(tryit=X.TRYIT, gloss=X.GLOSS)}, {1: ('Session 2: Requirements Definition', 'de Weck, O.', '2015', A.FS[0], A.FS[2] + 'resources/session-2-requirements-definition/', 'MIT OpenCourseWare')}
     src = 'assets/courses/capstone/u1.en.json'
     return (head + '<p class="crs-refresh">Need a refresher? Go back to <a href="Avionics_Systems_Engineering.html#u1">Avionics &amp; Systems Engineering, Unit 1</a>, <a href="Spacecraft_Design.html#u1">Spacecraft Design, Unit 1</a> or '
             '<a href="Aircraft_Performance.html#u1">Aircraft Performance, Unit 1</a>.</p>' + film
@@ -168,6 +172,8 @@ def build():
         url = html.unescape(m[1])
         if 'crs-film-poster' in m[0] or urlparse(url).hostname == 'www.savingplanets.com' or urlparse(url).hostname in ('www.youtube.com', 'youtu.be') and 'crs-film' in m[0]:
             return m[0]
+        if urlparse(url).hostname in ('creativecommons.org', 'www.creativecommons.org', 'www.usa.gov'):
+            return m[2]
         return f'<span lang="en">{m[2]}</span>{c(url)}'
     s = s[:a] + x + s[b:]
     # the outcomes table names the new objectives of Unit 1
@@ -177,23 +183,22 @@ def build():
     assert len(rows) - len(keep) == 4
     s = s.replace(t, ''.join(f'<tr><td>{E(o)}</td><td>Unit 1</td></tr>' for o in X.OBJECTIVES) + ''.join(keep), 1)
     s, terms = M.apply(s, extra)
-    # links in Units 1 to 6, the labs and the exam sets; Units 7 to 10 keep theirs until they are rebuilt
-    for start, end in (('<section class="crs-unit" id="u1"', '<section class="crs-unit" id="u7"'), ('<section id="lab"', '<section id="formulas"')):
-        a = s.index(start); b = s.index(end, a)
-        x = re.sub(r'<a\b(?=[^>]*\bhref="(https?://[^"]+)")[^>]*>(.*?)</a>', off, s[a:b], flags=re.S)
-        for url in set(re.findall('\x04web:([^\x04]+)\x04', x)):
-            extra.setdefault('web:' + url, lambda lang, u=url: A.web_entry(u))
-        s = s[:a] + x + s[b:]
+    # every off-site link in the text becomes its words plus a source number; license links become plain words
+    a = s.index('<main'); b = s.index('<div class="cux-ribbon cux-ribbon-bottom"')
+    x = re.sub(r'<a\b(?=[^>]*\bhref="(https?://[^"]+)")[^>]*>(.*?)</a>', off, s[a:b], flags=re.S)
+    for url in set(re.findall('\x04web:([^\x04]+)\x04', x)):
+        extra.setdefault('web:' + url, lambda lang, u=url: A.web_entry(u))
+    s = s[:a] + x + s[b:]
     box = ('<section class="sp-hub sp-stick crs-sources" id="sources" role="doc-endnotes" aria-labelledby="sources-h" data-pagefind-ignore><h2 id="sources-h">Sources</h2>'
-           '<p>References for Units 1 to 6 and the labs, in the order they first appear. Linked lectures and readings remain under their own terms.</p><ol class="crs-sources-list"></ol></section>')
+           '<p>References for this course, in the order they first appear. Linked lectures and readings remain under their own terms.</p><ol class="crs-sources-list"></ol></section>')
     k = s.index('<div class="cux-ribbon cux-ribbon-bottom"')
     s = s[:k] + box + s[k:]
     s = one(r'(<li><a class="cux-go" href="#rubric">[^<]*</a></li>)', r'\1<li><a href="#sources">Sources</a></li>', s) if 'href="#rubric">' in s else s
     s, order, gone = W.renumber(s, 'en', extra)
     s = A.render(s)
-    a = s.index('<section class="crs-unit" id="u1"'); b = s.index('</section></details>', s.index('<section class="crs-unit" id="u6"'))
+    a = s.index('<section class="crs-unit" id="u1"'); b = s.index('</section></details>', s.index('<section class="crs-unit" id="u10"'))
     s = s[:a] + A.sub(re.sub(r'<p class="crs-eqtext" dir="ltr">.*?</p>', lambda m: tplus.sub_text(m[0]), s[a:b])) + s[b:]
-    b = s.index('</section></details>', s.index('<section class="crs-unit" id="u6"'))
+    b = s.index('</section></details>', s.index('<section class="crs-unit" id="u10"'))
     s = s[:a] + ''.join(p if k % 2 else M.tidy(p) for k, p in enumerate(re.split(r'(<(?:svg|math)\b.*?</(?:svg|math)>)', s[a:b], flags=re.S))) + s[b:]
     s = re.sub(r'(<!-- CRSREL:END -->)</div>(<section class="sp-hub sp-stick crs-sources".*?</section>)', r'\1\2</div>', s, flags=re.S)
     assert '\x04' not in s and '\x01' not in s and not gone

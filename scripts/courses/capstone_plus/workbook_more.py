@@ -1,4 +1,4 @@
-"""The Units 2 to 6 sheets of the two Capstone workbooks. Yellow cells are for the student; every other number is a formula.
+"""The Units 2 to 10 sheets of the two Capstone workbooks. Yellow cells are for the student; every other number is a formula.
 Each value has a name. A formula writes {name}, and add() turns it into the cell of that name on whichever sheet it lives, so a change on one sheet reaches all later ones."""
 import re
 
@@ -149,3 +149,112 @@ def add(wb, p, at, sheet, put, row, height, grey):
         put(ws, f'A{r}', what); put(ws, f'B{r}', fill(need) if isinstance(need, str) else need, fmt=f1); put(ws, f'C{r}', fill(have), fmt=f1); put(ws, f'D{r}', unit); put(ws, f'E{r}', fill(mar), bold=True, fmt=f2); put(ws, f'F{r}', None, edit=True)
     ws.conditional_formatting.add(f'E5:E{4 + len(M)}', CellIsRule(operator='lessThan', formula=['0'], font=RED))
     return names
+
+
+# ------------------------------------------------------------------------------------------------ Units 7 to 10
+HAZ = {'drone': [('The motor stops over people', 2, 5, 'Closed beach section, no flight over people', 2, 2), ('A propeller cuts a hand at launch', 3, 4, 'Motor starts after the throw, second switch', 1, 4), ('The battery burns', 2, 5, 'Fireproof box, damaged batteries retired', 1, 4), ('Another aircraft comes close', 2, 5, 'Second person watches the sky', 1, 5), ('Birds leave their nests', 4, 3, 'Planning distance, see below', 2, 2)],
+       'satellite': [('The battery bursts and leaves debris', 2, 5, 'Protection, emptied at the end', 1, 5), ('A panel opens inside the dispenser', 2, 5, 'Two locks and a 30 min timer', 1, 5), ('The satellite dies early and stays up for years', 3, 4, 'Timer opens the panels without the computer', 2, 3), ('The radio does not stop sending', 2, 4, 'Command and timer stop it', 1, 3), ('A metal part survives the fall to Earth', 1, 5, 'No large steel or titanium parts', 1, 4)]}
+SAFE_D = [('stray_t', 'Time without a link before it turns', 5, 's', 'D-9', '0'), ('bank', 'Bank angle in the turn', 30, '°', '', '0'), ('nest', 'Limit around nests', 100, 'm', 'D-10', '0'), ('straight', 'Straight on', '={V}*{stray_t}', 'm', '', '0'), ('turnr', 'Turn radius', '={V}^2/(9.80665*TAN(RADIANS({bank})))', 'm', '', '0'), ('stray', 'Farthest from the line', '={straight}+{turnr}', 'm', 'Without wind', '0'), ('plan', 'Planning distance from nests, at least', '={nest}+{stray}', 'm', '', '0')]
+SAFE_S = [('body', 'Surface of the body', 0.156, 'm²', '', '0.000'), ('panel', 'Area of one panel', 0.034, 'm²', '', '0.000'), ('npan', 'Number of panels that fold out', 2, '', '', '0'), ('aopen', 'Average area, panels open, tumbling', '=({body}+2*{npan}*{panel})/4', 'm²', '', '0.000'), ('aclosed', 'Average area, panels closed, tumbling', '={body}/4', 'm²', '', '0.000'),
+          ('dopen', 'Dead after the mission, thin air: years left', '=({Lh}-{life})*{area}/{aopen}', 'years', 'Limit 5 years', '0.0'), ('dclosed', 'Never works, thin air: years', '={Lh}*{area}/{aclosed}', 'years', 'Limit 5 years', '0.0'), ('dclosed2', 'Never works, average air: years', '={L}*{area}/{aclosed}', 'years', 'Limit 5 years', '0.0')]
+PLAN = {'drone': ([('Management and reviews', 6), ('Airframe', 9), ('Motor, propeller and batteries', 5), ('Camera and avionics', 8), ('Software for flight and maps', 7), ('Tests', 10)], .20, 26,
+                  [('A', 'Finish the details', 4, None, None), ('B', 'Order parts', 6, 'A', None), ('C', 'Write software', 5, 'A', None), ('D', 'Build', 4, 'B', None), ('E', 'Ground tests', 3, 'C', 'D'), ('F', 'Flight tests', 3, 'E', None), ('G', 'Report', 2, 'F', None)], (22, 20, 23)),
+        'satellite': ([('Management and reviews', 40), ('Structure and heat', 30), ('Power', 45), ('Camera', 90), ('Pointing system', 60), ('Radio and ground station', 50), ('Tests', 75), ('Licenses, papers and delivery', 30)], .25, 52,
+                      [('A', 'Finish the details', 8, None, None), ('B', 'Order parts', 20, 'A', None), ('C', 'Write software', 16, 'A', None), ('D', 'Assemble', 8, 'B', None), ('E', 'Shake and heat tests', 6, 'C', 'D'), ('F', 'Final checks', 4, 'E', None), ('L', 'Licenses', 30, 'A', None), ('G', 'Deliver', 2, 'F', 'L')], (190, 180, 200))}
+RISKS = {'drone': [('The battery gives less than planned', 3, 4, 'Below 145 Wh'), ('Motor and propeller are less efficient', 3, 4, 'More than 235 W'), ('The maps are not accurate enough', 3, 4, 'Error above 7.2 cm'), ('Parts come late', 4, 3, 'One week late'), ('The drone cannot be seen at 808 m', 3, 4, 'One failed try'), ('A crash during tests', 2, 5, 'Any crash'), ('Gusts stall the drone', 3, 3, 'Wind above 5 m/s'), ('Permission to fly comes late', 2, 4, 'No answer in week 6'), ('Data are lost', 2, 4, 'One copy only'), ('A key person drops out', 2, 3, 'Two weeks away')],
+         'satellite': [('The timer for the panels fails', 3, 5, 'One failure'), ('A license comes late', 3, 4, 'No answer in week 12'), ('Parts come late', 4, 3, 'Two weeks late'), ('The Sun is very active', 3, 4, 'Orbit falls faster than planned'), ('The pixel is larger than planned', 3, 4, 'More than 60 m'), ('The battery gets too cold', 3, 4, 'Below 5 °C'), ('The software is late', 3, 3, 'Two weeks late'), ('The radio link is weaker', 2, 4, 'Less than 3 dB'), ('The launch moves', 4, 2, 'New date'), ('A key person leaves', 2, 4, 'Any notice')]}
+TEST = {'drone': ('Energy of the battery at 5 °C, Wh', [149, 152, 147, 151, 146], 145, 'at least', 'Error of the map at check points, cm', [4, -6, 9, -3, 7, -8, 2, 5, -7, -4], 7.2, 'Drone seen at 480 m', 30),
+        'satellite': ('Efficiency of the solar cells, %', [27.6, 27.2, 27.5, 27.1, 27.6], 26, 'at least', 'Error of the pointing system, 0.1° (made up)', [2, -3, 1, 4, -2, -1, 3, -4, 0, 2], 5, 'Panels opened', 40)}
+PROOF = {'drone': [('D-1', 'Two flights, whole site', 'proven'), ('D-2', '2.5 cm on a printed target', 'proven'), ('D-3', 'From D-13', 'open'), ('D-4', '41.4 to 43.8 min', 'proven'), ('D-5', '51% left after each flight at 5 m/s', 'proven'), ('D-6', 'Flight log: at most 104 m', 'proven'), ('D-7', 'Scale: 4.42 kg', 'proven'), ('D-8', '30 of 30 at 480 m', 'proven'), ('D-9', 'Came home 10 of 10', 'proven'), ('D-10', 'Closest line 260 m', 'proven'), ('D-11', 'Rehearsal: 19 hours', 'proven'), ('D-12', 'Deletion list', 'proven'), ('D-13', '6.2 cm with 10 points', 'open')],
+         'satellite': [('S-1', '644 pixels on 200 ha', 'proven'), ('S-2', '56 m from 520 km', 'proven'), ('S-3', 'Test with known light', 'proven'), ('S-4', '5.5 days', 'proven'), ('S-5', '24 pictures', 'proven'), ('S-6', 'Scale: 4.41 kg', 'proven'), ('S-7', 'Gauge', 'proven'), ('S-8', '31 min', 'proven'), ('S-9', '46 min', 'proven'), ('S-10', 'Waits for the debris report', 'open'), ('S-11', '12 s', 'proven'), ('S-12', '2.2 years in dense air', 'proven'), ('S-13', '27° on average', 'proven'), ('S-14', '40 of 40', 'proven')]}
+FINAL = {'drone': [('Mass, kg', 4.35, '={mass}', 4.42, 5.0, '0.00'), ('Battery time, min', None, '={t}', 42.6, 40, '0.0'), ('One pixel, cm', 2.44, '={gsd}', 2.5, 3.0, '0.00'), ('Error of one map, cm', None, '={sig}', 6.2, 7.2, '0.0'), ('Battery left at landing, windy', None, '={leftw}', 0.51, 0.20, '0%')],
+         'satellite': [('Mass, kg', 4.30, '={mass}', 4.41, 5.0, '0.00'), ('One pixel, m', 55.6, '={gsd2}', 56, 60, '0.0'), ('Power margin after the mission', None, '={mp}', 0.239, 0, '0.0%'), ('Data each day, Mbit', 197, '={dhave}', None, '={dneed}', '0'), ('Wait for a clear picture, days', 10, '={wait}', None, 10, '0.0')]}
+
+
+def later(wb, p, names, sheet, put, row, height, grey):
+    """Safety, Plan, Tests, Proof, Final"""
+    from openpyxl.worksheet.datavalidation import DataValidation
+    fill = lambda f: re.sub(r'\{(\w+)\}', lambda m: names[m[1]], f) if isinstance(f, str) else f  # noqa: E731
+    key = p['key']
+
+    ws = sheet(wb, 'Safety', 'Safety', 'Unit 7. Score each hazard from 1 to 5, before and after your action. From 10 upward, something has to change.', (48, 14, 11, 12, 44, 12, 12, 12))
+    row(ws, 4, ('Hazard', 'Likely', 'Bad', 'Score', 'What we do', 'Likely', 'Bad', 'Score'), head=True)
+    for r in range(5, 15):
+        t = HAZ[key][r - 5] if r - 5 < len(HAZ[key]) else (None,) * 6
+        for col, v in zip('ABCEFG', t):
+            put(ws, f'{col}{r}', v, edit=True)
+        put(ws, f'D{r}', f'=IF(B{r}="","",B{r}*C{r})'); put(ws, f'H{r}', f'=IF(F{r}="","",F{r}*G{r})'); height(ws, r, ((t[0], 48), (t[3], 44)))
+    for a in ('D5:D14', 'H5:H14'):
+        ws.conditional_formatting.add(a, FormulaRule(formula=[f'AND(ISNUMBER({a[:2]}),{a[:2]}>=10)'], font=RED))
+    row(ws, 16, ('How far it can go wrong', 'Value', 'Unit', 'Note'), head=True)
+    for r, (k, label, value, unit, note, fmt) in enumerate(SAFE_D if key == 'drone' else SAFE_S, 17):
+        put(ws, f'A{r}', label); put(ws, f'B{r}', fill(value), edit=not isinstance(value, str), fmt=fmt); put(ws, f'C{r}', unit); put(ws, f'D{r}', note)
+        names[k] = f"'Safety'!$B${r}"; height(ws, r, ((note, 12), (label, 48)))
+
+    costs, share, weeks, tasks, ev = PLAN[key]
+    ws = sheet(wb, 'Plan', 'Plan', 'Unit 8. Costs in thousands of made-up dollars. Tasks may only wait for tasks that stand above them.', (12, 40, 12, 12, 12, 12, 12, 14, 12))
+    row(ws, 4, ('No.', 'Piece of work', 'Cost, $k'), head=True)
+    for r in range(5, 15):
+        t = costs[r - 5] if r - 5 < len(costs) else (None, None)
+        put(ws, f'A{r}', r - 4); put(ws, f'B{r}', t[0], edit=True); put(ws, f'C{r}', t[1], edit=True, fmt='0.0')
+    put(ws, 'B15', 'Sum', bold=True); put(ws, 'C15', '=SUM(C5:C14)', bold=True, fmt='0.0'); put(ws, 'B16', 'Reserve'); put(ws, 'C16', share, edit=True, fmt='0%'); put(ws, 'B17', 'Budget', bold=True); put(ws, 'C17', '=C15*(1+C16)', bold=True, fmt='0.0')
+    row(ws, 19, ('Task', 'What', 'Weeks', 'Waits for', 'and for', 'Start', 'End', 'Latest start', 'Float'), head=True)
+    a, b = 20, 31
+    for r in range(a, b + 1):
+        t = tasks[r - a] if r - a < len(tasks) else (None,) * 5
+        for col, v in zip('ABCDE', t):
+            put(ws, f'{col}{r}', v, edit=True)
+        look = lambda c: f'IFERROR(VLOOKUP({c}{r},$A${a}:$G${r - 1},7,FALSE),0)' if r > a else '0'  # noqa: E731, B023
+        put(ws, f'F{r}', f'=IF(C{r}="","",MAX({look("D")},{look("E")}))'); put(ws, f'G{r}', f'=IF(C{r}="","",F{r}+C{r})')
+        end = f'$C$33'
+        nxt = lambda c: f'IF(COUNTIF({c}{r + 1}:{c}${b + 1},A{r})>0,_xlfn.MINIFS(H{r + 1}:H${b + 1},{c}{r + 1}:{c}${b + 1},A{r}),{end})'  # noqa: E731, B023
+        put(ws, f'H{r}', f'=IF(C{r}="","",MIN({nxt("D")},{nxt("E")})-C{r})'); put(ws, f'I{r}', f'=IF(C{r}="","",H{r}-F{r})')
+    ws.conditional_formatting.add(f'I{a}:I{b}', FormulaRule(formula=[f'AND(ISNUMBER(I{a}),I{a}=0)'], font=RED))
+    put(ws, 'B33', 'Length of the project, weeks', bold=True); put(ws, 'C33', f'=MAX(G{a}:G{b})', bold=True); put(ws, 'B34', 'Weeks available'); put(ws, 'C34', weeks, edit=True); put(ws, 'B35', 'Weeks in reserve'); put(ws, 'C35', '=C34-C33')
+    row(ws, 37, ('', 'Progress today, $k', 'Value'), head=True)
+    for r, (label, v) in enumerate(zip(('Planned value', 'Earned value', 'Actual cost'), ev), 38):
+        put(ws, f'B{r}', label); put(ws, f'C{r}', v, edit=True, fmt='0.0')
+    for r, (label, fm, fmt) in enumerate((('Cost index', '=C39/C40', '0.000'), ('Schedule index', '=C39/C38', '0.000'), ('Forecast of the final cost', '=C15/C41', '0.0'), ('Left of the budget', '=C17-C43', '0.0')), 41):
+        put(ws, f'B{r}', label, bold=True); put(ws, f'C{r}', fm, bold=True, fmt=fmt)
+    ws.conditional_formatting.add('C44', CellIsRule(operator='lessThan', formula=['0'], font=RED))
+    row(ws, 46, ('Rank', 'Risk', 'Likely', 'Bad', 'Score', 'Trigger'), head=True)
+    for r in range(47, 57):
+        t = RISKS[key][r - 47]
+        put(ws, f'A{r}', f'=IF(E{r}="","",RANK(E{r},$E$47:$E$56))'); put(ws, f'B{r}', t[0], edit=True); put(ws, f'C{r}', t[1], edit=True); put(ws, f'D{r}', t[2], edit=True); put(ws, f'E{r}', f'=IF(C{r}="","",C{r}*D{r})'); put(ws, f'F{r}', t[3], edit=True)
+        ws.merge_cells(f'F{r}:I{r}')
+
+    what, five, lim, _, what2, ten, lim2, what3, n = TEST[key]
+    ws = sheet(wb, 'Tests', 'Tests', 'Unit 9. The data are made up. Replace them with your own sample data. The sheet works out the range for the true value.', (46, 14, 60))
+    row(ws, 4, (what, 'Value', 'Note'), head=True)
+    for i in range(10):
+        put(ws, f'A{5 + i}', f'Run {i + 1}'); put(ws, f'B{5 + i}', five[i] if i < 5 else None, edit=True); put(ws, f'C{5 + i}', None)
+    for r, (label, fm, note) in enumerate((('Mean', '=AVERAGE(B5:B14)', ''), ('Spread (sample standard deviation)', '=STDEV(B5:B14)', ''), ('Half width of the 95% range', '=TINV(0.05,COUNT(B5:B14)-1)*B16/SQRT(COUNT(B5:B14))', 't × s/√n'), ('Lower end', '=B15-B17', ''), ('Upper end', '=B15+B17', '')), 15):
+        put(ws, f'A{r}', label, bold=True); put(ws, f'B{r}', fm, bold=True, fmt='0.00'); put(ws, f'C{r}', note)
+    put(ws, 'A20', 'Must be at least'); put(ws, 'B20', lim, edit=True); put(ws, 'A21', 'Verdict', bold=True); put(ws, 'B21', '=IF(B18>=B20,"proven",IF(B19<B20,"disproven","open"))', bold=True); put(ws, 'C21', 'Uses the whole range, not only the mean')
+    row(ws, 23, (what2, 'Value', 'Note'), head=True)
+    for i in range(20):
+        put(ws, f'A{24 + i}', f'Point {i + 1}'); put(ws, f'B{24 + i}', ten[i] if i < 10 else None, edit=True); put(ws, f'C{24 + i}', None)
+    for r, (label, fm, note) in enumerate((('Spread', '=STDEV(B24:B43)', ''), ('Largest likely spread (95%)', '=B44*SQRT((COUNT(B24:B43)-1)/CHIINV(0.95,COUNT(B24:B43)-1))', 'With few points, the true spread may be much larger')), 44):
+        put(ws, f'A{r}', label, bold=True); put(ws, f'B{r}', fm, bold=True, fmt='0.0'); put(ws, f'C{r}', note)
+    put(ws, 'A46', 'Must be at most'); put(ws, 'B46', lim2, edit=True); put(ws, 'A47', 'Verdict', bold=True); put(ws, 'B47', '=IF(B45<=B46,"proven",IF(B44>B46,"not met","open"))', bold=True); put(ws, 'C47', None)
+    row(ws, 49, ('Trials that all worked', 'Value', 'Note'), head=True)
+    put(ws, 'A50', what3); put(ws, 'B50', n, edit=True); put(ws, 'C50', 'Number of trials, all successful'); put(ws, 'A51', 'Works at least in', bold=True); put(ws, 'B51', '=0.05^(1/B50)', bold=True, fmt='0.0%'); put(ws, 'C51', 'With 95% confidence')
+
+    ws = sheet(wb, 'Proof', 'Proof', 'Unit 9. One line for each requirement. “Open” is an honest answer. The sample results are made up.', (12, 60, 20))
+    row(ws, 4, ('No.', 'Proof', 'Result'), head=True)
+    dv = DataValidation(type='list', formula1='"open,proven,disproven"', allow_blank=True)
+    ws.add_data_validation(dv)
+    for i in range(20):
+        t = PROOF[key][i] if i < len(PROOF[key]) else (None,) * 3
+        for col, v in zip('ABC', t):
+            put(ws, f'{col}{5 + i}', v, edit=True)
+        dv.add(f'C{5 + i}')
+    put(ws, 'B26', 'Requirements', bold=True); put(ws, 'C26', '=COUNTA(A5:A24)', bold=True); put(ws, 'B27', 'Proven', bold=True); put(ws, 'C27', '=COUNTIF(C5:C24,"proven")', bold=True); put(ws, 'B28', 'Coverage', bold=True); put(ws, 'C28', '=IF(C26=0,"",C27/C26)', bold=True, fmt='0%')
+    ws.conditional_formatting.add('C5:C24', FormulaRule(formula=['OR(C5="open",C5="disproven")'], font=RED))
+
+    ws = sheet(wb, 'Final', 'Final', 'Unit 10. The way from the first guess to the tested value. “Now” comes from the other sheets. If you accept the changes from Unit 8, enter them there first.', (44, 14, 14, 14, 14))
+    row(ws, 4, ('What', 'First guess', 'Now', 'Tested', 'Limit'), head=True)
+    for r, (label, first, now, test, lim, fmt) in enumerate(FINAL[key], 5):
+        put(ws, f'A{r}', label); put(ws, f'B{r}', first, edit=True, fmt=fmt); put(ws, f'C{r}', fill(now), fmt=fmt); put(ws, f'D{r}', test, edit=True, fmt=fmt); put(ws, f'E{r}', fill(lim), fmt=fmt)
+    r = 6 + len(FINAL[key])
+    put(ws, f'A{r}', 'Requirements proven', bold=True); put(ws, f'C{r}', "='Proof'!$C$28", bold=True, fmt='0%'); put(ws, f'A{r + 1}', 'Forecast of the cost, $k', bold=True); put(ws, f'C{r + 1}', "='Plan'!$C$43", bold=True, fmt='0.0')
