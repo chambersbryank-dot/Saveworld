@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "يخزن وقود الطائرات نحو ⁦43 MJ/kg⁩. وهذا بوحدة ⁦Wh/kg⁩ يساوي نحو…",
+      "opts": [
+        "⁦11,900⁩",
+        "⁦155⁩",
+        "⁦43,000⁩",
+        "⁦1190⁩"
+      ],
+      "ok": 0,
+      "why": "⁦43,000,000/3600 = 11,944.⁩",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "تخزن بطارية ⁦250 Wh/kg⁩. وهذا بوحدة ⁦J/kg⁩ يساوي…",
+      "opts": [
+        "⁦69⁩",
+        "⁦900,000⁩",
+        "⁦90,000⁩",
+        "⁦250,000⁩"
+      ],
+      "ok": 1,
+      "why": "⁦250 × 3600.⁩",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "لماذا تفقد الطائرة الكهربائية ميزة المدى التي تنالها الطائرة النفاثة في أواخر رحلتها؟",
+      "opts": [
+        "تصغر أجنحتها",
+        "تتوقف محركاتها على الارتفاعات العالية",
+        "لا تخف بطاريتها",
+        "تزداد بطاريتها ثقلًا"
+      ],
+      "ok": 2,
+      "why": "تحرق الطائرة النفاثة وقودها فتحتاج إلى دفع أقل.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "مضاعفة الطاقة النوعية للبطارية، مع ثبات كل ما عداها، تجعل المدى…",
+      "opts": [
+        "نصف ما كان",
+        "أربعة أمثال ما كان",
+        "دون تغيير",
+        "ضعف ما كان"
+      ],
+      "ok": 3,
+      "why": "يتناسب المدى مع e.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "كفاءة مجموعة نقل الحركة الكهربائية نحو ⁦90%⁩ والتوربين نحو ⁦35%⁩. مع مراعاة ذلك، تصبح فجوة طاقة 48 إلى 1 نحو…",
+      "opts": [
+        "48 إلى 1",
+        "123 إلى 1",
+        "19 إلى 1",
+        "1 إلى 1"
+      ],
+      "ok": 2,
+      "why": "⁦48 × 0.35/0.90 = 18.7.⁩",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "أي مهمة تناسب طائرات البطاريات الحالية أكثر؟",
+      "opts": [
+        "السفر فوق الصوتي",
+        "الشحن الثقيل بعيد المدى",
+        "رحلات التدريب القصيرة",
+        "الرحلات عبر المحيط الهادئ"
+      ],
+      "ok": 2,
+      "why": "المدى والحمولة محدودان بوزن البطاريات.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "ما الذي حلّق في يوليو 2026 في معرض Farnborough للطيران، وفق NASA؟",
+      "opts": [
+        "محرك هجين كهربائي من فئة الميغاواط على طائرة ⁦Saab 340B⁩",
+        "مروحية تعمل بالطاقة الشمسية",
+        "طائرة نفاثة تعمل بالطاقة النووية",
+        "طائرة ركاب بالبطارية ذات 200 مقعد"
+      ],
+      "ok": 0,
+      "why": "صنعت GE Aerospace المحرك بشراكة NASA.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "ما الطائرة الهجينة الكهربائية؟",
+      "opts": [
+        "طائرة بلا محركات",
+        "طائرة لا تحلق إلا ليلًا",
+        "طائرة بطيارين اثنين",
+        "طائرة تستخدم الوقود والقدرة الكهربائية معًا"
+      ],
+      "ok": 3,
+      "why": "يعطي الوقود المدى، وتساعد الكهرباء عند الحاجة إلى أكبر قدرة.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "تحمل حزمة بطاريات ⁦200 kWh⁩ وتزود ⁦100 kW⁩. تدوم…",
+      "opts": [
+        "20 ساعة",
+        "2 ساعة",
+        "20,000 ساعة",
+        "0.5 ساعة"
+      ],
+      "ok": 1,
+      "why": "⁦200/100 = 2.⁩",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "تستهلك طائرة كهربائية ⁦50 kWh⁩ في رحلة. تنتج الشبكة ⁦0.4 kg⁩ من ⁦CO₂⁩ لكل kWh. بإهمال الفواقد، يكون ⁦CO₂⁩…",
+      "opts": [
+        "⁦2 kg⁩",
+        "⁦200 kg⁩",
+        "⁦125 kg⁩",
+        "⁦20 kg⁩"
+      ],
+      "ok": 3,
+      "why": "⁦50 × 0.4 = 20.⁩",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "لماذا يجب أن تهبط الطائرة الكهربائية وفي بطاريتها طاقة؟",
+      "opts": [
+        "تنفجر البطاريات عندما تكون نصف ممتلئة",
+        "البطاريات الممتلئة أخف",
+        "تحتاج المحركات إلى بطاريات باردة",
+        "القواعد والسلامة تتطلبان احتياطيًا"
+      ],
+      "ok": 3,
+      "why": "قد تضطر إلى الانتظار أو العودة أو التوجه إلى مطار آخر.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "تحمل طائرة كتلتها ⁦5000 kg⁩ بطاريات كتلتها ⁦1500 kg⁩. كسر البطارية هو…",
+      "opts": [
+        "⁦0.43⁩",
+        "⁦0.30⁩",
+        "⁦3.3⁩",
+        "⁦0.70⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1500/5000.⁩",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "رفع ⁦L/D⁩ من 15 إلى 18 يغير مدى طائرة كهربائية بمقدار…",
+      "opts": [
+        "⁦+20%⁩",
+        "⁦−17%⁩",
+        "⁦+3%⁩",
+        "لا شيء"
+      ],
+      "ok": 0,
+      "why": "يتناسب المدى مع ⁦L/D: 18/15 = 1.2⁩.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "يعني الدفع الكهربائي الموزع…",
+      "opts": [
+        "بطاريات في كل مطار",
+        "محرك واحد في الذيل",
+        "محركات صغيرة كثيرة موزعة على طول الجناح",
+        "خطوط كهرباء في السماء"
+      ],
+      "ok": 2,
+      "why": "صُممت X-57 لدى NASA لاختبار الفكرة. انتهى المشروع عام 2023 دون أن تطير.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "ما الذي يحدد إن كانت رحلة كهربائية منخفضة الكربون؟",
+      "opts": [
+        "لون الكابل",
+        "كيفية إنتاج الكهرباء",
+        "عدد المراوح الدافعة",
+        "طول المدرج"
+      ],
+      "ok": 1,
+      "why": "تنتقل الانبعاثات من الطائرة إلى محطة الكهرباء.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "يجب أن تزود بطارية ⁦300 kW⁩. عند ⁦750 V⁩، يكون التيار…",
+      "opts": [
+        "⁦400 A⁩",
+        "⁦4000 A⁩",
+        "⁦2.5 A⁩",
+        "⁦225 A⁩"
+      ],
+      "ok": 0,
+      "why": "⁦300,000/750 = 400.⁩",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "لماذا يريد مصممو الطائرات الكهربائية جهدًا عاليًا؟",
+      "opts": [
+        "التيار الأقل يعني كابلات أرفع وأخف",
+        "يلغي الحاجة إلى العزل",
+        "يزيد الرفع مباشرة",
+        "يجعل البطارية تحمل وقودًا أكثر"
+      ],
+      "ok": 0,
+      "why": "لكن العزل يصبح أصعب على الارتفاعات العالية.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "الطاقة النوعية هي الطاقة لكل…",
+      "opts": [
+        "راكب",
+        "وحدة زمن",
+        "وحدة حجم",
+        "وحدة كتلة"
+      ],
+      "ok": 3,
+      "why": "تُسمى الطاقة لكل وحدة حجم كثافة حجمية للطاقة.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "تحتاج بطاريات الطائرات إلى التبريد أساسًا لأن…",
+      "opts": [
+        "إنها مطلية بالأسود",
+        "السماء حارة عند ارتفاع التطواف",
+        "جزءًا من الطاقة يتحول إلى حرارة",
+        "البطاريات الباردة أثقل"
+      ],
+      "ok": 2,
+      "why": "القدرة العالية عند الإقلاع تولد أكبر حرارة.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع الكهربائي والهجين",
+      "q": "يحتاج الشحن السريع لحزمة ⁦400 kWh⁩ في نصف ساعة إلى شاحن بقدرة نحو…",
+      "opts": [
+        "⁦400 kW⁩",
+        "⁦800 kW⁩",
+        "⁦13 kW⁩",
+        "⁦200 kW⁩"
+      ],
+      "ok": 1,
+      "why": "⁦400/0.5 = 800⁩، قبل الفواقد.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    }
+  ],
+  "cards": [
+    {
+      "f": "المدى الكهربائي",
+      "b": "⁦R = (eη/g)(L/D)(m<sub>b</sub>/m).⁩"
+    },
+    {
+      "f": "من Wh إلى J",
+      "b": "اضرب في 3600."
+    },
+    {
+      "f": "الطاقة النوعية لوقود الطائرات",
+      "b": "نحو ⁦43 MJ/kg⁩، أي ⁦11,944 Wh/kg⁩."
+    },
+    {
+      "f": "بطارية ⁦250 Wh/kg⁩ بوحدة ⁦MJ/kg⁩",
+      "b": "⁦0.9 MJ/kg.⁩"
+    },
+    {
+      "f": "كسر البطارية",
+      "b": "كتلة البطارية مقسومة على كتلة الطائرة."
+    },
+    {
+      "f": "لماذا تتقلص فجوة الطاقة",
+      "b": "تهدر مجموعات نقل الحركة الكهربائية أقل بكثير من التوربينات."
+    },
+    {
+      "f": "كتلة البطارية أثناء الرحلة",
+      "b": "ثابتة. يحترق الوقود، أما البطاريات فلا."
+    },
+    {
+      "f": "طائرة هجينة كهربائية",
+      "b": "تستخدم الوقود والكهرباء معًا."
+    },
+    {
+      "f": "القدرة اللازمة في الطيران الأفقي",
+      "b": "الوزن × السرعة ÷ ⁦(L/D)⁩."
+    },
+    {
+      "f": "مدة عمل البطارية في الرحلة",
+      "b": "الطاقة مقسومة على القدرة."
+    },
+    {
+      "f": "احتياطي",
+      "b": "طاقة تُحفظ للانتظار أو للتوجه إلى مطار آخر."
+    },
+    {
+      "f": "كثافة الكربون في الشبكة",
+      "b": "kg من ⁦CO₂⁩ لكل kWh من الكهرباء."
+    },
+    {
+      "f": "أفضل المهام الكهربائية الأولى",
+      "b": "التدريب والرحلات الإقليمية القصيرة."
+    },
+    {
+      "f": "الدفع الموزع",
+      "b": "محركات كثيرة على طول الجناح."
+    },
+    {
+      "f": "⁦X-57 Maxwell⁩ لدى NASA",
+      "b": "طائرة اختبار كهربائية بالكامل. انتهى المشروع عام 2023 دون أن تطير."
+    },
+    {
+      "f": "رحلة هجينة في يوليو 2026",
+      "b": "محرك من فئة الميغاواط من GE Aerospace وNASA على طائرة ⁦Saab 340B⁩."
+    },
+    {
+      "f": "مضاعفة e",
+      "b": "تضاعف المدى الكهربائي."
+    },
+    {
+      "f": "الطاقة النوعية والكثافة الحجمية للطاقة",
+      "b": "لكل كيلوغرام، ولكل لتر."
+    },
+    {
+      "f": "لماذا الجهد العالي",
+      "b": "تيار أقل، ومن ثم كابلات أخف."
+    },
+    {
+      "f": "قدرة الشحن",
+      "b": "الطاقة مقسومة على زمن الشحن."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "حرق ⁦1 kg⁩ من وقود النفاثات ينتج نحو ⁦3.16 kg⁩ من ⁦CO₂⁩. لماذا أكثر من ⁦1 kg⁩؟",
+      "opts": [
+        "الاحتراق يخلق كربونًا جديدًا",
+        "يأخذ الكربون أكسجينًا من الهواء",
+        "يتحول الماء الموجود في الوقود إلى ⁦CO₂⁩",
+        "يحتوي الوقود على ⁦CO₂⁩ مخفي"
+      ],
+      "ok": 1,
+      "why": "تتحد ذرتا أكسجين مع كل ذرة كربون.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "تذكر EIA أن كل غالون من وقود الطائرات يعطي ⁦9.75 kg⁩ من ⁦CO₂⁩. كم ينتج عن 800 غالون؟",
+      "opts": [
+        "⁦82 kg⁩",
+        "⁦780 kg⁩",
+        "⁦78,000 kg⁩",
+        "⁦7800 kg⁩"
+      ],
+      "ok": 3,
+      "why": "⁦800 × 9.75 = 7800.⁩",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "يخبرك معامل الانبعاث بـ…",
+      "opts": [
+        "سرعة حرق المحرك للوقود",
+        "كمية ⁦CO₂⁩ التي تنتجها كل وحدة وقود",
+        "عدد رحلات شركة الطيران",
+        "مقدار ارتفاع حرارة الهواء"
+      ],
+      "ok": 1,
+      "why": "اضربه في كمية الوقود.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "أصدرت رحلة ⁦39,000 kg⁩ من ⁦CO₂⁩. بمعدل ⁦9.75 kg⁩ لكل غالون، كم من الوقود أحرقت؟",
+      "opts": [
+        "⁦39,000 gal⁩",
+        "⁦400 gal⁩",
+        "⁦4000 gal⁩",
+        "⁦380,000 gal⁩"
+      ],
+      "ok": 2,
+      "why": "⁦39,000/9.75 = 4000.⁩",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "وفق Alternative Fuels Data Center لدى DOE، ما حصة الطيران التقريبية من كل ⁦CO₂⁩ في العالم؟",
+      "opts": [
+        "⁦12%⁩",
+        "⁦30%⁩",
+        "⁦2%⁩",
+        "⁦0.02%⁩"
+      ],
+      "ok": 2,
+      "why": "حصته من ⁦CO₂⁩ النقل أكبر: ⁦12%⁩.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "ما ناتج قسمة كتلة ⁦CO₂⁩ على كتلة الكربون الموجود فيه؟",
+      "opts": [
+        "⁦32/12⁩",
+        "⁦44/12⁩",
+        "⁦12/44⁩",
+        "⁦16/12⁩"
+      ],
+      "ok": 1,
+      "why": "الكتلة المولية لـ ⁦CO₂⁩ هي ⁦44 g/mol⁩، وللكربون ⁦12 g/mol⁩.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "يشمل ⁦CO₂⁩ دورة الحياة للوقود…",
+      "opts": [
+        "حرق الوقود فقط",
+        "إنتاج الوقود ونقله وحرقه",
+        "ما لا يحرقه المحرك فقط",
+        "بناء المطار فقط"
+      ],
+      "ok": 1,
+      "why": "يُسمى أيضًا ⁦CO₂⁩ من البئر إلى الأثر (well-to-wake).",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "يساوي الغالون الأمريكي نحو…",
+      "opts": [
+        "⁦3.785 L⁩",
+        "⁦1 L⁩",
+        "⁦0.264 L⁩",
+        "⁦4.55 L⁩"
+      ],
+      "ok": 0,
+      "why": "الغالون الإمبراطوري أكبر قليلًا ويساوي ⁦4.55 L⁩.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "الرطل يساوي ⁦0.4536 kg⁩. ينتج وقود الطائرات ⁦21.50 lb⁩ من ⁦CO₂⁩ لكل غالون. وهذا بالكيلوغرام…",
+      "opts": [
+        "⁦9.75 kg⁩",
+        "⁦47.4 kg⁩",
+        "⁦4.88 kg⁩",
+        "⁦21.0 kg⁩"
+      ],
+      "ok": 0,
+      "why": "⁦21.50 × 0.4536 = 9.75.⁩",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "أي مما يلي تأثير مناخي للطيران غير متعلق بـ ⁦CO₂⁩؟",
+      "opts": [
+        "⁦CO₂⁩ الناتج عن حرق الوقود",
+        "وزن الركاب",
+        "⁦CO₂⁩ الناتج عن صنع الوقود",
+        "آثار تكاثف تنتشر لتصبح سحبًا جليدية رقيقة"
+      ],
+      "ok": 3,
+      "why": "تحبس الحرارة الصادرة لساعات، بينما يبقى ⁦CO₂⁩ قرونًا.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "يعطي تقريران مجموعين مختلفين من ⁦CO₂⁩ للرحلة نفسها: ⁦40 t⁩ و⁦48 t⁩. ما السبب النزيه الأرجح؟",
+      "opts": [
+        "استخدم أحدهما اللترات والآخر المقاعد",
+        "أحدهما يحسب الاحتراق فقط، والآخر دورة الحياة كلها",
+        "وزن ⁦CO₂⁩ أقل على الارتفاعات العالية",
+        "تمت الرحلة مرتين"
+      ],
+      "ok": 1,
+      "why": "تحقق دائمًا من المراحل التي يشملها الرقم.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "تحرق رحلة ⁦12,000 kg⁩ من الوقود. بمعدل ⁦3.16 kg⁩ من ⁦CO₂⁩ لكل kg من الوقود، كم من ⁦CO₂⁩ تنتج؟",
+      "opts": [
+        "⁦117,000 kg⁩",
+        "⁦3800 kg⁩",
+        "⁦37,900 kg⁩",
+        "⁦12,000 kg⁩"
+      ],
+      "ok": 2,
+      "why": "⁦12,000 × 3.16 = 37,920.⁩",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "ينتج وقود ⁦73 g⁩ من ⁦CO₂⁩ لكل MJ عند حرقه و⁦16 g⁩ لكل MJ عند صنعه. قيمته على دورة الحياة هي…",
+      "opts": [
+        "⁦73 g/MJ⁩",
+        "⁦57 g/MJ⁩",
+        "⁦1168 g/MJ⁩",
+        "⁦89 g/MJ⁩"
+      ],
+      "ok": 3,
+      "why": "⁦73 + 16 = 89.⁩",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "لماذا يهم أن يُعطى المعامل لكل غالون أو لكل لتر أو لكل كيلوغرام؟",
+      "opts": [
+        "يعطي الوقود نفسه ثلاثة أرقام مختلفة",
+        "الغالونات وحدها دقيقة",
+        "لا فرق",
+        "يتغير ⁦CO₂⁩ بتغير الوحدة"
+      ],
+      "ok": 0,
+      "why": "اكتب الوحدة بجانب كل معامل.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "تحرق رحلات مطار 500,000 غالون يوميًا. بمعدل ⁦9.75 kg⁩ لكل غالون، يكون ⁦CO₂⁩…",
+      "opts": [
+        "⁦488 t⁩ يوميًا",
+        "⁦51 t⁩ يوميًا",
+        "⁦48,750 t⁩ يوميًا",
+        "⁦4875 t⁩ يوميًا"
+      ],
+      "ok": 3,
+      "why": "⁦500,000 × 9.75 = 4,875,000 kg.⁩",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "ما طن ⁦CO₂⁩؟",
+      "opts": [
+        "⁦1000 L⁩ من ⁦CO₂⁩",
+        "⁦1000 lb⁩ من ⁦CO₂⁩",
+        "⁦1000 kg⁩ من ⁦CO₂⁩",
+        "⁦100 kg⁩ من ⁦CO₂⁩"
+      ],
+      "ok": 2,
+      "why": "يُكتب أيضًا ⁦t CO₂⁩ أو طن متري.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "تذكر EIA مقدار ⁦8.31 kg⁩ من ⁦CO₂⁩ لكل غالون من بنزين الطيران و⁦9.75 kg⁩ لوقود الطائرات. مقارنة ببنزين الطيران، ينتج غالون وقود الطائرات…",
+      "opts": [
+        "الضعف",
+        "أقل بنحو ⁦17%⁩",
+        "أكثر بنحو ⁦17%⁩",
+        "القدر نفسه"
+      ],
+      "ok": 2,
+      "why": "⁦9.75/8.31 = 1.17.⁩",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "ما الخطوة الأولى في تقدير نزيه لـ ⁦CO₂⁩؟",
+      "opts": [
+        "تحديد ما يُحسب، ولكل ماذا",
+        "اختيار أدنى معامل",
+        "تقريب الإجابة",
+        "مقارنتها بسيارة"
+      ],
+      "ok": 0,
+      "why": "الحدود والوحدة تحددان معنى الرقم.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "تحرق شركتا طيران الحجم نفسه من وقود الطائرات. يكون ⁦CO₂⁩ الناتج عن حرقه…",
+      "opts": [
+        "متساويًا تقريبًا",
+        "صفرًا للطائرة الأحدث",
+        "أعلى لشركة الطيران الأكبر",
+        "أقل في الليل"
+      ],
+      "ok": 0,
+      "why": "يتبع ⁦CO₂⁩ الاحتراق الوقود، لا شركة الطيران.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران والمناخ: حساب CO₂",
+      "q": "لحساب ⁦CO₂⁩ الناتج عن حرق وقود الطائرات، أفضل ما يُقاس هو…",
+      "opts": [
+        "زمن الرحلة",
+        "عدد المحركات",
+        "سعر التذكرة",
+        "الوقود المستهلك"
+      ],
+      "ok": 3,
+      "why": "يحمل الوقود كل الكربون.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    }
+  ],
+  "cards": [
+    {
+      "f": "⁦CO₂⁩ من حجم الوقود",
+      "b": "⁦m = EF × V.⁩"
+    },
+    {
+      "f": "معامل EIA لوقود الطائرات",
+      "b": "⁦9.75 kg⁩ من ⁦CO₂⁩ لكل غالون ⁦(21.50 lb)⁩."
+    },
+    {
+      "f": "⁦CO₂⁩ لكل kg من وقود الطائرات",
+      "b": "نحو ⁦3.16 kg⁩ (قيمة مرجعية)."
+    },
+    {
+      "f": "نسبة ⁦CO₂⁩ إلى الكربون",
+      "b": "⁦44/12 = 3.67.⁩"
+    },
+    {
+      "f": "⁦CO₂⁩ الاحتراق",
+      "b": "ما يخرج من المحرك."
+    },
+    {
+      "f": "⁦CO₂⁩ دورة الحياة",
+      "b": "إنتاج الوقود ونقله وحرقه."
+    },
+    {
+      "f": "حصة الطيران من كل ⁦CO₂⁩",
+      "b": "2% عالميًا (DOE)."
+    },
+    {
+      "f": "حصة الطيران من ⁦CO₂⁩ النقل",
+      "b": "⁦12%⁩ عالميًا (DOE)."
+    },
+    {
+      "f": "غالون أمريكي",
+      "b": "⁦3.785 L.⁩"
+    },
+    {
+      "f": "طن",
+      "b": "⁦1000 kg.⁩"
+    },
+    {
+      "f": "5000 غالون من وقود الطائرات",
+      "b": "⁦48,750 kg⁩ من ⁦CO₂⁩."
+    },
+    {
+      "f": "تأثيرات غير متعلقة بـ ⁦CO₂⁩",
+      "b": "آثار التكاثف وأكاسيد النيتروجين وبخار الماء والجسيمات."
+    },
+    {
+      "f": "معامل بنزين الطيران (EIA)",
+      "b": "⁦8.31 kg⁩ من ⁦CO₂⁩ لكل غالون."
+    },
+    {
+      "f": "من الرطل إلى الكيلوغرام",
+      "b": "اضرب في 0.4536."
+    },
+    {
+      "f": "لماذا قد يصح مجموعان مختلفان من ⁦CO₂⁩",
+      "b": "قد يحسبان مراحل مختلفة."
+    },
+    {
+      "f": "أفضل مدخل لتقدير ⁦CO₂⁩",
+      "b": "الوقود المحروق."
+    },
+    {
+      "f": "حدود النظام",
+      "b": "قائمة ما يشمله الرقم."
+    },
+    {
+      "f": "g من ⁦CO₂⁩ لكل MJ",
+      "b": "يقارن أنواع وقود مختلفة المحتوى من الطاقة."
+    },
+    {
+      "f": "فحص سريع لأي ادعاء عن ⁦CO₂⁩",
+      "b": "اسأل: لكل ماذا، وأي مراحل؟"
+    },
+    {
+      "f": "محتوى الكربون في وقود الطائرات",
+      "b": "نحو ⁦86%⁩ من الكتلة (قيمة مرجعية)."
+    }
+  ]
+}

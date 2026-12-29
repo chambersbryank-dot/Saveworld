@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "Bruciare 1 kg di carburante per aerei produce circa 3.16 kg di CO₂. Perché più di 1 kg?",
+      "opts": [
+        "La combustione crea carbonio nuovo",
+        "Il carbonio prende ossigeno dall’aria",
+        "L’acqua nel carburante diventa CO₂",
+        "Il carburante contiene CO₂ nascosta"
+      ],
+      "ok": 1,
+      "why": "Due atomi di ossigeno si uniscono a ogni atomo di carbonio.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "L’EIA indica 9.75 kg di CO₂ per gallone di carburante avio. Quanta ne producono 800 galloni?",
+      "opts": [
+        "82 kg",
+        "780 kg",
+        "78 000 kg",
+        "7800 kg"
+      ],
+      "ok": 3,
+      "why": "800 × 9.75 = 7800.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "Un fattore di emissione indica…",
+      "opts": [
+        "quanto velocemente un motore brucia carburante",
+        "quanta CO₂ produce ogni unità di carburante",
+        "quanti voli fa una compagnia aerea",
+        "quanto si scalda l’aria"
+      ],
+      "ok": 1,
+      "why": "Moltiplicalo per la quantità di carburante.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "Un volo emette 39 000 kg di CO₂. A 9.75 kg per gallone, quanto carburante ha bruciato?",
+      "opts": [
+        "39 000 gal",
+        "400 gal",
+        "4000 gal",
+        "380 000 gal"
+      ],
+      "ok": 2,
+      "why": "39 000/9.75 = 4000.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "Secondo l’Alternative Fuels Data Center del DOE, quale quota circa di tutta la CO₂ mondiale spetta all’aviazione?",
+      "opts": [
+        "12%",
+        "30%",
+        "2%",
+        "0.02%"
+      ],
+      "ok": 2,
+      "why": "La sua quota della CO₂ dei trasporti è maggiore: il 12%.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "Quanto vale la massa della CO₂ divisa per la massa del carbonio che contiene?",
+      "opts": [
+        "32/12",
+        "44/12",
+        "12/44",
+        "16/12"
+      ],
+      "ok": 1,
+      "why": "La CO₂ ha massa molare 44 g/mol e il carbonio 12 g/mol.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "La CO₂ del ciclo di vita di un carburante comprende…",
+      "opts": [
+        "solo la combustione del carburante",
+        "produzione, trasporto e combustione del carburante",
+        "solo ciò che il motore non brucia",
+        "solo la costruzione dell’aeroporto"
+      ],
+      "ok": 1,
+      "why": "Si chiama anche CO₂ dal pozzo alla scia (well-to-wake).",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "Un gallone statunitense vale circa…",
+      "opts": [
+        "3.785 L",
+        "1 L",
+        "0.264 L",
+        "4.55 L"
+      ],
+      "ok": 0,
+      "why": "Il gallone imperiale, un po’ più grande, vale 4.55 L.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "Una libbra vale 0.4536 kg. Il carburante avio produce 21.50 lb di CO₂ per gallone. In chilogrammi sono…",
+      "opts": [
+        "9.75 kg",
+        "47.4 kg",
+        "4.88 kg",
+        "21.0 kg"
+      ],
+      "ok": 0,
+      "why": "21.50 × 0.4536 = 9.75.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "Quale di questi è un effetto climatico non CO₂ dell’aviazione?",
+      "opts": [
+        "La CO₂ della combustione del carburante",
+        "Il peso dei passeggeri",
+        "La CO₂ della produzione del carburante",
+        "Scie che si allargano in sottili nubi di ghiaccio"
+      ],
+      "ok": 3,
+      "why": "Intrappolano il calore uscente per ore, mentre la CO₂ resta per secoli.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "Due rapporti danno totali di CO₂ diversi per lo stesso volo: 40 t e 48 t. Qual è la ragione onesta più probabile?",
+      "opts": [
+        "Uno ha usato i litri e l’altro i posti",
+        "Uno conta solo la combustione, l’altro l’intero ciclo di vita",
+        "La CO₂ pesa meno in quota",
+        "Il volo è avvenuto due volte"
+      ],
+      "ok": 1,
+      "why": "Controlla sempre quali fasi copre un numero.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "Un volo brucia 12 000 kg di carburante. A 3.16 kg di CO₂ per kg di carburante, quanta CO₂ produce?",
+      "opts": [
+        "117 000 kg",
+        "3800 kg",
+        "37 900 kg",
+        "12 000 kg"
+      ],
+      "ok": 2,
+      "why": "12 000 × 3.16 = 37 920.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "Un carburante dà 73 g di CO₂ per MJ quando brucia e 16 g per MJ quando viene prodotto. Il suo valore sul ciclo di vita è…",
+      "opts": [
+        "73 g/MJ",
+        "57 g/MJ",
+        "1168 g/MJ",
+        "89 g/MJ"
+      ],
+      "ok": 3,
+      "why": "73 + 16 = 89.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "Perché conta se un fattore è dato per gallone, per litro o per chilogrammo?",
+      "opts": [
+        "Lo stesso carburante dà tre numeri diversi",
+        "Solo i galloni sono esatti",
+        "Non ha importanza",
+        "La CO₂ cambia con l’unità"
+      ],
+      "ok": 0,
+      "why": "Scrivi l’unità accanto a ogni fattore.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "I voli di un aeroporto bruciano 500 000 galloni al giorno. A 9.75 kg per gallone, la CO₂ è…",
+      "opts": [
+        "488 t al giorno",
+        "51 t al giorno",
+        "48 750 t al giorno",
+        "4875 t al giorno"
+      ],
+      "ok": 3,
+      "why": "500 000 × 9.75 = 4 875 000 kg.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "Che cos’è una tonnellata di CO₂?",
+      "opts": [
+        "1000 L di CO₂",
+        "1000 lb di CO₂",
+        "1000 kg di CO₂",
+        "100 kg di CO₂"
+      ],
+      "ok": 2,
+      "why": "Si scrive anche t CO₂ o tonnellata metrica.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "L’EIA indica 8.31 kg di CO₂ per gallone di benzina avio e 9.75 kg per il carburante avio per jet. Rispetto alla benzina avio, un gallone di carburante per jet produce…",
+      "opts": [
+        "il doppio",
+        "circa il 17% in meno",
+        "circa il 17% in più",
+        "altrettanta"
+      ],
+      "ok": 2,
+      "why": "9.75/8.31 = 1.17.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "Quale passo viene per primo in una stima onesta della CO₂?",
+      "opts": [
+        "Decidere che cosa si conta, e per quale unità",
+        "Scegliere il fattore più basso",
+        "Arrotondare la risposta",
+        "Confrontarla con un’auto"
+      ],
+      "ok": 0,
+      "why": "Il confine e l’unità stabiliscono che cosa significa il numero.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "Due compagnie bruciano lo stesso volume di carburante avio. La CO₂ della combustione è…",
+      "opts": [
+        "più o meno la stessa",
+        "zero per l’aereo più recente",
+        "più alta per la compagnia più grande",
+        "più bassa di notte"
+      ],
+      "ok": 0,
+      "why": "La CO₂ di combustione dipende dal carburante, non dalla compagnia.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviazione e clima: contare la CO₂",
+      "q": "Per la CO₂ della combustione del carburante avio, la cosa migliore da misurare è…",
+      "opts": [
+        "il tempo di volo",
+        "il numero di motori",
+        "il prezzo del biglietto",
+        "il carburante usato"
+      ],
+      "ok": 3,
+      "why": "Il carburante contiene tutto il carbonio.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    }
+  ],
+  "cards": [
+    {
+      "f": "CO₂ dal volume di carburante",
+      "b": "m = EF × V."
+    },
+    {
+      "f": "Fattore dell’EIA per il carburante avio",
+      "b": "9.75 kg di CO₂ per gallone (21.50 lb)."
+    },
+    {
+      "f": "CO₂ per kg di carburante avio",
+      "b": "Circa 3.16 kg (valore da manuale)."
+    },
+    {
+      "f": "Rapporto CO₂ su carbonio",
+      "b": "44/12 = 3.67."
+    },
+    {
+      "f": "CO₂ di combustione",
+      "b": "Ciò che esce dal motore."
+    },
+    {
+      "f": "CO₂ del ciclo di vita",
+      "b": "Produzione, trasporto e combustione del carburante."
+    },
+    {
+      "f": "Quota dell’aviazione su tutta la CO₂",
+      "b": "Il 2% nel mondo (DOE)."
+    },
+    {
+      "f": "Quota dell’aviazione sulla CO₂ dei trasporti",
+      "b": "Il 12% nel mondo (DOE)."
+    },
+    {
+      "f": "Gallone statunitense",
+      "b": "3.785 L."
+    },
+    {
+      "f": "Tonnellata",
+      "b": "1000 kg."
+    },
+    {
+      "f": "5000 galloni di carburante avio",
+      "b": "48 750 kg di CO₂."
+    },
+    {
+      "f": "Effetti non CO₂",
+      "b": "Scie, ossidi di azoto, vapore acqueo e particolato."
+    },
+    {
+      "f": "Fattore della benzina avio (EIA)",
+      "b": "8.31 kg di CO₂ per gallone."
+    },
+    {
+      "f": "Da libbre a chilogrammi",
+      "b": "Moltiplicare per 0.4536."
+    },
+    {
+      "f": "Perché due totali di CO₂ possono essere entrambi giusti",
+      "b": "Possono contare fasi diverse."
+    },
+    {
+      "f": "Dato migliore per stimare la CO₂",
+      "b": "Il carburante bruciato."
+    },
+    {
+      "f": "Confine del sistema",
+      "b": "L’elenco di ciò che un numero conta."
+    },
+    {
+      "f": "g di CO₂ per MJ",
+      "b": "Confronta carburanti con contenuto energetico diverso."
+    },
+    {
+      "f": "Un controllo rapido per ogni affermazione sulla CO₂",
+      "b": "Chiedi: per quale unità, e quali fasi?"
+    },
+    {
+      "f": "Contenuto di carbonio del carburante avio",
+      "b": "Circa l’86% in massa (valore da manuale)."
+    }
+  ]
+}

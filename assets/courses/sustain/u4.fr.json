@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "Le rendement global d’un moteur à réaction est égal à…",
+      "opts": [
+        "rendement thermique × rendement propulsif",
+        "rendement thermique + rendement propulsif",
+        "poussée ÷ poids",
+        "taux de dilution × vitesse"
+      ],
+      "ok": 0,
+      "why": "L’énergie du carburant devient l’énergie du jet, puis du travail utile.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "Un moteur a η<sub>th</sub> = 0.50 et η<sub>p</sub> = 0.80. Son rendement global est…",
+      "opts": [
+        "0.40",
+        "1.30",
+        "0.63",
+        "0.30"
+      ],
+      "ok": 0,
+      "why": "0.50 × 0.80.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "La vitesse de vol est de 250 m/s et la vitesse d’éjection de 375 m/s. Le rendement propulsif 2/(1 + V<sub>e</sub>/V₀) vaut…",
+      "opts": [
+        "1.50",
+        "0.80",
+        "0.67",
+        "0.40"
+      ],
+      "ok": 1,
+      "why": "2/(1 + 1.5) = 0.80.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "Pourquoi un moteur à fort taux de dilution a-t-il un meilleur rendement propulsif ?",
+      "opts": [
+        "Il a un jet plus rapide",
+        "Il brûle un carburant plus chaud",
+        "Il n’a pas besoin d’air",
+        "Il pousse plus d’air, plus doucement"
+      ],
+      "ok": 3,
+      "why": "Moins d’énergie reste dans le sillage.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "Un taux de dilution de 10 signifie que pour chaque 1 kg d’air du cœur…",
+      "opts": [
+        "0.1 kg contourne le cœur",
+        "10 kg traversent le cœur",
+        "9 kg contournent le cœur",
+        "10 kg contournent le cœur"
+      ],
+      "ok": 3,
+      "why": "Air de dilution divisé par air du cœur.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "Qu’est-ce qui limite la taille d’une soufflante ?",
+      "opts": [
+        "La couleur des aubes",
+        "La masse, la traînée et la place sous l’aile",
+        "Le nombre de sièges",
+        "La vitesse de la lumière"
+      ],
+      "ok": 1,
+      "why": "Les soufflantes plus grandes exigent aussi un réducteur ou un arbre plus lent.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "Le rendement global passe de 0.35 à 0.40. Pour le même travail, la consommation de carburant baisse de…",
+      "opts": [
+        "40 %",
+        "5 %",
+        "12.5 %",
+        "14 %"
+      ],
+      "ok": 2,
+      "why": "1 − 0.35/0.40 = 0.125.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "Des gaz plus chauds à l’entrée de la turbine augmentent surtout…",
+      "opts": [
+        "la vitesse de vol",
+        "le rendement thermique",
+        "la surface de l’aile",
+        "le taux de dilution"
+      ],
+      "ok": 1,
+      "why": "Il faut des aubes refroidies et des alliages spéciaux.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "Le projet Hybrid Thermally Efficient Core de la NASA porte sur…",
+      "opts": [
+        "des panneaux solaires pour les aéroports",
+        "une peinture lumineuse",
+        "de petits cœurs de turbine puissants pour avions de ligne",
+        "des pneus pour avions lourds"
+      ],
+      "ok": 2,
+      "why": "Un cœur plus petit permet un taux de dilution plus élevé.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "Un moteur donne 30 kN à 200 m/s. Sa puissance utile est de…",
+      "opts": [
+        "6.0 kW",
+        "150 MW",
+        "6.0 MW",
+        "0.15 MW"
+      ],
+      "ok": 2,
+      "why": "30 000 × 200 = 6 000 000 W.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "Un carburant à 43 MJ/kg s’écoule à 0.50 kg/s. La puissance du carburant est de…",
+      "opts": [
+        "21.5 MW",
+        "86 MW",
+        "43 MW",
+        "2.15 MW"
+      ],
+      "ok": 0,
+      "why": "0.50 × 43 = 21.5.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "Que devient l’énergie du carburant qui ne se transforme pas en travail utile ?",
+      "opts": [
+        "Elle disparaît",
+        "Elle retourne au réservoir",
+        "Elle part sous forme de chaleur et de mouvement des gaz d’échappement",
+        "Elle se transforme en portance"
+      ],
+      "ok": 2,
+      "why": "L’énergie se conserve : elle doit donc aller quelque part.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "Si la vitesse d’éjection est égale à la vitesse de vol, la poussée est…",
+      "opts": [
+        "à son maximum",
+        "négative",
+        "nulle",
+        "égale au poids"
+      ],
+      "ok": 2,
+      "why": "F = ṁ(V<sub>e</sub> − V₀), en négligeant la masse du carburant et les termes de pression.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "Deux moteurs produisent la même poussée. Le moteur A déplace 600 kg/s d’air, le moteur B 200 kg/s. Lequel a le jet le plus rapide ?",
+      "opts": [
+        "Aucun n’a de jet",
+        "Les deux pareillement",
+        "Le moteur A",
+        "Le moteur B"
+      ],
+      "ok": 3,
+      "why": "Moins d’air doit être accéléré davantage.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "Augmenter le taux de compression d’un moteur, en général…",
+      "opts": [
+        "augmente son rendement thermique",
+        "supprime le besoin d’une soufflante",
+        "empêche le carburant de brûler",
+        "réduit son rendement thermique"
+      ],
+      "ok": 0,
+      "why": "Le rendement du cycle idéal croît avec le taux de compression.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "Une hélice est efficace à vitesse modérée parce qu’elle…",
+      "opts": [
+        "déplace lentement une très grande masse d’air",
+        "n’utilise aucune énergie",
+        "fabrique son propre carburant",
+        "déplace très vite une petite masse d’air"
+      ],
+      "ok": 0,
+      "why": "Son taux de dilution effectif est très élevé.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "La consommation spécifique (TSFC) baisse quand…",
+      "opts": [
+        "l’avion s’alourdit",
+        "les gaz d’échappement accélèrent",
+        "le rendement global baisse",
+        "le rendement global augmente à la même vitesse de vol"
+      ],
+      "ok": 3,
+      "why": "La TSFC est proportionnelle à V₀/η<sub>o</sub>.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "Un moteur doit fournir 40 kN. Il accélère l’air de 80 m/s. Le débit d’air est de…",
+      "opts": [
+        "3200 kg/s",
+        "500 kg/s",
+        "2 kg/s",
+        "50 kg/s"
+      ],
+      "ok": 1,
+      "why": "40 000/80 = 500.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "Quel compromis est typique de la conception des moteurs ?",
+      "opts": [
+        "Les moteurs plus silencieux ne peuvent pas produire de poussée",
+        "Les soufflantes plus grandes réduisent toujours la traînée",
+        "Les moteurs plus légers brûlent toujours plus de carburant",
+        "Des cœurs plus chauds économisent du carburant mais peuvent produire plus de NOx"
+      ],
+      "ok": 3,
+      "why": "La conception de la chambre de combustion permet de maîtriser les deux.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité des moteurs",
+      "q": "Le rendement propulsif ne peut jamais dépasser…",
+      "opts": [
+        "2",
+        "1",
+        "10",
+        "0.5"
+      ],
+      "ok": 1,
+      "why": "Il n’atteint 1 que lorsque la poussée est tombée à zéro.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Rendement propulsif",
+      "b": "η<sub>p</sub> = 2/(1 + V<sub>e</sub>/V₀)."
+    },
+    {
+      "f": "Rendement global",
+      "b": "η<sub>o</sub> = η<sub>th</sub> × η<sub>p</sub>."
+    },
+    {
+      "f": "Puissance utile d’un moteur",
+      "b": "Poussée × vitesse de vol."
+    },
+    {
+      "f": "Puissance du carburant",
+      "b": "Débit de carburant × pouvoir calorifique."
+    },
+    {
+      "f": "Taux de dilution",
+      "b": "Débit d’air de dilution divisé par débit d’air du cœur."
+    },
+    {
+      "f": "Pourquoi les grandes soufflantes économisent du carburant",
+      "b": "Elles déplacent plus d’air avec une accélération plus faible."
+    },
+    {
+      "f": "Ce qui limite la taille d’une soufflante",
+      "b": "Masse, traînée et garde au sol."
+    },
+    {
+      "f": "Rendement thermique",
+      "b": "La part de l’énergie du carburant qui devient énergie de l’écoulement des gaz."
+    },
+    {
+      "f": "Comment augmenter le rendement thermique",
+      "b": "Un taux de compression plus élevé et des gaz plus chauds à la turbine."
+    },
+    {
+      "f": "Carburant économisé quand η<sub>o</sub> passe de a à b",
+      "b": "1 − a/b."
+    },
+    {
+      "f": "Éjection aussi rapide que le vol",
+      "b": "η<sub>p</sub> = 1, mais aucune poussée."
+    },
+    {
+      "f": "TSFC et rendement",
+      "b": "La TSFC est proportionnelle à V₀/η<sub>o</sub>."
+    },
+    {
+      "f": "Petit cœur",
+      "b": "Laisse plus d’air au flux de dilution."
+    },
+    {
+      "f": "HyTEC de la NASA",
+      "b": "Hybrid Thermally Efficient Core : des cœurs de moteur compacts et puissants."
+    },
+    {
+      "f": "Le compromis des NOx",
+      "b": "Des flammes plus chaudes économisent du carburant mais peuvent produire plus d’oxydes d’azote."
+    },
+    {
+      "f": "η<sub>p</sub> à 230 m/s avec une éjection à 300 m/s",
+      "b": "0.868."
+    },
+    {
+      "f": "η<sub>p</sub> à 230 m/s avec une éjection à 400 m/s",
+      "b": "0.730."
+    },
+    {
+      "f": "Soufflante à réducteur",
+      "b": "Un réducteur permet à la soufflante de tourner plus lentement que la turbine."
+    },
+    {
+      "f": "Turbopropulseur",
+      "b": "Une turbine à gaz qui entraîne une hélice ; efficace à vitesse modérée."
+    },
+    {
+      "f": "Où va l’énergie perdue",
+      "b": "Dans les gaz d’échappement chauds et le mouvement laissé dans le sillage."
+    }
+  ]
+}
