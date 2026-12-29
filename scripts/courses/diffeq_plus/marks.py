@@ -53,7 +53,7 @@ def join(x, o, c):
 def join_page(s):
     a = s.index('<main')
     out, inside = [], s[a:]
-    for i, p in enumerate(re.split(r'(<(?:script|style|template|svg)\b.*?</(?:script|style|template|svg)>|<p class="crs-eqtext".*?</p>)', inside, flags=re.S)):
+    for i, p in enumerate(re.split(r'(<(?:script|style|template|svg)\b.*?</(?:script|style|template|svg)>|<p class="crs-eqtext".*?</p>)', inside, flags=re.S | re.I)):
         out.append(p if i % 2 else join(p, '<bdi dir="ltr">', '</bdi>'))
     return s[:a] + ''.join(out)
 
