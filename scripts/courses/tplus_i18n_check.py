@@ -104,7 +104,8 @@ def tex(page, read):
 
 def english_left(h):
     """a run of four or more English words outside text that is marked as English"""
-    h = re.sub(r'YouTube, uploaded by [^<]*', ' ', h)   # the channel's name in a citation
+    # a film's citation, APA or MLA: its title and channel stay in English
+    h = re.sub(r'(?:&quot;[^<]*&quot; )?YouTube, uploaded by [^<]*|\)\. [^<]*(?:<i>[^<]*</i>)? \[Video\]\. YouTube', ' ', h)
     h = h.replace('National Institute of Standards and Technology', ' ')   # the name of the institute
     h = re.sub(r'<(bdi|span|em|i|cite|a|div|p|q)\b[^>]*\blang="en"[^>]*>.*?</\1>', ' ', h, flags=re.S)
     m = re.search(r"\b(?:[A-Za-z’']+[ ,]+){3,}[A-Za-z’']+", text(h))
@@ -136,6 +137,11 @@ def check(cid, read):
         no = lambda m, lang=lang: bad.append(f'{lang}: {m}')  # noqa: E731
         s = read(f'{lang}/{page_name}')
         LB = blocks(s)
+        if lang in ('ar', 'he'):   # y″ = and q″ between right-to-left words: the mark belongs inside the formula
+            t = re.sub(r'<(script|style|template|svg)\b.*?</\1>|<p class="crs-eqtext" .*?</p>', '', s[s.index('<main'):s.index('id="sources"')], flags=re.S)
+            t += ''.join(read(f'assets/courses/{cid}/u{u}.{lang}.json') for u in sorted({int(x) for x in re.findall(r'<section class="crs-unit" id="u(\d+)"', s)}))
+            for m in re.finditer(r'\w(?:</bdi>|\u2069)″|(?<![A-Za-z])[A-Za-z]″ ?(?:<bdi dir="ltr">|\u2066)(?:[=≈<>(]|&[lg]t;)', t):
+                no(f'a ″ outside its formula: {text(t[max(0, m.start() - 30):m.end() + 20])}')
         gl = lambda b: [text(h) for t, h in b if t == 'dd']  # noqa: E731
         A, Z = ([(t, h) for t, h in b if t not in ('dt', 'dd')] for b in (EB, LB))
         if [t for t, _ in A] != [t for t, _ in Z]:
