@@ -1,0 +1,49 @@
+{
+ "sheet": "Phytoplankton",
+ "source": "data/teacher-sheets/en/Phytoplankton.json",
+ "note": "Answer spec for the scientific gate. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong value, units and citations.",
+ "answers": [
+  {
+   "id": "PHY-ORBITS",
+   "ledger_id": "AMD-PHY-001",
+   "inputs": {
+    "minutes_per_day": 1440,
+    "period_min": 98.3
+   },
+   "formula": "minutes_per_day / period_min",
+   "units": "orbits/day",
+   "expected": 14.649033570701933,
+   "rounding": {
+    "decimals": 1
+   },
+   "rounded_expected": 14.6,
+   "wrong_patterns": [
+    "14[.,]6 or 14[.,]7"
+   ],
+   "correct_patterns": [
+    "14[.,]6"
+   ],
+   "require_correct_in_english": false
+  },
+  {
+   "id": "PHY-CEILING",
+   "ledger_id": "AMD-PHY-001",
+   "inputs": {
+    "phyto_pct": 20,
+    "ocean_pct": 50
+   },
+   "formula": "phyto_pct / ocean_pct",
+   "units": "fraction",
+   "expected": 0.4,
+   "rounding": {
+    "decimals": 2
+   },
+   "rounded_expected": 0.4,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "40\\s*%|40 percent"
+   ],
+   "require_correct_in_english": false
+  }
+ ]
+}

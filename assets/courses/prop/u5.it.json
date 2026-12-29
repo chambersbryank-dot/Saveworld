@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "bpr = …",
-   "opts": [
-    "ṁ_f/ṁ_c",
-    "ṁ_c/ṁ_f",
-    "V_f/V_e",
-    "F/ṁ"
-   ],
-   "ok": 0,
-   "why": "Definizione.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "I fan ad alto by-pass…",
-   "opts": [
-    "sono supersonici",
-    "non aggiungono spinta",
-    "bruciano carburante",
-    "muovono molta aria lentamente"
-   ],
-   "ok": 3,
-   "why": "Rendimento.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "I turboelica sono adatti a…",
-   "opts": [
-    "razzi",
-    "spazio",
-    "basse velocità",
-    "Mach 2"
-   ],
-   "ok": 2,
-   "why": "Limiti delle eliche.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Stesso nucleo, aggiungi un fan: la spinta…",
-   "opts": [
-    "zero",
-    "sale",
-    "scende",
-    "uguale"
-   ],
-   "ok": 1,
-   "why": "Più aria.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "tf",
-   "q": "Il fan produce poca spinta.",
-   "ok": false,
-   "why": "Nei motori ad alto by-pass ne produce la maggior parte.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "tf",
-   "q": "Più by-pass è sempre meglio.",
-   "ok": false,
-   "why": "Peso e resistenza crescono con le dimensioni del fan.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "tf",
-   "q": "I turbofan consumano più dei turbogetti.",
-   "ok": false,
-   "why": "Consumano meno a parità di spinta.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "tf",
-   "q": "Rapporto di by-pass bpr = ṁ_fan/ṁ_core; portata totale ṁ₀ = ṁ_fan + ṁ_core.",
-   "ok": true,
-   "why": "È scritto nell’unità.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "tf",
-   "q": "Spinta del turbofan secondo NASA Glenn: F = (ṁV)_e + bpr·ṁ_c·V_f − ṁ₀V₀.",
-   "ok": true,
-   "why": "È scritto nell’unità.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "tf",
-   "q": "Il fan accelera di poco molta aria, quindi il suo flusso ha alto rendimento propulsivo.",
-   "ok": true,
-   "why": "È scritto nell’unità.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "tf",
-   "q": "Turboelica e rotori aperti spingono il by-pass ancora più in alto, efficienti a velocità minori.",
-   "ok": true,
-   "why": "È scritto nell’unità.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "tf",
-   "q": "Fan più grandi aggiungono peso, resistenza e rumore e richiedono velocità del fan più basse, spesso con riduttore.",
-   "ok": true,
-   "why": "È scritto nell’unità.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Che cosa corrisponde a «Rapporto di by-pass»?",
-   "opts": [
-    "Portata del fan/portata primaria.",
-    "Primario + fan − quantità di moto in ingresso.",
-    "η_p alto.",
-    "By-pass altissimo tramite elica."
-   ],
-   "ok": 0,
-   "why": "Rapporto di by-pass: Portata del fan/portata primaria.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Che cosa corrisponde a «Spinta del turbofan»?",
-   "opts": [
-    "η_p alto.",
-    "By-pass altissimo tramite elica.",
-    "Fan più lento, turbina più veloce.",
-    "Primario + fan − quantità di moto in ingresso."
-   ],
-   "ok": 3,
-   "why": "Spinta del turbofan: Primario + fan − quantità di moto in ingresso.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Che cosa corrisponde a «Flusso del fan»?",
-   "opts": [
-    "By-pass altissimo tramite elica.",
-    "Fan più lento, turbina più veloce.",
-    "η_p alto.",
-    "Fan non intubato."
-   ],
-   "ok": 2,
-   "why": "Flusso del fan: η_p alto.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Che cosa corrisponde a «Turboelica»?",
-   "opts": [
-    "Fan più lento, turbina più veloce.",
-    "By-pass altissimo tramite elica.",
-    "Fan non intubato.",
-    "Portata del fan/portata primaria."
-   ],
-   "ok": 1,
-   "why": "Turboelica: By-pass altissimo tramite elica.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Che cosa corrisponde a «Fan con riduttore»?",
-   "opts": [
-    "Fan più lento, turbina più veloce.",
-    "Fan non intubato.",
-    "Portata del fan/portata primaria.",
-    "Primario + fan − quantità di moto in ingresso."
-   ],
-   "ok": 0,
-   "why": "Fan con riduttore: Fan più lento, turbina più veloce.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Che cosa corrisponde a «Rotore aperto»?",
-   "opts": [
-    "Portata del fan/portata primaria.",
-    "Primario + fan − quantità di moto in ingresso.",
-    "η_p alto.",
-    "Fan non intubato."
-   ],
-   "ok": 3,
-   "why": "Rotore aperto: Fan non intubato.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Quale termine corrisponde a «Portata del fan/portata primaria.»?",
-   "opts": [
-    "Spinta del turbofan",
-    "Rapporto di by-pass",
-    "Flusso del fan",
-    "Turboelica"
-   ],
-   "ok": 1,
-   "why": "Rapporto di by-pass: Portata del fan/portata primaria.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Quale termine corrisponde a «Primario + fan − quantità di moto in ingresso.»?",
-   "opts": [
-    "Spinta del turbofan",
-    "Flusso del fan",
-    "Turboelica",
-    "Fan con riduttore"
-   ],
-   "ok": 0,
-   "why": "Spinta del turbofan: Primario + fan − quantità di moto in ingresso.",
-   "topic": "Turbofan e turboelica",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  }
- ],
- "cards": [
-  {
-   "f": "Rapporto di by-pass",
-   "b": "Portata del fan/portata primaria."
-  },
-  {
-   "f": "Spinta del turbofan",
-   "b": "Primario + fan − quantità di moto in ingresso."
-  },
-  {
-   "f": "Flusso del fan",
-   "b": "η_p alto."
-  },
-  {
-   "f": "Turboelica",
-   "b": "By-pass altissimo tramite elica."
-  },
-  {
-   "f": "Fan con riduttore",
-   "b": "Fan più lento, turbina più veloce."
-  },
-  {
-   "f": "Rotore aperto",
-   "b": "Fan non intubato."
-  },
-  {
-   "f": "Il fan produce poca spinta.",
-   "b": "Nei motori ad alto by-pass ne produce la maggior parte."
-  },
-  {
-   "f": "Più by-pass è sempre meglio.",
-   "b": "Peso e resistenza crescono con le dimensioni del fan."
-  },
-  {
-   "f": "I turbofan consumano più dei turbogetti.",
-   "b": "Consumano meno a parità di spinta."
-  },
-  {
-   "f": "bpr = …",
-   "b": "ṁ_f/ṁ_c"
-  },
-  {
-   "f": "I fan ad alto by-pass…",
-   "b": "muovono molta aria lentamente"
-  },
-  {
-   "f": "I turboelica sono adatti a…",
-   "b": "basse velocità"
-  },
-  {
-   "f": "Stesso nucleo, aggiungi un fan: la spinta…",
-   "b": "sale"
-  },
-  {
-   "f": "Un turbofan ha portata primaria di 100 kg/s e bpr = 10, con V_e = 450 m/s, V_f = 300 m/s e V₀ = 250 m/s (valori d’esempio). Trova portata totale e spinta.",
-   "b": "F = 70 kN."
-  },
-  {
-   "f": "η_p del flusso primario (450 a 250 m/s)?",
-   "b": "0.714."
-  },
-  {
-   "f": "Perché un riduttore sul fan?",
-   "b": "Perché il fan giri più lentamente della turbina di bassa pressione."
-  },
-  {
-   "f": "Perché si usano eliche sugli aerei lenti?",
-   "b": "Efficienti a bassa velocità; le punte diventano supersoniche ad alta velocità."
-  },
-  {
-   "f": "Un turbofan ha portata primaria di 100 kg/s e bpr = 10, con V_e = 450 m/s, V_f = 300 m/s e V₀ = 250 m/s (valori d’esempio). Trova portata totale e spinta. Confronta con un turbogetto con la stessa portata primaria e velocità di uscita.",
-   "b": "20 kN: il fan moltiplica la spinta per 3.5."
-  },
-  {
-   "f": "Un turbofan ha portata primaria di 100 kg/s e bpr = 10, con V_e = 450 m/s, V_f = 300 m/s e V₀ = 250 m/s (valori d’esempio). Trova portata totale e spinta. Trova il rendimento propulsivo del flusso del fan.",
-   "b": "η_p = 0.909."
-  },
-  {
-   "f": "Spinta del turbofan secondo NASA Glenn",
-   "b": "F = (ṁV)_e + bpr·ṁ_c·V_f − ṁ₀V₀."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "Il rapporto di by-pass è…",
+      "opts": [
+        "la portata attorno al nucleo divisa per quella che lo attraversa",
+        "la spinta divisa per il peso",
+        "la portata del nucleo divisa per la portata totale",
+        "la velocità del fan divisa per quella del nucleo"
+      ],
+      "ok": 0,
+      "why": "bpr = ṁ<sub>f</sub>/ṁ<sub>c</sub>.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "La portata del nucleo è 40 kg/s e bpr = 8. La portata totale è…",
+      "opts": [
+        "280 kg/s",
+        "320 kg/s",
+        "48 kg/s",
+        "360 kg/s"
+      ],
+      "ok": 3,
+      "why": "40 × (1 + 8) = 360.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "In un motore ad alto by-pass in crociera, la maggior parte della spinta viene…",
+      "opts": [
+        "dal flusso del fan",
+        "dal riduttore",
+        "dal labbro della presa d’aria",
+        "dal getto del nucleo"
+      ],
+      "ok": 0,
+      "why": "È la maggior parte dell’aria.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "Un turbofan con riduttore permette…",
+      "opts": [
+        "al motore di girare senza carburante",
+        "al nucleo di girare al contrario",
+        "al fan di girare più velocemente della sua turbina",
+        "al fan di girare più lentamente della sua turbina"
+      ],
+      "ok": 3,
+      "why": "Ogni parte può lavorare vicino alla sua velocità migliore.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "Che cosa limita i rapporti di by-pass molto alti?",
+      "opts": [
+        "Solo la pressione di ingresso turbina",
+        "La velocità della luce",
+        "Dimensioni, peso e resistenza del fan",
+        "La chimica del carburante"
+      ],
+      "ok": 2,
+      "why": "Un fan più grande richiede una gondola più grande e più distanza dal suolo.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "Un’elica perde rendimento ad alta velocità di volo perché…",
+      "opts": [
+        "l’aria si scalda",
+        "le sue estremità raggiungono la velocità del suono",
+        "il carburante brucia troppo in fretta",
+        "l’albero slitta"
+      ],
+      "ok": 1,
+      "why": "Gli urti alle estremità aggiungono resistenza e rumore.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "Un flusso del fan a V<sub>f</sub> = 300 m/s in volo a 250 m/s ha η<sub>p</sub> = …",
+      "opts": [
+        "1.200",
+        "0.833",
+        "0.545",
+        "0.909"
+      ],
+      "ok": 3,
+      "why": "2/(1 + 300/250) = 0.909.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "Rispetto a un turbogetto con lo stesso nucleo, un turbofan produce…",
+      "opts": [
+        "più spinta con quasi la stessa portata di carburante",
+        "la stessa spinta",
+        "meno spinta con più carburante",
+        "spinta solo a terra"
+      ],
+      "ok": 0,
+      "why": "NASA Glenn lo spiega come l’effetto dell’aggiunta di un fan.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "Un rotore aperto è…",
+      "opts": [
+        "uno stadio di razzo",
+        "una turbina senza pale",
+        "un fan senza condotto",
+        "un elicottero"
+      ],
+      "ok": 2,
+      "why": "Raggiunge rapporti di by-pass molto alti senza una gondola pesante.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "Un turboelica ottiene la maggior parte della spinta…",
+      "opts": [
+        "dal postbruciatore",
+        "dall’elica",
+        "dalla presa d’aria",
+        "dal getto di scarico"
+      ],
+      "ok": 1,
+      "why": "La sua turbina estrae quasi tutta l’energia utile dal gas.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "Nucleo 100 kg/s, bpr = 5, V<sub>e</sub> = 450, V<sub>f</sub> = 300, V₀ = 250 m/s. La spinta è…",
+      "opts": [
+        "20 kN",
+        "45 kN",
+        "70 kN",
+        "25 kN"
+      ],
+      "ok": 1,
+      "why": "100 × 200 + 500 × 50 = 45 000 N.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "In un nucleo passano 100 kg/s. Il flusso del fan esce a 300 m/s in volo a 250 m/s. Ogni unità in più di rapporto di by-pass aggiunge…",
+      "opts": [
+        "50 kN",
+        "20 kN",
+        "5 kN",
+        "0.5 kN"
+      ],
+      "ok": 2,
+      "why": "100 × (300 − 250) = 5000 N.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "Perché il fan prende potenza da una turbina?",
+      "opts": [
+        "Alimenta la pompa del carburante",
+        "Avvia il motore",
+        "Raffredda la turbina",
+        "Deve compiere lavoro sull’aria di by-pass"
+      ],
+      "ok": 3,
+      "why": "La potenza del fan arriva dalla turbina di bassa pressione attraverso l’albero.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "Un turbofan a flussi miscelati…",
+      "opts": [
+        "vola in aria e in acqua",
+        "mescola i flussi del fan e del nucleo prima dell’ugello",
+        "ha due nuclei",
+        "brucia due carburanti"
+      ],
+      "ok": 1,
+      "why": "La miscelazione uniforma le velocità.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "L’albero di bassa pressione porta di solito…",
+      "opts": [
+        "il fan",
+        "il compressore di alta pressione",
+        "il serbatoio di carburante",
+        "il combustore"
+      ],
+      "ok": 0,
+      "why": "Gira più lentamente dell’albero di alta pressione.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "Un rapporto di compressione del fan più basso si accompagna a…",
+      "opts": [
+        "un fan più piccolo",
+        "una velocità del getto maggiore",
+        "un nucleo più caldo",
+        "un rapporto di by-pass più alto"
+      ],
+      "ok": 3,
+      "why": "Più aria riceve una spinta più piccola.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "Un rapporto di by-pass pari a 0 descrive…",
+      "opts": [
+        "un razzo",
+        "un rotore aperto",
+        "un turbogetto",
+        "un turboelica"
+      ],
+      "ok": 2,
+      "why": "Tutta l’aria passa dal nucleo.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "La velocità all’estremità del fan è 0.9 m × 400 rad/s =…",
+      "opts": [
+        "36 m/s",
+        "720 m/s",
+        "360 m/s",
+        "444 m/s"
+      ],
+      "ok": 2,
+      "why": "Velocità all’estremità = rω.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "Un alto by-pass rende i motori anche più silenziosi perché…",
+      "opts": [
+        "il getto è più lento",
+        "il carburante è diverso",
+        "il fan è più piccolo",
+        "il nucleo è più rumoroso"
+      ],
+      "ok": 0,
+      "why": "Il rumore del getto cala nettamente al calare della sua velocità, come mostra l’unità 13.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbofan e turboelica",
+      "q": "Intubare un fan è utile perché il condotto…",
+      "opts": [
+        "elimina il bisogno di una turbina",
+        "riduce le perdite alle estremità delle pale",
+        "aggiunge carburante",
+        "rende l’aria più pesante"
+      ],
+      "ok": 1,
+      "why": "Rallenta anche l’aria davanti al fan e trattiene le pale rotte.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    }
+  ],
+  "cards": [
+    {
+      "f": "bpr",
+      "b": "ṁ<sub>f</sub>/ṁ<sub>c</sub>."
+    },
+    {
+      "f": "Portata totale da quella del nucleo",
+      "b": "ṁ₀ = ṁ<sub>c</sub>(1 + bpr)."
+    },
+    {
+      "f": "Spinta del turbofan, flusso per flusso",
+      "b": "ṁ<sub>c</sub>(V<sub>e</sub> − V₀) + ṁ<sub>f</sub>(V<sub>f</sub> − V₀), con ugelli adattati."
+    },
+    {
+      "f": "Basso e alto by-pass",
+      "b": "Basso: caccia. Alto: aerei di linea."
+    },
+    {
+      "f": "Nucleo da 100 kg/s, bpr 10, 450/300/250 m/s",
+      "b": "70 kN, 3.5 volte il turbogetto."
+    },
+    {
+      "f": "Che cosa costa il fan",
+      "b": "Potenza dalla turbina, peso, resistenza e ingombro."
+    },
+    {
+      "f": "Riduttore",
+      "b": "Permette al fan di girare lentamente e alla turbina velocemente."
+    },
+    {
+      "f": "Rapporto di compressione del fan",
+      "b": "Pressione dopo il fan divisa per quella prima."
+    },
+    {
+      "f": "Turboelica",
+      "b": "Una turbina a gas che aziona un’elica."
+    },
+    {
+      "f": "Rotore aperto",
+      "b": "Un fan non intubato."
+    },
+    {
+      "f": "Albero (spool)",
+      "b": "Un compressore e una turbina che condividono un albero."
+    },
+    {
+      "f": "Gondola",
+      "b": "L’involucro attorno a un motore."
+    },
+    {
+      "f": "Velocità all’estremità",
+      "b": "ω × raggio."
+    },
+    {
+      "f": "Area di passaggio di un fan",
+      "b": "ṁ/(ρV)."
+    },
+    {
+      "f": "Diametro e portata",
+      "b": "d cresce con la radice quadrata della portata."
+    },
+    {
+      "f": "Miglior campo di velocità di un’elica",
+      "b": "Sotto circa Mach 0.6–0.7 per la maggior parte dei progetti."
+    },
+    {
+      "f": "Perché lo stesso nucleo dà più spinta con un fan",
+      "b": "L’energia è distribuita su molta più aria."
+    },
+    {
+      "f": "Flussi separati e flussi miscelati",
+      "b": "Due ugelli, oppure un solo ugello dopo un miscelatore."
+    },
+    {
+      "f": "η<sub>p</sub> di un flusso a 300 m/s in volo a 250 m/s",
+      "b": "0.909."
+    },
+    {
+      "f": "Calo di spinta in volo",
+      "b": "Il calo di spinta con la velocità e la quota, forte ad alto by-pass."
+    }
+  ]
 }

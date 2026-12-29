@@ -32,10 +32,6 @@ WORDS = {
     'ar': r'^\W*…|السؤال السابق|(المثال|مثال|الوحدة|الجدول|الشكل) ?\d|«جرّب بنفسك»|هذه الصفحة|هذه الوحدة|(ذلك|تلك|أولئك) ',
     'he': r'^\W*…|השאלה הקודמת|(דוגמה|יחידה|טבלה|איור|מעבדה) ?\d|״נסו בעצמכם״|בעמוד הזה|ביחידה הזאת|(הזה|הזאת|הזו|האלה|הללו|ההוא|ההיא)(?!\w)'}
 ORDER = 'en fr es ar it he'.split()
-# Courses whose English bank was rewritten while the translations still hold the bank before it: question N is not the same question in both.
-# Every test still runs on every translation; it is compared with the English it was translated from, kept in the file named here.
-# When the new translations land, delete the file and the line.
-BEFORE = {'aero101': 'scripts/courses/aero101_plus/bank_en_before.json'}
 
 
 def bare(t):
@@ -58,7 +54,7 @@ def sweep():
     for f in sorted(glob.glob(os.path.join(ROOT, 'assets/courses/*/u*.en.json')), key=lambda f: (f.split(os.sep)[-2], int(re.search(r'u(\d+)\.en', f)[1]))):
         course, unit = f.split(os.sep)[-2], int(re.search(r'u(\d+)\.en', f)[1])
         bank = {lang: json.load(open(f.replace('.en.json', f'.{lang}.json'), encoding='utf-8'))['quiz'] for lang in ORDER if os.path.exists(f.replace('.en.json', f'.{lang}.json'))}
-        source = json.load(open(os.path.join(ROOT, BEFORE[course]), encoding='utf-8'))['quiz'][f'u{unit}'] if course in BEFORE else bank['en']   # what the translations translate
+        source = bank['en']   # what the translations translate
         for lang, quiz in bank.items():
             count[course, lang] += len(quiz)
             for i, x in enumerate(quiz, 1):
@@ -83,8 +79,6 @@ def main():
     new = [h for h in hits if h['id'] not in seen]
     print(f'{sum(count.values())} questions in {len({c for c, _ in count})} courses: ' + ', '.join(f'{lang} {sum(n for (_, k), n in count.items() if k == lang)}' for lang in ORDER))
     print(f'{len(hits)} pointed out by the tests, {len(hits) - len(new)} read and accepted before, {len(new)} to look at')
-    if BEFORE:
-        print('Translations compared with the English they were made from, not with the new English bank: ' + ', '.join(sorted(BEFORE)))
     if '--courses' in sys.argv:
         print('| Course | ' + ' | '.join(ORDER) + ' | To look at |\n|---|' + '---|' * 7)
         for c in sorted({c for c, _ in count}):

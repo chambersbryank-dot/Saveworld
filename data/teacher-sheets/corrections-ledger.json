@@ -1,0 +1,2260 @@
+{
+ "title": "Saving Planets teacher-sheet corrections ledger",
+ "updated": "2026-12-29",
+ "baseline": "origin/main ff75a14548",
+ "purpose": "One record per known teacher-sheet correction, with every affected copy and host, so a fix is tracked until it is in the source, on the site and replaced on every host. Checked by scripts/teacher_sheet_numbers_check.py.",
+ "status_values": {
+  "open": "wrong value still present in at least one copy",
+  "closed": "fixed in every copy and replaced on every host (completion standard, Dec 29 9:07 AM HST)"
+ },
+ "rules": [
+  "Calculation or formula error: fix in the source, then replace on the site and every host where the sheet is published. Tes.com replacement waits for Bryan's go-ahead.",
+  "Grammar or wording only: fix in the source; no host replacement needed."
+ ],
+ "entries": [
+  {
+   "id": "COP-001",
+   "sheet": "Copernicus_Marine",
+   "title": "Average depth-level spacing: 5,500 ÷ 50 = 110 m should be 5,500 ÷ 49 ≈ 112.24 m",
+   "type": "calculation",
+   "wrong_value": "5,500 ÷ 50 = 110 m on average",
+   "correct_value": "In a simplified equal-spacing classroom model with 50 levels that include both endpoints (0 m and 5,500 m) there are 50 − 1 = 49 intervals, so 5,500 ÷ 49 = 112.2449… ≈ 112.24 m on average. Actual Copernicus depth levels are not evenly spaced, so this stays a classroom model.",
+   "derivation": {
+    "inputs": {
+     "depth_range_m": 5500,
+     "levels": 50
+    },
+    "formula": "depth_range_m / (levels - 1)",
+    "result": 112.24489795918367,
+    "rounded": "112.24 m",
+    "published_wrong": "5500 / 50 = 110"
+   },
+   "first_reported": "Issue #871, consolidated audit ledger part 4 (Chief of Staff, Dec 27, 2026); still live on savingplanets.com on Dec 29, 2026",
+   "owner": "Chief of Staff applies (PR #966, open); ChatGPT audit; Claude independent check",
+   "wrong_patterns": [
+    "5[.,]?500\\s*÷\\s*50\\s*=\\s*110"
+   ],
+   "fixed_patterns": [
+    "112[.,]24"
+   ],
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Copernicus_Marine.json",
+     "edition": "English site source (v2.0 draft)",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/tes/Copernicus_Marine.json",
+     "edition": "English Tes overlay",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/ar/Copernicus_Marine.json",
+     "edition": "Arabic source",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "Copernicus_Marine.html",
+     "edition": "English site page, For Teachers block",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Copernicus_Marine-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/copernicus-marine-ocean-forecast-grid-lesson.pdf",
+     "edition": "English Tes PDF",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/copernicus-marine-ocean-forecast-grid-lesson.docx",
+     "edition": "English Tes Word",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/ar/copernicus-marine-ocean-forecast-grid-lesson-ar.pdf",
+     "edition": "Arabic PDF",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/ar/copernicus-marine-ocean-forecast-grid-lesson-ar.docx",
+     "edition": "Arabic Word",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/es/copernicus-marine-ocean-forecast-grid-lesson-es.pdf",
+     "edition": "Spanish eduki PDF (unmerged PR #793)",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/copernicus-marine-ocean-forecast-grid-lesson-it.pdf",
+     "edition": "Italian eduki PDF (unmerged PR #792)",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/es/Copernicus_Marine.json",
+     "edition": "json-es",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/es/copernicus-marine-ocean-forecast-grid-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/it/Copernicus_Marine.json",
+     "edition": "json-it",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/copernicus-marine-ocean-forecast-grid-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #975",
+    "site": "fixed in PR #975 (pending merge & deploy)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows (its 9 OER Commons rows are courses)",
+    "MERLOT": "listed (row 35, id 824242467); replacement pending; hosted version not fingerprinted",
+    "Zenodo": "listed (row 52, record 25398362, EN/ES/AR); replacement pending; hosted version not fingerprinted",
+    "eduki": "Italian (row 104) and Spanish (row 111) published; replacement pending; hosted version not fingerprinted",
+    "OpenStuff": "Hebrew Copernicus pending approval (row 90, ?p=25230); version unknown",
+    "jenseigne.fr": "French Copernicus pending moderation (row 89); version unknown",
+    "Tes": "published (row 12, resource 13743418); replacement pending Bryan's go-ahead",
+    "Internet Archive": "English published (row 72); replacement pending",
+    "Arab Educators": "Arabic published (row 96); replacement pending"
+   },
+   "status": "open",
+   "note": "PR #966 head d2e81305f0 quotes the old equation in the corrected sentence (\"not 5,500 ÷ 50 = 110 m\"); a hit inside that quotation is not an open error."
+  },
+  {
+   "id": "SHEETS-001a",
+   "sheet": "Sargassum_Watch",
+   "title": "2018 vs 2025 biomass: '>20 million tons' vs '38 million metric tons' treated as a units difference",
+   "type": "calculation",
+   "wrong_value": "More than 20 million tons (2018); the answer key lists the \"tons\" vs \"metric tons\" difference as a reason the numbers may not compare",
+   "correct_value": "June 2018 Wang et al. (2019, Science) estimate >20 million metric tons; July 2025 USF estimate 38 million metric tons. 38 ÷ 20 = 1.9 is a threshold comparison (at most 1.9 times the 20 million threshold), not an exact growth factor. Doubling every five years would give 2^(7/5) ≈ 2.64 times in seven years. Both figures use metric tons; they differ in month, area and method.",
+   "derivation": {
+    "inputs": {
+     "estimate_2025_million": 38,
+     "threshold_2018_million": 20,
+     "years": 7,
+     "doubling_period_years": 5
+    },
+    "formula": "estimate_2025_million / threshold_2018_million; 2 ** (years / doubling_period_years)",
+    "result": [
+     1.9,
+     2.6390158215457884
+    ],
+    "rounded": [
+     "1.9",
+     "about 2.6"
+    ]
+   },
+   "first_reported": "Issue #871, SHEETS-001a (Dec 27, 2026); ChatGPT corrections bundle Dec 28, 2026",
+   "owner": "Chief of Staff applies (PR #966, open)",
+   "wrong_patterns": [
+    "20 million tons\\b",
+    "says \"tons\"",
+    "dice «tons»",
+    "20 millones de toneladas\\s*\\(tons\\)",
+    "20 milioni di tonnellate\\s*\\(tons\\)",
+    "20 مليون طن من",
+    "يقول تقرير 2019 «أطنان»",
+    "20\\s*مليو\\s*ط\\s*م\\s"
+   ],
+   "fixed_patterns": [
+    "20 million metric tons",
+    "threshold comparison",
+    "20 مليون طن متري"
+   ],
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Sargassum_Watch.json",
+     "edition": "English source v2.1",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/tes/Sargassum_Watch.json",
+     "edition": "English Tes overlay",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/ar/Sargassum_Watch.json",
+     "edition": "Arabic source",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "Sargassum_Watch.html",
+     "edition": "English site page",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Sargassum_Watch-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/sargassum-seaweed-belt-satellite-tracking-lesson.pdf",
+     "edition": "English Tes PDF",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/sargassum-seaweed-belt-satellite-tracking-lesson.docx",
+     "edition": "English Tes Word",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/ar/sargassum-seaweed-belt-satellite-tracking-lesson-ar.pdf",
+     "edition": "Arabic PDF",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/es/sargassum-seaweed-belt-satellite-tracking-lesson-es.pdf",
+     "edition": "Spanish PDF (unmerged PR #793)",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/sargassum-seaweed-belt-satellite-tracking-lesson-it.pdf",
+     "edition": "Italian PDF (unmerged PR #792)",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/es/Sargassum_Watch.json",
+     "edition": "json-es",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/es/sargassum-seaweed-belt-satellite-tracking-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/it/Sargassum_Watch.json",
+     "edition": "json-it",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/sargassum-seaweed-belt-satellite-tracking-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    }
+   ],
+   "note": "The 2019 USF news release cited as source [2] literally says 'more than 20 million tons'; the ledger correction relies on the primary study (Wang et al. 2019) reporting metric tons. PR #966 fixes the answer key and adds the primary source, but on PR #966 the English data table still reads 'More than 20 million tons' (en and tes JSON), so that copy would stay open.",
+   "hosts": {
+    "source": "fixed in PR #973",
+    "site": "fixed in PR #973 (pending merge & deploy)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows (its 9 OER Commons rows are courses)",
+    "MERLOT": "listed (row 4, id 824242247); replacement pending",
+    "Zenodo": "listed (row 52, EN/ES/AR); replacement pending",
+    "eduki": "Italian (row 107) and Spanish (row 113) published; replacement pending",
+    "OpenStuff": "Hebrew Sargassum pending (row 90, ?p=25224); version unknown",
+    "jenseigne.fr": "French Sargassum pending moderation (row 89); version unknown",
+    "Tes": "published (row 9); replacement pending Bryan's go-ahead",
+    "QUBES": "published (row 62); replacement pending",
+    "Internet Archive": "published (row 72); replacement pending",
+    "Arab Educators": "Arabic published (row 96); replacement pending"
+   },
+   "status": "open"
+  },
+  {
+   "id": "SHEETS-001b",
+   "sheet": "Argo",
+   "title": "Graph description: profile 'flattens' below 800 m",
+   "type": "grammar",
+   "wrong_value": "The graph slopes steeply between 200 m and 400 m and flattens below 800 m.",
+   "correct_value": "With temperature on the horizontal axis and depth increasing downward, the curve becomes more nearly vertical below 800 m (slow temperature change with depth). The rates 5.0, 6.0 and 1.0 °C per 100 m are correct: (27.0−22.0)/1 = 5.0; (22.0−10.0)/2 = 6.0; (10.0−6.0)/4 = 1.0.",
+   "derivation": {
+    "inputs": {
+     "t100": 27.0,
+     "t200": 22.0,
+     "t400": 10.0,
+     "t800": 6.0
+    },
+    "formula": "(t200 - t400) / 2; (t400 - t800) / 4",
+    "result": [
+     6.0,
+     1.0
+    ]
+   },
+   "first_reported": "Issue #871, SHEETS-001b (Dec 27, 2026)",
+   "owner": "Chief of Staff applies (PR #966, open)",
+   "wrong_patterns": [
+    "flattens below 800",
+    "and flattens",
+    "se aplana",
+    "si appiattisce"
+   ],
+   "fixed_patterns": [
+    "more nearly vertical"
+   ],
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Argo.json",
+     "edition": "English source v2.0 draft",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/tes/Argo.json",
+     "edition": "English Tes overlay",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "Argo.html",
+     "edition": "English site page",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Argo-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/argo-ocean-floats-temperature-profile-lesson.pdf",
+     "edition": "English Tes PDF",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/argo-ocean-floats-temperature-profile-lesson.docx",
+     "edition": "English Tes Word",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/es/argo-ocean-floats-temperature-profile-lesson-es.pdf",
+     "edition": "Spanish PDF (unmerged PR #810)",
+     "ref": "origin/dot/argo-localized-figures",
+     "status": "wrong value present"
+    },
+    {
+     "path": "docs/tes/it/argo-ocean-floats-temperature-profile-lesson-it.pdf",
+     "edition": "Italian PDF (unmerged PR #810)",
+     "ref": "origin/dot/argo-localized-figures",
+     "status": "wrong value present"
+    }
+   ],
+   "note": "Wording/graph-orientation correction; numbers unchanged. Under the 9:02 AM rule a wording-only fix needs no host replacement.",
+   "hosts": {
+    "source": "fixed in PR #975",
+    "site": "fixed in PR #975 (pending merge & deploy)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows (its 9 OER Commons rows are courses)",
+    "MERLOT": "not listed",
+    "Zenodo": "not listed",
+    "eduki": "not listed",
+    "OpenStuff": "not listed",
+    "jenseigne.fr": "not listed",
+    "Tes": "not listed as published (row 43 new uploads to submit); Tes upload needs Bryan's go-ahead"
+   },
+   "status": "open"
+  },
+  {
+   "id": "SHEETS-001c",
+   "sheet": "Argo",
+   "title": "Task 3 asks 'which source is more recent?' although the FAQ is undated; cycle described as ~10 days at depth",
+   "type": "grammar",
+   "wrong_value": "…say which source is more recent.",
+   "correct_value": "Ask which source is explicitly dated and why true recency is uncertain: the Argo FAQ shows no date, NOAA's article is dated December 11, 2024. Nominal 10-day cycle: about 9 days drifting at 1,000 m, then descend to 2,000 m, ascend, profile and transmit. Rate answers unchanged (365 ÷ 10 = 36.5 profiles per float per year).",
+   "derivation": {
+    "inputs": {
+     "days_per_year": 365,
+     "cycle_days": 10
+    },
+    "formula": "days_per_year / cycle_days",
+    "result": 36.5
+   },
+   "first_reported": "Issue #871, SHEETS-001c (Dec 27, 2026)",
+   "owner": "Chief of Staff applies (PR #966, open)",
+   "wrong_patterns": [
+    "which source is more recent",
+    "fuente es más reciente",
+    "fonte è più recente",
+    "cuál es más reciente"
+   ],
+   "fixed_patterns": [
+    "explicitly dated"
+   ],
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Argo.json",
+     "edition": "English source",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/tes/Argo.json",
+     "edition": "English Tes overlay",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "Argo.html",
+     "edition": "English site page",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Argo-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/argo-ocean-floats-temperature-profile-lesson.pdf",
+     "edition": "English Tes PDF",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/es/argo-ocean-floats-temperature-profile-lesson-es.pdf",
+     "edition": "Spanish PDF (unmerged PR #810)",
+     "ref": "origin/dot/argo-localized-figures",
+     "status": "wrong value present"
+    },
+    {
+     "path": "docs/tes/it/argo-ocean-floats-temperature-profile-lesson-it.pdf",
+     "edition": "Italian PDF (unmerged PR #810)",
+     "ref": "origin/dot/argo-localized-figures",
+     "status": "wrong value present"
+    }
+   ],
+   "note": "On PR #966 the question still reads 'say which source is more recent' in en and tes JSON, so this item appears not to be fully applied there.",
+   "hosts": {
+    "source": "fixed in PR #975",
+    "site": "fixed in PR #975 (pending merge & deploy)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows (its 9 OER Commons rows are courses)",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed as published; Tes upload needs Bryan's go-ahead"
+   },
+   "status": "open"
+  },
+  {
+   "id": "SHEETS-001d",
+   "sheet": "Billion_Oyster_Project",
+   "title": "19.58 acres described as restored 'this year' in the English site copy",
+   "type": "calculation",
+   "wrong_value": "19.58 acres of reef restored this year; table row 'Reef restored, \"this year\"'",
+   "correct_value": "The 2026 report gives 19.58 acres as the cumulative area restored in total, not the area restored in one year. 19.58 × 4,047 m² = 79,240.26 m² ≈ 7.9 hectares.",
+   "derivation": {
+    "inputs": {
+     "acres": 19.58,
+     "m2_per_acre": 4047,
+     "m2_per_hectare": 10000
+    },
+    "formula": "acres * m2_per_acre; acres * m2_per_acre / m2_per_hectare",
+    "result": [
+     79240.26,
+     7.924026
+    ]
+   },
+   "first_reported": "Issue #871, SHEETS-001d (Dec 27, 2026): fixed earlier in the Tes/es/it v2.1 editions, not in the English site copy",
+   "owner": "Chief of Staff applies (PR #966, open)",
+   "wrong_patterns": [
+    "reef restored this year",
+    "Reef restored, \"this year\""
+   ],
+   "fixed_patterns": [
+    "restored in total"
+   ],
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Billion_Oyster_Project.json",
+     "edition": "English site source v2.0 draft",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "Billion_Oyster_Project.html",
+     "edition": "English site page",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Billion_Oyster_Project-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/tes/Billion_Oyster_Project.json",
+     "edition": "English Tes overlay",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/billion-oyster-project-reef-restoration.pdf",
+     "edition": "English Tes PDF",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/es/Billion_Oyster_Project.json",
+     "edition": "Spanish source",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/it/Billion_Oyster_Project.json",
+     "edition": "Italian source",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #973",
+    "site": "fixed in PR #973 (pending merge & deploy)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows (its 9 OER Commons rows are courses)",
+    "MERLOT": "listed (row 34, id 824242522); check which edition was uploaded",
+    "Zenodo": "listed (row 53, EN/IT/ES); replacement pending if the English file is the site copy",
+    "eduki": "Italian (row 110) and Spanish (row 117) published; those editions already say 'in total'",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "English Tes edition already corrected; no Tes replacement for this item unless the site copy was uploaded",
+    "Internet Archive": "published (row 73, EN/IT/ES); version unknown"
+   },
+   "status": "open"
+  },
+  {
+   "id": "SHEETS-001e",
+   "sheet": "Billion_Oyster_Project",
+   "title": "'about 32 students per teacher on average' should be stated as a ratio of reported counts",
+   "type": "grammar",
+   "wrong_value": "40,594 ÷ 1,288 ≈ 31.5, about 32 students per teacher on average",
+   "correct_value": "40,594 ÷ 1,288 = 31.517… ≈ 31.5, about 32 students per teacher as a ratio of reported counts (not a class size or teacher workload). Keep the numerical value.",
+   "derivation": {
+    "inputs": {
+     "students": 40594,
+     "teachers": 1288
+    },
+    "formula": "students / teachers",
+    "result": 31.517080745341616,
+    "rounded": "31.5, about 32"
+   },
+   "first_reported": "Issue #871, SHEETS-001e (Dec 27, 2026)",
+   "owner": "Chief of Staff applies (PR #966, open)",
+   "wrong_patterns": [
+    "students per teacher on average",
+    "studenti per insegnante distinto, in media",
+    "in media, per ogni insegnante"
+   ],
+   "fixed_patterns": [
+    "ratio of reported counts"
+   ],
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Billion_Oyster_Project.json",
+     "edition": "English site source",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/tes/Billion_Oyster_Project.json",
+     "edition": "English Tes overlay",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Billion_Oyster_Project-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/billion-oyster-project-reef-restoration.pdf",
+     "edition": "English Tes PDF",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/it/Billion_Oyster_Project.json",
+     "edition": "Italian source",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/es/Billion_Oyster_Project.json",
+     "edition": "Spanish source",
+     "status": "fixed in PR #973 (pending merge & deploy)"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #973",
+    "site": "fixed in PR #973 (pending merge & deploy)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows (its 9 OER Commons rows are courses)",
+    "MERLOT": "listed (row 34); wording-only, no replacement required under the 9:02 AM rule",
+    "Zenodo": "listed (row 53); wording-only",
+    "eduki": "Italian and Spanish published; wording-only",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "wording-only; no replacement required"
+   },
+   "status": "open"
+  },
+  {
+   "id": "SHEETS-001f",
+   "sheet": "Coral_Reef_Watch",
+   "title": "Weekly HotSpot model assumptions and single-day vs 7-day-maximum map not stated",
+   "type": "calculation",
+   "wrong_value": "(Simplification: NOAA adds daily HotSpots divided by 7; using weekly values here gives the same idea in fewer steps [1].) Optional map described generically as the 'current heat-stress map'.",
+   "correct_value": "State the classroom model: each weekly HotSpot held constant for seven days, no earlier qualifying heat in the 12-week window. Cumulative DHW by week: 0, 0, 1.0, 2.5, 4.5, 6.5, 8.0, 8.0, 9.0, 9.0, 9.0, 9.0 °C-weeks. Week 9 and week 12 DHW = 9 °C-weeks; alert levels are bleaching risk, not observed bleaching. Distinguish NOAA's single-day Bleaching Alert Area map from the rolling 7-day maximum map.",
+   "derivation": {
+    "inputs": {
+     "w3": 1.0,
+     "w4": 1.5,
+     "w5": 2.0,
+     "w6": 2.0,
+     "w7": 1.5,
+     "w9": 1.0
+    },
+    "formula": "w3 + w4 + w5 + w6 + w7 + w9",
+    "result": 9.0,
+    "cumulative": [
+     0,
+     0,
+     1.0,
+     2.5,
+     4.5,
+     6.5,
+     8.0,
+     8.0,
+     9.0,
+     9.0,
+     9.0,
+     9.0
+    ],
+    "cumulative_derivation": "running sum of weekly HotSpots >= 1 °C: wk3 1.0; wk4 1.0+1.5=2.5; wk5 4.5; wk6 6.5; wk7 8.0; wk8 0.8 skipped; wk9 9.0; weeks 10-12 add 0"
+   },
+   "first_reported": "Issue #871, SHEETS-001f (Dec 27, 2026)",
+   "owner": "Chief of Staff applies (PR #966, open)",
+   "wrong_patterns": [
+    "using weekly values here gives the same idea in fewer steps",
+    "استخدام القيم الأسبوعية هنا يعطي الفكرة نفسها",
+    "usar aquí valores semanales da la misma idea",
+    "usare qui valori settimanali"
+   ],
+   "fixed_patterns": [
+    "Classroom model assumption",
+    "نموذج صفّي",
+    "single-day"
+   ],
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Coral_Reef_Watch.json",
+     "edition": "English source v2.1",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/tes/Coral_Reef_Watch.json",
+     "edition": "English Tes overlay",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/ar/Coral_Reef_Watch.json",
+     "edition": "Arabic source",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/coral-reef-watch-satellite-heat-stress-lesson.pdf",
+     "edition": "English Tes PDF",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/ar/coral-reef-watch-satellite-heat-stress-lesson-ar.pdf",
+     "edition": "Arabic PDF",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.pdf",
+     "edition": "Spanish PDF (unmerged PR #793)",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/coral-reef-watch-satellite-heat-stress-lesson-it.pdf",
+     "edition": "Italian PDF (unmerged PR #792)",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/es/Coral_Reef_Watch.json",
+     "edition": "json-es",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/it/Coral_Reef_Watch.json",
+     "edition": "json-it",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/coral-reef-watch-satellite-heat-stress-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #975",
+    "site": "fixed in PR #975 (pending merge & deploy)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows (its 9 OER Commons rows are courses)",
+    "MERLOT": "listed (row 25, id 824242261); replacement pending",
+    "Zenodo": "listed (row 52); replacement pending",
+    "eduki": "Italian (row 106) and Spanish (row 112) published; replacement pending",
+    "OpenStuff": "Hebrew published (row 91, https://openstuff.co.il/25226/); replacement pending",
+    "jenseigne.fr": "French pending moderation (row 89)",
+    "Tes": "published (row 10); replacement pending Bryan's go-ahead",
+    "QUBES": "published (row 63)",
+    "Internet Archive": "published (row 72)"
+   },
+   "status": "open"
+  },
+  {
+   "id": "HWF-001",
+   "sheet": "Hawaii_Wildlife_Fund",
+   "title": "Arnavon Islands row says 'about 2,000 nests' and the task says the number counts nests",
+   "type": "calculation",
+   "wrong_value": "Arnavon Islands, Solomon Islands: about 2,000 nests; 'Note: the Arnavon number counts nests, not females.'",
+   "correct_value": "NOAA Fisheries source [1] says: 'The largest rookery for hawksbill turtles in the South Pacific Ocean is in the Arnavon Islands of the Solomon Islands, where approximately 2,000 hawksbill nest each year.' The figure counts hawksbills (nesting turtles), not nests, so the cell should read 'about 2,000' like the Australia row, and the note should not say it counts nests. No arithmetic changes: Task 2 stays 8,000 : 25 = 320 : 1; 3 ÷ 10 = 30%; 3 ÷ 6,000 = 0.05%.",
+   "derivation": {
+    "inputs": {
+     "reef": 8000,
+     "hawaii": 25,
+     "added": 3,
+     "hawaii_low": 10,
+     "reef_low": 6000
+    },
+    "formula": "reef / hawaii; added / hawaii_low; added / reef_low",
+    "result": [
+     320,
+     0.3,
+     0.0005
+    ],
+    "source_checked": "https://www.fisheries.noaa.gov/species/hawksbill-turtle, read Dec 29, 2026"
+   },
+   "first_reported": "Dec 9, 2026 Hawaii Wildlife Fund '2,000 nests' item (named in the Dec 29 root-cause review)",
+   "owner": "Chief of Staff",
+   "wrong_patterns": [
+    "2,000 nests",
+    "counts nests, not females"
+   ],
+   "fixed_patterns": [],
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json",
+     "edition": "English source v2.0 pilot draft",
+     "status": "fixed in PR #976 (pending merge & deploy)"
+    },
+    {
+     "path": "Hawaii_Wildlife_Fund.html",
+     "edition": "English site page",
+     "status": "fixed in PR #976 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Hawaii_Wildlife_Fund-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "fixed in PR #976 (pending merge & deploy)"
+    }
+   ],
+   "note": "Still present on the open release branch of PR #966 as well (only version/license/sign-off fields changed there).",
+   "hosts": {
+    "source": "fixed in PR #976",
+    "site": "fixed in PR #976 (pending merge & deploy)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows (its 9 OER Commons rows are courses)",
+    "MERLOT": "not listed",
+    "Zenodo": "not listed",
+    "eduki": "not listed",
+    "OpenStuff": "not listed",
+    "jenseigne.fr": "not listed",
+    "Tes": "not listed"
+   },
+   "status": "open"
+  },
+  {
+   "id": "SURF-001",
+   "sheet": "Surfrider_Foundation",
+   "title": "154 ÷ 4,800,000 printed as 0.0000032 (off by 10×)",
+   "type": "calculation",
+   "wrong_value": "154 ÷ 4,800,000 = 0.0000032, or about 0.003 percent",
+   "correct_value": "154 ÷ 4,800,000 = 0.0000320833… ≈ 0.000032, which is about 0.0032%, so 'about 0.003 percent' is right. 154 ÷ 12,700,000 = 0.0000121260… ≈ 0.000012, about 0.001 percent.",
+   "derivation": {
+    "inputs": {
+     "collected_tons": 154,
+     "low_estimate_tons": 4800000,
+     "high_estimate_tons": 12700000
+    },
+    "formula": "collected_tons / low_estimate_tons; collected_tons / high_estimate_tons",
+    "result": [
+     3.208333333333333e-05,
+     1.2125984251968504e-05
+    ]
+   },
+   "first_reported": "Found during the Dec 29, 2026 teacher-sheet correction work (PR #966 commit 42b683c7a1)",
+   "owner": "Chief of Staff applies (PR #966, open)",
+   "wrong_patterns": [
+    "0\\.0000032"
+   ],
+   "fixed_patterns": [
+    "0\\.000032"
+   ],
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Surfrider_Foundation.json",
+     "edition": "English source",
+     "status": "fixed in PR #971 (pending merge & deploy)"
+    },
+    {
+     "path": "Surfrider_Foundation.html",
+     "edition": "English site page",
+     "status": "fixed in PR #971 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Surfrider_Foundation-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "fixed in PR #971 (pending merge & deploy)"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #971",
+    "site": "fixed in PR #971 (pending merge & deploy)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows (its 9 OER Commons rows are courses)",
+    "MERLOT": "not listed",
+    "Zenodo": "not listed",
+    "eduki": "not listed",
+    "OpenStuff": "not listed",
+    "jenseigne.fr": "not listed",
+    "Tes": "not listed"
+   },
+   "status": "open"
+  },
+  {
+   "id": "CRF-001",
+   "sheet": "Coral_Restoration_Foundation",
+   "title": "0.65³ printed as 0.275 without showing the unrounded value",
+   "type": "calculation",
+   "wrong_value": "0.65 × 0.65 × 0.65 = 0.275, so about 27 percent",
+   "correct_value": "0.65³ = 0.274625, which rounds to 0.275 (27.5%, about 27 percent). The printed 0.275 is correctly rounded; PR #966 adds the unrounded value for consistency.",
+   "derivation": {
+    "inputs": {
+     "survival": 0.65
+    },
+    "formula": "survival ** 3",
+    "result": 0.274625
+   },
+   "first_reported": "PR #966 commit 42b683c7a1 (Dec 29, 2026)",
+   "owner": "Chief of Staff",
+   "status": "minor: printed value is correctly rounded",
+   "wrong_patterns": [],
+   "fixed_patterns": [
+    "0\\.274625"
+   ],
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Coral_Restoration_Foundation.json",
+     "edition": "English source",
+     "status": "fixed in PR #970 (pending merge & deploy)"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #970",
+    "site": "fixed in PR #970 (pending merge & deploy)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows (its 9 OER Commons rows are courses)",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   }
+  },
+  {
+   "id": "PAPA-001-B",
+   "sheet": "Papahanaumokuakea",
+   "title": "Scope B: original monument area 139,797 and added area 442,781 sq mi; retiring source URLs",
+   "type": "calculation",
+   "wrong_value": "Original monument (2006) 139,797 square miles; area added 442,781 square miles; sources at www.papahanaumokuakea.gov (retires Dec 31, 2026)",
+   "correct_value": "Use the dated 2016 NOAA article pair 139,818 → 582,578 sq mi; added area derived from the endpoints: 582,578 − 139,818 = 442,760. 582,578 ÷ 139,818 = 4.16669 → 4.2 times as large; 442,760 ÷ 582,578 = 76.0%. Label the sanctuary figure (about 582,570 sq mi) separately.",
+   "derivation": {
+    "inputs": {
+     "expanded": 582578,
+     "original_2016_article": 139818,
+     "sanctuary": 582570
+    },
+    "formula": "expanded - original_2016_article; expanded / original_2016_article; (expanded - original_2016_article) / expanded * 100",
+    "result": [
+     442760,
+     4.166688123,
+     76.00012359
+    ]
+   },
+   "first_reported": "Issue #871, PAPA-001 Scope B (Dec 29, 2026, 03:08 HST)",
+   "owner": "Chief of Staff applies (PR #966, open)",
+   "wrong_patterns": [
+    "139,797"
+   ],
+   "fixed_patterns": [
+    "139,818"
+   ],
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Papahanaumokuakea.json",
+     "edition": "English source",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "Papahanaumokuakea.html",
+     "edition": "English site page",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Papahanaumokuakea-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #977",
+    "site": "fixed in PR #977 (pending merge & deploy)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows (its 9 OER Commons rows are courses)",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open"
+  },
+  {
+   "id": "AMD-ARGO-001",
+   "sheet": "Argo",
+   "type": "calculation",
+   "title": "Cycle described as 'about 10 days at depth'",
+   "wrong_value": "After about 10 days at depth, oil is pumped ...",
+   "correct_value": "Approximately 10-day total cycle: about 9 days drifting near 1,000 m, then descend to 2,000 m, ascend while profiling, and transmit at the surface. The 10 days are the whole cycle, not time spent at depth.",
+   "derivation": {
+    "inputs": {
+     "nominal_cycle_days": 10,
+     "drift_days_near_1000m": 9
+    },
+    "formula": "descent + drift + deep descent + ascent + surface transmission = one cycle of about 10 days",
+    "result": "about 10-day total cycle"
+   },
+   "wrong_patterns": [
+    "10 days at depth",
+    "10 días a profundidad",
+    "10 giorni in profondità"
+   ],
+   "fixed_patterns": [
+    "10-day (total )?cycle"
+   ],
+   "note": "Still present in data/teacher-sheets/en/Argo.json and Argo.html on PR #966 head d2e81305f0. The Tes overlay does not contain this sentence, so it was never corrected in the source rather than restored by the overlay.",
+   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Argo.json",
+     "edition": "json-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/tes/Argo.json",
+     "edition": "json-tes-overlay",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Argo-teacher-sheet.pdf",
+     "edition": "site-pdf-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/argo-ocean-floats-temperature-profile-lesson.docx",
+     "edition": "tes-en-docx",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/argo-ocean-floats-temperature-profile-lesson.pdf",
+     "edition": "tes-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "Argo.html",
+     "edition": "site-html-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/es/argo-ocean-floats-temperature-profile-lesson-es.pdf",
+     "edition": "tes-es (origin/dot/argo-localized-figures@5a353a9fdb)",
+     "status": "wrong value present",
+     "ref": "origin/dot/argo-localized-figures"
+    },
+    {
+     "path": "docs/tes/it/argo-ocean-floats-temperature-profile-lesson-it.pdf",
+     "edition": "tes-it (origin/dot/argo-localized-figures@5a353a9fdb)",
+     "status": "wrong value present",
+     "ref": "origin/dot/argo-localized-figures"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #975",
+    "site": "fixed in PR #975 (pending merge & deploy)",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "AMD-PHY-001",
+   "sheet": "Phytoplankton",
+   "type": "calculation",
+   "title": "14.6 or 14.7 orbits/day, and 40% stated as a universal ceiling",
+   "wrong_value": "1,440 ÷ 98.3 ≈ 14.65, about 14.6 or 14.7 orbits per day; up to about 40% ... It is a ceiling",
+   "correct_value": "1,440 ÷ 98.3 = 14.6490… → 14.6 orbits per day. 20 ÷ 50 = 40% only under the illustrative assumptions of those two estimates. The figure is oxygen production, not the atmospheric oxygen stock.",
+   "derivation": {
+    "inputs": {
+     "minutes_per_day": 1440,
+     "orbital_period_min": 98.3,
+     "phytoplankton_share_pct": 20,
+     "ocean_share_pct": 50
+    },
+    "formula": "1440 / 98.3; 20 / 50",
+    "result": "14.6490336 → 14.6; 0.40 = 40% illustrative"
+   },
+   "wrong_patterns": [
+    "14[.,]6 or 14[.,]7",
+    "14,6 o 14,7",
+    "14,6 o 14,7"
+   ],
+   "fixed_patterns": [],
+   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Phytoplankton.json",
+     "edition": "json-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/es/Phytoplankton.json",
+     "edition": "json-es",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/it/Phytoplankton.json",
+     "edition": "json-it",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/tes/Phytoplankton.json",
+     "edition": "json-tes-overlay",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Phytoplankton-teacher-sheet.pdf",
+     "edition": "site-pdf-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/es/phytoplankton-ocean-oxygen-claims-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/es/phytoplankton-ocean-oxygen-claims-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/es/preview/phytoplankton-preview-student-pages-es.pdf",
+     "edition": "tes-es-preview",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/it/phytoplankton-ocean-oxygen-claims-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/it/phytoplankton-ocean-oxygen-claims-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/it/preview/phytoplankton-preview-student-pages-it.pdf",
+     "edition": "tes-it-preview",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/phytoplankton-ocean-oxygen-claims-lesson.docx",
+     "edition": "tes-en-docx",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/phytoplankton-ocean-oxygen-claims-lesson.pdf",
+     "edition": "tes-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "Phytoplankton.html",
+     "edition": "site-html-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #975",
+    "site": "fixed in PR #975 (pending merge & deploy)",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "AMD-COP-002",
+   "sheet": "Copernicus_Marine",
+   "type": "calculation",
+   "title": "~8 km grid spacing everywhere; 441 million described as actual values",
+   "wrong_value": "which the sources call about 8 km; about 441 million values",
+   "correct_value": "1/12° grid; physical spacing varies with latitude (about 8 km is a latitude-degree scale, not a constant spacing). 4,320 × 2,041 × 50 = 440,856,000 possible grid slots, not wet-point observations. Keep 5,500 ÷ 49 ≈ 112.24 m as a hypothetical equal-spacing model (COP-001).",
+   "derivation": {
+    "inputs": {
+     "columns": 4320,
+     "rows": 2041,
+     "levels": 50
+    },
+    "formula": "4320 * 2041 * 50",
+    "result": 440856000
+   },
+   "wrong_patterns": [
+    "about 8 km",
+    "441 million values",
+    "نحو 8 كم",
+    "441 مليون قيمة",
+    "unos 8 km",
+    "circa 8 km",
+    "441 millones de valores",
+    "441 milioni di valori"
+   ],
+   "fixed_patterns": [
+    "possible grid slots"
+   ],
+   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Copernicus_Marine.json",
+     "edition": "json-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/ar/Copernicus_Marine.json",
+     "edition": "json-ar",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/tes/Copernicus_Marine.json",
+     "edition": "json-tes-overlay",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Copernicus_Marine-teacher-sheet.pdf",
+     "edition": "site-pdf-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/ar/copernicus-marine-ocean-forecast-grid-lesson-ar.docx",
+     "edition": "tes-ar-docx",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/ar/copernicus-marine-ocean-forecast-grid-lesson-ar.pdf",
+     "edition": "tes-ar",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/copernicus-marine-ocean-forecast-grid-lesson.docx",
+     "edition": "tes-en-docx",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/copernicus-marine-ocean-forecast-grid-lesson.pdf",
+     "edition": "tes-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "Copernicus_Marine.html",
+     "edition": "site-html-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/es/copernicus-marine-ocean-forecast-grid-lesson-es.pdf",
+     "edition": "tes-es (origin/claude/es-teacher-sheets@dd4fcf8658)",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/copernicus-marine-ocean-forecast-grid-lesson-it.pdf",
+     "edition": "tes-it (origin/claude/it-teacher-sheets@7460ad69f3)",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/es/Copernicus_Marine.json",
+     "edition": "json-es",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/es/copernicus-marine-ocean-forecast-grid-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/it/Copernicus_Marine.json",
+     "edition": "json-it",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/copernicus-marine-ocean-forecast-grid-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #975",
+    "site": "fixed in PR #975 (pending merge & deploy)",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false,
+   "note": "440,856,000 already appears as the product 8,817,120 × 50, so that number alone is not evidence of the fix. On PR #966 the corrected 112.24 m sentence quotes the old equation (\"not 5,500 ÷ 50 = 110 m\"), so COP-001 pattern hits there are the quoted old value, not an uncorrected answer."
+  },
+  {
+   "id": "AMD-CRW-001",
+   "sheet": "Coral_Reef_Watch",
+   "type": "calculation",
+   "title": "Weekly alert interpretation",
+   "wrong_value": "weekly values used as if they were the alert basis",
+   "correct_value": "NOAA Coral Reef Watch alerts use daily HotSpot and Degree Heating Weeks and the same-date single-day alert. The synthetic constant-week classroom model gives 9.0 °C-weeks. Distinguish the rolling maximum from observed bleaching.",
+   "derivation": {
+    "inputs": {
+     "weekly_hotspots": [
+      1.0,
+      1.5,
+      2.0,
+      2.0,
+      1.5,
+      1.0
+     ]
+    },
+    "formula": "1.0 + 1.5 + 2.0 + 2.0 + 1.5 + 1.0",
+    "result": 9.0,
+    "units": "°C-weeks"
+   },
+   "wrong_patterns": [
+    "using weekly values here gives the same idea"
+   ],
+   "fixed_patterns": [
+    "Classroom model assumption"
+   ],
+   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Coral_Reef_Watch.json",
+     "edition": "json-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/ar/Coral_Reef_Watch.json",
+     "edition": "json-ar",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/tes/Coral_Reef_Watch.json",
+     "edition": "json-tes-overlay",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf",
+     "edition": "site-pdf-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/ar/coral-reef-watch-satellite-heat-stress-lesson-ar.docx",
+     "edition": "tes-ar-docx",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/ar/coral-reef-watch-satellite-heat-stress-lesson-ar.pdf",
+     "edition": "tes-ar",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/coral-reef-watch-satellite-heat-stress-lesson.docx",
+     "edition": "tes-en-docx",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/coral-reef-watch-satellite-heat-stress-lesson.pdf",
+     "edition": "tes-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "Coral_Reef_Watch.html",
+     "edition": "site-html-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.pdf",
+     "edition": "tes-es (origin/claude/es-teacher-sheets@dd4fcf8658)",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/coral-reef-watch-satellite-heat-stress-lesson-it.pdf",
+     "edition": "tes-it (origin/claude/it-teacher-sheets@7460ad69f3)",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/es/Coral_Reef_Watch.json",
+     "edition": "json-es",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/it/Coral_Reef_Watch.json",
+     "edition": "json-it",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/coral-reef-watch-satellite-heat-stress-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #975",
+    "site": "fixed in PR #975 (pending merge & deploy)",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "AMD-HMS-001",
+   "sheet": "Hawaiian_Monk_Seal_Recovery",
+   "type": "calculation",
+   "title": "50 ft stated universally; 480 described as directly rescued",
+   "wrong_value": "at least 50 feet; up to about 480 seals",
+   "correct_value": "NOAA: stay at least 50 ft away generally, and at least 150 ft from a mother and pup (3 × 50 ft). 0.30 × 1,600 = 480 is an illustrative upper benchmark that includes descendants of helped seals, not 480 seals directly rescued.",
+   "derivation": {
+    "inputs": {
+     "general_distance_ft": 50,
+     "mother_pup_factor": 3,
+     "share": 0.3,
+     "population": 1600
+    },
+    "formula": "50 * 3; 0.30 * 1600",
+    "result": "150 ft; 480 seals"
+   },
+   "wrong_patterns": [
+    "at least 50 feet",
+    "keeping 50 feet away",
+    "Distance to stay from a resting seal"
+   ],
+   "fixed_patterns": [
+    "150\\s*(ft|feet)"
+   ],
+   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Hawaiian_Monk_Seal_Recovery.json",
+     "edition": "json-en",
+     "status": "fixed in PR #976 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Hawaiian_Monk_Seal_Recovery-teacher-sheet.pdf",
+     "edition": "site-pdf-en",
+     "status": "fixed in PR #976 (pending merge & deploy)"
+    },
+    {
+     "path": "Hawaiian_Monk_Seal_Recovery.html",
+     "edition": "site-html-en",
+     "status": "fixed in PR #976 (pending merge & deploy)"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #976",
+    "site": "fixed in PR #976 (pending merge & deploy)",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false,
+   "note": "The sheet states at least 50 feet without the NOAA mother/pup distance of at least 150 feet. 480 is present as 0.30 × 1,600; the correction is the interpretation (illustrative upper benchmark including descendants), which a phrase scan cannot prove, so the answer spec HMS-DIST requires 150 ft in the English editions."
+  },
+  {
+   "id": "AMD-TSU-001",
+   "sheet": "Tsunami_Early_Warning",
+   "type": "calculation",
+   "title": "Every 15 s transmitted; 1 cm as operational threshold; move boats",
+   "wrong_value": "records pressure and temperature every 15 seconds ... sends 15-second values; move boats or close ports",
+   "correct_value": "15-second sampling is not routine transmission. 1 cm is a classroom detection marker; in the practice series the sixth sample is at 5 × 15 = 75 s. Keep immediate evacuation on natural warning signs, and remove blanket boat-movement advice.",
+   "derivation": {
+    "inputs": {
+     "interval_s": 15,
+     "intervals_before_sixth_sample": 5
+    },
+    "formula": "15 * 5",
+    "result": 75,
+    "units": "s"
+   },
+   "wrong_patterns": [
+    "move boats or close ports"
+   ],
+   "fixed_patterns": [],
+   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Tsunami_Early_Warning.json",
+     "edition": "json-en",
+     "status": "fixed in PR #976 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Tsunami_Early_Warning-teacher-sheet.pdf",
+     "edition": "site-pdf-en",
+     "status": "fixed in PR #976 (pending merge & deploy)"
+    },
+    {
+     "path": "Tsunami_Early_Warning.html",
+     "edition": "site-html-en",
+     "status": "fixed in PR #976 (pending merge & deploy)"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #976",
+    "site": "fixed in PR #976 (pending merge & deploy)",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "AMD-HWF-002",
+   "sheet": "Hawaii_Wildlife_Fund",
+   "type": "calculation",
+   "title": "375 ÷ 450 ≈ 83% uses two lower bounds",
+   "wrong_value": "375 ÷ 450 ≈ 0.83, so about five-sixths (about 83%)",
+   "correct_value": "Matched 2024 report counts: 54,710 ÷ (54,710 + 154,150) = 0.26195… = 26.19% of these two island totals, not a statewide share. Keep nests separate from females.",
+   "derivation": {
+    "inputs": {
+     "hawaii_island": 54710,
+     "other_island": 154150
+    },
+    "formula": "54710 / (54710 + 154150)",
+    "result": 0.261945801,
+    "rounded": "26.19%"
+   },
+   "wrong_patterns": [
+    "375\\s*÷\\s*450"
+   ],
+   "fixed_patterns": [
+    "26[.,]19\\s*%"
+   ],
+   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json",
+     "edition": "json-en",
+     "status": "fixed in PR #976 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Hawaii_Wildlife_Fund-teacher-sheet.pdf",
+     "edition": "site-pdf-en",
+     "status": "fixed in PR #976 (pending merge & deploy)"
+    },
+    {
+     "path": "Hawaii_Wildlife_Fund.html",
+     "edition": "site-html-en",
+     "status": "fixed in PR #976 (pending merge & deploy)"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #976",
+    "site": "fixed in PR #976 (pending merge & deploy)",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "AMD-BV-001",
+   "sheet": "Blue_Ventures",
+   "type": "calculation",
+   "title": "28 villages; net earnings read as actual village profit",
+   "wrong_value": "Village octopus income (28 villages)",
+   "correct_value": "28 closures. 27 ÷ 36 = 75% modeled positive net earnings, not village profits. 2.37 → 4.42 is (4.42 − 2.37) ÷ 2.37 = 86.50% (about 87%). Mean $597 → $1,407 is 1,407 ÷ 597 = 2.357, more than doubled.",
+   "derivation": {
+    "inputs": {
+     "positive": 27,
+     "closures": 36,
+     "before": 2.37,
+     "after": 4.42,
+     "mean_before": 597,
+     "mean_after": 1407
+    },
+    "formula": "27/36; (4.42-2.37)/2.37; 1407/597",
+    "result": "75%; 86.50%; 2.357×"
+   },
+   "wrong_patterns": [
+    "28 villages"
+   ],
+   "fixed_patterns": [
+    "28 closures"
+   ],
+   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Blue_Ventures.json",
+     "edition": "json-en",
+     "status": "fixed in PR #976 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Blue_Ventures-teacher-sheet.pdf",
+     "edition": "site-pdf-en",
+     "status": "fixed in PR #976 (pending merge & deploy)"
+    },
+    {
+     "path": "Blue_Ventures.html",
+     "edition": "site-html-en",
+     "status": "fixed in PR #976 (pending merge & deploy)"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #976",
+    "site": "fixed in PR #976 (pending merge & deploy)",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "AMD-CABO-001",
+   "sheet": "Cabo_Pulmo",
+   "type": "calculation",
+   "title": "$538,800 ÷ 30 ≈ $17,960 treated as minimum personal income",
+   "wrong_value": "538,800 ÷ 30 ≈ 17,960, about US$18,000 per person",
+   "correct_value": "$538,800 is estimated aggregate annual gross revenue of five small businesses. 538,800 ÷ 5 = $107,760 estimated mean business gross revenue, not wages and not a causal gain.",
+   "derivation": {
+    "inputs": {
+     "gross_usd": 538800,
+     "businesses": 5
+    },
+    "formula": "538800 / 5",
+    "result": 107760
+   },
+   "wrong_patterns": [
+    "538,?800\\s*÷\\s*30"
+   ],
+   "fixed_patterns": [
+    "107,?760"
+   ],
+   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Cabo_Pulmo.json",
+     "edition": "json-en",
+     "status": "fixed in PR #976 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Cabo_Pulmo-teacher-sheet.pdf",
+     "edition": "site-pdf-en",
+     "status": "fixed in PR #976 (pending merge & deploy)"
+    },
+    {
+     "path": "Cabo_Pulmo.html",
+     "edition": "site-html-en",
+     "status": "fixed in PR #976 (pending merge & deploy)"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #976",
+    "site": "fixed in PR #976 (pending merge & deploy)",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "AMD-KELP-001",
+   "sheet": "Kelp_Forests",
+   "type": "calculation",
+   "title": "2 ÷ 50 = 4%, at least 96% decline, from unmatched time bases",
+   "wrong_value": "2 ÷ 50 = 0.04, so at most 4% remained and the decline was at least 96%",
+   "correct_value": "The multi-year footprint of over 50 km² is not the same basis as the 14.9 km² single-year maximum. Against 14.9 km², under 2 km² is under 2 ÷ 14.9 = 13.42% remaining, a decline of over 86.57% relative to that reference. The study's separate >90% result stays attributed to the study.",
+   "derivation": {
+    "inputs": {
+     "later_km2": 2,
+     "single_year_max_km2": 14.9
+    },
+    "formula": "2 / 14.9; 1 - 2 / 14.9",
+    "result": "0.13423 → under 13.5% remaining; over 86.57% decline"
+   },
+   "wrong_patterns": [
+    "2\\s*÷\\s*50\\s*=\\s*0[.,]04"
+   ],
+   "fixed_patterns": [
+    "14[.,]9"
+   ],
+   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Kelp_Forests.json",
+     "edition": "json-en",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Kelp_Forests-teacher-sheet.pdf",
+     "edition": "site-pdf-en",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "Kelp_Forests.html",
+     "edition": "site-html-en",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #977",
+    "site": "fixed in PR #977 (pending merge & deploy)",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "AMD-POS-001",
+   "sheet": "Posidonia_Meadows",
+   "type": "calculation",
+   "title": "Core ages treated as meadow ages; growth rates; 8.9% applied to shoots",
+   "wrong_value": "The Illetes meadow is 2,355 years old and grows an estimated 0.5 mm a year ... 128 years, with growth of 5 mm a year",
+   "correct_value": "2,355 and 128 years are calibrated ages of basal-core material, BP (1950), not meadow ages. Soil accretion estimates are 0.44 and 5.08 mm/year; a 100-year model gives 44 and 508 mm, ratio 5.08 ÷ 0.44 = 11.5. 10 ÷ 40 sampled shoots = 25% of the sample only. Carbon stock 1,646 vs 1,621 t CO₂-eq/ha differs by 25; annual accumulation 8.23 ÷ 0.72 ≈ 11.4.",
+   "derivation": {
+    "inputs": {
+     "low_mm_yr": 0.44,
+     "high_mm_yr": 5.08,
+     "years": 100,
+     "affected_shoots": 10,
+     "sampled_shoots": 40,
+     "stock_a": 1646,
+     "stock_b": 1621,
+     "accum_a": 8.23,
+     "accum_b": 0.72
+    },
+    "formula": "5.08/0.44; 0.44*100; 5.08*100; 10/40; 1646-1621; 8.23/0.72",
+    "result": "11.5; 44 mm; 508 mm; 25%; 25; 11.4"
+   },
+   "wrong_patterns": [
+    "2,355 years old",
+    "128 years old"
+   ],
+   "fixed_patterns": [
+    "basal"
+   ],
+   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Posidonia_Meadows.json",
+     "edition": "json-en",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Posidonia_Meadows-teacher-sheet.pdf",
+     "edition": "site-pdf-en",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "Posidonia_Meadows.html",
+     "edition": "site-html-en",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #977",
+    "site": "fixed in PR #977 (pending merge & deploy)",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "AMD-PAPA-002",
+   "sheet": "Papahanaumokuakea",
+   "type": "calculation",
+   "title": "Replaced URL still cited as the 2016 announcement",
+   "wrong_value": "source [3] https://www.papahanaumokuakea.gov/news/expansion_announcement.html cited for the 2016 figures",
+   "correct_value": "Cite NOAA 2016 directly: 139,818 → 582,578 mi², addition 582,578 − 139,818 = 442,760, ratio 582,578 ÷ 139,818 = 4.1667 ≈ 4.17×. The 2025 sanctuary figure 582,570 mi² is a separate designation. Match each cited figure and finish the six-language retiring-link migration.",
+   "derivation": {
+    "inputs": {
+     "original": 139818,
+     "expanded": 582578
+    },
+    "formula": "582578 - 139818; 582578 / 139818",
+    "result": "442760; 4.1667 ≈ 4.17"
+   },
+   "wrong_patterns": [
+    "papahanaumokuakea\\.gov/news/expansion_announcement\\.html"
+   ],
+   "fixed_patterns": [
+    "sanctuaries\\.noaa\\.gov/news/aug16/president-announced-expansion"
+   ],
+   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Papahanaumokuakea.json",
+     "edition": "json-en",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Papahanaumokuakea-teacher-sheet.pdf",
+     "edition": "site-pdf-en",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "Papahanaumokuakea.html",
+     "edition": "site-html-en",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #977",
+    "site": "fixed in PR #977 (pending merge & deploy)",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false,
+   "note": "The English JSON stores the replaced URL in sources, which the number scan skips; the site PDF and HTML print it. NOAA 2016 URL is also listed in the JSON sources, but source [3], cited for the 2016 figures, is the replaced page."
+  },
+  {
+   "id": "AMD-WEBB-001",
+   "sheet": "Webb_2024_YR4",
+   "type": "calculation",
+   "title": "Heat described as giving size directly; 4.3% presented ambiguously",
+   "wrong_value": "gave its size directly: about 60 meters; 4.3% at last estimate",
+   "correct_value": "Thermal observations plus a model yielded 60 ± 7 m. The 4.3% was a historical lunar-impact estimate, superseded by February 2026 observations.",
+   "derivation": {
+    "inputs": {
+     "diameter_m": 60,
+     "uncertainty_m": 7
+    },
+    "formula": "60 ± 7",
+    "result": "53 to 67 m"
+   },
+   "wrong_patterns": [
+    "size directly",
+    "حجمه مباشرة",
+    "بحجمه مباشرة"
+   ],
+   "fixed_patterns": [
+    "60\\s*±\\s*7"
+   ],
+   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Webb_2024_YR4.json",
+     "edition": "json-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/ar/Webb_2024_YR4.json",
+     "edition": "json-ar",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/tes/Webb_2024_YR4.json",
+     "edition": "json-tes-overlay",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Webb_2024_YR4-teacher-sheet.pdf",
+     "edition": "site-pdf-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/ar/james-webb-telescope-infrared-asteroid-lesson-ar.docx",
+     "edition": "tes-ar-docx",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/ar/james-webb-telescope-infrared-asteroid-lesson-ar.pdf",
+     "edition": "tes-ar",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/james-webb-telescope-infrared-asteroid-lesson.docx",
+     "edition": "tes-en-docx",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/james-webb-telescope-infrared-asteroid-lesson.pdf",
+     "edition": "tes-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "Webb_2024_YR4.html",
+     "edition": "site-html-en",
+     "status": "fixed in PR #975 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/es/Webb_2024_YR4.json",
+     "edition": "json-es",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/es/james-webb-telescope-infrared-asteroid-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/es/james-webb-telescope-infrared-asteroid-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/it/Webb_2024_YR4.json",
+     "edition": "json-it",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/james-webb-telescope-infrared-asteroid-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/james-webb-telescope-infrared-asteroid-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacement pending"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #975",
+    "site": "fixed in PR #975 (pending merge & deploy)",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "AMD-GFW-001",
+   "sheet": "Global_Fishing_Watch",
+   "type": "calculation",
+   "title": "Scope of the 72–76% industrial-vessel figure",
+   "wrong_value": "scope follow-through: keep the figure tied to 2017–21 industrial vessels not publicly tracked",
+   "correct_value": "Retain 72–76% of industrial fishing vessels not publicly tracked in 2017–21, not current, all, or illegal vessels.",
+   "derivation": {
+    "inputs": {},
+    "formula": "scope check, no arithmetic change",
+    "result": "72–76% (2017–21)"
+   },
+   "wrong_patterns": [],
+   "fixed_patterns": [
+    "72 to 76 percent"
+   ],
+   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Global_Fishing_Watch.json",
+     "edition": "json-en",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/es/Global_Fishing_Watch.json",
+     "edition": "json-es",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/it/Global_Fishing_Watch.json",
+     "edition": "json-it",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/tes/Global_Fishing_Watch.json",
+     "edition": "json-tes-overlay",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Global_Fishing_Watch-teacher-sheet.pdf",
+     "edition": "site-pdf-en",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/es/global-fishing-watch-satellite-fishing-vessels-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/es/global-fishing-watch-satellite-fishing-vessels-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/es/preview/global-fishing-watch-preview-student-pages-es.pdf",
+     "edition": "tes-es-preview",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/global-fishing-watch-satellite-fishing-vessels-lesson.docx",
+     "edition": "tes-en-docx",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/global-fishing-watch-satellite-fishing-vessels-lesson.pdf",
+     "edition": "tes-en",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/it/global-fishing-watch-satellite-fishing-vessels-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/it/global-fishing-watch-satellite-fishing-vessels-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/it/preview/global-fishing-watch-preview-student-pages-it.pdf",
+     "edition": "tes-it-preview",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/preview/global-fishing-watch-preview-student-pages.pdf",
+     "edition": "tes-en-preview",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "Global_Fishing_Watch.html",
+     "edition": "site-html-en",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #977",
+    "site": "fixed in PR #977 (pending merge & deploy)",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "AMD-ICC-001",
+   "sheet": "International_Coastal_Cleanup",
+   "type": "calculation",
+   "title": "Reference-threshold comparison follow-through",
+   "wrong_value": "localized and host copies still need the qualified reference-threshold comparison checked",
+   "correct_value": "The ICC reference-threshold arithmetic is already qualified in the proposed English source; retain the verified comparisons and complete localized and host checks.",
+   "derivation": {
+    "inputs": {},
+    "formula": "comparison check",
+    "result": "qualified reference thresholds"
+   },
+   "wrong_patterns": [],
+   "fixed_patterns": [
+    "reference values"
+   ],
+   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/International_Coastal_Cleanup.json",
+     "edition": "json-en",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/es/International_Coastal_Cleanup.json",
+     "edition": "json-es",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/it/International_Coastal_Cleanup.json",
+     "edition": "json-it",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "data/teacher-sheets/tes/International_Coastal_Cleanup.json",
+     "edition": "json-tes-overlay",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/International_Coastal_Cleanup-teacher-sheet.pdf",
+     "edition": "site-pdf-en",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/es/international-coastal-cleanup-plastic-data-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/es/international-coastal-cleanup-plastic-data-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/es/preview/international-coastal-cleanup-preview-student-pages-es.pdf",
+     "edition": "tes-es-preview",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/international-coastal-cleanup-plastic-data-lesson.docx",
+     "edition": "tes-en-docx",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/international-coastal-cleanup-plastic-data-lesson.pdf",
+     "edition": "tes-en",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/it/international-coastal-cleanup-plastic-data-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/it/international-coastal-cleanup-plastic-data-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/it/preview/international-coastal-cleanup-preview-student-pages-it.pdf",
+     "edition": "tes-it-preview",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/preview/international-coastal-cleanup-preview-student-pages.pdf",
+     "edition": "tes-en-preview",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    },
+    {
+     "path": "International_Coastal_Cleanup.html",
+     "edition": "site-html-en",
+     "status": "fixed in PR #977 (pending merge & deploy)"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in PR #977",
+    "site": "fixed in PR #977 (pending merge & deploy)",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "PIPA-002",
+   "sheet": "Phoenix_Islands_Protected_Area",
+   "type": "currency",
+   "title": "Sheet presents the January 1, 2015 full closure to commercial fishing as current; Kiribati reopened most of PIPA",
+   "wrong_value": "\"As of January 1, 2015, the entire area of PIPA has been closed to all commercial fishing\" (present perfect, no mention of the later reversal); source [3] was the archived 2017 IUCN assessment.",
+   "correct_value": "The full closure began on January 1, 2015 and was later lifted. IUCN World Heritage Outlook, 2025 Conservation Outlook (finalized October 11, 2025): \"As of 2022, The Republic of Kiribati degazetted the majority of the protected area and opened it to commercial fishing, reverting the no-fishing zone from 100% of the protected area back to 3.12% of the protected area (the 12 nm surrounding islands).\" Satellite data indicate commercial fishing resumed since at least March 2023; outlook \"significant concern\". UNESCO decision 47 COM 7B.10 (2025) reiterates deep regret about lifting the 2015 closure. The 2014/2015 Oceana figures stay correct as history. No printed calculation changes; 408,250 x 0.0312 = 12,737.4 -> 12,737 km2 is now also the no-fishing area as of 2022.",
+   "source_url": "https://worldheritageoutlook.iucn.org/node/1160",
+   "source_urls": [
+    "https://worldheritageoutlook.iucn.org/node/1160",
+    "https://whc.unesco.org/en/decisions/8734/"
+   ],
+   "derivation": {
+    "inputs": {
+     "area_km2": 408250,
+     "no_fishing_share_as_of_2022": 0.0312,
+     "oceana_share_before_2015": 0.12
+    },
+    "formula": "area_km2 * no_fishing_share_as_of_2022; area_km2 * oceana_share_before_2015; (area_km2 * oceana_share_before_2015) / (area_km2 * no_fishing_share_as_of_2022)",
+    "result": [
+     12737.4,
+     48990,
+     3.846
+    ],
+    "source_checked": "IUCN 2025 Conservation Outlook (finalized Oct 11, 2025) and UNESCO 47 COM 7B.10 (2025), read Dec 29, 2026"
+   },
+   "wrong_patterns": [
+    "has been closed to all commercial fishing",
+    "archived 2017 version was read\""
+   ],
+   "fixed_patterns": [
+    "What changed later",
+    "as of 2022"
+   ],
+   "first_reported": "Claude, third independent check on PR #970 (PIPA-002: the closure was reversed), Dec 29, 2026, 11:49 AM HST",
+   "owner": "Chief of Staff applies in a Saveworld PR; Claude and ChatGPT independent checks; Bryan re-reads the corrected sheet before any Founder review date",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Phoenix_Islands_Protected_Area.json",
+     "edition": "English source (v2.1 -> v2.2)",
+     "status": "fixed in this PR (cos/phoenix-islands-correction, pending merge & deploy)"
+    },
+    {
+     "path": "Phoenix_Islands_Protected_Area.html",
+     "edition": "English site page, For Teachers block",
+     "status": "fixed in this PR (cos/phoenix-islands-correction, pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Phoenix_Islands_Protected_Area-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "fixed in this PR (cos/phoenix-islands-correction, pending merge & deploy)"
+    },
+    {
+     "path": "docs/tes/",
+     "edition": "Tes PDF/DOCX (en, ar, es, it, fr, he)",
+     "status": "no copy exists: no Tes edition or overlay for this sheet"
+    },
+    {
+     "path": "data/teacher-sheets/{ar,es,it,fr,he}/Phoenix_Islands_Protected_Area.json",
+     "edition": "teacher-sheet translations",
+     "status": "no copy exists: the teacher sheet has no translation files"
+    },
+    {
+     "path": "{ar,es,it,fr,he}/Phoenix_Islands_Protected_Area.html",
+     "edition": "translated topic pages",
+     "status": "carry no teacher-sheet text; topic-page wording (\"active\", \"protects\") not changed in this PR"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in this PR (cos/phoenix-islands-correction, pending merge & deploy)",
+    "site": "fixed in this PR (cos/phoenix-islands-correction, pending merge & deploy)",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "review_line": "Unchanged: founder_review stays {who: Founder, notes: Date not recorded.}; no new founder_review entry or date until Bryan re-reads the corrected sheet.",
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  }
+ ]
+}

@@ -1,298 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Forze",
-   "q": "In volo livellato stazionario, la portanza è uguale…",
-   "why": "Le forze verticali si bilanciano.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "alla spinta",
-    "alla resistenza",
-    "al peso",
-    "zero"
-   ],
-   "ok": 2
-  },
-  {
-   "type": "mc",
-   "topic": "Storia",
-   "q": "Il Wright Flyer volò per la prima volta il…",
-   "why": "17 dicembre 1903, a Kitty Hawk.",
-   "src": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
-   "srcName": "Smithsonian",
-   "opts": [
-    "1899",
-    "1903",
-    "1911",
-    "1927"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Progetto",
-   "q": "Uno studio di compromesso…",
-   "why": "Classifica le opzioni in modo sistematico.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "sceglie il componente più economico",
-    "confronta le opzioni secondo criteri pesati",
-    "prova un prototipo fino alla rottura",
-    "si fa dopo le prove di volo"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Progetto",
-   "q": "Il primo passo del processo di progettazione è…",
-   "why": "I requisiti guidano tutto ciò che segue.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "i disegni di dettaglio",
-    "la missione e i requisiti",
-    "la prova di volo",
-    "la scelta di un motore"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "Forze",
-   "q": "Gli ingegneri progettano prima l’aereo e poi gli trovano una missione.",
-   "why": "La missione e i suoi requisiti vengono prima.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Forze",
-   "q": "In volo livellato la spinta deve bilanciare il peso.",
-   "why": "La spinta bilancia la resistenza; la portanza bilancia il peso.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Forze",
-   "q": "Risparmiare un po’ di peso fa risparmiare solo quel peso.",
-   "why": "I risparmi di peso si moltiplicano attraverso dimensioni dell’ala, resistenza e carburante.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Forze",
-   "q": "Un aereo leggero da 1100 kg vola in crociera livellata. Quanta portanza deve produrre la sua ala? Dai la risposta in N.",
-   "why": "10,791 N ≈ 10.8 kN.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": 10791,
-   "tol": 50,
-   "unit": "N"
-  },
-  {
-   "type": "num",
-   "topic": "Forze",
-   "q": "Il primo volo del Wright Flyer coprì 36 m in 12 s. Qual era la sua velocità media rispetto al suolo? Dai la risposta in m/s.",
-   "why": "3 m/s rispetto al suolo. Volava contro un forte vento frontale, quindi la sua velocità all’aria era molto più alta.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": 3,
-   "tol": 0.05,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "Forze",
-   "q": "Un aereo di linea di massa 70000 kg vola in crociera livellata. Trova la sua portanza. Dai la risposta in N.",
-   "why": "L = 70,000 × 9.81 = 686,700 N ≈ 687 kN.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": 686700,
-   "tol": 500,
-   "unit": "N"
-  },
-  {
-   "type": "num",
-   "topic": "Forze",
-   "q": "In crociera livellata i motori di un aereo forniscono 30 kN di spinta. Qual è la sua resistenza?",
-   "why": "30 kN, perché in volo stazionario la spinta bilancia la resistenza.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": 30,
-   "tol": 0.5,
-   "unit": "kN"
-  },
-  {
-   "type": "tf",
-   "topic": "Forze",
-   "q": "Perché i fratelli Wright costruirono una galleria del vento? I dati di portanza pubblicati erano inaffidabili, così misurarono da soli molte forme d’ala: provare prima di costruire è il cuore del processo di progettazione.",
-   "why": "È scritto nell’unità.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Forze",
-   "q": "Due concetti di ala ricevono un voto su 10 per costo (peso 0.3), efficienza (0.5) e facilità di costruzione (0.2). Il concetto A ottiene 8, 6, 9; B ottiene 5, 9, 6. Quale vince? Pareggio a 7.2: il team dovrebbe provarli entrambi o rivedere i pesi di cui si fida meno.",
-   "why": "È scritto nell’unità.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Forze",
-   "q": "Le priorità di progettazione cambiano con i tempi. I requisiti dei nuovi aerei ora includono consumo di carburante ed emissioni, quindi gli stessi strumenti di studio di compromesso pesano il clima insieme a costo e prestazioni.",
-   "why": "È scritto nell’unità.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Forze",
-   "q": "La NASA indica tre vie principali per rendere sostenibile l’aviazione: tecnologia aeronautica efficiente, carburante sostenibile per l’aviazione, e operazioni e infrastrutture migliori.",
-   "why": "È scritto nell’unità.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Forze",
-   "q": "Il 17 dicembre 1903 il Wright Flyer compì un volo di 12 secondi percorrendo 36 m (120 ft); il volo migliore di quel giorno coprì 260 m (852 ft) in 59 secondi. I Wright ebbero successo grazie alle prove: costruirono alianti e una propria galleria del vento prima di aggiungere un motore.",
-   "why": "È scritto nell’unità.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Forze",
-   "q": "Ogni progetto inizia da una missione: carico utile, autonomia od orbita, costo, sicurezza. I requisiti traducono la missione in numeri che il progetto deve rispettare.",
-   "why": "È scritto nell’unità.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Forze",
-   "q": "La progettazione è iterativa: schizzo del concetto, dimensionamento, analisi, prova, riprogettazione. Uno studio di compromesso confronta le opzioni secondo criteri pesati.",
-   "why": "È scritto nell’unità.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Forze",
-   "q": "Su un aereo agiscono quattro forze: portanza, peso, spinta e resistenza. In volo livellato stazionario, portanza = peso e spinta = resistenza.",
-   "why": "È scritto nell’unità.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Forze",
-   "q": "Il peso si accumula: più struttura richiede più portanza, un’ala più grande, più resistenza, più carburante e di nuovo più peso.",
-   "why": "È scritto nell’unità.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Requisiti",
-   "b": "Obiettivi misurabili che un progetto deve soddisfare."
-  },
-  {
-   "f": "Studio di compromesso",
-   "b": "Confronto pesato tra opzioni di progetto."
-  },
-  {
-   "f": "Ciclo di progettazione",
-   "b": "Concetto → preliminare → progetto di dettaglio → prova → iterazione."
-  },
-  {
-   "f": "Wright Flyer",
-   "b": "Primi voli a motore e controllati di un aereo, 17 dic. 1903."
-  },
-  {
-   "f": "Spirale del peso",
-   "b": "Il peso in più fa crescere l’intero progetto."
-  },
-  {
-   "f": "Gli ingegneri progettano prima l’aereo e poi gli trovano una missione.",
-   "b": "La missione e i suoi requisiti vengono prima."
-  },
-  {
-   "f": "In volo livellato la spinta deve bilanciare il peso.",
-   "b": "La spinta bilancia la resistenza; la portanza bilancia il peso."
-  },
-  {
-   "f": "Risparmiare un po’ di peso fa risparmiare solo quel peso.",
-   "b": "I risparmi di peso si moltiplicano attraverso dimensioni dell’ala, resistenza e carburante."
-  },
-  {
-   "f": "Un aereo leggero da 1100 kg vola in crociera livellata. Quanta portanza deve produrre la sua ala?",
-   "b": "10,791 N ≈ 10.8 kN."
-  },
-  {
-   "f": "Due concetti di ala ricevono un voto su 10 per costo (peso 0.3), efficienza (0.5) e facilità di costruzione (0.2). Il concetto A ottiene 8, 6, 9; B ottiene 5, 9, 6. Quale vince?",
-   "b": "Pareggio a 7.2: il team dovrebbe provarli entrambi o rivedere i pesi di cui si fida meno."
-  },
-  {
-   "f": "Il primo volo del Wright Flyer coprì 36 m in 12 s. Qual era la sua velocità media rispetto al suolo?",
-   "b": "3 m/s rispetto al suolo. Volava contro un forte vento frontale, quindi la sua velocità all’aria era molto più alta."
-  },
-  {
-   "f": "Un aereo di linea di massa 70000 kg vola in crociera livellata. Trova la sua portanza.",
-   "b": "L = 70,000 × 9.81 = 686,700 N ≈ 687 kN."
-  },
-  {
-   "f": "In crociera livellata i motori di un aereo forniscono 30 kN di spinta. Qual è la sua resistenza?",
-   "b": "30 kN, perché in volo stazionario la spinta bilancia la resistenza."
-  },
-  {
-   "f": "Perché i fratelli Wright costruirono una galleria del vento?",
-   "b": "I dati di portanza pubblicati erano inaffidabili, così misurarono da soli molte forme d’ala: provare prima di costruire è il cuore del processo di progettazione."
-  },
-  {
-   "f": "Il 17 dicembre 1903 il Wright Flyer compì un volo di 12 secondi percorrendo 36 m (120 ft); il volo migliore di quel giorno coprì 260 m (852 ft) in 59 secondi. I Wright ebbero successo grazie alle prove",
-   "b": "costruirono alianti e una propria galleria del vento prima di aggiungere un motore."
-  },
-  {
-   "f": "Ogni progetto inizia da una missione",
-   "b": "carico utile, autonomia od orbita, costo, sicurezza. I requisiti traducono la missione in numeri che il progetto deve rispettare."
-  },
-  {
-   "f": "La progettazione è iterativa",
-   "b": "schizzo del concetto, dimensionamento, analisi, prova, riprogettazione. Uno studio di compromesso confronta le opzioni secondo criteri pesati."
-  },
-  {
-   "f": "Su un aereo agiscono quattro forze",
-   "b": "portanza, peso, spinta e resistenza. In volo livellato stazionario, portanza = peso e spinta = resistenza."
-  },
-  {
-   "f": "Il peso si accumula",
-   "b": "più struttura richiede più portanza, un’ala più grande, più resistenza, più carburante e di nuovo più peso."
-  },
-  {
-   "f": "La NASA indica tre vie principali per rendere sostenibile l’aviazione",
-   "b": "tecnologia aeronautica efficiente, carburante sostenibile per l’aviazione, e operazioni e infrastrutture migliori."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Forze",
+      "q": "In volo livellato stazionario, la portanza è uguale…",
+      "why": "Nulla accelera verso l’alto o verso il basso, quindi le forze verticali si equilibrano.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "alla spinta",
+        "alla resistenza",
+        "a zero",
+        "al peso"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Storia",
+      "q": "Il Wright Flyer volò per la prima volta nel…",
+      "why": "Il 17 dicembre 1903, a Kitty Hawk, nella Carolina del Nord.",
+      "src": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "srcName": "Smithsonian",
+      "opts": [
+        "1903",
+        "1890",
+        "1914",
+        "1927"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Progetto",
+      "q": "Uno studio di compromesso…",
+      "why": "Trasforma una scelta in punteggi che il gruppo può controllare e discutere.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "vende aerei alle compagnie aeree",
+        "prova un motore finito",
+        "confronta opzioni secondo criteri pesati",
+        "fissa il prezzo del carburante"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Progetto",
+      "q": "Il primo passo del processo di progetto è…",
+      "why": "Ogni scelta successiva si giudica rispetto ai requisiti.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "scegliere la vernice e i sedili",
+        "costruire il primo prototipo volante",
+        "definire la missione e i suoi requisiti",
+        "scegliere il fornitore del motore"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Progetto",
+      "q": "Quale di queste frasi è un requisito e non una scelta di progetto?",
+      "why": "Un requisito dice che cosa deve fare l’aereo. Le altre tre sono modi per riuscirci.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Portare 150 passeggeri per 3 000 km",
+        "Usare un’ala a freccia",
+        "Montare i motori in coda",
+        "Costruire la fusoliera in alluminio"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Forze",
+      "q": "In volo livellato stazionario, quale forza è bilanciata dalla spinta?",
+      "why": "Spinta e resistenza sono le due forze orizzontali.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "La portanza",
+        "Il peso",
+        "La somma di portanza e peso",
+        "La resistenza"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Progetto",
+      "q": "Gli ingegneri aggiungono struttura a un’ala. Che cosa segue di solito?",
+      "why": "I progettisti la chiamano spirale del peso. Funziona anche al contrario: risparmiare peso fa risparmiare altro peso.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Solo l’ala diventa più pesante, e nient’altro cambia",
+        "Servono più portanza, resistenza e carburante, quindi l’aereo cresce ancora",
+        "La resistenza cala, perché gli aerei pesanti sono più stabili",
+        "L’aereo richiede meno carburante per lo stesso viaggio"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Storia",
+      "q": "Perché i fratelli Wright costruirono una galleria del vento?",
+      "why": "Misurarono da soli molte forme di ala prima di costruire il Flyer.",
+      "src": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "srcName": "Smithsonian",
+      "opts": [
+        "I dati di portanza pubblicati erano inaffidabili",
+        "Costava meno che costruire un aquilone",
+        "Ne avevano bisogno per provare il motore",
+        "La legge ne richiedeva una prima di un volo"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Progetto",
+      "q": "Un concetto ottiene 8 per il costo (peso 0.3), 6 per l’efficienza (peso 0.5) e 9 per la facilità di costruzione (peso 0.2). Qual è il suo punteggio pesato?",
+      "why": "8 × 0.3 + 6 × 0.5 + 9 × 0.2 = 2.4 + 3.0 + 1.8 = 7.2.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "7.7",
+        "7.2",
+        "6.9",
+        "23"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Progetto",
+      "q": "Una prova mostra che un progetto non rispetta uno dei suoi requisiti. Che cosa fa di norma il gruppo?",
+      "why": "Il progetto è un ciclo: ogni passaggio avvicina l’aereo ai suoi requisiti.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Togliere la prova dal programma",
+        "Iniziare a costruire l’aereo per i clienti",
+        "Modificare il progetto, poi analizzarlo e provarlo di nuovo",
+        "Tenere il progetto e nascondere il risultato"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Clima",
+      "q": "Quale di queste è una delle tre vie della NASA verso l’aviazione sostenibile?",
+      "why": "Le altre due sono tecnologia per aerei efficienti e migliori operazioni e infrastrutture.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "Serbatoi di carburante più grandi",
+        "Motori più rumorosi",
+        "Rotte più lunghe",
+        "Carburante sostenibile per l’aviazione"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Storia",
+      "q": "Il volo più lungo dei Wright del 17 dicembre 1903 coprì 260 m in 59 s. Quale fu la sua velocità media rispetto al suolo?",
+      "why": "260/59 = 4.4 m/s. Un forte vento contrario rendeva molto più alta la velocità rispetto all’aria.",
+      "src": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "srcName": "Smithsonian",
+      "opts": [
+        "3.0 m/s",
+        "8.8 m/s",
+        "15 m/s",
+        "4.4 m/s"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Forze",
+      "q": "Un aereo è in volo livellato stazionario. Il pilota porta la spinta sopra la resistenza e mantiene la quota. All’inizio, l’aereo…",
+      "why": "Le forze orizzontali non sono più in equilibrio, quindi accelera finché la resistenza cresce fino a pareggiare la spinta.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "rallenta",
+        "mantiene la stessa velocità",
+        "accelera",
+        "perde il suo peso"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Progetto",
+      "q": "I pesi di uno studio di compromesso devono sommare a 1. Due dei tre pesi sono 0.5 e 0.2. Qual è il terzo?",
+      "why": "1 − 0.5 − 0.2 = 0.3.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "0.1",
+        "0.3",
+        "0.7",
+        "1.7"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Progetto",
+      "q": "Due concetti sono in parità in uno studio di compromesso. Qual è un buon passo successivo?",
+      "why": "La parità significa che i punteggi da soli non bastano a decidere; informazioni migliori sì.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Provarli entrambi, o rivedere i pesi di cui il gruppo si fida meno",
+        "Scegliere quello disegnato per primo",
+        "Fare la media dei due disegni",
+        "Annullare il progetto, perché la parità è un fallimento"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Forze",
+      "q": "Quale elenco nomina le quattro forze su un aereo in volo?",
+      "why": "Velocità, quota, potenza e densità contano, ma non sono forze.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Portanza, velocità, spinta, quota",
+        "Portanza, peso, spinta, resistenza",
+        "Massa, peso, potenza, resistenza",
+        "Pressione, densità, portanza, carburante"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "num",
+      "topic": "Forze",
+      "q": "Un aereo leggero di 1 100 kg vola livellato in crociera. Quanta portanza deve produrre la sua ala? Usa g = 9.81 m/s² e dai la risposta in N.",
+      "why": "1 100 × 9.81 = 10 791 N, circa 10.8 kN.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "ok": 10791,
+      "tol": 60,
+      "unit": "N"
+    },
+    {
+      "type": "num",
+      "topic": "Storia",
+      "q": "Il primo volo del Wright Flyer coprì 36 m in 12 s. Quale fu la sua velocità media rispetto al suolo? Dai la risposta in m/s.",
+      "why": "36/12 = 3 m/s. Volò contro un forte vento contrario, quindi la velocità rispetto all’aria era molto più alta.",
+      "src": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "srcName": "Smithsonian",
+      "ok": 3,
+      "tol": 0.05,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "Forze",
+      "q": "Un aereo di linea di massa 70 000 kg vola livellato in crociera. Trova la sua portanza. Usa g = 9.81 m/s² e dai la risposta in N.",
+      "why": "70 000 × 9.81 = 686 700 N, circa 687 kN.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "ok": 686700,
+      "tol": 4000,
+      "unit": "N"
+    },
+    {
+      "type": "num",
+      "topic": "Forze",
+      "q": "In crociera livellata, i motori di un aereo danno 30 kN di spinta. Qual è la sua resistenza? Dai la risposta in kN.",
+      "why": "30 kN, perché in volo livellato stazionario la spinta bilancia la resistenza.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "ok": 30,
+      "tol": 0.1,
+      "unit": "kN"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Requisito",
+      "b": "Un obiettivo misurabile che un progetto deve raggiungere."
+    },
+    {
+      "f": "Studio di compromesso",
+      "b": "Un confronto tra opzioni di progetto con punteggi pesati."
+    },
+    {
+      "f": "Il ciclo di progetto",
+      "b": "Concetto, progetto preliminare, progetto di dettaglio, prova, poi migliorare e ripetere."
+    },
+    {
+      "f": "Wright Flyer",
+      "b": "Compì i primi voli di un aereo a motore e controllati, il 17 dicembre 1903."
+    },
+    {
+      "f": "Spirale del peso",
+      "b": "Il peso in più richiede più portanza, resistenza e carburante, che aggiungono altro peso."
+    },
+    {
+      "f": "Portanza",
+      "b": "La forza che sostiene un aereo, ad angolo retto rispetto all’aria in arrivo."
+    },
+    {
+      "f": "Resistenza",
+      "b": "La forza dell’aria che frena un aereo."
+    },
+    {
+      "f": "Spinta",
+      "b": "La forza in avanti prodotta da un’elica, un motore a getto o un razzo."
+    },
+    {
+      "f": "Peso di una massa m",
+      "b": "W = mg, con g = 9.81 m/s² vicino al suolo."
+    },
+    {
+      "f": "Due equilibri in volo livellato stazionario",
+      "b": "La portanza è uguale al peso, e la spinta alla resistenza."
+    },
+    {
+      "f": "Che cosa viene prima: la missione o l’aereo?",
+      "b": "La missione. I suoi requisiti danno forma all’aereo."
+    },
+    {
+      "f": "Carico utile",
+      "b": "Ciò che l’aereo è costruito per portare: persone, merci o strumenti."
+    },
+    {
+      "f": "Punteggio pesato",
+      "b": "Moltiplicare ogni punteggio per il suo peso, poi sommare i risultati."
+    },
+    {
+      "f": "Portanza necessaria a un aereo di 1 100 kg in volo livellato",
+      "b": "1 100 × 9.81 = 10 791 N, circa 10.8 kN."
+    },
+    {
+      "f": "Perché i Wright costruirono una galleria del vento",
+      "b": "I dati di portanza pubblicati erano inaffidabili, quindi misurarono da soli le forme delle ali."
+    },
+    {
+      "f": "Primo e miglior volo del 17 dicembre 1903",
+      "b": "36 m in 12 s, e 260 m in 59 s."
+    },
+    {
+      "f": "Le tre vie della NASA verso l’aviazione sostenibile",
+      "b": "Aerei efficienti, carburante sostenibile per l’aviazione, e migliori operazioni e infrastrutture."
+    },
+    {
+      "f": "Perché i requisiti si scrivono con numeri",
+      "b": "Perché una prova possa mostrare se ciascuno è soddisfatto."
+    },
+    {
+      "f": "Iterazione",
+      "b": "Ripetere il ciclo di progetto con ciò che l’ultimo passaggio ha insegnato."
+    },
+    {
+      "f": "Spinta maggiore della resistenza in volo livellato",
+      "b": "L’aereo accelera."
+    }
+  ]
 }

@@ -1,308 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Alas",
-   "q": "La pendiente de sustentación del perfil delgado es…",
-   "why": "c_l = 2πα.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "π por rad",
-    "2π por rad",
-    "2π por grado",
-    "1 por rad"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Alas",
-   "q": "El alargamiento es…",
-   "why": "La envergadura al cuadrado dividida entre la superficie.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "b/S",
-    "b²/S",
-    "S/b",
-    "c/b"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Alas",
-   "q": "En el L/D máximo…",
-   "why": "Minimizar C_D/C_L da KC_L² = C_D0.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "resistencia inducida = resistencia parásita",
-    "la resistencia es cero",
-    "C_L = 0",
-    "el ala está en pérdida"
-   ],
-   "ok": 0
-  },
-  {
-   "type": "mc",
-   "topic": "Alas",
-   "q": "Un mayor alargamiento reduce sobre todo…",
-   "why": "K = 1/(πeAR).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "la fricción superficial",
-    "la resistencia inducida",
-    "el peso",
-    "la resistencia de onda"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "Alas",
-   "q": "Más ángulo de ataque siempre significa más sustentación.",
-   "why": "Pasado el ángulo de pérdida, el flujo se desprende y la sustentación cae.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Alas",
-   "q": "Los perfiles simétricos no pueden generar sustentación.",
-   "why": "La generan con un ángulo de ataque positivo.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Alas",
-   "q": "Los dispositivos de punta de ala eliminan la resistencia inducida.",
-   "why": "La reducen; solo un ala infinitamente larga no tendría ninguna.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Alas",
-   "q": "Teoría del perfil delgado: halla c_l con α = 5°.",
-   "why": "c_l ≈ 0.548.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": 0.548,
-   "tol": 0.02,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "Alas",
-   "q": "Halla el alargamiento de un ala de 11 m de envergadura y 16.2 m² de superficie.",
-   "why": "AR = 121/16.2 ≈ 7.5.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": 7.5,
-   "tol": 0.15,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "Alas",
-   "q": "Con c_l = 2πα, ¿qué ángulo da c_l = 0.5? Da la respuesta en °.",
-   "why": "α = 0.5/(2π) = 0.0796 rad ≈ 4.6°.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": 4.6,
-   "tol": 0.2,
-   "unit": "°"
-  },
-  {
-   "type": "num",
-   "topic": "Alas",
-   "q": "Un avión tiene C_D0 = 0.025, e = 0.8 y AR = 7.5. Halla C_D con C_L = 0.36.",
-   "why": "C_D = 0.025 + 0.0531 × 0.1296 ≈ 0.0319.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": 0.0319,
-   "tol": 0.001,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "Alas",
-   "q": "Un ala tiene e = 0.8 y C_D0 = 0.025. Su AR sube de 7.5 a 15. ¿Cuál es la nueva (L/D)max?",
-   "why": "K se reduce a la mitad, así que (L/D)max crece en √2 hasta ≈ 19.4.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": 19.4,
-   "tol": 0.4,
-   "unit": ""
-  },
-  {
-   "type": "tf",
-   "topic": "Alas",
-   "q": "Halla la pendiente de sustentación de un ala con AR = 8 y e = 0.9. 4.92 por rad ≈ 0.086 por grado, un 22% por debajo del valor 2D.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Alas",
-   "q": "Con C_D0 = 0.025, e = 0.8 y AR = 7.5, halla (L/D)max y el C_L en que ocurre. (L/D)max ≈ 13.7 con C_L ≈ 0.69.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Alas",
-   "q": "Las alas largas y esbeltas son una de las formas más directas de reducir el consumo de combustible, porque la resistencia inducida baja al aumentar el alargamiento. Esa es justamente la vía de la «tecnología aeronáutica eficiente» en el trabajo de la NASA sobre aviación sostenible.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Alas",
-   "q": "El albatros, que planea durante horas sobre el océano, usa la misma física: un ala larga y delgada con una alta relación sustentación-resistencia.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Alas",
-   "q": "Un perfil aerodinámico es la sección transversal de un ala. La curvatura le permite generar sustentación con ángulo de ataque cero; el espesor aporta resistencia estructural y espacio para combustible.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Alas",
-   "q": "La teoría del perfil delgado predice una pendiente de sustentación de 2π por radián (unos 0.11 por grado) hasta que el flujo se desprende y el ala entra en pérdida.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Alas",
-   "q": "Un ala finita pierde pendiente de sustentación por sus vórtices de punta: a = a₀/(1 + a₀/(πeAR)), con alargamiento AR = b²/S.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Alas",
-   "q": "Resistencia total C_D = C_D0 + KC_L² con K = 1/(πeAR). El L/D máximo se da cuando la resistencia inducida iguala a la parásita.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Cuerda",
-   "b": "Del borde de ataque al borde de salida."
-  },
-  {
-   "f": "Curvatura",
-   "b": "Curvatura de la línea media."
-  },
-  {
-   "f": "Ángulo de ataque",
-   "b": "Ángulo entre la cuerda y el flujo incidente."
-  },
-  {
-   "f": "Pérdida",
-   "b": "Desprendimiento del flujo; la sustentación cae."
-  },
-  {
-   "f": "Alargamiento",
-   "b": "b²/S."
-  },
-  {
-   "f": "Polar de resistencia",
-   "b": "C_D = C_D0 + KC_L²."
-  },
-  {
-   "f": "Más ángulo de ataque siempre significa más sustentación.",
-   "b": "Pasado el ángulo de pérdida, el flujo se desprende y la sustentación cae."
-  },
-  {
-   "f": "Los perfiles simétricos no pueden generar sustentación.",
-   "b": "La generan con un ángulo de ataque positivo."
-  },
-  {
-   "f": "Los dispositivos de punta de ala eliminan la resistencia inducida.",
-   "b": "La reducen; solo un ala infinitamente larga no tendría ninguna."
-  },
-  {
-   "f": "Teoría del perfil delgado: halla c_l con α = 5°.",
-   "b": "c_l ≈ 0.548."
-  },
-  {
-   "f": "Halla la pendiente de sustentación de un ala con AR = 8 y e = 0.9.",
-   "b": "4.92 por rad ≈ 0.086 por grado, un 22% por debajo del valor 2D."
-  },
-  {
-   "f": "Con C_D0 = 0.025, e = 0.8 y AR = 7.5, halla (L/D)max y el C_L en que ocurre.",
-   "b": "(L/D)max ≈ 13.7 con C_L ≈ 0.69."
-  },
-  {
-   "f": "Halla el alargamiento de un ala de 11 m de envergadura y 16.2 m² de superficie.",
-   "b": "AR = 121/16.2 ≈ 7.5."
-  },
-  {
-   "f": "Con c_l = 2πα, ¿qué ángulo da c_l = 0.5?",
-   "b": "α = 0.5/(2π) = 0.0796 rad ≈ 4.6°."
-  },
-  {
-   "f": "Para el avión del ejemplo 4.3, halla C_D con C_L = 0.36.",
-   "b": "C_D = 0.025 + 0.0531 × 0.1296 ≈ 0.0319."
-  },
-  {
-   "f": "Si AR sube de 7.5 a 15 (mismos e y C_D0), ¿cómo cambia (L/D)max?",
-   "b": "K se reduce a la mitad, así que (L/D)max crece en √2 hasta ≈ 19.4."
-  },
-  {
-   "f": "Un perfil aerodinámico es la sección transversal de un ala. La curvatura le permite generar sustentación con ángulo de ataque cero; el espesor aporta resistencia estructural y espacio para combustible.",
-   "b": "Esto está escrito en la unidad."
-  },
-  {
-   "f": "La teoría del perfil delgado predice una pendiente de sustentación de 2π por radián (unos 0.11 por grado) hasta que el flujo se desprende y el ala entra en pérdida.",
-   "b": "Esto está escrito en la unidad."
-  },
-  {
-   "f": "Un ala finita pierde pendiente de sustentación por sus vórtices de punta",
-   "b": "a = a₀/(1 + a₀/(πeAR)), con alargamiento AR = b²/S."
-  },
-  {
-   "f": "Resistencia total C_D = C_D0 + KC_L² con K = 1/(πeAR). El L/D máximo se da cuando la resistencia inducida iguala a la parásita.",
-   "b": "Esto está escrito en la unidad."
-  },
-  {
-   "f": "Un alargamiento alto (planeadores, albatros, alas de aviones de pasajeros modernos) implica menos resistencia inducida y mayor L/D.",
-   "b": "Esto está escrito en la unidad."
-  },
-  {
-   "f": "El albatros, que planea durante horas sobre el océano, usa la misma física",
-   "b": "un ala larga y delgada con una alta relación sustentación-resistencia."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Perfiles",
+      "q": "La teoría de perfiles delgados da una pendiente de sustentación de…",
+      "why": "Eso es cerca de 0.11 por grado.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "π por radián",
+        "2π por grado",
+        "2π por radián",
+        "1 por radián"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Alas",
+      "q": "Un ala tiene envergadura b y superficie S. Su alargamiento es…",
+      "why": "En un ala rectangular, es la envergadura dividida entre la cuerda.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "b²/S",
+        "S/b²",
+        "b × S",
+        "b/S"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Resistencia",
+      "q": "Con la polar C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>², el L/D máximo ocurre cuando…",
+      "why": "C<sub>D</sub>/C<sub>L</sub> es mínimo cuando KC<sub>L</sub>² = C<sub>D0</sub>.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "la resistencia inducida es cero",
+        "la resistencia parásita es cero",
+        "el ala entra en pérdida",
+        "la resistencia inducida iguala a la parásita"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Alas",
+      "q": "Con el mismo coeficiente de sustentación, un alargamiento mayor reduce sobre todo…",
+      "why": "K = 1/(πeAR) se hace menor.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "la fricción superficial",
+        "la resistencia inducida",
+        "el peso del ala",
+        "la velocidad del sonido"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles",
+      "q": "¿Qué le pasa a la sustentación cuando el ángulo de ataque supera el ángulo de pérdida?",
+      "why": "La fórmula lineal de la sustentación solo sirve por debajo de la pérdida.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "El flujo se separa y la sustentación cae",
+        "La sustentación sigue subiendo en línea recta",
+        "La sustentación se mantiene exactamente constante",
+        "La resistencia cae a cero"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles",
+      "q": "Un perfil simétrico genera sustentación cuando…",
+      "why": "Muchos aviones acrobáticos usan perfiles simétricos.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "su ángulo de ataque es exactamente cero",
+        "su ángulo de ataque no es cero",
+        "vuela más despacio que en la pérdida",
+        "nunca, porque no tiene curvatura"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Alas",
+      "q": "¿Qué hacen los winglets y otros dispositivos de punta de ala?",
+      "why": "Solo un ala infinitamente larga no tendría resistencia inducida.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Eliminan por completo la resistencia inducida",
+        "Aumentan el peso que el motor puede llevar",
+        "Reducen la resistencia inducida",
+        "Gobiernan el avión en alabeo"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Resistencia",
+      "q": "Un ala tiene C<sub>D0</sub> = 0.025, e = 0.8 y alargamiento 15. ¿Cuál es su mejor L/D, 1/(2√(KC<sub>D0</sub>)) con K = 1/(πeAR)?",
+      "why": "K = 1/(π × 0.8 × 15) = 0.0265, así que L/D = 1/(2√(0.0265 × 0.025)) = 19.4.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "13.7",
+        "9.7",
+        "38.8",
+        "19.4"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Resistencia",
+      "q": "Un ala tiene C<sub>D0</sub> = 0.025, e = 0.8 y alargamiento 7.5. ¿Cuál es su mejor L/D, 1/(2√(KC<sub>D0</sub>)) con K = 1/(πeAR)?",
+      "why": "K = 1/(π × 0.8 × 7.5) = 0.0531, así que L/D = 1/(2√(0.0531 × 0.025)) = 13.7.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "27.5",
+        "6.9",
+        "40.0",
+        "13.7"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Alas",
+      "q": "Un perfil tiene una pendiente de sustentación de 2π por radián. Un ala real de alargamiento 8 hecha con él tiene una pendiente de sustentación…",
+      "why": "a = a₀/(1 + a₀/(πeAR)). Con e = 0.9, da 4.92 por radián.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "mayor, por sus torbellinos de punta",
+        "exactamente la misma",
+        "menor, por sus torbellinos de punta",
+        "cero"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles",
+      "q": "¿Qué le aporta la curvatura a un perfil?",
+      "why": "La curvatura es la curva de la línea media del perfil.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Ninguna resistencia a cualquier velocidad",
+        "Sustentación incluso con ángulo de ataque cero",
+        "Un ala que no puede entrar en pérdida",
+        "Una velocidad del sonido mayor"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Alas",
+      "q": "Un albatros planea durante horas con alas largas y delgadas. Su principal ventaja aerodinámica es…",
+      "why": "Las alas largas y delgadas tienen un alargamiento alto, y por tanto un L/D alto.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "una baja resistencia inducida",
+        "una alta resistencia inducida",
+        "una alta fricción superficial",
+        "una envergadura pequeña"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles",
+      "q": "La cuerda de un perfil va…",
+      "why": "La distancia de punta a punta es la envergadura.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "de una punta del ala a la otra",
+        "del borde de ataque al borde de salida",
+        "de la cara superior a la inferior",
+        "del morro del avión a la cola"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles",
+      "q": "El ángulo de ataque es el ángulo entre…",
+      "why": "Un avión puede ascender con mucha pendiente y un ángulo de ataque pequeño.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "la cuerda y el suelo",
+        "el ala y la cola",
+        "las dos alas",
+        "la cuerda y el aire que llega"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles",
+      "q": "¿Por qué las alas de los aviones de línea no son lo más finas posible?",
+      "why": "Un ala más gruesa resiste la flexión con menos material.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "El grosor da resistencia mecánica y espacio para el combustible",
+        "Las alas finas no generan ninguna sustentación",
+        "El grosor aumenta la velocidad del sonido",
+        "Las alas gruesas no pesan nada"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Alas",
+      "q": "El alargamiento se reduce a la mitad con los mismos C<sub>L</sub> y e. El coeficiente de resistencia inducida…",
+      "why": "Es C<sub>L</sub>²/(πeAR), así que es proporcional a 1/AR.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "se reduce a la mitad",
+        "queda igual",
+        "se duplica",
+        "se cuadruplica"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "num",
+      "topic": "Perfiles",
+      "q": "En la teoría de perfiles delgados, c<sub>l</sub> = 2πα con α en radianes. Halla c<sub>l</sub> para un perfil simétrico con α = 5°.",
+      "why": "5° = 0.0873 rad, y 2π × 0.0873 = 0.548.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "ok": 0.548,
+      "tol": 0.006,
+      "unit": ""
+    },
+    {
+      "type": "num",
+      "topic": "Alas",
+      "q": "Halla el alargamiento de un ala con 11 m de envergadura y 16.2 m² de superficie.",
+      "why": "11²/16.2 = 7.5.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "ok": 7.5,
+      "tol": 0.1,
+      "unit": ""
+    },
+    {
+      "type": "num",
+      "topic": "Perfiles",
+      "q": "Con c<sub>l</sub> = 2πα, ¿qué ángulo de ataque da c<sub>l</sub> = 0.5? Da tu respuesta en grados.",
+      "why": "0.5/(2π) = 0.0796 rad = 4.6°.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "ok": 4.6,
+      "tol": 0.1,
+      "unit": "°"
+    },
+    {
+      "type": "num",
+      "topic": "Resistencia",
+      "q": "Un avión tiene C<sub>D0</sub> = 0.025, e = 0.8 y alargamiento 7.5. Halla C<sub>D</sub> con C<sub>L</sub> = 0.36, usando C<sub>D</sub> = C<sub>D0</sub> + C<sub>L</sub>²/(πeAR).",
+      "why": "0.025 + 0.36²/(π × 0.8 × 7.5) = 0.0319.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "ok": 0.0319,
+      "tol": 0.0004,
+      "unit": ""
+    }
+  ],
+  "cards": [
+    {
+      "f": "Cuerda",
+      "b": "La línea recta del borde de ataque al borde de salida."
+    },
+    {
+      "f": "Envergadura",
+      "b": "La distancia de una punta del ala a la otra."
+    },
+    {
+      "f": "Curvatura",
+      "b": "La curva de la línea media de un perfil."
+    },
+    {
+      "f": "Ángulo de ataque",
+      "b": "El ángulo entre la cuerda y el aire que llega."
+    },
+    {
+      "f": "Pérdida",
+      "b": "El flujo se separa del ala y la sustentación cae."
+    },
+    {
+      "f": "Alargamiento",
+      "b": "AR = b²/S: envergadura al cuadrado entre superficie del ala."
+    },
+    {
+      "f": "Polar de resistencia",
+      "b": "C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>²."
+    },
+    {
+      "f": "Factor de resistencia inducida K",
+      "b": "K = 1/(πeAR)."
+    },
+    {
+      "f": "Resistencia parásita C<sub>D0</sub>",
+      "b": "La parte de la resistencia que existe incluso sin sustentación."
+    },
+    {
+      "f": "Factor de eficiencia e",
+      "b": "Lo cerca que está un ala de la distribución de sustentación ideal, en la que e = 1."
+    },
+    {
+      "f": "Mejor L/D",
+      "b": "1/(2√(KC<sub>D0</sub>)), donde la resistencia inducida iguala a la parásita."
+    },
+    {
+      "f": "Pendiente de sustentación en la teoría de perfiles delgados",
+      "b": "2π por radián, cerca de 0.11 por grado."
+    },
+    {
+      "f": "Pendiente de sustentación de un ala finita",
+      "b": "a = a₀/(1 + a₀/(πeAR)), siempre menor que la del perfil."
+    },
+    {
+      "f": "Pendiente de sustentación para AR = 8 y e = 0.9",
+      "b": "4.92 por radián, un 22 % menos que 2π."
+    },
+    {
+      "f": "Perfil simétrico",
+      "b": "Sin curvatura. Solo sustenta cuando su ángulo de ataque no es cero."
+    },
+    {
+      "f": "Winglet",
+      "b": "Un dispositivo en la punta del ala que reduce la resistencia inducida."
+    },
+    {
+      "f": "Alargamiento duplicado, mismos e y C<sub>D0</sub>",
+      "b": "El mejor L/D se multiplica por √2."
+    },
+    {
+      "f": "Por qué los planeadores tienen alas largas y delgadas",
+      "b": "Un alargamiento alto significa poca resistencia inducida y un L/D alto."
+    },
+    {
+      "f": "c<sub>l</sub> a 5° en la teoría de perfiles delgados",
+      "b": "2π × 0.0873 = 0.548."
+    },
+    {
+      "f": "Para qué sirve el grosor del ala",
+      "b": "Resistencia mecánica, y espacio para el combustible."
+    }
+  ]
 }

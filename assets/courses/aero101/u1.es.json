@@ -1,298 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Fuerzas",
-   "q": "En vuelo nivelado estable, la sustentación es igual a…",
-   "why": "Las fuerzas verticales se equilibran.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "el empuje",
-    "la resistencia",
-    "el peso",
-    "cero"
-   ],
-   "ok": 2
-  },
-  {
-   "type": "mc",
-   "topic": "Historia",
-   "q": "El Wright Flyer voló por primera vez el…",
-   "why": "17 de diciembre de 1903, en Kitty Hawk.",
-   "src": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
-   "srcName": "Smithsonian",
-   "opts": [
-    "1899",
-    "1903",
-    "1911",
-    "1927"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Diseño",
-   "q": "Un estudio de compromiso…",
-   "why": "Clasifica las opciones de forma sistemática.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "elige la pieza más barata",
-    "compara opciones con criterios ponderados",
-    "prueba un prototipo hasta que falla",
-    "se hace después de las pruebas de vuelo"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Diseño",
-   "q": "El primer paso del proceso de diseño es…",
-   "why": "Los requisitos determinan todo lo que sigue.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "los planos detallados",
-    "la misión y los requisitos",
-    "la prueba de vuelo",
-    "elegir un motor"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "Fuerzas",
-   "q": "Los ingenieros diseñan primero el avión y luego le buscan una misión.",
-   "why": "La misión y sus requisitos van primero.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Fuerzas",
-   "q": "En vuelo nivelado el empuje debe equilibrar el peso.",
-   "why": "El empuje equilibra la resistencia; la sustentación equilibra el peso.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Fuerzas",
-   "q": "Ahorrar un poco de peso solo ahorra ese peso.",
-   "why": "El ahorro de peso se multiplica a través del tamaño del ala, la resistencia y el combustible.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Fuerzas",
-   "q": "Una avioneta de 1100 kg vuela en crucero nivelado. ¿Cuánta sustentación debe producir su ala? Da la respuesta en N.",
-   "why": "10,791 N ≈ 10.8 kN.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": 10791,
-   "tol": 50,
-   "unit": "N"
-  },
-  {
-   "type": "num",
-   "topic": "Fuerzas",
-   "q": "El primer vuelo del Wright Flyer recorrió 36 m en 12 s. ¿Cuál fue su velocidad media respecto al suelo? Da la respuesta en m/s.",
-   "why": "3 m/s respecto al suelo. Volaba contra un fuerte viento de frente, así que su velocidad aerodinámica era mucho mayor.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": 3,
-   "tol": 0.05,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "Fuerzas",
-   "q": "Un avión de pasajeros de 70000 kg de masa vuela en crucero nivelado. Halla su sustentación. Da la respuesta en N.",
-   "why": "L = 70,000 × 9.81 = 686,700 N ≈ 687 kN.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": 686700,
-   "tol": 500,
-   "unit": "N"
-  },
-  {
-   "type": "num",
-   "topic": "Fuerzas",
-   "q": "En crucero nivelado, los motores de un avión dan 30 kN de empuje. ¿Cuál es su resistencia?",
-   "why": "30 kN, ya que el empuje equilibra la resistencia en vuelo estable.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": 30,
-   "tol": 0.5,
-   "unit": "kN"
-  },
-  {
-   "type": "tf",
-   "topic": "Fuerzas",
-   "q": "¿Por qué los hermanos Wright construyeron un túnel de viento? Los datos publicados de sustentación no eran fiables, así que midieron ellos mismos muchas formas de ala: probar antes de construir es el corazón del proceso de diseño.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Fuerzas",
-   "q": "Dos conceptos de ala se califican sobre 10 en costo (peso 0.3), eficiencia (0.5) y facilidad de construcción (0.2). El concepto A obtiene 8, 6, 9; B obtiene 5, 9, 6. ¿Cuál gana? Empate en 7.2: el equipo debería probar ambos o revisar las ponderaciones en las que menos confía.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Fuerzas",
-   "q": "Las prioridades de diseño cambian con los tiempos. Los requisitos de los aviones nuevos ahora incluyen el consumo de combustible y las emisiones, así que las mismas herramientas de estudio de compromiso ponderan el clima junto con el costo y el rendimiento.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Fuerzas",
-   "q": "La NASA enumera tres vías principales para que la aviación sea sostenible: tecnología aeronáutica eficiente, combustible de aviación sostenible y mejores operaciones e infraestructura.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Fuerzas",
-   "q": "El 17 de diciembre de 1903, el Wright Flyer hizo un vuelo de 12 segundos que recorrió 36 m (120 ft); el mejor vuelo de ese día recorrió 260 m (852 ft) en 59 segundos. Los Wright lo lograron probando: construyeron planeadores y su propio túnel de viento antes de añadir un motor.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Fuerzas",
-   "q": "Todo diseño empieza con una misión: carga útil, alcance u órbita, costo, seguridad. Los requisitos convierten la misión en números que el diseño debe cumplir.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Fuerzas",
-   "q": "El diseño es iterativo: boceto del concepto, dimensionamiento, análisis, prueba, rediseño. Un estudio de compromiso compara opciones con criterios ponderados.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Fuerzas",
-   "q": "Sobre un avión actúan cuatro fuerzas: sustentación, peso, empuje y resistencia. En vuelo recto y nivelado estable, sustentación = peso y empuje = resistencia.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Fuerzas",
-   "q": "El peso se acumula: más estructura exige más sustentación, un ala más grande, más resistencia, más combustible y otra vez más peso.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Requisitos",
-   "b": "Objetivos medibles que un diseño debe cumplir."
-  },
-  {
-   "f": "Estudio de compromiso",
-   "b": "Comparación ponderada de opciones de diseño."
-  },
-  {
-   "f": "Ciclo de diseño",
-   "b": "Concepto → preliminar → diseño detallado → prueba → iteración."
-  },
-  {
-   "f": "Wright Flyer",
-   "b": "Primeros vuelos propulsados y controlados de un avión, 17 dic. 1903."
-  },
-  {
-   "f": "Espiral del peso",
-   "b": "El peso extra hace crecer todo el diseño."
-  },
-  {
-   "f": "Los ingenieros diseñan primero el avión y luego le buscan una misión.",
-   "b": "La misión y sus requisitos van primero."
-  },
-  {
-   "f": "En vuelo nivelado el empuje debe equilibrar el peso.",
-   "b": "El empuje equilibra la resistencia; la sustentación equilibra el peso."
-  },
-  {
-   "f": "Ahorrar un poco de peso solo ahorra ese peso.",
-   "b": "El ahorro de peso se multiplica a través del tamaño del ala, la resistencia y el combustible."
-  },
-  {
-   "f": "Una avioneta de 1100 kg vuela en crucero nivelado. ¿Cuánta sustentación debe producir su ala?",
-   "b": "10,791 N ≈ 10.8 kN."
-  },
-  {
-   "f": "Dos conceptos de ala se califican sobre 10 en costo (peso 0.3), eficiencia (0.5) y facilidad de construcción (0.2). El concepto A obtiene 8, 6, 9; B obtiene 5, 9, 6. ¿Cuál gana?",
-   "b": "Empate en 7.2: el equipo debería probar ambos o revisar las ponderaciones en las que menos confía."
-  },
-  {
-   "f": "El primer vuelo del Wright Flyer recorrió 36 m en 12 s. ¿Cuál fue su velocidad media respecto al suelo?",
-   "b": "3 m/s respecto al suelo. Volaba contra un fuerte viento de frente, así que su velocidad aerodinámica era mucho mayor."
-  },
-  {
-   "f": "Un avión de pasajeros de 70000 kg de masa vuela en crucero nivelado. Halla su sustentación.",
-   "b": "L = 70,000 × 9.81 = 686,700 N ≈ 687 kN."
-  },
-  {
-   "f": "En crucero nivelado, los motores de un avión dan 30 kN de empuje. ¿Cuál es su resistencia?",
-   "b": "30 kN, ya que el empuje equilibra la resistencia en vuelo estable."
-  },
-  {
-   "f": "¿Por qué los hermanos Wright construyeron un túnel de viento?",
-   "b": "Los datos publicados de sustentación no eran fiables, así que midieron ellos mismos muchas formas de ala: probar antes de construir es el corazón del proceso de diseño."
-  },
-  {
-   "f": "El 17 de diciembre de 1903, el Wright Flyer hizo un vuelo de 12 segundos que recorrió 36 m (120 ft); el mejor vuelo de ese día recorrió 260 m (852 ft) en 59 segundos. Los Wright lo lograron probando",
-   "b": "construyeron planeadores y su propio túnel de viento antes de añadir un motor."
-  },
-  {
-   "f": "Todo diseño empieza con una misión",
-   "b": "carga útil, alcance u órbita, costo, seguridad. Los requisitos convierten la misión en números que el diseño debe cumplir."
-  },
-  {
-   "f": "El diseño es iterativo",
-   "b": "boceto del concepto, dimensionamiento, análisis, prueba, rediseño. Un estudio de compromiso compara opciones con criterios ponderados."
-  },
-  {
-   "f": "Sobre un avión actúan cuatro fuerzas",
-   "b": "sustentación, peso, empuje y resistencia. En vuelo recto y nivelado estable, sustentación = peso y empuje = resistencia."
-  },
-  {
-   "f": "El peso se acumula",
-   "b": "más estructura exige más sustentación, un ala más grande, más resistencia, más combustible y otra vez más peso."
-  },
-  {
-   "f": "La NASA enumera tres vías principales para que la aviación sea sostenible",
-   "b": "tecnología aeronáutica eficiente, combustible de aviación sostenible y mejores operaciones e infraestructura."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fuerzas",
+      "q": "En vuelo nivelado estable, la sustentación es igual…",
+      "why": "Nada acelera hacia arriba ni hacia abajo, así que las fuerzas verticales se equilibran.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "al empuje",
+        "a la resistencia",
+        "a cero",
+        "al peso"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Historia",
+      "q": "El Wright Flyer voló por primera vez en…",
+      "why": "El 17 de diciembre de 1903, en Kitty Hawk, Carolina del Norte.",
+      "src": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "srcName": "Smithsonian",
+      "opts": [
+        "1903",
+        "1890",
+        "1914",
+        "1927"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño",
+      "q": "Un estudio de compromiso…",
+      "why": "Convierte una elección en puntuaciones que el equipo puede comprobar y debatir.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "vende aviones a las aerolíneas",
+        "prueba un motor terminado",
+        "compara opciones según criterios ponderados",
+        "fija el precio del combustible"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño",
+      "q": "El primer paso del proceso de diseño es…",
+      "why": "Todas las decisiones posteriores se juzgan frente a los requisitos.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "elegir la pintura y los asientos",
+        "construir el primer prototipo volador",
+        "definir la misión y sus requisitos",
+        "elegir el proveedor del motor"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño",
+      "q": "¿Cuál de estas frases es un requisito y no una decisión de diseño?",
+      "why": "Un requisito dice lo que el avión debe hacer. Las otras tres son maneras de lograrlo.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Llevar 150 pasajeros a 3 000 km",
+        "Usar un ala en flecha",
+        "Montar los motores en la cola",
+        "Construir el fuselaje de aluminio"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Fuerzas",
+      "q": "En vuelo nivelado estable, ¿qué fuerza equilibra el empuje?",
+      "why": "El empuje y la resistencia son las dos fuerzas horizontales.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "La sustentación",
+        "El peso",
+        "La suma de la sustentación y el peso",
+        "La resistencia"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño",
+      "q": "Los ingenieros añaden estructura a un ala. ¿Qué suele ocurrir después?",
+      "why": "Los diseñadores lo llaman espiral de peso. También funciona al revés: ahorrar peso ahorra más peso.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Solo el ala pesa más, y nada más cambia",
+        "Hacen falta más sustentación, resistencia y combustible, así que el avión crece aún más",
+        "La resistencia baja, porque los aviones pesados son más estables",
+        "El avión necesita menos combustible para el mismo viaje"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Historia",
+      "q": "¿Por qué construyeron los hermanos Wright un túnel de viento?",
+      "why": "Ellos mismos midieron muchas formas de ala antes de construir el Flyer.",
+      "src": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "srcName": "Smithsonian",
+      "opts": [
+        "Los datos de sustentación publicados no eran fiables",
+        "Era más barato que construir una cometa",
+        "Lo necesitaban para probar su motor",
+        "La ley exigía uno antes de volar"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño",
+      "q": "Un concepto obtiene 8 en costo (peso 0.3), 6 en eficiencia (peso 0.5) y 9 en facilidad de construcción (peso 0.2). ¿Cuál es su puntuación ponderada?",
+      "why": "8 × 0.3 + 6 × 0.5 + 9 × 0.2 = 2.4 + 3.0 + 1.8 = 7.2.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "7.7",
+        "7.2",
+        "6.9",
+        "23"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño",
+      "q": "Una prueba muestra que un diseño incumple uno de sus requisitos. ¿Qué hace normalmente el equipo?",
+      "why": "El diseño es un ciclo: cada vuelta acerca el avión a sus requisitos.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Quitar la prueba del programa",
+        "Empezar a construir el avión para los clientes",
+        "Cambiar el diseño y luego analizarlo y probarlo otra vez",
+        "Mantener el diseño y ocultar el resultado"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Clima",
+      "q": "¿Cuál de estas es una de las tres vías de la NASA hacia la aviación sostenible?",
+      "why": "Las otras dos son tecnología de aviones eficientes y mejores operaciones e infraestructura.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "Depósitos de combustible más grandes",
+        "Motores más ruidosos",
+        "Rutas más largas",
+        "Combustible sostenible de aviación"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Historia",
+      "q": "El vuelo más largo de los Wright del 17 de diciembre de 1903 cubrió 260 m en 59 s. ¿Cuál fue su velocidad media respecto al suelo?",
+      "why": "260/59 = 4.4 m/s. Un fuerte viento en contra hacía que la velocidad respecto al aire fuera mucho mayor.",
+      "src": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "srcName": "Smithsonian",
+      "opts": [
+        "3.0 m/s",
+        "8.8 m/s",
+        "15 m/s",
+        "4.4 m/s"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Fuerzas",
+      "q": "Un avión está en vuelo nivelado estable. El piloto sube el empuje por encima de la resistencia y mantiene la altura. Al principio, el avión…",
+      "why": "Las fuerzas horizontales ya no se equilibran, así que acelera hasta que la resistencia crece lo suficiente para igualar el empuje.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "frena",
+        "mantiene la misma velocidad",
+        "acelera",
+        "pierde su peso"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño",
+      "q": "Los pesos de un estudio de compromiso deben sumar 1. Dos de los tres pesos son 0.5 y 0.2. ¿Cuál es el tercero?",
+      "why": "1 − 0.5 − 0.2 = 0.3.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "0.1",
+        "0.3",
+        "0.7",
+        "1.7"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño",
+      "q": "Dos conceptos empatan en un estudio de compromiso. ¿Cuál es un buen siguiente paso?",
+      "why": "Un empate significa que las puntuaciones no bastan para decidir; una información mejor sí.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Probar ambos, o revisar los pesos en los que el equipo menos confía",
+        "Elegir el que se dibujó primero",
+        "Promediar los dos dibujos en uno",
+        "Cancelar el proyecto, porque un empate es un fracaso"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Fuerzas",
+      "q": "¿Qué lista nombra las cuatro fuerzas sobre un avión en vuelo?",
+      "why": "La velocidad, la altura, la potencia y la densidad importan, pero no son fuerzas.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Sustentación, velocidad, empuje, altura",
+        "Sustentación, peso, empuje, resistencia",
+        "Masa, peso, potencia, resistencia",
+        "Presión, densidad, sustentación, combustible"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "num",
+      "topic": "Fuerzas",
+      "q": "Un avión ligero de 1 100 kg vuela nivelado en crucero. ¿Cuánta sustentación debe producir su ala? Usa g = 9.81 m/s² y da tu respuesta en N.",
+      "why": "1 100 × 9.81 = 10 791 N, unos 10.8 kN.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "ok": 10791,
+      "tol": 60,
+      "unit": "N"
+    },
+    {
+      "type": "num",
+      "topic": "Historia",
+      "q": "El primer vuelo del Wright Flyer cubrió 36 m en 12 s. ¿Cuál fue su velocidad media respecto al suelo? Da tu respuesta en m/s.",
+      "why": "36/12 = 3 m/s. Voló contra un fuerte viento, así que su velocidad respecto al aire fue mucho mayor.",
+      "src": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "srcName": "Smithsonian",
+      "ok": 3,
+      "tol": 0.05,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "Fuerzas",
+      "q": "Un avión de línea de masa 70 000 kg vuela nivelado en crucero. Halla su sustentación. Usa g = 9.81 m/s² y da tu respuesta en N.",
+      "why": "70 000 × 9.81 = 686 700 N, unos 687 kN.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "ok": 686700,
+      "tol": 4000,
+      "unit": "N"
+    },
+    {
+      "type": "num",
+      "topic": "Fuerzas",
+      "q": "En crucero nivelado, los motores de un avión dan 30 kN de empuje. ¿Cuál es su resistencia? Da tu respuesta en kN.",
+      "why": "30 kN, porque el empuje equilibra la resistencia en vuelo nivelado estable.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "ok": 30,
+      "tol": 0.1,
+      "unit": "kN"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Requisito",
+      "b": "Un objetivo medible que un diseño debe cumplir."
+    },
+    {
+      "f": "Estudio de compromiso",
+      "b": "Una comparación de opciones de diseño con puntuaciones ponderadas."
+    },
+    {
+      "f": "El ciclo de diseño",
+      "b": "Concepto, diseño preliminar, diseño detallado, prueba, y luego mejorar y repetir."
+    },
+    {
+      "f": "Wright Flyer",
+      "b": "Realizó los primeros vuelos de avión con motor y controlados, el 17 de diciembre de 1903."
+    },
+    {
+      "f": "Espiral de peso",
+      "b": "El peso extra necesita más sustentación, resistencia y combustible, que añaden aún más peso."
+    },
+    {
+      "f": "Sustentación",
+      "b": "La fuerza que sostiene un avión, en ángulo recto con el aire que llega."
+    },
+    {
+      "f": "Resistencia",
+      "b": "La fuerza del aire que frena un avión."
+    },
+    {
+      "f": "Empuje",
+      "b": "La fuerza hacia adelante de una hélice, un reactor o un cohete."
+    },
+    {
+      "f": "Peso de una masa m",
+      "b": "W = mg, con g = 9.81 m/s² cerca del suelo."
+    },
+    {
+      "f": "Dos equilibrios en vuelo nivelado estable",
+      "b": "La sustentación es igual al peso, y el empuje a la resistencia."
+    },
+    {
+      "f": "¿Qué va primero: la misión o el avión?",
+      "b": "La misión. Sus requisitos dan forma al avión."
+    },
+    {
+      "f": "Carga útil",
+      "b": "Lo que el avión se construye para llevar: personas, carga o instrumentos."
+    },
+    {
+      "f": "Puntuación ponderada",
+      "b": "Multiplicar cada puntuación por su peso y sumar los resultados."
+    },
+    {
+      "f": "Sustentación que necesita un avión de 1 100 kg en vuelo nivelado",
+      "b": "1 100 × 9.81 = 10 791 N, unos 10.8 kN."
+    },
+    {
+      "f": "Por qué los Wright construyeron un túnel de viento",
+      "b": "Los datos de sustentación publicados no eran fiables, así que midieron ellos mismos formas de ala."
+    },
+    {
+      "f": "Primer y mejor vuelo del 17 de diciembre de 1903",
+      "b": "36 m en 12 s, y 260 m en 59 s."
+    },
+    {
+      "f": "Las tres vías de la NASA hacia la aviación sostenible",
+      "b": "Aviones eficientes, combustible sostenible de aviación, y mejores operaciones e infraestructura."
+    },
+    {
+      "f": "Por qué los requisitos se escriben con números",
+      "b": "Para que una prueba pueda mostrar si se cumple cada uno."
+    },
+    {
+      "f": "Iteración",
+      "b": "Repetir el ciclo de diseño con lo que enseñó la última vuelta."
+    },
+    {
+      "f": "Empuje mayor que la resistencia en vuelo nivelado",
+      "b": "El avión acelera."
+    }
+  ]
 }

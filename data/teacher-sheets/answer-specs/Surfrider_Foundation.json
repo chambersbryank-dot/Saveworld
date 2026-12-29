@@ -1,0 +1,29 @@
+{
+ "sheet": "Surfrider_Foundation",
+ "source": "data/teacher-sheets/en/Surfrider_Foundation.json",
+ "note": "Answer spec for the scientific gate. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong value, units and citations.",
+ "answers": [
+  {
+   "id": "SURF-001",
+   "ledger_id": "SURF-001",
+   "inputs": {
+    "part": 154,
+    "whole": 4800000
+   },
+   "formula": "part / whole",
+   "units": "fraction",
+   "expected": 3.208333333333333e-05,
+   "rounding": {
+    "decimals": 6
+   },
+   "rounded_expected": 3.2e-05,
+   "wrong_patterns": [
+    "0[.,]0000032"
+   ],
+   "correct_patterns": [
+    "0[.,]000032"
+   ],
+   "require_correct_in_english": true
+  }
+ ]
+}

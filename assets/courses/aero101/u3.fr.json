@@ -1,306 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Portance et traînée",
-   "q": "La portance est proportionnelle à…",
-   "why": "Via la pression dynamique ½ρV².",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "V",
-    "V²",
-    "√V",
-    "1/V"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Portance et traînée",
-   "q": "Doubler la surface alaire à même vitesse et même C_L…",
-   "why": "L ∝ S.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "divise la portance par deux",
-    "double la portance",
-    "quadruple la portance",
-    "n’a aucun effet"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Portance et traînée",
-   "q": "Le nombre de Reynolds compare…",
-   "why": "ρVc/μ.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "la portance et la traînée",
-    "les effets d’inertie et de viscosité",
-    "la vitesse et la vitesse du son",
-    "la poussée et le poids"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Portance et traînée",
-   "q": "La traînée induite est causée par…",
-   "why": "Les tourbillons marginaux inclinent la portance vers l’arrière.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "la rugosité de la peinture",
-    "la production de portance avec une aile finie",
-    "l’échappement des moteurs",
-    "uniquement les ondes de choc"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "Portance et traînée",
-   "q": "L’air passant sur l’extrados doit rejoindre l’air passant sous l’intrados au bord de fuite (temps de transit égal).",
-   "why": "C’est faux ; l’écoulement supérieur arrive en fait le premier. NASA Glenn classe le transit égal parmi les théories incorrectes de la portance.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Portance et traînée",
-   "q": "La portance, c’est seulement Bernoulli, ou seulement Newton.",
-   "why": "Les deux décrivent le même écoulement ; différences de pression et déviation de l’écoulement vont ensemble.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Portance et traînée",
-   "q": "La traînée n’est que du frottement de l’air.",
-   "why": "La traînée de pression et la traînée induite sont souvent plus grandes.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Portance et traînée",
-   "q": "Un avion de 1100 kg avec une aile de 16.2 m² vole en palier à 55 m/s au niveau de la mer (ρ = 1.227 kg/m³). Trouvez C_L.",
-   "why": "C_L ≈ 0.36.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 0.36,
-   "tol": 0.02,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "Portance et traînée",
-   "q": "Un avion de 1100 kg a une aile de 16.2 m² et C_L,max = 1.6. Trouvez sa vitesse de décrochage au niveau de la mer (ρ = 1.227 kg/m³). Donnez la réponse en m/s.",
-   "why": "V_s ≈ 26.1 m/s (environ 51 nœuds).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 26.1,
-   "tol": 0.4,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "Portance et traînée",
-   "q": "Trouvez le nombre de Reynolds d’une corde de 1.5 m à 55 m/s au niveau de la mer (μ = 1.789 × 10⁻⁵ kg/(m·s)). Donnez la réponse en million.",
-   "why": "Re ≈ 5.7 millions.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 5.7,
-   "tol": 0.2,
-   "unit": "million"
-  },
-  {
-   "type": "num",
-   "topic": "Portance et traînée",
-   "q": "Trouvez la pression dynamique à 230 m/s à 11 km (ρ = 0.366 kg/m³). Donnez la réponse en Pa.",
-   "why": "q = ½ × 0.366 × 230² ≈ 9,680 Pa.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 9680,
-   "tol": 80,
-   "unit": "Pa"
-  },
-  {
-   "type": "num",
-   "topic": "Portance et traînée",
-   "q": "Un avion a une aile de 16.2 m² et vole à 55 m/s dans un air de masse volumique 1.227 kg/m³. Trouvez sa traînée si C_D = 0.032. Donnez la réponse en N.",
-   "why": "D = 1,855 × 16.2 × 0.032 ≈ 962 N.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 962,
-   "tol": 20,
-   "unit": "N"
-  },
-  {
-   "type": "num",
-   "topic": "Portance et traînée",
-   "q": "De combien la vitesse de décrochage est-elle plus élevée à 1500 m (ρ = 1.060 kg/m³) qu’au niveau de la mer ? Donnez la réponse en %.",
-   "why": "V_s ∝ 1/√ρ : √(1.227/1.060) = 1.076, donc environ 7.6% plus élevée (≈ 28.0 m/s de vitesse vraie).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 7.6,
-   "tol": 0.4,
-   "unit": "%"
-  },
-  {
-   "type": "tf",
-   "topic": "Portance et traînée",
-   "q": "Si la vitesse double au même C_L, comment la portance change-t-elle ? Portance ∝ V², donc elle quadruple.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Portance et traînée",
-   "q": "La traînée, c’est du carburant. En croisière, la poussée des moteurs égale la traînée, donc chaque newton de traînée supprimé est du carburant non brûlé et du CO₂ non émis. Avoir besoin de moins d’énergie pour voler est la première des trois voies de la NASA vers une aviation durable.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Portance et traînée",
-   "q": "La même physique de la portance anime les pales d’éoliennes, qui transforment la force aérodynamique du vent en électricité propre.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Portance et traînée",
-   "q": "Une aile dévie l’écoulement vers le bas ; d’après la troisième loi de Newton, l’air pousse l’aile vers le haut. De manière équivalente, un écoulement plus rapide sur l’extrados signifie une pression plus basse à cet endroit (Bernoulli). Les deux décrivent un même écoulement.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Portance et traînée",
-   "q": "La pression dynamique q = ½ρV² fixe l’échelle de toute force aérodynamique. Les coefficients de portance et de traînée C_L et C_D traduisent la forme et l’angle d’attaque.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Portance et traînée",
-   "q": "La portance croît avec V², donc diviser la vitesse par deux exige quatre fois plus de coefficient de portance ou de surface alaire.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Portance et traînée",
-   "q": "La traînée provient du frottement, de la traînée de pression (de forme) et de la traînée induite, le prix à payer pour produire de la portance avec une aile finie.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Pression dynamique",
-   "b": "q = ½ρV²."
-  },
-  {
-   "f": "Équation de portance",
-   "b": "L = qSC_L."
-  },
-  {
-   "f": "Équation de traînée",
-   "b": "D = qSC_D."
-  },
-  {
-   "f": "Vitesse de décrochage",
-   "b": "V_s = √(2W/(ρSC_L,max))."
-  },
-  {
-   "f": "Nombre de Reynolds",
-   "b": "ρVc/μ."
-  },
-  {
-   "f": "Traînée induite",
-   "b": "Traînée due à la portance sur une aile finie."
-  },
-  {
-   "f": "L’air passant sur l’extrados doit rejoindre l’air passant sous l’intrados au bord de fuite (temps de transit égal).",
-   "b": "C’est faux ; l’écoulement supérieur arrive en fait le premier. NASA Glenn classe le transit égal parmi les théories incorrectes de la portance."
-  },
-  {
-   "f": "La portance, c’est seulement Bernoulli, ou seulement Newton.",
-   "b": "Les deux décrivent le même écoulement ; différences de pression et déviation de l’écoulement vont ensemble."
-  },
-  {
-   "f": "La traînée n’est que du frottement de l’air.",
-   "b": "La traînée de pression et la traînée induite sont souvent plus grandes."
-  },
-  {
-   "f": "Un avion de 1100 kg avec une aile de 16.2 m² vole en palier à 55 m/s au niveau de la mer (ρ = 1.227 kg/m³). Trouvez C_L.",
-   "b": "C_L ≈ 0.36."
-  },
-  {
-   "f": "Avec C_L,max = 1.6, trouvez la vitesse de décrochage de cet avion au niveau de la mer.",
-   "b": "V_s ≈ 26.1 m/s (environ 51 nœuds)."
-  },
-  {
-   "f": "Trouvez le nombre de Reynolds d’une corde de 1.5 m à 55 m/s au niveau de la mer (μ = 1.789 × 10⁻⁵ kg/(m·s)).",
-   "b": "Re ≈ 5.7 millions."
-  },
-  {
-   "f": "Si la vitesse double au même C_L, comment la portance change-t-elle ?",
-   "b": "Portance ∝ V², donc elle quadruple."
-  },
-  {
-   "f": "Trouvez la pression dynamique à 230 m/s à 11 km (ρ = 0.366 kg/m³).",
-   "b": "q = ½ × 0.366 × 230² ≈ 9,680 Pa."
-  },
-  {
-   "f": "Trouvez la traînée de l’avion de l’exemple 3.1 si C_D = 0.032.",
-   "b": "D = 1,855 × 16.2 × 0.032 ≈ 962 N."
-  },
-  {
-   "f": "De combien la vitesse de décrochage est-elle plus élevée à 1500 m (ρ = 1.060 kg/m³) qu’au niveau de la mer ?",
-   "b": "V_s ∝ 1/√ρ : √(1.227/1.060) = 1.076, donc environ 7.6% plus élevée (≈ 28.0 m/s de vitesse vraie)."
-  },
-  {
-   "f": "Une aile dévie l’écoulement vers le bas ; d’après la troisième loi de Newton, l’air pousse l’aile vers le haut. De manière équivalente, un écoulement plus rapide sur l’extrados signifie une pression plus basse à cet endroit (Bernoulli). Les deux décrivent un même écoulement.",
-   "b": "C’est écrit dans l’unité."
-  },
-  {
-   "f": "La pression dynamique q = ½ρV² fixe l’échelle de toute force aérodynamique. Les coefficients de portance et de traînée C_L et C_D traduisent la forme et l’angle d’attaque.",
-   "b": "C’est écrit dans l’unité."
-  },
-  {
-   "f": "La portance croît avec V², donc diviser la vitesse par deux exige quatre fois plus de coefficient de portance ou de surface alaire.",
-   "b": "C’est écrit dans l’unité."
-  },
-  {
-   "f": "La traînée provient du frottement, de la traînée de pression (de forme) et de la traînée induite, le prix à payer pour produire de la portance avec une aile finie.",
-   "b": "C’est écrit dans l’unité."
-  },
-  {
-   "f": "Le nombre de Reynolds Re = ρVc/μ compare les effets d’inertie et de viscosité ; les maquettes en soufflerie doivent en tenir compte pour prédire le comportement en vraie grandeur.",
-   "b": "C’est écrit dans l’unité."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Portance",
+      "q": "À air, aile et coefficient de portance identiques, la portance est proportionnelle à…",
+      "why": "La portance vaut qSC<sub>L</sub>, et la pression dynamique q = ½ρV².",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "V",
+        "√V",
+        "V²",
+        "1/V"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Portance",
+      "q": "La surface de l’aile double tandis que la vitesse, la masse volumique de l’air et C<sub>L</sub> restent les mêmes. La portance…",
+      "why": "L = qSC<sub>L</sub> est proportionnelle à S.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "reste la même",
+        "est divisée par deux",
+        "double",
+        "quadruple"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement",
+      "q": "Le nombre de Reynolds compare…",
+      "why": "Re = ρVc/μ, avec la corde c et la viscosité μ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "les effets d’inertie et les effets visqueux",
+        "la portance et la traînée",
+        "la vitesse de vol et la vitesse du son",
+        "la poussée et le poids"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Traînée",
+      "q": "La traînée induite vient…",
+      "why": "Les tourbillons de bout d’aile inclinent légèrement la portance vers l’arrière.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "de la peinture rugueuse de l’aile",
+        "du poids du carburant",
+        "d’ondes de choc à basse vitesse",
+        "de la production de portance par une aile d’envergure finie"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Portance",
+      "q": "Comparez l’air qui passe au-dessus d’une aile portante et celui qui passe en dessous. L’air du dessus…",
+      "why": "La NASA classe l’idée du « temps de parcours égal » parmi les théories incorrectes de la portance.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "rejoint l’air du dessous exactement au bord de fuite",
+        "atteint le bord de fuite en premier",
+        "atteint le bord de fuite bien plus tard",
+        "ne se déplace pas le long de l’aile"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Portance",
+      "q": "Comment les explications de la portance selon Bernoulli et selon Newton s’accordent-elles ?",
+      "why": "Les différences de pression et la déviation de l’écoulement vont ensemble.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Les deux décrivent le même écoulement",
+        "Seule celle de Bernoulli est juste",
+        "Seule celle de Newton est juste",
+        "Chacune vaut pour un type d’aile différent"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Traînée",
+      "q": "Quelle liste nomme les principaux types de traînée d’une aile à basse vitesse ?",
+      "why": "Le frottement n’est qu’une partie de la traînée.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Portance, poids et poussée",
+        "Frottement de surface, traînée de pression et traînée induite",
+        "Tangage, roulis et lacet",
+        "Débit de carburant, vitesse d’éjection et bruit"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Portance",
+      "q": "La vitesse double, à masse volumique de l’air, surface d’aile et C<sub>L</sub> identiques. La portance vaut alors…",
+      "why": "La portance croît comme le carré de la vitesse : 2² = 4.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "2 fois sa valeur d’avant",
+        "8 fois sa valeur d’avant",
+        "4 fois sa valeur d’avant",
+        "la moitié de sa valeur d’avant"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Traînée",
+      "q": "La pression dynamique est de 1 855 Pa, la surface de l’aile de 16.2 m² et C<sub>D</sub> = 0.032. Quelle est la traînée ?",
+      "why": "D = qSC<sub>D</sub> = 1 855 × 16.2 × 0.032 = 962 N.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "59 N",
+        "30 100 N",
+        "3 850 N",
+        "962 N"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Décrochage",
+      "q": "Le même avion vole à plus haute altitude. Sa vitesse de décrochage, en vitesse vraie, est…",
+      "why": "V<sub>s</sub> = √(2W/(ρSC<sub>L,max</sub>)) : un ρ plus petit donne une vitesse plus grande.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "plus faible, car l’air est moins dense",
+        "la même, car le poids est le même",
+        "nulle, car on ne décroche pas dans un air peu dense",
+        "plus élevée, car l’air est moins dense"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Portance",
+      "q": "Un avion ralentit à la moitié de sa vitesse en vol horizontal, à la même altitude. Son coefficient de portance doit valoir…",
+      "why": "La portance doit toujours égaler le poids, et V² est tombé à un quart.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "2 fois sa valeur d’avant",
+        "la moitié de sa valeur d’avant",
+        "4 fois sa valeur d’avant",
+        "le quart de sa valeur d’avant"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Portance",
+      "q": "Que décrit le coefficient de portance C<sub>L</sub> ?",
+      "why": "La masse volumique de l’air, la vitesse et la surface de l’aile figurent à part dans l’équation de portance.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Le poids de l’aile en newtons",
+        "L’effet de la forme de l’aile et de l’angle d’attaque",
+        "La vitesse de l’air en m/s",
+        "La surface de l’aile en m²"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement",
+      "q": "La pression dynamique est…",
+      "why": "Elle fixe l’échelle de toutes les forces aérodynamiques.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "½ρV²",
+        "ρV",
+        "½mV²",
+        "ρgh"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Portance",
+      "q": "Quelle machine utilise la portance de ses pales pour produire de l’électricité ?",
+      "why": "Ses pales sont des profils aérodynamiques, comme des ailes.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Un panneau solaire",
+        "Une éolienne moderne à trois pales",
+        "Une batterie",
+        "Un chauffage au gaz"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Portance",
+      "q": "Pour pousser une aile vers le haut, l’aile doit dévier l’écoulement d’air…",
+      "why": "Selon la troisième loi de Newton, l’air pousse alors l’aile vers le haut.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "vers le haut",
+        "vers la gauche",
+        "tout droit, sans déviation",
+        "vers le bas"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Décrochage",
+      "q": "Un avion embarque plus de carburant et s’alourdit. Sa vitesse de décrochage…",
+      "why": "V<sub>s</sub> croît comme la racine carrée du poids.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "augmente",
+        "diminue",
+        "reste la même",
+        "tombe à zéro"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "num",
+      "topic": "Portance",
+      "q": "Un avion de 1 100 kg avec une aile de 16.2 m² vole en palier à 55 m/s dans un air de masse volumique 1.227 kg/m³. Trouvez C<sub>L</sub>. Prenez g = 9.81 m/s².",
+      "why": "q = ½ × 1.227 × 55² = 1 856 Pa, et C<sub>L</sub> = 10 791/(1 856 × 16.2) = 0.36.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 0.36,
+      "tol": 0.01,
+      "unit": ""
+    },
+    {
+      "type": "num",
+      "topic": "Décrochage",
+      "q": "Un avion de 1 100 kg a une aile de 16.2 m² et C<sub>L,max</sub> = 1.6. Trouvez sa vitesse de décrochage dans un air de masse volumique 1.227 kg/m³. Prenez g = 9.81 m/s² et donnez votre réponse en m/s.",
+      "why": "√(2 × 10 791/(1.227 × 16.2 × 1.6)) = 26 m/s, soit environ 51 nœuds.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 26,
+      "tol": 0.4,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "Écoulement",
+      "q": "Trouvez le nombre de Reynolds pour une corde de 1.5 m à 55 m/s. Prenez ρ = 1.227 kg/m³ et μ = 1.789 × 10⁻⁵ kg/(m·s), et donnez votre réponse en millions.",
+      "why": "1.227 × 55 × 1.5/(1.789 × 10⁻⁵) = 5.7 millions.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 5.7,
+      "tol": 0.1,
+      "unit": "millions"
+    },
+    {
+      "type": "num",
+      "topic": "Écoulement",
+      "q": "Trouvez la pression dynamique à 230 m/s dans un air de masse volumique 0.366 kg/m³. Donnez votre réponse en Pa.",
+      "why": "½ × 0.366 × 230² = 9 680 Pa.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 9680,
+      "tol": 60,
+      "unit": "Pa"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Pression dynamique",
+      "b": "q = ½ρV²."
+    },
+    {
+      "f": "Équation de portance",
+      "b": "L = qSC<sub>L</sub>."
+    },
+    {
+      "f": "Équation de traînée",
+      "b": "D = qSC<sub>D</sub>."
+    },
+    {
+      "f": "Vitesse de décrochage",
+      "b": "V<sub>s</sub> = √(2W/(ρSC<sub>L,max</sub>))."
+    },
+    {
+      "f": "Nombre de Reynolds",
+      "b": "Re = ρVc/μ. Il compare les effets d’inertie et les effets visqueux."
+    },
+    {
+      "f": "Traînée induite",
+      "b": "La traînée qui accompagne la production de portance sur une aile finie."
+    },
+    {
+      "f": "Frottement de surface",
+      "b": "Traînée due à l’air qui frotte le long de la surface."
+    },
+    {
+      "f": "Traînée de pression",
+      "b": "Traînée due à une pression plus forte devant un corps que derrière lui."
+    },
+    {
+      "f": "La portance vue par Newton",
+      "b": "L’aile dévie l’air vers le bas, et l’air pousse l’aile vers le haut."
+    },
+    {
+      "f": "La portance vue par Bernoulli",
+      "b": "L’air va plus vite au-dessus : la pression y est donc plus basse."
+    },
+    {
+      "f": "Temps de parcours égal",
+      "b": "Une théorie incorrecte. L’air du dessus atteint le bord de fuite en premier."
+    },
+    {
+      "f": "Vitesse doublée au même C<sub>L</sub>",
+      "b": "La portance devient 4 fois plus grande."
+    },
+    {
+      "f": "Vitesse divisée par deux en vol horizontal",
+      "b": "C<sub>L</sub> doit devenir 4 fois plus grand."
+    },
+    {
+      "f": "Coefficient de portance C<sub>L</sub>",
+      "b": "Un nombre qui traduit l’effet de la forme de l’aile et de l’angle d’attaque."
+    },
+    {
+      "f": "Pression dynamique à 230 m/s avec ρ = 0.366 kg/m³",
+      "b": "½ × 0.366 × 230² = 9 680 Pa."
+    },
+    {
+      "f": "Vitesse de décrochage à plus haute altitude",
+      "b": "La vitesse vraie est plus élevée, car l’air est moins dense."
+    },
+    {
+      "f": "Vitesse de décrochage d’un avion plus lourd",
+      "b": "Plus élevée. Elle croît comme la racine carrée du poids."
+    },
+    {
+      "f": "Pourquoi les essais en soufflerie surveillent le nombre de Reynolds",
+      "b": "Une petite maquette peut se comporter autrement que l’avion en vraie grandeur."
+    },
+    {
+      "f": "Moins de traînée en croisière",
+      "b": "Il faut moins de poussée, donc moins de carburant est brûlé."
+    },
+    {
+      "f": "Pales d’éolienne",
+      "b": "Des profils en rotation : la portance les fait tourner et produit de l’électricité."
+    }
+  ]
 }

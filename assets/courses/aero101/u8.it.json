@@ -1,300 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Razzi",
-   "q": "Δv dipende dal rapporto di massa tramite…",
-   "why": "ln(m₀/m_f).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "un quadrato",
-    "un logaritmo",
-    "una radice quadrata",
-    "una retta"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Razzi",
-   "q": "Gli stadi aiutano perché…",
-   "why": "I serbatoi vuoti non devono più essere accelerati.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "aumentano l’I_sp",
-    "sganciano massa morta",
-    "aggiungono aria",
-    "riducono la gravità"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Razzi",
-   "q": "Per decollare, il rapporto spinta/peso deve essere…",
-   "why": "La spinta deve superare il peso.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "< 1",
-    "> 1",
-    "= 0",
-    "esattamente 1"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Razzi",
-   "q": "La velocità di scarico efficace per I_sp = 300 s è circa…",
-   "why": "I_sp × g₀.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "300 m/s",
-    "2,940 m/s",
-    "30 km/s",
-    "9.8 m/s"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "Razzi",
-   "q": "I razzi spingono contro l’aria.",
-   "why": "Funzionano meglio nel vuoto; spingono sui propri gas di scarico.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Razzi",
-   "q": "Doppio propellente, doppio Δv.",
-   "why": "Δv cresce con il logaritmo del rapporto di massa.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Razzi",
-   "q": "L’orbita richiede solo 7.7 km/s di Δv.",
-   "why": "Le perdite per gravità e resistenza portano il totale a circa 9.4 km/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Razzi",
-   "q": "Un motore con I_sp = 450 s funziona finché m₀/m_f = 5. Trova Δv. Dai la risposta in m/s.",
-   "why": "≈ 7,102 m/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 7102,
-   "tol": 50,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "Razzi",
-   "q": "Un razzo a due stadi: ogni stadio ha I_sp = 300 s e rapporto di massa 4. Trova il Δv totale. Dai la risposta in m/s.",
-   "why": "≈ 8157 m/s, il doppio di quanto dà un solo stadio con rapporto di massa 4.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 8157,
-   "tol": 50,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "Razzi",
-   "q": "Trova Δv per I_sp = 311 s e m₀/m_f = 3. Dai la risposta in m/s.",
-   "why": "311 × 9.80665 × ln 3 ≈ 3,351 m/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 3351,
-   "tol": 30,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "Razzi",
-   "q": "Un razzo da 500000 kg ha 7.5 MN di spinta. Trova T/W al decollo.",
-   "why": "7.5 × 10⁶/(500,000 × 9.81) ≈ 1.53.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 1.53,
-   "tol": 0.04,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "Razzi",
-   "q": "Quale I_sp dà Δv = 3000 m/s con rapporto di massa 2?",
-   "why": "3,000/(9.80665 × ln 2) ≈ 441 s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 441,
-   "tol": 5,
-   "unit": "s"
-  },
-  {
-   "type": "tf",
-   "topic": "Razzi",
-   "q": "Quale rapporto di massa serve a un singolo stadio per 9.4 km/s con I_sp = 300 s? E con 450 s? ≈ 24.4 contro ≈ 8.4: circa il 96% contro l’88% del razzo dev’essere propellente.",
-   "why": "È scritto nell’unità.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Razzi",
-   "q": "Ogni chilogrammo di strumenti in più su un satellite richiede più propellente per raggiungere l’orbita, perciò i satelliti si costruiscono leggeri.",
-   "why": "È scritto nell’unità.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Razzi",
-   "q": "Il Δv di un razzo dipende dalla velocità di scarico e dal rapporto tra la massa iniziale e la massa finale.",
-   "why": "È scritto nell’unità.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Razzi",
-   "q": "Un razzo trasporta tutto il suo propellente, combustibile e ossidante. La sua spinta è F = ṁv_e + (p_e − p_a)A_e.",
-   "why": "È scritto nell’unità.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Razzi",
-   "q": "L’equazione ideale del razzo: Δv = v_e ln(m₀/m_f), con v_e = I_sp g₀. La velocità cresce solo con il logaritmo del rapporto di massa.",
-   "why": "È scritto nell’unità.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Razzi",
-   "q": "Raggiungere l’orbita terrestre bassa richiede circa 9.4 km/s di Δv includendo le perdite per gravità e resistenza, quindi la maggior parte della massa di un lanciatore è propellente.",
-   "why": "È scritto nell’unità.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Razzi",
-   "q": "Gli stadi sganciano serbatoi e motori vuoti, così gli stadi successivi non trasportano peso morto.",
-   "why": "È scritto nell’unità.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Razzi",
-   "q": "Il rapporto spinta/peso deve superare 1 per decollare.",
-   "why": "È scritto nell’unità.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Equazione del razzo",
-   "b": "Δv = I_sp g₀ ln(m₀/m_f)."
-  },
-  {
-   "f": "Rapporto di massa",
-   "b": "m₀/m_f."
-  },
-  {
-   "f": "Stadi",
-   "b": "Sganciare gli stadi esauriti."
-  },
-  {
-   "f": "Spinta/peso",
-   "b": "Deve superare 1 al decollo."
-  },
-  {
-   "f": "Δv verso LEO",
-   "b": "≈ 9.4 km/s comprese le perdite."
-  },
-  {
-   "f": "I_sp",
-   "b": "Secondi di spinta per peso di propellente."
-  },
-  {
-   "f": "I razzi spingono contro l’aria.",
-   "b": "Funzionano meglio nel vuoto; spingono sui propri gas di scarico."
-  },
-  {
-   "f": "Doppio propellente, doppio Δv.",
-   "b": "Δv cresce con il logaritmo del rapporto di massa."
-  },
-  {
-   "f": "L’orbita richiede solo 7.7 km/s di Δv.",
-   "b": "Le perdite per gravità e resistenza portano il totale a circa 9.4 km/s."
-  },
-  {
-   "f": "Un motore con I_sp = 450 s funziona finché m₀/m_f = 5. Trova Δv.",
-   "b": "≈ 7,102 m/s."
-  },
-  {
-   "f": "Quale rapporto di massa serve a un singolo stadio per 9.4 km/s con I_sp = 300 s? E con 450 s?",
-   "b": "≈ 24.4 contro ≈ 8.4: circa il 96% contro l’88% del razzo dev’essere propellente."
-  },
-  {
-   "f": "Un razzo a due stadi: ogni stadio ha I_sp = 300 s e rapporto di massa 4. Trova il Δv totale.",
-   "b": "≈ 8157 m/s, il doppio di quanto dà un solo stadio con rapporto di massa 4."
-  },
-  {
-   "f": "Trova Δv per I_sp = 311 s e m₀/m_f = 3.",
-   "b": "311 × 9.80665 × ln 3 ≈ 3,351 m/s."
-  },
-  {
-   "f": "Un razzo da 500000 kg ha 7.5 MN di spinta. Trova T/W al decollo.",
-   "b": "7.5 × 10⁶/(500,000 × 9.81) ≈ 1.53."
-  },
-  {
-   "f": "Quale I_sp dà Δv = 3000 m/s con rapporto di massa 2?",
-   "b": "3,000/(9.80665 × ln 2) ≈ 441 s."
-  },
-  {
-   "f": "Un razzo trasporta tutto il suo propellente, combustibile e ossidante. La sua spinta è F = ṁv_e + (p_e − p_a)A_e.",
-   "b": "È scritto nell’unità."
-  },
-  {
-   "f": "L’equazione ideale del razzo",
-   "b": "Δv = v_e ln(m₀/m_f), con v_e = I_sp g₀. La velocità cresce solo con il logaritmo del rapporto di massa."
-  },
-  {
-   "f": "Raggiungere l’orbita terrestre bassa richiede circa ____km/s di Δv includendo le perdite per gravità e resistenza, quindi la maggior parte della massa di un lanciatore è propellente.",
-   "b": "Raggiungere l’orbita terrestre bassa richiede circa 9.4 km/s di Δv includendo le perdite per gravità e resistenza, quindi la maggior parte della massa di un lanciatore è propellente."
-  },
-  {
-   "f": "Gli stadi sganciano serbatoi e motori vuoti, così gli stadi successivi non trasportano peso morto.",
-   "b": "È scritto nell’unità."
-  },
-  {
-   "f": "Il rapporto spinta/peso deve superare 1 per decollare.",
-   "b": "È scritto nell’unità."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Equazione del razzo",
+      "q": "Nell’equazione del razzo, Δv dipende dal rapporto di massa tramite…",
+      "why": "Δv = I<sub>sp</sub> g₀ ln(m₀/m<sub>f</sub>).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "un logaritmo",
+        "un quadrato",
+        "una retta",
+        "un seno"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Stadi",
+      "q": "Perché gli stadi aiutano un razzo?",
+      "why": "Gli stadi successivi non devono accelerare quel peso morto.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Aggiungono altri motori in cima",
+        "Permettono di sganciare serbatoi e motori vuoti",
+        "Rendono più pesante il carico utile",
+        "Permettono al razzo di fermarsi in aria"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Decollo",
+      "q": "Per sollevarsi da terra, il rapporto spinta-peso di un razzo deve essere…",
+      "why": "La spinta deve essere maggiore del peso.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "minore di 1",
+        "esattamente 0",
+        "maggiore di 1",
+        "negativo"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione del razzo",
+      "q": "Un motore a razzo ha I<sub>sp</sub> = 300 s. Con g₀ = 9.80665 m/s², la sua velocità di scarico efficace è circa…",
+      "why": "300 × 9.80665 = 2 942 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "300 m/s",
+        "31 m/s",
+        "29 400 m/s",
+        "2 940 m/s"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta",
+      "q": "Contro che cosa spinge un razzo?",
+      "why": "Per questo i razzi funzionano anche nello spazio vuoto.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "L’aria dietro di sé",
+        "La rampa di lancio, per tutta la salita",
+        "Il campo magnetico della Terra",
+        "Il proprio scarico"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione del razzo",
+      "q": "Il carico di propellente di un razzo raddoppia e nient’altro cambia. Il suo Δv diventa…",
+      "why": "Δv cresce con il logaritmo del rapporto di massa.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "esattamente il doppio",
+        "quattro volte tanto",
+        "maggiore, ma meno del doppio",
+        "minore"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Orbita",
+      "q": "La velocità in orbita terrestre bassa è circa 7.7 km/s, ma raggiungerla richiede più o meno 9.4 km/s di Δv. Perché?",
+      "why": "Si chiamano perdite per gravità e perdite per resistenza.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Le orbite richiedono due satelliti",
+        "Gravità e resistenza dell’aria consumano parte del Δv lungo la salita",
+        "Il razzo deve anche rallentare fino a zero",
+        "L’aria della Terra spinge il razzo più veloce"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione del razzo",
+      "q": "Quale I<sub>sp</sub> dà Δv = 3 000 m/s con un rapporto di massa di 2? Usa g₀ = 9.80665 m/s².",
+      "why": "3 000/(9.80665 × ln 2) = 441 s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "441 s",
+        "306 s",
+        "153 s",
+        "1 500 s"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione del razzo",
+      "q": "Un solo stadio con I<sub>sp</sub> = 300 s deve dare 9.4 km/s. Quale rapporto di massa gli serve? Usa g₀ = 9.80665 m/s².",
+      "why": "e^(9 400/(300 × 9.80665)) = e^3.195 = 24.4.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "3.2",
+        "24.4",
+        "8.4",
+        "9.4"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione del razzo",
+      "q": "Un razzo ha un rapporto di massa m₀/m<sub>f</sub> di 24.4. Quale parte della sua massa iniziale è propellente?",
+      "why": "1 − 1/24.4 = 0.96.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Circa il 24%",
+        "Circa il 50%",
+        "Circa il 4%",
+        "Circa il 96%"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta",
+      "q": "Dove trova un motore a razzo l’ossigeno per bruciare il combustibile?",
+      "why": "Un motore a getto prende l’ossigeno dall’aria; un razzo non può.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Da un ossidante trasportato a bordo",
+        "Dall’aria circostante",
+        "Dal suo scarico",
+        "Non ne ha bisogno"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Orbita",
+      "q": "Perché i satelliti si costruiscono leggeri?",
+      "why": "Gran parte della massa di un lanciatore è propellente.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "I satelliti pesanti cadono dritti giù",
+        "I satelliti pesanti non possono portare strumenti",
+        "Ogni chilogrammo in più richiede più propellente per arrivare in orbita",
+        "I satelliti leggeri non hanno bisogno di un razzo"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione del razzo",
+      "q": "Il rapporto di massa di uno stadio di un razzo è…",
+      "why": "Si scrive m₀/m<sub>f</sub> ed è sempre maggiore di 1.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "il carico utile diviso per la spinta",
+        "l’altezza divisa per la larghezza",
+        "la massa prima dell’accensione divisa per la massa dopo",
+        "la spinta divisa per il peso"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione del razzo",
+      "q": "I<sub>sp</sub> sale da 300 s a 450 s con lo stesso rapporto di massa. Δv diventa…",
+      "why": "Δv è proporzionale a I<sub>sp</sub>, e 450/300 = 1.5.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "1.5 volte tanto",
+        "lo stesso",
+        "2.25 volte tanto",
+        "150 volte tanto"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Stadi",
+      "q": "Due stadi danno ciascuno 4 000 m/s di Δv. Insieme danno…",
+      "why": "I Δv degli stadi si sommano.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "4 000 m/s",
+        "2 000 m/s",
+        "16 000 m/s",
+        "8 000 m/s"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta",
+      "q": "Lo stesso motore a razzo funziona al livello del mare e nel vuoto con la stessa portata. La sua spinta è…",
+      "why": "F = ṁv<sub>e</sub> + (p<sub>e</sub> − p<sub>a</sub>)A<sub>e</sub>, e la pressione esterna p<sub>a</sub> è zero nel vuoto.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "maggiore al livello del mare",
+        "maggiore nel vuoto",
+        "zero nel vuoto",
+        "la stessa in entrambi i luoghi"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "num",
+      "topic": "Equazione del razzo",
+      "q": "Un motore con I<sub>sp</sub> = 450 s funziona fino a m₀/m<sub>f</sub> = 5. Trova Δv. Usa g₀ = 9.80665 m/s² e dai la risposta in m/s.",
+      "why": "450 × 9.80665 × ln 5 = 7 102 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 7102,
+      "tol": 40,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "Stadi",
+      "q": "Un razzo a due stadi ha I<sub>sp</sub> = 300 s e un rapporto di massa di 4 in ogni stadio. Trova il suo Δv totale. Usa g₀ = 9.80665 m/s² e dai la risposta in m/s.",
+      "why": "2 × 300 × 9.80665 × ln 4 = 8 157 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 8157,
+      "tol": 45,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "Equazione del razzo",
+      "q": "Trova Δv per I<sub>sp</sub> = 311 s e m₀/m<sub>f</sub> = 3. Usa g₀ = 9.80665 m/s² e dai la risposta in m/s.",
+      "why": "311 × 9.80665 × ln 3 = 3 351 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 3351,
+      "tol": 20,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "Decollo",
+      "q": "Un razzo di 500 000 kg ha 7.5 MN di spinta. Trova il suo rapporto spinta-peso al decollo. Usa g = 9.81 m/s².",
+      "why": "7 500 000/(500 000 × 9.81) = 1.53.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+      "srcName": "NASA Glenn",
+      "ok": 1.53,
+      "tol": 0.01,
+      "unit": ""
+    }
+  ],
+  "cards": [
+    {
+      "f": "Equazione del razzo",
+      "b": "Δv = I<sub>sp</sub> g₀ ln(m₀/m<sub>f</sub>)."
+    },
+    {
+      "f": "Δv",
+      "b": "La variazione totale di velocità che un razzo può darsi."
+    },
+    {
+      "f": "Rapporto di massa",
+      "b": "m₀/m<sub>f</sub>: massa prima dell’accensione su massa dopo."
+    },
+    {
+      "f": "Spinta di un motore a razzo",
+      "b": "F = ṁv<sub>e</sub> + (p<sub>e</sub> − p<sub>a</sub>)A<sub>e</sub>."
+    },
+    {
+      "f": "Suddivisione in stadi",
+      "b": "Sganciare gli stadi vuoti così che il resto del razzo sia più leggero."
+    },
+    {
+      "f": "Rapporto spinta-peso al decollo",
+      "b": "Deve essere maggiore di 1."
+    },
+    {
+      "f": "Δv fino all’orbita terrestre bassa",
+      "b": "Più o meno 9.4 km/s, comprese le perdite per gravità e per resistenza."
+    },
+    {
+      "f": "Perdite per gravità",
+      "b": "Δv speso per sostenere il razzo contro la gravità mentre sale."
+    },
+    {
+      "f": "Ossidante",
+      "b": "La sostanza che fornisce ossigeno perché il combustibile possa bruciare."
+    },
+    {
+      "f": "Propellente",
+      "b": "Combustibile e ossidante insieme."
+    },
+    {
+      "f": "Perché i razzi funzionano nello spazio",
+      "b": "Spingono sul proprio scarico, non sull’aria."
+    },
+    {
+      "f": "Propellente raddoppiato",
+      "b": "Δv cresce, ma meno del doppio."
+    },
+    {
+      "f": "Rapporto di massa per 9.4 km/s in un solo stadio",
+      "b": "Circa 24.4 con I<sub>sp</sub> = 300 s, e circa 8.4 con 450 s."
+    },
+    {
+      "f": "Quota di propellente con rapporto di massa 5",
+      "b": "1 − 1/5 = 80% della massa iniziale."
+    },
+    {
+      "f": "Δv di più stadi",
+      "b": "Sommare il Δv di ogni stadio."
+    },
+    {
+      "f": "Δv per I<sub>sp</sub> = 450 s e rapporto di massa 5",
+      "b": "7 102 m/s."
+    },
+    {
+      "f": "Carico utile di un razzo",
+      "b": "Ciò che porta in orbita, come un satellite."
+    },
+    {
+      "f": "T/W di un razzo di 500 000 kg con 7.5 MN",
+      "b": "7.5 × 10⁶/(500 000 × 9.81) = 1.53."
+    },
+    {
+      "f": "Gravità standard g₀",
+      "b": "9.80665 m/s². Si usa per definire l’impulso specifico."
+    },
+    {
+      "f": "Perché la spinta cresce mentre un razzo sale",
+      "b": "La pressione dell’aria esterna diminuisce."
+    }
+  ]
 }

@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "η_p = …",
-   "opts": [
-    "2/(1 + V_e/V₀)",
-    "V_e/V₀",
-    "1 − V₀/V_e",
-    "FV_e"
-   ],
-   "ok": 0,
-   "why": "فرويد.",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "وحدات الدفع النوعي…",
-   "opts": [
-    "N",
-    "kg/s",
-    "s",
-    "N·s/kg"
-   ],
-   "ok": 3,
-   "why": "F/ṁ.",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "المحركات الكفؤة تحرك…",
-   "opts": [
-    "لا هواء",
-    "الوقود فقط",
-    "كثيرًا من الهواء ببطء",
-    "قليلًا من الهواء بسرعة"
-   ],
-   "ok": 2,
-   "why": "Low V_e/V₀.",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "قدرة الدفع هي…",
-   "opts": [
-    "F/ṁ",
-    "FV₀",
-    "FV_e",
-    "ṁV_e²"
-   ],
-   "ok": 1,
-   "why": "القدرة المفيدة.",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "زيادة سرعة العادم تعني دائمًا كفاءة أكبر.",
-   "ok": false,
-   "why": "تنخفض الكفاءة الدفعية مع ازدياد V_e/V₀.",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "يدفع الدفعُ الهواءَ الموجود خلفه.",
-   "ok": false,
-   "why": "إنه رد الفعل على تسريع الجريان.",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "دفع الضغط صفر دائمًا.",
-   "ok": false,
-   "why": "فقط لفوهة متمددة تمامًا.",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "الدفع هو صافي تدفق كمية الحركة الخارج من المحرك مضافًا إليه حد الضغط: F = ṁ_eV_e − ṁ_0V_0 + (p_e − p_0)A_e.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "لمحرك يتنفس الهواء بتدفق وقود صغير وفوهة متوافقة، F ≈ ṁ(V_e − V_0).",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "الدفع النوعي F/ṁ ‏(N·s/kg) يخبرك بمقدار الدفع الذي يعطيه كل كيلوغرام في الثانية من الهواء.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "الكفاءة الدفعية η_p = 2/(1 + V_e/V_0) هي نسبة القدرة الحركية للنفث التي تصبح قدرة دفع مفيدة F·V_0.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "تسريع كثير من الهواء قليلًا (V_e قريبة من V_0) كفء لكنه يحتاج محركًا كبيرًا؛ وهذه مقايضة المحرك التوربيني المروحي.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «الدفع»؟",
-   "opts": [
-    "صافي تدفق كمية الحركة + حد الضغط.",
-    "F/ṁ.",
-    "2/(1 + V_e/V₀).",
-    "F·V₀."
-   ],
-   "ok": 0,
-   "why": "الدفع: صافي تدفق كمية الحركة + حد الضغط.",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «الدفع النوعي»؟",
-   "opts": [
-    "2/(1 + V_e/V₀).",
-    "F·V₀.",
-    "½ṁ(V_e² − V₀²).",
-    "F/ṁ."
-   ],
-   "ok": 3,
-   "why": "الدفع النوعي: F/ṁ.",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «η_p»؟",
-   "opts": [
-    "F·V₀.",
-    "½ṁ(V_e² − V₀²).",
-    "2/(1 + V_e/V₀).",
-    "p_e = p₀."
-   ],
-   "ok": 2,
-   "why": "η_p: 2/(1 + V_e/V₀).",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «قدرة الدفع»؟",
-   "opts": [
-    "½ṁ(V_e² − V₀²).",
-    "F·V₀.",
-    "p_e = p₀.",
-    "صافي تدفق كمية الحركة + حد الضغط."
-   ],
-   "ok": 1,
-   "why": "قدرة الدفع: F·V₀.",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «قدرة النفث»؟",
-   "opts": [
-    "½ṁ(V_e² − V₀²).",
-    "p_e = p₀.",
-    "صافي تدفق كمية الحركة + حد الضغط.",
-    "F/ṁ."
-   ],
-   "ok": 0,
-   "why": "قدرة النفث: ½ṁ(V_e² − V₀²).",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «فوهة متوافقة»؟",
-   "opts": [
-    "صافي تدفق كمية الحركة + حد الضغط.",
-    "F/ṁ.",
-    "2/(1 + V_e/V₀).",
-    "p_e = p₀."
-   ],
-   "ok": 3,
-   "why": "فوهة متوافقة: p_e = p₀.",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "أي مصطلح يطابق «صافي تدفق كمية الحركة + حد الضغط.»؟",
-   "opts": [
-    "الدفع النوعي",
-    "الدفع",
-    "η_p",
-    "قدرة الدفع"
-   ],
-   "ok": 1,
-   "why": "الدفع: صافي تدفق كمية الحركة + حد الضغط.",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "أي مصطلح يطابق «F/ṁ.»؟",
-   "opts": [
-    "الدفع النوعي",
-    "η_p",
-    "قدرة الدفع",
-    "قدرة النفث"
-   ],
-   "ok": 0,
-   "why": "الدفع النوعي: F/ṁ.",
-   "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  }
- ],
- "cards": [
-  {
-   "f": "الدفع",
-   "b": "صافي تدفق كمية الحركة + حد الضغط."
-  },
-  {
-   "f": "الدفع النوعي",
-   "b": "F/ṁ."
-  },
-  {
-   "f": "η_p",
-   "b": "2/(1 + V_e/V₀)."
-  },
-  {
-   "f": "قدرة الدفع",
-   "b": "F·V₀."
-  },
-  {
-   "f": "قدرة النفث",
-   "b": "½ṁ(V_e² − V₀²)."
-  },
-  {
-   "f": "فوهة متوافقة",
-   "b": "p_e = p₀."
-  },
-  {
-   "f": "زيادة سرعة العادم تعني دائمًا كفاءة أكبر.",
-   "b": "تنخفض الكفاءة الدفعية مع ازدياد V_e/V₀."
-  },
-  {
-   "f": "يدفع الدفعُ الهواءَ الموجود خلفه.",
-   "b": "إنه رد الفعل على تسريع الجريان."
-  },
-  {
-   "f": "دفع الضغط صفر دائمًا.",
-   "b": "فقط لفوهة متمددة تمامًا."
-  },
-  {
-   "f": "η_p = …",
-   "b": "2/(1 + V_e/V₀)"
-  },
-  {
-   "f": "وحدات الدفع النوعي…",
-   "b": "N·s/kg"
-  },
-  {
-   "f": "المحركات الكفؤة تحرك…",
-   "b": "كثيرًا من الهواء ببطء"
-  },
-  {
-   "f": "قدرة الدفع هي…",
-   "b": "FV₀"
-  },
-  {
-   "f": "يحرك محرك 100 kg/s من الهواء من 250 m/s إلى 600 m/s (قيم نموذجية). أوجد الدفع.",
-   "b": "F = 35 kN."
-  },
-  {
-   "f": "η_p إذا كانت V_e = 300 m/s عند V₀ = 250 m/s؟",
-   "b": "0.909."
-  },
-  {
-   "f": "لماذا تستخدم المقاتلات نفثات صغيرة سريعة؟",
-   "b": "دفع نوعي عالٍ على حساب الكفاءة."
-  },
-  {
-   "f": "متى يهم دفع الضغط؟",
-   "b": "عندما يختلف ضغط مخرج الفوهة عن الضغط المحيط، كما في كثير من الصواريخ."
-  },
-  {
-   "f": "يحرك محرك 100 kg/s من الهواء من 250 m/s إلى 600 m/s (قيم نموذجية). أوجد الدفع. أوجد كفاءته الدفعية.",
-   "b": "η_p = 0.588."
-  },
-  {
-   "f": "يحرك محرك 100 kg/s من الهواء من 250 m/s إلى 600 m/s (قيم نموذجية). أوجد الدفع. تحقق من تلك الكفاءة باستخدام القدرات.",
-   "b": "8.75/14.875 = 0.588."
-  },
-  {
-   "f": "الدفع هو صافي تدفق كمية الحركة الخارج من المحرك مضافًا إليه حد الضغط",
-   "b": "F = ṁ_eV_e − ṁ_0V_0 + (p_e − p_0)A_e."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "المصدر الرئيسي للدفع هو…",
+      "opts": [
+        "وزن الوقود",
+        "الدفع على الأرض",
+        "تسخين الجناح",
+        "تسريع الجريان"
+      ],
+      "ok": 3,
+      "why": "إنه رد الفعل على تغيّر كمية حركة الجريان.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "يسرّع محرك ⁦50 kg/s⁩ من الهواء من 200 إلى ⁦500 m/s⁩. مع فوهة متوافقة ووقود قليل، يكون دفعه…",
+      "opts": [
+        "⁦25 kN⁩",
+        "⁦10 kN⁩",
+        "⁦35 kN⁩",
+        "⁦15 kN⁩"
+      ],
+      "ok": 3,
+      "why": "⁦50 × 300 = 15,000 N.⁩",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "يُقاس الدفع النوعي بوحدة…",
+      "opts": [
+        "⁦N/kg⁩",
+        "⁦N·s/kg⁩",
+        "⁦kg/s⁩",
+        "⁦W/kg⁩"
+      ],
+      "ok": 1,
+      "why": "إنه الدفع مقسومًا على تدفق الهواء، ⁦F/ṁ⁩.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "عندما ⁦V<sub>e</sub> = V₀⁩، ينتج محرك ذو فوهة متوافقة ووقود قليل…",
+      "opts": [
+        "أكبر دفع له",
+        "نصف دفعه",
+        "لا شيء من الدفع",
+        "دفعًا عكسيًا"
+      ],
+      "ok": 2,
+      "why": "لا يتسارع الجريان. ستكون الكفاءة 1، لكن المحرك لا يفعل شيئًا.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "عندما ⁦V<sub>e</sub> = 3V₀⁩، تكون الكفاءة الدفعية…",
+      "opts": [
+        "⁦0.67⁩",
+        "⁦0.50⁩",
+        "⁦0.33⁩",
+        "⁦0.25⁩"
+      ],
+      "ok": 1,
+      "why": "⁦2/(1 + 3) = 0.50.⁩",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "نفث قدره ⁦100 kg/s⁩ بسرعة ⁦600 m/s⁩ في طيران بسرعة ⁦250 m/s⁩، كم يضيف إلى الهواء من القدرة الحركية؟",
+      "opts": [
+        "⁦18.0 MW⁩",
+        "⁦14.9 MW⁩",
+        "⁦35.0 MW⁩",
+        "⁦8.75 MW⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.5 × 100 × (600² − 250²) = 14.875 MW.⁩",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "يظهر حد للضغط في معادلة الدفع عندما…",
+      "opts": [
+        "يكون تدفق الوقود صفرًا",
+        "يكون المحرك باردًا",
+        "تصعد الطائرة",
+        "يختلف ضغط المخرج عن الضغط الخارجي"
+      ],
+      "ok": 3,
+      "why": "هذا الحد هو ⁦(p<sub>e</sub> − p₀)A<sub>e</sub>⁩.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "ينتج محركان الدفع نفسه عند سرعة الطيران نفسها. المحرك الذي يستخدم قدرة نفث أقل…",
+      "opts": [
+        "يحرّك هواءً أقل بسرعة أكبر",
+        "له مأخذ أصغر",
+        "يحرّك هواءً أكثر بسرعة أقل",
+        "له عادم أسخن"
+      ],
+      "ok": 2,
+      "why": "تزداد كمية الحركة مع V، أما الطاقة فتزداد مع V².",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "قدرة الدفع هي الدفع مضروبًا في…",
+      "opts": [
+        "سرعة الطيران",
+        "تدفق الوقود",
+        "سرعة العادم",
+        "سرعة الصوت"
+      ],
+      "ok": 0,
+      "why": "إنها المعدل الذي يبذل به الدفع شغلًا على الطائرة.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "⁦F₁ = 20 kN⁩ عند ⁦200 m/s⁩. قدرة الدفع هي…",
+      "opts": [
+        "⁦4 MW⁩",
+        "⁦0.4 MW⁩",
+        "⁦40 MW⁩",
+        "⁦100 kW⁩"
+      ],
+      "ok": 0,
+      "why": "⁦20,000 × 200 = 4,000,000 W.⁩",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "الطاقة التي لا تصبح قدرة دفع تغادر على شكل…",
+      "opts": [
+        "رفع إضافي",
+        "صوت فقط",
+        "بخار وقود",
+        "طاقة حركية للأثر الخلفي"
+      ],
+      "ok": 3,
+      "why": "يبقى الهواء خلف الطائرة متحركًا.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "على منصة الاختبار، تكون الكفاءة الدفعية…",
+      "opts": [
+        "صفرًا",
+        "واحدًا",
+        "سالبة",
+        "في أفضل حالاتها"
+      ],
+      "ok": 0,
+      "why": "سرعة الطيران صفر، لذا فقدرة الدفع صفر.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "مضاعفة تدفق الهواء مع بقاء السرعات نفسها تضرب الدفع في…",
+      "opts": [
+        "⁦1⁩",
+        "⁦4⁩",
+        "⁦2⁩",
+        "⁦1.41⁩"
+      ],
+      "ok": 2,
+      "why": "⁦F = ṁ(V<sub>e</sub> − V₀)⁩ تتناسب مع ṁ.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "سحب الكبس هو…",
+      "opts": [
+        "الاحتكاك في الفوهة",
+        "كمية حركة الهواء الداخل، ⁦ṁ₀V₀⁩",
+        "سحب الجناح",
+        "وزن المحرك"
+      ],
+      "ok": 1,
+      "why": "الدفع الصافي هو الدفع الإجمالي ناقص سحب الكبس.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "لماذا تستخدم طائرات الركاب مراوح كبيرة؟",
+      "opts": [
+        "لا تحتاج إلى وقود",
+        "تبرّد الجناح",
+        "تبدو متوازنة",
+        "هواء أكثر بسرعة أقل يهدر طاقة أقل"
+      ],
+      "ok": 3,
+      "why": "ترتفع الكفاءة الدفعية كلما اقتربت V<sub>e</sub> من V₀.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "محرك المقاتلة ذو النفث الصغير السريع له…",
+      "opts": [
+        "دفع نوعي عالٍ",
+        "مأخذ كبير جدًا",
+        "دفع بلا أي حد للضغط",
+        "كفاءة دفعية عالية"
+      ],
+      "ok": 0,
+      "why": "ينتج دفعًا كبيرًا لكل كيلوغرام من الهواء، لكنه يهدر طاقة أكبر.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "تفترض الصيغة ⁦η<sub>p</sub> = 2/(1 + V<sub>e</sub>/V₀)⁩…",
+      "opts": [
+        "عدم وجود مأخذ",
+        "وجود فراغ في الخارج",
+        "فوهة متوافقة وتدفق وقود صغيرًا",
+        "طيرانًا فوق صوتي"
+      ],
+      "ok": 2,
+      "why": "يُهمَل كل من حد الضغط وكتلة الوقود.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "تقول NASA Glenn إن المحركات التوربينية المروحية عالية الالتفاف تكاد تضاهي في كفاءة الوقود…",
+      "opts": [
+        "الطائرات الشراعية",
+        "الصواريخ",
+        "المحركات التوربينية المروحية الدافعة (turboprop)",
+        "المحركات النفاثة التوربينية"
+      ],
+      "ok": 2,
+      "why": "كلاهما يسرّع كثيرًا من الهواء قليلًا.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "عادم محرك عند ⁦60 kPa⁩ بينما الهواء الخارجي عند ⁦50 kPa⁩. حد الضغط…",
+      "opts": [
+        "يضيف دفعًا",
+        "يساوي صفرًا",
+        "ينقص الدفع",
+        "يعتمد على نوع الوقود"
+      ],
+      "ok": 0,
+      "why": "p<sub>e</sub> أكبر من p₀، لذا فإن ⁦(p<sub>e</sub> − p₀)A<sub>e</sub>⁩ موجب.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وكمية الحركة والكفاءة الدفعية",
+      "q": "⁦1 N·s/kg⁩ يساوي…",
+      "opts": [
+        "⁦1 kg/s⁩",
+        "⁦1 m/s⁩",
+        "⁦1 W⁩",
+        "⁦1 m/s²⁩"
+      ],
+      "ok": 1,
+      "why": "⁦N = kg·m/s²⁩، إذن ⁦N·s/kg = m/s⁩.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    }
+  ],
+  "cards": [
+    {
+      "f": "معادلة الدفع كاملة",
+      "b": "⁦F = ṁ<sub>e</sub>V<sub>e</sub> − ṁ₀V₀ + (p<sub>e</sub> − p₀)A<sub>e</sub>.⁩"
+    },
+    {
+      "f": "الدفع مع فوهة متوافقة ووقود قليل",
+      "b": "⁦F ≈ ṁ(V<sub>e</sub> − V₀).⁩"
+    },
+    {
+      "f": "الدفع النوعي على شكل صيغة",
+      "b": "⁦F/ṁ₀⁩، بوحدة ⁦N·s/kg⁩ أو ⁦m/s⁩."
+    },
+    {
+      "f": "قدرة الدفع",
+      "b": "⁦F × V₀⁩، بالواط."
+    },
+    {
+      "f": "قدرة النفث",
+      "b": "⁦½ṁ(V<sub>e</sub>² − V₀²).⁩"
+    },
+    {
+      "f": "كفاءة فرود",
+      "b": "⁦2/(1 + V<sub>e</sub>/V₀).⁩"
+    },
+    {
+      "f": "الدفع الإجمالي",
+      "b": "⁦ṁ<sub>e</sub>V<sub>e</sub> + (p<sub>e</sub> − p₀)A<sub>e</sub>.⁩"
+    },
+    {
+      "f": "سحب الكبس على شكل صيغة",
+      "b": "⁦ṁ₀V₀.⁩"
+    },
+    {
+      "f": "فوهة متوافقة",
+      "b": "⁦p<sub>e</sub> = p₀⁩، لذا فحد الضغط صفر."
+    },
+    {
+      "f": "لماذا توفر النفثات الكبيرة البطيئة الوقود",
+      "b": "تزداد الطاقة مع مربع السرعة، أما كمية الحركة فمع السرعة فقط."
+    },
+    {
+      "f": "η<sub>p</sub> عندما ⁦V<sub>e</sub> = V₀⁩",
+      "b": "1، لكن الدفع صفر."
+    },
+    {
+      "f": "η<sub>p</sub> على منصة الاختبار",
+      "b": "0، لأن المحرك لا يتحرك."
+    },
+    {
+      "f": "⁦100 kg/s⁩ من 250 إلى ⁦600 m/s⁩",
+      "b": "⁦35 kN⁩ و⁦η<sub>p</sub> = 0.588⁩."
+    },
+    {
+      "f": "حجم التحكم",
+      "b": "منطقة مختارة من الفضاء لتتبع الكتلة وكمية الحركة والطاقة."
+    },
+    {
+      "f": "قوانين نيوتن وراء الدفع",
+      "b": "يدفع المحرك الغاز إلى الخلف، ويدفع الغاز المحرك إلى الأمام."
+    },
+    {
+      "f": "سرعة الخروج لقيمة مختارة من η<sub>p</sub>",
+      "b": "⁦V<sub>e</sub> = V₀(2/η<sub>p</sub> − 1).⁩"
+    },
+    {
+      "f": "أثر سرعة الطيران في الدفع",
+      "b": "مع ثبات V<sub>e</sub>، ينخفض الدفع كلما ارتفعت V₀، لأن سحب الكبس يزداد."
+    },
+    {
+      "f": "تدفق العادم",
+      "b": "تدفق الهواء زائد تدفق الوقود."
+    },
+    {
+      "f": "الدفع النوعي لمحرك مقاتلة",
+      "b": "عالٍ، لذا فالمحرك صغير بالنسبة إلى دفعه."
+    },
+    {
+      "f": "التحقق من وحدات ṁV",
+      "b": "⁦(kg/s)(m/s) = kg·m/s² = N.⁩"
+    }
+  ]
 }

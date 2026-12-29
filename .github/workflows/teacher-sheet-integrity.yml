@@ -1,0 +1,35 @@
+name: Teacher-sheet integrity (report only)
+# Scientific gate for teacher sheets. REPORT ONLY for now: the job never fails the build.
+# Green SEO CI is not scientific approval. Switch the check to --strict after the open
+# corrections in data/teacher-sheets/corrections-ledger.json are merged.
+on:
+  pull_request:
+    paths:
+      - 'data/teacher-sheets/**'
+      - 'docs/tes/**'
+      - 'assets/teacher-sheets/**'
+      - 'scripts/teacher_sheet_*.py'
+      - 'scripts/teacher-sheet-*.py'
+      - 'tests/test_teacher_sheet_integrity.py'
+      - '.github/workflows/teacher-sheet-integrity.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install pdftotext
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - name: Teacher-sheet numbers check (report mode)
+        continue-on-error: true
+        run: python3 scripts/teacher_sheet_numbers_check.py --report
+      - name: Released manifest
+        continue-on-error: true
+        run: python3 scripts/teacher_sheet_manifest.py --verify
+      - name: Overlay and planted-stale tests
+        run: python3 -m unittest tests/test_teacher_sheet_integrity.py

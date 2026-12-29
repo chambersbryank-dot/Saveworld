@@ -20,7 +20,7 @@ import avionics_plus.build as A  # noqa: E402  the approved Template+ pieces: fi
 from capstone_plus import unit1 as V, unit1_text as X  # noqa: E402
 
 W, E, tplus, one = A.W, A.E, A.tplus, A.one
-BASE = '6a2f7e08a3f6'   # origin/main, Dec 29 2026 (after #958)
+BASE = '94022229cbf3'   # origin/main, Dec 29 2026 (review dates, ongoing-review line and standards box included)
 A.PAGE, A.CID = 'Capstone_Design.html', 'capstone'
 FILM = 'J_y2I09rj_I'
 A.WEB.update(V.WEB)

@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "TSFC = …",
-   "opts": [
-    "ṁ_f/F",
-    "F/ṁ_f",
-    "FV₀",
-    "LHV/F"
-   ],
-   "ok": 0,
-   "why": "Definición.",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "CO₂ por kg de combustible de aviación (libro)…",
-   "opts": [
-    "1 kg",
-    "0.3 kg",
-    "10 kg",
-    "≈3.16 kg"
-   ],
-   "ok": 3,
-   "why": "Química.",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "El alcance crece con…",
-   "opts": [
-    "el peso",
-    "la resistencia",
-    "η₀ × LHV",
-    "TSFC"
-   ],
-   "ok": 2,
-   "why": "Breguet.",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "Un motor da 70 kN a 250 m/s y quema 1.2 kg/s de combustible de 43 MJ/kg. Su rendimiento global η₀ es…",
-   "opts": [
-    "1.2",
-    "0.339",
-    "0.9",
-    "0.05"
-   ],
-   "ok": 1,
-   "why": "Resuelto.",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "tf",
-   "q": "El combustible pesa más que su CO₂.",
-   "ok": false,
-   "why": "El CO₂ es unas 3.16 veces la masa de combustible.",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "tf",
-   "q": "Un TSFC más alto es mejor.",
-   "ok": false,
-   "why": "Más bajo es mejor.",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "tf",
-   "q": "La eficiencia solo afecta al coste.",
-   "ok": false,
-   "why": "También reduce las emisiones.",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "tf",
-   "q": "La potencia del combustible es ṁ_f × LHV; el poder calorífico inferior del combustible de aviación es de unos 43 MJ/kg (valor de libro).",
-   "ok": true,
-   "why": "Esto está escrito en la unidad.",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "tf",
-   "q": "Eficiencia global η₀ = F·V₀/(ṁ_f·LHV).",
-   "ok": true,
-   "why": "Esto está escrito en la unidad.",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "tf",
-   "q": "Consumo específico TSFC = ṁ_f/F; cuanto menor, mejor.",
-   "ok": true,
-   "why": "Esto está escrito en la unidad.",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "tf",
-   "q": "Quemar 1 kg de combustible de aviación produce unos 3.16 kg de CO₂ (valor de libro), porque el carbono toma oxígeno del aire.",
-   "ok": true,
-   "why": "Esto está escrito en la unidad.",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "tf",
-   "q": "En la ecuación de Breguet, el alcance crece con η₀ × LHV, así que un mejor motor vuela más lejos o quema menos combustible.",
-   "ok": true,
-   "why": "Esto está escrito en la unidad.",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "¿Qué corresponde a «LHV»?",
-   "opts": [
-    "Energía del combustible por kg.",
-    "FV₀/(ṁ_f LHV).",
-    "Combustible por empuje.",
-    "≈3.16 (libro)."
-   ],
-   "ok": 0,
-   "why": "LHV: Energía del combustible por kg.",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "¿Qué corresponde a «η₀»?",
-   "opts": [
-    "Combustible por empuje.",
-    "≈3.16 (libro).",
-    "Ecuación del alcance.",
-    "FV₀/(ṁ_f LHV)."
-   ],
-   "ok": 3,
-   "why": "η₀: FV₀/(ṁ_f LHV).",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "¿Qué corresponde a «TSFC»?",
-   "opts": [
-    "≈3.16 (libro).",
-    "Ecuación del alcance.",
-    "Combustible por empuje.",
-    "ṁ_f × LHV."
-   ],
-   "ok": 2,
-   "why": "TSFC: Combustible por empuje.",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "¿Qué corresponde a «Factor de CO₂»?",
-   "opts": [
-    "Ecuación del alcance.",
-    "≈3.16 (libro).",
-    "ṁ_f × LHV.",
-    "Energía del combustible por kg."
-   ],
-   "ok": 1,
-   "why": "Factor de CO₂: ≈3.16 (libro).",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "¿Qué corresponde a «Breguet»?",
-   "opts": [
-    "Ecuación del alcance.",
-    "ṁ_f × LHV.",
-    "Energía del combustible por kg.",
-    "FV₀/(ṁ_f LHV)."
-   ],
-   "ok": 0,
-   "why": "Breguet: Ecuación del alcance.",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "¿Qué corresponde a «Potencia del combustible»?",
-   "opts": [
-    "Energía del combustible por kg.",
-    "FV₀/(ṁ_f LHV).",
-    "Combustible por empuje.",
-    "ṁ_f × LHV."
-   ],
-   "ok": 3,
-   "why": "Potencia del combustible: ṁ_f × LHV.",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "¿Qué término corresponde a «Energía del combustible por kg.»?",
-   "opts": [
-    "η₀",
-    "LHV",
-    "TSFC",
-    "Factor de CO₂"
-   ],
-   "ok": 1,
-   "why": "LHV: Energía del combustible por kg.",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "¿Qué término corresponde a «FV₀/(ṁ_f LHV).»?",
-   "opts": [
-    "η₀",
-    "TSFC",
-    "Factor de CO₂",
-    "Breguet"
-   ],
-   "ok": 0,
-   "why": "η₀: FV₀/(ṁ_f LHV).",
-   "topic": "Consumo de combustible, TSFC y emisiones",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  }
- ],
- "cards": [
-  {
-   "f": "LHV",
-   "b": "Energía del combustible por kg."
-  },
-  {
-   "f": "η₀",
-   "b": "FV₀/(ṁ_f LHV)."
-  },
-  {
-   "f": "TSFC",
-   "b": "Combustible por empuje."
-  },
-  {
-   "f": "Factor de CO₂",
-   "b": "≈3.16 (libro)."
-  },
-  {
-   "f": "Breguet",
-   "b": "Ecuación del alcance."
-  },
-  {
-   "f": "Potencia del combustible",
-   "b": "ṁ_f × LHV."
-  },
-  {
-   "f": "El combustible pesa más que su CO₂.",
-   "b": "El CO₂ es unas 3.16 veces la masa de combustible."
-  },
-  {
-   "f": "Un TSFC más alto es mejor.",
-   "b": "Más bajo es mejor."
-  },
-  {
-   "f": "La eficiencia solo afecta al coste.",
-   "b": "También reduce las emisiones."
-  },
-  {
-   "f": "TSFC = …",
-   "b": "ṁ_f/F"
-  },
-  {
-   "f": "CO₂ por kg de combustible de aviación (libro)…",
-   "b": "≈3.16 kg"
-  },
-  {
-   "f": "El alcance crece con…",
-   "b": "η₀ × LHV"
-  },
-  {
-   "f": "Ejemplo de η₀…",
-   "b": "0.339"
-  },
-  {
-   "f": "El turbofán de la unidad 5 (70 kN a 250 m/s) quema 1.2 kg/s de combustible con LHV de 43 MJ/kg (valores de ejemplo). Halla η₀.",
-   "b": "η₀ = 0.339."
-  },
-  {
-   "f": "¿Eficiencia térmica si η₀ = 0.339 y η_p = 0.8?",
-   "b": "0.424."
-  },
-  {
-   "f": "¿Reducir el combustible reduce el CO₂ en proporción?",
-   "b": "Sí, para el mismo combustible."
-  },
-  {
-   "f": "El turbofán de la unidad 5 (70 kN a 250 m/s) quema 1.2 kg/s de combustible con LHV de 43 MJ/kg (valores de ejemplo). Halla η₀. Halla su TSFC.",
-   "b": "TSFC = 17.14 mg/(N·s)."
-  },
-  {
-   "f": "El turbofán de la unidad 5 (70 kN a 250 m/s) quema 1.2 kg/s de combustible con LHV de 43 MJ/kg (valores de ejemplo). Halla η₀. Halla el CO₂ por hora.",
-   "b": "13651 kg de CO₂ por hora."
-  },
-  {
-   "f": "Energía del combustible por kg.",
-   "b": "LHV"
-  },
-  {
-   "f": "FV₀/(ṁ_f LHV).",
-   "b": "η₀"
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "El TSFC es el flujo de combustible dividido entre…",
+      "opts": [
+        "el empuje",
+        "la velocidad de vuelo",
+        "el peso",
+        "el flujo de aire"
+      ],
+      "ok": 0,
+      "why": "TSFC = ṁ<sub>f</sub>/F. Cuanto más bajo, mejor.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "El flujo de combustible es 1.0 kg/s y el LHV es 43 MJ/kg. La potencia del combustible es…",
+      "opts": [
+        "430 MW",
+        "43 kW",
+        "43 MW",
+        "4.3 MW"
+      ],
+      "ok": 2,
+      "why": "1.0 × 43 = 43 MJ cada segundo.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "Con η₀ = 0.33 y 60 MW de potencia de combustible, la potencia de empuje es de unos…",
+      "opts": [
+        "20 MW",
+        "40 MW",
+        "180 MW",
+        "2 MW"
+      ],
+      "ok": 0,
+      "why": "0.33 × 60 = 19.8.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "¿Cuánto CO₂ produce, aproximadamente, quemar 1000 kg de combustible de aviación?",
+      "opts": [
+        "316 kg",
+        "860 kg",
+        "1000 kg",
+        "3160 kg"
+      ],
+      "ok": 3,
+      "why": "1000 × 3.16.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "El CO₂ pesa más que el combustible del que procede porque…",
+      "opts": [
+        "el vapor de agua se cuenta junto con él",
+        "el motor añade masa",
+        "el combustible se expande al arder",
+        "el oxígeno del aire se une al carbono"
+      ],
+      "ok": 3,
+      "why": "Dos átomos de oxígeno se unen a cada átomo de carbono.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "Un motor nuevo tiene un TSFC un 10 % menor con el mismo empuje. Su flujo de combustible…",
+      "opts": [
+        "sube un 10 %",
+        "no cambia",
+        "baja un 1 %",
+        "baja un 10 %"
+      ],
+      "ok": 3,
+      "why": "ṁ<sub>f</sub> = TSFC × F.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "En la ecuación de alcance de Breguet, el alcance varía como…",
+      "opts": [
+        "η₀ × L/D",
+        "el empuje",
+        "solo la masa de combustible",
+        "el peso del motor"
+      ],
+      "ok": 0,
+      "why": "Importan tanto el motor como el ala.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "Duplicar la carga de combustible…",
+      "opts": [
+        "aumenta el alcance a más del doble",
+        "deja el alcance igual",
+        "aumenta el alcance a menos del doble",
+        "duplica el alcance"
+      ],
+      "ok": 2,
+      "why": "El alcance depende de un logaritmo, y hay que transportar el combustible adicional.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "El TSFC de un mismo motor a una misma velocidad de vuelo y η₀ = F V₀/(ṁ<sub>f</sub> LHV) se relacionan por…",
+      "opts": [
+        "η₀ = TSFC/V₀",
+        "η₀ = V₀/(TSFC × LHV)",
+        "η₀ = LHV/V₀",
+        "η₀ = TSFC × LHV"
+      ],
+      "ok": 1,
+      "why": "Pon ṁ<sub>f</sub> = TSFC × F en la definición.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "¿Por qué el TSFC por sí solo no compara con justicia motores a distintas velocidades?",
+      "opts": [
+        "El empuje se mide en unidades distintas a cada velocidad",
+        "Ignora el color del motor",
+        "La potencia útil también depende de la velocidad de vuelo",
+        "El combustible cambia con la velocidad"
+      ],
+      "ok": 2,
+      "why": "A mayor velocidad, el mismo empuje realiza más trabajo cada segundo.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "El vapor de agua del motor procede…",
+      "opts": [
+        "del hidrógeno del combustible",
+        "del depósito de combustible",
+        "de la lluvia",
+        "del compresor"
+      ],
+      "ok": 0,
+      "why": "El hidrógeno se une al oxígeno del aire.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "Los NOx se forman sobre todo cuando…",
+      "opts": [
+        "el aire está muy caliente en la cámara de combustión",
+        "el avión aterriza",
+        "el motor está apagado",
+        "el combustible está frío"
+      ],
+      "ok": 0,
+      "why": "El nitrógeno y el oxígeno del aire reaccionan a alta temperatura.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "Un vuelo emite 6000 kg de CO₂ con 120 personas en 1000 km. Por pasajero-km eso es…",
+      "opts": [
+        "500 g",
+        "20 g",
+        "5 g",
+        "50 g"
+      ],
+      "ok": 3,
+      "why": "6 000 000 g/(120 × 1000) = 50.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "En 2017 la NASA informó de que las mezclas de biocombustible reducen las emisiones de partículas en el escape en…",
+      "opts": [
+        "entre el 5 y el 7 por ciento",
+        "entre el 50 y el 70 por ciento",
+        "entre el 1 y el 2 por ciento",
+        "el 100 por ciento"
+      ],
+      "ok": 1,
+      "why": "El resultado viene de ensayos en vuelo cerca de NASA Armstrong.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "El poder calorífico inferior no cuenta el calor que procede…",
+      "opts": [
+        "de quemar el carbono",
+        "de condensar el vapor de agua",
+        "del compresor",
+        "de quemar el hidrógeno"
+      ],
+      "ok": 1,
+      "why": "El agua sale de un motor a reacción en forma de vapor.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "Un motor quema 1.2 kg/s durante una hora. Eso es…",
+      "opts": [
+        "72 kg",
+        "4320 kg",
+        "432 kg",
+        "1200 kg"
+      ],
+      "ok": 1,
+      "why": "1.2 × 3600.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "η₀ = 0.36 y η<sub>p</sub> = 0.80 significan que η<sub>th</sub> es…",
+      "opts": [
+        "1.16",
+        "0.29",
+        "0.44",
+        "0.45"
+      ],
+      "ok": 3,
+      "why": "0.36/0.80 = 0.45.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "Con el mismo L/D y el mismo η₀, una estructura más ligera…",
+      "opts": [
+        "necesita el mismo combustible",
+        "necesita más combustible, porque asciende más rápido",
+        "necesita menos combustible para el mismo viaje",
+        "no puede volar tan lejos"
+      ],
+      "ok": 2,
+      "why": "Menos peso significa menos resistencia que vencer.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "El combustible sin azufre reduce sobre todo…",
+      "opts": [
+        "el vapor de agua",
+        "las partículas de sulfato",
+        "CO₂",
+        "el ruido"
+      ],
+      "ok": 1,
+      "why": "El CO₂ depende del carbono quemado.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "Consumo de combustible, TSFC y emisiones",
+      "q": "¿Qué cambio reduce el CO₂ en proporción directa?",
+      "opts": [
+        "Un depósito más grande",
+        "Un motor más ruidoso",
+        "Quemar menos del mismo combustible",
+        "Volar de noche"
+      ],
+      "ok": 2,
+      "why": "El CO₂ es proporcional al combustible quemado.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fórmula del TSFC",
+      "b": "ṁ<sub>f</sub>/F."
+    },
+    {
+      "f": "Potencia del combustible",
+      "b": "ṁ<sub>f</sub> × LHV."
+    },
+    {
+      "f": "η₀ a partir del TSFC",
+      "b": "V₀/(TSFC × LHV)."
+    },
+    {
+      "f": "LHV del combustible de aviación (valor de libro de texto)",
+      "b": "Unos 43 MJ/kg."
+    },
+    {
+      "f": "Factor de CO₂ del combustible de aviación (valor de libro de texto)",
+      "b": "3.16 kg de CO₂ por kg de combustible."
+    },
+    {
+      "f": "De dónde sale el 3.16",
+      "b": "Del carbono del combustible unido al oxígeno del aire."
+    },
+    {
+      "f": "Agua producida por kg de combustible de aviación",
+      "b": "Alrededor de 1.24 kg."
+    },
+    {
+      "f": "Alcance de Breguet para un reactor",
+      "b": "(η₀ LHV/g)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "Tres palancas de la ecuación de Breguet",
+      "b": "Eficiencia del motor, L/D y relación de masas."
+    },
+    {
+      "f": "70 kN a 250 m/s con 1.2 kg/s de combustible",
+      "b": "η₀ = 0.339 y TSFC = 17.14 mg/(N·s)."
+    },
+    {
+      "f": "CO₂ por hora a 1.2 kg/s",
+      "b": "13 651 kg."
+    },
+    {
+      "f": "Pasajero-kilómetro",
+      "b": "Un pasajero transportado un kilómetro."
+    },
+    {
+      "f": "Factor de ocupación",
+      "b": "La parte de los asientos que están ocupados."
+    },
+    {
+      "f": "NOx",
+      "b": "Óxidos de nitrógeno, formados cuando el aire se calienta mucho."
+    },
+    {
+      "f": "Partículas de hollín",
+      "b": "Partículas de carbono diminutas que afectan a la calidad del aire y a las estelas de condensación."
+    },
+    {
+      "f": "Poder calorífico inferior y superior",
+      "b": "El inferior no cuenta el calor de condensar el agua."
+    },
+    {
+      "f": "Combustible para un viaje más largo",
+      "b": "Crece más rápido que la distancia, porque hay que transportar el combustible."
+    },
+    {
+      "f": "Unidad SI del TSFC",
+      "b": "kg/(N·s), a menudo escrito como mg/(N·s) o g/(kN·s)."
+    },
+    {
+      "f": "CO₂ tras un 10 % menos de combustible",
+      "b": "Un 10 % menos."
+    },
+    {
+      "f": "η<sub>th</sub> a partir de η₀",
+      "b": "η₀/η<sub>p</sub>."
+    }
+  ]
 }

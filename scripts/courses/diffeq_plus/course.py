@@ -126,6 +126,8 @@ CFG = {
         ("10 units in order:", "9 units in order:"),
         ("Euler steps along the slope: y_{n+1} = y_n + h f(t_n, y_n).",
          "Euler steps along the slope: y<sub>n+1</sub> = y<sub>n</sub> + h f(t<sub>n</sub>, y<sub>n</sub>)."),
+        # Dec 29 2026: two title formulas of the old page were cut at a comma or had lost their brackets (all six languages)
+        ('aria-label="y\' = f(x', 'aria-label="y′ = f(x, y)'), ('data-eq="y&#x27; = f(x"', 'data-eq="y′ = f(x, y)"'), ("L{eᵃᵗ} = 1/s-a", "L{eᵃᵗ} = 1/(s − a)"),
     ],
 }
 # Dec 19 2026: the Arabic and Hebrew base pages still had y_{n+1} in the Euler key concept (the English one is fixed in base_fix)

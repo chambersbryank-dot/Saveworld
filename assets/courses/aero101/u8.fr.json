@@ -1,300 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Fusées",
-   "q": "Δv dépend du rapport de masse via…",
-   "why": "ln(m₀/m_f).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "un carré",
-    "un logarithme",
-    "une racine carrée",
-    "une droite"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Fusées",
-   "q": "L’étagement aide parce que…",
-   "why": "Les réservoirs vides n’ont plus besoin d’être accélérés.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "il augmente l’I_sp",
-    "il largue la masse morte",
-    "il ajoute de l’air",
-    "il diminue la gravité"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Fusées",
-   "q": "Pour décoller, le rapport poussée/poids doit être…",
-   "why": "La poussée doit dépasser le poids.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "< 1",
-    "> 1",
-    "= 0",
-    "exactement 1"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Fusées",
-   "q": "La vitesse d’éjection effective pour I_sp = 300 s est d’environ…",
-   "why": "I_sp × g₀.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "300 m/s",
-    "2,940 m/s",
-    "30 km/s",
-    "9.8 m/s"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "Fusées",
-   "q": "Les fusées poussent contre l’air.",
-   "why": "Elles fonctionnent mieux dans le vide ; elles poussent sur leurs propres gaz d’échappement.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Fusées",
-   "q": "Deux fois plus d’ergols, deux fois plus de Δv.",
-   "why": "Δv croît avec le logarithme du rapport de masse.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Fusées",
-   "q": "L’orbite ne demande que 7.7 km/s de Δv.",
-   "why": "Les pertes par gravité et par traînée portent le total à environ 9.4 km/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Fusées",
-   "q": "Un moteur d’I_sp = 450 s fonctionne jusqu’à m₀/m_f = 5. Trouvez Δv. Donnez la réponse en m/s.",
-   "why": "≈ 7,102 m/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 7102,
-   "tol": 50,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "Fusées",
-   "q": "Une fusée à deux étages : chaque étage a I_sp = 300 s et un rapport de masse de 4. Trouvez le Δv total. Donnez la réponse en m/s.",
-   "why": "≈ 8157 m/s, deux fois ce que donne un seul étage de rapport de masse 4.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 8157,
-   "tol": 50,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "Fusées",
-   "q": "Trouvez Δv pour I_sp = 311 s et m₀/m_f = 3. Donnez la réponse en m/s.",
-   "why": "311 × 9.80665 × ln 3 ≈ 3,351 m/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 3351,
-   "tol": 30,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "Fusées",
-   "q": "Une fusée de 500000 kg a 7.5 MN de poussée. Trouvez T/W au décollage.",
-   "why": "7.5 × 10⁶/(500,000 × 9.81) ≈ 1.53.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 1.53,
-   "tol": 0.04,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "Fusées",
-   "q": "Quel I_sp donne Δv = 3000 m/s avec un rapport de masse de 2 ?",
-   "why": "3,000/(9.80665 × ln 2) ≈ 441 s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 441,
-   "tol": 5,
-   "unit": "s"
-  },
-  {
-   "type": "tf",
-   "topic": "Fusées",
-   "q": "Quel rapport de masse un seul étage doit-il avoir pour 9.4 km/s avec I_sp = 300 s ? Et avec 450 s ? ≈ 24.4 contre ≈ 8.4 : environ 96% contre 88% de la fusée doit être constituée d’ergols.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Fusées",
-   "q": "Chaque kilogramme d’instrument en plus sur un satellite demande plus d’ergols pour atteindre l’orbite ; les satellites sont donc conçus pour être légers.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Fusées",
-   "q": "Le Δv d’une fusée dépend de sa vitesse d’éjection et du rapport entre sa masse initiale et sa masse finale.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Fusées",
-   "q": "Une fusée emporte tous ses ergols, carburant et comburant. Sa poussée vaut F = ṁv_e + (p_e − p_a)A_e.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Fusées",
-   "q": "L’équation idéale de la fusée : Δv = v_e ln(m₀/m_f), avec v_e = I_sp g₀. La vitesse ne croît qu’avec le logarithme du rapport de masse.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Fusées",
-   "q": "Atteindre l’orbite terrestre basse demande environ 9.4 km/s de Δv une fois incluses les pertes par gravité et par traînée, donc l’essentiel de la masse d’un lanceur est constitué d’ergols.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Fusées",
-   "q": "L’étagement largue les réservoirs vides et les moteurs pour que les étages suivants ne transportent pas de poids mort.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Fusées",
-   "q": "Le rapport poussée/poids doit dépasser 1 pour décoller.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Équation de la fusée",
-   "b": "Δv = I_sp g₀ ln(m₀/m_f)."
-  },
-  {
-   "f": "Rapport de masse",
-   "b": "m₀/m_f."
-  },
-  {
-   "f": "Étagement",
-   "b": "Larguer les étages épuisés."
-  },
-  {
-   "f": "Poussée/poids",
-   "b": "Doit dépasser 1 au décollage."
-  },
-  {
-   "f": "Δv vers l’orbite basse (LEO)",
-   "b": "≈ 9.4 km/s pertes comprises."
-  },
-  {
-   "f": "I_sp",
-   "b": "Secondes de poussée par poids d’ergol."
-  },
-  {
-   "f": "Les fusées poussent contre l’air.",
-   "b": "Elles fonctionnent mieux dans le vide ; elles poussent sur leurs propres gaz d’échappement."
-  },
-  {
-   "f": "Deux fois plus d’ergols, deux fois plus de Δv.",
-   "b": "Δv croît avec le logarithme du rapport de masse."
-  },
-  {
-   "f": "L’orbite ne demande que 7.7 km/s de Δv.",
-   "b": "Les pertes par gravité et par traînée portent le total à environ 9.4 km/s."
-  },
-  {
-   "f": "Un moteur d’I_sp = 450 s fonctionne jusqu’à m₀/m_f = 5. Trouvez Δv.",
-   "b": "≈ 7,102 m/s."
-  },
-  {
-   "f": "Quel rapport de masse un seul étage doit-il avoir pour 9.4 km/s avec I_sp = 300 s ? Et avec 450 s ?",
-   "b": "≈ 24.4 contre ≈ 8.4 : environ 96% contre 88% de la fusée doit être constituée d’ergols."
-  },
-  {
-   "f": "Une fusée à deux étages : chaque étage a I_sp = 300 s et un rapport de masse de 4. Trouvez le Δv total.",
-   "b": "≈ 8157 m/s, deux fois ce que donne un seul étage de rapport de masse 4."
-  },
-  {
-   "f": "Trouvez Δv pour I_sp = 311 s et m₀/m_f = 3.",
-   "b": "311 × 9.80665 × ln 3 ≈ 3,351 m/s."
-  },
-  {
-   "f": "Une fusée de 500000 kg a 7.5 MN de poussée. Trouvez T/W au décollage.",
-   "b": "7.5 × 10⁶/(500,000 × 9.81) ≈ 1.53."
-  },
-  {
-   "f": "Quel I_sp donne Δv = 3000 m/s avec un rapport de masse de 2 ?",
-   "b": "3,000/(9.80665 × ln 2) ≈ 441 s."
-  },
-  {
-   "f": "Une fusée emporte tous ses ergols, carburant et comburant. Sa poussée vaut F = ṁv_e + (p_e − p_a)A_e.",
-   "b": "C’est écrit dans l’unité."
-  },
-  {
-   "f": "L’équation idéale de la fusée",
-   "b": "Δv = v_e ln(m₀/m_f), avec v_e = I_sp g₀. La vitesse ne croît qu’avec le logarithme du rapport de masse."
-  },
-  {
-   "f": "Atteindre l’orbite terrestre basse demande environ ____km/s de Δv une fois incluses les pertes par gravité et par traînée, donc l’essentiel de la masse d’un lanceur est constitué d’ergols.",
-   "b": "Atteindre l’orbite terrestre basse demande environ 9.4 km/s de Δv une fois incluses les pertes par gravité et par traînée, donc l’essentiel de la masse d’un lanceur est constitué d’ergols."
-  },
-  {
-   "f": "L’étagement largue les réservoirs vides et les moteurs pour que les étages suivants ne transportent pas de poids mort.",
-   "b": "C’est écrit dans l’unité."
-  },
-  {
-   "f": "Le rapport poussée/poids doit dépasser 1 pour décoller.",
-   "b": "C’est écrit dans l’unité."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Équation de la fusée",
+      "q": "Dans l’équation de la fusée, Δv dépend du rapport de masse par…",
+      "why": "Δv = I<sub>sp</sub> g₀ ln(m₀/m<sub>f</sub>).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "un logarithme",
+        "un carré",
+        "une droite",
+        "un sinus"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Étagement",
+      "q": "En quoi l’étagement aide-t-il une fusée ?",
+      "why": "Les étages suivants n’ont plus à accélérer ce poids mort.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Il ajoute des moteurs au sommet",
+        "Il largue les réservoirs et moteurs vides",
+        "Il alourdit la charge utile",
+        "Il permet à la fusée de s’arrêter en l’air"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Décollage",
+      "q": "Pour décoller du sol, le rapport poussée sur poids d’une fusée doit être…",
+      "why": "La poussée doit dépasser le poids.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "inférieur à 1",
+        "exactement 0",
+        "supérieur à 1",
+        "négatif"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Équation de la fusée",
+      "q": "Un moteur de fusée a I<sub>sp</sub> = 300 s. Avec g₀ = 9.80665 m/s², sa vitesse d’éjection effective est d’environ…",
+      "why": "300 × 9.80665 = 2 942 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "300 m/s",
+        "31 m/s",
+        "29 400 m/s",
+        "2 940 m/s"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée",
+      "q": "Sur quoi une fusée s’appuie-t-elle pour avancer ?",
+      "why": "C’est pourquoi les fusées fonctionnent aussi dans le vide spatial.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "L’air derrière elle",
+        "Le pas de tir, jusqu’en haut",
+        "Le champ magnétique de la Terre",
+        "Ses propres gaz d’éjection"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Équation de la fusée",
+      "q": "On double les ergols d’une fusée sans rien changer d’autre. Son Δv devient…",
+      "why": "Δv croît comme le logarithme du rapport de masse.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "exactement deux fois plus grand",
+        "quatre fois plus grand",
+        "plus grand, mais moins de deux fois",
+        "plus petit"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Orbite",
+      "q": "La vitesse en orbite terrestre basse est d’environ 7.7 km/s, mais l’atteindre demande à peu près 9.4 km/s de Δv. Pourquoi ?",
+      "why": "On les appelle pertes par gravité et pertes par traînée.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Une orbite exige deux satellites",
+        "La gravité et la traînée de l’air consomment une partie du Δv en chemin",
+        "La fusée doit aussi ralentir jusqu’à zéro",
+        "L’air de la Terre pousse la fusée plus vite"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Équation de la fusée",
+      "q": "Quelle I<sub>sp</sub> donne Δv = 3 000 m/s avec un rapport de masse de 2 ? Prenez g₀ = 9.80665 m/s².",
+      "why": "3 000/(9.80665 × ln 2) = 441 s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "441 s",
+        "306 s",
+        "153 s",
+        "1 500 s"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Équation de la fusée",
+      "q": "Un seul étage avec I<sub>sp</sub> = 300 s doit fournir 9.4 km/s. Quel rapport de masse lui faut-il ? Prenez g₀ = 9.80665 m/s².",
+      "why": "e^(9 400/(300 × 9.80665)) = e^3.195 = 24.4.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "3.2",
+        "24.4",
+        "8.4",
+        "9.4"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Équation de la fusée",
+      "q": "Une fusée a un rapport de masse m₀/m<sub>f</sub> de 24.4. Quelle part de sa masse au départ est constituée d’ergols ?",
+      "why": "1 − 1/24.4 = 0.96.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Environ 24 %",
+        "Environ 50 %",
+        "Environ 4 %",
+        "Environ 96 %"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée",
+      "q": "Où un moteur de fusée trouve-t-il l’oxygène pour brûler son carburant ?",
+      "why": "Un réacteur prend l’oxygène dans l’air ; une fusée ne le peut pas.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Dans un comburant transporté à bord",
+        "Dans l’air qui l’entoure",
+        "Dans ses gaz d’éjection",
+        "Il n’en a pas besoin"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Orbite",
+      "q": "Pourquoi construit-on des satellites légers ?",
+      "why": "Les ergols constituent la plus grande partie de la masse d’un lanceur.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Les satellites lourds retombent tout droit",
+        "Les satellites lourds ne peuvent pas porter d’instruments",
+        "Chaque kilogramme en plus exige davantage d’ergols pour atteindre l’orbite",
+        "Les satellites légers n’ont pas besoin de fusée"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Équation de la fusée",
+      "q": "Le rapport de masse d’un étage de fusée est…",
+      "why": "Il s’écrit m₀/m<sub>f</sub> et est toujours supérieur à 1.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "sa charge utile divisée par sa poussée",
+        "sa hauteur divisée par sa largeur",
+        "sa masse avant la combustion divisée par sa masse après",
+        "sa poussée divisée par son poids"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Équation de la fusée",
+      "q": "I<sub>sp</sub> passe de 300 s à 450 s avec le même rapport de masse. Δv devient…",
+      "why": "Δv est proportionnel à I<sub>sp</sub>, et 450/300 = 1.5.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "1.5 fois plus grand",
+        "le même",
+        "2.25 fois plus grand",
+        "150 fois plus grand"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Étagement",
+      "q": "Deux étages fournissent chacun 4 000 m/s de Δv. Ensemble, ils fournissent…",
+      "why": "Les Δv des étages s’additionnent.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "4 000 m/s",
+        "2 000 m/s",
+        "16 000 m/s",
+        "8 000 m/s"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée",
+      "q": "Le même moteur de fusée fonctionne au niveau de la mer et dans le vide avec le même débit. Sa poussée est…",
+      "why": "F = ṁv<sub>e</sub> + (p<sub>e</sub> − p<sub>a</sub>)A<sub>e</sub>, et la pression extérieure p<sub>a</sub> est nulle dans le vide.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "plus forte au niveau de la mer",
+        "plus forte dans le vide",
+        "nulle dans le vide",
+        "la même aux deux endroits"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "num",
+      "topic": "Équation de la fusée",
+      "q": "Un moteur avec I<sub>sp</sub> = 450 s fonctionne jusqu’à m₀/m<sub>f</sub> = 5. Trouvez Δv. Prenez g₀ = 9.80665 m/s² et donnez votre réponse en m/s.",
+      "why": "450 × 9.80665 × ln 5 = 7 102 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 7102,
+      "tol": 40,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "Étagement",
+      "q": "Une fusée à deux étages a I<sub>sp</sub> = 300 s et un rapport de masse de 4 pour chaque étage. Trouvez son Δv total. Prenez g₀ = 9.80665 m/s² et donnez votre réponse en m/s.",
+      "why": "2 × 300 × 9.80665 × ln 4 = 8 157 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 8157,
+      "tol": 45,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "Équation de la fusée",
+      "q": "Trouvez Δv pour I<sub>sp</sub> = 311 s et m₀/m<sub>f</sub> = 3. Prenez g₀ = 9.80665 m/s² et donnez votre réponse en m/s.",
+      "why": "311 × 9.80665 × ln 3 = 3 351 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 3351,
+      "tol": 20,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "Décollage",
+      "q": "Une fusée de 500 000 kg a 7.5 MN de poussée. Trouvez son rapport poussée sur poids au décollage. Prenez g = 9.81 m/s².",
+      "why": "7 500 000/(500 000 × 9.81) = 1.53.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+      "srcName": "NASA Glenn",
+      "ok": 1.53,
+      "tol": 0.01,
+      "unit": ""
+    }
+  ],
+  "cards": [
+    {
+      "f": "Équation de la fusée",
+      "b": "Δv = I<sub>sp</sub> g₀ ln(m₀/m<sub>f</sub>)."
+    },
+    {
+      "f": "Δv",
+      "b": "Le changement total de vitesse qu’une fusée peut se donner."
+    },
+    {
+      "f": "Rapport de masse",
+      "b": "m₀/m<sub>f</sub> : masse avant la combustion sur masse après."
+    },
+    {
+      "f": "Poussée d’un moteur de fusée",
+      "b": "F = ṁv<sub>e</sub> + (p<sub>e</sub> − p<sub>a</sub>)A<sub>e</sub>."
+    },
+    {
+      "f": "Étagement",
+      "b": "Larguer les étages vides pour alléger le reste de la fusée."
+    },
+    {
+      "f": "Rapport poussée sur poids au décollage",
+      "b": "Il doit être supérieur à 1."
+    },
+    {
+      "f": "Δv jusqu’à l’orbite terrestre basse",
+      "b": "À peu près 9.4 km/s, pertes par gravité et par traînée comprises."
+    },
+    {
+      "f": "Pertes par gravité",
+      "b": "Le Δv dépensé pour soutenir la fusée contre la gravité pendant sa montée."
+    },
+    {
+      "f": "Comburant",
+      "b": "La substance qui fournit l’oxygène pour que le carburant puisse brûler."
+    },
+    {
+      "f": "Ergols",
+      "b": "Le carburant et le comburant ensemble."
+    },
+    {
+      "f": "Pourquoi les fusées fonctionnent dans l’espace",
+      "b": "Elles poussent sur leurs propres gaz, pas sur l’air."
+    },
+    {
+      "f": "Ergols doublés",
+      "b": "Δv augmente, mais de moins du double."
+    },
+    {
+      "f": "Rapport de masse pour 9.4 km/s en un seul étage",
+      "b": "Environ 24.4 avec I<sub>sp</sub> = 300 s, et environ 8.4 avec 450 s."
+    },
+    {
+      "f": "Part d’ergols pour un rapport de masse de 5",
+      "b": "1 − 1/5 = 80 % de la masse au départ."
+    },
+    {
+      "f": "Δv de plusieurs étages",
+      "b": "Additionner le Δv de chaque étage."
+    },
+    {
+      "f": "Δv pour I<sub>sp</sub> = 450 s et un rapport de masse de 5",
+      "b": "7 102 m/s."
+    },
+    {
+      "f": "Charge utile d’une fusée",
+      "b": "Ce qu’elle emporte en orbite, comme un satellite."
+    },
+    {
+      "f": "T/W d’une fusée de 500 000 kg avec 7.5 MN",
+      "b": "7.5 × 10⁶/(500 000 × 9.81) = 1.53."
+    },
+    {
+      "f": "Pesanteur standard g₀",
+      "b": "9.80665 m/s². Elle sert à définir l’impulsion spécifique."
+    },
+    {
+      "f": "Pourquoi la poussée augmente quand une fusée monte",
+      "b": "La pression de l’air extérieur diminue."
+    }
+  ]
 }

@@ -1,0 +1,47 @@
+{
+ "sheet": "Hawaiian_Monk_Seal_Recovery",
+ "source": "data/teacher-sheets/en/Hawaiian_Monk_Seal_Recovery.json",
+ "note": "Answer spec for the scientific gate. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong value, units and citations.",
+ "answers": [
+  {
+   "id": "HMS-480",
+   "ledger_id": "AMD-HMS-001",
+   "inputs": {
+    "share": 0.3,
+    "population": 1600
+   },
+   "formula": "share * population",
+   "units": "seals",
+   "expected": 480,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 480,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "480"
+   ],
+   "require_correct_in_english": false
+  },
+  {
+   "id": "HMS-DIST",
+   "ledger_id": "AMD-HMS-001",
+   "inputs": {
+    "general_ft": 50,
+    "factor": 3
+   },
+   "formula": "general_ft * factor",
+   "units": "ft",
+   "expected": 150,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 150,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "150\\s*(ft|feet)"
+   ],
+   "require_correct_in_english": true
+  }
+ ]
+}
