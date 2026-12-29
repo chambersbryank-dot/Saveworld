@@ -313,7 +313,8 @@ def bank(n, lang, topic):
     pre = getattr(B, 'pre', lambda t: t)
     fe = lambda t: B.sub(tplus.sub_text(pre(t)))  # noqa: E731
     one_iso = lambda x: tplus.iso(x, lang)  # noqa: E731
-    f = lambda t: B.sub(tplus.sub_text((lambda x: p_words(x, one_iso, '\u2066', '\u2069') if lang in RTL and PWORDS.search(x) else one_iso(x))(pre(look(t, lang, n)))))  # noqa: E731
+    # the subscript tags go in after the isolates: a tag at the end of a formula would be cut inside its "&gt;"
+    f = lambda t: B.sub(tplus.sub_text(pre((lambda x: p_words(x, one_iso, '\u2066', '\u2069') if lang in RTL and PWORDS.search(x) else one_iso(x))(look(t, lang, n)))))  # noqa: E731
     quiz = []
     for z, (q, key, a, b, c, why) in zip(en['quiz'], UNITS[n]['quiz'], strict=True):
         by = {fe(x): x for x in (key, a, b, c)}
