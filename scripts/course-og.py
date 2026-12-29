@@ -399,6 +399,331 @@ CIRCUITS = {
 }
 
 
+
+# Dec 29 2026: course-specific cards for the remaining approved courses (Physics II, Year 3 and Year 4), English and
+# Spanish, same approved style. Aerodynamics I's card is made now so it is ready later; the course stays on owner hold.
+def physics2(p):
+    # Electric dipole: field lines from the positive to the negative charge.
+    f,a=begin();P=np.array([3.3,5.]);N=np.array([6.7,5.])
+    for ang in [0,32,-32,64,-64,100,-100,140,-140,180]:
+        th=np.deg2rad(ang);d=np.array([np.cos(th),np.sin(th)])
+        if abs(ang)==180:
+            line(a,P-np.array([0.75,0]),(0.4,5),CY,2);line(a,N+np.array([0.75,0]),(9.6,5),CY,2);continue
+        q=P+0.75*d;pts=[q]
+        for _ in range(4000):
+            E=(q-P)/np.linalg.norm(q-P)**3-(q-N)/np.linalg.norm(q-N)**3
+            E=E/np.linalg.norm(E);q=q+0.03*E;pts.append(q.copy())
+            if np.linalg.norm(q-N)<0.75 or not (0<q[0]<10 and 0<q[1]<10):break
+        pts=np.array(pts);a.plot(pts[:,0],pts[:,1],color=CY,lw=2,alpha=.85)
+        if len(pts)>30:
+            k=len(pts)//2;arrow(a,pts[k-4],pts[k+4],CY,1.6)
+    dot(a,P,.72,RED);dot(a,N,.72,BLUE)
+    a.text(*P,'+',ha='center',va='center',fontsize=30,color='white',weight='bold',zorder=8)
+    a.text(*N,'−',ha='center',va='center',fontsize=30,color='white',weight='bold',zorder=8)
+    save(f,p)
+def thermo(p):
+    # Closed thermodynamic cycle on p-v axes, with heat in and work out.
+    f,a=begin();arrow(a,(1.3,.9),(1.3,9.4),WHITE,2);arrow(a,(1.3,.9),(9.5,.9),WHITE,2)
+    a.text(.75,9.2,'p',color=WHITE,fontsize=24,style='italic');a.text(9.2,.25,'v',color=WHITE,fontsize=24,style='italic')
+    t=np.linspace(0,2*np.pi,300);cx,cy,rx,ry=5.3,5.0,2.9,2.5
+    x=cx+rx*np.cos(t)+.35*np.sin(t);y=cy+ry*np.sin(t)
+    a.fill(x,y,color=BLUE,alpha=.35);a.plot(x,y,color=GOLD,lw=3.5)
+    for k in [40,190]:arrow(a,(x[k],y[k]),(x[k+8],y[k+8]),GOLD,3)
+    arrow(a,(5.3,9.3),(5.3,7.9),RED,3);a.text(5.6,8.6,'Q',color=RED,fontsize=22,style='italic')
+    arrow(a,(8.6,5.0),(9.7,5.0),GR,3);a.text(9.0,5.4,'W',color=GR,fontsize=22,style='italic')
+    save(f,p)
+def fluid(p):
+    # Laminar pipe flow: parabolic velocity profile between pipe walls, with streamlines.
+    f,a=begin();line(a,(.6,8.3),(9.4,8.3),WHITE,5);line(a,(.6,1.7),(9.4,1.7),WHITE,5)
+    ys=np.linspace(1.9,8.1,9)
+    for y in ys:
+        u=3.6*(1-((y-5)/3.1)**2)
+        arrow(a,(2.2,y),(2.2+u,y),CY,2.2)
+    tips=[(2.2+3.6*(1-((y-5)/3.1)**2),y) for y in np.linspace(1.9,8.1,80)]
+    tips=np.array(tips);a.plot(tips[:,0],tips[:,1],color=GOLD,lw=3)
+    line(a,(2.2,1.9),(2.2,8.1),GR,2,ls='--')
+    save(f,p)
+def aircraftperf(p):
+    # Drag polar C_D = C_D0 + k C_L^2 with the tangent from the origin at maximum lift-to-drag ratio.
+    f,a=begin((0,10),(0,10),False);arrow(a,(1.2,.9),(1.2,9.4),WHITE,2);arrow(a,(1.2,.9),(9.5,.9),WHITE,2)
+    a.text(.55,9.0,'C_L',color=WHITE,fontsize=20);a.text(9.0,.25,'C_D',color=WHITE,fontsize=20)
+    cl=np.linspace(-.3,1.6,200);cd=.02+.05*cl**2
+    X=1.2+(cd-.0)/.16*8.0;Y=.9+(cl+.3)/2.0*8.2
+    a.plot(X,Y,color=CY,lw=3.5)
+    clt=np.sqrt(.02/.05);cdt=.02+.05*clt**2
+    s=np.linspace(0,1.45,2);Xt=1.2+(s*cdt/clt)/.16*8.0;Yt=.9+(s+.3)/2.0*8.2
+    a.plot(Xt,Yt,color=GOLD,lw=2.5,ls='--')
+    dot(a,(1.2+(cdt)/.16*8.0,.9+(clt+.3)/2.0*8.2),.2,GR)
+    a.text(1.2+(cdt)/.16*8.0+.35,.9+(clt+.3)/2.0*8.2-0.7,'(L/D)max',color=GR,fontsize=18)
+    save(f,p)
+def structures(p):
+    # Two-cell wing box: front and rear spars, skins and stringers, with shear-flow arrows around the cells.
+    f,a=begin()
+    top=lambda x:6.9-.9*((x-5)/4.2)**2;bot=lambda x:3.1+.9*((x-5)/4.2)**2
+    xs=np.linspace(.8,9.2,120)
+    a.fill_between(xs,bot(xs),top(xs),color=BLUE,alpha=.35)
+    a.plot(xs,top(xs),color=CY,lw=3.5);a.plot(xs,bot(xs),color=CY,lw=3.5)
+    a.plot([.8,.8],[bot(.8),top(.8)],color=CY,lw=3.5);a.plot([9.2,9.2],[bot(9.2),top(9.2)],color=CY,lw=3.5)
+    line(a,(5,bot(5)),(5,top(5)),GR,4)
+    for x in [2.2,3.6,6.4,7.8]:
+        dot(a,(x,top(x)-.28),.13,GOLD);dot(a,(x,bot(x)+.28),.13,GOLD)
+    for cx in [2.9,7.1]:
+        t=np.linspace(0,2*np.pi,100);a.plot(cx+.95*np.cos(t),5+.75*np.sin(t),color=VIOLET,lw=2)
+        arrow(a,(cx+.95,5.05),(cx+.95,4.85),VIOLET,2)
+    save(f,p)
+def orbital(p):
+    # Hohmann transfer: inner and outer circular orbits joined by a transfer half-ellipse (perigee burn, apogee burn).
+    f,a=begin();c=np.array([5.,5.]);t=np.linspace(0,2*np.pi,300)
+    a.add_patch(Circle(c,1.0,color=BLUE,zorder=5));a.add_patch(Circle(c,1.0,fill=False,edgecolor=CY,lw=2,zorder=6))
+    rp,ra=2.2,4.2
+    a.plot(c[0]+rp*np.cos(t),c[1]+rp*np.sin(t),color=WHITE,lw=2,alpha=.75)
+    a.plot(c[0]+ra*np.cos(t),c[1]+ra*np.sin(t),color=WHITE,lw=2,alpha=.75)
+    A=(rp+ra)/2;e=(ra-rp)/(ra+rp)
+    th=np.linspace(0,np.pi,200)  # true anomaly 0 at perigee (left) to pi at apogee (right)
+    r=A*(1-e*e)/(1+e*np.cos(th))
+    a.plot(c[0]+r*np.cos(th+np.pi),c[1]+r*np.sin(th+np.pi),color=GOLD,lw=3.2)
+    P=(c[0]-rp,5.);Q=(c[0]+ra,5.)
+    dot(a,P,.2,GR);dot(a,Q,.2,RED)
+    arrow(a,(P[0],4.9),(P[0],3.5),GR,2.5);arrow(a,(Q[0],5.1),(Q[0],6.5),RED,2.5)
+    save(f,p)
+def numerical(p):
+    # Newton-Raphson root finding: tangent lines stepping from a guess toward the root.
+    f,a=begin((0,10),(0,10),False);arrow(a,(.8,4.6),(9.5,4.6),WHITE,2);arrow(a,(1.6,.6),(1.6,9.4),WHITE,2)
+    g=lambda x:.09*(x-4.2)**3+.35*(x-4.2)          # root at x = 4.2
+    dg=lambda x:.27*(x-4.2)**2+.35
+    xs=np.linspace(-.4,7.4,300);X=lambda x:x+1.6;Y=lambda x:4.6+g(x)
+    a.plot(X(xs),Y(xs),color=CY,lw=3.5)
+    x=7.0
+    for i in range(3):
+        xn=x-g(x)/dg(x)
+        line(a,(X(x),Y(x)),(X(xn),4.6),GOLD,2.2,ls='--')
+        line(a,(X(x),4.6),(X(x),Y(x)),WHITE,1.2,alpha=.5,ls=':')
+        dot(a,(X(x),4.6),.14,GR);x=xn
+    dot(a,(X(4.2),4.6),.17,RED)
+    save(f,p)
+def probstats(p):
+    # Histogram of sampled data with the fitted normal bell curve.
+    f,a=begin();rng=np.random.default_rng(350);s=rng.normal(5,1.45,4000)
+    h,e=np.histogram(s,bins=16,range=(.6,9.4));h=h/h.max()*6.2
+    for i in range(len(h)):
+        a.add_patch(Rectangle((e[i]+.03,1.2),e[i+1]-e[i]-.06,h[i],facecolor=BLUE,edgecolor=CY,lw=1.6,alpha=.8))
+    x=np.linspace(.6,9.4,300);y=1.2+6.2*np.exp(-.5*((x-5)/1.45)**2)
+    a.plot(x,y,color=GOLD,lw=3.5);line(a,(.5,1.2),(9.6,1.2),WHITE,2.5)
+    line(a,(5,1.2),(5,7.6),GR,1.8,ls='--')
+    save(f,p)
+def propulsion(p):
+    # Convergent-divergent (de Laval) rocket nozzle with exhaust plume.
+    f,a=begin();x=np.linspace(0,1,200)
+    top=np.piecewise(x,[x<.35,x>=.35],[lambda u:3.0-1.5*(np.sin(np.pi*u/.7))**1.2,lambda u:1.5+2.3*((u-.35)/.65)**.8])
+    X=.6+6.2*x
+    a.fill_between(X,5+top,5-top,color=BLUE,alpha=.35)
+    a.plot(X,5+top,color=CY,lw=3.5);a.plot(X,5-top,color=CY,lw=3.5)
+    line(a,(.6,8),(0.6,2),CY,3.5)
+    for y in [3.8,5,6.2]:arrow(a,(1.2,y),(2.6,y),WHITE,2)
+    for y,dy in [(5,0),(6.2,1.0),(3.8,-1.0),(6.8,1.8),(3.2,-1.8)]:
+        arrow(a,(7.0,y),(9.6,y+dy*.6),GOLD,2.2)
+    save(f,p)
+def flightdyn(p):
+    # Longitudinal stability and control: aircraft side view with pitch axis, tail and elevator deflection.
+    f,a=begin()
+    body=[(1.0,5.0),(2.0,5.7),(7.4,5.6),(8.8,5.2),(8.8,4.8),(7.4,4.4),(2.0,4.3)]
+    poly(a,body,CY,True,2.5,.55)
+    poly(a,[(3.6,5.0),(5.4,5.0),(6.4,7.6),(5.4,7.6)],BLUE,True,2.5,.8)
+    poly(a,[(7.6,5.5),(8.6,5.5),(9.3,7.3),(8.6,7.3)],BLUE,True,2.5,.8)
+    line(a,(8.5,5.0),(9.7,4.2),GOLD,4)
+    c=(4.6,5.0);dot(a,c,.18,WHITE)
+    t=np.linspace(np.deg2rad(200),np.deg2rad(340),80);a.plot(c[0]+1.5*np.cos(t),c[1]+1.5*np.sin(t),color=GR,lw=2.6)
+    arrow(a,(c[0]+1.5*np.cos(t[-1]),c[1]+1.5*np.sin(t[-1])),(c[0]+1.5*np.cos(t[-1])+.35,c[1]+1.5*np.sin(t[-1])-.25),GR,2.4)
+    arrow(a,(.2,5.0),(1.0,5.0),WHITE,2)
+    for y in [2.2,2.9]:arrow(a,(1.0,y),(3.0,y),CY,1.8)
+    save(f,p)
+def spacecraft(p):
+    # Satellite: central bus, two solar-array wings, dish antenna and Earth below.
+    f,a=begin()
+    a.add_patch(Rectangle((3.9,4.6),2.2,2.4,facecolor=BLUE,edgecolor=CY,lw=3,alpha=.85))
+    for x0 in [.3,6.5]:
+        a.add_patch(Rectangle((x0,4.9),3.2,1.8,facecolor='#1e3a8a',edgecolor=CY,lw=2.4))
+        for k in range(1,4):line(a,(x0+.8*k,4.9),(x0+.8*k,6.7),CY,1.2)
+        line(a,(x0+1.6,4.9),(x0+1.6,6.7),CY,1.2)
+    line(a,(3.5,5.8),(3.9,5.8),WHITE,3);line(a,(6.1,5.8),(6.5,5.8),WHITE,3)
+    line(a,(5,7.0),(5,7.8),WHITE,2.5)
+    t=np.linspace(np.deg2rad(20),np.deg2rad(160),60);a.plot(5+1.1*np.cos(t),7.6+.55*np.sin(t),color=GOLD,lw=3)
+    dot(a,(5,8.25),.1,GOLD)
+    a.add_patch(Circle((5,-3.2),4.6,color=BLUE,alpha=.6));a.add_patch(Circle((5,-3.2),4.6,fill=False,edgecolor=GR,lw=2.5))
+    save(f,p)
+def heattransfer(p):
+    # Three modes side by side: conduction through a wall (temperature drop), convection currents, radiation from a hot surface.
+    f,a=begin()
+    # conduction: composite wall, hot on the left
+    cols=['#fb7185','#f59e0b','#fde047']
+    for i,cx in enumerate(cols):
+        a.add_patch(Rectangle((.5+i*.75,2.6),.75,4.6,facecolor=cx,edgecolor=WHITE,lw=1.4,alpha=.8))
+    a.plot([.5,1.25,2.0,2.75],[9.2,8.5,8.1,7.8],color=WHITE,lw=2.4,marker='o',ms=5)
+    arrow(a,(2.9,4.9),(3.6,4.9),RED,2.6)
+    # convection: rising wavy currents over a warm plate
+    line(a,(4.1,2.2),(6.5,2.2),RED,5)
+    for x0 in [4.6,5.4,6.2]:
+        t=np.linspace(0,3*np.pi,120);a.plot(x0+.22*np.sin(t),2.6+5.2*t/(3*np.pi),color=CY,lw=2.2)
+        arrow(a,(x0+.0,7.3),(x0+.0,7.9),CY,2)
+    # radiation: hot surface emitting wavy rays
+    a.add_patch(Rectangle((7.3,2.4),.6,5.0,facecolor='#fb7185',edgecolor=WHITE,lw=1.4,alpha=.85))
+    for ang in [-32,-16,0,16,32]:
+        th=np.deg2rad(ang);L=1.9
+        u=np.linspace(0,L,80);w=.09*np.sin(u*14)
+        dx,dy=np.cos(th),np.sin(th);px,py=-dy,dx
+        a.plot(8.0+u*dx+w*px,4.9+u*dy+w*py,color=GOLD,lw=2.2)
+        arrow(a,(8.0+(L-.15)*dx,4.9+(L-.15)*dy),(8.0+(L+.15)*dx,4.9+(L+.15)*dy),GOLD,2)
+    save(f,p)
+def avionics(p):
+    # Systems block diagram: sensors feed a flight computer that drives actuators, with feedback.
+    f,a=begin()
+    def box(x,y,w,h,c):a.add_patch(FancyBboxPatch((x,y),w,h,boxstyle='round,pad=.08,rounding_size=.25',facecolor=BLUE,edgecolor=c,lw=2.8,alpha=.85))
+    for y in [7.2,4.6,2.0]:box(.5,y,2.2,1.3,CY)
+    box(4.0,4.2,2.4,2.1,GOLD)
+    for y in [6.4,2.8]:box(7.5,y,2.1,1.3,GR)
+    for y in [7.85,5.25,2.65]:arrow(a,(2.8,y),(3.95,5.25+(y-5.25)*.25),CY,2.2)
+    arrow(a,(6.5,5.6),(7.45,7.0),GOLD,2.2);arrow(a,(6.5,4.9),(7.45,3.45),GOLD,2.2)
+    line(a,(8.55,2.7),(8.55,1.0),VIOLET,2.2);line(a,(8.55,1.0),(1.6,1.0),VIOLET,2.2);arrow(a,(1.6,1.0),(1.6,1.9),VIOLET,2.2)
+    for q,t in [((1.6,7.85),'IMU'),((1.6,5.25),'GNSS'),((1.6,2.65),'ADC'),((5.2,5.25),'FCC')]:
+        a.text(*q,t,color=WHITE,weight='bold',size=17,ha='center',va='center')
+    save(f,p)
+def sustainable(p):
+    # Aircraft with a downward pathway of emissions bars toward net zero.
+    f,a=begin()
+    a.add_patch(FancyBboxPatch((1.2,7.3),6.2,.9,boxstyle='round,pad=.05,rounding_size=.45',facecolor=BLUE,edgecolor=CY,lw=2.6,alpha=.85))
+    poly(a,[(7.4,7.3),(7.4,8.2),(8.9,7.75)],CY,True,2,.7)
+    poly(a,[(3.6,7.6),(5.0,7.6),(3.2,9.4),(2.4,9.4)],CY,True,2,.8)
+    poly(a,[(3.8,7.5),(5.0,7.5),(3.6,6.2),(2.9,6.2)],CY,True,2,.8)
+    poly(a,[(1.3,8.1),(2.0,8.1),(1.2,9.2),(0.7,9.2)],CY,True,2,.8)
+    hs=[4.6,3.7,2.8,1.9,1.0]
+    for i,h in enumerate(hs):
+        a.add_patch(Rectangle((1.0+i*1.7,1.0),1.2,h,facecolor=GR if i==4 else BLUE,edgecolor=GR,lw=2,alpha=.85))
+    arrow(a,(1.4,6.3),(8.6,2.4),GOLD,2.6)
+    line(a,(.6,1.0),(9.6,1.0),WHITE,2.5)
+    save(f,p)
+def aero1(p):
+    # Finite wing: planform with wingtip vortices and the trailing vortex sheet (induced drag).
+    f,a=begin()
+    poly(a,[(1.2,6.2),(8.8,6.2),(8.0,7.8),(2.0,7.8)],BLUE,True,2.5,.6)
+    for q in [[(1.2,6.2),(8.8,6.2),(8.0,7.8),(2.0,7.8),(1.2,6.2)]]:
+        for u,v in zip(q,q[1:]):line(a,u,v,CY,2.8)
+    for y in [8.6,9.2]:arrow(a,(3.5,y),(6.5,y),WHITE,1.8)
+    for x,sgn in [(1.2,-1),(8.8,1)]:
+        t=np.linspace(0,3.5*np.pi,160);r=.15+.22*t/(3.5*np.pi)
+        a.plot(x+sgn*r*np.cos(t)*1.6,5.6-3.6*t/(3.5*np.pi)+r*np.sin(t),color=GOLD,lw=2.4)
+    for x in np.linspace(2.2,7.8,6):
+        line(a,(x,6.2),(x+.0,2.2),VIOLET,1.4,alpha=.6,ls='--')
+    arrow(a,(5,4.6),(5,3.0),GR,2.6)
+    save(f,p)
+
+PHYS2 = {
+ 'en': ('Physics II + Lab', 'PHYS 210/210L · Electricity and magnetism',
+        ['Charge, electric fields and Gauss’s law', 'Potential, capacitance and DC circuits', 'Magnetic fields and induction', 'AC circuits and Maxwell’s equations']),
+ 'es': ('Física II + Laboratorio', 'PHYS 210/210L · Electricidad y magnetismo',
+        ['Carga, campos eléctricos y ley de Gauss', 'Potencial, capacitancia y circuitos de CC', 'Campos magnéticos e inducción', 'Circuitos de CA y ecuaciones de Maxwell']),
+}
+THERMO = {
+ 'en': ('Thermodynamics', 'ENGR 320 · Energy, entropy and cycles',
+        ['Properties, work and heat', 'First and second laws', 'Entropy and exergy', 'Gas, vapor and refrigeration cycles']),
+ 'es': ('Termodinámica', 'ENGR 320 · Energía, entropía y ciclos',
+        ['Propiedades, trabajo y calor', 'Primera y segunda ley', 'Entropía y exergía', 'Ciclos de gas, vapor y refrigeración']),
+}
+FLUID = {
+ 'en': ('Fluid Mechanics', 'ENGR 330 · Fluids at rest and in motion',
+        ['Fluid statics and buoyancy', 'Bernoulli and momentum', 'Pipe flow and pumps', 'Drag, lift and open channels']),
+ 'es': ('Mecánica de fluidos', 'ENGR 330 · Fluidos en reposo y en movimiento',
+        ['Estática de fluidos y flotación', 'Bernoulli y cantidad de movimiento', 'Flujo en tuberías y bombas', 'Arrastre, sustentación y canales abiertos']),
+}
+ACPERF = {
+ 'en': ('Aircraft Performance', 'AERO 320 · Climb, range and field performance',
+        ['Atmosphere, airspeeds and drag polar', 'Climb, glide, range and endurance', 'Takeoff, landing and turning flight', 'Electric, hybrid and sustainable aircraft']),
+ 'es': ('Actuaciones de aeronaves', 'AERO 320 · Ascenso, alcance y despegue',
+        ['Atmósfera, velocidades y polar', 'Ascenso, planeo, alcance y autonomía', 'Despegue, aterrizaje y virajes', 'Aviones eléctricos, híbridos y sostenibles']),
+}
+STRUCT = {
+ 'en': ('Aerospace Structures', 'AERO 330 · Wings, shells and composites',
+        ['Flight loads and wing bending', 'Shear flow and torsion', 'Buckling and pressurized shells', 'Composites, fatigue and damage tolerance']),
+ 'es': ('Estructuras aeroespaciales', 'AERO 330 · Alas, cáscaras y compuestos',
+        ['Cargas en vuelo y flexión del ala', 'Flujo de cortante y torsión', 'Pandeo y cáscaras presurizadas', 'Compuestos, fatiga y tolerancia al daño']),
+}
+ORBIT = {
+ 'en': ('Orbital Mechanics', 'AERO 340 · Orbits and maneuvers',
+        ['Two-body problem and orbital elements', 'Hohmann transfers and plane changes', 'Perturbations and ground tracks', 'Interplanetary flight and debris']),
+ 'es': ('Mecánica orbital', 'AERO 340 · Órbitas y maniobras',
+        ['Problema de dos cuerpos y elementos', 'Transferencias de Hohmann y de plano', 'Perturbaciones y trazas terrestres', 'Vuelo interplanetario y basura espacial']),
+}
+NUM = {
+ 'en': ('Numerical Methods', 'MATH 340 · Computation and error',
+        ['Roots, linear systems and iteration', 'Interpolation and least squares', 'Numerical integration and ODEs', 'Finite differences and optimization']),
+ 'es': ('Métodos numéricos', 'MATH 340 · Cálculo numérico y error',
+        ['Raíces, sistemas lineales e iteración', 'Interpolación y mínimos cuadrados', 'Integración numérica y EDOs', 'Diferencias finitas y optimización']),
+}
+PROB = {
+ 'en': ('Probability & Statistics', 'MATH 350 · Data, inference and risk',
+        ['Describing data and probability rules', 'Bayes, binomial and normal models', 'Confidence intervals and hypothesis tests', 'Regression, reliability and risk']),
+ 'es': ('Probabilidad y estadística', 'MATH 350 · Datos, inferencia y riesgo',
+        ['Descripción de datos y probabilidad', 'Bayes y modelos binomial y normal', 'Intervalos de confianza y pruebas', 'Regresión, fiabilidad y riesgo']),
+}
+PROPU = {
+ 'en': ('Propulsion', 'AERO 410 · Jets, rockets and efficiency',
+        ['Thrust, Brayton cycle and nozzles', 'Turbojets, turbofans and turboprops', 'Rockets and specific impulse', 'Sustainable propulsion and hydrogen']),
+ 'es': ('Propulsión', 'AERO 410 · Reactores, cohetes y eficiencia',
+        ['Empuje, ciclo Brayton y toberas', 'Turborreactores y turbofanes', 'Cohetes e impulso específico', 'Propulsión sostenible e hidrógeno']),
+}
+FDC = {
+ 'en': ('Flight Dynamics & Controls', 'AERO 420 · Stability and control',
+        ['Axes, static stability and trim', 'Equations of motion and modes', 'Feedback, PID and root locus', 'Spacecraft attitude control']),
+ 'es': ('Dinámica de vuelo y control', 'AERO 420 · Estabilidad y control',
+        ['Ejes, estabilidad estática y compensación', 'Ecuaciones del movimiento y modos', 'Realimentación, PID y lugar de raíces', 'Control de actitud de naves espaciales']),
+}
+SCD = {
+ 'en': ('Spacecraft Design', 'AERO 430 · Missions and subsystems',
+        ['Mission requirements and orbits', 'Power, thermal control and structures', 'Propulsion and attitude control', 'Communications, testing and end of life']),
+ 'es': ('Diseño de naves espaciales', 'AERO 430 · Misiones y subsistemas',
+        ['Requisitos de misión y órbitas', 'Energía, control térmico y estructuras', 'Propulsión y control de actitud', 'Comunicaciones, ensayos y fin de vida']),
+}
+HT = {
+ 'en': ('Heat Transfer', 'AERO 440 · Conduction, convection, radiation',
+        ['Conduction, resistance and fins', 'Forced and natural convection', 'Heat exchangers', 'Radiation exchange and heat pumps']),
+ 'es': ('Transferencia de calor', 'AERO 440 · Conducción, convección, radiación',
+        ['Conducción, resistencia y aletas', 'Convección forzada y natural', 'Intercambiadores de calor', 'Intercambio radiativo y bombas de calor']),
+}
+AVS = {
+ 'en': ('Avionics & Systems Engineering', 'AERO 450 · Avionics and systems',
+        ['Life cycle, requirements and architecture', 'Reliability, redundancy and safety', 'Sensors, GNSS and Kalman filtering', 'ADS-B and real-time flight software']),
+ 'es': ('Aviónica y sistemas', 'AERO 450 · Aviónica y sistemas',
+        ['Ciclo de vida, requisitos y arquitectura', 'Fiabilidad, redundancia y seguridad', 'Sensores, GNSS y filtro de Kalman', 'ADS-B y software de vuelo en tiempo real']),
+}
+SUST = {
+ 'en': ('Sustainable Aviation', 'AERO 470 · Efficiency, fuels and climate',
+        ['Aviation, climate and CO₂', 'Aerodynamic and engine efficiency', 'Sustainable fuels, electric and hydrogen', 'Contrails, operations and net zero']),
+ 'es': ('Aviación sostenible', 'AERO 470 · Eficiencia, combustibles y clima',
+        ['Aviación, clima y CO₂', 'Eficiencia aerodinámica y de motores', 'Combustibles sostenibles, eléctricos e hidrógeno', 'Estelas, operaciones y cero neto']),
+}
+AERO1 = {
+ 'en': ('Aerodynamics I', 'AERO 310 · Airfoils, wings and flow',
+        ['Bernoulli, potential flow and airfoils', 'Thin airfoil theory', 'Finite wings and induced drag', 'Boundary layers and shock waves']),
+ 'es': ('Aerodinámica I', 'AERO 310 · Perfiles, alas y flujo',
+        ['Bernoulli, flujo potencial y perfiles', 'Teoría de perfiles delgados', 'Alas finitas y resistencia inducida', 'Capas límite y ondas de choque']),
+}
+NEW_COURSES = {
+    'physics-ii': (physics2, PHYS2, '20261229'),
+    'thermodynamics': (thermo, THERMO, '20261229'),
+    'fluid-mechanics': (fluid, FLUID, '20261229'),
+    'aircraft-performance': (aircraftperf, ACPERF, '20261229'),
+    'aerospace-structures': (structures, STRUCT, '20261229'),
+    'orbital-mechanics': (orbital, ORBIT, '20261229'),
+    'numerical-methods': (numerical, NUM, '20261229'),
+    'probability-statistics': (probstats, PROB, '20261229'),
+    'propulsion': (propulsion, PROPU, '20261229'),
+    'flight-dynamics-controls': (flightdyn, FDC, '20261229'),
+    'spacecraft-design': (spacecraft, SCD, '20261229'),
+    'heat-transfer': (heattransfer, HT, '20261229'),
+    'avionics-systems-engineering': (avionics, AVS, '20261229'),
+    'sustainable-aviation': (sustainable, SUST, '20261229'),
+    'aerodynamics-i': (aero1, AERO1, '20261229'),
+}
+
 COURSES = {  # key: (visual, text per language, date in the file name)
     'physics-i': (phys1_visual, PHYS1, '20261217'),
     'calculus-i': (calc1_visual, CALC1, '20261217'),
@@ -415,6 +740,7 @@ COURSES = {  # key: (visual, text per language, date in the file name)
     'mechanics-of-materials': (mechanics, MOM, '20261224'),
     'linear-algebra': (linalg, LINALG, '20261224'),
     'circuits': (circuits, CIRCUITS, '20261224'),
+    **NEW_COURSES,
 }
 
 
