@@ -1,0 +1,108 @@
+The mean and the median, and when each one is the better summary.
+Sample spaces, events and the axioms behind this unit’s rules.
+Conditional probability, total probability and Bayes’ rule. Compare them with this unit’s fault-sensor example.
+Random variables, probability mass functions and expected value.
+Densities, cumulative distribution functions and the normal distribution.
+The central limit theorem and how to use it, including normal estimates for a binomial like the one in Try it 6.4.
+How estimates are made from data, leading to confidence intervals. Harder than this unit; watch it after the worked examples.
+Hypothesis tests from the last lecture of an MIT course. Harder than this unit.
+Linear regression, followed by an introduction to hypothesis testing. Harder than this unit.
+Reliability of series and parallel systems, including parts with a Weibull life.
+Probability & Statistics Toolkit
+Short refreshers on significant figures, scaling, derivatives, integrals and logarithms that Probability & Statistics uses every week, with worked examples and practice you can check on this page. They add to the textbooks and do not replace them: each one names the section to read.
+Each proportion holds only while everything else stays fixed. Wind power ∝ v³ for a fixed air density and rotor area; gravity ∝ 1/r² outside a planet of fixed mass; a pendulum’s period ∝ √L for small swings; a spring’s period ∝ √m for an ideal spring. In this course, the standard error of a mean ∝ 1/√n for independent values: take four times the data and it falls to half.
+The derivative f′(x) is the slope of the tangent line. In this course a density is the derivative of its cumulative distribution function, f(x) = F′(x), and the least-squares line comes from setting two derivatives to zero.
+For motion along a line, the work of a force is W = ∫Fₓ dx, with Fₓ the part of the force along the line. Unit 5 uses the same idea for probability: the chance of a range of values is the integral of the density over it. An outside force that slowly stretches an ideal spring from 0 to x is F = kx, so its work is ½kx².
+The power rule ∫tⁿ dt = tⁿ⁺¹/(n + 1) + C holds for every power except n = −1. The integral of 1/t is ln|t| + C, so a rate like 1/t leads to a logarithm.
+eˣ and ln x undo each other. For positive numbers, logarithms turn products into sums and powers into multiples, and ln(a/b) = ln a − ln b. This course uses them to turn a 30-year probability into a yearly rate and to find how many trials are enough.
+To solve for a quantity raised to a power, take the matching root of both sides: t³ = 8 gives t = 8^(1/3) = 2. To solve for an exponent, take logarithms: 0.98ⁿ = 0.05 gives n = ln 0.05/ln 0.98 = 148.3.
+The sample variance s² = Σ(x − x̄)²/(n − 1) measures spread; s, its square root, has the data’s units. Dividing by n − 1 corrects for using x̄ instead of the true mean, so that s² is right on average for independent samples.
+Find the quartiles of 11, 12, 12, 13, 13, 14, 15, 16, 29 and apply the 1.5 IQR rule (sample data).
+The median is 13. Lower half: 11, 12, 12, 13, so Q1 = 12. Upper half: 14, 15, 16, 29, so Q3 = 15.5.
+IQR = 15.5 − 12 = 3.5, and 1.5 × 3.5 = 5.25.
+Fences: 12 − 5.25 = 6.75 and 15.5 + 5.25 = 20.75.
+29 lies above 20.75, so it is flagged. Software may use a slightly different quartile rule.
+Deviations from x̄ are a little smaller than deviations from the true mean; n − 1 corrects the bias.
+A and B are independent if P(A and B) = P(A)P(B); then knowing that one happened tells you nothing about the other.
+Independent events
+At least one, n independent trials
+Eight test sites are available. In how many ways can you pick 3 of them, and in how many ways can you visit 3 of them in order?
+Unordered: C(8, 3) = 8!/(3! × 5!) = 56.
+Ordered: 8 × 7 × 6 = 336, which is 56 × 3!.
+56 selections and 336 ordered visits.
+In this model each year has the same chance, whatever happened before.
+The USGS notes that in the 1960s the United States chose the 1-percent annual exceedance probability flood as the basis for the National Flood Insurance Program. This unit’s complement rule shows that a home exactly at the edge of that zone has about a 26% chance of at least one such flood in 30 years, if the years are independent and the chance stays the same. Homes lower down face more.
+: Free MIT readings and problem sets. Credit:
+The USGS, using the Uniform California Earthquake Rupture Forecast 3, gives 30-year probabilities of 72% for a magnitude 6.7 earthquake in the San Francisco Bay region and 60% in the Los Angeles region. For magnitude 7 the figures are 51% and 46%.
+Turned into yearly chances, the magnitude 6.7 figures are about 4% for the Bay region and 3% for the Los Angeles region. On that scale, earthquakes can be compared with other hazards such as floods.
+Poisson: counts of independent events at an average of λ per interval. P(X = k) = e^(−λ)λᵏ/k!, mean and variance both λ.
+NOAA sizes its hurricane forecast cone so two-thirds of historical track errors fall inside. Over 9 independent forecasts for the same lead time, find the expected number inside and P(all 9 inside).
+So at any one of those forecast times, the storm’s center should fall outside its circle about one time in three. The cone also says nothing about the size of the storm, so being outside it does not mean being safe.
+For a continuous variable, probabilities are areas under the density f(x); the CDF F(x) = P(X ≤ x). The simplest case is the uniform distribution on [a, b]: density 1/(b − a) and mean (a + b)/2.
+Concrete strengths are normal with mean 40 MPa and standard deviation 4 MPa (sample values). What share falls below 35 MPa?
+About 10.6%.
+For independent values, the standard error of the mean is σ/√n: four times the data halves it.
+Central limit theorem: for large n, the mean of independent values with a finite standard deviation is approximately normal, whatever the shape of the data.
+Standard error, independent values
+Central limit theorem, large n
+n = 1.96² × 0.25/0.05² = 384.2. Round up.
+385 runs.
+A 95% level means that about 95% of intervals built this way contain the true value; it is not a 95% chance for one computed interval.
+Treat the five increases as independent and roughly normal.
+Margin = 2.776 × 0.564/√5 = 0.70.
+2.628 ± 0.70: from 1.93 to 3.33 ppm/yr.
+NOAA says 22 of the 31 Atlantic seasons since 1995 were above normal. Give a 95% interval for the chance of an above-normal season, treating the seasons as independent with the same chance.
+SE = √(0.710 × 0.290/31) = 0.0815, and 1.96 × 0.0815 = 0.160.
+σ is estimated from only a few values, so the interval must be wider.
+NOAA’s Climate Prediction Center outlook for the 2026 Atlantic season, updated August 6, gave a 75% chance of a below-normal season, 20% near-normal and 5% above-normal, and a 70% probability for each range, including 7–13 named storms and 2–6 hurricanes.
+NOAA explained that the season was expected to fall within these ranges in 7 out of 10 seasons with similar conditions, which is exactly how a 70% interval should be read. It also stresses that it only takes one hurricane to cause a disaster.
+Test H₀: μ = 2 ppm/yr against μ > 2 for the five CO₂ increases (x̄ = 2.628, s = 0.564), treating them as independent and roughly normal.
+With 4 degrees of freedom the one-sided p-value is 0.034.
+t = 2.49 is above the one-sided 5% cutoff of 2.132: reject H₀. With only five values, treat this as moderate evidence.
+p ≈ 2.06 × 10⁻⁵, so chance alone is a poor explanation. The evidence is weaker than it looks, because 1995 was chosen as the start after seeing the data and neighbouring seasons are not fully independent.
+Name two ways to raise the power of a test for a given effect.
+Collect more data, or accept a larger α. Less noisy measurements also help.
+NOAA’s Climate Prediction Center reported in August 2026 that since the current Atlantic high-activity era began in 1995, 22 of 31 seasons (71%) were above normal, 5 (16%) near normal and 4 (13%) below normal.
+NOAA also links strong El Niño events with quiet Atlantic seasons: in its records since 1950 almost all of them came with below-normal activity, and the exception it names, 1965, was near normal. Testing patterns like these against chance helps forecasters decide which signals belong in an outlook.
+For a straight-line fit, R² = r² is the share of the variation in y that the line accounts for.
+Share accounted for, straight-line fit
+NOAA notes that the Mauna Loa data are taken at an altitude of 3400 m and may differ from the global average at the surface. When the volcano erupted in late November 2022, measurements stopped there; from December 2022 until early July 2023 the data come from Maunakea, about 21 miles to the north.
+Series systems need every part: R = R₁R₂…Rₙ for independent parts, which is never better than the weakest part.
+Parallel (redundant) systems need only one: R = 1 − (1 − R₁)(1 − R₂)…, for independent parts.
+Risk combines probability and consequence, for example as an expected yearly loss. Redundancy lowers the probability, but far less when one common cause can stop every unit.
+Series system, independent parts
+Parallel system, independent parts
+A bearing follows a Weibull model with shape β = 2 and scale η = 10,000 h (sample values). Find its reliability at 2000 h.
+R = 0.961. The shape is above 1, so wear-out makes failure more likely with age.
+A building faces a 1% yearly chance of a flood that would cost $80,000 (sample values). Find the expected yearly loss, and the saving from a warning system that cuts the damage by 25%.
+Expected loss = 0.01 × 80,000 = $800 per year.
+Saving = 0.25 × 800 = $200 per year.
+$800 per year, with a saving of $200 per year.
+It is never better than its weakest part.
+NOAA’s 2026 hurricane outlook reminded residents, businesses and governments that hurricane-related disasters can occur in any season, even one with low activity, and that coastal communities should prepare every year regardless of the outlook.
+NOAA’s Mauna Loa monthly mean was 429.18 ppm in November 2026.
+NOAA sizes its hurricane cone so that two-thirds of past track errors fall inside.
+0.233 to 0.288
+0.2603 − 0.0278 = 0.2325 and 0.2603 + 0.0278 = 0.2881.
+b₁ = Sxy/Sxx = 4516.9/2800 = 1.6132.
+Residual 2020 = 414.21 − (310.150 + 1.6132 × 60) = 7.27.
+NOAA notes that Mauna Loa samples air at 3400 m, which may differ from the global average at the surface.
+Addition rule; AB means both happen
+Constant rate from a t-year probability
+Exponential, constant rate
+t interval, roughly normal data
+Proportion interval, large n
+Sample size, round up
+Central limit theorem
+Means of large independent samples are approximately normal.
+Poisson distribution
+Counts of independent events in an interval.
+Need a refresher? Review {links} in the Probability &amp; Statistics Toolkit, or go back to {back}.
+License:
+The course textbook; linked, not reproduced here.
+. Linked for free study only; Saving Planets is not affiliated with or endorsed by NPTEL or IIT Madras.
+Linked as a reading; not reproduced here.
+. Linked for free study only; Saving Planets is not affiliated with or endorsed by NPTEL or IIT Kharagpur.
+MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)
+MIT OpenCourseWare
+NOAA Global Monitoring Laboratory: Trends in atmospheric CO₂ (Mauna Loa)

@@ -1,0 +1,143 @@
+a graph
+one measurement
+a sample
+a population
+A parameter describes…
+A statistic is the matching number computed from a sample.
+normal
+random
+more precise
+biased
+A survey asks only people who visit a park. For the whole city, the result is likely to be…
+Park visitors may differ from everyone else, and a bigger sample would not fix it.
+σ = 20 and n = 100 independent values. The standard error of the mean is…
+To cut a standard error to one third, multiply the data by…
+SE falls like 1/√n.
+the population itself
+the data in one sample
+how x̄ varies from sample to sample
+a list of random numbers
+The sampling distribution of x̄ is…
+Picture taking the same size of sample many times.
+the population
+averages of many independent values
+small biased samples
+every single data value
+The central limit theorem is about the shape of…
+The raw data keep their own shape.
+just as skewed
+all equal
+uniform
+close to normal
+Raw data are strongly skewed. Averages of 100 independent values will be…
+The more skewed the data, the larger n must be, but 100 is usually enough.
+the average settles near the true mean
+the data become normal
+a run of losses must be followed by wins
+every value gets closer to the mean
+The law of large numbers says that as n grows…
+It describes the long-run average, not the next result.
+A Monte Carlo estimate from 100 runs has SE 0.04. About what SE do 10,000 runs give?
+100 times the runs gives one tenth of the SE.
+the bias of the sample
+the spread of an estimate
+the spread of single values
+the size of the population
+SE and σ differ because SE measures…
+σ stays fixed as n grows, and SE shrinks.
+a wrong model or input
+too many runs
+a small standard error
+using a computer
+A Monte Carlo result is precise but wrong. The most likely cause is…
+More runs reduce random error only.
+A die has σ = 1.708. The mean of 4 independent rolls has SE…
+Doubling the sample size cuts the standard error by about…
+1/√2 = 0.707, a drop of about 29%.
+measured in SI units
+larger than 100
+strongly dependent on one another
+from a skewed population
+σ/√n is not valid when the values are…
+Neighbouring days or places can repeat the same information.
+volunteers only
+every group of n the same chance of being picked
+the first n items on the list
+equal numbers from each street
+A simple random sample gives…
+Random choice removes the picker’s judgment.
+A simulation gives 30 hits in 1000 runs. p̂ is…
+How many runs give a standard error of 0.01 when p = 0.5?
+many plausible versions of the record
+a list of station names
+a forecast for next year
+one corrected record
+NASA publishes an uncertainty ensemble with GISTEMP. An ensemble is…
+The spread across versions shows how sure the record is.
+Averaging 25 independent readings turns σ = 5 into a standard error of…
+the error of a simulation
+the width of a confidence interval
+bias in how the sample was chosen
+random scatter in the average
+A larger sample does not help with…
+Only a better sampling method fixes bias.
+Population
+The whole group you want to know about.
+Sample
+The part of the population you measure.
+Parameter and statistic
+A parameter describes the population. A statistic is computed from a sample.
+Standard error of the mean
+σ/√n for independent values.
+Halving the standard error
+Takes four times the data.
+Central limit theorem in one line
+Averages of many independent values are close to normal.
+What the theorem needs
+Independent values, a finite standard deviation and a large enough n.
+Law of large numbers
+Long-run averages settle near the true mean.
+Sampling distribution
+The distribution of a statistic over repeated samples.
+Simple random sample
+Every group of n items has the same chance of being chosen.
+Sampling bias
+A choice of sample that favors some of the population.
+Monte Carlo method
+Repeat a random experiment on a computer and count.
+Standard error of a simulated chance
+Runs for SE = 0.05 at p = 0.5
+Two kinds of error in a simulation
+Random error, which more runs reduce, and model error, which they do not.
+σ of one fair die
+Continuity correction
+Shift by 0.5 when a normal curve stands in for whole counts.
+Mean of x̄
+The population mean μ.
+Averages of 100 dice: standard error
+Spreadsheet function for a random number
+RAND(), uniform between 0 and 1.
+Bias
+A tendency to miss the true value in one direction.
+The settling of long-run averages near the true mean.
+Parameter
+A number that describes a population.
+The whole group of interest.
+The part of a population that is measured.
+A sample in which every group of n items is equally likely.
+Statistic
+A number computed from a sample.
+Independent readings have a standard deviation of 12 units (sample value). Find the standard error of the mean of 36 readings, then the number of readings that would halve it.
+SE = σ/√n. Halving SE takes four times the data.
+SE = 12/√36 = 2.0 units.
+For SE = 1.0: n = (12/1.0)² = 144.
+SE = 2.0 units, and 144 readings bring it down to 1.0.
+The readings in Try it 6.1 have a true mean of 50. Find the chance that the mean of 36 readings is above 52.
+Use the central limit theorem with the standard error, not with σ.
+About 15.9%. A single reading would be above 52 much more often.
+A flood simulation of 10,000 independent runs overtops a levee in 1240 of them (sample values). Estimate the chance and its standard error.
+p̂ is hits over runs, and SE = √(p̂(1 − p̂)/N).
+0.124 with a standard error of 0.0033. This covers only the simulation’s random error. A wrong model stays wrong however many runs you make.
+Estimate the chance of 60 or more heads in 100 flips of a fair coin with a normal curve.
+The mean is 50 and σ = 5. Start the area at 59.5, because whole counts are being replaced by a smooth curve.
+About 2.9%. The exact binomial answer is 0.0284.

@@ -1,0 +1,154 @@
+the chance that the sample is random
+how often the method captures the true value
+the share of the data inside the interval
+the chance that this interval is right
+A 95% confidence level describes…
+The true value is fixed. The intervals vary from sample to sample.
+40 to 43
+37 to 43
+34 to 46
+38.5 to 41.5
+An interval is 40 ± 3. It runs from…
+Subtract and add the margin.
+the same
+narrower
+centered elsewhere
+wider
+With the same data, a 99% interval compared with a 95% interval is…
+More confidence takes a larger critical value.
+σ is known exactly
+n is above 1000
+the data are proportions
+σ is estimated by s
+Use t in place of z for a mean when…
+The gap matters most for small n.
+A sample has n = 15. The t interval for its mean uses how many degrees of freedom?
+rises toward 2.776
+falls toward 0
+falls toward 1.96
+stays the same
+As n grows, the t critical value for 95%…
+s becomes a better estimate of σ.
+The 95% t value for 4 degrees of freedom is 2.776. If s = 2 and n = 5, the margin is about…
+four times the data
+half the data
+ten times the data
+twice the data
+To halve a margin of error, take…
+The margin falls like 1/√n.
+the poll is biased by 3%
+a majority is certain
+the true share could plausibly be below 50%
+95% of people were asked
+A poll finds 52% ± 3% (95%). The best reading is…
+49% to 55% includes values below half.
+a badly chosen sample
+the size of the sample
+random sampling error
+the confidence level
+The margin of error in a poll does not cover…
+It assumes a random sample and honest answers.
+Which p needs the largest sample for a given margin?
+p(1 − p) is largest at 0.5.
+A sample-size formula gives n = 384.2. You should use…
+Rounding down would leave the margin a little too wide.
+n is large
+p̂ is near 0.5
+the sample is random
+there are only a few successes or failures
+The simple proportion interval p̂ ± z√(p̂(1 − p̂)/n) is unreliable when…
+A common guide is at least 10 of each.
+never
+1 time in 20
+7 times in 10
+3 times in 10
+NOAA gives a 70% chance that the season’s count falls in a range. In similar seasons, the count should fall outside it about…
+A 95% interval is built from each of 200 independent samples. About how many miss the true value?
+5% of 200 is 10.
+A 95% interval for the mean CO₂ increase is 1.93 to 3.33 ppm per year. The midpoint is…
+(1.93 + 3.33)/2 = 2.63, the sample mean.
+A higher critical value
+Less variable measurements
+Fewer readings
+A larger s
+Which change makes an interval narrower at the same confidence?
+The margin is proportional to s.
+too small
+too large
+exactly right
+negative
+Yearly data that follow one another closely make σ/√n…
+Dependent values carry less information than the count suggests.
+The critical value for a 90% z interval is…
+5% lies above 1.645 and 5% below −1.645.
+where most single values lie
+how precise the estimate is
+the effect of sample size
+a plausible range for the mean
+A confidence interval for a mean does not tell you…
+The spread of single values needs s, not the standard error.
+Shape of a confidence interval
+Estimate ± critical value × standard error.
+Meaning of 95% confidence
+About 95% of intervals built this way contain the true value.
+Margin of error
+Critical value × standard error, or half the width of the interval.
+t interval for a mean
+x̄ ± t s/√n with n − 1 degrees of freedom.
+z for 95%
+z for 90%
+z for 99%
+t for 95% with 4 degrees of freedom
+t for 95% with 9 degrees of freedom
+Interval for a proportion
+Sample size for a mean
+(zσ/E)², rounded up.
+Sample size for a proportion
+z²p(1 − p)/E², rounded up.
+Safest guess for p when planning
+0.5, which gives the largest sample.
+Assumptions of a t interval
+Independent data, and roughly normal when n is small.
+More confidence, same data
+A wider interval.
+What an interval does not cover
+Bias, bad measurements or a poor sample.
+Interval for the mean CO₂ increase
+2.63 ± 0.70 ppm per year at 95%, from five years.
+Degrees of freedom for one mean
+Sample for ±5% at 95%, no idea of p
+Reading a 70% range
+It should hold in about 7 of 10 similar cases.
+Confidence level
+How often the method captures the true value, over many samples.
+Critical value
+The number of standard errors used for a chosen confidence level.
+Degrees of freedom
+The amount of independent information left to estimate spread.
+Interval estimate
+A range of plausible values for a parameter.
+Half the width of a confidence interval.
+Point estimate
+A single best value for a parameter.
+Proportion
+The share of a group that has some property.
+t distribution
+A bell curve with heavier tails, used when σ is estimated from the data.
+Ten water samples average 24.3 mg/L with s = 1.2 mg/L (sample data). Give a 95% confidence interval for the mean. For 9 degrees of freedom, t = 2.262.
+Margin = t × s/√n.
+Margin = 2.262 × 0.379 = 0.858 mg/L.
+24.3 ± 0.86 mg/L, or 23.4 to 25.2 mg/L. This assumes independent and roughly normal samples.
+In a random sample of 300 homes, 120 have a flood kit (sample data). Give a 95% interval for the share of all homes.
+Start with p̂ = 120/300.
+p̂ = 0.40 and SE = √(0.40 × 0.60/300) = 0.02828.
+Margin = 1.96 × 0.02828 = 0.0554.
+0.40 ± 0.055, or 34.5% to 45.5%.
+Readings have σ = 12 units. How many are needed for a 95% margin of error of 2 units on the mean?
+Solve E = zσ/√n for n and round up.
+Round up to the next whole reading.
+139 readings.
+A survey should find a proportion near 0.3 to within ±0.03 with 95% confidence. How many answers are needed? What if you had no idea of p?
+n = z²p(1 − p)/E². The largest value of p(1 − p) is at p = 0.5.
+With p = 0.3: n = 1.96² × 0.21/0.03² = 896.4, so 897.
+With p = 0.5: n = 1.96² × 0.25/0.03² = 1067.1, so 1068.
+897 answers, or 1068 with no idea of p.

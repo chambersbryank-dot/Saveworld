@@ -1,0 +1,173 @@
+0 and 100
+0 and 1
+−1 and 1
+−100 and 100
+Correlation r always lies between…
+The sign gives the direction and the size gives the strength.
+no relationship
+a strong linear decrease
+a weak relationship
+a mistake in the data
+r = −0.95 means…
+The sign shows direction only.
+changes sign
+is divided by 100
+is multiplied by 100
+stays the same
+Heights are changed from metres to centimetres. The correlation with weight…
+r has no units.
+Sxy = 24 and Sxx = 8. The slope is…
+A line has slope 3, x̄ = 2 and ȳ = 10. Its intercept is…
+the sum of squared vertical distances
+the sum of horizontal distances
+the largest distance
+the number of points off the line
+The least-squares line minimizes…
+Squares keep positive and negative errors from cancelling.
+r = 0.8. R² is…
+3 to the left of the line
+an outlier
+3 above the line
+3 below the line
+A residual of −3 means the point is…
+Residual = observed − fitted.
+a widening fan
+a shapeless band around zero
+a rising line
+a U shape
+A good residual plot looks like…
+Any clear pattern means the model missed something.
+a wrong sign
+a perfect fit
+a normal distribution
+changing spread
+Residuals that fan out as x grows show…
+The line’s usual error estimates then mislead.
+y = x² for x from −3 to 3 gives r =…
+The relationship is exact but not linear, so r misses it.
+hot weather affects both
+drownings raise sales
+ice cream causes drownings
+pure chance
+Ice cream sales and drownings rise together. The likely reason is…
+A third variable can create a correlation.
+extrapolation
+interpolation
+correlation
+standardizing
+Using a line far outside the range of the data is called…
+The pattern may change where there are no data.
+negative
+positive
+zero
+random
+For the 1960–2020 Mauna Loa line, the residuals at both ends are…
+The data curve upward, so the line runs below both ends.
+too low by about 2 ppm
+right to within 1 ppm
+too low by about 12 ppm
+too high by about 12 ppm
+The 1960–2020 line predicts 415.0 ppm for 2025. NOAA’s value was 427.35 ppm. The line is…
+427.35 − 415.0 = 12.35 ppm, or about 12.
+no units
+ppm
+years per ppm
+ppm per year
+The slope of CO₂ (ppm) against time (years) has units of…
+Slope units are the y units divided by the x units.
+the first point
+the origin
+the largest value
+The least-squares line always passes through…
+Put x̄ into b₀ + b₁x and you get ȳ.
+only change the units
+never affect the line
+swing the slope strongly
+only change the intercept
+One point far out in x can…
+It has high leverage. Fit with and without it to see.
+A very low p-value
+A designed experiment with random assignment
+A very high r
+A long time series
+What gives the best evidence of cause?
+Random assignment balances the other variables.
+report r only
+delete the end points
+accept the line
+try a curved model
+R² = 0.98 with a U-shaped residual plot. You should…
+High R² does not prove that the form is right.
+Correlation coefficient formula
+r = Sxy/√(Sxx Syy).
+Sxy
+Least-squares slope
+b₁ = Sxy/Sxx.
+Least-squares intercept
+R² for a straight-line fit
+r², the share of the variation in y that the line accounts for.
+Definition of a residual
+Observed y minus fitted ŷ.
+Sum of the residuals
+0 for a least-squares line with an intercept.
+U-shaped residuals
+The data curve and the model does not.
+Fan-shaped residuals
+The spread changes with x.
+Extrapolating
+Predicting outside the range of the data. Risky.
+Interpolating
+Predicting inside the range of the data.
+Lurking variable
+A third variable that drives both x and y.
+Leverage
+How strongly a point far out in x can pull the line.
+No linear relationship. A curved one is still possible.
+Units of r
+None.
+Mauna Loa slope, 1960–2020
+1.613 ppm per year from decade values.
+Mauna Loa slope, 2000–2020
+2.225 ppm per year from three values.
+What correlation cannot show
+Cause and effect on its own.
+Altitude of the Mauna Loa samples
+3400 m, so they may differ from the global surface average.
+Spreadsheet function for a line
+LINEST, or a chart trendline.
+Coefficient of determination (R²)
+The share of the variation in y that a fitted model accounts for.
+Extrapolation
+Prediction outside the range of the data.
+Least squares
+A fit that makes the sum of squared residuals as small as possible.
+The pull of a point that lies far out in x.
+An unmeasured variable that affects both x and y.
+Regression line
+The least-squares line through a scatter plot.
+Residual
+The observed value minus the fitted value.
+Scatter plot
+A plot of paired values as points.
+Fit the least-squares line to (1, 2), (2, 3), (3, 5) and (4, 6) (sample data).
+Find x̄ and ȳ first, then Sxy and Sxx.
+x̄ = 2.5 and ȳ = 4.
+Sxy = 3 + 0.5 + 0.5 + 3 = 7 and Sxx = 2.25 + 0.25 + 0.25 + 2.25 = 5.
+b₁ = 7/5 = 1.4 and b₀ = 4 − 1.4 × 2.5 = 0.5.
+Find r and R² for the data in Try it 9.1.
+You also need Syy.
+Syy = 4 + 1 + 1 + 4 = 10.
+r = 0.990 and R² = 0.98. The line accounts for 98% of the variation in y.
+Find the residuals for Try it 9.1 and use them to check R².
+Residual = y − ŷ. For a least-squares line with an intercept, they add up to 0.
+Fitted values: 1.9, 3.3, 4.7 and 6.1.
+Residuals: 0.1, −0.3, 0.3 and −0.1, which add up to 0.
+Sum of squares: 0.01 + 0.09 + 0.09 + 0.01 = 0.20.
+The residuals are 0.1, −0.3, 0.3 and −0.1, and R² = 0.98 again.
+Fit a line to NOAA’s Mauna Loa means for 2000, 2010 and 2020 only (369.71, 390.10 and 414.21 ppm), with x in years since 2000. Predict 2025 and compare it with 427.35 ppm.
+With x = 0, 10 and 20, only the first and last points affect the slope.
+ȳ = 1174.02/3 = 391.34 ppm.
+b₁ = (−10 × −21.63 + 10 × 22.87)/200 = 2.225 ppm/yr.
+b₀ = 391.34 − 2.225 × 10 = 369.09 ppm.
+ŷ(25) = 369.09 + 2.225 × 25 = 424.7 ppm.
+Slope 2.225 ppm per year and a 2025 estimate of 424.7 ppm, about 2.6 ppm too low. The slope is steeper than the 1.613 ppm per year for 1960–2020, because growth has sped up.

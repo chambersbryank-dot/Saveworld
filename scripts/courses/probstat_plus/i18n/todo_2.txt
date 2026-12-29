@@ -1,0 +1,128 @@
+P(A) = 0.35. The chance that A does not happen is…
+independent
+conditional
+complementary
+mutually exclusive
+Two events cannot both happen. They are called…
+Then P(A or B) = P(A) + P(B).
+Yes: they never interfere
+Only if they are equally likely
+No: if one happens, the other cannot
+Only if they add up to 1
+A and B are mutually exclusive and both have positive probability. Are they independent?
+Knowing A happened makes P(B) zero, so they are strongly dependent.
+Two independent events have chances 0.5 and 0.4. The chance of both is…
+P(A) = 0.6, P(B) = 0.5 and P(A and B) = 0.3. Then P(A or B) is…
+No, because the sum is above 1
+Yes, because 0.8 is below 1
+No, because they overlap
+Yes, because 0.6 × 0.5 = 0.3
+P(A) = 0.6, P(B) = 0.5 and P(A and B) = 0.3. Are A and B independent?
+The test is P(A and B) = P(A)P(B).
+A 50-year flood has what chance in any one year?
+A 100-year flood happened last year. In the simple model, the chance this year is…
+The years are treated as independent, so nothing changes.
+np for any n
+The chance of at least one success in n independent trials is…
+It is the complement of no successes at all.
+It is always too small
+It needs a normal distribution
+It counts overlaps and can pass 1
+It ignores the number of trials
+Why is np wrong for “at least one”?
+With p = 0.4 and n = 3 it would give 1.2.
+How many ways are there to choose 4 test wells out of 10?
+How many orders can 5 samples be run in?
+is always smaller
+needs equal probabilities
+allows repeats
+counts different orders separately
+A permutation differs from a combination because it…
+Each selection of k items has k! orders.
+C(9, 2) equals…
+Choosing 2 to keep is the same as choosing 7 to leave out. Both are 36.
+Two fair dice are rolled. The chance that the sum is 7 is…
+6 of the 36 equally likely pairs add up to 7.
+the number of outcomes
+The probabilities of all outcomes in a sample space add up to…
+One of the outcomes must happen.
+there is a mistake
+the trials were dependent
+the event is very likely
+the event is certain
+A calculation gives a probability of 1.2. This means…
+Probabilities lie between 0 and 1.
+A chance of 0.98 per year of no flood gives what chance of no flood in 2 independent years?
+Independence between years
+Equal chances in every place
+A normal distribution
+A large number of years
+Which assumption lets you multiply yearly chances together?
+Without it, conditional probabilities are needed.
+The USGS table pairs a 500-year recurrence interval with which annual chance?
+Sample space
+The set of all possible outcomes.
+Event
+A set of outcomes.
+Complement rule
+P(not A) = 1 − P(A).
+Addition rule for two events
+P(A or B) = P(A) + P(B) − P(A and B).
+Mutually exclusive events
+They cannot both happen, so P(A and B) = 0.
+Test for independent events
+P(A and B) = P(A)P(B).
+At least one in n independent trials
+Factorial
+n! = n × (n − 1) × … × 1, the number of orders of n items.
+Combinations formula
+Permutations formula
+n!/(n − k)!, the number of ordered selections of k items.
+Ordered visits to 3 of 8 sites
+Chance of a 1% flood in 30 years
+About 26%, if the years are independent.
+Chance of a 1% flood in 100 years
+About 63.4%, not 100%.
+Birthday match among 23 people
+About 50.7%.
+Annual chance of a 10-year flood
+Limits of a probability
+Between 0 and 1.
+Common error with “or”
+Forgetting to subtract the overlap.
+Gambler’s fallacy
+Believing that a run of misses makes a hit more likely in independent trials.
+Equally likely outcomes
+P = favorable outcomes/all outcomes.
+Combination
+A selection of items in which order does not matter.
+Complement
+All outcomes that are not in the event.
+A set of outcomes that a probability is given to.
+The product of the whole numbers from 1 to n, written n!.
+Mutually exclusive
+Unable to happen together.
+Permutation
+A selection of items in which order matters.
+Trial
+One run of a random experiment.
+Two backup pumps fail independently on a given day with chances 0.3 and 0.2 (sample values, set high to keep the arithmetic easy). Find the chance that at least one fails.
+Add the two chances and subtract the overlap, or use the complement.
+Addition rule: 0.3 + 0.2 − 0.3 × 0.2 = 0.44.
+Check with the complement: 1 − 0.7 × 0.8 = 0.44.
+0.44. Adding 0.3 and 0.2 without the overlap would count “both fail” twice.
+A field sensor has a 3% chance of dropping out on any day, independently (sample value). Find the chance of at least one dropout in 20 days.
+Find the chance of no dropouts first.
+P(none) = 0.97²⁰ = 0.544.
+P(at least one) = 1 − 0.97²⁰ = 0.456.
+About 45.6%.
+A detector sees a rare animal on 2% of nights, independently (sample value). How many nights give at least a 95% chance of seeing it?
+Set 1 − 0.98ⁿ equal to 0.95 and take logarithms.
+0.98ⁿ = 0.05, so n = ln 0.05/ln 0.98 = 148.3.
+Round up to a whole night.
+149 nights.
+Find the chance that at least two of 23 people share a birthday, with 365 equally likely days.
+Work out the chance that all 23 birthdays differ.
+P(all differ) = (365 × 364 × … × 343)/365²³ = 0.4927.
+P(a match) = 1 − 0.4927 = 0.5073.
+About 50.7%. There are C(23, 2) = 253 pairs of people, and any one of them can match.

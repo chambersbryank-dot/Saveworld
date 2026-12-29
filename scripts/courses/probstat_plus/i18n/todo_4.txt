@@ -1,0 +1,131 @@
+X is 1 with chance 0.3 and 0 otherwise. E[X] is…
+add up to 1
+increase with x
+add up to the mean
+all be equal
+The probabilities in a probability mass function must…
+One of the values must happen.
+The expected value of one roll of a fair die is…
+(1 + 2 + 3 + 4 + 5 + 6)/6 = 3.5, which no single roll can show.
+A binomial has n = 20 and p = 0.3. Its mean is…
+A binomial has n = 20 and p = 0.3. Its variance is…
+At least 30 trials
+Values that can be any real number
+A fixed number of independent trials
+A constant rate over time
+Which is required for a binomial model?
+Each trial also needs the same chance of success.
+A Poisson variable has mean 9. Its standard deviation is…
+The variance equals the mean, so σ = √9 = 3.
+A Poisson variable has mean 2. P(X = 0) is…
+Landslides average 2 per year and are Poisson. The mean number in 6 months is…
+The mean is the rate times the length of the interval.
+The height of trees in a plot
+Heads in 10 coin flips
+Defects among exactly 5 parts
+Meteors seen per hour on a clear night
+Which count is most likely to be close to Poisson?
+Independent events at a steady rate in a fixed interval.
+the events trigger one another
+the mean is not a whole number
+they are too small to count
+there is no fixed number of trials
+A Poisson model fails for aftershocks mainly because…
+The model needs independent events at a constant rate.
+n is small and p is near 0.5
+only when np is above 30
+n is large and p is small
+n and p are both large
+When does a Poisson approximate a binomial well?
+Use λ = np.
+95 years
+20 years
+5 years
+19 years
+A 5%-a-year event has a mean wait, in the geometric model, of…
+the one equal to the mean wait
+the last
+the first
+every year equally
+In the geometric model, the single most likely year for the first event is…
+P(first in year k) = (1 − p)^(k − 1) p, which only falls with k.
+Var(X) can be computed as…
+The mean of the squares minus the square of the mean.
+E[3X + 2] equals…
+Expected value is linear.
+3 Var(X)
+9 Var(X)
+9 Var(X) + 4
+3 Var(X) + 2
+Var(3X + 2) equals…
+A shift adds no spread, and a factor of 3 is squared.
+A fair coin is flipped 4 times. The chance of exactly 2 heads is…
+The chance that all 9 independent forecasts fall in their two-thirds circles is about…
+the area that will flood
+the area with damaging wind
+the storm’s center
+every storm that season
+The hurricane cone shows the probable track of…
+Wind, rain and surge often reach well outside it.
+Random variable
+A rule that gives a number to each outcome.
+Probability mass function
+p(x) = P(X = x) for each possible value. The values add up to 1.
+Expected value formula
+Variance shortcut
+Bernoulli variable
+1 with chance p and 0 with chance 1 − p.
+Four conditions for a binomial
+Fixed n, two outcomes, the same p and independent trials.
+Binomial probability
+Binomial mean and variance
+np and np(1 − p).
+Poisson probability
+Poisson mean and variance
+Both equal λ.
+P(no events) in a Poisson model
+Conditions for a Poisson count
+Independent events at a constant average rate.
+Geometric variable
+The number of trials up to and including the first success.
+Geometric mean
+P(first success on trial k)
+Poisson as a stand-in for a binomial
+Large n, small p, λ = np.
+Var(aX + b)
+a² Var(X).
+Expected value of a fair die
+Two-thirds rule of the hurricane cone
+Each circle holds two-thirds of the past 5 years’ forecast errors.
+Bernoulli trial
+One trial with two outcomes, success or failure.
+Discrete random variable
+A random variable with separate possible values, such as counts.
+Geometric distribution
+The number of independent trials up to the first success.
+The chance of each value of a discrete random variable.
+A number whose value depends on chance.
+Rate
+The average number of events per unit of time, length or area.
+Success
+The outcome being counted, good or bad.
+Variance
+The mean squared distance from the mean.
+The number of storms that close a road in a season is 0, 1, 2 or 3 with chances 0.50, 0.30, 0.15 and 0.05 (sample values). Find the expected value and the standard deviation.
+Var(X) = E[X²] − μ² is the quicker route.
+Var = 1.35 − 0.75² = 0.7875, and σ = √0.7875 = 0.887.
+Mean 0.75 closures per season and standard deviation 0.887. The mean is not a possible count, and that is fine.
+Eight independent solar panels each have a 10% chance of a fault in a year (sample value). Find the chance of exactly 2 faults and of at least 2.
+For “at least 2”, subtract the chances of 0 and 1.
+P(0) = 0.9⁸ = 0.4305 and P(1) = 8 × 0.1 × 0.9⁷ = 0.3826.
+14.9% for exactly 2 and 18.7% for at least 2.
+Small earthquakes near a station average 3 a week and are modeled as Poisson (sample value). Find P(exactly 3) and P(more than 2).
+P(more than 2) = 1 − P(0) − P(1) − P(2).
+P(more than 2) = 1 − 0.4232 = 0.5768.
+22.4% and 57.7%. Aftershocks come in clusters, so a Poisson model fits main shocks better than all earthquakes.
+A flood has a 4% chance each year, independently. Find the mean wait, the chance that the first one comes in year 3, and the chance of none in 25 years.
+For the first event in year 3, years 1 and 2 must be flood-free.
+Mean wait = 1/0.04 = 25 years.
+P(first in year 3) = 0.96² × 0.04 = 0.0369.
+P(none in 25 years) = 0.96²⁵ = 0.360.
+25 years, 3.69% and 36.0%. A 25-year flood has more than a one-in-three chance of not appearing in 25 years.

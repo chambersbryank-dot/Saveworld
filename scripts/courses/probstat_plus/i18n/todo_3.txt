@@ -1,0 +1,147 @@
+P(A and B) = 0.12 and P(B) = 0.4. Then P(A | B) is…
+“and”
+“given”
+“divided by”
+“or”
+In P(A | B), the bar is read as…
+It is the chance of A once B is known to have happened.
+If A and B are independent, P(A | B) equals…
+Knowing B changes nothing about A.
+The multiplication rule for any two events is P(A and B) =…
+P(A)P(B) needs independence. This form does not.
+taking the largest branch
+adding along its branches
+multiplying along its branches
+averaging its branches
+On a tree diagram, the chance of one full path is found by…
+Then add the paths that end in the event you want.
+adding P(A | B)P(B) over all the cases of B
+dividing by the number of cases
+choosing the most likely case
+multiplying the chances of all the cases
+The law of total probability finds P(A) by…
+The cases must cover everything and not overlap.
+A test catches 90% of faults and gives false alarms on 10% of good units. With a base rate of 50%, P(fault | flag) is…
+A test catches 90% of faults and gives false alarms on 10% of good units. Only 1% of units are faulty. P(fault | flag) is about…
+There are far more good units to misflag
+The test becomes less sensitive
+The flags are not independent
+The faults cancel out
+Why does a rare fault give many false alarms?
+A small false-alarm rate times a large group can swamp the true flags.
+the false-alarm rate
+the chance of the evidence
+the probability before the new evidence
+the probability after the evidence
+In Bayes’ theorem, the prior is…
+The evidence turns the prior into the posterior.
+base rate
+specificity
+predictive value
+sensitivity
+The share of real faults that a test flags is called its…
+Specificity is the share of good units it leaves alone.
+Testing more good units
+Ignoring the base rate
+A slightly higher detection rate
+Fewer false alarms
+What best raises P(fault | flag) for a rare fault?
+The false alarms dominate the flagged group.
+A and B are independent
+P(A) = P(B), if both can happen together
+both are above 0.5
+always
+P(A | B) and P(B | A) are equal when…
+Bayes’ theorem gives their ratio as P(A)/P(B).
+A constant rate of 0.05 events per year gives what chance of at least one in 10 years?
+The chance of at least one event in 30 years is 60%. The yearly rate is…
+Solve 1 − e^(−30λ) = 0.6 for λ.
+exactly right
+too low
+right only for floods
+too high
+Dividing a 30-year chance of 72% by 30 gives 2.4% a year. That is…
+The rate formula gives 4.24% a year. Large chances do not add up year by year.
+The USGS 30-year chance of a magnitude 6.7 or larger earthquake in the Los Angeles region is…
+The figure for the San Francisco region is 72%.
+A card is drawn from 52 and is known to be red. The chance it is a heart is…
+13 of the 26 red cards are hearts.
+Two cards are drawn without putting the first back. The chance that both are aces is…
+The second chance depends on the first draw. The product is about 0.0045.
+a normal distribution
+the standard deviation of the report
+how common the reported thing is
+the name of the witness
+A witness is right 80% of the time. Before trusting the report you also need…
+Without the base rate, 80% does not tell you the chance that the report is true.
+Definition of P(A | B)
+P(A and B)/P(B), when P(B) is not 0.
+General multiplication rule
+P(A and B) = P(A | B)P(B).
+Law of total probability
+P(A) = Σ P(A | Bᵢ)P(Bᵢ) over cases that cover everything and do not overlap.
+Bayes’ theorem in words
+Posterior = likelihood × prior/chance of the evidence.
+Prior
+Probability before the new evidence.
+Posterior
+Probability after the new evidence.
+Base rate
+How common something is before any test.
+Base-rate neglect
+Judging a flag by the test’s accuracy and forgetting how rare the condition is.
+Sensitivity
+P(flag | fault).
+Specificity
+P(no flag | no fault).
+False-alarm rate
+P(flag | no fault), which is 1 − specificity.
+Positive predictive value
+P(fault | flag).
+Rules for a tree diagram
+Multiply along a path. Add the paths you want.
+Chance over t years at a constant rate
+Rate from a t-year chance
+Yearly rate from 72% in 30 years
+0.0424 per year.
+Yearly rate from 60% in 30 years
+0.0305 per year.
+Fault chance after one flag (Example 3.1)
+27.9%, up from 2%.
+When P(A | B) = P(A)
+When A and B are independent.
+A frequent mix-up
+Taking P(A | B) for P(B | A).
+How common a condition is before any test result.
+False alarm
+A flag when nothing is wrong, also called a false positive.
+A probability found by adding over cases that cover everything without overlap.
+Likelihood
+The chance of the evidence if a given case is true.
+The chance that a flagged item really has the condition.
+Posterior probability
+A probability updated with new evidence.
+Prior probability
+A probability held before new evidence.
+Tree diagram
+A drawing of cases as branches, with a probability on each.
+In 100 days of records, 30 were rainy. The dawn sky was cloudy on 24 of the rainy days and 20 of the 70 dry days (sample data). Find P(rain | cloudy dawn).
+Count only the days with a cloudy dawn.
+Cloudy dawns: 24 + 20 = 44 days.
+P(rain | cloudy) = 24/44 = 0.545.
+About 0.545, up from 0.30 before looking at the sky.
+Supplier A makes 60% of a part with 2% defective. Supplier B makes 40% with 5% defective (sample values). Find the overall defect rate, then P(from B | defective).
+Draw a tree. Multiply along the branches and add the defective ends.
+P(defective) = 0.60 × 0.02 + 0.40 × 0.05 = 0.032.
+P(B | defective) = 0.40 × 0.05/0.032 = 0.625.
+3.2% overall. Supplier B makes 40% of the parts but 62.5% of the defective ones.
+In Example 3.1, one flag raised the chance of a fault from 2% to 27.9%. A second, independent check with the same rates also flags it. Find the new chance.
+Use 0.2794 as the new prior in Bayes’ theorem.
+P(second flag) = 0.95 × 0.2794 + 0.05 × 0.7206 = 0.3015.
+P(fault | two flags) = 0.95 × 0.2794/0.3015 = 0.880.
+About 88%. This only works if the second check’s errors are independent of the first one’s.
+The USGS gives a 51% chance of at least one magnitude 7 or larger earthquake in the San Francisco region in 30 years. With a constant rate, find the yearly rate and the chance in 50 years.
+Use λ = −ln(1 − P)/t, then 1 − e^(−λt).
+λ = −ln(0.49)/30 = 0.02378 per year.
+P(50 years) = 1 − e^(−0.02378 × 50) = 0.695.
+λ = 0.0238 per year, and about 69.5% in 50 years. The constant rate is a simplification, because real faults can build up strain.
