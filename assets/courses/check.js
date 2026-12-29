@@ -175,6 +175,10 @@
     wrap.appendChild(lab);
     return wrap;
   }
+  // Arabic and Hebrew text that starts with a formula: dir="auto" would read the formula and lay the sentence out left to right
+  function way(node) {
+    return rtl && /[\u0590-\u06ff]/.test(node.textContent) ? 'rtl' : 'auto';
+  }
   function focus(node) {
     if (!node) return;
     if (!node.hasAttribute('tabindex')) node.tabIndex = -1;
@@ -212,7 +216,7 @@
       fs.className = 'crs-q';
       var lg = document.createElement('legend');
       rich(lg, q.q);
-      lg.dir = 'auto';
+      lg.dir = way(lg);
       fs.appendChild(lg);
       if (q.type === 'num') {
         var inp = document.createElement('input');
@@ -377,12 +381,13 @@
       stage.appendChild(bar(i + 1, items.length));
       var card = el('button', 'crs-card', items[i].f);
       card.type = 'button';
-      card.dir = 'auto';
+      card.dir = way(card);
       var mark = el('div', 'crs-check-actions');
       mark.hidden = true;
       function flip() {
         flipped = !flipped;
         rich(card, flipped ? items[i].b : items[i].f);
+        card.dir = way(card);
         card.classList.toggle('is-back', flipped);
         mark.hidden = !flipped;
         live.textContent = card.textContent;
