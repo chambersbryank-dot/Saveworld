@@ -12,7 +12,7 @@ from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.worksheet.datavalidation import DataValidation
 
 sys.path.append(str(Path(__file__).resolve().parents[1]))   # last: a course file there is called struct.py
-from capstone_plus import unit1 as V, unit1_text as X  # noqa: E402
+from capstone_plus import unit1 as V, unit1_text as X, workbook_more as MORE  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[3]
 OUT = ROOT / 'assets/courses/capstone'
@@ -157,11 +157,11 @@ def linked(p, no, text, at):
 def make(p):
     wb = Workbook()
     wb.remove(wb.active)
-    ws = sheet(wb, 'Start here', f'Capstone workbook: {p["title"]}', 'Free self-study by Saving Planets. No credit and no degree. This file holds the Unit 1 part; later units add sheets that read from these.', (26, 90))
+    ws = sheet(wb, 'Start here', f'Capstone workbook: {p["title"]}', 'Free self-study by Saving Planets. No credit and no degree. Units 1 to 6 are here. Every sheet reads from the ones before it.', (26, 90))
     rows = [('How to use it', 'The example design is filled in. Change the yellow cells to make it yours. Leave the white cells alone: they are formulas or labels.'),
             ('Mission', 'The need, the mission statement, the people, the mission story and the measures of success.'), ('Requirements', '10 to 15 requirements. Four columns check each one for you.'),
             ('First numbers', 'The arithmetic behind the requirements. Some requirement sentences take their number from here or from the mass budget.'), ('Mass budget', 'The mass of every part and the margin.'),
-            ('Checklist', 'The Unit 1 scoring guide.'), ('Learning log', 'What you taught yourself, and where.'), ('Safety', 'This is a paper design. Do not build, fly, launch or charge anything for this course.'),
+            ('Concepts to Margins', 'Units 2 to 6. A change on an early sheet shows up on every later one. “Margins” puts all results on one page for your review.'), ('Checklist', 'The Unit 1 scoring guide. The other guides are on the course page.'), ('Learning log', 'What you taught yourself, and where.'), ('Safety', 'This is a paper design. Do not build, fly, launch or charge anything for this course.'),
             ('Values', 'Numbers without a named source are sample values. Rules are those of the United States, read on December 29, 2026.')]
     for i, (a, b) in enumerate(rows, 4):
         put(ws, f'A{i}', a, bold=True); put(ws, f'B{i}', b); height(ws, i, ((b, 90),))
@@ -215,6 +215,8 @@ def make(p):
     if p is V.SAT:
         put(ws, 'A21', 'Margin to the 3U limit of 6.00 kg'); put(ws, 'B21', '=IF(B19=0,"",(6-B19)/B19)', fmt='0.0%'); put(ws, 'C21', 'CubeSat Design Specification, Rev. 14.1, Table 1')
     ws.conditional_formatting.add('B20', CellIsRule(operator='lessThan', formula=['0.1'], font=Font(name='Arial', color='C00000', bold=True)))
+
+    MORE.add(wb, p, at, sheet, put, row, height, GREY)
 
     ws = sheet(wb, 'Checklist', 'Checklist for Unit 1', 'Mark each row “not yet”, “acceptable” or “excellent”. Aim for “acceptable” everywhere before you start Unit 2.', (24, 52, 58, 16))
     row(ws, 4, ('Part', 'Acceptable', 'Excellent', 'My mark'), head=True)

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "Which flight condition usually sets the smallest wing a drone can have?",
+      "opts": [
+        "Flight with an empty battery",
+        "Slow flight just before landing",
+        "The climb after launch",
+        "Fast flight on the survey lines"
+      ],
+      "ok": 1,
+      "why": "At low speed the wing needs the most area to carry the weight.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "A drone gets heavier but keeps its wing. Its stall speed…",
+      "opts": [
+        "stays the same",
+        "rises",
+        "falls",
+        "becomes zero"
+      ],
+      "ok": 1,
+      "why": "More weight needs more speed on the same wing.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "A drone weighs 40 N and has a drag of 5 N in level flight. Its lift-to-drag ratio is…",
+      "opts": [
+        "8",
+        "0.125",
+        "35",
+        "200"
+      ],
+      "ok": 0,
+      "why": "In level flight, lift equals weight: 40/5.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "Drag is 6 N, speed is 20 m/s and the efficiency is 0.5. The electric power for flight is…",
+      "opts": [
+        "120 W",
+        "240 W",
+        "600 W",
+        "60 W"
+      ],
+      "ok": 1,
+      "why": "6 × 20/0.5 = 240.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "A battery with 200 usable Wh feeds a load of 150 W. How long does it last?",
+      "opts": [
+        "50 minutes",
+        "133 minutes",
+        "45 minutes",
+        "80 minutes"
+      ],
+      "ok": 3,
+      "why": "200/150 = 1.33 h.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "What happens to the drag that comes from making lift when a drone flies faster at the same weight?",
+      "opts": [
+        "It gets larger",
+        "It turns into thrust",
+        "It stays the same",
+        "It gets smaller"
+      ],
+      "ok": 3,
+      "why": "The wing works less hard at higher speed.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "Panels give 20 W in full Sun and lie in shadow for 40% of the orbit. Their average, pointed at the Sun, is…",
+      "opts": [
+        "20 W",
+        "14 W",
+        "12 W",
+        "8 W"
+      ],
+      "ok": 2,
+      "why": "20 × (1 − 0.40) = 12.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "Panels are turned 60° away from the Sun. They give this share of their full power:",
+      "opts": [
+        "87%",
+        "33%",
+        "50%",
+        "60%"
+      ],
+      "ok": 2,
+      "why": "cos 60° = 0.5.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "A sensitivity study changes…",
+      "opts": [
+        "all inputs at once",
+        "one input at a time by the same share",
+        "the requirement",
+        "only the result"
+      ],
+      "ok": 1,
+      "why": "Only then can you compare the effects.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "A 10% drop in battery energy makes a design miss its goal. A 10% rise in mass does not. What should be tested first?",
+      "opts": [
+        "The camera",
+        "The scale",
+        "The paint",
+        "The battery"
+      ],
+      "ok": 3,
+      "why": "Test first what can break the design.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "Solar cells lose some of their output each year. For which day should the panels be sized?",
+      "opts": [
+        "The last day of the mission",
+        "The day of the first picture",
+        "The day of launch",
+        "An average day"
+      ],
+      "ok": 0,
+      "why": "If there is enough at the end of life, there is enough before.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "A drone needs 30 minutes with reserve and has 33. Its margin on time is…",
+      "opts": [
+        "9.1%",
+        "3%",
+        "10%",
+        "33%"
+      ],
+      "ok": 2,
+      "why": "(33 − 30)/30 = 0.10.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "Why does a climb take more power than level flight at the same speed?",
+      "opts": [
+        "The air gets thicker with height",
+        "The camera uses more power",
+        "The wing stops working",
+        "The motor also has to lift the weight"
+      ],
+      "ok": 3,
+      "why": "The extra power is the weight times the climb rate.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "A wing has a span of 2.0 m and an area of 0.50 m². Its aspect ratio is…",
+      "opts": [
+        "1",
+        "4",
+        "16",
+        "8"
+      ],
+      "ok": 3,
+      "why": "2.0²/0.50 = 8.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "A model predicts 43.548 minutes. What should the report say?",
+      "opts": [
+        "About 44 minutes, with the inputs it rests on",
+        "Nothing until the drone has flown",
+        "43.548 minutes, because it is exact",
+        "At least 50 minutes"
+      ],
+      "ok": 0,
+      "why": "The inputs are not known to five digits.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "Slower flight saves energy in our drone model. What limits how slow it may fly?",
+      "opts": [
+        "A gust could make the wing stall",
+        "The battery would freeze",
+        "The camera would take too many pictures",
+        "Radio waves would be too fast"
+      ],
+      "ok": 0,
+      "why": "A distance from the stall speed is needed for safety.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "What is the best use of a point where the model fails?",
+      "opts": [
+        "Turn it into a rule or a requirement",
+        "Delete it from the table",
+        "Raise the limit until it passes",
+        "Keep it secret until the end"
+      ],
+      "ok": 0,
+      "why": "Users need to know where the edge is.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "A power budget lists 6.0 W of loads. The power board passes on 80% of what it gets. The panels must supply…",
+      "opts": [
+        "6.8 W",
+        "7.5 W",
+        "4.8 W",
+        "7.2 W"
+      ],
+      "ok": 1,
+      "why": "6.0/0.80 = 7.5.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "Two inputs each turn out 10% worse at the same time. Compared with one alone, the result is…",
+      "opts": [
+        "the same",
+        "better",
+        "worse",
+        "always zero"
+      ],
+      "ok": 2,
+      "why": "Bad cases can add up, so look at pairs as well.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance",
+      "q": "A team improves three things at once, and the flight time grows. What have they lost?",
+      "opts": [
+        "They have lost their requirement",
+        "They have lost the battery",
+        "They do not know which change helped",
+        "Nothing at all"
+      ],
+      "ok": 2,
+      "why": "One change at a time shows cause and effect.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "What sizes the wing",
+      "b": "The slowest flight: landing at the highest mass."
+    },
+    {
+      "f": "Wing area",
+      "b": "S ≥ W/(½ρV<sub>s</sub>² C<sub>L,max</sub>)."
+    },
+    {
+      "f": "Two kinds of drag",
+      "b": "One grows with speed. The one from lift shrinks with speed."
+    },
+    {
+      "f": "Drag from the lift-to-drag ratio",
+      "b": "D = W/(L/D) in level flight."
+    },
+    {
+      "f": "Electric power in flight",
+      "b": "P = D V/η, plus the avionics."
+    },
+    {
+      "f": "Extra power to climb",
+      "b": "Weight × climb rate/efficiency."
+    },
+    {
+      "f": "Aspect ratio",
+      "b": "Span²/area."
+    },
+    {
+      "f": "Speed and stall",
+      "b": "Stay well above the stall speed. Our rule is 1.5 times."
+    },
+    {
+      "f": "Power of a solar panel",
+      "b": "Sunlight × efficiency × area × cos(angle)."
+    },
+    {
+      "f": "Shadow at 520 km",
+      "b": "Up to 35.7 minutes of each 95-minute orbit."
+    },
+    {
+      "f": "Orbit average",
+      "b": "Power in the Sun × share of time in the Sun."
+    },
+    {
+      "f": "Size panels for…",
+      "b": "…the last day of the mission."
+    },
+    {
+      "f": "Sensitivity study",
+      "b": "Change one input at a time by the same share, then rank."
+    },
+    {
+      "f": "Test first…",
+      "b": "…what moves the result most."
+    },
+    {
+      "f": "Drone: the input that matters most",
+      "b": "Usable battery energy, then motor and propeller efficiency."
+    },
+    {
+      "f": "Satellite: the input that matters most",
+      "b": "The efficiency of the solar cells."
+    },
+    {
+      "f": "Failure point",
+      "b": "The condition at which the design stops working."
+    },
+    {
+      "f": "A model",
+      "b": "A chain of formulas from inputs to performance."
+    },
+    {
+      "f": "Loads through a power board",
+      "b": "Needed power = loads/efficiency of the board."
+    },
+    {
+      "f": "Two bad things at once",
+      "b": "Check pairs. Single changes can hide the real danger."
+    }
+  ]
+}

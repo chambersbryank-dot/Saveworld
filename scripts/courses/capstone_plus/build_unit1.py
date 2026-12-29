@@ -17,7 +17,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path[:0] = [str(ROOT / 'scripts'), str(ROOT / 'scripts/courses')]
 import avionics_plus.build as A  # noqa: E402  the approved Template+ pieces: film player, quiz bank rules, formulas, sources
-from capstone_plus import unit1 as V, unit1_text as X  # noqa: E402
+from capstone_plus import unit1 as V, unit1_text as X, units_more as M  # noqa: E402
 
 W, E, tplus, one = A.W, A.E, A.tplus, A.one
 BASE = '94022229cbf3'   # origin/main, Dec 29 2026 (review dates, ongoing-review line and standards box included)
@@ -169,9 +169,6 @@ def build():
         if 'crs-film-poster' in m[0] or urlparse(url).hostname == 'www.savingplanets.com' or urlparse(url).hostname in ('www.youtube.com', 'youtu.be') and 'crs-film' in m[0]:
             return m[0]
         return f'<span lang="en">{m[2]}</span>{c(url)}'
-    x = re.sub(r'<a\b(?=[^>]*\bhref="(https?://[^"]+)")[^>]*>(.*?)</a>', off, x, flags=re.S)
-    for url in set(re.findall('\x04web:([^\x04]+)\x04', x)):
-        extra['web:' + url] = lambda lang, u=url: A.web_entry(u)
     s = s[:a] + x + s[b:]
     # the outcomes table names the new objectives of Unit 1
     t = re.search(r'<tbody>(.*?)</tbody>', s[s.index('<section id="outcomes">'):], re.S)[1]
@@ -179,15 +176,25 @@ def build():
     keep = [r for r in rows if '<td>Unit 1</td>' not in r]
     assert len(rows) - len(keep) == 4
     s = s.replace(t, ''.join(f'<tr><td>{E(o)}</td><td>Unit 1</td></tr>' for o in X.OBJECTIVES) + ''.join(keep), 1)
+    s, terms = M.apply(s, extra)
+    # links in Units 1 to 6, the labs and the exam sets; Units 7 to 10 keep theirs until they are rebuilt
+    for start, end in (('<section class="crs-unit" id="u1"', '<section class="crs-unit" id="u7"'), ('<section id="lab"', '<section id="formulas"')):
+        a = s.index(start); b = s.index(end, a)
+        x = re.sub(r'<a\b(?=[^>]*\bhref="(https?://[^"]+)")[^>]*>(.*?)</a>', off, s[a:b], flags=re.S)
+        for url in set(re.findall('\x04web:([^\x04]+)\x04', x)):
+            extra.setdefault('web:' + url, lambda lang, u=url: A.web_entry(u))
+        s = s[:a] + x + s[b:]
     box = ('<section class="sp-hub sp-stick crs-sources" id="sources" role="doc-endnotes" aria-labelledby="sources-h" data-pagefind-ignore><h2 id="sources-h">Sources</h2>'
-           '<p>References for Unit 1, in the order they first appear. Linked lectures and readings remain under their own terms.</p><ol class="crs-sources-list"></ol></section>')
+           '<p>References for Units 1 to 6 and the labs, in the order they first appear. Linked lectures and readings remain under their own terms.</p><ol class="crs-sources-list"></ol></section>')
     k = s.index('<div class="cux-ribbon cux-ribbon-bottom"')
     s = s[:k] + box + s[k:]
     s = one(r'(<li><a class="cux-go" href="#rubric">[^<]*</a></li>)', r'\1<li><a href="#sources">Sources</a></li>', s) if 'href="#rubric">' in s else s
     s, order, gone = W.renumber(s, 'en', extra)
     s = A.render(s)
-    a = s.index('<section class="crs-unit" id="u1"'); b = s.index('</section></details>', a)
+    a = s.index('<section class="crs-unit" id="u1"'); b = s.index('</section></details>', s.index('<section class="crs-unit" id="u6"'))
     s = s[:a] + A.sub(re.sub(r'<p class="crs-eqtext" dir="ltr">.*?</p>', lambda m: tplus.sub_text(m[0]), s[a:b])) + s[b:]
+    b = s.index('</section></details>', s.index('<section class="crs-unit" id="u6"'))
+    s = s[:a] + ''.join(p if k % 2 else M.tidy(p) for k, p in enumerate(re.split(r'(<(?:svg|math|style|script)\b.*?</(?:svg|math|style|script)>)', s[a:b], flags=re.S))) + s[b:]
     s = re.sub(r'(<!-- CRSREL:END -->)</div>(<section class="sp-hub sp-stick crs-sources".*?</section>)', r'\1\2</div>', s, flags=re.S)
     assert '\x04' not in s and '\x01' not in s and not gone
     (ROOT / A.PAGE).write_text(s, encoding='utf-8')
@@ -195,7 +202,8 @@ def build():
     out.mkdir(exist_ok=True)
     label = 'Mission, Stakeholders and Requirements'
     (out / 'u1.en.json').write_text(json.dumps(bank(label), ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    print(len(order), 'sources')
+    M.save(out)
+    print(len(order), 'sources ·', terms, 'glossary terms')
 
 
 def show(path):
