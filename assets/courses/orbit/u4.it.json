@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "Un’accensione impulsiva è un’accensione che…",
+      "opts": [
+        "è trattata come istantanea",
+        "non usa propellente",
+        "dura un’orbita intera",
+        "cambia solo la posizione"
+      ],
+      "ok": 0,
+      "why": "La velocità fa un salto mentre la posizione resta la stessa.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "L’ellisse di un trasferimento di Hohmann tocca le due orbite circolari…",
+      "opts": [
+        "ad angolo retto",
+        "a 45°",
+        "tangenzialmente",
+        "nei nodi"
+      ],
+      "ok": 2,
+      "why": "Le velocità sono allineate, quindi non si perde Δv per girare.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "Per alzare un’orbita circolare con un trasferimento di Hohmann, le due accensioni puntano…",
+      "opts": [
+        "verso la Terra",
+        "in avanti, poi all’indietro",
+        "in avanti",
+        "all’indietro"
+      ],
+      "ok": 2,
+      "why": "La prima alza l’apogeo e la seconda alza il perigeo.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "Un’accensione al perigeo cambia soprattutto…",
+      "opts": [
+        "il nodo",
+        "la quota del perigeo",
+        "la quota dell’apogeo",
+        "l’inclinazione"
+      ],
+      "ok": 2,
+      "why": "L’orbita ritorna sempre al punto dell’accensione.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "Un’ellisse di trasferimento unisce r₁ = 7000 km e r₂ = 9000 km. Il suo semiasse maggiore è…",
+      "opts": [
+        "16 000 km",
+        "2000 km",
+        "7937 km",
+        "8000 km"
+      ],
+      "ok": 3,
+      "why": "(7000 + 9000)/2 = 8000.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "Le due velocità circolari sono 7.7 e 7.5 km/s. Dopo il trasferimento completo, il satellite nell’orbita più alta si muove…",
+      "opts": [
+        "più veloce di prima",
+        "alla velocità di fuga",
+        "alla stessa velocità",
+        "più lento di prima"
+      ],
+      "ok": 3,
+      "why": "Due accensioni in avanti finiscono comunque con una velocità minore. L’energia è andata in quota.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "Il tuo bersaglio è davanti a te sulla stessa orbita. La prima cosa da fare è…",
+      "opts": [
+        "accendere in avanti",
+        "accendere all’indietro",
+        "aspettare",
+        "accendere di lato"
+      ],
+      "ok": 1,
+      "why": "Un’orbita più bassa ha un periodo più breve, quindi guadagni sul bersaglio.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "Il tuo bersaglio è dietro di te sulla stessa orbita. La prima cosa da fare è…",
+      "opts": [
+        "accendere all’indietro",
+        "accendere in avanti",
+        "girarsi",
+        "accendere verso il basso"
+      ],
+      "ok": 1,
+      "why": "Un periodo più lungo lascia che il bersaglio ti raggiunga.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "Quante accensioni usa un trasferimento bi-ellittico?",
+      "opts": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "ok": 1,
+      "why": "Andare a un punto alto, alzare l’estremo basso, poi circolarizzare.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "Un trasferimento bi-ellittico può battere quello di Hohmann quando r₂/r₁ supera circa…",
+      "opts": [
+        "11.9",
+        "2",
+        "1.5",
+        "5"
+      ],
+      "ok": 0,
+      "why": "Anche allora il risparmio è piccolo e il viaggio lungo.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "Il tempo di un trasferimento di Hohmann è…",
+      "opts": [
+        "il periodo dell’orbita più bassa",
+        "un periodo completo dell’ellisse",
+        "metà del periodo dell’ellisse",
+        "la media dei due periodi"
+      ],
+      "ok": 2,
+      "why": "Va dal periasse all’apoasse.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "Nel trasferimento da 400 km a GEO, l’accensione maggiore è…",
+      "opts": [
+        "nessuna, sono uguali",
+        "la prima, 2.40 km/s",
+        "la seconda, 1.46 km/s",
+        "la seconda, 3.85 km/s"
+      ],
+      "ok": 1,
+      "why": "È l’accensione a 400 km che avvia l’ellisse.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "A fine vita, un satellite abbassa il perigeo nell’alta atmosfera. L’accensione si fa…",
+      "opts": [
+        "nel nodo, di lato",
+        "nel nuovo perigeo, in avanti",
+        "ovunque, verso la Terra",
+        "dal lato opposto dell’orbita, all’indietro"
+      ],
+      "ok": 3,
+      "why": "Rallentare in un punto abbassa l’altro lato.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "Raddoppiare il numero di rivoluzioni di fasamento rende il Δv…",
+      "opts": [
+        "circa la metà",
+        "zero",
+        "quattro volte maggiore",
+        "il doppio"
+      ],
+      "ok": 0,
+      "why": "Ogni rivoluzione deve allora guadagnare solo la metà.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "Il Δv di un trasferimento di Hohmann dipende dalla massa del satellite…",
+      "opts": [
+        "come la sua radice quadrata",
+        "direttamente",
+        "inversamente",
+        "per niente"
+      ],
+      "ok": 3,
+      "why": "Il propellente necessario, invece, dipende dalla massa.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "La regola dei 5 anni della FCC si conta…",
+      "opts": [
+        "dal lancio",
+        "dalla fine della missione",
+        "dall’inizio della costruzione",
+        "dalla prima immagine"
+      ],
+      "ok": 1,
+      "why": "Riguarda gli operatori in orbita terrestre bassa regolati dalla FCC.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "Due accensioni sono di 84.4 e 83.5 m/s. Il Δv totale è…",
+      "opts": [
+        "83.9 m/s",
+        "0.9 m/s",
+        "118.7 m/s",
+        "167.9 m/s"
+      ],
+      "ok": 3,
+      "why": "Somma i valori, perché ogni accensione costa propellente.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "Una spirale lenta a bassa spinta tra due orbite circolari richiede…",
+      "opts": [
+        "più Δv di un trasferimento di Hohmann",
+        "meno Δv di un trasferimento di Hohmann",
+        "nessun Δv",
+        "lo stesso Δv in ogni caso"
+      ],
+      "ok": 0,
+      "why": "Può comunque far risparmiare massa, perché i propulsori elettrici hanno un impulso specifico alto.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "Quale equazione dà la velocità a ogni estremo di un’ellisse di trasferimento?",
+      "opts": [
+        "La vis-viva",
+        "La terza legge di Newton",
+        "L’equazione del razzo",
+        "L’equazione di Keplero"
+      ],
+      "ok": 0,
+      "why": "v² = μ(2/r − 1/a).",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Trasferimenti orbitali: Hohmann e oltre",
+      "q": "Nell’istante di un’accensione impulsiva, che cosa resta uguale?",
+      "opts": [
+        "Il periodo T",
+        "Il semiasse maggiore a",
+        "Il raggio r",
+        "L’energia ε"
+      ],
+      "ok": 2,
+      "why": "L’accensione è troppo breve perché il satellite si sposti molto.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Accensione impulsiva",
+      "b": "Un’accensione abbastanza breve da trattarla come una variazione istantanea di velocità."
+    },
+    {
+      "f": "Trasferimento di Hohmann: prima accensione",
+      "b": "In avanti nell’orbita più bassa, per alzare l’apogeo."
+    },
+    {
+      "f": "Trasferimento di Hohmann: seconda accensione",
+      "b": "In avanti all’apogeo, per alzare il perigeo."
+    },
+    {
+      "f": "Semiasse maggiore di un’ellisse di trasferimento",
+      "b": "(r₁ + r₂)/2."
+    },
+    {
+      "f": "Tempo di un trasferimento di Hohmann",
+      "b": "π√(a³/μ), metà del periodo dell’ellisse."
+    },
+    {
+      "f": "Da 400 km a GEO: Δv totale",
+      "b": "3.85 km/s in un solo piano."
+    },
+    {
+      "f": "Da 400 km a GEO: tempo",
+      "b": "5.29 h."
+    },
+    {
+      "f": "Trasferimento bi-ellittico",
+      "b": "Tre accensioni, passando per un punto molto alto."
+    },
+    {
+      "f": "Quando il bi-ellittico può vincere",
+      "b": "Rapporto dei raggi sopra circa 11.9."
+    },
+    {
+      "f": "Orbita di fasamento",
+      "b": "Un’orbita leggermente diversa usata per guadagnare o perdere tempo su un bersaglio."
+    },
+    {
+      "f": "Raggiungere un bersaglio davanti",
+      "b": "Rallentare, scendere più in basso, girare più in fretta."
+    },
+    {
+      "f": "Lasciarsi raggiungere da un bersaglio dietro",
+      "b": "Accelerare, salire più in alto, girare più lentamente."
+    },
+    {
+      "f": "Rendezvous",
+      "b": "Incontrare un altro veicolo con la stessa posizione e velocità."
+    },
+    {
+      "f": "Accensione retrograda",
+      "b": "Un’accensione contro il moto. Abbassa il lato opposto dell’orbita."
+    },
+    {
+      "f": "Accensione prograda",
+      "b": "Un’accensione lungo il moto. Alza il lato opposto dell’orbita."
+    },
+    {
+      "f": "Deorbita da 700 km a un perigeo di 200 km",
+      "b": "139 m/s."
+    },
+    {
+      "f": "Perché il Δv totale somma i valori",
+      "b": "Ogni accensione usa propellente, qualunque sia la direzione."
+    },
+    {
+      "f": "Regola della FCC per l’orbita terrestre bassa",
+      "b": "Smaltimento entro 5 anni dalla fine della missione."
+    },
+    {
+      "f": "Che cosa non cambia in un’accensione",
+      "b": "La posizione. Solo la velocità fa un salto."
+    },
+    {
+      "f": "Accensioni in avanti, orbita più lenta",
+      "b": "L’energia aggiunta va in quota."
+    }
+  ]
+}

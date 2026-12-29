@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "Il Δv ideale di uno stadio dipende dalla sua velocità di scarico e…",
+      "opts": [
+        "dalla sua lunghezza",
+        "dalla sua durata di accensione",
+        "dal suo rapporto di massa",
+        "dalla sua spinta"
+      ],
+      "ok": 2,
+      "why": "Δv = v<sub>e</sub> ln(m₀/m<sub>f</sub>). La durata di accensione conta solo per le perdite.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "Un rapporto di massa di e = 2.718 dà un Δv il cui valore è…",
+      "opts": [
+        "la velocità di scarico",
+        "zero",
+        "la velocità del suono",
+        "il doppio della velocità di scarico"
+      ],
+      "ok": 0,
+      "why": "ln e = 1.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "La velocità di scarico per I<sub>sp</sub> = 300 s è circa…",
+      "opts": [
+        "30.6 km/s",
+        "300 m/s",
+        "9.81 km/s",
+        "2.94 km/s"
+      ],
+      "ok": 3,
+      "why": "300 × 9.80665 = 2942 m/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "L’impulso specifico in secondi significa…",
+      "opts": [
+        "il ritardo prima dell’accensione",
+        "il tempo per raggiungere l’orbita",
+        "la spinta per unità di portata in peso di propellente",
+        "per quanto tempo il motore può restare acceso"
+      ],
+      "ok": 2,
+      "why": "È la divisione per g₀ che lascia i secondi.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "Uno stadio ha m₀ = 100 t e m<sub>f</sub> = 20 t. Il suo rapporto di massa è…",
+      "opts": [
+        "80",
+        "120",
+        "5",
+        "0.2"
+      ],
+      "ok": 2,
+      "why": "100/20 = 5.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "Quale quota di propellente ha uno stadio con rapporto di massa 5?",
+      "opts": [
+        "50%",
+        "80%",
+        "20%",
+        "95%"
+      ],
+      "ok": 1,
+      "why": "1 − 1/5 = 0.8.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "Per raddoppiare Δv con lo stesso I<sub>sp</sub>, il rapporto di massa deve essere…",
+      "opts": [
+        "dimezzato",
+        "aumentato di uno",
+        "elevato al quadrato",
+        "raddoppiato"
+      ],
+      "ok": 2,
+      "why": "ln(x²) = 2 ln x.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "La stadiazione aiuta soprattutto perché…",
+      "opts": [
+        "sgancia serbatoi e motori vuoti",
+        "aumenta la velocità di scarico",
+        "raffredda i motori",
+        "annulla la gravità"
+      ],
+      "ok": 0,
+      "why": "Gli stadi successivi spingono allora meno massa morta.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "Le perdite per gravità sono minori quando il razzo…",
+      "opts": [
+        "passa meno tempo a salire in verticale",
+        "decolla di notte",
+        "porta più carico utile",
+        "brucia più lentamente"
+      ],
+      "ok": 0,
+      "why": "Si sommano nel tempo passato a contrastare la gravità.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "Le perdite per resistenza vengono soprattutto…",
+      "opts": [
+        "dall’inserimento in orbita",
+        "dal volo inerziale nello spazio",
+        "dalla separazione degli stadi",
+        "dalla bassa atmosfera, densa"
+      ],
+      "ok": 3,
+      "why": "La resistenza cresce con la densità dell’aria e con il quadrato della velocità.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "Raggiungere l’orbita terrestre bassa richiede un Δv di all’incirca…",
+      "opts": [
+        "3 km/s",
+        "esattamente 7.7 km/s",
+        "11.2 km/s",
+        "9.3–10 km/s"
+      ],
+      "ok": 3,
+      "why": "Circa 7.7–7.8 km/s di velocità, più le perdite, meno la spinta della rotazione terrestre.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "Un motore ha ṁ = 200 kg/s e v<sub>e</sub> = 3000 m/s. La sua spinta è…",
+      "opts": [
+        "15 kN",
+        "6 MN",
+        "600 kN",
+        "60 kN"
+      ],
+      "ok": 2,
+      "why": "200 × 3000 = 600 000 N.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "Due stadi danno 3.5 e 4.6 km/s. Il Δv ideale totale è…",
+      "opts": [
+        "4.05 km/s",
+        "16.1 km/s",
+        "1.1 km/s",
+        "8.1 km/s"
+      ],
+      "ok": 3,
+      "why": "I valori di Δv si sommano. I rapporti di massa si moltiplicano.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "Un propulsore elettrico ha I<sub>sp</sub> = 3000 s e una spinta minuscola. È adatto…",
+      "opts": [
+        "a trasferimenti lenti nello spazio",
+        "al decollo dalla Terra",
+        "al primo stadio di un razzo",
+        "a un atterraggio di emergenza"
+      ],
+      "ok": 0,
+      "why": "Usa poco propellente ma non può sollevare il proprio peso.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "Perché l’equazione del razzo usa g₀ anche nello spazio profondo?",
+      "opts": [
+        "La gravità è uguale ovunque",
+        "Converte solo le unità di I<sub>sp</sub>",
+        "Rappresenta la gravità locale",
+        "Tiene conto della resistenza"
+      ],
+      "ok": 1,
+      "why": "v<sub>e</sub> = I<sub>sp</sub> g₀ è una definizione.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "Un bilancio di Δv deve includere…",
+      "opts": [
+        "ogni accensione prevista più un margine",
+        "il costo del carico utile",
+        "solo l’accensione più grande",
+        "solo il lancio"
+      ],
+      "ok": 0,
+      "why": "Il mantenimento in posizione e lo smaltimento si dimenticano facilmente.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "Lanciare verso est aiuta perché…",
+      "opts": [
+        "il vento soffia sempre verso est",
+        "la superficie della Terra si muove già verso est",
+        "lì sorge il Sole",
+        "lì la gravità è più debole"
+      ],
+      "ok": 1,
+      "why": "La spinta è di circa 465 m/s all’equatore.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "Aggiungere carico utile a un razzo, con lo stesso propellente…",
+      "opts": [
+        "aumenta l’I<sub>sp</sub>",
+        "aumenta il Δv",
+        "lascia il Δv invariato",
+        "riduce il Δv"
+      ],
+      "ok": 3,
+      "why": "Entrambe le masse crescono della stessa quantità, quindi il loro rapporto scende.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "La sonda DART della NASA è stata lanciata il 24 novembre 2021 (ora della costa orientale USA) con…",
+      "opts": [
+        "Saturn V",
+        "SpaceX Falcon 9",
+        "Space Shuttle",
+        "Atlas V"
+      ],
+      "ok": 1,
+      "why": "È partita dalla base Vandenberg Space Force Base, in California.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Razzi, budget di Δv e stadi",
+      "q": "La NASA indica circa 22 530 km/h come velocità d’impatto di DART. In km/s sono circa…",
+      "opts": [
+        "0.63",
+        "6.26",
+        "81.1",
+        "22.5"
+      ],
+      "ok": 1,
+      "why": "22 530/3600 = 6.26.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Equazione del razzo di Ciolkovskij",
+      "b": "Δv = I<sub>sp</sub> g₀ ln(m₀/m<sub>f</sub>)."
+    },
+    {
+      "f": "Velocità di scarico da I<sub>sp</sub>",
+      "b": "v<sub>e</sub> = I<sub>sp</sub> g₀."
+    },
+    {
+      "f": "Spinta dalla portata di massa",
+      "b": "F = ṁ v<sub>e</sub>, con il termine di pressione compreso in v<sub>e</sub>."
+    },
+    {
+      "f": "Rapporto di massa",
+      "b": "Massa all’accensione/massa a fine combustione."
+    },
+    {
+      "f": "Frazione di propellente",
+      "b": "1 − m<sub>f</sub>/m₀."
+    },
+    {
+      "f": "Rapporto di massa per un Δv richiesto",
+      "b": "e^(Δv/(I<sub>sp</sub> g₀))."
+    },
+    {
+      "f": "g₀ nell’equazione del razzo",
+      "b": "9.80665 m/s², una costante fissa ovunque."
+    },
+    {
+      "f": "Δv per I<sub>sp</sub> = 300 s e rapporto 4",
+      "b": "4.08 km/s."
+    },
+    {
+      "f": "Rapporto per 9.4 km/s a 350 s",
+      "b": "15.5, quindi 93.5% di propellente."
+    },
+    {
+      "f": "Motivo della stadiazione",
+      "b": "Smettere di portare serbatoi e motori vuoti."
+    },
+    {
+      "f": "Δv totale di un razzo a stadi",
+      "b": "La somma dei Δv di ogni stadio."
+    },
+    {
+      "f": "Perdite per gravità",
+      "b": "Δv speso per sostenere il razzo mentre sale."
+    },
+    {
+      "f": "Perdite per resistenza",
+      "b": "Δv speso per attraversare l’aria."
+    },
+    {
+      "f": "Δv tipico verso l’orbita bassa",
+      "b": "Circa 9.3–10 km/s, perdite comprese."
+    },
+    {
+      "f": "Spinta della rotazione terrestre all’equatore",
+      "b": "Circa 465 m/s per un lancio verso est esatto."
+    },
+    {
+      "f": "Bilancio di Δv della missione",
+      "b": "Tutte le manovre sommate, più un margine."
+    },
+    {
+      "f": "I<sub>sp</sub> alto, spinta bassa",
+      "b": "Propulsione elettrica. Efficiente ma lenta."
+    },
+    {
+      "f": "I<sub>sp</sub> basso, spinta alta",
+      "b": "Razzi chimici. Necessari per il lancio."
+    },
+    {
+      "f": "Raddoppiare il rapporto di massa",
+      "b": "Aggiunge v<sub>e</sub> ln 2 al Δv. Non lo raddoppia."
+    },
+    {
+      "f": "Il lanciatore di DART",
+      "b": "SpaceX Falcon 9, 24 novembre 2021 (ora della costa orientale USA)."
+    }
+  ]
+}

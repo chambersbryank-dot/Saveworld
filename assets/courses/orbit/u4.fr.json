@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "Une poussée impulsionnelle est une poussée qui…",
+      "opts": [
+        "est traitée comme instantanée",
+        "n’utilise pas d’ergols",
+        "dure une orbite entière",
+        "ne change que la position"
+      ],
+      "ok": 0,
+      "why": "La vitesse saute tandis que la position reste la même.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "L’ellipse d’un transfert de Hohmann touche les deux orbites circulaires…",
+      "opts": [
+        "à angle droit",
+        "à 45°",
+        "tangentiellement",
+        "aux nœuds"
+      ],
+      "ok": 2,
+      "why": "Les vitesses sont alignées : aucun Δv n’est perdu à tourner.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "Pour élever une orbite circulaire par un transfert de Hohmann, les deux poussées sont dirigées…",
+      "opts": [
+        "vers la Terre",
+        "vers l’avant, puis vers l’arrière",
+        "vers l’avant",
+        "vers l’arrière"
+      ],
+      "ok": 2,
+      "why": "La première élève l’apogée et la seconde le périgée.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "Une poussée au périgée change surtout…",
+      "opts": [
+        "le nœud",
+        "l’altitude du périgée",
+        "l’altitude de l’apogée",
+        "l’inclinaison"
+      ],
+      "ok": 2,
+      "why": "L’orbite repasse toujours par le point de la poussée.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "Une ellipse de transfert relie r₁ = 7000 km et r₂ = 9000 km. Son demi-grand axe est…",
+      "opts": [
+        "16 000 km",
+        "2000 km",
+        "7937 km",
+        "8000 km"
+      ],
+      "ok": 3,
+      "why": "(7000 + 9000)/2 = 8000.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "Les deux vitesses circulaires sont 7.7 et 7.5 km/s. Après le transfert complet, le satellite sur l’orbite haute se déplace…",
+      "opts": [
+        "plus vite qu’avant",
+        "à la vitesse de libération",
+        "à la même vitesse",
+        "plus lentement qu’avant"
+      ],
+      "ok": 3,
+      "why": "Deux poussées vers l’avant aboutissent quand même à une vitesse plus faible. L’énergie est passée dans l’altitude.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "Votre cible est devant vous sur la même orbite. D’abord, il faut…",
+      "opts": [
+        "pousser vers l’avant",
+        "pousser vers l’arrière",
+        "attendre",
+        "pousser sur le côté"
+      ],
+      "ok": 1,
+      "why": "Une orbite plus basse a une période plus courte : vous gagnez donc sur la cible.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "Votre cible est derrière vous sur la même orbite. D’abord, il faut…",
+      "opts": [
+        "pousser vers l’arrière",
+        "pousser vers l’avant",
+        "faire demi-tour",
+        "pousser vers le bas"
+      ],
+      "ok": 1,
+      "why": "Une période plus longue laisse la cible vous rattraper.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "Un transfert bi-elliptique utilise combien de poussées ?",
+      "opts": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "ok": 1,
+      "why": "Aller à un point très haut, relever le point bas, puis circulariser.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "Un transfert bi-elliptique peut battre un transfert de Hohmann quand r₂/r₁ dépasse environ…",
+      "opts": [
+        "11.9",
+        "2",
+        "1.5",
+        "5"
+      ],
+      "ok": 0,
+      "why": "Même alors, l’économie est petite et le voyage long.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "La durée d’un transfert de Hohmann est…",
+      "opts": [
+        "la période de l’orbite basse",
+        "une période complète de l’ellipse",
+        "la moitié de la période de l’ellipse",
+        "la moyenne des deux périodes"
+      ],
+      "ok": 2,
+      "why": "Il va du périapside à l’apoapside.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "Pour le transfert de 400 km à la GEO, la plus grande poussée est…",
+      "opts": [
+        "aucune, elles sont égales",
+        "la première, 2.40 km/s",
+        "la seconde, 1.46 km/s",
+        "la seconde, 3.85 km/s"
+      ],
+      "ok": 1,
+      "why": "C’est la poussée à 400 km, qui lance l’ellipse.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "En fin de vie, un satellite descend son périgée dans la haute atmosphère. La poussée se fait…",
+      "opts": [
+        "au nœud, sur le côté",
+        "au nouveau périgée, vers l’avant",
+        "n’importe où, vers la Terre",
+        "du côté opposé de l’orbite, vers l’arrière"
+      ],
+      "ok": 3,
+      "why": "Ralentir en un point abaisse l’autre côté.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "Doubler le nombre de révolutions de phasage rend le Δv…",
+      "opts": [
+        "environ deux fois plus petit",
+        "nul",
+        "quatre fois plus grand",
+        "deux fois plus grand"
+      ],
+      "ok": 0,
+      "why": "Chaque révolution n’a alors à gagner que la moitié.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "Le Δv d’un transfert de Hohmann dépend de la masse du satellite…",
+      "opts": [
+        "comme sa racine carrée",
+        "proportionnellement",
+        "inversement",
+        "pas du tout"
+      ],
+      "ok": 3,
+      "why": "Les ergols nécessaires, eux, dépendent de la masse.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "Le délai de 5 ans de la règle de la FCC se compte à partir…",
+      "opts": [
+        "du lancement",
+        "de la fin de la mission",
+        "du début de la construction",
+        "de la première image"
+      ],
+      "ok": 1,
+      "why": "Elle concerne les exploitants en orbite terrestre basse que la FCC régule.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "Deux poussées sont de 84.4 et 83.5 m/s. Le Δv total est…",
+      "opts": [
+        "83.9 m/s",
+        "0.9 m/s",
+        "118.7 m/s",
+        "167.9 m/s"
+      ],
+      "ok": 3,
+      "why": "On additionne les valeurs, car chaque poussée coûte des ergols.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "Une spirale lente à faible poussée entre deux orbites circulaires demande…",
+      "opts": [
+        "plus de Δv qu’un transfert de Hohmann",
+        "moins de Δv qu’un transfert de Hohmann",
+        "aucun Δv",
+        "le même Δv dans tous les cas"
+      ],
+      "ok": 0,
+      "why": "Elle peut quand même économiser de la masse, car les propulseurs électriques ont une grande impulsion spécifique.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "Quelle équation donne la vitesse à chaque bout d’une ellipse de transfert ?",
+      "opts": [
+        "L’équation de la vis viva",
+        "La troisième loi de Newton",
+        "L’équation de la fusée",
+        "L’équation de Kepler"
+      ],
+      "ok": 0,
+      "why": "v² = μ(2/r − 1/a).",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts d’orbite : Hohmann et au-delà",
+      "q": "À l’instant d’une poussée impulsionnelle, qu’est-ce qui reste identique ?",
+      "opts": [
+        "La période T",
+        "Le demi-grand axe a",
+        "Le rayon r",
+        "L’énergie ε"
+      ],
+      "ok": 2,
+      "why": "La poussée est trop brève pour que le satellite aille loin.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Poussée impulsionnelle",
+      "b": "Une poussée assez brève pour être traitée comme un changement de vitesse instantané."
+    },
+    {
+      "f": "Transfert de Hohmann : première poussée",
+      "b": "Vers l’avant sur l’orbite basse, pour élever l’apogée."
+    },
+    {
+      "f": "Transfert de Hohmann : seconde poussée",
+      "b": "Vers l’avant à l’apogée, pour élever le périgée."
+    },
+    {
+      "f": "Demi-grand axe d’une ellipse de transfert",
+      "b": "(r₁ + r₂)/2."
+    },
+    {
+      "f": "Durée d’un transfert de Hohmann",
+      "b": "π√(a³/μ), la moitié de la période de l’ellipse."
+    },
+    {
+      "f": "De 400 km à la GEO : Δv total",
+      "b": "3.85 km/s dans un seul plan."
+    },
+    {
+      "f": "De 400 km à la GEO : durée",
+      "b": "5.29 h."
+    },
+    {
+      "f": "Transfert bi-elliptique",
+      "b": "Trois poussées, en passant par un point très haut."
+    },
+    {
+      "f": "Quand le bi-elliptique peut gagner",
+      "b": "Rapport de rayons au-dessus d’environ 11.9."
+    },
+    {
+      "f": "Orbite de phasage",
+      "b": "Une orbite légèrement différente qui fait gagner ou perdre du temps sur une cible."
+    },
+    {
+      "f": "Rattraper une cible devant",
+      "b": "Ralentir, descendre plus bas, tourner plus vite."
+    },
+    {
+      "f": "Laisser une cible derrière vous rattraper",
+      "b": "Accélérer, monter plus haut, tourner plus lentement."
+    },
+    {
+      "f": "Rendez-vous",
+      "b": "Rejoindre un autre engin avec la même position et la même vitesse."
+    },
+    {
+      "f": "Poussée rétrograde",
+      "b": "Une poussée contre le mouvement. Elle abaisse le côté opposé de l’orbite."
+    },
+    {
+      "f": "Poussée prograde",
+      "b": "Une poussée dans le sens du mouvement. Elle élève le côté opposé de l’orbite."
+    },
+    {
+      "f": "Désorbitation de 700 km vers un périgée à 200 km",
+      "b": "139 m/s."
+    },
+    {
+      "f": "Pourquoi le Δv total additionne les valeurs",
+      "b": "Chaque poussée consomme des ergols, quelle que soit sa direction."
+    },
+    {
+      "f": "Règle de la FCC pour l’orbite terrestre basse",
+      "b": "Élimination dans les 5 ans suivant la fin de la mission."
+    },
+    {
+      "f": "Ce qui ne change pas pendant une poussée",
+      "b": "La position. Seule la vitesse saute."
+    },
+    {
+      "f": "Poussées vers l’avant, orbite plus lente",
+      "b": "L’énergie ajoutée passe dans l’altitude."
+    }
+  ]
+}
