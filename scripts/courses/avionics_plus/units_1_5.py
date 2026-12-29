@@ -110,7 +110,7 @@ U[3] = dict(
    '0.591 for one unit and 0.833 for the pair. Even two are not enough for most missions, so a better unit is needed too.'),
   ('A flight computer must have R = 0.99 over 1000 h. What failure rate and MTBF does that need?',
    'Take the natural logarithm of both sides of R = e^(−λt).',
-   ['λ = −ln(0.99)/1000 = 1.005 × 10⁻⁵ per hour.', 'MTBF = 1/(1.005 × 10⁻⁵) = 99,500 h.'],
+   ['λ = −ln(0.99)/1000 = 1.005 × 10⁻⁵ per hour.', 'MTBF = 1/λ = −1000/ln(0.99) = 99,499 h.'],
    'About 10⁻⁵ per hour, or an MTBF near 99,500 h. The MTBF must be about 100 times the mission, not equal to it.'),
   ('Three old units, each with R = 0.40, vote 2 of 3. Is the voting set better than one unit?',
    'Use 3R² − 2R³.',

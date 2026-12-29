@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "A failure mode scores severity 7, occurrence 3 and detection 4. Its risk priority number is…",
+      "opts": [
+        "28",
+        "84",
+        "14",
+        "21"
+      ],
+      "ok": 1,
+      "why": "7 × 3 × 4 = 84.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "A fault tree starts from…",
+      "opts": [
+        "the test results",
+        "a list of all parts",
+        "an unwanted event at the top",
+        "the cheapest component"
+      ],
+      "ok": 2,
+      "why": "It then works down to the causes.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "Two independent faults have p = 0.1 and p = 0.2. Both happen with probability…",
+      "opts": [
+        "0.02",
+        "0.30",
+        "0.28",
+        "0.15"
+      ],
+      "ok": 0,
+      "why": "An AND gate multiplies: 0.1 × 0.2.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "Two independent faults have p = 0.1 and p = 0.2. At least one happens with probability…",
+      "opts": [
+        "0.02",
+        "0.28",
+        "0.30",
+        "0.15"
+      ],
+      "ok": 1,
+      "why": "1 − 0.9 × 0.8 = 0.28.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "Which gate stands for redundancy in a fault tree?",
+      "opts": [
+        "NOT",
+        "AND",
+        "OR",
+        "None"
+      ],
+      "ok": 1,
+      "why": "Every redundant unit must fail before the top event happens.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "FMEA is called bottom-up because it starts with…",
+      "opts": [
+        "the final report",
+        "the worst accident",
+        "the customer’s wishes",
+        "single parts and how they fail"
+      ],
+      "ok": 3,
+      "why": "It then asks what each failure does to the system.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "In the common 1-to-10 scale, a high detection score means that the failure is…",
+      "opts": [
+        "very rare",
+        "hard to notice in time",
+        "very severe",
+        "easy to notice"
+      ],
+      "ok": 1,
+      "why": "A hidden failure is more dangerous, so it scores higher.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "A sensor adds a self-test, and its detection score falls from 8 to 2. Its risk priority number falls to…",
+      "opts": [
+        "one quarter",
+        "one eighth",
+        "zero",
+        "one half"
+      ],
+      "ok": 0,
+      "why": "The product changes by 2/8.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "Adding the probabilities is a good estimate for an OR gate when they are…",
+      "opts": [
+        "negative",
+        "equal to 0.5",
+        "close to 1",
+        "small"
+      ],
+      "ok": 3,
+      "why": "The products of small numbers can then be ignored.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "Two hydraulic lines run side by side and one burst tire cuts both. This is…",
+      "opts": [
+        "a common-cause failure",
+        "a false alarm",
+        "an independent failure",
+        "a verification error"
+      ],
+      "ok": 0,
+      "why": "Running the lines far apart removes the shared cause.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "Why can a risk priority number mislead?",
+      "opts": [
+        "It has no scale",
+        "It cannot be computed",
+        "It is always too small",
+        "Very different risks can give the same number"
+      ],
+      "ok": 3,
+      "why": "10 × 1 × 5 and 1 × 10 × 5 both give 50.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "A top event needs A and B, or C alone. With p(A) = p(B) = 0.1 and p(C) = 0.001, which cause matters most?",
+      "opts": [
+        "They are all equal",
+        "A alone",
+        "C alone",
+        "A and B together"
+      ],
+      "ok": 3,
+      "why": "0.1 × 0.1 = 0.01, ten times 0.001.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "What is a minimal cut set?",
+      "opts": [
+        "A set of tools for cutting wire",
+        "The list of parts that never fail",
+        "A smallest set of failures that causes the top event",
+        "The cheapest set of spare parts"
+      ],
+      "ok": 2,
+      "why": "Sets with only one member are single points of failure.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "Two channels run different software written by different teams. This guards against…",
+      "opts": [
+        "a loss of cabin light",
+        "higher cost",
+        "the same software fault in both",
+        "every possible failure"
+      ],
+      "ok": 2,
+      "why": "It is called dissimilar redundancy.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "A hazard is…",
+      "opts": [
+        "a completed test",
+        "a kind of data bus",
+        "the cost of an accident",
+        "a condition that could lead to harm"
+      ],
+      "ok": 3,
+      "why": "Risk combines how bad the harm is and how likely it is.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "Three independent barriers each fail with p = 0.01. All three fail with probability…",
+      "opts": [
+        "10⁻³",
+        "10⁻⁴",
+        "10⁻⁶",
+        "0.03"
+      ],
+      "ok": 2,
+      "why": "0.01³ = 10⁻⁶.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "Which mitigation removes a hazard instead of only warning about it?",
+      "opts": [
+        "Writing a longer checklist",
+        "Adding a warning label",
+        "Changing the design so it cannot happen",
+        "Training the crew"
+      ],
+      "ok": 2,
+      "why": "Removing a hazard is better than guarding against it.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "NASA says that lessons from which report helped shape its systems engineering handbook?",
+      "opts": [
+        "The Columbia Accident Investigation Board report",
+        "The Wright brothers’ first patent",
+        "A city traffic study",
+        "A yearly airline survey"
+      ],
+      "ok": 0,
+      "why": "NASA names it with the NASA Integrated Action Team and others.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "Redundant units with a beta factor of 0.1 share what fraction of their failures?",
+      "opts": [
+        "50%",
+        "10%",
+        "90%",
+        "1%"
+      ],
+      "ok": 1,
+      "why": "Beta is the common-cause share of all failures.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety Analysis: FMEA and Fault Trees",
+      "q": "When is the best time to find a hazard?",
+      "opts": [
+        "While the design can still change",
+        "After the first flight",
+        "During the final report",
+        "When a part breaks"
+      ],
+      "ok": 0,
+      "why": "Early changes cost the least.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Risk priority number",
+      "b": "Severity × occurrence × detection."
+    },
+    {
+      "f": "OR gate",
+      "b": "1 − product of (1 − p)."
+    },
+    {
+      "f": "AND gate",
+      "b": "Product of the probabilities."
+    },
+    {
+      "f": "FMEA direction",
+      "b": "Bottom-up, from parts to effects."
+    },
+    {
+      "f": "Fault tree direction",
+      "b": "Top-down, from the unwanted event."
+    },
+    {
+      "f": "Rare-event shortcut",
+      "b": "An OR gate is about the sum of small probabilities."
+    },
+    {
+      "f": "Common-cause failure",
+      "b": "One cause that takes out several units."
+    },
+    {
+      "f": "Beta factor",
+      "b": "The share of failures with a common cause."
+    },
+    {
+      "f": "Minimal cut set",
+      "b": "A smallest set of failures that causes the top event."
+    },
+    {
+      "f": "Severity",
+      "b": "How bad the effect is."
+    },
+    {
+      "f": "Occurrence",
+      "b": "How often the cause is expected."
+    },
+    {
+      "f": "Detection score",
+      "b": "How hard the failure is to notice in time."
+    },
+    {
+      "f": "Dissimilar redundancy",
+      "b": "Backups with different hardware or software."
+    },
+    {
+      "f": "Best kind of mitigation",
+      "b": "Design the hazard out."
+    },
+    {
+      "f": "RPN: a probability?",
+      "b": "No. It is a ranking score."
+    },
+    {
+      "f": "Faults of 10⁻³ and 2 × 10⁻³, either one enough",
+      "b": "About 3 × 10⁻³."
+    },
+    {
+      "f": "Faults of 10⁻³ and 2 × 10⁻³, both needed",
+      "b": "2 × 10⁻⁶."
+    },
+    {
+      "f": "Hazard",
+      "b": "A condition that could lead to harm."
+    },
+    {
+      "f": "Risk",
+      "b": "How bad a harm is, combined with how likely it is."
+    },
+    {
+      "f": "Two units with 5% common cause, p = 10⁻³",
+      "b": "Both fail with about 5 × 10⁻⁵, not 10⁻⁶."
+    }
+  ]
+}

@@ -232,7 +232,7 @@ UNITS.append(
   _w('Prediction variance P = 16 m², measurement R = 9 m². Gain?', ['16/25.'], '0.64.'),
   _w('Prediction 100 m, measurement 105 m. Update and new variance?', ['x = 100 + 0.64 × 5 = 103.2 m.', 'P = 0.36 × 16.'], '103.2 m with variance 5.76 m².'),
   _w('After the update of Example 7.3, the vehicle moves on and process noise adds 4.0 m² of variance. A new measurement has R = 9 m² (sample values). Find the new gain and variance.', ['Predict: P = 5.76 + 4.0 = 9.76 m².', 'Gain: 9.76/(9.76 + 9) = 0.520.', 'Update: (1 − 0.520) × 9.76 = 4.68 m².'], 'K = 0.520 and P = 4.68 m². The gain is smaller than the first one, because the filter now trusts its own prediction more.'),
-  _w('Keep repeating that cycle with 4.0 m² of process noise and R = 9 m². What does the variance settle to?', ['At steady state, the update removes exactly what the process noise adds: P² = 4.0 × (P + 9), where P is the variance before the update.', 'P = (4.0 + √(4.0² + 4 × 4.0 × 9))/2 = 8.32 m².', 'Gain: 8.32/(8.32 + 9) = 0.480.', 'After the update: 8.32 − 4.0 = 4.32 m².'], 'It settles to 4.32 m² (σ = 2.08 m) with a gain of 0.48. One good sensor used again and again beats its own 3 m.')],
+  _w('Keep repeating that cycle with 4.0 m² of process noise and R = 9 m². What does the variance settle to?', ['At steady state, the update removes exactly what the process noise adds: P² = 4.0 × (P + 9), where P is the variance before the update.', 'P = (4.0 + √(4.0² + 4 × 4.0 × 9))/2 = 8.325 m².', 'Gain: 8.325/(8.325 + 9) = 0.481.', 'After the update: 8.325 − 4.0 = 4.325 m².'], 'It settles to about 4.32 m² (σ = 2.08 m) with a gain of 0.48. One good sensor used again and again beats its own 3 m.')],
  'practice': [('Fuse two equal sensors of σ = 2 m.', 'σ = 1.41 m.'), ('Gain if R = 0?', '1: trust the measurement fully.'),
               ('Gain if R is huge?', 'Near 0: keep the prediction.'), ('What grows P between updates?', 'Process noise in the prediction.')],
  'misc': [('Average sensors equally.', 'Weight by inverse variance.'), ('Fusion can’t beat the best sensor.', 'It beats both.'), ('Kalman filters remove all error.', 'They minimize variance under assumptions.')],
@@ -345,7 +345,7 @@ LABS.append(
  'steps': ['Enter λ = 10⁻⁵ per hour.', 'Compute R = e^(−λt) for t = 1000, 10,000 and 50,000 h.', 'Compute the parallel pair and 2-of-3 voting.', 'Find where 2-of-3 drops below a single unit (R = 0.5).'],
  'table': (['t (h)', 'Single', 'Dual', '2-of-3'], [['1000', '0.990', '0.9999', '0.9997'], ['10,000', '0.905', '0.991', '0.975'], ['50,000', '0.607', '0.845', '0.657']]),
  'note': 'Computed sample values.',
- 'calc': ['R(50,000) = e^(−0.5) = 0.607.', '2-of-3 = 3(0.607)² − 2(0.607)³ = 0.657.'],
+ 'calc': ['R(50,000) = e^(−0.5) = 0.607.', '2-of-3 = 3(0.6065)² − 2(0.6065)³ = 0.657.'],
  'safety': ['Computer only.'], 'home': ['Any spreadsheet works.'],
  'sims': [(_SEH[0], _SEH[1])],
  'planet': 'NASA: Hubble can make science observations with only one working gyro.', 'planet_src': [_HUB]})

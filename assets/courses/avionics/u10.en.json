@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "Which list names the four verification methods?",
+      "opts": [
+        "Design, paint, ship, launch",
+        "Plan, buy, build, sell",
+        "Mass, power, data, cost",
+        "Test, analysis, inspection, demonstration"
+      ],
+      "ok": 3,
+      "why": "Every requirement gets at least one of them.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "A requirement says the case shall be painted white. The simplest way to verify it is…",
+      "opts": [
+        "a fault tree",
+        "a vibration test",
+        "inspection",
+        "a flight"
+      ],
+      "ok": 2,
+      "why": "Looking is enough.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "A satellite must survive 15 years in orbit. Before launch, this is verified mainly by…",
+      "opts": [
+        "inspection",
+        "a customer survey",
+        "waiting 15 years",
+        "analysis"
+      ],
+      "ok": 3,
+      "why": "Models are supported by faster tests of parts.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "Why integrate a system one step at a time?",
+      "opts": [
+        "It makes the system lighter",
+        "It avoids all testing",
+        "A new problem points to the last thing added",
+        "It uses fewer parts"
+      ],
+      "ok": 2,
+      "why": "Joining everything at once hides the cause.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "In hardware-in-the-loop testing, what is simulated?",
+      "opts": [
+        "The flight computer itself",
+        "The final report",
+        "The test engineers",
+        "The outside world and its sensor signals"
+      ],
+      "ok": 3,
+      "why": "The real computer runs the real software.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "A project has 200 requirements and has verified 170. Its coverage is…",
+      "opts": [
+        "85%",
+        "117%",
+        "70%",
+        "30%"
+      ],
+      "ok": 0,
+      "why": "170/200 = 0.85.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "A test plan has 4 faults, 3 speeds and 6 altitudes. Every combination needs how many runs?",
+      "opts": [
+        "18",
+        "24",
+        "72",
+        "13"
+      ],
+      "ok": 2,
+      "why": "4 × 3 × 6 = 72.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "A test finds a failure, and the team fixes it. What must happen next?",
+      "opts": [
+        "The report is closed at once",
+        "The test, and any others the fix may affect, is run again",
+        "The requirement is deleted",
+        "The unit is shipped"
+      ],
+      "ok": 1,
+      "why": "A fix can break something that used to work.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "“Test as you fly” means…",
+      "opts": [
+        "testing in conditions as close to the mission as possible",
+        "letting pilots write the tests",
+        "testing only during flight",
+        "skipping tests on the ground"
+      ],
+      "ok": 0,
+      "why": "Small differences between test and flight can hide failures.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "NASA says Dragonfly launches no earlier than 2028 and arrives at Titan in 2034. How long is the voyage, to the nearest year?",
+      "opts": [
+        "3 years",
+        "6 years",
+        "10 years",
+        "16 years"
+      ],
+      "ok": 1,
+      "why": "2034 − 2028 = 6.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "A mission designed for 5 years works for 12. Its life was extended by a factor of…",
+      "opts": [
+        "0.42",
+        "2.4",
+        "7",
+        "1.7"
+      ],
+      "ok": 1,
+      "why": "12/5 = 2.4.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "What is commissioning?",
+      "opts": [
+        "Paying the sales team",
+        "Taking a satellite out of orbit",
+        "Checking and tuning a system after it starts operating",
+        "Writing the first requirement"
+      ],
+      "ok": 2,
+      "why": "For satellites it is the first weeks or months after launch.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "Ten units pass a test with no failures. What does that prove about reliability?",
+      "opts": [
+        "Only that it is unlikely to be very low",
+        "That it is exactly 1",
+        "That no unit will ever fail",
+        "Nothing at all"
+      ],
+      "ok": 0,
+      "why": "With R = 0.80, all ten would pass about 11% of the time.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "Which record links each requirement to its evidence?",
+      "opts": [
+        "A verification matrix",
+        "A mass budget",
+        "A staff list",
+        "A launch window"
+      ],
+      "ok": 0,
+      "why": "It lists the method, the result and the status.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "A requirement cannot be met, but the mission can live with it. The formal permission is called a…",
+      "opts": [
+        "gate",
+        "margin",
+        "waiver",
+        "baseline"
+      ],
+      "ok": 2,
+      "why": "It records who accepted the risk and why.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "Why is a change late in a project so expensive?",
+      "opts": [
+        "Requirements disappear",
+        "Engineers forget the design",
+        "Late parts are heavier",
+        "Finished work must be redone and tested again"
+      ],
+      "ok": 3,
+      "why": "The same change on paper would have cost little.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "NASA says Dragonfly’s team began its simulations by spinning…",
+      "opts": [
+        "all eight rotors",
+        "the whole spacecraft",
+        "a gyroscope",
+        "a single rotor"
+      ],
+      "ok": 3,
+      "why": "Capabilities were then added one after another.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "Two systems have the same MTBF. The one with the shorter repair time has…",
+      "opts": [
+        "the higher availability",
+        "the lower availability",
+        "more failures",
+        "the lower reliability"
+      ],
+      "ok": 0,
+      "why": "A = MTBF/(MTBF + MTTR).",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "What should a team do with lessons learned?",
+      "opts": [
+        "Keep them secret",
+        "Write them down and use them in the next project",
+        "Delete them after launch",
+        "Wait until someone asks"
+      ],
+      "ok": 1,
+      "why": "NASA’s handbook grew out of such lessons.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integration, Verification and Operations",
+      "q": "Which of these belongs to validation and not verification?",
+      "opts": [
+        "Its power use is measured",
+        "Pilots try the display and say whether it helps them",
+        "Its connector is compared with the drawing",
+        "The display is weighed against its limit"
+      ],
+      "ok": 1,
+      "why": "Validation asks whether real users get what they need.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Verification by test",
+      "b": "Measure it under controlled conditions."
+    },
+    {
+      "f": "Verification by analysis",
+      "b": "Show it with calculations or models."
+    },
+    {
+      "f": "Verification by inspection",
+      "b": "Look at it."
+    },
+    {
+      "f": "Verification by demonstration",
+      "b": "Show it working."
+    },
+    {
+      "f": "Incremental integration",
+      "b": "Add one piece at a time and test."
+    },
+    {
+      "f": "Hardware-in-the-loop",
+      "b": "Real computer and software, simulated world."
+    },
+    {
+      "f": "Fault injection",
+      "b": "Causing faults on purpose in a test."
+    },
+    {
+      "f": "Verification matrix",
+      "b": "Requirement, method, evidence, status."
+    },
+    {
+      "f": "Coverage",
+      "b": "Verified requirements divided by all requirements."
+    },
+    {
+      "f": "Regression test",
+      "b": "Repeating old tests after a change."
+    },
+    {
+      "f": "Commissioning",
+      "b": "Checkout after a system starts operating."
+    },
+    {
+      "f": "Zero-failure test, 90% confidence",
+      "b": "n = ln(0.10)/ln(R), rounded up."
+    },
+    {
+      "f": "Units needed to show 0.95 with 90% confidence",
+      "b": "45, with no failures."
+    },
+    {
+      "f": "Test as you fly",
+      "b": "Test in conditions close to the mission."
+    },
+    {
+      "f": "Waiver",
+      "b": "Formal permission to miss a requirement."
+    },
+    {
+      "f": "Life extension ratio",
+      "b": "Actual life divided by design life."
+    },
+    {
+      "f": "Dragonfly: launch and arrival",
+      "b": "No earlier than 2028; Titan in 2034."
+    },
+    {
+      "f": "Landsat 9 consumables",
+      "b": "At least 10 years, for a 5-year design life."
+    },
+    {
+      "f": "Cost of a change",
+      "b": "Grows as the project goes on."
+    },
+    {
+      "f": "Lessons learned",
+      "b": "Notes that keep the next team from repeating a mistake."
+    }
+  ]
+}
