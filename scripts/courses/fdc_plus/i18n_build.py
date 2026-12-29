@@ -7,6 +7,8 @@ The translated pages already have the course's Template+ content. This script gi
 Input = the five pages and their banks at BASE, read from git, so a rerun gives the same result.
 i18n/page.txt   the corrected lines (language, old text, new text; each old text is found exactly once)
 i18n/bank.txt   the replaced questions and cards; every other question keeps its translation and takes the English answer position
+i18n/lines.txt  lines that were still in English on all five pages
+i18n/terms.txt  one word for one idea across page and banks, and pieces of formulas that read in the wrong order
 Decimal commas become points, as in the rest of these pages. Then run: python3 scripts/build-critical.py --only Flight_Dynamics_Controls.html,
 scripts/courses/tplus_i18n_check.py fdc and scripts/quiz-sweep.py
 """
@@ -33,6 +35,27 @@ EQ_WORDS = {LIMIT: {'fr': 'y(∞) = lim s→0 de sY(s)', 'es': 'y(∞) = lim s�
             'ramp error = 2/K': {'fr': 'erreur de traînage = 2/K', 'es': 'error ante rampa = 2/K', 'it': 'errore alla rampa = 2/K', 'ar': 'خطأ المنحدر = 2/K', 'he': 'שגיאת רמפה = 2/K'}}
 
 
+# word_sums() and isolate() of the shared translation builder, which cannot be imported here: it loads a course's build.py
+_src = (ROOT / 'scripts/courses/tplus_i18n.py').read_text(encoding='utf-8')
+SUMS = {'re': re}
+exec(_src[_src.index("ARITH = "):_src.index('def finish(s, lang):')], SUMS)
+
+
+def cbar(s, a, b):
+    """c̄ and θ̇ are letters with a combining mark: the mark, and the "= 2.0 m" after it, stay with their letter in one left-to-right piece"""
+    s = re.sub(re.escape(b) + '([\u0300-\u036f]+)', r'\1' + b, s)
+    s = re.sub(r'(?<![A-Za-z])((?:(?:[A-Za-z]|[½ρ]\S*) )*c\u0304) ' + re.escape(a) + '(?==)', a + r'\1 ', s)
+    return re.sub(r'(?<=[\u0590-\u06ff] )(θ\u0308) ' + re.escape(a) + r'(\+ 2θ\u0307)' + re.escape(b) + ' ' + re.escape(a), a + r'\1 \2 ', s)
+
+
+def rtl_page(s):
+    """"ratio = 2 × 3" between right-to-left words: the = stands beside the word"""
+    a, b = s.index('<main'), s.index('id="sources"')
+    x = cbar(s[a:b], '<bdi dir="ltr">', '</bdi>')
+    x = re.sub(r'(?<=[\u0590-\u06ff]) <bdi dir="ltr">([=≈]) ', r' \1 <bdi dir="ltr">', x)
+    return s[:a] + SUMS['word_sums'](x, '<bdi dir="ltr">', '</bdi>', '<>') + s[b:]
+
+
 def table():
     out = {}
     for r in rows('bank.txt'):
@@ -42,6 +65,24 @@ def table():
 
 
 T, USED = table(), set()
+TERMS, HIT = rows('terms.txt'), set()
+
+
+def terms(t, lang):
+    for i, (lg, a, b) in enumerate(TERMS):
+        if lg == lang and a in t:
+            HIT.add(i)
+            t = t.replace(a, b)
+    return t
+
+
+def left_over(s, lang):
+    for r in rows('lines.txt'):
+        en, new = html.escape(r[0], quote=False), tplus.iso(r[1 + LANGS.index(lang)], lang)
+        new = html.escape(new, quote=False).replace('\u2066', '<bdi dir="ltr">').replace('\u2069', '</bdi>')
+        s, k = re.subn(r'(>\s?)(?:<bdi dir="ltr">)?' + re.escape(en) + r'(?:</bdi>)?(?=</(?:p|li)>)', lambda m: m[1] + new, s)
+        assert k == 1 or (en == r[1 + LANGS.index(lang)] and k == 0), (lang, k, en)
+    return s
 
 
 def wordless(t):
@@ -101,7 +142,8 @@ def page(lang, en):
         x, k = re.subn(r'<p class="crs-eqtext" dir="ltr">.*?</p>', line, s[a:b], flags=re.S)
         assert k == len(lines), (lang, key, k)
         s = s[:a] + x + s[b:]
-    return EN.sub_page(s)
+    s = EN.deeper(EN.sub_page(s))
+    return left_over(terms(rtl_page(s) if lang in RTL else s, lang), lang)
 
 
 def bank(n, lang):
@@ -136,7 +178,14 @@ def bank(n, lang):
                 elif o[k] in T and (n, k) == (1, 'f'):
                     c[k] = new(o[k])
             cards.append({**e, **c})
-    return dict(quiz=quiz, cards=cards)
+    if lang in RTL:
+        # an "= …" at the end is read after its symbol
+        bar = lambda t: re.sub(r' ([=≈])\u2069(?= ?…)', '\u2069 \\1', SUMS['isolate'](cbar(t, '\u2066', '\u2069')))  # noqa: E731
+        quiz = [{**q, 'q': bar(q['q']), 'opts': [bar(o) for o in q['opts']], 'why': bar(q['why'])} for q in quiz]
+        cards = [{**c, 'f': bar(c['f']), 'b': bar(c['b'])} for c in cards]
+    w = lambda v: terms(v, lang)  # noqa: E731
+    quiz = [{**q, 'q': w(q['q']), 'opts': [w(o) for o in q['opts']], 'why': w(q['why'])} for q in quiz]
+    return dict(quiz=quiz, cards=[{**c, 'f': w(c['f']), 'b': w(c['b'])} for c in cards])
 
 
 def build():
@@ -145,6 +194,7 @@ def build():
         (ROOT / lang / EN.PAGE).write_text(page(lang, en), encoding='utf-8')
         for n in range(1, 11):
             (ROOT / f'assets/courses/fdc/u{n}.{lang}.json').write_text(json.dumps(bank(n, lang), ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    assert len(HIT) == len(TERMS), [TERMS[i] for i in range(len(TERMS)) if i not in HIT]
     assert not set(T) - USED, sorted(set(T) - USED)[:8]
     print(len(rows('page.txt')), 'corrected lines ·', sum(map(len, EN.EQ.values())), 'formula lines ·', sum(map(len, QUIZ.values())), 'questions and', sum(map(len, CARDS.values())), 'cards replaced in each of five languages')
 

@@ -75,4 +75,4 @@
 | it/Flight_Dynamics_Controls.html | Glossary terms | 20 | 20 | Pass | None |
 | he/Flight_Dynamics_Controls.html | Glossary terms | 20 | 20 | Pass | None |
 
-Block by block: 1 differences in 10,495 text blocks, 120 glossary meanings, 320 formulas, 1,000 questions, 1,000 cards. Lines that differ on purpose are in read.txt.
+Block by block: 0 differences in 10,495 text blocks, 120 glossary meanings, 320 formulas, 1,000 questions, 1,000 cards. Lines that differ on purpose are in read.txt.
