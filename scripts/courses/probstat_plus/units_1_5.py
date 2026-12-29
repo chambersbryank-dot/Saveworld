@@ -139,7 +139,7 @@ U[3] = dict(
   ('Dividing a 30-year chance of 72% by 30 gives 2.4% a year. That is…', 'too low', 'too high', 'exactly right', 'right only for floods', 'The rate formula gives 4.24% a year. Large chances do not add up year by year.'),
   ('The USGS 30-year chance of a magnitude 6.7 or larger earthquake in the Los Angeles region is…', '60%', '72%', '31%', '7%', 'The figure for the San Francisco region is 72%.'),
   ('A card is drawn from 52 and is known to be red. The chance it is a heart is…', '1/2', '1/4', '1/13', '1/26', '13 of the 26 red cards are hearts.'),
-  ('Two cards are drawn without putting the first back. The chance that both are aces is…', '4/52 × 3/51', '4/52 × 4/52', '2/52', '4/52 + 3/51', 'The second chance depends on the first draw. The product is about 0.0045.'),
+  ('Two cards are drawn from a 52-card deck without putting the first back. The chance that both are aces is…', '4/52 × 3/51', '4/52 × 4/52', '2/52', '4/52 + 3/51', 'The second chance depends on the first draw. The product is about 0.0045.'),
   ('A witness is right 80% of the time. Before trusting the report you also need…', 'how common the reported thing is', 'the name of the witness', 'a normal distribution', 'the standard deviation of the report', 'Without the base rate, 80% does not tell you the chance that the report is true.'),
  ],
  cards=[('Definition of P(A | B)', 'P(A and B)/P(B), when P(B) is not 0.'), ('General multiplication rule', 'P(A and B) = P(A | B)P(B).'), ('Law of total probability', 'P(A) = Σ P(A | Bᵢ)P(Bᵢ) over cases that cover everything and do not overlap.'), ('Bayes’ theorem in words', 'Posterior = likelihood × prior/chance of the evidence.'), ('Prior', 'Probability before the new evidence.'),
