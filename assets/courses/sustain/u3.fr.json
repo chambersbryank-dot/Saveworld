@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "En croisière, un L/D plus élevé signifie…",
+      "opts": [
+        "plus de CO₂ par kg de carburant",
+        "une vitesse de décrochage plus élevée",
+        "moins de carburant pour le même trajet",
+        "plus de poussée pour le même poids"
+      ],
+      "ok": 2,
+      "why": "La poussée en vol horizontal est le poids divisé par L/D.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "Le coefficient de traînée induite d’une aile vaut C<sub>L</sub>²/(πeAR). Doubler AR…",
+      "opts": [
+        "le divise par quatre",
+        "le divise par deux",
+        "ne le change pas",
+        "le double"
+      ],
+      "ok": 1,
+      "why": "Il varie comme 1/AR.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "Une aile a une envergure de 30 m et une surface de 100 m². Son allongement est…",
+      "opts": [
+        "3.3",
+        "3000",
+        "0.30",
+        "9.0"
+      ],
+      "ok": 3,
+      "why": "30²/100 = 9.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "Quelle est la principale raison de soutenir une aile longue et fine par des haubans ?",
+      "opts": [
+        "Pour augmenter son frottement",
+        "Pour embarquer plus de passagers",
+        "Pour qu’elle reste légère et rigide",
+        "Pour la rendre plus bruyante"
+      ],
+      "ok": 2,
+      "why": "Le hauban porte une partie de la charge de flexion.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "Un avion à réaction vole avec L/D = 18 et pèse 720 kN. La poussée nécessaire en croisière horizontale est de…",
+      "opts": [
+        "720 kN",
+        "13 MN",
+        "40 kN",
+        "18 kN"
+      ],
+      "ok": 2,
+      "why": "720/18 = 40.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "Pour un avion à réaction avec x = Rc/(V·L/D) = 0.10, la fraction de carburant 1 − e^(−x) vaut environ…",
+      "opts": [
+        "0.095",
+        "0.90",
+        "0.0095",
+        "exactement 0.10"
+      ],
+      "ok": 0,
+      "why": "1 − 0.9048 = 0.0952.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "Qu’a dit la NASA en avril 2025 de son démonstrateur à aile haubanée X-66 ?",
+      "opts": [
+        "Selon la proposition de Boeing, son développement serait mis en pause pendant que les partenaires étudient les ailes fines",
+        "Il était entré en service commercial",
+        "Il avait terminé ses essais en vol",
+        "Il volerait jusqu’à la Lune"
+      ],
+      "ok": 0,
+      "why": "La proposition est centrée sur un banc d’essai au sol pour des ailes longues et fines.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "La NASA et Boeing ont testé une maquette à aile haubanée en décembre 2025. Où ?",
+      "opts": [
+        "Dans une soufflerie",
+        "Sur un vol commercial régulier",
+        "En orbite",
+        "Dans un bassin d’essai pour navires"
+      ],
+      "ok": 0,
+      "why": "La maquette d’un demi-avion était réglée pour les conditions de décollage et d’atterrissage.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "Pourquoi ne pas donner à chaque avion de ligne une aile très longue ?",
+      "opts": [
+        "La pression de l’air baisse avec l’envergure",
+        "La masse et la taille des portes d’aéroport imposent des limites",
+        "Les ailes longues ont plus de traînée induite",
+        "Les ailes longues ne portent pas"
+      ],
+      "ok": 1,
+      "why": "Les extrémités repliables et les haubans sont deux façons de contourner ces limites.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "L/D passe de 17 à 20. À poids égal, la poussée en vol horizontal baisse de…",
+      "opts": [
+        "18 %",
+        "15 %",
+        "85 %",
+        "3 %"
+      ],
+      "ok": 1,
+      "why": "1 − 17/20 = 0.15.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "À C<sub>L</sub> = 0.5, un avion a C<sub>D</sub> = 0.025. Son L/D est…",
+      "opts": [
+        "20",
+        "12.5",
+        "0.05",
+        "200"
+      ],
+      "ok": 0,
+      "why": "0.5/0.025 = 20.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "Dans l’équation de Bréguet, c est la consommation spécifique. Si c baisse de 10 %, le carburant d’un trajet court baisse de…",
+      "opts": [
+        "environ 1 %",
+        "environ 10 %",
+        "environ 50 %",
+        "rien du tout"
+      ],
+      "ok": 1,
+      "why": "Pour x petit, la fraction de carburant est proche de x, et x est proportionnel à c.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "Une meilleure aile alourdit l’avion de 4 % mais réduit sa fraction de carburant de 14 %. L’économie nette de carburant est d’environ…",
+      "opts": [
+        "18 %",
+        "10 % de carburant en plus",
+        "14 %",
+        "11 %"
+      ],
+      "ok": 3,
+      "why": "1 − 0.86 × 1.04 = 0.106.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "Quelle partie de la traînée dépend de la production de portance ?",
+      "opts": [
+        "La traînée d’une antenne",
+        "Le frottement",
+        "La traînée induite",
+        "La traînée du train d’atterrissage"
+      ],
+      "ok": 2,
+      "why": "Elle vient des tourbillons en bout d’aile.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "Un écoulement laminaire sur une aile économise du carburant parce qu’il…",
+      "opts": [
+        "augmente le poids",
+        "augmente l’angle d’attaque",
+        "supprime la gravité",
+        "réduit le frottement"
+      ],
+      "ok": 3,
+      "why": "Des couches d’air régulières frottent moins que des couches turbulentes.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "Pourquoi le carburant économisé fait-il économiser encore du carburant ?",
+      "opts": [
+        "Les réservoirs vides produisent de la poussée",
+        "Les moteurs tournent sans carburant",
+        "Le carburant s’améliore en vieillissant",
+        "Un avion plus léger a besoin de moins de portance et a moins de traînée"
+      ],
+      "ok": 3,
+      "why": "Les concepteurs parlent de cercle vertueux, l’inverse de la spirale de masse.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "C<sub>Di</sub> vaut 0.0104 à AR = 9. À AR = 18, avec les mêmes C<sub>L</sub> et e, il vaut…",
+      "opts": [
+        "0.0026",
+        "0.0052",
+        "0.0104",
+        "0.0208"
+      ],
+      "ok": 1,
+      "why": "Allongement doublé, valeur divisée par deux.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "Quel oiseau a les ailes les plus adaptées comme modèle de faible traînée induite ?",
+      "opts": [
+        "Le moineau",
+        "La poule",
+        "Le manchot",
+        "L’albatros"
+      ],
+      "ok": 3,
+      "why": "Ses ailes sont longues et fines.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "La fraction de carburant d’un vol est…",
+      "opts": [
+        "la masse à vide divisée par le carburant",
+        "le volume du réservoir divisé par la surface de l’aile",
+        "le carburant brûlé divisé par la masse au départ",
+        "le carburant brûlé divisé par la distance"
+      ],
+      "ok": 2,
+      "why": "L’équation de Bréguet donne 1 − e^(−Rc/(V·L/D)).",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficacité aérodynamique",
+      "q": "Deux vols sont identiques, sauf que l’un est deux fois plus long. Sa fraction de carburant est…",
+      "opts": [
+        "plus grande, mais moins du double",
+        "la même",
+        "deux fois plus petite",
+        "exactement le double"
+      ],
+      "ok": 0,
+      "why": "L’exponentielle courbe la relation, car l’avion s’allège en chemin.",
+      "src": "https://www.nasa.gov/image-article/nasa-boeing-advance-truss-braced-wing-research-in-test/",
+      "srcName": "NASA: Truss-braced wing research"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fraction de carburant d’un avion à réaction",
+      "b": "1 − e^(−Rc/(V·L/D))."
+    },
+    {
+      "f": "Coefficient de traînée induite",
+      "b": "C<sub>Di</sub> = C<sub>L</sub>²/(πeAR)."
+    },
+    {
+      "f": "Allongement",
+      "b": "AR = b²/S."
+    },
+    {
+      "f": "Poussée en croisière horizontale",
+      "b": "Poids divisé par L/D."
+    },
+    {
+      "f": "Aile haubanée",
+      "b": "Une aile longue et fine soutenue par des haubans."
+    },
+    {
+      "f": "Pourquoi les haubans aident",
+      "b": "Le hauban partage la charge de flexion : l’aile peut donc être fine et légère."
+    },
+    {
+      "f": "L/D à partir de C<sub>L</sub> et C<sub>D</sub>",
+      "b": "L/D = C<sub>L</sub>/C<sub>D</sub>."
+    },
+    {
+      "f": "Limites de l’envergure",
+      "b": "Masse, flottement et taille des portes."
+    },
+    {
+      "f": "Extrémité d’aile repliable",
+      "b": "Donne une plus grande envergure en vol et une plus petite à la porte."
+    },
+    {
+      "f": "Écoulement laminaire",
+      "b": "Couches d’air régulières à faible frottement."
+    },
+    {
+      "f": "Situation du X-66 de la NASA (avril 2025)",
+      "b": "La NASA et Boeing envisageaient de le mettre en pause et d’étudier des ailes fines au sol."
+    },
+    {
+      "f": "x petit dans 1 − e^(−x)",
+      "b": "Le résultat est proche de x."
+    },
+    {
+      "f": "Carburant économisé sur une croisière de 3000 km à 230 m/s, avec c = 0.6 par heure, quand L/D passe de 17 à 20",
+      "b": "Environ 14 %."
+    },
+    {
+      "f": "Coefficient d’Oswald e",
+      "b": "À quel point une aile approche la répartition de portance idéale."
+    },
+    {
+      "f": "Cercle vertueux",
+      "b": "Moins de carburant signifie moins de masse, moins de traînée et encore moins de carburant."
+    },
+    {
+      "f": "Traînée à portance nulle",
+      "b": "C<sub>D0</sub> : traînée de frottement et de pression."
+    },
+    {
+      "f": "Allongement de 9 à 12",
+      "b": "Le coefficient de traînée induite baisse d’un quart."
+    },
+    {
+      "f": "Maquette de demi-envergure",
+      "b": "Un demi-avion monté sur le plancher d’une soufflerie."
+    },
+    {
+      "f": "Masse ajoutée à l’aile",
+      "b": "Elle reprend une partie d’un gain aérodynamique."
+    },
+    {
+      "f": "c dans l’équation de Bréguet",
+      "b": "Carburant brûlé par unité de poussée et de temps."
+    }
+  ]
+}

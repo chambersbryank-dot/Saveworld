@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "Le carburéacteur stocke environ 43 MJ/kg. En Wh/kg, cela fait environ…",
+      "opts": [
+        "11 900",
+        "155",
+        "43 000",
+        "1190"
+      ],
+      "ok": 0,
+      "why": "43 000 000/3600 = 11 944.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "Une batterie stocke 250 Wh/kg. En J/kg, cela fait…",
+      "opts": [
+        "69",
+        "900 000",
+        "90 000",
+        "250 000"
+      ],
+      "ok": 1,
+      "why": "250 × 3600.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "Pourquoi un avion électrique perd-il le gain d’autonomie dont un avion à réaction profite en fin de vol ?",
+      "opts": [
+        "Ses ailes rétrécissent",
+        "Ses moteurs s’arrêtent en altitude",
+        "Sa batterie ne s’allège pas",
+        "Sa batterie s’alourdit"
+      ],
+      "ok": 2,
+      "why": "Un avion à réaction brûle son carburant et a besoin de moins de poussée.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "Doubler l’énergie massique de la batterie, toutes choses égales par ailleurs, rend l’autonomie…",
+      "opts": [
+        "deux fois plus courte",
+        "quatre fois plus longue",
+        "inchangée",
+        "deux fois plus longue"
+      ],
+      "ok": 3,
+      "why": "L’autonomie est proportionnelle à e.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "Une chaîne de traction électrique a un rendement d’environ 90 % et une turbine d’environ 35 %. En en tenant compte, un écart d’énergie de 48 contre 1 devient environ…",
+      "opts": [
+        "48 contre 1",
+        "123 contre 1",
+        "19 contre 1",
+        "1 contre 1"
+      ],
+      "ok": 2,
+      "why": "48 × 0.35/0.90 = 18.7.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "Quelle mission convient le mieux aux avions à batterie d’aujourd’hui ?",
+      "opts": [
+        "Les voyages supersoniques",
+        "Le fret lourd à longue distance",
+        "Les vols courts d’entraînement",
+        "Les vols transpacifiques"
+      ],
+      "ok": 2,
+      "why": "L’autonomie et la charge utile sont limitées par la masse des batteries.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "Qu’est-ce qui a volé en juillet 2026 au salon aéronautique de Farnborough, selon la NASA ?",
+      "opts": [
+        "Un moteur hybride-électrique de la classe du mégawatt sur un Saab 340B",
+        "Un hélicoptère solaire",
+        "Un avion à réaction nucléaire",
+        "Un avion de ligne à batterie de 200 sièges"
+      ],
+      "ok": 0,
+      "why": "GE Aerospace a construit le moteur avec la NASA comme partenaire.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "Qu’est-ce qu’un avion hybride-électrique ?",
+      "opts": [
+        "Un avion sans moteur",
+        "Un avion qui ne vole que la nuit",
+        "Un avion avec deux pilotes",
+        "Un avion qui utilise à la fois du carburant et de l’électricité"
+      ],
+      "ok": 3,
+      "why": "Le carburant donne l’autonomie, et l’électricité aide quand il faut le plus de puissance.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "Un bloc-batterie contient 200 kWh et fournit 100 kW. Il dure…",
+      "opts": [
+        "20 heures",
+        "2 heures",
+        "20 000 heures",
+        "0.5 heure"
+      ],
+      "ok": 1,
+      "why": "200/100 = 2.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "Un avion électrique utilise 50 kWh sur un vol. Le réseau produit 0.4 kg de CO₂ par kWh. Sans compter les pertes, le CO₂ est de…",
+      "opts": [
+        "2 kg",
+        "200 kg",
+        "125 kg",
+        "20 kg"
+      ],
+      "ok": 3,
+      "why": "50 × 0.4 = 20.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "Pourquoi un avion électrique doit-il atterrir avec de l’énergie dans sa batterie ?",
+      "opts": [
+        "Les batteries explosent quand elles sont à moitié pleines",
+        "Les batteries pleines sont plus légères",
+        "Les moteurs ont besoin de batteries froides",
+        "Les règles et la sécurité exigent une réserve"
+      ],
+      "ok": 3,
+      "why": "Il peut devoir attendre, faire demi-tour ou rejoindre un autre aéroport.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "Un avion de 5000 kg emporte 1500 kg de batteries. La fraction de batterie est…",
+      "opts": [
+        "0.43",
+        "0.30",
+        "3.3",
+        "0.70"
+      ],
+      "ok": 1,
+      "why": "1500/5000.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "Faire passer L/D de 15 à 18 modifie l’autonomie d’un avion électrique de…",
+      "opts": [
+        "+20 %",
+        "−17 %",
+        "+3 %",
+        "zéro"
+      ],
+      "ok": 0,
+      "why": "L’autonomie est proportionnelle à L/D : 18/15 = 1.2.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "La propulsion électrique distribuée signifie…",
+      "opts": [
+        "des batteries dans chaque aéroport",
+        "un seul moteur dans la queue",
+        "de nombreux petits moteurs répartis le long de l’aile",
+        "des lignes électriques dans le ciel"
+      ],
+      "ok": 2,
+      "why": "Le X-57 de la NASA a été conçu pour tester cette idée. Le projet s’est terminé en 2023 sans voler.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "Qu’est-ce qui décide si un vol électrique est bas carbone ?",
+      "opts": [
+        "La couleur du câble",
+        "La façon dont l’électricité a été produite",
+        "Le nombre d’hélices",
+        "La longueur de la piste"
+      ],
+      "ok": 1,
+      "why": "Les émissions passent de l’avion à la centrale électrique.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "Une batterie doit fournir 300 kW. À 750 V, le courant est de…",
+      "opts": [
+        "400 A",
+        "4000 A",
+        "2.5 A",
+        "225 A"
+      ],
+      "ok": 0,
+      "why": "300 000/750 = 400.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "Pourquoi les concepteurs d’avions électriques veulent-ils une haute tension ?",
+      "opts": [
+        "Un courant plus faible permet des câbles plus fins et plus légers",
+        "Elle supprime le besoin d’isolation",
+        "Elle augmente directement la portance",
+        "Elle permet à la batterie de contenir plus de carburant"
+      ],
+      "ok": 0,
+      "why": "En haute altitude, toutefois, l’isolation devient plus difficile.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "L’énergie massique est l’énergie par…",
+      "opts": [
+        "passager",
+        "unité de temps",
+        "unité de volume",
+        "unité de masse"
+      ],
+      "ok": 3,
+      "why": "L’énergie par unité de volume s’appelle densité d’énergie.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "Les batteries d’avion doivent être refroidies surtout parce que…",
+      "opts": [
+        "elles sont peintes en noir",
+        "le ciel est chaud à l’altitude de croisière",
+        "une partie de l’énergie se transforme en chaleur",
+        "les batteries froides pèsent plus"
+      ],
+      "ok": 2,
+      "why": "La forte puissance du décollage dégage le plus de chaleur.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion électrique et hybride",
+      "q": "Recharger rapidement un bloc de 400 kWh en une demi-heure exige un chargeur d’environ…",
+      "opts": [
+        "400 kW",
+        "800 kW",
+        "13 kW",
+        "200 kW"
+      ],
+      "ok": 1,
+      "why": "400/0.5 = 800, avant les pertes.",
+      "src": "https://www.nasa.gov/directorates/rtmd/nasa-ge-hybrid-electric-flight/",
+      "srcName": "NASA: Hybrid-electric flight demonstration"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Autonomie électrique",
+      "b": "R = (eη/g)(L/D)(m<sub>b</sub>/m)."
+    },
+    {
+      "f": "De Wh à J",
+      "b": "Multiplier par 3600."
+    },
+    {
+      "f": "Énergie massique du carburéacteur",
+      "b": "Environ 43 MJ/kg, soit 11 944 Wh/kg."
+    },
+    {
+      "f": "Une batterie de 250 Wh/kg, en MJ/kg",
+      "b": "0.9 MJ/kg."
+    },
+    {
+      "f": "Fraction de batterie",
+      "b": "Masse de la batterie divisée par la masse de l’avion."
+    },
+    {
+      "f": "Pourquoi l’écart d’énergie se réduit",
+      "b": "Les chaînes de traction électriques perdent bien moins que les turbines."
+    },
+    {
+      "f": "Masse de la batterie pendant le vol",
+      "b": "Constante. Le carburant se consume, pas les batteries."
+    },
+    {
+      "f": "Avion hybride-électrique",
+      "b": "Utilise ensemble carburant et électricité."
+    },
+    {
+      "f": "Puissance nécessaire en vol horizontal",
+      "b": "Poids × vitesse ÷ (L/D)."
+    },
+    {
+      "f": "Durée d’une batterie",
+      "b": "Énergie divisée par puissance."
+    },
+    {
+      "f": "Réserve",
+      "b": "Énergie gardée pour attendre ou rejoindre un autre aéroport."
+    },
+    {
+      "f": "Intensité carbone du réseau",
+      "b": "kg de CO₂ par kWh d’électricité."
+    },
+    {
+      "f": "Meilleures premières missions électriques",
+      "b": "L’entraînement et les courts vols régionaux."
+    },
+    {
+      "f": "Propulsion distribuée",
+      "b": "De nombreux moteurs le long de l’aile."
+    },
+    {
+      "f": "X-57 Maxwell de la NASA",
+      "b": "Un avion d’essai tout électrique. Le projet s’est terminé en 2023 sans voler."
+    },
+    {
+      "f": "Vol hybride en juillet 2026",
+      "b": "Un moteur de la classe du mégawatt, de GE Aerospace et de la NASA, sur un Saab 340B."
+    },
+    {
+      "f": "Doubler e",
+      "b": "Double l’autonomie électrique."
+    },
+    {
+      "f": "Énergie massique et densité d’énergie",
+      "b": "Par kilogramme, et par litre."
+    },
+    {
+      "f": "Pourquoi la haute tension",
+      "b": "Moins de courant, donc des câbles plus légers."
+    },
+    {
+      "f": "Puissance de charge",
+      "b": "Énergie divisée par le temps de charge."
+    }
+  ]
+}
