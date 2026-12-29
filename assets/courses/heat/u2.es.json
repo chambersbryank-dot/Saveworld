@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "Tres capas en serie tienen resistencias de 0.5, 2.0 y 0.5 K/W. El total es…",
+      "opts": [
+        "0.5 K/W",
+        "0.22 K/W",
+        "1.0 K/W",
+        "3.0 K/W"
+      ],
+      "ok": 3,
+      "why": "Las resistencias en serie se suman.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "Un muro tiene una resistencia total de 4 m²·K/W y 20 K a través de él. Su flujo de calor es…",
+      "opts": [
+        "5 W/m²",
+        "80 W/m²",
+        "0.2 W/m²",
+        "24 W/m²"
+      ],
+      "ok": 0,
+      "why": "20/4 = 5.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "En la analogía eléctrica del flujo de calor, la diferencia de temperatura hace el papel de…",
+      "opts": [
+        "la potencia",
+        "la tensión",
+        "la corriente",
+        "la carga"
+      ],
+      "ok": 1,
+      "why": "La tasa de calor es como la corriente: q = ΔT/R.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "¿Qué capa de una pared compuesta tiene la mayor caída de temperatura en estado estacionario?",
+      "opts": [
+        "La de mayor resistencia",
+        "La más gruesa",
+        "Todas tienen la misma caída",
+        "La más cercana al lado caliente"
+      ],
+      "ok": 0,
+      "why": "El mismo flujo atraviesa cada capa, así que ΔT sigue a R.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "Una capa de 0.05 m tiene k = 0.025 W/(m·K). Su resistencia por m² es…",
+      "opts": [
+        "0.5 m²·K/W",
+        "20 m²·K/W",
+        "0.00125 m²·K/W",
+        "2.0 m²·K/W"
+      ],
+      "ok": 3,
+      "why": "0.05/0.025 = 2.0.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "Una ventana tiene U = 2.5 W/(m²·K). Su resistencia por m² es…",
+      "opts": [
+        "4 m²·K/W",
+        "0.4 m²·K/W",
+        "0.25 m²·K/W",
+        "2.5 m²·K/W"
+      ],
+      "ok": 1,
+      "why": "1/2.5 = 0.4.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "¿Por qué funciona el aislante esponjoso?",
+      "opts": [
+        "Conduce bien",
+        "Atrapa pequeñas bolsas de aire en calma",
+        "Genera su propio calor",
+        "Es pesado"
+      ],
+      "ok": 1,
+      "why": "El aire en calma conduce muy poco, y las bolsas pequeñas le impiden circular.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "En estado estacionario, en una pared plana con k constante y sin fuente de calor, el perfil de temperatura es…",
+      "opts": [
+        "una parábola",
+        "una línea recta",
+        "un logaritmo",
+        "una exponencial"
+      ],
+      "ok": 1,
+      "why": "El flujo es igual en todas partes, así que la pendiente también.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "Dos resistencias iguales de 2 K/W actúan en paralelo. Juntas hacen…",
+      "opts": [
+        "2 K/W",
+        "4 K/W",
+        "1 K/W",
+        "0.5 K/W"
+      ],
+      "ok": 2,
+      "why": "1/R = 1/2 + 1/2 = 1.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "¿Qué causa la resistencia de contacto entre dos placas atornilladas?",
+      "opts": [
+        "El magnetismo",
+        "El peso de los pernos",
+        "La radiación de los pernos",
+        "Huecos diminutos donde las superficies rugosas no se tocan"
+      ],
+      "ok": 3,
+      "why": "El aire atrapado en los huecos conduce mal.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "Una película de aire tiene h = 10 W/(m²·K). Su resistencia por m² es…",
+      "opts": [
+        "10 m²·K/W",
+        "0.01 m²·K/W",
+        "0.1 m²·K/W",
+        "1 m²·K/W"
+      ],
+      "ok": 2,
+      "why": "1/h = 1/10.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "Un muro ya tiene 20 cm de aislante. Añadir 10 cm más ahorra…",
+      "opts": [
+        "tanto calor como los primeros 10 cm",
+        "nada de calor",
+        "más calor que los primeros 10 cm",
+        "menos calor que los primeros 10 cm"
+      ],
+      "ok": 3,
+      "why": "El flujo va como 1/R, así que cada capa extra ayuda menos.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "Un perno de acero atraviesa por completo un muro de espuma. Al perno se le llama…",
+      "opts": [
+        "escudo de radiación",
+        "capa límite",
+        "puente térmico",
+        "bomba de calor"
+      ],
+      "ok": 2,
+      "why": "Ofrece al calor un camino paralelo fácil.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "Un muro pierde 200 W con R = 0.1 K/W. La diferencia de temperatura entre sus lados es…",
+      "opts": [
+        "2 K",
+        "20 K",
+        "2000 K",
+        "200 K"
+      ],
+      "ok": 1,
+      "why": "200 × 0.1 = 20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "Un muro de casa tiene U = 0.30 W/(m²·K) y un área de 100 m². Con una diferencia de 20 K pierde…",
+      "opts": [
+        "1500 W",
+        "6000 W",
+        "60 W",
+        "600 W"
+      ],
+      "ok": 3,
+      "why": "0.30 × 100 × 20 = 600.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "Duplicar el área de un muro cambia su resistencia térmica R = L/(kA) a…",
+      "opts": [
+        "la mitad",
+        "el mismo valor",
+        "el doble",
+        "cuatro veces más"
+      ],
+      "ok": 0,
+      "why": "Un camino más ancho lleva más calor.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "¿Qué término de la ecuación del calor representa el calor generado dentro del material?",
+      "opts": [
+        "q̇",
+        "k",
+        "ρ",
+        "∇T"
+      ],
+      "ok": 0,
+      "why": "Una corriente eléctrica o una reacción química puede generar calor dentro de un sólido.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "¿Qué magnitud permanece igual en todas las capas de una pared plana en estado estacionario?",
+      "opts": [
+        "La conductividad",
+        "La temperatura",
+        "El flujo de calor",
+        "El gradiente de temperatura"
+      ],
+      "ok": 2,
+      "why": "El calor no puede acumularse en ningún sitio en estado estacionario.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "ENERGY STAR dice que la calefacción y la refrigeración suponen aproximadamente ¿qué parte de la factura energética de un hogar típico de EE. UU.?",
+      "opts": [
+        "Cerca del 5 %",
+        "Cerca de una décima parte",
+        "Casi la mitad",
+        "Casi todo"
+      ],
+      "ok": 2,
+      "why": "Por eso el aislamiento suele ser lo primero que hay que mejorar.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conducción estacionaria y resistencia térmica",
+      "q": "Se añade un aislante de R″ = 2.0 a un muro de R″ = 0.5 m²·K/W. ¿A qué parte de su valor anterior baja la pérdida de calor?",
+      "opts": [
+        "20 %",
+        "25 %",
+        "50 %",
+        "80 %"
+      ],
+      "ok": 0,
+      "why": "0.5/2.5 = 0.20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Resistencia de conducción",
+      "b": "R = L/(kA)."
+    },
+    {
+      "f": "Resistencia de convección",
+      "b": "R = 1/(hA)."
+    },
+    {
+      "f": "Resistencias en serie",
+      "b": "Súmalas."
+    },
+    {
+      "f": "Resistencias en paralelo",
+      "b": "Suma sus inversas: 1/R = 1/R₁ + 1/R₂."
+    },
+    {
+      "f": "Tasa de calor en una red",
+      "b": "ΔT total dividido entre R total."
+    },
+    {
+      "f": "Valor U",
+      "b": "U = 1/R″, en W/(m²·K)."
+    },
+    {
+      "f": "Perfil en una pared plana",
+      "b": "Una línea recta, si k es constante y no se genera calor dentro."
+    },
+    {
+      "f": "La resistencia de contacto en una frase",
+      "b": "Resistencia extra donde se encuentran dos sólidos."
+    },
+    {
+      "f": "Pasta térmica",
+      "b": "Rellena los huecos diminutos, así que baja la resistencia de contacto."
+    },
+    {
+      "f": "Puente térmico",
+      "b": "Un camino fácil para el calor a través de un muro aislado."
+    },
+    {
+      "f": "Por qué funciona el aislamiento",
+      "b": "Las pequeñas bolsas de aire en calma conducen muy poco."
+    },
+    {
+      "f": "La mayor resistencia de un muro",
+      "b": "Tiene la mayor caída de temperatura y controla el flujo de calor."
+    },
+    {
+      "f": "La ecuación del calor en palabras",
+      "b": "Conducción que entra + calor generado = calor almacenado."
+    },
+    {
+      "f": "Rendimientos decrecientes",
+      "b": "Cada capa extra de aislante ahorra menos que la anterior."
+    },
+    {
+      "f": "Película de aire, h = 8",
+      "b": "R″ = 0.125 m²·K/W."
+    },
+    {
+      "f": "0.1 m de aislante, k = 0.04",
+      "b": "R″ = 2.5 m²·K/W."
+    },
+    {
+      "f": "Muro de ejemplo con aislante",
+      "b": "R″ = 2.808 m²·K/W; 7.12 W/m² con 20 K."
+    },
+    {
+      "f": "Muro de ejemplo sin aislante",
+      "b": "R″ = 0.308 m²·K/W; 65.0 W/m² con 20 K."
+    },
+    {
+      "f": "Temperatura de la superficie interior",
+      "b": "T<sub>room</sub> − q″/h."
+    },
+    {
+      "f": "Analogía eléctrica",
+      "b": "ΔT es como la tensión, q como la corriente."
+    }
+  ]
+}

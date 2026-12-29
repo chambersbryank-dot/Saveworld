@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "¿Por qué el perfil de temperatura en la pared de una tubería es curvo y no recto?",
+      "opts": [
+        "k cambia con la presión",
+        "El área de paso del calor crece con el radio",
+        "El agua empuja el calor",
+        "Las tuberías siempre están calientes"
+      ],
+      "ok": 1,
+      "why": "El mismo calor se reparte sobre más área hacia fuera, así que la pendiente disminuye.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "La resistencia térmica de una pared cilíndrica contiene…",
+      "opts": [
+        "ln(r₂/r₁)",
+        "r₂²",
+        "T⁴",
+        "solo r₂ − r₁"
+      ],
+      "ok": 0,
+      "why": "Integrar 1/r da un logaritmo.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "Un aislante tiene k = 0.10 W/(m·K) y h = 5 W/(m²·K) por fuera. El radio crítico es…",
+      "opts": [
+        "500 mm",
+        "2 mm",
+        "20 mm",
+        "50 mm"
+      ],
+      "ok": 2,
+      "why": "0.10/5 = 0.020 m.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "Añadir aislante a un cable más delgado que el radio crítico va a, al principio,…",
+      "opts": [
+        "bajar la pérdida de calor",
+        "aumentar la pérdida de calor",
+        "no cambiar nada",
+        "detener la corriente"
+      ],
+      "ok": 1,
+      "why": "La mayor área exterior ayuda a la convección más de lo que la capa frena la conducción.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "¿Dónde ayudan más las aletas?",
+      "opts": [
+        "En aislantes perfectos",
+        "En el lado con h alto",
+        "En el lado con h bajo",
+        "Dentro de un termo"
+      ],
+      "ok": 2,
+      "why": "El área extra compensa donde la convección es el cuello de botella.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "Una eficiencia de aleta del 100 % significaría que la aleta…",
+      "opts": [
+        "está a la temperatura de la base en todas partes",
+        "es infinitamente larga",
+        "no tiene área",
+        "no pierde calor"
+      ],
+      "ok": 0,
+      "why": "Las aletas reales se enfrían hacia la punta, así que η es menor que 1.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "Alarga una aleta sin cambiar nada más. Su eficiencia…",
+      "opts": [
+        "no cambia",
+        "se vuelve negativa",
+        "sube",
+        "baja"
+      ],
+      "ok": 3,
+      "why": "El extremo se enfría y trabaja menos.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "Una aleta tiene η = 0.80 y perdería 10 W si estuviera toda a la temperatura de la base. En realidad pierde…",
+      "opts": [
+        "18 W",
+        "0.8 W",
+        "12.5 W",
+        "8 W"
+      ],
+      "ok": 3,
+      "why": "0.80 × 10 = 8.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "Para una aleta de aguja cilíndrica, m² es igual a…",
+      "opts": [
+        "hk/D",
+        "4h/(kD)",
+        "2h/(kD²)",
+        "kD/(4h)"
+      ],
+      "ok": 1,
+      "why": "hP/(kA<sub>c</sub>) con P = πD y A<sub>c</sub> = πD²/4.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "¿Qué material de aleta da la mayor eficiencia con la misma forma y h?",
+      "opts": [
+        "El plástico",
+        "El acero inoxidable",
+        "El vidrio",
+        "El cobre"
+      ],
+      "ok": 3,
+      "why": "Un k mayor significa un m menor.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "Una aleta de aguja mide 4 mm de diámetro, con k = 160 W/(m·K) y h = 40 W/(m²·K). Su m es de unos…",
+      "opts": [
+        "4.0 m⁻¹",
+        "15.8 m⁻¹",
+        "63 m⁻¹",
+        "250 m⁻¹"
+      ],
+      "ok": 1,
+      "why": "√(4 × 40/(160 × 0.004)) = √250.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "El aislante de una tubería tiene una resistencia de 2.5 K/W por metro con 50 K a través de él. La pérdida por metro es…",
+      "opts": [
+        "0.05 W",
+        "125 W",
+        "20 W",
+        "47.5 W"
+      ],
+      "ok": 2,
+      "why": "50/2.5 = 20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "¿Por qué el motor de una motocicleta tiene aletas por fuera?",
+      "opts": [
+        "Hacen el motor más ligero",
+        "Protegen de la lluvia",
+        "Calientan el combustible",
+        "El aire tiene un h bajo, así que más área ayuda"
+      ],
+      "ok": 3,
+      "why": "El gas caliente de dentro no necesita esa ayuda.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "Para el calor que atraviesa una capa esférica, la resistencia contiene…",
+      "opts": [
+        "solo L/A",
+        "1/r₁ − 1/r₂",
+        "r₁ + r₂",
+        "ln(r₂/r₁)"
+      ],
+      "ok": 1,
+      "why": "Integrar 1/r² da 1/r.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "Un disipador tiene 10 aletas que llevan 1.5 W cada una. Ignorando la base desnuda, extrae…",
+      "opts": [
+        "150 W",
+        "6.7 W",
+        "1.5 W",
+        "15 W"
+      ],
+      "ok": 3,
+      "why": "10 × 1.5 = 15.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "En la ecuación de la aleta, ¿qué describe el perímetro P?",
+      "opts": [
+        "El borde por el que sale el calor por convección",
+        "La presión del aire",
+        "La tasa de calor en la base",
+        "La masa de la aleta"
+      ],
+      "ok": 0,
+      "why": "P por una longitud pequeña da el área que toca el fluido.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "Dos tuberías tienen el mismo espesor de aislante y el mismo k. Comparada con la ancha, la delgada tiene…",
+      "opts": [
+        "ninguna resistencia",
+        "la misma resistencia por metro",
+        "una resistencia mayor por metro",
+        "una resistencia menor por metro"
+      ],
+      "ok": 2,
+      "why": "ln(r₂/r₁) es mayor cuando r₁ es pequeño.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "El exceso de temperatura de una aleta es mayor en su…",
+      "opts": [
+        "base",
+        "borde",
+        "centro",
+        "punta"
+      ],
+      "ok": 0,
+      "why": "El calor entra por la base y se pierde por el camino.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "Duplicar h en una aleta multiplica m por…",
+      "opts": [
+        "4",
+        "2",
+        "1.41",
+        "0.5"
+      ],
+      "ok": 2,
+      "why": "m crece como la raíz cuadrada de h.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindros, esferas y aletas",
+      "q": "El disipador de un chip tiene una resistencia de 2 K/W y el chip genera 15 W. ¿Cuánto supera al aire la base del disipador?",
+      "opts": [
+        "30 K",
+        "17 K",
+        "13 K",
+        "7.5 K"
+      ],
+      "ok": 0,
+      "why": "15 × 2 = 30.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Resistencia de una pared cilíndrica",
+      "b": "R = ln(r₂/r₁)/(2πkL)."
+    },
+    {
+      "f": "Resistencia de una capa esférica",
+      "b": "R = (1/r₁ − 1/r₂)/(4πk)."
+    },
+    {
+      "f": "Radio crítico de un cilindro",
+      "b": "r<sub>cr</sub> = k/h."
+    },
+    {
+      "f": "Por debajo del radio crítico",
+      "b": "Más aislante significa más pérdida de calor."
+    },
+    {
+      "f": "Parámetro de aleta",
+      "b": "m = √(hP/(kA<sub>c</sub>))."
+    },
+    {
+      "f": "m para una aguja cilíndrica",
+      "b": "√(4h/(kD))."
+    },
+    {
+      "f": "m para una aleta plana y ancha",
+      "b": "√(2h/(kt))."
+    },
+    {
+      "f": "Eficiencia de una aleta",
+      "b": "η = tanh(mL)/(mL)."
+    },
+    {
+      "f": "Calor de una aleta",
+      "b": "q = ηhA<sub>f</sub> θ<sub>b</sub>."
+    },
+    {
+      "f": "θ<sub>b</sub>",
+      "b": "Temperatura de la base menos temperatura del fluido."
+    },
+    {
+      "f": "Mejor lado para las aletas",
+      "b": "El lado con h bajo, normalmente un gas."
+    },
+    {
+      "f": "Mejores materiales para aletas",
+      "b": "k alto: cobre y aluminio."
+    },
+    {
+      "f": "Aleta más larga",
+      "b": "Más área, menor eficiencia."
+    },
+    {
+      "f": "Perfil en la pared de una tubería",
+      "b": "Logarítmico."
+    },
+    {
+      "f": "Aislante de tubería, de 50 a 100 mm, k = 0.04",
+      "b": "2.758 K/W por metro."
+    },
+    {
+      "f": "Aguja de aluminio de 5 mm, 20 mm de largo, h = 50",
+      "b": "η = 0.974."
+    },
+    {
+      "f": "La misma aleta con un exceso de 50 K",
+      "b": "Lleva 0.765 W."
+    },
+    {
+      "f": "Radio crítico, k = 0.04 y h = 8",
+      "b": "5 mm."
+    },
+    {
+      "f": "El disipador en una frase",
+      "b": "Muchas aletas que comparten una base."
+    },
+    {
+      "f": "Radiador de un coche",
+      "b": "Aletas en el lado del aire, refrigerante dentro de los tubos."
+    }
+  ]
+}

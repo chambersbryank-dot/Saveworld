@@ -329,8 +329,14 @@ def bank(n, lang, topic):
 def course_name(page, lang):
     h1 = re.search(r'<h1\b[^>]*>(.*?)</h1>', W.rd(f'{lang}/{page}'), re.S)[1]
     line2 = re.search(r'<span class="crs-t-line crs-t-line2">(.*)</span>', h1, re.S)   # line 1 is the name of the field
-    name = re.sub(r'\s*\([A-Z]{3,4}\s?\d+\)\s*$', '', plain(line2[1] if line2 else h1))
-    return re.split(r'\s\+\s', name)[0]   # "Physics I + Lab (PHYS 110/110L)" is called "Physics I" in a link
+    if page == 'Intro_to_Programming.html':   # here the second line only says "for engineers"
+        name = plain(re.search(r'<span class="crs-t-line crs-t-line1">(.*?)</span>', h1, re.S)[1])
+    else:
+        name = re.sub(r'\s*\u2066?\((?:[A-Z]{3,4}\s?)?\d+\)\u2069?\s*$', '', plain(line2[1] if line2 else h1))
+    name = re.split(r'\s\+\s', name)[0]   # "Physics I + Lab (PHYS 110/110L)" is called "Physics I" in a link
+    if lang in RTL:   # Physics 2, as the other courses are called there
+        name = re.sub(r' (I{1,3})$', lambda m: f' {len(m[1])}', name)
+    return name.capitalize() if name.isupper() else name   # some pages write their title in capitals
 
 
 def players(s, calc):
@@ -488,10 +494,26 @@ def word_sums(s, a, b, stop):
 BARE = r'√\w+|v∞²?(?!\s*=)'   # a symbol on its own between right-to-left words: √2 and v∞ would show their sign on the wrong side
 
 
+def primes(x, o, c):
+    """q″ and R″ (per unit area) between right-to-left words: the mark stays with its letter, and "R″ = 5" is one formula"""
+    if '″' not in x:
+        return x
+    x = re.sub(rf'(\b[A-Za-z]){c}″', rf'\1″{c}', x)
+    x = re.sub(rf'\. ([A-Za-z]″{c})', rf'{c}. {o}\1', x)   # "0.2 m. q″": two sentences
+    x = re.sub(rf'(\b[A-Za-z]″){c} {o}(?=[=≈])', r'\1 ', x)
+    parts = re.split(rf'({o}.*?{c}|<(?:script|style|template|svg|p class="crs-eqtext")(?![\w-]).*?</(?:script|style|template|svg|p)>|<[^>]*>)', x, flags=re.S)
+    for i in range(0, len(parts), 2):
+        m = re.search(r'(?<![A-Za-z])[A-Za-z]″ ?$', parts[i])
+        if m and i + 1 < len(parts) and re.match(o + r'(?:[=≈(<>]|&[lg]t;)', parts[i + 1]):
+            parts[i], parts[i + 1] = parts[i][:m.start()], o + m[0] + parts[i + 1][len(o):]
+        parts[i] = re.sub(r'(?<![A-Za-z])[A-Za-z]″(?:\([\w.]+\))?', lambda m: o + m[0] + c, parts[i])
+    return ''.join(parts)
+
+
 def isolate(v):
     """the same for the question files, where the marks are characters"""
     if isinstance(v, str):
-        v = word_sums(v, '\u2066', '\u2069', '\u2066\u2069')
+        v = primes(word_sums(v, '\u2066', '\u2069', '\u2066\u2069'), '\u2066', '\u2069')
         return ''.join(p if i % 2 else re.sub(BARE, lambda m: f'\u2066{m[0]}\u2069', p) for i, p in enumerate(re.split(r'(\u2066[^\u2069]*\u2069)', v)))
     return {k: isolate(x) for k, x in v.items()} if isinstance(v, dict) else [isolate(x) for x in v] if isinstance(v, list) else v
 
@@ -510,7 +532,7 @@ def finish(s, lang):
         x = re.sub(r'(?<=\d)</bdi>([″′])', r'\1</bdi>', x)   # 11.6″: the arcsecond sign stays with its number
         x = re.sub(r'(?<=[\u0590-\u06ff]) <bdi dir="ltr">([=≈]) ', r' \1 <bdi dir="ltr">', x)
         x = re.sub(r'(?<=\d)\.</bdi>(?= \()', '</bdi>.', x)   # "γ = 1.4. (…": the full stop belongs to the sentence
-        s = s[:a] + word_sums(x, '<bdi dir="ltr">', '</bdi>', '<>') + s[b:]
+        s = s[:a] + primes(word_sums(x, '<bdi dir="ltr">', '</bdi>', '<>'), '<bdi dir="ltr">', '</bdi>') + s[b:]
     else:   # 99,600 reads as a decimal on a page that writes 0.0216: thousands get a space, as in the rest of the text
         a = s.index('<main'); b = s.index('id="sources"')
         parts = re.split(r'(<(?:script|style|template|p class="crs-eqtext"|svg)\b.*?</(?:script|style|template|p|svg)>|<[^>]*>)', s[a:b], flags=re.S)

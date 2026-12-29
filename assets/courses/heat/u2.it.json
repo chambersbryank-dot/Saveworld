@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "Tre strati in serie hanno resistenze di 0.5, 2.0 e 0.5 K/W. Il totale è…",
+      "opts": [
+        "0.5 K/W",
+        "0.22 K/W",
+        "1.0 K/W",
+        "3.0 K/W"
+      ],
+      "ok": 3,
+      "why": "Le resistenze in serie si sommano.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "Una parete ha una resistenza totale di 4 m²·K/W e 20 K ai suoi capi. Il suo flusso termico è…",
+      "opts": [
+        "5 W/m²",
+        "80 W/m²",
+        "0.2 W/m²",
+        "24 W/m²"
+      ],
+      "ok": 0,
+      "why": "20/4 = 5.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "Nell’analogia elettrica del flusso di calore, la differenza di temperatura fa la parte…",
+      "opts": [
+        "della potenza",
+        "della tensione",
+        "della corrente",
+        "della carica"
+      ],
+      "ok": 1,
+      "why": "La potenza termica è come la corrente: q = ΔT/R.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "Quale strato di una parete composita ha la maggiore caduta di temperatura in regime stazionario?",
+      "opts": [
+        "Quello con la resistenza maggiore",
+        "Quello più spesso",
+        "Hanno tutti la stessa caduta",
+        "Quello più vicino al lato caldo"
+      ],
+      "ok": 0,
+      "why": "Lo stesso flusso attraversa ogni strato, quindi ΔT segue R.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "Uno strato di 0.05 m ha k = 0.025 W/(m·K). La sua resistenza per m² è…",
+      "opts": [
+        "0.5 m²·K/W",
+        "20 m²·K/W",
+        "0.00125 m²·K/W",
+        "2.0 m²·K/W"
+      ],
+      "ok": 3,
+      "why": "0.05/0.025 = 2.0.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "Una finestra ha U = 2.5 W/(m²·K). La sua resistenza per m² è…",
+      "opts": [
+        "4 m²·K/W",
+        "0.4 m²·K/W",
+        "0.25 m²·K/W",
+        "2.5 m²·K/W"
+      ],
+      "ok": 1,
+      "why": "1/2.5 = 0.4.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "Perché funziona un isolante soffice?",
+      "opts": [
+        "Conduce bene",
+        "Intrappola piccole sacche d’aria ferma",
+        "Produce calore da sé",
+        "È pesante"
+      ],
+      "ok": 1,
+      "why": "L’aria ferma conduce pochissimo, e le piccole sacche le impediscono di circolare.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "In regime stazionario, in una parete piana con k costante e senza sorgenti di calore, il profilo di temperatura è…",
+      "opts": [
+        "una parabola",
+        "una retta",
+        "un logaritmo",
+        "un’esponenziale"
+      ],
+      "ok": 1,
+      "why": "Il flusso è lo stesso ovunque, quindi anche la pendenza.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "Due resistenze uguali di 2 K/W agiscono in parallelo. Insieme fanno…",
+      "opts": [
+        "2 K/W",
+        "4 K/W",
+        "1 K/W",
+        "0.5 K/W"
+      ],
+      "ok": 2,
+      "why": "1/R = 1/2 + 1/2 = 1.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "Che cosa causa la resistenza di contatto tra due lastre imbullonate?",
+      "opts": [
+        "Il magnetismo",
+        "Il peso dei bulloni",
+        "L’irraggiamento dei bulloni",
+        "Minuscoli vuoti dove le superfici ruvide non si toccano"
+      ],
+      "ok": 3,
+      "why": "L’aria intrappolata nei vuoti conduce male.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "Un film d’aria ha h = 10 W/(m²·K). La sua resistenza per m² è…",
+      "opts": [
+        "10 m²·K/W",
+        "0.01 m²·K/W",
+        "0.1 m²·K/W",
+        "1 m²·K/W"
+      ],
+      "ok": 2,
+      "why": "1/h = 1/10.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "Una parete ha già 20 cm di isolante. Aggiungerne altri 10 cm fa risparmiare…",
+      "opts": [
+        "tanto calore quanto i primi 10 cm",
+        "nessun calore",
+        "più calore dei primi 10 cm",
+        "meno calore dei primi 10 cm"
+      ],
+      "ok": 3,
+      "why": "Il flusso va come 1/R, quindi ogni strato in più aiuta meno.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "Un bullone d’acciaio attraversa tutta una parete di schiuma. Il bullone si chiama…",
+      "opts": [
+        "schermo di radiazione",
+        "strato limite",
+        "ponte termico",
+        "pompa di calore"
+      ],
+      "ok": 2,
+      "why": "Offre al calore un facile percorso in parallelo.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "Una parete perde 200 W con R = 0.1 K/W. La differenza di temperatura ai suoi capi è…",
+      "opts": [
+        "2 K",
+        "20 K",
+        "2000 K",
+        "200 K"
+      ],
+      "ok": 1,
+      "why": "200 × 0.1 = 20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "Una parete di casa ha U = 0.30 W/(m²·K) e un’area di 100 m². Con una differenza di 20 K perde…",
+      "opts": [
+        "1500 W",
+        "6000 W",
+        "60 W",
+        "600 W"
+      ],
+      "ok": 3,
+      "why": "0.30 × 100 × 20 = 600.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "Raddoppiare l’area di una parete porta la sua resistenza termica R = L/(kA) a…",
+      "opts": [
+        "la metà",
+        "lo stesso valore",
+        "il doppio",
+        "quattro volte tanto"
+      ],
+      "ok": 0,
+      "why": "Un percorso più largo porta più calore.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "Quale termine dell’equazione del calore rappresenta il calore prodotto dentro il materiale?",
+      "opts": [
+        "q̇",
+        "k",
+        "ρ",
+        "∇T"
+      ],
+      "ok": 0,
+      "why": "Una corrente elettrica o una reazione chimica può produrre calore dentro un solido.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "Quale grandezza resta la stessa in ogni strato di una parete piana stazionaria?",
+      "opts": [
+        "La conduttività",
+        "La temperatura",
+        "Il flusso termico",
+        "Il gradiente di temperatura"
+      ],
+      "ok": 2,
+      "why": "Il calore non può accumularsi da nessuna parte in regime stazionario.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "Secondo ENERGY STAR, quale quota circa della bolletta energetica di una tipica casa statunitense va a riscaldamento e raffrescamento?",
+      "opts": [
+        "Circa il 5%",
+        "Circa un decimo",
+        "Quasi la metà",
+        "Quasi tutta"
+      ],
+      "ok": 2,
+      "why": "Perciò l’isolamento è spesso la prima cosa da migliorare.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduzione stazionaria e resistenza termica",
+      "q": "A una parete con R″ = 0.5 m²·K/W si aggiunge un isolante con R″ = 2.0. A quale quota del valore precedente scende la perdita di calore?",
+      "opts": [
+        "20%",
+        "25%",
+        "50%",
+        "80%"
+      ],
+      "ok": 0,
+      "why": "0.5/2.5 = 0.20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Resistenza di conduzione",
+      "b": "R = L/(kA)."
+    },
+    {
+      "f": "Resistenza di convezione",
+      "b": "R = 1/(hA)."
+    },
+    {
+      "f": "Resistenze in serie",
+      "b": "Sommale."
+    },
+    {
+      "f": "Resistenze in parallelo",
+      "b": "Somma i loro inversi: 1/R = 1/R₁ + 1/R₂."
+    },
+    {
+      "f": "Potenza termica in una rete",
+      "b": "Il ΔT complessivo diviso per la R totale."
+    },
+    {
+      "f": "Trasmittanza U",
+      "b": "U = 1/R″, in W/(m²·K)."
+    },
+    {
+      "f": "Profilo in una parete piana",
+      "b": "Una retta, se k è costante e dentro non si produce calore."
+    },
+    {
+      "f": "La resistenza di contatto in una riga",
+      "b": "Una resistenza in più dove due solidi si incontrano."
+    },
+    {
+      "f": "Pasta termica",
+      "b": "Riempie i piccoli vuoti, quindi la resistenza di contatto scende."
+    },
+    {
+      "f": "Ponte termico",
+      "b": "Un percorso facile per il calore attraverso una parete isolata."
+    },
+    {
+      "f": "Perché l’isolamento funziona",
+      "b": "Piccole sacche d’aria ferma conducono pochissimo."
+    },
+    {
+      "f": "La resistenza maggiore in una parete",
+      "b": "Ha la maggiore caduta di temperatura e controlla il flusso di calore."
+    },
+    {
+      "f": "L’equazione del calore a parole",
+      "b": "Conduzione in entrata + calore prodotto = calore accumulato."
+    },
+    {
+      "f": "Rendimenti decrescenti",
+      "b": "Ogni strato di isolante in più fa risparmiare meno del precedente."
+    },
+    {
+      "f": "Film d’aria, h = 8",
+      "b": "R″ = 0.125 m²·K/W."
+    },
+    {
+      "f": "0.1 m di isolante, k = 0.04",
+      "b": "R″ = 2.5 m²·K/W."
+    },
+    {
+      "f": "Parete di esempio con isolante",
+      "b": "R″ = 2.808 m²·K/W; 7.12 W/m² con 20 K."
+    },
+    {
+      "f": "Parete di esempio senza isolante",
+      "b": "R″ = 0.308 m²·K/W; 65.0 W/m² con 20 K."
+    },
+    {
+      "f": "Temperatura della superficie interna",
+      "b": "T<sub>room</sub> − q″/h."
+    },
+    {
+      "f": "Analogia elettrica",
+      "b": "ΔT è come la tensione, q come la corrente."
+    }
+  ]
+}
