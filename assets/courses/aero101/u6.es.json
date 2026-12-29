@@ -1,302 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Estabilidad",
-   "q": "Los alerones controlan…",
-   "why": "Se deflectan en sentidos opuestos en cada ala.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "el cabeceo",
-    "el alabeo",
-    "la guiñada",
-    "el empuje"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Estabilidad",
-   "q": "Para la estabilidad en cabeceo, el CG debe estar…",
-   "why": "Margen estático positivo.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "detrás del punto neutro",
-    "delante del punto neutro",
-    "en la cola",
-    "en la punta del ala"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Estabilidad",
-   "q": "Un margen estático de 0.15 significa…",
-   "why": "Margen positivo.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "inestable",
-    "estable",
-    "neutro",
-    "en pérdida"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Estabilidad",
-   "q": "La estabilidad dinámica se refiere a…",
-   "why": "Si las oscilaciones se amortiguan.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "la tendencia inicial",
-    "el movimiento a lo largo del tiempo",
-    "el empuje del motor",
-    "solo el peso"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "Estabilidad",
-   "q": "Estáticamente estable significa que la oscilación se amortigua.",
-   "why": "Eso es estabilidad dinámica; la estabilidad estática es la tendencia inicial.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Estabilidad",
-   "q": "Más estabilidad siempre es mejor.",
-   "why": "Demasiada hace pesados los mandos y desperdicia resistencia de compensación.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Estabilidad",
-   "q": "El CG puede estar en cualquier lugar mientras el ala sustente.",
-   "why": "Un CG retrasado hace inestable al avión.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Estabilidad",
-   "q": "El punto neutro está al 40% de la cuerda media y el CG al 25%. Halla el margen estático.",
-   "why": "0.15, o sea 15%: estable.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": 0.15,
-   "tol": 0.02,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "Estabilidad",
-   "q": "Un planeador tiene un ala de 50 g en x = 10 cm, una cola de 10 g en x = 40 cm y 20 g de lastre en la nariz en x = 0. Halla el CG.",
-   "why": "x_cg = 11.25 cm desde la nariz.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": 11.25,
-   "tol": 0.05,
-   "unit": "cm"
-  },
-  {
-   "type": "num",
-   "topic": "Estabilidad",
-   "q": "El CG de un planeador está a 11.25 cm de la nariz y su punto neutro a 13 cm. Su cuerda media es de 8 cm. Halla su margen estático.",
-   "why": "SM ≈ 0.22: estable. Si quitas el lastre de la nariz, el CG se desplaza hacia atrás, hacia la inestabilidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": 0.22,
-   "tol": 0.02,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "Estabilidad",
-   "q": "Un planeador tiene un ala de 50 g en x = 10 cm y una cola de 10 g en x = 40 cm. ¿Qué lastre m en x = 0 coloca el CG a 12 cm? Da la respuesta en g.",
-   "why": "900/(60 + m) = 12 da m = 15 g.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": 15,
-   "tol": 0.2,
-   "unit": "g"
-  },
-  {
-   "type": "tf",
-   "topic": "Estabilidad",
-   "q": "¿Qué superficie controla el cabeceo? El timón de profundidad, en la cola horizontal.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Estabilidad",
-   "q": "CG al 30% de la cuerda, punto neutro al 28%. ¿Es estable? SM = −0.02 < 0: estáticamente inestable.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Estabilidad",
-   "q": "¿Por qué un avión de papel sin lastre en la nariz encabrita y entra en pérdida? Su CG está demasiado atrás, cerca o detrás del punto neutro.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Estabilidad",
-   "q": "Los márgenes de estabilidad cuestan combustible: una cola convencional suele empujar hacia abajo para equilibrar el avión, y el ala debe generar sustentación extra, con resistencia extra, para compensarlo. Reducir esa penalización forma parte de la vía del avión eficiente que describe la NASA.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Estabilidad",
-   "q": "Las mismas ideas de equilibrio y control mantienen a los satélites de observación de la Tierra apuntando de forma estable para que sus instrumentos puedan cartografiar el planeta.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Estabilidad",
-   "q": "Un avión gira alrededor de su centro de gravedad: cabeceo (timón de profundidad), alabeo (alerones), guiñada (timón de dirección).",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Estabilidad",
-   "q": "Estabilidad estática: tras una perturbación, el avión tiende inicialmente a volver. Estabilidad dinámica: el movimiento realmente se amortigua con el tiempo.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Estabilidad",
-   "q": "La estabilidad en cabeceo exige que el centro de gravedad esté delante del punto neutro. El margen estático = (x_np − x_cg)/c̄ debe ser positivo.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Estabilidad",
-   "q": "Una cola muy detrás del CG funciona como las plumas de una flecha: una perturbación de nariz arriba aumenta la sustentación de la cola y vuelve a bajar la nariz.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Cabeceo / alabeo / guiñada",
-   "b": "Profundidad / alerones / dirección."
-  },
-  {
-   "f": "Estabilidad estática",
-   "b": "Tendencia inicial a volver."
-  },
-  {
-   "f": "Estabilidad dinámica",
-   "b": "La perturbación se amortigua con el tiempo."
-  },
-  {
-   "f": "Punto neutro",
-   "b": "Posición del CG para una estabilidad neutra en cabeceo."
-  },
-  {
-   "f": "Margen estático",
-   "b": "(x_np − x_cg)/c̄."
-  },
-  {
-   "f": "Compensación (trim)",
-   "b": "Equilibrado, momento neto nulo."
-  },
-  {
-   "f": "Estáticamente estable significa que la oscilación se amortigua.",
-   "b": "Eso es estabilidad dinámica; la estabilidad estática es la tendencia inicial."
-  },
-  {
-   "f": "Más estabilidad siempre es mejor.",
-   "b": "Demasiada hace pesados los mandos y desperdicia resistencia de compensación."
-  },
-  {
-   "f": "El CG puede estar en cualquier lugar mientras el ala sustente.",
-   "b": "Un CG retrasado hace inestable al avión."
-  },
-  {
-   "f": "El punto neutro está al 40% de la cuerda media y el CG al 25%. Halla el margen estático.",
-   "b": "0.15, o sea 15%: estable."
-  },
-  {
-   "f": "Un planeador tiene un ala de 50 g en x = 10 cm, una cola de 10 g en x = 40 cm y 20 g de lastre en la nariz en x = 0. Halla el CG.",
-   "b": "x_cg = 11.25 cm desde la nariz."
-  },
-  {
-   "f": "Para el planeador del ejemplo 6.2 (cuerda media 8 cm), el punto neutro está a 13 cm. ¿Es estable?",
-   "b": "SM ≈ 0.22: estable. Si quitas el lastre de la nariz, el CG se desplaza hacia atrás, hacia la inestabilidad."
-  },
-  {
-   "f": "¿Qué superficie controla el cabeceo?",
-   "b": "El timón de profundidad, en la cola horizontal."
-  },
-  {
-   "f": "CG al 30% de la cuerda, punto neutro al 28%. ¿Es estable?",
-   "b": "SM = −0.02 < 0: estáticamente inestable."
-  },
-  {
-   "f": "En el ejemplo 6.2, ¿qué lastre m en la nariz coloca el CG a 12 cm?",
-   "b": "900/(60 + m) = 12 da m = 15 g."
-  },
-  {
-   "f": "¿Por qué un avión de papel sin lastre en la nariz encabrita y entra en pérdida?",
-   "b": "Su CG está demasiado atrás, cerca o detrás del punto neutro."
-  },
-  {
-   "f": "Un avión gira alrededor de su centro de gravedad",
-   "b": "cabeceo (timón de profundidad), alabeo (alerones), guiñada (timón de dirección)."
-  },
-  {
-   "f": "La estabilidad en cabeceo exige que el centro de gravedad esté delante del punto neutro. El margen estático = (x_np − x_cg)/c̄ debe ser positivo.",
-   "b": "Esto está escrito en la unidad."
-  },
-  {
-   "f": "Una cola muy detrás del CG funciona como las plumas de una flecha",
-   "b": "una perturbación de nariz arriba aumenta la sustentación de la cola y vuelve a bajar la nariz."
-  },
-  {
-   "f": "Demasiada estabilidad vuelve al avión lento de respuesta y cuesta resistencia de compensación; algunos cazas modernos se diseñan inestables y los vuela una computadora.",
-   "b": "Esto está escrito en la unidad."
-  },
-  {
-   "f": "Los márgenes de estabilidad cuestan combustible",
-   "b": "una cola convencional suele empujar hacia abajo para equilibrar el avión, y el ala debe generar sustentación extra, con resistencia extra, para compensarlo. Reducir esa penalización forma parte de la vía del avión eficiente que describe la NASA."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Mandos",
+      "q": "Los alerones controlan…",
+      "why": "Se mueven en sentidos opuestos en las dos alas.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "el cabeceo",
+        "la guiñada",
+        "el empuje",
+        "el alabeo"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad",
+      "q": "Para que un avión sea estable en cabeceo, su centro de gravedad debe estar…",
+      "why": "El margen estático es entonces positivo.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "detrás del punto neutro",
+        "delante del punto neutro",
+        "exactamente en la cola",
+        "encima del ala"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad",
+      "q": "Un avión tiene un margen estático de 0.15. Es…",
+      "why": "Un margen positivo significa que el centro de gravedad está delante del punto neutro.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "estáticamente estable",
+        "estáticamente inestable",
+        "de estabilidad neutra",
+        "sin combustible"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad",
+      "q": "La estabilidad dinámica describe…",
+      "why": "Un avión puede ser estáticamente estable y aun así oscilar cada vez más.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "solo la primera reacción a una ráfaga",
+        "si el movimiento se amortigua con el tiempo",
+        "la resistencia mecánica del ala",
+        "la velocidad máxima del avión"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad",
+      "q": "La estabilidad estática significa que, tras una pequeña perturbación, el avión…",
+      "why": "Que la oscilación se amortigüe después es la estabilidad dinámica.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "al principio se aleja más",
+        "detiene todo movimiento de golpe",
+        "al principio tiende a volver",
+        "asciende hasta entrar en pérdida"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad",
+      "q": "¿Cuál es el costo de hacer un avión mucho más estable de lo necesario?",
+      "why": "Los diseñadores buscan suficiente estabilidad, no la máxima.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Un ángulo de pérdida menor y ninguna resistencia",
+        "Una velocidad del sonido mayor",
+        "Ninguno, porque más siempre es mejor",
+        "Mandos pesados y resistencia adicional de compensación"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Centrado",
+      "q": "Se carga mercancía de modo que el centro de gravedad queda detrás del punto neutro. El avión se vuelve…",
+      "why": "Por eso las tripulaciones comprueban el peso y centrado antes de cada vuelo.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "más estable en cabeceo",
+        "más ligero",
+        "incapaz de alabear",
+        "inestable en cabeceo"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Mandos",
+      "q": "¿Qué superficie de control cambia el cabeceo?",
+      "why": "Está en la cola horizontal y sube o baja el morro.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "El timón de dirección",
+        "Los alerones",
+        "El timón de profundidad",
+        "El tren de aterrizaje"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Mandos",
+      "q": "¿Qué superficie de control cambia la guiñada?",
+      "why": "Está en la cola vertical y gira el morro a izquierda o derecha.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "El timón de profundidad",
+        "El timón de dirección",
+        "Los alerones",
+        "Los flaps"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad",
+      "q": "El centro de gravedad está al 30 % de la cuerda y el punto neutro al 28 %. El margen estático es…",
+      "why": "0.28 − 0.30 = −0.02.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "−0.02, así que el avión es inestable",
+        "0.02, así que el avión es estable",
+        "0.58, así que el avión es estable",
+        "0, así que el avión es neutro"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Centrado",
+      "q": "¿Por qué un avión de papel sin peso en el morro suele levantar el morro y entrar en pérdida?",
+      "why": "Un clip en el morro adelanta el centro de gravedad.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Sus alas no generan sustentación",
+        "Su centro de gravedad está demasiado atrás",
+        "Su morro pesa demasiado",
+        "El aire interior es demasiado poco denso"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad",
+      "q": "Una ráfaga levanta el morro de un avión. ¿Cómo ayuda una cola muy por detrás del centro de gravedad?",
+      "why": "Funciona como las plumas de una flecha.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Su sustentación desaparece, así que el morro sigue subiendo",
+        "Hace que el motor empuje más",
+        "Lleva el centro de gravedad a la cola",
+        "Su sustentación crece y vuelve a bajar el morro"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Centrado",
+      "q": "Un avión está compensado cuando…",
+      "why": "Entonces mantiene su actitud sin empujar los mandos.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "los momentos respecto a su centro de gravedad suman cero",
+        "sus depósitos de combustible están vacíos",
+        "sus motores están apagados",
+        "su sustentación es cero"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Centrado",
+      "q": "En muchos aviones, la cola empuja hacia abajo para equilibrar el ala. ¿Qué costo tiene?",
+      "why": "Una carga de compensación menor es una forma de ahorrar combustible.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "El ala puede sustentar menos, lo que ahorra combustible",
+        "El avión pierde peso en vuelo",
+        "El ala debe sustentar más, lo que añade resistencia",
+        "Nada, porque la cola no tiene resistencia"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Centrado",
+      "q": "En vuelo, un avión gira alrededor de…",
+      "why": "El cabeceo, el alabeo y la guiñada se miden todos respecto a él.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "su morro",
+        "la punta de su ala izquierda",
+        "su centro de gravedad",
+        "su rueda de cola"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Estabilidad",
+      "q": "Algunos cazas modernos se diseñan inestables. ¿Qué los mantiene en vuelo?",
+      "why": "La baja estabilidad los hace rápidos al girar.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Ordenadores que mueven los mandos muchas veces por segundo",
+        "Un morro muy pesado",
+        "Un piloto que nunca toca los mandos",
+        "Combustible extra en la cola"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "num",
+      "topic": "Estabilidad",
+      "q": "El punto neutro está al 40 % de la cuerda media y el centro de gravedad al 25 %. Halla el margen estático como decimal.",
+      "why": "0.40 − 0.25 = 0.15, así que el avión es estable.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "ok": 0.15,
+      "tol": 0.005,
+      "unit": ""
+    },
+    {
+      "type": "num",
+      "topic": "Centrado",
+      "q": "Un planeador tiene un ala de 50 g en x = 10 cm, una cola de 10 g en x = 40 cm y 20 g de peso en el morro en x = 0. ¿Dónde está su centro de gravedad? Da tu respuesta en cm.",
+      "why": "(50 × 10 + 10 × 40 + 20 × 0)/80 = 11.25 cm desde el morro.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "ok": 11.25,
+      "tol": 0.1,
+      "unit": "cm"
+    },
+    {
+      "type": "num",
+      "topic": "Estabilidad",
+      "q": "El centro de gravedad de un planeador está a 11.25 cm del morro, su punto neutro a 13 cm y su cuerda media es 8 cm. Halla su margen estático como decimal.",
+      "why": "(13 − 11.25)/8 = 0.22, así que el planeador es estable.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "ok": 0.22,
+      "tol": 0.005,
+      "unit": ""
+    },
+    {
+      "type": "num",
+      "topic": "Centrado",
+      "q": "Un planeador tiene un ala de 50 g en x = 10 cm y una cola de 10 g en x = 40 cm. ¿Cuánto peso en el morro, en x = 0, pone su centro de gravedad en 12 cm? Da tu respuesta en g.",
+      "why": "900/(60 + m) = 12 da m = 15 g.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "srcName": "NASA Glenn",
+      "ok": 15,
+      "tol": 0.2,
+      "unit": "g"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Cabeceo",
+      "b": "El morro sube o baja. Lo controla el timón de profundidad."
+    },
+    {
+      "f": "Alabeo",
+      "b": "Un ala sube y la otra baja. Lo controlan los alerones."
+    },
+    {
+      "f": "Guiñada",
+      "b": "El morro va a izquierda o derecha. La controla el timón de dirección."
+    },
+    {
+      "f": "Centro de gravedad",
+      "b": "El punto de equilibrio del peso del avión. Gira alrededor de ese punto."
+    },
+    {
+      "f": "Punto neutro",
+      "b": "La posición del centro de gravedad en la que la estabilidad en cabeceo es justo neutra."
+    },
+    {
+      "f": "Margen estático",
+      "b": "(x<sub>np</sub> − x<sub>cg</sub>)/c̄. Debe ser positivo para la estabilidad en cabeceo."
+    },
+    {
+      "f": "Estabilidad estática",
+      "b": "Tras una perturbación, el avión tiende al principio a volver."
+    },
+    {
+      "f": "Estabilidad dinámica",
+      "b": "Tras una perturbación, el movimiento se amortigua con el tiempo."
+    },
+    {
+      "f": "Compensación (trim)",
+      "b": "Todos los momentos respecto al centro de gravedad suman cero."
+    },
+    {
+      "f": "Hallar el centro de gravedad",
+      "b": "Sumar masa × posición de cada parte y dividir entre la masa total."
+    },
+    {
+      "f": "Centro de gravedad demasiado atrás",
+      "b": "El avión se vuelve inestable en cabeceo."
+    },
+    {
+      "f": "Centro de gravedad muy adelantado",
+      "b": "Muy estable, pero pesado de mandos y con más resistencia de compensación."
+    },
+    {
+      "f": "Lo que hace la cola tras una ráfaga que levanta el morro",
+      "b": "Su sustentación crece y vuelve a bajar el morro."
+    },
+    {
+      "f": "Por qué un avión de papel necesita peso en el morro",
+      "b": "Lleva el centro de gravedad por delante del punto neutro."
+    },
+    {
+      "f": "Margen estático con CG al 25 % y punto neutro al 40 %",
+      "b": "0.40 − 0.25 = 0.15: estable."
+    },
+    {
+      "f": "Margen estático con CG al 30 % y punto neutro al 28 %",
+      "b": "0.28 − 0.30 = −0.02: inestable."
+    },
+    {
+      "f": "Momento",
+      "b": "Una fuerza por su distancia al punto de giro."
+    },
+    {
+      "f": "Cómo se mantienen en el aire los cazas inestables",
+      "b": "Los ordenadores mueven los mandos muchas veces por segundo."
+    },
+    {
+      "f": "Resistencia de compensación",
+      "b": "Resistencia adicional de las fuerzas que equilibran el avión."
+    },
+    {
+      "f": "Comprobación de peso y centrado",
+      "b": "Antes de un vuelo, la tripulación confirma que el centro de gravedad está dentro de sus límites."
+    }
+  ]
 }

@@ -1,300 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Cohetes",
-   "q": "Δv depende de la relación de masa a través de…",
-   "why": "ln(m₀/m_f).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "un cuadrado",
-    "un logaritmo",
-    "una raíz cuadrada",
-    "una recta"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Cohetes",
-   "q": "Las etapas ayudan porque…",
-   "why": "Los tanques vacíos ya no necesitan ser acelerados.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "aumentan el I_sp",
-    "sueltan masa muerta",
-    "añaden aire",
-    "reducen la gravedad"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Cohetes",
-   "q": "Para despegar, la relación empuje-peso debe ser…",
-   "why": "El empuje debe superar al peso.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "< 1",
-    "> 1",
-    "= 0",
-    "exactamente 1"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Cohetes",
-   "q": "La velocidad de salida efectiva para I_sp = 300 s es de unos…",
-   "why": "I_sp × g₀.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "300 m/s",
-    "2,940 m/s",
-    "30 km/s",
-    "9.8 m/s"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "Cohetes",
-   "q": "Los cohetes empujan contra el aire.",
-   "why": "Funcionan mejor en el vacío; empujan sobre sus propios gases de escape.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Cohetes",
-   "q": "El doble de propulsante, el doble de Δv.",
-   "why": "Δv crece con el logaritmo de la relación de masa.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Cohetes",
-   "q": "La órbita solo necesita 7.7 km/s de Δv.",
-   "why": "Las pérdidas por gravedad y resistencia elevan el total a unos 9.4 km/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Cohetes",
-   "q": "Un motor con I_sp = 450 s funciona hasta que m₀/m_f = 5. Halla Δv. Da la respuesta en m/s.",
-   "why": "≈ 7,102 m/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 7102,
-   "tol": 50,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "Cohetes",
-   "q": "Un cohete de dos etapas: cada etapa tiene I_sp = 300 s y relación de masa 4. Halla el Δv total. Da la respuesta en m/s.",
-   "why": "≈ 8157 m/s, el doble de lo que da una sola etapa con relación de masa 4.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 8157,
-   "tol": 50,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "Cohetes",
-   "q": "Halla Δv para I_sp = 311 s y m₀/m_f = 3. Da la respuesta en m/s.",
-   "why": "311 × 9.80665 × ln 3 ≈ 3,351 m/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 3351,
-   "tol": 30,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "Cohetes",
-   "q": "Un cohete de 500000 kg tiene 7.5 MN de empuje. Halla T/W al despegar.",
-   "why": "7.5 × 10⁶/(500,000 × 9.81) ≈ 1.53.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 1.53,
-   "tol": 0.04,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "Cohetes",
-   "q": "¿Qué I_sp da Δv = 3000 m/s con relación de masa 2?",
-   "why": "3,000/(9.80665 × ln 2) ≈ 441 s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 441,
-   "tol": 5,
-   "unit": "s"
-  },
-  {
-   "type": "tf",
-   "topic": "Cohetes",
-   "q": "¿Qué relación de masa necesita una sola etapa para 9.4 km/s con I_sp = 300 s? ¿Y con 450 s? ≈ 24.4 frente a ≈ 8.4: cerca del 96% frente al 88% del cohete debe ser propulsante.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Cohetes",
-   "q": "Cada kilogramo más de instrumentos en un satélite necesita más propelente para llegar a la órbita, así que los satélites se construyen ligeros.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Cohetes",
-   "q": "El Δv de un cohete depende de su velocidad de escape y de la relación entre su masa inicial y su masa final.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Cohetes",
-   "q": "Un cohete lleva todo su propulsante, combustible y oxidante. Su empuje es F = ṁv_e + (p_e − p_a)A_e.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Cohetes",
-   "q": "La ecuación ideal del cohete: Δv = v_e ln(m₀/m_f), con v_e = I_sp g₀. La velocidad solo crece con el logaritmo de la relación de masa.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Cohetes",
-   "q": "Llegar a la órbita terrestre baja requiere unos 9.4 km/s de Δv al incluir las pérdidas por gravedad y resistencia, así que la mayor parte de la masa de un vehículo de lanzamiento es propulsante.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Cohetes",
-   "q": "Las etapas sueltan tanques y motores vacíos para que las etapas siguientes no carguen peso muerto.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Cohetes",
-   "q": "La relación empuje-peso debe superar 1 para despegar.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Ecuación del cohete",
-   "b": "Δv = I_sp g₀ ln(m₀/m_f)."
-  },
-  {
-   "f": "Relación de masa",
-   "b": "m₀/m_f."
-  },
-  {
-   "f": "Etapas",
-   "b": "Soltar las etapas agotadas."
-  },
-  {
-   "f": "Empuje-peso",
-   "b": "Debe superar 1 al despegar."
-  },
-  {
-   "f": "Δv hasta LEO",
-   "b": "≈ 9.4 km/s incluidas las pérdidas."
-  },
-  {
-   "f": "I_sp",
-   "b": "Segundos de empuje por peso de propulsante."
-  },
-  {
-   "f": "Los cohetes empujan contra el aire.",
-   "b": "Funcionan mejor en el vacío; empujan sobre sus propios gases de escape."
-  },
-  {
-   "f": "El doble de propulsante, el doble de Δv.",
-   "b": "Δv crece con el logaritmo de la relación de masa."
-  },
-  {
-   "f": "La órbita solo necesita 7.7 km/s de Δv.",
-   "b": "Las pérdidas por gravedad y resistencia elevan el total a unos 9.4 km/s."
-  },
-  {
-   "f": "Un motor con I_sp = 450 s funciona hasta que m₀/m_f = 5. Halla Δv.",
-   "b": "≈ 7,102 m/s."
-  },
-  {
-   "f": "¿Qué relación de masa necesita una sola etapa para 9.4 km/s con I_sp = 300 s? ¿Y con 450 s?",
-   "b": "≈ 24.4 frente a ≈ 8.4: cerca del 96% frente al 88% del cohete debe ser propulsante."
-  },
-  {
-   "f": "Un cohete de dos etapas: cada etapa tiene I_sp = 300 s y relación de masa 4. Halla el Δv total.",
-   "b": "≈ 8157 m/s, el doble de lo que da una sola etapa con relación de masa 4."
-  },
-  {
-   "f": "Halla Δv para I_sp = 311 s y m₀/m_f = 3.",
-   "b": "311 × 9.80665 × ln 3 ≈ 3,351 m/s."
-  },
-  {
-   "f": "Un cohete de 500000 kg tiene 7.5 MN de empuje. Halla T/W al despegar.",
-   "b": "7.5 × 10⁶/(500,000 × 9.81) ≈ 1.53."
-  },
-  {
-   "f": "¿Qué I_sp da Δv = 3000 m/s con relación de masa 2?",
-   "b": "3,000/(9.80665 × ln 2) ≈ 441 s."
-  },
-  {
-   "f": "Un cohete lleva todo su propulsante, combustible y oxidante. Su empuje es F = ṁv_e + (p_e − p_a)A_e.",
-   "b": "Esto está escrito en la unidad."
-  },
-  {
-   "f": "La ecuación ideal del cohete",
-   "b": "Δv = v_e ln(m₀/m_f), con v_e = I_sp g₀. La velocidad solo crece con el logaritmo de la relación de masa."
-  },
-  {
-   "f": "Llegar a la órbita terrestre baja requiere unos ____km/s de Δv al incluir las pérdidas por gravedad y resistencia, así que la mayor parte de la masa de un vehículo de lanzamiento es propulsante.",
-   "b": "Llegar a la órbita terrestre baja requiere unos 9.4 km/s de Δv al incluir las pérdidas por gravedad y resistencia, así que la mayor parte de la masa de un vehículo de lanzamiento es propulsante."
-  },
-  {
-   "f": "Las etapas sueltan tanques y motores vacíos para que las etapas siguientes no carguen peso muerto.",
-   "b": "Esto está escrito en la unidad."
-  },
-  {
-   "f": "La relación empuje-peso debe superar 1 para despegar.",
-   "b": "Esto está escrito en la unidad."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Ecuación del cohete",
+      "q": "En la ecuación del cohete, Δv depende de la relación de masas mediante…",
+      "why": "Δv = I<sub>sp</sub> g₀ ln(m₀/m<sub>f</sub>).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "un logaritmo",
+        "un cuadrado",
+        "una línea recta",
+        "un seno"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Etapas",
+      "q": "¿Por qué las etapas ayudan a un cohete?",
+      "why": "Las etapas siguientes no tienen que acelerar ese peso muerto.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Añaden más motores en la punta",
+        "Permiten soltar depósitos y motores vacíos",
+        "Hacen más pesada la carga útil",
+        "Permiten que el cohete se pare en el aire"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Despegue",
+      "q": "Para despegar del suelo, la relación empuje-peso de un cohete debe ser…",
+      "why": "El empuje debe ser mayor que el peso.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "menor que 1",
+        "exactamente 0",
+        "mayor que 1",
+        "negativa"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuación del cohete",
+      "q": "Un motor de cohete tiene I<sub>sp</sub> = 300 s. Con g₀ = 9.80665 m/s², su velocidad de escape efectiva es de unos…",
+      "why": "300 × 9.80665 = 2 942 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "300 m/s",
+        "31 m/s",
+        "29 400 m/s",
+        "2 940 m/s"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje",
+      "q": "¿Contra qué empuja un cohete?",
+      "why": "Por eso los cohetes también funcionan en el espacio vacío.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "El aire que tiene detrás",
+        "La plataforma de lanzamiento, todo el camino",
+        "El campo magnético de la Tierra",
+        "Su propio escape"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuación del cohete",
+      "q": "La carga de propulsante de un cohete se duplica y nada más cambia. Su Δv pasa a ser…",
+      "why": "Δv crece con el logaritmo de la relación de masas.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "exactamente el doble",
+        "cuatro veces mayor",
+        "mayor, pero menos del doble",
+        "menor"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Órbita",
+      "q": "La velocidad en órbita terrestre baja es de unos 7.7 km/s, pero alcanzarla exige cerca de 9.4 km/s de Δv. ¿Por qué?",
+      "why": "Se llaman pérdidas por gravedad y pérdidas por resistencia.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Las órbitas necesitan dos satélites",
+        "La gravedad y la resistencia del aire gastan parte del Δv en el camino",
+        "El cohete también debe frenar hasta cero",
+        "El aire de la Tierra empuja el cohete más rápido"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuación del cohete",
+      "q": "¿Qué I<sub>sp</sub> da Δv = 3 000 m/s con una relación de masas de 2? Usa g₀ = 9.80665 m/s².",
+      "why": "3 000/(9.80665 × ln 2) = 441 s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "441 s",
+        "306 s",
+        "153 s",
+        "1 500 s"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuación del cohete",
+      "q": "Una sola etapa con I<sub>sp</sub> = 300 s debe dar 9.4 km/s. ¿Qué relación de masas necesita? Usa g₀ = 9.80665 m/s².",
+      "why": "e^(9 400/(300 × 9.80665)) = e^3.195 = 24.4.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "3.2",
+        "24.4",
+        "8.4",
+        "9.4"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuación del cohete",
+      "q": "Un cohete tiene una relación de masas m₀/m<sub>f</sub> de 24.4. ¿Qué parte de su masa inicial es propulsante?",
+      "why": "1 − 1/24.4 = 0.96.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Cerca del 24 %",
+        "Cerca del 50 %",
+        "Cerca del 4 %",
+        "Cerca del 96 %"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje",
+      "q": "¿De dónde saca un motor de cohete el oxígeno para quemar su combustible?",
+      "why": "Un motor a reacción toma oxígeno del aire; un cohete no puede.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "De un oxidante que lleva a bordo",
+        "Del aire que lo rodea",
+        "De su escape",
+        "No necesita oxígeno"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Órbita",
+      "q": "¿Por qué los satélites se construyen ligeros?",
+      "why": "La mayor parte de la masa de un lanzador es propulsante.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Los satélites pesados caen en picado",
+        "Los satélites pesados no pueden llevar instrumentos",
+        "Cada kilogramo extra necesita más propulsante para llegar a la órbita",
+        "Los satélites ligeros no necesitan cohete"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuación del cohete",
+      "q": "La relación de masas de una etapa de cohete es…",
+      "why": "Se escribe m₀/m<sub>f</sub> y siempre es mayor que 1.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "su carga útil dividida entre su empuje",
+        "su altura dividida entre su anchura",
+        "su masa antes del encendido dividida entre su masa después",
+        "su empuje dividido entre su peso"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuación del cohete",
+      "q": "I<sub>sp</sub> sube de 300 s a 450 s con la misma relación de masas. Δv pasa a ser…",
+      "why": "Δv es proporcional a I<sub>sp</sub>, y 450/300 = 1.5.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "1.5 veces mayor",
+        "el mismo",
+        "2.25 veces mayor",
+        "150 veces mayor"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Etapas",
+      "q": "Cada una de dos etapas da 4 000 m/s de Δv. Juntas dan…",
+      "why": "Los Δv de las etapas se suman.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "4 000 m/s",
+        "2 000 m/s",
+        "16 000 m/s",
+        "8 000 m/s"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje",
+      "q": "El mismo motor de cohete funciona al nivel del mar y en el vacío con el mismo flujo. Su empuje es…",
+      "why": "F = ṁv<sub>e</sub> + (p<sub>e</sub> − p<sub>a</sub>)A<sub>e</sub>, y la presión exterior p<sub>a</sub> es cero en el vacío.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "mayor al nivel del mar",
+        "mayor en el vacío",
+        "cero en el vacío",
+        "el mismo en ambos lugares"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "num",
+      "topic": "Ecuación del cohete",
+      "q": "Un motor con I<sub>sp</sub> = 450 s funciona hasta que m₀/m<sub>f</sub> = 5. Halla Δv. Usa g₀ = 9.80665 m/s² y da tu respuesta en m/s.",
+      "why": "450 × 9.80665 × ln 5 = 7 102 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 7102,
+      "tol": 40,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "Etapas",
+      "q": "Un cohete de dos etapas tiene I<sub>sp</sub> = 300 s y una relación de masas de 4 en cada etapa. Halla su Δv total. Usa g₀ = 9.80665 m/s² y da tu respuesta en m/s.",
+      "why": "2 × 300 × 9.80665 × ln 4 = 8 157 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 8157,
+      "tol": 45,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "Ecuación del cohete",
+      "q": "Halla Δv para I<sub>sp</sub> = 311 s y m₀/m<sub>f</sub> = 3. Usa g₀ = 9.80665 m/s² y da tu respuesta en m/s.",
+      "why": "311 × 9.80665 × ln 3 = 3 351 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 3351,
+      "tol": 20,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "Despegue",
+      "q": "Un cohete de 500 000 kg tiene 7.5 MN de empuje. Halla su relación empuje-peso en el despegue. Usa g = 9.81 m/s².",
+      "why": "7 500 000/(500 000 × 9.81) = 1.53.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+      "srcName": "NASA Glenn",
+      "ok": 1.53,
+      "tol": 0.01,
+      "unit": ""
+    }
+  ],
+  "cards": [
+    {
+      "f": "Ecuación del cohete",
+      "b": "Δv = I<sub>sp</sub> g₀ ln(m₀/m<sub>f</sub>)."
+    },
+    {
+      "f": "Δv",
+      "b": "El cambio total de velocidad que un cohete puede darse a sí mismo."
+    },
+    {
+      "f": "Relación de masas",
+      "b": "m₀/m<sub>f</sub>: masa antes del encendido entre masa después."
+    },
+    {
+      "f": "Empuje de un motor de cohete",
+      "b": "F = ṁv<sub>e</sub> + (p<sub>e</sub> − p<sub>a</sub>)A<sub>e</sub>."
+    },
+    {
+      "f": "División en etapas",
+      "b": "Soltar las etapas vacías para que el resto del cohete sea más ligero."
+    },
+    {
+      "f": "Relación empuje-peso en el despegue",
+      "b": "Debe ser mayor que 1."
+    },
+    {
+      "f": "Δv hasta la órbita terrestre baja",
+      "b": "Cerca de 9.4 km/s, incluidas las pérdidas por gravedad y por resistencia."
+    },
+    {
+      "f": "Pérdida por gravedad",
+      "b": "Δv gastado en sostener el cohete contra la gravedad mientras sube."
+    },
+    {
+      "f": "Oxidante",
+      "b": "La sustancia que aporta oxígeno para que el combustible pueda arder."
+    },
+    {
+      "f": "Propulsante",
+      "b": "El combustible y el oxidante juntos."
+    },
+    {
+      "f": "Por qué los cohetes funcionan en el espacio",
+      "b": "Empujan contra su propio escape, no contra el aire."
+    },
+    {
+      "f": "Propulsante duplicado",
+      "b": "Δv crece, pero menos del doble."
+    },
+    {
+      "f": "Relación de masas para 9.4 km/s en una sola etapa",
+      "b": "Unos 24.4 con I<sub>sp</sub> = 300 s, y unos 8.4 con 450 s."
+    },
+    {
+      "f": "Parte de propulsante con relación de masas 5",
+      "b": "1 − 1/5 = 80 % de la masa inicial."
+    },
+    {
+      "f": "Δv de varias etapas",
+      "b": "Sumar el Δv de cada etapa."
+    },
+    {
+      "f": "Δv para I<sub>sp</sub> = 450 s y relación de masas 5",
+      "b": "7 102 m/s."
+    },
+    {
+      "f": "Carga útil de un cohete",
+      "b": "Lo que lleva a la órbita, como un satélite."
+    },
+    {
+      "f": "T/W de un cohete de 500 000 kg con 7.5 MN",
+      "b": "7.5 × 10⁶/(500 000 × 9.81) = 1.53."
+    },
+    {
+      "f": "Gravedad estándar g₀",
+      "b": "9.80665 m/s². Se usa para definir el impulso específico."
+    },
+    {
+      "f": "Por qué crece el empuje cuando un cohete sube",
+      "b": "La presión del aire exterior disminuye."
+    }
+  ]
 }

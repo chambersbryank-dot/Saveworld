@@ -1,300 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "טילים",
-   "q": "Δv תלוי ביחס המסה דרך…",
-   "why": "ln(m₀/m_f).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "נאס״א גלן",
-   "opts": [
-    "ריבוע",
-    "לוגריתם",
-    "שורש ריבועי",
-    "קו ישר"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "טילים",
-   "q": "חלוקה לשלבים עוזרת כי…",
-   "why": "מכלים ריקים כבר לא צריכים האצה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "נאס״א גלן",
-   "opts": [
-    "היא מעלה את ה-I_sp",
-    "היא משליכה מסה מתה",
-    "היא מוסיפה אוויר",
-    "היא מקטינה את הכבידה"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "טילים",
-   "q": "כדי להמריא, יחס הדחף למשקל חייב להיות…",
-   "why": "הדחף חייב לעלות על המשקל.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
-   "srcName": "נאס״א גלן",
-   "opts": [
-    "< 1",
-    "> 1",
-    "= 0",
-    "בדיוק 1"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "טילים",
-   "q": "מהירות הפליטה האפקטיבית עבור I_sp = 300 s היא בערך…",
-   "why": "I_sp × g₀.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "נאס״א גלן",
-   "opts": [
-    "300 m/s",
-    "2,940 m/s",
-    "30 km/s",
-    "9.8 m/s"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "טילים",
-   "q": "רקטות דוחפות את האוויר.",
-   "why": "הן פועלות הכי טוב בריק; הן דוחפות את הפליטה של עצמן.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "נאס״א גלן",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "טילים",
-   "q": "פי שניים חומר הנעה, פי שניים Δv.",
-   "why": "Δv גדל עם הלוגריתם של יחס המסה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "נאס״א גלן",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "טילים",
-   "q": "מסלול דורש רק 7.7 km/s של Δv.",
-   "why": "הפסדי כבידה וגרר מעלים את הסך לכ-9.4 km/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "נאס״א גלן",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "טילים",
-   "q": "מנוע עם I_sp = 450 s פועל עד ש-m₀/m_f = 5. מצאו את Δv. כתבו את התשובה ב-m/s.",
-   "why": "≈ 7,102 m/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "נאס״א גלן",
-   "ok": 7102,
-   "tol": 50,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "טילים",
-   "q": "רקטה דו-שלבית: לכל שלב I_sp = 300 s ויחס מסה 4. מצאו את ה-Δv הכולל. כתבו את התשובה ב-m/s.",
-   "why": "≈ 8157 m/s, פי שניים ממה שנותן שלב יחיד עם יחס מסה 4.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "נאס״א גלן",
-   "ok": 8157,
-   "tol": 50,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "טילים",
-   "q": "מצאו את Δv עבור I_sp = 311 s ו-m₀/m_f = 3. כתבו את התשובה ב-m/s.",
-   "why": "311 × 9.80665 × ln 3 ≈ 3,351 m/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "נאס״א גלן",
-   "ok": 3351,
-   "tol": 30,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "טילים",
-   "q": "לרקטה במסה 500000 kg יש דחף של 7.5 MN. מצאו את T/W בהמראה.",
-   "why": "7.5 × 10⁶/(500,000 × 9.81) ≈ 1.53.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "נאס״א גלן",
-   "ok": 1.53,
-   "tol": 0.04,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "טילים",
-   "q": "איזה I_sp נותן Δv = 3000 m/s עם יחס מסה 2?",
-   "why": "3,000/(9.80665 × ln 2) ≈ 441 s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "נאס״א גלן",
-   "ok": 441,
-   "tol": 5,
-   "unit": "s"
-  },
-  {
-   "type": "tf",
-   "topic": "טילים",
-   "q": "איזה יחס מסה צריך שלב יחיד כדי להגיע ל-9.4 km/s עם I_sp = 300 s? ועם 450 s? ≈ 24.4 לעומת ≈ 8.4: כ-96% לעומת 88% מהרקטה חייבים להיות חומר הנעה.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "טילים",
-   "q": "כל קילוגרם נוסף של מכשירים בלוויין דורש יותר חומר הודף כדי להגיע למסלול, ולכן לוויינים נבנים קלים.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "טילים",
-   "q": "ה-Δv של רקטה תלוי במהירות הפליטה וביחס בין המסה ההתחלתית למסה הסופית שלה.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "טילים",
-   "q": "רקטה נושאת את כל חומר ההנעה שלה, דלק ומחמצן. הדחף שלה הוא F = ṁv_e + (p_e − p_a)A_e.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "טילים",
-   "q": "משוואת הרקטה האידיאלית: Δv = v_e ln(m₀/m_f), עם v_e = I_sp g₀. המהירות גדלה רק עם הלוגריתם של יחס המסה.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "טילים",
-   "q": "הגעה למסלול נמוך סביב כדור הארץ דורשת בערך 9.4 km/s של Δv כשכוללים הפסדי כבידה וגרר, ולכן רוב המסה של משגר היא חומר הנעה.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "טילים",
-   "q": "חלוקה לשלבים משליכה מכלים ומנועים ריקים כדי שהשלבים הבאים לא ישאו משקל מת.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "טילים",
-   "q": "יחס הדחף למשקל חייב לעלות על 1 כדי להמריא.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "משוואת הטיל",
-   "b": "Δv = I_sp g₀ ln(m₀/m_f)."
-  },
-  {
-   "f": "יחס מסה",
-   "b": "m₀/m_f."
-  },
-  {
-   "f": "חלוקה לשלבים",
-   "b": "השלכת שלבים שהתרוקנו."
-  },
-  {
-   "f": "דחף למשקל",
-   "b": "חייב לעלות על 1 בהמראה."
-  },
-  {
-   "f": "Δv למסלול נמוך (LEO)",
-   "b": "≈ 9.4 km/s כולל הפסדים."
-  },
-  {
-   "f": "I_sp",
-   "b": "שניות של דחף לכל משקל של חומר הנעה."
-  },
-  {
-   "f": "רקטות דוחפות את האוויר.",
-   "b": "הן פועלות הכי טוב בריק; הן דוחפות את הפליטה של עצמן."
-  },
-  {
-   "f": "פי שניים חומר הנעה, פי שניים Δv.",
-   "b": "Δv גדל עם הלוגריתם של יחס המסה."
-  },
-  {
-   "f": "מסלול דורש רק 7.7 km/s של Δv.",
-   "b": "הפסדי כבידה וגרר מעלים את הסך לכ-9.4 km/s."
-  },
-  {
-   "f": "מנוע עם I_sp = 450 s פועל עד ש-m₀/m_f = 5. מצאו את Δv.",
-   "b": "≈ 7,102 m/s."
-  },
-  {
-   "f": "איזה יחס מסה צריך שלב יחיד כדי להגיע ל-9.4 km/s עם I_sp = 300 s? ועם 450 s?",
-   "b": "≈ 24.4 לעומת ≈ 8.4: כ-96% לעומת 88% מהרקטה חייבים להיות חומר הנעה."
-  },
-  {
-   "f": "רקטה דו-שלבית: לכל שלב I_sp = 300 s ויחס מסה 4. מצאו את ה-Δv הכולל.",
-   "b": "≈ 8157 m/s, פי שניים ממה שנותן שלב יחיד עם יחס מסה 4."
-  },
-  {
-   "f": "מצאו את Δv עבור I_sp = 311 s ו-m₀/m_f = 3.",
-   "b": "311 × 9.80665 × ln 3 ≈ 3,351 m/s."
-  },
-  {
-   "f": "לרקטה במסה 500000 kg יש דחף של 7.5 MN. מצאו את T/W בהמראה.",
-   "b": "7.5 × 10⁶/(500,000 × 9.81) ≈ 1.53."
-  },
-  {
-   "f": "איזה I_sp נותן Δv = 3000 m/s עם יחס מסה 2?",
-   "b": "3,000/(9.80665 × ln 2) ≈ 441 s."
-  },
-  {
-   "f": "רקטה נושאת את כל חומר ההנעה שלה, דלק ומחמצן. הדחף שלה הוא F = ṁv_e + (p_e − p_a)A_e.",
-   "b": "זה כתוב ביחידה."
-  },
-  {
-   "f": "משוואת הרקטה האידיאלית",
-   "b": "Δv = v_e ln(m₀/m_f), עם v_e = I_sp g₀. המהירות גדלה רק עם הלוגריתם של יחס המסה."
-  },
-  {
-   "f": "הגעה למסלול נמוך סביב כדור הארץ דורשת בערך ____km/s של Δv כשכוללים הפסדי כבידה וגרר, ולכן רוב המסה של משגר היא חומר הנעה.",
-   "b": "הגעה למסלול נמוך סביב כדור הארץ דורשת בערך 9.4 km/s של Δv כשכוללים הפסדי כבידה וגרר, ולכן רוב המסה של משגר היא חומר הנעה."
-  },
-  {
-   "f": "חלוקה לשלבים משליכה מכלים ומנועים ריקים כדי שהשלבים הבאים לא ישאו משקל מת.",
-   "b": "זה כתוב ביחידה."
-  },
-  {
-   "f": "יחס הדחף למשקל חייב לעלות על 1 כדי להמריא.",
-   "b": "זה כתוב ביחידה."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "משוואת הטיל",
+      "q": "במשוואת הטיל, Δv תלוי ביחס המסות דרך…",
+      "why": "⁦Δv = I<sub>sp</sub> g₀ ln(m₀/m<sub>f</sub>).⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "לוגריתם",
+        "ריבוע",
+        "קו ישר",
+        "סינוס"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "חלוקה לשלבים",
+      "q": "למה חלוקה לשלבים עוזרת לרקטה?",
+      "why": "השלבים הבאים אינם צריכים להאיץ את המשקל המת הזה.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "היא מוסיפה עוד מנועים בראש",
+        "היא משליכה מכלים ומנועים ריקים",
+        "היא הופכת את המטען לכבד יותר",
+        "היא מאפשרת לרקטה לעצור באוויר"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "המראה",
+      "q": "כדי להמריא מהקרקע, יחס הדחף למשקל של רקטה חייב להיות…",
+      "why": "הדחף חייב להיות גדול מהמשקל.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "קטן מ־1",
+        "בדיוק 0",
+        "גדול מ־1",
+        "שלילי"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת הטיל",
+      "q": "למנוע רקטי יש ⁦I<sub>sp</sub> = 300 s⁩. עם ⁦g₀ = 9.80665 m/s²⁩, מהירות הפליטה האפקטיבית שלו היא בערך…",
+      "why": "⁦300 × 9.80665 = 2,942 m/s.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦300 m/s⁩",
+        "⁦31 m/s⁩",
+        "⁦29,400 m/s⁩",
+        "⁦2,940 m/s⁩"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "דחף",
+      "q": "את מה רקטה דוחפת?",
+      "why": "לכן רקטות פועלות גם בחלל הריק.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "את האוויר שמאחוריה",
+        "את כן השיגור, לאורך כל העלייה",
+        "את השדה המגנטי של כדור הארץ",
+        "את הפליטה של עצמה"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת הטיל",
+      "q": "כמות חומר ההנעה של רקטה מוכפלת ושום דבר אחר אינו משתנה. ה־Δv שלה נעשה…",
+      "why": "Δv גדל עם הלוגריתם של יחס המסות.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "גדול בדיוק פי שניים",
+        "גדול פי ארבעה",
+        "גדול יותר, אבל פחות מפי שניים",
+        "קטן יותר"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "מסלול",
+      "q": "המהירות במסלול לווייני נמוך היא כ־⁦7.7 km/s⁩, אבל כדי להגיע אליה דרוש Δv של בערך ⁦9.4 km/s⁩. למה?",
+      "why": "אלה נקראים הפסדי כבידה והפסדי גרר.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "מסלולים דורשים שני לוויינים",
+        "הכבידה וגרר האוויר צורכים חלק מה־Δv בדרך",
+        "הרקטה חייבת גם להאט עד אפס",
+        "האוויר של כדור הארץ דוחף את הרקטה מהר יותר"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת הטיל",
+      "q": "איזה I<sub>sp</sub> נותן ⁦Δv = 3,000 m/s⁩ עם יחס מסות 2? השתמשו ב־⁦g₀ = 9.80665 m/s²⁩.",
+      "why": "⁦3,000/(9.80665 × ln 2) = 441 s.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦441 s⁩",
+        "⁦306 s⁩",
+        "⁦153 s⁩",
+        "⁦1,500 s⁩"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת הטיל",
+      "q": "שלב יחיד עם ⁦I<sub>sp</sub> = 300 s⁩ חייב לתת ⁦9.4 km/s⁩. איזה יחס מסות הוא צריך? השתמשו ב־⁦g₀ = 9.80665 m/s²⁩.",
+      "why": "⁦e^(9,400/(300 × 9.80665)) = e^3.195 = 24.4.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦3.2⁩",
+        "⁦24.4⁩",
+        "⁦8.4⁩",
+        "⁦9.4⁩"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת הטיל",
+      "q": "לרקטה יחס מסות ⁦m₀/m<sub>f</sub>⁩ של 24.4. איזה חלק ממסת ההתחלה שלה הוא חומר הנעה?",
+      "why": "⁦1 − 1/24.4 = 0.96.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "כ־⁦24%⁩",
+        "כ־⁦50%⁩",
+        "כ־4%",
+        "כ־⁦96%⁩"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "דחף",
+      "q": "מאין מנוע רקטי מקבל את החמצן לשריפת הדלק שלו?",
+      "why": "מנוע סילון לוקח חמצן מהאוויר; רקטה אינה יכולה.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "ממחמצן שנישא על הסיפון",
+        "מהאוויר שסביבו",
+        "מהפליטה שלו",
+        "הוא אינו צריך חמצן"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "מסלול",
+      "q": "למה בונים לוויינים קלים?",
+      "why": "רוב המסה של משגר היא חומר הנעה.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "לוויינים כבדים נופלים ישר למטה",
+        "לוויינים כבדים אינם יכולים לשאת מכשירים",
+        "כל קילוגרם נוסף דורש יותר חומר הנעה כדי להגיע למסלול",
+        "לוויינים קלים אינם צריכים רקטה"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת הטיל",
+      "q": "יחס המסות של שלב רקטה הוא…",
+      "why": "הוא נכתב ⁦m₀/m<sub>f</sub>⁩ ותמיד גדול מ־1.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "המטען שלו חלקי הדחף שלו",
+        "הגובה שלו חלקי הרוחב שלו",
+        "המסה שלו לפני השריפה חלקי המסה שלו אחריה",
+        "הדחף שלו חלקי המשקל שלו"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת הטיל",
+      "q": "I<sub>sp</sub> עולה מ־⁦300 s⁩ ל־⁦450 s⁩ באותו יחס מסות. Δv נעשה…",
+      "why": "Δv יחסי ל־I<sub>sp</sub>, ו־⁦450/300 = 1.5⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "גדול פי 1.5",
+        "זהה למה שהיה",
+        "גדול פי 2.25",
+        "גדול פי 150"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "חלוקה לשלבים",
+      "q": "כל אחד משני שלבים נותן Δv של ⁦4,000 m/s⁩. יחד הם נותנים…",
+      "why": "ערכי ה־Δv של השלבים מתחברים.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦4,000 m/s⁩",
+        "⁦2,000 m/s⁩",
+        "⁦16,000 m/s⁩",
+        "⁦8,000 m/s⁩"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "דחף",
+      "q": "אותו מנוע רקטי פועל בגובה פני הים ובריק עם אותה ספיקה. הדחף שלו…",
+      "why": "⁦F = ṁv<sub>e</sub> + (p<sub>e</sub> − p<sub>a</sub>)A<sub>e</sub>⁩, והלחץ החיצוני p<sub>a</sub> הוא אפס בריק.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "גדול יותר בגובה פני הים",
+        "גדול יותר בריק",
+        "אפס בריק",
+        "זהה בשני המקומות"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "num",
+      "topic": "משוואת הטיל",
+      "q": "מנוע עם ⁦I<sub>sp</sub> = 450 s⁩ פועל עד ⁦m₀/m<sub>f</sub> = 5⁩. מצאו את Δv. השתמשו ב־⁦g₀ = 9.80665 m/s²⁩ ותנו את תשובתכם ב־⁦m/s⁩.",
+      "why": "⁦450 × 9.80665 × ln 5 = 7,102 m/s.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 7102,
+      "tol": 40,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "חלוקה לשלבים",
+      "q": "לרקטה דו־שלבית יש ⁦I<sub>sp</sub> = 300 s⁩ ויחס מסות 4 בכל שלב. מצאו את ה־Δv הכולל שלה. השתמשו ב־⁦g₀ = 9.80665 m/s²⁩ ותנו את תשובתכם ב־⁦m/s⁩.",
+      "why": "⁦2 × 300 × 9.80665 × ln 4 = 8,157 m/s.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 8157,
+      "tol": 45,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "משוואת הטיל",
+      "q": "מצאו את Δv עבור ⁦I<sub>sp</sub> = 311 s⁩ ו־⁦m₀/m<sub>f</sub> = 3⁩. השתמשו ב־⁦g₀ = 9.80665 m/s²⁩ ותנו את תשובתכם ב־⁦m/s⁩.",
+      "why": "⁦311 × 9.80665 × ln 3 = 3,351 m/s.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 3351,
+      "tol": 20,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "המראה",
+      "q": "לרקטה של ⁦500,000 kg⁩ יש דחף של ⁦7.5 MN⁩. מצאו את יחס הדחף למשקל שלה בהמראה. השתמשו ב־⁦g = 9.81 m/s²⁩.",
+      "why": "⁦7,500,000/(500,000 × 9.81) = 1.53.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+      "srcName": "NASA Glenn",
+      "ok": 1.53,
+      "tol": 0.01,
+      "unit": ""
+    }
+  ],
+  "cards": [
+    {
+      "f": "משוואת הטיל",
+      "b": "⁦Δv = I<sub>sp</sub> g₀ ln(m₀/m<sub>f</sub>).⁩"
+    },
+    {
+      "f": "⁦Δv⁩",
+      "b": "השינוי הכולל במהירות שרקטה יכולה לתת לעצמה."
+    },
+    {
+      "f": "יחס המסות",
+      "b": "⁦m₀/m<sub>f</sub>⁩: המסה לפני השריפה חלקי המסה אחריה."
+    },
+    {
+      "f": "הדחף של מנוע רקטי",
+      "b": "⁦F = ṁv<sub>e</sub> + (p<sub>e</sub> − p<sub>a</sub>)A<sub>e</sub>.⁩"
+    },
+    {
+      "f": "חלוקה לשלבים",
+      "b": "השלכת שלבים ריקים כדי ששאר הרקטה יהיה קל יותר."
+    },
+    {
+      "f": "יחס דחף למשקל בהמראה",
+      "b": "הוא חייב להיות גדול מ־1."
+    },
+    {
+      "f": "Δv למסלול לווייני נמוך",
+      "b": "בערך ⁦9.4 km/s⁩, כולל הפסדי כבידה וגרר."
+    },
+    {
+      "f": "הפסד כבידה",
+      "b": "ה־Δv שמושקע בהחזקת הרקטה מול הכבידה בזמן העלייה."
+    },
+    {
+      "f": "מחמצן",
+      "b": "החומר שמספק חמצן כדי שהדלק יוכל להישרף."
+    },
+    {
+      "f": "חומר הנעה",
+      "b": "הדלק והמחמצן יחד."
+    },
+    {
+      "f": "למה רקטות פועלות בחלל",
+      "b": "הן דוחפות את הפליטה של עצמן, לא את האוויר."
+    },
+    {
+      "f": "כמות כפולה של חומר הנעה",
+      "b": "Δv גדל, אבל פחות מפי שניים."
+    },
+    {
+      "f": "יחס המסות ל־⁦9.4 km/s⁩ בשלב אחד",
+      "b": "כ־24.4 עם ⁦I<sub>sp</sub> = 300 s⁩, וכ־8.4 עם ⁦450 s⁩."
+    },
+    {
+      "f": "חלקו של חומר ההנעה ביחס מסות 5",
+      "b": "⁦1 − 1/5 = 80%⁩ ממסת ההתחלה."
+    },
+    {
+      "f": "Δv של כמה שלבים",
+      "b": "לחבר את ה־Δv של כל שלב."
+    },
+    {
+      "f": "Δv עבור ⁦I<sub>sp</sub> = 450 s⁩ ויחס מסות 5",
+      "b": "⁦7,102 m/s.⁩"
+    },
+    {
+      "f": "המטען של רקטה",
+      "b": "מה שהיא נושאת למסלול, כמו לוויין."
+    },
+    {
+      "f": "⁦T/W⁩ של רקטה של ⁦500,000 kg⁩ עם ⁦7.5 MN⁩",
+      "b": "⁦7.5 × 10⁶/(500,000 × 9.81) = 1.53.⁩"
+    },
+    {
+      "f": "כבידה תקנית g₀",
+      "b": "⁦9.80665 m/s²⁩. משתמשים בה כדי להגדיר מתקף סגולי."
+    },
+    {
+      "f": "למה הדחף גדל כשרקטה עולה",
+      "b": "לחץ האוויר החיצוני יורד."
+    }
+  ]
 }
