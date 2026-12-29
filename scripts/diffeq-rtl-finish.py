@@ -76,7 +76,7 @@ def main():
         subprocess.run(['git', 'checkout', 'HEAD', '--', en_kx], check=True)
     en_recs = json.load(open(en_kx, encoding='utf8'))
     recs = [kfix(r) for r in json.load(open(src, encoding='utf8'))]
-    assert recs == en_recs, 'ar/he formulas differ from the English cache'
+    assert recs == [kfix(r) for r in en_recs], 'ar/he formulas differ from the English cache'
     i_rate = next(i for i, r in enumerate(recs) if 'application/x-tex">' + RATE_TEX.replace("'", '&#x27;') + '</annotation>' in r)
     for p in built:
         if p != en_kx:
