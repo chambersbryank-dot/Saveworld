@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "تنقل رحلة 100 راكب مسافة ⁦1000 km⁩. كم راكب-كيلومتر يساوي ذلك؟",
+      "opts": [
+        "⁦10⁩",
+        "⁦1000⁩",
+        "⁦1,100⁩",
+        "⁦100,000⁩"
+      ],
+      "ok": 3,
+      "why": "⁦100 × 1000.⁩",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "لماذا نقارن الرحلات لكل راكب-كيلومتر؟",
+      "opts": [
+        "لأنها تخفي المجموع",
+        "لأنها تراعي الحمولة والمسافة معًا",
+        "لأنها مطلوبة للرحلات القصيرة فقط",
+        "لأنها تجعل كل الرحلات تبدو متشابهة"
+      ],
+      "ok": 1,
+      "why": "المجاميع وحدها تحابي الرحلات القصيرة والطائرات الصغيرة.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "تنقل طائرة ذات 180 مقعدًا 153 راكبًا. معامل الإشغال فيها هو…",
+      "opts": [
+        "⁦0.15⁩",
+        "⁦0.85⁩",
+        "⁦0.27⁩",
+        "⁦1.18⁩"
+      ],
+      "ok": 1,
+      "why": "⁦153/180 = 0.85.⁩",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "تصدر رحلة ⁦30,000 kg⁩ من ⁦CO₂⁩ مقابل 200,000 راكب-كم. لكل راكب-كم، هذا يساوي…",
+      "opts": [
+        "⁦15 g⁩",
+        "⁦6.7 g⁩",
+        "⁦150 g⁩",
+        "⁦1500 g⁩"
+      ],
+      "ok": 2,
+      "why": "⁦30,000,000 g/200,000 = 150.⁩",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "مع استهلاك الوقود نفسه، تجعل زيادة المقاعد الفارغة ⁦CO₂⁩ لكل راكب…",
+      "opts": [
+        "أعلى",
+        "دون تغيير",
+        "أقل",
+        "صفرًا"
+      ],
+      "ok": 0,
+      "why": "يُقسم ⁦CO₂⁩ نفسه على عدد أقل من الناس.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "كانت رحلة تصدر ⁦40,000 kg⁩ من ⁦CO₂⁩. مكسب كفاءة قدره ⁦30%⁩ يخفض الرحلة نفسها إلى…",
+      "opts": [
+        "⁦52,000 kg⁩",
+        "⁦39,970 kg⁩",
+        "⁦28,000 kg⁩",
+        "⁦12,000 kg⁩"
+      ],
+      "ok": 2,
+      "why": "⁦40,000 × 0.70.⁩",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "وفق صفحة Sustainable Flight National Partnership لدى NASA، ما تحسين كفاءة الطاقة الذي يستهدفه في طائرات النقل من الجيل التالي؟",
+      "opts": [
+        "⁦2–3%⁩",
+        "⁦25–30%⁩",
+        "⁦100%⁩",
+        "⁦75–80%⁩"
+      ],
+      "ok": 1,
+      "why": "وتذكر أيضًا وقودًا مستدامًا بنسبة ⁦100%⁩ ومسارات أفضل.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "ما الذي يجعل كثافة الطاقة بوحدة MJ لكل راكب-كم مفيدة؟",
+      "opts": [
+        "تقارن طائرات تستخدم أنواع وقود مختلفة",
+        "لا تحتاج إلى مسافة",
+        "تقيس الضجيج",
+        "تحسب الطاقم فقط"
+      ],
+      "ok": 0,
+      "why": "لا يمكن مقارنة لترات وقود الطائرات بكيلوغرامات الهيدروجين مباشرة.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "تتحسن الكفاءة بنسبة ⁦25%⁩ وتتضاعف الحركة. تصبح الانبعاثات الإجمالية…",
+      "opts": [
+        "1.5 مرة مما كانت",
+        "0.75 مرة مما كانت",
+        "2.25 مرة مما كانت",
+        "1.25 مرة مما كانت"
+      ],
+      "ok": 0,
+      "why": "⁦0.75 × 2 = 1.5.⁩",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "أي تغيير يخفض ⁦CO₂⁩ لكل راكب-كم دون طائرة جديدة؟",
+      "opts": [
+        "ملء مزيد من المقاعد",
+        "التحليق في طريق أطول",
+        "حمل وقود إضافي بلا سبب",
+        "ترك المحركات تعمل عند البوابة"
+      ],
+      "ok": 0,
+      "why": "معامل الإشغال من أسرع الوسائل.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "خط الأساس في مقارنة الانبعاثات هو…",
+      "opts": [
+        "النتيجة النهائية",
+        "خط وسط المدرج",
+        "أدنى انبعاث ممكن",
+        "المرجع الذي يُقاس منه التوفير"
+      ],
+      "ok": 3,
+      "why": "دونه لا معنى لعبارة «توفير ⁦30%⁩».",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "تستهلك رحلة ⁦3.0 L⁩ لكل 100 راكب-كم. بمعدل ⁦9.75 kg⁩ من ⁦CO₂⁩ لكل غالون و⁦3.785 L⁩ لكل غالون، يكون ⁦CO₂⁩ لكل راكب-كم…",
+      "opts": [
+        "⁦293 g⁩",
+        "⁦29 g⁩",
+        "⁦7.7 g⁩",
+        "⁦77 g⁩"
+      ],
+      "ok": 3,
+      "why": "⁦0.030/3.785 × 9750 = 77.⁩",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "تشغل مقاعد الدرجة الأولى مساحة أكبر. الحصة العادلة من ⁦CO₂⁩ لمقعد كهذا تكون…",
+      "opts": [
+        "مساوية لحصة أي مقعد",
+        "أصغر من حصة مقعد الدرجة السياحية",
+        "صفرًا",
+        "أكبر من حصة مقعد الدرجة السياحية"
+      ],
+      "ok": 3,
+      "why": "توزع حاسبات كثيرة ⁦CO₂⁩ حسب المساحة التي يشغلها كل مقعد.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "تحرق الرحلات القصيرة غالبًا وقودًا أكثر لكل راكب-كم لأن…",
+      "opts": [
+        "الهواء أكثف على المسارات القصيرة",
+        "الوقود أثقل في الرحلات القصيرة",
+        "الإقلاع والصعود يتوزعان على كيلومترات أقل",
+        "لا تحمل ركابًا"
+      ],
+      "ok": 2,
+      "why": "يكلف الصعود وقودًا مهما كانت مسافة الرحلة.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "تستهلك الطائرة A مقدار ⁦0.030 L⁩ والطائرة B مقدار ⁦0.024 L⁩ لكل راكب-كم. مقارنة بـ A، تستهلك B…",
+      "opts": [
+        "أقل بنسبة ⁦25%⁩",
+        "أقل بنسبة ⁦80%⁩",
+        "أقل بنسبة ⁦20%⁩",
+        "أقل بنسبة 6%"
+      ],
+      "ok": 2,
+      "why": "⁦(0.030 − 0.024)/0.030 = 0.20.⁩",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "يعني أثر الارتداد أن…",
+      "opts": [
+        "يعود الوقود نفطًا",
+        "تستهلك زيادة الرحلات جزءًا مما يوفَّر في كل رحلة",
+        "ترتد الطائرات عند الهبوط",
+        "تسوء الكفاءة مع العمر فقط"
+      ],
+      "ok": 1,
+      "why": "السفر الأرخص قد يؤدي إلى سفر أكثر.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "تحرق رحلة ⁦6000 L⁩ مع 150 راكبًا على مسافة ⁦1000 km⁩. الوقود لكل راكب-كم هو…",
+      "opts": [
+        "⁦0.40 L⁩",
+        "⁦0.040 L⁩",
+        "⁦0.0040 L⁩",
+        "⁦40 L⁩"
+      ],
+      "ok": 1,
+      "why": "⁦6000/150,000 = 0.040.⁩",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "لا تحمل طائرة الشحن ركابًا. المقياس العادل لها هو…",
+      "opts": [
+        "⁦CO₂⁩ لكل طن-كيلومتر",
+        "⁦CO₂⁩ لكل طيار",
+        "⁦CO₂⁩ لكل مقعد",
+        "⁦CO₂⁩ لكل نافذة"
+      ],
+      "ok": 0,
+      "why": "يقسم على الحمولة المنقولة والمسافة.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "تقول شركة إن طائرتها الجديدة «أكثر كفاءة بنسبة ⁦20%⁩». أول سؤال ينبغي طرحه هو…",
+      "opts": [
+        "«ما لونها؟»",
+        "«من يقودها؟»",
+        "«ما مدى ضجيجها؟»",
+        "«مقارنة بماذا؟»"
+      ],
+      "ok": 3,
+      "why": "قد يكون خط الأساس طائرة العام الماضي أو طائرة من 1990.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "مقاييس الكفاءة",
+      "q": "⁦CO₂⁩ لكل راكب-كم في رحلة هو ⁦90 g⁩. حصة راكب يقطع ⁦2000 km⁩ هي…",
+      "opts": [
+        "⁦18 kg⁩",
+        "⁦45 kg⁩",
+        "⁦180 kg⁩",
+        "⁦1800 kg⁩"
+      ],
+      "ok": 2,
+      "why": "⁦90 × 2000 = 180,000 g.⁩",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    }
+  ],
+  "cards": [
+    {
+      "f": "راكب-كيلومتر",
+      "b": "راكب واحد يُنقل كيلومترًا واحدًا."
+    },
+    {
+      "f": "الوقود لكل راكب-كم",
+      "b": "الوقود مقسومًا على الركاب × المسافة."
+    },
+    {
+      "f": "معامل الإشغال",
+      "b": "الركاب مقسومين على المقاعد."
+    },
+    {
+      "f": "كثافة الطاقة",
+      "b": "MJ لكل راكب-كم. تصلح لكل أنواع الوقود."
+    },
+    {
+      "f": "خط الأساس",
+      "b": "المرجع الذي يُنسب إليه توفير معلن."
+    },
+    {
+      "f": "أثر مكسب g",
+      "b": "القيمة الجديدة = القيمة القديمة × ⁦(1 − g)⁩."
+    },
+    {
+      "f": "أثر الارتداد",
+      "b": "سفر أكثر يستهلك جزءًا من التوفير."
+    },
+    {
+      "f": "طن-كيلومتر",
+      "b": "طن واحد يُنقل كيلومترًا واحدًا؛ مقياس الشحن."
+    },
+    {
+      "f": "⁦CO₂⁩ لكل راكب عند وجود مقاعد فارغة",
+      "b": "يرتفع، لأن عددًا أقل يتقاسمه."
+    },
+    {
+      "f": "لماذا تبدو الرحلات القصيرة أسوأ",
+      "b": "يتوزع الإقلاع والصعود على كيلومترات أقل."
+    },
+    {
+      "f": "هدف الكفاءة في SFNP لدى NASA",
+      "b": "أفضل بنسبة ⁦25–30%⁩ في طائرات النقل من الجيل التالي."
+    },
+    {
+      "f": "لترات لكل 100 راكب-كم",
+      "b": "الوقود لكل راكب-كم × ⁦100⁩."
+    },
+    {
+      "f": "⁦135 g⁩ لكل راكب-كم على مسافة ⁦2000 km⁩",
+      "b": "⁦270 kg⁩ من ⁦CO₂⁩ لكل راكب."
+    },
+    {
+      "f": "الانبعاثات الإجمالية والنوعية",
+      "b": "الإجمالية: الأسطول كله. النوعية: لكل راكب-كم أو طن-كم."
+    },
+    {
+      "f": "الكفاءة ⁦+25%⁩، الحركة ⁦+40%⁩",
+      "b": "⁦0.75 × 1.40 = 1.05⁩: لا يزال المجموع يرتفع بنسبة 5%."
+    },
+    {
+      "f": "درجة المقعد و⁦CO₂⁩",
+      "b": "المقعد الذي يشغل مساحة أكبر ينال حصة أكبر."
+    },
+    {
+      "f": "التطبيع",
+      "b": "القسمة على مقياس مشترك كي يمكن مقارنة الحالات."
+    },
+    {
+      "f": "الوقود لكل مقعد-كم",
+      "b": "يغفل مدى امتلاء الطائرة."
+    },
+    {
+      "f": "أسرع وسيلة للتأثير في ⁦CO₂⁩ لكل راكب",
+      "b": "ملء المقاعد التي تطير أصلًا."
+    },
+    {
+      "f": "أمران لازمان لمقارنة عادلة",
+      "b": "الوحدة نفسها والحدود نفسها."
+    }
+  ]
+}

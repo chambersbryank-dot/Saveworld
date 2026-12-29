@@ -73,6 +73,7 @@ def chains(t):
 def differ(e, x, lang=''):
     """what is wrong with translation x of English text e, or ''"""
     e, x = (re.sub(r' \([A-Z]{3,4} \d{3}\)', '', t) for t in (e, x))   # course codes after a course name
+    e, x = (t.replace('CO₂', 'CO') for t in (e, x))   # a name that a language may need once more, not a number
     if lang in ('ar', 'he') and sig(e) != sig(x):   # these pages write Physics 1 for Physics I
         e = re.sub(r'\b(Physics|Calculus|Aerodynamics|Chemistry) (I{1,3})\b', lambda m: f'{m[1]} {len(m[2])}', e)
     if e and not x:
