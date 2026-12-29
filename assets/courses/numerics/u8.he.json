@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "שיטת אוילר מתקדמת לאורך…",
+      "opts": [
+        "השיפוע בתחילת הצעד",
+        "פרבולה דרך שלוש נקודות",
+        "השיפוע בסוף הצעד",
+        "הממוצע של ארבעה שיפועים"
+      ],
+      "ok": 0,
+      "why": "⁦y + h f(t, y)⁩ משתמש רק בשיפוע ההתחלתי.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "חציית הצעד בשיטת אוילר מקטינה את השגיאה הגלובלית בערך פי…",
+      "opts": [
+        "⁦16⁩",
+        "⁦2⁩",
+        "⁦4⁩",
+        "⁦8⁩"
+      ],
+      "ok": 1,
+      "why": "היא מסדר ראשון.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "חציית הצעד ב־RK4 מקטינה את השגיאה הגלובלית בערך פי…",
+      "opts": [
+        "⁦64⁩",
+        "⁦2⁩",
+        "⁦16⁩",
+        "⁦4⁩"
+      ],
+      "ok": 2,
+      "why": "היא מסדר רביעי: ⁦2⁴ = 16⁩.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "חציית הצעד בשיטת הוין מקטינה את השגיאה הגלובלית בערך פי…",
+      "opts": [
+        "⁦2⁩",
+        "⁦8⁩",
+        "⁦16⁩",
+        "⁦4⁩"
+      ],
+      "ok": 3,
+      "why": "היא מסדר שני: ⁦2² = 4⁩.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "⁦y′ = 2t, y(0) = 1⁩. צעד אוילר אחד של ⁦h = 0.5⁩ נותן…",
+      "opts": [
+        "⁦2⁩",
+        "⁦1.25⁩",
+        "⁦1.5⁩",
+        "⁦1⁩"
+      ],
+      "ok": 3,
+      "why": "השיפוע ב־⁦t = 0⁩ הוא 0, ולכן y אינו משתנה.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "⁦y′ = −3y, y(0) = 2⁩. צעד אוילר אחד של ⁦h = 0.1⁩ נותן…",
+      "opts": [
+        "⁦2.6⁩",
+        "⁦1.7⁩",
+        "⁦1.4⁩",
+        "⁦0.6⁩"
+      ],
+      "ok": 2,
+      "why": "⁦2 + 0.1 × (−6) = 1.4.⁩",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "עבור ⁦y′ = −10y⁩, אוילר מפורשת יציבה כאשר h קטן מ…",
+      "opts": [
+        "⁦0.02⁩",
+        "⁦2⁩",
+        "⁦10⁩",
+        "⁦0.2⁩"
+      ],
+      "ok": 3,
+      "why": "⁦2/λ = 2/10.⁩",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "אוילר מפורשת על ⁦y′ = −λy⁩ נותנת ערכים שמחליפים סימן אבל קטנים. גודל הצעד הוא…",
+      "opts": [
+        "גדול מ־⁦2/λ⁩",
+        "בין ⁦1/λ⁩ ל־⁦2/λ⁩",
+        "בדיוק 0",
+        "קטן מ־⁦1/λ⁩"
+      ],
+      "ok": 1,
+      "why": "הגורם ⁦1 − hλ⁩ נמצא אז בין ⁦−1⁩ ל־0.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "מה הופך בעיה לקשיחה?",
+      "opts": [
+        "יותר מנעלם אחד",
+        "שינויים מהירים מאוד ואיטיים מאוד יחד",
+        "ערך התחלתי גדול",
+        "פרק זמן ארוך מאוד"
+      ],
+      "ok": 1,
+      "why": "החלק המהיר מגביל צעד מפורש זמן רב אחרי שהוא דעך.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "לבעיות קשיחות, הבחירה הרגילה היא…",
+      "opts": [
+        "כלל הטרפז לנתונים",
+        "אוילר מפורשת עם צעד גדול",
+        "שיטה סתומה",
+        "שיטת החציה"
+      ],
+      "ok": 2,
+      "why": "היא נשארת יציבה בצעדים גדולים.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "מהו המחיר של צעד סתום?",
+      "opts": [
+        "הצעד חייב להיות קטן יותר",
+        "צריך לפתור משוואה בכל פעם",
+        "התוצאה לעולם אינה מדויקת",
+        "הזמן חייב לרוץ לאחור"
+      ],
+      "ok": 1,
+      "why": "הערך החדש מופיע בשני האגפים.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "צעד אוילר אחורי אחד על ⁦y′ = −4y, y(0) = 1⁩ עם ⁦h = 0.25⁩ נותן…",
+      "opts": [
+        "⁦0.5⁩",
+        "⁦0.75⁩",
+        "⁦0⁩",
+        "⁦2⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1/(1 + 0.25 × 4) = 0.5.⁩",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "כדי לפתור את y″ ⁦= −9y⁩ באוילר או ב־RK4, כתבו קודם…",
+      "opts": [
+        "⁦y = −9v⁩",
+        "⁦v = y²⁩ ו־⁦v′ = y⁩",
+        "⁦y′ = v⁩ ו־⁦v′ = −9y⁩",
+        "⁦y′ = −9y⁩"
+      ],
+      "ok": 2,
+      "why": "משוואה מסדר שני הופכת לשתי משוואות מסדר ראשון.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "ב־RK4, המשקלים של k₁, ‏k₂, ‏k₃ ו־k₄ הם…",
+      "opts": [
+        "1, 4, 2, 4, מחולקים ב־11",
+        "1, 1, 1, 1, מחולקים ב־4",
+        "1, 4, 1, 4, מחולקים ב־10",
+        "1, 2, 2, 1, מחולקים ב־6"
+      ],
+      "ok": 3,
+      "why": "השיפועים האמצעיים נספרים פעמיים.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "השגיאה המקומית של צעד אוילר אחד פרופורציונלית ל־h². מדוע השגיאה הגלובלית פרופורציונלית ל־h?",
+      "opts": [
+        "השיפוע הוא תמיד 1",
+        "העיגול מבטל חזקה אחת",
+        "מספר הצעדים גדל כמו ⁦1/h⁩",
+        "הצעד הראשון תמיד מדויק"
+      ],
+      "ok": 2,
+      "why": "כ־⁦1/h⁩ צעדים, לכל אחד שגיאה כמו h², מצטברים ל־h.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "סימולציה של גודל דועך גדלה ללא גבול. מה כדאי לנסות קודם?",
+      "opts": [
+        "צעד גדול יותר",
+        "צעד קטן יותר או שיטה סתומה",
+        "זמן התחלה אחר",
+        "יותר ספרות בפלט"
+      ],
+      "ok": 1,
+      "why": "גידול היכן שהערך האמיתי דועך הוא סימן לצעד לא יציב.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "כמה פעמים בכל צעד RK4 מחשבת את השיפוע?",
+      "opts": [
+        "⁦4⁩",
+        "⁦1⁩",
+        "⁦2⁩",
+        "⁦6⁩"
+      ],
+      "ok": 0,
+      "why": "k₁, ‏k₂, ‏k₃ ו־k₄.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "קפה מתקרר לפי ⁦T′ = −0.1(T − 20)⁩ מ־⁦90 °C⁩, כאשר t בדקות. צעד אוילר הראשון של ⁦1 min⁩ נותן…",
+      "opts": [
+        "⁦81 °C⁩",
+        "⁦63 °C⁩",
+        "⁦89 °C⁩",
+        "⁦83 °C⁩"
+      ],
+      "ok": 3,
+      "why": "⁦90 − 0.1 × 70 = 83.⁩",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "מודל צריך 6 שעות חישוב לכל יום תחזית. פי כמה מהר יותר מזמן אמת הוא רץ?",
+      "opts": [
+        "⁦4⁩",
+        "⁦0.25⁩",
+        "⁦24⁩",
+        "⁦6⁩"
+      ],
+      "ok": 0,
+      "why": "⁦24/6 = 4.⁩",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות רגילות: אוילר, רונגה–קוטה ויציבות",
+      "q": "איך אפשר לבדוק את גודל הצעד כשהתשובה המדויקת אינה ידועה?",
+      "opts": [
+        "לחצות את הצעד ולהשוות את התוצאות",
+        "להריץ שוב עם אותו צעד",
+        "לשרטט רק את הערך הראשון",
+        "להכפיל את הערך ההתחלתי"
+      ],
+      "ok": 0,
+      "why": "אם התוצאות כמעט אינן משתנות, הצעד קטן מספיק.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "צעד אוילר",
+      "b": "⁦y + h f(t, y).⁩"
+    },
+    {
+      "f": "השגיאה הגלובלית של אוילר",
+      "b": "פרופורציונלית ל־h."
+    },
+    {
+      "f": "השגיאה הגלובלית של שיטת הוין",
+      "b": "פרופורציונלית ל־h²."
+    },
+    {
+      "f": "השגיאה הגלובלית של RK4",
+      "b": "פרופורציונלית ל־h⁴."
+    },
+    {
+      "f": "צעד RK4",
+      "b": "⁦y + (h/6)(k₁ + 2k₂ + 2k₃ + k₄).⁩"
+    },
+    {
+      "f": "גורם אוילר עבור ⁦y′ = −λy⁩",
+      "b": "⁦1 − hλ.⁩"
+    },
+    {
+      "f": "גורם אוילר אחורי עבור ⁦y′ = −λy⁩",
+      "b": "⁦1/(1 + hλ).⁩"
+    },
+    {
+      "f": "גבול היציבות של אוילר מפורשת",
+      "b": "⁦h < 2/λ⁩, עבור ⁦y′ = −λy⁩ עם ⁦λ > 0⁩."
+    },
+    {
+      "f": "אוילר מפורשת בלי החלפת סימן",
+      "b": "⁦h < 1/λ⁩, עבור ⁦y′ = −λy⁩."
+    },
+    {
+      "f": "בעיה קשיחה",
+      "b": "שינויים מהירים מאוד ואיטיים מאוד בבעיה אחת."
+    },
+    {
+      "f": "שיטה סתומה",
+      "b": "הערך החדש מופיע בשני האגפים, ולכן כל צעד פותר משוואה."
+    },
+    {
+      "f": "משוואה דיפרנציאלית רגילה מסדר גבוה",
+      "b": "לכתוב אותה מחדש כמערכת משוואות דיפרנציאליות רגילות מסדר ראשון."
+    },
+    {
+      "f": "אוילר עבור ⁦y′ = −y⁩ עד ⁦t = 1⁩, ‏⁦h = 0.1⁩",
+      "b": "0.34868, לעומת 0.36788."
+    },
+    {
+      "f": "שגיאה מקומית",
+      "b": "השגיאה שנעשית בצעד יחיד."
+    },
+    {
+      "f": "שגיאה גלובלית",
+      "b": "השגיאה שנצברת לאורך כל ההרצה."
+    },
+    {
+      "f": "שיטת הוין",
+      "b": "ממוצע השיפועים בהתחלה ובנקודת הסיום של אוילר."
+    },
+    {
+      "f": "בדיקת גודל הצעד",
+      "b": "לחצות אותו ולראות אם התשובה משתנה."
+    },
+    {
+      "f": "בעיית ערך התחלתי",
+      "b": "משוואה דיפרנציאלית רגילה עם מצב התחלתי נתון."
+    },
+    {
+      "f": "אורך התחזית של GFS",
+      "b": "עד 16 ימים, ארבע הרצות ביום."
+    },
+    {
+      "f": "גבול היציבות של אוילר עבור ⁦y′ = −50y⁩",
+      "b": "⁦h < 0.04.⁩"
+    }
+  ]
+}

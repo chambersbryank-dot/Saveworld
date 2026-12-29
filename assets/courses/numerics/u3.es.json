@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "La eliminación gaussiana convierte Ax = b en…",
+      "opts": [
+        "un sistema simétrico",
+        "un sistema triangular superior",
+        "un sistema diagonal de valores propios",
+        "un sistema con menos incógnitas"
+      ],
+      "ok": 1,
+      "why": "La sustitución regresiva lo resuelve luego de abajo hacia arriba.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "En una matriz densa grande, duplicar n multiplica el costo de la eliminación por cerca de…",
+      "opts": [
+        "8",
+        "16",
+        "4",
+        "2"
+      ],
+      "ok": 0,
+      "why": "El costo crece como n³.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "En una matriz densa grande, triplicar n multiplica el costo de la eliminación por cerca de…",
+      "opts": [
+        "9",
+        "81",
+        "27",
+        "3"
+      ],
+      "ok": 2,
+      "why": "3³ = 27.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "El pivoteo parcial elige como pivote…",
+      "opts": [
+        "el elemento más pequeño de la fila",
+        "el primer elemento no nulo",
+        "el elemento diagonal tal como está",
+        "el elemento de mayor tamaño de la columna"
+      ],
+      "ok": 3,
+      "why": "Los pivotes grandes mantienen los multiplicadores en 1 o menos de tamaño.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "¿Por qué es útil la factorización LU cuando muchos lados derechos comparten una matriz?",
+      "opts": [
+        "Elimina la necesidad de resolver",
+        "La factorización costosa se hace una sola vez",
+        "Cambia el número de condición",
+        "Hace más pequeña la matriz"
+      ],
+      "ok": 1,
+      "why": "Cada nuevo lado derecho cuesta solo dos resoluciones triangulares.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "Resolver con los factores L y U ya listos cuesta unos…",
+      "opts": [
+        "n",
+        "2n²",
+        "2n³/3",
+        "n!"
+      ],
+      "ok": 1,
+      "why": "Cada resolución triangular lleva unas n² operaciones.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "Con intercambios de filas, la factorización se escribe…",
+      "opts": [
+        "PA = LU",
+        "A = PL",
+        "A = U",
+        "LU = 0"
+      ],
+      "ok": 0,
+      "why": "P registra el orden de las filas.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "Una matriz tiene κ = 10⁶. En aritmética de 16 cifras, ¿con cuántas cifras se puede contar, más o menos?",
+      "opts": [
+        "6",
+        "16",
+        "10",
+        "22"
+      ],
+      "ok": 2,
+      "why": "16 − 6 = 10.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "En la norma 2, el número de condición de la matriz identidad es…",
+      "opts": [
+        "10",
+        "infinito",
+        "1",
+        "0"
+      ],
+      "ok": 2,
+      "why": "Transmite los errores sin agrandarlos.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "¿Qué indica un número de condición grande?",
+      "opts": [
+        "El sistema no tiene solución",
+        "Los errores pequeños en los datos pueden crecer mucho",
+        "La eliminación tardará más",
+        "La matriz es muy grande"
+      ],
+      "ok": 1,
+      "why": "Mide la sensibilidad, no el costo.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "b tiene un error relativo de 10⁻⁴ y κ = 100. El error relativo de x es como mucho de unos…",
+      "opts": [
+        "10⁻²",
+        "10⁻⁴",
+        "1",
+        "10⁻⁶"
+      ],
+      "ok": 0,
+      "why": "100 × 10⁻⁴ = 10⁻².",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "La mejor manera de resolver un sistema lineal en una computadora es…",
+      "opts": [
+        "calcular todos los determinantes",
+        "adivinar y comprobar cada incógnita",
+        "calcular la inversa y multiplicar",
+        "factorizar la matriz y resolver"
+      ],
+      "ok": 3,
+      "why": "La inversa cuesta más y suele ser menos precisa.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "La fila 1 es (2, 1) y la fila 2 es (6, 5). ¿Qué multiplicador elimina el 6?",
+      "opts": [
+        "1/3",
+        "2",
+        "3",
+        "5"
+      ],
+      "ok": 2,
+      "why": "6/2 = 3, luego fila 2 − 3 × fila 1.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "Resuelve 2x + y = 5, 3y = 9 por sustitución regresiva. x es…",
+      "opts": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "ok": 2,
+      "why": "y = 3, luego x = (5 − 3)/2 = 1.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "Una resolución densa de 2 000 incógnitas tarda 1 s. En la misma máquina, 4 000 incógnitas tardan unos…",
+      "opts": [
+        "4 s",
+        "8 s",
+        "2 s",
+        "16 s"
+      ],
+      "ok": 1,
+      "why": "El doble de incógnitas, 2³ veces el trabajo.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "¿Qué ocurre con 0.001 veces la matriz identidad?",
+      "opts": [
+        "Determinante minúsculo, pero κ = 1",
+        "Determinante minúsculo y κ enorme",
+        "Determinante cero",
+        "No se puede invertir"
+      ],
+      "ok": 0,
+      "why": "Escalar una matriz no cambia su número de condición.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "Aparece un cero en la posición del pivote. ¿Qué hay que hacer?",
+      "opts": [
+        "Sustituirlo por el épsilon de máquina",
+        "Borrar la columna",
+        "Dividir entre él de todos modos",
+        "Intercambiar con una fila cuyo elemento no sea nulo"
+      ],
+      "ok": 3,
+      "why": "Si toda la columna de debajo también es cero, la matriz es singular.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "¿Cuántos flops da 2n³/3 para n = 300?",
+      "opts": [
+        "1.8 × 10⁷",
+        "9.0 × 10⁴",
+        "6.0 × 10⁴",
+        "2.7 × 10⁷"
+      ],
+      "ok": 0,
+      "why": "2 × 300³/3 = 1.8 × 10⁷.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "MODFLOW 6 puede combinar varios modelos estrechamente acoplados en…",
+      "opts": [
+        "un conjunto de cálculos separados a mano",
+        "un único ajuste con una recta",
+        "una tabla de números aleatorios",
+        "un único sistema de ecuaciones"
+      ],
+      "ok": 3,
+      "why": "El USGS lo llama una característica clave.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas lineales: eliminación gaussiana, LU y condicionamiento",
+      "q": "¿Qué cantidad es el residuo de una solución calculada?",
+      "opts": [
+        "A⁻¹ − A",
+        "κ(A)",
+        "x − b",
+        "b − Ax"
+      ],
+      "ok": 3,
+      "why": "Muestra lo bien que se cumplen las ecuaciones.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Eliminación gaussiana",
+      "b": "Operaciones de fila que hacen triangular superior un sistema."
+    },
+    {
+      "f": "Sustitución regresiva",
+      "b": "Resolver un sistema triangular superior de la última fila hacia arriba."
+    },
+    {
+      "f": "Costo de la eliminación",
+      "b": "Unos 2n³/3 flops para n grande."
+    },
+    {
+      "f": "Costo de dos resoluciones triangulares",
+      "b": "Unos 2n² flops."
+    },
+    {
+      "f": "Factorización LU",
+      "b": "A = LU, o PA = LU con intercambios de filas."
+    },
+    {
+      "f": "Regla del pivoteo parcial",
+      "b": "Usar como pivote el elemento de mayor tamaño de la columna."
+    },
+    {
+      "f": "Fórmula del número de condición",
+      "b": "κ(A) = ‖A‖ ‖A⁻¹‖."
+    },
+    {
+      "f": "Cifras que se pueden perder",
+      "b": "Hasta unas log₁₀ κ."
+    },
+    {
+      "f": "Menor número de condición posible en la norma 2",
+      "b": "1."
+    },
+    {
+      "f": "Duplicar n en la eliminación",
+      "b": "8 veces el trabajo."
+    },
+    {
+      "f": "Multiplicador",
+      "b": "El elemento a eliminar dividido entre el pivote."
+    },
+    {
+      "f": "Por qué no usar la inversa",
+      "b": "Cuesta más y suele ser menos precisa que factorizar."
+    },
+    {
+      "f": "Matriz singular",
+      "b": "Una matriz sin inversa."
+    },
+    {
+      "f": "Determinante pequeño",
+      "b": "No es prueba de mal condicionamiento; usar κ."
+    },
+    {
+      "f": "κ de [[1, 1], [1, 1.0001]]",
+      "b": "Unos 40 002."
+    },
+    {
+      "f": "Flop",
+      "b": "Una operación de punto flotante."
+    },
+    {
+      "f": "Matriz triangular superior",
+      "b": "Todos los elementos bajo la diagonal son 0."
+    },
+    {
+      "f": "Costo para n = 1000",
+      "b": "Unos 6.67 × 10⁸ flops."
+    },
+    {
+      "f": "Cota de error para x",
+      "b": "κ por el error relativo de b."
+    },
+    {
+      "f": "Ejecución paralela del mapa con MODFLOW 6",
+      "b": "256 dominios acoplados en 256 núcleos."
+    }
+  ]
+}

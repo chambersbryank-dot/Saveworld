@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "El método de Euler avanza siguiendo…",
+      "opts": [
+        "la pendiente al inicio del paso",
+        "una parábola por tres puntos",
+        "la pendiente al final del paso",
+        "el promedio de cuatro pendientes"
+      ],
+      "ok": 0,
+      "why": "y + h f(t, y) usa solo la pendiente inicial.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "Reducir el paso a la mitad en el método de Euler divide el error global entre unos…",
+      "opts": [
+        "16",
+        "2",
+        "4",
+        "8"
+      ],
+      "ok": 1,
+      "why": "Es de primer orden.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "Reducir el paso a la mitad en RK4 divide el error global entre unos…",
+      "opts": [
+        "64",
+        "2",
+        "16",
+        "4"
+      ],
+      "ok": 2,
+      "why": "Es de cuarto orden: 2⁴ = 16.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "Reducir el paso a la mitad en el método de Heun divide el error global entre unos…",
+      "opts": [
+        "2",
+        "8",
+        "16",
+        "4"
+      ],
+      "ok": 3,
+      "why": "Es de segundo orden: 2² = 4.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "y′ = 2t, y(0) = 1. Un paso de Euler de h = 0.5 da…",
+      "opts": [
+        "2",
+        "1.25",
+        "1.5",
+        "1"
+      ],
+      "ok": 3,
+      "why": "La pendiente en t = 0 es 0, así que y no cambia.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "y′ = −3y, y(0) = 2. Un paso de Euler de h = 0.1 da…",
+      "opts": [
+        "2.6",
+        "1.7",
+        "1.4",
+        "0.6"
+      ],
+      "ok": 2,
+      "why": "2 + 0.1 × (−6) = 1.4.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "Para y′ = −10y, Euler explícito es estable cuando h es menor que…",
+      "opts": [
+        "0.02",
+        "2",
+        "10",
+        "0.2"
+      ],
+      "ok": 3,
+      "why": "2/λ = 2/10.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "Euler explícito en y′ = −λy da valores que cambian de signo pero disminuyen. El paso es…",
+      "opts": [
+        "mayor que 2/λ",
+        "entre 1/λ y 2/λ",
+        "exactamente 0",
+        "menor que 1/λ"
+      ],
+      "ok": 1,
+      "why": "El factor 1 − hλ está entonces entre −1 y 0.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "¿Qué hace rígido a un problema?",
+      "opts": [
+        "Más de una incógnita",
+        "Cambios muy rápidos y muy lentos juntos",
+        "Un valor inicial grande",
+        "Un intervalo de tiempo muy largo"
+      ],
+      "ok": 1,
+      "why": "La parte rápida limita un paso explícito mucho después de haberse extinguido.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "Para problemas rígidos, la elección habitual es…",
+      "opts": [
+        "la regla del trapecio para datos",
+        "Euler explícito con un paso grande",
+        "un método implícito",
+        "la bisección"
+      ],
+      "ok": 2,
+      "why": "Sigue siendo estable con pasos grandes.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "¿Cuál es el precio de un paso implícito?",
+      "opts": [
+        "El paso debe ser más pequeño",
+        "Hay que resolver una ecuación cada vez",
+        "El resultado nunca es preciso",
+        "El tiempo debe ir hacia atrás"
+      ],
+      "ok": 1,
+      "why": "El valor nuevo aparece en ambos lados.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "Un paso de Euler implícito en y′ = −4y, y(0) = 1 con h = 0.25 da…",
+      "opts": [
+        "0.5",
+        "0.75",
+        "0",
+        "2"
+      ],
+      "ok": 0,
+      "why": "1/(1 + 0.25 × 4) = 0.5.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "Para resolver y″ = −9y con Euler o RK4, escribe primero…",
+      "opts": [
+        "y = −9v",
+        "v = y² y v′ = y",
+        "y′ = v y v′ = −9y",
+        "y′ = −9y"
+      ],
+      "ok": 2,
+      "why": "Una ecuación de segundo orden se convierte en dos de primer orden.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "En RK4, los pesos de k₁, k₂, k₃ y k₄ son…",
+      "opts": [
+        "1, 4, 2, 4, divididos entre 11",
+        "1, 1, 1, 1, divididos entre 4",
+        "1, 4, 1, 4, divididos entre 10",
+        "1, 2, 2, 1, divididos entre 6"
+      ],
+      "ok": 3,
+      "why": "Las pendientes del medio cuentan dos veces.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "El error local de un paso de Euler es proporcional a h². ¿Por qué el error global es proporcional a h?",
+      "opts": [
+        "La pendiente siempre es 1",
+        "El redondeo cancela una potencia",
+        "El número de pasos crece como 1/h",
+        "El primer paso siempre es exacto"
+      ],
+      "ok": 2,
+      "why": "Unos 1/h pasos, cada uno con un error como h², suman h.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "La simulación de una cantidad que decae crece sin límite. ¿Qué conviene probar primero?",
+      "opts": [
+        "Un paso más grande",
+        "Un paso más pequeño o un método implícito",
+        "Otro tiempo inicial",
+        "Más cifras en la salida"
+      ],
+      "ok": 1,
+      "why": "Crecer donde el valor verdadero decae es señal de un paso inestable.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "¿Cuántas veces por paso evalúa RK4 la pendiente?",
+      "opts": [
+        "4",
+        "1",
+        "2",
+        "6"
+      ],
+      "ok": 0,
+      "why": "k₁, k₂, k₃ y k₄.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "Un café se enfría según T′ = −0.1(T − 20) desde 90 °C, con t en minutos. El primer paso de Euler de 1 min da…",
+      "opts": [
+        "81 °C",
+        "63 °C",
+        "89 °C",
+        "83 °C"
+      ],
+      "ok": 3,
+      "why": "90 − 0.1 × 70 = 83.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "Un modelo necesita 6 horas de cálculo por cada día de pronóstico. ¿Cuántas veces más rápido que el tiempo real funciona?",
+      "opts": [
+        "4",
+        "0.25",
+        "24",
+        "6"
+      ],
+      "ok": 0,
+      "why": "24/6 = 4.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones diferenciales ordinarias: Euler, Runge–Kutta y estabilidad",
+      "q": "¿Cómo se comprueba el tamaño de paso cuando no se conoce la respuesta exacta?",
+      "opts": [
+        "Reducir el paso a la mitad y comparar los resultados",
+        "Repetir con el mismo paso",
+        "Graficar solo el primer valor",
+        "Duplicar el valor inicial"
+      ],
+      "ok": 0,
+      "why": "Si los resultados apenas cambian, el paso es lo bastante pequeño.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Paso de Euler",
+      "b": "y + h f(t, y)."
+    },
+    {
+      "f": "Error global de Euler",
+      "b": "Proporcional a h."
+    },
+    {
+      "f": "Error global del método de Heun",
+      "b": "Proporcional a h²."
+    },
+    {
+      "f": "Error global de RK4",
+      "b": "Proporcional a h⁴."
+    },
+    {
+      "f": "Paso de RK4",
+      "b": "y + (h/6)(k₁ + 2k₂ + 2k₃ + k₄)."
+    },
+    {
+      "f": "Factor de Euler para y′ = −λy",
+      "b": "1 − hλ."
+    },
+    {
+      "f": "Factor de Euler implícito para y′ = −λy",
+      "b": "1/(1 + hλ)."
+    },
+    {
+      "f": "Límite de estabilidad de Euler explícito",
+      "b": "h < 2/λ, para y′ = −λy con λ > 0."
+    },
+    {
+      "f": "Euler explícito sin cambios de signo",
+      "b": "h < 1/λ, para y′ = −λy."
+    },
+    {
+      "f": "Problema rígido",
+      "b": "Cambios muy rápidos y muy lentos en un mismo problema."
+    },
+    {
+      "f": "Método implícito",
+      "b": "El valor nuevo aparece en ambos lados, así que cada paso resuelve una ecuación."
+    },
+    {
+      "f": "EDO de orden superior",
+      "b": "Reescribirla como un sistema de EDO de primer orden."
+    },
+    {
+      "f": "Euler para y′ = −y hasta t = 1, h = 0.1",
+      "b": "0.34868, frente a 0.36788."
+    },
+    {
+      "f": "Error local",
+      "b": "El error cometido en un solo paso."
+    },
+    {
+      "f": "Error global",
+      "b": "El error acumulado en todo el cálculo."
+    },
+    {
+      "f": "Método de Heun",
+      "b": "Promediar las pendientes al inicio y en el punto final de Euler."
+    },
+    {
+      "f": "Comprobar el tamaño de paso",
+      "b": "Reducirlo a la mitad y ver si la respuesta cambia."
+    },
+    {
+      "f": "Problema de valor inicial",
+      "b": "Una EDO con el estado inicial dado."
+    },
+    {
+      "f": "Duración del pronóstico del GFS",
+      "b": "Hasta 16 días, cuatro ejecuciones al día."
+    },
+    {
+      "f": "Límite de estabilidad de Euler para y′ = −50y",
+      "b": "h < 0.04."
+    }
+  ]
+}

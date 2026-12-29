@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "L’iterazione di Jacobi aggiorna ogni incognita a partire…",
+      "opts": [
+        "dai valori più recenti disponibili",
+        "dall’inversa della matrice",
+        "da valori iniziali casuali",
+        "dai valori del passo precedente"
+      ],
+      "ok": 3,
+      "why": "Per questo tutti i suoi aggiornamenti si possono fare insieme.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "In che cosa l’iterazione di Gauss–Seidel differisce da quella di Jacobi?",
+      "opts": [
+        "Usa i nuovi valori appena esistono",
+        "Richiede prima gli autovalori",
+        "Non richiede mai una stima iniziale",
+        "Funziona solo con sistemi 2 × 2"
+      ],
+      "ok": 0,
+      "why": "Le ultime incognite di una passata usano già quelle migliorate.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "Un metodo iterativo converge da ogni punto iniziale esattamente quando la sua matrice di iterazione ha…",
+      "opts": [
+        "determinante uguale a 1",
+        "solo elementi positivi",
+        "raggio spettrale minore di 1",
+        "un numero pari di righe"
+      ],
+      "ok": 2,
+      "why": "L’errore si moltiplica per quella matrice a ogni passo.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "Quale matrice è a dominanza diagonale stretta?",
+      "opts": [
+        "[[3, 4], [1, 6]]",
+        "[[1, 2], [3, 1]]",
+        "[[2, 2], [1, 4]]",
+        "[[5, 2], [1, 3]]"
+      ],
+      "ok": 3,
+      "why": "5 > 2 e 3 > 1. Le altre falliscono in almeno una riga.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "Per la convergenza di Jacobi, la dominanza diagonale stretta è…",
+      "opts": [
+        "necessaria, ma non sufficiente",
+        "sufficiente, ma non necessaria",
+        "inutile",
+        "la stessa cosa della simmetria"
+      ],
+      "ok": 1,
+      "why": "Alcune matrici che non ce l’hanno convergono lo stesso.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "ρ = 0.1. Dopo 4 passi l’errore si è ridotto di un fattore di circa…",
+      "opts": [
+        "40",
+        "4",
+        "1 000",
+        "10 000"
+      ],
+      "ok": 3,
+      "why": "0.1⁴ = 10⁻⁴.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "Un sistema 2 × 2 ha ρ<sub>J</sub> = 0.3. Il suo raggio spettrale di Gauss–Seidel è…",
+      "opts": [
+        "0.09",
+        "0.15",
+        "0.3",
+        "0.6"
+      ],
+      "ok": 0,
+      "why": "Per i sistemi 2 × 2, ρ<sub>GS</sub> = ρ<sub>J</sub>².",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "Che cos’è una matrice sparsa?",
+      "opts": [
+        "Una con solo poche righe",
+        "Una senza inversa",
+        "Una con la maggior parte degli elementi nulli",
+        "Una con elementi molto piccoli"
+      ],
+      "ok": 2,
+      "why": "I problemi su griglia danno solo pochi elementi non nulli per riga.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "Perché i grandi problemi su griglia usano metodi iterativi?",
+      "opts": [
+        "Danno la risposta esatta in un passo",
+        "Non richiedono memoria del computer",
+        "Tengono solo gli elementi non nulli",
+        "Funzionano con qualsiasi matrice"
+      ],
+      "ok": 2,
+      "why": "L’eliminazione riempirebbe molti degli zeri.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "Un passo di Jacobi da (0, 0) su 2x + y = 6, x + 3y = 9 dà…",
+      "opts": [
+        "x = 3, y = 3",
+        "x = 6, y = 9",
+        "x = 2, y = 2",
+        "x = 3, y = 2"
+      ],
+      "ok": 0,
+      "why": "x = 6/2 e y = 9/3.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "Un passo di Gauss–Seidel da (0, 0) su 2x + y = 6, x + 3y = 9 dà…",
+      "opts": [
+        "x = 1.5, y = 2.5",
+        "x = 3, y = 2",
+        "x = 2, y = 3",
+        "x = 3, y = 3"
+      ],
+      "ok": 1,
+      "why": "x = 6/2 = 3, poi y = (9 − 3)/3 = 2.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "Il residuo è zero. Che cosa significa?",
+      "opts": [
+        "Il metodo è andato in divergenza",
+        "Le equazioni sono soddisfatte esattamente",
+        "La matrice è singolare",
+        "Il raggio spettrale è 1"
+      ],
+      "ok": 1,
+      "why": "r = b − Ax = 0.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "Una matrice di griglia con un milione di incognite ha 5 elementi non nulli per riga. Quanti ne ha in tutto?",
+      "opts": [
+        "1 milione",
+        "5 milioni",
+        "10¹²",
+        "25 milioni"
+      ],
+      "ok": 1,
+      "why": "Cinque per ognuna del milione di righe.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "Perché una piccola variazione tra due passi non prova la convergenza?",
+      "opts": [
+        "Il residuo non cala mai",
+        "La variazione è sempre zero",
+        "L’arrotondamento rende grande ogni passo",
+        "Anche i metodi lenti fanno passi piccoli"
+      ],
+      "ok": 3,
+      "why": "Con ρ vicino a 1 i passi sono piccoli mentre l’errore è ancora grande.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "Le iterate di un sistema lineare crescono senza limite. La causa più probabile è…",
+      "opts": [
+        "un raggio spettrale maggiore di 1",
+        "troppe cifre nei dati",
+        "un residuo troppo piccolo",
+        "una stima iniziale nulla"
+      ],
+      "ok": 0,
+      "why": "Prova a riordinare le equazioni o un altro metodo.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "Quale metodo è più facile da eseguire su molti processori insieme?",
+      "opts": [
+        "Gauss–Seidel",
+        "Sostituzione all’indietro",
+        "Bisezione",
+        "Jacobi"
+      ],
+      "ok": 3,
+      "why": "Ogni incognita richiede solo valori vecchi, quindi si possono aggiornare tutte insieme.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "ρ = 0.5. Quanti passi dividono l’errore per circa 1000?",
+      "opts": [
+        "20",
+        "10",
+        "3",
+        "100"
+      ],
+      "ok": 1,
+      "why": "0.5¹⁰ = 1/1024.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "Un buon test di arresto confronta ‖b − Ax‖ con…",
+      "opts": [
+        "la prima stima",
+        "‖A‖²",
+        "‖b‖",
+        "il numero di incognite"
+      ],
+      "ok": 2,
+      "why": "Così il test non dipende dalle unità né dalla dimensione di b.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "Una griglia di previsione ha 3 milioni di colonne e 100 strati. Quante celle ha?",
+      "opts": [
+        "3 miliardi",
+        "103 milioni",
+        "300 milioni",
+        "30 milioni"
+      ],
+      "ok": 2,
+      "why": "3 × 10⁶ × 100 = 3 × 10⁸.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi iterativi: Jacobi, Gauss–Seidel e convergenza",
+      "q": "Che cos’è il riempimento?",
+      "opts": [
+        "Nuovi elementi non nulli creati dall’eliminazione",
+        "L’arrotondamento dell’ultima cifra",
+        "Zeri aggiunti per completare una matrice",
+        "Righe in più per i valori al contorno"
+      ],
+      "ok": 0,
+      "why": "È il motivo per cui l’eliminazione può richiedere molta più memoria della matrice sparsa di partenza.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Iterazione di Jacobi",
+      "b": "Aggiornare ogni incognita dai valori del passo precedente."
+    },
+    {
+      "f": "Iterazione di Gauss–Seidel",
+      "b": "Aggiornare subito con i valori più recenti."
+    },
+    {
+      "f": "Test di convergenza per un metodo iterativo",
+      "b": "Raggio spettrale ρ < 1."
+    },
+    {
+      "f": "Dominanza diagonale stretta",
+      "b": "|a<sub>ii</sub>| è maggiore della somma delle altre dimensioni nella sua riga, per ogni riga."
+    },
+    {
+      "f": "Che cosa garantisce la dominanza stretta",
+      "b": "Jacobi e Gauss–Seidel convergono da qualsiasi punto iniziale."
+    },
+    {
+      "f": "Raggio spettrale",
+      "b": "La dimensione più grande di un autovalore."
+    },
+    {
+      "f": "Errore dopo k passi",
+      "b": "Circa ρᵏ volte l’errore iniziale."
+    },
+    {
+      "f": "ρ<sub>GS</sub> per un sistema 2 × 2",
+      "b": "ρ<sub>J</sub>²."
+    },
+    {
+      "f": "Vettore residuo",
+      "b": "r = b − Ax."
+    },
+    {
+      "f": "Matrice sparsa",
+      "b": "Quasi tutti zeri; memorizzare solo gli elementi non nulli."
+    },
+    {
+      "f": "Riempimento",
+      "b": "Nuovi elementi non nulli creati durante l’eliminazione."
+    },
+    {
+      "f": "Test del residuo relativo",
+      "b": "‖b − Ax‖/‖b‖ sotto una tolleranza."
+    },
+    {
+      "f": "Passata",
+      "b": "Un aggiornamento di ogni incognita."
+    },
+    {
+      "f": "Perché Jacobi è adatto ai computer paralleli",
+      "b": "Tutti i suoi aggiornamenti possono avvenire insieme."
+    },
+    {
+      "f": "Passi per dividere l’errore per 10⁶ con ρ = 1/12",
+      "b": "Circa 6."
+    },
+    {
+      "f": "Se un calcolo di Jacobi diverge",
+      "b": "Provare a riordinare le equazioni perché domini la diagonale."
+    },
+    {
+      "f": "Strati verticali del GFS",
+      "b": "127."
+    },
+    {
+      "f": "Colonne di una griglia globale a 13 km",
+      "b": "Circa 3.0 milioni."
+    },
+    {
+      "f": "Celle con 127 strati a 13 km",
+      "b": "Circa 383 milioni."
+    },
+    {
+      "f": "Elementi di una matrice piena con 383 milioni di incognite",
+      "b": "Circa 1.5 × 10¹⁷ elementi, ed è per questo che si usano metodi sparsi."
+    }
+  ]
+}

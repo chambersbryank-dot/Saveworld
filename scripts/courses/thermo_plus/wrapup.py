@@ -270,8 +270,9 @@ def panels():
 def num(s, lang):
     """this course writes 0.25 and 10 500 in fr, es and it (review/build_i18n.py, local()); ar and he keep the English digits"""
     if lang in ('fr', 'es', 'it'):
-        s = re.sub(r'(?<=\d),(?=\d{3}(?!\d))(?!184|905)', '\u00a0', s)   # thousands (4,184 and 4,905 are decimals)
-        s = re.sub(r'(?<=\d)\.(?=(?:600|400|000)(?!\d))', '\u00a0', s) if lang == 'it' else s   # 3.600, 384.400.000, 1.000
+        s = re.sub(r'(?<!\d)0,(?=\d)', '0.', s)   # 0,000 000 602 is a decimal
+        s = re.sub(r'(?<=\d),(?=\d{3}(?!\d))(?!,?(?:184|905|627)(?!\d))', '\u00a0', s)   # thousands (4,184, 4,905 and 1,627 are decimals)
+        s = re.sub(r'(?<=\d)(?<!\D0)\.(?=(?:600|400|000)(?!\d))', '\u00a0', s) if lang == 'it' else s   # 3.600, 384.400.000, 1.000
         s = re.sub(r'(?<=\d),(?=\d)', '.', s)
     return re.sub(r' (?=[:;?!»])', '\u00a0', s) if lang == 'fr' else s
 

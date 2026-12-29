@@ -140,7 +140,7 @@ class Memory:
             if all(m):
                 self.lead.setdefault(re.sub(r'\d+\.\d+', '#', m[0][0]), m[1][0])
             p, q = TAG.split(a[1]), TAG.split(b[1])
-            if len(p) == len(q):
+            if [re.match(r'</?\w+', x)[0] for x in p[1::2]] == [re.match(r'</?\w+', x)[0] for x in q[1::2]]:   # the same tags in the same order
                 for i, (s, t) in enumerate(zip(p, q)):
                     if i % 2 == 0 and s.strip():
                         self.run.setdefault(s.strip(), t.strip())
@@ -208,7 +208,7 @@ def sync(tr, en_old, en_new, lang):
     assert list(old) == list(new) and len(dl(g)) == len(old)
     for k, v in new.items():
         if v != old[k]:
-            term, text = seg(k, lang), seg(v, lang)
+            term, text = seg('dt:' + k if 'dt:' + k in PAGE_T else k, lang), seg(v, lang)
             hit = [m for m in re.finditer(r'<dt>(.*?)</dt><dd>(.*?)</dd>', g, re.S) if plain(m[1]).casefold() == plain(term).casefold()]
             if DRAFT and not hit:
                 print('glossary term to match:', lang, k, '| changed to:', v, '| terms:', ' · '.join(map(plain, dl(g))))
@@ -402,12 +402,38 @@ def build(lang, PAN, en_old, en_new):
     return s, order, banks
 
 
+ARITH = '×+−·÷=≈≤≥'
+EDGE_A = re.compile(rf'(\s*)((?:[{ARITH}]|&[lg]t;)(?=\s|$)|/)(\s*)')
+COUNT = re.compile(r'(\d+)(: )(?=.*[=≈])')   # "row 1: 2y + z = 5": the number belongs to the word before it
+EDGE_B = re.compile(rf'(\s*)((?<!\S)(?:[{ARITH}]|&[lg]t;)|/|\()(\s*)$')
+
+
+def word_sums(s, a, b, stop):
+    """a sum written partly in words, such as "old value − 2 × (left)": between right-to-left words its operators run right to left too,
+    so only its numbers and symbols are isolated, not a whole piece such as "− 2 ×"; a and b are the marks of an isolate"""
+    rx = re.compile(re.escape(a) + f'([^{stop}]*(?:<sub>[^<]*</sub>[^{stop}]*)*)' + re.escape(b))
+
+    def fix(m):
+        x, before, after = m[1], s[:m.start()].rstrip()[-1:], s[m.end():].lstrip()[:1]
+        rtl = lambda c: bool(re.match('[\u0590-\u06ff]', c))  # noqa: E731
+        lead = EDGE_A.match(x) if rtl(before) or before == ')' else None
+        pre, x = (lead[0], x[lead.end():]) if lead else ('', x)
+        if rtl(before) and (k := COUNT.match(x)):
+            lead, pre, x = k, a + k[1] + b + k[2], x[k.end():]
+        tail = EDGE_B.search(x) if rtl(after) or after == '(' else None
+        post, x = (tail[0], x[:tail.start()]) if tail else ('', x)
+        parts = re.split(rf'(\s+[{ARITH}]\s+)', x) if tail else [x]
+        return pre + ''.join(q if i % 2 or not q else a + q + b for i, q in enumerate(parts)) + post if lead or tail else m[0]
+    return rx.sub(fix, s)
+
+
 BARE = r'√\w+|v∞²?(?!\s*=)'   # a symbol on its own between right-to-left words: √2 and v∞ would show their sign on the wrong side
 
 
 def isolate(v):
     """the same for the question files, where the marks are characters"""
     if isinstance(v, str):
+        v = word_sums(v, '\u2066', '\u2069', '\u2066\u2069')
         return ''.join(p if i % 2 else re.sub(BARE, lambda m: f'\u2066{m[0]}\u2069', p) for i, p in enumerate(re.split(r'(\u2066[^\u2069]*\u2069)', v)))
     return {k: isolate(x) for k, x in v.items()} if isinstance(v, dict) else [isolate(x) for x in v] if isinstance(v, list) else v
 
@@ -424,7 +450,7 @@ def finish(s, lang):
         x = ''.join(p if i % 2 else re.sub(BARE, lambda m: f'<bdi dir="ltr">{m[0]}</bdi>', p) for i, p in enumerate(parts))
         x = re.sub(r'(>√\w+)</bdi>(<sub>[^<]*</sub>)', r'\1\2</bdi>', x)
         x = re.sub(r'(?<=[\u0590-\u06ff]) <bdi dir="ltr">([=≈]) ', r' \1 <bdi dir="ltr">', x)
-        s = s[:a] + x + s[b:]
+        s = s[:a] + word_sums(x, '<bdi dir="ltr">', '</bdi>', '<>') + s[b:]
     else:   # 99,600 reads as a decimal on a page that writes 0.0216: thousands get a space, as in the rest of the text
         a = s.index('<main'); b = s.index('id="sources"')
         parts = re.split(r'(<(?:script|style|template|p class="crs-eqtext"|svg)\b.*?</(?:script|style|template|p|svg)>|<[^>]*>)', s[a:b], flags=re.S)
@@ -437,6 +463,17 @@ def finish(s, lang):
     return s
 
 
+DRAWN = read(DIR / 'drawn.txt')
+
+
+def drawn(x, lang):
+    """English words inside a drawn formula ("cost"), translated; its TeX source stays the one of the English file"""
+    for en, t in DRAWN.items():
+        en = en.replace(' ', '\u00a0')
+        x = x.replace(f'<mtext>{en}</mtext>', f'<mtext>{t[lang]}</mtext>').replace(f'<span class="mord text"><span class="mord">{en}</span></span>', f'<span class="mord text"><span class="mord">{t[lang]}</span></span>')
+    return x
+
+
 def formulas_out(pages):
     """one formula file for the five pages, starting with the English file's own list; the English file stays as it is"""
     name = re.search(r'<meta name="crs-kx" content="/?([^"]+)"', EN_PAGE)[1]
@@ -445,6 +482,7 @@ def formulas_out(pages):
     n_en, out = len(uniq), {}
     rx = re.compile(r'<template class="crs-kx">(.*?)</template>', re.S)
     for lang, s in pages.items():
+        s = rx.sub(lambda m: f'<template class="crs-kx">{drawn(m[1], lang)}</template>', s)
         for x in rx.findall(s):
             if x not in idx:
                 idx[x] = len(uniq); uniq.append(x)

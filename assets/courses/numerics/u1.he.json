@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "ערך מדויק הוא 50 וקירוב שלו הוא 49. השגיאה היחסית היא…",
+      "opts": [
+        "⁦0.05⁩",
+        "⁦0.98⁩",
+        "⁦1⁩",
+        "⁦0.02⁩"
+      ],
+      "ok": 3,
+      "why": "⁦|49 − 50|/50 = 0.02.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "אפסילון המכונה בדיוק כפול הוא…",
+      "opts": [
+        "⁦2⁻⁵²⁩",
+        "⁦2⁻²³⁩",
+        "⁦2⁻⁶⁴⁩",
+        "⁦10⁻³²⁩"
+      ],
+      "ok": 0,
+      "why": "ערכו כ־⁦2.22 × 10⁻¹⁶⁩, הפער בין 1 למספר הגדול הבא.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "כמה ספרות משמעותיות בערך שומר דיוק יחיד?",
+      "opts": [
+        "⁦16⁩",
+        "⁦7⁩",
+        "⁦32⁩",
+        "⁦3⁩"
+      ],
+      "ok": 1,
+      "why": "אפסילון המכונה שלו הוא ⁦1.19 × 10⁻⁷⁩.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "מדוע מחשב אינו יכול לשמור את 0.1 במדויק בנקודה צפה בינארית?",
+      "opts": [
+        "הוא קטן מאפסילון המכונה",
+        "הוא חזקה שלילית של עשר",
+        "הפיתוח הבינארי שלו לעולם אינו נגמר",
+        "ערכו גולש מהזיכרון"
+      ],
+      "ok": 2,
+      "why": "רק שברים שהמכנה שלהם הוא חזקה של 2 מסתיימים בבינארי.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "ביטול קטסטרופלי קורה כאשר…",
+      "opts": [
+        "מחסרים שני מספרים כמעט שווים",
+        "מחלקים בחזקה של שתיים",
+        "כופלים שני מספרים קטנים",
+        "מחברים שני מספרים חיוביים גדולים"
+      ],
+      "ok": 0,
+      "why": "הספרות המובילות מתבטלות ונשארות רק הספרות המעוגלות.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "איזו כתיבה מחדש מונעת ביטול ב־⁦√(x + 1) − √x⁩ עבור x גדול?",
+      "opts": [
+        "⁦1/(√(x + 1) − √x)⁩",
+        "⁦√(2x + 1)⁩",
+        "⁦1/(√(x + 1) + √x)⁩",
+        "⁦√(x + 1) × √x⁩"
+      ],
+      "ok": 2,
+      "why": "כפלו וחלקו בסכום; הצורה החדשה רק מחברת.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "שגיאת קטיעה נובעת מפעולה זו:",
+      "opts": [
+        "שמירת מספרים בבינארי",
+        "שימוש ביחידות שגויות",
+        "עצירה מוקדמת של תהליך אינסופי",
+        "קריאה שגויה של מכשיר"
+      ],
+      "ok": 2,
+      "why": "קיטוע של טור טיילור הוא המקרה הקלאסי.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "השגיאה של ⁦e^x ≈ 1 + x⁩ עבור x קטן היא בערך…",
+      "opts": [
+        "⁦x⁩",
+        "⁦1/x⁩",
+        "⁦x³⁩",
+        "⁦x²/2⁩"
+      ],
+      "ok": 3,
+      "why": "זה האיבר הראשון שהושמט מטור טיילור.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "עם ⁦e^x ≈ 1 + x⁩ ב־⁦x = 0.01⁩, השגיאה היא בערך…",
+      "opts": [
+        "⁦1 × 10⁻²⁩",
+        "⁦1 × 10⁻⁶⁩",
+        "⁦5 × 10⁻⁵⁩",
+        "⁦5 × 10⁻³⁩"
+      ],
+      "ok": 2,
+      "why": "⁦0.01²/2 = 5 × 10⁻⁵.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "לקירוב יש שגיאה יחסית של ⁦3 × 10⁻⁵⁩. על כמה ספרות משמעותיות בערך אפשר לסמוך?",
+      "opts": [
+        "1 עד 2",
+        "9 עד 10",
+        "15 עד 16",
+        "4 עד 5"
+      ],
+      "ok": 3,
+      "why": "שגיאה יחסית של ⁦10⁻⁵⁩ פירושה כ־5 ספרות.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "מתי השגיאה היחסית אינה מוגדרת?",
+      "opts": [
+        "כאשר המספרים גדולים מאוד",
+        "כאשר הערך המדויק הוא 0",
+        "כאשר הערך המדויק שלילי",
+        "כאשר היחידות אינן יחידות SI"
+      ],
+      "ok": 1,
+      "why": "היא מחלקת בגודל של הערך המדויק.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "מה נותן ⁦0.1 + 0.2 − 0.3⁩ בדיוק כפול?",
+      "opts": [
+        "בדיוק 0.1",
+        "בדיוק 0",
+        "הודעת שגיאה",
+        "מספר זעיר שונה מאפס"
+      ],
+      "ok": 3,
+      "why": "התוצאה היא כ־⁦5.55 × 10⁻¹⁷⁩, כי הקלט כבר עוגל.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "מעבר מדיוק כפול לדיוק יחיד כופל את הזיכרון לכל מספר ב…",
+      "opts": [
+        "⁦1⁩",
+        "⁦1/2⁩",
+        "⁦1/4⁩",
+        "⁦2⁩"
+      ],
+      "ok": 1,
+      "why": "כפול משתמש ב־64 סיביות ויחיד ב־32 סיביות.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "בדיוק כפול, כמה הוא ⁦1 + 10⁻²⁰⁩?",
+      "opts": [
+        "⁦0⁩",
+        "בדיוק 1",
+        "⁦10⁻²⁰⁩",
+        "⁦1.00000000000000000001⁩"
+      ],
+      "ok": 1,
+      "why": "⁦10⁻²⁰⁩ נמוך בהרבה מאפסילון המכונה, ולכן הסכום מתעגל חזרה ל־1.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "לסכום של n האיברים הראשונים בטור שגיאה של ⁦10⁻⁴⁩ מקטיעה ו־⁦10⁻¹⁵⁩ מעיגול. מה עוזר הכי הרבה?",
+      "opts": [
+        "שימוש בפחות איברים",
+        "עיגול כל איבר קודם",
+        "הוספת איברים",
+        "שימוש בדיוק גבוה יותר"
+      ],
+      "ok": 2,
+      "why": "שגיאת הקטיעה היא הגדולה יותר, ולכן טפלו בה קודם.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "טור טיילור של f סביב x משתמש בערכים של…",
+      "opts": [
+        "f והנגזרות שלה ב־x",
+        "f בהרבה נקודות מפוזרות",
+        "האינטגרלים של f מ־0 עד x",
+        "השורשים של f ליד x"
+      ],
+      "ok": 0,
+      "why": "כל איבר הוא נגזרת ב־x כפול חזקה של h.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "אורך מדויק הוא ⁦2.000 m⁩ והאורך המחושב הוא ⁦2.004 m⁩. השגיאה המוחלטת היא…",
+      "opts": [
+        "⁦0.004 m⁩",
+        "⁦0.002 m⁩",
+        "⁦2.002 m⁩",
+        "⁦0.4 m⁩"
+      ],
+      "ok": 0,
+      "why": "זה ⁦|2.004 − 2.000|⁩, ביחידות של הגודל.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "שני מספרים זהים ב־12 ספרות. מחסרים אותם בחשבון של 16 ספרות. כמה ספרות נכונות נשארות בערך?",
+      "opts": [
+        "⁦4⁩",
+        "⁦12⁩",
+        "⁦16⁩",
+        "⁦28⁩"
+      ],
+      "ok": 0,
+      "why": "⁦16 − 12 = 4.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "הרצת הניסיון של NOAA ב־⁦3 km⁩ השתמשה במספרים של 32 סיביות לדינמיקה של האטמוספרה. מה היתרון העיקרי?",
+      "opts": [
+        "טור טיילור ארוך יותר",
+        "פחות זיכרון ובדרך כלל הרצות מהירות יותר",
+        "שום שגיאת עיגול",
+        "יותר ספרות נכונות בכל תוצאה"
+      ],
+      "ok": 1,
+      "why": "כל מספר של 32 סיביות תופס חצי מהמקום של מספר של 64 סיביות.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "שגיאות, מספרי נקודה צפה וטורי טיילור",
+      "q": "פי כמה גדול האפסילון של דיוק יחיד מזה של דיוק כפול?",
+      "opts": [
+        "⁦2²³⁩",
+        "⁦10³⁩",
+        "⁦2⁩",
+        "⁦2²⁹⁩"
+      ],
+      "ok": 3,
+      "why": "⁦2⁻²³/2⁻⁵² = 2²⁹⁩, כ־540 מיליון.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "נוסחת השגיאה המוחלטת",
+      "b": "|מקורב − מדויק|."
+    },
+    {
+      "f": "נוסחת השגיאה היחסית",
+      "b": "|מקורב − מדויק|/|מדויק|, כאשר הערך המדויק אינו 0."
+    },
+    {
+      "f": "אפסילון מכונה, דיוק כפול",
+      "b": "⁦2⁻⁵² ≈ 2.22 × 10⁻¹⁶.⁩"
+    },
+    {
+      "f": "אפסילון מכונה, דיוק יחיד",
+      "b": "⁦2⁻²³ ≈ 1.19 × 10⁻⁷.⁩"
+    },
+    {
+      "f": "ספרות בדיוק כפול",
+      "b": "כ־16."
+    },
+    {
+      "f": "ספרות בדיוק יחיד",
+      "b": "כ־7."
+    },
+    {
+      "f": "ביטול קטסטרופלי",
+      "b": "אובדן ספרות בחיסור של שני מספרים כמעט שווים."
+    },
+    {
+      "f": "התיקון לביטול",
+      "b": "לכתוב מחדש את הנוסחה כך שתחבר במקום לחסר."
+    },
+    {
+      "f": "שגיאת קטיעה",
+      "b": "שגיאה מעצירה מוקדמת של תהליך אינסופי."
+    },
+    {
+      "f": "שגיאת עיגול",
+      "b": "שגיאה משמירת מספר עם ספרות מוגבלות."
+    },
+    {
+      "f": "טור טיילור, שלושת האיברים הראשונים",
+      "b": "⁦f(x) + h f′(x) + (h²/2) f″(x).⁩"
+    },
+    {
+      "f": "האיבר הראשון שהושמט",
+      "b": "אומדן טוב לשגיאה כאשר האיברים קטנים מהר."
+    },
+    {
+      "f": "מדוע 0.1 אינו מדויק",
+      "b": "הפיתוח הבינארי שלו לעולם אינו נגמר."
+    },
+    {
+      "f": "⁦0.1 + 0.2 − 0.3⁩ בדיוק כפול",
+      "b": "כ־⁦5.55 × 10⁻¹⁷⁩."
+    },
+    {
+      "f": "⁦IEEE 754⁩",
+      "b": "התקן למספרי נקודה צפה."
+    },
+    {
+      "f": "סיביות במספר בדיוק כפול",
+      "b": "⁦64.⁩"
+    },
+    {
+      "f": "סיביות במספר בדיוק יחיד",
+      "b": "⁦32.⁩"
+    },
+    {
+      "f": "השגיאה של ⁦e^0.1 ≈ 1.1⁩",
+      "b": "⁦0.00517.⁩"
+    },
+    {
+      "f": "השגיאה היחסית של ⁦22/7⁩ עבור π",
+      "b": "⁦4.02 × 10⁻⁴.⁩"
+    },
+    {
+      "f": "מה פירושה של שגיאה יחסית של ⁦10⁻⁵⁩",
+      "b": "כ־5 ספרות משמעותיות נכונות."
+    }
+  ]
+}
