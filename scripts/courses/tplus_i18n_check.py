@@ -142,6 +142,11 @@ def check(cid, read):
             t += ''.join(read(f'assets/courses/{cid}/u{u}.{lang}.json') for u in sorted({int(x) for x in re.findall(r'<section class="crs-unit" id="u(\d+)"', s)}))
             for m in re.finditer(r'\w(?:</bdi>|\u2069)″|(?<![A-Za-z])[A-Za-z]″ ?(?:<bdi dir="ltr">|\u2066)(?:[=≈<>(]|&[lg]t;)', t):
                 no(f'a ″ outside its formula: {text(t[max(0, m.start() - 30):m.end() + 20])}')
+        for p in re.findall(r'<p class="crs-refresh">.*?</p>', s, re.S):   # the name of another course in a review link: all of it, no course number, not in capitals
+            for x in re.findall(r'<a href="\w+\.html[^"]*">(.*?)</a>', p, re.S):
+                w = re.split('[,،]', text(x))[0].strip()
+                if '(' in w or w.isupper() or re.match(r'(pour|para|per) |للمهندسين|למהנדסים', w):
+                    no(f'a cut or odd course name in a review link: {text(x)}')
         gl = lambda b: [text(h) for t, h in b if t == 'dd']  # noqa: E731
         A, Z = ([(t, h) for t, h in b if t not in ('dt', 'dd')] for b in (EB, LB))
         if [t for t, _ in A] != [t for t, _ in Z]:
@@ -275,6 +280,7 @@ def plant(cid, read):
         'a wrong canonical': (f'ar/{name}', S(r'(rel="canonical" href="[^"]*/)ar/', r'\1')),
         'a menu link to the English site': (f'fr/{name}', S(r'(id="topnav".*?href=")(Oceans\.html)', r'\1../\2')),
         'a text link to the English site': (f'he/{name}', S(r'(<main.*?href=")(\w+\.html)', r'\1../\2')),
+        'a course name in capitals': (f'it/{name}', lambda t: re.sub(r'(<p class="crs-refresh">.*?<a href="\w+\.html[^"]*">)([^<,]*)', lambda m: m[1] + m[2].upper(), t, count=1, flags=re.S)),
         'a source number removed': (f'es/{name}', S(r'<sup class="crs-cite">.*?</sup>', '')),
     }
     base = Counter(check(cid, read)[0])

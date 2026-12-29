@@ -329,8 +329,14 @@ def bank(n, lang, topic):
 def course_name(page, lang):
     h1 = re.search(r'<h1\b[^>]*>(.*?)</h1>', W.rd(f'{lang}/{page}'), re.S)[1]
     line2 = re.search(r'<span class="crs-t-line crs-t-line2">(.*)</span>', h1, re.S)   # line 1 is the name of the field
-    name = re.sub(r'\s*\([A-Z]{3,4}\s?\d+\)\s*$', '', plain(line2[1] if line2 else h1))
-    return re.split(r'\s\+\s', name)[0]   # "Physics I + Lab (PHYS 110/110L)" is called "Physics I" in a link
+    if page == 'Intro_to_Programming.html':   # here the second line only says "for engineers"
+        name = plain(re.search(r'<span class="crs-t-line crs-t-line1">(.*?)</span>', h1, re.S)[1])
+    else:
+        name = re.sub(r'\s*\u2066?\((?:[A-Z]{3,4}\s?)?\d+\)\u2069?\s*$', '', plain(line2[1] if line2 else h1))
+    name = re.split(r'\s\+\s', name)[0]   # "Physics I + Lab (PHYS 110/110L)" is called "Physics I" in a link
+    if lang in RTL:   # Physics 2, as the other courses are called there
+        name = re.sub(r' (I{1,3})$', lambda m: f' {len(m[1])}', name)
+    return name.capitalize() if name.isupper() else name   # some pages write their title in capitals
 
 
 def build(lang, PAN, en_old, en_new):
