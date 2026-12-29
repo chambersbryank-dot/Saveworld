@@ -20,7 +20,8 @@ LANGS = ('en', 'fr', 'es', 'ar', 'it', 'he')
 STICK = {'u1': ("y' = f(x", 'y′ = f(x, y)'), 'u5': ('L{eᵃᵗ} = 1/s-a', 'L{eᵃᵗ} = 1/(s − a)')}
 LINK = r'(<a class="sp-stick-link" href="#(u\d+)" aria-label=")([^"]*)("[^>]*><span aria-hidden="true" data-eq=")([^"]*)(")'
 TERM = r'(?:ℒ\{)?(?:\d+|m )?[A-Za-z]{1,2}[″′]+(?:\([\w.]+\))?'   # y″, 2x″, m x″, y′(0), ℒ{y″
-SKIP = r'<(?:script|style|template|svg|p class="crs-eqtext")(?![\w-]).*?</(?:script|style|template|svg|p)>|<[^>]*>'
+TAG = r'</?[A-Za-z][^>]*>'   # a real tag; "y < 4" in a question is not one
+SKIP = r'<(?:script|style|template|svg|p class="crs-eqtext")(?![\w-]).*?</(?:script|style|template|svg|p)\b[^>]*>|' + TAG
 
 
 def path(lang):
@@ -39,11 +40,18 @@ def stickers(s):
 
 
 def join(x, o, c):
-    """one text with left-to-right parts o…c"""
+    """one text with left-to-right parts o…c, until a further pass changes nothing (y″ alone, then y″ | =y)"""
+    while (y := join_once(x, o, c)) != x:
+        x = y
+    return x
+
+
+def join_once(x, o, c):
     O, C = re.escape(o), re.escape(c)
     x = re.sub(rf'{C}([″′]+)( ?){O}', r'\1\2', x)                                   # L[y] = ay | ″ | + by′
     x = re.sub(rf'{C}([″′]+)', rf'\1{c}', x)
     x = re.sub(rf'(?<![A-Za-z0-9])({TERM})( ?){O}(?=[-+−=≈<>}})]|&[lg]t;)', rf'{o}\1\2', x)   # y″ | + 4y = 8
+    x = re.sub(rf'([″′]){C}(=[-−+\w]+)', rf'\1\2{c}', x)                               # y″ | =y
     parts = re.split(rf'({O}.*?{C}|{SKIP})', x, flags=re.S)
     for i in range(0, len(parts), 2):                                                # y″ alone in a sentence
         parts[i] = re.sub(rf'(?<![A-Za-z0-9]){TERM}', lambda m: o + m[0] + c, parts[i])
@@ -53,7 +61,7 @@ def join(x, o, c):
 def join_page(s):
     a = s.index('<main')
     out, inside = [], s[a:]
-    for i, p in enumerate(re.split(r'(<(?:script|style|template|svg)\b.*?</(?:script|style|template|svg)>|<p class="crs-eqtext".*?</p>)', inside, flags=re.S | re.I)):
+    for i, p in enumerate(re.split(r'(<(?:script|style|template|svg)\b.*?</(?:script|style|template|svg)\b[^>]*>|<p class="crs-eqtext".*?</p>)', inside, flags=re.S | re.I)):
         out.append(p if i % 2 else join(p, '<bdi dir="ltr">', '</bdi>'))
     return s[:a] + ''.join(out)
 
@@ -104,10 +112,15 @@ def look(F):
             if eqs != want or eqs.get('u5') != 'L{eᵃᵗ} = 1/(s − a)' or eqs.get('u1') != 'y′ = f(x, y)':
                 bad.append(f'{name}: title formulas {eqs}')
         if name[-2:] in ('ar', 'he') or re.search(r'\.(ar|he)\.json$', name):
-            t = re.sub(r'<(script|style|template|svg)\b.*?</\1>|<p class="crs-eqtext".*?</p>', ' ', t[t.index('<main'):] if name.startswith('page') else t, flags=re.S)
-            t = re.sub('<bdi[^>]*>', '\u2066', t).replace('</bdi>', '\u2069')
+            if name.startswith('page'):
+                t = re.sub(r'<(script|style|template|svg)\b.*?</\1\b[^>]*>|<p class="crs-eqtext".*?</p>', ' ', t[t.index('<main'):], flags=re.S | re.I)
+                t = re.sub('<bdi[^>]*>', '\u2066', t).replace('</bdi>', '\u2069')
+                t = re.sub(r'</?[A-Za-z][^>]*>', '', t)
+            else:   # a question may hold a literal "<": only the tags the questions use are taken out
+                t = re.sub(r'</?(?:sub|sup|b|i|em|strong)>', '', t)
+            bad += [f'{name}: an equation cut after its marks: {m[0]}' for m in re.finditer('.{0,12}[″′]\u2069=\\w', t)]
             depth, run = 0, ''
-            for i, ch in enumerate(re.sub(r'<[^>]*>', '', t)):
+            for i, ch in enumerate(t):
                 run = (run + ch)[-30:]
                 depth += (ch == '\u2066') - (ch == '\u2069')
                 if ch in '″′' and depth < 1:
@@ -128,11 +141,12 @@ def check():
         'a letter and mark before the formula': ('page he', lambda t: t.replace('<bdi dir="ltr">y″', 'y″<bdi dir="ltr">', 1)),
         'the same in a question': ('bank u3.ar.json', lambda t: re.sub('\u2066(\\w″)', '\\1\u2066', t, count=1)),
         'a lone y′ in a question': ('bank u3.he.json', lambda t: t.replace('"q":"', '"q":"y′ ', 1)),
+        'a mark hidden behind a literal <': ('bank u5.ar.json', lambda t: t.replace('"q":"', '"q":"x < 4 y″ > 2 ', 1)),
+        'an equation cut after its mark': ('bank u9.he.json', lambda t: t.replace('y″=y\u2069', 'y″\u2069=y')),
     }
     miss = []
     for k, (name, f) in P.items():
-        assert f(F[name]) != F[name], k
-        if len(look({**F, name: f(F[name])})) <= len(bad):
+        if f(F[name]) == F[name] or len(look({**F, name: f(F[name])})) <= len(bad):   # nothing to damage there (the old text) also counts as missed
             miss.append(k)
     for b in bad:
         print(b)

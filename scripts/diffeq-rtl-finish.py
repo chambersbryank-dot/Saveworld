@@ -67,6 +67,9 @@ def main():
     built = [p for p in glob.glob(f'assets/courses/kx/{STEM}.*.json') if p != en_kx]
     pages = {l: open(f'{l}/{PAGE}', encoding='utf8').read() for l in LANGS}
     refs = {re.search(r'<meta name="crs-kx" content="\.\./(assets/courses/kx/[^"]+)">', s).group(1) for s in pages.values()}
+    if len(refs) == 2:   # each page already has its own translated formula file: only the English page was rebuilt
+        print('ar and he were finished before; nothing to do for their formulas')
+        return
     assert len(refs) == 1, refs
     src = refs.pop()
     if not os.path.exists(en_kx):
