@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "Overall efficiency of a jet engine equals…",
+      "opts": [
+        "thermal efficiency × propulsive efficiency",
+        "thermal efficiency + propulsive efficiency",
+        "thrust ÷ weight",
+        "bypass ratio × speed"
+      ],
+      "ok": 0,
+      "why": "Fuel energy becomes jet energy, then useful work.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "An engine has η<sub>th</sub> = 0.50 and η<sub>p</sub> = 0.80. Its overall efficiency is…",
+      "opts": [
+        "0.40",
+        "1.30",
+        "0.63",
+        "0.30"
+      ],
+      "ok": 0,
+      "why": "0.50 × 0.80.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "Flight speed is 250 m/s and exhaust speed 375 m/s. The propulsive efficiency 2/(1 + V<sub>e</sub>/V₀) is…",
+      "opts": [
+        "1.50",
+        "0.80",
+        "0.67",
+        "0.40"
+      ],
+      "ok": 1,
+      "why": "2/(1 + 1.5) = 0.80.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "Why does a high-bypass engine have a better propulsive efficiency?",
+      "opts": [
+        "It has a faster jet",
+        "It burns hotter fuel",
+        "It needs no air",
+        "It pushes more air more gently"
+      ],
+      "ok": 3,
+      "why": "Less energy is left behind in the wake.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "A bypass ratio of 10 means that for each 1 kg of core air…",
+      "opts": [
+        "0.1 kg goes around the core",
+        "10 kg goes through the core",
+        "9 kg goes around the core",
+        "10 kg goes around the core"
+      ],
+      "ok": 3,
+      "why": "Bypass air divided by core air.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "What limits how large a fan can be?",
+      "opts": [
+        "The color of the blades",
+        "Weight, drag and room under the wing",
+        "The number of seats",
+        "The speed of light"
+      ],
+      "ok": 1,
+      "why": "Bigger fans also need gearboxes or slower shafts.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "Overall efficiency rises from 0.35 to 0.40. For the same work, fuel use falls by…",
+      "opts": [
+        "40%",
+        "5%",
+        "12.5%",
+        "14%"
+      ],
+      "ok": 2,
+      "why": "1 − 0.35/0.40 = 0.125.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "Hotter gas at the turbine inlet mainly raises…",
+      "opts": [
+        "flight speed",
+        "thermal efficiency",
+        "wing area",
+        "bypass ratio"
+      ],
+      "ok": 1,
+      "why": "It needs cooled blades and special alloys.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "NASA’s Hybrid Thermally Efficient Core project works on…",
+      "opts": [
+        "solar panels for airports",
+        "paint that glows",
+        "small, powerful turbine cores for airliners",
+        "tires for heavy aircraft"
+      ],
+      "ok": 2,
+      "why": "A smaller core allows a higher bypass ratio.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "An engine gives 30 kN at 200 m/s. Its useful power is…",
+      "opts": [
+        "6.0 kW",
+        "150 MW",
+        "6.0 MW",
+        "0.15 MW"
+      ],
+      "ok": 2,
+      "why": "30,000 × 200 = 6,000,000 W.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "A fuel with 43 MJ/kg flows at 0.50 kg/s. The fuel power is…",
+      "opts": [
+        "21.5 MW",
+        "86 MW",
+        "43 MW",
+        "2.15 MW"
+      ],
+      "ok": 0,
+      "why": "0.50 × 43 = 21.5.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "What happens to the fuel energy that does not become useful work?",
+      "opts": [
+        "It disappears",
+        "It returns to the tank",
+        "It leaves as heat and as motion of the exhaust",
+        "It turns into lift"
+      ],
+      "ok": 2,
+      "why": "Energy is conserved, so it must go somewhere.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "If the exhaust speed equals the flight speed, thrust is…",
+      "opts": [
+        "at its largest",
+        "negative",
+        "zero",
+        "equal to weight"
+      ],
+      "ok": 2,
+      "why": "F = ṁ(V<sub>e</sub> − V₀), ignoring fuel mass and pressure terms.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "Two engines make the same thrust. Engine A moves 600 kg/s, engine B 200 kg/s. Which has the faster jet?",
+      "opts": [
+        "Neither has a jet",
+        "Both the same",
+        "Engine A",
+        "Engine B"
+      ],
+      "ok": 3,
+      "why": "Less air must be sped up more.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "Raising an engine’s pressure ratio usually…",
+      "opts": [
+        "raises its thermal efficiency",
+        "removes the need for a fan",
+        "stops fuel from burning",
+        "lowers its thermal efficiency"
+      ],
+      "ok": 0,
+      "why": "The ideal cycle’s efficiency grows with pressure ratio.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "A propeller is efficient at moderate speeds because it…",
+      "opts": [
+        "moves a very large mass of air slowly",
+        "uses no energy",
+        "makes its own fuel",
+        "moves a small mass of air very fast"
+      ],
+      "ok": 0,
+      "why": "Its effective bypass ratio is very high.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "Thrust-specific fuel consumption falls when…",
+      "opts": [
+        "the aircraft gets heavier",
+        "the exhaust gets faster",
+        "overall efficiency falls",
+        "overall efficiency rises at the same flight speed"
+      ],
+      "ok": 3,
+      "why": "TSFC is proportional to V₀/η<sub>o</sub>.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "An engine needs 40 kN. It speeds the air up by 80 m/s. The airflow is…",
+      "opts": [
+        "3200 kg/s",
+        "500 kg/s",
+        "2 kg/s",
+        "50 kg/s"
+      ],
+      "ok": 1,
+      "why": "40,000/80 = 500.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "Which trade-off is typical for engine design?",
+      "opts": [
+        "Quieter engines cannot make thrust",
+        "Larger fans always cut drag",
+        "Lighter engines always burn more fuel",
+        "Hotter cores save fuel but can make more NOx"
+      ],
+      "ok": 3,
+      "why": "Combustor design keeps both under control.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Engine Efficiency",
+      "q": "Propulsive efficiency can never be more than…",
+      "opts": [
+        "2",
+        "1",
+        "10",
+        "0.5"
+      ],
+      "ok": 1,
+      "why": "It reaches 1 only when thrust has dropped to zero.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Propulsive efficiency",
+      "b": "η<sub>p</sub> = 2/(1 + V<sub>e</sub>/V₀)."
+    },
+    {
+      "f": "Overall efficiency",
+      "b": "η<sub>o</sub> = η<sub>th</sub> × η<sub>p</sub>."
+    },
+    {
+      "f": "Useful power of an engine",
+      "b": "Thrust × flight speed."
+    },
+    {
+      "f": "Fuel power",
+      "b": "Fuel flow × heating value."
+    },
+    {
+      "f": "Bypass ratio",
+      "b": "Bypass airflow divided by core airflow."
+    },
+    {
+      "f": "Why big fans save fuel",
+      "b": "They move more air with a smaller speed-up."
+    },
+    {
+      "f": "What limits fan size",
+      "b": "Weight, drag and ground clearance."
+    },
+    {
+      "f": "Thermal efficiency",
+      "b": "The share of fuel energy that becomes energy of the gas flow."
+    },
+    {
+      "f": "How to raise thermal efficiency",
+      "b": "Higher pressure ratio and hotter gas at the turbine."
+    },
+    {
+      "f": "Fuel saved when η<sub>o</sub> goes from a to b",
+      "b": "1 − a/b."
+    },
+    {
+      "f": "Exhaust as fast as the flight",
+      "b": "η<sub>p</sub> = 1, but no thrust."
+    },
+    {
+      "f": "TSFC and efficiency",
+      "b": "TSFC is proportional to V₀/η<sub>o</sub>."
+    },
+    {
+      "f": "Small core",
+      "b": "Leaves more of the air for the bypass."
+    },
+    {
+      "f": "NASA’s HyTEC",
+      "b": "Hybrid Thermally Efficient Core: compact, powerful engine cores."
+    },
+    {
+      "f": "NOx trade-off",
+      "b": "Hotter flames save fuel but can make more nitrogen oxides."
+    },
+    {
+      "f": "η<sub>p</sub> at 230 m/s with 300 m/s exhaust",
+      "b": "0.868."
+    },
+    {
+      "f": "η<sub>p</sub> at 230 m/s with 400 m/s exhaust",
+      "b": "0.730."
+    },
+    {
+      "f": "Geared fan",
+      "b": "A gearbox lets the fan turn slower than the turbine."
+    },
+    {
+      "f": "Turboprop",
+      "b": "A gas turbine that drives a propeller; efficient at moderate speeds."
+    },
+    {
+      "f": "Where lost energy goes",
+      "b": "Into hot exhaust and the motion left in the wake."
+    }
+  ]
+}
