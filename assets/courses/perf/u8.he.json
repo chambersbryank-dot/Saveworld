@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "מהירות הגישה היא בדרך כלל בערך…",
+      "opts": [
+        "⁦1.3V<sub>s</sub>⁩",
+        "⁦1.8V<sub>s</sub>⁩",
+        "⁦2.5V<sub>s</sub>⁩",
+        "⁦1.0V<sub>s</sub>⁩"
+      ],
+      "ok": 0,
+      "why": "V<sub>s</sub> כאן היא מהירות ההזדקרות בתצורת נחיתה.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "ריצת הקרקע ממהירות V בתאוטה קבועה a היא…",
+      "opts": [
+        "⁦V²/a⁩",
+        "⁦V²/(2a)⁩",
+        "⁦V/(2a)⁩",
+        "⁦2aV²⁩"
+      ],
+      "ok": 1,
+      "why": "זה נובע מ־⁦V² = 2as⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "מטוס נוחת ב־⁦50 m/s⁩ ומאט ב־⁦2.5 m/s²⁩. הריצה שלו היא…",
+      "opts": [
+        "⁦1000 m⁩",
+        "⁦500 m⁩",
+        "⁦250 m⁩",
+        "⁦20 m⁩"
+      ],
+      "ok": 1,
+      "why": "⁦50²/(2 × 2.5) = 500 m.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "נגיעה מהירה מדי ב־⁦20%⁩ באותה תאוטה מאריכה את הריצה ב…",
+      "opts": [
+        "⁦44%⁩",
+        "⁦20%⁩",
+        "⁦4%⁩",
+        "⁦10%⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1.2² = 1.44.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "מדוע טייסים מרימים ספוילרים מיד אחרי הנגיעה?",
+      "opts": [
+        "כדי להגדיל את דחף המנועים",
+        "כדי להגדיל את העילוי לנחיתה רכה יותר",
+        "כדי להעמיס את הגלגלים ולהוסיף גרר",
+        "כדי לקרר את הבלמים ביותר אוויר"
+      ],
+      "ok": 2,
+      "why": "הבלמים צריכים עומס על הצמיגים כדי לפעול.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "כשכל המשקל על גלגלים בולמים ובלי גרר, התאוטה היא…",
+      "opts": [
+        "⁦μ/g⁩",
+        "⁦μg⁩",
+        "⁦μmg⁩",
+        "⁦g/μ⁩"
+      ],
+      "ok": 1,
+      "why": "כוח החיכוך הוא μmg, והמסה מצטמצמת.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "אם μ יורד מ־0.4 ל־0.1 על קרח, מרחק הבלימה האידיאלי נעשה…",
+      "opts": [
+        "ארוך פי 2",
+        "ארוך פי 1.5",
+        "ארוך פי 4",
+        "ארוך פי 16"
+      ],
+      "ok": 2,
+      "why": "⁦s = V²/(2μg)⁩ משתנה כמו ⁦1/μ⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "מטוס של ⁦70,000 kg⁩ נוגע בקרקע ב־⁦70 m/s⁩. האנרגיה הקינטית שלו היא בערך…",
+      "opts": [
+        "⁦4.9 MJ⁩",
+        "⁦172 MJ⁩",
+        "⁦343 MJ⁩",
+        "⁦17 MJ⁩"
+      ],
+      "ok": 1,
+      "why": "⁦½ × 70,000 × 70² = 171,500,000 J.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "לאן הולכת רוב האנרגיה הקינטית בנחיתה בלי דחף הפוך?",
+      "opts": [
+        "לחום בבלמים",
+        "לעילוי על הכנף",
+        "בחזרה לדלק",
+        "לרעש מהצמיגים"
+      ],
+      "ok": 0,
+      "why": "הגרר לוקח חלק, והבלמים את רוב השאר.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "בנתוני ביצועים, מרחק הנחיתה מתחיל בדרך כלל…",
+      "opts": [
+        "היכן שהגלגלים נוגעים לראשונה",
+        "היכן שמפעילים את הבלמים",
+        "ב־⁦15 m⁩ ‏⁦(50 ft)⁩ מעל תחילת המסלול",
+        "בתחילת ההנמכה"
+      ],
+      "ok": 2,
+      "why": "הוא כולל את קטע הגישה, את ההצפה ואת ריצת הקרקע.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "באותה מהירות, גישה תלולה יותר מזיזה את נקודת הנגיעה ללא הצפה…",
+      "opts": [
+        "רחוק יותר לאורך המסלול",
+        "אל מאחורי שדה התעופה",
+        "לשום מקום",
+        "קרוב יותר לתחילת המסלול"
+      ],
+      "ok": 3,
+      "why": "⁦d = h/tan γ⁩ קטן ככל ש־γ גדלה.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "נחיתה בשדה גבוה באותה מהירות נמדדת פירושה שמהירות הקרקע היא…",
+      "opts": [
+        "זהה",
+        "נמוכה יותר",
+        "גבוהה יותר",
+        "אפס"
+      ],
+      "ok": 2,
+      "why": "המהירות האמיתית באותו C<sub>L</sub> משתנה כמו ⁦1/√σ⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "עם רוח נגדית של ⁦6 m/s⁩ בגישה של ⁦66 m/s⁩, מהירות הקרקע בנגיעה היא…",
+      "opts": [
+        "⁦6 m/s⁩",
+        "⁦66 m/s⁩",
+        "⁦72 m/s⁩",
+        "⁦60 m/s⁩"
+      ],
+      "ok": 3,
+      "why": "⁦66 − 6 = 60 m/s.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "דחף הפוך עוזר ביותר…",
+      "opts": [
+        "כשהספוילרים מורדים",
+        "במהירות הליכה על מסלול יבש",
+        "לפני שהגלגלים נוגעים",
+        "במהירות גבוהה ועל מסלולים חלקים"
+      ],
+      "ok": 3,
+      "why": "הוא אינו תלוי בחיכוך הצמיגים, ולכן הוא פועל גם כשהבלמים אינם יכולים.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "משתמשים במדפי נחיתה מלאים כי הם…",
+      "opts": [
+        "מורידים את מהירות ההזדקרות ומוסיפים גרר",
+        "מעלים את מהירות ההזדקרות ומקטינים את הגרר",
+        "מקטינים את המשקל",
+        "מגדילים את דחף המנועים"
+      ],
+      "ok": 0,
+      "why": "גישה איטית ותלולה יותר מקצרת את הנחיתה.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "מטוס כבד יותר עם אותם מדפים נוחת…",
+      "opts": [
+        "מהר יותר",
+        "בלי בלמים",
+        "לאט יותר",
+        "באותה מהירות"
+      ],
+      "ok": 0,
+      "why": "V<sub>s</sub> משתנה כמו √W, ו־⁦V<sub>app</sub>⁩; עוקבת אחריה.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "החלקה על מים פירושה ש…",
+      "opts": [
+        "המטוס נוחת על אגם",
+        "המים מרימים את הצמיגים מפני המסלול",
+        "הבלמים קפואים במצב סגור",
+        "הכנף יוצרת יותר מדי עילוי"
+      ],
+      "ok": 1,
+      "why": "החיכוך כמעט נעלם, ולכן הבלימה וההיגוי גרועים.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "באותה תאוטה, ריצת קרקע של ⁦600 m⁩ מ־⁦60 m/s⁩ נעשית, מ־⁦54 m/s⁩, בערך…",
+      "opts": [
+        "⁦540 m⁩",
+        "⁦600 m⁩",
+        "⁦300 m⁩",
+        "⁦486 m⁩"
+      ],
+      "ok": 3,
+      "why": "⁦600 × (54/60)² = 486 m.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "בהצפה, הטייס…",
+      "opts": [
+        "מוריד את האף כדי לצבור מהירות",
+        "מטה את המטוס כדי להתיישר עם המסלול",
+        "מקפל את המדפים כדי להקטין את הגרר",
+        "מרים את האף כדי להאט את ההנמכה"
+      ],
+      "ok": 3,
+      "why": "היא הופכת את ההנמכה לנגיעה עדינה.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי נחיתה",
+      "q": "כמה זמן נמשכת עצירה מ־⁦60 m/s⁩ ב־⁦3 m/s²⁩?",
+      "opts": [
+        "⁦6 s⁩",
+        "⁦10 s⁩",
+        "⁦20 s⁩",
+        "⁦180 s⁩"
+      ],
+      "ok": 2,
+      "why": "⁦t = V/a = 60/3 = 20 s.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "כלל מהירות הגישה",
+      "b": "⁦V<sub>app</sub> ≈ 1.3V<sub>s</sub>⁩ בתצורת נחיתה."
+    },
+    {
+      "f": "ריצת הנחיתה",
+      "b": "⁦s = V²/(2a).⁩"
+    },
+    {
+      "f": "תאוטת בלימה אידיאלית",
+      "b": "⁦a = μg⁩, כשכל המשקל על גלגלים בולמים."
+    },
+    {
+      "f": "האנרגיה הקינטית בנגיעה",
+      "b": "⁦½mV².⁩"
+    },
+    {
+      "f": "שלושת קטעי הנחיתה",
+      "b": "גישה מ־⁦15 m⁩, הצפה וריצת קרקע."
+    },
+    {
+      "f": "מהר מדי ב־⁦10%⁩",
+      "b": "ריצה ארוכה יותר ב־⁦21%⁩ באותה תאוטה."
+    },
+    {
+      "f": "תפקיד הספוילרים אחרי הנגיעה",
+      "b": "לבטל עילוי, להעמיס את הגלגלים ולהוסיף גרר."
+    },
+    {
+      "f": "תפקיד הדחף ההפוך",
+      "b": "מאט את המטוס בלי להסתמך על חיכוך הצמיגים."
+    },
+    {
+      "f": "מסלול רטוב או קפוא",
+      "b": "μ נמוך יותר, ולכן ריצה ארוכה יותר."
+    },
+    {
+      "f": "גובה הייחוס לנתוני נחיתה",
+      "b": "⁦15 m (50 ft).⁩"
+    },
+    {
+      "f": "הצפה",
+      "b": "הרמת האף כדי להאט את ההנמכה לפני הנגיעה."
+    },
+    {
+      "f": "רוח גבית בנחיתה",
+      "b": "מהירות קרקע גבוהה יותר וריצה ארוכה יותר."
+    },
+    {
+      "f": "נחיתה במשקל גדול יותר",
+      "b": "מהירות גישה גבוהה יותר ויותר אנרגיה לספוג."
+    },
+    {
+      "f": "החלקה על מים",
+      "b": "הצמיגים רוכבים על מים ומאבדים אחיזה."
+    },
+    {
+      "f": "מרחק הנגיעה ללא הצפה מגובה h",
+      "b": "⁦h/tan γ.⁩"
+    },
+    {
+      "f": "הקטנת התאוטה לחצי",
+      "b": "מכפילה את ריצת הקרקע."
+    },
+    {
+      "f": "נחיתה בגובה צפיפות גבוה",
+      "b": "אותה מהירות נמדדת, מהירות אמיתית גבוהה יותר, ריצה ארוכה יותר."
+    },
+    {
+      "f": "מהירות הגישה של מטוס הנוסעים לדוגמה",
+      "b": "⁦69.5 m/s⁩ עם ⁦C<sub>Lmax</sub> = 2.8⁩."
+    },
+    {
+      "f": "האנרגיה של מטוס הנוסעים לדוגמה בנגיעה",
+      "b": "⁦145 MJ⁩ ב־⁦69.5 m/s⁩."
+    },
+    {
+      "f": "זמן עצירה",
+      "b": "⁦V/a.⁩"
+    }
+  ]
+}

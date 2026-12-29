@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "En vuelo nivelado, el empuje requerido es igual…",
+      "opts": [
+        "al peso",
+        "a la potencia",
+        "a la sustentación",
+        "a la resistencia"
+      ],
+      "ok": 3,
+      "why": "Las fuerzas horizontales se equilibran.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "A lo largo de la curva de empuje requerido, la resistencia parásita crece como…",
+      "opts": [
+        "1/V²",
+        "V²",
+        "√V",
+        "V³"
+      ],
+      "ok": 1,
+      "why": "Es ½ρV²SC<sub>D0</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "Con peso fijo, la resistencia inducida en vuelo nivelado cambia con la velocidad como…",
+      "opts": [
+        "una constante",
+        "V",
+        "V²",
+        "1/V²"
+      ],
+      "ok": 3,
+      "why": "Es 2KW²/(ρV²S).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "A la velocidad de mínima resistencia, las resistencias inducida y parásita son…",
+      "opts": [
+        "en la razón de 1 a 3",
+        "iguales",
+        "en la razón de 3 a 1",
+        "nulas las dos"
+      ],
+      "ok": 1,
+      "why": "Es también la condición de (L/D)max.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "A la velocidad de mínima potencia, la resistencia inducida es…",
+      "opts": [
+        "nula",
+        "igual a la resistencia parásita",
+        "tres veces la resistencia parásita",
+        "un tercio de la resistencia parásita"
+      ],
+      "ok": 2,
+      "why": "Minimizar la resistencia por la velocidad desplaza el equilibrio hacia velocidades más bajas.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "¿Qué fracción aproximada de V<sub>md</sub> es V<sub>mp</sub>?",
+      "opts": [
+        "0.87",
+        "0.50",
+        "0.76",
+        "1.32"
+      ],
+      "ok": 2,
+      "why": "3^(−¼) = 0.760.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "A V<sub>mp</sub>, ¿qué fracción de (L/D)max es L/D?",
+      "opts": [
+        "0.866",
+        "0.500",
+        "0.760",
+        "1.000"
+      ],
+      "ok": 0,
+      "why": "Es √3/2 con una polar parabólica.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "Un avión tiene 40 kN de resistencia a 100 m/s. La potencia requerida es…",
+      "opts": [
+        "40 MW",
+        "4.0 MW",
+        "2.5 MW",
+        "0.4 MW"
+      ],
+      "ok": 1,
+      "why": "P = DV = 40 000 × 100 = 4 000 000 W.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "Si el peso baja al 81 % a la misma altitud, V<sub>md</sub> pasa a ser…",
+      "opts": [
+        "el 66 % de su valor anterior",
+        "el 81 % de su valor anterior",
+        "el 110 % de su valor anterior",
+        "el 90 % de su valor anterior"
+      ],
+      "ok": 3,
+      "why": "V<sub>md</sub> va como √W, y √0.81 = 0.90.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "Ascender hasta donde σ = 0.25 multiplica la V<sub>md</sub> verdadera por…",
+      "opts": [
+        "4",
+        "1/2",
+        "1",
+        "2"
+      ],
+      "ok": 3,
+      "why": "La velocidad verdadera con el mismo C<sub>L</sub> va como 1/√σ.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "Con efectos de Mach pequeños, la resistencia mínima a 10 km comparada con la del nivel del mar con el mismo peso es…",
+      "opts": [
+        "la misma",
+        "nula",
+        "mucho mayor",
+        "mucho menor"
+      ],
+      "ok": 0,
+      "why": "D<sub>min</sub> = W/(L/D)max no contiene la densidad.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "La potencia mínima requerida en altitud, comparada con la del nivel del mar con el mismo peso, es…",
+      "opts": [
+        "la misma",
+        "menor",
+        "mayor",
+        "nula"
+      ],
+      "ok": 2,
+      "why": "La resistencia es la misma pero la velocidad verdadera es mayor.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "La mayor velocidad en vuelo nivelado se da donde…",
+      "opts": [
+        "el ala entra en pérdida",
+        "el empuje disponible iguala al requerido",
+        "la resistencia es mínima",
+        "la sustentación iguala a la resistencia"
+      ],
+      "ok": 1,
+      "why": "Por encima de esa velocidad, la resistencia supera al empuje disponible.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "¿Qué magnitud toma como constante con la velocidad un primer modelo de avión de hélice?¿qué magnitud como constante con la velocidad?",
+      "opts": [
+        "El coeficiente de sustentación",
+        "La resistencia",
+        "La potencia disponible",
+        "El empuje disponible"
+      ],
+      "ok": 2,
+      "why": "El empuje es entonces P/V y baja al aumentar la velocidad.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "Una hélice da 90 kW de potencia de empuje a 45 m/s. Su empuje es…",
+      "opts": [
+        "20 000 N",
+        "4050 N",
+        "500 N",
+        "2000 N"
+      ],
+      "ok": 3,
+      "why": "T = P/V = 90 000/45 = 2000 N.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "En el lado de baja velocidad de la curva de resistencia (segundo régimen), frenar con empuje fijo hace que el avión…",
+      "opts": [
+        "pierda toda la resistencia inducida",
+        "se frene todavía más",
+        "ascienda de forma estacionaria",
+        "vuelva a su velocidad anterior"
+      ],
+      "ok": 1,
+      "why": "La resistencia aumenta al bajar la velocidad, así que el error de velocidad crece.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "Duplicar el coeficiente de resistencia a sustentación nula desplaza V<sub>md</sub>…",
+      "opts": [
+        "a una velocidad mayor",
+        "a ninguna parte",
+        "a una velocidad menor",
+        "por encima de V<sub>max</sub>"
+      ],
+      "ok": 2,
+      "why": "V<sub>md</sub> va como (K/C<sub>D0</sub>)^¼.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "Los diseños de flujo laminar bajan el empuje requerido sobre todo al reducir…",
+      "opts": [
+        "C<sub>D0</sub>",
+        "C<sub>Lmax</sub>",
+        "al peso",
+        "la velocidad del sonido"
+      ],
+      "ok": 0,
+      "why": "Las capas límite laminares tienen menos fricción.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "Un reactor vuela a V<sub>md</sub>. Su flujo de combustible, con c constante, es…",
+      "opts": [
+        "el menor en vuelo nivelado",
+        "nula",
+        "independiente de la resistencia",
+        "el mayor en vuelo nivelado"
+      ],
+      "ok": 0,
+      "why": "El flujo de combustible es cT, y T = D es mínimo a V<sub>md</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje y potencia requeridos",
+      "q": "¿Qué velocidad importa más para un avión de hélice que debe permanecer en el aire el mayor tiempo?",
+      "opts": [
+        "V<sub>mp</sub>",
+        "La velocidad de pérdida",
+        "V<sub>md</sub>",
+        "V<sub>max</sub>"
+      ],
+      "ok": 0,
+      "why": "El flujo de combustible de un avión de hélice sigue a la potencia, que es mínima a V<sub>mp</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Empuje requerido",
+      "b": "Igual a la resistencia en vuelo nivelado."
+    },
+    {
+      "f": "Parte parásita de la resistencia",
+      "b": "½ρV²SC<sub>D0</sub>, que crece como V²."
+    },
+    {
+      "f": "Parte inducida de la resistencia",
+      "b": "2KW²/(ρV²S), que baja como 1/V²."
+    },
+    {
+      "f": "Velocidad de mínima resistencia",
+      "b": "V<sub>md</sub> = √(2W/(ρS)) (K/C<sub>D0</sub>)^¼."
+    },
+    {
+      "f": "Velocidad de mínima potencia",
+      "b": "V<sub>mp</sub> = V<sub>md</sub>/3^¼ = 0.760V<sub>md</sub>."
+    },
+    {
+      "f": "L/D a V<sub>mp</sub>",
+      "b": "0.866 de (L/D)max."
+    },
+    {
+      "f": "Reparto de la resistencia a V<sub>mp</sub>",
+      "b": "La resistencia inducida es tres veces la parásita."
+    },
+    {
+      "f": "Potencia requerida",
+      "b": "P<sub>R</sub> = T<sub>R</sub> V."
+    },
+    {
+      "f": "V<sub>md</sub> y el peso",
+      "b": "V<sub>md</sub> va como √W."
+    },
+    {
+      "f": "V<sub>md</sub> y la altitud",
+      "b": "La V<sub>md</sub> verdadera va como 1/√σ."
+    },
+    {
+      "f": "Resistencia mínima y altitud",
+      "b": "No cambia con el mismo peso, si los efectos de Mach son pequeños."
+    },
+    {
+      "f": "Potencia mínima y altitud",
+      "b": "Va como 1/√σ, así que aumenta."
+    },
+    {
+      "f": "Modelo simple de un reactor",
+      "b": "Empuje constante con la velocidad, que baja con la densidad."
+    },
+    {
+      "f": "Modelo simple de una hélice",
+      "b": "Potencia constante con la velocidad, así que T = P/V."
+    },
+    {
+      "f": "Mayor velocidad en vuelo nivelado",
+      "b": "Donde el empuje disponible iguala al requerido."
+    },
+    {
+      "f": "Segundo régimen de vuelo",
+      "b": "Velocidades por debajo de V<sub>md</sub>, donde frenar aumenta la resistencia."
+    },
+    {
+      "f": "Estabilidad de velocidad",
+      "b": "Por encima de V<sub>md</sub>, con empuje fijo, un pequeño cambio de velocidad tiende a corregirse solo."
+    },
+    {
+      "f": "V<sub>md</sub> del avión comercial de ejemplo al nivel del mar",
+      "b": "109.6 m/s."
+    },
+    {
+      "f": "V<sub>mp</sub> del avión comercial de ejemplo al nivel del mar",
+      "b": "83.3 m/s."
+    },
+    {
+      "f": "El flujo laminar en esta unidad",
+      "b": "Reduce C<sub>D0</sub>, así que reduce el empuje requerido."
+    }
+  ]
+}

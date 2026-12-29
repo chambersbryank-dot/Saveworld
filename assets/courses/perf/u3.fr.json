@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "En palier, la poussée nécessaire est égale…",
+      "opts": [
+        "au poids",
+        "à la puissance",
+        "à la portance",
+        "à la traînée"
+      ],
+      "ok": 3,
+      "why": "Les forces horizontales s’équilibrent.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "Le long de la courbe de poussée nécessaire, la traînée parasite croît comme…",
+      "opts": [
+        "1/V²",
+        "V²",
+        "√V",
+        "V³"
+      ],
+      "ok": 1,
+      "why": "Elle vaut ½ρV²SC<sub>D0</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "À poids constant, la traînée induite en palier varie avec la vitesse comme…",
+      "opts": [
+        "une constante",
+        "V",
+        "V²",
+        "1/V²"
+      ],
+      "ok": 3,
+      "why": "Elle vaut 2KW²/(ρV²S).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "À la vitesse de traînée minimale, les traînées induite et parasite sont…",
+      "opts": [
+        "dans le rapport de 1 à 3",
+        "égales",
+        "dans le rapport de 3 à 1",
+        "nulles toutes les deux"
+      ],
+      "ok": 1,
+      "why": "C’est aussi la condition de (L/D)max.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "À la vitesse de puissance minimale, la traînée induite est…",
+      "opts": [
+        "nulle",
+        "égale à la traînée parasite",
+        "trois fois la traînée parasite",
+        "un tiers de la traînée parasite"
+      ],
+      "ok": 2,
+      "why": "Minimiser la traînée multipliée par la vitesse déplace l’équilibre vers les basses vitesses.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "V<sub>mp</sub> représente environ quelle fraction de V<sub>md</sub> ?",
+      "opts": [
+        "0.87",
+        "0.50",
+        "0.76",
+        "1.32"
+      ],
+      "ok": 2,
+      "why": "3^(−¼) = 0.760.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "À V<sub>mp</sub>, quelle fraction de (L/D)max vaut L/D ?",
+      "opts": [
+        "0.866",
+        "0.500",
+        "0.760",
+        "1.000"
+      ],
+      "ok": 0,
+      "why": "Elle vaut √3/2 avec une polaire parabolique.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "Un avion a 40 kN de traînée à 100 m/s. La puissance nécessaire est…",
+      "opts": [
+        "40 MW",
+        "4.0 MW",
+        "2.5 MW",
+        "0.4 MW"
+      ],
+      "ok": 1,
+      "why": "P = DV = 40 000 × 100 = 4 000 000 W.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "Si le poids tombe à 81 % à la même altitude, V<sub>md</sub> devient…",
+      "opts": [
+        "66 % de son ancienne valeur",
+        "81 % de son ancienne valeur",
+        "110 % de son ancienne valeur",
+        "90 % de son ancienne valeur"
+      ],
+      "ok": 3,
+      "why": "V<sub>md</sub> varie comme √W, et √0.81 = 0.90.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "Monter jusqu’à σ = 0.25 multiplie la V<sub>md</sub> vraie par…",
+      "opts": [
+        "4",
+        "1/2",
+        "1",
+        "2"
+      ],
+      "ok": 3,
+      "why": "À C<sub>L</sub> égal, la vitesse vraie varie comme 1/√σ.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "Si les effets de Mach sont faibles, la traînée minimale à 10 km, comparée à celle au niveau de la mer pour le même poids, est…",
+      "opts": [
+        "la même",
+        "nulle",
+        "beaucoup plus grande",
+        "beaucoup plus petite"
+      ],
+      "ok": 0,
+      "why": "D<sub>min</sub> = W/(L/D)max ne contient pas la masse volumique.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "La puissance minimale nécessaire en altitude, comparée à celle au niveau de la mer pour le même poids, est…",
+      "opts": [
+        "la même",
+        "plus faible",
+        "plus élevée",
+        "nulle"
+      ],
+      "ok": 2,
+      "why": "La traînée est la même mais la vitesse vraie est plus élevée.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "La vitesse maximale en palier est celle où…",
+      "opts": [
+        "l’aile décroche",
+        "la poussée disponible égale la poussée nécessaire",
+        "la traînée est minimale",
+        "la portance égale la traînée"
+      ],
+      "ok": 1,
+      "why": "Au-delà de cette vitesse, la traînée dépasse la poussée disponible.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "Un premier modèle d’avion à hélice prend quelle grandeur comme constante avec la vitesse ?",
+      "opts": [
+        "Le coefficient de portance",
+        "La traînée",
+        "La puissance disponible",
+        "La poussée disponible"
+      ],
+      "ok": 2,
+      "why": "La poussée est alors P/V et diminue quand la vitesse augmente.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "Une hélice fournit 90 kW de puissance de poussée à 45 m/s. Sa poussée est…",
+      "opts": [
+        "20 000 N",
+        "4050 N",
+        "500 N",
+        "2000 N"
+      ],
+      "ok": 3,
+      "why": "T = P/V = 90 000/45 = 2000 N.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "Du côté gauche de la courbe de traînée (au second régime), ralentir à poussée constante fait que l’avion…",
+      "opts": [
+        "perde toute traînée induite",
+        "ralentisse encore",
+        "monte régulièrement",
+        "revienne à son ancienne vitesse"
+      ],
+      "ok": 1,
+      "why": "La traînée augmente quand la vitesse baisse : l’écart de vitesse s’accroît.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "Doubler le coefficient de traînée à portance nulle déplace V<sub>md</sub>…",
+      "opts": [
+        "vers une vitesse plus élevée",
+        "nulle part",
+        "vers une vitesse plus faible",
+        "au-dessus de V<sub>max</sub>"
+      ],
+      "ok": 2,
+      "why": "V<sub>md</sub> varie comme (K/C<sub>D0</sub>)^¼.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "Les profils laminaires réduisent la poussée nécessaire surtout en diminuant…",
+      "opts": [
+        "C<sub>D0</sub>",
+        "C<sub>Lmax</sub>",
+        "au poids",
+        "la vitesse du son"
+      ],
+      "ok": 0,
+      "why": "Les couches limites laminaires ont moins de frottement.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "Un avion à réaction vole à V<sub>md</sub>. À c constante, son débit de carburant est…",
+      "opts": [
+        "le plus faible possible en palier",
+        "nulle",
+        "indépendant de la traînée",
+        "le plus fort possible en palier"
+      ],
+      "ok": 0,
+      "why": "Le débit de carburant est cT, et T = D est minimale à V<sub>md</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée et puissance nécessaires",
+      "q": "Quelle vitesse compte le plus pour un avion à hélice qui doit rester en l’air le plus longtemps ?",
+      "opts": [
+        "V<sub>mp</sub>",
+        "La vitesse de décrochage",
+        "V<sub>md</sub>",
+        "V<sub>max</sub>"
+      ],
+      "ok": 0,
+      "why": "Le débit de carburant d’un avion à hélice suit la puissance, minimale à V<sub>mp</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Poussée nécessaire",
+      "b": "Égale à la traînée en palier."
+    },
+    {
+      "f": "Partie parasite de la traînée",
+      "b": "½ρV²SC<sub>D0</sub>, qui croît comme V²."
+    },
+    {
+      "f": "Partie induite de la traînée",
+      "b": "2KW²/(ρV²S), qui décroît comme 1/V²."
+    },
+    {
+      "f": "Vitesse de traînée minimale",
+      "b": "V<sub>md</sub> = √(2W/(ρS)) (K/C<sub>D0</sub>)^¼."
+    },
+    {
+      "f": "Vitesse de puissance minimale",
+      "b": "V<sub>mp</sub> = V<sub>md</sub>/3^¼ = 0.760V<sub>md</sub>."
+    },
+    {
+      "f": "L/D à V<sub>mp</sub>",
+      "b": "0.866 de (L/D)max."
+    },
+    {
+      "f": "Répartition de la traînée à V<sub>mp</sub>",
+      "b": "La traînée induite vaut trois fois la traînée parasite."
+    },
+    {
+      "f": "Puissance nécessaire",
+      "b": "P<sub>R</sub> = T<sub>R</sub> V."
+    },
+    {
+      "f": "V<sub>md</sub> et le poids",
+      "b": "V<sub>md</sub> varie comme √W."
+    },
+    {
+      "f": "V<sub>md</sub> et l’altitude",
+      "b": "La V<sub>md</sub> vraie varie comme 1/√σ."
+    },
+    {
+      "f": "Traînée minimale et altitude",
+      "b": "Inchangée à poids égal, si les effets de Mach sont faibles."
+    },
+    {
+      "f": "Puissance minimale et altitude",
+      "b": "Varie comme 1/√σ : elle augmente donc."
+    },
+    {
+      "f": "Modèle simple d’un réacteur",
+      "b": "Poussée constante avec la vitesse, décroissante avec la masse volumique."
+    },
+    {
+      "f": "Modèle simple d’une hélice",
+      "b": "Puissance constante avec la vitesse, donc T = P/V."
+    },
+    {
+      "f": "Vitesse maximale en palier",
+      "b": "Là où la poussée disponible égale la poussée nécessaire."
+    },
+    {
+      "f": "Second régime de vol",
+      "b": "Vitesses inférieures à V<sub>md</sub>, où ralentir augmente la traînée."
+    },
+    {
+      "f": "Stabilité de vitesse",
+      "b": "Au-dessus de V<sub>md</sub>, à poussée constante, un petit écart de vitesse tend à se corriger de lui-même."
+    },
+    {
+      "f": "V<sub>md</sub> de l’avion de ligne d’exemple au niveau de la mer",
+      "b": "109.6 m/s."
+    },
+    {
+      "f": "V<sub>mp</sub> de l’avion de ligne d’exemple au niveau de la mer",
+      "b": "83.3 m/s."
+    },
+    {
+      "f": "L’écoulement laminaire dans cette unité",
+      "b": "Réduit C<sub>D0</sub>, donc réduit la poussée nécessaire."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "في الطيران الأفقي المستقر، والدفع على امتداد المسار…",
+      "opts": [
+        "⁦L = T⁩ و⁦W = D⁩",
+        "⁦L = W⁩ و⁦T = D⁩",
+        "⁦L = 2W⁩ و⁦T = 2D⁩",
+        "⁦L = D⁩ و⁦T = W⁩"
+      ],
+      "ok": 1,
+      "why": "لا شيء يتسارع، فتتوازن القوى في كل اتجاه.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "في ⁦C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>²⁩، الحد ⁦KC<sub>L</sub>²⁩ هو…",
+      "opts": [
+        "السحب المستحث",
+        "السحب عند رفع صفري",
+        "احتكاك السطح",
+        "السحب الموجي"
+      ],
+      "ok": 0,
+      "why": "إنه الجزء الذي يزداد مع مربع الرفع.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "في القطبية المكافئية، تتحقق ⁦(L/D)max⁩ حيث…",
+      "opts": [
+        "⁦KC<sub>L</sub>² = 3C<sub>D0</sub>⁩",
+        "⁦C<sub>L</sub> = C<sub>Lmax</sub>⁩",
+        "⁦C<sub>L</sub> = 0⁩",
+        "⁦KC<sub>L</sub>² = C<sub>D0</sub>⁩"
+      ],
+      "ok": 3,
+      "why": "مساواة مشتقة ⁦C<sub>D</sub>/C<sub>L</sub>⁩ بالصفر تجعل الجزأين متساويين.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "عند ⁦(L/D)max⁩، يساوي معامل السحب الكلي…",
+      "opts": [
+        "⁦C<sub>D0</sub>⁩",
+        "⁦4C<sub>D0</sub>⁩",
+        "⁦2C<sub>D0</sub>⁩",
+        "⁦3C<sub>D0</sub>⁩"
+      ],
+      "ok": 2,
+      "why": "يتساوى هناك الجزآن الطفيلي والمستحث.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "مع ⁦C<sub>D0</sub> = 0.025⁩ و⁦K = 0.04⁩، تكون ⁦(L/D)max⁩ نحو…",
+      "opts": [
+        "⁦31.6⁩",
+        "⁦7.9⁩",
+        "⁦15.8⁩",
+        "⁦25.0⁩"
+      ],
+      "ok": 2,
+      "why": "⁦1/(2 × √(0.04 × 0.025)) = 15.81.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "مع ⁦C<sub>D0</sub> = 0.018⁩ و⁦K = 0.05⁩، يكون C<sub>L</sub> لأفضل ⁦L/D⁩…",
+      "opts": [
+        "⁦0.36⁩",
+        "⁦0.90⁩",
+        "⁦0.60⁩",
+        "⁦1.67⁩"
+      ],
+      "ok": 2,
+      "why": "⁦√(0.018/0.05) = 0.60.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "طائرة وزنها ⁦300 kN⁩ لها ⁦(L/D)max = 15⁩. أقل سحب لها في الطيران الأفقي هو…",
+      "opts": [
+        "⁦20 kN⁩",
+        "⁦4500 kN⁩",
+        "⁦45 kN⁩",
+        "⁦15 kN⁩"
+      ],
+      "ok": 0,
+      "why": "⁦D = W/(L/D) = 300/15 = 20 kN.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "مضاعفة نسبة الباع مع ثبات e تضرب K في…",
+      "opts": [
+        "⁦1/2⁩",
+        "⁦2⁩",
+        "⁦1/4⁩",
+        "⁦4⁩"
+      ],
+      "ok": 0,
+      "why": "⁦K = 1/(πeAR).⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "لماذا أجنحة الطائرات الشراعية طويلة ورفيعة؟",
+      "opts": [
+        "نسبة الباع الكبيرة تخفض الوزن",
+        "الجناح الرفيع لا يمكن أن ينهار أبدًا",
+        "الجناح الطويل يزيل احتكاك السطح",
+        "نسبة الباع الكبيرة تخفض السحب المستحث"
+      ],
+      "ok": 3,
+      "why": "تطير الطائرات الشراعية عند C<sub>L</sub> مرتفع نسبيًا، حيث يكون السحب المستحث أهم ما يكون.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "عند وزن وارتفاع ومساحة جناح معينة، يتطلب الطيران الأبطأ…",
+      "opts": [
+        "C<sub>L</sub> صفريًا",
+        "C<sub>L</sub> أقل",
+        "C<sub>L</sub> نفسه",
+        "C<sub>L</sub> أعلى"
+      ],
+      "ok": 3,
+      "why": "⁦C<sub>L</sub> = W/(qS)⁩، وq يقل مع V².",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "طائرة لها ⁦W = 200 kN⁩ و⁦S = 50 m²⁩ و⁦q = 8 kPa⁩. قيمة C<sub>L</sub> لها في الطيران الأفقي هي…",
+      "opts": [
+        "⁦2.00⁩",
+        "⁦0.50⁩",
+        "⁦0.80⁩",
+        "⁦0.25⁩"
+      ],
+      "ok": 1,
+      "why": "⁦200,000/(8000 × 50) = 0.50.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "أي تغيير يخفض C<sub>D0</sub>؟",
+      "opts": [
+        "وقود أكثر في الخزانات",
+        "زاوية هجوم أكبر",
+        "أسطح أنعم وأغطية انسيابية",
+        "معامل رفع أعلى"
+      ],
+      "ok": 2,
+      "why": "C<sub>D0</sub> هو معامل السحب عند رفع صفري، ومعظمه احتكاك وسحب شكل.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "يكون معامل كفاءة أوزوالد e في قطبية السحب عادةً…",
+      "opts": [
+        "سالبًا",
+        "أقل من 1",
+        "أكبر من AR",
+        "2 تمامًا"
+      ],
+      "ok": 1,
+      "why": "تضيف الأجنحة والأبدان الحقيقية سحبًا مرتبطًا بالرفع أكثر من الحالة المثالية.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "تطير طائرة عند نصف معامل الرفع الخاص بأفضل ⁦L/D⁩. مقارنةً بالسحب الطفيلي، يكون سحبها المستحث…",
+      "opts": [
+        "ربعه",
+        "نصفه",
+        "أربعة أضعافه",
+        "ضعفه"
+      ],
+      "ok": 0,
+      "why": "يتناسب السحب المستحث مع ⁦C<sub>L</sub>²⁩، ويتساوى الاثنان عند ⁦C<sub>L</sub>*⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "مع ⁦C<sub>L</sub> = 0.4⁩ و⁦C<sub>D</sub> = 0.025⁩، تكون ⁦L/D⁩…",
+      "opts": [
+        "⁦16⁩",
+        "⁦0.01⁩",
+        "⁦62.5⁩",
+        "⁦10⁩"
+      ],
+      "ok": 0,
+      "why": "⁦0.4/0.025 = 16.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "تكون القطبية المكافئية أقل موثوقية…",
+      "opts": [
+        "عند سرعة أفضل ⁦L/D⁩",
+        "قرب الانهيار وقرب ماخ 1",
+        "في الطيران الطوافي بعيدًا عن الانهيار",
+        "في تدفق أملس ملتصق"
+      ],
+      "ok": 1,
+      "why": "الانفصال قرب الانهيار والسحب الموجي قرب ماخ 1 ليسا في النموذج.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "لطائرة معينة في الطيران الأفقي، أهم ما تعتمد عليه ⁦L/D⁩ هو…",
+      "opts": [
+        "زمن البقاء في الجو",
+        "لونها",
+        "صانع المحرك",
+        "معامل رفعها"
+      ],
+      "ok": 3,
+      "why": "تؤثر السرعة والوزن والارتفاع جميعًا من خلال C<sub>L</sub>، عدا تأثيرات ماخ ورينولدز.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "خفض كل من C<sub>D0</sub> وK إلى النصف يضرب ⁦(L/D)max⁩ في…",
+      "opts": [
+        "⁦1/2⁩",
+        "⁦2⁩",
+        "⁦√2⁩",
+        "⁦4⁩"
+      ],
+      "ok": 1,
+      "why": "تتناسب ⁦(L/D)max⁩ مع ⁦1/√(KC<sub>D0</sub>)⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "يهدف الجناح المدعم بدعامة إلى رفع ⁦(L/D)max⁩ أساسًا…",
+      "opts": [
+        "برفع سرعة الانهيار",
+        "بزيادة وزن الجناح",
+        "بإلغاء الحاجة إلى الرفع",
+        "بخفض K بباع أطول"
+      ],
+      "ok": 3,
+      "why": "تحمل الدعامة جزءًا من الحمل، فيصبح الجناح الأطول والأرفع عمليًا.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "القوى في الطيران وقطبية السحب",
+      "q": "جناح له ⁦e = 0.8⁩ و⁦AR = 10⁩. قيمة K نحو…",
+      "opts": [
+        "⁦0.127⁩",
+        "⁦0.080⁩",
+        "⁦0.040⁩",
+        "⁦0.400⁩"
+      ],
+      "ok": 2,
+      "why": "⁦1/(π × 0.8 × 10) = 0.0398.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    }
+  ],
+  "cards": [
+    {
+      "f": "توازن الطيران الأفقي",
+      "b": "⁦L = W⁩ و⁦T = D⁩."
+    },
+    {
+      "f": "C<sub>L</sub> في الطيران الأفقي",
+      "b": "⁦C<sub>L</sub> = W/(qS).⁩"
+    },
+    {
+      "f": "قطبية السحب المكافئية",
+      "b": "⁦C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>².⁩"
+    },
+    {
+      "f": "⁦C<sub>D0</sub>⁩",
+      "b": "معامل السحب عند رفع صفري: الاحتكاك وسحب الشكل."
+    },
+    {
+      "f": "معامل السحب المستحث K",
+      "b": "⁦K = 1/(πeAR).⁩"
+    },
+    {
+      "f": "شرط ⁦(L/D)max⁩",
+      "b": "يساوي السحب المستحث السحب الطفيلي."
+    },
+    {
+      "f": "C<sub>L</sub> لأفضل ⁦L/D⁩",
+      "b": "⁦C<sub>L</sub>* = √(C<sub>D0</sub>/K).⁩"
+    },
+    {
+      "f": "C<sub>D</sub> عند أفضل ⁦L/D⁩",
+      "b": "⁦2C<sub>D0</sub>.⁩"
+    },
+    {
+      "f": "صيغة ⁦(L/D)max⁩",
+      "b": "⁦1/(2√(KC<sub>D0</sub>)).⁩"
+    },
+    {
+      "f": "أقل سحب في الطيران الأفقي",
+      "b": "⁦D<sub>min</sub> = W/(L/D)max.⁩"
+    },
+    {
+      "f": "الضغط الديناميكي",
+      "b": "⁦q = ½ρV².⁩"
+    },
+    {
+      "f": "كفاءة أوزوالد e",
+      "b": "معامل يكون عادةً دون 1، ويبين مدى قرب السحب المرتبط بالرفع من الحالة المثالية."
+    },
+    {
+      "f": "نسبة الباع",
+      "b": "مربع الباع مقسومًا على مساحة الجناح."
+    },
+    {
+      "f": "مضاعفة AR عند ثبات e",
+      "b": "تخفض K إلى النصف وتضرب ⁦(L/D)max⁩ في √2."
+    },
+    {
+      "f": "أين تخفق القطبية المكافئية",
+      "b": "قرب الانهيار وفي ازدياد السحب عبر الصوتي."
+    },
+    {
+      "f": "⁦(L/D)max⁩ لطائرة الركاب المثال",
+      "b": "16.67 عند ⁦C<sub>L</sub> = 0.667⁩."
+    },
+    {
+      "f": "أقل سحب لطائرة الركاب المثال",
+      "b": "⁦35.3 kN.⁩"
+    },
+    {
+      "f": "ما الذي تقيسه ⁦L/D⁩",
+      "b": "الكفاءة الديناميكية الهوائية."
+    },
+    {
+      "f": "أسرع من أفضل ⁦L/D⁩",
+      "b": "يغلب السحب الطفيلي."
+    },
+    {
+      "f": "أبطأ من أفضل ⁦L/D⁩",
+      "b": "يغلب السحب المستحث."
+    }
+  ]
+}

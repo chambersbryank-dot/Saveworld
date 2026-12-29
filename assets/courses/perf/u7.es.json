@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "La velocidad de pérdida en vuelo nivelado es…",
+      "opts": [
+        "W/(ρSC<sub>Lmax</sub>)",
+        "2W/(ρSC<sub>Lmax</sub>)",
+        "√(2W/(ρSC<sub>Lmax</sub>))",
+        "√(ρSC<sub>Lmax</sub>/(2W))"
+      ],
+      "ok": 2,
+      "why": "Es L = W resuelta para V con el mayor coeficiente de sustentación.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "Con W = 80 kN, S = 40 m², C<sub>Lmax</sub> = 2.0 y ρ = 1.225 kg/m³, V<sub>s</sub> es de unos…",
+      "opts": [
+        "80 m/s",
+        "40 m/s",
+        "57 m/s",
+        "29 m/s"
+      ],
+      "ok": 1,
+      "why": "√(2 × 80 000/(1.225 × 40 × 2.0)) = 40.4 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "En este curso, la velocidad de despegue se toma como unos…",
+      "opts": [
+        "2.0V<sub>s</sub>",
+        "1.5V<sub>s</sub>",
+        "1.0V<sub>s</sub>",
+        "1.2V<sub>s</sub>"
+      ],
+      "ok": 3,
+      "why": "Deja un margen sobre la pérdida.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "Con el empuje fijo y mucho mayor que la resistencia, la carrera de despegue crece con el peso como…",
+      "opts": [
+        "W³",
+        "W",
+        "√W",
+        "W²"
+      ],
+      "ok": 3,
+      "why": "Más peso aumenta la velocidad de despegue y reduce la aceleración.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "Un avión un 10 % más pesado con el mismo empuje necesita una carrera más larga en alrededor de…",
+      "opts": [
+        "5 %",
+        "21 %",
+        "10 %",
+        "33 %"
+      ],
+      "ok": 1,
+      "why": "1.10² = 1.21.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "Un C<sub>Lmax</sub> mayor gracias a los flaps acorta la carrera porque…",
+      "opts": [
+        "la velocidad de despegue es menor",
+        "el peso es menor",
+        "el aire es más denso",
+        "el empuje es mayor"
+      ],
+      "ok": 0,
+      "why": "s<sub>g</sub> va como 1/C<sub>Lmax</sub> en la estimación simple.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "¿Por qué no usar siempre los flaps de aterrizaje completos para despegar?",
+      "opts": [
+        "Su resistencia adicional perjudica la aceleración y el ascenso",
+        "Reducen el mayor coeficiente de sustentación",
+        "Hacen el avión demasiado pesado",
+        "Aumentan la velocidad de pérdida"
+      ],
+      "ok": 0,
+      "why": "La posición de flaps de despegue es un compromiso entre sustentación y resistencia.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "En la estimación simple, duplicar el empuje medio multiplica la carrera por…",
+      "opts": [
+        "1/√2",
+        "1/4",
+        "2",
+        "1/2"
+      ],
+      "ok": 3,
+      "why": "s<sub>g</sub> va como 1/T.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "Si la densidad baja al 90 % y el empuje no cambia, la carrera pasa a ser…",
+      "opts": [
+        "1.23 veces mayor",
+        "1.05 veces mayor",
+        "0.90 veces la anterior",
+        "1.11 veces mayor"
+      ],
+      "ok": 3,
+      "why": "1/0.90 = 1.11.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "Para un reactor cuyo empuje baja con la densidad, un aeropuerto elevado alarga el despegue…",
+      "opts": [
+        "solo por la mayor velocidad de despegue",
+        "nada, porque el peso es el mismo",
+        "solo por el menor empuje",
+        "por partida doble: mayor velocidad y menos empuje"
+      ],
+      "ok": 3,
+      "why": "La densidad actúa a través de V<sub>LOF</sub>² y a través de T.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "Con viento de cola en el despegue, la velocidad sobre el suelo en el momento de despegar es…",
+      "opts": [
+        "menor que la velocidad respecto al aire",
+        "igual a la velocidad respecto al aire",
+        "mayor que la velocidad respecto al aire",
+        "nula"
+      ],
+      "ok": 2,
+      "why": "El ala necesita la misma velocidad respecto al aire, así que las ruedas deben rodar más rápido.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "V₁ es la velocidad…",
+      "opts": [
+        "antes de la cual debe iniciarse la primera acción para parar",
+        "a la que las ruedas dejan el suelo",
+        "a la que el ala entra en pérdida con los flaps recogidos",
+        "del mejor régimen de ascenso"
+      ],
+      "ok": 0,
+      "why": "Después de V₁ se continúa el despegue aunque falle un motor.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "En la longitud de pista compensada, la distancia para parar tras un fallo de motor en V₁ es igual a…",
+      "opts": [
+        "la distancia de aterrizaje normal",
+        "la mitad de la pista",
+        "la distancia para continuar hasta la altura del obstáculo",
+        "la distancia para ascender hasta el crucero"
+      ],
+      "ok": 2,
+      "why": "Aceleración-parada y aceleración-despegue son iguales.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "Una pista cuesta arriba hace la carrera…",
+      "opts": [
+        "igual",
+        "nula",
+        "más larga",
+        "más corta"
+      ],
+      "ok": 2,
+      "why": "Parte del empuje trabaja contra la gravedad.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "La distancia de despegue de un manual de vuelo suele incluir…",
+      "opts": [
+        "el rodaje hasta la pista",
+        "la carrera y el ascenso hasta la altura de un obstáculo",
+        "solo la carrera",
+        "el ascenso hasta la altitud de crucero"
+      ],
+      "ok": 1,
+      "why": "La parte en el aire sobre el obstáculo puede ser una fracción grande.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "Un avión despega a 60 m/s con una aceleración media de 2.4 m/s². Su carrera es de…",
+      "opts": [
+        "25 m",
+        "750 m",
+        "144 m",
+        "1500 m"
+      ],
+      "ok": 1,
+      "why": "60²/(2 × 2.4) = 750 m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "¿Qué deja fuera la estimación 1.44W²/(gρSC<sub>Lmax</sub>T)?",
+      "opts": [
+        "El peso del avión",
+        "La densidad del aire",
+        "La resistencia y la fricción de rodadura",
+        "La superficie alar"
+      ],
+      "ok": 2,
+      "why": "Por eso da una carrera demasiado corta.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "Los slats y los flaps se llaman dispositivos hipersustentadores porque…",
+      "opts": [
+        "aumentan el alargamiento",
+        "aumentan C<sub>Lmax</sub>",
+        "aumentan el empuje",
+        "reducen C<sub>D0</sub>"
+      ],
+      "ok": 1,
+      "why": "Permiten que el ala alcance un coeficiente de sustentación mayor antes de la pérdida.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "¿De dónde sale el factor 1.44 de la estimación de la carrera?",
+      "opts": [
+        "De 1.2 al cuadrado",
+        "De la razón de calores específicos",
+        "De la mitad de 2.88 kN",
+        "De la densidad a 1500 m"
+      ],
+      "ok": 0,
+      "why": "V<sub>LOF</sub> = 1.2V<sub>s</sub>, y la distancia va con la velocidad al cuadrado.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el despegue",
+      "q": "¿Qué condición da la carrera de despegue más larga?",
+      "opts": [
+        "Pesado, calor, altura y viento de cola",
+        "Ligero, frío, baja altura y viento de frente",
+        "Pesado, frío, baja altura y viento de frente",
+        "Ligero, calor, baja altura y viento de frente"
+      ],
+      "ok": 0,
+      "why": "Cada una de las cuatro aumenta la velocidad sobre el suelo al despegar o reduce la aceleración.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fórmula de la velocidad de pérdida",
+      "b": "V<sub>s</sub> = √(2W/(ρSC<sub>Lmax</sub>))."
+    },
+    {
+      "f": "Velocidad de despegue en este curso",
+      "b": "V<sub>LOF</sub> ≈ 1.2V<sub>s</sub>."
+    },
+    {
+      "f": "Estimación de la carrera de despegue",
+      "b": "s<sub>g</sub> ≈ 1.44W²/(gρSC<sub>Lmax</sub>T)."
+    },
+    {
+      "f": "Lo que supone la estimación de la carrera",
+      "b": "Empuje mucho mayor que la resistencia y la fricción, pista horizontal, sin viento."
+    },
+    {
+      "f": "Carrera y peso",
+      "b": "Crece como W² con empuje fijo."
+    },
+    {
+      "f": "Carrera y densidad, empuje fijo",
+      "b": "Va como 1/ρ."
+    },
+    {
+      "f": "Carrera y densidad, empuje que baja con ρ",
+      "b": "Va como 1/ρ²."
+    },
+    {
+      "f": "Flaps en el despegue",
+      "b": "Aumentan C<sub>Lmax</sub> y reducen la velocidad de despegue, con resistencia adicional."
+    },
+    {
+      "f": "Viento de frente en el despegue",
+      "b": "Reduce la velocidad sobre el suelo al despegar, así que la carrera es más corta."
+    },
+    {
+      "f": "Viento de cola en el despegue",
+      "b": "Aumenta la velocidad sobre el suelo al despegar, así que la carrera es más larga."
+    },
+    {
+      "f": "V₁",
+      "b": "Velocidad de decisión: la última a la que se puede empezar a parar."
+    },
+    {
+      "f": "Pista compensada",
+      "b": "La distancia de aceleración-parada es igual a la de aceleración-despegue."
+    },
+    {
+      "f": "Pista cuesta arriba",
+      "b": "Carrera de despegue más larga."
+    },
+    {
+      "f": "Tramo en el aire",
+      "b": "Desde que despega hasta la altura del obstáculo."
+    },
+    {
+      "f": "Slats",
+      "b": "Partes móviles del borde de ataque que retrasan la pérdida."
+    },
+    {
+      "f": "Aceleración media en la estimación simple",
+      "b": "gT/W."
+    },
+    {
+      "f": "Velocidad de pérdida y peso",
+      "b": "Va como √W."
+    },
+    {
+      "f": "Velocidad de pérdida y flaps",
+      "b": "Va como 1/√C<sub>Lmax</sub>."
+    },
+    {
+      "f": "Carrera del avión comercial de ejemplo al nivel del mar",
+      "b": "801 m con 180 kN y C<sub>Lmax</sub> = 2.4."
+    },
+    {
+      "f": "El peor caso para despegar",
+      "b": "Pesado, calor, altura, cuesta arriba y viento de cola."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "Quelles trois valeurs au niveau de la mer définissent le point de départ de l’ISA ?",
+      "opts": [
+        "288.15 K, 98 000 Pa et 1.000 kg/m³",
+        "273.15 K, 100 000 Pa et 1.275 kg/m³",
+        "298.15 K, 101 325 Pa et 1.184 kg/m³",
+        "288.15 K, 101 325 Pa et 1.225 kg/m³"
+      ],
+      "ok": 3,
+      "why": "Ce sont 15 °C, une atmosphère standard et la masse volumique que donne p = ρRT.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "Dans l’ISA, la température à 4000 m est…",
+      "opts": [
+        "284.15 K",
+        "288.15 K",
+        "248.15 K",
+        "262.15 K"
+      ],
+      "ok": 3,
+      "why": "288.15 − 0.0065 × 4000 = 262.15 K.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "Entre 11 et 20 km dans l’ISA, la température…",
+      "opts": [
+        "reste à 216.65 K",
+        "descend jusqu’à environ 150 K",
+        "monte de 1 K par km",
+        "baisse de 6.5 K par km"
+      ],
+      "ok": 0,
+      "why": "Cette couche est isotherme ; la pression et la masse volumique y décroissent exponentiellement.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "Quelle grandeur suffit à fixer la vitesse du son dans l’air considéré comme un gaz parfait ?",
+      "opts": [
+        "la masse volumique",
+        "la température",
+        "l’humidité et le vent",
+        "la pression"
+      ],
+      "ok": 1,
+      "why": "a = √(γRT), et γ et R sont des constantes.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "Un anémomètre réagit à la différence entre…",
+      "opts": [
+        "la pression totale et la pression statique",
+        "la pression statique et la pression au niveau de la mer",
+        "la pression en cabine et la pression extérieure",
+        "la pression totale et zéro"
+      ],
+      "ok": 0,
+      "why": "Le tube de Pitot donne la pression totale et la prise statique la pression statique.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "Quelle vitesse est corrigée des erreurs d’instrument, de position et de compressibilité, mais pas de la masse volumique ?",
+      "opts": [
+        "Vitesse équivalente",
+        "Vitesse corrigée",
+        "Vitesse indiquée",
+        "Vitesse vraie"
+      ],
+      "ok": 0,
+      "why": "La vitesse vraie s’en déduit : V = EAS/√σ.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "À une altitude où σ = 0.25, une vitesse vraie de 200 m/s correspond à une vitesse équivalente de…",
+      "opts": [
+        "50 m/s",
+        "200 m/s",
+        "100 m/s",
+        "400 m/s"
+      ],
+      "ok": 2,
+      "why": "200 × √0.25 = 100 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "L’altitude-densité est l’altitude ISA où l’air a la même…",
+      "opts": [
+        "pression que l’air réel",
+        "masse volumique que l’air réel",
+        "vitesse du son que l’air réel",
+        "température que l’air réel"
+      ],
+      "ok": 1,
+      "why": "C’est l’altitude à laquelle l’avion « a l’impression » de voler.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "Sur un aérodrome donné, à pression donnée, une journée plus chaude rend l’altitude-densité…",
+      "opts": [
+        "plus élevée",
+        "plus basse",
+        "nulle",
+        "égale à l’altitude du terrain"
+      ],
+      "ok": 0,
+      "why": "L’air chaud est moins dense, comme l’air que l’on trouve plus haut dans l’ISA.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "Pourquoi une altitude-densité élevée allonge-t-elle le roulage au décollage ?",
+      "opts": [
+        "Les roues adhèrent moins à la piste",
+        "L’avion devient plus lourd dans l’air raréfié",
+        "La portance à une vitesse vraie donnée et la poussée diminuent toutes les deux",
+        "La vitesse du son devient trop faible"
+      ],
+      "ok": 2,
+      "why": "Une vitesse vraie d’envol plus élevée et une poussée plus faible ajoutent toutes deux de la distance.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "Un avion vole à 255 m/s là où a = 300 m/s. Son nombre de Mach est…",
+      "opts": [
+        "0.45",
+        "1.18",
+        "0.75",
+        "0.85"
+      ],
+      "ok": 3,
+      "why": "M = V/a = 255/300 = 0.85.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "Dans la troposphère, la masse volumique ISA varie comme (T/T₀) à la puissance…",
+      "opts": [
+        "5.26",
+        "4.26",
+        "1.40",
+        "3.50"
+      ],
+      "ok": 1,
+      "why": "L’exposant de la pression est 5.26. La masse volumique a une puissance de T en moins, car ρ = p/(RT).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "Si la pression statique est de 70 kPa et T = 260 K, la masse volumique de l’air sec est d’environ…",
+      "opts": [
+        "0.728 kg/m³",
+        "1.225 kg/m³",
+        "9.38 kg/m³",
+        "0.938 kg/m³"
+      ],
+      "ok": 3,
+      "why": "ρ = 70 000/(287 × 260) = 0.938 kg/m³.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "À la même pression et à la même température que l’air sec, l’air humide est…",
+      "opts": [
+        "deux fois plus dense",
+        "exactement aussi dense",
+        "un peu moins dense",
+        "un peu plus dense"
+      ],
+      "ok": 2,
+      "why": "Les molécules d’eau sont plus légères que les molécules d’azote et d’oxygène qu’elles remplacent.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "Par rapport à ½ρV², la mesure p₀ − p à M = 0.8 est…",
+      "opts": [
+        "nulle",
+        "la même",
+        "plus grande",
+        "plus petite"
+      ],
+      "ok": 2,
+      "why": "L’air se comprime en s’arrêtant : sa pression totale est plus élevée que ne le donne la formule des basses vitesses.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "À vitesse équivalente égale, qu’est-ce qui est le même à toute altitude ?",
+      "opts": [
+        "Le nombre de Mach",
+        "Vitesse vraie",
+        "La pression dynamique ½ρV²",
+        "La vitesse du son"
+      ],
+      "ok": 2,
+      "why": "L’EAS est définie de sorte que ½ρ₀(EAS)² = ½ρV².",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "La vitesse du son ISA à 11 km est d’environ 295 m/s. Au niveau de la mer, elle est d’environ…",
+      "opts": [
+        "340 m/s",
+        "400 m/s",
+        "270 m/s",
+        "295 m/s"
+      ],
+      "ok": 0,
+      "why": "√(1.4 × 287 × 288.15) = 340.3 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "Sur un aérodrome, l’altitude-pression égale l’altitude du terrain quand…",
+      "opts": [
+        "l’air y est complètement sec",
+        "la pression y égale la valeur ISA",
+        "il n’y a pas de vent sur la piste",
+        "la température y est de 0 °C"
+      ],
+      "ok": 1,
+      "why": "L’altitude-pression ne dépend que de la pression.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "Pourquoi les abaques de performances sont-ils donnés pour une atmosphère précisée ?",
+      "opts": [
+        "Le poids de l’avion dépend de la température",
+        "La pesanteur change d’un jour à l’autre",
+        "La surface alaire change avec l’altitude",
+        "La portance, la traînée et la poussée changent avec la masse volumique de l’air"
+      ],
+      "ok": 3,
+      "why": "Sans masse volumique précisée, un chiffre de décollage ou de montée n’a pas de sens clair.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "L’atmosphère standard, les vitesses et l’altitude-densité",
+      "q": "À 11 km dans l’ISA, la masse volumique représente environ quelle part de sa valeur au niveau de la mer ?",
+      "opts": [
+        "10 %",
+        "30 %",
+        "55 %",
+        "75 %"
+      ],
+      "ok": 1,
+      "why": "0.364/1.225 = 0.297.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Température ISA au niveau de la mer",
+      "b": "288.15 K (15 °C)."
+    },
+    {
+      "f": "Pression ISA au niveau de la mer",
+      "b": "101 325 Pa."
+    },
+    {
+      "f": "Masse volumique ISA au niveau de la mer",
+      "b": "1.225 kg/m³."
+    },
+    {
+      "f": "Gradient thermique λ de la troposphère",
+      "b": "0.0065 K/m, de 0 à 11 km."
+    },
+    {
+      "f": "Température ISA de 11 à 20 km",
+      "b": "216.65 K, constante."
+    },
+    {
+      "f": "Exposant de la pression dans la troposphère",
+      "b": "g/(λR) = 5.26."
+    },
+    {
+      "f": "Exposant de la masse volumique dans la troposphère",
+      "b": "g/(λR) − 1 = 4.26."
+    },
+    {
+      "f": "Rapport de masses volumiques σ",
+      "b": "σ = ρ/ρ₀."
+    },
+    {
+      "f": "Formule de la vitesse du son",
+      "b": "a = √(γRT), T en kelvins."
+    },
+    {
+      "f": "Ce que compare le nombre de Mach",
+      "b": "La vitesse vraie et la vitesse locale du son."
+    },
+    {
+      "f": "Vitesse indiquée",
+      "b": "Ce qu’affiche l’instrument."
+    },
+    {
+      "f": "Vitesse corrigée",
+      "b": "Vitesse indiquée, corrigée des erreurs d’instrument et de position."
+    },
+    {
+      "f": "Formule de la vitesse équivalente",
+      "b": "EAS = V√σ, où V est la vitesse vraie."
+    },
+    {
+      "f": "Vitesse vraie",
+      "b": "La vitesse de l’avion par rapport à l’air qui l’entoure."
+    },
+    {
+      "f": "Quand p₀ − p ≈ ½ρV²",
+      "b": "À faible nombre de Mach, au-dessous d’environ 0.3."
+    },
+    {
+      "f": "Altitude-pression",
+      "b": "L’altitude ISA qui a la pression mesurée."
+    },
+    {
+      "f": "Ce qui augmente l’altitude-densité",
+      "b": "Terrain élevé, chaleur, basse pression et humidité."
+    },
+    {
+      "f": "Effet d’un terrain haut et chaud",
+      "b": "Décollage plus long et montée plus faible."
+    },
+    {
+      "f": "Masse volumique ISA à 11 km",
+      "b": "0.364 kg/m³, environ 30 % de celle du niveau de la mer."
+    },
+    {
+      "f": "Vitesse du son ISA à 11 km",
+      "b": "295 m/s."
+    }
+  ]
+}

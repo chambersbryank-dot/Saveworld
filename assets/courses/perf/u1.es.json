@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "¿Qué tres valores al nivel del mar definen el punto de partida de la ISA?",
+      "opts": [
+        "288.15 K, 98 000 Pa y 1.000 kg/m³",
+        "273.15 K, 100 000 Pa y 1.275 kg/m³",
+        "298.15 K, 101 325 Pa y 1.184 kg/m³",
+        "288.15 K, 101 325 Pa y 1.225 kg/m³"
+      ],
+      "ok": 3,
+      "why": "Son 15 °C, una atmósfera estándar y la densidad que resulta de p = ρRT.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "En la ISA, la temperatura a 4000 m es…",
+      "opts": [
+        "284.15 K",
+        "288.15 K",
+        "248.15 K",
+        "262.15 K"
+      ],
+      "ok": 3,
+      "why": "288.15 − 0.0065 × 4000 = 262.15 K.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "Entre 11 y 20 km en la ISA, la temperatura…",
+      "opts": [
+        "se mantiene en 216.65 K",
+        "baja hasta unos 150 K",
+        "sube 1 K por cada km",
+        "baja 6.5 K por cada km"
+      ],
+      "ok": 0,
+      "why": "Esta capa es isotérmica, y la presión y la densidad caen exponencialmente.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "¿Qué magnitud basta para fijar la velocidad del sonido en el aire tratado como gas perfecto?",
+      "opts": [
+        "la densidad",
+        "la temperatura",
+        "la humedad y el viento",
+        "la presión"
+      ],
+      "ok": 1,
+      "why": "a = √(γRT), y γ y R son constantes.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "Un anemómetro responde a la diferencia entre…",
+      "opts": [
+        "la presión total y la estática",
+        "la presión estática y la del nivel del mar",
+        "la presión de cabina y la exterior",
+        "la presión total y cero"
+      ],
+      "ok": 0,
+      "why": "El tubo de Pitot da la presión total y la toma estática da la presión estática.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "¿Qué velocidad está corregida por errores de instrumento, posición y compresibilidad, pero no por la densidad?",
+      "opts": [
+        "Velocidad equivalente",
+        "Velocidad calibrada",
+        "Velocidad indicada",
+        "Velocidad verdadera"
+      ],
+      "ok": 0,
+      "why": "La velocidad verdadera se obtiene luego de V = EAS/√σ.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "A una altitud donde σ = 0.25, una velocidad verdadera de 200 m/s equivale a una velocidad equivalente de…",
+      "opts": [
+        "50 m/s",
+        "200 m/s",
+        "100 m/s",
+        "400 m/s"
+      ],
+      "ok": 2,
+      "why": "200 × √0.25 = 100 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "La altitud de densidad es la altitud ISA donde el aire tiene la misma…",
+      "opts": [
+        "presión que el aire real",
+        "densidad que el aire real",
+        "velocidad del sonido que el aire real",
+        "temperatura que el aire real"
+      ],
+      "ok": 1,
+      "why": "Es la altitud a la que el avión “siente” que vuela.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "En un aeropuerto y con una presión fijos, un día más caluroso hace que la altitud de densidad sea…",
+      "opts": [
+        "más alta",
+        "más baja",
+        "cero",
+        "igual a la elevación"
+      ],
+      "ok": 0,
+      "why": "El aire caliente es menos denso, como el que se encuentra más arriba en la ISA.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "¿Por qué una altitud de densidad alta alarga la carrera de despegue?",
+      "opts": [
+        "Las ruedas se agarran menos a la pista",
+        "El avión se vuelve más pesado en aire ligero",
+        "La sustentación a una velocidad verdadera dada y el empuje bajan los dos",
+        "La velocidad del sonido se vuelve demasiado baja"
+      ],
+      "ok": 2,
+      "why": "Una velocidad verdadera de despegue mayor y un empuje más débil añaden distancia los dos.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "Un avión vuela a 255 m/s donde a = 300 m/s. Su número de Mach es…",
+      "opts": [
+        "0.45",
+        "1.18",
+        "0.75",
+        "0.85"
+      ],
+      "ok": 3,
+      "why": "M = V/a = 255/300 = 0.85.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "En la troposfera, la densidad ISA varía como (T/T₀) elevado a…",
+      "opts": [
+        "5.26",
+        "4.26",
+        "1.40",
+        "3.50"
+      ],
+      "ok": 1,
+      "why": "El exponente de la presión es 5.26. La densidad tiene una potencia de T menos, porque ρ = p/(RT).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "Si la presión estática es de 70 kPa y T = 260 K, la densidad del aire seco es de unos…",
+      "opts": [
+        "0.728 kg/m³",
+        "1.225 kg/m³",
+        "9.38 kg/m³",
+        "0.938 kg/m³"
+      ],
+      "ok": 3,
+      "why": "ρ = 70 000/(287 × 260) = 0.938 kg/m³.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "A la misma presión y temperatura que el aire seco, el aire húmedo es…",
+      "opts": [
+        "el doble de denso",
+        "exactamente igual de denso",
+        "algo menos denso",
+        "algo más denso"
+      ],
+      "ok": 2,
+      "why": "Las moléculas de agua son más ligeras que las de nitrógeno y oxígeno a las que sustituyen.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "Comparada con ½ρV², la lectura p₀ − p a M = 0.8 es…",
+      "opts": [
+        "cero",
+        "la misma",
+        "mayor",
+        "menor"
+      ],
+      "ok": 2,
+      "why": "El aire se comprime al detenerse, así que su presión total es mayor que la que da la fórmula de baja velocidad.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "Con la misma velocidad equivalente, ¿qué es igual a cualquier altitud?",
+      "opts": [
+        "El número de Mach",
+        "Velocidad verdadera",
+        "La presión dinámica ½ρV²",
+        "La velocidad del sonido"
+      ],
+      "ok": 2,
+      "why": "La EAS se define de modo que ½ρ₀(EAS)² = ½ρV².",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "La velocidad del sonido ISA a 11 km es de unos 295 m/s. Al nivel del mar es de unos…",
+      "opts": [
+        "340 m/s",
+        "400 m/s",
+        "270 m/s",
+        "295 m/s"
+      ],
+      "ok": 0,
+      "why": "√(1.4 × 287 × 288.15) = 340.3 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "En un aeropuerto, la altitud de presión es igual a su elevación cuando…",
+      "opts": [
+        "el aire de allí está completamente seco",
+        "la presión de allí es igual al valor ISA",
+        "el viento está en calma en la pista",
+        "la temperatura de allí es de 0 °C"
+      ],
+      "ok": 1,
+      "why": "La altitud de presión depende solo de la presión.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "¿Por qué las tablas de actuaciones se dan para una atmósfera especificada?",
+      "opts": [
+        "El peso del avión depende de la temperatura",
+        "La gravedad cambia de un día a otro",
+        "La superficie alar cambia con la altitud",
+        "La sustentación, la resistencia y el empuje cambian con la densidad del aire"
+      ],
+      "ok": 3,
+      "why": "Sin una densidad especificada, una cifra de despegue o de ascenso no tiene un significado claro.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La atmósfera estándar, las velocidades y la altitud de densidad",
+      "q": "A 11 km en la ISA, ¿qué parte aproximada de su valor al nivel del mar tiene la densidad?",
+      "opts": [
+        "10 %",
+        "30 %",
+        "55 %",
+        "75 %"
+      ],
+      "ok": 1,
+      "why": "0.364/1.225 = 0.297.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Temperatura ISA al nivel del mar",
+      "b": "288.15 K (15 °C)."
+    },
+    {
+      "f": "Presión ISA al nivel del mar",
+      "b": "101 325 Pa."
+    },
+    {
+      "f": "Densidad ISA al nivel del mar",
+      "b": "1.225 kg/m³."
+    },
+    {
+      "f": "Gradiente térmico λ de la troposfera",
+      "b": "0.0065 K/m, de 0 a 11 km."
+    },
+    {
+      "f": "Temperatura ISA de 11 a 20 km",
+      "b": "216.65 K, constante."
+    },
+    {
+      "f": "Exponente de la presión en la troposfera",
+      "b": "g/(λR) = 5.26."
+    },
+    {
+      "f": "Exponente de la densidad en la troposfera",
+      "b": "g/(λR) − 1 = 4.26."
+    },
+    {
+      "f": "Razón de densidades σ",
+      "b": "σ = ρ/ρ₀."
+    },
+    {
+      "f": "Fórmula de la velocidad del sonido",
+      "b": "a = √(γRT), T en kelvin."
+    },
+    {
+      "f": "Lo que compara el número de Mach",
+      "b": "La velocidad verdadera con la velocidad local del sonido."
+    },
+    {
+      "f": "Velocidad indicada",
+      "b": "Lo que muestra el instrumento."
+    },
+    {
+      "f": "Velocidad calibrada",
+      "b": "Velocidad indicada corregida por errores de instrumento y posición."
+    },
+    {
+      "f": "Fórmula de la velocidad equivalente",
+      "b": "EAS = V√σ, con V la velocidad verdadera."
+    },
+    {
+      "f": "Velocidad verdadera",
+      "b": "La velocidad del avión respecto al aire que lo rodea."
+    },
+    {
+      "f": "Cuándo p₀ − p ≈ ½ρV²",
+      "b": "A número de Mach bajo, por debajo de unos 0.3."
+    },
+    {
+      "f": "Altitud de presión",
+      "b": "La altitud ISA que tiene la presión medida."
+    },
+    {
+      "f": "Qué aumenta la altitud de densidad",
+      "b": "Elevación alta, calor, presión baja y humedad."
+    },
+    {
+      "f": "Efecto de un aeropuerto alto y caluroso",
+      "b": "Despegue más largo y ascenso más débil."
+    },
+    {
+      "f": "Densidad ISA a 11 km",
+      "b": "0.364 kg/m³, cerca del 30 % de la del nivel del mar."
+    },
+    {
+      "f": "Velocidad del sonido ISA a 11 km",
+      "b": "295 m/s."
+    }
+  ]
+}
