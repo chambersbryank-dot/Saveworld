@@ -22,6 +22,7 @@ ar/he Calculus_I.html and the English page:
    print config). The Calc I chrome these pages copy says "بطاقات المراجعة" (ar cards) and "בוחן עצמי" (he quiz) in its
    print config while its unit headings say "بطاقات تعليمية" and "בוחן לבדיקה עצמית"; here the print config uses the
    headings. (ar/he Calculus_I.html have the same mismatch; not changed here.)
+5. Title formulas, and the marks in y″ and y′ (Dec 29 2026): scripts/courses/diffeq_plus/marks.py, on all six pages and the ar/he banks.
 """
 import glob
 import hashlib
@@ -120,3 +121,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+    subprocess.run([sys.executable, 'scripts/courses/diffeq_plus/marks.py'], check=True)
