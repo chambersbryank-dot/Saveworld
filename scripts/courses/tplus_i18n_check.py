@@ -113,17 +113,27 @@ def english_left(h):
     return m[0] if m and re.search(r'\b(the|of|and|is|are|with|from|to|that|this|an|it|at|on|for)\b', m[0]) and len(re.findall(r'\b(the|of|and|is|are|with|from|this|for|that|by|its)\b', m[0])) >= 2 else ''
 
 
+# titles whose two lines are one name ("Introduzione all’" + "ingegneria aerospaziale"); elsewhere the first line names the field
+ONE_NAME = ('Intro_to_Aerospace_Engineering.html', 'General_Chemistry_I.html')
+
+
 def whole_name(w, page, lang, read):
-    """the name in a review link is all of the course name: the page's own title goes on with a sign, not with another word;
-    or it is the heading of that page (Introduction to Programming: its first line)"""
+    """the name in a review link is exactly the course name in the heading of that page, without its code and without the lab part"""
     s = read(f'{lang}/{page}')
     tidy = lambda t: re.sub(r' (I{1,3})\b', lambda m: f' {len(m[1])}', re.sub('[\u200e\u200f\u2066-\u2069]', '', text(t)).replace('\xa0', ' ')).casefold().strip()  # noqa: E731
-    w, title = tidy(w), tidy(re.search(r'<title>(.*?)</title>', s, re.S)[1])
-    if title.startswith(w) and re.match(r'\s*([^\w\s]|$)', title[len(w):]):
-        return True
+    core = lambda t: re.split(r'\s*[(+|]', tidy(t))[0]  # noqa: E731
     h1 = re.search(r'<h1\b[^>]*>(.*?)</h1>', s, re.S)[1]
-    head = re.split(r'\s*[(+]', tidy(h1))[0]
-    return w in (head, head.replace('’ ', '’')) or page == 'Intro_to_Programming.html' and w == tidy(re.search(r'crs-t-line1">(.*?)</span>', h1, re.S)[1])
+    one = re.search(r'crs-t-line1">(.*?)</span>\s*<span class="crs-t-line', h1, re.S)
+    two = re.search(r'crs-t-line2">(.*)</span>', h1, re.S)
+    if not (one and two):
+        return tidy(w) == core(h1)
+    if page == 'Intro_to_Programming.html':   # its second line only says "for engineers"
+        return tidy(w) == tidy(one[1])
+    if page in ONE_NAME:
+        a = tidy(one[1])
+        return tidy(w) == a + ('' if a.endswith('’') else ' ') + core(two[1])
+    # any other second line must also open the page's title: "العامة 1" under "الكيمياء العامة 1" is half a name, even on a page not listed above
+    return tidy(w) == core(two[1]) and core(re.search(r'<title>(.*?)</title>', s, re.S)[1]).startswith(core(two[1]))
 
 
 def check(cid, read):
@@ -314,6 +324,13 @@ def plant(cid, read):
         new = Counter(check(cid, lambda x, f=f, t=t: t if x == f else read(x))[0]) - base
         print('found' if new else 'NOT FOUND', '-', what, '->', (list(new) or [''])[0][:110])
         miss += [] if new else [what]
+    # names in review links, one by one: half names that were once published, and short names that are right
+    for w, page, lang, right in (('ingegneria aerospaziale', 'Intro_to_Aerospace_Engineering.html', 'it', False), ('Ingeniería aeroespacial', 'Intro_to_Aerospace_Engineering.html', 'es', False),
+                                 ('l’ingénierie aérospatiale', 'Intro_to_Aerospace_Engineering.html', 'fr', False), ('العامة 1', 'General_Chemistry_I.html', 'ar', False), ('כללית 1', 'General_Chemistry_I.html', 'he', False),
+                                 ('Introduzione all’ingegneria aerospaziale', 'Intro_to_Aerospace_Engineering.html', 'it', True), ('Circuits', 'Circuits.html', 'fr', True), ('الكيمياء العامة 1', 'General_Chemistry_I.html', 'ar', True)):
+        ok = whole_name(w, page, lang, read) == right
+        print('found' if ok else 'NOT FOUND', '-', 'the right name' if right else 'half a course name', '->', lang, w)
+        miss += [] if ok else [w]
     return miss
 
 
