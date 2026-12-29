@@ -24,6 +24,7 @@ Not checked here: playing the ten films. Their IDs, titles and posters were conf
 | Unit 8 concepts | ADS-B In lets "other aircraft and the ground" receive | Ground stations receive ADS-B Out; ADS-B In is the equipment on aircraft | FAA wording |
 | Unit 9 concepts | Rate-monotonic bound with no conditions | Independent tasks that can interrupt each other and must finish before their next period | Missing conditions |
 | Landsat 9 link | landsat.gsfc.nasa.gov | science.nasa.gov/mission/landsat-9/ | NASA moved the page |
+| Practice 3.2, 4.1, 4.2, 5.3, 6.1 | Borrowed values from an earlier item ("Same 32-bit word…") | Each states its own values | Clearer on their own; answers unchanged |
 
 New worked examples (23) cover topics that the unit summaries name but no example worked. Plain-text formula lines are written out by hand.
 
