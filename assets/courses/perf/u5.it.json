@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "In una planata stazionaria senza spinta, quale forza equilibra la resistenza lungo la traiettoria?",
+      "opts": [
+        "Una componente della portanza",
+        "Una componente del peso",
+        "L’inerzia dell’aria",
+        "Una spinta dalle ali"
+      ],
+      "ok": 1,
+      "why": "D = W sin γ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "In una planata stazionaria, tan γ è uguale a…",
+      "opts": [
+        "D/L",
+        "W/L",
+        "L/D",
+        "L/W"
+      ],
+      "ok": 0,
+      "why": "Dividi D = W sin γ per L = W cos γ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "Un aliante con L/D = 25 parte da 800 m in aria calma. Percorre circa…",
+      "opts": [
+        "25 km",
+        "20 km",
+        "32 km",
+        "3.2 km"
+      ],
+      "ok": 1,
+      "why": "800 × 25 = 20 000 m.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "La massima distanza di planata in aria calma si vola a…",
+      "opts": [
+        "V<sub>mp</sub>",
+        "la velocità di stallo",
+        "V<sub>md</sub>",
+        "V<sub>max</sub>"
+      ],
+      "ok": 2,
+      "why": "V<sub>md</sub> è la velocità di (L/D)max.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "Senza correnti ascensionali, il tempo più lungo in volo si ottiene a…",
+      "opts": [
+        "V<sub>A</sub>",
+        "V<sub>mp</sub>",
+        "V<sub>md</sub>",
+        "V<sub>max</sub>"
+      ],
+      "ok": 1,
+      "why": "La velocità di discesa è la potenza necessaria divisa per il peso, quindi è minima a V<sub>mp</sub>.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "Un aliante veleggiatore vola a 36 m/s con L/D = 45. La sua velocità di discesa è circa…",
+      "opts": [
+        "1.62 m/s",
+        "1.25 m/s",
+        "0.80 m/s",
+        "0.45 m/s"
+      ],
+      "ok": 2,
+      "why": "36/45 = 0.80 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "Un angolo di planata di 2.0° corrisponde a una L/D di circa…",
+      "opts": [
+        "29",
+        "2",
+        "50",
+        "14"
+      ],
+      "ok": 0,
+      "why": "1/tan 2.0° = 28.6.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "Aggiungere zavorra d’acqua a un aliante cambia il suo miglior rapporto di planata…",
+      "opts": [
+        "fino a zero",
+        "quasi per niente",
+        "di un fattore 2",
+        "in proporzione al peso"
+      ],
+      "ok": 1,
+      "why": "(L/D)max dipende dalla polare di resistenza, non dal peso.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "Un aliante più pesante del 44% ha una velocità di miglior planata…",
+      "opts": [
+        "più alta del 20%",
+        "più alta del 44%",
+        "più bassa del 20%",
+        "la stessa"
+      ],
+      "ok": 0,
+      "why": "√1.44 = 1.20.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "Perché gli alianti da gara portano zavorra d’acqua nei giorni con forti ascendenze?",
+      "opts": [
+        "Per planare con un rapporto molto migliore",
+        "Per scendere più lentamente",
+        "Per planare con lo stesso rapporto ma più velocemente",
+        "Per abbassare la velocità di stallo"
+      ],
+      "ok": 2,
+      "why": "Il costo è una maggiore velocità di discesa, che le forti ascendenze possono compensare.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "Con vento contrario, la velocità migliore per la distanza al suolo è…",
+      "opts": [
+        "la velocità di stallo",
+        "più lenta di V<sub>mp</sub>",
+        "più veloce di V<sub>md</sub>",
+        "esattamente V<sub>md</sub>"
+      ],
+      "ok": 2,
+      "why": "Volare più veloce riduce il tempo che il vento ha per spingere indietro il velivolo.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "Alzare il muso sotto la velocità di miglior planata rende la planata…",
+      "opts": [
+        "orizzontale",
+        "invariata",
+        "più piatta",
+        "più ripida"
+      ],
+      "ok": 3,
+      "why": "La resistenza indotta aumenta, quindi L/D cala.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "A parità di peso e di L/D, la velocità di discesa a quota più alta è…",
+      "opts": [
+        "minore, perché l’aria è più rarefatta",
+        "nulla sopra gli 11 km",
+        "uguale a ogni quota",
+        "maggiore, perché la velocità vera è più alta"
+      ],
+      "ok": 3,
+      "why": "w ≈ V/(L/D), e la velocità vera va come 1/√σ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "Un aliante scende a 1.0 m/s in aria calma e vola in aria che sale a 1.5 m/s. L’aliante…",
+      "opts": [
+        "resta alla stessa quota",
+        "scende a 0.5 m/s",
+        "sale a 0.5 m/s",
+        "sale a 2.5 m/s"
+      ],
+      "ok": 2,
+      "why": "Il suo moto rispetto al suolo si somma a quello dell’aria: 1.5 − 1.0 = 0.5.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "Un velivolo a motore con (L/D)max = 17 è a 10 km. In aria calma potrebbe planare al massimo per circa…",
+      "opts": [
+        "58 km",
+        "170 km",
+        "1700 km",
+        "17 km"
+      ],
+      "ok": 1,
+      "why": "10 × 17 = 170 km.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "In aria calma, il miglior rapporto di planata si legge su un grafico della velocità di discesa in funzione della velocità…",
+      "opts": [
+        "misurando l’area sotto la curva",
+        "trovando la minima velocità di discesa",
+        "trovando la massima velocità",
+        "tracciando una tangente dall’origine"
+      ],
+      "ok": 3,
+      "why": "La tangente dà il minimo w/V, cioè la massima L/D.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "I fratelli Wright trovavano un angolo di planata volando paralleli a una duna, perché allora…",
+      "opts": [
+        "la velocità rispetto all’aria è uguale al vento",
+        "la portanza è uguale alla spinta",
+        "la resistenza si annulla",
+        "l’angolo di planata è uguale alla pendenza"
+      ],
+      "ok": 3,
+      "why": "La NASA descrive questo metodo per i loro alianti dal 1900 al 1902.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "Il vento in coda rende la traiettoria di planata rispetto al suolo…",
+      "opts": [
+        "più piatta",
+        "invariata",
+        "verticale",
+        "più ripida"
+      ],
+      "ok": 0,
+      "why": "Si percorre più terreno nello stesso tempo.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "Un aliante che pesa 4000 N ha 100 N di resistenza in una planata stazionaria. La sua L/D è circa…",
+      "opts": [
+        "40",
+        "400",
+        "100",
+        "4"
+      ],
+      "ok": 0,
+      "why": "Per angoli piccoli L ≈ W, quindi 4000/100 = 40.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Il volo planato",
+      "q": "Quale modifica di progetto riduce più direttamente la minima velocità di discesa?",
+      "opts": [
+        "Un’apertura più corta",
+        "Un peso maggiore",
+        "Un C<sub>D0</sub> maggiore",
+        "Un carico alare minore"
+      ],
+      "ok": 3,
+      "why": "La velocità di discesa va come √(W/S) a parità di polare di resistenza.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Equilibrio delle forze in planata",
+      "b": "D = W sin γ e L = W cos γ."
+    },
+    {
+      "f": "Formula dell’angolo di planata",
+      "b": "tan γ = 1/(L/D)."
+    },
+    {
+      "f": "Distanza di planata in aria calma",
+      "b": "d = h(L/D)."
+    },
+    {
+      "f": "Formula della velocità di discesa",
+      "b": "w ≈ V/(L/D), per angoli piccoli."
+    },
+    {
+      "f": "Velocità per la planata più lunga in distanza",
+      "b": "V<sub>md</sub>."
+    },
+    {
+      "f": "Velocità per la planata più lunga in durata",
+      "b": "V<sub>mp</sub>."
+    },
+    {
+      "f": "Peso e miglior rapporto di planata",
+      "b": "Nessun cambiamento; aumenta solo la velocità, come √W."
+    },
+    {
+      "f": "Vento contrario e planata",
+      "b": "Distanza al suolo più corta; vola un po’ più veloce di V<sub>md</sub>."
+    },
+    {
+      "f": "Vento in coda e planata",
+      "b": "Distanza al suolo più lunga."
+    },
+    {
+      "f": "Allungare una planata alzando il muso",
+      "b": "Non funziona sotto la velocità di miglior planata; la traiettoria diventa più ripida."
+    },
+    {
+      "f": "Angolo di planata a L/D = 40",
+      "b": "1.43°."
+    },
+    {
+      "f": "Angolo di planata a L/D = 10",
+      "b": "5.71°."
+    },
+    {
+      "f": "Perché portare zavorra d’acqua",
+      "b": "Stesso rapporto di planata a velocità più alta."
+    },
+    {
+      "f": "Il costo della zavorra d’acqua",
+      "b": "Velocità di discesa e di stallo più alte."
+    },
+    {
+      "f": "Carico alare",
+      "b": "Peso diviso per la superficie alare, W/S."
+    },
+    {
+      "f": "Tangente su un grafico della velocità di discesa",
+      "b": "Una tangente dall’origine tocca alla velocità di miglior planata."
+    },
+    {
+      "f": "Aliante in aria ascendente",
+      "b": "Rateo di salita = velocità ascendente dell’aria − velocità di discesa."
+    },
+    {
+      "f": "Pianificare una planata a motore spento",
+      "b": "Usa la velocità di miglior planata e tieni un margine per virate e vento."
+    },
+    {
+      "f": "Planata dell’aereo di linea di esempio da 10 km",
+      "b": "166.7 km in aria calma."
+    },
+    {
+      "f": "C<sub>L</sub> di minima discesa",
+      "b": "√(3C<sub>D0</sub>/K), se l’ala può raggiungerlo."
+    }
+  ]
+}

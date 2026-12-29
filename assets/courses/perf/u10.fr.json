@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "Pourquoi n’y a-t-il pas de logarithme dans l’équation de distance d’un avion à batterie ?",
+      "opts": [
+        "Sa vitesse reste constante en vol",
+        "Son aile ne produit pas de traînée induite",
+        "Sa batterie perd toute sa masse",
+        "Sa masse reste constante en vol"
+      ],
+      "ok": 3,
+      "why": "Aucun carburant ne brûle : la poussée nécessaire ne diminue donc pas.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "La distance de croisière sur batterie est proportionnelle à…",
+      "opts": [
+        "e<sub>b</sub> η (L/D)(m<sub>b</sub>/m)",
+        "V/c",
+        "ln(m/m<sub>b</sub>)",
+        "e<sub>b</sub>/(η(L/D))"
+      ],
+      "ok": 0,
+      "why": "L’énergie de la batterie multipliée par le rendement, divisée par la traînée.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "Une batterie de 200 Wh/kg contient combien de joules par kilogramme ?",
+      "opts": [
+        "200 000",
+        "720 000",
+        "3600",
+        "55.6"
+      ],
+      "ok": 1,
+      "why": "200 × 3600 = 720 000 J/kg.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "Faire passer l’énergie massique de la batterie de 250 à 500 Wh/kg, le reste étant fixe, multiplie la distance par…",
+      "opts": [
+        "4",
+        "√2",
+        "1.25",
+        "2"
+      ],
+      "ok": 3,
+      "why": "R est proportionnel à e<sub>b</sub>.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "Avec e<sub>b</sub> η/g = 70 km, L/D = 15 et m<sub>b</sub>/m = 0.30, la distance est…",
+      "opts": [
+        "3500 km",
+        "21 km",
+        "315 km",
+        "1050 km"
+      ],
+      "ok": 2,
+      "why": "70 × 15 × 0.30 = 315 km.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "Le carburéacteur contient environ 43 MJ/kg. En Wh/kg, cela fait environ…",
+      "opts": [
+        "154 800",
+        "1190",
+        "11 900",
+        "43 000"
+      ],
+      "ok": 2,
+      "why": "43 000 000/3600 = 11 944 Wh/kg.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "Par kilogramme, le carburéacteur contient environ combien de fois l’énergie d’une batterie de 250 Wh/kg ?",
+      "opts": [
+        "5",
+        "480",
+        "12",
+        "48"
+      ],
+      "ok": 3,
+      "why": "11 944/250 = 47.8.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "Pourquoi l’écart d’énergie utile entre carburant et batteries est-il inférieur à 48 fois ?",
+      "opts": [
+        "Une chaîne électrique a un meilleur rendement qu’un réacteur",
+        "Les avions électriques n’ont pas de traînée",
+        "Les batteries s’allègent en se déchargeant",
+        "Le carburéacteur ne peut pas brûler complètement en vol"
+      ],
+      "ok": 0,
+      "why": "Une plus grande part de chaque joule de la batterie devient puissance de poussée.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "Brûler 1 kg de carburéacteur produit environ 3.16 kg de CO₂. Pourquoi plus de 1 kg ?",
+      "opts": [
+        "L’oxygène de l’air s’unit au carbone",
+        "Le carburant s’alourdit quand on le chauffe",
+        "On compte l’eau dans le CO₂",
+        "Le moteur ajoute de l’azote au carburant"
+      ],
+      "ok": 0,
+      "why": "Chaque atome de carbone prend deux atomes d’oxygène à l’air.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "Un avion économise 800 kg de carburéacteur sur un vol. Le CO₂ évité au moteur est d’environ…",
+      "opts": [
+        "250 kg",
+        "5100 kg",
+        "2500 kg",
+        "800 kg"
+      ],
+      "ok": 2,
+      "why": "3.16 × 800 = 2528 kg.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "La recherche sur les moteurs hybrides-électriques vise surtout quel terme de Breguet ?",
+      "opts": [
+        "Le poids de la charge utile",
+        "La consommation spécifique c",
+        "L’altitude de croisière",
+        "L’envergure de l’aile"
+      ],
+      "ok": 1,
+      "why": "Le projet HyTEC de la NASA vise jusqu’à 10 % de carburant brûlé en moins.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "Au moteur, brûler du carburant d’aviation durable produit…",
+      "opts": [
+        "dix fois plus de CO₂",
+        "seulement de l’oxygène",
+        "pas du tout de CO₂",
+        "à peu près autant de CO₂ que le carburéacteur"
+      ],
+      "ok": 3,
+      "why": "L’économie se fait sur le cycle de vie, selon l’origine du carbone.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "La quantité de CO₂ économisée par un carburant d’aviation durable sur son cycle de vie dépend surtout…",
+      "opts": [
+        "de la matière première et du mode de fabrication",
+        "de la couleur du carburant",
+        "du nombre de passagers",
+        "de l’inclinaison en virage"
+      ],
+      "ok": 0,
+      "why": "Cultiver, collecter et transformer la matière première, tout compte.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "Un avion à batterie atterrit avec…",
+      "opts": [
+        "la moitié de sa masse au décollage",
+        "la même masse qu’au décollage",
+        "plus que sa masse au décollage",
+        "sa masse à vide"
+      ],
+      "ok": 1,
+      "why": "Sa vitesse d’atterrissage et son train doivent donc convenir à la masse totale.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "Quel avion convient le mieux aux batteries d’aujourd’hui ?",
+      "opts": [
+        "Un gros cargo long-courrier",
+        "Un petit avion sur de courts trajets",
+        "Un gros avion de ligne au-dessus d’un océan",
+        "Un avion de transport supersonique"
+      ],
+      "ok": 1,
+      "why": "La distance est limitée par la masse de la batterie.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "On ne peut pas augmenter sans limite la fraction de masse de batterie parce que…",
+      "opts": [
+        "la polaire de traînée n’a pas de maximum",
+        "la pesanteur dépend de la batterie",
+        "la structure, la charge utile et les systèmes ont aussi besoin de masse",
+        "les batteries cessent de tenir la charge quand on les empile"
+      ],
+      "ok": 2,
+      "why": "m<sub>b</sub>/m doit laisser de la place à tout le reste.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "Quels deux changements améliorent tous deux le terme L/D ?",
+      "opts": [
+        "Un écoulement laminaire et une plus grande envergure",
+        "Un siège plus léger et un moteur hybride",
+        "Un roulage au sol plus court et une descente plus raide",
+        "Un nouveau carburant et une charge utile plus petite"
+      ],
+      "ok": 0,
+      "why": "L’écoulement laminaire réduit C<sub>D0</sub>, et l’envergure réduit K.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "La NASA cite trois grands moyens de rendre l’aviation durable : des avions efficaces, un carburant durable et…",
+      "opts": [
+        "des pistes plus longues seulement",
+        "des avions plus lourds",
+        "les opérations et l’infrastructure",
+        "des avions de ligne plus rapides"
+      ],
+      "ok": 2,
+      "why": "Cela comprend moins d’énergie au sol et de meilleures trajectoires.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "Un avion électrique a besoin de 300 MJ d’énergie de poussée et η = 0.75. La batterie doit fournir…",
+      "opts": [
+        "75 MJ",
+        "400 MJ",
+        "300 MJ",
+        "225 MJ"
+      ],
+      "ok": 1,
+      "why": "300/0.75 = 400 MJ.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions électriques, hybrides et à carburant durable",
+      "q": "Moins de traînée aide un avion à batterie comme un avion à réaction, car dans les deux cas la distance est proportionnelle…",
+      "opts": [
+        "au logarithme de la masse",
+        "à la vitesse du son",
+        "au débit de carburant",
+        "L/D"
+      ],
+      "ok": 3,
+      "why": "Les deux équations contiennent L/D à la puissance un.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formule de la distance sur batterie",
+      "b": "R = (e<sub>b</sub> η/g)(L/D)(m<sub>b</sub>/m)."
+    },
+    {
+      "f": "Pourquoi pas de logarithme pour les batteries",
+      "b": "La masse de l’avion ne change pas."
+    },
+    {
+      "f": "De Wh à J",
+      "b": "1 Wh = 3600 J."
+    },
+    {
+      "f": "Énergie massique du carburéacteur",
+      "b": "Environ 43 MJ/kg, soit 11 900 Wh/kg."
+    },
+    {
+      "f": "Énergie massique de la batterie d’exemple",
+      "b": "250 Wh/kg, soit 0.9 MJ/kg."
+    },
+    {
+      "f": "Écart d’énergie brut, carburant contre batterie",
+      "b": "Environ 48 fois à 250 Wh/kg."
+    },
+    {
+      "f": "Ce qui réduit l’écart d’énergie",
+      "b": "Le meilleur rendement de la chaîne électrique."
+    },
+    {
+      "f": "CO₂ du carburéacteur",
+      "b": "Environ 3.16 kg par kilogramme brûlé."
+    },
+    {
+      "f": "Fraction de masse de batterie",
+      "b": "m<sub>b</sub>/m : masse de la batterie divisée par la masse totale."
+    },
+    {
+      "f": "Masse à l’atterrissage d’un avion à batterie",
+      "b": "La même que sa masse au décollage."
+    },
+    {
+      "f": "Ce que visent les moteurs hybrides",
+      "b": "La consommation spécifique c."
+    },
+    {
+      "f": "Ce que visent les ailes laminaires",
+      "b": "C<sub>D0</sub>, et donc L/D."
+    },
+    {
+      "f": "Ce que visent les ailes à contrefiche",
+      "b": "K, grâce à une plus grande envergure, et donc L/D."
+    },
+    {
+      "f": "Ce qu’améliore une structure plus légère",
+      "b": "Le rapport des poids, ou la fraction de masse de batterie."
+    },
+    {
+      "f": "Le SAF au moteur",
+      "b": "Produit à peu près autant de CO₂ que le carburéacteur."
+    },
+    {
+      "f": "Où le SAF économise du CO₂",
+      "b": "Sur le cycle de vie de son carbone."
+    },
+    {
+      "f": "Matière première",
+      "b": "La matière dont on fabrique un carburant."
+    },
+    {
+      "f": "Traînée de condensation",
+      "b": "Un nuage de cristaux de glace derrière un avion ; certains piègent la chaleur."
+    },
+    {
+      "f": "Les trois voies de la NASA vers une aviation durable",
+      "b": "Avions efficaces, carburant durable, opérations et infrastructure."
+    },
+    {
+      "f": "Terme commun aux deux équations de distance",
+      "b": "L/D."
+    }
+  ]
+}

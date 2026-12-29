@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "In una salita stazionaria con la spinta lungo la traiettoria, sin γ è uguale a…",
+      "opts": [
+        "D/L",
+        "T/D",
+        "(T − D)/W",
+        "(L − W)/W"
+      ],
+      "ok": 2,
+      "why": "La spinta in eccesso sostiene la parte del peso lungo la traiettoria.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "Un velivolo ha T = 60 kN, D = 40 kN e W = 400 kN. sin γ è…",
+      "opts": [
+        "0.10",
+        "0.50",
+        "0.15",
+        "0.05"
+      ],
+      "ok": 3,
+      "why": "(60 − 40)/400 = 0.05.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "A velocità vera costante, il rateo di salita è…",
+      "opts": [
+        "la portanza in eccesso divisa per il peso",
+        "la resistenza per la velocità",
+        "la potenza in eccesso divisa per il peso",
+        "la spinta divisa per la resistenza"
+      ],
+      "ok": 2,
+      "why": "RC = (T − D)V/W.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "Con 2 MW di potenza in eccesso e un peso di 250 kN, il rateo di salita è…",
+      "opts": [
+        "125 m/s",
+        "0.8 m/s",
+        "8 m/s",
+        "50 m/s"
+      ],
+      "ok": 2,
+      "why": "2 000 000/250 000 = 8 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "In una salita stazionaria, la portanza è…",
+      "opts": [
+        "nulla",
+        "leggermente maggiore del peso",
+        "uguale alla spinta",
+        "leggermente minore del peso"
+      ],
+      "ok": 3,
+      "why": "L = W cos γ, e la spinta aiuta a sostenere il velivolo.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "Quale velocità dà la salita più ripida?",
+      "opts": [
+        "V<sub>max</sub>",
+        "V<sub>x</sub>",
+        "V<sub>y</sub>",
+        "V<sub>md</sub> per ogni velivolo"
+      ],
+      "ok": 1,
+      "why": "V<sub>x</sub> è la velocità di massimo angolo.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "Quale velocità porta a una data quota nel minor tempo, trascurando le variazioni di velocità?",
+      "opts": [
+        "V<sub>x</sub>",
+        "V<sub>max</sub>",
+        "V<sub>y</sub>",
+        "V<sub>s</sub>"
+      ],
+      "ok": 2,
+      "why": "V<sub>y</sub> dà il massimo rateo di salita.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "Per superare degli alberi subito dopo la fine della pista, il pilota cerca…",
+      "opts": [
+        "il miglior rapporto di planata",
+        "il miglior rateo di salita",
+        "il miglior angolo di salita",
+        "la minima portata di carburante"
+      ],
+      "ok": 2,
+      "why": "Conta la quota guadagnata per ogni metro di terreno percorso.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "La potenza specifica in eccesso ha le unità di…",
+      "opts": [
+        "velocità (m/s)",
+        "forza (N)",
+        "energia (J)",
+        "potenza (W)"
+      ],
+      "ok": 0,
+      "why": "Potenza divisa per peso è W/N = m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "Un velivolo a 5000 m e 200 m/s ha una quota energetica di circa…",
+      "opts": [
+        "5010 m",
+        "7040 m",
+        "9080 m",
+        "5000 m"
+      ],
+      "ok": 1,
+      "why": "5000 + 200²/(2 × 9.81) = 7039 m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "Se un velivolo usa tutta la sua P<sub>s</sub> per accelerare in volo livellato, il suo rateo di salita è…",
+      "opts": [
+        "negativo",
+        "nulla",
+        "uguale a P<sub>s</sub>",
+        "metà di P<sub>s</sub>"
+      ],
+      "ok": 1,
+      "why": "P<sub>s</sub> può essere divisa tra salire e accelerare.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "Alla tangenza teorica, il massimo rateo di salita è…",
+      "opts": [
+        "0 m/s",
+        "0.5 m/s",
+        "5 m/s",
+        "2.5 m/s"
+      ],
+      "ok": 0,
+      "why": "La potenza disponibile è appena uguale alla minima necessaria.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "Un rateo di salita usato comunemente per la tangenza pratica è…",
+      "opts": [
+        "0.5 m/s",
+        "0 m/s",
+        "10 m/s",
+        "50 m/s"
+      ],
+      "ok": 0,
+      "why": "Sono circa 100 ft/min.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "Perché il rateo di salita cala con la quota?",
+      "opts": [
+        "La potenza disponibile cala e quella necessaria cresce",
+        "La gravità diventa molto più forte",
+        "Il velivolo diventa più pesante",
+        "La portanza non serve più"
+      ],
+      "ok": 0,
+      "why": "Entrambi i cambiamenti riducono la potenza in eccesso.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "Una salita di 6000 m a una media di 12 m/s dura circa…",
+      "opts": [
+        "5.0 min",
+        "72 min",
+        "12 min",
+        "8.3 min"
+      ],
+      "ok": 3,
+      "why": "6000/12 = 500 s = 8.33 min.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "Un rateo di salita di 5 m/s è circa…",
+      "opts": [
+        "984 ft/min",
+        "98 ft/min",
+        "1640 ft/min",
+        "300 ft/min"
+      ],
+      "ok": 0,
+      "why": "5 × 196.85 = 984 ft/min.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "Un peso in più, a parità di velocità e spinta, riduce il rateo di salita perché…",
+      "opts": [
+        "la superficie alare diminuisce",
+        "l’aria diventa più rarefatta",
+        "i motori danno meno potenza",
+        "la potenza in eccesso si divide su più peso e la resistenza aumenta"
+      ],
+      "ok": 3,
+      "why": "Sia la W al denominatore sia la resistenza indotta lo riducono.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "A γ = 5°, prendere L = W invece di W cos γ dà un errore sulla portanza di circa…",
+      "opts": [
+        "10%",
+        "25%",
+        "5%",
+        "0.4%"
+      ],
+      "ok": 3,
+      "why": "cos 5° = 0.9962.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "Il vento contrario cambia l’angolo di salita rispetto al suolo, che diventa…",
+      "opts": [
+        "meno ripido",
+        "più ripido",
+        "sempre nullo",
+        "invariato"
+      ],
+      "ok": 1,
+      "why": "Il rateo di salita è lo stesso ma la velocità al suolo è minore.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni in salita",
+      "q": "Un getto ha T/W = 0.25 e L/D = 12.5. Il suo gradiente di salita sin γ è circa…",
+      "opts": [
+        "0.25",
+        "0.17",
+        "0.33",
+        "0.02"
+      ],
+      "ok": 1,
+      "why": "0.25 − 1/12.5 = 0.17.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Equilibrio delle forze in salita",
+      "b": "T − D = W sin γ e L = W cos γ."
+    },
+    {
+      "f": "Formula dell’angolo di salita",
+      "b": "sin γ = (T − D)/W."
+    },
+    {
+      "f": "Formula del rateo di salita",
+      "b": "RC = (T − D)V/W a velocità vera costante."
+    },
+    {
+      "f": "Velocità di massimo angolo",
+      "b": "V<sub>x</sub>: massima spinta in eccesso."
+    },
+    {
+      "f": "Velocità di massimo rateo",
+      "b": "V<sub>y</sub>: massima potenza in eccesso."
+    },
+    {
+      "f": "Formula della potenza specifica in eccesso",
+      "b": "P<sub>s</sub> = (T − D)V/W."
+    },
+    {
+      "f": "Quota energetica",
+      "b": "h<sub>E</sub> = h + V²/(2g)."
+    },
+    {
+      "f": "Per che cosa si spende P<sub>s</sub>",
+      "b": "Salire più accelerare: dh/dt + (V/g) dV/dt."
+    },
+    {
+      "f": "Rateo di salita alla tangenza teorica",
+      "b": "Zero."
+    },
+    {
+      "f": "Rateo di salita alla tangenza pratica",
+      "b": "Di solito 0.5 m/s, cioè 100 ft/min."
+    },
+    {
+      "f": "1 m/s in ft/min",
+      "b": "196.85."
+    },
+    {
+      "f": "Stima della salita con un motore in avaria",
+      "b": "sin γ ≈ T/W − 1/(L/D)."
+    },
+    {
+      "f": "Portanza in salita",
+      "b": "Leggermente minore del peso."
+    },
+    {
+      "f": "Salita e quota",
+      "b": "La potenza in eccesso si riduce quando la densità cala."
+    },
+    {
+      "f": "Salita e peso",
+      "b": "Più peso riduce sia l’angolo sia il rateo di salita."
+    },
+    {
+      "f": "Vento contrario in salita",
+      "b": "Traiettoria più ripida rispetto al suolo, stesso rateo di salita."
+    },
+    {
+      "f": "Tempo di salita a rateo costante",
+      "b": "Quota guadagnata divisa per il rateo di salita."
+    },
+    {
+      "f": "Gradiente di salita",
+      "b": "Quota guadagnata divisa per la distanza orizzontale; tan γ."
+    },
+    {
+      "f": "Salita dell’aereo di linea di esempio al livello del mare",
+      "b": "18.2 m/s a 130 m/s con 120 kN."
+    },
+    {
+      "f": "Quando basta L ≈ W",
+      "b": "Angoli di salita piccoli: errore sotto lo 0.4% a 5°."
+    }
+  ]
+}

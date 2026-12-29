@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "אילו שלושה ערכים בגובה פני הים מגדירים את נקודת ההתחלה של ה־ISA?",
+      "opts": [
+        "⁦288.15 K⁩, ‏⁦98,000 Pa⁩ ו־⁦1.000 kg/m³⁩",
+        "⁦273.15 K⁩, ‏⁦100,000 Pa⁩ ו־⁦1.275 kg/m³⁩",
+        "⁦298.15 K⁩, ‏⁦101,325 Pa⁩ ו־⁦1.184 kg/m³⁩",
+        "⁦288.15 K⁩, ‏⁦101,325 Pa⁩ ו־⁦1.225 kg/m³⁩"
+      ],
+      "ok": 3,
+      "why": "אלה ⁦15 °C⁩, אטמוספרה תקנית אחת והצפיפות הנובעת מ־⁦p = ρRT⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "ב־ISA, הטמפרטורה בגובה ⁦4000 m⁩ היא…",
+      "opts": [
+        "⁦284.15 K⁩",
+        "⁦288.15 K⁩",
+        "⁦248.15 K⁩",
+        "⁦262.15 K⁩"
+      ],
+      "ok": 3,
+      "why": "⁦288.15 − 0.0065 × 4000 = 262.15 K.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "בין 11 ל־⁦20 km⁩ ב־ISA, הטמפרטורה…",
+      "opts": [
+        "נשארת ⁦216.65 K⁩",
+        "יורדת עד כ־⁦150 K⁩",
+        "עולה ב־⁦1 K⁩ בכל km",
+        "יורדת ב־⁦6.5 K⁩ בכל km"
+      ],
+      "ok": 0,
+      "why": "השכבה הזאת איזותרמית, והלחץ והצפיפות יורדים בה מעריכית.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "איזה גודל קובע לבדו את מהירות הקול באוויר כגז אידיאלי?",
+      "opts": [
+        "הצפיפות",
+        "הטמפרטורה",
+        "הלחות והרוח",
+        "הלחץ"
+      ],
+      "ok": 1,
+      "why": "⁦a = √(γRT)⁩, ו־γ ו־R הם קבועים.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "מד מהירות אוויר מגיב להפרש בין…",
+      "opts": [
+        "הלחץ הכולל והלחץ הסטטי",
+        "הלחץ הסטטי והלחץ בגובה פני הים",
+        "הלחץ בתא הנוסעים והלחץ בחוץ",
+        "הלחץ הכולל ואפס"
+      ],
+      "ok": 0,
+      "why": "צינור פיטו נותן את הלחץ הכולל והפתח הסטטי נותן את הלחץ הסטטי.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "איזו מהירות אוויר מתוקנת לשגיאות מכשיר, מיקום ודחיסות, אך לא לצפיפות?",
+      "opts": [
+        "מהירות אוויר שקולה",
+        "מהירות אוויר מכוילת",
+        "מהירות אוויר נמדדת",
+        "מהירות אוויר אמיתית"
+      ],
+      "ok": 0,
+      "why": "המהירות האמיתית מתקבלת אז מ־⁦V = EAS/√σ⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "בגובה שבו ⁦σ = 0.25⁩, מהירות אמיתית של ⁦200 m/s⁩ היא מהירות שקולה של…",
+      "opts": [
+        "⁦50 m/s⁩",
+        "⁦200 m/s⁩",
+        "⁦100 m/s⁩",
+        "⁦400 m/s⁩"
+      ],
+      "ok": 2,
+      "why": "⁦200 × √0.25 = 100 m/s.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "גובה צפיפות הוא גובה ה־ISA שבו יש אותו ערך של…",
+      "opts": [
+        "לחץ של האוויר בפועל",
+        "צפיפות של האוויר בפועל",
+        "מהירות קול של האוויר בפועל",
+        "טמפרטורה של האוויר בפועל"
+      ],
+      "ok": 1,
+      "why": "זה הגובה שבו המטוס ”מרגיש“ שהוא טס.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "בשדה תעופה ובלחץ נתונים, יום חם יותר עושה את גובה הצפיפות…",
+      "opts": [
+        "גבוה יותר",
+        "נמוך יותר",
+        "אפס",
+        "שווה לגובה השדה"
+      ],
+      "ok": 0,
+      "why": "אוויר חם צפוף פחות, כמו האוויר שנמצא גבוה יותר ב־ISA.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "מדוע גובה צפיפות גבוה מאריך את ריצת ההמראה?",
+      "opts": [
+        "הגלגלים אוחזים פחות במסלול",
+        "המטוס נעשה כבד יותר באוויר דליל",
+        "גם העילוי במהירות אמיתית נתונה וגם הדחף יורדים",
+        "מהירות הקול נעשית נמוכה מדי"
+      ],
+      "ok": 2,
+      "why": "מהירות ניתוק אמיתית גבוהה יותר ודחף חלש יותר מוסיפים שניהם מרחק.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "מטוס טס ב־⁦255 m/s⁩ במקום שבו ⁦a = 300 m/s⁩. מספר מאך שלו הוא…",
+      "opts": [
+        "⁦0.45⁩",
+        "⁦1.18⁩",
+        "⁦0.75⁩",
+        "⁦0.85⁩"
+      ],
+      "ok": 3,
+      "why": "⁦M = V/a = 255/300 = 0.85.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "בטרופוספרה, צפיפות ה־ISA משתנה כמו ⁦(T/T₀)⁩ בחזקת…",
+      "opts": [
+        "⁦5.26⁩",
+        "⁦4.26⁩",
+        "⁦1.40⁩",
+        "⁦3.50⁩"
+      ],
+      "ok": 1,
+      "why": "מעריך הלחץ הוא 5.26. לצפיפות יש חזקה אחת של T פחות, כי ⁦ρ = p/(RT)⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "אם הלחץ הסטטי הוא ⁦70 kPa⁩ ו־⁦T = 260 K⁩, צפיפות האוויר היבש היא בערך…",
+      "opts": [
+        "⁦0.728 kg/m³⁩",
+        "⁦1.225 kg/m³⁩",
+        "⁦9.38 kg/m³⁩",
+        "⁦0.938 kg/m³⁩"
+      ],
+      "ok": 3,
+      "why": "⁦ρ = 70,000/(287 × 260) = 0.938 kg/m³.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "באותו לחץ ובאותה טמפרטורה כמו אוויר יבש, אוויר לח הוא…",
+      "opts": [
+        "צפוף פי שניים",
+        "צפוף בדיוק באותה מידה",
+        "צפוף מעט פחות",
+        "צפוף מעט יותר"
+      ],
+      "ok": 2,
+      "why": "מולקולות מים קלות יותר ממולקולות החנקן והחמצן שהן מחליפות.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "בהשוואה ל־⁦½ρV²⁩, הקריאה ⁦p₀ − p⁩ ב־⁦M = 0.8⁩ היא…",
+      "opts": [
+        "אפס",
+        "שווה",
+        "גדולה יותר",
+        "קטנה יותר"
+      ],
+      "ok": 2,
+      "why": "האוויר נדחס בזמן שהוא נעצר, ולכן הלחץ הכולל שלו גבוה ממה שנותנת הנוסחה למהירויות נמוכות.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "באותה מהירות אוויר שקולה, מה זהה בכל גובה?",
+      "opts": [
+        "מספר מאך",
+        "מהירות אוויר אמיתית",
+        "הלחץ הדינמי ⁦½ρV²⁩",
+        "מהירות הקול"
+      ],
+      "ok": 2,
+      "why": "ה־EAS מוגדרת כך ש־⁦½ρ₀(EAS)² = ½ρV²⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "מהירות הקול ב־ISA בגובה ⁦11 km⁩ היא כ־⁦295 m/s⁩. בגובה פני הים היא בערך…",
+      "opts": [
+        "⁦340 m/s⁩",
+        "⁦400 m/s⁩",
+        "⁦270 m/s⁩",
+        "⁦295 m/s⁩"
+      ],
+      "ok": 0,
+      "why": "⁦√(1.4 × 287 × 288.15) = 340.3 m/s.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "בשדה תעופה, גובה הלחץ שווה לגובה השדה כאשר…",
+      "opts": [
+        "האוויר שם יבש לגמרי",
+        "הלחץ שם שווה לערך של ה־ISA",
+        "אין רוח על המסלול",
+        "הטמפרטורה שם היא ⁦0 °C⁩"
+      ],
+      "ok": 1,
+      "why": "גובה לחץ תלוי בלחץ בלבד.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "מדוע טבלאות ביצועים ניתנות עבור אטמוספרה מוגדרת?",
+      "opts": [
+        "משקל המטוס תלוי בטמפרטורה",
+        "הכבידה משתנה מיום ליום",
+        "שטח הכנף משתנה עם הגובה",
+        "העילוי, הגרר והדחף משתנים עם צפיפות האוויר"
+      ],
+      "ok": 3,
+      "why": "בלי צפיפות מוגדרת, למספר של המראה או טיפוס אין משמעות ברורה.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "האטמוספרה התקנית, מהירויות אוויר וגובה צפיפות",
+      "q": "בגובה ⁦11 km⁩ ב־ISA, הצפיפות היא בערך איזה חלק מערכה בגובה פני הים?",
+      "opts": [
+        "⁦10%⁩",
+        "⁦30%⁩",
+        "⁦55%⁩",
+        "⁦75%⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.364/1.225 = 0.297.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "טמפרטורת ISA בגובה פני הים",
+      "b": "⁦288.15 K (15 °C).⁩"
+    },
+    {
+      "f": "לחץ ISA בגובה פני הים",
+      "b": "⁦101,325 Pa.⁩"
+    },
+    {
+      "f": "צפיפות ISA בגובה פני הים",
+      "b": "⁦1.225 kg/m³.⁩"
+    },
+    {
+      "f": "קצב הירידה λ בטרופוספרה",
+      "b": "⁦0.0065 K/m⁩, ‏0 עד ⁦11 km⁩."
+    },
+    {
+      "f": "טמפרטורת ISA בין 11 ל־⁦20 km⁩",
+      "b": "⁦216.65 K⁩, קבועה."
+    },
+    {
+      "f": "מעריך הלחץ בטרופוספרה",
+      "b": "⁦g/(λR) = 5.26.⁩"
+    },
+    {
+      "f": "מעריך הצפיפות בטרופוספרה",
+      "b": "⁦g/(λR) − 1 = 4.26.⁩"
+    },
+    {
+      "f": "יחס הצפיפות σ",
+      "b": "⁦σ = ρ/ρ₀.⁩"
+    },
+    {
+      "f": "נוסחת מהירות הקול",
+      "b": "⁦a = √(γRT)⁩, ‏T בקלווין."
+    },
+    {
+      "f": "מה משווה מספר מאך",
+      "b": "את המהירות האמיתית למהירות הקול המקומית."
+    },
+    {
+      "f": "מהירות אוויר נמדדת",
+      "b": "מה שהמכשיר מראה."
+    },
+    {
+      "f": "מהירות אוויר מכוילת",
+      "b": "מהירות אוויר נמדדת לאחר תיקון שגיאות מכשיר ומיקום."
+    },
+    {
+      "f": "נוסחת מהירות האוויר השקולה",
+      "b": "⁦EAS = V√σ⁩, כאשר V היא המהירות האמיתית."
+    },
+    {
+      "f": "מהירות אוויר אמיתית",
+      "b": "מהירות המטוס ביחס לאוויר שסביבו."
+    },
+    {
+      "f": "מתי ⁦p₀ − p ≈ ½ρV²⁩",
+      "b": "במספר מאך נמוך, מתחת לכ־0.3."
+    },
+    {
+      "f": "גובה לחץ",
+      "b": "גובה ה־ISA שבו שורר הלחץ הנמדד."
+    },
+    {
+      "f": "מה מעלה את גובה הצפיפות",
+      "b": "שדה גבוה, חום, לחץ נמוך ולחות."
+    },
+    {
+      "f": "ההשפעה של שדה גבוה וחם",
+      "b": "המראה ארוכה יותר וטיפוס חלש יותר."
+    },
+    {
+      "f": "צפיפות ISA בגובה ⁦11 km⁩",
+      "b": "⁦0.364 kg/m³⁩, כ־⁦30%⁩ מהערך בגובה פני הים."
+    },
+    {
+      "f": "מהירות הקול ב־ISA בגובה ⁦11 km⁩",
+      "b": "⁦295 m/s.⁩"
+    }
+  ]
+}

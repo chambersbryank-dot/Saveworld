@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "בטיסה אופקית יציבה, כשהדחף לאורך המסלול…",
+      "opts": [
+        "⁦L = T⁩ ו־⁦W = D⁩",
+        "⁦L = W⁩ ו־⁦T = D⁩",
+        "⁦L = 2W⁩ ו־⁦T = 2D⁩",
+        "⁦L = D⁩ ו־⁦T = W⁩"
+      ],
+      "ok": 1,
+      "why": "שום דבר אינו מאיץ, ולכן הכוחות מאוזנים בכל כיוון.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "ב־⁦C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>²⁩, האיבר ⁦KC<sub>L</sub>²⁩ הוא…",
+      "opts": [
+        "הגרר המושרה",
+        "הגרר בעילוי אפס",
+        "חיכוך הדופן",
+        "גרר הגלים"
+      ],
+      "ok": 0,
+      "why": "זה החלק שגדל עם ריבוע העילוי.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "בקוטבית פרבולית, ⁦(L/D)max⁩ מתקבל כאשר…",
+      "opts": [
+        "⁦KC<sub>L</sub>² = 3C<sub>D0</sub>⁩",
+        "⁦C<sub>L</sub> = C<sub>Lmax</sub>⁩",
+        "⁦C<sub>L</sub> = 0⁩",
+        "⁦KC<sub>L</sub>² = C<sub>D0</sub>⁩"
+      ],
+      "ok": 3,
+      "why": "השוואת הנגזרת של ⁦C<sub>D</sub>/C<sub>L</sub>⁩ לאפס נותנת ששני החלקים שווים.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "ב־⁦(L/D)max⁩, מקדם הגרר הכולל שווה ל…",
+      "opts": [
+        "⁦C<sub>D0</sub>⁩",
+        "⁦4C<sub>D0</sub>⁩",
+        "⁦2C<sub>D0</sub>⁩",
+        "⁦3C<sub>D0</sub>⁩"
+      ],
+      "ok": 2,
+      "why": "שם החלק הטפילי והחלק המושרה שווים.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "עם ⁦C<sub>D0</sub> = 0.025⁩ ו־⁦K = 0.04⁩, ‏⁦(L/D)max⁩ הוא בערך…",
+      "opts": [
+        "⁦31.6⁩",
+        "⁦7.9⁩",
+        "⁦15.8⁩",
+        "⁦25.0⁩"
+      ],
+      "ok": 2,
+      "why": "⁦1/(2 × √(0.04 × 0.025)) = 15.81.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "עם ⁦C<sub>D0</sub> = 0.018⁩ ו־⁦K = 0.05⁩, ה־C<sub>L</sub> עבור ⁦L/D⁩ מיטבי הוא…",
+      "opts": [
+        "⁦0.36⁩",
+        "⁦0.90⁩",
+        "⁦0.60⁩",
+        "⁦1.67⁩"
+      ],
+      "ok": 2,
+      "why": "⁦√(0.018/0.05) = 0.60.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "למטוס שמשקלו ⁦300 kN⁩ יש ⁦(L/D)max = 15⁩. הגרר הקטן ביותר שלו בטיסה אופקית הוא…",
+      "opts": [
+        "⁦20 kN⁩",
+        "⁦4500 kN⁩",
+        "⁦45 kN⁩",
+        "⁦15 kN⁩"
+      ],
+      "ok": 0,
+      "why": "⁦D = W/(L/D) = 300/15 = 20 kN.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "הכפלת יחס הממדים בלי לשנות את e כופלת את K ב…",
+      "opts": [
+        "⁦1/2⁩",
+        "⁦2⁩",
+        "⁦1/4⁩",
+        "⁦4⁩"
+      ],
+      "ok": 0,
+      "why": "⁦K = 1/(πeAR).⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "מדוע כנפיים של דאונים ארוכות ודקות?",
+      "opts": [
+        "יחס ממדים גבוה מקטין את המשקל",
+        "כנף דקה אינה יכולה להזדקר כלל",
+        "כנף ארוכה מבטלת את חיכוך הדופן",
+        "יחס ממדים גבוה מקטין את הגרר המושרה"
+      ],
+      "ok": 3,
+      "why": "דאונים טסים ב־C<sub>L</sub> גבוה למדי, שם הגרר המושרה משמעותי ביותר.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "במשקל, בגובה ובשטח כנף נתונים, טיסה איטית יותר דורשת…",
+      "opts": [
+        "C<sub>L</sub> אפס",
+        "C<sub>L</sub> נמוך יותר",
+        "אותו C<sub>L</sub>",
+        "C<sub>L</sub> גבוה יותר"
+      ],
+      "ok": 3,
+      "why": "⁦C<sub>L</sub> = W/(qS)⁩, ו־q יורד עם V².",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "למטוס ⁦W = 200 kN⁩, ‏⁦S = 50 m²⁩ ו־⁦q = 8 kPa⁩. בטיסה אופקית ה־C<sub>L</sub> שלו הוא…",
+      "opts": [
+        "⁦2.00⁩",
+        "⁦0.50⁩",
+        "⁦0.80⁩",
+        "⁦0.25⁩"
+      ],
+      "ok": 1,
+      "why": "⁦200,000/(8000 × 50) = 0.50.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "איזה שינוי מקטין את C<sub>D0</sub>?",
+      "opts": [
+        "יותר דלק במכלים",
+        "זווית התקפה גדולה יותר",
+        "משטחים חלקים יותר וחיפויים אווירודינמיים",
+        "מקדם עילוי גבוה יותר"
+      ],
+      "ok": 2,
+      "why": "C<sub>D0</sub> הוא מקדם הגרר בעילוי אפס, בעיקר חיכוך וגרר צורה.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "מקדם יעילות אוסוולד e בקוטבית גרר הוא בדרך כלל…",
+      "opts": [
+        "שלילי",
+        "קטן מ־1",
+        "גדול מ־AR",
+        "בדיוק 2"
+      ],
+      "ok": 1,
+      "why": "כנפיים וגופים אמיתיים מוסיפים יותר גרר תלוי עילוי מהמקרה האידיאלי.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "מטוס טס במחצית מקדם העילוי של ⁦L/D⁩ המיטבי שלו. בהשוואה לגרר הטפילי, הגרר המושרה שלו הוא…",
+      "opts": [
+        "רבע ממנו",
+        "חצי ממנו",
+        "פי ארבעה ממנו",
+        "פי שניים ממנו"
+      ],
+      "ok": 0,
+      "why": "הגרר המושרה משתנה כמו ⁦C<sub>L</sub>²⁩, והשניים שווים ב־⁦C<sub>L</sub>*⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "עם ⁦C<sub>L</sub> = 0.4⁩ ו־⁦C<sub>D</sub> = 0.025⁩, ‏⁦L/D⁩ הוא…",
+      "opts": [
+        "⁦16⁩",
+        "⁦0.01⁩",
+        "⁦62.5⁩",
+        "⁦10⁩"
+      ],
+      "ok": 0,
+      "why": "⁦0.4/0.025 = 16.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "הקוטבית הפרבולית אמינה פחות מכול…",
+      "opts": [
+        "במהירות של ⁦L/D⁩ מיטבי",
+        "ליד הזדקרות וליד מאך 1",
+        "בשיוט, הרחק מהזדקרות",
+        "בזרימה חלקה וצמודה"
+      ],
+      "ok": 1,
+      "why": "ניתוק זרימה ליד הזדקרות וגרר גלים ליד מאך 1 אינם כלולים במודל.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "במטוס נתון בטיסה אופקית, ⁦L/D⁩ תלוי בעיקר…",
+      "opts": [
+        "בזמן השהייה באוויר",
+        "בצבע שלו",
+        "ביצרן המנוע",
+        "במקדם העילוי שלו"
+      ],
+      "ok": 3,
+      "why": "המהירות, המשקל והגובה פועלים כולם דרך C<sub>L</sub>, מלבד השפעות מאך וריינולדס.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "הקטנת C<sub>D0</sub> ו־K לחצי כופלת את ⁦(L/D)max⁩ ב…",
+      "opts": [
+        "⁦1/2⁩",
+        "⁦2⁩",
+        "⁦√2⁩",
+        "⁦4⁩"
+      ],
+      "ok": 1,
+      "why": "⁦(L/D)max⁩ משתנה כמו ⁦1/√(KC<sub>D0</sub>)⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "כנף נתמכת מסבך נועדה להגדיל את ⁦(L/D)max⁩ בעיקר…",
+      "opts": [
+        "על ידי הגדלת מהירות ההזדקרות",
+        "על ידי הגדלת משקל הכנף",
+        "על ידי ביטול הצורך בעילוי",
+        "על ידי הקטנת K במוטת כנפיים ארוכה יותר"
+      ],
+      "ok": 3,
+      "why": "התומכה נושאת עומס, ולכן כנף ארוכה ודקה יותר נעשית מעשית.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "הכוחות בטיסה וקוטבית הגרר",
+      "q": "לכנף ⁦e = 0.8⁩ ו־⁦AR = 10⁩. ‏K הוא בערך…",
+      "opts": [
+        "⁦0.127⁩",
+        "⁦0.080⁩",
+        "⁦0.040⁩",
+        "⁦0.400⁩"
+      ],
+      "ok": 2,
+      "why": "⁦1/(π × 0.8 × 10) = 0.0398.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    }
+  ],
+  "cards": [
+    {
+      "f": "איזון בטיסה אופקית",
+      "b": "⁦L = W⁩ ו־⁦T = D⁩."
+    },
+    {
+      "f": "C<sub>L</sub> בטיסה אופקית",
+      "b": "⁦C<sub>L</sub> = W/(qS).⁩"
+    },
+    {
+      "f": "קוטבית גרר פרבולית",
+      "b": "⁦C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>².⁩"
+    },
+    {
+      "f": "⁦C<sub>D0</sub>⁩",
+      "b": "מקדם הגרר בעילוי אפס: חיכוך וגרר צורה."
+    },
+    {
+      "f": "מקדם הגרר המושרה K",
+      "b": "⁦K = 1/(πeAR).⁩"
+    },
+    {
+      "f": "התנאי ל־⁦(L/D)max⁩",
+      "b": "הגרר המושרה שווה לגרר הטפילי."
+    },
+    {
+      "f": "C<sub>L</sub> עבור ⁦L/D⁩ מיטבי",
+      "b": "⁦C<sub>L</sub>* = √(C<sub>D0</sub>/K).⁩"
+    },
+    {
+      "f": "C<sub>D</sub> ב־⁦L/D⁩ מיטבי",
+      "b": "⁦2C<sub>D0</sub>.⁩"
+    },
+    {
+      "f": "הנוסחה של ⁦(L/D)max⁩",
+      "b": "⁦1/(2√(KC<sub>D0</sub>)).⁩"
+    },
+    {
+      "f": "הגרר הקטן ביותר בטיסה אופקית",
+      "b": "⁦D<sub>min</sub> = W/(L/D)max.⁩"
+    },
+    {
+      "f": "לחץ דינמי",
+      "b": "⁦q = ½ρV².⁩"
+    },
+    {
+      "f": "יעילות אוסוולד e",
+      "b": "מקדם, בדרך כלל קטן מ־1, המראה כמה הגרר התלוי בעילוי קרוב לאידיאלי."
+    },
+    {
+      "f": "יחס ממדים",
+      "b": "ריבוע המוטה חלקי שטח הכנף."
+    },
+    {
+      "f": "הכפלת AR ב־e קבוע",
+      "b": "מקטינה את K לחצי ומכפילה את ⁦(L/D)max⁩ ב־√2."
+    },
+    {
+      "f": "היכן הקוטבית הפרבולית נכשלת",
+      "b": "ליד הזדקרות ובעליית הגרר הטרנסונית."
+    },
+    {
+      "f": "⁦(L/D)max⁩ של מטוס הנוסעים לדוגמה",
+      "b": "16.67 ב־⁦C<sub>L</sub> = 0.667⁩."
+    },
+    {
+      "f": "הגרר הקטן ביותר של מטוס הנוסעים לדוגמה",
+      "b": "⁦35.3 kN.⁩"
+    },
+    {
+      "f": "מה מודד ⁦L/D⁩",
+      "b": "את היעילות האווירודינמית."
+    },
+    {
+      "f": "מהר יותר מ־⁦L/D⁩ המיטבי",
+      "b": "הגרר הטפילי שולט."
+    },
+    {
+      "f": "לאט יותר מ־⁦L/D⁩ המיטבי",
+      "b": "הגרר המושרה שולט."
+    }
+  ]
+}
