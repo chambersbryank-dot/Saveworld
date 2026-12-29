@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "ماذا يقيس الجيروسكوب في وحدة القياس بالقصور الذاتي؟",
+      "opts": [
+        "معدل الدوران",
+        "درجة الحرارة",
+        "الارتفاع",
+        "السرعة الجوية"
+      ],
+      "ok": 0,
+      "why": "تقيس مقاييس التسارع القوة النوعية.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "مقياس تسارع ساكن على طاولة. يقرأ نحو…",
+      "opts": [
+        "⁦2 g⁩",
+        "⁦1 g⁩",
+        "⁦−9.8 g⁩",
+        "⁦0 g⁩"
+      ],
+      "ok": 1,
+      "why": "يستشعر دفع الطاولة لا الجاذبية نفسها.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "يُترك انحياز ثابت في مقياس التسارع دون تصحيح. بعد ثلاثة أمثال الزمن يكون خطأ الموقع…",
+      "opts": [
+        "أكبر 3 مرات",
+        "أكبر 9 مرات",
+        "نفسه",
+        "أكبر 6 مرات"
+      ],
+      "ok": 1,
+      "why": "⁦e = ½bt²⁩، إذن ⁦3² = 9⁩.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "يستمر انحياز مقياس تسارع قدره ⁦0.02 m/s²⁩ لمدة ⁦100 s⁩. خطأ الموقع هو…",
+      "opts": [
+        "⁦2 m⁩",
+        "⁦200 m⁩",
+        "⁦100 m⁩",
+        "⁦1 m⁩"
+      ],
+      "ok": 2,
+      "why": "⁦½ × 0.02 × 100² = 100.⁩",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "يستمر انحياز جيروسكوب قدره ⁦0.2°⁩ لكل ساعة لمدة ⁦5 h⁩. خطأ الاتجاه هو…",
+      "opts": [
+        "⁦5.2°⁩",
+        "⁦25°⁩",
+        "⁦0.04°⁩",
+        "⁦1.0°⁩"
+      ],
+      "ok": 3,
+      "why": "⁦0.2 × 5 = 1.0.⁩",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "خطأ ساعة قدره ⁦10 ns⁩ يعطي خطأ مسافة نحو…",
+      "opts": [
+        "⁦3 m⁩",
+        "⁦0.3 m⁩",
+        "⁦30 m⁩",
+        "⁦300 m⁩"
+      ],
+      "ok": 0,
+      "why": "⁦299,792,458 × 10 × 10⁻⁹ = 3.0.⁩",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "كم قمرًا صناعيًا يحتاج المستقبل على الأقل لإيجاد موقعه في ثلاثة أبعاد وخطأ ساعته؟",
+      "opts": [
+        "⁦2⁩",
+        "⁦6⁩",
+        "⁦4⁩",
+        "⁦3⁩"
+      ],
+      "ok": 2,
+      "why": "هناك أربعة مجاهيل: x وy وz والزمن.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "تسمى المسافة «زائفة» لأنها ما زالت تحتوي على…",
+      "opts": [
+        "اسم الطيار",
+        "خطأ ساعة المستقبل",
+        "سرعة الرياح",
+        "قمر صناعي مزيف"
+      ],
+      "ok": 1,
+      "why": "خطأ الساعة نفسه موجود في كل المسافات، لذا يمكن حله.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "تعود نبضة ليدار بعد ⁦1.0 µs⁩. كم يبعد الهدف تقريبًا؟",
+      "opts": [
+        "⁦300 m⁩",
+        "⁦1500 m⁩",
+        "⁦15 m⁩",
+        "⁦150 m⁩"
+      ],
+      "ok": 3,
+      "why": "يذهب الضوء ويعود: ⁦300/2⁩.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "أي مستشعر يعمل على تيتان دون أي أقمار صناعية حوله؟",
+      "opts": [
+        "هاتف محمول",
+        "مستقبل ADS-B",
+        "وحدة قياس بالقصور الذاتي",
+        "مستقبل GPS"
+      ],
+      "ok": 2,
+      "why": "لا تحتاج إلى إشارة خارجية، لكن أخطاءها تنمو.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "لماذا تُستخدم الملاحة بالقصور الذاتي والملاحة بالأقمار الصناعية معًا؟",
+      "opts": [
+        "إحداهما تحل محل الأجنحة",
+        "كلتاهما تحتاج إلى الضوء",
+        "كلتاهما تنجرف بالطريقة نفسها",
+        "إحداهما سلسة وسريعة والأخرى لا تنجرف"
+      ],
+      "ok": 3,
+      "why": "كل منهما تعوض ضعف الأخرى.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "أين تكون الملاحة بالأقمار الصناعية أقل فائدة؟",
+      "opts": [
+        "على ارتفاع ⁦10 km⁩",
+        "داخل نفق",
+        "فوق صحراء",
+        "فوق محيط"
+      ],
+      "ok": 1,
+      "why": "الإشارات ضعيفة ولا تستطيع اختراق الصخور.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "ماذا يستخدم الليدار لقياس المسافة؟",
+      "opts": [
+        "زمن انتقال ضوء الليزر",
+        "قوة مغناطيس",
+        "ضغط الهواء",
+        "صوت المحرك"
+      ],
+      "ok": 0,
+      "why": "المسافة نصف c مضروبًا في زمن الانتقال.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "إيجاد موقعك من السرعة والاتجاه والزمن فقط يسمى…",
+      "opts": [
+        "الملاحة التقديرية",
+        "أخذ العينات",
+        "المعايرة",
+        "التثليث"
+      ],
+      "ok": 0,
+      "why": "تتراكم كل الأخطاء على طول الطريق.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "تقول NASA إن ليدار Dragonfly يقيس ارتفاع التضاريس وانحدارها وإنه أيضًا…",
+      "opts": [
+        "يرسل البيانات إلى هابل",
+        "يقيس وقوده الخاص",
+        "يحدد المخاطر",
+        "يعد السحب"
+      ],
+      "ok": 2,
+      "why": "يساعد ذلك المركبة ذات الدوّارات على اختيار موقع هبوط آمن.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "لا ترى الكاميرا شيئًا في الضباب الكثيف. للملاحة، ما الذي يحسن فعله؟",
+      "opts": [
+        "رفع معدل الإطارات",
+        "استخدام كاميرتين متطابقتين",
+        "الطيران أسرع",
+        "دمجها بأنواع أخرى من المستشعرات"
+      ],
+      "ok": 3,
+      "why": "تخفق المستشعرات المختلفة في ظروف مختلفة.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "قبل الطيران يُقاس مقياس تسارع في أوضاع معلومة لإيجاد انحيازه. هذه هي…",
+      "opts": [
+        "المعايرة",
+        "المصادقة على المهمة",
+        "تكامل الحافلة",
+        "التشفير"
+      ],
+      "ok": 0,
+      "why": "ثم يُطرح الانحياز المعروف برمجيًا.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "ينحرف اتجاه بمقدار ⁦1.0°⁩. بعد ⁦100 km⁩ تبتعد الطائرة عن مسارها بنحو…",
+      "opts": [
+        "⁦0.17 km⁩",
+        "⁦17 km⁩",
+        "⁦10 km⁩",
+        "⁦1.7 km⁩"
+      ],
+      "ok": 3,
+      "why": "⁦100 × sin 1.0° = 1.75.⁩",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "يرتفع منحدر ⁦1.5 m⁩ على مدى ⁦10 m⁩. زاويته نحو…",
+      "opts": [
+        "⁦45°⁩",
+        "⁦1.5°⁩",
+        "⁦8.5°⁩",
+        "⁦15°⁩"
+      ],
+      "ok": 2,
+      "why": "⁦arctan 0.15 = 8.5°.⁩",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "مستشعرات الملاحة: وحدات القياس بالقصور الذاتي وGNSS والكاميرات والليدار",
+      "q": "كم يقطع الضوء تقريبًا في نانوثانية واحدة؟",
+      "opts": [
+        "⁦3 mm⁩",
+        "⁦30 cm⁩",
+        "⁦300 m⁩",
+        "⁦3 m⁩"
+      ],
+      "ok": 1,
+      "why": "⁦3 × 10⁸ × 10⁻⁹ = 0.30 m.⁩",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    }
+  ],
+  "cards": [
+    {
+      "f": "ما تقيسه IMU",
+      "b": "معدل الدوران والقوة النوعية."
+    },
+    {
+      "f": "خطأ الموقع من انحياز مقياس التسارع",
+      "b": "⁦½bt².⁩"
+    },
+    {
+      "f": "خطأ الاتجاه من انحياز الجيروسكوب",
+      "b": "الانحياز × الزمن."
+    },
+    {
+      "f": "المسافة من زمن الانتقال، باتجاه واحد",
+      "b": "⁦c × Δt.⁩"
+    },
+    {
+      "f": "مسافة الليدار",
+      "b": "⁦c × Δt/2⁩، لأن الضوء يذهب ويعود."
+    },
+    {
+      "f": "⁦1 µs⁩ من خطأ الساعة",
+      "b": "نحو ⁦300 m⁩ من المسافة."
+    },
+    {
+      "f": "الأقمار اللازمة لتحديد كامل للموقع",
+      "b": "أربعة على الأقل."
+    },
+    {
+      "f": "نقطة قوة IMU",
+      "b": "سريعة وسلسة ولا تحتاج إلى إشارة خارجية."
+    },
+    {
+      "f": "نقطة ضعف IMU",
+      "b": "تنمو أخطاؤها مع الزمن."
+    },
+    {
+      "f": "نقطة قوة الملاحة بالأقمار الصناعية",
+      "b": "لا ينمو خطؤها مع الزمن."
+    },
+    {
+      "f": "نقطة ضعف الملاحة بالأقمار الصناعية",
+      "b": "إشارات ضعيفة يمكن حجبها أو التشويش عليها."
+    },
+    {
+      "f": "قراءة مقياس تسارع ساكن",
+      "b": "⁦1 g⁩ إلى أعلى."
+    },
+    {
+      "f": "الملاحة التقديرية",
+      "b": "الموقع من السرعة والاتجاه والزمن."
+    },
+    {
+      "f": "المعايرة",
+      "b": "مقارنة مستشعر بمرجع معلوم."
+    },
+    {
+      "f": "1 ملّي-g لمدة ⁦60 s⁩",
+      "b": "⁦17.7 m⁩ من خطأ الموقع."
+    },
+    {
+      "f": "1 ملّي-g لمدة ⁦600 s⁩",
+      "b": "نحو ⁦1.8 km⁩ من خطأ الموقع."
+    },
+    {
+      "f": "مستشعرات الملاحة في Dragonfly",
+      "b": "كاميرات ووحدات قياس بالقصور الذاتي وليدار."
+    },
+    {
+      "f": "الانحدار من ارتفاعين",
+      "b": "arctan(الارتفاع/المسافة الأفقية)."
+    },
+    {
+      "f": "84 دقيقة",
+      "b": "دورة التأرجح البطيء لأخطاء القصور الذاتي قرب الأرض."
+    },
+    {
+      "f": "انحياز أم ضوضاء؟",
+      "b": "يبقى الانحياز كما هو؛ وتتغير الضوضاء من عينة إلى أخرى."
+    }
+  ]
+}

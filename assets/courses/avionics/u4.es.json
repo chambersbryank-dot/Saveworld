@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "Un modo de fallo obtiene severidad 7, ocurrencia 3 y detección 4. Su número de prioridad de riesgo es…",
+      "opts": [
+        "28",
+        "84",
+        "14",
+        "21"
+      ],
+      "ok": 1,
+      "why": "7 × 3 × 4 = 84.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "Un árbol de fallos parte de…",
+      "opts": [
+        "los resultados de las pruebas",
+        "una lista de todas las piezas",
+        "un suceso no deseado en la cima",
+        "el componente más barato"
+      ],
+      "ok": 2,
+      "why": "Después baja hacia las causas.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "Dos fallos independientes tienen p = 0.1 y p = 0.2. Ambos ocurren con probabilidad…",
+      "opts": [
+        "0.02",
+        "0.30",
+        "0.28",
+        "0.15"
+      ],
+      "ok": 0,
+      "why": "Una puerta Y multiplica: 0.1 × 0.2.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "Dos fallos independientes tienen p = 0.1 y p = 0.2. Al menos uno ocurre con probabilidad…",
+      "opts": [
+        "0.02",
+        "0.28",
+        "0.30",
+        "0.15"
+      ],
+      "ok": 1,
+      "why": "1 − 0.9 × 0.8 = 0.28.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "¿Qué puerta representa la redundancia en un árbol de fallos?",
+      "opts": [
+        "NO",
+        "Y",
+        "O",
+        "Ninguna"
+      ],
+      "ok": 1,
+      "why": "Todas las unidades redundantes deben fallar para que ocurra el suceso cumbre.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "Se dice que el AMFE va de abajo arriba porque considera primero…",
+      "opts": [
+        "el informe final",
+        "el peor accidente",
+        "los deseos del cliente",
+        "las piezas una a una y cómo fallan"
+      ],
+      "ok": 3,
+      "why": "Luego pregunta qué le hace cada fallo al sistema.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "En la escala habitual de 1 a 10, una puntuación de detección alta significa que el fallo es…",
+      "opts": [
+        "muy raro",
+        "difícil de notar a tiempo",
+        "muy grave",
+        "fácil de notar"
+      ],
+      "ok": 1,
+      "why": "Un fallo oculto es más peligroso, así que puntúa más alto.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "Un sensor añade una autoprueba y su puntuación de detección baja de 8 a 2. ¿Qué parte de su número de prioridad de riesgo queda?",
+      "opts": [
+        "un cuarto",
+        "un octavo",
+        "cero",
+        "la mitad"
+      ],
+      "ok": 0,
+      "why": "El producto se multiplica por 2/8.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "Sumar las probabilidades es una buena estimación para una puerta O cuando son…",
+      "opts": [
+        "negativas",
+        "iguales a 0.5",
+        "cercanas a 1",
+        "pequeñas"
+      ],
+      "ok": 3,
+      "why": "Entonces se pueden ignorar los productos de números pequeños.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "Dos líneas hidráulicas van una junto a otra y un solo neumático reventado corta ambas. Esto es…",
+      "opts": [
+        "un fallo de causa común",
+        "una falsa alarma",
+        "un fallo independiente",
+        "un error de verificación"
+      ],
+      "ok": 0,
+      "why": "Llevar las líneas muy separadas elimina la causa compartida.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "¿Por qué puede engañar un número de prioridad de riesgo?",
+      "opts": [
+        "No tiene escala",
+        "No se puede calcular",
+        "Siempre es demasiado pequeño",
+        "Riesgos muy distintos pueden dar el mismo número"
+      ],
+      "ok": 3,
+      "why": "10 × 1 × 5 y 1 × 10 × 5 dan ambos 50.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "Un suceso cumbre necesita A y B, o C sola. Con p(A) = p(B) = 0.1 y p(C) = 0.001, ¿qué causa importa más?",
+      "opts": [
+        "Todas pesan igual",
+        "A sola",
+        "C sola",
+        "A y B juntas"
+      ],
+      "ok": 3,
+      "why": "0.1 × 0.1 = 0.01, diez veces 0.001.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "¿Qué es un conjunto de corte mínimo?",
+      "opts": [
+        "Un juego de herramientas para cortar cable",
+        "La lista de piezas que nunca fallan",
+        "Un conjunto mínimo de fallos que causa el suceso cumbre",
+        "El conjunto de repuestos más barato"
+      ],
+      "ok": 2,
+      "why": "Los conjuntos con un solo miembro son puntos únicos de fallo.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "Dos canales ejecutan software distinto escrito por equipos distintos. Esto protege frente a…",
+      "opts": [
+        "una pérdida de luz en la cabina",
+        "un coste mayor",
+        "el mismo fallo de software en ambos",
+        "todos los fallos posibles"
+      ],
+      "ok": 2,
+      "why": "Se llama redundancia disímil.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "Un peligro es…",
+      "opts": [
+        "una prueba terminada",
+        "un tipo de bus de datos",
+        "el coste de un accidente",
+        "una condición que podría causar daño"
+      ],
+      "ok": 3,
+      "why": "El riesgo combina lo grave que es el daño y lo probable que es.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "Tres barreras independientes fallan cada una con p = 0.01. Las tres fallan con probabilidad…",
+      "opts": [
+        "10⁻³",
+        "10⁻⁴",
+        "10⁻⁶",
+        "0.03"
+      ],
+      "ok": 2,
+      "why": "0.01³ = 10⁻⁶.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "¿Qué mitigación elimina un peligro en vez de solo advertir de él?",
+      "opts": [
+        "Escribir una lista de comprobación más larga",
+        "Añadir una etiqueta de advertencia",
+        "Cambiar el diseño para que no pueda ocurrir",
+        "Entrenar a la tripulación"
+      ],
+      "ok": 2,
+      "why": "Eliminar un peligro es mejor que protegerse de él.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "Según la NASA, ¿las lecciones de qué informe ayudaron a dar forma a su manual de ingeniería de sistemas?",
+      "opts": [
+        "El informe de la Junta de Investigación del Accidente del Columbia",
+        "La primera patente de los hermanos Wright",
+        "Un estudio del tráfico urbano",
+        "Una encuesta anual de aerolíneas"
+      ],
+      "ok": 0,
+      "why": "La NASA lo nombra junto con la NASA Integrated Action Team y otros.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "¿Qué fracción de sus fallos comparten unidades redundantes con un factor beta de 0.1?",
+      "opts": [
+        "50 %",
+        "10 %",
+        "90 %",
+        "1 %"
+      ],
+      "ok": 1,
+      "why": "Beta es la parte de causa común de todos los fallos.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Análisis de seguridad: AMFE y árboles de fallos",
+      "q": "¿Cuál es el mejor momento para encontrar un peligro?",
+      "opts": [
+        "Mientras el diseño aún puede cambiar",
+        "Después del primer vuelo",
+        "Durante el informe final",
+        "Cuando se rompe una pieza"
+      ],
+      "ok": 0,
+      "why": "Los cambios tempranos son los que menos cuestan.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Número de prioridad de riesgo",
+      "b": "Severidad × ocurrencia × detección."
+    },
+    {
+      "f": "Puerta O",
+      "b": "1 − producto de (1 − p)."
+    },
+    {
+      "f": "Puerta Y",
+      "b": "El producto de las probabilidades."
+    },
+    {
+      "f": "Sentido del AMFE",
+      "b": "De abajo arriba, de las piezas a los efectos."
+    },
+    {
+      "f": "Sentido de un árbol de fallos",
+      "b": "De arriba abajo, desde el suceso no deseado."
+    },
+    {
+      "f": "Atajo de sucesos raros",
+      "b": "Una puerta O es aproximadamente la suma de probabilidades pequeñas."
+    },
+    {
+      "f": "Fallo de causa común",
+      "b": "Una sola causa que inutiliza varias unidades."
+    },
+    {
+      "f": "Factor beta",
+      "b": "La parte de los fallos con una causa común."
+    },
+    {
+      "f": "Conjunto de corte mínimo",
+      "b": "Un conjunto mínimo de fallos que causa el suceso cumbre."
+    },
+    {
+      "f": "Severidad",
+      "b": "Lo malo que es el efecto."
+    },
+    {
+      "f": "Ocurrencia",
+      "b": "Con qué frecuencia se espera la causa."
+    },
+    {
+      "f": "Puntuación de detección",
+      "b": "Lo difícil que es notar el fallo a tiempo."
+    },
+    {
+      "f": "Redundancia disímil",
+      "b": "Respaldos con hardware o software distinto."
+    },
+    {
+      "f": "La mejor clase de mitigación",
+      "b": "Eliminar el peligro desde el diseño."
+    },
+    {
+      "f": "RPN: ¿una probabilidad?",
+      "b": "No. Es una puntuación para ordenar."
+    },
+    {
+      "f": "Fallos de 10⁻³ y 2 × 10⁻³, basta uno cualquiera",
+      "b": "Unos 3 × 10⁻³."
+    },
+    {
+      "f": "Fallos de 10⁻³ y 2 × 10⁻³, hacen falta los dos",
+      "b": "2 × 10⁻⁶."
+    },
+    {
+      "f": "Peligro",
+      "b": "Una condición que podría causar daño."
+    },
+    {
+      "f": "Riesgo",
+      "b": "Lo grave que es un daño, combinado con lo probable que es."
+    },
+    {
+      "f": "Dos unidades con un 5 % de causa común, p = 10⁻³",
+      "b": "Fallan las dos con unos 5 × 10⁻⁵, no 10⁻⁶."
+    }
+  ]
+}

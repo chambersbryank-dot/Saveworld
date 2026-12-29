@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "Quelle liste nomme les quatre méthodes de vérification ?",
+      "opts": [
+        "Concevoir, peindre, expédier, lancer",
+        "Planifier, acheter, construire, vendre",
+        "Masse, puissance, données, coût",
+        "Essai, analyse, inspection, démonstration"
+      ],
+      "ok": 3,
+      "why": "Chaque exigence en reçoit au moins une.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "Une exigence dit que le boîtier doit être peint en blanc. La façon la plus simple de la vérifier est…",
+      "opts": [
+        "un arbre de défaillance",
+        "un essai de vibration",
+        "l’inspection",
+        "un vol"
+      ],
+      "ok": 2,
+      "why": "Regarder suffit.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "Un satellite doit survivre 15 ans en orbite. Avant le lancement, quel est le principal moyen de le vérifier ?",
+      "opts": [
+        "l’inspection",
+        "une enquête auprès des clients",
+        "une attente de 15 ans",
+        "l’analyse"
+      ],
+      "ok": 3,
+      "why": "Les modèles sont appuyés par des essais accélérés de pièces.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "Pourquoi intégrer un système pas à pas ?",
+      "opts": [
+        "Cela rend le système plus léger",
+        "Cela évite tout essai",
+        "Un nouveau problème désigne le dernier élément ajouté",
+        "Cela utilise moins de pièces"
+      ],
+      "ok": 2,
+      "why": "Tout assembler d’un coup cache la cause.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "Dans un essai avec matériel dans la boucle, que simule-t-on ?",
+      "opts": [
+        "Le calculateur de vol lui-même",
+        "Le rapport final",
+        "Les ingénieurs d’essai",
+        "Le monde extérieur et ses signaux de capteurs"
+      ],
+      "ok": 3,
+      "why": "Le vrai calculateur exécute le vrai logiciel.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "Un projet a 200 exigences et en a vérifié 170. Sa couverture est de…",
+      "opts": [
+        "85 %",
+        "117 %",
+        "70 %",
+        "30 %"
+      ],
+      "ok": 0,
+      "why": "170/200 = 0.85.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "Un plan d’essai comporte 4 pannes, 3 vitesses et 6 altitudes. Combien d’essais faut-il pour toutes les combinaisons ?",
+      "opts": [
+        "18",
+        "24",
+        "72",
+        "13"
+      ],
+      "ok": 2,
+      "why": "4 × 3 × 6 = 72.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "Un essai trouve une défaillance, et l’équipe la corrige. Que doit-il se passer ensuite ?",
+      "opts": [
+        "On clôt le rapport aussitôt",
+        "On refait l’essai, et tous ceux que la correction peut toucher",
+        "On supprime l’exigence",
+        "On expédie l’unité"
+      ],
+      "ok": 1,
+      "why": "Une correction peut casser quelque chose qui marchait.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "« Essayer comme on vole » signifie…",
+      "opts": [
+        "essayer dans des conditions aussi proches que possible de la mission",
+        "laisser les pilotes écrire les essais",
+        "n’essayer que pendant le vol",
+        "sauter les essais au sol"
+      ],
+      "ok": 0,
+      "why": "De petites différences entre l’essai et le vol peuvent cacher des défaillances.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "La NASA dit que Dragonfly sera lancé au plus tôt en 2028 et arrivera sur Titan en 2034. Combien dure le voyage, à l’année près ?",
+      "opts": [
+        "3 ans",
+        "6 ans",
+        "10 ans",
+        "16 ans"
+      ],
+      "ok": 1,
+      "why": "2034 − 2028 = 6.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "Une mission prévue pour 5 ans fonctionne pendant 12. Sa durée de vie a été multipliée par…",
+      "opts": [
+        "0.42",
+        "2.4",
+        "7",
+        "1.7"
+      ],
+      "ok": 1,
+      "why": "12/5 = 2.4.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "Qu’est-ce que la mise en service ?",
+      "opts": [
+        "Payer l’équipe commerciale",
+        "Retirer un satellite de son orbite",
+        "Contrôler et régler un système après sa mise en marche",
+        "Écrire la première exigence"
+      ],
+      "ok": 2,
+      "why": "Pour les satellites, ce sont les premières semaines ou les premiers mois après le lancement.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "Dix unités réussissent un essai sans défaillance. Qu’est-ce que cela prouve sur la fiabilité ?",
+      "opts": [
+        "Seulement qu’elle a peu de chances d’être très basse",
+        "Qu’elle vaut exactement 1",
+        "Qu’aucune unité ne tombera jamais en panne",
+        "Rien du tout"
+      ],
+      "ok": 0,
+      "why": "Avec R = 0.80, les dix réussiraient environ 11 % du temps.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "Quel document relie chaque exigence à sa preuve ?",
+      "opts": [
+        "Une matrice de vérification",
+        "Un bilan de masse",
+        "Une liste du personnel",
+        "Une fenêtre de lancement"
+      ],
+      "ok": 0,
+      "why": "Elle indique la méthode, le résultat et l’état.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "Une exigence ne peut pas être respectée, mais la mission peut s’en accommoder. L’autorisation formelle s’appelle…",
+      "opts": [
+        "point de passage",
+        "marge",
+        "dérogation",
+        "référence de base"
+      ],
+      "ok": 2,
+      "why": "Elle note qui a accepté le risque et pourquoi.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "Pourquoi un changement tardif dans un projet coûte-t-il si cher ?",
+      "opts": [
+        "Les exigences disparaissent",
+        "Les ingénieurs oublient la conception",
+        "Les pièces tardives sont plus lourdes",
+        "Du travail fini doit être refait et essayé de nouveau"
+      ],
+      "ok": 3,
+      "why": "Le même changement sur le papier aurait coûté peu.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "La NASA dit que, dans ses premières simulations, l’équipe de Dragonfly a fait tourner…",
+      "opts": [
+        "les huit rotors",
+        "tout l’engin spatial",
+        "un gyroscope",
+        "un seul rotor"
+      ],
+      "ok": 3,
+      "why": "D’autres capacités ont ensuite été ajoutées une à une.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "Deux systèmes ont le même MTBF. Celui dont la réparation est la plus courte a…",
+      "opts": [
+        "la disponibilité la plus élevée",
+        "la disponibilité la plus faible",
+        "plus de défaillances",
+        "la fiabilité la plus faible"
+      ],
+      "ok": 0,
+      "why": "A = MTBF/(MTBF + MTTR).",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "Que doit faire une équipe des leçons apprises ?",
+      "opts": [
+        "Les garder secrètes",
+        "Les écrire et s’en servir dans le projet suivant",
+        "Les supprimer après le lancement",
+        "Attendre que quelqu’un les demande"
+      ],
+      "ok": 1,
+      "why": "Le manuel de la NASA est né de telles leçons.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Intégration, vérification et opérations",
+      "q": "Laquelle de ces activités relève de la validation et non de la vérification ?",
+      "opts": [
+        "On mesure sa consommation électrique",
+        "Des pilotes essaient l’écran et disent s’il les aide",
+        "On compare son connecteur au dessin",
+        "On pèse l’écran par rapport à sa limite"
+      ],
+      "ok": 1,
+      "why": "La validation demande si les vrais utilisateurs obtiennent ce dont ils ont besoin.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Vérification par essai",
+      "b": "Mesurer dans des conditions contrôlées."
+    },
+    {
+      "f": "Vérification par analyse",
+      "b": "Montrer par des calculs ou des modèles."
+    },
+    {
+      "f": "Vérification par inspection",
+      "b": "Regarder."
+    },
+    {
+      "f": "Vérification par démonstration",
+      "b": "Montrer que cela fonctionne."
+    },
+    {
+      "f": "Intégration incrémentale",
+      "b": "Ajouter un élément à la fois et essayer."
+    },
+    {
+      "f": "Matériel dans la boucle",
+      "b": "Vrai calculateur et vrai logiciel, monde simulé."
+    },
+    {
+      "f": "Injection de pannes",
+      "b": "Provoquer exprès des pannes pendant un essai."
+    },
+    {
+      "f": "Matrice de vérification",
+      "b": "Exigence, méthode, preuve, état."
+    },
+    {
+      "f": "Couverture",
+      "b": "Les exigences vérifiées divisées par toutes les exigences."
+    },
+    {
+      "f": "Essai de non-régression",
+      "b": "Refaire d’anciens essais après un changement."
+    },
+    {
+      "f": "Mise en service",
+      "b": "Les contrôles faits quand un système commence à fonctionner."
+    },
+    {
+      "f": "Essai sans défaillance, 90 % de confiance",
+      "b": "n = ln(0.10)/ln(R), arrondi au-dessus."
+    },
+    {
+      "f": "Unités nécessaires pour montrer 0.95 avec 90 % de confiance",
+      "b": "45, sans défaillance."
+    },
+    {
+      "f": "Essayer comme on vole",
+      "b": "Essayer dans des conditions proches de la mission."
+    },
+    {
+      "f": "Dérogation",
+      "b": "L’autorisation formelle de ne pas respecter une exigence."
+    },
+    {
+      "f": "Rapport de prolongation de vie",
+      "b": "La durée de vie réelle divisée par la durée prévue."
+    },
+    {
+      "f": "Dragonfly : lancement et arrivée",
+      "b": "Au plus tôt en 2028 ; Titan en 2034."
+    },
+    {
+      "f": "Consommables de Landsat 9",
+      "b": "Au moins 10 ans, pour une durée de vie prévue de 5 ans."
+    },
+    {
+      "f": "Coût d’un changement",
+      "b": "Il augmente à mesure que le projet avance."
+    },
+    {
+      "f": "Leçons apprises",
+      "b": "Des notes qui évitent à l’équipe suivante de répéter une erreur."
+    }
+  ]
+}

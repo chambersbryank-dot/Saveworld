@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "لوحدة معدل أعطال ⁦2 × 10⁻⁴⁩ لكل ساعة. قيمة MTBF لها هي…",
+      "opts": [
+        "⁦50,000 h⁩",
+        "⁦5000 h⁩",
+        "⁦2000 h⁩",
+        "⁦500 h⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1/(2 × 10⁻⁴) = 5000.⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "مع معدل أعطال ثابت تنخفض الموثوقية مع الزمن على شكل…",
+      "opts": [
+        "دالة أسية",
+        "خط مستقيم",
+        "موجة جيبية",
+        "قطع مكافئ"
+      ],
+      "ok": 0,
+      "why": "⁦R = e^(−λt).⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "لوحدة MTBF قدره ⁦1000 h⁩. موثوقيتها على مدى ⁦1000 h⁩ نحو…",
+      "opts": [
+        "⁦1.00⁩",
+        "⁦0.90⁩",
+        "⁦0.50⁩",
+        "⁦0.37⁩"
+      ],
+      "ok": 3,
+      "why": "⁦e⁻¹ = 0.368.⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "لجزأين على التوالي ⁦R = 0.9⁩ و⁦R = 0.8⁩. لهما معًا…",
+      "opts": [
+        "⁦1.70⁩",
+        "⁦0.98⁩",
+        "⁦0.72⁩",
+        "⁦0.85⁩"
+      ],
+      "ok": 2,
+      "why": "⁦0.9 × 0.8 = 0.72.⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "لكل من وحدتين مستقلتين على التوازي ⁦R = 0.8⁩. لهما معًا…",
+      "opts": [
+        "⁦0.80⁩",
+        "⁦0.64⁩",
+        "⁦0.96⁩",
+        "⁦1.60⁩"
+      ],
+      "ok": 2,
+      "why": "⁦1 − 0.2² = 0.96.⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "يتعطل النظام على التوالي عندما…",
+      "opts": [
+        "يتعطل نصف الأجزاء",
+        "تتعطل كل الأجزاء",
+        "يتعطل أي جزء واحد",
+        "يتعطل المصوّت"
+      ],
+      "ok": 2,
+      "why": "كل جزء ضروري.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "تصوّت ثلاث وحدات 2 من 3 بمصوّت مثالي، ولكل منها ⁦R = 0.90⁩. للمجموعة…",
+      "opts": [
+        "⁦0.972⁩",
+        "⁦0.999⁩",
+        "⁦0.900⁩",
+        "⁦0.729⁩"
+      ],
+      "ok": 0,
+      "why": "⁦3 × 0.81 − 2 × 0.729 = 0.972.⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "عند أي موثوقية للوحدة يساوي التصويت 2 من 3 وحدة منفردة؟",
+      "opts": [
+        "⁦0.1⁩",
+        "⁦0.67⁩",
+        "⁦0.9⁩",
+        "⁦0.5⁩"
+      ],
+      "ok": 3,
+      "why": "⁦3(0.25) − 2(0.125) = 0.5.⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "لآلة MTBF قدره ⁦95 h⁩ وزمن إصلاح ⁦5 h⁩. إتاحتها هي…",
+      "opts": [
+        "⁦0.99⁩",
+        "⁦0.90⁩",
+        "⁦0.95⁩",
+        "⁦0.05⁩"
+      ],
+      "ok": 2,
+      "why": "⁦95/(95 + 5) = 0.95.⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "لماذا لا يُعد MTBF قدره ⁦100,000 h⁩ وعدًا بعمر 11 سنة؟",
+      "opts": [
+        "الساعات أقصر في الفضاء",
+        "يحسب الإصلاحات فقط",
+        "يصح للبطاريات فقط",
+        "هو معدل متوسط، وتتعطل وحدات كثيرة قبل ذلك"
+      ],
+      "ok": 3,
+      "why": "مع معدل أعطال ثابت لا يبقى عاملًا عند ⁦t = MTBF⁩ سوى ⁦37%⁩.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "أي تغيير يرفع إتاحة نظام قابل للإصلاح؟",
+      "opts": [
+        "زمن إصلاح أقصر",
+        "قطع غيار أقل",
+        "معدل أعطال أعلى",
+        "أجزاء أكثر على التوالي"
+      ],
+      "ok": 0,
+      "why": "⁦A = MTBF/(MTBF + MTTR).⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "لكل من عشرة أجزاء على التوالي ⁦R = 0.99⁩. للنظام نحو…",
+      "opts": [
+        "⁦0.95⁩",
+        "⁦0.90⁩",
+        "⁦0.99⁩",
+        "⁦0.10⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.99¹⁰ = 0.904.⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "وحدة احتياطية لا تُشغّل إلا عند تعطل الرئيسية تسمى…",
+      "opts": [
+        "الصيانة الوقائية",
+        "التكرار الاحتياطي المنتظر",
+        "التكرار الاحتياطي على التوالي",
+        "التصويت بالأغلبية"
+      ],
+      "ok": 1,
+      "why": "الوحدات التي تعمل كلها معًا هي تكرار احتياطي نشط.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "ماذا تفعل مضاعفة λt في ⁦R = e^(−λt)⁩ بالموثوقية؟",
+      "opts": [
+        "يربّعها",
+        "يضاعفها",
+        "ينصّفها",
+        "يتركها دون تغيير"
+      ],
+      "ok": 0,
+      "why": "⁦e^(−2λt) = (e^(−λt))².⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "كم جيروسكوبًا جديدًا ركبته NASA في هابل عام 2009؟",
+      "opts": [
+        "اثنان",
+        "واحد",
+        "ستة",
+        "اثنا عشر"
+      ],
+      "ok": 2,
+      "why": "في يونيو 2024 كان ثلاثة منها ما زالت تعمل.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "يحتاج جهاز إلى أي 1 من 3 جيروسكوبات عاملة. من حيث الموثوقية تعمل الجيروسكوبات…",
+      "opts": [
+        "على التوازي",
+        "في حلقة",
+        "على التوالي",
+        "في طابور"
+      ],
+      "ok": 0,
+      "why": "يجب أن تتعطل الثلاثة كلها قبل أن يتعطل الجهاز.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "تتعطل كل من ثلاث وحدات على التوازي باحتمال 0.1. تتعطل الثلاث كلها باحتمال…",
+      "opts": [
+        "⁦0.3⁩",
+        "⁦0.001⁩",
+        "⁦0.03⁩",
+        "⁦0.1⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.1³ = 0.001⁩، إذا كانت الأعطال مستقلة.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "ماذا يفعل المصوّت في التكرار المعياري الثلاثي؟",
+      "opts": [
+        "يصلح الوحدة المتعطلة",
+        "يختار أحدث وحدة",
+        "يبطئ الوحدات الثلاث",
+        "يمرر الجواب الذي تعطيه وحدتان على الأقل"
+      ],
+      "ok": 3,
+      "why": "الجواب الخاطئ الواحد يخسر التصويت.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "أي جزء من سلسلة على التوالي ينبغي تحسينه أولًا؟",
+      "opts": [
+        "الأحدث",
+        "الأقل موثوقية",
+        "الأعلى موثوقية",
+        "الأرخص"
+      ],
+      "ok": 1,
+      "why": "لا يمكن أن تكون السلسلة أفضل من أضعف حلقاتها.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "الموثوقية والتكرار الاحتياطي",
+      "q": "لمضخة معدل أعطال ⁦10⁻⁴⁩ لكل ساعة. احتمال تعطلها على مدى ⁦100 h⁩ نحو…",
+      "opts": [
+        "⁦0.01%⁩",
+        "⁦37%⁩",
+        "⁦10%⁩",
+        "⁦1%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1 − e^(−0.01) = 0.00995.⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    }
+  ],
+  "cards": [
+    {
+      "f": "الموثوقية عند معدل أعطال ثابت",
+      "b": "⁦R = e^(−λt).⁩"
+    },
+    {
+      "f": "MTBF ومعدل الأعطال",
+      "b": "⁦MTBF = 1/λ.⁩"
+    },
+    {
+      "f": "نظام على التوالي",
+      "b": "اضرب الموثوقيات."
+    },
+    {
+      "f": "نظام على التوازي",
+      "b": "⁦1⁩ − جداء ⁦(1 − R)⁩."
+    },
+    {
+      "f": "التصويت 2 من 3",
+      "b": "⁦3R² − 2R³⁩، بمصوّت مثالي."
+    },
+    {
+      "f": "الإتاحة",
+      "b": "⁦MTBF/(MTBF + MTTR).⁩"
+    },
+    {
+      "f": "⁦MTTR⁩",
+      "b": "متوسط زمن الإصلاح."
+    },
+    {
+      "f": "متى يتوقف التصويت عن المساعدة",
+      "b": "عندما تنخفض كل وحدة دون ⁦R = 0.5⁩."
+    },
+    {
+      "f": "الموثوقية عند ⁦t = MTBF⁩",
+      "b": "نحو 0.37."
+    },
+    {
+      "f": "التكرار الاحتياطي النشط",
+      "b": "تعمل كل الوحدات في الوقت نفسه."
+    },
+    {
+      "f": "التكرار الاحتياطي المنتظر",
+      "b": "تبدأ الاحتياطية عندما تتعطل الوحدة الرئيسية."
+    },
+    {
+      "f": "نظام k من n",
+      "b": "يعمل إذا عمل ما لا يقل عن k من وحداته الـ n."
+    },
+    {
+      "f": "الحلقة الأضعف",
+      "b": "الجزء الأقل موثوقية يضع حد السلسلة على التوالي."
+    },
+    {
+      "f": "الافتراض الخفي في صيغة التوازي",
+      "b": "الأعطال مستقلة."
+    },
+    {
+      "f": "⁦λ = 10⁻⁵⁩ لكل ساعة لمدة ⁦10,000 h⁩",
+      "b": "⁦R = 0.905.⁩"
+    },
+    {
+      "f": "وحدتان مستقلتان على التوازي، لكل منهما ⁦λ = 10⁻⁵⁩ لكل ساعة، لمدة ⁦10,000 h⁩",
+      "b": "⁦R = 0.991.⁩"
+    },
+    {
+      "f": "وضع الجيروسكوب الواحد في هابل",
+      "b": "رصد علمي بجيروسكوب واحد مع إبقاء آخر احتياطيًا."
+    },
+    {
+      "f": "λt صغيرة",
+      "b": "احتمال العطل نحو λt."
+    },
+    {
+      "f": "منحنى حوض الاستحمام",
+      "b": "أعطال كثيرة في البداية، ثم وسط مستوٍ، ثم بلى."
+    },
+    {
+      "f": "كيف تجد λ من R وt",
+      "b": "⁦λ = −ln(R)/t.⁩"
+    }
+  ]
+}
