@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "Le nombre de Biot compare…",
+      "opts": [
+        "l’inertie à la viscosité",
+        "la flottabilité à la viscosité",
+        "l’émission à l’absorption",
+        "la résistance dans un solide à celle de sa surface"
+      ],
+      "ok": 3,
+      "why": "Bi = hL<sub>c</sub>/k = (L<sub>c</sub>/k)/(1/h).",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "Un corps a h = 20 W/(m²·K), L<sub>c</sub> = 0.01 m et k = 50 W/(m·K). Son nombre de Biot est de…",
+      "opts": [
+        "10",
+        "0.1",
+        "0.004",
+        "0.04"
+      ],
+      "ok": 2,
+      "why": "20 × 0.01/50 = 0.004.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "Un petit nombre de Biot signifie que la température du corps est…",
+      "opts": [
+        "constante dans le temps",
+        "la plus élevée à la surface",
+        "presque uniforme à l’intérieur",
+        "égale à celle de l’air"
+      ],
+      "ok": 2,
+      "why": "La chaleur se déplace à l’intérieur bien plus facilement qu’elle ne traverse la surface.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "Après une constante de temps, quelle part environ de l’excès de température initial reste-t-il ?",
+      "opts": [
+        "37 %",
+        "63 %",
+        "50 %",
+        "10 %"
+      ],
+      "ok": 0,
+      "why": "e⁻¹ = 0.368.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "Un capteur a une constante de temps de 4 s. Après 12 s, quelle part de l’échelon a-t-il parcourue ?",
+      "opts": [
+        "100 %",
+        "95 %",
+        "63 %",
+        "86 %"
+      ],
+      "ok": 1,
+      "why": "1 − e⁻³ = 0.950.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "Quel changement fait refroidir plus vite une pièce métallique chaude ?",
+      "opts": [
+        "Arrêter l’air",
+        "Augmenter sa capacité thermique",
+        "Souffler de l’air dessus",
+        "L’épaissir"
+      ],
+      "ok": 2,
+      "why": "Un h plus élevé donne une constante de temps plus courte.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "Une sphère de diamètre D a une longueur caractéristique V/A de…",
+      "opts": [
+        "D",
+        "D/2",
+        "D/4",
+        "D/6"
+      ],
+      "ok": 3,
+      "why": "(πD³/6)/(πD²) = D/6.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "Deux sphères du même métal refroidissent dans le même air avec le même h. L’une est deux fois plus large. Sa constante de temps est…",
+      "opts": [
+        "deux fois plus courte",
+        "deux fois plus longue",
+        "la même",
+        "huit fois plus longue"
+      ],
+      "ok": 1,
+      "why": "τ est proportionnel à V/A, qui vaut D/6.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "Un corps de τ = 60 s part à 80 K au-dessus de l’air. Après 60 s, son excès est d’environ…",
+      "opts": [
+        "51 K",
+        "40 K",
+        "29 K",
+        "0 K"
+      ],
+      "ok": 2,
+      "why": "80 × 0.368 = 29.4.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "Quand Bi vaut 5, on trouve les températures dans un solide avec…",
+      "opts": [
+        "une solution en série, un abaque ou une méthode numérique",
+        "la loi de Stefan",
+        "le modèle localisé",
+        "la loi de Fourier pour parois stationnaires"
+      ],
+      "ok": 0,
+      "why": "Les températures diffèrent trop d’un endroit à l’autre pour un seul nombre.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "Le nombre de Fourier αt/L² peut se lire comme…",
+      "opts": [
+        "une masse volumique sans dimension",
+        "une masse sans dimension",
+        "un temps sans dimension",
+        "une vitesse sans dimension"
+      ],
+      "ok": 2,
+      "why": "Il compare le temps écoulé au temps qu’il faut à la chaleur pour se répandre dans le corps.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "La diffusivité thermique α vaut…",
+      "opts": [
+        "k/(ρc)",
+        "hL/k",
+        "ρc/k",
+        "kρc"
+      ],
+      "ok": 0,
+      "why": "Elle augmente avec la conduction et diminue avec le stockage.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "Une dalle a α = 1.0 × 10⁻⁶ m²/s et une demi-épaisseur de 0.05 m. Son nombre de Fourier après 1000 s est de…",
+      "opts": [
+        "4",
+        "0.02",
+        "40",
+        "0.4"
+      ],
+      "ok": 3,
+      "why": "1.0 × 10⁻⁶ × 1000/0.0025 = 0.4.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "Quel type de courbe suit le refroidissement localisé ?",
+      "opts": [
+        "Une parabole",
+        "Une sinusoïde",
+        "Une droite",
+        "Une exponentielle"
+      ],
+      "ok": 3,
+      "why": "Le taux est proportionnel à ce qui reste.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "Combien de constantes de temps faut-il à un corps localisé pour perdre la moitié de son excès ?",
+      "opts": [
+        "0.69",
+        "1",
+        "0.50",
+        "2"
+      ],
+      "ok": 0,
+      "why": "ln 2 = 0.693.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "Pourquoi d’épais murs de pierre gardent-ils une maison fraîche par un après-midi chaud ?",
+      "opts": [
+        "La pierre ne conduit pas la chaleur",
+        "Leur grande capacité thermique retarde la chaleur",
+        "La pierre réfléchit toute la lumière solaire",
+        "Ils produisent du froid"
+      ],
+      "ok": 1,
+      "why": "La chaleur arrive à l’intérieur des heures plus tard, quand le soir est plus frais.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "L’eau a un ρc bien plus élevé que l’air. Un bac d’eau…",
+      "opts": [
+        "change vite de température",
+        "change lentement de température",
+        "n’a pas de constante de temps",
+        "ne peut pas stocker de chaleur"
+      ],
+      "ok": 1,
+      "why": "Il faut plus d’énergie pour chaque degré.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "Doublez à la fois h et le rapport volume/surface d’un corps localisé. Sa constante de temps…",
+      "opts": [
+        "double",
+        "reste la même",
+        "est divisée par deux",
+        "quadruple"
+      ],
+      "ok": 1,
+      "why": "τ = ρc(V/A)/h : les deux facteurs se compensent.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "Une pomme de terre et une de ses fines tranches vont dans la même eau chaude. La tranche cuit plus tôt surtout parce que…",
+      "opts": [
+        "sa couleur est plus claire",
+        "elle a un k plus élevé",
+        "l’eau évite les gros objets",
+        "la chaleur a moins de chemin à parcourir"
+      ],
+      "ok": 3,
+      "why": "Le temps de diffusion de la chaleur croît comme le carré de l’épaisseur.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction transitoire",
+      "q": "On accepte en général le modèle localisé quand Bi est…",
+      "opts": [
+        "inférieur à 0.1",
+        "exactement 1",
+        "supérieur à 1",
+        "supérieur à 100"
+      ],
+      "ok": 0,
+      "why": "L’erreur n’est alors que de quelques pour cent.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formule du nombre de Biot",
+      "b": "Bi = hL<sub>c</sub>/k, avec le k du solide."
+    },
+    {
+      "f": "Longueur caractéristique",
+      "b": "L<sub>c</sub> = V/A."
+    },
+    {
+      "f": "L<sub>c</sub> d’une sphère",
+      "b": "D/6."
+    },
+    {
+      "f": "L<sub>c</sub> d’une dalle refroidie des deux côtés",
+      "b": "La moitié de son épaisseur."
+    },
+    {
+      "f": "Critère du modèle localisé",
+      "b": "Bi < 0.1."
+    },
+    {
+      "f": "Formule de la constante de temps",
+      "b": "τ = ρcV/(hA)."
+    },
+    {
+      "f": "Réponse localisée",
+      "b": "θ/θ<sub>i</sub> = e^(−t/τ)."
+    },
+    {
+      "f": "Temps jusqu’à une température cible",
+      "b": "t = τ ln(θ<sub>i</sub>/θ)."
+    },
+    {
+      "f": "Après 1, 2 et 3 constantes de temps",
+      "b": "Il reste 37 %, 14 % et 5 % de l’excès."
+    },
+    {
+      "f": "Demi-temps",
+      "b": "0.693τ."
+    },
+    {
+      "f": "Diffusivité thermique",
+      "b": "α = k/(ρc), en m²/s."
+    },
+    {
+      "f": "Nombre de Fourier",
+      "b": "Fo = αt/L²."
+    },
+    {
+      "f": "Quand un seul terme de la série suffit",
+      "b": "Fo au-dessus d’environ 0.2."
+    },
+    {
+      "f": "Grand Bi",
+      "b": "L’intérieur et la surface sont à des températures différentes."
+    },
+    {
+      "f": "Capteur rapide",
+      "b": "Petite perle, h élevé."
+    },
+    {
+      "f": "Sphère d’aluminium de 10 mm, h = 50",
+      "b": "Bi = 3.5 × 10⁻⁴ et τ = 81 s."
+    },
+    {
+      "f": "De 300 °C à 50 °C dans de l’air à 20 °C, τ = 81 s",
+      "b": "181 s."
+    },
+    {
+      "f": "Masse thermique",
+      "b": "Une capacité thermique qui ralentit les changements."
+    },
+    {
+      "f": "Biot ou Nusselt ?",
+      "b": "Les deux valent hL/k. Biot utilise le k du solide, Nusselt celui du fluide."
+    },
+    {
+      "f": "Deux fois plus épais",
+      "b": "La chaleur met environ quatre fois plus de temps à pénétrer."
+    }
+  ]
+}
