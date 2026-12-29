@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "What makes software “real-time”?",
+      "opts": [
+        "Its results must arrive before a deadline",
+        "It runs only by day",
+        "It shows the clock",
+        "It is very fast on average"
+      ],
+      "ok": 0,
+      "why": "A correct answer that comes late can still be a failure.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "A task takes 4 ms and repeats every 16 ms. Its utilization is…",
+      "opts": [
+        "0.25",
+        "0.40",
+        "4.0",
+        "0.64"
+      ],
+      "ok": 0,
+      "why": "4/16 = 0.25.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "Three tasks use 0.2, 0.3 and 0.1 of a processor. The spare capacity is…",
+      "opts": [
+        "0.1",
+        "0.4",
+        "0.0",
+        "0.6"
+      ],
+      "ok": 1,
+      "why": "1 − 0.6 = 0.4.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "Rate-monotonic scheduling gives the highest priority to the task with the…",
+      "opts": [
+        "shortest period",
+        "longest run time",
+        "newest code",
+        "longest period"
+      ],
+      "ok": 0,
+      "why": "Tasks that repeat most often have the least time to wait.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "The rate-monotonic bound for one single task is…",
+      "opts": [
+        "1.0",
+        "0.83",
+        "0.5",
+        "0.69"
+      ],
+      "ok": 0,
+      "why": "1 × (2 − 1) = 1.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "With very many tasks, the rate-monotonic bound falls toward…",
+      "opts": [
+        "0",
+        "0.69",
+        "0.90",
+        "0.50"
+      ],
+      "ok": 1,
+      "why": "The limit is ln 2 = 0.693.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "A task set has a utilization above the rate-monotonic bound but below 1. It…",
+      "opts": [
+        "cannot be started",
+        "may still meet its deadlines, but needs a closer check",
+        "will surely meet all deadlines",
+        "will surely miss a deadline"
+      ],
+      "ok": 1,
+      "why": "The bound is a safe test, not an exact one.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "A utilization above 1.0 means that…",
+      "opts": [
+        "the processor is idle",
+        "the periods are too long",
+        "the processor cannot finish all the work",
+        "every deadline is met"
+      ],
+      "ok": 2,
+      "why": "More work arrives than there is time to do it.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "A control loop runs at 50 Hz. Its period is…",
+      "opts": [
+        "20 ms",
+        "50 ms",
+        "200 ms",
+        "2 ms"
+      ],
+      "ok": 0,
+      "why": "1/50 = 0.020 s.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "A camera takes a picture every 25 ms. Its frame rate is…",
+      "opts": [
+        "250 Hz",
+        "25 Hz",
+        "4 Hz",
+        "40 Hz"
+      ],
+      "ok": 3,
+      "why": "1/0.025 = 40.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "What does a watchdog timer do?",
+      "opts": [
+        "Counts the crew",
+        "Speeds up the processor",
+        "Resets the processor if the software stops checking in",
+        "Measures the outside temperature"
+      ],
+      "ok": 2,
+      "why": "Healthy software must “feed” it in time.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "Why does a spacecraft enter safe mode?",
+      "opts": [
+        "To save memory",
+        "To return to Earth",
+        "To collect more science",
+        "To stay alive until the problem is understood"
+      ],
+      "ok": 3,
+      "why": "It keeps power, temperature and radio contact.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "A low-priority task holds data that an urgent task needs, and a middle task keeps running. This is called…",
+      "opts": [
+        "aliasing",
+        "rate-monotonic order",
+        "a cold start",
+        "priority inversion"
+      ],
+      "ok": 3,
+      "why": "Letting the low task borrow the high priority solves it.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "A planning deadline is based on a task’s…",
+      "opts": [
+        "number of code lines",
+        "shortest run time",
+        "longest run time",
+        "average run time"
+      ],
+      "ok": 2,
+      "why": "The deadline must hold even on the worst run.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "NASA says that Dragonfly must fly without real-time help from Earth. The property it needs is…",
+      "opts": [
+        "low mass",
+        "autonomy",
+        "a human pilot",
+        "a long runway"
+      ],
+      "ok": 1,
+      "why": "Radio signals take too long to reach Titan and return.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "A test team deliberately stops a sensor to see what the software does. This is…",
+      "opts": [
+        "calibration",
+        "mass budgeting",
+        "fault injection",
+        "a stakeholder review"
+      ],
+      "ok": 2,
+      "why": "It shows whether the fault protection works.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "A watchdog has a timeout of 100 ms. The software normally feeds it every 20 ms. After how many missed feeds in a row does it act?",
+      "opts": [
+        "About 100",
+        "About 1",
+        "About 5",
+        "About 20"
+      ],
+      "ok": 2,
+      "why": "100/20 = 5.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "A task takes 6 ms on an old processor. On one that is 1.5 times as fast, it takes…",
+      "opts": [
+        "7.5 ms",
+        "4.5 ms",
+        "9 ms",
+        "4 ms"
+      ],
+      "ok": 3,
+      "why": "6/1.5 = 4.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "Which task on a drone should have the hardest deadline?",
+      "opts": [
+        "Writing a log file",
+        "Stabilizing its attitude",
+        "Saving a photo",
+        "Updating the map picture"
+      ],
+      "ok": 1,
+      "why": "A late stabilizing command can make it crash.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Real-Time Flight Software",
+      "q": "A software update passes every test on a desk computer. What is still missing before flight?",
+      "opts": [
+        "A faster printer",
+        "A longer user manual",
+        "A new logo",
+        "A test on flight-like hardware with real timing"
+      ],
+      "ok": 3,
+      "why": "Timing on the real processor can be very different.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Processor utilization",
+      "b": "Sum of run time divided by period."
+    },
+    {
+      "f": "Rate-monotonic bound",
+      "b": "n(2^(1/n) − 1)."
+    },
+    {
+      "f": "Rate-monotonic priority",
+      "b": "Shorter period, higher priority."
+    },
+    {
+      "f": "Bounds for 2, 3 and 4 tasks",
+      "b": "0.828, 0.780 and 0.757."
+    },
+    {
+      "f": "Limit of the bound for many tasks",
+      "b": "ln 2, about 0.69."
+    },
+    {
+      "f": "Frame rate and period",
+      "b": "f = 1/T."
+    },
+    {
+      "f": "Hard deadline",
+      "b": "Missing it is a failure."
+    },
+    {
+      "f": "Soft deadline",
+      "b": "Missing it only lowers quality."
+    },
+    {
+      "f": "Watchdog timer",
+      "b": "Resets software that stops checking in."
+    },
+    {
+      "f": "Safe mode",
+      "b": "Keeps power, temperature and radio contact until help comes."
+    },
+    {
+      "f": "Priority inversion",
+      "b": "An urgent task waits for a less urgent one."
+    },
+    {
+      "f": "Worst-case run time",
+      "b": "The time that deadlines must be planned with."
+    },
+    {
+      "f": "Response-time analysis",
+      "b": "Adds up every interruption to find the true finish time."
+    },
+    {
+      "f": "Above the bound but below 1",
+      "b": "Not proven; check more closely."
+    },
+    {
+      "f": "Tasks of 2/10, 3/20 and 5/50 ms",
+      "b": "U = 0.45."
+    },
+    {
+      "f": "Autonomy",
+      "b": "Acting correctly without help from the ground."
+    },
+    {
+      "f": "Fault protection",
+      "b": "Detect a fault, isolate it, recover."
+    },
+    {
+      "f": "Jitter",
+      "b": "Small changes in timing from one run to the next."
+    },
+    {
+      "f": "70 ms for each frame",
+      "b": "14.3 frames a second."
+    },
+    {
+      "f": "Fast on average",
+      "b": "Not enough: every deadline counts."
+    }
+  ]
+}
