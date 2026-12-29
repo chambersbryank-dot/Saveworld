@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "Due sensori indipendenti hanno la stessa varianza. Come vanno pesati?",
+      "opts": [
+        "In parti uguali",
+        "In base al prezzo",
+        "Uno riceve il doppio del peso",
+        "Il più nuovo riceve tutto"
+      ],
+      "ok": 0,
+      "why": "I pesi pari all’inverso della varianza sono allora uguali.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "Il sensore A ha varianza 1 e il sensore B varianza 4. Il peso migliore per A è…",
+      "opts": [
+        "0.5",
+        "0.25",
+        "0.2",
+        "0.8"
+      ],
+      "ok": 3,
+      "why": "4/(1 + 4) = 0.8.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "Due sensori indipendenti hanno ciascuno σ = 10 m. Fusi, σ è circa…",
+      "opts": [
+        "5 m",
+        "20 m",
+        "7.1 m",
+        "10 m"
+      ],
+      "ok": 2,
+      "why": "10/√2 = 7.07.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "La varianza di predizione è 4 e quella di misura 12. Il guadagno di Kalman è…",
+      "opts": [
+        "3.0",
+        "0.25",
+        "0.33",
+        "0.75"
+      ],
+      "ok": 1,
+      "why": "4/(4 + 12) = 0.25.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "Un guadagno di Kalman pari a 1 significa che il filtro…",
+      "opts": [
+        "fa la media dei due",
+        "usa la misura e scarta la predizione",
+        "ignora la misura",
+        "si è guastato"
+      ],
+      "ok": 1,
+      "why": "Succede quando la misura è perfetta, R = 0.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "Un guadagno di Kalman vicino a 0 significa che il filtro…",
+      "opts": [
+        "si fida solo del sensore",
+        "si riavvia",
+        "raddoppia la varianza",
+        "mantiene la sua predizione"
+      ],
+      "ok": 3,
+      "why": "Il sensore è molto più rumoroso della predizione.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "Un filtro predice 50 m, un sensore legge 60 m e il guadagno è 0.3. La nuova stima è…",
+      "opts": [
+        "63 m",
+        "57 m",
+        "53 m",
+        "55 m"
+      ],
+      "ok": 2,
+      "why": "50 + 0.3 × 10 = 53.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "Una varianza di 20 è aggiornata con un guadagno di 0.4. La nuova varianza è…",
+      "opts": [
+        "12",
+        "8",
+        "20",
+        "28"
+      ],
+      "ok": 0,
+      "why": "(1 − 0.4) × 20 = 12.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "L’innovazione in un filtro di Kalman è…",
+      "opts": [
+        "la somma di tutti gli errori",
+        "il sensore più nuovo a bordo",
+        "la misura meno la predizione",
+        "il tempo tra gli aggiornamenti"
+      ],
+      "ok": 2,
+      "why": "Contiene l’informazione nuova.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "Che cosa succede alla varianza nel passo di predizione?",
+      "opts": [
+        "Cresce del rumore di processo",
+        "Scende a zero",
+        "Si dimezza",
+        "Resta uguale"
+      ],
+      "ok": 0,
+      "why": "Il tempo passa e il modello non è perfetto.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "Che cosa succede alla varianza nel passo di aggiornamento?",
+      "opts": [
+        "Diminuisce",
+        "Diventa sempre 1",
+        "Diventa negativa",
+        "Cresce"
+      ],
+      "ok": 0,
+      "why": "Una misura aggiunge sempre informazione.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "Perché un filtro di navigazione predice con l’unità inerziale e corregge con i satelliti?",
+      "opts": [
+        "I punti satellitari non hanno rumore",
+        "I dati inerziali sono veloci, e i punti satellitari non derivano",
+        "Le unità inerziali non hanno bisogno di energia",
+        "I satelliti sono più veloci delle unità inerziali"
+      ],
+      "ok": 1,
+      "why": "La fonte lenta e stabile corregge quella veloce che deriva.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "Due altimetri condividono la stessa regolazione di pressione sbagliata. Farne la media…",
+      "opts": [
+        "dimezza l’errore comune",
+        "non elimina l’errore comune",
+        "elimina ogni errore",
+        "raddoppia l’errore"
+      ],
+      "ok": 1,
+      "why": "La fusione aiuta solo con errori indipendenti.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "A un filtro si dice che un sensore rumoroso è molto accurato. La sua stima finirà per…",
+      "opts": [
+        "diventare perfetta",
+        "ignorare il sensore",
+        "saltare qua e là con il rumore",
+        "bloccarsi"
+      ],
+      "ok": 2,
+      "why": "Un R troppo piccolo dà un guadagno troppo grande.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "A un filtro si dice che il suo modello di moto è perfetto, ma non lo è. Col tempo finirà per…",
+      "opts": [
+        "smettere di predire",
+        "usare meno memoria",
+        "ignorare misure buone e andare alla deriva",
+        "fidarsi troppo del sensore"
+      ],
+      "ok": 2,
+      "why": "Senza rumore di processo, P diminuisce e così il guadagno.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "Una lettura è a 5σ dalla predizione. Un filtro sensato deve…",
+      "opts": [
+        "spostarsi del tutto su di essa",
+        "rifiutarla come probabile guasto",
+        "spegnersi",
+        "raddoppiarne il peso"
+      ],
+      "ok": 1,
+      "why": "Questo test si chiama gating.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "Si fondono quattro sensori indipendenti con σ = 8 m. Insieme hanno…",
+      "opts": [
+        "8 m",
+        "2 m",
+        "32 m",
+        "4 m"
+      ],
+      "ok": 3,
+      "why": "8/√4 = 4.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "Il filtro di Kalman dà la varianza minima quando il sistema è lineare e il suo rumore è…",
+      "opts": [
+        "condiviso da tutti i sensori",
+        "sempre positivo",
+        "più grande del segnale",
+        "indipendente, con media nulla e varianza nota"
+      ],
+      "ok": 3,
+      "why": "Se il rumore non è così, il risultato è solo approssimato.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "Quante misure passate deve conservare un filtro di Kalman?",
+      "opts": [
+        "Metà",
+        "Tutte",
+        "Le ultime 100",
+        "Nessuna: la stima e la sua varianza le contengono tutte"
+      ],
+      "ok": 3,
+      "why": "Lavora un passo alla volta.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusione sensoriale e filtro di Kalman",
+      "q": "La NASA riferisce che il team di Dragonfly ha provato i suoi sensori…",
+      "opts": [
+        "aggiungendoli uno alla volta in una simulazione",
+        "togliendo le telecamere",
+        "volando sulla Luna",
+        "usandoli tutti insieme fin dall’inizio"
+      ],
+      "ok": 0,
+      "why": "Il lidar è stato l’ultimo elemento aggiunto.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Pesi migliori per sensori indipendenti",
+      "b": "L’inverso di ogni varianza."
+    },
+    {
+      "f": "Varianza fusa di due sensori",
+      "b": "σ₁²σ₂²/(σ₁² + σ₂²)."
+    },
+    {
+      "f": "σ fuso di n sensori uguali",
+      "b": "σ/√n."
+    },
+    {
+      "f": "Guadagno di Kalman scalare",
+      "b": "K = P/(P + R)."
+    },
+    {
+      "f": "Aggiornamento dello stato",
+      "b": "Predizione + K × innovazione."
+    },
+    {
+      "f": "Aggiornamento della varianza",
+      "b": "(1 − K)P."
+    },
+    {
+      "f": "Innovazione",
+      "b": "La misura meno la predizione."
+    },
+    {
+      "f": "Rumore di processo",
+      "b": "L’incertezza aggiunta a ogni passo di predizione."
+    },
+    {
+      "f": "Rumore di misura",
+      "b": "L’incertezza del sensore, R."
+    },
+    {
+      "f": "Guadagno grande",
+      "b": "Fidati della misura."
+    },
+    {
+      "f": "Guadagno piccolo",
+      "b": "Fidati della predizione."
+    },
+    {
+      "f": "Gating",
+      "b": "Rifiutare letture troppo lontane dalla predizione."
+    },
+    {
+      "f": "σ = 4 m e 3 m fusi",
+      "b": "2.4 m."
+    },
+    {
+      "f": "P = 16 e R = 9",
+      "b": "K = 0.64, nuovo P = 5.76."
+    },
+    {
+      "f": "I due passi del filtro",
+      "b": "Predire, poi aggiornare."
+    },
+    {
+      "f": "Ciò che la fusione non può togliere",
+      "b": "Gli errori che tutti i sensori condividono."
+    },
+    {
+      "f": "Regime stazionario di un filtro",
+      "b": "Ogni aggiornamento toglie ciò che il rumore di processo aggiunge."
+    },
+    {
+      "f": "R impostato troppo piccolo",
+      "b": "La stima segue il rumore."
+    },
+    {
+      "f": "Rumore di processo impostato troppo piccolo",
+      "b": "Il filtro smette di ascoltare i suoi sensori."
+    },
+    {
+      "f": "Fusione di sensori in navigazione",
+      "b": "Dati inerziali veloci corretti da punti esterni più lenti."
+    }
+  ]
+}
