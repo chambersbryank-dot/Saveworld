@@ -339,9 +339,26 @@ def course_name(page, lang):
     return name.capitalize() if name.isupper() else name   # some pages write their title in capitals
 
 
+STICK = r'(<a class="sp-stick-link" href="(#u\d+)" aria-label=")([^"]*)("[^>]*><span aria-hidden="true" data-eq=")([^"]*)(")'
+
+
+def stickers(s, en, lang):
+    """the small formulas around the title: as on today's English page, with the unit name of this language"""
+    now = {m[2]: m[5] for m in re.finditer(STICK, en)}
+
+    def one_of(m):
+        label, old = html.unescape(m[3]), html.unescape(m[5])
+        assert label.startswith(old + ', '), label
+        new = now[m[2]] + ('\u200e' if lang in RTL and now[m[2]][-1] == '|' else '')   # |x|: the last bar stays at the end
+        return m[1] + new + html.escape(label[len(old):]) + m[4] + new + m[6]
+    s, k = re.subn(STICK, one_of, s)
+    assert k == len(now), (k, len(now))
+    return s
+
+
 def build(lang, PAN, en_old, en_new):
     extra = {}
-    s = sync(W.git(f'{lang}/{PAGE}'), en_old, en_new, lang)
+    s = stickers(sync(W.git(f'{lang}/{PAGE}'), en_old, en_new, lang), W.rd(PAGE), lang)
     calc = W.rd(f'{lang}/Calculus_I.html')
     # the text comes from BASE, the site around it does not: today's top menu (as on Calculus I) and today's footer of this page
     nav, foot = r'<nav\b[^>]*id="topnav".*?</nav>', r'<footer\b.*?</footer>'
