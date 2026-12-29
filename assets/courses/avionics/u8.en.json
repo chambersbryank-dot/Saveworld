@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "Why does radio range grow with altitude?",
+      "opts": [
+        "Radio waves get stronger",
+        "The antenna sees farther over the curved Earth",
+        "The aircraft is faster",
+        "The air is colder"
+      ],
+      "ok": 1,
+      "why": "VHF and higher frequencies travel nearly in straight lines.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "Heights of 100 m and 25 m give a radio horizon of about…",
+      "opts": [
+        "62 km",
+        "515 km",
+        "6.2 km",
+        "41 km"
+      ],
+      "ok": 0,
+      "why": "4.12 × (10 + 5) = 61.8.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "Doubling the distance adds how much free-space path loss?",
+      "opts": [
+        "3 dB",
+        "12 dB",
+        "6 dB",
+        "2 dB"
+      ],
+      "ok": 2,
+      "why": "20 log₁₀ 2 = 6.02.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "A frequency of 300 MHz has a wavelength of about…",
+      "opts": [
+        "1.0 m",
+        "0.1 m",
+        "3.0 m",
+        "10 m"
+      ],
+      "ok": 0,
+      "why": "3 × 10⁸/(3 × 10⁸) = 1.0.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "A power of 1 W is how many dBm?",
+      "opts": [
+        "10 dBm",
+        "100 dBm",
+        "0 dBm",
+        "30 dBm"
+      ],
+      "ok": 3,
+      "why": "1 W = 1000 mW and 10 log₁₀ 1000 = 30.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "A transmitter sends 40 dBm, and the path loss is 120 dB. With antennas of 0 dB gain, the receiver gets…",
+      "opts": [
+        "−160 dBm",
+        "160 dBm",
+        "−80 dBm",
+        "80 dBm"
+      ],
+      "ok": 2,
+      "why": "40 − 120 = −80.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "A receiver gets −85 dBm and needs −95 dBm. The link margin is…",
+      "opts": [
+        "−10 dB",
+        "10 dB",
+        "180 dB",
+        "95 dB"
+      ],
+      "ok": 1,
+      "why": "−85 − (−95) = 10.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "What does ADS-B Out do?",
+      "opts": [
+        "Asks other aircraft for their fuel level",
+        "Broadcasts the aircraft’s own position",
+        "Steers the aircraft",
+        "Prints a weather map"
+      ],
+      "ok": 1,
+      "why": "The position comes from satellite navigation.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "What does ADS-B In add for a pilot?",
+      "opts": [
+        "More engine power",
+        "A shorter runway",
+        "A second transmitter",
+        "A view of nearby traffic and other information"
+      ],
+      "ok": 3,
+      "why": "It receives what others broadcast.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "The letter D in ADS-B stands for dependent. On what does the system depend?",
+      "opts": [
+        "The aircraft’s own navigation data",
+        "Daylight",
+        "A radar on the ground",
+        "The passengers’ phones"
+      ],
+      "ok": 0,
+      "why": "If the position on board is wrong, so is the report.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "In U.S. rules, which regulation names the airspace where ADS-B Out is required?",
+      "opts": [
+        "49 CFR 1.1",
+        "14 CFR 91.225",
+        "10 CFR 20",
+        "14 CFR 25.1309"
+      ],
+      "ok": 1,
+      "why": "The FAA names it on its ADS-B page.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "How does ADS-B differ from ordinary radar?",
+      "opts": [
+        "It needs no receiver",
+        "It sends stronger pulses",
+        "It works only at night",
+        "The aircraft reports its own position"
+      ],
+      "ok": 3,
+      "why": "Radar measures the position from outside.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "The FAA serves more than 44,000 flights a day. Averaged over 24 hours, that is about…",
+      "opts": [
+        "1800 an hour",
+        "18,000 an hour",
+        "440 an hour",
+        "180 an hour"
+      ],
+      "ok": 0,
+      "why": "44,000/24 = 1833.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "A link is 3 dB short. Which change fixes it?",
+      "opts": [
+        "Doubling the frequency",
+        "Doubling the transmitter power",
+        "Halving the antenna gain",
+        "Doubling the distance"
+      ],
+      "ok": 1,
+      "why": "Twice the power is +3 dB.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "At the same distance, going from 1 GHz to 2 GHz changes the free-space path loss by…",
+      "opts": [
+        "−6 dB",
+        "0 dB",
+        "+6 dB",
+        "+3 dB"
+      ],
+      "ok": 2,
+      "why": "The wavelength halves.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "Many aircraft share one frequency and send at random moments. What limits the system when traffic is heavy?",
+      "opts": [
+        "The horizon gets closer",
+        "The wavelength changes",
+        "Messages overlap and are lost",
+        "The aircraft become heavier"
+      ],
+      "ok": 2,
+      "why": "So each aircraft repeats its message often.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "Position reports arrive every 5 s from an aircraft at 200 m/s. Between reports it moves…",
+      "opts": [
+        "205 m",
+        "10 km",
+        "1000 m",
+        "40 m"
+      ],
+      "ok": 2,
+      "why": "200 × 5 = 1000.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "Why might an air traffic system keep some radar even with ADS-B?",
+      "opts": [
+        "To raise the path loss",
+        "Because radar uses no power",
+        "To warm the towers",
+        "As a backup that does not rely on satellite navigation"
+      ],
+      "ok": 3,
+      "why": "Independent systems rarely fail together.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "A 120-bit message is sent at 1 Mbit/s. It lasts…",
+      "opts": [
+        "1.2 ms",
+        "12 µs",
+        "120 ms",
+        "120 µs"
+      ],
+      "ok": 3,
+      "why": "120/1,000,000 s.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Communication and Surveillance: ADS-B",
+      "q": "A link budget adds gains and subtracts losses because decibels are…",
+      "opts": [
+        "logarithms of ratios",
+        "always positive",
+        "measured in watts",
+        "units of distance"
+      ],
+      "ok": 0,
+      "why": "Adding logarithms multiplies the ratios.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Radio horizon",
+      "b": "4.12(√h₁ + √h₂) km, heights in meters."
+    },
+    {
+      "f": "Free-space path loss",
+      "b": "20 log₁₀(4πd/λ)."
+    },
+    {
+      "f": "Twice the distance",
+      "b": "6 dB more path loss."
+    },
+    {
+      "f": "dBm",
+      "b": "Decibels relative to one milliwatt."
+    },
+    {
+      "f": "Wavelength",
+      "b": "Speed of light divided by frequency."
+    },
+    {
+      "f": "Link margin",
+      "b": "Received power minus the power needed, in dB."
+    },
+    {
+      "f": "ADS-B",
+      "b": "Automatic dependent surveillance-broadcast."
+    },
+    {
+      "f": "Who hears ADS-B Out",
+      "b": "Ground stations and aircraft with ADS-B In."
+    },
+    {
+      "f": "ADS-B In",
+      "b": "Receives traffic and other information."
+    },
+    {
+      "f": "Why “dependent”",
+      "b": "It relies on the aircraft’s own navigation."
+    },
+    {
+      "f": "ADS-B on 1090 MHz: wavelength",
+      "b": "0.275 m."
+    },
+    {
+      "f": "Path loss at 1090 MHz over 200 km",
+      "b": "139.2 dB."
+    },
+    {
+      "f": "Horizon from 10,000 m to a 10 m antenna",
+      "b": "425 km."
+    },
+    {
+      "f": "Line of sight",
+      "b": "VHF and higher frequencies travel nearly in straight lines."
+    },
+    {
+      "f": "NAS",
+      "b": "The U.S. National Airspace System."
+    },
+    {
+      "f": "Received power in dBm",
+      "b": "Transmit power + gains − losses."
+    },
+    {
+      "f": "Channel load",
+      "b": "Share of time in which someone is sending."
+    },
+    {
+      "f": "Twice the power",
+      "b": "+3 dB."
+    },
+    {
+      "f": "FAA traffic, fiscal year 2024",
+      "b": "More than 44,000 flights a day."
+    },
+    {
+      "f": "Benefit of fast position reports",
+      "b": "Turns and climbs show up sooner."
+    }
+  ]
+}

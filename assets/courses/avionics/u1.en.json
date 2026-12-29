@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "What makes a requirement verifiable?",
+      "opts": [
+        "A number, a unit and a way to check it",
+        "A long and detailed text",
+        "A drawing of the design",
+        "The name of a supplier"
+      ],
+      "ok": 0,
+      "why": "Without them, nobody can say whether it was met.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "A box is estimated at 8 kg and allocated with a 25% margin. Its allocation is…",
+      "opts": [
+        "6 kg",
+        "8.25 kg",
+        "10 kg",
+        "33 kg"
+      ],
+      "ok": 2,
+      "why": "8 × 1.25 = 10.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "A radio must send 200 Mbit/s and can send 260 Mbit/s. Its margin over the need is…",
+      "opts": [
+        "60%",
+        "130%",
+        "30%",
+        "23%"
+      ],
+      "ok": 2,
+      "why": "(260 − 200)/200 = 0.30.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "The left side of the V-model goes from…",
+      "opts": [
+        "operations to disposal",
+        "testing to operations",
+        "parts up to the finished system",
+        "needs down to detailed design"
+      ],
+      "ok": 3,
+      "why": "It breaks the problem down; the right side builds it back up.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "Which question does validation answer?",
+      "opts": [
+        "Did we build the right thing?",
+        "Did we write enough documents?",
+        "Did we build the thing right?",
+        "Did we stay within budget?"
+      ],
+      "ok": 0,
+      "why": "Verification checks requirements; validation checks what users really need.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "Which statement is a requirement and not a design choice?",
+      "opts": [
+        "The antenna shall be made by our supplier",
+        "The software shall be written in C",
+        "The system shall use a blue circuit board",
+        "The system shall measure altitude to within 5 m"
+      ],
+      "ok": 3,
+      "why": "It says what is needed and leaves open how to do it.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "A trade study gives cost a weight of 0.4 and safety a weight of 0.6. An option scores 5 on cost and 10 on safety. Its total is…",
+      "opts": [
+        "8.0",
+        "15",
+        "6.0",
+        "7.5"
+      ],
+      "ok": 0,
+      "why": "0.4 × 5 + 0.6 × 10 = 8.0.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "In a trade study with four criteria, three weights are 0.3, 0.3 and 0.2. The fourth must be…",
+      "opts": [
+        "1.0",
+        "0.2",
+        "0.3",
+        "0.8"
+      ],
+      "ok": 1,
+      "why": "The weights must add up to 1.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "A technical performance measure is…",
+      "opts": [
+        "a key value tracked against its allocation",
+        "the salary of the test team",
+        "a list of finished drawings",
+        "the date of the launch"
+      ],
+      "ok": 0,
+      "why": "Mass, power and data rate are typical ones.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "Three independent random errors are 2, 3 and 6 m. Combined as a root sum of squares they give…",
+      "opts": [
+        "11 m",
+        "3.7 m",
+        "7 m",
+        "49 m"
+      ],
+      "ok": 2,
+      "why": "√(4 + 9 + 36) = √49 = 7.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "Why is margin largest early in a project?",
+      "opts": [
+        "Early parts are the heaviest",
+        "Reviews forbid small margins",
+        "Early estimates are the least certain",
+        "Money is short at the start"
+      ],
+      "ok": 2,
+      "why": "As the design firms up, less can go wrong with the estimate.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "Four steps in a chain take 10, 20, 5 and 15 ms, one after another. The total delay is…",
+      "opts": [
+        "20 ms",
+        "27 ms",
+        "50 ms",
+        "12.5 ms"
+      ],
+      "ok": 2,
+      "why": "10 + 20 + 5 + 15 = 50.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "Who is a stakeholder of a weather satellite?",
+      "opts": [
+        "Only its owners",
+        "Only the launch crew",
+        "Only the company that builds it",
+        "Anyone who uses it, pays for it or is affected by it"
+      ],
+      "ok": 3,
+      "why": "Forecasters and the public have needs too.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "NASA lists at least 400 scenes a day as a requirement for Landsat 9. It collects about 740. That is about how many times the requirement?",
+      "opts": [
+        "0.54",
+        "1.35",
+        "3.4",
+        "1.85"
+      ],
+      "ok": 3,
+      "why": "740/400 = 1.85.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "A power allocation is 300 W and the estimate rises from 200 W to 240 W. The margin over the estimate falls from 50% to…",
+      "opts": [
+        "40%",
+        "25%",
+        "20%",
+        "10%"
+      ],
+      "ok": 1,
+      "why": "(300 − 240)/240 = 0.25.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "Which review shows that a detailed design is ready to be built?",
+      "opts": [
+        "Concept review",
+        "Critical design review",
+        "Launch readiness review",
+        "Annual budget review"
+      ],
+      "ok": 1,
+      "why": "The preliminary design review comes before it.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "A requirement says “at least 0.99”. Which measured reliability fails it?",
+      "opts": [
+        "0.985",
+        "0.999",
+        "0.995",
+        "0.990"
+      ],
+      "ok": 0,
+      "why": "0.985 is below 0.99.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "Why should every requirement trace back to a need?",
+      "opts": [
+        "So that the documents are longer",
+        "So that tests can be skipped",
+        "So that costs stay secret",
+        "So that nothing is built without a reason"
+      ],
+      "ok": 3,
+      "why": "A requirement without a parent need adds cost and helps nobody.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "A small change in the weights flips the winner of a trade study. What should the team do?",
+      "opts": [
+        "Remove the weights",
+        "Look for better data and agree on the weights",
+        "Ignore the change",
+        "Pick the cheaper option at once"
+      ],
+      "ok": 1,
+      "why": "The options are too close for the scores alone to decide.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "The Systems Engineering Life Cycle and Requirements",
+      "q": "A mass allocation has 0% margin left, and the hardware is not yet built. What is the main risk?",
+      "opts": [
+        "Testing becomes impossible",
+        "Any growth breaks the requirement",
+        "The review will be too short",
+        "The hardware will be too light"
+      ],
+      "ok": 1,
+      "why": "Estimates usually grow before hardware is finished.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Margin over need",
+      "b": "(Capability − need)/need."
+    },
+    {
+      "f": "Allocation with margin",
+      "b": "Estimate × (1 + margin)."
+    },
+    {
+      "f": "V-model, left side",
+      "b": "Needs, requirements, architecture, design."
+    },
+    {
+      "f": "V-model, right side",
+      "b": "Integration, verification, validation."
+    },
+    {
+      "f": "Good requirement",
+      "b": "Necessary, clear, feasible and verifiable."
+    },
+    {
+      "f": "Verification in one line",
+      "b": "Was it built right?"
+    },
+    {
+      "f": "Validation in one line",
+      "b": "Was the right thing built?"
+    },
+    {
+      "f": "Technical performance measure (TPM)",
+      "b": "A key value tracked against its allocation."
+    },
+    {
+      "f": "Weighted score",
+      "b": "Sum of weight × score."
+    },
+    {
+      "f": "Weights in a trade study",
+      "b": "Must add up to 1."
+    },
+    {
+      "f": "PDR",
+      "b": "Preliminary design review: the design can meet the requirements."
+    },
+    {
+      "f": "CDR",
+      "b": "Critical design review: the design is ready to build."
+    },
+    {
+      "f": "Independent random errors",
+      "b": "Combine as a root sum of squares."
+    },
+    {
+      "f": "Delays in a chain",
+      "b": "Add them."
+    },
+    {
+      "f": "Shall",
+      "b": "The word that marks a binding requirement."
+    },
+    {
+      "f": "Traceability",
+      "b": "Every requirement links to a need and to its check."
+    },
+    {
+      "f": "Landsat 9 requirement and result",
+      "b": "At least 400 scenes a day; about 740 collected."
+    },
+    {
+      "f": "Why margins shrink",
+      "b": "Estimates grow while the allocation stays fixed."
+    },
+    {
+      "f": "Stakeholder",
+      "b": "Anyone with a need or a say in the system."
+    },
+    {
+      "f": "First step of a trade study",
+      "b": "Agree on the criteria and their weights."
+    }
+  ]
+}

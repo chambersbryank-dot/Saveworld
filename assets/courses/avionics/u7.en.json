@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "Two independent sensors have the same variance. How should they be weighted?",
+      "opts": [
+        "Equally",
+        "By their price",
+        "One gets twice the weight",
+        "The newer one gets everything"
+      ],
+      "ok": 0,
+      "why": "Inverse-variance weights are then the same.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "Sensor A has a variance of 1 and sensor B a variance of 4. The best weight for A is…",
+      "opts": [
+        "0.5",
+        "0.25",
+        "0.2",
+        "0.8"
+      ],
+      "ok": 3,
+      "why": "4/(1 + 4) = 0.8.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "Two independent sensors each have σ = 10 m. Fused, σ is about…",
+      "opts": [
+        "5 m",
+        "20 m",
+        "7.1 m",
+        "10 m"
+      ],
+      "ok": 2,
+      "why": "10/√2 = 7.07.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "Prediction variance is 4 and measurement variance is 12. The Kalman gain is…",
+      "opts": [
+        "3.0",
+        "0.25",
+        "0.33",
+        "0.75"
+      ],
+      "ok": 1,
+      "why": "4/(4 + 12) = 0.25.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "A Kalman gain of 1 means that the filter…",
+      "opts": [
+        "averages the two",
+        "uses the measurement and drops the prediction",
+        "ignores the measurement",
+        "has failed"
+      ],
+      "ok": 1,
+      "why": "It happens when the measurement is perfect, R = 0.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "A Kalman gain near 0 means that the filter…",
+      "opts": [
+        "trusts only the sensor",
+        "restarts",
+        "doubles the variance",
+        "keeps its prediction"
+      ],
+      "ok": 3,
+      "why": "The sensor is far noisier than the prediction.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "A filter predicts 50 m, a sensor reads 60 m and the gain is 0.3. The new estimate is…",
+      "opts": [
+        "63 m",
+        "57 m",
+        "53 m",
+        "55 m"
+      ],
+      "ok": 2,
+      "why": "50 + 0.3 × 10 = 53.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "A variance of 20 is updated with a gain of 0.4. The new variance is…",
+      "opts": [
+        "12",
+        "8",
+        "20",
+        "28"
+      ],
+      "ok": 0,
+      "why": "(1 − 0.4) × 20 = 12.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "The innovation in a Kalman filter is…",
+      "opts": [
+        "the sum of all errors",
+        "the newest sensor on board",
+        "measurement minus prediction",
+        "the time between updates"
+      ],
+      "ok": 2,
+      "why": "It holds the new information.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "What happens to the variance in the predict step?",
+      "opts": [
+        "It grows by the process noise",
+        "It falls to zero",
+        "It is halved",
+        "It stays the same"
+      ],
+      "ok": 0,
+      "why": "Time passes and the model is not perfect.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "What happens to the variance in the update step?",
+      "opts": [
+        "It shrinks",
+        "It always becomes 1",
+        "It becomes negative",
+        "It grows"
+      ],
+      "ok": 0,
+      "why": "A measurement always adds information.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "Why does a navigation filter predict with the inertial unit and correct with satellites?",
+      "opts": [
+        "Satellite fixes have no noise",
+        "Inertial data are fast, and satellite fixes do not drift",
+        "Inertial units need no power",
+        "Satellites are faster than inertial units"
+      ],
+      "ok": 1,
+      "why": "The slow, steady source corrects the fast one that drifts.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "Two altimeters share the same wrong pressure setting. Averaging them…",
+      "opts": [
+        "halves the shared error",
+        "does not remove the shared error",
+        "removes all error",
+        "doubles the error"
+      ],
+      "ok": 1,
+      "why": "Fusion helps only with independent errors.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "A filter is told that a noisy sensor is very accurate. Its estimate will…",
+      "opts": [
+        "become perfect",
+        "ignore the sensor",
+        "jump around with the noise",
+        "freeze"
+      ],
+      "ok": 2,
+      "why": "An R that is too small gives a gain that is too large.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "A filter is told that its motion model is perfect, but it is not. In time it will…",
+      "opts": [
+        "stop predicting",
+        "use less memory",
+        "ignore good measurements and drift away",
+        "trust the sensor too much"
+      ],
+      "ok": 2,
+      "why": "With no process noise, P shrinks and so does the gain.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "A reading is 5σ away from the prediction. A sensible filter will…",
+      "opts": [
+        "move all the way to it",
+        "reject it as a likely fault",
+        "switch itself off",
+        "double its weight"
+      ],
+      "ok": 1,
+      "why": "The test is called gating.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "Four independent sensors with σ = 8 m are fused. Together they have…",
+      "opts": [
+        "8 m",
+        "2 m",
+        "32 m",
+        "4 m"
+      ],
+      "ok": 3,
+      "why": "8/√4 = 4.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "The Kalman filter gives the smallest variance when the system is linear and its noise is…",
+      "opts": [
+        "shared by all sensors",
+        "always positive",
+        "larger than the signal",
+        "independent, with zero mean and known variance"
+      ],
+      "ok": 3,
+      "why": "If the noise is not like this, the result is only approximate.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "How many old measurements must a Kalman filter store?",
+      "opts": [
+        "Half of them",
+        "All of them",
+        "The last 100",
+        "None: the estimate and its variance hold them all"
+      ],
+      "ok": 3,
+      "why": "It works one step at a time.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensor Fusion and the Kalman Filter",
+      "q": "NASA reports that Dragonfly’s team tested its sensors by…",
+      "opts": [
+        "adding them step by step in a simulation",
+        "removing the cameras",
+        "flying on the Moon",
+        "using all of them at once from the start"
+      ],
+      "ok": 0,
+      "why": "Lidar was the last piece to be added.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Best weights for independent sensors",
+      "b": "Inverse of each variance."
+    },
+    {
+      "f": "Fused variance of two sensors",
+      "b": "σ₁²σ₂²/(σ₁² + σ₂²)."
+    },
+    {
+      "f": "Fused σ of n equal sensors",
+      "b": "σ/√n."
+    },
+    {
+      "f": "Scalar Kalman gain",
+      "b": "K = P/(P + R)."
+    },
+    {
+      "f": "State update",
+      "b": "Prediction + K × innovation."
+    },
+    {
+      "f": "Variance update",
+      "b": "(1 − K)P."
+    },
+    {
+      "f": "Innovation",
+      "b": "Measurement minus prediction."
+    },
+    {
+      "f": "Process noise",
+      "b": "Uncertainty added in each predict step."
+    },
+    {
+      "f": "Measurement noise",
+      "b": "Uncertainty of the sensor, R."
+    },
+    {
+      "f": "Large gain",
+      "b": "Trust the measurement."
+    },
+    {
+      "f": "Small gain",
+      "b": "Trust the prediction."
+    },
+    {
+      "f": "Gating",
+      "b": "Rejecting readings too far from the prediction."
+    },
+    {
+      "f": "σ = 4 m and 3 m fused",
+      "b": "2.4 m."
+    },
+    {
+      "f": "P = 16 and R = 9",
+      "b": "K = 0.64, new P = 5.76."
+    },
+    {
+      "f": "Two steps of the filter",
+      "b": "Predict, then update."
+    },
+    {
+      "f": "What fusion cannot remove",
+      "b": "Errors that all the sensors share."
+    },
+    {
+      "f": "Steady state of a filter",
+      "b": "Each update removes what the process noise adds."
+    },
+    {
+      "f": "R set too small",
+      "b": "The estimate follows the noise."
+    },
+    {
+      "f": "Process noise set too small",
+      "b": "The filter stops listening to its sensors."
+    },
+    {
+      "f": "Sensor fusion in navigation",
+      "b": "Fast inertial data corrected by slower outside fixes."
+    }
+  ]
+}
