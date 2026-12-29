@@ -33,6 +33,7 @@ T = {
   'pair': 'Founder & Co-founder',
   'reviewed_w': 'reviewed',
   'cao': 'Current as Of (CAO)',
+  'ongoing': 'Cross-validated by our team. Our review is ongoing: teachers and learners, tell us what to fix, clarify or add.',
   'foot_f': 'Founder: sets direction and approves every page.',
   'foot_c': 'Co-founder: 20+ years of teaching experience.',
   'check_h': 'Quality check.',
@@ -68,6 +69,7 @@ T = {
   'pair': 'Le Fondateur et la Cofondatrice',
   'reviewed_w': 'ont relu',
   'cao': 'À jour au (CAO)',
+  'ongoing': 'Validation croisée par notre équipe. Notre relecture se poursuit : enseignants et apprenants, dites-nous ce qu’il faut corriger, clarifier ou ajouter.',
   'foot_f': 'Fondateur : fixe la direction et approuve chaque page.',
   'foot_c': 'Cofondatrice : plus de 20 ans d’expérience dans l’enseignement.',
   'check_h': 'Contrôle de qualité.',
@@ -103,6 +105,7 @@ T = {
   'pair': 'El Fundador y la Cofundadora',
   'reviewed_w': 'revisaron',
   'cao': 'Vigente al (CAO)',
+  'ongoing': 'Validación cruzada por nuestro equipo. Nuestra revisión es continua: docentes y estudiantes, dígannos qué corregir, aclarar o añadir.',
   'foot_f': 'Fundador: marca la dirección y aprueba cada página.',
   'foot_c': 'Cofundadora: más de 20 años de experiencia docente.',
   'check_h': 'Control de calidad.',
@@ -138,6 +141,7 @@ T = {
   'pair': 'المؤسس والمؤسِّسة المشاركة',
   'reviewed_w': 'راجعا',
   'cao': 'سارٍ حتى (CAO)',
+  'ongoing': 'تحقّق متبادل من فريقنا. مراجعتنا مستمرة: أيها المعلمون والمتعلمون، أخبرونا بما ينبغي تصحيحه أو توضيحه أو إضافته.',
   'foot_f': 'المؤسس: يحدد الاتجاه ويعتمد كل صفحة.',
   'foot_c': 'المؤسِّسة المشاركة: أكثر من 20 عاماً من الخبرة في التدريس.',
   'check_h': 'فحص الجودة.',
@@ -173,6 +177,7 @@ T = {
   'pair': 'Il Fondatore e la Cofondatrice',
   'reviewed_w': 'hanno rivisto',
   'cao': 'Aggiornato al (CAO)',
+  'ongoing': 'Validazione incrociata del nostro team. La nostra revisione è continua: insegnanti e studenti, diteci che cosa correggere, chiarire o aggiungere.',
   'foot_f': 'Fondatore: indica la direzione e approva ogni pagina.',
   'foot_c': 'Cofondatrice: più di 20 anni di esperienza nell’insegnamento.',
   'check_h': 'Controllo di qualità.',
@@ -208,6 +213,7 @@ T = {
   'pair': 'המייסד והמייסדת השותפה',
   'reviewed_w': 'בדקו',
   'cao': 'נכון ל־(CAO)',
+  'ongoing': 'אימות צולב על ידי הצוות שלנו. הסקירה שלנו נמשכת: מורים ולומדים, ספרו לנו מה לתקן, להבהיר או להוסיף.',
   'foot_f': 'המייסד: קובע את הכיוון ומאשר כל דף.',
   'foot_c': 'המייסדת השותפה: יותר מ־20 שנות ניסיון בהוראה.',
   'check_h': 'בקרת איכות.',
@@ -280,8 +286,12 @@ def _latins(s):
 def _li(inner):
     return '<li>' + CHECK + '<span>' + inner + '</span></li>'
 
+def ongoing(lang):
+    """Third line on course pages: team cross-validation, and an open invitation for feedback."""
+    return f'<p class="crs-meta crs-ongoing">{e(T[lang]["ongoing"])}</p>'
+
 def box(lang, quality=False, disclosure=False, when_iso=None, when_label=None, linked=True):
-    """Two centered lines under the intro: the course's sources, then the review date."""
+    """Centered lines under the intro: the course's sources, then the review date. Course pages add the ongoing-review line."""
     t = T[lang]
     iso = when_iso or REVIEWED
     label = when_label or t['when']
@@ -290,7 +300,7 @@ def box(lang, quality=False, disclosure=False, when_iso=None, when_label=None, l
     who = f'{pair} {e(t["reviewed_w"])} · {e(t["cao"])}: <time datetime="{e(iso)}">{_latins(e(label))}</time>'
     return (f'<section class="crs-review" id="authorship" aria-label="{e(t["h"])}">'
             f'<p class="crs-meta">{_latins(e(facts))}</p>'
-            f'<p class="crs-meta">{who}</p></section>')
+            f'<p class="crs-meta">{who}</p>{"" if disclosure else ongoing(lang)}</section>')
 
 def founders(lang, disclosure=False):
     t = T[lang]
