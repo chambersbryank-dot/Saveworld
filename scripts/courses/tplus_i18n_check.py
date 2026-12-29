@@ -14,7 +14,7 @@ It reads only the published files, never the translation tables. For each langua
             and card; four different options; no two cards with the same front
   page      ids, films, sources, share and Classroom links, top menu as on Calculus I, no link that leaves the language, canonical, hreflang, text direction, files that exist
 Lines whose difference is right (a number written as a word, Physics I = Physics 1) are listed, each read, in <course>_plus/i18n/read.txt:
-languages <TAB> start of the English line <TAB> reason.
+languages <TAB> start of the English line <TAB> reason. Lines that several courses share are in i18n_read.txt.
 """
 import html
 import json
@@ -101,6 +101,7 @@ def tex(page, read):
 
 def english_left(h):
     """a run of four or more English words outside text that is marked as English"""
+    h = re.sub(r'YouTube, uploaded by [^<]*', ' ', h)   # the channel's name in a citation
     h = re.sub(r'<(bdi|span|em|i|cite|a|div|p|q)\b[^>]*\blang="en"[^>]*>.*?</\1>', ' ', h, flags=re.S)
     m = re.search(r"\b(?:[A-Za-z’']+[ ,]+){3,}[A-Za-z’']+", text(h))
     return m[0] if m and re.search(r'\b(the|of|and|is|are|with|from|to|that|this|an|it|at|on|for)\b', m[0]) and len(re.findall(r'\b(the|of|and|is|are|with|from|this|for|that|by|its)\b', m[0])) >= 2 else ''
@@ -111,8 +112,9 @@ def check(cid, read):
     bad, n = [], Counter()
     en = read(page_name)
     EB, ET = blocks(en), tex(en, read)
-    p = ROOT / f'scripts/courses/{cid}_plus/i18n/read.txt'
-    ok = [row.split('\t') for row in (p.read_text(encoding='utf-8').splitlines() if p.exists() else []) if row and row[0] != '#']
+    lines = lambda p: [row.split('\t') for row in (p.read_text(encoding='utf-8').splitlines() if p.exists() else []) if row and row[0] != '#']  # noqa: E731
+    own = lines(ROOT / f'scripts/courses/{cid}_plus/i18n/read.txt')
+    ok = own + lines(ROOT / 'scripts/courses/i18n_read.txt')
     used = set()
 
     def fine(lang, e):
@@ -222,7 +224,7 @@ def check(cid, read):
             no('top menu differs from Calculus I')
         if lang == 'it' and 'autoverifica' in s.lower():
             no('self-check label is not "autovalutazione"')
-    for i, (ls, start, _) in enumerate(ok):
+    for i, (ls, start, _) in enumerate(own):
         for lang in ls.split():
             if (i, lang) not in used:
                 bad.append(f'read.txt: not needed for {lang}: {start[:60]}')

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "עייפות היא…",
+      "opts": [
+        "כשל מעומסים חוזרים, לעתים קרובות מתחת לכניעה",
+        "זחילה איטית בטמפרטורה גבוהה",
+        "אובדן חומר מחלודה",
+        "כשל מעומס אחד גדול מאוד"
+      ],
+      "ok": 0,
+      "why": "סדקים קטנים נוצרים וגדלים בכל מחזור.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "עקומת S-N מתארת…",
+      "opts": [
+        "מהירות מול מקדם עומס",
+        "מאמץ מול מחזורים עד כשל",
+        "עיבור מול טמפרטורה",
+        "אורך סדק מול לחץ"
+      ],
+      "ok": 1,
+      "why": "היא מתקבלת מניסויים רבים ברמות מאמץ שונות.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "לפי כלל Miner, כשל חזוי כאשר סכום הנזק מגיע ל…",
+      "opts": [
+        "⁦10⁩",
+        "⁦0.5⁩",
+        "⁦0⁩",
+        "⁦1⁩"
+      ],
+      "ok": 3,
+      "why": "⁦D = Σ n/N = 1.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "חלק ניצל 3000 מתוך 12,000 מחזורים ברמה אחת ו־20,000 מתוך 80,000 ברמה אחרת. נזק Miner שלו הוא…",
+      "opts": [
+        "⁦0.25⁩",
+        "⁦0.75⁩",
+        "⁦0.50⁩",
+        "⁦1.00⁩"
+      ],
+      "ok": 2,
+      "why": "⁦0.25 + 0.25 = 0.50.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "חלק עם נזק Miner של 0.6 מועמס אחר כך רק ברמה שאורך החיים בה הוא 50,000 מחזורים. מספר המחזורים שנותרו הוא…",
+      "opts": [
+        "⁦30,000⁩",
+        "⁦20,000⁩",
+        "⁦50,000⁩",
+        "⁦83,000⁩"
+      ],
+      "ok": 1,
+      "why": "⁦(1 − 0.6) × 50,000 = 20,000.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "כלל Miner מזניח…",
+      "opts": [
+        "את מספר המחזורים",
+        "יותר מרמת מאמץ אחת",
+        "את הסדר שבו העומסים מופעלים",
+        "את אורך החיים בכל רמת מאמץ"
+      ],
+      "ok": 2,
+      "why": "אורכי חיים אמיתיים תלויים בסדר, ולכן הכלל הוא אומדן.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "ב־⁦K = σ√(πa)⁩ לסדק חודר מרכזי ביריעה רחבה, a הוא…",
+      "opts": [
+        "רוחב היריעה",
+        "עובי היריעה",
+        "מחצית מאורך הסדק",
+        "האורך המלא של הסדק"
+      ],
+      "ok": 2,
+      "why": "אורך הסדק הוא 2a מקצה לקצה.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "סדק מרכזי באורך ⁦40 mm⁩ מקצה לקצה נמצא ביריעה רחבה ב־⁦100 MPa⁩. ‏K הוא בערך…",
+      "opts": [
+        "⁦12.5 MPa√m⁩",
+        "⁦25.1 MPa√m⁩",
+        "⁦50.1 MPa√m⁩",
+        "⁦35.4 MPa√m⁩"
+      ],
+      "ok": 1,
+      "why": "⁦100 × √(π × 0.020) = 25.1 MPa√m.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "סדק מתפשט בפתאומיות כאשר K מגיע אל…",
+      "opts": [
+        "חוזק הכניעה",
+        "חוסן השבר",
+        "הצפיפות",
+        "מודול האלסטיות"
+      ],
+      "ok": 1,
+      "why": "בחתכים עבים בעיבור מישורי הערך הזה הוא ⁦K<sub>IC</sub>⁩;.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "הכפלת המאמץ כופלת את אורך הסדק הקריטי ב…",
+      "opts": [
+        "⁦2⁩",
+        "⁦4⁩",
+        "⁦1/2⁩",
+        "⁦1/4⁩"
+      ],
+      "ok": 3,
+      "why": "a<sub>c</sub> משתנה כמו ⁦(K<sub>IC</sub>/σ)²⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "לחומר שחוסן השבר שלו כפול יש, באותו מאמץ, אורך סדק קריטי…",
+      "opts": [
+        "חצי ממנו",
+        "גדול פי 2",
+        "זהה",
+        "גדול פי 4"
+      ],
+      "ok": 3,
+      "why": "⁦a<sub>c</sub> = (K<sub>IC</sub>/σ)²/π.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "חוק פריס קושר את גדילת הסדק בכל מחזור…",
+      "opts": [
+        "לצבע התחמוצת",
+        "לתחום עוצמת המאמץ ΔK",
+        "לטמפרטורה הממוצעת",
+        "רק למספר הכולל של המחזורים"
+      ],
+      "ok": 1,
+      "why": "⁦da/dN = C(ΔK)^m.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "עם ⁦m = 3⁩ בחוק פריס, הכפלת ΔK גורמת לסדק לגדול…",
+      "opts": [
+        "מהר פי 2",
+        "מהר פי 6",
+        "מהר פי 3",
+        "מהר פי 8"
+      ],
+      "ok": 3,
+      "why": "⁦2³ = 8.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "מבנה סביל לנזק מתוכנן כך…",
+      "opts": [
+        "שלא יהיה בו סדק לעולם",
+        "שייכשל בסדק הראשון",
+        "שיישאר בטוח עם סדק עד שהבדיקה תמצא אותו",
+        "שיוחלף אחרי כל טיסה"
+      ],
+      "ok": 2,
+      "why": "חוזים את גדילת הסדק ומתכננים לפיה את הבדיקות.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "תכן כשל־בטוח (fail-safe) מאופיין ב…",
+      "opts": [
+        "יותר ממסלול עומס אחד",
+        "חלק אחד עבה מאוד",
+        "פטור מבדיקות",
+        "היעדר חיבורים"
+      ],
+      "ok": 0,
+      "why": "אם חלק אחד נשבר, אחרים נושאים את העומס.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "חלק בתכן חיים בטוחים (safe-life) הוא חלק…",
+      "opts": [
+        "המוצא משירות אחרי מספר קבוע של מחזורים",
+        "שלעולם אינו מועמס",
+        "הנשאר עד שרואים סדק",
+        "הנבדק רק פעם במאה שנה"
+      ],
+      "ok": 0,
+      "why": "הוא יוצא משירות הרבה לפני שצפויים סדקים.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "מרווחי הבדיקה נקבעים כך שסדק…",
+      "opts": [
+        "יוכל להימצא לפני שייעשה קריטי",
+        "לעולם לא יוכל להתחיל",
+        "יהיה תמיד ארוך מהגודל הקריטי",
+        "יגדל מהר ככל האפשר"
+      ],
+      "ok": 0,
+      "why": "צריכה להיות יותר מהזדמנות אחת למצוא אותו.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "חורי מסמרות הם מקומות נפוצים לסדקי עייפות כי…",
+      "opts": [
+        "שום עומס אינו עובר לידם",
+        "הם צבועים",
+        "המאמץ מתרכז בשוליהם",
+        "צפיפות המתכת שם נמוכה יותר"
+      ],
+      "ok": 2,
+      "why": "שפשוף ושריטות קטנות מוסיפים להשפעה.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "בהשוואה לחלק חלק, לחלק מחורץ באותו תחום מאמץ נומינלי יש בדרך כלל…",
+      "opts": [
+        "היעדר עייפות",
+        "אורך חיי עייפות ארוך יותר",
+        "אותו אורך חיי עייפות",
+        "אורך חיי עייפות קצר יותר"
+      ],
+      "ok": 3,
+      "why": "תחום המאמץ המקומי בחריץ גבוה יותר.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "עייפות, שבר וסבולת נזק",
+      "q": "בדיקת יחידות: עוצמת מאמץ נמדדת ב…",
+      "opts": [
+        "⁦MPa√m⁩",
+        "⁦MPa/m⁩",
+        "⁦MPa⁩",
+        "⁦N·m⁩"
+      ],
+      "ok": 0,
+      "why": "זה מאמץ כפול השורש הריבועי של אורך.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    }
+  ],
+  "cards": [
+    {
+      "f": "עייפות",
+      "b": "גדילת סדקים וכשל תחת עומסים חוזרים."
+    },
+    {
+      "f": "עקומת S-N",
+      "b": "רמת מאמץ מול מחזורים עד כשל."
+    },
+    {
+      "f": "כלל Miner",
+      "b": "כשל חזוי כאשר ⁦Σ n/N = 1⁩."
+    },
+    {
+      "f": "המגבלה של כלל Miner",
+      "b": "הוא מתעלם מסדר העומסים."
+    },
+    {
+      "f": "עוצמת מאמץ, יריעה רחבה",
+      "b": "⁦K = σ√(πa)⁩, לסדק חודר מרכזי באורך 2a."
+    },
+    {
+      "f": "המשמעות של a בסדק מרכזי",
+      "b": "מחצית מאורך הסדק."
+    },
+    {
+      "f": "חוסן שבר ⁦K<sub>IC</sub>⁩;",
+      "b": "ה־K הקריטי לחתכים עבים בעיבור מישורי."
+    },
+    {
+      "f": "חצי האורך הקריטי",
+      "b": "⁦a<sub>c</sub> = (K<sub>IC</sub>/σ)²/π.⁩"
+    },
+    {
+      "f": "חוק פריס",
+      "b": "⁦da/dN = C(ΔK)^m.⁩"
+    },
+    {
+      "f": "⁦ΔK⁩",
+      "b": "תחום עוצמת המאמץ במחזור אחד."
+    },
+    {
+      "f": "תכן סביל לנזק",
+      "b": "נשאר בטוח עם סדק עד שהבדיקה מוצאת אותו."
+    },
+    {
+      "f": "תכן חיים בטוחים",
+      "b": "חלקים מוצאים משירות אחרי מספר קבוע של מחזורים."
+    },
+    {
+      "f": "תכן כשל־בטוח",
+      "b": "מסלולי עומס אחרים נכנסים לפעולה אם חלק אחד נשבר."
+    },
+    {
+      "f": "מאמץ כפול",
+      "b": "רבע מאורך הסדק הקריטי."
+    },
+    {
+      "f": "היכן מתחילים לעתים קרובות סדקי עייפות",
+      "b": "בחורים, בחריצים ובשריטות."
+    },
+    {
+      "f": "היחידה של עוצמת מאמץ",
+      "b": "⁦MPa√m.⁩"
+    },
+    {
+      "f": "מקדם גאומטרי",
+      "b": "מספר שמתאים את ⁦K = σ√(πa)⁩ לצורה אמיתית."
+    },
+    {
+      "f": "מרווח בדיקה",
+      "b": "נקבע כך שסדק יימצא לפני שהוא קריטי."
+    },
+    {
+      "f": "חצי האורך הקריטי לדוגמה",
+      "b": "⁦43.6 mm⁩ ב־⁦100 MPa⁩ וב־⁦37 MPa√m⁩."
+    },
+    {
+      "f": "יריעות דקות וחוסן",
+      "b": "לעתים קרובות הן מראות חוסן גבוה מ־⁦K<sub>IC</sub>⁩;."
+    }
+  ]
+}

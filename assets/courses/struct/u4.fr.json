@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "Le flux de cisaillement q dans une paroi mince est…",
+      "opts": [
+        "la contrainte de cisaillement multipliée par l’épaisseur de la paroi",
+        "la contrainte normale multipliée par l’aire",
+        "le couple divisé par la longueur",
+        "la contrainte de cisaillement divisée par l’épaisseur"
+      ],
+      "ok": 0,
+      "why": "q = τt, en newtons par mètre.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "Une paroi de 2 mm d’épaisseur porte une contrainte de cisaillement de 40 MPa. Son flux de cisaillement est…",
+      "opts": [
+        "8 kN/m",
+        "80 kN/m",
+        "20 kN/m",
+        "80 N/m"
+      ],
+      "ok": 1,
+      "why": "40 × 10⁶ × 0.002 = 80 000 N/m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "En torsion pure d’une cellule fermée unique, le flux de cisaillement le long de la paroi est…",
+      "opts": [
+        "nul dans les angles",
+        "maximal là où la paroi est épaisse",
+        "constant",
+        "maximal en haut"
+      ],
+      "ok": 2,
+      "why": "L’équilibre de n’importe quel morceau de la paroi l’exige.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "En torsion pure d’une cellule fermée unique, la contrainte de cisaillement est maximale là où la paroi est…",
+      "opts": [
+        "la plus mince",
+        "la plus longue",
+        "la plus épaisse",
+        "courbe"
+      ],
+      "ok": 0,
+      "why": "τ = q/t, avec le même q partout.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "Une section fermée entoure 0.10 m² et porte 30 kN·m. Son flux de cisaillement est…",
+      "opts": [
+        "150 kN/m",
+        "600 kN/m",
+        "300 kN/m",
+        "3 kN/m"
+      ],
+      "ok": 0,
+      "why": "30 000/(2 × 0.10) = 150 000 N/m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "Dans la formule de Bredt–Batho, A<sub>e</sub> est…",
+      "opts": [
+        "l’aire d’un seul revêtement",
+        "l’aire de la section de la paroi elle-même",
+        "l’aire de la surface extérieure",
+        "l’aire entourée par la ligne moyenne de la paroi"
+      ],
+      "ok": 3,
+      "why": "C’est l’aire à l’intérieur de la boucle fermée, pas l’aire de métal.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "À couple et épaisseur de paroi égaux, doubler l’aire enfermée multiplie la contrainte de cisaillement du revêtement par…",
+      "opts": [
+        "2",
+        "1/2",
+        "1/4",
+        "1"
+      ],
+      "ok": 1,
+      "why": "τ = T/(2A<sub>e</sub> t).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "Quand on fend un tube mince fermé sur toute sa longueur, sa rigidité en torsion va…",
+      "opts": [
+        "augmenter légèrement",
+        "rester la même",
+        "chuter d’un très grand facteur",
+        "baisser exactement de moitié"
+      ],
+      "ok": 2,
+      "why": "Il devient une section ouverte, sans flux de cisaillement en boucle.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "Pourquoi construit-on les ailes autour d’un caisson fermé ?",
+      "opts": [
+        "Il ne peut pas flamber",
+        "Il n’a pas de contrainte de cisaillement",
+        "Il produit le plus de portance",
+        "Il résiste bien mieux à la torsion qu’une section ouverte"
+      ],
+      "ok": 3,
+      "why": "L’aire enfermée donne la rigidité en torsion.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "Un angle de torsion unitaire de 0.01 rad/m, constant sur un tronçon d’aile de 6 m, donne une torsion totale de…",
+      "opts": [
+        "0.6°",
+        "3.4°",
+        "6.0°",
+        "34°"
+      ],
+      "ok": 1,
+      "why": "0.06 rad = 3.44°.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "Dans un caisson à plusieurs cellules, toutes les cellules doivent avoir la même valeur de…",
+      "opts": [
+        "flux de cisaillement",
+        "épaisseur de paroi",
+        "aire enfermée",
+        "angle de torsion unitaire"
+      ],
+      "ok": 3,
+      "why": "La section tourne d’un seul bloc.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "Dans une âme commune à deux cellules, le flux de cisaillement est…",
+      "opts": [
+        "le double du plus grand flux",
+        "la différence entre les flux des deux cellules",
+        "toujours nul",
+        "la somme des flux des deux cellules"
+      ],
+      "ok": 1,
+      "why": "Les flux des deux cellules y vont en sens opposés.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "Augmenter G à géométrie égale rend l’angle de torsion unitaire…",
+      "opts": [
+        "négatif",
+        "inchangé",
+        "plus petit",
+        "plus grand"
+      ],
+      "ok": 2,
+      "why": "dθ/dz varie comme 1/G.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "Un tube mince a r = 50 mm, t = 2 mm et T = 1 kN·m. Sa contrainte de cisaillement est d’environ…",
+      "opts": [
+        "63.7 MPa",
+        "15.9 MPa",
+        "31.8 MPa",
+        "3.2 MPa"
+      ],
+      "ok": 2,
+      "why": "1000/(2π × 0.05² × 0.002) = 31.8 × 10⁶ Pa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "Une aile subit une torsion quand la portance agit…",
+      "opts": [
+        "hors du centre de cisaillement",
+        "exactement au centre de cisaillement",
+        "seulement au bout de l’aile",
+        "seulement à facteur de charge nul"
+      ],
+      "ok": 0,
+      "why": "Une force multipliée par un décalage est un couple.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "Le flottement est…",
+      "opts": [
+        "une vibration croissante alimentée par l’écoulement d’air",
+        "la croissance lente d’une fissure de fatigue",
+        "un flambement du train d’atterrissage",
+        "une sorte d’usure de la peinture"
+      ],
+      "ok": 0,
+      "why": "Une rigidité en torsion suffisante aide à le garder hors du domaine de vol.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "L’inversion d’aileron peut se produire quand…",
+      "opts": [
+        "l’aile a trop de nervures",
+        "le flux de cisaillement est constant",
+        "l’aile se tord tellement que l’aileron perd son effet",
+        "l’aileron est trop raide pour bouger"
+      ],
+      "ok": 2,
+      "why": "La torsion annule le changement de portance dû à l’aileron.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "L’intégrale ∮ds/t pour un caisson carré de 0.5 m de côté et de paroi 5 mm vaut…",
+      "opts": [
+        "4",
+        "400",
+        "200",
+        "100"
+      ],
+      "ok": 1,
+      "why": "4 × 0.5/0.005 = 400.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "Le J d’un tube rond mince fermé croît avec le rayon moyen comme…",
+      "opts": [
+        "r²",
+        "1/r",
+        "r",
+        "r³"
+      ],
+      "ok": 3,
+      "why": "J = 2πr³t.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsion et flux de cisaillement dans les sections fermées",
+      "q": "Deux caissons ont le même périmètre, la même paroi et le même couple. Celui qui a la plus faible contrainte de cisaillement est celui qui a…",
+      "opts": [
+        "l’âme la plus longue",
+        "la plus petite aire enfermée",
+        "les angles les plus vifs",
+        "la plus grande aire enfermée"
+      ],
+      "ok": 3,
+      "why": "τ = T/(2A<sub>e</sub> t).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Flux de cisaillement",
+      "b": "q = τt, en N/m."
+    },
+    {
+      "f": "Formule de Bredt–Batho",
+      "b": "T = 2A<sub>e</sub> q pour une cellule fermée."
+    },
+    {
+      "f": "Angle de torsion unitaire, une cellule",
+      "b": "dθ/dz = T ∮ds/t/(4A<sub>e</sub>²G)."
+    },
+    {
+      "f": "Contrainte de cisaillement dans une paroi fermée",
+      "b": "τ = T/(2A<sub>e</sub> t)."
+    },
+    {
+      "f": "Signification de A<sub>e</sub>",
+      "b": "L’aire entourée par la ligne moyenne de la paroi."
+    },
+    {
+      "f": "Flux de cisaillement en torsion pure, une cellule",
+      "b": "Constant tout autour de la paroi."
+    },
+    {
+      "f": "Contrainte de cisaillement maximale dans une cellule fermée",
+      "b": "Là où la paroi est la plus mince."
+    },
+    {
+      "f": "J d’un tube rond mince",
+      "b": "2πr³t."
+    },
+    {
+      "f": "J d’un tube rond fendu",
+      "b": "2πrt³/3."
+    },
+    {
+      "f": "Rapport des rigidités, fermé sur fendu",
+      "b": "3(r/t)²."
+    },
+    {
+      "f": "Couple d’un caisson à plusieurs cellules",
+      "b": "T = 2 Σ A<sub>i</sub> q<sub>i</sub>."
+    },
+    {
+      "f": "Condition pour plusieurs cellules",
+      "b": "Toutes les cellules ont le même angle de torsion unitaire."
+    },
+    {
+      "f": "Âme commune à deux cellules",
+      "b": "Porte la différence des deux flux de cisaillement."
+    },
+    {
+      "f": "Caisson de torsion",
+      "b": "Longerons et revêtements assemblés en une section fermée."
+    },
+    {
+      "f": "Origine de la torsion de l’aile",
+      "b": "La portance qui agit hors du centre de cisaillement."
+    },
+    {
+      "f": "Flottement",
+      "b": "Une vibration croissante alimentée par l’écoulement d’air."
+    },
+    {
+      "f": "Inversion d’aileron",
+      "b": "La torsion de l’aile annule l’effet de l’aileron."
+    },
+    {
+      "f": "Flux de cisaillement du caisson de voilure d’exemple",
+      "b": "208.3 kN/m à 500 kN·m."
+    },
+    {
+      "f": "Module de cisaillement de l’aluminium 7075",
+      "b": "27 GPa (valeur de manuel)."
+    },
+    {
+      "f": "Unité de dθ/dz",
+      "b": "rad/m."
+    }
+  ]
+}

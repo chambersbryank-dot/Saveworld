@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "En τ = VQ/(It), Q es…",
+      "opts": [
+        "el flujo de cortante",
+        "el segundo momento de toda el área",
+        "el par en la sección",
+        "el primer momento del área más allá del corte"
+      ],
+      "ok": 3,
+      "why": "Se toma respecto al eje neutro.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "El esfuerzo cortante en una viga rectangular maciza es máximo…",
+      "opts": [
+        "en el eje neutro",
+        "en la cara inferior",
+        "en la cara superior",
+        "en las cuatro esquinas"
+      ],
+      "ok": 0,
+      "why": "Allí Q es máximo, y el ancho es constante.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "Un rectángulo macizo de 2000 mm² de área lleva V = 8 kN. Su mayor esfuerzo cortante es…",
+      "opts": [
+        "12 MPa",
+        "6 MPa",
+        "8 MPa",
+        "4 MPa"
+      ],
+      "ok": 1,
+      "why": "1.5 × 8000/2000 = 6 MPa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "En una sección abierta de pared delgada sometida a cortante, el flujo de cortante en un borde libre es…",
+      "opts": [
+        "nulo",
+        "igual al promedio",
+        "el máximo",
+        "igual a V/h"
+      ],
+      "ok": 0,
+      "why": "Más allá del borde no hay pared a la que pasar la carga.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "El centro de cortante es el punto donde una carga transversal causa…",
+      "opts": [
+        "ningún esfuerzo",
+        "torsión sin flexión",
+        "solo tracción directa",
+        "flexión sin torsión"
+      ],
+      "ok": 3,
+      "why": "Esa es su definición.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "Para una viga en I doblemente simétrica, el centro de cortante está…",
+      "opts": [
+        "en un borde libre",
+        "en el ala superior",
+        "fuera del alma",
+        "en el centroide"
+      ],
+      "ok": 3,
+      "why": "Debe estar sobre ambos ejes de simetría.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "En un perfil en U, el centro de cortante está…",
+      "opts": [
+        "dentro del ala inferior",
+        "fuera del alma, del lado opuesto a las alas",
+        "en el centroide",
+        "en las puntas de las alas"
+      ],
+      "ok": 1,
+      "why": "Los flujos de cortante de las alas forman un par que este desplazamiento debe equilibrar.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "Un perfil en U cargado por su alma, y no por su centro de cortante, …",
+      "opts": [
+        "flexiona sin torcerse",
+        "se tuerce al flexionarse",
+        "solo se estira",
+        "permanece recto"
+      ],
+      "ok": 1,
+      "why": "El desplazamiento respecto al centro de cortante da un par.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "Un alma de 2 mm de espesor tiene un flujo de cortante de 90 N/mm. Su esfuerzo cortante es…",
+      "opts": [
+        "45 MPa",
+        "4.5 MPa",
+        "180 MPa",
+        "90 MPa"
+      ],
+      "ok": 0,
+      "why": "90/2 = 45 MPa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "Un larguero de dos áreas concentradas y 0.30 m de altura lleva V = 45 kN. El flujo de cortante en su alma es…",
+      "opts": [
+        "75 kN/m",
+        "13.5 kN/m",
+        "150 kN/m",
+        "300 kN/m"
+      ],
+      "ok": 2,
+      "why": "45/0.30 = 150 kN/m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "El retraso por cortante significa que en un ala ancha…",
+      "opts": [
+        "el esfuerzo normal es desigual, mayor cerca de las almas",
+        "el ala siempre es demasiado gruesa",
+        "el esfuerzo cortante es cero",
+        "la carga llega más tarde en el tiempo"
+      ],
+      "ok": 0,
+      "why": "La carga entra en el ala desde las almas, así que el centro lleva menos.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "El ancho efectivo de un ala ancha es…",
+      "opts": [
+        "el ancho de un larguerillo",
+        "siempre el doble del ancho real",
+        "el ancho menor que llevaría la misma carga al esfuerzo máximo",
+        "el ancho total más el alma"
+      ],
+      "ok": 2,
+      "why": "Es una forma sencilla de tener en cuenta el retraso por cortante.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "Duplicar el espesor del alma, con V, Q e I casi iguales, multiplica el esfuerzo cortante del alma por…",
+      "opts": [
+        "1/2",
+        "1",
+        "1/4",
+        "2"
+      ],
+      "ok": 0,
+      "why": "τ = VQ/(It).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "En una viga en I delgada con cortante vertical, la mayor parte de la fuerza vertical la lleva…",
+      "opts": [
+        "el ala superior",
+        "el ala inferior",
+        "los redondeos",
+        "el alma"
+      ],
+      "ok": 3,
+      "why": "El flujo de cortante de las alas va de lado.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "Una sección tiene V = 30 kN, Q = 40 000 mm³ e I = 24 × 10⁶ mm⁴. Su flujo de cortante es…",
+      "opts": [
+        "500 N/mm",
+        "5 N/mm",
+        "50 N/mm",
+        "32 N/mm"
+      ],
+      "ok": 2,
+      "why": "30 000 × 40 000/(24 × 10⁶) = 50 N/mm.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "En una sección con un solo eje de simetría, el centro de cortante está…",
+      "opts": [
+        "siempre en el centroide",
+        "en el punto más ancho",
+        "sobre el eje de simetría",
+        "siempre en el alma"
+      ],
+      "ok": 2,
+      "why": "Lo exige la simetría del flujo de cortante.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "¿Por qué puede importar tanto en una sección abierta una carga algo alejada del centro de cortante?",
+      "opts": [
+        "El material se debilita",
+        "Las secciones abiertas tienen muy poca rigidez torsional",
+        "Las secciones abiertas no tienen rigidez a flexión",
+        "La fuerza cortante se hace cero"
+      ],
+      "ok": 1,
+      "why": "Un par pequeño causa un giro y un esfuerzo grandes.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "Una carga de 5 kN actúa a 20 mm del centro de cortante. El par que causa es…",
+      "opts": [
+        "250 N·m",
+        "1000 N·m",
+        "100 N·m",
+        "10 N·m"
+      ],
+      "ok": 2,
+      "why": "5000 × 0.020 = 100 N·m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "En un rectángulo macizo, el esfuerzo cortante varía a lo alto como…",
+      "opts": [
+        "una constante",
+        "una parábola",
+        "una línea recta",
+        "un escalón"
+      ],
+      "ok": 1,
+      "why": "Q varía con el cuadrado de la distancia al eje neutro.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cortante en secciones abiertas y el centro de cortante",
+      "q": "Las alas de un perfil en U se vuelven muy estrechas comparadas con su alma (b mucho menor que h). Su centro de cortante se mueve entonces…",
+      "opts": [
+        "hacia las puntas de las alas",
+        "hacia el ala superior",
+        "muy lejos del alma",
+        "hacia el alma"
+      ],
+      "ok": 3,
+      "why": "e = 3b²/(h + 6b) tiende a cero.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Esfuerzo cortante en una viga",
+      "b": "τ = VQ/(It)."
+    },
+    {
+      "f": "Flujo de cortante en una sección abierta",
+      "b": "q = VQ/I, para flexión respecto a un eje principal."
+    },
+    {
+      "f": "Primer momento de área Q",
+      "b": "Q = ∫y dA en el área más allá del corte."
+    },
+    {
+      "f": "Flujo de cortante en un borde libre",
+      "b": "Cero."
+    },
+    {
+      "f": "Mayor esfuerzo cortante en un rectángulo macizo",
+      "b": "3V/(2A), en el eje neutro."
+    },
+    {
+      "f": "Centro de cortante",
+      "b": "El punto donde una carga transversal flexiona sin torcer."
+    },
+    {
+      "f": "Centro de cortante, sección doblemente simétrica",
+      "b": "En el centroide."
+    },
+    {
+      "f": "Centro de cortante de un perfil en U",
+      "b": "Fuera del alma, del lado opuesto a las alas."
+    },
+    {
+      "f": "Desplazamiento en un perfil en U, espesor uniforme",
+      "b": "e = 3b²/(h + 6b)."
+    },
+    {
+      "f": "Carga lejos del centro de cortante",
+      "b": "Añade un par igual a fuerza por desplazamiento."
+    },
+    {
+      "f": "J de una sección abierta delgada",
+      "b": "Σ (longitud × t³)/3."
+    },
+    {
+      "f": "Esfuerzo cortante por torsión, sección abierta",
+      "b": "τ = Tt/J, en la pared más gruesa."
+    },
+    {
+      "f": "Flujo de cortante del alma, dos áreas concentradas",
+      "b": "q = V/h."
+    },
+    {
+      "f": "Retraso por cortante",
+      "b": "Esfuerzo normal desigual en un ala ancha."
+    },
+    {
+      "f": "Ancho efectivo",
+      "b": "Ancho de ala reducido que tiene en cuenta el retraso por cortante."
+    },
+    {
+      "f": "Lo que lleva un alma",
+      "b": "La mayor parte del cortante transversal."
+    },
+    {
+      "f": "Forma del esfuerzo cortante en un rectángulo",
+      "b": "Una parábola, cero en las caras."
+    },
+    {
+      "f": "Esfuerzo cortante medio",
+      "b": "V/A."
+    },
+    {
+      "f": "Por qué las secciones abiertas se tuercen con facilidad",
+      "b": "Ningún flujo de cortante puede recorrer un lazo cerrado."
+    },
+    {
+      "f": "Simetría y centro de cortante",
+      "b": "Está sobre cualquier eje de simetría."
+    }
+  ]
+}

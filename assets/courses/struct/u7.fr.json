@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "Dans un cylindre pressurisé mince, la contrainte circonférentielle comparée à la contrainte axiale est…",
+      "opts": [
+        "deux fois plus grande",
+        "deux fois plus petite",
+        "quatre fois plus grande",
+        "la même"
+      ],
+      "ok": 0,
+      "why": "σ<sub>h</sub> = Δp r/t et σ<sub>a</sub> = Δp r/(2t).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "Un cylindre a r = 1.5 m, t = 1.5 mm et Δp = 50 kPa. Sa contrainte circonférentielle est…",
+      "opts": [
+        "50 MPa",
+        "25 MPa",
+        "75 MPa",
+        "100 MPa"
+      ],
+      "ok": 0,
+      "why": "50 000 × 1.5/0.0015 = 50 × 10⁶ Pa.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "Une fissure longitudinale du fuselage est ouverte surtout par…",
+      "opts": [
+        "la traînée sur le revêtement",
+        "le poids des sièges",
+        "la contrainte circonférentielle",
+        "la contrainte axiale"
+      ],
+      "ok": 2,
+      "why": "La contrainte circonférentielle agit en travers d’une fissure longitudinale.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "À rayon, pression et épaisseur égaux, la contrainte dans une coque sphérique comparée à la contrainte circonférentielle d’un cylindre est…",
+      "opts": [
+        "la même",
+        "deux fois plus petite",
+        "quatre fois plus petite",
+        "deux fois plus grande"
+      ],
+      "ok": 1,
+      "why": "Une sphère a σ = Δp r/(2t) dans toutes les directions.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "Pourquoi les cloisons de pressurisation sont-elles souvent bombées ?",
+      "opts": [
+        "Un dôme ne pèse rien",
+        "Une coque courbe porte la pression surtout en s’étirant : elle peut donc être mince",
+        "Une plaque plane ne peut retenir aucun air",
+        "Un dôme augmente la pression de la cabine"
+      ],
+      "ok": 1,
+      "why": "Une plaque plane devrait porter la pression en flexion.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "À pression et épaisseur de revêtement égales, un fuselage de rayon 1.5 fois plus grand a une contrainte circonférentielle…",
+      "opts": [
+        "2.25 fois plus grande",
+        "0.67 fois sa valeur",
+        "la même",
+        "1.5 fois plus grande"
+      ],
+      "ok": 3,
+      "why": "La contrainte circonférentielle varie comme r.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "Un petit trou rond dans une large tôle tendue dans une direction porte la contrainte maximale à environ…",
+      "opts": [
+        "10 fois la valeur nominale",
+        "3 fois la valeur nominale",
+        "1.1 fois la valeur nominale",
+        "la moitié de la valeur nominale"
+      ],
+      "ok": 1,
+      "why": "C’est le résultat élastique classique.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "Les coins arrondis des hublots, surtout…",
+      "opts": [
+        "réduisent la contrainte circonférentielle au loin",
+        "augmentent la pression de la cabine",
+        "réduisent la concentration de contrainte",
+        "épaississent le revêtement"
+      ],
+      "ok": 2,
+      "why": "Un plus grand rayon de coin répartit la contrainte.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "Un doubleur est…",
+      "opts": [
+        "un second cadre de fuselage",
+        "une couche ajoutée qui épaissit localement le revêtement",
+        "une paire de hublots",
+        "une pompe pour l’air de la cabine"
+      ],
+      "ok": 1,
+      "why": "Il réduit la contrainte nominale autour d’une découpe.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "Pour la fatigue du revêtement du fuselage, un vol compte surtout comme…",
+      "opts": [
+        "un rebond du train d’atterrissage",
+        "une heure de chargement",
+        "aucune charge",
+        "un cycle de pression"
+      ],
+      "ok": 3,
+      "why": "La cabine est pressurisée puis dépressurisée une fois.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "Un revêtement est dimensionné par la contrainte circonférentielle. Si la contrainte admissible baisse de 20 %, l’épaisseur doit augmenter de…",
+      "opts": [
+        "25 %",
+        "50 %",
+        "20 %",
+        "10 %"
+      ],
+      "ok": 0,
+      "why": "1/0.8 = 1.25.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "Les formules des coques minces sont bonnes quand…",
+      "opts": [
+        "le rayon vaut au moins une dizaine de fois l’épaisseur",
+        "la pression est nulle",
+        "l’épaisseur est égale au rayon",
+        "la coque est en acier"
+      ],
+      "ok": 0,
+      "why": "La contrainte est alors presque uniforme dans l’épaisseur.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "Une sphère a r = 0.5 m, t = 2 mm et Δp = 800 kPa. La contrainte dans sa paroi est…",
+      "opts": [
+        "50 MPa",
+        "100 MPa",
+        "400 MPa",
+        "200 MPa"
+      ],
+      "ok": 1,
+      "why": "800 000 × 0.5/(2 × 0.002) = 100 × 10⁶ Pa.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "En croisière, le poids du fuselage et la charge de l’empennage le fléchissent de sorte que le dessus est d’ordinaire en…",
+      "opts": [
+        "compression",
+        "état sans contrainte",
+        "traction",
+        "cisaillement pur"
+      ],
+      "ok": 2,
+      "why": "Devant et derrière l’aile, le fuselage pend vers le bas, ce qui étire le dessus.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "Les cadres du fuselage, surtout…",
+      "opts": [
+        "contiennent le carburant",
+        "produisent de la portance",
+        "maintiennent la forme ronde et transmettent les charges au revêtement",
+        "portent toute la contrainte circonférentielle"
+      ],
+      "ok": 2,
+      "why": "Ils soutiennent aussi les planchers et répartissent les charges de l’aile.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "Abaisser l’altitude cabine (plus de pression dans la cabine) au même niveau de vol rend la contrainte du revêtement…",
+      "opts": [
+        "inchangée",
+        "plus faible",
+        "nulle",
+        "plus élevée"
+      ],
+      "ok": 3,
+      "why": "Δp augmente.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "La force circonférentielle par mètre de longueur dans un cylindre avec Δp = 50 kPa et r = 2 m est…",
+      "opts": [
+        "50 kN/m",
+        "25 kN/m",
+        "200 kN/m",
+        "100 kN/m"
+      ],
+      "ok": 3,
+      "why": "Δp r = 50 000 × 2 = 100 000 N/m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "La contrainte axiale dans un cylindre fermé a pour origine…",
+      "opts": [
+        "la contrainte circonférentielle qui fuit sur les côtés",
+        "le seul poids du revêtement",
+        "le frottement de l’air",
+        "la pression sur ses fonds"
+      ],
+      "ok": 3,
+      "why": "La force sur le fond, Δp πr², est portée par l’aire de paroi 2πrt.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "Une contrainte nominale de 60 MPa avec un facteur de concentration de 3 donne un maximum de…",
+      "opts": [
+        "180 MPa",
+        "63 MPa",
+        "20 MPa",
+        "90 MPa"
+      ],
+      "ok": 0,
+      "why": "3 × 60 = 180 MPa.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselages pressurisés et coques minces",
+      "q": "Pourquoi une contrainte circonférentielle bien inférieure à la limite d’élasticité peut-elle quand même fixer l’épaisseur du revêtement ?",
+      "opts": [
+        "Le revêtement doit arrêter la lumière",
+        "La peinture a besoin d’un support épais",
+        "La fatigue et la tolérance aux dommages doivent être assurées sur un grand nombre de vols",
+        "La contrainte circonférentielle n’a aucun effet sur le métal"
+      ],
+      "ok": 2,
+      "why": "Des cycles répétés peuvent faire croître des fissures à faible contrainte.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formule de la contrainte circonférentielle",
+      "b": "Δp r/t."
+    },
+    {
+      "f": "Contrainte axiale dans un cylindre fermé",
+      "b": "Δp r/(2t)."
+    },
+    {
+      "f": "Contrainte dans une coque sphérique",
+      "b": "Δp r/(2t), dans toutes les directions."
+    },
+    {
+      "f": "Rapport circonférentielle sur axiale",
+      "b": "2."
+    },
+    {
+      "f": "Épaisseur du revêtement d’après la contrainte circonférentielle",
+      "b": "t = Δp r/σ<sub>allow</sub>."
+    },
+    {
+      "f": "Force circonférentielle par mètre",
+      "b": "Δp r."
+    },
+    {
+      "f": "Limite de la coque mince",
+      "b": "Rayon d’au moins une dizaine de fois l’épaisseur."
+    },
+    {
+      "f": "Facteur de concentration de contrainte",
+      "b": "Contrainte maximale divisée par la contrainte nominale."
+    },
+    {
+      "f": "Trou rond, traction dans une direction",
+      "b": "La contrainte maximale vaut 3 fois la nominale."
+    },
+    {
+      "f": "Pourquoi les hublots sont arrondis",
+      "b": "Pour réduire la concentration de contrainte."
+    },
+    {
+      "f": "Doubleur",
+      "b": "Une couche ajoutée qui épaissit localement le revêtement."
+    },
+    {
+      "f": "Cadre de fuselage",
+      "b": "Maintient la forme ronde et répartit les charges dans le revêtement."
+    },
+    {
+      "f": "Cloison de pressurisation",
+      "b": "La paroi qui ferme l’extrémité de la cabine pressurisée."
+    },
+    {
+      "f": "Charge de fatigue d’un vol",
+      "b": "Surtout un cycle de pression."
+    },
+    {
+      "f": "Fissures longitudinales",
+      "b": "Ouvertes par la contrainte circonférentielle."
+    },
+    {
+      "f": "Fissures circonférentielles",
+      "b": "Ouvertes par la contrainte axiale."
+    },
+    {
+      "f": "Flexion du fuselage",
+      "b": "Augmente la contrainte axiale d’un côté et la réduit de l’autre."
+    },
+    {
+      "f": "Contrainte circonférentielle de l’avion de ligne d’exemple",
+      "b": "68.75 MPa à 55 kPa."
+    },
+    {
+      "f": "Altitude cabine",
+      "b": "L’altitude dont la pression extérieure égale celle de la cabine."
+    },
+    {
+      "f": "Fuselage de plus grand rayon",
+      "b": "Augmente la contrainte circonférentielle en proportion."
+    }
+  ]
+}

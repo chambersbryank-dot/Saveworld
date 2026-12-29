@@ -11,6 +11,7 @@ Input, read from git at the English builder's BASE: the English page and its fiv
 2. The Template+ layer (films, companions, toolkit, refreshers, glossary, Try its, banks with the English answer positions).
 3. Every off-site link becomes a source number; the Sources list has the entries of the English page, in the same order.
 Tables: <course>_plus/i18n/u1.txt … u10.txt and page.txt, and i18n_common.txt for lines that several courses share.
+fix.txt (optional): wording of the old translated pages to replace, each found exactly once: language <TAB> old text <TAB> new text.
 A line is: English <TAB> fr <TAB> es <TAB> ar <TAB> it <TAB> he. The English page, its banks and its formula file are never written.
 """
 import copy
@@ -311,6 +312,14 @@ def build(lang, PAN, en_old, en_new):
     s = s.replace('<!-- SPFB-JS:START -->', f'<script src="../assets/courses/check.js?v={ver}" defer></script><!-- SPFB-JS:START -->', 1)
     s = s.replace('<!-- SPFB:START -->', f'<style id="{B.CID}-check-style">{aero101_bank.CHECK_CSS}</style><!-- SPFB:START -->', 1)
     assert f'{B.CID}-check-style' in s and 'check.js?v=' in s
+
+    p = DIR / 'fix.txt'
+    for row in p.read_text(encoding='utf-8').splitlines() if p.exists() else []:
+        if row and row[0] != '#':
+            lg, old, new = row.split('\t')
+            if lg == lang:
+                assert s.count(old) == 1, (lang, old, s.count(old))
+                s = s.replace(old, new)
 
     short, banks, gloss = {p['id']: p['short'][lang] for p in PAN}, {}, []
     ans = re.search(r'<p class="crs-ans"><strong>(.*?)</strong>', s)[1]
