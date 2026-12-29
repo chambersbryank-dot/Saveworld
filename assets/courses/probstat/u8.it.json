@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "L’ipotesi nulla dice di solito che…",
+      "opts": [
+        "non c’è alcun effetto o alcun cambiamento",
+        "i dati sono sbagliati",
+        "la nuova idea è vera",
+        "il campione è troppo piccolo"
+      ],
+      "ok": 0,
+      "why": "Il test chiede se i dati sarebbero sorprendenti qualora fosse vera.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "p = 0.03 significa che…",
+      "opts": [
+        "l’effetto è grande il 3%",
+        "dati così estremi hanno il 3% di probabilità se H₀ è vera",
+        "H₀ ha il 3% di probabilità di essere vera",
+        "c’è il 97% di probabilità che si ripeta"
+      ],
+      "ok": 1,
+      "why": "Il valore p si calcola assumendo H₀.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "Con α = 0.05, un risultato con p = 0.08 porta a…",
+      "opts": [
+        "rifiutare H₀",
+        "accettare H₀ come dimostrata",
+        "non rifiutare H₀",
+        "alzare α a 0.10"
+      ],
+      "ok": 2,
+      "why": "Un indizio debole contro H₀ non è una prova di H₀.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "Rifiutare un’ipotesi nulla vera è…",
+      "opts": [
+        "la potenza",
+        "un errore di primo tipo",
+        "un errore di secondo tipo",
+        "una distorsione di campionamento"
+      ],
+      "ok": 1,
+      "why": "È un falso allarme.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "Un sistema di allerta alluvioni tace prima di un’alluvione vera. Con H₀ «nessuna alluvione», questo è…",
+      "opts": [
+        "un errore di primo tipo",
+        "un valore p",
+        "un errore di secondo tipo",
+        "un valore anomalo"
+      ],
+      "ok": 2,
+      "why": "Non rifiuta una H₀ falsa: una mancata rilevazione.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "Un test ha β = 0.2. La sua potenza è…",
+      "opts": [
+        "0.8",
+        "0.2",
+        "0.95",
+        "0.05"
+      ],
+      "ok": 0,
+      "why": "1 − β = 0.8.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "Che cosa aumenta la potenza senza aumentare il tasso di falsi allarmi?",
+      "opts": [
+        "Un campione più grande",
+        "Un effetto più piccolo",
+        "Un α più grande",
+        "Guardare prima i dati"
+      ],
+      "ok": 0,
+      "why": "Riduce l’errore standard.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "Uno studio enorme trova p = 0.001 per una variazione di 0.01 °C. Il risultato è…",
+      "opts": [
+        "non significativo",
+        "la prova di un errore",
+        "statisticamente significativo ma minuscolo",
+        "grande e importante"
+      ],
+      "ok": 2,
+      "why": "Riporta la dimensione di un effetto insieme al suo valore p.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "x̄ = 52, μ₀ = 50, s = 4 e n = 16. La statistica t è…",
+      "opts": [
+        "2.0",
+        "1.0",
+        "8.0",
+        "0.5"
+      ],
+      "ok": 0,
+      "why": "(52 − 50)/(4/√16) = 2.0.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "Un test a una coda va scelto…",
+      "opts": [
+        "solo per le proporzioni",
+        "dopo aver visto la direzione",
+        "ogni volta che p è appena sopra 0.05",
+        "prima di guardare i dati"
+      ],
+      "ok": 3,
+      "why": "Sceglierlo dopo raddoppia il vero tasso di falsi allarmi.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "Un test z a due code dà z = 1.96. Il valore p è circa…",
+      "opts": [
+        "0.025",
+        "0.10",
+        "0.95",
+        "0.05"
+      ],
+      "ok": 3,
+      "why": "In ogni coda c’è il 2.5%.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "Si verificano 100 ipotesi nulle vere con α = 0.05. Quante all’incirca vengono rifiutate?",
+      "opts": [
+        "50",
+        "0",
+        "5",
+        "95"
+      ],
+      "ok": 2,
+      "why": "0.05 × 100 = 5 falsi allarmi in media.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "Un intervallo al 95% per una media va da 1.2 a 3.4. Un test a due code di μ = 0 al livello del 5% porterebbe a…",
+      "opts": [
+        "non rifiutare H₀",
+        "chiedere più dati",
+        "dare p = 0.95",
+        "rifiutare H₀"
+      ],
+      "ok": 3,
+      "why": "0 è fuori dall’intervallo.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "Si sceglie una data di inizio perché dopo di essa i dati appaiono diversi. Il valore p sarà…",
+      "opts": [
+        "uguale ad α",
+        "troppo piccolo",
+        "esattamente giusto",
+        "troppo grande"
+      ],
+      "ok": 1,
+      "why": "Il test non sa che la data è stata scelta per adattarsi.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "Se ciascuna di 31 stagioni avesse una probabilità di un terzo di essere sopra la norma, il numero atteso sarebbe…",
+      "opts": [
+        "15.5",
+        "22",
+        "10.3",
+        "3.1"
+      ],
+      "ok": 2,
+      "why": "31/3 = 10.3. La NOAA ne riporta 22.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "Che cosa controlla α?",
+      "opts": [
+        "La dimensione del campione",
+        "La dimensione dell’effetto",
+        "Il tasso di errori di secondo tipo",
+        "Il tasso di errori di primo tipo"
+      ],
+      "ok": 3,
+      "why": "È il tasso di falsi allarmi che si accetta quando H₀ è vera.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "«Non significativo» in un piccolo studio spesso vuol dire che…",
+      "opts": [
+        "l’effetto è negativo",
+        "lo studio potrebbe aver mancato un effetto reale",
+        "i dati sono normali",
+        "di certo non c’è alcun effetto"
+      ],
+      "ok": 1,
+      "why": "I campioni piccoli hanno poca potenza.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "A quale domanda un test d’ipotesi non può rispondere?",
+      "opts": [
+        "|t| supera il valore critico?",
+        "Questa differenza è abbastanza grande da contare?",
+        "Il solo caso darebbe spesso questo?",
+        "H₀ è difficile da conciliare con i dati?"
+      ],
+      "ok": 1,
+      "why": "Ciò che conta è un giudizio su dimensione, costo e sicurezza.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "Per cinque valori, il valore critico t a una coda al 5% è 2.132. Un t di 2.49 porta a…",
+      "opts": [
+        "non raccogliere dati",
+        "accettare H₀",
+        "non rifiutare H₀",
+        "rifiutare H₀"
+      ],
+      "ok": 3,
+      "why": "2.49 è maggiore di 2.132.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Test d’ipotesi e valori p",
+      "q": "Con gli stessi dati, ridurre α rende le mancate rilevazioni…",
+      "opts": [
+        "più probabili",
+        "impossibili",
+        "meno probabili",
+        "ugualmente probabili"
+      ],
+      "ok": 0,
+      "why": "Un test più severo lascia sfuggire più effetti reali.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Ipotesi nulla",
+      "b": "H₀, l’affermazione «nessun effetto» che un test cerca di escludere."
+    },
+    {
+      "f": "Ipotesi alternativa",
+      "b": "H₁, l’affermazione a cui si passa se H₀ è rifiutata."
+    },
+    {
+      "f": "Il valore p a parole",
+      "b": "La probabilità, se H₀ è vera, di un risultato almeno estremo quanto il tuo."
+    },
+    {
+      "f": "Che cosa non è un valore p",
+      "b": "La probabilità che H₀ sia vera."
+    },
+    {
+      "f": "Livello di significatività α",
+      "b": "Il tasso di falsi allarmi accettato, scelto prima del test."
+    },
+    {
+      "f": "Errore di secondo tipo",
+      "b": "Non rifiutare una H₀ falsa: una mancata rilevazione."
+    },
+    {
+      "f": "Potenza di un test",
+      "b": "1 − β, la probabilità di rilevare un effetto reale di una data dimensione."
+    },
+    {
+      "f": "Statistica t per una media",
+      "b": "(x̄ − μ₀)/(s/√n)."
+    },
+    {
+      "f": "Statistica z per una proporzione",
+      "b": "(p̂ − p₀)/√(p₀(1 − p₀)/n)."
+    },
+    {
+      "f": "Regola per rifiutare H₀",
+      "b": "Rifiutare quando p è minore di α."
+    },
+    {
+      "f": "Test a due code",
+      "b": "Conta i risultati estremi in entrambe le direzioni."
+    },
+    {
+      "f": "Test a una coda",
+      "b": "Conta i risultati estremi in una sola direzione, scelta in anticipo."
+    },
+    {
+      "f": "Dimensione dell’effetto",
+      "b": "Quanto è grande una differenza, a prescindere da quanto siamo sicuri."
+    },
+    {
+      "f": "Molti test, un solo vincitore",
+      "b": "I falsi allarmi si accumulano, quindi riporta ogni test."
+    },
+    {
+      "f": "Probabilità di un falso allarme in 20 test al 5%",
+      "b": "Circa il 64%, quando tutte le nulle sono vere."
+    },
+    {
+      "f": "Legame tra intervalli e test",
+      "b": "Un intervallo al 95% contiene i valori che un test a due code al 5% non rifiuterebbe."
+    },
+    {
+      "f": "Tre modi per aumentare la potenza",
+      "b": "Più dati, meno rumore o un α più grande."
+    },
+    {
+      "f": "t degli aumenti di CO₂ rispetto a 2 ppm",
+      "b": "2.49 con 4 gradi di libertà."
+    },
+    {
+      "f": "Stagioni sopra la norma dal 1995",
+      "b": "22 su 31, cioè il 71%, nella previsione NOAA di agosto 2026."
+    },
+    {
+      "f": "«Non rifiutare»",
+      "b": "I dati non escludono H₀. Non è una prova di H₀."
+    }
+  ]
+}

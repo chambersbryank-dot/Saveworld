@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "Un parámetro describe…",
+      "opts": [
+        "una gráfica",
+        "una sola medición",
+        "una muestra",
+        "una población"
+      ],
+      "ok": 3,
+      "why": "Un estadístico es el número correspondiente calculado con una muestra.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "Una encuesta pregunta solo a quienes visitan un parque. Para toda la ciudad, el resultado probablemente será…",
+      "opts": [
+        "normal",
+        "aleatorio",
+        "más preciso",
+        "sesgado"
+      ],
+      "ok": 3,
+      "why": "Quienes visitan el parque pueden ser distintos del resto, y una muestra más grande no lo arreglaría.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "σ = 20 y n = 100 valores independientes. El error estándar de la media es…",
+      "opts": [
+        "0.2",
+        "20",
+        "0.02",
+        "2"
+      ],
+      "ok": 3,
+      "why": "20/√100 = 2.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "Para reducir un error estándar a un tercio, multiplica los datos por…",
+      "opts": [
+        "9",
+        "3",
+        "6",
+        "27"
+      ],
+      "ok": 0,
+      "why": "SE baja como 1/√n.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "La distribución muestral de x̄ es…",
+      "opts": [
+        "la población misma",
+        "los datos de una sola muestra",
+        "cómo varía x̄ de una muestra a otra",
+        "una lista de números aleatorios"
+      ],
+      "ok": 2,
+      "why": "Imagina tomar muchas veces una muestra del mismo tamaño.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "El teorema central del límite trata de la forma que tienen…",
+      "opts": [
+        "la población",
+        "los promedios de muchos valores independientes",
+        "muestras pequeñas y sesgadas",
+        "cada dato por separado"
+      ],
+      "ok": 1,
+      "why": "Los datos originales conservan su propia forma.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "Unos datos originales son muy asimétricos. Los promedios de 100 valores independientes serán…",
+      "opts": [
+        "igual de asimétricos",
+        "todos iguales",
+        "uniformes",
+        "cercanos a una normal"
+      ],
+      "ok": 3,
+      "why": "Cuanto más asimétricos los datos, mayor debe ser n, pero 100 suele bastar.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "La ley de los grandes números dice que, al crecer n,…",
+      "opts": [
+        "el promedio se asienta cerca de la media verdadera",
+        "los datos se vuelven normales",
+        "una racha de pérdidas debe ir seguida de ganancias",
+        "cada valor se acerca más a la media"
+      ],
+      "ok": 0,
+      "why": "Describe el promedio a largo plazo, no el próximo resultado.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "Una estimación de Monte Carlo con 100 simulaciones tiene SE 0.04. ¿Qué SE dan, más o menos, 10 000 simulaciones?",
+      "opts": [
+        "0.04",
+        "0.0004",
+        "0.004",
+        "0.02"
+      ],
+      "ok": 2,
+      "why": "100 veces más simulaciones dan una décima parte del SE.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "SE y σ son distintos porque SE mide…",
+      "opts": [
+        "el sesgo de la muestra",
+        "la dispersión de una estimación",
+        "la dispersión de los valores individuales",
+        "el tamaño de la población"
+      ],
+      "ok": 1,
+      "why": "σ no cambia al crecer n, y SE disminuye.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "Un resultado de Monte Carlo es preciso pero incorrecto. La causa más probable es…",
+      "opts": [
+        "un modelo o unos datos de entrada incorrectos",
+        "demasiadas simulaciones",
+        "un error estándar pequeño",
+        "el uso de una computadora"
+      ],
+      "ok": 0,
+      "why": "Más simulaciones solo reducen el error aleatorio.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "Un dado tiene σ = 1.708. La media de 4 tiradas independientes tiene un SE de…",
+      "opts": [
+        "6.83",
+        "0.427",
+        "1.708",
+        "0.854"
+      ],
+      "ok": 3,
+      "why": "1.708/√4 = 0.854.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "Duplicar el tamaño de la muestra reduce el error estándar en cerca del…",
+      "opts": [
+        "29 %",
+        "50 %",
+        "75 %",
+        "10 %"
+      ],
+      "ok": 0,
+      "why": "1/√2 = 0.707, una bajada de cerca del 29 %.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "σ/√n no es válido cuando los valores son…",
+      "opts": [
+        "medidos en unidades SI",
+        "mayores que 100",
+        "muy dependientes unos de otros",
+        "de una población asimétrica"
+      ],
+      "ok": 2,
+      "why": "Días o lugares vecinos pueden repetir la misma información.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "Una muestra aleatoria simple da…",
+      "opts": [
+        "solo voluntarios",
+        "a cada grupo de n la misma probabilidad de ser elegido",
+        "los primeros n elementos de la lista",
+        "el mismo número de cada calle"
+      ],
+      "ok": 1,
+      "why": "Elegir al azar quita el criterio de quien elige.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "Una simulación da 30 aciertos en 1000 ensayos. p̂ es…",
+      "opts": [
+        "0.3",
+        "33.3",
+        "0.03",
+        "0.003"
+      ],
+      "ok": 2,
+      "why": "30/1000 = 0.03.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "¿Cuántas simulaciones dan un error estándar de 0.01 cuando p = 0.5?",
+      "opts": [
+        "250",
+        "2500",
+        "10 000",
+        "100"
+      ],
+      "ok": 1,
+      "why": "0.25/0.01² = 2500.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "La NASA publica un conjunto de incertidumbre con GISTEMP. Un conjunto (ensemble) es…",
+      "opts": [
+        "muchas versiones plausibles del registro",
+        "una lista de nombres de estaciones",
+        "un pronóstico para el próximo año",
+        "un único registro corregido"
+      ],
+      "ok": 0,
+      "why": "La dispersión entre versiones muestra lo seguro que es el registro.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "Promediar 25 lecturas independientes convierte σ = 5 en un error estándar de…",
+      "opts": [
+        "5",
+        "1",
+        "0.2",
+        "25"
+      ],
+      "ok": 1,
+      "why": "5/√25 = 1.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Muestreo, simulación y teorema central del límite",
+      "q": "¿Qué no corrige una muestra más grande?",
+      "opts": [
+        "el error de una simulación",
+        "el ancho de un intervalo de confianza",
+        "un sesgo en cómo se eligió la muestra",
+        "la dispersión aleatoria del promedio"
+      ],
+      "ok": 2,
+      "why": "Solo un mejor método de muestreo corrige el sesgo.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Población",
+      "b": "Todo el grupo que quieres conocer."
+    },
+    {
+      "f": "Muestra",
+      "b": "La parte de la población que mides."
+    },
+    {
+      "f": "Parámetro y estadístico",
+      "b": "Un parámetro describe la población. Un estadístico se calcula con una muestra."
+    },
+    {
+      "f": "Error estándar de la media",
+      "b": "σ/√n para valores independientes."
+    },
+    {
+      "f": "Reducir a la mitad el error estándar",
+      "b": "Requiere cuatro veces más datos."
+    },
+    {
+      "f": "El teorema central del límite en una línea",
+      "b": "Los promedios de muchos valores independientes son casi normales."
+    },
+    {
+      "f": "Qué necesita el teorema central del límite",
+      "b": "Valores independientes, una desviación estándar finita y un n lo bastante grande."
+    },
+    {
+      "f": "Ley de los grandes números",
+      "b": "Los promedios a largo plazo se asientan cerca de la media verdadera."
+    },
+    {
+      "f": "Distribución muestral",
+      "b": "La distribución de un estadístico en muestras repetidas."
+    },
+    {
+      "f": "Muestra aleatoria simple",
+      "b": "Cada grupo de n elementos tiene la misma probabilidad de ser elegido."
+    },
+    {
+      "f": "Sesgo de muestreo",
+      "b": "Una elección de muestra que favorece a parte de la población."
+    },
+    {
+      "f": "Método de Monte Carlo",
+      "b": "Repetir un experimento aleatorio en una computadora y contar."
+    },
+    {
+      "f": "Error estándar de una probabilidad simulada",
+      "b": "√(p(1 − p)/N)."
+    },
+    {
+      "f": "Simulaciones para SE = 0.05 con p = 0.5",
+      "b": "100."
+    },
+    {
+      "f": "Dos tipos de error en una simulación",
+      "b": "El error aleatorio, que se reduce con más simulaciones, y el error del modelo, que no."
+    },
+    {
+      "f": "σ de un dado equilibrado",
+      "b": "√(35/12) = 1.708."
+    },
+    {
+      "f": "Corrección de continuidad",
+      "b": "Desplazar 0.5 cuando una curva normal sustituye a conteos enteros."
+    },
+    {
+      "f": "Media de x̄",
+      "b": "La media de la población μ."
+    },
+    {
+      "f": "Promedios de 100 dados: error estándar",
+      "b": "0.171."
+    },
+    {
+      "f": "Función de hoja de cálculo para un número aleatorio",
+      "b": "RAND(), uniforme entre 0 y 1."
+    }
+  ]
+}

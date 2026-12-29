@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "Un parametro descrive…",
+      "opts": [
+        "un grafico",
+        "una sola misura",
+        "un campione",
+        "una popolazione"
+      ],
+      "ok": 3,
+      "why": "Una statistica è il numero corrispondente calcolato da un campione.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "Un sondaggio interroga solo chi visita un parco. Per tutta la città, il risultato è probabilmente…",
+      "opts": [
+        "normale",
+        "casuale",
+        "più preciso",
+        "distorto"
+      ],
+      "ok": 3,
+      "why": "I visitatori del parco possono essere diversi dagli altri, e un campione più grande non risolverebbe.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "σ = 20 e n = 100 valori indipendenti. L’errore standard della media è…",
+      "opts": [
+        "0.2",
+        "20",
+        "0.02",
+        "2"
+      ],
+      "ok": 3,
+      "why": "20/√100 = 2.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "Per ridurre un errore standard a un terzo, moltiplica i dati per…",
+      "opts": [
+        "9",
+        "3",
+        "6",
+        "27"
+      ],
+      "ok": 0,
+      "why": "SE diminuisce come 1/√n.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "La distribuzione campionaria di x̄ è…",
+      "opts": [
+        "la popolazione stessa",
+        "i dati di un solo campione",
+        "come varia x̄ da un campione all’altro",
+        "un elenco di numeri casuali"
+      ],
+      "ok": 2,
+      "why": "Immagina di prendere molte volte un campione della stessa dimensione.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "Il teorema del limite centrale riguarda la forma…",
+      "opts": [
+        "della popolazione",
+        "delle medie di molti valori indipendenti",
+        "di piccoli campioni distorti",
+        "di ogni singolo dato"
+      ],
+      "ok": 1,
+      "why": "I dati grezzi mantengono la loro forma.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "Dei dati grezzi sono molto asimmetrici. Le medie di 100 valori indipendenti saranno…",
+      "opts": [
+        "altrettanto asimmetriche",
+        "tutte uguali",
+        "uniformi",
+        "vicine a una normale"
+      ],
+      "ok": 3,
+      "why": "Più i dati sono asimmetrici, più n deve essere grande, ma 100 di solito basta.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "La legge dei grandi numeri dice che, quando n cresce,…",
+      "opts": [
+        "la media si stabilizza vicino alla media vera",
+        "i dati diventano normali",
+        "una serie di perdite deve essere seguita da vincite",
+        "ogni valore si avvicina alla media"
+      ],
+      "ok": 0,
+      "why": "Descrive la media nel lungo periodo, non il prossimo risultato.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "Una stima Monte Carlo con 100 simulazioni ha SE 0.04. Quale SE danno all’incirca 10 000 simulazioni?",
+      "opts": [
+        "0.04",
+        "0.0004",
+        "0.004",
+        "0.02"
+      ],
+      "ok": 2,
+      "why": "100 volte le simulazioni danno un decimo dell’SE.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "SE e σ sono diversi perché SE misura…",
+      "opts": [
+        "la distorsione del campione",
+        "la dispersione di una stima",
+        "la dispersione dei singoli valori",
+        "la dimensione della popolazione"
+      ],
+      "ok": 1,
+      "why": "σ resta fissa quando n cresce, e SE diminuisce.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "Un risultato Monte Carlo è preciso ma sbagliato. La causa più probabile è…",
+      "opts": [
+        "un modello o dati di ingresso sbagliati",
+        "troppe simulazioni",
+        "un errore standard piccolo",
+        "l’uso di un computer"
+      ],
+      "ok": 0,
+      "why": "Più simulazioni riducono solo l’errore casuale.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "Un dado ha σ = 1.708. La media di 4 lanci indipendenti ha SE…",
+      "opts": [
+        "6.83",
+        "0.427",
+        "1.708",
+        "0.854"
+      ],
+      "ok": 3,
+      "why": "1.708/√4 = 0.854.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "Raddoppiare la dimensione del campione riduce l’errore standard di circa…",
+      "opts": [
+        "29%",
+        "50%",
+        "75%",
+        "10%"
+      ],
+      "ok": 0,
+      "why": "1/√2 = 0.707, un calo di circa il 29%.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "σ/√n non vale quando i valori sono…",
+      "opts": [
+        "misurati in unità SI",
+        "maggiori di 100",
+        "fortemente dipendenti tra loro",
+        "presi da una popolazione asimmetrica"
+      ],
+      "ok": 2,
+      "why": "Giorni o luoghi vicini possono ripetere la stessa informazione.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "Un campione casuale semplice dà…",
+      "opts": [
+        "solo volontari",
+        "a ogni gruppo di n la stessa probabilità di essere scelto",
+        "i primi n elementi dell’elenco",
+        "numeri uguali da ogni strada"
+      ],
+      "ok": 1,
+      "why": "La scelta casuale toglie il giudizio di chi sceglie.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "Una simulazione dà 30 successi in 1000 prove. p̂ è…",
+      "opts": [
+        "0.3",
+        "33.3",
+        "0.03",
+        "0.003"
+      ],
+      "ok": 2,
+      "why": "30/1000 = 0.03.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "Quante simulazioni danno un errore standard di 0.01 quando p = 0.5?",
+      "opts": [
+        "250",
+        "2500",
+        "10 000",
+        "100"
+      ],
+      "ok": 1,
+      "why": "0.25/0.01² = 2500.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "La NASA pubblica un insieme di incertezza (ensemble) con GISTEMP. Un ensemble è…",
+      "opts": [
+        "molte versioni plausibili della serie",
+        "un elenco di nomi di stazioni",
+        "una previsione per l’anno prossimo",
+        "una sola serie corretta"
+      ],
+      "ok": 0,
+      "why": "La dispersione tra le versioni mostra quanto è sicura la serie.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "Fare la media di 25 letture indipendenti trasforma σ = 5 in un errore standard di…",
+      "opts": [
+        "5",
+        "1",
+        "0.2",
+        "25"
+      ],
+      "ok": 1,
+      "why": "5/√25 = 1.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Campionamento, simulazione e teorema del limite centrale",
+      "q": "Che cosa non corregge un campione più grande?",
+      "opts": [
+        "l’errore di una simulazione",
+        "la larghezza di un intervallo di confidenza",
+        "una distorsione nella scelta del campione",
+        "la dispersione casuale della media"
+      ],
+      "ok": 2,
+      "why": "Solo un metodo di campionamento migliore corregge la distorsione.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Popolazione",
+      "b": "Tutto il gruppo che si vuole conoscere."
+    },
+    {
+      "f": "Campione",
+      "b": "La parte della popolazione che si misura."
+    },
+    {
+      "f": "Parametro e statistica",
+      "b": "Un parametro descrive la popolazione. Una statistica si calcola da un campione."
+    },
+    {
+      "f": "Errore standard della media",
+      "b": "σ/√n per valori indipendenti."
+    },
+    {
+      "f": "Dimezzare l’errore standard",
+      "b": "Servono quattro volte i dati."
+    },
+    {
+      "f": "Il teorema del limite centrale in una riga",
+      "b": "Le medie di molti valori indipendenti sono vicine a una normale."
+    },
+    {
+      "f": "Che cosa richiede il teorema del limite centrale",
+      "b": "Valori indipendenti, una deviazione standard finita e un n abbastanza grande."
+    },
+    {
+      "f": "Legge dei grandi numeri",
+      "b": "Le medie nel lungo periodo si stabilizzano vicino alla media vera."
+    },
+    {
+      "f": "Distribuzione campionaria",
+      "b": "La distribuzione di una statistica su campioni ripetuti."
+    },
+    {
+      "f": "Campione casuale semplice",
+      "b": "Ogni gruppo di n elementi ha la stessa probabilità di essere scelto."
+    },
+    {
+      "f": "Distorsione di campionamento",
+      "b": "Una scelta del campione che favorisce una parte della popolazione."
+    },
+    {
+      "f": "Metodo Monte Carlo",
+      "b": "Ripetere un esperimento casuale al computer e contare."
+    },
+    {
+      "f": "Errore standard di una probabilità simulata",
+      "b": "√(p(1 − p)/N)."
+    },
+    {
+      "f": "Simulazioni per SE = 0.05 con p = 0.5",
+      "b": "100."
+    },
+    {
+      "f": "Due tipi di errore in una simulazione",
+      "b": "L’errore casuale, che più simulazioni riducono, e l’errore del modello, che non riducono."
+    },
+    {
+      "f": "σ di un dado equilibrato",
+      "b": "√(35/12) = 1.708."
+    },
+    {
+      "f": "Correzione di continuità",
+      "b": "Spostare di 0.5 quando una curva normale sostituisce conteggi interi."
+    },
+    {
+      "f": "Media di x̄",
+      "b": "La media della popolazione μ."
+    },
+    {
+      "f": "Medie di 100 dadi: errore standard",
+      "b": "0.171."
+    },
+    {
+      "f": "Funzione del foglio di calcolo per un numero casuale",
+      "b": "RAND(), uniforme tra 0 e 1."
+    }
+  ]
+}

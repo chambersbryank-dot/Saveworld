@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "La media de 3, 5 y 10 es…",
+      "opts": [
+        "5",
+        "6",
+        "18",
+        "9"
+      ],
+      "ok": 1,
+      "why": "(3 + 5 + 10)/3 = 6.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "La mediana de 7, 1, 4, 9 y 3 es…",
+      "opts": [
+        "4.8",
+        "7",
+        "4",
+        "3"
+      ],
+      "ok": 2,
+      "why": "Ordenados: 1, 3, 4, 7, 9. El valor central es 4.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "En un conjunto, una lectura se anota diez veces mayor de lo debido. ¿Qué resumen cambia menos?",
+      "opts": [
+        "El rango",
+        "La mediana",
+        "La media",
+        "La varianza"
+      ],
+      "ok": 1,
+      "why": "La mediana depende del orden, no de lo lejos que esté el valor extremo.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "La varianza muestral divide la suma de las desviaciones al cuadrado entre…",
+      "opts": [
+        "n − 1",
+        "la media",
+        "n + 1",
+        "2n"
+      ],
+      "ok": 0,
+      "why": "Esto corrige que las desviaciones se midan respecto de x̄ y no de la media verdadera.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "Los datos están en metros. Unidad de la varianza:",
+      "opts": [
+        "sin unidades",
+        "metros por segundo",
+        "metros cuadrados",
+        "metros"
+      ],
+      "ok": 2,
+      "why": "Se construye con desviaciones al cuadrado. La desviación estándar vuelve a los metros.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "¿Qué parte de los datos, más o menos, contiene el rango intercuartílico?",
+      "opts": [
+        "Todos",
+        "Una cuarta parte",
+        "La mitad",
+        "95 %"
+      ],
+      "ok": 2,
+      "why": "Va del percentil 25 al percentil 75.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "Q1 = 12 y Q3 = 20. El límite superior de la regla de 1.5 IQR es…",
+      "opts": [
+        "20",
+        "32",
+        "24",
+        "28"
+      ],
+      "ok": 1,
+      "why": "20 + 1.5 × 8 = 32.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "Un valor tiene z = −2. Está…",
+      "opts": [
+        "dos unidades por debajo de la media",
+        "exactamente en el segundo percentil",
+        "dos cuartiles por debajo de la mediana",
+        "dos desviaciones estándar por debajo de la media"
+      ],
+      "ok": 3,
+      "why": "z cuenta desviaciones estándar desde la media, con signo.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "Un histograma tiene una cola larga a la derecha. Por lo general…",
+      "opts": [
+        "la mediana es cero",
+        "la media es menor que la mediana",
+        "la media es igual a la mediana",
+        "la media es mayor que la mediana"
+      ],
+      "ok": 3,
+      "why": "Los valores grandes de la cola tiran de la media hacia arriba.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "¿Qué muestra la caja en un diagrama de caja?",
+      "opts": [
+        "La mitad central de los datos",
+        "Todo el rango de los datos",
+        "La media y una desviación estándar",
+        "Los valores atípicos"
+      ],
+      "ok": 0,
+      "why": "La caja va de Q1 a Q3, con una línea en la mediana.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "Todos los valores de un conjunto suben en 5. La desviación estándar…",
+      "opts": [
+        "sube en 25",
+        "queda igual",
+        "se multiplica por 5",
+        "sube en 5"
+      ],
+      "ok": 1,
+      "why": "Un desplazamiento mueve la media y no cambia la dispersión.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "Todos los valores de un conjunto se duplican. La desviación estándar…",
+      "opts": [
+        "se multiplica por 4",
+        "queda igual",
+        "se reduce a la mitad",
+        "se duplica"
+      ],
+      "ok": 3,
+      "why": "Las desviaciones se duplican, así que s se duplica. La varianza se multiplica por 4.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "Un valor atípico marcado se debe…",
+      "opts": [
+        "borrar enseguida",
+        "contar dos veces",
+        "comprobar antes de decidir nada",
+        "sustituir por la media"
+      ],
+      "ok": 2,
+      "why": "Puede ser un error o puede ser la lectura más importante del conjunto.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "La media anual de NOAA en Mauna Loa subió de 414.21 ppm en 2020 a 427.35 ppm en 2025. El aumento es de…",
+      "opts": [
+        "13.14 ppm",
+        "3.53 ppm",
+        "12.14 ppm",
+        "2.63 ppm"
+      ],
+      "ok": 0,
+      "why": "427.35 − 414.21 = 13.14 ppm en cinco años.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "¿Cuál es una variable categórica?",
+      "opts": [
+        "La profundidad de un lago",
+        "La velocidad del viento",
+        "El tipo de cobertura del suelo",
+        "El número de tormentas"
+      ],
+      "ok": 2,
+      "why": "Clasifica los elementos en grupos y no tiene tamaño numérico.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "Un conjunto de datos tiene desviación estándar 0. Entonces…",
+      "opts": [
+        "solo hay ruido",
+        "la media es cero",
+        "la mediana es cero",
+        "todos los valores son iguales"
+      ],
+      "ok": 3,
+      "why": "Todas las desviaciones respecto de la media deben ser cero.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "El percentil 90 es el valor que…",
+      "opts": [
+        "cerca del 90 % de los datos no superan",
+        "es el 90 % de la media",
+        "cerca del 10 % de los datos no superan",
+        "es el 90 % del máximo"
+      ],
+      "ok": 0,
+      "why": "Los percentiles son posiciones en los datos ordenados.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "¿Por qué graficar los datos antes de calcular resúmenes?",
+      "opts": [
+        "Las gráficas dan más decimales",
+        "Formas distintas pueden tener la misma media y la misma s",
+        "Las gráficas eliminan los valores atípicos",
+        "Los resúmenes no existen sin una gráfica"
+      ],
+      "ok": 1,
+      "why": "Los huecos, la asimetría y los grupos desaparecen en un solo número.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "Un sensor siempre marca 2 °C de más. Tomar más lecturas…",
+      "opts": [
+        "deja ese sesgo donde está",
+        "convierte el sesgo en dispersión",
+        "reduce el sesgo a la mitad",
+        "elimina el sesgo al promediar"
+      ],
+      "ok": 0,
+      "why": "Promediar reduce la dispersión aleatoria, no un desfase fijo.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Descripción de datos: centro, dispersión y gráficos",
+      "q": "Para 4, 4, 4, 4 y 9, la media y la mediana son, en ese orden…",
+      "opts": [
+        "5 y 5",
+        "4 y 4",
+        "4 y 5",
+        "5 y 4"
+      ],
+      "ok": 3,
+      "why": "La suma es 25, así que la media es 5. El valor central es 4.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Media muestral",
+      "b": "x̄ = Σx/n, el punto de equilibrio de los datos."
+    },
+    {
+      "f": "Cómo hallar una mediana",
+      "b": "Ordenar los valores y tomar el central, o el promedio de los dos centrales."
+    },
+    {
+      "f": "Desviación estándar muestral",
+      "b": "√(Σ(x − x̄)²/(n − 1)), en las unidades de los datos."
+    },
+    {
+      "f": "Por qué n − 1",
+      "b": "Las desviaciones respecto de x̄ son algo pequeñas, y n − 1 corrige la varianza en promedio."
+    },
+    {
+      "f": "Rango",
+      "b": "Valor mayor menos valor menor."
+    },
+    {
+      "f": "Rango intercuartílico",
+      "b": "Q3 − Q1, el ancho de la mitad central."
+    },
+    {
+      "f": "Límites para valores atípicos",
+      "b": "Q1 − 1.5 IQR y Q3 + 1.5 IQR."
+    },
+    {
+      "f": "Qué indica z",
+      "b": "A cuántas desviaciones estándar de la media está un valor."
+    },
+    {
+      "f": "Asimétrico a la derecha",
+      "b": "Una cola larga de valores grandes. La media suele estar por encima de la mediana."
+    },
+    {
+      "f": "Asimétrico a la izquierda",
+      "b": "Una cola larga de valores pequeños. La media suele estar por debajo de la mediana."
+    },
+    {
+      "f": "Histograma",
+      "b": "Barras que muestran cuántos valores caen en cada intervalo."
+    },
+    {
+      "f": "Diagrama de caja",
+      "b": "Una caja de Q1 a Q3 con una línea en la mediana y bigotes para el resto."
+    },
+    {
+      "f": "Estadístico robusto",
+      "b": "El que unos pocos valores extremos apenas cambian, como la mediana."
+    },
+    {
+      "f": "Efecto de sumar una constante",
+      "b": "La media se desplaza y la dispersión queda igual."
+    },
+    {
+      "f": "Efecto de multiplicar por una constante",
+      "b": "La media y s se multiplican ambas (constante positiva). La varianza se multiplica por el cuadrado."
+    },
+    {
+      "f": "Sesgo de una medición",
+      "b": "Un error fijo que más lecturas no eliminan."
+    },
+    {
+      "f": "Media de 2, 4, 9",
+      "b": "5."
+    },
+    {
+      "f": "Mediana de 2, 4, 9, 11",
+      "b": "6.5."
+    },
+    {
+      "f": "Aumento medio del CO₂, 2021–2025",
+      "b": "2.628 ppm por año en Mauna Loa, según las medias anuales de NOAA."
+    },
+    {
+      "f": "Primer paso con cualquier dato nuevo",
+      "b": "Graficar los datos."
+    }
+  ]
+}

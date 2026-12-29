@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "P(A) = 0.35. La probabilidad de que A no ocurra es…",
+      "opts": [
+        "0.5",
+        "0.35",
+        "0.65",
+        "1.35"
+      ],
+      "ok": 2,
+      "why": "1 − 0.35 = 0.65.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "Dos eventos no pueden ocurrir los dos a la vez. Se llaman…",
+      "opts": [
+        "independientes",
+        "condicionales",
+        "complementarios",
+        "mutuamente excluyentes"
+      ],
+      "ok": 3,
+      "why": "Entonces P(A o B) = P(A) + P(B).",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "A y B son mutuamente excluyentes y ambos tienen probabilidad positiva. ¿Son independientes?",
+      "opts": [
+        "Sí: nunca interfieren",
+        "Solo si son igual de probables",
+        "No: si uno ocurre, el otro no puede",
+        "Solo si suman 1"
+      ],
+      "ok": 2,
+      "why": "Saber que A ocurrió hace cero a P(B), así que son muy dependientes.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "Dos eventos independientes tienen probabilidades 0.5 y 0.4. La probabilidad de ambos es…",
+      "opts": [
+        "0.1",
+        "0.2",
+        "0.7",
+        "0.9"
+      ],
+      "ok": 1,
+      "why": "0.5 × 0.4 = 0.2.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "P(A) = 0.6, P(B) = 0.5 y P(A y B) = 0.3. Entonces P(A o B) es…",
+      "opts": [
+        "0.3",
+        "0.8",
+        "0.9",
+        "1.1"
+      ],
+      "ok": 1,
+      "why": "0.6 + 0.5 − 0.3 = 0.8.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "P(A) = 0.6, P(B) = 0.5 y P(A y B) = 0.3. ¿Son A y B independientes?",
+      "opts": [
+        "No, porque la suma es mayor que 1",
+        "Sí, porque 0.8 es menor que 1",
+        "No, porque se solapan",
+        "Sí, porque 0.6 × 0.5 = 0.3"
+      ],
+      "ok": 3,
+      "why": "La prueba es P(A y B) = P(A)P(B).",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "¿Qué probabilidad tiene una inundación de 50 años en un año cualquiera?",
+      "opts": [
+        "2 %",
+        "5 %",
+        "50 %",
+        "0.5 %"
+      ],
+      "ok": 0,
+      "why": "1/50 = 0.02.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "El año pasado hubo una inundación de 100 años. En el modelo simple, la probabilidad este año es…",
+      "opts": [
+        "0.01 %",
+        "1 %",
+        "0 %",
+        "2 %"
+      ],
+      "ok": 1,
+      "why": "Los años se tratan como independientes, así que nada cambia.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "La probabilidad de al menos un éxito en n ensayos independientes es…",
+      "opts": [
+        "np para cualquier n",
+        "pⁿ",
+        "(1 − p)ⁿ",
+        "1 − (1 − p)ⁿ"
+      ],
+      "ok": 3,
+      "why": "Es el complemento de «ningún éxito».",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "¿Por qué np es incorrecto para «al menos uno»?",
+      "opts": [
+        "Siempre es demasiado pequeño",
+        "Necesita una distribución normal",
+        "Cuenta los solapamientos varias veces y puede pasar de 1",
+        "Ignora el número de ensayos"
+      ],
+      "ok": 2,
+      "why": "Con p = 0.4 y n = 3 daría 1.2.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "¿De cuántas maneras se pueden elegir 4 pozos de prueba entre 10?",
+      "opts": [
+        "210",
+        "5040",
+        "24",
+        "40"
+      ],
+      "ok": 0,
+      "why": "C(10, 4) = 210.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "¿En cuántos órdenes se pueden analizar 5 muestras?",
+      "opts": [
+        "25",
+        "5",
+        "120",
+        "60"
+      ],
+      "ok": 2,
+      "why": "5! = 120.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "Una permutación se diferencia de una combinación porque…",
+      "opts": [
+        "siempre es menor",
+        "necesita probabilidades iguales",
+        "permite repeticiones",
+        "cuenta por separado los distintos órdenes"
+      ],
+      "ok": 3,
+      "why": "Cada selección de k elementos tiene k! órdenes.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "C(9, 2) es igual a…",
+      "opts": [
+        "C(9, 7)",
+        "C(7, 2)",
+        "C(9, 8)",
+        "C(2, 9)"
+      ],
+      "ok": 0,
+      "why": "Elegir 2 para conservar es lo mismo que elegir 7 para dejar fuera. Ambos dan 36.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "Se lanzan dos dados equilibrados. La probabilidad de que la suma sea 7 es…",
+      "opts": [
+        "1/12",
+        "7/36",
+        "1/7",
+        "1/6"
+      ],
+      "ok": 3,
+      "why": "6 de los 36 pares igualmente probables suman 7.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "La suma de las probabilidades de todos los resultados de un espacio muestral es…",
+      "opts": [
+        "el número de resultados",
+        "100",
+        "1",
+        "0.5"
+      ],
+      "ok": 2,
+      "why": "Uno de los resultados tiene que ocurrir.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "Un cálculo da una probabilidad de 1.2. Eso significa que…",
+      "opts": [
+        "hay un error",
+        "los ensayos eran dependientes",
+        "el evento es muy probable",
+        "el evento es seguro"
+      ],
+      "ok": 0,
+      "why": "Las probabilidades están entre 0 y 1.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "Si la probabilidad anual de que no haya inundación es 0.98, ¿cuál es la de que no haya ninguna en 2 años independientes?",
+      "opts": [
+        "1.96",
+        "0.9604",
+        "0.96",
+        "0.98"
+      ],
+      "ok": 1,
+      "why": "0.98² = 0.9604.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "¿Qué supuesto permite multiplicar entre sí probabilidades anuales?",
+      "opts": [
+        "La independencia entre años",
+        "Probabilidades iguales en todo lugar",
+        "Una distribución normal",
+        "Un gran número de años"
+      ],
+      "ok": 0,
+      "why": "Sin él, hacen falta probabilidades condicionales.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Reglas de probabilidad, conteo e independencia",
+      "q": "¿Qué probabilidad anual asocia la tabla del USGS a un periodo de retorno de 500 años?",
+      "opts": [
+        "0.02 %",
+        "0.2 %",
+        "5 %",
+        "0.5 %"
+      ],
+      "ok": 1,
+      "why": "1/500 = 0.002.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Espacio muestral",
+      "b": "El conjunto de todos los resultados posibles."
+    },
+    {
+      "f": "Evento",
+      "b": "Un conjunto de resultados."
+    },
+    {
+      "f": "Regla del complemento",
+      "b": "P(no A) = 1 − P(A)."
+    },
+    {
+      "f": "Regla de la suma para dos eventos",
+      "b": "P(A o B) = P(A) + P(B) − P(A y B)."
+    },
+    {
+      "f": "Eventos mutuamente excluyentes",
+      "b": "No pueden ocurrir los dos, así que P(A y B) = 0."
+    },
+    {
+      "f": "Prueba de independencia de dos eventos",
+      "b": "P(A y B) = P(A)P(B)."
+    },
+    {
+      "f": "Al menos uno en n ensayos independientes",
+      "b": "1 − (1 − p)ⁿ."
+    },
+    {
+      "f": "Factorial",
+      "b": "n! = n × (n − 1) × … × 1, el número de órdenes de n elementos."
+    },
+    {
+      "f": "Fórmula de las combinaciones",
+      "b": "C(n, k) = n!/(k!(n − k)!)."
+    },
+    {
+      "f": "Fórmula de las permutaciones",
+      "b": "n!/(n − k)!, el número de selecciones ordenadas de k elementos."
+    },
+    {
+      "f": "C(8, 3)",
+      "b": "56."
+    },
+    {
+      "f": "Visitas en orden a 3 de 8 sitios",
+      "b": "336."
+    },
+    {
+      "f": "Probabilidad de una inundación del 1 % en 30 años",
+      "b": "Cerca del 26 %, si los años son independientes."
+    },
+    {
+      "f": "Probabilidad de una inundación del 1 % en 100 años",
+      "b": "Cerca del 63.4 %, no el 100 %."
+    },
+    {
+      "f": "Cumpleaños compartido entre 23 personas",
+      "b": "Cerca del 50.7 %."
+    },
+    {
+      "f": "Probabilidad anual de una inundación de 10 años",
+      "b": "10 %."
+    },
+    {
+      "f": "Límites de una probabilidad",
+      "b": "Entre 0 y 1."
+    },
+    {
+      "f": "Error frecuente con «o»",
+      "b": "Olvidar restar el solapamiento."
+    },
+    {
+      "f": "Falacia del jugador",
+      "b": "Creer que una racha de fallos hace más probable un acierto en ensayos independientes."
+    },
+    {
+      "f": "Resultados equiprobables",
+      "b": "P = resultados favorables/todos los resultados."
+    }
+  ]
+}

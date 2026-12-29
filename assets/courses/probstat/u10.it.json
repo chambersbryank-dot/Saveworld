@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "Due parti indipendenti in serie hanno R = 0.9 e 0.8. Il sistema ha R =…",
+      "opts": [
+        "0.72",
+        "0.85",
+        "0.98",
+        "0.80"
+      ],
+      "ok": 0,
+      "why": "0.9 × 0.8 = 0.72.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "Due parti indipendenti in parallelo hanno R = 0.9 e 0.8. Il sistema ha R =…",
+      "opts": [
+        "0.90",
+        "0.72",
+        "1.70",
+        "0.98"
+      ],
+      "ok": 3,
+      "why": "1 − 0.1 × 0.2 = 0.98.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "Aggiungere un’altra parte in serie rende il sistema…",
+      "opts": [
+        "esattamente altrettanto affidabile",
+        "meno affidabile o, al massimo, uguale",
+        "più affidabile",
+        "del tutto ridondante"
+      ],
+      "ok": 1,
+      "why": "Ogni parte in più è un’altra cosa che deve funzionare.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "Un tasso di guasto costante di 0.0002 all’ora dà un MTBF di…",
+      "opts": [
+        "500 h",
+        "2000 h",
+        "20 000 h",
+        "5000 h"
+      ],
+      "ok": 3,
+      "why": "1/0.0002 = 5000.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "Una parte con tasso di guasto costante funziona per un tempo pari al suo MTBF. La sua probabilità di sopravvivere è…",
+      "opts": [
+        "100%",
+        "63%",
+        "50%",
+        "37%"
+      ],
+      "ok": 3,
+      "why": "e⁻¹ = 0.368.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "Un MTBF di 8000 h e una missione di 800 h danno R =…",
+      "opts": [
+        "0.990",
+        "0.905",
+        "0.900",
+        "0.368"
+      ],
+      "ok": 1,
+      "why": "e^(−0.1) = 0.905.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "Una forma di Weibull minore di 1 descrive…",
+      "opts": [
+        "l’usura",
+        "l’assenza di guasti",
+        "i guasti precoci",
+        "un tasso di guasto costante"
+      ],
+      "ok": 2,
+      "why": "Il tasso di guasto cala man mano che le unità deboli escono.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "Una forma di Weibull esattamente 1 equivale a…",
+      "opts": [
+        "una vita normale",
+        "un conteggio binomiale",
+        "una vita uniforme",
+        "una vita esponenziale"
+      ],
+      "ok": 3,
+      "why": "Il tasso di guasto è allora costante.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "La parte piatta centrale della curva a vasca da bagno rappresenta…",
+      "opts": [
+        "l’usura",
+        "i guasti precoci",
+        "le riparazioni",
+        "guasti casuali a ritmo costante"
+      ],
+      "ok": 3,
+      "why": "È qui che il modello esponenziale si adatta meglio.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "Due pompe condividono un cavo elettrico. I loro guasti sono…",
+      "opts": [
+        "non del tutto indipendenti",
+        "del tutto indipendenti",
+        "incompatibili",
+        "impossibili"
+      ],
+      "ok": 0,
+      "why": "Un cavo tagliato ferma entrambe: una causa comune.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "La perdita annua attesa è…",
+      "opts": [
+        "conseguenza/probabilità",
+        "probabilità × conseguenza",
+        "la perdita più grande possibile",
+        "probabilità + conseguenza"
+      ],
+      "ok": 1,
+      "why": "È una media nel lungo periodo, non il conto dell’anno prossimo.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "Una probabilità annua del 2% di una perdita di $50 000 dà una perdita annua attesa di…",
+      "opts": [
+        "$2 000",
+        "$50 000",
+        "$1 000",
+        "$100"
+      ],
+      "ok": 2,
+      "why": "0.02 × 50 000 = 1 000.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "Tre unità indipendenti da 0.8 in parallelo danno R =…",
+      "opts": [
+        "0.992",
+        "2.400",
+        "0.512",
+        "0.960"
+      ],
+      "ok": 0,
+      "why": "1 − 0.2³ = 0.992.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "Dieci parti indipendenti in serie hanno ciascuna R = 0.99. Il sistema ha R di circa…",
+      "opts": [
+        "0.999",
+        "0.900",
+        "0.904",
+        "0.990"
+      ],
+      "ok": 2,
+      "why": "0.99¹⁰ = 0.904.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "Sostituire le parti a scadenze fisse aiuta di più quando i guasti vengono…",
+      "opts": [
+        "l’usura",
+        "i guasti precoci",
+        "da fulmini",
+        "da un tasso costante"
+      ],
+      "ok": 0,
+      "why": "Con un tasso costante, una parte nuova non è migliore di una vecchia che funziona.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "Due rischi hanno la stessa perdita annua attesa. In che cosa possono ancora differire?",
+      "opts": [
+        "quanto è grave il caso peggiore",
+        "le loro unità",
+        "la loro probabilità per la conseguenza",
+        "il loro costo medio"
+      ],
+      "ok": 0,
+      "why": "Un disastro raro e un fastidio frequente richiedono piani diversi.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "Quale misura riduce la conseguenza e non la probabilità di un’alluvione?",
+      "opts": [
+        "Più dati di pioggia",
+        "Una serie di dati più lunga",
+        "Un sistema di allerta precoce",
+        "Un diverso tempo di ritorno"
+      ],
+      "ok": 2,
+      "why": "L’alluvione arriva comunque, ma persone e attrezzature si possono spostare.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "R(t) = 0.95 a 1000 h. La probabilità di guasto entro 1000 h è…",
+      "opts": [
+        "95%",
+        "0.95%",
+        "5%",
+        "50%"
+      ],
+      "ok": 2,
+      "why": "1 − 0.95 = 0.05.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "Un generatore di riserva non viene mai provato. La sua vera affidabilità è molto probabilmente…",
+      "opts": [
+        "esattamente 1",
+        "più bassa di quanto dice la scheda tecnica",
+        "più alta di quanto dice la scheda tecnica",
+        "uguale a quella dell’alimentazione principale"
+      ],
+      "ok": 1,
+      "why": "I guasti nascosti restano nascosti fino al giorno in cui serve.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità e rischio",
+      "q": "Dopo una stagione prevista tranquilla, le comunità costiere dovrebbero…",
+      "opts": [
+        "aspettare la prossima previsione",
+        "prepararsi comunque ogni anno",
+        "saltare la preparazione",
+        "prepararsi solo dopo un arrivo sulla costa"
+      ],
+      "ok": 1,
+      "why": "La NOAA ricorda che i disastri possono avvenire anche in stagioni con poca attività.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Funzione di affidabilità",
+      "b": "R(t) = P(una parte sopravvive oltre t)."
+    },
+    {
+      "f": "Sistema in serie",
+      "b": "R = R₁R₂…Rₙ. Ogni parte deve funzionare."
+    },
+    {
+      "f": "Sistema in parallelo",
+      "b": "R = 1 − (1 − R₁)(1 − R₂)…. Basta un’unità funzionante."
+    },
+    {
+      "f": "Modello di vita esponenziale",
+      "b": "R(t) = e^(−λt), con tasso di guasto costante."
+    },
+    {
+      "f": "MTBF per un tasso di guasto costante",
+      "b": "1/λ."
+    },
+    {
+      "f": "Sopravvivenza fino all’MTBF",
+      "b": "36.8% con tasso di guasto costante."
+    },
+    {
+      "f": "Affidabilità di Weibull",
+      "b": "R(t) = e^(−(t/η)^β)."
+    },
+    {
+      "f": "Forma β di Weibull",
+      "b": "Minore di 1: guasti precoci. Uguale a 1: tasso costante. Maggiore di 1: usura."
+    },
+    {
+      "f": "Scala η di Weibull",
+      "b": "Il tempo entro cui si è guastato il 63.2%."
+    },
+    {
+      "f": "Curva a vasca da bagno",
+      "b": "Tasso iniziale alto, un centro piatto, poi una salita con l’usura."
+    },
+    {
+      "f": "Guasto per causa comune",
+      "b": "Un evento che ferma più unità insieme."
+    },
+    {
+      "f": "Ridondanza",
+      "b": "Unità di riserva che possono subentrare."
+    },
+    {
+      "f": "Il rischio come numero",
+      "b": "Probabilità × conseguenza, come la perdita annua attesa."
+    },
+    {
+      "f": "Tre parti da 0.99 in serie",
+      "b": "0.9703."
+    },
+    {
+      "f": "Due unità da 0.9 in parallelo",
+      "b": "0.99."
+    },
+    {
+      "f": "Tre unità da 0.9 in parallelo",
+      "b": "0.999."
+    },
+    {
+      "f": "Vita B10",
+      "b": "Il tempo entro cui si è guastato il 10% delle unità."
+    },
+    {
+      "f": "Miglior primo intervento in un sistema in serie",
+      "b": "La parte meno affidabile."
+    },
+    {
+      "f": "Due modi per ridurre un rischio",
+      "b": "Rendere l’evento meno probabile, o le sue conseguenze più piccole."
+    },
+    {
+      "f": "Lezione di una stagione poco attiva",
+      "b": "Una probabilità bassa non è zero, quindi preparati ogni anno."
+    }
+  ]
+}

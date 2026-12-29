@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "تصف المعلمة…",
+      "opts": [
+        "رسمًا بيانيًا",
+        "قياسًا واحدًا",
+        "عينة",
+        "مجتمعًا إحصائيًا"
+      ],
+      "ok": 3,
+      "why": "الإحصاءة هي العدد المقابل المحسوب من عينة.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "يسأل استطلاع زوار متنزه فقط. بالنسبة إلى المدينة كلها، يُرجَّح أن تكون النتيجة…",
+      "opts": [
+        "طبيعية",
+        "عشوائية",
+        "أدق",
+        "متحيزة"
+      ],
+      "ok": 3,
+      "why": "قد يختلف زوار المتنزه عن غيرهم، ولن تصلح عينة أكبر ذلك.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "⁦σ = 20⁩ و⁦n = 100⁩ قيمة مستقلة. الخطأ المعياري للمتوسط هو…",
+      "opts": [
+        "⁦0.2⁩",
+        "⁦20⁩",
+        "⁦0.02⁩",
+        "⁦2⁩"
+      ],
+      "ok": 3,
+      "why": "⁦20/√100 = 2.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "لخفض خطأ معياري إلى الثلث، اضرب البيانات في…",
+      "opts": [
+        "⁦9⁩",
+        "⁦3⁩",
+        "⁦6⁩",
+        "⁦27⁩"
+      ],
+      "ok": 0,
+      "why": "ينخفض SE مثل ⁦1/√n⁩.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "توزيع المعاينة لـx̄ هو…",
+      "opts": [
+        "المجتمع نفسه",
+        "بيانات عينة واحدة",
+        "كيفية تغير x̄ من عينة إلى أخرى",
+        "قائمة أعداد عشوائية"
+      ],
+      "ok": 2,
+      "why": "تخيل أخذ عينة بالحجم نفسه مرات كثيرة.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "تتعلق مبرهنة النهاية المركزية بشكل…",
+      "opts": [
+        "المجتمع",
+        "متوسطات قيم مستقلة كثيرة",
+        "عينات صغيرة متحيزة",
+        "كل قيمة بيانات على حدة"
+      ],
+      "ok": 1,
+      "why": "تحتفظ البيانات الخام بشكلها.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "بيانات خام شديدة الالتواء. متوسطات 100 قيمة مستقلة ستكون…",
+      "opts": [
+        "بالالتواء نفسه",
+        "متساوية كلها",
+        "منتظمة",
+        "قريبة من التوزيع الطبيعي"
+      ],
+      "ok": 3,
+      "why": "كلما زاد التواء البيانات وجب أن تكبر n، لكن 100 تكفي عادةً.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "يقول قانون الأعداد الكبيرة إنه كلما كبرت n…",
+      "opts": [
+        "يستقر المتوسط قرب المتوسط الحقيقي",
+        "تصبح البيانات طبيعية",
+        "لا بد أن تعقب سلسلةَ الخسائر مكاسب",
+        "تقترب كل قيمة من المتوسط"
+      ],
+      "ok": 0,
+      "why": "يصف المتوسط على المدى الطويل، لا النتيجة التالية.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "لتقدير مونت كارلو من 100 محاكاة SE مقداره 0.04. ما SE التقريبي من 10,000 محاكاة؟",
+      "opts": [
+        "⁦0.04⁩",
+        "⁦0.0004⁩",
+        "⁦0.004⁩",
+        "⁦0.02⁩"
+      ],
+      "ok": 2,
+      "why": "100 ضعف من عمليات المحاكاة تعطي عُشر SE.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "يختلف SE عن σ لأن SE يقيس…",
+      "opts": [
+        "تحيز العينة",
+        "تشتت التقدير",
+        "تشتت القيم المفردة",
+        "حجم المجتمع"
+      ],
+      "ok": 1,
+      "why": "تبقى σ ثابتة عندما تكبر n، ويتقلص SE.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "نتيجة مونت كارلو دقيقة لكنها خاطئة. السبب الأرجح هو…",
+      "opts": [
+        "نموذج أو مدخلات خاطئة",
+        "عمليات محاكاة أكثر من اللازم",
+        "خطأ معياري صغير",
+        "استخدام الحاسوب"
+      ],
+      "ok": 0,
+      "why": "زيادة عمليات المحاكاة تقلل الخطأ العشوائي فقط.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "لحجر نرد ⁦σ = 1.708⁩. متوسط 4 رميات مستقلة له SE مقداره…",
+      "opts": [
+        "⁦6.83⁩",
+        "⁦0.427⁩",
+        "⁦1.708⁩",
+        "⁦0.854⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1.708/√4 = 0.854.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "مضاعفة حجم العينة تخفض الخطأ المعياري بنحو…",
+      "opts": [
+        "⁦29%⁩",
+        "⁦50%⁩",
+        "⁦75%⁩",
+        "⁦10%⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1/√2 = 0.707⁩، أي انخفاض نحو ⁦29%⁩.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "لا يصح ⁦σ/√n⁩ عندما تكون القيم…",
+      "opts": [
+        "مقيسة بوحدات SI",
+        "أكبر من 100",
+        "شديدة الترابط فيما بينها",
+        "من مجتمع ملتوٍ"
+      ],
+      "ok": 2,
+      "why": "قد تكرر الأيام أو الأماكن المتجاورة المعلومة نفسها.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "تعطي العينة العشوائية البسيطة…",
+      "opts": [
+        "متطوعين فقط",
+        "كل مجموعة من n عنصر الفرصة نفسها للاختيار",
+        "أول n عنصر في القائمة",
+        "أعدادًا متساوية من كل شارع"
+      ],
+      "ok": 1,
+      "why": "الاختيار العشوائي يستبعد حكم من يختار.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "تعطي محاكاة 30 إصابة في 1000 تجربة. p̂ يساوي…",
+      "opts": [
+        "⁦0.3⁩",
+        "⁦33.3⁩",
+        "⁦0.03⁩",
+        "⁦0.003⁩"
+      ],
+      "ok": 2,
+      "why": "⁦30/1000 = 0.03.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "كم عملية محاكاة تعطي خطأً معياريًا 0.01 عندما ⁦p = 0.5⁩؟",
+      "opts": [
+        "⁦250⁩",
+        "⁦2500⁩",
+        "⁦10,000⁩",
+        "⁦100⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.25/0.01² = 2500.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "تنشر NASA مجموعة عدم يقين (ensemble) مع GISTEMP. المجموعة هي…",
+      "opts": [
+        "نسخ كثيرة معقولة من السجل",
+        "قائمة بأسماء المحطات",
+        "توقع للعام القادم",
+        "سجل واحد مصحَّح"
+      ],
+      "ok": 0,
+      "why": "يبين التشتت بين النسخ مدى موثوقية السجل.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "أخذ متوسط 25 قراءة مستقلة يحول ⁦σ = 5⁩ إلى خطأ معياري…",
+      "opts": [
+        "⁦5⁩",
+        "⁦1⁩",
+        "⁦0.2⁩",
+        "⁦25⁩"
+      ],
+      "ok": 1,
+      "why": "⁦5/√25 = 1.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعاينة والمحاكاة ومبرهنة النهاية المركزية",
+      "q": "ما الذي لا تصلحه عينة أكبر؟",
+      "opts": [
+        "خطأ المحاكاة",
+        "عرض فترة الثقة",
+        "التحيز في كيفية اختيار العينة",
+        "التشتت العشوائي في المتوسط"
+      ],
+      "ok": 2,
+      "why": "لا يصلح التحيز إلا أسلوب معاينة أفضل.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "المجتمع",
+      "b": "المجموعة الكاملة التي تريد معرفة شيء عنها."
+    },
+    {
+      "f": "العينة",
+      "b": "الجزء الذي تقيسه من المجتمع."
+    },
+    {
+      "f": "المعلمة والإحصاءة",
+      "b": "تصف المعلمة المجتمع. وتُحسب الإحصاءة من عينة."
+    },
+    {
+      "f": "الخطأ المعياري للمتوسط",
+      "b": "⁦σ/√n⁩ للقيم المستقلة."
+    },
+    {
+      "f": "تنصيف الخطأ المعياري",
+      "b": "يحتاج إلى أربعة أمثال البيانات."
+    },
+    {
+      "f": "مبرهنة النهاية المركزية في سطر",
+      "b": "متوسطات قيم مستقلة كثيرة قريبة من التوزيع الطبيعي."
+    },
+    {
+      "f": "ما تتطلبه مبرهنة النهاية المركزية",
+      "b": "قيم مستقلة وانحراف معياري محدود وn كبيرة بما يكفي."
+    },
+    {
+      "f": "قانون الأعداد الكبيرة",
+      "b": "تستقر المتوسطات على المدى الطويل قرب المتوسط الحقيقي."
+    },
+    {
+      "f": "توزيع المعاينة",
+      "b": "توزيع إحصاءة على عينات متكررة."
+    },
+    {
+      "f": "العينة العشوائية البسيطة",
+      "b": "لكل مجموعة من n عنصر الفرصة نفسها للاختيار."
+    },
+    {
+      "f": "تحيز المعاينة",
+      "b": "اختيار عينة يفضّل جزءًا من المجتمع."
+    },
+    {
+      "f": "طريقة مونت كارلو",
+      "b": "كرر تجربة عشوائية على الحاسوب وعُدّ النتائج."
+    },
+    {
+      "f": "الخطأ المعياري لاحتمال مُحاكى",
+      "b": "⁦√(p(1 − p)/N).⁩"
+    },
+    {
+      "f": "عدد عمليات المحاكاة لـ⁦SE = 0.05⁩ عند ⁦p = 0.5⁩",
+      "b": "⁦100.⁩"
+    },
+    {
+      "f": "نوعا الخطأ في المحاكاة",
+      "b": "خطأ عشوائي تقلله زيادة المحاكاة، وخطأ في النموذج لا تقلله."
+    },
+    {
+      "f": "σ لحجر نرد متوازن واحد",
+      "b": "⁦√(35/12) = 1.708.⁩"
+    },
+    {
+      "f": "تصحيح الاستمرارية",
+      "b": "أزح بمقدار 0.5 عندما يحل منحنى طبيعي محل أعداد صحيحة."
+    },
+    {
+      "f": "متوسط x̄",
+      "b": "متوسط المجتمع μ."
+    },
+    {
+      "f": "متوسطات 100 حجر نرد: الخطأ المعياري",
+      "b": "⁦0.171.⁩"
+    },
+    {
+      "f": "دالة جدول البيانات لعدد عشوائي",
+      "b": "⁦RAND()⁩، منتظمة بين 0 و1."
+    }
+  ]
+}

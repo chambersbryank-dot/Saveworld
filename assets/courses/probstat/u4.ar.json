@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "X يساوي 1 باحتمال 0.3 و0 في غير ذلك. ⁦E[X]⁩ يساوي…",
+      "opts": [
+        "⁦0.3⁩",
+        "⁦1⁩",
+        "⁦0.7⁩",
+        "⁦0.21⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1 × 0.3 + 0 × 0.7 = 0.3.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "احتمالات دالة الكتلة الاحتمالية يجب…",
+      "opts": [
+        "أن يكون مجموعها 1",
+        "أن تزداد مع x",
+        "أن يكون مجموعها المتوسط",
+        "أن تكون كلها متساوية"
+      ],
+      "ok": 0,
+      "why": "لا بد أن تقع إحدى القيم.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "القيمة المتوقعة لرمية واحدة لحجر نرد متوازن هي…",
+      "opts": [
+        "⁦3.5⁩",
+        "⁦4⁩",
+        "⁦6⁩",
+        "⁦3⁩"
+      ],
+      "ok": 0,
+      "why": "⁦(1 + 2 + 3 + 4 + 5 + 6)/6 = 3.5⁩، ولا يمكن لأي رمية أن تظهرها.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "لتوزيع ذي حدين ⁦n = 20⁩ و⁦p = 0.3⁩. متوسطه…",
+      "opts": [
+        "⁦4.2⁩",
+        "⁦0.3⁩",
+        "⁦6⁩",
+        "⁦14⁩"
+      ],
+      "ok": 2,
+      "why": "⁦np = 6.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "لتوزيع ذي حدين ⁦n = 20⁩ و⁦p = 0.3⁩. تباينه…",
+      "opts": [
+        "⁦1.8⁩",
+        "⁦4.2⁩",
+        "⁦6⁩",
+        "⁦2.05⁩"
+      ],
+      "ok": 1,
+      "why": "⁦np(1 − p) = 4.2.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "ما الذي يتطلبه نموذج ذي الحدين؟",
+      "opts": [
+        "30 محاولة على الأقل",
+        "قيم يمكن أن تكون أي عدد حقيقي",
+        "عدد ثابت من المحاولات المستقلة",
+        "معدل ثابت عبر الزمن"
+      ],
+      "ok": 2,
+      "why": "تحتاج كل محاولة أيضًا إلى احتمال النجاح نفسه.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "متوسط متغير بواسون 9. انحرافه المعياري…",
+      "opts": [
+        "⁦81⁩",
+        "⁦9⁩",
+        "⁦4.5⁩",
+        "⁦3⁩"
+      ],
+      "ok": 3,
+      "why": "التباين يساوي المتوسط، إذن ⁦σ = √9 = 3⁩.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "متوسط متغير بواسون ⁦2. P(X = 0)⁩ يساوي…",
+      "opts": [
+        "⁦0.135⁩",
+        "⁦0.5⁩",
+        "⁦0.271⁩",
+        "⁦0⁩"
+      ],
+      "ok": 0,
+      "why": "⁦e⁻² = 0.135.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "متوسط الانهيارات الأرضية 2 في السنة وتتبع بواسون. متوسط عددها خلال 6 أشهر هو…",
+      "opts": [
+        "⁦2⁩",
+        "⁦0.5⁩",
+        "⁦4⁩",
+        "⁦1⁩"
+      ],
+      "ok": 3,
+      "why": "المتوسط هو المعدل مضروبًا في طول الفترة.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "أي عدد هو الأرجح أن يقترب من توزيع بواسون؟",
+      "opts": [
+        "ارتفاع الأشجار في قطعة أرض",
+        "عدد مرات الصورة في 10 رميات لعملة",
+        "عدد العيوب بين 5 قطع بالضبط",
+        "عدد الشهب المرئية في الساعة في ليلة صافية"
+      ],
+      "ok": 3,
+      "why": "أحداث مستقلة بمعدل ثابت في فترة محددة.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "يفشل نموذج بواسون مع الهزات الارتدادية أساسًا لأن…",
+      "opts": [
+        "الأحداث يحفز بعضها بعضًا",
+        "المتوسط ليس عددًا صحيحًا",
+        "الهزات أصغر من أن تُعد",
+        "لا يوجد عدد ثابت من المحاولات"
+      ],
+      "ok": 0,
+      "why": "يحتاج النموذج إلى أحداث مستقلة بمعدل ثابت.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "متى يقرّب توزيع بواسون توزيع ذي الحدين جيدًا؟",
+      "opts": [
+        "عندما تكون n صغيرة وp قريبة من 0.5",
+        "فقط عندما تكون np أكبر من 30",
+        "عندما تكون n كبيرة وp صغيرة",
+        "عندما تكون n وp كلتاهما كبيرتين"
+      ],
+      "ok": 2,
+      "why": "استخدم ⁦λ = np⁩.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "لحدث احتماله 5% في السنة، متوسط الانتظار في النموذج الهندسي هو…",
+      "opts": [
+        "95 سنة",
+        "20 سنة",
+        "5 سنوات",
+        "19 سنة"
+      ],
+      "ok": 1,
+      "why": "⁦1/0.05 = 20.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "في النموذج الهندسي، السنة الأرجح لوقوع الحدث الأول هي…",
+      "opts": [
+        "السنة المساوية لمتوسط الانتظار",
+        "الأخيرة",
+        "الأولى",
+        "كل السنوات بالتساوي"
+      ],
+      "ok": 2,
+      "why": "⁦P⁩(الأول في السنة k) = ⁦(1 − p)^(k − 1) p⁩، وهو لا يفعل إلا التناقص مع k.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "يمكن حساب ⁦Var(X)⁩ على صورة…",
+      "opts": [
+        "⁦E[X − μ]⁩",
+        "⁦E[X²] − (E[X])²⁩",
+        "⁦E[X]² − E[X²]⁩",
+        "⁦√E[X²]⁩"
+      ],
+      "ok": 1,
+      "why": "متوسط المربعات ناقص مربع المتوسط.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "⁦E[3X + 2]⁩ يساوي…",
+      "opts": [
+        "⁦E[X] + 5⁩",
+        "⁦9E[X] + 2⁩",
+        "⁦3E[X]⁩",
+        "⁦3E[X] + 2⁩"
+      ],
+      "ok": 3,
+      "why": "القيمة المتوقعة خطية.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "⁦Var(3X + 2)⁩ يساوي…",
+      "opts": [
+        "⁦3 Var(X)⁩",
+        "⁦9 Var(X)⁩",
+        "⁦9 Var(X) + 4⁩",
+        "⁦3 Var(X) + 2⁩"
+      ],
+      "ok": 1,
+      "why": "الإزاحة لا تضيف تشتتًا، والمعامل 3 يُربَّع.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "رُميت عملة متوازنة 4 مرات. احتمال ظهور الصورة 2 من المرات بالضبط هو…",
+      "opts": [
+        "⁦1/16⁩",
+        "⁦3/8⁩",
+        "⁦1/2⁩",
+        "⁦1/4⁩"
+      ],
+      "ok": 1,
+      "why": "⁦C(4, 2)/2⁴ = 6/16 = 3/8.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "في 9 توقعات مستقلة، احتمال أن تقع الـ9 كلها داخل دوائر الثلثين الخاصة بها نحو…",
+      "opts": [
+        "⁦67%⁩",
+        "⁦27%⁩",
+        "⁦6%⁩",
+        "⁦2.6%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦(2/3)⁹ = 0.026.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "المتغيرات العشوائية المتقطعة: ذات الحدين وبواسون",
+      "q": "يُظهر مخروط الإعصار المسار المحتمل…",
+      "opts": [
+        "للمنطقة التي ستغمرها المياه",
+        "للمنطقة ذات الرياح المدمرة",
+        "لمركز العاصفة",
+        "لكل عواصف ذلك الموسم"
+      ],
+      "ok": 2,
+      "why": "كثيرًا ما تمتد الرياح والأمطار ومد العاصفة إلى ما وراء المخروط بكثير.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "المتغير العشوائي",
+      "b": "قاعدة تعطي عددًا لكل ناتج."
+    },
+    {
+      "f": "دالة الكتلة الاحتمالية",
+      "b": "⁦p(x) = P(X = x)⁩ لكل قيمة ممكنة. مجموع القيم 1."
+    },
+    {
+      "f": "صيغة القيمة المتوقعة",
+      "b": "⁦E[X] = Σ x p(x).⁩"
+    },
+    {
+      "f": "اختصار التباين",
+      "b": "⁦E[X²] − (E[X])².⁩"
+    },
+    {
+      "f": "متغير برنولي",
+      "b": "1 باحتمال p و0 باحتمال ⁦1 − p⁩."
+    },
+    {
+      "f": "أربعة شروط لتوزيع ذي الحدين",
+      "b": "n ثابتة وناتجان وp نفسها ومحاولات مستقلة."
+    },
+    {
+      "f": "احتمال ذي الحدين",
+      "b": "⁦C(n, k)pᵏ(1 − p)ⁿ⁻ᵏ.⁩"
+    },
+    {
+      "f": "متوسط ذي الحدين وتباينه",
+      "b": "np و⁦np(1 − p)⁩."
+    },
+    {
+      "f": "احتمال بواسون",
+      "b": "⁦e^(−λ)λᵏ/k!.⁩"
+    },
+    {
+      "f": "متوسط بواسون وتباينه",
+      "b": "كلاهما يساوي λ."
+    },
+    {
+      "f": "⁦P⁩(لا أحداث) في نموذج بواسون",
+      "b": "⁦e^(−λ).⁩"
+    },
+    {
+      "f": "شروط عدد بواسون",
+      "b": "أحداث مستقلة بمعدل متوسط ثابت."
+    },
+    {
+      "f": "المتغير الهندسي",
+      "b": "عدد المحاولات حتى النجاح الأول، وهو محسوب معها."
+    },
+    {
+      "f": "متوسط التوزيع الهندسي",
+      "b": "⁦1/p.⁩"
+    },
+    {
+      "f": "⁦P⁩(النجاح الأول في المحاولة k)",
+      "b": "⁦(1 − p)^(k − 1) p.⁩"
+    },
+    {
+      "f": "بواسون بديلًا لذي الحدين",
+      "b": "n كبيرة وp صغيرة و⁦λ = np⁩."
+    },
+    {
+      "f": "⁦E[aX + b]⁩",
+      "b": "⁦aE[X] + b.⁩"
+    },
+    {
+      "f": "⁦Var(aX + b)⁩",
+      "b": "⁦a² Var(X).⁩"
+    },
+    {
+      "f": "القيمة المتوقعة لحجر نرد متوازن",
+      "b": "⁦3.5.⁩"
+    },
+    {
+      "f": "قاعدة الثلثين في مخروط الأعاصير",
+      "b": "تحتوي كل دائرة على ثلثي أخطاء التوقع في آخر 5 سنوات."
+    }
+  ]
+}

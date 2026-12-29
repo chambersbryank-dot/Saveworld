@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "يقع الارتباط r دائمًا بين…",
+      "opts": [
+        "0 و100",
+        "0 و1",
+        "⁦−1⁩ و1",
+        "⁦−100⁩ و100"
+      ],
+      "ok": 2,
+      "why": "تعطي الإشارة الاتجاه ويعطي المقدار القوة.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "⁦r = −0.95⁩ تعني…",
+      "opts": [
+        "انعدام العلاقة",
+        "تناقصًا خطيًا قويًا",
+        "علاقة ضعيفة",
+        "خطأ في البيانات"
+      ],
+      "ok": 1,
+      "why": "تبين الإشارة الاتجاه فقط.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "حُوّلت الأطوال من المتر إلى السنتيمتر. الارتباط مع الوزن…",
+      "opts": [
+        "تتغير إشارته",
+        "يُقسم على 100",
+        "يُضرب في 100",
+        "يبقى كما هو"
+      ],
+      "ok": 3,
+      "why": "r بلا وحدات.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "⁦Sxy = 24⁩ و⁦Sxx = 8⁩. الميل هو…",
+      "opts": [
+        "⁦0.33⁩",
+        "⁦192⁩",
+        "⁦3⁩",
+        "⁦16⁩"
+      ],
+      "ok": 2,
+      "why": "⁦24/8 = 3.⁩",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "لخط ميل 3 وx̄ ⁦= 2⁩ و⁦ȳ = 10⁩. مقطعه هو…",
+      "opts": [
+        "⁦16⁩",
+        "⁦6⁩",
+        "⁦4⁩",
+        "⁦10⁩"
+      ],
+      "ok": 2,
+      "why": "⁦10 − 3 × 2 = 4.⁩",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "يصغّر خط المربعات الصغرى…",
+      "opts": [
+        "مجموع مربعات المسافات الرأسية",
+        "مجموع المسافات الأفقية",
+        "أكبر مسافة",
+        "عدد النقاط خارج الخط"
+      ],
+      "ok": 0,
+      "why": "تمنع المربعات الأخطاء الموجبة والسالبة من إلغاء بعضها.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "⁦r = 0.8. R²⁩ يساوي…",
+      "opts": [
+        "⁦0.64⁩",
+        "⁦0.89⁩",
+        "⁦1.60⁩",
+        "⁦0.80⁩"
+      ],
+      "ok": 0,
+      "why": "⁦0.8² = 0.64.⁩",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "باقٍ مقداره ⁦−3⁩ يعني أن النقطة…",
+      "opts": [
+        "على يسار الخط بمقدار 3",
+        "قيمة شاذة",
+        "فوق الخط بمقدار 3",
+        "تحت الخط بمقدار 3"
+      ],
+      "ok": 3,
+      "why": "الباقي = المشاهَد − الملائَم.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "يبدو رسم البواقي الجيد…",
+      "opts": [
+        "مروحة تتسع",
+        "شريطًا بلا شكل حول الصفر",
+        "خطًا صاعدًا",
+        "شكل U"
+      ],
+      "ok": 1,
+      "why": "أي نمط واضح يعني أن النموذج فاته شيء.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "البواقي التي تنفرج كلما كبرت x تُظهر…",
+      "opts": [
+        "إشارة خاطئة",
+        "ملاءمة مثالية",
+        "توزيعًا طبيعيًا",
+        "تشتتًا متغيرًا"
+      ],
+      "ok": 3,
+      "why": "عندئذ تكون تقديرات الخطأ المعتادة للخط مضللة.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "⁦y = x²⁩ عندما x من ⁦−3⁩ إلى 3 تعطي ⁦r =⁩…",
+      "opts": [
+        "⁦−1⁩",
+        "⁦0⁩",
+        "⁦0.5⁩",
+        "⁦1⁩"
+      ],
+      "ok": 1,
+      "why": "العلاقة تامة لكنها غير خطية، فلا يلتقطها r.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "ترتفع مبيعات المثلجات وحوادث الغرق معًا. السبب المرجح:",
+      "opts": [
+        "الطقس الحار يؤثر في الاثنين",
+        "حوادث الغرق ترفع المبيعات",
+        "المثلجات تسبب الغرق",
+        "مجرد مصادفة"
+      ],
+      "ok": 0,
+      "why": "يمكن لمتغير ثالث أن يُحدث ارتباطًا.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "استخدام خط بعيدًا خارج مدى البيانات يسمى…",
+      "opts": [
+        "الاستقراء",
+        "الاستيفاء",
+        "الارتباط",
+        "التوحيد المعياري"
+      ],
+      "ok": 0,
+      "why": "قد يتغير النمط حيث لا توجد بيانات.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "في خط ماونا لوا ⁦1960–2020⁩، الباقيان عند الطرفين…",
+      "opts": [
+        "سالبان",
+        "موجبان",
+        "صفران",
+        "عشوائيان"
+      ],
+      "ok": 1,
+      "why": "تنحني البيانات إلى أعلى، فيمر الخط تحت الطرفين.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "يتنبأ خط ⁦1960–2020⁩ بـ⁦415.0 ppm⁩ لعام 2025. كانت قيمة ⁦NOAA 427.35 ppm⁩. قيمة التنبؤ…",
+      "opts": [
+        "أدنى من اللازم بنحو ⁦2 ppm⁩",
+        "صحيحة ضمن ⁦1 ppm⁩",
+        "أدنى من اللازم بنحو ⁦12 ppm⁩",
+        "أعلى من اللازم بنحو ⁦12 ppm⁩"
+      ],
+      "ok": 2,
+      "why": "⁦427.35 − 415.0 = 12.35 ppm⁩، أي نحو 12.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "وحدات ميل ⁦CO₂ (ppm)⁩ مقابل الزمن (بالسنوات) هي…",
+      "opts": [
+        "بلا وحدات",
+        "⁦ppm⁩",
+        "سنوات لكل ppm",
+        "ppm في السنة"
+      ],
+      "ok": 3,
+      "why": "وحدات الميل هي وحدات y مقسومة على وحدات x.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "يمر خط المربعات الصغرى دائمًا بـ…",
+      "opts": [
+        "⁦(x̄, ȳ)⁩",
+        "النقطة الأولى",
+        "نقطة الأصل",
+        "أكبر قيمة"
+      ],
+      "ok": 0,
+      "why": "ضع x̄ في ⁦b₀ + b₁x⁩ فتحصل على ȳ.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "يمكن لنقطة بعيدة جدًا في x…",
+      "opts": [
+        "أن تغير الوحدات فقط",
+        "ألا تؤثر في الخط أبدًا",
+        "أن تحرّك الميل بقوة",
+        "أن تغير المقطع فقط"
+      ],
+      "ok": 2,
+      "why": "لها رافعة كبيرة. لائم الخط معها ومن دونها لترى.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "ما الذي يعطي أفضل دليل على السببية؟",
+      "opts": [
+        "قيمة p منخفضة جدًا",
+        "تجربة مصممة بتوزيع عشوائي",
+        "r مرتفع جدًا",
+        "سلسلة زمنية طويلة"
+      ],
+      "ok": 1,
+      "why": "يوازن التوزيع العشوائي المتغيرات الأخرى.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "الارتباط والانحدار الخطي",
+      "q": "⁦R² = 0.98⁩ مع رسم بواقٍ على شكل U. ينبغي…",
+      "opts": [
+        "ذكر r فقط",
+        "حذف نقطتي الطرفين",
+        "قبول الخط",
+        "تجربة نموذج منحنٍ"
+      ],
+      "ok": 3,
+      "why": "لا يثبت R² المرتفع أن الصيغة صحيحة.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    }
+  ],
+  "cards": [
+    {
+      "f": "صيغة معامل الارتباط",
+      "b": "⁦r = Sxy/√(Sxx Syy).⁩"
+    },
+    {
+      "f": "⁦Sxy⁩",
+      "b": "⁦Σ(x − x̄)(y − ȳ).⁩"
+    },
+    {
+      "f": "ميل المربعات الصغرى",
+      "b": "⁦b₁ = Sxy/Sxx.⁩"
+    },
+    {
+      "f": "مقطع المربعات الصغرى",
+      "b": "⁦b₀ = ȳ − b₁x̄.⁩"
+    },
+    {
+      "f": "R² لملاءمة خط مستقيم",
+      "b": "r²، نسبة التغير في y التي يفسرها الخط."
+    },
+    {
+      "f": "تعريف الباقي",
+      "b": "y المشاهدة ناقص ŷ الملائمة."
+    },
+    {
+      "f": "مجموع البواقي",
+      "b": "0 لخط مربعات صغرى له مقطع."
+    },
+    {
+      "f": "بواقٍ على شكل U",
+      "b": "تنحني البيانات ولا ينحني النموذج."
+    },
+    {
+      "f": "بواقٍ على شكل مروحة",
+      "b": "يتغير التشتت مع x."
+    },
+    {
+      "f": "الاستقراء خارج المدى",
+      "b": "التنبؤ خارج مدى البيانات. محفوف بالمخاطر."
+    },
+    {
+      "f": "الاستيفاء",
+      "b": "التنبؤ داخل مدى البيانات."
+    },
+    {
+      "f": "المتغير الخفي",
+      "b": "متغير ثالث يحرّك كلًا من x وy."
+    },
+    {
+      "f": "الرافعة",
+      "b": "مدى قوة جذب نقطة بعيدة في x للخط."
+    },
+    {
+      "f": "⁦r = 0⁩",
+      "b": "لا علاقة خطية. وتبقى علاقة منحنية ممكنة."
+    },
+    {
+      "f": "وحدات r",
+      "b": "لا شيء."
+    },
+    {
+      "f": "ميل ماونا لوا، ⁦1960–2020⁩",
+      "b": "⁦1.613 ppm⁩ في السنة من قيم العقود."
+    },
+    {
+      "f": "ميل ماونا لوا، ⁦2000–2020⁩",
+      "b": "⁦2.225 ppm⁩ في السنة من ثلاث قيم."
+    },
+    {
+      "f": "ما لا يستطيع الارتباط إظهاره",
+      "b": "السبب والنتيجة بمفرده."
+    },
+    {
+      "f": "ارتفاع عينات ماونا لوا",
+      "b": "⁦3400 m⁩، لذا قد تختلف عن المتوسط العالمي السطحي."
+    },
+    {
+      "f": "دالة جدول البيانات لخط مستقيم",
+      "b": "LINEST، أو خط الاتجاه في رسم بياني."
+    }
+  ]
+}
