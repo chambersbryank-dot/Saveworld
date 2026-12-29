@@ -104,7 +104,7 @@ QUIZ = [
     ('In NASA’s handbook, which word marks a requirement?', 'Shall', 'Should', 'Will', 'Might', '“Should” marks a goal, and “will” states a fact.'),
     ('What does a mission statement say?', 'Who needs what, and why', 'Which parts the vehicle has', 'How much each part weighs', 'Which company builds it', 'It stays true even if the design changes.'),
     ('A requirement has no goal, person or rule above it. What does that suggest?', 'It may not be needed', 'It is the most important one', 'It needs a larger number', 'It belongs in the budget', 'Every requirement should trace to a source.'),
-    ('Which of these requirements can be checked as it is written?', 'The drone shall have a takeoff mass of 5.0 kg or less', 'The drone shall be as light as possible', 'The drone shall be easy to carry', 'The drone shall have a suitable mass', 'Only the first gives a limit that a scale can test.'),
+    ('Which of these requirements can be checked as it is written?', 'The drone shall have a takeoff mass of 5.0 kg or less', 'The drone shall be as light as possible', 'The drone shall be easy to carry', 'The drone shall have a suitable mass', 'The requirement that the drone have a takeoff mass of 5.0 kg or less gives a limit that a scale can test.'),
     ('What does TBR next to a number mean?', 'The value still has to be confirmed', 'The value was tested by a robot', 'The value is too big to reach', 'The value may be ignored', 'It stands for “to be resolved”.'),
     ('An allocation is 6.0 kg and the estimate is 5.0 kg. The margin, (A − E)/E, is…', '20%', '16.7%', '1.0%', '83%', '(6.0 − 5.0)/5.0 = 0.20.'),
     ('A part has a margin of 10% on an estimate of 3.0 kg. Its allocation is…', '3.3 kg', '3.1 kg', '2.7 kg', '4.0 kg', '3.0 × 1.10 = 3.3.'),
