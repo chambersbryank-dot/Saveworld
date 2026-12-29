@@ -396,7 +396,7 @@ def sync_css(path='batchb.css'):
 
 # ---- SEO (Dec 6, 2026): LearningResource JSON-LD, PDF alternate link, Teachers hub index ----
 SITE = 'https://www.savingplanets.com/'
-CC_URL = 'https://creativecommons.org/licenses/by-nc-sa/4.0/'
+CC_URL = 'https://creativecommons.org/licenses/by-sa/4.0/'
 LR_RX = re.compile(r'<script type="application/ld\+json">((?:(?!</script>).)*?"@type": ?"LearningResource"(?:(?!</script>).)*?)</script>\n?', re.S)
 def _plain(s):
     return re.sub(r'\s*\[\d+\]', '', str(s)).strip()

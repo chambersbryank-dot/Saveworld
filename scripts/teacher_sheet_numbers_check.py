@@ -1,0 +1,816 @@
+#!/usr/bin/env python3
+"""Teacher-sheet number and correction-ledger check (Chief of Staff, Dec 29, 2026).
+
+Why: teacher-sheet calculation errors kept being "found again" because corrections were
+found but never applied, or applied in only some copies (English site copy, Tes edition,
+Arabic/Spanish/Italian editions, the HTML For Teachers block, the Word files). This script
+reads every copy of every sheet that is in the repository and reports:
+
+  (a) consistency: worked equations ("a op b = c") and ledger values that differ between
+      copies or editions of the same sheet;
+  (b) recomputation: every worked equation in every copy is recomputed from its own
+      operands, and every answer spec in data/teacher-sheets/answer-specs/<Sheet>.json
+      (inputs + formula + expected value + tolerance) is recomputed from first principles
+      and looked for in every copy;
+  (c) ledger: every open entry in data/teacher-sheets/corrections-ledger.json whose wrong
+      value still appears in any copy (on this checkout, or on an unmerged branch copy);
+  (d) released manifest: sha256 of every teacher-sheet PDF against
+      data/teacher-sheets/released-manifest.json.
+
+Modes
+  --report   print the report and always exit 0 (CI runs this for now, non-blocking)
+  --strict   exit 1 if any ledger, spec, equation or manifest problem is found
+  --json F   also write the full machine-readable report to F
+  --root D   repository root (default: the parent of this script's folder)
+  --sheet S  check one sheet only (repeatable), for per-sheet release batches
+
+Standard library only, plus the pdftotext binary (poppler-utils) for PDF text.
+It never edits any file.
+"""
+import argparse
+import ast
+import hashlib
+import html
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import unicodedata
+import zipfile
+from collections import defaultdict
+from pathlib import Path
+
+LANGS = ("en", "ar", "es", "it", "fr", "he")
+BIDI = re.compile("[\u200e\u200f\u202a-\u202e\u2066-\u2069\u061c]")
+ARABIC_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
+
+
+# ---------------------------------------------------------------- text loading
+SUPS = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789")
+
+
+def normalize(text):
+    # Keep exponents readable: NFKC would turn 0.988⁵ into 0.9885.
+    text = re.sub("[⁰¹²³⁴⁵⁶⁷⁸⁹]+", lambda m: "^" + m.group(0).translate(SUPS), text)
+    text = unicodedata.normalize("NFKC", text)
+    text = BIDI.sub("", text)
+    text = text.translate(ARABIC_DIGITS)
+    text = text.replace("\u00a0", " ").replace("\u202f", " ").replace("\u2009", " ")
+    text = text.replace("\u2212", "-").replace("\u2013", "-")
+    return text
+
+
+def flat(text):
+    return re.sub(r"\s+", " ", normalize(text))
+
+
+def pdf_text(data_or_path):
+    if isinstance(data_or_path, (bytes, bytearray)):
+        p = subprocess.run(["pdftotext", "-layout", "-", "-"], input=data_or_path, capture_output=True)
+    else:
+        p = subprocess.run(["pdftotext", "-layout", str(data_or_path), "-"], capture_output=True)
+    return p.stdout.decode("utf-8", "replace")
+
+
+def docx_text(data):
+    import io
+    with zipfile.ZipFile(io.BytesIO(data)) as z:
+        x = z.read("word/document.xml").decode("utf-8", "replace")
+    x = re.sub(r"</w:p>", "\n", x)
+    x = re.sub(r"<w:tab/>", " ", x)
+    return html.unescape(re.sub(r"<[^>]+>", "", x))
+
+
+def json_strings(obj, out):
+    if isinstance(obj, str):
+        out.append(obj)
+    elif isinstance(obj, list):
+        for v in obj:
+            json_strings(v, out)
+    elif isinstance(obj, dict):
+        for k, v in obj.items():
+            if k in ("review", "sources", "alignment"):
+                continue
+            json_strings(v, out)
+    return out
+
+
+def html_sheet_text(page_html):
+    """Text of the For Teachers block that holds the v2 teacher sheet, if the page has one."""
+    m = re.search(r'<section[^>]*class="[^"]*teacher-box[^"]*"[^>]*>', page_html)
+    if not m:
+        return None
+    start = m.start()
+    end = page_html.find("</section>", start)
+    chunk = page_html[start:end if end > 0 else len(page_html)]
+    if "ts-" not in chunk:
+        return None
+    chunk = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", chunk, flags=re.S)
+    chunk = re.sub(r"<[^>]+>", " ", chunk)
+    return html.unescape(chunk)
+
+
+def git(root, *args, binary=False):
+    p = subprocess.run(["git", "-C", str(root), *args], capture_output=True)
+    if p.returncode != 0:
+        return None
+    return p.stdout if binary else p.stdout.decode("utf-8", "replace")
+
+
+# ---------------------------------------------------------------- copies
+class Copy:
+    def __init__(self, sheet, edition, kind, path, text, where="main", lang="en"):
+        self.sheet, self.edition, self.kind, self.path = sheet, edition, kind, path
+        self.where, self.lang = where, lang
+        self.raw = text
+        self.text = flat(text)
+        self.lines = [flat(l) for l in normalize(text).splitlines()]
+
+    @property
+    def id(self):
+        return self.path if self.where == "main" else f"{self.where}:{self.path}"
+
+
+def slug_map(root):
+    m = {}
+    for p in sorted((root / "data/teacher-sheets/tes").glob("*.json")):
+        try:
+            m[json.loads(p.read_text(encoding="utf-8"))["slug"]] = p.stem
+        except Exception:
+            pass
+    for lang in ("ar", "es", "it", "fr", "he"):
+        for p in sorted((root / "data/teacher-sheets" / lang).glob("*.json")):
+            try:
+                s = json.loads(p.read_text(encoding="utf-8")).get("slug")
+                if s:
+                    m[s] = p.stem
+            except Exception:
+                pass
+    # editions that live only on unmerged branches (PR #792, #793, #810)
+    for lang in ("es", "it"):
+        for stem, slug in (("Copernicus_Marine", "copernicus-marine-ocean-forecast-grid-lesson"),
+                           ("Coral_Reef_Watch", "coral-reef-watch-satellite-heat-stress-lesson"),
+                           ("Sargassum_Watch", "sargassum-seaweed-belt-satellite-tracking-lesson"),
+                           ("Webb_2024_YR4", "james-webb-telescope-infrared-asteroid-lesson"),
+                           ("Argo", "argo-ocean-floats-temperature-profile-lesson")):
+            m.setdefault(f"{slug}-{lang}", stem)
+    m.setdefault("billion-oyster-project-preview-student-pages", "Billion_Oyster_Project")
+    m.setdefault("global-fishing-watch-preview-student-pages", "Global_Fishing_Watch")
+    m.setdefault("international-coastal-cleanup-preview-student-pages", "International_Coastal_Cleanup")
+    m.setdefault("phytoplankton-preview-student-pages", "Phytoplankton")
+    return m
+
+
+def classify_doc(rel, slugs):
+    """Return (sheet, edition, lang) for a docs/tes PDF or DOCX path."""
+    parts = rel.split("/")
+    name = Path(rel).stem
+    lang = "en"
+    if len(parts) > 2 and parts[2] in LANGS:
+        lang = parts[2]
+    preview = "preview" in parts
+    base = re.sub(r"-(ar|es|it|fr|he)$", "", name)
+    base = re.sub(r"-(ar|es|it|fr|he)$", "", base)
+    sheet = slugs.get(name) or slugs.get(base) or slugs.get(f"{base}-{lang}")
+    if sheet is None:
+        for s, st in slugs.items():
+            if base.startswith(s):
+                sheet = st
+                break
+    edition = f"tes-{lang}" + ("-preview" if preview else "")
+    return sheet, edition, lang
+
+
+def collect_copies(root, ledger):
+    copies = []
+    slugs = slug_map(root)
+    tsd = root / "data/teacher-sheets"
+    # JSON sources
+    for lang in LANGS:
+        for p in sorted((tsd / lang).glob("*.json")):
+            d = json.loads(p.read_text(encoding="utf-8"))
+            copies.append(Copy(p.stem, f"json-{lang}", "json", str(p.relative_to(root)),
+                               "\n".join(json_strings(d, [])), lang=lang))
+    for p in sorted((tsd / "tes").glob("*.json")):
+        d = json.loads(p.read_text(encoding="utf-8"))
+        copies.append(Copy(p.stem, "json-tes-overlay", "json-overlay", str(p.relative_to(root)),
+                           "\n".join(json_strings(d, []))))
+    # site PDFs
+    for p in sorted((root / "assets/teacher-sheets").glob("*-teacher-sheet.pdf")):
+        sheet = p.name[: -len("-teacher-sheet.pdf")]
+        copies.append(Copy(sheet, "site-pdf-en", "pdf", str(p.relative_to(root)), pdf_text(p)))
+    # Tes / edition PDFs and DOCX
+    for p in sorted((root / "docs/tes").rglob("*")):
+        if p.suffix.lower() not in (".pdf", ".docx"):
+            continue
+        rel = str(p.relative_to(root))
+        sheet, edition, lang = classify_doc(rel, slugs)
+        if sheet is None:
+            continue
+        data = p.read_bytes()
+        text = pdf_text(data) if p.suffix.lower() == ".pdf" else docx_text(data)
+        kind = p.suffix.lower()[1:]
+        copies.append(Copy(sheet, edition + ("" if kind == "pdf" else "-docx"), kind, rel, text, lang=lang))
+    # English HTML pages with the embedded sheet
+    for p in sorted((tsd / "en").glob("*.json")):
+        h = root / f"{p.stem}.html"
+        if h.exists():
+            t = html_sheet_text(h.read_text(encoding="utf-8"))
+            if t:
+                copies.append(Copy(p.stem, "site-html-en", "html", h.name, t))
+    # unmerged branch copies named in the ledger
+    refs = {}
+    for e in ledger.get("entries", []):
+        for c in e.get("copies", []):
+            if c.get("ref"):
+                refs.setdefault(c["ref"], set()).add(c["path"])
+    for ref, paths in refs.items():
+        sha = git(root, "rev-parse", "--verify", "-q", ref + "^{commit}")
+        if not sha:
+            git(root, "fetch", "-q", "origin", f"+refs/heads/{ref.replace('origin/', '')}:refs/remotes/{ref}")
+            sha = git(root, "rev-parse", "--verify", "-q", ref + "^{commit}")
+        for path in sorted(paths):
+            if not sha:
+                copies.append(Copy("?", "off-main", "missing-ref", path, "", where=ref))
+                continue
+            data = git(root, "show", f"{ref}:{path}", binary=True)
+            if data is None:
+                continue
+            lang = "en"
+            m = re.search(r"/(ar|es|it|fr|he)/", "/" + path)
+            if m:
+                lang = m.group(1)
+            if path.endswith(".pdf"):
+                text, kind = pdf_text(data), "pdf"
+            elif path.endswith(".docx"):
+                text, kind = docx_text(data), "docx"
+            elif path.endswith(".json"):
+                text, kind = "\n".join(json_strings(json.loads(data.decode("utf-8")), [])), "json"
+            else:
+                text, kind = data.decode("utf-8", "replace"), "text"
+            if path.startswith("assets/teacher-sheets/"):
+                sheet = Path(path).name[: -len("-teacher-sheet.pdf")]
+                edition = "site-pdf-en"
+            elif path.startswith("data/teacher-sheets/"):
+                sheet = Path(path).stem
+                edition = "json-" + path.split("/")[2]
+            else:
+                sheet, edition, lang = classify_doc(path, slugs)
+            copies.append(Copy(sheet, edition + ("-docx" if kind == "docx" else ""), kind, path, text,
+                               where=f"{ref}@{sha.strip()[:10]}", lang=lang))
+    return copies
+
+
+# ---------------------------------------------------------------- numbers
+NUM = r"\d+(?:[.,]\d+)*"
+OPS = "-+x×*÷/"
+CHAIN_RE = re.compile(
+    rf"(?<![\d.,^])(?<![×x*÷/+-] )({NUM}(?:\s*[{OPS}]\s*{NUM})+)\s*(=|≈|≅)\s*({NUM})\s*(%|percent|per cento|por ciento|pour cent)?")
+LEFT_CONT = re.compile(rf"({NUM}|\))\s*[{OPS}]\s*$")
+
+def parse_number(tok, lang="en"):
+    tok = tok.strip().rstrip(".,")
+    if "," in tok and "." in tok:
+        if tok.rfind(",") > tok.rfind("."):
+            tok = tok.replace(".", "").replace(",", ".")
+        else:
+            tok = tok.replace(",", "")
+        return float(tok)
+    if "," in tok:
+        parts = tok.split(",")
+        if len(parts) == 2 and parts[0] == "0":
+            return float(tok.replace(",", "."))  # 0,264 is a decimal in every language
+        if lang in ("es", "it", "fr") and len(parts) == 2 and len(parts[1]) != 3:
+            return float(tok.replace(",", "."))
+        if all(len(x) == 3 for x in parts[1:]) and len(parts[0]) <= 3:
+            return float(tok.replace(",", ""))
+        if len(parts) == 2:
+            return float(tok.replace(",", "."))
+        return float(tok.replace(",", ""))
+    if "." in tok:
+        parts = tok.split(".")
+        if lang in ("es", "it") and len(parts) > 1 and all(len(x) == 3 for x in parts[1:]) and parts[0] != "0":
+            return float(tok.replace(".", ""))
+        if len(parts) > 2:
+            return float(tok.replace(".", ""))
+        return float(tok)
+    return float(tok)
+
+
+def decimals(tok, lang="en"):
+    tok = tok.rstrip(".,")
+    v = parse_number(tok, lang)
+    m = re.search(r"[.,](\d+)$", tok)
+    if not m:
+        return 0
+    frac = m.group(1)
+    if len(frac) == 3 and abs(v) >= 1000 and float(frac) == (v % 1000) and "," in tok:
+        return 0
+    if len(frac) == 3 and lang in ("es", "it") and "." in tok and v >= 1000:
+        return 0
+    return len(frac)
+
+
+def apply_op(x, op, y):
+    if op in ("x", "×", "*"):
+        return x * y
+    if op in ("÷", "/"):
+        return None if y == 0 else x / y
+    if op == "+":
+        return x + y
+    if op == "-":
+        return x - y
+    return None
+
+
+def eval_chain(chain, lang):
+    toks = re.findall(rf"{NUM}|[{OPS}]", chain)
+    if len(toks) < 3:
+        return None
+    vals = [parse_number(t, lang) for t in toks[0::2]]
+    ops = toks[1::2]
+    # pass 1: × and ÷
+    out_v, out_o = [vals[0]], []
+    for op, v in zip(ops, vals[1:]):
+        if op in ("x", "×", "*", "÷", "/"):
+            r = apply_op(out_v[-1], op, v)
+            if r is None:
+                return None
+            out_v[-1] = r
+        else:
+            out_o.append(op)
+            out_v.append(v)
+    r = out_v[0]
+    for op, v in zip(out_o, out_v[1:]):
+        r = apply_op(r, op, v)
+    return r
+
+
+def check_chain(chain, res, pct, lang):
+    try:
+        r = eval_chain(chain, lang)
+        z = parse_number(res, lang)
+    except (ValueError, TypeError):
+        return None
+    if r is None:
+        return None
+    d = decimals(res, lang)
+    tol = 0.5 * 10 ** (-d) + 1e-9 * max(1.0, abs(z))
+    cands = [r]
+    if pct:
+        cands.append(r * 100)
+    for c in cands:
+        if abs(c - z) <= tol:
+            return True, r
+    # rounded to tens, hundreds, thousands ... ("about 636,000", "about 5,200")
+    digits = re.sub(r"\D", "", res.rstrip(".,"))
+    if d == 0 and digits.endswith("0"):
+        for c in cands:
+            if abs(c - z) <= 0.5 * 10 ** (len(digits) - len(digits.rstrip("0"))) + 1e-9:
+                return True, r
+    return False, r
+
+
+SAFE_FUNCS = {"round": round, "abs": abs, "min": min, "max": max, "sum": sum, "len": len}
+
+
+def safe_eval(expr, names):
+    node = ast.parse(expr, mode="eval")
+    for n in ast.walk(node):
+        if isinstance(n, (ast.Expression, ast.BinOp, ast.UnaryOp, ast.Constant, ast.Load, ast.Name,
+                          ast.Add, ast.Sub, ast.Mult, ast.Div, ast.Pow, ast.USub, ast.UAdd, ast.FloorDiv,
+                          ast.Mod, ast.Call, ast.Tuple, ast.List)):
+            if isinstance(n, ast.Call) and (not isinstance(n.func, ast.Name) or n.func.id not in SAFE_FUNCS):
+                raise ValueError("call not allowed")
+            continue
+        raise ValueError(f"disallowed expression element {type(n).__name__}")
+    env = dict(SAFE_FUNCS)
+    env.update(names)
+    return eval(compile(node, "<spec>", "eval"), {"__builtins__": {}}, env)
+
+
+# ---------------------------------------------------------------- checks
+def rx(p):
+    return re.compile(p, re.I)
+
+
+def ledger_hits(entry, copies):
+    wrong = [rx(p) for p in entry.get("wrong_patterns", [])]
+    fixed = [rx(p) for p in entry.get("fixed_patterns", [])]
+    rows = []
+    for c in copies:
+        if c.sheet != entry["sheet"] or c.kind == "missing-ref":
+            continue
+        w = [m.group(0) for p in wrong for m in p.finditer(c.text)]
+        f = [m.group(0) for p in fixed for m in p.finditer(c.text)]
+        if c.lang == "ar" and not w:
+            # pdftotext puts stray spaces inside Arabic words; match Arabic patterns without spaces.
+            tw = c.text.replace(" ", "")
+            w = [m.group(0) for p in wrong if re.search("[\u0600-\u06ff]", p.pattern)
+                 for m in [re.search(p.pattern.replace(" ", ""), tw, re.I)] if m]
+            if not f:
+                f = [m.group(0) for p in fixed if re.search("[\u0600-\u06ff]", p.pattern)
+                     for m in [re.search(p.pattern.replace(" ", ""), tw, re.I)] if m]
+        if w:
+            state = "wrong value present"
+        elif f:
+            state = "fixed value present"
+        else:
+            state = "neither value found"
+        rows.append({"copy": c.id, "edition": c.edition, "state": state,
+                     "wrong_hits": len(w), "fixed_hits": len(f), "example": (w[0] if w else (f[0] if f else ""))})
+    return rows
+
+
+def run(root, args):
+    ledger_path = root / "data/teacher-sheets/corrections-ledger.json"
+    ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
+    copies = collect_copies(root, ledger)
+    wanted = set(args.sheet or [])
+    if wanted:
+        known = {p.stem for p in (root / "data/teacher-sheets/en").glob("*.json")}
+        unknown = sorted(wanted - known)
+        if unknown:
+            raise SystemExit(f"unknown sheet(s): {unknown}")
+        copies = [c for c in copies if c.sheet in wanted]
+        ledger = dict(ledger, entries=[e for e in ledger["entries"] if e["sheet"] in wanted])
+    problems = []
+    out = []
+    P = out.append
+    head = git(root, "rev-parse", "--short=10", "HEAD") or "?"
+    P(f"Teacher-sheet numbers check — checkout {head.strip()} — mode {'report' if args.report else 'strict'}")
+    by_sheet = defaultdict(list)
+    for c in copies:
+        by_sheet[c.sheet].append(c)
+    kinds = defaultdict(int)
+    for c in copies:
+        kinds[c.kind + ("" if c.where == "main" else " (off-main)")] += 1
+    P(f"Copies scanned: {len(copies)} across {len(by_sheet)} sheets: " +
+      ", ".join(f"{k} {v}" for k, v in sorted(kinds.items())))
+    missing = [c for c in copies if c.kind == "missing-ref"]
+    for c in missing:
+        P(f"  note: unmerged ref {c.where} not available locally; its copies were not scanned")
+
+    # (c) ledger
+    P("")
+    P("== (c) Corrections ledger: wrong values still present ==")
+    ledger_summary = []
+    for e in ledger["entries"]:
+        rows = ledger_hits(e, copies)
+        bad = [r for r in rows if r["state"] == "wrong value present"]
+        status = e.get("status", "open")
+        ledger_summary.append((e, rows, bad))
+        flag = "OPEN" if bad and status != "closed" else ("clear" if not bad else "closed-but-present")
+        P(f"[{flag}] {e['id']} · {e['sheet']} · {e['type']} · {e['title']}")
+        P(f"    wrong: {e['wrong_value']}")
+        P(f"    correct: {e['correct_value']}")
+        for r in rows:
+            mark = "WRONG" if r["state"] == "wrong value present" else ("fixed" if r["state"] == "fixed value present" else "  -  ")
+            P(f"    {mark:5} {r['copy']}  [{r['edition']}]" + (f"  e.g. \"{r['example'][:90]}\"" if r["example"] else ""))
+        if bad and status != "closed":
+            problems.append(f"{e['id']}: wrong value still present in {len(bad)} copy/copies")
+        if not rows:
+            P("    (no copies of this sheet found)")
+
+    # (b) recomputation of printed equations
+    P("")
+    P("== (b1) Worked equations recomputed from their own operands ==")
+    eq_total = eq_bad = 0
+    eq_results = defaultdict(lambda: defaultdict(set))
+    seen_bad = set()
+    for c in copies:
+        if c.kind == "missing-ref":
+            continue
+        for m in CHAIN_RE.finditer(c.text):
+            if LEFT_CONT.search(c.text[max(0, m.start() - 30): m.start()]):
+                continue  # middle of a longer expression, e.g. "2022 − 1974 + 1 = 49"
+            chain, eq, res, pct = m.groups()
+            chk = check_chain(chain, res, pct, c.lang)
+            if chk is None:
+                continue
+            ok, r = chk
+            eq_total += 1
+            try:
+                key = re.sub(r"\s+", "", chain)
+                eq_results[c.sheet][key].add((round(parse_number(res, c.lang), 6), c.id))
+            except ValueError:
+                pass
+            if not ok:
+                eq_bad += 1
+                shown = re.sub(r"\s+", " ", m.group(0))
+                k2 = (c.id, shown)
+                if k2 in seen_bad:
+                    continue
+                seen_bad.add(k2)
+                P(f"  FAIL {c.sheet} · {c.id}: \"{shown}\" recomputes to {r:.10g}")
+                problems.append(f"equation: {c.id}: {shown} -> {r:.10g}")
+    P(f"  equations checked: {eq_total}; wrong: {eq_bad}")
+
+    # (b) answer specs
+    P("")
+    P("== (b2) Answer specs (inputs, formula, units, expected result, rounding) against every rendered edition ==")
+    spec_dir = root / "data/teacher-sheets/answer-specs"
+    n_specs = 0
+    rendered_kinds = {"pdf", "docx", "html"}
+    for sp in sorted(spec_dir.glob("*.json")) if spec_dir.exists() else []:
+        spec = json.loads(sp.read_text(encoding="utf-8"))
+        sheet = spec.get("sheet", sp.stem)
+        if wanted and sheet not in wanted:
+            continue
+        P(f"  {sheet} ({sp.relative_to(root)})")
+        for a in spec["answers"]:
+            n_specs += 1
+            inputs = {k: float(v) for k, v in a["inputs"].items()}
+            val = safe_eval(a["formula"], inputs)
+            exp = float(a["expected"])
+            tol = float(a.get("tolerance", 0))
+            ok = abs(val - exp) <= tol + 1e-9
+            rounding = a.get("rounding") or {}
+            rounded = val
+            if "decimals" in rounding:
+                rounded = round(val + 0.0, int(rounding["decimals"]))
+            elif "significant" in rounding:
+                from math import floor, log10
+                sig = int(rounding["significant"])
+                rounded = round(val, sig - int(floor(log10(abs(val)))) - 1) if val else 0
+            if "rounded_expected" in a:
+                ok = ok and abs(float(a["rounded_expected"]) - rounded) <= 1e-9
+            unit = a.get("units", "")
+            P(f"    {'Pass' if ok else 'FAIL'} {a['id']}: {a['formula']} = {val:.10g} {unit}; "
+              f"expected {exp:.10g} ± {tol:g}; rounded {rounded:.10g} ({rounding or 'none'})")
+            if not ok:
+                problems.append(f"spec {sheet}/{a['id']}: formula/rounding gives {val:.10g} -> {rounded:.10g}, expected {exp:.10g}")
+            wrong = [rx(p) for p in a.get("wrong_patterns", [])]
+            correct = [rx(p) for p in a.get("correct_patterns", [])]
+            unit_rx = [rx(p) for p in a.get("unit_patterns", [])]
+            editions = [c for c in by_sheet.get(sheet, [])
+                        if c.kind != "missing-ref" and "preview" not in c.edition]
+            bad_w, missing_c, missing_u, seen_c = [], [], [], 0
+            for c in editions:
+                w = any(p.search(c.text) for p in wrong)
+                if c.lang == "ar" and wrong and not w:
+                    tw = c.text.replace(" ", "")
+                    w = any(re.search(p.pattern.replace(" ", ""), tw, re.I) for p in wrong
+                            if re.search("[\\u0600-\\u06ff]", p.pattern))
+                k = any(p.search(c.text) for p in correct) if correct else None
+                if w:
+                    bad_w.append(c.id)
+                # Every rendered edition, and the English source, must show the corrected result
+                # once the spec says the result is part of that sheet. Translations are checked
+                # when they carry the calculation (wrong value, or the number itself).
+                english_rendered = c.lang == "en" and (c.kind in rendered_kinds or c.edition.startswith("json-en"))
+                if correct and english_rendered and not k and not w:
+                    missing_c.append(c.id)
+                if k:
+                    seen_c += 1
+                    if unit_rx and english_rendered and not any(p.search(c.text) for p in unit_rx):
+                        missing_u.append(c.id)
+            P(f"         editions checked: {len(editions)}; showing corrected result: {seen_c}; "
+              f"wrong value: {len(bad_w)}; English editions missing corrected result: {len(missing_c)}")
+            for h in bad_w:
+                P(f"         WRONG in {h}")
+            for h in missing_c:
+                P(f"         MISSING corrected result in {h}")
+            for h in missing_u:
+                P(f"         MISSING unit {unit} in {h}")
+            if bad_w:
+                problems.append(f"spec {sheet}/{a['id']}: wrong value in {len(bad_w)} edition(s)")
+            if missing_c and a.get("require_correct_in_english", True):
+                problems.append(f"spec {sheet}/{a['id']}: corrected result missing from {len(missing_c)} English edition(s)")
+            if missing_u:
+                problems.append(f"spec {sheet}/{a['id']}: unit missing from {len(missing_u)} English edition(s)")
+        for cit in spec.get("citations", []):
+            pats = [rx(p) for p in cit["patterns"]]
+            miss = []
+            for c in by_sheet.get(sheet, []):
+                if c.kind == "missing-ref" or "preview" in c.edition or c.kind == "json-overlay":
+                    continue
+                hay = c.text + " " + c.raw
+                if c.kind == "json" and c.where == "main" and (root / c.path).exists():
+                    hay += " " + (root / c.path).read_text(encoding="utf-8")  # sources are kept out of the number text
+                if not any(p.search(hay) for p in pats):
+                    miss.append(c.id)
+            P(f"    citation {cit['id']}: missing in {len(miss)} edition(s)")
+            for h in miss:
+                P(f"         NO CITATION {h}")
+            if miss:
+                problems.append(f"citation {sheet}/{cit['id']}: missing in {len(miss)} edition(s)")
+    P(f"  answer specs checked: {n_specs}")
+
+    # (a) consistency
+    P("")
+    P("== (a) Consistency across copies and editions of the same sheet ==")
+    inc = 0
+    for sheet in sorted(eq_results):
+        for a, vals in sorted(eq_results[sheet].items()):
+            results = defaultdict(list)
+            for v, cid in vals:
+                results[v].append(cid)
+            if len(results) > 1:
+                inc += 1
+                P(f"  DIFF {sheet}: {a} = " +
+                  "; ".join(f"{v:g} in {', '.join(sorted(set(ids)))}" for v, ids in sorted(results.items())))
+    for e, rows, bad in ledger_summary:
+        states = defaultdict(list)
+        for r in rows:
+            if r["state"] != "neither value found":
+                states[r["state"]].append(r["copy"])
+        if len(states) > 1:
+            inc += 1
+            P(f"  DIFF {e['sheet']} ({e['id']}): " +
+              "; ".join(f"{s}: {', '.join(v)}" for s, v in states.items()))
+    P(f"  inconsistencies: {inc}")
+
+    # (d) manifest
+    P("")
+    P("== (d) Released-PDF manifest ==")
+    man = root / "data/teacher-sheets/released-manifest.json"
+    if man.exists():
+        m = json.loads(man.read_text(encoding="utf-8"))
+        changed, missingf, new = [], [], []
+        listed = {f["path"]: f for f in m["files"]}
+        if wanted:
+            listed = {k: v for k, v in listed.items() if v.get("sheet") in wanted}
+        for path, f in listed.items():
+            fp = root / path
+            if not fp.exists():
+                missingf.append(path)
+            elif hashlib.sha256(fp.read_bytes()).hexdigest() != f["sha256"]:
+                changed.append(path)
+        current = set()
+        for p in (root / "assets/teacher-sheets").glob("*-teacher-sheet.pdf"):
+            current.add(str(p.relative_to(root)))
+        for p in (root / "docs/tes").rglob("*.pdf"):
+            current.add(str(p.relative_to(root)))
+        if wanted:
+            from teacher_sheet_numbers_check import slug_map as _sm, classify_doc as _cd
+        if wanted:
+            smap = slug_map(root)
+            def _sheet_of(rel):
+                if rel.startswith("assets/teacher-sheets/"):
+                    return Path(rel).name[: -len("-teacher-sheet.pdf")]
+                return classify_doc(rel, smap)[0]
+            current = {rel for rel in current if _sheet_of(rel) in wanted}
+        new = sorted(current - set(listed))
+        P(f"  manifest files: {len(listed)}; changed: {len(changed)}; missing: {len(missingf)}; not in manifest: {len(new)}")
+        for p in changed:
+            P(f"  CHANGED {p}")
+        for p in missingf:
+            P(f"  MISSING {p}")
+        for p in new:
+            P(f"  NEW     {p}")
+        if changed or missingf or new:
+            problems.append(f"manifest: {len(changed)} changed, {len(missingf)} missing, {len(new)} new")
+    else:
+        P("  released-manifest.json not found")
+
+    # (e) overlay precedence
+    P("")
+    P("== (e) Tes overlay vs English source (source must win) ==")
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from teacher_sheet_source import apply_tes_overlay, overlay_drift
+    drift_n = 0
+    for pth in sorted((root / "data/teacher-sheets/tes").glob("*.json")):
+        sheet = pth.stem
+        if wanted and sheet not in wanted:
+            continue
+        enp = root / "data/teacher-sheets/en" / f"{sheet}.json"
+        if not enp.exists():
+            continue
+        en = json.loads(enp.read_text(encoding="utf-8"))
+        ov = json.loads(pth.read_text(encoding="utf-8"))
+        built, notes = apply_tes_overlay(en, ov)
+        drift = overlay_drift(en, ov)
+        # Prove the built Tes data kept the source value for every content key the source has.
+        replaced_only, _ = apply_tes_overlay(en, {"replace": ov.get("replace", []), "drop": ov.get("drop", []), "set": {}})
+        overwritten = [k for k in en if k in built and built[k] != replaced_only.get(k)
+                       and k not in ("site_links", "review", "review_required", "license", "license_url",
+                                     "slug", "lang", "keywords", "extension", "extension_required", "version",
+                                     "sources_checked", "glance")
+                       and k not in set(ov.get("drop", []))]
+        if drift or overwritten:
+            drift_n += 1
+            P(f"  DRIFT {sheet}: " + "; ".join(f"{d['key']} {d['kind']}" for d in drift)
+              + (f"; overlay changed source keys {overwritten}" if overwritten else ""))
+        if overwritten:
+            problems.append(f"overlay overwrote source content on {sheet}: {overwritten}")
+    P(f"  sheets whose Tes overlay disagrees with the source: {drift_n}")
+
+    # (f) translations linked to a source version
+    P("")
+    P("== (f) Translation derivatives linked to the English source version ==")
+    der = root / "data/teacher-sheets/derivatives.json"
+    recorded = {}
+    if der.exists():
+        for d in json.loads(der.read_text(encoding="utf-8")).get("derivatives", []):
+            recorded[d["path"]] = d
+    unlinked = stale_der = linked = 0
+    for lang in LANGS:
+        if lang == "en":
+            continue
+        for pth in sorted((root / "data/teacher-sheets" / lang).glob("*.json")):
+            if wanted and pth.stem not in wanted:
+                continue
+            rel = str(pth.relative_to(root))
+            srcp = root / "data/teacher-sheets/en" / pth.name
+            rec = recorded.get(rel, {}).get("translated_from_source_sha256")
+            if not rec:
+                rec = json.loads(pth.read_text(encoding="utf-8")).get("translated_from_source_sha256")
+            if not rec:
+                unlinked += 1
+                P(f"  UNLINKED {rel}: translated-from source version not recorded")
+            elif srcp.exists() and rec != hashlib.sha256(srcp.read_bytes()).hexdigest():
+                stale_der += 1
+                P(f"  STALE {rel}: English source changed since this translation was linked")
+            else:
+                linked += 1
+    P(f"  linked and current: {linked}; stale: {stale_der}; unlinked: {unlinked}")
+    if unlinked or stale_der:
+        problems.append(f"derivatives: {unlinked} unlinked, {stale_der} stale translation(s)")
+
+    # (g) language parity of numbers
+    P("")
+    P("== (g) Language parity: numbers in the English source that a translation lacks ==")
+    def numbers_in(text):
+        """Canonical numbers. 1,440 / 1.440 / 1 440 are the same thousands form; 14,65 is a decimal comma."""
+        vals = set()
+        for tok in re.findall(r"\d+(?:[.,\u00a0\u202f]\d+)*", flat(text)):
+            t = tok.strip("., ")
+            if not t:
+                continue
+            if re.fullmatch(r"[1-9]\d{0,2}(?:[.,\u00a0\u202f]\d{3})+", t):
+                vals.add(float(re.sub(r"\D", "", t)))
+                continue
+            try:
+                vals.add(round(float(t.replace(",", ".").replace(" ", "")), 6))
+            except ValueError:
+                pass
+        # A share written as a decimal in one language and as a percent in another is the same number.
+        return vals
+
+    def covered(n, pool):
+        if n in pool:
+            return True
+        # decimal share vs percent: 0.017 and 1.7 are the same share
+        if 0 < n < 1 and round(n * 100, 6) in pool:
+            return True
+        if 1 < n < 100 and round(n / 100, 6) in pool:
+            return True
+        return False
+    parity_bad = 0
+    for lang in LANGS:
+        for pth in sorted((root / "data/teacher-sheets" / lang).glob("*.json")):
+            if wanted and pth.stem not in wanted:
+                continue
+            enp = root / "data/teacher-sheets/en" / pth.name
+            if not enp.exists():
+                continue
+            en_nums = numbers_in("\n".join(json_strings(json.loads(enp.read_text(encoding="utf-8")), [])))
+            tr_nums = numbers_in("\n".join(json_strings(json.loads(pth.read_text(encoding="utf-8")), [])))
+            # also accept the rendered translation PDFs/DOCX of this sheet and language
+            for c in by_sheet.get(pth.stem, []):
+                if c.lang == lang:
+                    tr_nums |= numbers_in(c.text)
+            missing_nums = sorted(n for n in en_nums if not covered(n, tr_nums) and (n >= 10 or n != int(n)))
+            if missing_nums:
+                parity_bad += 1
+                shown = ", ".join(f"{n:g}" for n in missing_nums[:12])
+                P(f"  PARITY {lang}/{pth.stem}: {len(missing_nums)} English number(s) not found: {shown}")
+    P(f"  translations with missing English numbers: {parity_bad}")
+    if parity_bad:
+        problems.append(f"language parity: {parity_bad} translation(s) missing numbers from the English source")
+
+    P("")
+    P(f"== Summary: {len(problems)} problem(s) ==")
+    for p in problems:
+        P(f"  - {p}")
+    if args.report:
+        P("Report mode: exit 0 regardless of findings.")
+    return "\n".join(out), problems
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    g = ap.add_mutually_exclusive_group()
+    g.add_argument("--report", action="store_true", help="never fail (exit 0)")
+    g.add_argument("--strict", action="store_true", help="exit 1 on any finding (default)")
+    ap.add_argument("--json", help="write the report text is not JSON; reserved")
+    ap.add_argument("--root", default=str(Path(__file__).resolve().parent.parent))
+    ap.add_argument("--sheet", action="append", default=[], help="limit to one sheet (repeatable)")
+    args = ap.parse_args()
+    if not args.report and not args.strict:
+        args.strict = True
+    if shutil.which("pdftotext") is None:
+        print("pdftotext (poppler-utils) is required", file=sys.stderr)
+        return 0 if args.report else 2
+    text, problems = run(Path(args.root).resolve(), args)
+    print(text)
+    if args.report:
+        return 0
+    return 1 if problems else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
