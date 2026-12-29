@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "In volo livellato, la spinta necessaria è uguale…",
+      "opts": [
+        "al peso",
+        "alla potenza",
+        "alla portanza",
+        "alla resistenza"
+      ],
+      "ok": 3,
+      "why": "Le forze orizzontali si equilibrano.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "Lungo la curva della spinta necessaria, la resistenza parassita cresce come…",
+      "opts": [
+        "1/V²",
+        "V²",
+        "√V",
+        "V³"
+      ],
+      "ok": 1,
+      "why": "Vale ½ρV²SC<sub>D0</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "A peso fisso, la resistenza indotta in volo livellato cambia con la velocità come…",
+      "opts": [
+        "una costante",
+        "V",
+        "V²",
+        "1/V²"
+      ],
+      "ok": 3,
+      "why": "Vale 2KW²/(ρV²S).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "Alla velocità di minima resistenza, le resistenze indotta e parassita sono…",
+      "opts": [
+        "nel rapporto di 1 a 3",
+        "uguali",
+        "nel rapporto di 3 a 1",
+        "nulle entrambe"
+      ],
+      "ok": 1,
+      "why": "È anche la condizione di (L/D)max.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "Alla velocità di minima potenza, la resistenza indotta è…",
+      "opts": [
+        "nulla",
+        "uguale alla resistenza parassita",
+        "tre volte la resistenza parassita",
+        "un terzo della resistenza parassita"
+      ],
+      "ok": 2,
+      "why": "Minimizzare la resistenza per la velocità sposta l’equilibrio verso velocità più basse.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "V<sub>mp</sub> è circa quale frazione di V<sub>md</sub>?",
+      "opts": [
+        "0.87",
+        "0.50",
+        "0.76",
+        "1.32"
+      ],
+      "ok": 2,
+      "why": "3^(−¼) = 0.760.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "A V<sub>mp</sub>, quale frazione di (L/D)max è L/D?",
+      "opts": [
+        "0.866",
+        "0.500",
+        "0.760",
+        "1.000"
+      ],
+      "ok": 0,
+      "why": "Vale √3/2 con una polare parabolica.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "Un velivolo ha 40 kN di resistenza a 100 m/s. La potenza necessaria è…",
+      "opts": [
+        "40 MW",
+        "4.0 MW",
+        "2.5 MW",
+        "0.4 MW"
+      ],
+      "ok": 1,
+      "why": "P = DV = 40 000 × 100 = 4 000 000 W.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "Se il peso scende all’81% alla stessa quota, V<sub>md</sub> diventa…",
+      "opts": [
+        "il 66% del valore precedente",
+        "l’81% del valore precedente",
+        "il 110% del valore precedente",
+        "il 90% del valore precedente"
+      ],
+      "ok": 3,
+      "why": "V<sub>md</sub> va come √W, e √0.81 = 0.90.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "Salire fin dove σ = 0.25 moltiplica la V<sub>md</sub> vera per…",
+      "opts": [
+        "4",
+        "1/2",
+        "1",
+        "2"
+      ],
+      "ok": 3,
+      "why": "La velocità vera a parità di C<sub>L</sub> va come 1/√σ.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "Con piccoli effetti di Mach, la resistenza minima a 10 km rispetto al livello del mare, a parità di peso, è…",
+      "opts": [
+        "la stessa",
+        "nulla",
+        "molto maggiore",
+        "molto minore"
+      ],
+      "ok": 0,
+      "why": "D<sub>min</sub> = W/(L/D)max non contiene la densità.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "La potenza minima necessaria in quota, rispetto al livello del mare a parità di peso, è…",
+      "opts": [
+        "la stessa",
+        "minore",
+        "maggiore",
+        "nulla"
+      ],
+      "ok": 2,
+      "why": "La resistenza è la stessa ma la velocità vera è più alta.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "La massima velocità in volo livellato si ha dove…",
+      "opts": [
+        "l’ala stalla",
+        "la spinta disponibile è uguale a quella necessaria",
+        "la resistenza è minima",
+        "la portanza è uguale alla resistenza"
+      ],
+      "ok": 1,
+      "why": "Oltre quella velocità la resistenza supera la spinta disponibile.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "Un primo modello di velivolo a elica considera quale grandezza costante con la velocità?",
+      "opts": [
+        "Il coefficiente di portanza",
+        "La resistenza",
+        "La potenza disponibile",
+        "La spinta disponibile"
+      ],
+      "ok": 2,
+      "why": "La spinta è allora P/V e cala quando la velocità aumenta.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "Un’elica fornisce 90 kW di potenza di spinta a 45 m/s. La sua spinta è…",
+      "opts": [
+        "20 000 N",
+        "4050 N",
+        "500 N",
+        "2000 N"
+      ],
+      "ok": 3,
+      "why": "T = P/V = 90 000/45 = 2000 N.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "Sul lato di bassa velocità della curva di resistenza (secondo regime), rallentare a spinta fissa fa sì che il velivolo…",
+      "opts": [
+        "perda tutta la resistenza indotta",
+        "rallenti ancora",
+        "salga stabilmente",
+        "torni alla velocità precedente"
+      ],
+      "ok": 1,
+      "why": "La resistenza aumenta quando la velocità cala, quindi l’errore di velocità cresce.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "Raddoppiare il coefficiente di resistenza a portanza nulla sposta V<sub>md</sub>…",
+      "opts": [
+        "verso una velocità più alta",
+        "da nessuna parte",
+        "verso una velocità più bassa",
+        "sopra V<sub>max</sub>"
+      ],
+      "ok": 2,
+      "why": "V<sub>md</sub> va come (K/C<sub>D0</sub>)^¼.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "I progetti a flusso laminare riducono la spinta necessaria soprattutto diminuendo…",
+      "opts": [
+        "C<sub>D0</sub>",
+        "C<sub>Lmax</sub>",
+        "al peso",
+        "la velocità del suono"
+      ],
+      "ok": 0,
+      "why": "Gli strati limite laminari hanno meno attrito.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "Un getto vola a V<sub>md</sub>. Con c costante, la sua portata di carburante è…",
+      "opts": [
+        "il minore possibile in volo livellato",
+        "nulla",
+        "indipendente dalla resistenza",
+        "il maggiore possibile in volo livellato"
+      ],
+      "ok": 0,
+      "why": "La portata di carburante è cT, e T = D è minima a V<sub>md</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Spinta e potenza necessarie",
+      "q": "Quale velocità conta di più per un velivolo a elica che deve restare in volo il più a lungo possibile?",
+      "opts": [
+        "V<sub>mp</sub>",
+        "La velocità di stallo",
+        "V<sub>md</sub>",
+        "V<sub>max</sub>"
+      ],
+      "ok": 0,
+      "why": "La portata di carburante di un velivolo a elica segue la potenza, minima a V<sub>mp</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Spinta necessaria",
+      "b": "Uguale alla resistenza in volo livellato."
+    },
+    {
+      "f": "Parte parassita della resistenza",
+      "b": "½ρV²SC<sub>D0</sub>, che cresce come V²."
+    },
+    {
+      "f": "Parte indotta della resistenza",
+      "b": "2KW²/(ρV²S), che cala come 1/V²."
+    },
+    {
+      "f": "Velocità di minima resistenza",
+      "b": "V<sub>md</sub> = √(2W/(ρS)) (K/C<sub>D0</sub>)^¼."
+    },
+    {
+      "f": "Velocità di minima potenza",
+      "b": "V<sub>mp</sub> = V<sub>md</sub>/3^¼ = 0.760V<sub>md</sub>."
+    },
+    {
+      "f": "L/D a V<sub>mp</sub>",
+      "b": "0.866 di (L/D)max."
+    },
+    {
+      "f": "Ripartizione della resistenza a V<sub>mp</sub>",
+      "b": "La resistenza indotta è tre volte quella parassita."
+    },
+    {
+      "f": "Potenza necessaria",
+      "b": "P<sub>R</sub> = T<sub>R</sub> V."
+    },
+    {
+      "f": "V<sub>md</sub> e il peso",
+      "b": "V<sub>md</sub> va come √W."
+    },
+    {
+      "f": "V<sub>md</sub> e la quota",
+      "b": "La V<sub>md</sub> vera va come 1/√σ."
+    },
+    {
+      "f": "Resistenza minima e quota",
+      "b": "Invariata a parità di peso, con piccoli effetti di Mach."
+    },
+    {
+      "f": "Potenza minima e quota",
+      "b": "Va come 1/√σ, quindi aumenta."
+    },
+    {
+      "f": "Modello semplice di un getto",
+      "b": "Spinta costante con la velocità, in calo con la densità."
+    },
+    {
+      "f": "Modello semplice di un’elica",
+      "b": "Potenza costante con la velocità, quindi T = P/V."
+    },
+    {
+      "f": "Massima velocità in volo livellato",
+      "b": "Dove la spinta disponibile è uguale a quella necessaria."
+    },
+    {
+      "f": "Secondo regime di volo",
+      "b": "Velocità inferiori a V<sub>md</sub>, dove rallentare aumenta la resistenza."
+    },
+    {
+      "f": "Stabilità di velocità",
+      "b": "Sopra V<sub>md</sub>, a spinta fissa, una piccola variazione di velocità tende a correggersi da sola."
+    },
+    {
+      "f": "V<sub>md</sub> dell’aereo di linea di esempio al livello del mare",
+      "b": "109.6 m/s."
+    },
+    {
+      "f": "V<sub>mp</sub> dell’aereo di linea di esempio al livello del mare",
+      "b": "83.3 m/s."
+    },
+    {
+      "f": "Il flusso laminare in questa unità",
+      "b": "Riduce C<sub>D0</sub>, quindi riduce la spinta necessaria."
+    }
+  ]
+}

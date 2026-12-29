@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "في صعود مستقر والدفع على امتداد المسار، sin γ يساوي…",
+      "opts": [
+        "⁦D/L⁩",
+        "⁦T/D⁩",
+        "⁦(T − D)/W⁩",
+        "⁦(L − W)/W⁩"
+      ],
+      "ok": 2,
+      "why": "يحمل الدفع الفائض جزء الوزن الواقع على امتداد المسار.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "طائرة لها ⁦T = 60 kN⁩ و⁦D = 40 kN⁩ و⁦W = 400 kN⁩. قيمة sin γ هي…",
+      "opts": [
+        "⁦0.10⁩",
+        "⁦0.50⁩",
+        "⁦0.15⁩",
+        "⁦0.05⁩"
+      ],
+      "ok": 3,
+      "why": "⁦(60 − 40)/400 = 0.05.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "عند سرعة حقيقية ثابتة، معدل الصعود هو…",
+      "opts": [
+        "الرفع الفائض مقسومًا على الوزن",
+        "السحب مضروبًا في السرعة",
+        "القدرة الفائضة مقسومة على الوزن",
+        "الدفع مقسومًا على السحب"
+      ],
+      "ok": 2,
+      "why": "⁦RC = (T − D)V/W.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "بقدرة فائضة ⁦2 MW⁩ ووزن ⁦250 kN⁩، معدل الصعود هو…",
+      "opts": [
+        "⁦125 m/s⁩",
+        "⁦0.8 m/s⁩",
+        "⁦8 m/s⁩",
+        "⁦50 m/s⁩"
+      ],
+      "ok": 2,
+      "why": "⁦2,000,000/250,000 = 8 m/s.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "في الصعود المستقر، يكون الرفع…",
+      "opts": [
+        "صفرًا",
+        "أكبر من الوزن بقليل",
+        "مساويًا للدفع",
+        "أقل من الوزن بقليل"
+      ],
+      "ok": 3,
+      "why": "⁦L = W cos γ⁩، والدفع يساعد على حمل الطائرة.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "أي سرعة تعطي أشد صعود انحدارًا؟",
+      "opts": [
+        "⁦V<sub>max</sub>⁩",
+        "⁦V<sub>x</sub>⁩",
+        "⁦V<sub>y</sub>⁩",
+        "V<sub>md</sub> لكل طائرة"
+      ],
+      "ok": 1,
+      "why": "V<sub>x</sub> هي سرعة أفضل زاوية.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "أي سرعة تبلغ ارتفاعًا معينًا في أقل زمن، مع إهمال تغيرات السرعة؟",
+      "opts": [
+        "⁦V<sub>x</sub>⁩",
+        "⁦V<sub>max</sub>⁩",
+        "⁦V<sub>y</sub>⁩",
+        "⁦V<sub>s</sub>⁩"
+      ],
+      "ok": 2,
+      "why": "تعطي V<sub>y</sub> أكبر معدل صعود.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "لتجاوز أشجار بعد نهاية المدرج مباشرة، يستهدف الطيار…",
+      "opts": [
+        "أفضل نسبة انزلاق",
+        "أفضل معدل صعود",
+        "أفضل زاوية صعود",
+        "أقل تدفق للوقود"
+      ],
+      "ok": 2,
+      "why": "المهم هو الارتفاع المكتسب لكل متر يُقطع فوق الأرض.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "وحدات القدرة النوعية الفائضة هي وحدات…",
+      "opts": [
+        "سرعة ⁦(m/s)⁩",
+        "قوة (N)",
+        "طاقة (J)",
+        "قدرة (W)"
+      ],
+      "ok": 0,
+      "why": "القدرة مقسومة على الوزن هي ⁦W/N = m/s⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "طائرة عند ⁦5000 m⁩ وبسرعة ⁦200 m/s⁩ ارتفاع طاقتها نحو…",
+      "opts": [
+        "⁦5010 m⁩",
+        "⁦7040 m⁩",
+        "⁦9080 m⁩",
+        "⁦5000 m⁩"
+      ],
+      "ok": 1,
+      "why": "⁦5000 + 200²/(2 × 9.81) = 7039 m.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "إذا استخدمت طائرة كل P<sub>s</sub> للتسارع في الطيران الأفقي، كان معدل صعودها…",
+      "opts": [
+        "سالبًا",
+        "صفرًا",
+        "مساويًا لـP<sub>s</sub>",
+        "نصف P<sub>s</sub>"
+      ],
+      "ok": 1,
+      "why": "يمكن تقسيم P<sub>s</sub> بين الصعود وزيادة السرعة.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "عند السقف المطلق، أكبر معدل صعود هو…",
+      "opts": [
+        "⁦0 m/s⁩",
+        "⁦0.5 m/s⁩",
+        "⁦5 m/s⁩",
+        "⁦2.5 m/s⁩"
+      ],
+      "ok": 0,
+      "why": "تكاد القدرة المتاحة تساوي أقل قدرة مطلوبة فقط.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "معدل الصعود الشائع استخدامه للسقف العملي هو…",
+      "opts": [
+        "⁦0.5 m/s⁩",
+        "⁦0 m/s⁩",
+        "⁦10 m/s⁩",
+        "⁦50 m/s⁩"
+      ],
+      "ok": 0,
+      "why": "أي نحو ⁦100 ft/min⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "لماذا يقل معدل الصعود مع الارتفاع؟",
+      "opts": [
+        "تنخفض القدرة المتاحة وترتفع القدرة المطلوبة",
+        "تصبح الجاذبية أقوى بكثير",
+        "تصبح الطائرة أثقل",
+        "لا تعود هناك حاجة إلى الرفع"
+      ],
+      "ok": 0,
+      "why": "كلا التغيرين يقلص القدرة الفائضة.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "صعود ⁦6000 m⁩ بمعدل متوسط ⁦12 m/s⁩ يستغرق نحو…",
+      "opts": [
+        "⁦5.0 min⁩",
+        "⁦72 min⁩",
+        "⁦12 min⁩",
+        "⁦8.3 min⁩"
+      ],
+      "ok": 3,
+      "why": "⁦6000/12 = 500 s = 8.33 min.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "معدل صعود ⁦5 m/s⁩ يساوي نحو…",
+      "opts": [
+        "⁦984 ft/min⁩",
+        "⁦98 ft/min⁩",
+        "⁦1640 ft/min⁩",
+        "⁦300 ft/min⁩"
+      ],
+      "ok": 0,
+      "why": "⁦5 × 196.85 = 984 ft/min.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "الوزن الإضافي عند السرعة والدفع نفسيهما يخفض معدل الصعود لأن…",
+      "opts": [
+        "تصغر مساحة الجناح",
+        "يصبح الهواء أخف",
+        "تعطي المحركات قدرة أقل",
+        "تتوزع القدرة الفائضة على وزن أكبر ويزداد السحب"
+      ],
+      "ok": 3,
+      "why": "كل من W في المقام والسحب المستحث يعمل ضده.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "عند ⁦γ = 5°⁩، أخذ ⁦L = W⁩ بدلًا من W cos γ يعطي خطأ في الرفع نحو…",
+      "opts": [
+        "⁦10%⁩",
+        "⁦25%⁩",
+        "⁦5%⁩",
+        "⁦0.4%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦cos 5° = 0.9962.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "تغيّر الرياح المعاكسة زاوية الصعود بالنسبة إلى الأرض فيصبح المسار…",
+      "opts": [
+        "أقل انحدارًا",
+        "أشد انحدارًا",
+        "صفرًا دائمًا",
+        "دون تغيير"
+      ],
+      "ok": 1,
+      "why": "معدل الصعود هو نفسه لكن السرعة الأرضية أقل.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الصعود",
+      "q": "طائرة نفاثة لها ⁦T/W = 0.25⁩ و⁦L/D = 12.5⁩. ميل صعودها sin γ نحو…",
+      "opts": [
+        "⁦0.25⁩",
+        "⁦0.17⁩",
+        "⁦0.33⁩",
+        "⁦0.02⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.25 − 1/12.5 = 0.17.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "توازن القوى في الصعود",
+      "b": "⁦T − D = W sin γ⁩ و⁦L = W cos γ⁩."
+    },
+    {
+      "f": "صيغة زاوية الصعود",
+      "b": "⁦sin γ = (T − D)/W.⁩"
+    },
+    {
+      "f": "صيغة معدل الصعود",
+      "b": "⁦RC = (T − D)V/W⁩ عند سرعة حقيقية ثابتة."
+    },
+    {
+      "f": "سرعة أفضل زاوية",
+      "b": "V<sub>x</sub>: أكبر دفع فائض."
+    },
+    {
+      "f": "سرعة أفضل معدل",
+      "b": "V<sub>y</sub>: أكبر قدرة فائضة."
+    },
+    {
+      "f": "صيغة القدرة النوعية الفائضة",
+      "b": "⁦P<sub>s</sub> = (T − D)V/W.⁩"
+    },
+    {
+      "f": "ارتفاع الطاقة",
+      "b": "⁦h<sub>E</sub> = h + V²/(2g).⁩"
+    },
+    {
+      "f": "فيمَ تُصرف P<sub>s</sub>",
+      "b": "الصعود وزيادة السرعة: ⁦dh/dt + (V/g) dV/dt⁩."
+    },
+    {
+      "f": "معدل الصعود عند السقف المطلق",
+      "b": "صفر."
+    },
+    {
+      "f": "معدل الصعود عند السقف العملي",
+      "b": "عادةً ⁦0.5 m/s⁩، أي ⁦100 ft/min⁩."
+    },
+    {
+      "f": "⁦1 m/s⁩ بوحدة ⁦ft/min⁩",
+      "b": "⁦196.85.⁩"
+    },
+    {
+      "f": "تقدير الصعود مع تعطل محرك",
+      "b": "⁦sin γ ≈ T/W − 1/(L/D).⁩"
+    },
+    {
+      "f": "الرفع أثناء الصعود",
+      "b": "أقل من الوزن بقليل."
+    },
+    {
+      "f": "الصعود والارتفاع",
+      "b": "تتقلص القدرة الفائضة كلما انخفضت الكثافة."
+    },
+    {
+      "f": "الصعود والوزن",
+      "b": "الوزن الأكبر يخفض زاوية الصعود ومعدله معًا."
+    },
+    {
+      "f": "رياح معاكسة أثناء الصعود",
+      "b": "مسار أشد انحدارًا فوق الأرض ومعدل الصعود نفسه."
+    },
+    {
+      "f": "زمن الصعود بمعدل ثابت",
+      "b": "الارتفاع المكتسب مقسومًا على معدل الصعود."
+    },
+    {
+      "f": "ميل الصعود",
+      "b": "الارتفاع المكتسب مقسومًا على المسافة الأفقية؛ tan γ."
+    },
+    {
+      "f": "صعود طائرة الركاب المثال عند مستوى سطح البحر",
+      "b": "⁦18.2 m/s⁩ عند ⁦130 m/s⁩ مع ⁦120 kN⁩."
+    },
+    {
+      "f": "متى يكفي ⁦L ≈ W⁩",
+      "b": "زوايا صعود صغيرة: خطأ دون ⁦0.4%⁩ عند 5°."
+    }
+  ]
+}

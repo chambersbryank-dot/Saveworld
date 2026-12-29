@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "¿Por qué no hay logaritmo en la ecuación de alcance de un avión de batería?",
+      "opts": [
+        "Su velocidad se mantiene constante en vuelo",
+        "Su ala no genera resistencia inducida",
+        "Su batería pierde toda su masa",
+        "Su masa se mantiene constante en vuelo"
+      ],
+      "ok": 3,
+      "why": "No se quema combustible, así que el empuje requerido no baja.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "El alcance de crucero con batería es proporcional a…",
+      "opts": [
+        "e<sub>b</sub> η (L/D)(m<sub>b</sub>/m)",
+        "V/c",
+        "ln(m/m<sub>b</sub>)",
+        "e<sub>b</sub>/(η(L/D))"
+      ],
+      "ok": 0,
+      "why": "La energía de la batería por la eficiencia, dividida por la resistencia.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "¿Cuántos julios por kilogramo contiene una batería de 200 Wh/kg?",
+      "opts": [
+        "200 000",
+        "720 000",
+        "3600",
+        "55.6"
+      ],
+      "ok": 1,
+      "why": "200 × 3600 = 720 000 J/kg.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "Subir la energía específica de la batería de 250 a 500 Wh/kg, con lo demás fijo, multiplica el alcance por…",
+      "opts": [
+        "4",
+        "√2",
+        "1.25",
+        "2"
+      ],
+      "ok": 3,
+      "why": "R es proporcional a e<sub>b</sub>.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "Con e<sub>b</sub> η/g = 70 km, L/D = 15 y m<sub>b</sub>/m = 0.30, el alcance es…",
+      "opts": [
+        "3500 km",
+        "21 km",
+        "315 km",
+        "1050 km"
+      ],
+      "ok": 2,
+      "why": "70 × 15 × 0.30 = 315 km.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "El combustible de aviación contiene unos 43 MJ/kg. En Wh/kg son unos…",
+      "opts": [
+        "154 800",
+        "1190",
+        "11 900",
+        "43 000"
+      ],
+      "ok": 2,
+      "why": "43 000 000/3600 = 11 944 Wh/kg.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "Por kilogramo, ¿cuántas veces la energía de una batería de 250 Wh/kg contiene el combustible de aviación?",
+      "opts": [
+        "5",
+        "480",
+        "12",
+        "48"
+      ],
+      "ok": 3,
+      "why": "11 944/250 = 47.8.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "¿Por qué la diferencia de energía útil entre el combustible y las baterías es menor que 48 veces?",
+      "opts": [
+        "La propulsión eléctrica es más eficiente que un reactor",
+        "Los aviones eléctricos no tienen resistencia",
+        "Las baterías se aligeran al descargarse",
+        "El combustible de aviación no puede quemarse por completo en vuelo"
+      ],
+      "ok": 0,
+      "why": "De cada julio de la batería, una parte mayor se convierte en potencia de empuje.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "Quemar 1 kg de combustible de aviación produce unos 3.16 kg de CO₂. ¿Por qué más de 1 kg?",
+      "opts": [
+        "El oxígeno del aire se une al carbono",
+        "El combustible pesa más al calentarse",
+        "El agua se cuenta como parte del CO₂",
+        "El motor añade nitrógeno al combustible"
+      ],
+      "ok": 0,
+      "why": "Cada átomo de carbono toma dos átomos de oxígeno del aire.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "Un avión ahorra 800 kg de combustible en un vuelo. El CO₂ evitado en el motor es de unos…",
+      "opts": [
+        "250 kg",
+        "5100 kg",
+        "2500 kg",
+        "800 kg"
+      ],
+      "ok": 2,
+      "why": "3.16 × 800 = 2528 kg.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "¿Qué término de Breguet busca mejorar sobre todo la investigación de motores híbridos-eléctricos?",
+      "opts": [
+        "El peso de la carga de pago",
+        "El consumo específico c",
+        "La altitud de crucero",
+        "La envergadura del ala"
+      ],
+      "ok": 1,
+      "why": "El proyecto HyTEC de la NASA busca quemar hasta un 10 % menos de combustible.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "En el motor, quemar combustible sostenible de aviación produce…",
+      "opts": [
+        "diez veces más CO₂",
+        "solo oxígeno",
+        "nada de CO₂",
+        "aproximadamente el mismo CO₂ que el combustible convencional"
+      ],
+      "ok": 3,
+      "why": "El ahorro llega a lo largo del ciclo de vida, según de dónde vino el carbono.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "Cuánto CO₂ de ciclo de vida ahorra un combustible sostenible de aviación depende sobre todo…",
+      "opts": [
+        "de la materia prima y de cómo se fabrica el combustible",
+        "del color del combustible",
+        "del número de pasajeros",
+        "del ángulo de alabeo en los virajes"
+      ],
+      "ok": 0,
+      "why": "Cultivar, recoger y procesar la materia prima: todo cuenta.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "Un avión de batería aterriza con…",
+      "opts": [
+        "la mitad de su masa al despegue",
+        "la misma masa que al despegue",
+        "más que su masa al despegue",
+        "su masa en vacío"
+      ],
+      "ok": 1,
+      "why": "Por eso su velocidad de aterrizaje y su tren deben ser adecuados para la masa completa.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "¿Qué avión se adapta mejor a las baterías actuales?",
+      "opts": [
+        "Un carguero pesado de largo alcance",
+        "Un avión pequeño en trayectos cortos",
+        "Un avión comercial grande cruzando un océano",
+        "Un transporte supersónico"
+      ],
+      "ok": 1,
+      "why": "El alcance está limitado por la masa de la batería.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "No se puede aumentar sin límite la fracción de masa de batería porque…",
+      "opts": [
+        "la polar de resistencia no tiene máximo",
+        "la gravedad depende de la batería",
+        "la estructura, la carga de pago y los sistemas también necesitan masa",
+        "las baterías dejan de retener carga al apilarlas"
+      ],
+      "ok": 2,
+      "why": "m<sub>b</sub>/m tiene que dejar sitio para todo lo demás.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "¿Qué dos cambios mejoran ambos el término L/D?",
+      "opts": [
+        "Flujo laminar y mayor envergadura",
+        "Un asiento más ligero y un motor híbrido",
+        "Un rodaje más corto y un descenso más empinado",
+        "Un combustible nuevo y una carga de pago menor"
+      ],
+      "ok": 0,
+      "why": "El flujo laminar reduce C<sub>D0</sub>, y la envergadura reduce K.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "La NASA nombra tres vías principales para hacer sostenible la aviación: aviones eficientes, combustible sostenible y…",
+      "opts": [
+        "solo pistas más largas",
+        "aviones más pesados",
+        "las operaciones y la infraestructura",
+        "aviones comerciales más rápidos"
+      ],
+      "ok": 2,
+      "why": "Incluye usar menos energía en tierra y elegir mejores trayectorias de vuelo.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "Un avión eléctrico necesita 300 MJ de energía de empuje y η = 0.75. La batería debe suministrar…",
+      "opts": [
+        "75 MJ",
+        "400 MJ",
+        "300 MJ",
+        "225 MJ"
+      ],
+      "ok": 1,
+      "why": "300/0.75 = 400 MJ.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones de aviones eléctricos, híbridos y de combustible sostenible",
+      "q": "Reducir la resistencia ayuda a un avión de batería igual que a un reactor porque en ambos el alcance es proporcional…",
+      "opts": [
+        "al logaritmo de la masa",
+        "a la velocidad del sonido",
+        "al flujo de combustible",
+        "L/D"
+      ],
+      "ok": 3,
+      "why": "Las dos ecuaciones contienen L/D elevada a la primera potencia.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fórmula del alcance con batería",
+      "b": "R = (e<sub>b</sub> η/g)(L/D)(m<sub>b</sub>/m)."
+    },
+    {
+      "f": "Por qué no hay logaritmo con baterías",
+      "b": "La masa del avión no cambia."
+    },
+    {
+      "f": "De Wh a J",
+      "b": "1 Wh = 3600 J."
+    },
+    {
+      "f": "Energía específica del combustible de aviación",
+      "b": "Unos 43 MJ/kg, o 11 900 Wh/kg."
+    },
+    {
+      "f": "Energía específica de la batería de ejemplo",
+      "b": "250 Wh/kg, o 0.9 MJ/kg."
+    },
+    {
+      "f": "Diferencia bruta de energía, combustible frente a batería",
+      "b": "Unas 48 veces con 250 Wh/kg."
+    },
+    {
+      "f": "Lo que reduce la diferencia de energía",
+      "b": "La mayor eficiencia de la propulsión eléctrica."
+    },
+    {
+      "f": "CO₂ del combustible de aviación",
+      "b": "Unos 3.16 kg por cada kilogramo quemado."
+    },
+    {
+      "f": "Fracción de masa de batería",
+      "b": "m<sub>b</sub>/m: masa de la batería dividida por la masa total."
+    },
+    {
+      "f": "Masa al aterrizar de un avión de batería",
+      "b": "La misma que su masa al despegue."
+    },
+    {
+      "f": "Lo que buscan mejorar los motores híbridos",
+      "b": "El consumo específico c."
+    },
+    {
+      "f": "Lo que buscan mejorar las alas de flujo laminar",
+      "b": "C<sub>D0</sub>, y por tanto L/D."
+    },
+    {
+      "f": "Lo que buscan mejorar las alas arriostradas",
+      "b": "K, gracias a una envergadura mayor, y por tanto L/D."
+    },
+    {
+      "f": "Lo que mejora una estructura más ligera",
+      "b": "La razón de pesos, o la fracción de masa de batería."
+    },
+    {
+      "f": "El SAF en el motor",
+      "b": "Produce aproximadamente el mismo CO₂ que el combustible convencional."
+    },
+    {
+      "f": "Dónde ahorra CO₂ el SAF",
+      "b": "A lo largo del ciclo de vida de su carbono."
+    },
+    {
+      "f": "Materia prima",
+      "b": "El material del que se hace un combustible."
+    },
+    {
+      "f": "Estela de condensación",
+      "b": "Una nube de cristales de hielo detrás de un avión; algunas atrapan calor."
+    },
+    {
+      "f": "Las tres vías de la NASA hacia una aviación sostenible",
+      "b": "Aviones eficientes, combustible sostenible, operaciones e infraestructura."
+    },
+    {
+      "f": "Término común a las dos ecuaciones de alcance",
+      "b": "L/D."
+    }
+  ]
+}

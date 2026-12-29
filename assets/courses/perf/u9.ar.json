@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "في انعطاف أفقي متناسق، يساوي معامل الحمل…",
+      "opts": [
+        "⁦tan φ⁩",
+        "⁦1/cos φ⁩",
+        "⁦cos φ⁩",
+        "⁦1/sin φ⁩"
+      ],
+      "ok": 1,
+      "why": "يجب أن يبقى الجزء الرأسي من الرفع مساويًا للوزن.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "انعطاف أفقي بزاوية ميل ⁦45°⁩ معامل حمله نحو…",
+      "opts": [
+        "⁦2.00⁩",
+        "⁦1.41⁩",
+        "⁦1.15⁩",
+        "⁦0.71⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1/cos 45° = 1.414.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "ما القوة التي تجعل الطائرة تنعطف؟",
+      "opts": [
+        "وزن الجناح الخارجي",
+        "القوة على دفة الاتجاه",
+        "دفع محرك واحد",
+        "الجزء الأفقي من الرفع"
+      ],
+      "ok": 3,
+      "why": "يتجه L sin φ نحو مركز الانعطاف.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "نصف قطر الانعطاف الأفقي المتناسق هو…",
+      "opts": [
+        "⁦V²/(g tan φ)⁩",
+        "⁦V² g tan φ⁩",
+        "⁦g tan φ/V²⁩",
+        "⁦V/(g tan φ)⁩"
+      ],
+      "ok": 0,
+      "why": "ينتج ذلك من ⁦L sin φ = mV²/R⁩ و⁦L cos φ = mg⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "عند زاوية الميل نفسها، مضاعفة السرعة تضرب نصف قطر الانعطاف في…",
+      "opts": [
+        "⁦1/2⁩",
+        "⁦2⁩",
+        "⁦4⁩",
+        "⁦1⁩"
+      ],
+      "ok": 2,
+      "why": "يتناسب R مع V².",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "عند زاوية الميل نفسها، مضاعفة السرعة تضرب معدل الانعطاف في…",
+      "opts": [
+        "⁦1⁩",
+        "⁦2⁩",
+        "⁦1/2⁩",
+        "⁦4⁩"
+      ],
+      "ok": 2,
+      "why": "⁦ω = g tan φ/V.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "نصف قطر الانعطاف عند ⁦100 m/s⁩ وزاوية ميل ⁦45°⁩ نحو…",
+      "opts": [
+        "⁦1020 m⁩",
+        "⁦510 m⁩",
+        "⁦2040 m⁩",
+        "⁦102 m⁩"
+      ],
+      "ok": 0,
+      "why": "⁦100²/(9.81 × 1) = 1019 m.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "طائرتان تنعطفان بالسرعة نفسها وزاوية الميل نفسها. الأثقل لها…",
+      "opts": [
+        "نصف قطر أصغر بكثير",
+        "لا معامل حمل",
+        "نصف قطر الانعطاف نفسه",
+        "ضعف نصف قطر الانعطاف"
+      ],
+      "ok": 2,
+      "why": "تُختصر الكتلة في ⁦R = V²/(g tan φ)⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "عند ⁦n = 2.25⁩، تزيد سرعة الانهيار على قيمتها في الطيران الأفقي بنسبة…",
+      "opts": [
+        "⁦125%⁩",
+        "⁦0%⁩",
+        "⁦22.5%⁩",
+        "⁦50%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦√2.25 = 1.50.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "الرفع الإضافي في الانعطاف الأفقي يزيد أيضًا…",
+      "opts": [
+        "السحب المستحث",
+        "سرعة الصوت",
+        "وزن الطائرة",
+        "مساحة الجناح"
+      ],
+      "ok": 0,
+      "why": "يتناسب السحب المستحث مع n² عند سرعة معينة، فيحتاج الانعطاف إلى دفع أكبر.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "تُعطى سرعة المناورة بالصيغة…",
+      "opts": [
+        "⁦V<sub>s</sub> n<sub>limit</sub>⁩",
+        "⁦1.3V<sub>s</sub>⁩",
+        "⁦V<sub>s</sub>√n<sub>limit</sub>⁩",
+        "⁦V<sub>s</sub>/√n<sub>limit</sub>⁩"
+      ],
+      "ok": 2,
+      "why": "هي النقطة التي يلتقي فيها منحنى الانهيار بمعامل الحمل الحدي.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "مع ⁦V<sub>s</sub> = 40 m/s⁩ و⁦n<sub>limit</sub> = 3.8⁩، تكون V<sub>A</sub> نحو…",
+      "opts": [
+        "⁦152 m/s⁩",
+        "⁦21 m/s⁩",
+        "⁦52 m/s⁩",
+        "⁦78 m/s⁩"
+      ],
+      "ok": 3,
+      "why": "⁦40 × √3.8 = 78.0 m/s.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "عندما تكون الطائرة أخف، تكون سرعة مناورتها…",
+      "opts": [
+        "أعلى",
+        "نفسها",
+        "أقل",
+        "مساوية لسرعة الانقضاض"
+      ],
+      "ok": 2,
+      "why": "تتناسب V<sub>s</sub> مع √W، وتتبعها V<sub>A</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "دون V<sub>A</sub>، وفي هواء هادئ، يجعل سحب كامل واحد الجناحَ…",
+      "opts": [
+        "ينهار قبل بلوغ الحمل الحدي",
+        "ينكسر عند جذره",
+        "يفقد سحبه المستحث",
+        "يبلغ سرعة الانقضاض"
+      ],
+      "ok": 0,
+      "why": "لا تشمل V<sub>A</sub> حركات التحكم الكاملة المتكررة أو المجتمعة.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "في مخطط V-n، الحد الأيسر المنحني هو…",
+      "opts": [
+        "معامل الحمل الحدي",
+        "سرعة الانقضاض",
+        "خط الهبّة",
+        "حد الانهيار"
+      ],
+      "ok": 3,
+      "why": "وهو ⁦n = (V/V<sub>s</sub>)²⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "في مخطط V-n، الحد العلوي المستقيم هو…",
+      "opts": [
+        "أعلى سرعة",
+        "أدنى سرعة",
+        "السقف النهائي",
+        "معامل الحمل الحدي الموجب"
+      ],
+      "ok": 3,
+      "why": "تحدده متانة الهيكل.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "تطير طائرة بضعف سرعة انهيارها في الطيران الأفقي. أكبر معامل حمل يمكن أن يولده الجناح هو…",
+      "opts": [
+        "⁦2⁩",
+        "⁦4⁩",
+        "⁦1.41⁩",
+        "⁦8⁩"
+      ],
+      "ok": 1,
+      "why": "⁦n = (V/V<sub>s</sub>)² = 4.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "الهبّة التي تحرك الهواء فجأة إلى الأعلى عند الجناح، أول ما تفعله أنها…",
+      "opts": [
+        "تخفض زاوية الهجوم والحمل",
+        "ترفع زاوية الهجوم والحمل",
+        "تزيد الوزن",
+        "توقف المحركات"
+      ],
+      "ok": 1,
+      "why": "تضيف خطوط الهبّات هذا الحمل إلى مخطط V-n.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "لانعطاف أفقي بسرعة ⁦60 m/s⁩ مع ⁦tan φ = 0.50⁩، معدل الانعطاف نحو…",
+      "opts": [
+        "⁦4.7°/s⁩",
+        "⁦9.4°/s⁩",
+        "⁦0.08°/s⁩",
+        "⁦3.0°/s⁩"
+      ],
+      "ok": 0,
+      "why": "⁦ω = 9.81 × 0.50/60 = 0.0818 rad/s = 4.68°/s.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الطيران في الانعطاف ومخطط V-n",
+      "q": "عند أسفل سحب دائري إلى الأعلى مع ⁦V²/(gR) = 1.5⁩، معامل الحمل هو…",
+      "opts": [
+        "⁦1.5⁩",
+        "⁦2.5⁩",
+        "⁦3.0⁩",
+        "⁦0.5⁩"
+      ],
+      "ok": 1,
+      "why": "⁦n = 1 + V²/(gR).⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "تعريف معامل الحمل",
+      "b": "⁦n = L/W.⁩"
+    },
+    {
+      "f": "معامل الحمل في انعطاف أفقي",
+      "b": "⁦n = 1/cos φ.⁩"
+    },
+    {
+      "f": "صيغة نصف قطر الانعطاف",
+      "b": "⁦R = V²/(g tan φ).⁩"
+    },
+    {
+      "f": "نصف قطر الانعطاف من n",
+      "b": "⁦R = V²/(g√(n² − 1)).⁩"
+    },
+    {
+      "f": "صيغة معدل الانعطاف",
+      "b": "⁦ω = V/R = g tan φ/V⁩، بوحدة ⁦rad/s⁩."
+    },
+    {
+      "f": "سرعة الانهيار تحت الحمل",
+      "b": "⁦V<sub>s</sub>√n.⁩"
+    },
+    {
+      "f": "معامل الحمل عند زاوية ميل ⁦60°⁩",
+      "b": "⁦2.⁩"
+    },
+    {
+      "f": "معامل الحمل عند زاوية ميل ⁦30°⁩",
+      "b": "⁦1.155.⁩"
+    },
+    {
+      "f": "صيغة سرعة المناورة",
+      "b": "⁦V<sub>A</sub> = V<sub>s</sub>√n<sub>limit</sub>.⁩"
+    },
+    {
+      "f": "V<sub>A</sub> والوزن",
+      "b": "تنخفض مع √W."
+    },
+    {
+      "f": "ما لا تشمله V<sub>A</sub>",
+      "b": "حركات التحكم الكاملة المتكررة أو المجتمعة."
+    },
+    {
+      "f": "منحنى الانهيار في مخطط V-n",
+      "b": "⁦n = (V/V<sub>s</sub>)².⁩"
+    },
+    {
+      "f": "الحافة اليمنى لمخطط V-n",
+      "b": "سرعة الانقضاض."
+    },
+    {
+      "f": "خطوط الهبّات",
+      "b": "معامل حمل إضافي من حركة رأسية مفاجئة للهواء."
+    },
+    {
+      "f": "معامل الحمل عند أسفل السحب إلى الأعلى",
+      "b": "⁦n = 1 + V²/(gR).⁩"
+    },
+    {
+      "f": "انعطاف بالمعدل القياسي",
+      "b": "3° في الثانية: دائرة كاملة في 2 دقيقة."
+    },
+    {
+      "f": "الكتلة ونصف قطر الانعطاف",
+      "b": "لا تأثير لها عند السرعة وزاوية الميل نفسيهما."
+    },
+    {
+      "f": "السحب في الانعطاف",
+      "b": "يزداد السحب المستحث مع n² عند سرعة معينة."
+    },
+    {
+      "f": "انعطاف متناسق",
+      "b": "بلا انزلاق جانبي: القوة التي يشعر بها الركاب تتجه مباشرة إلى الأسفل عبر المقعد."
+    },
+    {
+      "f": "معامل الحمل الحدي",
+      "b": "أكبر معامل حمل متوقع في الخدمة."
+    }
+  ]
+}

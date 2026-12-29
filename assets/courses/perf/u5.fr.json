@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "En plané stabilisé sans poussée, quelle force équilibre la traînée le long de la trajectoire ?",
+      "opts": [
+        "Une composante de la portance",
+        "Une composante du poids",
+        "L’inertie de l’air",
+        "Une poussée venant des ailes"
+      ],
+      "ok": 1,
+      "why": "D = W sin γ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "En plané stabilisé, tan γ égale…",
+      "opts": [
+        "D/L",
+        "W/L",
+        "L/D",
+        "L/W"
+      ],
+      "ok": 0,
+      "why": "Divisez D = W sin γ par L = W cos γ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "Un planeur de L/D = 25 part de 800 m en air calme. Il parcourt environ…",
+      "opts": [
+        "25 km",
+        "20 km",
+        "32 km",
+        "3.2 km"
+      ],
+      "ok": 1,
+      "why": "800 × 25 = 20 000 m.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "En air calme, la plus grande distance de plané se vole à…",
+      "opts": [
+        "V<sub>mp</sub>",
+        "la vitesse de décrochage",
+        "V<sub>md</sub>",
+        "V<sub>max</sub>"
+      ],
+      "ok": 2,
+      "why": "V<sub>md</sub> est la vitesse de (L/D)max.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "Sans courants ascendants, le plus long temps en l’air s’obtient à…",
+      "opts": [
+        "V<sub>A</sub>",
+        "V<sub>mp</sub>",
+        "V<sub>md</sub>",
+        "V<sub>max</sub>"
+      ],
+      "ok": 1,
+      "why": "Le taux de chute est la puissance nécessaire divisée par le poids : il est donc minimal à V<sub>mp</sub>.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "Un planeur de performance vole à 36 m/s avec L/D = 45. Son taux de chute est d’environ…",
+      "opts": [
+        "1.62 m/s",
+        "1.25 m/s",
+        "0.80 m/s",
+        "0.45 m/s"
+      ],
+      "ok": 2,
+      "why": "36/45 = 0.80 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "Un angle de plané de 2.0° correspond à une L/D d’environ…",
+      "opts": [
+        "29",
+        "2",
+        "50",
+        "14"
+      ],
+      "ok": 0,
+      "why": "1/tan 2.0° = 28.6.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "Ajouter du ballast d’eau à un planeur change sa meilleure finesse…",
+      "opts": [
+        "jusqu’à zéro",
+        "presque pas",
+        "d’un facteur 2",
+        "en proportion du poids"
+      ],
+      "ok": 1,
+      "why": "(L/D)max dépend de la polaire de traînée, pas du poids.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "Un planeur 44 % plus lourd a une vitesse de meilleure finesse…",
+      "opts": [
+        "20 % plus élevée",
+        "44 % plus élevée",
+        "20 % plus faible",
+        "la même"
+      ],
+      "ok": 0,
+      "why": "√1.44 = 1.20.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "Pourquoi les planeurs de compétition emportent-ils du ballast d’eau les jours de fortes ascendances ?",
+      "opts": [
+        "Pour planer avec une bien meilleure finesse",
+        "Pour descendre plus lentement",
+        "Pour planer avec la même finesse, mais plus vite",
+        "Pour abaisser la vitesse de décrochage"
+      ],
+      "ok": 2,
+      "why": "Le prix est un taux de chute plus élevé, que de fortes ascendances peuvent compenser.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "Par vent de face, la meilleure vitesse pour la distance sol est…",
+      "opts": [
+        "la vitesse de décrochage",
+        "plus lente que V<sub>mp</sub>",
+        "plus rapide que V<sub>md</sub>",
+        "exactement V<sub>md</sub>"
+      ],
+      "ok": 2,
+      "why": "Voler plus vite réduit le temps pendant lequel le vent repousse l’avion.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "Tirer le nez vers le haut au-dessous de la vitesse de meilleure finesse rend le plané…",
+      "opts": [
+        "horizontal",
+        "inchangé",
+        "plus plat",
+        "plus raide"
+      ],
+      "ok": 3,
+      "why": "La traînée induite augmente, donc L/D diminue.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "À poids et L/D égaux, le taux de chute à une altitude plus élevée est…",
+      "opts": [
+        "plus faible, car l’air est moins dense",
+        "nul au-dessus de 11 km",
+        "le même à toute altitude",
+        "plus élevé, car la vitesse vraie est plus élevée"
+      ],
+      "ok": 3,
+      "why": "w ≈ V/(L/D), et la vitesse vraie varie comme 1/√σ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "Un planeur descend de 1.0 m/s en air calme et vole dans de l’air qui monte à 1.5 m/s. Il…",
+      "opts": [
+        "reste à la même hauteur",
+        "descend à 0.5 m/s",
+        "monte à 0.5 m/s",
+        "monte à 2.5 m/s"
+      ],
+      "ok": 2,
+      "why": "Son mouvement par rapport au sol s’ajoute à celui de l’air : 1.5 − 1.0 = 0.5.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "Un avion motorisé de (L/D)max = 17 est à 10 km. En air calme, il pourrait planer au plus environ…",
+      "opts": [
+        "58 km",
+        "170 km",
+        "1700 km",
+        "17 km"
+      ],
+      "ok": 1,
+      "why": "10 × 17 = 170 km.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "En air calme, la meilleure finesse se lit sur un graphique du taux de chute en fonction de la vitesse…",
+      "opts": [
+        "en mesurant l’aire sous la courbe",
+        "en cherchant le plus faible taux de chute",
+        "en cherchant la plus grande vitesse",
+        "en traçant une tangente depuis l’origine"
+      ],
+      "ok": 3,
+      "why": "La tangente donne le plus petit w/V, donc la plus grande L/D.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "Les frères Wright trouvaient un angle de plané en volant parallèlement à une dune, car alors…",
+      "opts": [
+        "la vitesse air égale le vent",
+        "la portance égale la poussée",
+        "la traînée devient nulle",
+        "l’angle de plané égale la pente"
+      ],
+      "ok": 3,
+      "why": "La NASA décrit cette méthode pour leurs planeurs de 1900 à 1902.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "Un vent arrière rend la trajectoire de plané par rapport au sol…",
+      "opts": [
+        "plus plat",
+        "inchangé",
+        "verticale",
+        "plus raide"
+      ],
+      "ok": 0,
+      "why": "On parcourt plus de sol dans le même temps.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "Un planeur pesant 4000 N a 100 N de traînée en plané stabilisé. Sa L/D est d’environ…",
+      "opts": [
+        "40",
+        "400",
+        "100",
+        "4"
+      ],
+      "ok": 0,
+      "why": "Pour de petits angles L ≈ W, donc 4000/100 = 40.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Le vol plané",
+      "q": "Quel changement de conception réduit le plus directement le taux de chute minimal ?",
+      "opts": [
+        "Une envergure plus courte",
+        "Un poids plus élevé",
+        "Un C<sub>D0</sub> plus grand",
+        "Une charge alaire plus faible"
+      ],
+      "ok": 3,
+      "why": "Le taux de chute varie comme √(W/S) pour une même polaire de traînée.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Équilibre des forces en plané",
+      "b": "D = W sin γ et L = W cos γ."
+    },
+    {
+      "f": "Formule de l’angle de plané",
+      "b": "tan γ = 1/(L/D)."
+    },
+    {
+      "f": "Distance de plané en air calme",
+      "b": "d = h(L/D)."
+    },
+    {
+      "f": "Formule du taux de chute",
+      "b": "w ≈ V/(L/D), pour de petits angles."
+    },
+    {
+      "f": "Vitesse du plané le plus long en distance",
+      "b": "V<sub>md</sub>."
+    },
+    {
+      "f": "Vitesse du plané le plus long en durée",
+      "b": "V<sub>mp</sub>."
+    },
+    {
+      "f": "Poids et meilleure finesse",
+      "b": "Aucun changement ; seule la vitesse augmente, comme √W."
+    },
+    {
+      "f": "Vent de face et plané",
+      "b": "Distance sol plus courte ; volez un peu plus vite que V<sub>md</sub>."
+    },
+    {
+      "f": "Vent arrière et plané",
+      "b": "Distance sol plus longue."
+    },
+    {
+      "f": "Allonger un plané en tirant sur le manche",
+      "b": "Ne marche pas au-dessous de la vitesse de meilleure finesse ; la trajectoire devient plus raide."
+    },
+    {
+      "f": "Angle de plané à L/D = 40",
+      "b": "1.43°."
+    },
+    {
+      "f": "Angle de plané à L/D = 10",
+      "b": "5.71°."
+    },
+    {
+      "f": "Pourquoi emporter du ballast d’eau",
+      "b": "Même finesse à une vitesse plus élevée."
+    },
+    {
+      "f": "Le prix du ballast d’eau",
+      "b": "Un taux de chute et une vitesse de décrochage plus élevés."
+    },
+    {
+      "f": "Charge alaire",
+      "b": "Poids divisé par la surface alaire, W/S."
+    },
+    {
+      "f": "Tangente sur une courbe de taux de chute",
+      "b": "Une tangente menée depuis l’origine touche la courbe à la vitesse de meilleure finesse."
+    },
+    {
+      "f": "Planeur dans de l’air ascendant",
+      "b": "Taux de montée = vitesse ascendante de l’air − taux de chute."
+    },
+    {
+      "f": "Prévoir un plané moteur arrêté",
+      "b": "Prendre la vitesse de meilleure finesse et garder une marge pour les virages et le vent."
+    },
+    {
+      "f": "Plané de l’avion de ligne d’exemple depuis 10 km",
+      "b": "166.7 km en air calme."
+    },
+    {
+      "f": "C<sub>L</sub> de chute minimale",
+      "b": "√(3C<sub>D0</sub>/K), si l’aile peut l’atteindre."
+    }
+  ]
+}

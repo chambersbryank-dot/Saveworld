@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "En montée stabilisée, avec la poussée dans l’axe de la trajectoire, sin γ égale…",
+      "opts": [
+        "D/L",
+        "T/D",
+        "(T − D)/W",
+        "(L − W)/W"
+      ],
+      "ok": 2,
+      "why": "L’excédent de poussée porte la partie du poids dirigée le long de la trajectoire.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "Un avion a T = 60 kN, D = 40 kN et W = 400 kN. sin γ vaut…",
+      "opts": [
+        "0.10",
+        "0.50",
+        "0.15",
+        "0.05"
+      ],
+      "ok": 3,
+      "why": "(60 − 40)/400 = 0.05.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "À vitesse vraie constante, le taux de montée est…",
+      "opts": [
+        "l’excédent de portance divisé par le poids",
+        "la traînée multipliée par la vitesse",
+        "l’excédent de puissance divisé par le poids",
+        "la poussée divisée par la traînée"
+      ],
+      "ok": 2,
+      "why": "RC = (T − D)V/W.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "Avec 2 MW d’excédent de puissance et un poids de 250 kN, le taux de montée est…",
+      "opts": [
+        "125 m/s",
+        "0.8 m/s",
+        "8 m/s",
+        "50 m/s"
+      ],
+      "ok": 2,
+      "why": "2 000 000/250 000 = 8 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "En montée stabilisée, la portance est…",
+      "opts": [
+        "nulle",
+        "un peu supérieure au poids",
+        "égale à la poussée",
+        "un peu inférieure au poids"
+      ],
+      "ok": 3,
+      "why": "L = W cos γ, et la poussée aide à soutenir l’avion.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "Quelle vitesse donne la montée la plus raide ?",
+      "opts": [
+        "V<sub>max</sub>",
+        "V<sub>x</sub>",
+        "V<sub>y</sub>",
+        "V<sub>md</sub> pour tout avion"
+      ],
+      "ok": 1,
+      "why": "V<sub>x</sub> est la vitesse de meilleur angle.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "Quelle vitesse mène à une altitude donnée en un minimum de temps, sans compter les changements de vitesse ?",
+      "opts": [
+        "V<sub>x</sub>",
+        "V<sub>max</sub>",
+        "V<sub>y</sub>",
+        "V<sub>s</sub>"
+      ],
+      "ok": 2,
+      "why": "V<sub>y</sub> donne le plus grand taux de montée.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "Pour franchir des arbres juste après le bout de la piste, le pilote cherche…",
+      "opts": [
+        "la meilleure finesse de plané",
+        "le meilleur taux de montée",
+        "le meilleur angle de montée",
+        "le plus faible débit de carburant"
+      ],
+      "ok": 2,
+      "why": "Ce qui compte est la hauteur gagnée par mètre de sol parcouru.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "La puissance spécifique excédentaire a la même unité qu’une…",
+      "opts": [
+        "vitesse (m/s)",
+        "force (N)",
+        "énergie (J)",
+        "puissance (W)"
+      ],
+      "ok": 0,
+      "why": "Puissance divisée par poids : W/N = m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "Un avion à 5000 m et 200 m/s a une hauteur d’énergie d’environ…",
+      "opts": [
+        "5010 m",
+        "7040 m",
+        "9080 m",
+        "5000 m"
+      ],
+      "ok": 1,
+      "why": "5000 + 200²/(2 × 9.81) = 7039 m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "Si un avion emploie toute sa P<sub>s</sub> à accélérer en palier, son taux de montée est…",
+      "opts": [
+        "négatif",
+        "nulle",
+        "égal à P<sub>s</sub>",
+        "égal à la moitié de P<sub>s</sub>"
+      ],
+      "ok": 1,
+      "why": "P<sub>s</sub> peut se partager entre montée et accélération.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "Au plafond absolu, le plus grand taux de montée est…",
+      "opts": [
+        "0 m/s",
+        "0.5 m/s",
+        "5 m/s",
+        "2.5 m/s"
+      ],
+      "ok": 0,
+      "why": "La puissance disponible égale tout juste la puissance minimale nécessaire.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "Un taux de montée couramment pris pour le plafond pratique est…",
+      "opts": [
+        "0.5 m/s",
+        "0 m/s",
+        "10 m/s",
+        "50 m/s"
+      ],
+      "ok": 0,
+      "why": "Cela fait environ 100 ft/min.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "Pourquoi le taux de montée diminue-t-il avec l’altitude ?",
+      "opts": [
+        "La puissance disponible baisse et la puissance nécessaire monte",
+        "La pesanteur devient beaucoup plus forte",
+        "L’avion devient plus lourd",
+        "La portance n’est plus nécessaire"
+      ],
+      "ok": 0,
+      "why": "Les deux changements réduisent l’excédent de puissance.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "Une montée de 6000 m à 12 m/s en moyenne dure environ…",
+      "opts": [
+        "5.0 min",
+        "72 min",
+        "12 min",
+        "8.3 min"
+      ],
+      "ok": 3,
+      "why": "6000/12 = 500 s = 8.33 min.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "Un taux de montée de 5 m/s vaut environ…",
+      "opts": [
+        "984 ft/min",
+        "98 ft/min",
+        "1640 ft/min",
+        "300 ft/min"
+      ],
+      "ok": 0,
+      "why": "5 × 196.85 = 984 ft/min.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "Un poids supplémentaire à vitesse et poussée égales réduit le taux de montée parce que…",
+      "opts": [
+        "la surface alaire diminue",
+        "l’air devient moins dense",
+        "les moteurs donnent moins de puissance",
+        "l’excédent de puissance se répartit sur plus de poids et la traînée augmente"
+      ],
+      "ok": 3,
+      "why": "Le W du dénominateur et la traînée induite jouent tous deux contre lui.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "À γ = 5°, prendre L = W au lieu de W cos γ donne sur la portance une erreur d’environ…",
+      "opts": [
+        "10 %",
+        "25 %",
+        "5 %",
+        "0.4 %"
+      ],
+      "ok": 3,
+      "why": "cos 5° = 0.9962.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "Un vent de face modifie l’angle de montée par rapport au sol, qui devient…",
+      "opts": [
+        "plus faible",
+        "plus raide",
+        "toujours nul",
+        "inchangé"
+      ],
+      "ok": 1,
+      "why": "Le taux de montée est le même mais la vitesse sol est plus faible.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances de montée",
+      "q": "Un avion à réaction a T/W = 0.25 et L/D = 12.5. Sa pente de montée sin γ vaut environ…",
+      "opts": [
+        "0.25",
+        "0.17",
+        "0.33",
+        "0.02"
+      ],
+      "ok": 1,
+      "why": "0.25 − 1/12.5 = 0.17.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Équilibre des forces en montée",
+      "b": "T − D = W sin γ et L = W cos γ."
+    },
+    {
+      "f": "Formule de l’angle de montée",
+      "b": "sin γ = (T − D)/W."
+    },
+    {
+      "f": "Formule du taux de montée",
+      "b": "RC = (T − D)V/W à vitesse vraie constante."
+    },
+    {
+      "f": "Vitesse de meilleur angle",
+      "b": "V<sub>x</sub> : excédent de poussée maximal."
+    },
+    {
+      "f": "Vitesse de meilleur taux",
+      "b": "V<sub>y</sub> : excédent de puissance maximal."
+    },
+    {
+      "f": "Formule de la puissance spécifique excédentaire",
+      "b": "P<sub>s</sub> = (T − D)V/W."
+    },
+    {
+      "f": "Hauteur d’énergie",
+      "b": "h<sub>E</sub> = h + V²/(2g)."
+    },
+    {
+      "f": "Ce que paie P<sub>s</sub>",
+      "b": "La montée plus l’accélération : dh/dt + (V/g) dV/dt."
+    },
+    {
+      "f": "Taux de montée au plafond absolu",
+      "b": "Nul."
+    },
+    {
+      "f": "Taux de montée au plafond pratique",
+      "b": "Souvent 0.5 m/s, soit 100 ft/min."
+    },
+    {
+      "f": "1 m/s en ft/min",
+      "b": "196.85."
+    },
+    {
+      "f": "Estimation de la montée avec un moteur en panne",
+      "b": "sin γ ≈ T/W − 1/(L/D)."
+    },
+    {
+      "f": "Portance en montée",
+      "b": "Un peu inférieure au poids."
+    },
+    {
+      "f": "Montée et altitude",
+      "b": "L’excédent de puissance se réduit quand la masse volumique baisse."
+    },
+    {
+      "f": "Montée et poids",
+      "b": "Plus de poids réduit l’angle et le taux de montée."
+    },
+    {
+      "f": "Vent de face en montée",
+      "b": "Trajectoire plus raide par rapport au sol, même taux de montée."
+    },
+    {
+      "f": "Temps de montée à taux constant",
+      "b": "Hauteur gagnée divisée par le taux de montée."
+    },
+    {
+      "f": "Pente de montée",
+      "b": "Hauteur gagnée divisée par la distance horizontale ; tan γ."
+    },
+    {
+      "f": "Montée de l’avion de ligne d’exemple au niveau de la mer",
+      "b": "18.2 m/s à 130 m/s avec 120 kN."
+    },
+    {
+      "f": "Quand L ≈ W suffit",
+      "b": "Petits angles de montée : moins de 0.4 % d’erreur à 5°."
+    }
+  ]
+}

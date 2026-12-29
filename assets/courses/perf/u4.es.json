@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "En un ascenso estacionario con el empuje a lo largo de la trayectoria, sin γ es igual a…",
+      "opts": [
+        "D/L",
+        "T/D",
+        "(T − D)/W",
+        "(L − W)/W"
+      ],
+      "ok": 2,
+      "why": "El empuje sobrante sostiene la parte del peso que va a lo largo de la trayectoria.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "Un avión tiene T = 60 kN, D = 40 kN y W = 400 kN. sin γ es…",
+      "opts": [
+        "0.10",
+        "0.50",
+        "0.15",
+        "0.05"
+      ],
+      "ok": 3,
+      "why": "(60 − 40)/400 = 0.05.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "A velocidad verdadera constante, el régimen de ascenso es…",
+      "opts": [
+        "la sustentación sobrante dividida por el peso",
+        "la resistencia por la velocidad",
+        "la potencia sobrante dividida por el peso",
+        "el empuje dividido por la resistencia"
+      ],
+      "ok": 2,
+      "why": "RC = (T − D)V/W.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "Con 2 MW de potencia sobrante y un peso de 250 kN, el régimen de ascenso es…",
+      "opts": [
+        "125 m/s",
+        "0.8 m/s",
+        "8 m/s",
+        "50 m/s"
+      ],
+      "ok": 2,
+      "why": "2 000 000/250 000 = 8 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "En un ascenso estacionario, la sustentación es…",
+      "opts": [
+        "nula",
+        "algo mayor que el peso",
+        "igual al empuje",
+        "algo menor que el peso"
+      ],
+      "ok": 3,
+      "why": "L = W cos γ, y el empuje ayuda a sostener el avión.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "¿Qué velocidad da el ascenso más empinado?",
+      "opts": [
+        "V<sub>max</sub>",
+        "V<sub>x</sub>",
+        "V<sub>y</sub>",
+        "V<sub>md</sub> para cualquier avión"
+      ],
+      "ok": 1,
+      "why": "V<sub>x</sub> es la velocidad de mejor ángulo.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "¿Con qué velocidad se alcanza una altitud dada en el menor tiempo, sin contar los cambios de velocidad?",
+      "opts": [
+        "V<sub>x</sub>",
+        "V<sub>max</sub>",
+        "V<sub>y</sub>",
+        "V<sub>s</sub>"
+      ],
+      "ok": 2,
+      "why": "V<sub>y</sub> da el mayor régimen de ascenso.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "Para librar unos árboles justo después del final de la pista, el piloto busca…",
+      "opts": [
+        "la mejor relación de planeo",
+        "el mejor régimen de ascenso",
+        "el mejor ángulo de ascenso",
+        "el menor flujo de combustible"
+      ],
+      "ok": 2,
+      "why": "Lo que importa es la altura ganada por cada metro de suelo recorrido.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "La potencia específica sobrante tiene las unidades de…",
+      "opts": [
+        "velocidad (m/s)",
+        "fuerza (N)",
+        "energía (J)",
+        "potencia (W)"
+      ],
+      "ok": 0,
+      "why": "Potencia dividida por peso es W/N = m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "Un avión a 5000 m y 200 m/s tiene una altura energética de unos…",
+      "opts": [
+        "5010 m",
+        "7040 m",
+        "9080 m",
+        "5000 m"
+      ],
+      "ok": 1,
+      "why": "5000 + 200²/(2 × 9.81) = 7039 m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "Si un avión usa toda su P<sub>s</sub> para acelerar en vuelo nivelado, su régimen de ascenso es…",
+      "opts": [
+        "negativo",
+        "nula",
+        "igual a P<sub>s</sub>",
+        "la mitad de P<sub>s</sub>"
+      ],
+      "ok": 1,
+      "why": "P<sub>s</sub> puede repartirse entre ascender y acelerar.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "En el techo absoluto, el mayor régimen de ascenso es…",
+      "opts": [
+        "0 m/s",
+        "0.5 m/s",
+        "5 m/s",
+        "2.5 m/s"
+      ],
+      "ok": 0,
+      "why": "La potencia disponible apenas iguala a la mínima requerida.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "Un régimen de ascenso usado habitualmente para el techo de servicio es…",
+      "opts": [
+        "0.5 m/s",
+        "0 m/s",
+        "10 m/s",
+        "50 m/s"
+      ],
+      "ok": 0,
+      "why": "Son unos 100 ft/min.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "¿Por qué baja el régimen de ascenso con la altitud?",
+      "opts": [
+        "La potencia disponible baja y la requerida sube",
+        "La gravedad se hace mucho más fuerte",
+        "El avión se hace más pesado",
+        "Ya no hace falta sustentación"
+      ],
+      "ok": 0,
+      "why": "Los dos cambios reducen la potencia sobrante.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "Un ascenso de 6000 m a una media de 12 m/s dura unos…",
+      "opts": [
+        "5.0 min",
+        "72 min",
+        "12 min",
+        "8.3 min"
+      ],
+      "ok": 3,
+      "why": "6000/12 = 500 s = 8.33 min.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "Un régimen de ascenso de 5 m/s es de unos…",
+      "opts": [
+        "984 ft/min",
+        "98 ft/min",
+        "1640 ft/min",
+        "300 ft/min"
+      ],
+      "ok": 0,
+      "why": "5 × 196.85 = 984 ft/min.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "Un peso adicional con la misma velocidad y empuje baja el régimen de ascenso porque…",
+      "opts": [
+        "la superficie alar se reduce",
+        "el aire se hace más ligero",
+        "los motores dan menos potencia",
+        "la potencia sobrante se reparte entre más peso y la resistencia aumenta"
+      ],
+      "ok": 3,
+      "why": "Tanto la W del denominador como la resistencia inducida juegan en su contra.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "Con γ = 5°, tomar L = W en lugar de W cos γ da un error en la sustentación de alrededor de…",
+      "opts": [
+        "10 %",
+        "25 %",
+        "5 %",
+        "0.4 %"
+      ],
+      "ok": 3,
+      "why": "cos 5° = 0.9962.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "El viento de frente cambia el ángulo de ascenso respecto al suelo, que resulta…",
+      "opts": [
+        "menos empinado",
+        "más empinado",
+        "siempre cero",
+        "sin cambios"
+      ],
+      "ok": 1,
+      "why": "El régimen de ascenso es el mismo pero la velocidad sobre el suelo es menor.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en ascenso",
+      "q": "Un reactor tiene T/W = 0.25 y L/D = 12.5. Su gradiente de ascenso sin γ es de alrededor de…",
+      "opts": [
+        "0.25",
+        "0.17",
+        "0.33",
+        "0.02"
+      ],
+      "ok": 1,
+      "why": "0.25 − 1/12.5 = 0.17.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Equilibrio de fuerzas en ascenso",
+      "b": "T − D = W sin γ y L = W cos γ."
+    },
+    {
+      "f": "Fórmula del ángulo de ascenso",
+      "b": "sin γ = (T − D)/W."
+    },
+    {
+      "f": "Fórmula del régimen de ascenso",
+      "b": "RC = (T − D)V/W a velocidad verdadera constante."
+    },
+    {
+      "f": "Velocidad de mejor ángulo",
+      "b": "V<sub>x</sub>: mayor empuje sobrante."
+    },
+    {
+      "f": "Velocidad de mejor régimen",
+      "b": "V<sub>y</sub>: mayor potencia sobrante."
+    },
+    {
+      "f": "Fórmula de la potencia específica sobrante",
+      "b": "P<sub>s</sub> = (T − D)V/W."
+    },
+    {
+      "f": "Altura energética",
+      "b": "h<sub>E</sub> = h + V²/(2g)."
+    },
+    {
+      "f": "En qué se gasta P<sub>s</sub>",
+      "b": "Ascender más acelerar: dh/dt + (V/g) dV/dt."
+    },
+    {
+      "f": "Régimen de ascenso en el techo absoluto",
+      "b": "Cero."
+    },
+    {
+      "f": "Régimen de ascenso en el techo de servicio",
+      "b": "Normalmente 0.5 m/s, o 100 ft/min."
+    },
+    {
+      "f": "1 m/s en ft/min",
+      "b": "196.85."
+    },
+    {
+      "f": "Estimación del ascenso con un motor parado",
+      "b": "sin γ ≈ T/W − 1/(L/D)."
+    },
+    {
+      "f": "Sustentación en ascenso",
+      "b": "Algo menor que el peso."
+    },
+    {
+      "f": "Ascenso y altitud",
+      "b": "La potencia sobrante se reduce al bajar la densidad."
+    },
+    {
+      "f": "Ascenso y peso",
+      "b": "Más peso baja tanto el ángulo como el régimen de ascenso."
+    },
+    {
+      "f": "Viento de frente en ascenso",
+      "b": "Trayectoria más empinada sobre el suelo, mismo régimen de ascenso."
+    },
+    {
+      "f": "Tiempo de ascenso a régimen constante",
+      "b": "Altura ganada dividida por el régimen de ascenso."
+    },
+    {
+      "f": "Gradiente de ascenso",
+      "b": "Altura ganada dividida por la distancia horizontal; tan γ."
+    },
+    {
+      "f": "Ascenso del avión comercial de ejemplo al nivel del mar",
+      "b": "18.2 m/s a 130 m/s con 120 kN."
+    },
+    {
+      "f": "Cuándo basta con L ≈ W",
+      "b": "Ángulos de ascenso pequeños: menos de un 0.4 % de error a 5°."
+    }
+  ]
+}

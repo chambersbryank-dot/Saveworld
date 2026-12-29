@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "En este curso, el consumo específico por empuje c es…",
+      "opts": [
+        "el peso de combustible quemado por unidad de empuje y unidad de tiempo",
+        "el peso de combustible por unidad de sustentación",
+        "el empuje por unidad de volumen de combustible",
+        "la masa de combustible quemada por unidad de distancia"
+      ],
+      "ok": 0,
+      "why": "Con el peso y el empuje en newtons, su unidad es 1/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "El alcance de Breguet de un reactor a V, c y L/D constantes es…",
+      "opts": [
+        "(V/c)(L/D)(W<sub>i</sub> − W<sub>f</sub>)",
+        "(V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)",
+        "(V/c)(D/L) ln(W<sub>i</sub>/W<sub>f</sub>)",
+        "(c/V)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)"
+      ],
+      "ok": 1,
+      "why": "Sale de integrar dW/dt = −cT con T = W/(L/D).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "Un reactor tiene V/c = 1500 km, L/D = 16 y ln(W<sub>i</sub>/W<sub>f</sub>) = 0.25. Su alcance es…",
+      "opts": [
+        "24 000 km",
+        "6000 km",
+        "9600 km",
+        "375 km"
+      ],
+      "ok": 1,
+      "why": "1500 × 16 × 0.25 = 6000 km.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "¿Por qué aparece un logaritmo en la ecuación de Breguet?",
+      "opts": [
+        "El empuje baja a medida que se quema combustible",
+        "La densidad del aire baja con la altitud",
+        "La velocidad debe aumentar durante el crucero",
+        "Los motores pierden potencia al envejecer"
+      ],
+      "ok": 0,
+      "why": "Un avión más ligero necesita menos empuje, así que cada kilogramo de combustible lo lleva un poco más lejos.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "Reducir c un 5 % con todo lo demás fijo cambia el alcance en alrededor de…",
+      "opts": [
+        "+5.3 %",
+        "+2.5 %",
+        "−5.0 %",
+        "+10 %"
+      ],
+      "ok": 0,
+      "why": "1/0.95 = 1.0526.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "Con una polar parabólica y c constante, la velocidad de mejor alcance de un reactor a una altitud dada es de aproximadamente…",
+      "opts": [
+        "1.32V<sub>md</sub>",
+        "1.00V<sub>md</sub>",
+        "0.76V<sub>md</sub>",
+        "2.00V<sub>md</sub>"
+      ],
+      "ok": 0,
+      "why": "Hace máximo √C<sub>L</sub>/C<sub>D</sub>, con C<sub>L</sub> = √(C<sub>D0</sub>/(3K)).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "En el punto de mejor alcance de un reactor, ¿qué parte de (L/D)max es L/D?",
+      "opts": [
+        "0.500",
+        "1.000",
+        "0.760",
+        "0.866"
+      ],
+      "ok": 3,
+      "why": "Volar más rápido que V<sub>md</sub> cede algo de L/D a cambio de velocidad.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "Un avión de hélice con η y c<sub>p</sub> constantes tiene su mejor alcance a…",
+      "opts": [
+        "V<sub>md</sub>",
+        "1.32V<sub>md</sub>",
+        "V<sub>mp</sub>",
+        "V<sub>max</sub>"
+      ],
+      "ok": 0,
+      "why": "Su alcance no contiene V, así que lo mejor es (L/D)max.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "Un avión de hélice con η y c<sub>p</sub> constantes tiene su mejor autonomía a…",
+      "opts": [
+        "V<sub>max</sub>",
+        "V<sub>mp</sub>",
+        "1.32V<sub>md</sub>",
+        "V<sub>md</sub>"
+      ],
+      "ok": 1,
+      "why": "El flujo de combustible sigue a la potencia, que es mínima a V<sub>mp</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "Un avión de hélice que busca la mayor autonomía debe volar…",
+      "opts": [
+        "a su velocidad máxima",
+        "lo más alto que pueda",
+        "en su techo de servicio",
+        "bajo, en aire denso"
+      ],
+      "ok": 3,
+      "why": "E va como √ρ, con η y c<sub>p</sub> constantes.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "Un reactor con c = 2.0 × 10⁻⁴ s⁻¹, L/D = 18 y ln(W<sub>i</sub>/W<sub>f</sub>) = 0.20 tiene una autonomía de…",
+      "opts": [
+        "18 h",
+        "2.5 h",
+        "9.0 h",
+        "5.0 h"
+      ],
+      "ok": 3,
+      "why": "0.20 × 18/(2.0 × 10⁻⁴) = 18 000 s = 5.0 h.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "SFC = 0.30 kg/kWh equivale a c<sub>p</sub> = 8.175 × 10⁻⁷ m⁻¹. Para SFC = 0.24 kg/kWh, c<sub>p</sub> es…",
+      "opts": [
+        "8.175 × 10⁻⁷ m⁻¹",
+        "1.02 × 10⁻⁶ m⁻¹",
+        "6.54 × 10⁻⁶ m⁻¹",
+        "6.54 × 10⁻⁷ m⁻¹"
+      ],
+      "ok": 3,
+      "why": "8.175 × 0.24/0.30 = 6.54.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "Un reactor quema como combustible el 20 % de su peso inicial. ln(W<sub>i</sub>/W<sub>f</sub>) es…",
+      "opts": [
+        "0.200",
+        "0.223",
+        "1.609",
+        "0.250"
+      ],
+      "ok": 1,
+      "why": "ln(1/0.80) = 0.2231.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "¿Qué NO está incluido en el alcance de Breguet?",
+      "opts": [
+        "El efecto de la eficiencia del motor",
+        "El efecto de la razón de pesos",
+        "El combustible para el despegue, el ascenso y las reservas",
+        "El efecto de L/D en crucero"
+      ],
+      "ok": 2,
+      "why": "Solo describe el crucero estacionario.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "En crucero, V y L/D constantes significan que, a medida que se quema combustible, el avión…",
+      "opts": [
+        "debe frenar",
+        "desciende despacio",
+        "asciende despacio",
+        "mantiene la misma altitud"
+      ],
+      "ok": 2,
+      "why": "C<sub>L</sub> solo se mantiene fijo si la densidad baja junto con el peso.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "Ahorrar peso estructural alarga el alcance porque…",
+      "opts": [
+        "baja la velocidad de crucero",
+        "aumenta c con el mismo empuje",
+        "aumenta W<sub>i</sub>/W<sub>f</sub> con el mismo combustible",
+        "baja la densidad del aire"
+      ],
+      "ok": 2,
+      "why": "El combustible es entonces una parte mayor del total.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "Un viento de cola de 20 m/s en un crucero a 200 m/s cambia la distancia sobre el suelo en alrededor de…",
+      "opts": [
+        "+20 %",
+        "−10 %",
+        "+10 %",
+        "0 %"
+      ],
+      "ok": 2,
+      "why": "El tiempo en el aire es el mismo y la velocidad sobre el suelo es de 220 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "Cambiar carga de pago por combustible con el mismo peso al despegue hace que el avión…",
+      "opts": [
+        "vuele menos lejos",
+        "ascienda mucho más rápido",
+        "vuele más lejos",
+        "entre en pérdida a menor velocidad"
+      ],
+      "ok": 2,
+      "why": "Este intercambio es lo que muestra un diagrama carga de pago–alcance.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "El proyecto HyTEC de la NASA busca un motor que queme hasta un 10 % menos de combustible que los mejores de hoy. Eso mejora el término de Breguet…",
+      "opts": [
+        "solo W<sub>i</sub>/W<sub>f</sub>",
+        "c",
+        "L/D",
+        "solo V"
+      ],
+      "ok": 1,
+      "why": "Menos combustible por unidad de empuje es una c menor.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Alcance y autonomía: las ecuaciones de Breguet",
+      "q": "Dos reactores solo se diferencian en L/D: 15 y 18. El alcance del segundo es mayor en…",
+      "opts": [
+        "3 %",
+        "10 %",
+        "44 %",
+        "20 %"
+      ],
+      "ok": 3,
+      "why": "18/15 = 1.20.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Consumo específico por empuje c",
+      "b": "Peso de combustible por unidad de empuje y de tiempo, en 1/s."
+    },
+    {
+      "f": "Consumo específico por potencia SFC",
+      "b": "Masa de combustible por unidad de energía en el eje, en kg/kWh."
+    },
+    {
+      "f": "De SFC a c<sub>p</sub>",
+      "b": "c<sub>p</sub> = SFC × g/(3.6 × 10⁶), en 1/m."
+    },
+    {
+      "f": "Alcance de Breguet, reactor",
+      "b": "(V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "Alcance de Breguet, hélice",
+      "b": "(η/c<sub>p</sub>)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "Autonomía, reactor",
+      "b": "(1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "Autonomía, hélice",
+      "b": "(η/c<sub>p</sub>)√(2ρS)(C<sub>L</sub>^1.5/C<sub>D</sub>)(1/√W<sub>f</sub> − 1/√W<sub>i</sub>)."
+    },
+    {
+      "f": "Lo que supone Breguet",
+      "b": "Crucero en aire en calma con V o η constante, c o c<sub>p</sub> constante y L/D constante."
+    },
+    {
+      "f": "Tres grupos en la ecuación de Breguet",
+      "b": "Motor, aerodinámica y estructura."
+    },
+    {
+      "f": "Velocidad de mejor alcance de un reactor",
+      "b": "3^¼ V<sub>md</sub> ≈ 1.32V<sub>md</sub>."
+    },
+    {
+      "f": "L/D en el mejor alcance de un reactor",
+      "b": "0.866(L/D)max."
+    },
+    {
+      "f": "Velocidad de mejor autonomía de un reactor",
+      "b": "V<sub>md</sub>."
+    },
+    {
+      "f": "Velocidad de mejor alcance de un avión de hélice",
+      "b": "V<sub>md</sub>."
+    },
+    {
+      "f": "Velocidad de mejor autonomía de un avión de hélice",
+      "b": "V<sub>mp</sub>."
+    },
+    {
+      "f": "Fracción de combustible a partir del alcance",
+      "b": "W<sub>f</sub>/W<sub>i</sub> = e^(−Rc/(V(L/D)))."
+    },
+    {
+      "f": "Crucero ascendente",
+      "b": "Un ascenso lento que mantiene fijos V y C<sub>L</sub> a medida que baja el peso."
+    },
+    {
+      "f": "Diagrama carga de pago–alcance",
+      "b": "Muestra cómo se cambia carga de pago por combustible y distancia."
+    },
+    {
+      "f": "c un 10 % menor",
+      "b": "El alcance es 1/0.9 = 1.11 veces mayor."
+    },
+    {
+      "f": "Combustible de reserva",
+      "b": "Combustible guardado para retrasos, esperas y desvíos."
+    },
+    {
+      "f": "Espera en vuelo",
+      "b": "Volar para permanecer mucho tiempo en el aire, no para recorrer distancia."
+    }
+  ]
+}
