@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "¿Cuánta pérdida en espacio libre añade duplicar la distancia?",
+      "opts": [
+        "12 dB",
+        "3 dB",
+        "6 dB",
+        "2 dB"
+      ],
+      "ok": 2,
+      "why": "20 log₁₀ 2 = 6.02.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "Una ganancia de 20 dB es una relación de potencias de…",
+      "opts": [
+        "2",
+        "1000",
+        "100",
+        "20"
+      ],
+      "ok": 2,
+      "why": "10^(20/10) = 100.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "Un transmisor de 100 W tiene una potencia en dBW de…",
+      "opts": [
+        "100 dBW",
+        "50 dBW",
+        "20 dBW",
+        "2 dBW"
+      ],
+      "ok": 2,
+      "why": "10 log₁₀ 100 = 20.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "La longitud de onda de una señal de 3 GHz es…",
+      "opts": [
+        "1 m",
+        "3 m",
+        "1 cm",
+        "10 cm"
+      ],
+      "ok": 3,
+      "why": "3 × 10⁸/(3 × 10⁹) = 0.10 m.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "El diámetro de una parábola se duplica. Su ganancia sube unos…",
+      "opts": [
+        "2 dB",
+        "1 dB",
+        "3 dB",
+        "6 dB"
+      ],
+      "ok": 3,
+      "why": "La ganancia sigue al área, que es 4 veces mayor.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "Una antena de mayor ganancia tiene un haz…",
+      "opts": [
+        "visible",
+        "igual en todas las direcciones",
+        "más estrecho",
+        "más ancho"
+      ],
+      "ok": 2,
+      "why": "Por eso hay que apuntarla con más cuidado.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "Un margen de enlace de +4 dB significa que…",
+      "opts": [
+        "la señal es 4 dB más fuerte de lo necesario",
+        "el enlace falla por 4 dB",
+        "la tasa de datos es de 4 Mb/s",
+        "la antena mide 4 m de ancho"
+      ],
+      "ok": 0,
+      "why": "El margen cubre la lluvia, los errores de apuntamiento y el envejecimiento.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "¿Por qué se usan decibelios en los balances de enlace?",
+      "opts": [
+        "Los productos y cocientes se convierten en sumas y restas",
+        "Eliminan el ruido",
+        "Miden la distancia",
+        "Hacen más fuertes las señales"
+      ],
+      "ok": 0,
+      "why": "Los valores de un enlace abarcan un rango enorme, de kilovatios a billonésimas de vatio o menos.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "Reducir la tasa de datos a la cuarta parte mejora E<sub>b</sub>/N₀ en unos…",
+      "opts": [
+        "3 dB",
+        "0.25 dB",
+        "6 dB",
+        "4 dB"
+      ],
+      "ok": 2,
+      "why": "10 log₁₀ 4 = 6.02.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "¿Cuánto se tarda en enviar 60 Gb a 200 Mb/s?",
+      "opts": [
+        "300 s",
+        "12 s",
+        "12 000 s",
+        "30 s"
+      ],
+      "ok": 0,
+      "why": "60 000/200 = 300.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "¿Cuántos gigabits son un gigabyte?",
+      "opts": [
+        "1",
+        "0.125",
+        "10",
+        "8"
+      ],
+      "ok": 3,
+      "why": "Un byte son 8 bits.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "El mando y gestión de datos es el subsistema que…",
+      "opts": [
+        "quema propulsante",
+        "maneja el ordenador de a bordo y almacena los datos",
+        "mantiene unida la estructura",
+        "gira el panel solar"
+      ],
+      "ok": 1,
+      "why": "Ejecuta las órdenes e informa del estado de la nave.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "Un satélite en órbita baja solo puede hablar con una estación terrestre…",
+      "opts": [
+        "una vez al año",
+        "mientras está por encima del horizonte de esa estación",
+        "a mediodía",
+        "cuando ambos están en sombra"
+      ],
+      "ok": 1,
+      "why": "Una buena pasada dura unos diez minutos.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "La compresión de datos ayuda a una misión al…",
+      "opts": [
+        "enfriar la radio",
+        "reducir los bits que hay que enviar",
+        "aumentar la potencia de transmisión",
+        "acortar la longitud de onda de la antena"
+      ],
+      "ok": 1,
+      "why": "Menos bits necesitan menos tiempo de contacto.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "A la misma distancia, pasar de 2 GHz a 8 GHz cambia la pérdida en espacio libre en…",
+      "opts": [
+        "+4 dB",
+        "−12 dB",
+        "0 dB",
+        "+12 dB"
+      ],
+      "ok": 3,
+      "why": "20 log₁₀ 4 = 12.04.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "En un balance de enlace sencillo, la potencia recibida es…",
+      "opts": [
+        "potencia de transmisión + ganancias − pérdidas",
+        "pérdidas − ganancias",
+        "ganancia dividida entre la distancia",
+        "potencia de transmisión × pérdidas + ganancias"
+      ],
+      "ok": 0,
+      "why": "Todos los términos van en decibelios.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "El G/T de una estación compara la ganancia de su antena con…",
+      "opts": [
+        "la altura de su torre",
+        "su temperatura de ruido",
+        "su tiempo de viaje",
+        "su grosor"
+      ],
+      "ok": 1,
+      "why": "Una parábola mayor o un receptor con menos ruido aumenta G/T.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "¿Cuánto mide de ancho la antena de alta ganancia de Europa Clipper?",
+      "opts": [
+        "30 cm",
+        "100 m",
+        "30 m",
+        "3 m"
+      ],
+      "ok": 3,
+      "why": "La NASA indica 10 pies, es decir, 3 metros.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "Una escena tiene 3.7 × 10⁷ píxeles a 14 bits. Su tamaño es de unos…",
+      "opts": [
+        "518 Mb",
+        "2.6 Mb",
+        "37 Mb",
+        "14 Mb"
+      ],
+      "ok": 0,
+      "why": "3.7 × 10⁷ × 14 = 5.18 × 10⁸ bits, para una banda.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicaciones y gestión de datos",
+      "q": "La telemetría es…",
+      "opts": [
+        "una grúa de la plataforma de lanzamiento",
+        "datos sobre el estado de la propia nave",
+        "un tipo de propulsante",
+        "el nombre de una estrella"
+      ],
+      "ok": 1,
+      "why": "Incluye temperaturas, tensiones y velocidades de las ruedas.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Pérdida en espacio libre",
+      "b": "20 log₁₀(4πd/λ)."
+    },
+    {
+      "f": "Ganancia de una antena parabólica",
+      "b": "η(πD/λ)², y luego 10 log₁₀ para dBi."
+    },
+    {
+      "f": "La longitud de onda a partir de la frecuencia",
+      "b": "λ = c/f."
+    },
+    {
+      "f": "Balance de enlace en dB",
+      "b": "Potencia + ganancias − pérdidas."
+    },
+    {
+      "f": "De relación de potencias a decibelios",
+      "b": "10 log₁₀ de la relación."
+    },
+    {
+      "f": "+3 dB",
+      "b": "Aproximadamente el doble de potencia."
+    },
+    {
+      "f": "+10 dB",
+      "b": "Diez veces la potencia."
+    },
+    {
+      "f": "El doble de distancia",
+      "b": "6 dB más de pérdida de trayecto."
+    },
+    {
+      "f": "Banda X",
+      "b": "Unos 8 a 12 GHz; los satélites suelen enviar datos cerca de 8 GHz."
+    },
+    {
+      "f": "8.2 GHz a 2000 km",
+      "b": "176.7 dB de pérdida de trayecto."
+    },
+    {
+      "f": "Parábola de 3 m a 8.2 GHz, η = 0.55",
+      "b": "45.6 dBi."
+    },
+    {
+      "f": "Margen de enlace",
+      "b": "Lo que se recibe menos lo que se necesita, en dB."
+    },
+    {
+      "f": "PIRE (EIRP)",
+      "b": "La potencia de transmisión más la ganancia de antena: la intensidad del haz."
+    },
+    {
+      "f": "E<sub>b</sub>/N₀",
+      "b": "La energía de la señal por bit comparada con el ruido."
+    },
+    {
+      "f": "La constante de Boltzmann en dB",
+      "b": "−228.6 dBW/(K·Hz)."
+    },
+    {
+      "f": "Tiempo de descarga",
+      "b": "Los bits divididos entre la tasa de bits."
+    },
+    {
+      "f": "Bits y bytes",
+      "b": "Un byte son 8 bits."
+    },
+    {
+      "f": "Enlace ascendente y descendente",
+      "b": "Ascendente: órdenes que suben. Descendente: datos que bajan."
+    },
+    {
+      "f": "Volumen de datos por día",
+      "b": "Imágenes al día × píxeles × bits por píxel × bandas."
+    },
+    {
+      "f": "Bits por píxel de Landsat 9",
+      "b": "14."
+    }
+  ]
+}

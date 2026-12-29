@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "Un calentador de 60 W funciona durante 30 minutos. ¿Cuánta energía usa?",
+      "opts": [
+        "2 Wh",
+        "60 Wh",
+        "30 Wh",
+        "1800 Wh"
+      ],
+      "ok": 2,
+      "why": "60 × 0.5 = 30.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "La profundidad de descarga es…",
+      "opts": [
+        "su distancia al panel",
+        "la parte de la capacidad de una batería que se usa",
+        "su número de celdas",
+        "la temperatura de la batería"
+      ],
+      "ok": 1,
+      "why": "Una DoD del 30 % deja un 70 % en la batería.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "Una batería debe suministrar 200 Wh con una profundidad de descarga del 20 %. Su capacidad debe ser…",
+      "opts": [
+        "1000 Wh",
+        "240 Wh",
+        "40 Wh",
+        "220 Wh"
+      ],
+      "ok": 0,
+      "why": "200/0.20 = 1000.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "Los satélites en órbita baja usan una descarga poco profunda sobre todo porque…",
+      "opts": [
+        "vuelan despacio",
+        "pasan por miles de ciclos al año",
+        "usan corriente alterna",
+        "no tienen luz solar"
+      ],
+      "ok": 1,
+      "why": "Unos 15 eclipses al día se acumulan rápido.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "Un paquete de baterías de 900 Wh a 150 Wh/kg tiene una masa de…",
+      "opts": [
+        "135 kg",
+        "6 kg",
+        "60 kg",
+        "0.17 kg"
+      ],
+      "ok": 1,
+      "why": "900/150 = 6.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "¿Cuál es la tensión media de una celda de ion-litio, según el estudio de la NASA?",
+      "opts": [
+        "3.6 V",
+        "12 V",
+        "1.2 V",
+        "28 V"
+      ],
+      "ok": 0,
+      "why": "Ocho en serie dan unos 28.8 V.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "Los vatios hora miden…",
+      "opts": [
+        "la corriente",
+        "la tensión",
+        "la potencia",
+        "la energía"
+      ],
+      "ok": 3,
+      "why": "Los vatios miden lo rápido que se usa la energía.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "Una batería de 28 V almacena 560 Wh. Su capacidad en amperios hora es…",
+      "opts": [
+        "28 Ah",
+        "15 680 Ah",
+        "5 Ah",
+        "20 Ah"
+      ],
+      "ok": 3,
+      "why": "560/28 = 20.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "Un paquete completo tiene menos Wh/kg que sus celdas porque…",
+      "opts": [
+        "la luz solar es más débil",
+        "las celdas pierden tensión en un paquete",
+        "los paquetes están más fríos",
+        "la carcasa, los cables y los controles añaden masa"
+      ],
+      "ok": 3,
+      "why": "Comprueba siempre cuál de los dos valores da una fuente.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "Al sol, el panel de un satélite en órbita baja debe…",
+      "opts": [
+        "apagarse",
+        "alimentar las cargas y recargar la batería",
+        "solo recargar la batería",
+        "solo alimentar las cargas"
+      ],
+      "ok": 1,
+      "why": "La energía usada en el eclipse hay que reponerla en cada órbita.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "Un satélite consume 400 W al sol durante 60 min y 250 W en eclipse durante 40 min. Su carga media en órbita es…",
+      "opts": [
+        "340 W",
+        "325 W",
+        "300 W",
+        "650 W"
+      ],
+      "ok": 0,
+      "why": "(400 × 60 + 250 × 40)/100 = 340.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "¿Qué hace la gestión y distribución de potencia?",
+      "opts": [
+        "Toma imágenes",
+        "Orienta la antena",
+        "Regula el bus y conmuta la potencia a las cargas",
+        "Quema propulsante"
+      ],
+      "ok": 2,
+      "why": "También aísla un circuito averiado para que el resto siga funcionando.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "Las celdas de ion-litio son populares en las naves sobre todo por su…",
+      "opts": [
+        "campo magnético",
+        "color",
+        "bajo coste de las plataformas de lanzamiento",
+        "alta energía por kilogramo"
+      ],
+      "ok": 3,
+      "why": "El estudio de la NASA recoge unos 150–270 Wh/kg.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "Duplicar la profundidad de descarga admisible del 20 % al 40 % cambia la capacidad de batería necesaria a…",
+      "opts": [
+        "el doble",
+        "cuatro veces más",
+        "la mitad",
+        "el mismo valor"
+      ],
+      "ok": 2,
+      "why": "E = P t/DoD. El precio es una vida en ciclos más corta.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "Ocho celdas de 3.6 V en serie dan…",
+      "opts": [
+        "11.6 V",
+        "0.45 V",
+        "3.6 V",
+        "28.8 V"
+      ],
+      "ok": 3,
+      "why": "8 × 3.6 = 28.8.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "¿Qué lista de cargas es la más útil para dimensionar la potencia?",
+      "opts": [
+        "La que indica la potencia de cada equipo en cada modo",
+        "La que indica los precios unitarios",
+        "La que solo incluye el equipo mayor",
+        "La que indica el color de los equipos"
+      ],
+      "ok": 0,
+      "why": "La toma de imágenes, la descarga de datos, el modo seguro y el eclipse consumen cantidades distintas.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "Cargar una batería y extraer de ella devuelve el 90 % de la energía. Para obtener 270 Wh hay que introducir…",
+      "opts": [
+        "300 Wh",
+        "360 Wh",
+        "270 Wh",
+        "243 Wh"
+      ],
+      "ok": 0,
+      "why": "270/0.90 = 300.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "Una batería que se enfría demasiado suele…",
+      "opts": [
+        "se convierte en una célula solar",
+        "gana masa",
+        "entrega menos energía y se carga mal",
+        "funciona mejor"
+      ],
+      "ok": 2,
+      "why": "Por eso son habituales los calentadores de batería.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "El «modo seguro» suele significar que el satélite…",
+      "opts": [
+        "enciende su motor",
+        "apaga las cargas no esenciales y se orienta al Sol",
+        "vuelve a la Tierra",
+        "duplica su tasa de datos"
+      ],
+      "ok": 1,
+      "why": "Protege la potencia y las comunicaciones hasta que respondan los ingenieros.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía y balance de potencia",
+      "q": "¿Cuántos ciclos vive un satélite con 15 eclipses al día en un año de 365 días?",
+      "opts": [
+        "365",
+        "1500",
+        "5475",
+        "54 750"
+      ],
+      "ok": 2,
+      "why": "15 × 365 = 5475.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Tamaño de la batería para un eclipse",
+      "b": "E = P<sub>e</sub> t<sub>e</sub>/DoD."
+    },
+    {
+      "f": "Masa de la batería",
+      "b": "La energía dividida entre la energía específica, m<sub>b</sub> = E/e<sub>sp</sub>."
+    },
+    {
+      "f": "De vatios hora a amperios hora",
+      "b": "Divide entre la tensión."
+    },
+    {
+      "f": "Potencia media en órbita",
+      "b": "(P<sub>d</sub> t<sub>d</sub> + P<sub>e</sub> t<sub>e</sub>)/T."
+    },
+    {
+      "f": "¿Vatio o vatio hora?",
+      "b": "Vatio: ritmo de uso. Vatio hora: cantidad usada."
+    },
+    {
+      "f": "Rango de las celdas de ion-litio en el estudio de la NASA",
+      "b": "Unos 150–270 Wh/kg con 3.6 V de media."
+    },
+    {
+      "f": "500 W durante 35.3 min",
+      "b": "294 Wh."
+    },
+    {
+      "f": "294 Wh con una DoD del 30 %",
+      "b": "Una batería de 980 Wh."
+    },
+    {
+      "f": "Descarga poco profunda",
+      "b": "Vida en ciclos más larga, pero una batería más pesada."
+    },
+    {
+      "f": "Ciclos por día en órbita baja",
+      "b": "Unos 15, uno por órbita."
+    },
+    {
+      "f": "Balance energético",
+      "b": "La energía que entra en la batería al sol cubre el consumo en eclipse más las pérdidas."
+    },
+    {
+      "f": "Eficiencia de ida y vuelta",
+      "b": "La parte de la energía de carga que se recupera."
+    },
+    {
+      "f": "Celdas de batería: número en serie",
+      "b": "La tensión del bus dividida entre la de la celda, redondeada hacia arriba."
+    },
+    {
+      "f": "Celdas de batería: número en paralelo",
+      "b": "El total de celdas dividido entre las de una cadena, redondeado hacia arriba."
+    },
+    {
+      "f": "PMAD",
+      "b": "Gestión y distribución de potencia."
+    },
+    {
+      "f": "Desconexión de cargas",
+      "b": "Apagar las cargas menos importantes para ahorrar potencia."
+    },
+    {
+      "f": "Modo seguro",
+      "b": "Un estado sencillo, al sol, que espera ayuda desde tierra."
+    },
+    {
+      "f": "¿Valor del paquete o de la celda?",
+      "b": "Los Wh/kg de un paquete son menos, por la carcasa, los cables y los controles."
+    },
+    {
+      "f": "Sobrecargar celdas de ion-litio",
+      "b": "Puede dañarlas o incendiarlas, así que la electrónica vigila cada grupo."
+    },
+    {
+      "f": "Carga máxima",
+      "b": "La potencia más alta que se necesita en algún momento."
+    }
+  ]
+}

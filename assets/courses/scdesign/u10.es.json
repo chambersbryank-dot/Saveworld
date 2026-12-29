@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "La fiabilidad es…",
+      "opts": [
+        "su masa",
+        "la probabilidad de que algo funcione durante un tiempo dado",
+        "el número de sus piezas",
+        "su precio"
+      ],
+      "ok": 1,
+      "why": "Indica siempre el tiempo y las condiciones.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "Una unidad tiene λt = 0.10. Su fiabilidad es aproximadamente…",
+      "opts": [
+        "0.10",
+        "0.50",
+        "0.99",
+        "0.905"
+      ],
+      "ok": 3,
+      "why": "e^(−0.10) = 0.905.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "Dos piezas en serie tienen fiabilidades de 0.9 y 0.8. La fiabilidad del sistema es…",
+      "opts": [
+        "0.98",
+        "0.72",
+        "0.85",
+        "1.70"
+      ],
+      "ok": 1,
+      "why": "Ambas deben funcionar: 0.9 × 0.8.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "Dos unidades independientes de 0.8 trabajan en paralelo. La fiabilidad del conjunto es…",
+      "opts": [
+        "0.80",
+        "1.60",
+        "0.96",
+        "0.64"
+      ],
+      "ok": 2,
+      "why": "1 − 0.2² = 0.96.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "Añadir más piezas en serie hace un sistema…",
+      "opts": [
+        "más fiable",
+        "menos fiable",
+        "más ligero",
+        "más rápido"
+      ],
+      "ok": 1,
+      "why": "Cada pieza añadida es otra forma de fallar.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "El tiempo medio entre fallos para λ = 2 × 10⁻⁵ por hora es…",
+      "opts": [
+        "5 h",
+        "50 000 h",
+        "200 000 h",
+        "20 000 h"
+      ],
+      "ok": 1,
+      "why": "1/(2 × 10⁻⁵) = 50 000.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "En t = 1/λ, una unidad con tasa de fallo constante tiene una fiabilidad de aproximadamente…",
+      "opts": [
+        "37 %",
+        "63 %",
+        "100 %",
+        "50 %"
+      ],
+      "ok": 0,
+      "why": "e⁻¹ = 0.368. Para entonces la mayoría de las unidades ha fallado.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "La redundancia ayuda menos cuando…",
+      "opts": [
+        "un solo fallo puede detener ambas unidades",
+        "las unidades son independientes",
+        "la misión es larga",
+        "cada unidad se ensaya"
+      ],
+      "ok": 0,
+      "why": "Los ingenieros lo llaman fallo de causa común.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "¿Qué ensayo reproduce las sacudidas del lanzamiento?",
+      "opts": [
+        "El ensayo de vibración",
+        "La calibración",
+        "El balance de enlace",
+        "El ensayo de vacío térmico"
+      ],
+      "ok": 0,
+      "why": "La nave se monta sobre un gran vibrador.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "¿Qué significa «ensaya como vuelas»?",
+      "opts": [
+        "Ensayar solo en un avión",
+        "Omitir los ensayos que llevan tiempo",
+        "Ensayar en condiciones lo más parecidas posible a la misión",
+        "Ensayar después del lanzamiento"
+      ],
+      "ok": 2,
+      "why": "Descubre los problemas cuando aún se pueden corregir.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "Landsat 9 voló por debajo de Landsat 8 en 2021 para que los científicos pudieran…",
+      "opts": [
+        "reabastecer Landsat 8",
+        "probar sus frenos",
+        "intercambiar instrumentos",
+        "comparar las medidas de los dos satélites"
+      ],
+      "ok": 3,
+      "why": "Ver la misma escena casi a la vez enlaza los dos registros.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "Un ensayo de compatibilidad electromagnética comprueba que…",
+      "opts": [
+        "los imanes son lo bastante fuertes para acoplarse",
+        "la nave flota",
+        "los equipos no se perturban eléctricamente entre sí",
+        "la pintura es conductora"
+      ],
+      "ok": 2,
+      "why": "Un motor ruidoso podría perturbar una radio sensible.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "La calibración es…",
+      "opts": [
+        "comparar un sensor con una referencia conocida",
+        "plegar el panel solar",
+        "añadir propulsante",
+        "elegir un lugar de lanzamiento"
+      ],
+      "ok": 0,
+      "why": "Sin ella, una deriva lenta podría parecer un cambio en la Tierra.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "Los fallos tempranos de la «curva de la bañera» suelen reducirse…",
+      "opts": [
+        "usando menos sensores",
+        "lanzando antes",
+        "pintando las piezas de blanco",
+        "haciendo funcionar las unidades antes del lanzamiento para hallar piezas débiles"
+      ],
+      "ok": 3,
+      "why": "Las unidades débiles fallan en tierra, no en el espacio.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "Un final de vida responsable para un satélite en órbita baja es…",
+      "opts": [
+        "apuntarlo hacia otro satélite",
+        "partirlo en trozos",
+        "bajar su órbita para que reentre pronto",
+        "dejarlo encendido para siempre"
+      ],
+      "ok": 2,
+      "why": "También se vacían baterías y tanques para que no puedan reventar.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "Una unidad tiene una fiabilidad de 0.95. La probabilidad de que falle es…",
+      "opts": [
+        "0.95",
+        "0.0025",
+        "0.5",
+        "0.05"
+      ],
+      "ok": 3,
+      "why": "1 − 0.95 = 0.05.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "En un sistema en serie de 0.99, 0.98 y 0.80, ¿qué pieza conviene mejorar primero?",
+      "opts": [
+        "La pieza de 0.99",
+        "No importa",
+        "La pieza de 0.80",
+        "La pieza de 0.98"
+      ],
+      "ok": 2,
+      "why": "La pieza más débil limita todo el sistema.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "Duplicar la duración de la misión convierte una fiabilidad de 0.9 (tasa de fallo constante) en…",
+      "opts": [
+        "0.45",
+        "0.81",
+        "0.90",
+        "0.95"
+      ],
+      "ok": 1,
+      "why": "e^(−2λt) = 0.9².",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "Un «punto único de fallo» es…",
+      "opts": [
+        "el centro de masa",
+        "una marca en una gráfica",
+        "el último ensayo antes del lanzamiento",
+        "una pieza cuyo fallo acaba con la misión"
+      ],
+      "ok": 3,
+      "why": "Los diseñadores la eliminan, le ponen respaldo o la ensayan a fondo.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilidad, ensayos y fin de vida",
+      "q": "El ensayo completo de vacío térmico de Landsat 9 duró…",
+      "opts": [
+        "42 días",
+        "42 minutos",
+        "4 horas",
+        "2 años"
+      ],
+      "ok": 0,
+      "why": "La NASA informa de ciclos entre unos −20 °C y 65 °C.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fiabilidad con tasa de fallo constante",
+      "b": "R = e^(−λt)."
+    },
+    {
+      "f": "Fiabilidad en serie",
+      "b": "Multiplica las fiabilidades de todas las piezas."
+    },
+    {
+      "f": "Par en paralelo",
+      "b": "1 − (1 − R)², si las unidades fallan de forma independiente."
+    },
+    {
+      "f": "Tiempo medio entre fallos",
+      "b": "1/λ, con una tasa de fallo constante."
+    },
+    {
+      "f": "Fiabilidad tras un MTBF",
+      "b": "Cerca del 37 %."
+    },
+    {
+      "f": "Curva de la bañera",
+      "b": "La tasa de fallo es alta al principio, baja en el medio y alta al desgastarse."
+    },
+    {
+      "f": "Fallo de causa común",
+      "b": "Un solo suceso que detiene una unidad y su respaldo."
+    },
+    {
+      "f": "Redundancia caliente y fría",
+      "b": "Caliente: el respaldo ya está encendido. Fría: está apagado hasta que se necesita."
+    },
+    {
+      "f": "2 de 3 cualesquiera",
+      "b": "3R²(1 − R) + R³."
+    },
+    {
+      "f": "10⁻⁵ por hora durante 5 años",
+      "b": "R = 0.645."
+    },
+    {
+      "f": "Ensayos ambientales antes del lanzamiento",
+      "b": "Vibración, sonido, choque, vacío térmico y electromagnetismo."
+    },
+    {
+      "f": "El ensayo de vacío térmico",
+      "b": "Ciclos de calor y frío en una cámara sin aire."
+    },
+    {
+      "f": "Ensayo de Landsat 9 en la cámara",
+      "b": "42 días, que terminaron en abril de 2021."
+    },
+    {
+      "f": "Fuentes de calibración de Landsat 9",
+      "b": "Fuentes a bordo, el Sol y la Luna."
+    },
+    {
+      "f": "Calibración cruzada",
+      "b": "Dos sensores que observan el mismo objetivo casi al mismo tiempo."
+    },
+    {
+      "f": "El paso por debajo de noviembre de 2021",
+      "b": "Landsat 9 pasó por debajo de Landsat 8 y tomó 2 396 imágenes."
+    },
+    {
+      "f": "Puesta en servicio",
+      "b": "El periodo de comprobación tras el lanzamiento, antes del trabajo regular."
+    },
+    {
+      "f": "Pasivación",
+      "b": "Vaciar tanques y baterías para que un satélite retirado no pueda reventar."
+    },
+    {
+      "f": "Órbita cementerio",
+      "b": "Una órbita más alta donde se aparcan los satélites geoestacionarios retirados."
+    },
+    {
+      "f": "Diagrama de bloques de fiabilidad",
+      "b": "Un dibujo de qué piezas deben funcionar y cuáles son de respaldo."
+    }
+  ]
+}

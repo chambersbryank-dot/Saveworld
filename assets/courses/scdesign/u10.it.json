@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "L’affidabilità è…",
+      "opts": [
+        "la sua massa",
+        "la probabilità che qualcosa funzioni per un tempo stabilito",
+        "il numero dei suoi componenti",
+        "il suo prezzo"
+      ],
+      "ok": 1,
+      "why": "Indica sempre il tempo e le condizioni.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "Un’unità ha λt = 0.10. La sua affidabilità è circa…",
+      "opts": [
+        "0.10",
+        "0.50",
+        "0.99",
+        "0.905"
+      ],
+      "ok": 3,
+      "why": "e^(−0.10) = 0.905.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "Due componenti in serie hanno affidabilità 0.9 e 0.8. L’affidabilità del sistema è…",
+      "opts": [
+        "0.98",
+        "0.72",
+        "0.85",
+        "1.70"
+      ],
+      "ok": 1,
+      "why": "Devono funzionare entrambi: 0.9 × 0.8.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "Due unità indipendenti da 0.8 lavorano in parallelo. L’affidabilità della coppia è…",
+      "opts": [
+        "0.80",
+        "1.60",
+        "0.96",
+        "0.64"
+      ],
+      "ok": 2,
+      "why": "1 − 0.2² = 0.96.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "Aggiungere componenti in serie rende un sistema…",
+      "opts": [
+        "più affidabile",
+        "meno affidabile",
+        "più leggero",
+        "più veloce"
+      ],
+      "ok": 1,
+      "why": "Ogni componente aggiunto è un modo in più di guastarsi.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "Il tempo medio tra guasti per λ = 2 × 10⁻⁵ all’ora è…",
+      "opts": [
+        "5 h",
+        "50 000 h",
+        "200 000 h",
+        "20 000 h"
+      ],
+      "ok": 1,
+      "why": "1/(2 × 10⁻⁵) = 50 000.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "A t = 1/λ, un’unità con tasso di guasto costante ha un’affidabilità di circa…",
+      "opts": [
+        "37%",
+        "63%",
+        "100%",
+        "50%"
+      ],
+      "ok": 0,
+      "why": "e⁻¹ = 0.368. A quel punto la maggior parte delle unità si è guastata.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "La ridondanza aiuta meno quando…",
+      "opts": [
+        "un solo guasto può fermare entrambe le unità",
+        "le unità sono indipendenti",
+        "la missione è lunga",
+        "ogni unità è collaudata"
+      ],
+      "ok": 0,
+      "why": "Gli ingegneri lo chiamano guasto di causa comune.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "Quale prova riproduce le scosse del lancio?",
+      "opts": [
+        "La prova di vibrazione",
+        "La calibrazione",
+        "Il bilancio di collegamento",
+        "La prova di vuoto termico"
+      ],
+      "ok": 0,
+      "why": "Il veicolo è montato su un grande vibratore.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "Che cosa significa «prova come voli»?",
+      "opts": [
+        "Provare solo su un aereo",
+        "Saltare le prove che richiedono tempo",
+        "Provare in condizioni il più possibile vicine alla missione",
+        "Provare dopo il lancio"
+      ],
+      "ok": 2,
+      "why": "Fa trovare i problemi quando si possono ancora correggere.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "Nel 2021 Landsat 9 è passato sotto Landsat 8 perché gli scienziati potessero…",
+      "opts": [
+        "rifornire Landsat 8",
+        "provare i freni",
+        "scambiare strumenti",
+        "confrontare le misure dei due satelliti"
+      ],
+      "ok": 3,
+      "why": "Vedere la stessa scena quasi insieme collega le due serie di dati.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "Una prova di compatibilità elettromagnetica controlla che…",
+      "opts": [
+        "i magneti sono abbastanza forti per l’aggancio",
+        "il veicolo spaziale galleggia",
+        "le unità non si disturbano elettricamente",
+        "la vernice è conduttiva"
+      ],
+      "ok": 2,
+      "why": "Un motore rumoroso potrebbe disturbare una radio sensibile.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "La calibrazione è…",
+      "opts": [
+        "il confronto di un sensore con un riferimento noto",
+        "il ripiegamento del pannello solare",
+        "l’aggiunta di propellente",
+        "la scelta di un sito di lancio"
+      ],
+      "ok": 0,
+      "why": "Senza di essa, una lenta deriva potrebbe sembrare un cambiamento sulla Terra.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "I guasti precoci della «curva a vasca da bagno» si riducono spesso…",
+      "opts": [
+        "usando meno sensori",
+        "lanciando prima",
+        "verniciando di bianco i componenti",
+        "facendo funzionare le unità prima del lancio per trovare i componenti deboli"
+      ],
+      "ok": 3,
+      "why": "Le unità deboli si guastano a terra, non nello spazio.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "Una fine vita responsabile per un satellite in orbita bassa è…",
+      "opts": [
+        "puntarlo verso un altro satellite",
+        "spezzarlo in pezzi",
+        "abbassarne l’orbita perché rientri presto",
+        "lasciarlo acceso per sempre"
+      ],
+      "ok": 2,
+      "why": "Si svuotano anche batterie e serbatoi perché non possano scoppiare.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "Un’unità ha affidabilità 0.95. La probabilità che si guasti è…",
+      "opts": [
+        "0.95",
+        "0.0025",
+        "0.5",
+        "0.05"
+      ],
+      "ok": 3,
+      "why": "1 − 0.95 = 0.05.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "In un sistema in serie di 0.99, 0.98 e 0.80, quale componente conviene migliorare per primo?",
+      "opts": [
+        "Il componente da 0.99",
+        "Non importa",
+        "Il componente da 0.80",
+        "Il componente da 0.98"
+      ],
+      "ok": 2,
+      "why": "Il componente più debole limita l’intero sistema.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "Raddoppiare la durata della missione porta un’affidabilità di 0.9 (tasso di guasto costante) a…",
+      "opts": [
+        "0.45",
+        "0.81",
+        "0.90",
+        "0.95"
+      ],
+      "ok": 1,
+      "why": "e^(−2λt) = 0.9².",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "Un «singolo punto di guasto» è…",
+      "opts": [
+        "il centro di massa",
+        "un segno su un grafico",
+        "l’ultima prova prima del lancio",
+        "un componente il cui guasto mette fine alla missione"
+      ],
+      "ok": 3,
+      "why": "I progettisti lo eliminano, lo raddoppiano o lo provano molto duramente.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Affidabilità, prove e fine vita",
+      "q": "La prova completa di vuoto termico di Landsat 9 è durata…",
+      "opts": [
+        "42 giorni",
+        "42 minuti",
+        "4 ore",
+        "2 anni"
+      ],
+      "ok": 0,
+      "why": "La NASA riporta cicli tra circa −20 °C e 65 °C.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Affidabilità con tasso di guasto costante",
+      "b": "R = e^(−λt)."
+    },
+    {
+      "f": "Affidabilità in serie",
+      "b": "Moltiplica le affidabilità di tutti i componenti."
+    },
+    {
+      "f": "Coppia in parallelo",
+      "b": "1 − (1 − R)², se le unità si guastano in modo indipendente."
+    },
+    {
+      "f": "Tempo medio tra guasti",
+      "b": "1/λ, per un tasso di guasto costante."
+    },
+    {
+      "f": "Affidabilità dopo un MTBF",
+      "b": "Circa il 37%."
+    },
+    {
+      "f": "Curva a vasca da bagno",
+      "b": "Il tasso di guasto è alto all’inizio, basso al centro e alto all’usura."
+    },
+    {
+      "f": "Guasto di causa comune",
+      "b": "Un solo evento che ferma sia un’unità sia la sua riserva."
+    },
+    {
+      "f": "Ridondanza calda e fredda",
+      "b": "Calda: la riserva è già accesa. Fredda: è spenta finché non serve."
+    },
+    {
+      "f": "2 qualsiasi su 3",
+      "b": "3R²(1 − R) + R³."
+    },
+    {
+      "f": "10⁻⁵ all’ora per 5 anni",
+      "b": "R = 0.645."
+    },
+    {
+      "f": "Prove ambientali prima del lancio",
+      "b": "Vibrazione, suono, urto, vuoto termico ed elettromagnetismo."
+    },
+    {
+      "f": "La prova di vuoto termico",
+      "b": "Cicli caldi e freddi in una camera svuotata dell’aria."
+    },
+    {
+      "f": "Prova di Landsat 9 in camera",
+      "b": "42 giorni, terminati nell’aprile 2021."
+    },
+    {
+      "f": "Sorgenti di calibrazione di Landsat 9",
+      "b": "Sorgenti a bordo, il Sole e la Luna."
+    },
+    {
+      "f": "Calibrazione incrociata",
+      "b": "Due sensori che osservano lo stesso bersaglio quasi nello stesso momento."
+    },
+    {
+      "f": "Il sorvolo dal basso del novembre 2021",
+      "b": "Landsat 9 è passato sotto Landsat 8 e ha ripreso 2 396 immagini."
+    },
+    {
+      "f": "Messa in servizio",
+      "b": "Il periodo di controllo dopo il lancio, prima del lavoro regolare."
+    },
+    {
+      "f": "Passivazione",
+      "b": "Svuotare serbatoi e batterie perché un satellite ritirato non possa scoppiare."
+    },
+    {
+      "f": "Orbita cimitero",
+      "b": "Un’orbita più alta dove si parcheggiano i satelliti geostazionari ritirati."
+    },
+    {
+      "f": "Diagramma a blocchi di affidabilità",
+      "b": "Un disegno dei componenti che devono funzionare e di quelli di riserva."
+    }
+  ]
+}

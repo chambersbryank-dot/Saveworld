@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "Los requisitos de apuntamiento suelen venir de…",
+      "opts": [
+        "la valla de la estación terrestre",
+        "la pintura",
+        "la carga útil",
+        "la fecha de lanzamiento"
+      ],
+      "ok": 2,
+      "why": "Una cámara con píxeles pequeños necesita un apuntamiento estable y preciso.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "Un error de 0.01° desde 500 km desplaza el punto objetivo unos…",
+      "opts": [
+        "870 m",
+        "87 m",
+        "500 m",
+        "5 m"
+      ],
+      "ok": 1,
+      "why": "500 000 × 0.0001745 = 87.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "¿Cuántos segundos de arco hay en un grado?",
+      "opts": [
+        "60",
+        "206 265",
+        "360",
+        "3600"
+      ],
+      "ok": 3,
+      "why": "60 minutos de arco de 60 segundos de arco cada uno.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "¿Qué sensor compara imágenes de cámara con un catálogo de estrellas?",
+      "opts": [
+        "Magnetómetro",
+        "Termistor",
+        "Rastreador estelar",
+        "Giroscopio"
+      ],
+      "ok": 2,
+      "why": "Da una actitud completa en tres ejes.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "Un giroscopio mide…",
+      "opts": [
+        "la distancia a la Tierra",
+        "la velocidad de rotación",
+        "el brillo de las estrellas",
+        "la carga de la batería"
+      ],
+      "ok": 1,
+      "why": "Sus pequeños errores se acumulan, así que otros sensores lo corrigen.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "Una rueda de reacción gira una nave…",
+      "opts": [
+        "empujando el aire",
+        "expulsando gas",
+        "tirando de la Luna",
+        "girando en sentido contrario"
+      ],
+      "ok": 3,
+      "why": "El momento angular total no cambia.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "Una rueda de reacción se «satura» cuando…",
+      "opts": [
+        "se detiene para siempre",
+        "alcanza su velocidad máxima",
+        "se queda sin gas",
+        "se moja"
+      ],
+      "ok": 1,
+      "why": "Entonces ya no puede almacenar más momento en ese sentido.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "Un magnetopar actúa…",
+      "opts": [
+        "calentando un tanque",
+        "reflejando la luz solar",
+        "quemando propulsante",
+        "empujando contra el campo magnético de la Tierra"
+      ],
+      "ok": 3,
+      "why": "Una corriente en una bobina crea un pequeño imán.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "¿Por qué rara vez se usan solo magnetopares para controlar la actitud a la altitud geoestacionaria?",
+      "opts": [
+        "No hay luz solar",
+        "El campo magnético de la Tierra es débil allí",
+        "Las bobinas se funden",
+        "Hay demasiado aire"
+      ],
+      "ok": 1,
+      "why": "El campo cae rápido con la distancia.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "Un par de 10⁻⁴ N·m actúa durante 1000 s. El momento que acumula es…",
+      "opts": [
+        "10⁻⁷ N·m·s",
+        "10 N·m·s",
+        "0.1 N·m·s",
+        "1000 N·m·s"
+      ],
+      "ok": 2,
+      "why": "10⁻⁴ × 1000 = 0.1.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "El par de gradiente de gravedad aparece porque…",
+      "opts": [
+        "el lado cercano de un cuerpo largo es atraído con más fuerza",
+        "el Sol está caliente",
+        "las ondas de radio empujan",
+        "las ruedas vibran"
+      ],
+      "ok": 0,
+      "why": "Tiende a alinear el eje largo con la vertical.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "La presión solar produce un par cuando…",
+      "opts": [
+        "el satélite está en sombra",
+        "el panel está plegado",
+        "la rueda se detiene",
+        "el empuje está descentrado respecto al centro de masa"
+      ],
+      "ok": 3,
+      "why": "Fuerza por distancia da un par.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "El conocimiento del apuntamiento es…",
+      "opts": [
+        "lo rápido que se puede girar",
+        "lo lejos que está el objetivo",
+        "lo bien que se sabe adónde se apunta",
+        "lo bien que se puede mantener una dirección"
+      ],
+      "ok": 2,
+      "why": "El control del apuntamiento es lo bien que se mantiene.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "Tres errores independientes de 2″, 3″ y 6″ se combinan en…",
+      "opts": [
+        "11″",
+        "7″",
+        "49″",
+        "6″"
+      ],
+      "ok": 1,
+      "why": "√(4 + 9 + 36) = √49 = 7.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "Un píxel de 30 m desde 705 km cubre un ángulo de unos…",
+      "opts": [
+        "0.1 segundos de arco",
+        "8.8 grados",
+        "30 segundos de arco",
+        "8.8 segundos de arco"
+      ],
+      "ok": 3,
+      "why": "206 265 × 30/705 000 = 8.78.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "Un sensor solar grueso sirve sobre todo para…",
+      "opts": [
+        "encontrar el Sol después de dar volteretas",
+        "medir la altitud",
+        "leer nombres de estrellas",
+        "almacenar momento"
+      ],
+      "ok": 0,
+      "why": "Es sencillo, barato y funciona en modo seguro.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "¿Cuántas ruedas de reacción hacen falta, como mínimo, para un control completo en tres ejes solo con ruedas?",
+      "opts": [
+        "3",
+        "6",
+        "1",
+        "2"
+      ],
+      "ok": 0,
+      "why": "A menudo se añade una cuarta rueda inclinada como respaldo.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "Pasar de 700 km a 350 km con el mismo error angular hace que el error en tierra sea…",
+      "opts": [
+        "la mitad de grande",
+        "el doble de grande",
+        "cuatro veces mayor",
+        "igual"
+      ],
+      "ok": 0,
+      "why": "e = hθ.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "Descargar una rueda con propulsores cuesta…",
+      "opts": [
+        "propulsante",
+        "un nuevo lanzamiento",
+        "nada",
+        "solo datos"
+      ],
+      "ok": 0,
+      "why": "Ese coste va en los balances de Δv y de propulsante.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Subsistema de determinación y control de actitud",
+      "q": "El jitter es…",
+      "opts": [
+        "una pérdida de potencia",
+        "un código de radio",
+        "una sacudida pequeña y rápida que emborrona las imágenes",
+        "un cambio lento de la órbita"
+      ],
+      "ok": 2,
+      "why": "Las ruedas, los refrigeradores y las piezas móviles lo causan.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Ángulo de un píxel",
+      "b": "El tamaño del píxel dividido entre la altitud, en radianes."
+    },
+    {
+      "f": "Error en tierra",
+      "b": "e = hθ, con θ en radianes."
+    },
+    {
+      "f": "De radianes a segundos de arco",
+      "b": "Multiplica por 206 265."
+    },
+    {
+      "f": "Momento por un par constante",
+      "b": "H = τt."
+    },
+    {
+      "f": "Errores de apuntamiento independientes",
+      "b": "Se combinan como la raíz de la suma de los cuadrados."
+    },
+    {
+      "f": "¿Rastreador estelar o giroscopio?",
+      "b": "Rastreador estelar: dirección absoluta. Giroscopio: velocidad de rotación entre lecturas de estrellas."
+    },
+    {
+      "f": "Magnetómetro",
+      "b": "Mide el campo magnético, para una actitud aproximada."
+    },
+    {
+      "f": "Sensor solar",
+      "b": "Encuentra la dirección del Sol."
+    },
+    {
+      "f": "Rueda de reacción",
+      "b": "Acelera o frena para girar la nave en sentido contrario."
+    },
+    {
+      "f": "Giroscopio de control de momento (CMG)",
+      "b": "Una rueda giratoria que se inclina para producir un par grande."
+    },
+    {
+      "f": "Descarga de momento en órbita baja",
+      "b": "Los magnetopares empujan contra el campo de la Tierra, o se encienden propulsores."
+    },
+    {
+      "f": "Cuatro pares perturbadores",
+      "b": "Gradiente de gravedad, resistencia, presión solar y magnetismo."
+    },
+    {
+      "f": "Tiempo de giro y par",
+      "b": "Para acelerar y luego frenar: α = 4θ/t²."
+    },
+    {
+      "f": "Ángulo del píxel de Landsat 9 a 30 m",
+      "b": "8.78 segundos de arco."
+    },
+    {
+      "f": "0.01° visto desde 705 km",
+      "b": "123 m en tierra."
+    },
+    {
+      "f": "¿Precisión o estabilidad?",
+      "b": "Precisión: apuntar al lugar correcto. Estabilidad: mantenerse quieto."
+    },
+    {
+      "f": "Jitter",
+      "b": "Una vibración pequeña y rápida que emborrona la imagen."
+    },
+    {
+      "f": "¿Por qué cuatro ruedas?",
+      "b": "Tres controlan todos los ejes; la cuarta es de repuesto."
+    },
+    {
+      "f": "Centro de presión",
+      "b": "El punto donde actúa el empuje de la luz solar o de la resistencia."
+    },
+    {
+      "f": "Estabilización por giro",
+      "b": "Mantener la dirección girando, como una peonza."
+    }
+  ]
+}

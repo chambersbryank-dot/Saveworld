@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "Un instrument de 200 kg est conçu pour 10 g. La charge de calcul est d’environ…",
+      "opts": [
+        "2.0 kN",
+        "19.6 kN",
+        "196 kN",
+        "200 N"
+      ],
+      "ok": 1,
+      "why": "10 × 200 × 9.80665 = 19 613 N.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "Un facteur de charge quasi statique transforme une charge de lancement variable en…",
+      "opts": [
+        "une force constante équivalente",
+        "une fréquence",
+        "une masse",
+        "une température"
+      ],
+      "ok": 0,
+      "why": "Il permet de dimensionner les pièces avant une analyse vibratoire détaillée.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "Doubler la rigidité d’un support multiplie sa fréquence propre par environ…",
+      "opts": [
+        "2",
+        "1.41",
+        "0.71",
+        "4"
+      ],
+      "ok": 1,
+      "why": "√2 = 1.41.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "La masse d’un engin spatial quadruple (4 fois sa valeur) sur le même support. Sa fréquence propre devient…",
+      "opts": [
+        "le quart",
+        "le double",
+        "la même valeur",
+        "la moitié"
+      ],
+      "ok": 3,
+      "why": "f est proportionnelle à 1/√m.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "Les sociétés de lancement fixent une fréquence propre minimale pour que l’engin spatial…",
+      "opts": [
+        "n’entre pas en résonance avec la fusée",
+        "pèse moins",
+        "reste au chaud",
+        "pointe vers la Terre"
+      ],
+      "ok": 0,
+      "why": "Des fréquences égales feraient grandir la vibration.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "On utilise des panneaux sandwich en nid d’abeilles parce qu’ils sont…",
+      "opts": [
+        "bons pour stocker l’énergie",
+        "transparents",
+        "rigides pour leur masse",
+        "magnétiques"
+      ],
+      "ok": 2,
+      "why": "De fines peaux extérieures sont tenues écartées par une âme légère.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "Une marge de sécurité de 0.25 signifie que la pièce…",
+      "opts": [
+        "a consommé 25 % de sa vie",
+        "a 25 % de résistance de plus que nécessaire",
+        "échoue de 25 %",
+        "est trop lourde de 25 %"
+      ],
+      "ok": 1,
+      "why": "Le facteur de sécurité est déjà compris, et le seuil de réussite est zéro.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "Une structure déployable est une structure qui…",
+      "opts": [
+        "se déplie après le lancement",
+        "est largué au lancement",
+        "contient les ergols",
+        "ne bouge jamais"
+      ],
+      "ok": 0,
+      "why": "Panneaux solaires, bras et certaines antennes se déplient en orbite.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "Pourquoi chaque déploiement fait-il l’objet d’essais spéciaux ?",
+      "opts": [
+        "C’est ce qui consomme le plus de puissance",
+        "C’est la pièce la plus lourde",
+        "Il est toujours chaud",
+        "S’il échoue, toute la mission peut échouer"
+      ],
+      "ok": 3,
+      "why": "Il n’y a parfois ni secours ni moyen de réparer.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "La rigidité d’un montant, k = EA/L, augmente si vous…",
+      "opts": [
+        "l’allongez",
+        "le raccourcissez",
+        "le peignez",
+        "l’amincissez"
+      ],
+      "ok": 1,
+      "why": "Elle augmente aussi avec une plus grande section ou un matériau plus rigide.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "Une barre supporte 14 000 N sur 200 mm². La contrainte est de…",
+      "opts": [
+        "2.8 MPa",
+        "700 MPa",
+        "70 MPa",
+        "7 MPa"
+      ],
+      "ok": 2,
+      "why": "14 000/200 = 70 N/mm², soit 70 MPa.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "Une plateforme « à héritage » est une plateforme qui…",
+      "opts": [
+        "appartient à un musée",
+        "est en bois",
+        "est très vieille et cassée",
+        "a déjà volé avec succès"
+      ],
+      "ok": 3,
+      "why": "La réutiliser réduit le risque, si les besoins de la nouvelle mission sont semblables.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "Que vérifient les essais acoustiques ?",
+      "opts": [
+        "La tenue au bruit intense du décollage",
+        "La qualité radio",
+        "Le volume des haut-parleurs en orbite",
+        "Le bruit de la batterie"
+      ],
+      "ok": 0,
+      "why": "Les grands panneaux légers sont les plus sensibles au bruit.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "Sur un engin spatial, les chocs viennent souvent…",
+      "opts": [
+        "la lumière solaire",
+        "un échauffement lent",
+        "des boulons explosifs et de la séparation",
+        "des signaux radio"
+      ],
+      "ok": 2,
+      "why": "Ils sont brefs mais violents et peuvent casser des pièces fragiles.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "Un système masse–ressort a k = 9 × 10⁶ N/m et m = 100 kg. Sa fréquence propre est d’environ…",
+      "opts": [
+        "95.5 Hz",
+        "300 Hz",
+        "47.7 Hz",
+        "4.8 Hz"
+      ],
+      "ok": 2,
+      "why": "√(90 000) = 300 rad/s, et 300/(2π) = 47.7.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "Quel changement de conception augmente la fréquence propre ?",
+      "opts": [
+        "Allonger les montants",
+        "Ajouter de la rigidité sans masse",
+        "Desserrer des boulons",
+        "Ajouter de la masse sans rigidité"
+      ],
+      "ok": 1,
+      "why": "La fréquence dépend du rapport k/m.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "Le flambement menace surtout…",
+      "opts": [
+        "les pièces élancées en compression",
+        "les antennes radio en réception",
+        "les pièces épaisses en traction",
+        "les batteries froides"
+      ],
+      "ok": 0,
+      "why": "Un montant long et mince peut fléchir de côté bien avant la limite de son matériau.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "À rigidité égale, le composite en fibre de carbone est intéressant parce qu’il est…",
+      "opts": [
+        "toujours moins cher",
+        "un liquide",
+        "plus lourd que l’acier",
+        "plus léger que l’aluminium"
+      ],
+      "ok": 3,
+      "why": "De plus, sa taille varie très peu avec la température.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "Une charge de calcul de 6 g sur un engin spatial signifie que ses supports doivent porter…",
+      "opts": [
+        "6 newtons",
+        "6 fois son volume",
+        "6 kilogrammes",
+        "6 fois son poids sur Terre"
+      ],
+      "ok": 3,
+      "why": "La charge vaut n m g₀.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Structures, mécanismes et charges au lancement",
+      "q": "Une fois en orbite, les plus fortes charges de lancement sont…",
+      "opts": [
+        "doublées",
+        "dix fois plus fortes",
+        "disparues",
+        "la même valeur"
+      ],
+      "ok": 2,
+      "why": "L’échauffement et les petits mouvements comptent alors davantage. C’est pourquoi le lancement dimensionne souvent les structures.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Charge de calcul à partir des g",
+      "b": "F = n m g₀."
+    },
+    {
+      "f": "Fréquence propre d’un ressort et d’une masse",
+      "b": "(1/(2π))√(k/m)."
+    },
+    {
+      "f": "Rigidité pour une fréquence visée",
+      "b": "k = m(2πf)²."
+    },
+    {
+      "f": "Rigidité d’un montant",
+      "b": "k = EA/L."
+    },
+    {
+      "f": "Contrainte dans un montant",
+      "b": "σ = F/A. Un N/mm² vaut un MPa."
+    },
+    {
+      "f": "Marge de sécurité",
+      "b": "Admissible/(facteur de sécurité × contrainte) − 1. Elle ne doit pas être négative."
+    },
+    {
+      "f": "Quatre types d’environnement de lancement",
+      "b": "Accélération constante, vibrations, bruit et chocs."
+    },
+    {
+      "f": "Résonance",
+      "b": "Un grand mouvement quand une excitation correspond à la fréquence propre."
+    },
+    {
+      "f": "Rigidité ou résistance ?",
+      "b": "Rigidité : à quel point la pièce plie peu. Résistance : ce qu’elle supporte avant de céder."
+    },
+    {
+      "f": "Panneau en nid d’abeilles",
+      "b": "Deux fines peaux sur une âme légère : rigide pour sa masse."
+    },
+    {
+      "f": "Pourquoi les engins spatiaux utilisent des composites",
+      "b": "Grande rigidité pour une faible masse, et peu de variation avec la température."
+    },
+    {
+      "f": "Déploiement",
+      "b": "L’ouverture des panneaux, bras ou antennes en orbite."
+    },
+    {
+      "f": "Point de défaillance unique",
+      "b": "Une pièce dont la défaillance met fin à la mission."
+    },
+    {
+      "f": "Matériel à héritage",
+      "b": "Une conception qui a déjà volé avec succès."
+    },
+    {
+      "f": "Limite de l’héritage",
+      "b": "Il ne compte que si les nouvelles conditions ressemblent aux anciennes."
+    },
+    {
+      "f": "Diviser f par deux",
+      "b": "L’effet d’une masse quatre fois plus grande sur le même support."
+    },
+    {
+      "f": "6 g sur 1000 kg",
+      "b": "58.8 kN."
+    },
+    {
+      "f": "Essai sur table vibrante",
+      "b": "Secoue l’engin spatial comme le ferait le lancement."
+    },
+    {
+      "f": "Flambement",
+      "b": "La flexion latérale d’une pièce élancée en compression."
+    },
+    {
+      "f": "Plateforme de Landsat 9",
+      "b": "Adaptée par Northrop Grumman de la conception utilisée pour Landsat 8."
+    }
+  ]
+}
