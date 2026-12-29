@@ -1,6 +1,6 @@
 {
  "title": "Saving Planets teacher-sheet corrections ledger",
- "updated": "Dec 29, 2026 HST",
+ "updated": "2026-12-29",
  "baseline": "origin/main ff75a14548",
  "purpose": "One record per known teacher-sheet correction, with every affected copy and host, so a fix is tracked until it is in the source, on the site and replaced on every host. Checked by scripts/teacher_sheet_numbers_check.py.",
  "status_values": {
@@ -791,12 +791,12 @@
     {
      "path": "data/teacher-sheets/en/Coral_Restoration_Foundation.json",
      "edition": "English source",
-     "status": "0.275 printed"
+     "status": "fixed in PR #970 (pending merge & deploy)"
     }
    ],
    "hosts": {
-    "source": "rounding note only",
-    "site": "0.275 printed",
+    "source": "fixed in PR #970",
+    "site": "fixed in PR #970 (pending merge & deploy)",
     "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows (its 9 OER Commons rows are courses)",
     "MERLOT": "not listed in TRACKER_MIRROR.md",
     "Zenodo": "not listed in TRACKER_MIRROR.md",
