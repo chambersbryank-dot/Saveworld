@@ -73,6 +73,7 @@ def chains(t):
 def differ(e, x, lang=''):
     """what is wrong with translation x of English text e, or ''"""
     e, x = (re.sub(r' \([A-Z]{3,4} \d{3}\)', '', t) for t in (e, x))   # course codes after a course name
+    e, x = (t.replace('CO₂', 'CO') for t in (e, x))   # a name that a language may need once more, not a number
     if lang in ('ar', 'he') and sig(e) != sig(x):   # these pages write Physics 1 for Physics I
         e = re.sub(r'\b(Physics|Calculus|Aerodynamics|Chemistry) (I{1,3})\b', lambda m: f'{m[1]} {len(m[2])}', e)
     if e and not x:
@@ -142,6 +143,9 @@ def check(cid, read):
             t += ''.join(read(f'assets/courses/{cid}/u{u}.{lang}.json') for u in sorted({int(x) for x in re.findall(r'<section class="crs-unit" id="u(\d+)"', s)}))
             for m in re.finditer(r'\w(?:</bdi>|\u2069)″|(?<![A-Za-z])[A-Za-z]″ ?(?:<bdi dir="ltr">|\u2066)(?:[=≈<>(]|&[lg]t;)', t):
                 no(f'a ″ outside its formula: {text(t[max(0, m.start() - 30):m.end() + 20])}')
+        eqs = lambda t: re.findall(r'aria-label="([^",]*[=∝≈][^",]*)[^"]*"[^>]*><span aria-hidden="true" data-eq="([^"]*)"', t)  # noqa: E731
+        if eqs(s) != eqs(en):   # the formulas around the title
+            no('a formula around the title differs from the English')
         for p in re.findall(r'<p class="crs-refresh">.*?</p>', s, re.S):   # the name of another course in a review link: all of it, no course number, not in capitals
             for x in re.findall(r'<a href="\w+\.html[^"]*">(.*?)</a>', p, re.S):
                 w = re.split('[,،]', text(x))[0].strip()
@@ -274,7 +278,7 @@ def plant(cid, read):
         'an English explanation': (Q % 'es', bank(lambda d: d['quiz'][6].update(why='The speed of the aircraft is the same for both of them.'))),
         'a card with a wrong digit': (Q % 'es', bank(lambda d: next(c for c in d['cards'] if re.search(r'\d', c['b'])).update(b='4.44 m/s'))),
         'a wrong number in a Try it': (f'fr/{name}', lambda t: t.replace(first, bump(first), 1)),
-        'an equation with its sign changed': (f'fr/{name}', lambda t: t.replace(' × ', ' + ', 1)),
+        'an equation with its sign changed': (f'fr/{name}', lambda t: t[:t.index('id="u1"')] + t[t.index('id="u1"'):].replace(' × ', ' + ', 1)),
         'a lost id': (f'it/{name}', S(r' id="u4-watch"' if 'id="u4-try2"' not in read(f'it/{name}') else r' id="u4-try2"', '')),
         'a formula in another place': (f'he/{name}', S(r'data-kx="(\d+)"(.*?)data-kx="(\d+)"', r'data-kx="\3"\2data-kx="\1"')),
         'a wrong canonical': (f'ar/{name}', S(r'(rel="canonical" href="[^"]*/)ar/', r'\1')),
