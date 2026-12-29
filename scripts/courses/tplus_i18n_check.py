@@ -79,6 +79,8 @@ def differ(e, x, lang=''):
         return 'empty'
     if sig(e) != sig(x):
         return f'numbers or symbols {dict(sig(e) - sig(x))} / {dict(sig(x) - sig(e))}'
+    if lang in ('ar', 'he') and x.count(';') > e.count(';'):
+        return 'a semicolon the English does not have'
     f = flat(x).replace(' ', '')
     lost = [c for c in chains(e) if c not in f]
     return f'calculation {lost}' if lost else ''
@@ -257,6 +259,7 @@ def plant(cid, read):
         'a wrong digit in an option': (Q % 'ar', bank(lambda d: d['quiz'][j]['opts'].__setitem__(0, bump(d['quiz'][j]['opts'][0])))),
         'a moved answer key': (Q % 'he', bank(lambda d: d['quiz'][4].update(ok=(d['quiz'][4]['ok'] + 1) % 4))),
         'two equal options': (Q % 'it', bank(lambda d: d['quiz'][5]['opts'].__setitem__(1, d['quiz'][5]['opts'][2]))),
+        'a stray semicolon after a formula': (Q % 'he', bank(lambda d: d['quiz'][i].update(why=d['quiz'][i]['why'] + ';'))),
         'an English explanation': (Q % 'es', bank(lambda d: d['quiz'][6].update(why='The speed of the aircraft is the same for both of them.'))),
         'a card with a wrong digit': (Q % 'es', bank(lambda d: next(c for c in d['cards'] if re.search(r'\d', c['b'])).update(b='4.44 m/s'))),
         'a wrong number in a Try it': (f'fr/{name}', lambda t: t.replace(first, bump(first), 1)),
