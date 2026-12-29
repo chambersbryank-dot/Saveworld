@@ -1,0 +1,180 @@
+How the standard atmosphere is described and modeled, the starting point for every number in this course.
+The drag polar, the one curve behind almost every result in this course.
+Thrust required and power required in cruise, the two curves of this unit.
+How excess thrust sets the climb angle and excess power sets the rate of climb.
+Flight without thrust: the force balance behind this unit’s glide equations.
+Range and endurance. Compare the lecturer’s assumptions with the ones listed in this unit’s key concepts.
+Takeoff performance, the subject of this unit’s ground-roll estimate.
+Landing performance, from the approach to the stop.
+The V-n diagram: which speeds and load factors an aircraft may fly.
+A pilot’s view of the whole subject, from a ground-school course. Use it to review Units 1 to 9 before you compare new kinds of aircraft.
+Performance Toolkit
+Short refreshers on the units, vectors, calculus and scaling from Physics I and Calculus that Aircraft Performance uses every week, with worked examples and practice you can check on this page. They add to the textbooks and do not replace them: each one names the section to read.
+Each proportion holds only while everything else stays fixed. Wind power ∝ v³ for a fixed air density and rotor area; gravity ∝ 1/r² outside a planet of fixed mass; a pendulum’s period ∝ √L for small swings; a spring’s period ∝ √m for an ideal spring. In this course, drag ∝ V² only at a fixed C_D, density and wing area.
+A pendulum making small swings is made four times longer. What happens to its period?
+A turbine’s radius doubles in the same wind, at the same power coefficient. What happens to the wind power it can capture?
+The mass on an ideal spring is made four times larger. What happens to the period?
+The dot product A · B = AₓBₓ + A_yB_y = AB cos θ is a single number. With a unit vector along the flight path, it gives the part of the weight that acts along the path, W sin γ, and the part across it, W cos γ.
+(4.0, 4.0) m/s, magnitude 5.7 m/s
+To find a best speed, write drag or power as a function of speed, set its derivative to zero and solve. This course uses that step for V_md, V_mp and the best-range speed, so the power, product, quotient and chain rules must be automatic.
+Going the other way, v(t) = v₀ + ∫a dt and x(t) = x₀ + ∫v dt, both from time 0 to t; the starting values fix the constant of integration. The area under a velocity–time graph is the displacement.
+For motion along a line, the work of a force is W = ∫Fₓ dx, with Fₓ the part of the force along the line. An outside force that slowly stretches an ideal spring from 0 to x is F = kx, so its work is ½kx².
+The power rule ∫tⁿ dt = tⁿ⁺¹/(n + 1) + C holds for every power except n = −1. The integral of 1/t is ln|t| + C, and that is where the logarithm in the Breguet equation comes from.
+Find the work done by an outside force that slowly stretches an ideal spring (k = 50 N/m) from 0 to 0.20 m.
+eˣ and ln x undo each other. For positive numbers, logarithms turn products into sums and powers into multiples, and ln(a/b) = ln a − ln b. This course uses ln(W_i/W_f) in the Breguet equations.
+To solve for a quantity raised to a power, take the matching root of both sides: (T/T₀)^4.26 = σ gives T/T₀ = σ^(1/4.26). To solve ln(W_i/W_f) = x, use W_f/W_i = e^(−x).
+Write ln(x²√y) as a sum, for x > 0 and y > 0.
+Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25C)
+Federal Aviation Administration
+U.S. Department of Transportation
+Published 2023
+Public domain (U.S. government work)
+. Free open textbook. It is written for pilots. The engineering equations are worked out in the units, and the lectures go further.
+In the troposphere (0 to 11 km) temperature falls 6.5 K per km: T = T₀ − λh, with h in metres and lapse rate λ = 0.0065 K/m. Hydrostatics plus the ideal-gas law give p/p₀ = (T/T₀)^5.26 and ρ/ρ₀ = (T/T₀)^4.26. From 11 to 20 km temperature stays at 216.65 K, and pressure and density fall exponentially.
+The speed of sound is a = √(γRT); Mach number is M = V/a. For air as a perfect gas, a depends only on temperature, so in the ISA it is lower at cruise altitude than at sea level.
+An airspeed indicator senses the difference between total and static pressure, p₀ − p. At low Mach number (below about 0.3) this is close to ½ρV²; at higher Mach number the air compresses as it stops and the difference is larger. Indicated airspeed is the instrument reading. Calibrated airspeed corrects it for instrument and position errors. Equivalent airspeed (EAS) also corrects for compressibility. True airspeed V is the speed through the air: EAS = V√σ, with density ratio σ = ρ/ρ₀, so true airspeed is higher than EAS at altitude.
+Pressure altitude is the ISA altitude that has the measured pressure; density altitude is the ISA altitude that has the actual density. High density altitude (a high, hot or humid airfield) means thinner air, so less lift at a given true airspeed and less engine thrust: takeoff gets longer and climb gets weaker.
+Troposphere temperature, 0 to 11 km (h in metres)
+Troposphere density, 0 to 11 km
+Equivalent airspeed from true airspeed V
+Find the density exponent g/(λR) − 1 for λ = 0.0065 K/m.
+They are close only at low speed near sea-level standard conditions, when the instrument errors are small.
+EIA also notes that jet fuel powers jet airplanes and some helicopters, and that biofuels may be blended into jet fuel. Every one of those gallons is burned in the atmosphere modeled in this unit; how high an aircraft flies in it is one of the things that decide how much it burns.
+In steady level flight, with thrust along the flight path, lift equals weight and thrust equals drag: L = W = ½ρV²SC_L and T = D = ½ρV²SC_D.
+The parabolic drag polar C_D = C_D0 + KC_L² sets almost every performance number in this course. It is a good model away from stall and below the Mach number where wave drag starts to rise.
+Lift-to-drag ratio L/D = C_L/C_D is the aircraft’s aerodynamic efficiency. With a parabolic polar it is largest when induced drag equals parasite drag: C_L* = √(C_D0/K) and (L/D)max = 1/(2√(KC_D0)).
+Best lift-to-drag ratio (parabolic polar)
+The airliner cruises at 11 km (ρ = 0.36363 kg/m³) at 230 m/s. Find q, C_L, C_D and drag.
+The minimum-drag speed is V_md = √(2W/(ρS)) (K/C_D0)^¼. It is the speed for (L/D)max with a parabolic polar.
+At altitude, the true speed for a given C_L scales as 1/√σ at the same weight. The true speed for best L/D rises, but the drag there is unchanged, as long as Mach number effects are small.
+As a first model, jet thrust is roughly constant with speed and falls with density. Propeller power is roughly constant with speed, so propeller thrust falls as speed rises. Maximum level speed is where available thrust (or power) meets required.
+Ratio = √(1.225/0.36363) = 1.835.
+At the same weight the drag is the same; only the true speed is higher.
+In a steady climb at flight-path angle γ, with thrust along the flight path: T − D − W sin γ = 0 and L = W cos γ. So sin γ = (T − D)/W: excess thrust sets the climb angle. For small γ, L ≈ W is a good approximation when finding drag.
+Rate of climb RC = V sin γ = (T − D)V/W = (P_avail − P_req)/W, at constant true airspeed: excess power sets the climb rate.
+Specific excess power P_s = (T − D)V/W combines climb and acceleration: it is the rate at which energy height h_E = h + V²/(2g) can grow. It equals the rate of climb only at constant true airspeed; when the aircraft also speeds up, part of P_s goes into speed.
+Excess power falls with altitude. The absolute ceiling is where maximum RC is zero; the service ceiling is where it has dropped to a small set value, commonly 0.5 m/s (100 ft/min).
+Climb angle (steady, thrust along the path)
+Rate of climb (constant true airspeed)
+RC = 18.2 m/s (3591 ft/min, from the unrounded value); γ = 8.07°.
+18.2 × 196.85 = 3583 ft/min.
+RC = (T − D)V/W: more weight divides the excess power further, and it also raises induced drag.
+Climbing takes more thrust than level flight at the same speed. Specific excess power shows what helps: at the same thrust, every kilogram of weight saved and every newton of drag removed raises the climb rate and shortens the high-thrust phase.
+In still air, glide distance from height h at constant L/D is d = h(L/D). The flattest glide is at (L/D)max, so at V_md.
+Sink rate w = V sin γ ≈ V/(L/D) for small angles. Minimum sink occurs at the minimum-power speed V_mp, best for staying up longest. (V_s is kept for stall speed.)
+NASA notes that the Wright brothers measured their gliders’ performance by flying at a fixed height above a sand dune, so the flight path was parallel to the hill and the glide angle equalled its slope.
+Glide distance (still air)
+Sink rate (small glide angle)
+The glide ratio is L/D, which is also one of the numbers that set fuel burn in cruise. At the same weight and with the same engines, a higher L/D means less thrust and less fuel.
+A jet’s thrust-specific fuel consumption c is the fuel weight burned per unit thrust per unit time (1/s). A piston engine’s or turboprop’s specific fuel consumption (SFC) is fuel mass per unit of shaft energy (kg/kWh); times g it becomes c_p, a fuel weight per unit of energy (1/m).
+Integrating dW/dt = −cT with T = W/(L/D) at constant V and L/D gives the Breguet range for jets: R = (V/c)(L/D) ln(W_i/W_f). It holds for cruise in still air with V, L/D and c constant. Takeoff, climb, descent and reserves are extra.
+For propeller aircraft, with propeller efficiency η and power-specific consumption c_p (1/m): R = (η/c_p)(L/D) ln(W_i/W_f). Endurance for jets is E = (1/c)(L/D) ln(W_i/W_f). For propeller aircraft at constant altitude and C_L it is E = (η/c_p)√(2ρS)(C_L^1.5/C_D)(1/√W_f − 1/√W_i), so endurance is better low down, in denser air.
+For a parabolic polar at a given altitude, with constant c and no wave drag, a jet’s best-range speed is 3^¼ V_md ≈ 1.32V_md, where L/D = 0.866(L/D)max, and its best-endurance speed is V_md. Propeller aircraft with constant η and c_p fly for range at V_md and for endurance at V_mp.
+Breguet range, jet (constant V, L/D and c)
+Breguet range, propeller (constant η, L/D and c_p)
+Endurance, propeller (constant altitude and C_L)
+E = (1/(1.667 × 10⁻⁴)) × 16 × 0.28768 = 27,612 s with c rounded; 27,617 s with c = 0.6/3600.
+A turboprop loiters at 3000 m (ρ = 0.909 kg/m³) with W_i = 60,000 N, W_f = 51,000 N, S = 40 m², C_D0 = 0.025, K = 0.045, η = 0.8 and SFC = 0.3 kg/kWh (sample values). Find its longest endurance.
+Least power is at V_mp, where C_L = √(3C_D0/K) = √(3 × 0.025/0.045) = 1.291 and C_D = 4C_D0 = 0.100.
+E = 978,593 × 8.528 × 14.67 × 0.0003456 = 42,300 s, to three figures.
+E = 11.8 h, before reserves.
+For the same aircraft, best endurance is flown slower than best range.
+This form assumes constant V and L/D, which means a slow cruise-climb as the aircraft gets lighter.
+Stall speed is the slowest steady level flight speed at a given weight and flap setting: V_s = √(2W/(ρSC_Lmax)). Flaps and slats raise C_Lmax for takeoff and landing.
+With thrust much larger than drag and friction, a level runway, no wind and V_LOF = 1.2V_s, the ground roll is about s_g ≈ 1.44W²/(gρSC_LmaxT), where T is the average thrust. Real rolls are longer, because drag and friction take part of the thrust.
+Ground roll (thrust much larger than drag and friction, no wind)
+Weight effect at the same thrust, density and flaps
+The aircraft is loaded to 70,000 kg, with the same thrust. Ratio of ground rolls?
+It happens with a margin above stall, about 1.2V_s here.
+With an average deceleration a from touchdown to a stop, the ground roll is s = V²/(2a). Touchdown is a little slower than approach; the examples here use V_app, which gives a slightly long answer. Brakes, spoilers (which dump lift so the wheels can brake) and reverse thrust all raise a.
+Wet or icy runways lower friction and can greatly lengthen the roll; the aircraft’s own performance charts give corrections.
+Ground roll (constant average deceleration)
+Ideal braking deceleration (all the weight on braked wheels, no drag)
+With the unrounded speed, s = 69.52²/(2 × 0.4 × 9.81).
+Maneuvering speed V_A = V_s√n_limit is the highest speed at which one full pull-up stalls the wing before the limit load is passed. It falls as weight falls, and it does not protect against repeated or combined full control inputs.
+Turn radius (level, coordinated)
+A transport aircraft has V_s = 50 m/s and n_limit = 2.5 (sample values). Find V_A.
+Below it, one full pull-up stalls the wing before the limit load. It says nothing about best cruise speed.
+A battery-electric aircraft does not get lighter as it flies, so there is no logarithm: R = (e_b η/g)(L/D)(m_b/m), with usable battery specific energy e_b (J/kg), efficiency η from battery to thrust power, and battery mass fraction m_b/m. It is a cruise range in still air, before climb and reserves.
+Jet fuel holds about 43 MJ/kg (about 11,900 Wh/kg, a textbook value). Batteries of about 250 Wh/kg (a sample value) hold roughly 48 times less per kilogram. Electric drive turns more of its energy into thrust than a jet engine does, so the useful gap is smaller, but it is still the main limit on electric range.
+Hybrid-electric engines use electric machines to help a jet engine run more efficiently. The aim is a lower specific fuel consumption c.
+Burning a kilogram of jet fuel makes about 3.16 kg of CO₂ (a textbook value). Every kilogram of jet fuel saved by better L/D, lighter structures or better engines saves that CO₂.
+Sustainable aviation fuel (SAF) can have properties similar to conventional jet fuel, so it hardly changes the performance equations. Burning it still makes about as much CO₂ at the engine; the saving comes over the fuel’s life cycle, because the carbon was taken from the air by plants or came from wastes.
+Battery-electric range (cruise, still air)
+DOE describes fuels made to meet the specifications of existing aircraft, tested and certified for them.
+DOE says sustainable aviation fuel made from biomass and waste resources can deliver performance similar to petroleum jet fuel. DOE’s 2023 Billion-Ton Report concluded that the United States could triple its biomass production to more than 1 billion tons a year, producing an estimated 60 billion gallons of liquid biofuels.
+NASA describes SAF as not releasing new CO₂ into the environment and says it has been shown to reduce contrails that can trap heat in Earth’s atmosphere. How much CO₂ is saved in practice depends on the feedstock and how the fuel is made. NASA also estimates that with today’s fleet and efficiency, worldwide air traffic in 2050 would need more than 620 megatons of fuel and produce close to 2,000 megatons of CO₂; NASA adds that in November 2021 the United States committed to net-zero greenhouse gas emissions from U.S. aviation by 2050.
+Compute T, then ρ with the exponent 9.81/(0.0065 × 287) − 1 = 4.26.
+Find the average distance-to-height ratio of a paper glider over repeated flights, and its average path angle and sink rate.
+Glide ratio and angle in a steady glide
+In a clear space with still air, launch it with a gentle, level push from a measured height, about 1.5 m. Use the same push each time and write down how you launched it.
+Measure where it first touches the floor and time the flight. Repeat at least five times; give the average and the spread.
+Move the paper clip and see how the ratio changes.
+State the result as an observed ratio. The push adds energy and the glider is speeding up or slowing down for part of the flight, so d/h only approximates the L/D of a steady glide.
+Observed ratio d/h
+Average path angle
+d/h = 6.0/1.5 = 4.0; γ = arctan(1.5/6.0) = 14.0°.
+Lab C: Estimating a drag polar with FoilSim
+Open the student version of NASA FoilSim on a computer and choose a wing shape and speed. Turn on the aspect ratio and induced drag corrections. No computer: use the table below.
+Record C_L and C_D at five angles of attack below 10°, where the simulator’s stall model does not act.
+Values generated from the course polar (C_D0 = 0.020, K = 0.045), not measured. FoilSim gives simulated estimates, so your numbers will differ.
+No simulator: plot the three rows of the table against C_L² and find the intercept and the slope.
+NASA’s HyTEC project targets a hybrid engine burning up to 10% less fuel than today’s best engines.
+Lab E: Takeoff distance and density altitude
+Unit 7 · Week 10
+Compute how takeoff ground roll grows with airport elevation and aircraft weight.
+Use the sample airliner: W = 588.6 kN, S = 120 m², C_Lmax = 2.4, T = 180 kN.
+Compute s_g at 0, 1500 and 3000 m ISA density, holding thrust constant.
+Repeat at 70,000 kg.
+Discuss why real jets lose even more because thrust also falls.
+Elevation (m)
+Ground roll (m)
+Computed values with constant thrust (a simplification).
+At 70,000 kg with the same thrust, multiply by (70/60)² = 1.361. At sea level, s_g = 801 × 1.361 = 1090 m.
+Stall speed is 10% higher when n = 1.1² = 1.21, at a bank angle of arccos(1/1.21) = 34.3°.
+Takeoff weight rises 20% at the same thrust. Ratio of ground rolls?
+ISA, 0 to 11 km, h in metres
+ISA, 0 to 11 km
+Perfect gas, T in kelvin
+Steady level flight
+Parabolic polar, away from stall and wave drag
+Parabolic polar
+Lift coefficient at (L/D)max, parabolic polar
+Minimum-drag speed: level flight, parabolic polar
+Minimum-power speed: level flight, parabolic polar
+Steady climb, thrust along the path
+Climb at constant true airspeed
+Steady glide, no thrust
+Steady glide in still air
+Sink rate, small glide angle
+Jet cruise in still air at constant V, c and L/D
+Jet at constant c and L/D
+Propeller cruise in still air at constant η, c_p and L/D
+Propeller, constant altitude, C_L, η and c_p
+Stall speed in level flight
+Takeoff roll: V_LOF = 1.2V_s, thrust much larger than drag and friction, level runway, no wind
+Landing roll, constant average deceleration
+Approach speed, landing flaps
+Level, coordinated turn
+Maneuvering speed at the same weight as V_s
+Battery-electric cruise in still air, constant mass
+Breguet equation
+Cruise range or endurance from engine efficiency, L/D and weight ratio.
+Maneuvering speed
+Highest speed at which one full pull-up stalls the wing before the limit load; it falls with weight.
+Service ceiling
+Altitude where the maximum climb rate has dropped to a small set value, commonly 0.5 m/s.
+Stall speed
+Slowest steady level flight speed at a given weight, at C_Lmax.
+Sustainable aviation fuel
+Jet fuel made from biomass, wastes or other non-petroleum sources.
+Need a refresher? Review {links} in the Performance Toolkit, or go back to {back}.
+This free lecture is on its publisher’s site. Follow the source number to the Sources list, where the link is. No Saving Planets login is needed.
+. Linked as the course textbook; not reproduced here. Listing a source is not an endorsement.
+From
+. License, as stated on the course page:
+. Linked for free study only; Saving Planets is not affiliated with or endorsed by NPTEL or IIT Kanpur.
+Linked reference; not reproduced here. Listing a source is not an endorsement.
+. License:
+Terms of use
+. Linked for free study only; Saving Planets is not affiliated with or endorsed by MIT.
