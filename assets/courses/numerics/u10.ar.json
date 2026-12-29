@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "يحتاج بحث النسبة الذهبية إلى دالة لها داخل فترة الحصر…",
+      "opts": [
+        "انعدام الانحناء",
+        "قيم موجبة فقط",
+        "مشتقة معلومة",
+        "قيمة صغرى واحدة"
+      ],
+      "ok": 3,
+      "why": "مع عدة قيم صغرى قد يستقر على القيمة الخطأ.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "أي حصة من فترة الحصر تُبقيها كل خطوة من خطوات النسبة الذهبية؟",
+      "opts": [
+        "نحو ⁦50%⁩",
+        "نحو ⁦38.2%⁩",
+        "نحو ⁦61.8%⁩",
+        "نحو ⁦10%⁩"
+      ],
+      "ok": 2,
+      "why": "المعامل هو ⁦(√5 − 1)/2⁩.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "يتحرك الانحدار التدرجي في اتجاه…",
+      "opts": [
+        "التدرج الموجب",
+        "أكبر إحداثي",
+        "التدرج السالب",
+        "نقطة البداية"
+      ],
+      "ok": 2,
+      "why": "يشير التدرج إلى أعلى المنحدر.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "⁦f(x) = x²⁩ و⁦x = 4⁩ و⁦α = 0.25⁩. خطوة انحدار تدرجي واحدة تعطي…",
+      "opts": [
+        "⁦2⁩",
+        "⁦−4⁩",
+        "⁦3⁩",
+        "⁦0⁩"
+      ],
+      "ok": 0,
+      "why": "⁦4 − 0.25 × 8 = 2.⁩",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "⁦f(x) = x²⁩ و⁦α = 1.5⁩. ماذا يفعل الانحدار التدرجي؟",
+      "opts": [
+        "يتقارب في خطوة واحدة",
+        "يتقارب ببطء",
+        "يتباعد",
+        "يبقى في مكانه"
+      ],
+      "ok": 2,
+      "why": "تضرب كل خطوة x في ⁦1 − 2 × 1.5 = −2⁩.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "لإيجاد قيمة صغرى، تحل طريقة نيوتن…",
+      "opts": [
+        "⁦f = 0⁩",
+        "⁦f = 1⁩",
+        "⁦∇f = 0⁩",
+        "مصفوفة هيس ⁦= 0⁩"
+      ],
+      "ok": 2,
+      "why": "عند قيمة صغرى ملساء يكون التدرج صفرًا.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "نقطة لها ⁦f′ = 0⁩ وf″ ⁦> 0⁩. إنها…",
+      "opts": [
+        "قيمة عظمى محلية",
+        "قيمة صغرى محلية",
+        "ليست حلًا أبدًا",
+        "أدنى نقطة على الإطلاق دائمًا"
+      ],
+      "ok": 1,
+      "why": "ينحني المنحنى إلى أعلى هناك.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "القيمة الذاتية التي تجدها طريقة القوة هي…",
+      "opts": [
+        "الأقرب إلى الصفر",
+        "الأكبر مقدارًا",
+        "الأقرب إلى 1",
+        "متوسط القيم كلها"
+      ],
+      "ok": 1,
+      "why": "الضرب المتكرر يجعل ذلك الجزء من المتجه يغلب.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "لمصفوفة القيمتان الذاتيتان 5 و1. في طريقة القوة، يُضرب الجزء غير المرغوب في كل خطوة في نحو…",
+      "opts": [
+        "⁦1/2⁩",
+        "⁦1/5⁩",
+        "⁦1/25⁩",
+        "⁦5⁩"
+      ],
+      "ok": 1,
+      "why": "النسبة هي |λ₂/λ₁|.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "للمصفوفة ⁦A = [[2, 0], [0, 7]]⁩، تقترب طريقة القوة من (1, 1) إلى القيمة الذاتية…",
+      "opts": [
+        "⁦7⁩",
+        "⁦2⁩",
+        "⁦9⁩",
+        "⁦14⁩"
+      ],
+      "ok": 0,
+      "why": "هي الأكبر مقدارًا.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "⁦v = (1, 1)⁩ و⁦A = [[2, 1], [1, 2]]⁩. خارج قسمة رايلي هو…",
+      "opts": [
+        "⁦6⁩",
+        "⁦1.5⁩",
+        "⁦2⁩",
+        "⁦3⁩"
+      ],
+      "ok": 3,
+      "why": "⁦vᵀAv = 6⁩ و⁦vᵀv = 2⁩.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "تحتاج مهمة إلى ⁦6 × 10¹⁵ flops⁩ وتعمل بمعدل مستدام ⁦2 × 10¹⁵ flops⁩ في الثانية. تستغرق…",
+      "opts": [
+        "⁦30 s⁩",
+        "⁦12 s⁩",
+        "⁦3 s⁩",
+        "⁦0.33 s⁩"
+      ],
+      "ok": 2,
+      "why": "⁦6/2 = 3.⁩",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "ماذا يصف قانون أمدال؟",
+      "opts": [
+        "كيف يحد العمل التسلسلي من التسريع المتوازي",
+        "كم رقمًا يحفظه عدد الفاصلة العائمة",
+        "كيف يزداد خطأ التقريب مع n",
+        "كيف تنخفض أسعار الذاكرة"
+      ],
+      "ok": 0,
+      "why": "الجزء الذي لا يمكن تقسيمه يضع سقفًا.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "برنامج ⁦10%⁩ منه تسلسلي. مهما أضفت من معالجات، يبقى تسريعه أقل من…",
+      "opts": [
+        "⁦10⁩",
+        "⁦100⁩",
+        "⁦1.1⁩",
+        "⁦90⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1/0.10 = 10.⁩",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "نصف برنامج تسلسلي. على 2 من المعالجات، أفضل تسريع له نحو…",
+      "opts": [
+        "⁦4.00⁩",
+        "⁦2.00⁩",
+        "⁦1.50⁩",
+        "⁦1.33⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1/(0.5 + 0.25) = 1.33.⁩",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "اختبار برنامج على مسألة جوابها الدقيق معلوم هو…",
+      "opts": [
+        "الاستكمال الخارجي",
+        "الاستمثال",
+        "المصادقة",
+        "التحقق"
+      ],
+      "ok": 3,
+      "why": "يسأل هل حُلّت المعادلات حلًا صحيحًا.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "مقارنة نموذج مناخي بدرجات الحرارة المقيسة هي…",
+      "opts": [
+        "الترجمة البرمجية",
+        "التطبيع",
+        "التحقق",
+        "المصادقة"
+      ],
+      "ok": 3,
+      "why": "تسأل هل تصف المعادلات العالم الحقيقي وصفًا جيدًا بما يكفي.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "البيتافلوب الواحد هو…",
+      "opts": [
+        "⁦10¹⁸⁩ عملية في الثانية",
+        "⁦10¹⁵⁩ عملية في الثانية",
+        "⁦10¹²⁩ عملية في الثانية",
+        "⁦10⁹⁩ عملية في الثانية"
+      ],
+      "ok": 1,
+      "why": "السرعة الاسمية لكل من حاسوبي NOAA التوأمين 14.5 بيتافلوب.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "لماذا تعمل البرامج الحقيقية بأقل كثيرًا من السرعة الاسمية للحاسوب؟",
+      "opts": [
+        "تعمل البرامج بالدقة المفردة",
+        "نقل البيانات يستغرق وقتًا أيضًا",
+        "تحسب السرعة الاسمية عمليات الجمع فقط",
+        "تتوقف الساعة بين الخطوات"
+      ],
+      "ok": 1,
+      "why": "كثيرًا ما تنتظر المعالجات الذاكرة وينتظر بعضها بعضًا.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "التحسين والقيم الذاتية والحوسبة على نطاق واسع",
+      "q": "يمكن أن يتوقف الانحدار التدرجي وطريقة نيوتن كلاهما عند…",
+      "opts": [
+        "قيمة صغرى محلية ليست الأدنى",
+        "حافة ذاكرة الحاسوب",
+        "نقطة تكون f عندها غير معرَّفة",
+        "أي نقطة ذات تدرج كبير"
+      ],
+      "ok": 0,
+      "why": "جرّب عدة نقاط بداية.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "معامل النسبة الذهبية",
+      "b": "⁦(√5 − 1)/2 ≈ 0.618.⁩"
+    },
+    {
+      "f": "تقليص النسبة الذهبية في 10 خطوات",
+      "b": "إلى نحو 0.0081 من العرض."
+    },
+    {
+      "f": "خطوة الانحدار التدرجي",
+      "b": "⁦x − α∇f(x).⁩"
+    },
+    {
+      "f": "الخطوة α أكبر من اللازم",
+      "b": "يتجاوز التكرار الهدف وقد يتباعد."
+    },
+    {
+      "f": "طريقة نيوتن لإيجاد قيمة صغرى",
+      "b": "حل ∇⁦f = 0⁩ باستخدام مصفوفة هيس مشتقةً."
+    },
+    {
+      "f": "مصفوفة هيس",
+      "b": "مصفوفة المشتقات الثانية."
+    },
+    {
+      "f": "اختبار القيمة الصغرى المحلية لمتغير واحد",
+      "b": "⁦f′ = 0⁩ وf″ ⁦> 0⁩."
+    },
+    {
+      "f": "طريقة القوة",
+      "b": "الضرب في A مرة بعد مرة؛ يصطف المتجه مع المتجه الذاتي المهيمن."
+    },
+    {
+      "f": "سرعة طريقة القوة",
+      "b": "يُضرب الخطأ في نحو |λ₂/λ₁| في كل خطوة."
+    },
+    {
+      "f": "خارج قسمة رايلي",
+      "b": "⁦vᵀAv/(vᵀv)⁩، تقدير للقيمة الذاتية."
+    },
+    {
+      "f": "تقدير زمن التشغيل",
+      "b": "عدد flops مقسومًا على معدل flops المستدام."
+    },
+    {
+      "f": "قانون أمدال",
+      "b": "⁦S = 1/(s + (1 − s)/N).⁩"
+    },
+    {
+      "f": "أكبر تسريع ممكن",
+      "b": "⁦1/s⁩، حيث s هي النسبة التسلسلية."
+    },
+    {
+      "f": "التحقق",
+      "b": "هل حُلّت المعادلات حلًا صحيحًا؟"
+    },
+    {
+      "f": "المصادقة",
+      "b": "هل هي المعادلات المناسبة للعالم الحقيقي؟"
+    },
+    {
+      "f": "بيتافلوب",
+      "b": "⁦10¹⁵⁩ عملية فاصلة عائمة في الثانية."
+    },
+    {
+      "f": "السرعة الاسمية لحاسوبي Dogwood وCactus",
+      "b": "14.5 بيتافلوب لكل منهما، و29 معًا."
+    },
+    {
+      "f": "السعة الإجمالية لدى NOAA في أغسطس 2023",
+      "b": "49 بيتافلوب."
+    },
+    {
+      "f": "القيمة الصغرى المحلية",
+      "b": "أدنى من كل ما حولها، لكنها قد لا تكون الأدنى على الإطلاق."
+    },
+    {
+      "f": "تحديثات GISTEMP",
+      "b": "نحو اليوم 10 من كل شهر."
+    }
+  ]
+}

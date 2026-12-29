@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "يحول حذف غاوس ⁦Ax = b⁩ إلى…",
+      "opts": [
+        "نظام متماثل",
+        "نظام مثلثي علوي",
+        "نظام قطري من القيم الذاتية",
+        "نظام بمجاهيل أقل"
+      ],
+      "ok": 1,
+      "why": "ثم يحله التعويض الخلفي من الأسفل إلى الأعلى.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "في مصفوفة كثيفة كبيرة، مضاعفة n تضرب تكلفة الحذف في نحو…",
+      "opts": [
+        "⁦8⁩",
+        "⁦16⁩",
+        "⁦4⁩",
+        "⁦2⁩"
+      ],
+      "ok": 0,
+      "why": "تزداد التكلفة مثل n³.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "في مصفوفة كثيفة كبيرة، جعل n ثلاثة أمثالها يضرب تكلفة الحذف في نحو…",
+      "opts": [
+        "⁦9⁩",
+        "⁦81⁩",
+        "⁦27⁩",
+        "⁦3⁩"
+      ],
+      "ok": 2,
+      "why": "⁦3³ = 27.⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "يختار الارتكاز الجزئي محورًا هو…",
+      "opts": [
+        "أصغر عنصر في الصف",
+        "أول عنصر غير صفري",
+        "العنصر القطري كما هو",
+        "العنصر الأكبر مقدارًا في العمود"
+      ],
+      "ok": 3,
+      "why": "المحاور الكبيرة تُبقي مقدار المضاعِفات عند 1 أو أقل.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "لماذا يفيد تحليل LU عندما تشترك أطراف يمنى كثيرة في مصفوفة واحدة؟",
+      "opts": [
+        "يلغي الحاجة إلى الحل",
+        "يُجرى التحليل المكلف مرة واحدة",
+        "يغير عدد التكييف",
+        "يجعل المصفوفة أصغر"
+      ],
+      "ok": 1,
+      "why": "لا يكلف كل طرف أيمن جديد إلا حلّين مثلثيين.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "الحل بعاملي L وU الجاهزين يكلف نحو…",
+      "opts": [
+        "⁦n⁩",
+        "⁦2n²⁩",
+        "⁦2n³/3⁩",
+        "⁦n!⁩"
+      ],
+      "ok": 1,
+      "why": "يحتاج كل حل مثلثي إلى نحو n² عملية.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "مع تبديل الصفوف يُكتب التحليل…",
+      "opts": [
+        "⁦PA = LU⁩",
+        "⁦A = PL⁩",
+        "⁦A = U⁩",
+        "⁦LU = 0⁩"
+      ],
+      "ok": 0,
+      "why": "تسجل P ترتيب الصفوف.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "لمصفوفة ⁦κ = 10⁶⁩. في حساب من 16 رقمًا، على كم رقم تقريبًا يمكن الاعتماد؟",
+      "opts": [
+        "⁦6⁩",
+        "⁦16⁩",
+        "⁦10⁩",
+        "⁦22⁩"
+      ],
+      "ok": 2,
+      "why": "⁦16 − 6 = 10.⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "عدد تكييف مصفوفة الوحدة في المعيار 2 هو…",
+      "opts": [
+        "⁦10⁩",
+        "لانهائي",
+        "⁦1⁩",
+        "⁦0⁩"
+      ],
+      "ok": 2,
+      "why": "تمرر الأخطاء دون تكبيرها.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "بماذا يخبرك عدد تكييف كبير؟",
+      "opts": [
+        "ليس للنظام حل",
+        "قد تكبر أخطاء البيانات الصغيرة كثيرًا",
+        "سيستغرق الحذف وقتًا أطول",
+        "المصفوفة كبيرة جدًا"
+      ],
+      "ok": 1,
+      "why": "يقيس الحساسية لا التكلفة.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "لـb خطأ نسبي ⁦10⁻⁴⁩ و⁦κ = 100⁩. الخطأ النسبي في x على الأكثر نحو…",
+      "opts": [
+        "⁦10⁻²⁩",
+        "⁦10⁻⁴⁩",
+        "⁦1⁩",
+        "⁦10⁻⁶⁩"
+      ],
+      "ok": 0,
+      "why": "⁦100 × 10⁻⁴ = 10⁻².⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "أفضل طريقة لحل نظام خطي واحد على الحاسوب هي…",
+      "opts": [
+        "حساب كل المحددات",
+        "تخمين كل مجهول والتحقق منه",
+        "حساب المعكوس ثم الضرب",
+        "تحليل المصفوفة ثم الحل"
+      ],
+      "ok": 3,
+      "why": "المعكوس أعلى تكلفة وأقل دقة عادةً.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "الصف 1 هو (2, 1) والصف 2 هو (6, 5). أي مضاعِف يزيل 6؟",
+      "opts": [
+        "⁦1/3⁩",
+        "⁦2⁩",
+        "⁦3⁩",
+        "⁦5⁩"
+      ],
+      "ok": 2,
+      "why": "⁦6/2 = 3⁩، ثم الصف ⁦2 − 3 ×⁩ الصف 1.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "حُلّ ⁦2x + y = 5⁩، ⁦3y = 9⁩ بالتعويض الخلفي. x يساوي…",
+      "opts": [
+        "⁦4⁩",
+        "⁦3⁩",
+        "⁦1⁩",
+        "⁦2⁩"
+      ],
+      "ok": 2,
+      "why": "⁦y = 3⁩، ثم ⁦x = (5 − 3)/2 = 1⁩.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "يستغرق حل كثيف بـ2,000 مجهول ⁦1 s⁩. على الآلة نفسها يستغرق 4,000 مجهول نحو…",
+      "opts": [
+        "⁦4 s⁩",
+        "⁦8 s⁩",
+        "⁦2 s⁩",
+        "⁦16 s⁩"
+      ],
+      "ok": 1,
+      "why": "ضعف المجاهيل، 2³ أضعاف العمل.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "ماذا يحدث لـ0.001 مضروبًا في مصفوفة الوحدة؟",
+      "opts": [
+        "محدد ضئيل، لكن ⁦κ = 1⁩",
+        "محدد ضئيل وκ هائل",
+        "محدد صفري",
+        "لا يمكن عكسها"
+      ],
+      "ok": 0,
+      "why": "ضرب المصفوفة في عدد لا يغير عدد تكييفها.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "يظهر صفر في موضع المحور. ماذا ينبغي أن تفعل؟",
+      "opts": [
+        "استبداله بإبسيلون الآلة",
+        "حذف العمود",
+        "القسمة عليه رغم ذلك",
+        "التبديل مع صف عنصره غير صفري"
+      ],
+      "ok": 3,
+      "why": "إذا كان العمود كله تحته صفرًا أيضًا، فالمصفوفة منفردة.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "كم من flops تعطي ⁦2n³/3⁩ عند ⁦n = 300⁩؟",
+      "opts": [
+        "⁦1.8 × 10⁷⁩",
+        "⁦9.0 × 10⁴⁩",
+        "⁦6.0 × 10⁴⁩",
+        "⁦2.7 × 10⁷⁩"
+      ],
+      "ok": 0,
+      "why": "⁦2 × 300³/3 = 1.8 × 10⁷.⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "يستطيع MODFLOW 6 جمع عدة نماذج مترابطة بإحكام في…",
+      "opts": [
+        "مجموعة حسابات يدوية منفصلة",
+        "ملاءمة واحدة بخط مستقيم",
+        "جدول أعداد عشوائية",
+        "نظام معادلات واحد"
+      ],
+      "ok": 3,
+      "why": "تسمي USGS ذلك ميزة رئيسية.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأنظمة الخطية: حذف غاوس وتحليل LU والتكييف",
+      "q": "أي كمية هي باقي الحل المحسوب؟",
+      "opts": [
+        "⁦A⁻¹ − A⁩",
+        "⁦κ(A)⁩",
+        "⁦x − b⁩",
+        "⁦b − Ax⁩"
+      ],
+      "ok": 3,
+      "why": "يبين مدى تحقق المعادلات.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "حذف غاوس",
+      "b": "عمليات على الصفوف تجعل النظام مثلثيًا علويًا."
+    },
+    {
+      "f": "التعويض الخلفي",
+      "b": "حل نظام مثلثي علوي من الصف الأخير صعودًا."
+    },
+    {
+      "f": "تكلفة الحذف",
+      "b": "نحو ⁦2n³/3 flops⁩ عندما تكون n كبيرة."
+    },
+    {
+      "f": "تكلفة حلّين مثلثيين",
+      "b": "نحو ⁦2n² flops⁩."
+    },
+    {
+      "f": "تحليل LU",
+      "b": "⁦A = LU⁩، أو ⁦PA = LU⁩ مع تبديل الصفوف."
+    },
+    {
+      "f": "قاعدة الارتكاز الجزئي",
+      "b": "استخدام العنصر الأكبر مقدارًا في العمود محورًا."
+    },
+    {
+      "f": "صيغة عدد التكييف",
+      "b": "⁦κ(A) = ‖A‖ ‖A⁻¹‖.⁩"
+    },
+    {
+      "f": "الأرقام التي قد تُفقد",
+      "b": "حتى نحو ⁦log₁₀ κ⁩."
+    },
+    {
+      "f": "أصغر عدد تكييف ممكن في المعيار 2",
+      "b": "⁦1.⁩"
+    },
+    {
+      "f": "مضاعفة n في الحذف",
+      "b": "8 أضعاف العمل."
+    },
+    {
+      "f": "المضاعِف",
+      "b": "العنصر المراد إزالته مقسومًا على المحور."
+    },
+    {
+      "f": "لماذا لا نستخدم المعكوس",
+      "b": "أعلى تكلفة وأقل دقة عادةً من التحليل."
+    },
+    {
+      "f": "مصفوفة منفردة",
+      "b": "مصفوفة ليس لها معكوس."
+    },
+    {
+      "f": "محدد صغير",
+      "b": "ليس اختبارًا لسوء التكييف؛ استخدم κ."
+    },
+    {
+      "f": "κ للمصفوفة [[1, 1], [1, 1.0001]]",
+      "b": "نحو 40,002."
+    },
+    {
+      "f": "⁦Flop⁩",
+      "b": "عملية واحدة بالفاصلة العائمة."
+    },
+    {
+      "f": "مصفوفة مثلثية علوية",
+      "b": "كل عنصر تحت القطر يساوي 0."
+    },
+    {
+      "f": "التكلفة عند ⁦n = 1000⁩",
+      "b": "نحو ⁦6.67 × 10⁸ flops⁩."
+    },
+    {
+      "f": "حد الخطأ في x",
+      "b": "κ مضروبًا في الخطأ النسبي في b."
+    },
+    {
+      "f": "تشغيل خريطة MODFLOW 6 المتوازي",
+      "b": "256 نطاقًا نموذجيًا مترابطًا على 256 نواة."
+    }
+  ]
+}

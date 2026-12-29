@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "لدالة ملساء، يتناسب خطأ الفرق المركزي مع…",
+      "opts": [
+        "⁦h²⁩",
+        "⁦√h⁩",
+        "⁦1/h⁩",
+        "⁦h⁩"
+      ],
+      "ok": 0,
+      "why": "تلغي حدود الرتبة الأولى بعضها بالتناظر.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "تنصيف h في فرق أمامي يضرب خطأ البتر في نحو…",
+      "opts": [
+        "⁦1/4⁩",
+        "⁦2⁩",
+        "⁦1/2⁩",
+        "⁦1/16⁩"
+      ],
+      "ok": 2,
+      "why": "هو من الرتبة الأولى.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "قسمة h على 10 في فرق مركزي تضرب خطأ البتر في نحو…",
+      "opts": [
+        "⁦1/1000⁩",
+        "⁦1/10⁩",
+        "⁦1/2⁩",
+        "⁦1/100⁩"
+      ],
+      "ok": 3,
+      "why": "هو من الرتبة الثانية: ⁦(1/10)²⁩.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "⁦f(1) = 4⁩ و⁦f(2) = 7⁩ و⁦f(3) = 12⁩. الفرق المركزي لـ⁦f′(2)⁩ هو…",
+      "opts": [
+        "⁦3⁩",
+        "⁦8⁩",
+        "⁦4⁩",
+        "⁦5⁩"
+      ],
+      "ok": 2,
+      "why": "⁦(12 − 4)/2 = 4.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "دالة لها ⁦f(1) = 4⁩ و⁦f(2) = 7⁩ و⁦f(3) = 12⁩. الفرق الثاني لـf″(2) هو…",
+      "opts": [
+        "⁦8⁩",
+        "⁦4⁩",
+        "⁦1⁩",
+        "⁦2⁩"
+      ],
+      "ok": 3,
+      "why": "⁦12 − 14 + 4 = 2.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "لماذا يزداد خطأ صيغة الفروق عندما يكون h صغيرًا جدًا؟",
+      "opts": [
+        "خطأ التقريب يُقسم على h",
+        "الدالة تكف عن كونها ملساء",
+        "رتبة الصيغة تهبط إلى الصفر",
+        "متسلسلة تايلور تتوقف عن التقارب"
+      ],
+      "ok": 0,
+      "why": "بسط الكسر فرق صغير بين أعداد مقرَّبة.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "في الدقة المزدوجة، أفضل خطوة لفرق أمامي مع f وx قرب 1 نحو…",
+      "opts": [
+        "⁦10⁻²⁩",
+        "⁦10⁻⁸⁩",
+        "⁦1⁩",
+        "⁦10⁻¹⁶⁩"
+      ],
+      "ok": 1,
+      "why": "مقداره نحو ⁦√ε = 1.49 × 10⁻⁸⁩.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "في الدقة المزدوجة، أفضل خطوة لفرق أول مركزي مع f وx قرب 1 نحو…",
+      "opts": [
+        "⁦6 × 10⁻²⁩",
+        "⁦6 × 10⁻¹²⁩",
+        "⁦6 × 10⁻⁶⁩",
+        "⁦6 × 10⁻¹⁶⁩"
+      ],
+      "ok": 2,
+      "why": "مقداره نحو الجذر التكعيبي لـε.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "أي صيغة دقيقة لكل دالة تربيعية، باستثناء التقريب؟",
+      "opts": [
+        "الفرق المركزي",
+        "لا شيء من الثلاثة",
+        "الفرق الأمامي",
+        "الفرق الخلفي"
+      ],
+      "ok": 0,
+      "why": "يعتمد خطؤه على المشتقة الثالثة، وهي 0 للدالة التربيعية.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "ماذا يفعل استكمال ريتشاردسون؟",
+      "opts": [
+        "يتنبأ خارج البيانات",
+        "يزيل كل خطأ التقريب",
+        "يلغي حد الخطأ الرئيسي",
+        "ينعّم القياسات المشوشة"
+      ],
+      "ok": 2,
+      "why": "يجمع نتيجتين بحجمي خطوة.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "تعطي الفروق المركزية ⁦D(h) = 2.04⁩ و⁦D(h/2) = 2.01⁩. يعطي استكمال ريتشاردسون…",
+      "opts": [
+        "⁦2.02⁩",
+        "⁦2.00⁩",
+        "⁦2.03⁩",
+        "⁦1.98⁩"
+      ],
+      "ok": 1,
+      "why": "⁦(4 × 2.01 − 2.04)/3 = 2.00.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "قراءات الموضع مشوشة. ما الذي يفيد قبل اشتقاقها؟",
+      "opts": [
+        "تقريب البيانات إلى أعداد صحيحة",
+        "ملاءمة البيانات أو تنعيمها أولًا",
+        "الاشتقاق مرتين",
+        "استخدام أصغر خطوة ممكنة"
+      ],
+      "ok": 1,
+      "why": "تضخّم الفروق التشويش، فقلّله أولًا.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "يحتاج الفرق المركزي إلى القيم عند…",
+      "opts": [
+        "x و⁦x + h⁩",
+        "⁦x + h⁩ و⁦x − h⁩",
+        "x و⁦x − h⁩",
+        "x فقط"
+      ],
+      "ok": 1,
+      "why": "يستخدم النقاط على الجانبين.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "مستوى خزان ⁦3.00 m⁩ ظهرًا و⁦2.40 m⁩ عند 2 بعد الظهر. متوسط معدل التغير هو…",
+      "opts": [
+        "⁦−0.60 m/h⁩",
+        "⁦−1.20 m/h⁩",
+        "⁦0.30 m/h⁩",
+        "⁦−0.30 m/h⁩"
+      ],
+      "ok": 3,
+      "why": "⁦(2.40 − 3.00)/2 = −0.30.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "ينخفض خطأ صيغة من 0.08 إلى 0.005 عند تنصيف h. ما رتبتها؟",
+      "opts": [
+        "⁦2⁩",
+        "⁦1⁩",
+        "⁦4⁩",
+        "⁦16⁩"
+      ],
+      "ok": 2,
+      "why": "⁦0.08/0.005 = 16 = 2⁴.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "ينخفض خطأ صيغة من 0.12 إلى 0.03 عند تنصيف h. ما رتبتها؟",
+      "opts": [
+        "⁦2⁩",
+        "⁦1⁩",
+        "⁦3⁩",
+        "⁦4⁩"
+      ],
+      "ok": 0,
+      "why": "⁦0.12/0.03 = 4 = 2².⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "عند نهاية سجل بيانات، يمكن مع ذلك الحصول على دقة من الرتبة الثانية باستخدام…",
+      "opts": [
+        "متوسط كل البيانات",
+        "فرق خلفي بسيط",
+        "الفرق المركزي البسيط",
+        "صيغة أحادية الجانب بثلاث نقاط"
+      ],
+      "ok": 3,
+      "why": "تستخدم ثلاث نقاط في الجانب الذي توجد فيه البيانات.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "تُحفظ مخرجات GFS كل 3 ساعات للأيام 5 إلى 16. عندئذ يمتد الفرق المركزي على…",
+      "opts": [
+        "3 ساعات",
+        "6 ساعات",
+        "12 ساعة",
+        "1 ساعة"
+      ],
+      "ok": 1,
+      "why": "يستخدم القيم قبل 3 ساعات وبعد 3 ساعات.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "ينخفض الضغط من 1012 إلى ⁦1006 hPa⁩ خلال 3 ساعات. الاتجاه المقدَّر هو…",
+      "opts": [
+        "⁦−2 hPa⁩ في الساعة",
+        "⁦−6 hPa⁩ في الساعة",
+        "⁦2 hPa⁩ في الساعة",
+        "⁦−3 hPa⁩ في الساعة"
+      ],
+      "ok": 0,
+      "why": "⁦(1006 − 1012)/3 = −2.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الاشتقاق العددي",
+      "q": "للدالة sin x عند ⁦x = 1⁩ مع ⁦h = 0.1⁩، يتفوق الفرق المركزي على الفرق الأمامي بمعامل نحو…",
+      "opts": [
+        "⁦2⁩",
+        "⁦10⁩",
+        "⁦4⁩",
+        "⁦48⁩"
+      ],
+      "ok": 3,
+      "why": "الخطآن هما ⁦−0.0429⁩ و⁦−0.00090⁩.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "صيغة الفرق الأمامي",
+      "b": "⁦(f(x + h) − f(x))/h.⁩"
+    },
+    {
+      "f": "صيغة الفرق المركزي",
+      "b": "⁦(f(x + h) − f(x − h))/(2h).⁩"
+    },
+    {
+      "f": "صيغة الفرق الثاني",
+      "b": "⁦(f(x + h) − 2f(x) + f(x − h))/h².⁩"
+    },
+    {
+      "f": "رتبة الفرق الأمامي",
+      "b": "الأولى: الخطأ ∝ h."
+    },
+    {
+      "f": "رتبة الفرق المركزي",
+      "b": "الثانية: الخطأ ∝ h²."
+    },
+    {
+      "f": "خطأ التقريب في الفرق",
+      "b": "يزداد مثل ⁦ε/h⁩ كلما صغر h."
+    },
+    {
+      "f": "أفضل خطوة أمامية في الدقة المزدوجة",
+      "b": "نحو ⁦1.49 × 10⁻⁸⁩، عندما f وx قرب 1."
+    },
+    {
+      "f": "أفضل خطوة مركزية في الدقة المزدوجة",
+      "b": "نحو ⁦6.06 × 10⁻⁶⁩، عندما f وx قرب 1."
+    },
+    {
+      "f": "صيغة ريتشاردسون للفروق المركزية",
+      "b": "⁦(4D(h/2) − D(h))/3.⁩"
+    },
+    {
+      "f": "كيف تُقاس رتبة صيغة",
+      "b": "نصّف h: نسبة أخطاء مقدارها 2ᵖ تعني الرتبة p."
+    },
+    {
+      "f": "أخذ الفروق لبيانات مشوشة",
+      "b": "يضخّم التشويش، وأكثر من ذلك للمشتقات الثانية."
+    },
+    {
+      "f": "قبل اشتقاق بيانات مشوشة",
+      "b": "نعّمها أو لائم منحنى."
+    },
+    {
+      "f": "الفرق الخلفي",
+      "b": "⁦(f(x) − f(x − h))/h.⁩"
+    },
+    {
+      "f": "صيغة أحادية الجانب من الرتبة الثانية",
+      "b": "⁦(3f₀ − 4f₋₁ + f₋₂)/(2h).⁩"
+    },
+    {
+      "f": "تنصيف h في فرق مركزي",
+      "b": "ينخفض خطأ البتر إلى نحو ⁦1/4⁩."
+    },
+    {
+      "f": "تنصيف h في فرق أمامي",
+      "b": "ينخفض خطأ البتر إلى نحو ⁦1/2⁩."
+    },
+    {
+      "f": "التقدير الأمامي لميل sin x عند 1، ⁦h = 0.1⁩",
+      "b": "0.4974، مقابل ⁦cos 1 = 0.5403⁩."
+    },
+    {
+      "f": "التقدير المركزي لميل sin x عند 1، ⁦h = 0.1⁩",
+      "b": "0.5394، مقابل ⁦cos 1 = 0.5403⁩."
+    },
+    {
+      "f": "لماذا يتفوق المركزي على أحادي الجانب",
+      "b": "تُلغى حدود الخطأ من الرتبة الأولى."
+    },
+    {
+      "f": "تباعد مخرجات GFS، الأيام 5 إلى 16",
+      "b": "3 ساعات."
+    }
+  ]
+}

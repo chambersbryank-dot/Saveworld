@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "L’interpolation diffère de l’ajustement parce que la courbe…",
+      "opts": [
+        "ignore le dernier point",
+        "a la plus petite pente possible",
+        "passe par tous les points",
+        "est toujours une droite"
+      ],
+      "ok": 2,
+      "why": "Un ajustement doit seulement passer près des points.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "Vos données de laboratoire sont bruitées. Quel est le meilleur outil ?",
+      "opts": [
+        "Une interpolation de Lagrange de tous les points",
+        "Une bissection",
+        "Un polynôme d’interpolation de haut degré",
+        "Un ajustement par moindres carrés"
+      ],
+      "ok": 3,
+      "why": "L’interpolation reproduirait le bruit.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "T = 20 °C en x = 0 et 30 °C en x = 4 m. L’interpolation linéaire en x = 1 m donne…",
+      "opts": [
+        "25.0 °C",
+        "27.5 °C",
+        "21.0 °C",
+        "22.5 °C"
+      ],
+      "ok": 3,
+      "why": "20 + (1/4) × 10 = 22.5.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "Quel est le plus haut degré nécessaire pour un polynôme passant par 5 points d’abscisses différentes ?",
+      "opts": [
+        "10",
+        "5",
+        "4",
+        "6"
+      ],
+      "ok": 2,
+      "why": "Exactement un polynôme de degré 4 ou moins passe par eux.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "Le phénomène de Runge est…",
+      "opts": [
+        "la convergence lente de la bissection",
+        "de fortes oscillations près des bouts d’un intervalle",
+        "la croissance de l’erreur au fil des pas de temps",
+        "la perte de chiffres dans une soustraction"
+      ],
+      "ok": 1,
+      "why": "Il apparaît avec des polynômes de haut degré sur des points équidistants.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "Une spline cubique est faite…",
+      "opts": [
+        "de segments de droite entre les points",
+        "d’une seule cubique passant par tous les points",
+        "de morceaux cubiques raccordés en douceur",
+        "de trois paraboles"
+      ],
+      "ok": 2,
+      "why": "La pente et la courbure coïncident aux raccords.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "Les moindres carrés choisissent les coefficients qui minimisent…",
+      "opts": [
+        "la pente de la droite",
+        "la plus grande valeur des données",
+        "le nombre de points",
+        "la somme des carrés des résidus"
+      ],
+      "ok": 3,
+      "why": "Élever au carré traite de la même façon les écarts au-dessus et en dessous.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "Les équations normales sont…",
+      "opts": [
+        "AᵀA c = Aᵀy",
+        "AAᵀ = y",
+        "A c = 0",
+        "c = A y"
+      ],
+      "ok": 0,
+      "why": "Elles viennent de l’annulation de la dérivée de la somme des carrés.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "Une droite ajustée est CO₂ = 317 + 1.6t, avec t en années et CO₂ en ppm. L’unité de 1.6 est…",
+      "opts": [
+        "ppm par an",
+        "années par ppm",
+        "ppm",
+        "sans unité"
+      ],
+      "ok": 0,
+      "why": "Une pente est une variation de y pour chaque unité de x.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "Les résidus d’un ajustement par une droite forment un U bien net. Qu’est-ce que cela suggère ?",
+      "opts": [
+        "Les données sont courbes et demandent un terme de plus",
+        "Les données ne contiennent aucun bruit",
+        "L’ajustement est le meilleur possible",
+        "La pente devrait être nulle"
+      ],
+      "ok": 0,
+      "why": "Un motif dans les résidus signifie qu’il manque quelque chose au modèle.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "Les données sont 5, 7, 9 et le modèle donne 5, 8, 9. La somme des carrés des résidus est…",
+      "opts": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "ok": 0,
+      "why": "Seul le point du milieu s’écarte, de 1.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "Utiliser un ajustement pour prévoir au-delà des données s’appelle…",
+      "opts": [
+        "choix du pivot",
+        "extrapolation",
+        "quadrature",
+        "interpolation"
+      ],
+      "ok": 1,
+      "why": "C’est plus risqué, car rien n’y contrôle la courbe.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "Les moyennes annuelles de la NOAA sont passées de 390.10 ppm (2010) à 414.21 ppm (2020). La croissance moyenne a été de…",
+      "opts": [
+        "24.1 ppm par an",
+        "1.61 ppm par an",
+        "2.41 ppm par an",
+        "4.02 ppm par an"
+      ],
+      "ok": 2,
+      "why": "24.11 ppm en 10 ans.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "Pourquoi une droite ajustée sur 1960–2020 donne-t-elle trop peu de CO₂ pour 2025 ?",
+      "opts": [
+        "Le CO₂ a baissé après 2020",
+        "Le rythme de croissance augmente",
+        "Les données ont été arrondies",
+        "La droite passe par tous les points"
+      ],
+      "ok": 1,
+      "why": "Une droite a une seule pente constante, mais la série se courbe vers le haut.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "Combien d’équations normales demande un ajustement par un polynôme de degré deux ?",
+      "opts": [
+        "3",
+        "2",
+        "6",
+        "Une par point"
+      ],
+      "ok": 0,
+      "why": "Une par coefficient.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "Pour ajuster y = Ce^(kt) avec une droite, tracez…",
+      "opts": [
+        "1/y en fonction de t",
+        "ln y en fonction de t",
+        "y² en fonction de t",
+        "y en fonction de t²"
+      ],
+      "ok": 1,
+      "why": "ln y = ln C + kt.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "Pourquoi les bons programmes utilisent-ils une factorisation QR pour les ajustements de haut degré ?",
+      "opts": [
+        "Les équations normales n’ont pas de solution",
+        "QR rend les résidus nuls",
+        "Les équations normales sont mal conditionnées",
+        "QR n’a pas besoin de données"
+      ],
+      "ok": 2,
+      "why": "Former AᵀA élève le conditionnement au carré.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "Dans la forme de Lagrange, le polynôme de base du point i vaut…",
+      "opts": [
+        "0 en x<sub>i</sub> et 1 aux autres points",
+        "la pente en x<sub>i</sub>",
+        "la moyenne de toutes les valeurs de x",
+        "1 en x<sub>i</sub> et 0 aux autres points"
+      ],
+      "ok": 3,
+      "why": "C’est pourquoi la somme pondérée passe par tous les points.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "Ajouter des termes à un ajustement réduit toujours la somme des carrés sur les mêmes données. Pourquoi n’est-ce pas toujours mieux ?",
+      "opts": [
+        "Les équations normales disparaissent",
+        "La courbe peut se mettre à suivre le bruit",
+        "L’ordinateur manque aussitôt de chiffres",
+        "La pente perd ses unités"
+      ],
+      "ok": 1,
+      "why": "Cela s’appelle le surajustement, et les prévisions en deviennent moins bonnes.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, splines et ajustement par moindres carrés",
+      "q": "Une interpolation linéaire entre 2010 et 2020 donne 402.16 ppm pour 2015. La moyenne de la NOAA est 401.01 ppm. La série est…",
+      "opts": [
+        "en baisse",
+        "en ligne droite",
+        "courbée vers le bas",
+        "courbée vers le haut"
+      ],
+      "ok": 3,
+      "why": "Une corde passe au-dessus d’une courbe tournée vers le haut.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formule de l’interpolation linéaire",
+      "b": "y = y₀ + (x − x₀)(y₁ − y₀)/(x₁ − x₀)."
+    },
+    {
+      "f": "Interpolation",
+      "b": "Une courbe qui passe exactement par les données."
+    },
+    {
+      "f": "Ajustement par moindres carrés",
+      "b": "Une courbe qui minimise la somme des carrés des résidus."
+    },
+    {
+      "f": "Résidu d’un point",
+      "b": "Valeur mesurée moins valeur du modèle."
+    },
+    {
+      "f": "Équations normales",
+      "b": "AᵀA c = Aᵀy."
+    },
+    {
+      "f": "Phénomène de Runge",
+      "b": "Fortes oscillations d’une interpolation de haut degré près des bouts."
+    },
+    {
+      "f": "Spline cubique",
+      "b": "Morceaux cubiques de pente et de courbure égales aux raccords."
+    },
+    {
+      "f": "Polynôme passant par n + 1 points",
+      "b": "Exactement un, de degré n ou moins."
+    },
+    {
+      "f": "Extrapolation",
+      "b": "Utiliser un modèle en dehors du domaine de ses données."
+    },
+    {
+      "f": "Motif dans les résidus",
+      "b": "Il manque quelque chose au modèle."
+    },
+    {
+      "f": "Pente de la droite du CO₂ 1960–2020",
+      "b": "1.613 ppm par an."
+    },
+    {
+      "f": "Prévision de la droite pour 2025",
+      "b": "415.0 ppm ; la NOAA a mesuré 427.35."
+    },
+    {
+      "f": "Prévision de la parabole pour 2025",
+      "b": "426.0 ppm."
+    },
+    {
+      "f": "Moyenne annuelle à Mauna Loa, 1960",
+      "b": "316.91 ppm."
+    },
+    {
+      "f": "Moyenne annuelle à Mauna Loa, 2025",
+      "b": "427.35 ppm."
+    },
+    {
+      "f": "Qui a commencé la série de Mauna Loa",
+      "b": "C. David Keeling de Scripps, en mars 1958."
+    },
+    {
+      "f": "Ajuster une exponentielle",
+      "b": "Ajuster une droite à ln y."
+    },
+    {
+      "f": "Surajustement",
+      "b": "Un modèle avec tant de termes qu’il suit le bruit."
+    },
+    {
+      "f": "Polynôme de base de Lagrange",
+      "b": "1 en son propre point et 0 en tous les autres."
+    },
+    {
+      "f": "Mieux que les équations normales pour les ajustements difficiles",
+      "b": "Une factorisation QR."
+    }
+  ]
+}

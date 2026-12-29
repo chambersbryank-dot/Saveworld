@@ -140,7 +140,7 @@ class Memory:
             if all(m):
                 self.lead.setdefault(re.sub(r'\d+\.\d+', '#', m[0][0]), m[1][0])
             p, q = TAG.split(a[1]), TAG.split(b[1])
-            if len(p) == len(q):
+            if [re.match(r'</?\w+', x)[0] for x in p[1::2]] == [re.match(r'</?\w+', x)[0] for x in q[1::2]]:   # the same tags in the same order
                 for i, (s, t) in enumerate(zip(p, q)):
                     if i % 2 == 0 and s.strip():
                         self.run.setdefault(s.strip(), t.strip())
@@ -208,7 +208,7 @@ def sync(tr, en_old, en_new, lang):
     assert list(old) == list(new) and len(dl(g)) == len(old)
     for k, v in new.items():
         if v != old[k]:
-            term, text = seg(k, lang), seg(v, lang)
+            term, text = seg('dt:' + k if 'dt:' + k in PAGE_T else k, lang), seg(v, lang)
             hit = [m for m in re.finditer(r'<dt>(.*?)</dt><dd>(.*?)</dd>', g, re.S) if plain(m[1]).casefold() == plain(term).casefold()]
             if DRAFT and not hit:
                 print('glossary term to match:', lang, k, '| changed to:', v, '| terms:', ' · '.join(map(plain, dl(g))))

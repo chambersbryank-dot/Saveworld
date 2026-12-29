@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "אלימינציית גאוס הופכת את ⁦Ax = b⁩ ל…",
+      "opts": [
+        "מערכת סימטרית",
+        "מערכת משולשית עליונה",
+        "מערכת אלכסונית של ערכים עצמיים",
+        "מערכת עם פחות נעלמים"
+      ],
+      "ok": 1,
+      "why": "הצבה לאחור פותרת אותה אז מלמטה למעלה.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "במטריצה צפופה גדולה, הכפלת n כופלת את עלות האלימינציה בערך ב…",
+      "opts": [
+        "⁦8⁩",
+        "⁦16⁩",
+        "⁦4⁩",
+        "⁦2⁩"
+      ],
+      "ok": 0,
+      "why": "העלות גדלה כמו n³.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "במטריצה צפופה גדולה, הגדלת n פי שלושה כופלת את עלות האלימינציה בערך ב…",
+      "opts": [
+        "⁦9⁩",
+        "⁦81⁩",
+        "⁦27⁩",
+        "⁦3⁩"
+      ],
+      "ok": 2,
+      "why": "⁦3³ = 27.⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "בחירת ציר חלקית בוחרת כציר את…",
+      "opts": [
+        "האיבר הקטן ביותר בשורה",
+        "האיבר הראשון השונה מאפס",
+        "האיבר האלכסוני כמות שהוא",
+        "האיבר הגדול ביותר בגודלו בעמודה"
+      ],
+      "ok": 3,
+      "why": "צירים גדולים שומרים על גודל הכופלים ב־1 או פחות.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "מדוע פירוק LU מועיל כאשר אגפי ימין רבים חולקים מטריצה אחת?",
+      "opts": [
+        "הוא מבטל את הצורך לפתור",
+        "הפירוק היקר נעשה פעם אחת",
+        "הוא משנה את מספר המצב",
+        "הוא מקטין את המטריצה"
+      ],
+      "ok": 1,
+      "why": "כל אגף ימין חדש עולה רק שני פתרונות משולשיים.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "פתרון עם גורמי L ו־U מוכנים עולה בערך…",
+      "opts": [
+        "⁦n⁩",
+        "⁦2n²⁩",
+        "⁦2n³/3⁩",
+        "⁦n!⁩"
+      ],
+      "ok": 1,
+      "why": "כל פתרון משולשי דורש כ־n² פעולות.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "עם החלפות שורות, הפירוק נכתב…",
+      "opts": [
+        "⁦PA = LU⁩",
+        "⁦A = PL⁩",
+        "⁦A = U⁩",
+        "⁦LU = 0⁩"
+      ],
+      "ok": 0,
+      "why": "P רושמת את סדר השורות.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "למטריצה ⁦κ = 10⁶⁩. בחשבון של 16 ספרות, על כמה ספרות בערך אפשר לסמוך?",
+      "opts": [
+        "⁦6⁩",
+        "⁦16⁩",
+        "⁦10⁩",
+        "⁦22⁩"
+      ],
+      "ok": 2,
+      "why": "⁦16 − 6 = 10.⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "מספר המצב של מטריצת היחידה בנורמה 2 הוא…",
+      "opts": [
+        "⁦10⁩",
+        "אינסוף",
+        "⁦1⁩",
+        "⁦0⁩"
+      ],
+      "ok": 2,
+      "why": "היא מעבירה שגיאות בלי להגדיל אותן.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "מה אומר מספר מצב גדול?",
+      "opts": [
+        "למערכת אין פתרון",
+        "שגיאות קטנות בנתונים עלולות לגדול מאוד",
+        "האלימינציה תימשך זמן רב יותר",
+        "המטריצה גדולה מאוד"
+      ],
+      "ok": 1,
+      "why": "הוא מודד רגישות, לא עלות.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "ל־b שגיאה יחסית של ⁦10⁻⁴⁩ ו־⁦κ = 100⁩. השגיאה היחסית ב־x היא לכל היותר בערך…",
+      "opts": [
+        "⁦10⁻²⁩",
+        "⁦10⁻⁴⁩",
+        "⁦1⁩",
+        "⁦10⁻⁶⁩"
+      ],
+      "ok": 0,
+      "why": "⁦100 × 10⁻⁴ = 10⁻².⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "הדרך הטובה ביותר לפתור מערכת ליניארית אחת במחשב היא…",
+      "opts": [
+        "לחשב את כל הדטרמיננטות",
+        "לנחש ולבדוק כל נעלם",
+        "לחשב את ההופכית ולכפול",
+        "לפרק את המטריצה ולפתור"
+      ],
+      "ok": 3,
+      "why": "ההופכית עולה יותר ובדרך כלל מדויקת פחות.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "שורה 1 היא (2, 1) ושורה 2 היא (6, 5). איזה כופל מאפס את ה־6?",
+      "opts": [
+        "⁦1/3⁩",
+        "⁦2⁩",
+        "⁦3⁩",
+        "⁦5⁩"
+      ],
+      "ok": 2,
+      "why": "⁦6/2 = 3⁩, ואז שורה ⁦2 − 3 ×⁩ שורה 1.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "פתרו ⁦2x + y = 5, 3y = 9⁩ בהצבה לאחור. x הוא…",
+      "opts": [
+        "⁦4⁩",
+        "⁦3⁩",
+        "⁦1⁩",
+        "⁦2⁩"
+      ],
+      "ok": 2,
+      "why": "⁦y = 3⁩, ואז ⁦x = (5 − 3)/2 = 1⁩.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "פתרון צפוף עם 2,000 נעלמים נמשך ⁦1 s⁩. באותה מכונה, 4,000 נעלמים נמשכים בערך…",
+      "opts": [
+        "⁦4 s⁩",
+        "⁦8 s⁩",
+        "⁦2 s⁩",
+        "⁦16 s⁩"
+      ],
+      "ok": 1,
+      "why": "כפליים נעלמים, פי 2³ עבודה.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "מה קורה ל־0.001 כפול מטריצת היחידה?",
+      "opts": [
+        "דטרמיננטה זעירה, אבל ⁦κ = 1⁩",
+        "דטרמיננטה זעירה ו־κ עצום",
+        "דטרמיננטה אפס",
+        "אי אפשר להפוך אותה"
+      ],
+      "ok": 0,
+      "why": "כפל מטריצה במספר אינו משנה את מספר המצב שלה.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "אפס מופיע במקום הציר. מה צריך לעשות?",
+      "opts": [
+        "להחליף אותו באפסילון המכונה",
+        "למחוק את העמודה",
+        "לחלק בו בכל זאת",
+        "להחליף עם שורה שהאיבר שלה שונה מאפס"
+      ],
+      "ok": 3,
+      "why": "אם גם כל העמודה שמתחתיו אפס, המטריצה סינגולרית.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "כמה flops נותנת ⁦2n³/3⁩ עבור ⁦n = 300⁩?",
+      "opts": [
+        "⁦1.8 × 10⁷⁩",
+        "⁦9.0 × 10⁴⁩",
+        "⁦6.0 × 10⁴⁩",
+        "⁦2.7 × 10⁷⁩"
+      ],
+      "ok": 0,
+      "why": "⁦2 × 300³/3 = 1.8 × 10⁷.⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "MODFLOW 6 יכול לשלב כמה מודלים מצומדים היטב ל…",
+      "opts": [
+        "אוסף של חישובים ידניים נפרדים",
+        "התאמה אחת של קו ישר",
+        "טבלת מספרים אקראיים",
+        "מערכת משוואות אחת"
+      ],
+      "ok": 3,
+      "why": "USGS מכנה זאת תכונה מרכזית.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "מערכות ליניאריות: אלימינציית גאוס, LU ומספר מצב",
+      "q": "איזה גודל הוא השארית של פתרון מחושב?",
+      "opts": [
+        "⁦A⁻¹ − A⁩",
+        "⁦κ(A)⁩",
+        "⁦x − b⁩",
+        "⁦b − Ax⁩"
+      ],
+      "ok": 3,
+      "why": "היא מראה עד כמה המשוואות מתקיימות.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "אלימינציית גאוס",
+      "b": "פעולות שורה שהופכות מערכת למשולשית עליונה."
+    },
+    {
+      "f": "הצבה לאחור",
+      "b": "פתרון מערכת משולשית עליונה מהשורה האחרונה ומעלה."
+    },
+    {
+      "f": "עלות האלימינציה",
+      "b": "כ־⁦2n³/3 flops⁩ עבור n גדול."
+    },
+    {
+      "f": "עלות של שני פתרונות משולשיים",
+      "b": "כ־⁦2n² flops⁩."
+    },
+    {
+      "f": "פירוק LU",
+      "b": "⁦A = LU⁩, או ⁦PA = LU⁩ עם החלפות שורות."
+    },
+    {
+      "f": "הכלל של בחירת ציר חלקית",
+      "b": "להשתמש באיבר הגדול ביותר בגודלו בעמודה כציר."
+    },
+    {
+      "f": "נוסחת מספר המצב",
+      "b": "⁦κ(A) = ‖A‖ ‖A⁻¹‖.⁩"
+    },
+    {
+      "f": "הספרות שאפשר לאבד",
+      "b": "עד כ־⁦log₁₀ κ⁩."
+    },
+    {
+      "f": "מספר המצב הקטן ביותר האפשרי בנורמה 2",
+      "b": "⁦1.⁩"
+    },
+    {
+      "f": "הכפלת n באלימינציה",
+      "b": "פי 8 עבודה."
+    },
+    {
+      "f": "כופל",
+      "b": "האיבר שמאפסים חלקי הציר."
+    },
+    {
+      "f": "מדוע לא להשתמש בהופכית",
+      "b": "היא עולה יותר ובדרך כלל מדויקת פחות מפירוק."
+    },
+    {
+      "f": "מטריצה סינגולרית",
+      "b": "מטריצה שאין לה הופכית."
+    },
+    {
+      "f": "דטרמיננטה קטנה",
+      "b": "לא מבחן למצב גרוע; השתמשו ב־κ."
+    },
+    {
+      "f": "κ של [[1, 1], [1, 1.0001]]",
+      "b": "כ־40,002."
+    },
+    {
+      "f": "⁦Flop⁩",
+      "b": "פעולת נקודה צפה אחת."
+    },
+    {
+      "f": "מטריצה משולשית עליונה",
+      "b": "כל איבר מתחת לאלכסון הוא 0."
+    },
+    {
+      "f": "העלות עבור ⁦n = 1000⁩",
+      "b": "כ־⁦6.67 × 10⁸ flops⁩."
+    },
+    {
+      "f": "חסם השגיאה עבור x",
+      "b": "κ כפול השגיאה היחסית ב־b."
+    },
+    {
+      "f": "הרצת המפה המקבילית של MODFLOW 6",
+      "b": "256 תחומי מודל מצומדים על 256 ליבות."
+    }
+  ]
+}

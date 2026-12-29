@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "القيمة الدقيقة 50 والقيمة التقريبية 49. الخطأ النسبي هو…",
+      "opts": [
+        "⁦0.05⁩",
+        "⁦0.98⁩",
+        "⁦1⁩",
+        "⁦0.02⁩"
+      ],
+      "ok": 3,
+      "why": "⁦|49 − 50|/50 = 0.02.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "إبسيلون الآلة في الدقة المزدوجة هو…",
+      "opts": [
+        "⁦2⁻⁵²⁩",
+        "⁦2⁻²³⁩",
+        "⁦2⁻⁶⁴⁩",
+        "⁦10⁻³²⁩"
+      ],
+      "ok": 0,
+      "why": "مقداره نحو ⁦2.22 × 10⁻¹⁶⁩، وهو الفجوة بين 1 والعدد الأكبر التالي.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "كم رقمًا معنويًا تقريبًا تخزّن الدقة المفردة؟",
+      "opts": [
+        "⁦16⁩",
+        "⁦7⁩",
+        "⁦32⁩",
+        "⁦3⁩"
+      ],
+      "ok": 1,
+      "why": "إبسيلون الآلة فيها ⁦1.19 × 10⁻⁷⁩.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "لماذا لا يستطيع الحاسوب تخزين 0.1 بدقة تامة بالفاصلة العائمة الثنائية؟",
+      "opts": [
+        "هو أصغر من إبسيلون الآلة",
+        "هو قوة سالبة للعشرة",
+        "تمثيله الثنائي لا ينتهي أبدًا",
+        "قيمته تفيض عن الذاكرة"
+      ],
+      "ok": 2,
+      "why": "لا تنتهي في النظام الثنائي إلا الكسور التي مقامها قوة للعدد 2.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "يحدث الإلغاء الكارثي عندما…",
+      "opts": [
+        "تطرح عددين متساويين تقريبًا",
+        "تقسم على قوة للعدد اثنين",
+        "تضرب عددين صغيرين",
+        "تجمع عددين موجبين كبيرين"
+      ],
+      "ok": 0,
+      "why": "تُلغى الأرقام الأولى ولا يبقى إلا الأرقام المقرَّبة.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "أي إعادة كتابة تتجنب الإلغاء في ⁦√(x + 1) − √x⁩ عندما تكون x كبيرة؟",
+      "opts": [
+        "⁦1/(√(x + 1) − √x)⁩",
+        "⁦√(2x + 1)⁩",
+        "⁦1/(√(x + 1) + √x)⁩",
+        "⁦√(x + 1) × √x⁩"
+      ],
+      "ok": 2,
+      "why": "اضرب واقسم على المجموع؛ الصورة الجديدة تجمع فقط.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "ينشأ خطأ البتر من…",
+      "opts": [
+        "تخزين الأعداد بالنظام الثنائي",
+        "استخدام وحدات خاطئة",
+        "إيقاف عملية لانهائية مبكرًا",
+        "القراءة الخاطئة لجهاز"
+      ],
+      "ok": 2,
+      "why": "قطع متسلسلة تايلور هو المثال المعتاد.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "خطأ ⁦e^x ≈ 1 + x⁩ عندما تكون x صغيرة نحو…",
+      "opts": [
+        "⁦x⁩",
+        "⁦1/x⁩",
+        "⁦x³⁩",
+        "⁦x²/2⁩"
+      ],
+      "ok": 3,
+      "why": "هو الحد الأول المحذوف من متسلسلة تايلور.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "مع ⁦e^x ≈ 1 + x⁩ عند ⁦x = 0.01⁩، يكون الخطأ نحو…",
+      "opts": [
+        "⁦1 × 10⁻²⁩",
+        "⁦1 × 10⁻⁶⁩",
+        "⁦5 × 10⁻⁵⁩",
+        "⁦5 × 10⁻³⁩"
+      ],
+      "ok": 2,
+      "why": "⁦0.01²/2 = 5 × 10⁻⁵.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "لقيمة تقريبية خطأ نسبي مقداره ⁦3 × 10⁻⁵⁩. كم رقمًا معنويًا تقريبًا يمكنك الوثوق به؟",
+      "opts": [
+        "1 إلى 2",
+        "9 إلى 10",
+        "15 إلى 16",
+        "4 إلى 5"
+      ],
+      "ok": 3,
+      "why": "الخطأ النسبي ⁦10⁻⁵⁩ يعني نحو 5 أرقام.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "متى يكون الخطأ النسبي غير معرّف؟",
+      "opts": [
+        "عندما تكون الأعداد كبيرة جدًا",
+        "عندما تكون القيمة الدقيقة 0",
+        "عندما تكون القيمة الدقيقة سالبة",
+        "عندما لا تكون الوحدات من نظام SI"
+      ],
+      "ok": 1,
+      "why": "فهو يقسم على مقدار القيمة الدقيقة.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "ماذا يعطي ⁦0.1 + 0.2 − 0.3⁩ في الدقة المزدوجة؟",
+      "opts": [
+        "0.1 بالضبط",
+        "0 بالضبط",
+        "رسالة خطأ",
+        "عددًا ضئيلًا غير صفري"
+      ],
+      "ok": 3,
+      "why": "النتيجة نحو ⁦5.55 × 10⁻¹⁷⁩، لأن المدخلات كانت مقرَّبة أصلًا.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "الانتقال من الدقة المزدوجة إلى المفردة يضرب الذاكرة المستخدمة لكل عدد في…",
+      "opts": [
+        "⁦1⁩",
+        "⁦1/2⁩",
+        "⁦1/4⁩",
+        "⁦2⁩"
+      ],
+      "ok": 1,
+      "why": "تستخدم المزدوجة 64 بت والمفردة 32 بت.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "في الدقة المزدوجة، كم يساوي ⁦1 + 10⁻²⁰⁩؟",
+      "opts": [
+        "⁦0⁩",
+        "1 بالضبط",
+        "⁦10⁻²⁰⁩",
+        "⁦1.00000000000000000001⁩"
+      ],
+      "ok": 1,
+      "why": "⁦10⁻²⁰⁩ أقل بكثير من إبسيلون الآلة، فيُقرَّب المجموع إلى 1.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "لمجموع أول n حدًا من متسلسلة خطأ ⁦10⁻⁴⁩ من البتر و⁦10⁻¹⁵⁩ من التقريب. ما الذي يفيد أكثر؟",
+      "opts": [
+        "استخدام حدود أقل",
+        "تقريب كل حد أولًا",
+        "إضافة حدود أكثر",
+        "استخدام دقة أعلى"
+      ],
+      "ok": 2,
+      "why": "خطأ البتر هو الأكبر، فابدأ بتقليله.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "تستخدم متسلسلة تايلور للدالة f حول x قيم…",
+      "opts": [
+        "f ومشتقاتها عند x",
+        "f عند نقاط متفرقة كثيرة",
+        "تكاملات f من 0 إلى x",
+        "جذور f قرب x"
+      ],
+      "ok": 0,
+      "why": "كل حد هو مشتقة عند x مضروبة في قوة لـh.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "الطول الدقيق ⁦2.000 m⁩ والمحسوب ⁦2.004 m⁩. الخطأ المطلق هو…",
+      "opts": [
+        "⁦0.004 m⁩",
+        "⁦0.002 m⁩",
+        "⁦2.002 m⁩",
+        "⁦0.4 m⁩"
+      ],
+      "ok": 0,
+      "why": "هو ⁦|2.004 − 2.000|⁩ بوحدات الكمية.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "عددان يتفقان في 12 رقمًا. تطرحهما بحساب من 16 رقمًا. كم رقمًا صحيحًا يبقى تقريبًا؟",
+      "opts": [
+        "⁦4⁩",
+        "⁦12⁩",
+        "⁦16⁩",
+        "⁦28⁩"
+      ],
+      "ok": 0,
+      "why": "⁦16 − 12 = 4.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "استخدم التشغيل التجريبي لدى NOAA بدقة ⁦3 km⁩ أعدادًا من 32 بت لديناميكا الغلاف الجوي. ما الفائدة الرئيسية؟",
+      "opts": [
+        "متسلسلة تايلور أطول",
+        "ذاكرة أقل وتشغيل أسرع عادةً",
+        "انعدام خطأ التقريب تمامًا",
+        "أرقام صحيحة أكثر في كل نتيجة"
+      ],
+      "ok": 1,
+      "why": "يشغل كل عدد من 32 بت نصف مساحة عدد من 64 بت.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الأخطاء وأعداد الفاصلة العائمة ومتسلسلات تايلور",
+      "q": "كم مرة يكبر إبسيلون الدقة المفردة إبسيلون الدقة المزدوجة؟",
+      "opts": [
+        "⁦2²³⁩",
+        "⁦10³⁩",
+        "⁦2⁩",
+        "⁦2²⁹⁩"
+      ],
+      "ok": 3,
+      "why": "⁦2⁻²³/2⁻⁵² = 2²⁹⁩، نحو 540 مليونًا.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "صيغة الخطأ المطلق",
+      "b": "|التقريبي − الدقيق|."
+    },
+    {
+      "f": "صيغة الخطأ النسبي",
+      "b": "|التقريبي − الدقيق|/|الدقيق|، عندما لا تكون القيمة الدقيقة 0."
+    },
+    {
+      "f": "إبسيلون الآلة، الدقة المزدوجة",
+      "b": "⁦2⁻⁵² ≈ 2.22 × 10⁻¹⁶.⁩"
+    },
+    {
+      "f": "إبسيلون الآلة، الدقة المفردة",
+      "b": "⁦2⁻²³ ≈ 1.19 × 10⁻⁷.⁩"
+    },
+    {
+      "f": "الأرقام في الدقة المزدوجة",
+      "b": "نحو 16."
+    },
+    {
+      "f": "الأرقام في الدقة المفردة",
+      "b": "نحو 7."
+    },
+    {
+      "f": "الإلغاء الكارثي",
+      "b": "فقدان الأرقام عند طرح عددين متساويين تقريبًا."
+    },
+    {
+      "f": "علاج الإلغاء",
+      "b": "إعادة كتابة الصيغة كي تجمع بدلًا من أن تطرح."
+    },
+    {
+      "f": "خطأ البتر",
+      "b": "خطأ ناتج عن إيقاف عملية لانهائية مبكرًا."
+    },
+    {
+      "f": "خطأ التقريب",
+      "b": "خطأ ناتج عن تخزين عدد بأرقام محدودة."
+    },
+    {
+      "f": "متسلسلة تايلور، أول ثلاثة حدود",
+      "b": "⁦f(x) + h f′(x) + (h²/2) f″(x).⁩"
+    },
+    {
+      "f": "الحد الأول المحذوف",
+      "b": "تقدير جيد للخطأ عندما تصغر الحدود بسرعة."
+    },
+    {
+      "f": "لماذا 0.1 ليس دقيقًا",
+      "b": "تمثيله الثنائي لا ينتهي أبدًا."
+    },
+    {
+      "f": "⁦0.1 + 0.2 − 0.3⁩ في الدقة المزدوجة",
+      "b": "نحو ⁦5.55 × 10⁻¹⁷⁩."
+    },
+    {
+      "f": "⁦IEEE 754⁩",
+      "b": "المعيار الخاص بالأعداد ذات الفاصلة العائمة."
+    },
+    {
+      "f": "عدد البتات في عدد بالدقة المزدوجة",
+      "b": "⁦64.⁩"
+    },
+    {
+      "f": "عدد البتات في عدد بالدقة المفردة",
+      "b": "⁦32.⁩"
+    },
+    {
+      "f": "خطأ ⁦e^0.1 ≈ 1.1⁩",
+      "b": "⁦0.00517.⁩"
+    },
+    {
+      "f": "الخطأ النسبي لـ⁦22/7⁩ بدل π",
+      "b": "⁦4.02 × 10⁻⁴.⁩"
+    },
+    {
+      "f": "معنى الخطأ النسبي ⁦10⁻⁵⁩",
+      "b": "نحو 5 أرقام معنوية صحيحة."
+    }
+  ]
+}

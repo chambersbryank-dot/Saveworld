@@ -1,0 +1,73 @@
+# old wording on the translated pages: one name for each idea, and formula lines that still held English words
+fr	cost ≈ 2n³/3	coût ≈ 2n³/3	2
+es	cost ≈ 2n³/3	costo ≈ 2n³/3	2
+ar	cost ≈ 2n³/3	<bdi>التكلفة</bdi> ≈ 2n³/3	2
+it	cost ≈ 2n³/3	costo ≈ 2n³/3	2
+he	cost ≈ 2n³/3	<bdi>עלות</bdi> ≈ 2n³/3	2
+fr	cost ∝ k³	coût ∝ k³
+es	cost ∝ k³	costo ∝ k³
+ar	cost ∝ k³	<bdi>التكلفة</bdi> ∝ k³
+it	cost ∝ k³	costo ∝ k³
+he	cost ∝ k³	<bdi>עלות</bdi> ∝ k³
+fr	minimize Σ r_i²	minimiser Σ r_i²
+es	minimize Σ r_i²	minimizar Σ r_i²
+ar	minimize Σ r_i²	<bdi>تصغير</bdi> Σ r_i²
+it	minimize Σ r_i²	minimizzare Σ r_i²
+he	minimize Σ r_i²	<bdi>למזער את</bdi> Σ r_i²
+fr	new x_i = (b_i − Σ a_ij × old x_j)/a_ii, sum over j ≠ i	nouveau x_i = (b_i − Σ a_ij × ancien x_j)/a_ii, somme sur j ≠ i
+es	new x_i = (b_i − Σ a_ij × old x_j)/a_ii, sum over j ≠ i	nuevo x_i = (b_i − Σ a_ij × x_j anterior)/a_ii, suma sobre j ≠ i
+ar	new x_i = (b_i − Σ a_ij × old x_j)/a_ii, sum over j ≠ i	x_i <bdi>الجديدة</bdi> = (b_i − Σ a_ij × x_j <bdi>القديمة</bdi>)/a_ii, <bdi>المجموع على</bdi> j ≠ i
+it	new x_i = (b_i − Σ a_ij × old x_j)/a_ii, sum over j ≠ i	nuovo x_i = (b_i − Σ a_ij × vecchio x_j)/a_ii, somma su j ≠ i
+he	new x_i = (b_i − Σ a_ij × old x_j)/a_ii, sum over j ≠ i	x_i <bdi>החדש</bdi> = (b_i − Σ a_ij × x_j <bdi>הישן</bdi>)/a_ii, <bdi>סכום על</bdi> j ≠ i
+fr	|a_ii| &gt; Σ |a_ij|, sum over j ≠ i	|a_ii| &gt; Σ |a_ij|, somme sur j ≠ i
+es	|a_ii| &gt; Σ |a_ij|, sum over j ≠ i	|a_ii| &gt; Σ |a_ij|, suma sobre j ≠ i
+ar	|a_ii| &gt; Σ |a_ij|, sum over j ≠ i	|a_ii| &gt; Σ |a_ij|, <bdi>المجموع على</bdi> j ≠ i
+it	|a_ii| &gt; Σ |a_ij|, sum over j ≠ i	|a_ii| &gt; Σ |a_ij|, somma su j ≠ i
+he	|a_ii| &gt; Σ |a_ij|, sum over j ≠ i	|a_ii| &gt; Σ |a_ij|, <bdi>סכום על</bdi> j ≠ i
+fr	(x − x_j)/(x_i − x_j), product over j ≠ i	(x − x_j)/(x_i − x_j), produit sur j ≠ i
+es	(x − x_j)/(x_i − x_j), product over j ≠ i	(x − x_j)/(x_i − x_j), producto sobre j ≠ i
+ar	(x − x_j)/(x_i − x_j), product over j ≠ i	(x − x_j)/(x_i − x_j), <bdi>الجداء على</bdi> j ≠ i
+it	(x − x_j)/(x_i − x_j), product over j ≠ i	(x − x_j)/(x_i − x_j), prodotto su j ≠ i
+he	(x − x_j)/(x_i − x_j), product over j ≠ i	(x − x_j)/(x_i − x_j), <bdi>מכפלה על</bdi> j ≠ i
+fr	∫f from −1 to 1 ≈	∫f de −1 à 1 ≈
+es	∫f from −1 to 1 ≈	∫f de −1 a 1 ≈
+ar	∫f from −1 to 1 ≈	∫₋₁¹ f ≈
+it	∫f from −1 to 1 ≈	∫f da −1 a 1 ≈
+he	∫f from −1 to 1 ≈	∫₋₁¹ f ≈
+fr	u at a point = ¼(sum of its four neighbours)	u en un point = ¼(somme de ses quatre voisins)
+es	u at a point = ¼(sum of its four neighbours)	u en un punto = ¼(suma de sus cuatro vecinos)
+ar	u at a point = ¼(sum of its four neighbours)	u <bdi>عند نقطة</bdi> = ¼(<bdi>مجموع جيرانها الأربعة</bdi>)
+it	u at a point = ¼(sum of its four neighbours)	u in un punto = ¼(somma dei suoi quattro vicini)
+he	u at a point = ¼(sum of its four neighbours)	u <bdi>בנקודה</bdi> = ¼(<bdi>סכום ארבע שכנותיה</bdi>)
+fr	t = flops/flop rate	t = flops/débit de flops
+es	t = flops/flop rate	t = flops/tasa de flops
+ar	t = flops/flop rate	t = flops/<bdi>معدل flops</bdi>
+it	t = flops/flop rate	t = flops/ritmo di flops
+he	t = flops/flop rate	t = flops/<bdi>קצב ה־flops</bdi>
+fr	e ≈ Σ 1/k!, k from 0 to n − 1	e ≈ Σ 1/k!, k de 0 à n − 1
+es	e ≈ Σ 1/k!, k from 0 to n − 1	e ≈ Σ 1/k!, k de 0 a n − 1
+ar	e ≈ Σ 1/k!, k from 0 to n − 1	e ≈ Σ 1/k!, k = 0, …, n − 1
+it	e ≈ Σ 1/k!, k from 0 to n − 1	e ≈ Σ 1/k!, k da 0 a n − 1
+he	e ≈ Σ 1/k!, k from 0 to n − 1	e ≈ Σ 1/k!, k = 0, …, n − 1
+fr	∫ sin x dx from 0 to π = 2	∫ sin x dx de 0 à π = 2
+es	∫ sin x dx from 0 to π = 2	∫ sen x dx de 0 a π = 2
+ar	∫ sin x dx from 0 to π = 2	∫₀^π sin x dx = 2
+it	∫ sin x dx from 0 to π = 2	∫ sin x dx da 0 a π = 2
+he	∫ sin x dx from 0 to π = 2	∫₀^π sin x dx = 2
+fr	new u_i = u_i +	nouveau u_i = u_i +
+es	new u_i = u_i +	nuevo u_i = u_i +
+ar	new u_i = u_i +	u_i <bdi>الجديدة</bdi> = u_i +
+it	new u_i = u_i +	nuovo u_i = u_i +
+he	new u_i = u_i +	u_i <bdi>החדש</bdi> = u_i +
+fr	<figcaption>Méthode de Simpson</figcaption>	<figcaption>Règle de Simpson</figcaption>
+ar	عدد الشرط	عدد التكييف	4
+ar	رونغ–كوتا	رونغه–كوتا
+he	עם עידון חלקי	עם בחירת ציר חלקית
+he	למה לבצע עידון?	למה לבחור ציר?
+he	העידון הוא אופציונלי	בחירת הציר היא אופציונלית
+ar	<p class="crs-kicker">الأسبوع 7</p>	<p class="crs-kicker">الوحدة 5 · الأسبوع 7</p>
+he	<p class="crs-kicker">שבוע 7</p>	<p class="crs-kicker">יחידה 5 · שבוע 7</p>
+ar	<div class="crs-gl-row"><dt>التحقق</dt><dd>فحص نموذج مقابل الرصد.</dd></div>	
+ar	<div class="crs-gl-row"><dt>الهيمنة القطرية</dt>	<div class="crs-gl-row"><dt>المصادقة</dt><dd>فحص نموذج مقابل الرصد.</dd></div><div class="crs-gl-row"><dt>الهيمنة القطرية</dt>
+he	<div class="crs-gl-row"><dt>אימות</dt><dd>בדיקת מודל מול תצפיות.</dd></div>	
+he	<div class="crs-gl-row"><dt>תנאי CFL</dt>	<div class="crs-gl-row"><dt>תיקוף</dt><dd>בדיקת מודל מול תצפיות.</dd></div><div class="crs-gl-row"><dt>תנאי CFL</dt>
