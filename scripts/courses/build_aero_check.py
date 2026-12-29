@@ -486,7 +486,7 @@ def splice(lang, page, jets_by_unit, card_counts):
     if lock > 0 and B.CHECK_CSS not in page:
         close = page.find('</style>', lock)
         page = page[:close] + B.CHECK_CSS + page[close:]
-    tag = f'<script src="{pre}assets/courses/check.js?v=20261128c" defer></script>'
+    tag = f'<script src="{pre}assets/courses/check.js?v=20261228a" defer></script>'
     needle = f'<script src="{pre}assets/courses/nasa-film.js?v=20261128a" defer></script>'
     if tag not in page:
         if needle not in page:
