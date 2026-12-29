@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "تتناسب V_e مع…",
-   "opts": [
-    "√(T₀/M)",
-    "M",
-    "T₀²",
-    "1/T₀"
-   ],
-   "ok": 0,
-   "why": "صيغة.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "أعلى Isp كيميائي…",
-   "opts": [
-    "البارود",
-    "الماء",
-    "الكيروسين فقط",
-    "H₂/O₂"
-   ],
-   "ok": 3,
-   "why": "عادم خفيف.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "p_e/p₀ الأقل يعطي…",
-   "opts": [
-    "نفسه",
-    "صفر",
-    "V_e أعلى",
-    "V_e أقل"
-   ],
-   "ok": 2,
-   "why": "تمدد أكبر.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "وصلت اختبارات RS-25 إلى…",
-   "opts": [
-    "200%",
-    "113%",
-    "50%",
-    "150%"
-   ],
-   "ok": 1,
-   "why": "NASA.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "العادم الأثقل أفضل.",
-   "ok": false,
-   "why": "العادم الأخف يعطي V_e أعلى.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "الفوهات الأكبر تفيد دائمًا.",
-   "ok": false,
-   "why": "ليس عند مستوى سطح البحر.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "التحكم في الدفع يغيّر التدفق فقط.",
-   "ok": false,
-   "why": "ضغط الحجرة يتغير أيضًا.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "سرعة الخروج المثالية: V_e = √(2γRT₀/(γ − 1) × (1 − (p_e/p₀)^((γ−1)/γ)))، حيث R ثابت الغاز لكل kg من العادم.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "العادم الساخن الخفيف (T₀/M مرتفعة) يعطي V_e عالية: محركات الهيدروجين–الأكسجين تتصدر Isp الكيميائي.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "نسب التمدد الأكبر تخفض p_e وترفع V_e، لكن الفوهة المصممة للفراغ تكون مفرطة التمدد عند مستوى سطح البحر.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "يربط معامل الدفع وضغط الحجرة حجم الفوهة بالدفع.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "يغيّر التحكم في الدفع تدفق الوقود الدافع وضغط الحجرة؛ وتذكر NASA مستويات قدرة RS-25 كنسبة مئوية من الدفع الاسمي.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «نسبة التمدد»؟",
-   "opts": [
-    "A_e/A*.",
-    "p_e < p_a.",
-    "p_e > p_a.",
-    "عادم أخف، نفث أسرع."
-   ],
-   "ok": 0,
-   "why": "نسبة التمدد: A_e/A*.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «مفرط التمدد»؟",
-   "opts": [
-    "p_e > p_a.",
-    "عادم أخف، نفث أسرع.",
-    "نسبة مئوية من الدفع الاسمي.",
-    "p_e < p_a."
-   ],
-   "ok": 3,
-   "why": "مفرط التمدد: p_e < p_a.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «ناقص التمدد»؟",
-   "opts": [
-    "عادم أخف، نفث أسرع.",
-    "نسبة مئوية من الدفع الاسمي.",
-    "p_e > p_a.",
-    "يحدد الدفع لحجم فوهة معين."
-   ],
-   "ok": 2,
-   "why": "ناقص التمدد: p_e > p_a.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «الكتلة المولية»؟",
-   "opts": [
-    "نسبة مئوية من الدفع الاسمي.",
-    "عادم أخف، نفث أسرع.",
-    "يحدد الدفع لحجم فوهة معين.",
-    "A_e/A*."
-   ],
-   "ok": 1,
-   "why": "الكتلة المولية: عادم أخف، نفث أسرع.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «مستوى القدرة»؟",
-   "opts": [
-    "نسبة مئوية من الدفع الاسمي.",
-    "يحدد الدفع لحجم فوهة معين.",
-    "A_e/A*.",
-    "p_e < p_a."
-   ],
-   "ok": 0,
-   "why": "مستوى القدرة: نسبة مئوية من الدفع الاسمي.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «ضغط الحجرة»؟",
-   "opts": [
-    "A_e/A*.",
-    "p_e < p_a.",
-    "p_e > p_a.",
-    "يحدد الدفع لحجم فوهة معين."
-   ],
-   "ok": 3,
-   "why": "ضغط الحجرة: يحدد الدفع لحجم فوهة معين.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "أي مصطلح يطابق «A_e/A*.»؟",
-   "opts": [
-    "مفرط التمدد",
-    "نسبة التمدد",
-    "ناقص التمدد",
-    "الكتلة المولية"
-   ],
-   "ok": 1,
-   "why": "نسبة التمدد: A_e/A*.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "أي مصطلح يطابق «p_e < p_a.»؟",
-   "opts": [
-    "مفرط التمدد",
-    "ناقص التمدد",
-    "الكتلة المولية",
-    "مستوى القدرة"
-   ],
-   "ok": 0,
-   "why": "مفرط التمدد: p_e < p_a.",
-   "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  }
- ],
- "cards": [
-  {
-   "f": "نسبة التمدد",
-   "b": "A_e/A*."
-  },
-  {
-   "f": "مفرط التمدد",
-   "b": "p_e < p_a."
-  },
-  {
-   "f": "ناقص التمدد",
-   "b": "p_e > p_a."
-  },
-  {
-   "f": "الكتلة المولية",
-   "b": "عادم أخف، نفث أسرع."
-  },
-  {
-   "f": "مستوى القدرة",
-   "b": "نسبة مئوية من الدفع الاسمي."
-  },
-  {
-   "f": "ضغط الحجرة",
-   "b": "يحدد الدفع لحجم فوهة معين."
-  },
-  {
-   "f": "العادم الأثقل أفضل.",
-   "b": "العادم الأخف يعطي V_e أعلى."
-  },
-  {
-   "f": "الفوهات الأكبر تفيد دائمًا.",
-   "b": "ليس عند مستوى سطح البحر."
-  },
-  {
-   "f": "التحكم في الدفع يغيّر التدفق فقط.",
-   "b": "ضغط الحجرة يتغير أيضًا."
-  },
-  {
-   "f": "تتناسب V_e مع…",
-   "b": "√(T₀/M)"
-  },
-  {
-   "f": "أعلى Isp كيميائي…",
-   "b": "H₂/O₂"
-  },
-  {
-   "f": "p_e/p₀ الأقل يعطي…",
-   "b": "V_e أعلى"
-  },
-  {
-   "f": "وصلت اختبارات RS-25 إلى…",
-   "b": "113%"
-  },
-  {
-   "f": "عادم بـ γ = 1.2 وكتلة مولية 13 g/mol وT₀ = 3500 K (قيم نموذجية) يتمدد إلى p_e/p₀ = 0.001. أوجد V_e وIsp.",
-   "b": "V_e = 4286 m/s; Isp = 437 s."
-  },
-  {
-   "f": "تقول NASA إن محركات RS-25 الجديدة تعمل عند 111% واختُبرت حتى 113%. أوجد 113% بوحدة lbf انطلاقًا من 469856 lbf اسمية.",
-   "b": "530937 lbf."
-  },
-  {
-   "f": "لماذا تهم T₀/M؟",
-   "b": "تتناسب V_e مع √(T₀/M)."
-  },
-  {
-   "f": "ماذا يحدث لفوهة الفراغ عند مستوى سطح البحر؟",
-   "b": "فرط تمدد؛ دفع أقل وخطر انفصال الجريان."
-  },
-  {
-   "f": "عادم بـ γ = 1.2 وكتلة مولية 13 g/mol وT₀ = 3500 K (قيم نموذجية) يتمدد إلى p_e/p₀ = 0.001. أوجد V_e وIsp. كرّر لـ p_e/p₀ = 0.01.",
-   "b": "V_e = 3794 m/s."
-  },
-  {
-   "f": "سرعة الخروج المثالية",
-   "b": "V_e = √(2γRT₀/(γ − 1) × (1 − (p_e/p₀)^((γ−1)/γ)))، حيث R ثابت الغاز لكل kg من العادم."
-  },
-  {
-   "f": "العادم الساخن الخفيف (T₀/M مرتفعة) يعطي V_e عالية",
-   "b": "محركات الهيدروجين–الأكسجين تتصدر Isp الكيميائي."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "تزداد سرعة العادم المثالية مع…",
+      "opts": [
+        "الكتلة المولية",
+        "√(⁦T₀⁩/الكتلة المولية)",
+        "⁦1/T₀⁩",
+        "مساحة العنق"
+      ],
+      "ok": 1,
+      "why": "الغاز الساخن الخفيف هو الأسرع.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "لمحركات الهيدروجين–الأكسجين ⁦I<sub>sp</sub>⁩; عالٍ، والسبب الرئيسي أن…",
+      "opts": [
+        "عادمها خفيف",
+        "تعمل باردة",
+        "تستخدم خزانات صغيرة",
+        "الهيدروجين كثيف"
+      ],
+      "ok": 0,
+      "why": "الهيدروجين الزائد يخفض متوسط الكتلة المولية.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "للفوهة مفرطة التمدد p<sub>e</sub> يكون…",
+      "opts": [
+        "أقل من الضغط الخارجي",
+        "مساويًا للصفر",
+        "أعلى من الضغط الخارجي",
+        "مساويًا لـ p₀"
+      ],
+      "ok": 0,
+      "why": "تمدد الجريان أكثر مما يلزم لذلك الارتفاع.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "الفوهة ناقصة التمدد تكسب دفعًا مع…",
+      "opts": [
+        "نسبة مساحة أصغر",
+        "إزالة الفوهة كليًا",
+        "عنق أوسع فقط",
+        "نسبة مساحة أكبر"
+      ],
+      "ok": 3,
+      "why": "لا يزال في الغاز ضغط يمكن تحويله إلى سرعة.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "فوهات المراحل العليا كبيرة لأن…",
+      "opts": [
+        "الجاذبية أقل",
+        "تحمل جزءًا من الحمولة بداخلها",
+        "الضغط الخارجي يكاد يكون صفرًا",
+        "تحتاج إلى وقود أكثر"
+      ],
+      "ok": 2,
+      "why": "التمدد أكثر يواصل إضافة السرعة.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "عند مستوى سطح البحر، تواجه الفوهة المصممة للفراغ خطرًا هو…",
+      "opts": [
+        "التجمد",
+        "دفعًا زائدًا",
+        "انفصال الجريان داخلها",
+        "الاختناق عند المخرج"
+      ],
+      "ok": 2,
+      "why": "يهز الجريان المنفصل الفوهة جانبيًا.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "معامل الدفع هو…",
+      "opts": [
+        "⁦p₀/F⁩",
+        "⁦F/ṁ⁩",
+        "⁦F/(p₀A*)⁩",
+        "⁦V<sub>e</sub>/c⁩"
+      ],
+      "ok": 2,
+      "why": "يبيّن مقدار ما تضيفه الفوهة.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "السرعة المميزة c* هي…",
+      "opts": [
+        "⁦p<sub>e</sub>A<sub>e</sub>/ṁ⁩",
+        "⁦ṁ/(p₀A*)⁩",
+        "⁦p₀A*/ṁ⁩",
+        "⁦F/ṁ⁩"
+      ],
+      "ok": 2,
+      "why": "تقيّم الحجرة والمواد الدافعة من دون الفوهة.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "سرعة العادم المكافئة تساوي…",
+      "opts": [
+        "⁦C<sub>F</sub> × c*⁩",
+        "⁦C<sub>F</sub>/c*⁩",
+        "⁦C<sub>F</sub> + c*⁩",
+        "⁦c* − C<sub>F</sub>⁩"
+      ],
+      "ok": 0,
+      "why": "⁦F/ṁ = (F/(p₀A*)) × (p₀A*/ṁ).⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "خفض الكتلة المولية إلى النصف عند T₀ وγ نفسيهما يضرب V<sub>e</sub> في…",
+      "opts": [
+        "⁦2.00⁩",
+        "⁦1.41⁩",
+        "⁦4.00⁩",
+        "⁦0.71⁩"
+      ],
+      "ok": 1,
+      "why": "⁦√2 = 1.41.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "رفع ضغط الحجرة مع العنق نفسه…",
+      "opts": [
+        "يوقف الجريان",
+        "يرفع التدفق والدفع",
+        "لا يغيّر شيئًا",
+        "يخفض التدفق لكنه يزيد مساحة المخرج"
+      ],
+      "ok": 1,
+      "why": "كلاهما متناسب مع p₀.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "يُستخدم الكيروسين في كثير من المراحل الأولى لأنه…",
+      "opts": [
+        "مؤكسد",
+        "كثيف وسهل التخزين",
+        "أخف من الهيدروجين",
+        "الأفضل في ⁦I<sub>sp</sub>⁩;"
+      ],
+      "ok": 1,
+      "why": "توفر الخزانات الصغيرة الوزن في الأسفل، حيث يهم الدفع أكثر.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "الخفض الكبير للدفع يخفض p₀. عند مستوى سطح البحر يمكن لذلك…",
+      "opts": [
+        "أن يرفع الدفع فوق مستواه الاسمي",
+        "أن يبرّد الهواء الخارجي",
+        "أن يرفع ⁦I<sub>sp</sub>⁩;",
+        "أن يسبب انفصال الجريان في الفوهة"
+      ],
+      "ok": 3,
+      "why": "ينخفض p<sub>e</sub> مع p₀، فتصبح الفوهة أكثر إفراطًا في التمدد.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "تقول NASA إن محركات RS-25 الجديدة الإنتاج ستعمل عند…",
+      "opts": [
+        "⁦150%⁩",
+        "⁦104.5%⁩",
+        "⁦111%⁩",
+        "⁦100%⁩"
+      ],
+      "ok": 2,
+      "why": "وصلت الاختبارات إلى ⁦113%⁩ لإظهار الهامش.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "مستوى قدرة ⁦109%⁩ من ⁦469,856 lbf⁩ يساوي نحو…",
+      "opts": [
+        "⁦512,000 lbf⁩",
+        "⁦431,000 lbf⁩",
+        "⁦558,000 lbf⁩",
+        "⁦470,000 lbf⁩"
+      ],
+      "ok": 0,
+      "why": "⁦469,856 × 1.09 = 512,143.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "المواد الدافعة فائقة البرودة هي…",
+      "opts": [
+        "صلبة عند درجة حرارة الغرفة",
+        "تُحرق بلا أكسجين",
+        "غازات تُخزَّن دافئة",
+        "سوائل تُحفظ باردة جدًا"
+      ],
+      "ok": 3,
+      "why": "الهيدروجين السائل والأكسجين السائل مثالان عليها.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "تتفوق الفوهة الجرسية على المخروط الطويل لأنها…",
+      "opts": [
+        "تعمل فقط عند مستوى سطح البحر حيث الهواء كثيف",
+        "لا تحتاج إلى عنق",
+        "ليس لها جدران",
+        "أقصر مع الدفع نفسه تقريبًا"
+      ],
+      "ok": 3,
+      "why": "جدارها المنحني يعيد الجريان نحو المحور.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "عندما تنخفض ⁦p<sub>e</sub>/p₀⁩ من 0.01 إلى 0.001 للغاز النموذجي، ترتفع V<sub>e</sub> من ⁦3794 m/s⁩ إلى…",
+      "opts": [
+        "⁦4286 m/s⁩",
+        "⁦3800 m/s⁩",
+        "⁦7588 m/s⁩",
+        "⁦37,940 m/s⁩"
+      ],
+      "ok": 0,
+      "why": "تمدد أكبر، لكن بعوائد متناقصة.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "تعطي الفوهة المتوافقة…",
+      "opts": [
+        "دفعًا صفريًا",
+        "الدفع نفسه عند أي ارتفاع",
+        "أقل دفع",
+        "أكبر دفع لتلك الحجرة عند ذلك الارتفاع"
+      ],
+      "ok": 3,
+      "why": "يصح ذلك عند ضغط خارجي واحد فقط.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "فوهات الصواريخ والوقود الدافع والتحكم في الدفع",
+      "q": "أسخن أجزاء جدار الفوهة وأكثرها تحميلًا يقع قرب…",
+      "opts": [
+        "المخرج",
+        "العنق",
+        "التنورة الخارجية",
+        "براغي الحاقن"
+      ],
+      "ok": 1,
+      "why": "يبلغ تدفق الحرارة ذروته حيث يكون التدفق الكتلي لكل مساحة أكبر ما يمكن.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    }
+  ],
+  "cards": [
+    {
+      "f": "V<sub>e</sub> المثالية لصاروخ",
+      "b": "⁦√((2γ/(γ−1))(R<sub>u</sub>T₀/M)(1 − (p<sub>e</sub>/p₀)^((γ−1)/γ))).⁩"
+    },
+    {
+      "f": "ما الذي تخبرك به ⁦T₀/M⁩",
+      "b": "الساخن والخفيف يعني السريع."
+    },
+    {
+      "f": "مفرطة التمدد",
+      "b": "p<sub>e</sub> أقل من الضغط الخارجي."
+    },
+    {
+      "f": "ناقصة التمدد",
+      "b": "p<sub>e</sub> أعلى من الضغط الخارجي."
+    },
+    {
+      "f": "نسبة التمدد",
+      "b": "⁦A<sub>e</sub>/A*⁩، مساحة المخرج على مساحة العنق."
+    },
+    {
+      "f": "معامل الدفع",
+      "b": "⁦C<sub>F</sub> = F/(p₀A*).⁩"
+    },
+    {
+      "f": "السرعة المميزة",
+      "b": "⁦c* = p₀A*/ṁ.⁩"
+    },
+    {
+      "f": "⁦F/ṁ⁩ من C<sub>F</sub> وc*",
+      "b": "⁦C<sub>F</sub> × c*.⁩"
+    },
+    {
+      "f": "التدفق عبر العنق",
+      "b": "⁦p₀A*/c*.⁩"
+    },
+    {
+      "f": "فوهة الفراغ",
+      "b": "نسبة مساحة كبيرة جدًا، للاستخدام فوق الهواء."
+    },
+    {
+      "f": "فوهة مستوى سطح البحر",
+      "b": "نسبة مساحة أصغر، لتجنب الانفصال."
+    },
+    {
+      "f": "الهيدروجين: مزايا وعيوب",
+      "b": "أعلى ⁦I<sub>sp</sub>⁩; كيميائي. كثافة منخفضة جدًا، أي خزانات كبيرة."
+    },
+    {
+      "f": "الكيروسين: مزايا وعيوب",
+      "b": "كثيف وبسيط التخزين. ⁦I<sub>sp</sub>⁩; أقل."
+    },
+    {
+      "f": "الميثان: مزايا وعيوب",
+      "b": "بين الاثنين، ويحترق أنظف من الكيروسين."
+    },
+    {
+      "f": "الغاز النموذجي عند ⁦p<sub>e</sub>/p₀ = 0.001⁩",
+      "b": "⁦4286 m/s⁩ و⁦437 s⁩."
+    },
+    {
+      "f": "الغاز النموذجي عند ⁦p<sub>e</sub>/p₀ = 0.01⁩",
+      "b": "⁦3794 m/s⁩ و⁦387 s⁩."
+    },
+    {
+      "f": "التحكم في الدفع (throttling)",
+      "b": "تدفق وقود دافع وضغط حجرة ودفع أقل."
+    },
+    {
+      "f": "⁦111%⁩ من الدفع الاسمي لـ RS-25",
+      "b": "نحو ⁦522,000 lbf⁩."
+    },
+    {
+      "f": "الفوهة الجرسية",
+      "b": "فوهة منحنية أقصر من المخروط."
+    },
+    {
+      "f": "الحاقن",
+      "b": "اللوح الذي يرش المواد الدافعة ويمزجها في الحجرة."
+    }
+  ]
 }

@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "Isp = …",
-   "opts": [
-    "F/(ṁg₀)",
-    "ṁ/F",
-    "Fg₀",
-    "V/F"
-   ],
-   "ok": 0,
-   "why": "Glenn.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "V_eq para un Isp de 452 s…",
-   "opts": [
-    "452 m/s",
-    "9.8 km/s",
-    "300 m/s",
-    "4433 m/s"
-   ],
-   "ok": 3,
-   "why": "Multiplica.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Unidades del impulso total…",
-   "opts": [
-    "s",
-    "kg",
-    "N·s",
-    "N"
-   ],
-   "ok": 2,
-   "why": "F × t.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Nivel del RS-25 en el transbordador…",
-   "opts": [
-    "10%",
-    "104.5%",
-    "50%",
-    "200%"
-   ],
-   "ok": 1,
-   "why": "NASA.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "El Isp es un tiempo de funcionamiento del motor.",
-   "ok": false,
-   "why": "Es empuje por flujo en peso de propulsante.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "Los cohetes necesitan aire en el que apoyarse.",
-   "ok": false,
-   "why": "Funcionan mejor en el vacío.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "Un empuje por encima del 100 por ciento es imposible.",
-   "ok": false,
-   "why": "Es relativo a un nivel nominal histórico.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "Un cohete lleva todo su propulsante, así que el empuje es F = ṁV_e + (p_e − p₀)A_e = ṁV_eq.",
-   "ok": true,
-   "why": "Esto está escrito en la unidad.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "NASA Glenn define el impulso específico Isp = F/(ṁg₀), en segundos; V_eq = Isp × g₀.",
-   "ok": true,
-   "why": "Esto está escrito en la unidad.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "El impulso total I = F × Δt mide lo que entrega un motor en conjunto.",
-   "ok": true,
-   "why": "Esto está escrito en la unidad.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "Un Isp mayor significa menos propulsante para el mismo impulso.",
-   "ok": true,
-   "why": "Esto está escrito en la unidad.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "El empuje suele expresarse como porcentaje de un nivel nominal, como en el RS-25.",
-   "ok": true,
-   "why": "Esto está escrito en la unidad.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "¿Qué corresponde a «Isp»?",
-   "opts": [
-    "F/(ṁg₀), en segundos.",
-    "Isp × g₀.",
-    "F × Δt.",
-    "Motor de la etapa central del SLS."
-   ],
-   "ok": 0,
-   "why": "Isp: F/(ṁg₀), en segundos.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "¿Qué corresponde a «V_eq»?",
-   "opts": [
-    "F × Δt.",
-    "Motor de la etapa central del SLS.",
-    "Nivel de referencia del 100%.",
-    "Isp × g₀."
-   ],
-   "ok": 3,
-   "why": "V_eq: Isp × g₀.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "¿Qué corresponde a «Impulso total»?",
-   "opts": [
-    "Motor de la etapa central del SLS.",
-    "Nivel de referencia del 100%.",
-    "F × Δt.",
-    "9.80665 m/s²."
-   ],
-   "ok": 2,
-   "why": "Impulso total: F × Δt.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "¿Qué corresponde a «RS-25»?",
-   "opts": [
-    "Nivel de referencia del 100%.",
-    "Motor de la etapa central del SLS.",
-    "9.80665 m/s².",
-    "F/(ṁg₀), en segundos."
-   ],
-   "ok": 1,
-   "why": "RS-25: Motor de la etapa central del SLS.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "¿Qué corresponde a «Empuje nominal»?",
-   "opts": [
-    "Nivel de referencia del 100%.",
-    "9.80665 m/s².",
-    "F/(ṁg₀), en segundos.",
-    "Isp × g₀."
-   ],
-   "ok": 0,
-   "why": "Empuje nominal: Nivel de referencia del 100%.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "¿Qué corresponde a «g₀»?",
-   "opts": [
-    "F/(ṁg₀), en segundos.",
-    "Isp × g₀.",
-    "F × Δt.",
-    "9.80665 m/s²."
-   ],
-   "ok": 3,
-   "why": "g₀: 9.80665 m/s².",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "¿Qué término corresponde a «F/(ṁg₀), en segundos.»?",
-   "opts": [
-    "V_eq",
-    "Isp",
-    "Impulso total",
-    "RS-25"
-   ],
-   "ok": 1,
-   "why": "Isp: F/(ṁg₀), en segundos.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "¿Qué término corresponde a «Isp × g₀.»?",
-   "opts": [
-    "V_eq",
-    "Impulso total",
-    "RS-25",
-    "Empuje nominal"
-   ],
-   "ok": 0,
-   "why": "V_eq: Isp × g₀.",
-   "topic": "Fundamentos de cohetes e impulso específico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  }
- ],
- "cards": [
-  {
-   "f": "Isp",
-   "b": "F/(ṁg₀), en segundos."
-  },
-  {
-   "f": "V_eq",
-   "b": "Isp × g₀."
-  },
-  {
-   "f": "Impulso total",
-   "b": "F × Δt."
-  },
-  {
-   "f": "RS-25",
-   "b": "Motor de la etapa central del SLS."
-  },
-  {
-   "f": "Empuje nominal",
-   "b": "Nivel de referencia del 100%."
-  },
-  {
-   "f": "g₀",
-   "b": "9.80665 m/s²."
-  },
-  {
-   "f": "El Isp es un tiempo de funcionamiento del motor.",
-   "b": "Es empuje por flujo en peso de propulsante."
-  },
-  {
-   "f": "Los cohetes necesitan aire en el que apoyarse.",
-   "b": "Funcionan mejor en el vacío."
-  },
-  {
-   "f": "Un empuje por encima del 100 por ciento es imposible.",
-   "b": "Es relativo a un nivel nominal histórico."
-  },
-  {
-   "f": "Isp = …",
-   "b": "F/(ṁg₀)"
-  },
-  {
-   "f": "V_eq para un Isp de 452 s…",
-   "b": "4433 m/s"
-  },
-  {
-   "f": "Unidades del impulso total…",
-   "b": "N·s"
-  },
-  {
-   "f": "Nivel del RS-25 en el transbordador…",
-   "b": "104.5%"
-  },
-  {
-   "f": "La NASA dice que los RS-25 del transbordador funcionaban al 104.5% del empuje nominal, unas 491000 lbf. Convierte a newtons y halla el empuje al 100%.",
-   "b": "2.184 MN; unas 469856 lbf."
-  },
-  {
-   "f": "Con un Isp en vacío de libro de 452 s, halla V_eq.",
-   "b": "V_eq = 4433 m/s."
-  },
-  {
-   "f": "¿Cuatro motores a 491000 lbf?",
-   "b": "1.964 millones de lbf."
-  },
-  {
-   "f": "¿Impulso total de un motor de 1000 N durante 20 s?",
-   "b": "20,000 N·s."
-  },
-  {
-   "f": "¿V_eq para un Isp de 300 s?",
-   "b": "2942 m/s."
-  },
-  {
-   "f": "La NASA dice que los RS-25 del transbordador funcionaban al 104.5% del empuje nominal, unas 491000 lbf. Convierte a newtons y halla el empuje al 100%. Halla el gasto de propulsante a 2.184 MN.",
-   "b": "ṁ = 492.7 kg/s (basado en el libro)."
-  },
-  {
-   "f": "F/(ṁg₀), en segundos.",
-   "b": "Isp"
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "Un cohete se diferencia de un motor a reacción en que…",
+      "opts": [
+        "no tiene tobera",
+        "lleva su propio oxidante",
+        "no usa combustible",
+        "necesita aire exterior"
+      ],
+      "ok": 1,
+      "why": "Por eso funciona en el espacio.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "El impulso específico en segundos es el empuje dividido entre…",
+      "opts": [
+        "el flujo de peso de propulsante, ṁg₀",
+        "la masa del cohete",
+        "el tiempo de combustión",
+        "el área de salida"
+      ],
+      "ok": 0,
+      "why": "I<sub>sp</sub> = F/(ṁg₀).",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "I<sub>sp</sub> = 400 s da una velocidad de escape equivalente de unos…",
+      "opts": [
+        "39.2 km/s",
+        "40.8 m/s",
+        "3.92 km/s",
+        "400 m/s"
+      ],
+      "ok": 2,
+      "why": "400 × 9.80665 = 3923 m/s.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "En el vacío, el empuje de un motor cohete, comparado con el nivel del mar, es…",
+      "opts": [
+        "mayor",
+        "cero",
+        "igual",
+        "menor"
+      ],
+      "ok": 0,
+      "why": "No hay presión exterior que empuje en contra de la salida.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "El impulso total es…",
+      "opts": [
+        "la presión por el área",
+        "el empuje por segundo",
+        "la velocidad por el flujo másico",
+        "el empuje sumado a lo largo del tiempo"
+      ],
+      "ok": 3,
+      "why": "Con empuje constante es F × Δt.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "F = 2000 N durante 15 s. El impulso total es…",
+      "opts": [
+        "30 000 N·s",
+        "3000 N·s",
+        "133 N·s",
+        "2015 N·s"
+      ],
+      "ok": 0,
+      "why": "2000 × 15.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "Para despegar, la relación empuje–peso debe ser…",
+      "opts": [
+        "exactamente 1",
+        "menor que 1",
+        "mayor que 1",
+        "mayor que 10"
+      ],
+      "ok": 2,
+      "why": "De lo contrario, la fuerza neta no apunta hacia arriba.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "g₀ en la fórmula del I<sub>sp</sub> es…",
+      "opts": [
+        "la aceleración del cohete",
+        "la gravedad local",
+        "cero en órbita",
+        "una constante fija en todas partes"
+      ],
+      "ok": 3,
+      "why": "Solo convierte unidades: 9.80665 m/s².",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "El mismo empuje con un I<sub>sp</sub> mayor necesita…",
+      "opts": [
+        "más oxidante",
+        "más flujo de propulsante",
+        "menos flujo de propulsante",
+        "una tobera más larga"
+      ],
+      "ok": 2,
+      "why": "ṁ = F/(I<sub>sp</sub> g₀).",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "La NASA dice que los motores RS-25 del transbordador volaban de forma habitual con…",
+      "opts": [
+        "el 104.5 % del empuje nominal",
+        "exactamente el 100.0 %",
+        "el 50 % del empuje nominal",
+        "el 150 % del empuje nominal"
+      ],
+      "ok": 0,
+      "why": "Son unas 491 000 lbf.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "¿Cómo puede un motor funcionar por encima del 100 %?",
+      "opts": [
+        "El indicador está mal",
+        "Rompe una ley de la física",
+        "El 100 % es un nivel de referencia original",
+        "Usa aire exterior"
+      ],
+      "ok": 2,
+      "why": "Ensayos posteriores permitieron niveles de potencia más altos.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "¿Cuántos motores RS-25 impulsan la etapa central del SLS?",
+      "opts": [
+        "9",
+        "4",
+        "2",
+        "5"
+      ],
+      "ok": 1,
+      "why": "Dos cohetes aceleradores sólidos se suman a ellos en el lanzamiento.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "Los motores RS-25 queman oxígeno líquido con otro líquido:…",
+      "opts": [
+        "hidrógeno",
+        "metano",
+        "queroseno",
+        "nitrógeno"
+      ],
+      "ok": 0,
+      "why": "El hidrógeno da un escape ligero y rápido.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "1 lbf es aproximadamente…",
+      "opts": [
+        "9.807 N",
+        "2.205 N",
+        "4.448 N",
+        "0.454 N"
+      ],
+      "ok": 2,
+      "why": "Es el peso de una libra con la gravedad estándar.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "La cantidad de movimiento que gana un cohete viene…",
+      "opts": [
+        "de empujar contra la plataforma de lanzamiento",
+        "de empujar contra el aire",
+        "de perder calor",
+        "de lanzar propulsante hacia atrás"
+      ],
+      "ok": 3,
+      "why": "Funciona igual en el espacio vacío.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "Un empuje de 1.0 MN con I<sub>sp</sub> de 300 s necesita un flujo de unos…",
+      "opts": [
+        "3333 kg/s",
+        "340 kg/s",
+        "3000 kg/s",
+        "34 kg/s"
+      ],
+      "ok": 1,
+      "why": "1 000 000/(300 × 9.80665) = 340.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "Al quemarse el propulsante con empuje constante, la aceleración…",
+      "opts": [
+        "se mantiene constante",
+        "aumenta",
+        "se vuelve cero",
+        "disminuye"
+      ],
+      "ok": 1,
+      "why": "La misma fuerza empuja menos masa.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "Un motor sólido y uno líquido tienen el mismo impulso total. El de mayor I<sub>sp</sub>…",
+      "opts": [
+        "usa más propulsante",
+        "tiene más empuje",
+        "arde más tiempo",
+        "usa menos propulsante"
+      ],
+      "ok": 3,
+      "why": "m = I/(I<sub>sp</sub> g₀).",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "La velocidad de escape equivalente ya incluye…",
+      "opts": [
+        "la resistencia del aire",
+        "el término de presión",
+        "la carga útil",
+        "la gravedad"
+      ],
+      "ok": 1,
+      "why": "V<sub>eq</sub> = V<sub>e</sub> + (p<sub>e</sub> − p₀)A<sub>e</sub>/ṁ.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fundamentos de cohetes e impulso específico",
+      "q": "Cuatro motores de 491 000 lbf cada uno dan…",
+      "opts": [
+        "4.91 millones de lbf",
+        "2.455 millones de lbf",
+        "122 750 lbf",
+        "1.964 millones de lbf"
+      ],
+      "ok": 3,
+      "why": "4 × 491 000.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Empuje del cohete con el término de presión",
+      "b": "ṁV<sub>e</sub> + (p<sub>e</sub> − p₀)A<sub>e</sub>."
+    },
+    {
+      "f": "Velocidad de escape equivalente",
+      "b": "V<sub>eq</sub> = F/ṁ = I<sub>sp</sub> g₀."
+    },
+    {
+      "f": "I<sub>sp</sub>",
+      "b": "F/(ṁg₀), en segundos."
+    },
+    {
+      "f": "Impulso total",
+      "b": "F Δt con empuje constante."
+    },
+    {
+      "f": "Masa de propulsante a partir del impulso total",
+      "b": "I/(I<sub>sp</sub> g₀)."
+    },
+    {
+      "f": "Empuje en el vacío y al nivel del mar",
+      "b": "Difieren en p₀A<sub>e</sub>."
+    },
+    {
+      "f": "Relación empuje–peso",
+      "b": "F/(mg₀). Debe ser mayor que 1 para despegar."
+    },
+    {
+      "f": "Primera aceleración en el despegue",
+      "b": "(F − mg₀)/m."
+    },
+    {
+      "f": "Un I<sub>sp</sub> de 452 s como velocidad",
+      "b": "4433 m/s."
+    },
+    {
+      "f": "RS-25",
+      "b": "El motor de hidrógeno–oxígeno de la etapa central del SLS."
+    },
+    {
+      "f": "El 104.5 % del empuje nominal del RS-25",
+      "b": "Unas 491 000 lbf, o 2.184 MN."
+    },
+    {
+      "f": "El 100 % del empuje nominal del RS-25",
+      "b": "Unas 469 900 lbf."
+    },
+    {
+      "f": "Flujo del RS-25 a 2.184 MN y 452 s",
+      "b": "Unos 493 kg/s."
+    },
+    {
+      "f": "Oxidante",
+      "b": "El propulsante que aporta oxígeno para la combustión."
+    },
+    {
+      "f": "Relación de mezcla",
+      "b": "Flujo másico de oxidante dividido entre flujo másico de combustible."
+    },
+    {
+      "f": "Bipropulsante y monopropulsante",
+      "b": "Dos propulsantes que reaccionan, o uno que se descompone."
+    },
+    {
+      "f": "Por qué los cohetes funcionan en el vacío",
+      "b": "Empujan contra su propio escape, no contra el aire."
+    },
+    {
+      "f": "g₀",
+      "b": "9.80665 m/s², en todas partes."
+    },
+    {
+      "f": "1 lbf en newtons",
+      "b": "4.44822 N."
+    },
+    {
+      "f": "Turbobomba",
+      "b": "Una bomba movida por una turbina que suministra propulsante a alta presión."
+    }
+  ]
 }

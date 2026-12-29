@@ -429,11 +429,13 @@ def build(lang, PAN, en_old, en_new):
             return m[0]
         if u.hostname in ('creativecommons.org', 'www.creativecommons.org', 'www.usa.gov'):
             return words
-        extra['web:' + url] = lambda lg, u=url: B.web_entry(u)
+        key = 'osx:' + url if 'osx:' + url in extra else 'web:' + url   # already a source of the toolkit
+        if key[:4] == 'web:':
+            extra[key] = lambda lg, u=url: B.web_entry(u)
         if re.sub(r'\W+', '', plain(words)).casefold() in known or re.fullmatch(r'[\x20-\x7e’–]+', plain(words)):
             w = E(plain(words))
             words = f'<bdi lang="en" dir="ltr">{w}</bdi>' if lang in RTL else f'<span lang="en">{w}</span>'
-        return words + f'\x04web:{url}\x04'
+        return words + f'\x04{key}\x04'
     main_ = re.sub(r'<a\b(?=[^>]*\bhref="(https?://[^"]+)")[^>]*>(.*?)</a>', off, s[a:b], flags=re.S)
     box = (f'<section class="sp-hub sp-stick crs-sources" id="sources" role="doc-endnotes" aria-labelledby="sources-h" data-pagefind-ignore><h2 id="sources-h">{src_h}</h2>'
            f'<p>{FT.SOURCES_LEAD[lang]} <a rel="license noopener" href="{B.CC}"><bdi dir="ltr">CC BY-NC-SA 4.0</bdi></a>.</p><ol class="crs-sources-list"></ol></section>')

@@ -2,337 +2,385 @@
   "quiz": [
     {
       "type": "mc",
-      "q": "El flujo másico corregido es…",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "Un mapa de compresor representa la relación de presiones en función…",
       "opts": [
-        "ẇ √θ / δ",
-        "ẇ × δ",
-        "θ / δ",
-        "Número de Mach"
+        "de la longitud de los álabes",
+        "del flujo corregido",
+        "de la altitud",
+        "del flujo de combustible"
+      ],
+      "ok": 1,
+      "why": "La cruzan líneas de velocidad corregida constante.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "El flujo corregido es…",
+      "opts": [
+        "ṁ/(θδ)",
+        "ṁ√θ/δ",
+        "ṁδ/√θ",
+        "ṁθδ"
+      ],
+      "ok": 1,
+      "why": "Mantiene comparables los números de Mach dentro de la máquina.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "En la fórmula del flujo corregido, θ es una relación de…",
+      "opts": [
+        "temperaturas",
+        "presiones",
+        "velocidades",
+        "áreas"
       ],
       "ok": 0,
-      "why": "NASA Glenn.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "why": "Es la temperatura de remanso entre una temperatura de referencia.",
       "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+      "srcName": "NASA Glenn: Corrected airflow per area"
     },
     {
       "type": "mc",
-      "q": "La línea de bombeo es…",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "Más allá de la línea de bombeo, el flujo…",
       "opts": [
-        "la relación de presiones de diseño",
-        "la derivación del ventilador",
-        "la presión ambiental",
-        "un límite inestable"
+        "se vuelve lo más eficiente posible",
+        "se descompone y puede invertirse",
+        "deja de necesitar trabajo",
+        "se vuelve supersónico en todas partes"
+      ],
+      "ok": 1,
+      "why": "El bombeo puede dañar un motor en instantes.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "¿Por qué los ingenieros usan magnitudes corregidas?",
+      "opts": [
+        "Eliminan la necesidad de probar el motor a cualquier otra velocidad",
+        "Cambian la forma de los álabes",
+        "Hacen los motores más ligeros",
+        "Un solo mapa cubre entonces muchas altitudes y temperaturas"
       ],
       "ok": 3,
-      "why": "NASA Glenn map.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "why": "Solo la velocidad y el flujo corregidos fijan el punto de trabajo.",
       "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+      "srcName": "NASA Glenn: Corrected airflow per area"
     },
     {
       "type": "mc",
-      "q": "Tres etapas a 1,5 dan…",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "Cuatro etapas con una relación de 1.4 cada una dan…",
       "opts": [
-        "1.5",
+        "3.84",
+        "1.40",
+        "2.74",
+        "5.60"
+      ],
+      "ok": 0,
+      "why": "1.4⁴ = 3.8416.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "Un compresor axial tiene muchas etapas porque…",
+      "opts": [
+        "el aire fluye contra una presión creciente y se desprende con facilidad",
+        "cada etapa enfría el aire",
+        "el combustible debe mezclarse con el aire etapa por etapa en cada fila",
+        "el eje necesita equilibrio"
+      ],
+      "ok": 0,
+      "why": "Cada etapa solo puede añadir un aumento de presión modesto.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "Las turbinas necesitan menos etapas que los compresores porque…",
+      "opts": [
+        "no manejan calor",
+        "su flujo va hacia una presión menor",
+        "giran más rápido",
+        "sus álabes son de un metal más ligero"
+      ],
+      "ok": 1,
+      "why": "La presión decreciente mantiene el flujo adherido, así que cada etapa puede hacer más.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "Una fila de estátor…",
+      "opts": [
+        "quema combustible",
+        "añade al flujo trabajo del eje",
+        "gira el flujo y lo frena",
+        "gira con el eje"
+      ],
+      "ok": 2,
+      "why": "Los rotores añaden trabajo. Los estátores convierten el giro en presión.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "La velocidad del álabe es 250 m/s y el giro añadido 100 m/s. El trabajo por kilogramo es…",
+      "opts": [
+        "2.5 kJ/kg",
+        "10 kJ/kg",
+        "25 kJ/kg",
+        "350 kJ/kg"
+      ],
+      "ok": 2,
+      "why": "250 × 100 = 25 000 J/kg.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "La refrigeración por película protege un álabe con…",
+      "opts": [
+        "una capa de pintura",
+        "agua dentro del eje",
+        "una capa fina de aire más frío en su superficie",
+        "una pared más gruesa"
+      ],
+      "ok": 2,
+      "why": "El aire sale por pequeños orificios del álabe.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "La refrigeración por impacto usa…",
+      "opts": [
+        "un tubo de calor en el disco",
+        "una capa de pintura que lleva el calor al disco",
+        "chorros de aire que golpean el interior de la pared",
+        "combustible frío"
+      ],
+      "ok": 2,
+      "why": "Los chorros se llevan el calor de la superficie interior.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "Una efectividad de refrigeración de 0 significa que el metal está…",
+      "opts": [
+        "a temperatura ambiente",
+        "a medio camino entre ambos",
+        "tan frío como el refrigerante",
+        "tan caliente como el gas"
+      ],
+      "ok": 3,
+      "why": "(T<sub>gas</sub> − T<sub>metal</sub>) es cero.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "NASA Glenn dice que los diseñadores de compresores centrífugos recurren a ensayos y cálculo porque el flujo es…",
+      "opts": [
+        "siempre supersónico",
+        "sin fricción",
+        "tridimensional, no estacionario y viscoso",
+        "simple y estacionario"
+      ],
+      "ok": 2,
+      "why": "Ninguna fórmula única lo cubre.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "Un compresor centrífugo envía el aire…",
+      "opts": [
+        "hacia fuera",
+        "solo a lo largo del eje",
+        "primero a la turbina",
+        "hacia atrás"
+      ],
+      "ok": 0,
+      "why": "Da un gran aumento de presión en una sola etapa, pero un motor ancho.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "El margen de bombeo es…",
+      "opts": [
+        "la distancia del punto de trabajo a la línea de bombeo",
+        "la velocidad del eje",
+        "el tiempo que tarda el compresor en alcanzar su velocidad máxima",
+        "el peso del compresor"
+      ],
+      "ok": 0,
+      "why": "Los motores guardan un margen para ráfagas, desgaste y cambios rápidos de gases.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "La línea de operación muestra…",
+      "opts": [
+        "el precio del combustible",
+        "la trayectoria de vuelo",
+        "el esfuerzo máximo que puede soportar cada álabe",
+        "dónde funciona realmente el motor en el mapa"
+      ],
+      "ok": 3,
+      "why": "Debe mantenerse lejos de la línea de bombeo.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "Abrir las válvulas de sangrado en el arranque ayuda a…",
+      "opts": [
+        "ahorrar combustible",
+        "aumentar el empuje",
+        "enviar más aire por los orificios de refrigeración de la turbina",
+        "mantener el compresor lejos del bombeo"
+      ],
+      "ok": 3,
+      "why": "Dejan salir el aire sobrante de las primeras etapas.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "A 288.15 K y 101.325 kPa, el flujo corregido es igual…",
+      "opts": [
+        "al doble del flujo real",
+        "a cero",
+        "a la mitad del flujo real",
+        "al flujo real"
+      ],
+      "ok": 3,
+      "why": "θ = δ = 1 en la condición de referencia usada aquí.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "q": "Tres etapas de 1.5 dan una relación global de…",
+      "opts": [
         "2.25",
         "3.375",
+        "1.5",
         "4.5"
       ],
-      "ok": 2,
-      "why": "Producto.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "mc",
-      "q": "En el calendario del curso MIT 16.50, la lección 30 (Film cooling; thermal stresses; impingement cooling) nombra…",
-      "opts": [
-        "la ecuación del cohete",
-        "la refrigeración por película",
-        "el diseño del grano",
-        "el ruido de chorro"
-      ],
       "ok": 1,
-      "why": "Calendario 16.50.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
+      "why": "1.5³ = 3.375.",
       "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "tf",
-      "q": "El flujo corregido es el flujo másico bruto.",
-      "ok": false,
-      "why": "La NASA multiplica por √θ y divide por δ para que la función del número de Mach siga siendo la misma.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "tf",
-      "q": "El bombeo es el punto de mejor eficiencia.",
-      "ok": false,
-      "why": "El bombeo es el límite inestable en el mapa.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "tf",
-      "q": "La refrigeración de turbina es solo la refrigeración regenerativa de los cohetes.",
-      "ok": false,
-      "why": "El calendario 16.50 nombra la refrigeración interna, por película y por impacto de los álabes de turbina.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "tf",
-      "q": "El flujo másico corregido es el flujo multiplicado por √θ y dividido por δ, donde θ y δ son la temperatura y la presión totales divididas por sus valores a nivel del mar.",
-      "ok": true,
-      "why": "Esto está escrito en la unidad.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "tf",
-      "q": "Un artículo de 2018 de la NASA Glenn sobre mapas de compresor (AIAA 2018-5010) describe un mapa con una línea de operación, una línea de bombeo y líneas de régimen. El rendimiento, el flujo másico corregido y la relación de presiones se leen a partir de la velocidad de eje corregida y de una línea R. La línea de operación se acerca al bombeo cuando se extrae potencia de la máquina.",
-      "ok": true,
-      "why": "Esto está escrito en la unidad.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "tf",
-      "q": "La página de la NASA Glenn sobre compresores centrífugos dice que cada álabe produce una variación de presión como un perfil aerodinámico, y que los diseñadores usan ensayo y cálculo porque el flujo es tridimensional, no estacionario y viscoso. El rendimiento se describe por la relación de presiones, la velocidad de eje y la eficiencia.",
-      "ok": true,
-      "why": "Esto está escrito en la unidad.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "tf",
-      "q": "Si cada etapa multiplica la presión por la misma relación, la relación global es el producto. Tres etapas de ejemplo a 1,5 dan 1,5³ = 3,375. Esas relaciones de etapa son valores de ejemplo, no un motor publicado.",
-      "ok": true,
-      "why": "Esto está escrito en la unidad.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "tf",
-      "q": "El calendario del curso MIT 16.50 dedica la lección 28 a la solidez y la temperatura de los álabes de turbina, y las lecciones 29 y 30 a la refrigeración interna, por película y por impacto.",
-      "ok": true,
-      "why": "Esto está escrito en la unidad.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "mc",
-      "q": "¿Qué corresponde a «Corrected flow»?",
-      "opts": [
-        "ẇ √θ / δ.",
-        "T_t / T_ref.",
-        "Límite inestable en un mapa.",
-        "Una curva de régimen corregido."
-      ],
-      "ok": 0,
-      "why": "Flujo corregido: ẇ √θ / δ.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "mc",
-      "q": "¿Qué corresponde a «Theta»?",
-      "opts": [
-        "Límite inestable en un mapa.",
-        "Una curva de régimen corregido.",
-        "Refrigerante depositado sobre la superficie del álabe.",
-        "T_t / T_ref."
-      ],
-      "ok": 3,
-      "why": "Theta: T_t / T_ref.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "mc",
-      "q": "¿Qué corresponde a «Surge line»?",
-      "opts": [
-        "Una curva de régimen corregido.",
-        "Refrigerante depositado sobre la superficie del álabe.",
-        "Límite inestable en un mapa.",
-        "La relación global es el producto."
-      ],
-      "ok": 2,
-      "why": "Línea de bombeo: límite inestable en un mapa.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "mc",
-      "q": "¿Qué corresponde a «Speed line»?",
-      "opts": [
-        "Refrigerante depositado sobre la superficie del álabe.",
-        "Una curva de régimen corregido.",
-        "La relación global es el producto.",
-        "ẇ √θ / δ."
-      ],
-      "ok": 1,
-      "why": "Línea de régimen: una curva de régimen corregido.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "mc",
-      "q": "¿Qué corresponde a «Film cooling»?",
-      "opts": [
-        "Refrigerante depositado sobre la superficie del álabe.",
-        "La relación global es el producto.",
-        "ẇ √θ / δ.",
-        "T_t / T_ref."
-      ],
-      "ok": 0,
-      "why": "Refrigeración por película: refrigerante depositado sobre la superficie del álabe.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "mc",
-      "q": "¿Qué corresponde a «Stage stack»?",
-      "opts": [
-        "ẇ √θ / δ.",
-        "T_t / T_ref.",
-        "Límite inestable en un mapa.",
-        "La relación global es el producto."
-      ],
-      "ok": 3,
-      "why": "Apilado de etapas: la relación global es el producto.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "mc",
-      "q": "¿Qué término corresponde a «ẇ √θ / δ.»?",
-      "opts": [
-        "Theta",
-        "Flujo corregido",
-        "Línea de bombeo",
-        "Línea de régimen"
-      ],
-      "ok": 1,
-      "why": "Flujo corregido: ẇ √θ / δ.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "mc",
-      "q": "¿Qué término corresponde a «T_t / T_ref.»?",
-      "opts": [
-        "Theta",
-        "Línea de bombeo",
-        "Línea de régimen",
-        "Refrigeración por película"
-      ],
-      "ok": 0,
-      "why": "Theta: T_t / T_ref.",
-      "topic": "Mapas de compresor, álabes y refrigeración de turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+      "srcName": "NASA Glenn: Corrected airflow per area"
     }
   ],
   "cards": [
     {
-      "f": "Flujo corregido",
-      "b": "ẇ √θ / δ."
+      "f": "Flujo másico corregido",
+      "b": "ṁ√θ/δ."
     },
     {
-      "f": "Theta",
-      "b": "T_t / T_ref."
+      "f": "Velocidad corregida",
+      "b": "N/√θ."
     },
     {
-      "f": "Línea de bombeo",
-      "b": "Límite inestable en un mapa."
+      "f": "θ y δ",
+      "b": "Temperatura y presión de remanso, cada una dividida entre un valor de referencia."
     },
     {
-      "f": "Línea de régimen",
-      "b": "Una curva de régimen corregido."
+      "f": "Ejes de un mapa de compresor",
+      "b": "Relación de presiones frente a flujo corregido, con líneas de velocidad corregida."
     },
     {
-      "f": "Refrigeración por película",
-      "b": "Refrigerante depositado sobre la superficie del álabe."
+      "f": "Bombeo",
+      "b": "Colapso del flujo en todo el compresor."
     },
     {
-      "f": "Apilado de etapas",
-      "b": "La relación global es el producto."
+      "f": "Desprendimiento rotativo",
+      "b": "Zonas de flujo desprendido que recorren una fila de álabes."
     },
     {
-      "f": "El flujo corregido es el flujo másico bruto.",
-      "b": "La NASA multiplica por √θ y divide por δ para que la función del número de Mach siga siendo la misma."
+      "f": "Trabajo de Euler en flujo axial",
+      "b": "U × Δv, velocidad del álabe por giro añadido."
     },
     {
-      "f": "El bombeo es el punto de mejor eficiencia.",
-      "b": "El bombeo es el límite inestable en el mapa."
+      "f": "Rotor y estátor",
+      "b": "El rotor añade trabajo. El estátor convierte el giro en presión."
     },
     {
-      "f": "La refrigeración de turbina es solo la refrigeración regenerativa de los cohetes.",
-      "b": "El calendario 16.50 nombra la refrigeración interna, por película y por impacto de los álabes de turbina."
+      "f": "Relación global de N etapas iguales",
+      "b": "(relación de una etapa)^N."
     },
     {
-      "f": "El flujo másico corregido es…",
-      "b": "ẇ √θ / δ"
+      "f": "Número de etapas para una relación deseada",
+      "b": "ln(global)/ln(etapa), redondeado hacia arriba."
     },
     {
-      "f": "La línea de bombeo es…",
-      "b": "un límite inestable"
+      "f": "Por qué los compresores entran en pérdida",
+      "b": "El flujo avanza contra una presión creciente."
     },
     {
-      "f": "Tres etapas a 1,5 dan…",
-      "b": "3.375"
+      "f": "Efectividad de refrigeración",
+      "b": "(T<sub>gas</sub> − T<sub>metal</sub>)/(T<sub>gas</sub> − T<sub>coolant</sub>)."
     },
     {
-      "f": "La lección 30 nombra…",
-      "b": "la refrigeración por película"
+      "f": "Tres formas de refrigerar un álabe",
+      "b": "Conductos internos, chorros de impacto y refrigeración por película."
     },
     {
-      "f": "Un flujo-peso de ejemplo es 100 lb/s a una temperatura total de 576 R, con delta = 1. La temperatura de referencia de la NASA en la página del flujo de aire corregido es 518 R. Halla el flujo másico corregido.",
-      "b": "W_c = 105.4 lb/s."
+      "f": "Recubrimiento de barrera térmica",
+      "b": "Una capa cerámica que impide que el calor llegue al metal."
     },
     {
-      "f": "Tres etapas de compresor tienen cada una una relación de presiones de ejemplo de 1,5. Halla la relación global.",
-      "b": "3.375."
+      "f": "Axial o centrífugo",
+      "b": "Axial: esbelto, muchas etapas. Centrífugo: ancho, gran aumento en una etapa."
     },
     {
-      "f": "¿Qué métodos de refrigeración de turbina nombra el calendario del MIT 16.50?",
-      "b": "Refrigeración interna, por película y por impacto."
+      "f": "Solidez",
+      "b": "Cuerda del álabe dividida entre la separación de los álabes."
     },
     {
-      "f": "¿Flujo másico corregido si el mismo 100 lb/s está a 518 R y delta = 1?",
-      "b": "100 lb/s, porque θ = 1."
+      "f": "Tres etapas de 1.5",
+      "b": "Relación global de 3.375."
     },
     {
-      "f": "¿Qué marca la línea de bombeo en ese mapa de la NASA Glenn?",
-      "b": "El límite que la línea de operación no debe cruzar; allí el flujo es inestable."
+      "f": "Motor de dos ejes",
+      "b": "Dos ejes a distintas velocidades, cada uno mueve una parte del compresor."
     },
     {
-      "f": "¿Por qué dice la NASA Glenn que los álabes de un compresor centrífugo no se dimensionan con una sola fórmula?",
-      "b": "El flujo es tridimensional, no estacionario y viscoso, así que los diseñadores usan ensayo y cálculo."
+      "f": "Estátores variables",
+      "b": "Álabes de estátor que giran para mantener buenos ángulos de flujo a velocidad parcial."
     },
     {
-      "f": "Nombra una lección sobre refrigeración por película en el calendario 16.50.",
-      "b": "Lección 30."
+      "f": "100 lb/s a 576 °R, δ = 1, con la referencia de la NASA de 518 °R",
+      "b": "105.4 lb/s corregidas."
     }
   ]
 }

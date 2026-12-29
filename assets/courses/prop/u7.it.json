@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "Isp = …",
-   "opts": [
-    "F/(ṁg₀)",
-    "ṁ/F",
-    "Fg₀",
-    "V/F"
-   ],
-   "ok": 0,
-   "why": "Glenn.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "V_eq per un Isp di 452 s…",
-   "opts": [
-    "452 m/s",
-    "9.8 km/s",
-    "300 m/s",
-    "4433 m/s"
-   ],
-   "ok": 3,
-   "why": "Moltiplica.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Unità dell’impulso totale…",
-   "opts": [
-    "s",
-    "kg",
-    "N·s",
-    "N"
-   ],
-   "ok": 2,
-   "why": "F × t.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Livello RS-25 dello shuttle…",
-   "opts": [
-    "10%",
-    "104.5%",
-    "50%",
-    "200%"
-   ],
-   "ok": 1,
-   "why": "NASA.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "L’Isp è un tempo di funzionamento del motore.",
-   "ok": false,
-   "why": "È la spinta per portata in peso di propellente.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "I razzi hanno bisogno di aria su cui spingere.",
-   "ok": false,
-   "why": "Funzionano meglio nel vuoto.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "Una spinta oltre il 100 per cento è impossibile.",
-   "ok": false,
-   "why": "È relativa a un livello nominale storico.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "Un razzo trasporta tutto il propellente, quindi la spinta è F = ṁV_e + (p_e − p₀)A_e = ṁV_eq.",
-   "ok": true,
-   "why": "È scritto nell’unità.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "NASA Glenn definisce l’impulso specifico Isp = F/(ṁg₀), in secondi; V_eq = Isp × g₀.",
-   "ok": true,
-   "why": "È scritto nell’unità.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "L’impulso totale I = F × Δt misura ciò che un motore fornisce complessivamente.",
-   "ok": true,
-   "why": "È scritto nell’unità.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "Un Isp più alto significa meno propellente a parità di impulso.",
-   "ok": true,
-   "why": "È scritto nell’unità.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "La spinta è spesso espressa come percentuale di un livello nominale, come per l’RS-25.",
-   "ok": true,
-   "why": "È scritto nell’unità.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Che cosa corrisponde a «Isp»?",
-   "opts": [
-    "F/(ṁg₀), in secondi.",
-    "Isp × g₀.",
-    "F × Δt.",
-    "Motore dello stadio centrale dell’SLS."
-   ],
-   "ok": 0,
-   "why": "Isp: F/(ṁg₀), in secondi.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Che cosa corrisponde a «V_eq»?",
-   "opts": [
-    "F × Δt.",
-    "Motore dello stadio centrale dell’SLS.",
-    "Livello di riferimento 100%.",
-    "Isp × g₀."
-   ],
-   "ok": 3,
-   "why": "V_eq: Isp × g₀.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Che cosa corrisponde a «Impulso totale»?",
-   "opts": [
-    "Motore dello stadio centrale dell’SLS.",
-    "Livello di riferimento 100%.",
-    "F × Δt.",
-    "9.80665 m/s²."
-   ],
-   "ok": 2,
-   "why": "Impulso totale: F × Δt.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Che cosa corrisponde a «RS-25»?",
-   "opts": [
-    "Livello di riferimento 100%.",
-    "Motore dello stadio centrale dell’SLS.",
-    "9.80665 m/s².",
-    "F/(ṁg₀), in secondi."
-   ],
-   "ok": 1,
-   "why": "RS-25: Motore dello stadio centrale dell’SLS.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Che cosa corrisponde a «Spinta nominale»?",
-   "opts": [
-    "Livello di riferimento 100%.",
-    "9.80665 m/s².",
-    "F/(ṁg₀), in secondi.",
-    "Isp × g₀."
-   ],
-   "ok": 0,
-   "why": "Spinta nominale: Livello di riferimento 100%.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Che cosa corrisponde a «g₀»?",
-   "opts": [
-    "F/(ṁg₀), in secondi.",
-    "Isp × g₀.",
-    "F × Δt.",
-    "9.80665 m/s²."
-   ],
-   "ok": 3,
-   "why": "g₀: 9.80665 m/s².",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Quale termine corrisponde a «F/(ṁg₀), in secondi.»?",
-   "opts": [
-    "V_eq",
-    "Isp",
-    "Impulso totale",
-    "RS-25"
-   ],
-   "ok": 1,
-   "why": "Isp: F/(ṁg₀), in secondi.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Quale termine corrisponde a «Isp × g₀.»?",
-   "opts": [
-    "V_eq",
-    "Impulso totale",
-    "RS-25",
-    "Spinta nominale"
-   ],
-   "ok": 0,
-   "why": "V_eq: Isp × g₀.",
-   "topic": "Fondamenti dei razzi e impulso specifico",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  }
- ],
- "cards": [
-  {
-   "f": "Isp",
-   "b": "F/(ṁg₀), in secondi."
-  },
-  {
-   "f": "V_eq",
-   "b": "Isp × g₀."
-  },
-  {
-   "f": "Impulso totale",
-   "b": "F × Δt."
-  },
-  {
-   "f": "RS-25",
-   "b": "Motore dello stadio centrale dell’SLS."
-  },
-  {
-   "f": "Spinta nominale",
-   "b": "Livello di riferimento 100%."
-  },
-  {
-   "f": "g₀",
-   "b": "9.80665 m/s²."
-  },
-  {
-   "f": "L’Isp è un tempo di funzionamento del motore.",
-   "b": "È la spinta per portata in peso di propellente."
-  },
-  {
-   "f": "I razzi hanno bisogno di aria su cui spingere.",
-   "b": "Funzionano meglio nel vuoto."
-  },
-  {
-   "f": "Una spinta oltre il 100 per cento è impossibile.",
-   "b": "È relativa a un livello nominale storico."
-  },
-  {
-   "f": "Isp = …",
-   "b": "F/(ṁg₀)"
-  },
-  {
-   "f": "V_eq per un Isp di 452 s…",
-   "b": "4433 m/s"
-  },
-  {
-   "f": "Unità dell’impulso totale…",
-   "b": "N·s"
-  },
-  {
-   "f": "Livello RS-25 dello shuttle…",
-   "b": "104.5%"
-  },
-  {
-   "f": "La NASA indica che gli RS-25 dello shuttle funzionavano al 104.5% della spinta nominale, circa 491000 lbf. Converti in newton e trova la spinta al 100%.",
-   "b": "2.184 MN; circa 469856 lbf."
-  },
-  {
-   "f": "Con un Isp nel vuoto da manuale di 452 s, trova V_eq.",
-   "b": "V_eq = 4433 m/s."
-  },
-  {
-   "f": "Quattro motori a 491000 lbf?",
-   "b": "1.964 milioni di lbf."
-  },
-  {
-   "f": "Impulso totale di un motore da 1000 N per 20 s?",
-   "b": "20,000 N·s."
-  },
-  {
-   "f": "V_eq per un Isp di 300 s?",
-   "b": "2942 m/s."
-  },
-  {
-   "f": "La NASA indica che gli RS-25 dello shuttle funzionavano al 104.5% della spinta nominale, circa 491000 lbf. Converti in newton e trova la spinta al 100%. Trova la portata di propellente a 2.184 MN.",
-   "b": "ṁ = 492.7 kg/s (da manuale)."
-  },
-  {
-   "f": "F/(ṁg₀), in secondi.",
-   "b": "Isp"
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "Un razzo è diverso da un motore a getto perché…",
+      "opts": [
+        "non ha un ugello",
+        "porta con sé il proprio ossidante",
+        "non usa carburante",
+        "ha bisogno di aria esterna"
+      ],
+      "ok": 1,
+      "why": "Per questo funziona nello spazio.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "L’impulso specifico in secondi è la spinta diviso…",
+      "opts": [
+        "la portata in peso di propellente, ṁg₀",
+        "la massa del razzo",
+        "il tempo di combustione",
+        "l’area di uscita"
+      ],
+      "ok": 0,
+      "why": "I<sub>sp</sub> = F/(ṁg₀).",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "I<sub>sp</sub> = 400 s dà una velocità di scarico equivalente di circa…",
+      "opts": [
+        "39.2 km/s",
+        "40.8 m/s",
+        "3.92 km/s",
+        "400 m/s"
+      ],
+      "ok": 2,
+      "why": "400 × 9.80665 = 3923 m/s.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "Nel vuoto, la spinta di un motore a razzo, rispetto al livello del mare, è…",
+      "opts": [
+        "maggiore",
+        "nulla",
+        "la stessa",
+        "minore"
+      ],
+      "ok": 0,
+      "why": "Nessuna pressione esterna spinge in senso contrario sull’uscita.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "L’impulso totale è…",
+      "opts": [
+        "la pressione per l’area",
+        "la spinta al secondo",
+        "la velocità per la portata in massa",
+        "la spinta sommata nel tempo"
+      ],
+      "ok": 3,
+      "why": "Con spinta costante è F × Δt.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "F = 2000 N per 15 s. L’impulso totale è…",
+      "opts": [
+        "30 000 N·s",
+        "3000 N·s",
+        "133 N·s",
+        "2015 N·s"
+      ],
+      "ok": 0,
+      "why": "2000 × 15.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "Per decollare, il rapporto spinta–peso deve essere…",
+      "opts": [
+        "esattamente 1",
+        "minore di 1",
+        "maggiore di 1",
+        "maggiore di 10"
+      ],
+      "ok": 2,
+      "why": "Altrimenti la forza netta non punta verso l’alto.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "g₀ nella formula dell’I<sub>sp</sub> è…",
+      "opts": [
+        "l’accelerazione del razzo",
+        "la gravità locale",
+        "zero in orbita",
+        "una costante fissa ovunque"
+      ],
+      "ok": 3,
+      "why": "Serve solo a convertire le unità: 9.80665 m/s².",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "La stessa spinta con un I<sub>sp</sub> più alto richiede…",
+      "opts": [
+        "più ossidante",
+        "una portata di propellente maggiore",
+        "una portata di propellente minore",
+        "un ugello più lungo"
+      ],
+      "ok": 2,
+      "why": "ṁ = F/(I<sub>sp</sub> g₀).",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "La NASA dice che i motori RS-25 dello Shuttle volavano abitualmente…",
+      "opts": [
+        "al 104.5% della spinta nominale",
+        "esattamente al 100.0%",
+        "al 50% della spinta nominale",
+        "al 150% della spinta nominale"
+      ],
+      "ok": 0,
+      "why": "Sono circa 491 000 lbf.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "Come può un motore funzionare oltre il 100%?",
+      "opts": [
+        "L’indicatore è sbagliato",
+        "Viola una legge della fisica",
+        "Il 100% è un livello di riferimento originario",
+        "Usa aria esterna"
+      ],
+      "ok": 2,
+      "why": "Prove successive hanno permesso livelli di potenza più alti.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "Quanti motori RS-25 spingono lo stadio centrale dell’SLS?",
+      "opts": [
+        "9",
+        "4",
+        "2",
+        "5"
+      ],
+      "ok": 1,
+      "why": "Al lancio si aggiungono due booster a propellente solido.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "I motori RS-25 bruciano ossigeno liquido con un altro liquido:…",
+      "opts": [
+        "idrogeno",
+        "metano",
+        "cherosene",
+        "azoto"
+      ],
+      "ok": 0,
+      "why": "L’idrogeno dà uno scarico leggero e veloce.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "1 lbf è circa…",
+      "opts": [
+        "9.807 N",
+        "2.205 N",
+        "4.448 N",
+        "0.454 N"
+      ],
+      "ok": 2,
+      "why": "È il peso di una libbra con la gravità standard.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "L’aumento di quantità di moto di un razzo viene…",
+      "opts": [
+        "dalla spinta contro la rampa di lancio",
+        "dalla spinta contro l’aria",
+        "dalla perdita di calore",
+        "dal lancio di propellente all’indietro"
+      ],
+      "ok": 3,
+      "why": "Funziona allo stesso modo nello spazio vuoto.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "Una spinta di 1.0 MN con I<sub>sp</sub> di 300 s richiede una portata di circa…",
+      "opts": [
+        "3333 kg/s",
+        "340 kg/s",
+        "3000 kg/s",
+        "34 kg/s"
+      ],
+      "ok": 1,
+      "why": "1 000 000/(300 × 9.80665) = 340.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "Man mano che il propellente brucia a spinta costante, l’accelerazione…",
+      "opts": [
+        "resta costante",
+        "aumenta",
+        "diventa nulla",
+        "diminuisce"
+      ],
+      "ok": 1,
+      "why": "La stessa forza spinge meno massa.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "Un motore solido e uno liquido hanno lo stesso impulso totale. Quello con I<sub>sp</sub> più alto…",
+      "opts": [
+        "usa più propellente",
+        "ha più spinta",
+        "brucia più a lungo",
+        "usa meno propellente"
+      ],
+      "ok": 3,
+      "why": "m = I/(I<sub>sp</sub> g₀).",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "La velocità di scarico equivalente comprende già…",
+      "opts": [
+        "la resistenza dell’aria",
+        "il termine di pressione",
+        "il carico utile",
+        "la gravità"
+      ],
+      "ok": 1,
+      "why": "V<sub>eq</sub> = V<sub>e</sub> + (p<sub>e</sub> − p₀)A<sub>e</sub>/ṁ.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    },
+    {
+      "type": "mc",
+      "topic": "Fondamenti dei razzi e impulso specifico",
+      "q": "Quattro motori da 491 000 lbf ciascuno danno…",
+      "opts": [
+        "4.91 milioni di lbf",
+        "2.455 milioni di lbf",
+        "122 750 lbf",
+        "1.964 milioni di lbf"
+      ],
+      "ok": 3,
+      "why": "4 × 491 000.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
+      "srcName": "NASA Glenn: Specific impulse"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Spinta del razzo con il termine di pressione",
+      "b": "ṁV<sub>e</sub> + (p<sub>e</sub> − p₀)A<sub>e</sub>."
+    },
+    {
+      "f": "Velocità di scarico equivalente",
+      "b": "V<sub>eq</sub> = F/ṁ = I<sub>sp</sub> g₀."
+    },
+    {
+      "f": "I<sub>sp</sub>",
+      "b": "F/(ṁg₀), in secondi."
+    },
+    {
+      "f": "Impulso totale",
+      "b": "F Δt con spinta costante."
+    },
+    {
+      "f": "Massa di propellente dall’impulso totale",
+      "b": "I/(I<sub>sp</sub> g₀)."
+    },
+    {
+      "f": "Spinta nel vuoto e al livello del mare",
+      "b": "Differiscono di p₀A<sub>e</sub>."
+    },
+    {
+      "f": "Rapporto spinta–peso",
+      "b": "F/(mg₀). Deve superare 1 per decollare."
+    },
+    {
+      "f": "Prima accelerazione al decollo",
+      "b": "(F − mg₀)/m."
+    },
+    {
+      "f": "Un I<sub>sp</sub> di 452 s come velocità",
+      "b": "4433 m/s."
+    },
+    {
+      "f": "RS-25",
+      "b": "Il motore a idrogeno–ossigeno dello stadio centrale dell’SLS."
+    },
+    {
+      "f": "104.5% della spinta nominale dell’RS-25",
+      "b": "Circa 491 000 lbf, cioè 2.184 MN."
+    },
+    {
+      "f": "100% della spinta nominale dell’RS-25",
+      "b": "Circa 469 900 lbf."
+    },
+    {
+      "f": "Portata dell’RS-25 a 2.184 MN e 452 s",
+      "b": "Circa 493 kg/s."
+    },
+    {
+      "f": "Ossidante",
+      "b": "Il propellente che fornisce ossigeno per la combustione."
+    },
+    {
+      "f": "Rapporto di miscela",
+      "b": "Portata in massa di ossidante divisa per quella di carburante."
+    },
+    {
+      "f": "Bipropellente e monopropellente",
+      "b": "Due propellenti che reagiscono, oppure uno che si decompone."
+    },
+    {
+      "f": "Perché i razzi funzionano nel vuoto",
+      "b": "Spingono sul proprio scarico, non sull’aria."
+    },
+    {
+      "f": "g₀",
+      "b": "9.80665 m/s², ovunque."
+    },
+    {
+      "f": "1 lbf in newton",
+      "b": "4.44822 N."
+    },
+    {
+      "f": "Turbopompa",
+      "b": "Una pompa azionata da una turbina che fornisce propellente ad alta pressione."
+    }
+  ]
 }

@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "وقود الطائرات مقابل البطارية (مرجعي)…",
-   "opts": [
-    "172×",
-    "2×",
-    "10×",
-    "1000×"
-   ],
-   "ok": 0,
-   "why": "43/0.25.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "نقطة ضعف الهيدروجين…",
-   "opts": [
-    "الكتلة",
-    "الطاقة",
-    "اللون",
-    "الحجم"
-   ],
-   "ok": 3,
-   "why": "الكثافة.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "إمكانات الكتلة الحيوية لدى DOE…",
-   "opts": [
-    "1 مليون طن",
-    "لا شيء",
-    ">1 مليار طن سنويًا",
-    "1 طن"
-   ],
-   "ok": 2,
-   "why": "Billion-Ton Report.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "طاقة SAF لدى LANL مقابل وقود الطائرات…",
-   "opts": [
-    "+100%",
-    "+12%",
-    "−50%",
-    "نفسه"
-   ],
-   "ok": 1,
-   "why": "DOE.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "الهيدروجين فقير بالطاقة.",
-   "ok": false,
-   "why": "لكل كيلوغرام يتفوق على وقود الطائرات؛ ولكل لتر لا.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "ستضاهي البطاريات وقود الطائرات قريبًا.",
-   "ok": false,
-   "why": "الفجوة تتجاوز 100×.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "يحتاج SAF إلى محركات جديدة.",
-   "ok": false,
-   "why": "إنه مصمم ليعمل في المحركات الحالية.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "تحدد الطاقة النوعية (MJ/kg) المسافة التي تقطعها الطائرة لكل كيلوغرام محمول؛ وقود الطائرات ≈ 43 MJ/kg، والهيدروجين السائل ≈ 120 MJ/kg، والبطاريات الجيدة ≈ 0.25 MJ/kg (قيم مرجعية).",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "يُصنع SAF من الكتلة الحيوية أو النفايات أو الكربون الملتقط، ويمكن استخدامه مباشرة في المحركات الحالية ضمن حدود الخلط.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "للهيدروجين طاقة عالية لكل كيلوغرام لكن كثافته منخفضة جدًا، لذا تكون الخزانات كبيرة وثقيلة.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "تناسب البطاريات الرحلات القصيرة والطائرات الصغيرة؛ وطاقتها النوعية المنخفضة تحدّ المدى.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "تعتمد انبعاثات دورة الحياة على طريقة إنتاج الوقود، لا على ما يخرج من المحرك فقط.",
-   "ok": true,
-   "why": "هذا مذكور في الوحدة.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «SAF»؟",
-   "opts": [
-    "وقود الطيران المستدام.",
-    "MJ/kg.",
-    "الهيدروجين السائل.",
-    "يعمل في المحركات الحالية."
-   ],
-   "ok": 0,
-   "why": "SAF: وقود الطيران المستدام.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «الطاقة النوعية»؟",
-   "opts": [
-    "الهيدروجين السائل.",
-    "يعمل في المحركات الحالية.",
-    "من الإنتاج إلى الاحتراق.",
-    "MJ/kg."
-   ],
-   "ok": 3,
-   "why": "الطاقة النوعية: MJ/kg.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «LH₂»؟",
-   "opts": [
-    "يعمل في المحركات الحالية.",
-    "من الإنتاج إلى الاحتراق.",
-    "الهيدروجين السائل.",
-    "دراسة DOE عن الكتلة الحيوية."
-   ],
-   "ok": 2,
-   "why": "LH₂: الهيدروجين السائل.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «وقود بديل مباشر»؟",
-   "opts": [
-    "من الإنتاج إلى الاحتراق.",
-    "يعمل في المحركات الحالية.",
-    "دراسة DOE عن الكتلة الحيوية.",
-    "وقود الطيران المستدام."
-   ],
-   "ok": 1,
-   "why": "وقود بديل مباشر: يعمل في المحركات الحالية.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «دورة الحياة»؟",
-   "opts": [
-    "من الإنتاج إلى الاحتراق.",
-    "دراسة DOE عن الكتلة الحيوية.",
-    "وقود الطيران المستدام.",
-    "MJ/kg."
-   ],
-   "ok": 0,
-   "why": "دورة الحياة: من الإنتاج إلى الاحتراق.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "ما الذي يطابق «Billion-Ton Report»؟",
-   "opts": [
-    "وقود الطيران المستدام.",
-    "MJ/kg.",
-    "الهيدروجين السائل.",
-    "دراسة DOE عن الكتلة الحيوية."
-   ],
-   "ok": 3,
-   "why": "Billion-Ton Report: دراسة DOE عن الكتلة الحيوية.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "أي مصطلح يطابق «وقود الطيران المستدام.»؟",
-   "opts": [
-    "الطاقة النوعية",
-    "SAF",
-    "LH₂",
-    "وقود بديل مباشر"
-   ],
-   "ok": 1,
-   "why": "SAF: وقود الطيران المستدام.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "أي مصطلح يطابق «MJ/kg.»؟",
-   "opts": [
-    "الطاقة النوعية",
-    "LH₂",
-    "وقود بديل مباشر",
-    "دورة الحياة"
-   ],
-   "ok": 0,
-   "why": "الطاقة النوعية: MJ/kg.",
-   "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  }
- ],
- "cards": [
-  {
-   "f": "SAF",
-   "b": "وقود الطيران المستدام."
-  },
-  {
-   "f": "الطاقة النوعية",
-   "b": "MJ/kg."
-  },
-  {
-   "f": "LH₂",
-   "b": "الهيدروجين السائل."
-  },
-  {
-   "f": "وقود بديل مباشر",
-   "b": "يعمل في المحركات الحالية."
-  },
-  {
-   "f": "دورة الحياة",
-   "b": "من الإنتاج إلى الاحتراق."
-  },
-  {
-   "f": "Billion-Ton Report",
-   "b": "دراسة DOE عن الكتلة الحيوية."
-  },
-  {
-   "f": "الهيدروجين فقير بالطاقة.",
-   "b": "لكل كيلوغرام يتفوق على وقود الطائرات؛ ولكل لتر لا."
-  },
-  {
-   "f": "ستضاهي البطاريات وقود الطائرات قريبًا.",
-   "b": "الفجوة تتجاوز 100×."
-  },
-  {
-   "f": "يحتاج SAF إلى محركات جديدة.",
-   "b": "إنه مصمم ليعمل في المحركات الحالية."
-  },
-  {
-   "f": "وقود الطائرات مقابل البطارية (مرجعي)…",
-   "b": "172×"
-  },
-  {
-   "f": "نقطة ضعف الهيدروجين…",
-   "b": "الحجم"
-  },
-  {
-   "f": "إمكانات الكتلة الحيوية لدى DOE…",
-   "b": ">1 مليار طن سنويًا"
-  },
-  {
-   "f": "طاقة SAF لدى LANL مقابل وقود الطائرات…",
-   "b": "+12%"
-  },
-  {
-   "f": "كم مرة يحمل وقود الطائرات طاقة لكل kg أكثر من البطارية (قيم مرجعية)؟",
-   "b": "172 مرة."
-  },
-  {
-   "f": "كيف يقارَن الهيدروجين السائل بوقود الطائرات لكل kg؟",
-   "b": "2.79 مرة."
-  },
-  {
-   "f": "تقول DOE إن SAF من الأسيتون الحيوي لدى LANL يحوي طاقة أكثر بنسبة 12% من وقود الطائرات التقليدي. باستخدام 43 MJ/kg أساسًا (قيمة مرجعية)، قدّر طاقته.",
-   "b": "نحو 48.2 MJ/kg."
-  },
-  {
-   "f": "كتلة البطارية لتخزين طاقة 1 kg من وقود الطائرات؟",
-   "b": "172 kg."
-  },
-  {
-   "f": "كتلة الهيدروجين لطاقة 1000 kg من وقود الطائرات؟",
-   "b": "358 kg."
-  },
-  {
-   "f": "اذكر مادة أولية لـ SAF.",
-   "b": "الكتلة الحيوية أو النفايات الرطبة أو CO المهدر."
-  },
-  {
-   "f": "لماذا يصعب تخزين الهيدروجين؟",
-   "b": "كثافة منخفضة جدًا؛ خزانات مبردة."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "الطاقة النوعية هي الطاقة لكل…",
+      "opts": [
+        "كيلوغرام",
+        "لتر",
+        "راكب",
+        "ثانية"
+      ],
+      "ok": 0,
+      "why": "الطاقة لكل حجم تسمى كثافة الطاقة.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "وفق قيم الكتب الدراسية، كم ضعفًا من طاقة البطارية يحمل وقود الطائرات لكل كيلوغرام؟",
+      "opts": [
+        "⁦1.7⁩",
+        "⁦2.8⁩",
+        "⁦172⁩",
+        "⁦17⁩"
+      ],
+      "ok": 2,
+      "why": "⁦43/0.25.⁩",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "لكل كيلوغرام، يتفوق الهيدروجين السائل على وقود الطائرات بمعامل نحو…",
+      "opts": [
+        "⁦1.2⁩",
+        "⁦2.8⁩",
+        "⁦28⁩",
+        "⁦0.36⁩"
+      ],
+      "ok": 1,
+      "why": "⁦120/43 = 2.79.⁩",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "المشكلة الرئيسية للهيدروجين في الطائرات هي…",
+      "opts": [
+        "ارتفاع ⁦CO₂⁩ عند الاحتراق",
+        "الوزن لكل جول",
+        "انخفاض الطاقة لكل كيلوغرام",
+        "انخفاض الكثافة"
+      ],
+      "ok": 3,
+      "why": "الخزانات كبيرة وباردة وثقيلة.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "يمكن لـ SAF خفض انبعاثات دورة الحياة لأن كربونه…",
+      "opts": [
+        "أُخذ حديثًا من الهواء أو من النفايات",
+        "ليس كربونًا حقيقيًا",
+        "يبقى في المحرك كطبقة رقيقة من السخام الصلب",
+        "يختفي عند الاحتراق"
+      ],
+      "ok": 0,
+      "why": "حرقه لا يزال يطلق ⁦CO₂⁩.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "الوقود البديل المباشر (drop-in)…",
+      "opts": [
+        "يحتاج إلى محرك جديد وخزان وقود مضغوط",
+        "يُلقى من الطائرات",
+        "مادة صلبة",
+        "يعمل في محركات اليوم وأنظمة وقودها"
+      ],
+      "ok": 3,
+      "why": "يجب أن يستوفي معيار الوقود نفسه بعد الخلط.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "لا ينتج حرق الهيدروجين ⁦CO₂⁩، لكن ما ينتج عنه هو…",
+      "opts": [
+        "سخام وCO",
+        "لا شيء على الإطلاق",
+        "بخار ماء وNOx",
+        "ثاني أكسيد الكبريت"
+      ],
+      "ok": 2,
+      "why": "تأتي NOx من الهواء الساخن لا من الوقود.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "لا تخف طائرة البطاريات أثناء الطيران، لذا يكون وزن هبوطها…",
+      "opts": [
+        "مساويًا لوزن إقلاعها",
+        "مساويًا لوزن الوقود، أي صفرًا",
+        "أقل من وزنها الفارغ",
+        "نصف وزن إقلاعها بعد نفاد الشحنة"
+      ],
+      "ok": 0,
+      "why": "تهبط الطائرات النفاثة أخف لأنها تحرق الوقود.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "الهجين الكهربائي يعني…",
+      "opts": [
+        "حرق الهيدروجين في البطاريات",
+        "الطيران بالبطاريات فقط",
+        "استخدام الوقود والقدرة الكهربائية معًا",
+        "استخدام نوعين من وقود الطائرات"
+      ],
+      "ok": 2,
+      "why": "مفهوم SUSAN لدى NASA مثال على ذلك.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "كم تحتاج ⁦43,000 MJ⁩ من الطاقة من البطاريات عند ⁦0.25 MJ/kg⁩؟",
+      "opts": [
+        "⁦10,750 kg⁩",
+        "⁦1720 kg⁩",
+        "⁦172,000 kg⁩",
+        "⁦1000 kg⁩"
+      ],
+      "ok": 2,
+      "why": "⁦43,000/0.25.⁩",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "وقود طاقته لكل كيلوغرام أكبر بنسبة ⁦12%⁩ من ⁦43 MJ/kg⁩ يحمل…",
+      "opts": [
+        "⁦55.0 MJ/kg⁩",
+        "⁦48.2 MJ/kg⁩",
+        "⁦37.8 MJ/kg⁩",
+        "⁦43.1 MJ/kg⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1.12 × 43 = 48.16.⁩",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "يقول تقرير Billion-Ton الصادر عن DOE عام 2023 إن إنتاج الكتلة الحيوية في الولايات المتحدة يمكن…",
+      "opts": [
+        "أن يبلغ 1 مليون طن سنويًا",
+        "أن ينخفض إلى الصفر",
+        "أن يحل محل كل المحاصيل الغذائية",
+        "أن يتضاعف ثلاث مرات إلى أكثر من 1 مليار طن سنويًا"
+      ],
+      "ok": 3,
+      "why": "يقدّر DOE ذلك بنحو 60 مليار غالون من الوقود الحيوي السائل.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "تحسب انبعاثات دورة الحياة…",
+      "opts": [
+        "إنتاج الوقود ونقله وحرقه",
+        "المطار فقط",
+        "المزرعة فقط",
+        "الغاز الخارج من المحرك أثناء الطيران فقط"
+      ],
+      "ok": 0,
+      "why": "تتيح مقارنة عادلة بين أنواع الوقود.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "أيها له أدنى طاقة نوعية؟",
+      "opts": [
+        "الهيدروجين السائل",
+        "وقود الطائرات",
+        "⁦SAF⁩",
+        "البطارية"
+      ],
+      "ok": 3,
+      "why": "نحو ⁦0.25 MJ/kg⁩ وفق قيم الكتب الدراسية المستخدمة هنا.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "⁦1 kWh⁩ يساوي…",
+      "opts": [
+        "⁦3.6 MJ⁩",
+        "⁦3600 MJ⁩",
+        "⁦0.36 MJ⁩",
+        "⁦1 MJ⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1000 W × 3600 s.⁩",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "أفضل ما يناسب البطاريات…",
+      "opts": [
+        "المراحل الأولى للصواريخ",
+        "الرحلات القصيرة بطائرات صغيرة",
+        "الطائرات النفاثة فوق الصوتية",
+        "طائرات الركاب العابرة للمحيطات"
+      ],
+      "ok": 1,
+      "why": "المدى محدود بكتلة البطاريات.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "يُنتَج الهيدروجين الأخضر باستخدام…",
+      "opts": [
+        "وقود طائرات",
+        "الفحم",
+        "كهرباء متجددة وماء",
+        "غاز طبيعي مع إطلاق ⁦CO₂⁩ الناتج في الهواء"
+      ],
+      "ok": 2,
+      "why": "قد تطلق الطرائق الأخرى كثيرًا من ⁦CO₂⁩.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "خلطة بنسبة ⁦50%⁩ من وقود انبعاثات دورة حياته أقل بنسبة ⁦70%⁩ تخفض الانبعاثات بنسبة…",
+      "opts": [
+        "⁦50%⁩",
+        "⁦35%⁩",
+        "⁦120%⁩",
+        "⁦70%⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.50 × 0.70 = 0.35.⁩",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "المحرك الأكثر كفاءة يفيد SAF لأن…",
+      "opts": [
+        "SAF لا يحترق إلا في المحركات الجديدة",
+        "SAF مجاني",
+        "المحرك يستطيع حرق وقود يحتوي على ماء أكثر بكثير",
+        "الكمية المحدودة تغطي عندها رحلات أكثر"
+      ],
+      "ok": 3,
+      "why": "طاقة أقل لكل رحلة تعني وقودًا أقل يجب إنتاجه.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع المستدام: SAF والهيدروجين والطيران الكهربائي",
+      "q": "تحوّل خلية الوقود الهيدروجين إلى…",
+      "opts": [
+        "دفع مباشرة",
+        "كهرباء",
+        "ميثان",
+        "وقود طائرات"
+      ],
+      "ok": 1,
+      "why": "ثم تدير الكهرباء محركًا ومروحًا دافعًا أو مروحة.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    }
+  ],
+  "cards": [
+    {
+      "f": "الطاقة النوعية",
+      "b": "الطاقة لكل كيلوغرام، بوحدة ⁦MJ/kg⁩."
+    },
+    {
+      "f": "كثافة الطاقة",
+      "b": "الطاقة لكل حجم، بوحدة ⁦MJ/L⁩ أو ⁦MJ/m³⁩."
+    },
+    {
+      "f": "وقود الطائرات والهيدروجين السائل والبطارية (قيم الكتب الدراسية)",
+      "b": "43 و120 و⁦0.25 MJ/kg⁩."
+    },
+    {
+      "f": "الكتلة لطاقة معطاة",
+      "b": "⁦E/e.⁩"
+    },
+    {
+      "f": "معادلة المدى الكهربائي",
+      "b": "⁦(η e/g)(L/D)(m<sub>battery</sub>/m).⁩"
+    },
+    {
+      "f": "لماذا لا يحتوي المدى الكهربائي على لوغاريتم",
+      "b": "تبقى كتلة الطائرة ثابتة."
+    },
+    {
+      "f": "وقود بديل مباشر (drop-in)",
+      "b": "يعمل في محركات اليوم بعد الخلط."
+    },
+    {
+      "f": "أين يوفر SAF الكربون",
+      "b": "في مصدر كربونه، لا عند العادم."
+    },
+    {
+      "f": "المادة الأولية",
+      "b": "المادة الخام التي يُصنع منها الوقود."
+    },
+    {
+      "f": "المواد الأولية لـ SAF التي يذكرها DOE",
+      "b": "الكتلة الحيوية والنفايات الرطبة وCO المهدور، من بين غيرها."
+    },
+    {
+      "f": "كثافة الهيدروجين السائل",
+      "b": "نحو ⁦71 kg/m³⁩، مقابل نحو 800 لوقود الطائرات."
+    },
+    {
+      "f": "درجة غليان الهيدروجين",
+      "b": "نحو ⁦−253 °C⁩ عند ضغط مستوى سطح البحر."
+    },
+    {
+      "f": "الهيدروجين المكافئ لـ ⁦1000 kg⁩ من وقود الطائرات",
+      "b": "⁦358 kg⁩، حسب الطاقة."
+    },
+    {
+      "f": "البطارية المكافئة لـ ⁦1000 kg⁩ من وقود الطائرات",
+      "b": "⁦172,000 kg⁩، حسب الطاقة."
+    },
+    {
+      "f": "خلية الوقود",
+      "b": "تحوّل الوقود إلى كهرباء من دون لهب."
+    },
+    {
+      "f": "حد الخلط",
+      "b": "أكبر حصة من SAF يسمح بها معيار الوقود."
+    },
+    {
+      "f": "توربيني كهربائي",
+      "b": "توربين غازي يولّد كهرباء تدير المراوح."
+    },
+    {
+      "f": "⁦1 kWh⁩ بالميغاجول",
+      "b": "⁦3.6 MJ.⁩"
+    },
+    {
+      "f": "انبعاثات دورة الحياة",
+      "b": "الانبعاثات الناتجة عن إنتاج الوقود ونقله وحرقه."
+    },
+    {
+      "f": "أفضل ترتيب لخفض الانبعاثات",
+      "b": "استخدم طاقة أقل، ثم استخدم طاقة أنظف."
+    }
+  ]
 }
