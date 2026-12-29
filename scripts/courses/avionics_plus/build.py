@@ -32,7 +32,7 @@ from kx_external import externalize  # noqa: E402
 import thermo_plus.wrapup as W  # noqa: E402
 
 PAGE, CID = 'Avionics_Systems_Engineering.html', 'avionics'
-BASE = 'b624674e1848c6e4f367a2282893151684307e83'   # origin/main, Dec 28 2026 (after #936)
+BASE = 'b9c68e705f9cd2143ea2d84f2aefc8eabd79dd13'   # origin/main, Dec 28 2026 (after #936)
 UNITS = {**UA, **UB}
 E, FN, T = tplus.E, tplus.FN, tplus.T
 CC = W.CC
