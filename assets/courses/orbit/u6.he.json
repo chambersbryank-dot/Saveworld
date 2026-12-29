@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "ה־Δv האידאלי של שלב תלוי במהירות הפליטה שלו ו…",
+      "opts": [
+        "באורך שלה",
+        "בזמן ההבערה שלה",
+        "ביחס המסות שלה",
+        "בדחף שלה"
+      ],
+      "ok": 2,
+      "why": "⁦Δv = v<sub>e</sub> ln(m₀/m<sub>f</sub>)⁩. זמן ההבערה חשוב רק להפסדים.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "יחס מסות של ⁦e = 2.718⁩ נותן Δv שערכו…",
+      "opts": [
+        "מהירות הפליטה",
+        "אפס",
+        "מהירות הקול",
+        "פעמיים מהירות הפליטה"
+      ],
+      "ok": 0,
+      "why": "⁦ln e = 1.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "מהירות הפליטה עבור ⁦I<sub>sp</sub> = 300 s⁩ היא בערך…",
+      "opts": [
+        "⁦30.6 km/s⁩",
+        "⁦300 m/s⁩",
+        "⁦9.81 km/s⁩",
+        "⁦2.94 km/s⁩"
+      ],
+      "ok": 3,
+      "why": "⁦300 × 9.80665 = 2942 m/s.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "מתקף סגולי בשניות פירושו…",
+      "opts": [
+        "ההשהיה לפני ההצתה",
+        "הזמן להגיע למסלול",
+        "הדחף ליחידת ספיקת משקל של דלק הנעה",
+        "כמה זמן המנוע יכול לפעול"
+      ],
+      "ok": 2,
+      "why": "החלוקה ב־g₀ היא שמשאירה שניות.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "לשלב ⁦m₀ = 100 t⁩ ו־⁦m<sub>f</sub> = 20 t⁩. יחס המסות שלו הוא…",
+      "opts": [
+        "⁦80⁩",
+        "⁦120⁩",
+        "⁦5⁩",
+        "⁦0.2⁩"
+      ],
+      "ok": 2,
+      "why": "⁦100/20 = 5.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "איזה חלק משלב עם יחס מסות 5 הוא דלק הנעה?",
+      "opts": [
+        "⁦50%⁩",
+        "⁦80%⁩",
+        "⁦20%⁩",
+        "⁦95%⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1 − 1/5 = 0.8.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "כדי להכפיל את Δv באותו ⁦I<sub>sp</sub>⁩;, יחס המסות צריך…",
+      "opts": [
+        "לקטון בחצי",
+        "לגדול באחד",
+        "לעלות בריבוע",
+        "להיות מוכפל בשניים"
+      ],
+      "ok": 2,
+      "why": "⁦ln(x²) = 2 ln x.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "הפרדת שלבים עוזרת בעיקר כי היא…",
+      "opts": [
+        "משליכה מכלים ומנועים ריקים",
+        "מגדילה את מהירות הפליטה",
+        "מקררת את המנועים",
+        "מבטלת את הכבידה"
+      ],
+      "ok": 0,
+      "why": "אז השלבים הבאים דוחפים פחות מסה מתה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "הפסד הכבידה קטן יותר כאשר הרקטה…",
+      "opts": [
+        "מבלה פחות זמן בטיפוס ישר למעלה",
+        "משוגרת בלילה",
+        "נושאת יותר מטען",
+        "בוערת לאט יותר"
+      ],
+      "ok": 0,
+      "why": "הוא מצטבר לאורך הזמן שמבלים במאבק בכבידה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "עיקר הפסד הגרר בא מ…",
+      "opts": [
+        "הכניסה למסלול",
+        "הגלישה בחלל",
+        "הפרדת השלבים",
+        "האטמוספרה התחתונה הצפופה"
+      ],
+      "ok": 3,
+      "why": "הגרר גדל עם צפיפות האוויר ועם ריבוע המהירות.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "הגעה למסלול נמוך סביב כדור הארץ דורשת Δv של בערך…",
+      "opts": [
+        "⁦3 km/s⁩",
+        "⁦7.7 km/s⁩ בדיוק",
+        "⁦11.2 km/s⁩",
+        "⁦9.3–10 km/s⁩"
+      ],
+      "ok": 3,
+      "why": "כ־⁦7.7–7.8 km/s⁩ של מהירות, ועוד הפסדים, פחות התוספת מסיבוב כדור הארץ.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "למנוע ⁦ṁ = 200 kg/s⁩ ו־⁦v<sub>e</sub> = 3000 m/s⁩. הדחף שלו הוא…",
+      "opts": [
+        "⁦15 kN⁩",
+        "⁦6 MN⁩",
+        "⁦600 kN⁩",
+        "⁦60 kN⁩"
+      ],
+      "ok": 2,
+      "why": "⁦200 × 3000 = 600,000 N.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "שני שלבים נותנים 3.5 ו־⁦4.6 km/s⁩. ה־Δv האידאלי הכולל הוא…",
+      "opts": [
+        "⁦4.05 km/s⁩",
+        "⁦16.1 km/s⁩",
+        "⁦1.1 km/s⁩",
+        "⁦8.1 km/s⁩"
+      ],
+      "ok": 3,
+      "why": "ערכי Δv מתחברים. יחסי המסות מוכפלים.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "למנוע חשמלי ⁦I<sub>sp</sub> = 3000 s⁩ ודחף זעיר. הוא מתאים ל…",
+      "opts": [
+        "מעברים איטיים בחלל",
+        "המראה מכדור הארץ",
+        "השלב הראשון של רקטה",
+        "נחיתת חירום"
+      ],
+      "ok": 0,
+      "why": "הוא צורך מעט דלק הנעה אבל אינו יכול להרים את משקלו.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "מדוע משוואת הרקטה משתמשת ב־g₀ גם בחלל העמוק?",
+      "opts": [
+        "הכבידה זהה בכל מקום",
+        "הוא רק ממיר את היחידות של ⁦I<sub>sp</sub>⁩;",
+        "הוא מייצג את הכבידה המקומית",
+        "הוא מביא בחשבון את הגרר"
+      ],
+      "ok": 1,
+      "why": "⁦v<sub>e</sub> = I<sub>sp</sub> g₀⁩ היא הגדרה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "תקציב Δv צריך לכלול…",
+      "opts": [
+        "כל הבערה מתוכננת ועוד מרווח",
+        "עלות המטען",
+        "רק ההבערה הגדולה ביותר",
+        "רק השיגור"
+      ],
+      "ok": 0,
+      "why": "קל לשכוח את שמירת המיקום ואת הסילוק.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "שיגור מזרחה עוזר כי…",
+      "opts": [
+        "הרוח תמיד נושבת מזרחה",
+        "פני כדור הארץ כבר נעים מזרחה",
+        "השמש זורחת שם",
+        "הכבידה שם חלשה יותר"
+      ],
+      "ok": 1,
+      "why": "התוספת היא כ־⁦465 m/s⁩ בקו המשווה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "הוספת מטען לרקטה, עם אותו דלק הנעה…",
+      "opts": [
+        "מגדילה את ⁦I<sub>sp</sub>⁩;",
+        "מגדילה את Δv",
+        "משאירה את Δv ללא שינוי",
+        "מקטינה את Δv"
+      ],
+      "ok": 3,
+      "why": "שתי המסות גדלות באותו שיעור, ולכן היחס ביניהן קטן.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "DART של NASA שוגרה ב־24 בנובמבר 2021 (שעון מזרח ארה״ב) על גבי…",
+      "opts": [
+        "⁦Saturn V⁩",
+        "⁦SpaceX Falcon 9⁩",
+        "⁦Space Shuttle⁩",
+        "⁦Atlas V⁩"
+      ],
+      "ok": 1,
+      "why": "היא יצאה מבסיס Vandenberg Space Force Base בקליפורניה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "רקטות, תקציבי Δv ושלבים",
+      "q": "NASA נותנת כ־⁦22,530 km/h⁩ כמהירות הפגיעה של DART. ב־⁦km/s⁩ זה בערך…",
+      "opts": [
+        "⁦0.63⁩",
+        "⁦6.26⁩",
+        "⁦81.1⁩",
+        "⁦22.5⁩"
+      ],
+      "ok": 1,
+      "why": "⁦22,530/3600 = 6.26.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    }
+  ],
+  "cards": [
+    {
+      "f": "משוואת הרקטה של ציולקובסקי",
+      "b": "⁦Δv = I<sub>sp</sub> g₀ ln(m₀/m<sub>f</sub>).⁩"
+    },
+    {
+      "f": "מהירות הפליטה מתוך ⁦I<sub>sp</sub>⁩;",
+      "b": "⁦v<sub>e</sub> = I<sub>sp</sub> g₀.⁩"
+    },
+    {
+      "f": "הדחף מתוך ספיקת המסה",
+      "b": "⁦F = ṁ v<sub>e</sub>⁩, כאשר איבר הלחץ כלול ב־v<sub>e</sub>."
+    },
+    {
+      "f": "יחס המסות",
+      "b": "המסה בהצתה/המסה בסוף הבערה."
+    },
+    {
+      "f": "חלק דלק ההנעה",
+      "b": "⁦1 − m<sub>f</sub>/m₀.⁩"
+    },
+    {
+      "f": "יחס המסות עבור Δv נדרש",
+      "b": "⁦e^(Δv/(I<sub>sp</sub> g₀)).⁩"
+    },
+    {
+      "f": "g₀ במשוואת הרקטה",
+      "b": "⁦9.80665 m/s²⁩, קבוע אחיד בכל מקום."
+    },
+    {
+      "f": "Δv עבור ⁦I<sub>sp</sub> = 300 s⁩ ויחס 4",
+      "b": "⁦4.08 km/s.⁩"
+    },
+    {
+      "f": "היחס עבור ⁦9.4 km/s⁩ ב־⁦350 s⁩",
+      "b": "15.5, כלומר ⁦93.5%⁩ דלק הנעה."
+    },
+    {
+      "f": "הסיבה להפרדת שלבים",
+      "b": "להפסיק לשאת מכלים ומנועים ריקים."
+    },
+    {
+      "f": "Δv כולל של רקטה רב־שלבית",
+      "b": "סכום ה־Δv של כל השלבים."
+    },
+    {
+      "f": "הפסד כבידה",
+      "b": "Δv שמושקע בהחזקת הרקטה בזמן הטיפוס."
+    },
+    {
+      "f": "הפסד גרר",
+      "b": "Δv שמושקע בפילוס דרך באוויר."
+    },
+    {
+      "f": "Δv טיפוסי למסלול נמוך",
+      "b": "כ־⁦9.3–10 km/s⁩, כולל הפסדים."
+    },
+    {
+      "f": "התוספת מסיבוב כדור הארץ בקו המשווה",
+      "b": "כ־⁦465 m/s⁩ בשיגור ישר מזרחה."
+    },
+    {
+      "f": "תקציב Δv של משימה",
+      "b": "סכום כל התמרונים, ועוד מרווח."
+    },
+    {
+      "f": "⁦I<sub>sp</sub>⁩; גבוה, דחף נמוך",
+      "b": "הנעה חשמלית. יעילה אבל איטית."
+    },
+    {
+      "f": "⁦I<sub>sp</sub>⁩; נמוך, דחף גבוה",
+      "b": "רקטות כימיות. נחוצות לשיגור."
+    },
+    {
+      "f": "הכפלת יחס המסות",
+      "b": "מוסיפה v<sub>e</sub> ln 2 ל־Δv. היא אינה מכפילה אותו."
+    },
+    {
+      "f": "משגר DART",
+      "b": "SpaceX Falcon 9, ‏24 בנובמבר 2021 (שעון מזרח ארה״ב)."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "Une trace au sol est…",
+      "opts": [
+        "la route du site de lancement",
+        "le tracé du point situé juste sous le satellite",
+        "le signal vers une antenne",
+        "l’ombre du satellite"
+      ],
+      "ok": 1,
+      "why": "On la dessine sur une carte de la Terre qui tourne.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "Les traces successives d’un satellite prograde en orbite basse passent chaque fois plus…",
+      "opts": [
+        "à l’est",
+        "au nord",
+        "à l’ouest",
+        "au sud"
+      ],
+      "ok": 2,
+      "why": "La Terre tourne vers l’est sous l’orbite.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "Un satellite a une période de 90 min. De combien ses traces se décalent-elles à chaque orbite, environ ?",
+      "opts": [
+        "15°",
+        "90°",
+        "4°",
+        "22.6°"
+      ],
+      "ok": 3,
+      "why": "360 × 5400/86 164.1 = 22.6.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "La latitude la plus haute atteinte par une trace au sol, pour i = 51.6°, est…",
+      "opts": [
+        "38.4°",
+        "90°",
+        "23.4°",
+        "51.6°"
+      ],
+      "ok": 3,
+      "why": "Pour une orbite prograde, elle est égale à l’inclinaison.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "La latitude la plus haute pour i = 98.2° est…",
+      "opts": [
+        "90°",
+        "98.2°",
+        "81.8°",
+        "8.2°"
+      ],
+      "ok": 2,
+      "why": "180 − 98.2 = 81.8.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "Une orbite à trace au sol répétée fait…",
+      "opts": [
+        "exactement une orbite par jour",
+        "un cercle au-dessus du pôle",
+        "un nombre entier d’orbites en un nombre entier de jours",
+        "aucun décalage par orbite"
+      ],
+      "ok": 2,
+      "why": "Le motif des traces se referme alors sur lui-même.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "Landsat 9 répète son motif tous les…",
+      "opts": [
+        "99 minutes",
+        "16 jours",
+        "1 jour",
+        "8 jours"
+      ],
+      "ok": 1,
+      "why": "Avec Landsat 8, un même lieu est photographié tous les 8 jours.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "233 orbites en 16 jours, cela fait combien d’orbites par jour ?",
+      "opts": [
+        "16",
+        "233",
+        "14.56",
+        "3728"
+      ],
+      "ok": 2,
+      "why": "233/16 = 14.5625.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "Quatre satellites identiques, régulièrement espacés, partagent une orbite qui se répète en 16 jours. Le temps de revisite est de…",
+      "opts": [
+        "64 jours",
+        "4 jours",
+        "8 jours",
+        "16 jours"
+      ],
+      "ok": 1,
+      "why": "16/4 = 4.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "Une fauchée plus large, sur la même orbite, donne…",
+      "opts": [
+        "une inclinaison plus grande",
+        "plus de passages pour couvrir l’équateur",
+        "une période plus longue",
+        "moins de passages pour couvrir l’équateur"
+      ],
+      "ok": 3,
+      "why": "Passages nécessaires ≈ circonférence/fauchée.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "La trace au sol d’un satellite géostationnaire parfait est…",
+      "opts": [
+        "un cercle autour du pôle",
+        "un point",
+        "une sinusoïde",
+        "une ligne droite"
+      ],
+      "ok": 1,
+      "why": "Il avance au même rythme que le sol.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "Un satellite géosynchrone incliné de 5° trace…",
+      "opts": [
+        "un carré",
+        "tout l’équateur",
+        "un point",
+        "un petit huit"
+      ],
+      "ok": 3,
+      "why": "Il dérive de 5° vers le nord et vers le sud une fois par jour.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "Un satellite GEO peut voir au plus environ quelle part de la Terre ?",
+      "opts": [
+        "10 %",
+        "42 %",
+        "50 %",
+        "100 %"
+      ],
+      "ok": 1,
+      "why": "(1 − 6378/42 164)/2 = 0.424.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "Pourquoi un seul satellite ne peut-il jamais voir exactement la moitié de la Terre ?",
+      "opts": [
+        "Il faudrait qu’il soit infiniment loin",
+        "La Lune gêne",
+        "Les nuages cachent la vue",
+        "La Terre n’est pas ronde"
+      ],
+      "ok": 0,
+      "why": "(1 − R/r)/2 ne fait que s’approcher de 1/2.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "Quelles régions un anneau de satellites GEO manque-t-il ?",
+      "opts": [
+        "Les pôles",
+        "L’équateur",
+        "Les océans",
+        "Les tropiques"
+      ],
+      "ok": 0,
+      "why": "Elles sont sous l’horizon.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "Une constellation est…",
+      "opts": [
+        "un groupe de satellites qui travaillent ensemble",
+        "une station au sol",
+        "un type de fusée",
+        "un seul très grand satellite"
+      ],
+      "ok": 0,
+      "why": "Les systèmes de navigation, d’internet et d’imagerie en utilisent.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "Pour un satellite polaire, la couverture est plus dense aux hautes latitudes parce que…",
+      "opts": [
+        "ses traces se resserrent près des pôles",
+        "la Terre y est plate",
+        "la fauchée s’élargit",
+        "il y ralentit"
+      ],
+      "ok": 0,
+      "why": "Les méridiens convergent vers les pôles.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "Le vrai espacement entre les traces de Landsat, 360° × 16/233, est de…",
+      "opts": [
+        "22.5°",
+        "14.6°",
+        "24.7°",
+        "1.55°"
+      ],
+      "ok": 2,
+      "why": "C’est un peu moins que les 24.8° d’un plan fixe dans l’espace.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "Selon la NASA, combien de scènes Landsat 9 acquiert-il par jour, environ ?",
+      "opts": [
+        "16",
+        "40",
+        "185",
+        "740"
+      ],
+      "ok": 3,
+      "why": "L’exigence était d’au moins 400.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Traces au sol, couverture et constellations",
+      "q": "Quel duo donne à la fois des cartes précises et une surveillance constante ?",
+      "opts": [
+        "Des satellites polaires bas et des satellites GEO",
+        "Un télescope et un ballon",
+        "Deux satellites autour de la Lune",
+        "Deux satellites GEO"
+      ],
+      "ok": 0,
+      "why": "Les orbites basses donnent le détail. La GEO donne une vue qui ne s’arrête jamais.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Décalage de la trace au sol par orbite",
+      "b": "360° × T/86 164.1 s, vers l’ouest, pour un plan fixe dans l’espace."
+    },
+    {
+      "f": "Décalage pour une orbite de 98.87 min",
+      "b": "24.8°, soit environ 2760 km à l’équateur."
+    },
+    {
+      "f": "Latitude la plus haute d’une trace",
+      "b": "i pour les orbites progrades, 180° − i pour les rétrogrades."
+    },
+    {
+      "f": "Trace au sol répétée",
+      "b": "Un nombre entier d’orbites en un nombre entier de jours."
+    },
+    {
+      "f": "Cycle de répétition de Landsat 9",
+      "b": "233 orbites en 16 jours."
+    },
+    {
+      "f": "Largeur de fauchée",
+      "b": "La largeur de la bande qu’un capteur photographie en un passage."
+    },
+    {
+      "f": "Passages pour couvrir l’équateur",
+      "b": "Environ 40 075 km/largeur de fauchée."
+    },
+    {
+      "f": "Fauchée de Landsat 9",
+      "b": "185 km."
+    },
+    {
+      "f": "Temps de revisite",
+      "b": "Le temps avant de revoir le même endroit."
+    },
+    {
+      "f": "Revisite avec N satellites",
+      "b": "Temps de répétition/N, s’ils sont régulièrement espacés."
+    },
+    {
+      "f": "Part de la Terre visible",
+      "b": "(1 − R/r)/2."
+    },
+    {
+      "f": "Vue depuis 705 km",
+      "b": "Environ 5 % de la Terre, jusqu’à l’horizon."
+    },
+    {
+      "f": "Vue depuis la GEO",
+      "b": "Au plus 42 % de la Terre."
+    },
+    {
+      "f": "Trace au sol d’une orbite inclinée de 24 heures",
+      "b": "Un huit."
+    },
+    {
+      "f": "Longueur de l’équateur",
+      "b": "Environ 40 075 km."
+    },
+    {
+      "f": "Compromis d’une orbite plus haute",
+      "b": "Une vue plus large mais moins de détail pour le même instrument."
+    },
+    {
+      "f": "Landsat 8 et 9 ensemble",
+      "b": "Le même endroit tous les 8 jours."
+    },
+    {
+      "f": "GOES East et West ensemble",
+      "b": "Plus de la moitié du globe, sans interruption."
+    },
+    {
+      "f": "Pourquoi les traces se resserrent près des pôles",
+      "b": "Tous les méridiens s’y rejoignent."
+    },
+    {
+      "f": "Constellation de satellites",
+      "b": "Plusieurs satellites placés pour se partager une même tâche."
+    }
+  ]
+}

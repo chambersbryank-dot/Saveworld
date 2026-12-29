@@ -11,7 +11,9 @@ Input, read from git at the English builder's BASE: the English page and its fiv
 2. The Template+ layer (films, companions, toolkit, refreshers, glossary, Try its, banks with the English answer positions).
 3. Every off-site link becomes a source number; the Sources list has the entries of the English page, in the same order.
 Tables: <course>_plus/i18n/u1.txt … u10.txt and page.txt, and i18n_common.txt for lines that several courses share.
-fix.txt (optional): wording of the old translated pages to replace, each found exactly once: language <TAB> old text <TAB> new text.
+fix.txt (optional): wording of the old translated pages to replace, each found exactly once: language <TAB> old text <TAB> new text;
+a fourth column says how many times when it is not once.
+A line that starts with dt: is a glossary heading that needs other words than the same English text in a quiz.
 A line is: English <TAB> fr <TAB> es <TAB> ar <TAB> it <TAB> he. The English page, its banks and its formula file are never written.
 """
 import copy
@@ -71,6 +73,10 @@ def look(en, lang, n=None):
     if not wordless(en):
         MISSING.setdefault(n or 'page', {}).setdefault(en)
     return tidy(en, lang)
+
+
+def heading(t, n):
+    return 'dt:' + t if 'dt:' + t in UNIT_T[n] else t
 
 
 def tidy(s, lang):
@@ -263,7 +269,7 @@ def content(n, lang, ans, extra):
                     lambda k: f'<strong>{FN.T[lang]["vid"]} <bdi dir="ltr">{k[1]}</bdi>.</strong> <span lang="en" dir="ltr">{k[2]}</span>', m[2])
         assert li != m[2]
         o.append(f'<h3>{ui["watch"]}</h3><p>{seg(m[1], lang)}</p><ul class="crs-how">{li}</ul>')
-    o.append(f'<h3>{ui["glossary"]}</h3>' + B.glossary_dl([(p(a), p(b)) for a, b in d['gloss']]))
+    o.append(f'<h3>{ui["glossary"]}</h3>' + B.glossary_dl([(p(heading(a, n)), p(b)) for a, b in d['gloss']]))
     for j, (q, hint, steps, a) in enumerate(d['tryit'], 1):
         o.append(f'<div id="u{n}-try{j}" class="crs-card crs-worked crs-tryit"><p class="crs-q"><strong>{ui["tryit"]} <bdi dir="ltr">{n}.{j}</bdi>.</strong> {p(q)}</p>'
                  f'<details><summary class="btn">{LAB["hint"][lang]}</summary><p>{p(hint)}</p></details>'
@@ -291,7 +297,8 @@ def bank(n, lang, topic):
 def course_name(page, lang):
     h1 = re.search(r'<h1\b[^>]*>(.*?)</h1>', W.rd(f'{lang}/{page}'), re.S)[1]
     line2 = re.search(r'<span class="crs-t-line crs-t-line2">(.*)</span>', h1, re.S)   # line 1 is the name of the field
-    return re.sub(r'\s*\([A-Z]{3,4}\s?\d+\)\s*$', '', plain(line2[1] if line2 else h1))
+    name = re.sub(r'\s*\([A-Z]{3,4}\s?\d+\)\s*$', '', plain(line2[1] if line2 else h1))
+    return re.split(r'\s\+\s', name)[0]   # "Physics I + Lab (PHYS 110/110L)" is called "Physics I" in a link
 
 
 def build(lang, PAN, en_old, en_new):
@@ -316,9 +323,9 @@ def build(lang, PAN, en_old, en_new):
     p = DIR / 'fix.txt'
     for row in p.read_text(encoding='utf-8').splitlines() if p.exists() else []:
         if row and row[0] != '#':
-            lg, old, new = row.split('\t')
+            lg, old, new, *times = row.split('\t')
             if lg == lang:
-                assert s.count(old) == 1, (lang, old, s.count(old))
+                assert s.count(old) == int((times or ['1'])[0]), (lang, old, s.count(old))
                 s = s.replace(old, new)
 
     short, banks, gloss = {p['id']: p['short'][lang] for p in PAN}, {}, []
@@ -349,7 +356,7 @@ def build(lang, PAN, en_old, en_new):
         k = x.rfind('<h3', 0, x.index('<ol class="crs-prac">'))
         x = x[:k] + content(n, lang, ans, extra) + x[k:]
         s = s[:a] + x + s[b:]
-        gloss += [(H(look(t, lang, n), lang), H(look(m, lang, n), lang)) for t, m in UNITS[n]['gloss']]
+        gloss += [(H(look(heading(t, n), lang, n), lang), H(look(m, lang, n), lang)) for t, m in UNITS[n]['gloss']]
 
     a = s.index('<section id="glossary">'); a = s.index('<dl class="crs-gl">', a); b = s.index('</dl>', a)
     terms = [plain(t).casefold() for t in re.findall(r'<dt>(.*?)</dt>', s[a:b])] + [plain(t).casefold() for t, _ in gloss]
@@ -395,6 +402,16 @@ def build(lang, PAN, en_old, en_new):
     return s, order, banks
 
 
+BARE = r'√\w+|v∞²?(?!\s*=)'   # a symbol on its own between right-to-left words: √2 and v∞ would show their sign on the wrong side
+
+
+def isolate(v):
+    """the same for the question files, where the marks are characters"""
+    if isinstance(v, str):
+        return ''.join(p if i % 2 else re.sub(BARE, lambda m: f'\u2066{m[0]}\u2069', p) for i, p in enumerate(re.split(r'(\u2066[^\u2069]*\u2069)', v)))
+    return {k: isolate(x) for k, x in v.items()} if isinstance(v, dict) else [isolate(x) for x in v] if isinstance(v, list) else v
+
+
 def finish(s, lang):
     s = B.sub_page(tplus.lazy_katex(s), B.pre) if hasattr(B, 'pre') else tplus.lazy_katex(s)
     s = B.regroup(B.sub_page(tplus.sub_html(s)))
@@ -404,7 +421,7 @@ def finish(s, lang):
     if lang in RTL:   # "√W" and "ratio = 2 × 3" between right-to-left words: the root sign stays before its letter, the = beside the word
         a = s.index('<main'); b = s.index('id="sources"')
         parts = re.split(r'(<(?:script|style|template|svg|bdi|p class="crs-eqtext")\b.*?</(?:script|style|template|svg|bdi|p)>|<[^>]*>)', s[a:b], flags=re.S)
-        x = ''.join(p if i % 2 else re.sub(r'√\w+', lambda m: f'<bdi dir="ltr">{m[0]}</bdi>', p) for i, p in enumerate(parts))
+        x = ''.join(p if i % 2 else re.sub(BARE, lambda m: f'<bdi dir="ltr">{m[0]}</bdi>', p) for i, p in enumerate(parts))
         x = re.sub(r'(>√\w+)</bdi>(<sub>[^<]*</sub>)', r'\1\2</bdi>', x)
         x = re.sub(r'(?<=[\u0590-\u06ff]) <bdi dir="ltr">([=≈]) ', r' \1 <bdi dir="ltr">', x)
         s = s[:a] + x + s[b:]
@@ -471,6 +488,7 @@ def main():
         assert got == want, (lang, len(got), len(want), [x for x in zip(got, want) if x[0] != x[1]][:2])
         (ROOT / lang / PAGE).write_text(s, encoding='utf-8')
         for n, d in banks[lang].items():
+            d = isolate(d) if lang in RTL else d
             fr = Counter(re.sub(r'\W+', ' ', c['f'].lower()).strip() for c in d['cards'])
             assert max(fr.values()) == 1, (lang, n, fr.most_common(2))
             (ROOT / f'assets/courses/{B.CID}/u{n}.{lang}.json').write_text(json.dumps(d, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

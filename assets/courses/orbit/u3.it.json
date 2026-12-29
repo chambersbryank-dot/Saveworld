@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "Quale angolo cresce a ritmo costante?",
+      "opts": [
+        "L’anomalia media",
+        "L’anomalia vera",
+        "L’anomalia eccentrica",
+        "L’inclinazione"
+      ],
+      "ok": 0,
+      "why": "M = n(t − t<sub>p</sub>). È un orologio, non un punto che si può indicare.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "L’equazione di Keplero è…",
+      "opts": [
+        "E = M − e sin M",
+        "M = E − e sin E",
+        "ν = E − e sin E",
+        "M = E + e cos E"
+      ],
+      "ok": 1,
+      "why": "Collega il tempo, tramite M, alla posizione, tramite E.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "Nell’equazione di Keplero, gli angoli devono essere in…",
+      "opts": [
+        "giri",
+        "gradi",
+        "ore",
+        "radianti"
+      ],
+      "ok": 3,
+      "why": "e sin E è un numero puro, quindi devono esserlo anche E e M.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "Per e = 0, le tre anomalie sono…",
+      "opts": [
+        "non definite",
+        "tutte nulle",
+        "sfasate di 90°",
+        "uguali"
+      ],
+      "ok": 3,
+      "why": "Su un cerchio, il satellite stesso si muove a ritmo costante.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "Con e = 0.2 ed E = π/2, M è circa…",
+      "opts": [
+        "0.314 rad",
+        "1.371 rad",
+        "1.771 rad",
+        "1.571 rad"
+      ],
+      "ok": 1,
+      "why": "1.5708 − 0.2 × 1 = 1.371.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "All’apoasse, M, E e ν valgono tutti…",
+      "opts": [
+        "π/2",
+        "π",
+        "0",
+        "2π"
+      ],
+      "ok": 1,
+      "why": "L’ellisse è simmetrica rispetto al suo asse lungo.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "A metà del periodo, contato dal periasse, il punto in cui si trova il satellite è…",
+      "opts": [
+        "ν = 90°",
+        "il nodo ascendente",
+        "l’apoasse",
+        "il periasse"
+      ],
+      "ok": 2,
+      "why": "Aree uguali fanno sì che le due metà durino lo stesso tempo.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "Il moto medio di un’orbita con periodo di 6000 s è circa…",
+      "opts": [
+        "1.67 × 10⁻⁴ rad/s",
+        "1.05 rad/s",
+        "6.28 × 10⁻³ rad/s",
+        "1.05 × 10⁻³ rad/s"
+      ],
+      "ok": 3,
+      "why": "2π/6000 = 1.047 × 10⁻³.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "Perché si usa il metodo di Newton sull’equazione di Keplero?",
+      "opts": [
+        "M non è nota",
+        "E non si può isolare con l’algebra",
+        "L’orbita non è chiusa",
+        "L’equazione non ha soluzione"
+      ],
+      "ok": 1,
+      "why": "E compare sia da sola sia dentro un seno.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "Trovare il tempo da una data anomalia vera richiede…",
+      "opts": [
+        "alcuna iterazione",
+        "la massa del satellite",
+        "una tabella di valori",
+        "il metodo di Newton"
+      ],
+      "ok": 0,
+      "why": "ν dà E, E dà M e M dà t, ogni volta direttamente.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "Trovare la posizione da un dato tempo richiede…",
+      "opts": [
+        "una sola divisione",
+        "una soluzione numerica per E",
+        "l’inclinazione",
+        "nessuna conoscenza di e"
+      ],
+      "ok": 1,
+      "why": "Questa è la direzione difficile.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "Andare dal periasse a ν = 90° richiede…",
+      "opts": [
+        "metà del periodo",
+        "più di un quarto del periodo",
+        "meno di un quarto del periodo",
+        "esattamente un quarto del periodo"
+      ],
+      "ok": 2,
+      "why": "Il satellite è più veloce vicino al periasse. Per un cerchio sarebbe esattamente un quarto.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "L’anomalia eccentrica si misura…",
+      "opts": [
+        "l’apoasse",
+        "nel fuoco",
+        "nel satellite",
+        "nel centro dell’ellisse"
+      ],
+      "ok": 3,
+      "why": "Usa un cerchio disegnato intorno all’ellisse.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "Quando e è piccola, una buona prima stima di E è…",
+      "opts": [
+        "E = e",
+        "E = 0",
+        "E = 2π",
+        "E = M"
+      ],
+      "ok": 3,
+      "why": "Le due differiscono al massimo di e radianti.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "Se a raddoppia, il moto medio si moltiplica per circa…",
+      "opts": [
+        "0.354",
+        "0.5",
+        "0.25",
+        "2.83"
+      ],
+      "ok": 0,
+      "why": "2^(−1.5) = 0.354.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "L’anomalia vera si ricava da E tramite…",
+      "opts": [
+        "una formula con la tangente dell’angolo metà",
+        "la velocità di fuga",
+        "la terza legge di Keplero",
+        "l’equazione del razzo"
+      ],
+      "ok": 0,
+      "why": "tan(ν/2) = √((1 + e)/(1 − e)) tan(E/2).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "M = 0.6 rad e n = 1.2 × 10⁻³ rad/s. Il tempo dal periasse è…",
+      "opts": [
+        "500 s",
+        "2000 s",
+        "720 s",
+        "0.002 s"
+      ],
+      "ok": 0,
+      "why": "0.6/(1.2 × 10⁻³) = 500.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "Per quale traiettoria non vale M = E − e sin E?",
+      "opts": [
+        "Un cerchio",
+        "Un’orbita quasi circolare",
+        "Un’iperbole",
+        "Un’ellisse con e = 0.9"
+      ],
+      "ok": 2,
+      "why": "Le iperboli usano M = e sinh F − F.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "La NASA ha misurato l’effetto di DART cronometrando Dimorphos. Il suo periodo è passato da 11 h 55 min a 11 h 23 min. La variazione è…",
+      "opts": [
+        "73 secondi",
+        "12 ore",
+        "32 minuti",
+        "2 minuti"
+      ],
+      "ok": 2,
+      "why": "715 − 683 = 32.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazione di Keplero e tempo di volo",
+      "q": "Un periodo più breve dopo l’impatto significa che l’orbita di Dimorphos è diventata…",
+      "opts": [
+        "iperbolica",
+        "più grande",
+        "più piccola",
+        "di dimensione invariata"
+      ],
+      "ok": 2,
+      "why": "T² è proporzionale ad a³.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Moto medio n",
+      "b": "√(μ/a³), cioè 2π/T."
+    },
+    {
+      "f": "Anomalia media M",
+      "b": "n(t − t<sub>p</sub>). Cresce in modo costante con il tempo."
+    },
+    {
+      "f": "Equazione di Keplero, per le ellissi",
+      "b": "M = E − e sin E, in radianti."
+    },
+    {
+      "f": "L’anomalia eccentrica",
+      "b": "Un angolo al centro dell’ellisse che collega il tempo alla posizione."
+    },
+    {
+      "f": "Da E a ν",
+      "b": "tan(ν/2) = √((1 + e)/(1 − e)) tan(E/2)."
+    },
+    {
+      "f": "Passo di Newton per l’equazione di Keplero",
+      "b": "E ← E − (E − e sin E − M)/(1 − e cos E)."
+    },
+    {
+      "f": "Tempo dal periasse",
+      "b": "t − t<sub>p</sub> = M/n."
+    },
+    {
+      "f": "Tre passi da ν al tempo",
+      "b": "ν a E, E a M, M a t."
+    },
+    {
+      "f": "Tre passi dal tempo a ν",
+      "b": "t a M, M a E per iterazione, E a ν."
+    },
+    {
+      "f": "M, E e ν al periasse",
+      "b": "Tutti 0."
+    },
+    {
+      "f": "M, E e ν all’apoasse",
+      "b": "Tutti π."
+    },
+    {
+      "f": "E per e = 0.3 e M = 1 rad",
+      "b": "1.288 rad."
+    },
+    {
+      "f": "ν per quella E",
+      "b": "1.594 rad, cioè 91.3°."
+    },
+    {
+      "f": "Ordine delle anomalie dal periasse all’apoasse",
+      "b": "M < E < ν."
+    },
+    {
+      "f": "Prima stima per e piccola",
+      "b": "E = M."
+    },
+    {
+      "f": "Raggio da E",
+      "b": "r = a(1 − e cos E)."
+    },
+    {
+      "f": "Equazione di Keplero per un’iperbole",
+      "b": "M = e sinh F − F."
+    },
+    {
+      "f": "Tempo dal perigeo all’apogeo",
+      "b": "Metà del periodo."
+    },
+    {
+      "f": "Come è stato misurato l’effetto di DART",
+      "b": "Cronometrando l’orbita di Dimorphos con i telescopi."
+    },
+    {
+      "f": "Periodo più breve, stesso corpo centrale",
+      "b": "Un semiasse maggiore più piccolo."
+    }
+  ]
+}
