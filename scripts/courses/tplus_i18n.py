@@ -289,7 +289,8 @@ def bank(n, lang, topic):
 # ---------------------------------------------------------------- page
 def course_name(page, lang):
     h1 = re.search(r'<h1\b[^>]*>(.*?)</h1>', W.rd(f'{lang}/{page}'), re.S)[1]
-    return re.sub(r'\s*\([A-Z]{3,4} ?\d+\)\s*$', '', plain(h1))
+    line2 = re.search(r'<span class="crs-t-line crs-t-line2">(.*)</span>', h1, re.S)   # line 1 is the name of the field
+    return re.sub(r'\s*\([A-Z]{3,4}\s?\d+\)\s*$', '', plain(line2[1] if line2 else h1))
 
 
 def build(lang, PAN, en_old, en_new):
@@ -387,7 +388,14 @@ def finish(s, lang):
     assert '\x04' not in s and '\x01' not in s
     s, k = re.subn(r'(<!-- CRSREL:END -->)</div>(<section class="sp-hub sp-stick crs-sources".*?</section>)', r'\1\2</div>', s, flags=re.S)
     assert k == 1
-    if lang not in RTL:   # 99,600 reads as a decimal on a page that writes 0.0216: thousands get a space, as in the rest of the text
+    if lang in RTL:   # "√W" and "ratio = 2 × 3" between right-to-left words: the root sign stays before its letter, the = beside the word
+        a = s.index('<main'); b = s.index('id="sources"')
+        parts = re.split(r'(<(?:script|style|template|svg|bdi|p class="crs-eqtext")\b.*?</(?:script|style|template|svg|bdi|p)>|<[^>]*>)', s[a:b], flags=re.S)
+        x = ''.join(p if i % 2 else re.sub(r'√\w+', lambda m: f'<bdi dir="ltr">{m[0]}</bdi>', p) for i, p in enumerate(parts))
+        x = re.sub(r'(>√\w+)</bdi>(<sub>[^<]*</sub>)', r'\1\2</bdi>', x)
+        x = re.sub(r'(?<=[\u0590-\u06ff]) <bdi dir="ltr">([=≈]) ', r' \1 <bdi dir="ltr">', x)
+        s = s[:a] + x + s[b:]
+    else:   # 99,600 reads as a decimal on a page that writes 0.0216: thousands get a space, as in the rest of the text
         a = s.index('<main'); b = s.index('id="sources"')
         parts = re.split(r'(<(?:script|style|template|p class="crs-eqtext"|svg)\b.*?</(?:script|style|template|p|svg)>|<[^>]*>)', s[a:b], flags=re.S)
         s = s[:a] + ''.join(p if i % 2 else re.sub(r'(?<=\d),(?=\d{3}(?!\d))', '&nbsp;', p) for i, p in enumerate(parts)) + s[b:]
