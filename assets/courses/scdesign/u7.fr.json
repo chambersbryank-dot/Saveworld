@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "Un bilan de Δv additionne…",
+      "opts": [
+        "la masse de chaque pièce",
+        "le changement de vitesse de chaque manœuvre prévue",
+        "le coût de chaque essai",
+        "la puissance de chaque charge"
+      ],
+      "ok": 1,
+      "why": "On applique ensuite une marge.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "La vitesse d’éjection pour Isp = 300 s est d’environ…",
+      "opts": [
+        "9807 m/s",
+        "300 m/s",
+        "30.6 m/s",
+        "2942 m/s"
+      ],
+      "ok": 3,
+      "why": "300 × 9.80665 = 2942.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "Les engins A et B ont la même masse de départ et le même Δv. A a deux fois l’Isp de B. A a besoin…",
+      "opts": [
+        "de plus d’ergols",
+        "d’aucun ergol",
+        "de moins d’ergols",
+        "d’autant d’ergols"
+      ],
+      "ok": 2,
+      "why": "Une vitesse d’éjection plus élevée rend chaque kilogramme plus efficace.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "Brûler 100 kg sur un engin de 1000 kg avec v<sub>e</sub> = 3000 m/s donne environ…",
+      "opts": [
+        "3000 m/s",
+        "300 m/s",
+        "30 m/s",
+        "316 m/s"
+      ],
+      "ok": 3,
+      "why": "3000 × ln(1000/900) = 316.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "Une assistance gravitationnelle change la vitesse d’un engin par rapport au Soleil…",
+      "opts": [
+        "en utilisant des panneaux solaires",
+        "en échangeant de la quantité de mouvement avec une planète",
+        "en brûlant du carburant dans l’air de la planète",
+        "par magnétisme"
+      ],
+      "ok": 1,
+      "why": "Le changement subi par la planète est bien trop petit pour être remarqué.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "Quelles deux planètes la sonde Europa Clipper de la NASA a-t-elle survolées en route vers Jupiter ?",
+      "opts": [
+        "Saturne et Mars",
+        "la Terre et Vénus",
+        "Mars et la Terre",
+        "Vénus et Mercure"
+      ],
+      "ok": 2,
+      "why": "Elle est passée près de Mars en mars 2025 et de la Terre le 3 décembre 2026.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "Pour un satellite, le maintien à poste, c’est…",
+      "opts": [
+        "parler à une station au sol",
+        "attendre sur le pas de tir",
+        "effectuer de petites poussées qui maintiennent l’orbite prévue",
+        "s’amarrer à une station spatiale"
+      ],
+      "ok": 2,
+      "why": "La traînée et une gravité irrégulière écartent lentement les satellites de leur orbite.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "On choisit un propulseur monoergol pour les petits satellites surtout parce qu’il est…",
+      "opts": [
+        "simple",
+        "le plus efficace",
+        "électrique",
+        "le plus puissant"
+      ],
+      "ok": 0,
+      "why": "Un seul liquide se décompose sur un catalyseur, sans mélange ni allumage.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "Un moteur biergol brûle…",
+      "opts": [
+        "un combustible et un comburant",
+        "du xénon et de l’électricité",
+        "de la lumière solaire",
+        "un seul liquide"
+      ],
+      "ok": 0,
+      "why": "Il donne une Isp plus élevée qu’un monoergol, mais demande plus de réservoirs et de vannes.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "La propulsion électrique a une Isp très élevée mais…",
+      "opts": [
+        "une durée de vie très courte dans tous les cas",
+        "une poussée très faible",
+        "d’aucun ergol",
+        "aucun besoin de puissance"
+      ],
+      "ok": 1,
+      "why": "Les manœuvres peuvent durer des semaines.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "Des manœuvres de 50, 30 et 20 m/s avec une marge de 10 % donnent un bilan de…",
+      "opts": [
+        "100 m/s",
+        "130 m/s",
+        "90 m/s",
+        "110 m/s"
+      ],
+      "ok": 3,
+      "why": "100 × 1.10 = 110.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "Pourquoi inclure dès le départ le Δv de désorbitation dans le bilan ?",
+      "opts": [
+        "Pour rendre le lancement plus bruyant",
+        "Pour réchauffer les batteries",
+        "Pour augmenter le débit de données",
+        "Pour que le satellite puisse quitter une orbite encombrée à la fin"
+      ],
+      "ok": 3,
+      "why": "Les satellites hors service laissés en orbite sont un risque de collision.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "Pour une masse sèche fixe, la quantité d’ergols augmente avec Δv…",
+      "opts": [
+        "pas du tout",
+        "plus vite que proportionnellement",
+        "moins vite que proportionnellement",
+        "de façon exactement proportionnelle"
+      ],
+      "ok": 1,
+      "why": "m<sub>p</sub> = m<sub>dry</sub>(e^(Δv/v<sub>e</sub>) − 1).",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "Une poussée consomme 5 % de la masse d’un engin à v<sub>e</sub> = 2942 m/s. Le Δv est d’environ…",
+      "opts": [
+        "147 m/s",
+        "15 m/s",
+        "2795 m/s",
+        "151 m/s"
+      ],
+      "ok": 3,
+      "why": "2942 × ln(1/0.95) = 151.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "Quelle manœuvre coûte en général le moins de Δv à un satellite en orbite basse ?",
+      "opts": [
+        "S’écarter d’un débris",
+        "Monter jusqu’à l’orbite géostationnaire",
+        "Partir vers Mars",
+        "Changer son plan de 10°"
+      ],
+      "ok": 0,
+      "why": "Les manœuvres d’évitement sont souvent bien inférieures à 1 m/s.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "Un propulseur de 0.080 N pousse un engin de 800 kg. Son accélération est de…",
+      "opts": [
+        "64 m/s²",
+        "10⁴ m/s²",
+        "10⁻⁴ m/s²",
+        "0.08 m/s²"
+      ],
+      "ok": 2,
+      "why": "0.080/800 = 0.0001.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "Les ergols qui restent à la fin de la mission prévue peuvent…",
+      "opts": [
+        "être vendus en orbite",
+        "prolonger la mission",
+        "charger la batterie",
+        "ramener la période orbitale à zéro"
+      ],
+      "ok": 1,
+      "why": "La NASA indique que Landsat 9 a du carburant pour au moins 10 ans, le double de sa durée de vie prévue.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "Les réservoirs d’ergols ont besoin de réchauffeurs surtout pour…",
+      "opts": [
+        "porter l’Isp à l’infini",
+        "allumer le moteur",
+        "empêcher les ergols de geler",
+        "alléger le réservoir"
+      ],
+      "ok": 2,
+      "why": "L’hydrazine, par exemple, gèle vers 2 °C.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "Compenser la traînée à raison de 12 m/s par an pendant 5 ans demande…",
+      "opts": [
+        "60 m/s",
+        "2.4 m/s",
+        "17 m/s",
+        "600 m/s"
+      ],
+      "ok": 0,
+      "why": "12 × 5 = 60, avant la marge.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion et bilan de delta-v",
+      "q": "Combien de survols rapprochés d’Europe Europa Clipper doit-elle faire ?",
+      "opts": [
+        "49",
+        "1",
+        "9",
+        "365"
+      ],
+      "ok": 0,
+      "why": "Elle tourne autour de Jupiter et repasse sans cesse près d’Europe.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Les ergols à partir du Δv",
+      "b": "m<sub>p</sub> = m₀(1 − e^(−Δv/v<sub>e</sub>))."
+    },
+    {
+      "f": "Le Δv à partir des ergols",
+      "b": "v<sub>e</sub> ln(m₀/m<sub>f</sub>)."
+    },
+    {
+      "f": "Vitesse d’éjection effective",
+      "b": "v<sub>e</sub> = I<sub>sp</sub> g₀."
+    },
+    {
+      "f": "Bilan de Δv avec marge",
+      "b": "Additionnez toutes les manœuvres, puis multipliez par 1 + M."
+    },
+    {
+      "f": "Les ergols à partir de la masse sèche",
+      "b": "m<sub>dry</sub>(e^(Δv/v<sub>e</sub>) − 1)."
+    },
+    {
+      "f": "Lignes habituelles du bilan",
+      "b": "Correction d’injection, compensation de traînée, évitement de collision, désorbitation et marge."
+    },
+    {
+      "f": "Poussée de maintien à poste",
+      "b": "Une petite poussée qui maintient l’orbite prévue."
+    },
+    {
+      "f": "Propulseur monoergol",
+      "b": "Un seul liquide se décompose sur un catalyseur. Simple ; Isp modérée."
+    },
+    {
+      "f": "Moteur biergol",
+      "b": "Brûle un combustible avec un comburant. Isp plus élevée, plus de pièces."
+    },
+    {
+      "f": "Propulseur électrique",
+      "b": "Isp très élevée et poussée très faible."
+    },
+    {
+      "f": "Propulseur à gaz froid",
+      "b": "Libère du gaz stocké. Très simple, avec une Isp faible."
+    },
+    {
+      "f": "L’assistance gravitationnelle en une phrase",
+      "b": "Un survol qui échange de la quantité de mouvement avec une planète."
+    },
+    {
+      "f": "Les deux assistances d’Europa Clipper",
+      "b": "Mars en mars 2025 et la Terre le 3 décembre 2026."
+    },
+    {
+      "f": "Arrivée d’Europa Clipper à Jupiter",
+      "b": "Avril 2030."
+    },
+    {
+      "f": "Options de fin de vie",
+      "b": "Abaisser l’orbite pour que la traînée fasse retomber l’engin, rentrer dans l’atmosphère, ou monter vers une orbite cimetière."
+    },
+    {
+      "f": "100 m/s pour 1000 kg à 300 s",
+      "b": "33.4 kg d’ergols."
+    },
+    {
+      "f": "Durée d’une poussée à faible poussée",
+      "b": "Environ mΔv/F."
+    },
+    {
+      "f": "Propulseurs d’attitude",
+      "b": "De petits propulseurs qui tournent l’engin ou déchargent ses roues."
+    },
+    {
+      "f": "Pourquoi garder une marge de Δv ?",
+      "b": "On ne peut prévoir exactement ni les erreurs de lancement, ni la traînée supplémentaire, ni les évitements."
+    },
+    {
+      "f": "Gaz de pressurisation",
+      "b": "Le gaz qui pousse les ergols hors de leur réservoir."
+    }
+  ]
+}

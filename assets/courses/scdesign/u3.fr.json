@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "À 1 UA, quelle puissance solaire reçoit environ 1 m² face au Soleil ?",
+      "opts": [
+        "5000 W",
+        "1361 W",
+        "100 W",
+        "408 W"
+      ],
+      "ok": 1,
+      "why": "C’est la valeur usuelle de la lumière solaire au-dessus de l’atmosphère.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "Une cellule de rendement 25 % sous 1361 W/m² produit environ combien par mètre carré ?",
+      "opts": [
+        "340 W",
+        "1361 W",
+        "1021 W",
+        "54 W"
+      ],
+      "ok": 0,
+      "why": "1361 × 0.25 = 340.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "On déplace un panneau solaire de 1 UA à 2 UA. La lumière qu’il reçoit devient…",
+      "opts": [
+        "la moitié",
+        "inchangée",
+        "deux fois plus forte",
+        "le quart"
+      ],
+      "ok": 3,
+      "why": "1/2² = 1/4.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "Un panneau est incliné de 60° par rapport au Soleil. À quelle part de la valeur maximale tombe sa puissance ?",
+      "opts": [
+        "33 %",
+        "60 %",
+        "87 %",
+        "50 %"
+      ],
+      "ok": 3,
+      "why": "cos 60° = 0.50.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "Quelle loi explique pourquoi Europa Clipper a besoin d’aussi grands panneaux ?",
+      "opts": [
+        "La loi de Hooke",
+        "La deuxième loi de Kepler",
+        "La loi de l’inverse du carré pour la lumière solaire",
+        "La loi d’Ohm"
+      ],
+      "ok": 2,
+      "why": "À 5.2 UA, la lumière solaire est environ 27 fois plus faible que près de la Terre.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "Pourquoi les cellules multijonctions battent-elles le silicium à simple jonction ?",
+      "opts": [
+        "Chaque couche utilise une autre partie du spectre",
+        "Elles sont toujours plus épaisses",
+        "Elles stockent de l’énergie",
+        "Elles fonctionnent sans lumière"
+      ],
+      "ok": 0,
+      "why": "Moins d’énergie lumineuse est perdue en chaleur.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "Selon l’état des lieux de la NASA sur les petits engins spatiaux, le rendement nominal des cellules spatiales multijonctions est de…",
+      "opts": [
+        "30 %",
+        "87 %",
+        "10 %",
+        "60 %"
+      ],
+      "ok": 0,
+      "why": "L’état des lieux cite un maximum de 34 %.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "On dimensionne les panneaux solaires pour la puissance en fin de vie parce que…",
+      "opts": [
+        "le satellite s’allège",
+        "les cellules perdent de la puissance en vieillissant dans l’espace",
+        "le Soleil faiblit chaque année",
+        "le lancement ajoute de la puissance"
+      ],
+      "ok": 1,
+      "why": "Le rayonnement et la contamination réduisent lentement la production.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "Un panneau perd 3 % de sa puissance par an. Après 5 ans, combien en reste-t-il environ ?",
+      "opts": [
+        "86 %",
+        "85 %",
+        "97 %",
+        "59 %"
+      ],
+      "ok": 0,
+      "why": "0.97⁵ = 0.859. La perte se cumule, donc ce n’est pas exactement 15 %.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "Monter des cellules solaires en série augmente…",
+      "opts": [
+        "la lumière solaire",
+        "la masse seulement",
+        "la tension",
+        "le courant"
+      ],
+      "ok": 2,
+      "why": "Des chaînes en parallèle augmentent le courant.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "À 30 W/kg, un panneau de 1500 W a une masse d’environ…",
+      "opts": [
+        "5 kg",
+        "50 kg",
+        "45 000 kg",
+        "30 kg"
+      ],
+      "ok": 1,
+      "why": "1500/30 = 50.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "Quel changement réduit la puissance d’un panneau ?",
+      "opts": [
+        "Ajouter des cellules",
+        "L’incliner à l’écart du Soleil",
+        "Le tourner face au Soleil",
+        "Utiliser des cellules plus efficaces"
+      ],
+      "ok": 1,
+      "why": "La puissance suit le cosinus de l’angle d’inclinaison.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "La lumière solaire sur Mars, à 1.524 UA du Soleil, vaut environ quelle part de celle reçue près de la Terre ?",
+      "opts": [
+        "10 %",
+        "66 %",
+        "152 %",
+        "43 %"
+      ],
+      "ok": 3,
+      "why": "1/1.524² = 0.43.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "Qu’est-ce que la « puissance massique » ?",
+      "opts": [
+        "La puissance par mètre carré",
+        "La puissance par heure",
+        "La puissance par dollar",
+        "La puissance par kilogramme"
+      ],
+      "ok": 3,
+      "why": "Elle détermine le poids d’un panneau.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "Pourquoi les panneaux spatiaux sont-ils souvent repliés au lancement ?",
+      "opts": [
+        "Ils doivent tenir dans la coiffe de la fusée",
+        "Pour économiser la lumière solaire",
+        "Pour les charger",
+        "Pour les garder au chaud"
+      ],
+      "ok": 0,
+      "why": "Une charnière ou un bras les ouvre en orbite.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "Une cellule solaire chauffe. Sa tension et sa puissance, en général…",
+      "opts": [
+        "doublent",
+        "restent exactement les mêmes",
+        "baissent",
+        "augmentent"
+      ],
+      "ok": 2,
+      "why": "On place donc les panneaux là où ils peuvent rayonner leur chaleur.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "Dans P = SηA cos θ, l’angle se mesure entre la lumière solaire et…",
+      "opts": [
+        "le plan de l’orbite",
+        "le bord du panneau",
+        "la perpendiculaire au panneau",
+        "l’horizon"
+      ],
+      "ok": 2,
+      "why": "Face au Soleil, θ = 0 et cos θ = 1.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "Un panneau de 5 m² produit 1700 W face au Soleil. Sa production par mètre carré est de…",
+      "opts": [
+        "8500 W",
+        "34 W",
+        "1700 W",
+        "340 W"
+      ],
+      "ok": 3,
+      "why": "1700/5 = 340.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "Une cellule d’une longue chaîne en série est à l’ombre. La production de toute la chaîne…",
+      "opts": [
+        "ne change jamais",
+        "augmente",
+        "peut chuter fortement",
+        "devient du courant alternatif"
+      ],
+      "ok": 2,
+      "why": "Le même courant doit traverser chaque cellule. Des diodes de dérivation limitent les dégâts.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Production d’énergie : panneaux solaires",
+      "q": "Quelle est environ l’envergure d’Europa Clipper, panneaux ouverts, selon la NASA ?",
+      "opts": [
+        "Environ 300 m",
+        "Plus de 30 m",
+        "Environ 1 m",
+        "Environ 3 m"
+      ],
+      "ok": 1,
+      "why": "C’est plus de 100 pieds.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Puissance d’un panneau solaire",
+      "b": "P = S η A cos θ."
+    },
+    {
+      "f": "Lumière solaire à r unités astronomiques",
+      "b": "1361/r² watts par mètre carré."
+    },
+    {
+      "f": "Surface de panneau avec pertes",
+      "b": "A = P/(S η f<sub>d</sub>)."
+    },
+    {
+      "f": "Cellules à 30 % à 1 UA",
+      "b": "408 W par mètre carré, face au Soleil."
+    },
+    {
+      "f": "Lumière solaire à Jupiter",
+      "b": "Environ 50 W/m², 27 fois plus faible que près de la Terre."
+    },
+    {
+      "f": "Lumière solaire à Mars",
+      "b": "Environ 586 W/m²."
+    },
+    {
+      "f": "Inclinaison de 30°",
+      "b": "La puissance tombe à 87 %, car cos 30° = 0.866."
+    },
+    {
+      "f": "Inclinaison de 60°",
+      "b": "La puissance tombe de moitié."
+    },
+    {
+      "f": "Cellule multijonction",
+      "b": "Des couches superposées qui utilisent chacune une bande de lumière différente."
+    },
+    {
+      "f": "Rendement du silicium à simple jonction",
+      "b": "Environ 20 %, d’après l’état des lieux de la NASA."
+    },
+    {
+      "f": "Début de vie et fin de vie",
+      "b": "BOL : puissance à l’état neuf. EOL : puissance après vieillissement."
+    },
+    {
+      "f": "Perdre 2 % par an pendant 10 ans",
+      "b": "Il reste 0.98¹⁰ = 0.817 de la puissance."
+    },
+    {
+      "f": "Causes du vieillissement des panneaux",
+      "b": "Rayonnement, ultraviolets, contamination et cycles de température."
+    },
+    {
+      "f": "Cellules en série",
+      "b": "Les tensions s’ajoutent."
+    },
+    {
+      "f": "Cellules en parallèle",
+      "b": "Les courants s’ajoutent."
+    },
+    {
+      "f": "Diode de dérivation",
+      "b": "Laisse le courant contourner une cellule à l’ombre ou cassée."
+    },
+    {
+      "f": "Taux de remplissage",
+      "b": "La part d’un panneau couverte par des cellules."
+    },
+    {
+      "f": "Puissance massique des panneaux de petits satellites",
+      "b": "État des lieux de la NASA : les missions se regroupent autour de 30 W/kg."
+    },
+    {
+      "f": "Mécanisme d’orientation du panneau solaire",
+      "b": "Un moteur qui tourne le panneau pour suivre le Soleil."
+    },
+    {
+      "f": "Cellules chaudes",
+      "b": "Moins de tension et moins de puissance."
+    }
+  ]
+}

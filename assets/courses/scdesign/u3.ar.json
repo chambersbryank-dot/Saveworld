@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "عند 1 وحدة فلكية، ما مقدار القدرة الشمسية تقريبًا التي تسقط على ⁦1 m²⁩ مواجه للشمس؟",
+      "opts": [
+        "⁦5000 W⁩",
+        "⁦1361 W⁩",
+        "⁦100 W⁩",
+        "⁦408 W⁩"
+      ],
+      "ok": 1,
+      "why": "هذه هي القيمة المعتادة لضوء الشمس فوق الغلاف الجوي.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "كم تنتج تقريبًا لكل متر مربع خلية كفاءتها ⁦25%⁩ في ضوء شمس ⁦1361 W/m²⁩؟",
+      "opts": [
+        "⁦340 W⁩",
+        "⁦1361 W⁩",
+        "⁦1021 W⁩",
+        "⁦54 W⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1361 × 0.25 = 340.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "انقل مصفوفة شمسية من 1 وحدة فلكية إلى 2 وحدة فلكية. يصبح ضوء الشمس الساقط عليها…",
+      "opts": [
+        "النصف",
+        "دون تغيير",
+        "أقوى مرتين",
+        "الربع"
+      ],
+      "ok": 3,
+      "why": "⁦1/2² = 1/4.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "مصفوفة مائلة ⁦60°⁩ عن الشمس. إلى أي حصة من القيمة الكاملة تنخفض قدرتها؟",
+      "opts": [
+        "⁦33%⁩",
+        "⁦60%⁩",
+        "⁦87%⁩",
+        "⁦50%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦cos 60° = 0.50.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "أي قانون يفسر حاجة Europa Clipper إلى مصفوفات بهذا الكبر؟",
+      "opts": [
+        "قانون هوك",
+        "قانون كبلر الثاني",
+        "قانون التربيع العكسي لضوء الشمس",
+        "قانون أوم"
+      ],
+      "ok": 2,
+      "why": "عند 5.2 وحدة فلكية، يكون ضوء الشمس أضعف بنحو 27 مرة منه قرب الأرض.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "لماذا تتفوق الخلايا متعددة الوصلات على السيليكون أحادي الوصلة؟",
+      "opts": [
+        "تستخدم كل طبقة جزءًا مختلفًا من الطيف",
+        "هي أسمك دائمًا",
+        "تخزن الطاقة",
+        "تعمل بلا ضوء"
+      ],
+      "ok": 0,
+      "why": "يُهدر قدر أقل من طاقة الضوء حرارةً.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "وفق مسح NASA للمركبات الفضائية الصغيرة، الكفاءة الاسمية للخلايا الفضائية متعددة الوصلات هي…",
+      "opts": [
+        "⁦30%⁩",
+        "⁦87%⁩",
+        "⁦10%⁩",
+        "⁦60%⁩"
+      ],
+      "ok": 0,
+      "why": "يذكر المسح حدًا أعلى قدره ⁦34%⁩.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "تُحجَّم المصفوفات الشمسية حسب قدرة نهاية العمر لأن…",
+      "opts": [
+        "القمر الصناعي يصبح أخف",
+        "الخلايا تفقد القدرة مع تقادمها في الفضاء",
+        "الشمس تخفت كل سنة",
+        "الإطلاق يضيف قدرة"
+      ],
+      "ok": 1,
+      "why": "يقلل الإشعاع والتلوث الخرج ببطء.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "تفقد مصفوفة 3% من قدرتها كل سنة. بعد 5 سنوات، كم يتبقى تقريبًا؟",
+      "opts": [
+        "⁦86%⁩",
+        "⁦85%⁩",
+        "⁦97%⁩",
+        "⁦59%⁩"
+      ],
+      "ok": 0,
+      "why": "⁦0.97⁵ = 0.859⁩. يتراكم الفقد، فلا يكون ⁦15%⁩ بالضبط.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "توصيل الخلايا الشمسية على التوالي يزيد…",
+      "opts": [
+        "ضوء الشمس",
+        "الكتلة فقط",
+        "الجهد",
+        "التيار"
+      ],
+      "ok": 2,
+      "why": "السلاسل على التوازي تزيد التيار.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "عند ⁦30 W/kg⁩، تبلغ كتلة مصفوفة ⁦1500 W⁩ نحو…",
+      "opts": [
+        "⁦5 kg⁩",
+        "⁦50 kg⁩",
+        "⁦45,000 kg⁩",
+        "⁦30 kg⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1500/30 = 50.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "أي تغيير يخفض قدرة المصفوفة؟",
+      "opts": [
+        "إضافة خلايا أكثر",
+        "إمالتها بعيدًا عن الشمس",
+        "إدارتها لتواجه الشمس",
+        "استخدام خلايا أكثر كفاءة"
+      ],
+      "ok": 1,
+      "why": "تتبع القدرة جيب تمام زاوية الميل.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "ضوء الشمس عند المريخ، على بعد 1.524 وحدة فلكية من الشمس، كم تبلغ حصته تقريبًا من شدته قرب الأرض؟",
+      "opts": [
+        "⁦10%⁩",
+        "⁦66%⁩",
+        "⁦152%⁩",
+        "⁦43%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1/1.524² = 0.43.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "ما هي «القدرة النوعية»؟",
+      "opts": [
+        "القدرة لكل متر مربع",
+        "القدرة لكل ساعة",
+        "القدرة لكل دولار",
+        "القدرة لكل كيلوغرام"
+      ],
+      "ok": 3,
+      "why": "تحدد كم ستكون المصفوفة ثقيلة.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "لماذا تُطوى المصفوفات الفضائية غالبًا عند الإطلاق؟",
+      "opts": [
+        "يجب أن تتسع لها مقدمة الصاروخ",
+        "لتوفير ضوء الشمس",
+        "لشحنها",
+        "لإبقائها دافئة"
+      ],
+      "ok": 0,
+      "why": "تفتحها مفصلة أو ذراع في المدار.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "تزداد حرارة خلية شمسية. جهدها وقدرتها عادةً…",
+      "opts": [
+        "يتضاعفان",
+        "يبقيان كما هما تمامًا",
+        "ينخفضان",
+        "يرتفعان"
+      ],
+      "ok": 2,
+      "why": "لذا توضع المصفوفات حيث يمكنها أن تشع الحرارة بعيدًا.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "في ⁦P = SηA cos θ⁩، تُقاس الزاوية بين ضوء الشمس و…",
+      "opts": [
+        "مستوى المدار",
+        "حافة المصفوفة",
+        "الخط العمودي على المصفوفة",
+        "الأفق"
+      ],
+      "ok": 2,
+      "why": "مواجهة الشمس مباشرة تعني ⁦θ = 0⁩ و⁦cos θ = 1⁩.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "تغطي مصفوفة ⁦5 m²⁩ وتنتج ⁦1700 W⁩ وهي تواجه الشمس. خرجها لكل متر مربع هو…",
+      "opts": [
+        "⁦8500 W⁩",
+        "⁦34 W⁩",
+        "⁦1700 W⁩",
+        "⁦340 W⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1700/5 = 340.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "خلية واحدة في سلسلة توالٍ طويلة مظللة. خرج السلسلة كلها…",
+      "opts": [
+        "لا يتغير أبدًا",
+        "يرتفع",
+        "قد ينخفض بشدة",
+        "يصبح تيارًا متناوبًا"
+      ],
+      "ok": 2,
+      "why": "يجب أن يمر التيار نفسه عبر كل خلية. وتحدّ ثنائيات التجاوز من الضرر.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "توليد الطاقة: المصفوفات الشمسية",
+      "q": "كم يبلغ امتداد Europa Clipper تقريبًا ومصفوفاتها مفتوحة، وفق NASA؟",
+      "opts": [
+        "نحو ⁦300 m⁩",
+        "أكثر من ⁦30 m⁩",
+        "نحو ⁦1 m⁩",
+        "نحو ⁦3 m⁩"
+      ],
+      "ok": 1,
+      "why": "هذا أكثر من 100 قدم.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    }
+  ],
+  "cards": [
+    {
+      "f": "قدرة المصفوفة الشمسية",
+      "b": "⁦P = S η A cos θ.⁩"
+    },
+    {
+      "f": "ضوء الشمس على بعد r وحدة فلكية",
+      "b": "⁦1361/r²⁩ واط لكل متر مربع."
+    },
+    {
+      "f": "مساحة المصفوفة مع الفقد",
+      "b": "⁦A = P/(S η f<sub>d</sub>).⁩"
+    },
+    {
+      "f": "خلايا ⁦30%⁩ عند 1 وحدة فلكية",
+      "b": "⁦408 W⁩ لكل متر مربع، في مواجهة الشمس."
+    },
+    {
+      "f": "ضوء الشمس عند المشتري",
+      "b": "نحو ⁦50 W/m²⁩، أضعف 27 مرة منه قرب الأرض."
+    },
+    {
+      "f": "ضوء الشمس عند المريخ",
+      "b": "نحو ⁦586 W/m²⁩."
+    },
+    {
+      "f": "ميل ⁦30°⁩",
+      "b": "تنخفض القدرة إلى ⁦87%⁩، لأن ⁦cos 30° = 0.866⁩."
+    },
+    {
+      "f": "ميل ⁦60°⁩",
+      "b": "تنخفض القدرة إلى النصف."
+    },
+    {
+      "f": "خلية متعددة الوصلات",
+      "b": "طبقات متراصة تستخدم كل منها نطاقًا مختلفًا من الضوء."
+    },
+    {
+      "f": "كفاءة السيليكون أحادي الوصلة",
+      "b": "نحو ⁦20%⁩، وفق مسح NASA."
+    },
+    {
+      "f": "بداية العمر ونهايته",
+      "b": "BOL: القدرة عند الجِدّة. EOL: القدرة بعد التقادم."
+    },
+    {
+      "f": "فقد 2% في السنة لمدة 10 سنوات",
+      "b": "يتبقى ⁦0.98¹⁰ = 0.817⁩ من القدرة."
+    },
+    {
+      "f": "أسباب تقادم المصفوفة",
+      "b": "الإشعاع والأشعة فوق البنفسجية والتلوث ودورات درجة الحرارة."
+    },
+    {
+      "f": "خلايا على التوالي",
+      "b": "تُجمع الجهود."
+    },
+    {
+      "f": "خلايا على التوازي",
+      "b": "تُجمع التيارات."
+    },
+    {
+      "f": "ثنائي التجاوز",
+      "b": "يسمح للتيار بتجاوز خلية مظللة أو معطلة."
+    },
+    {
+      "f": "معامل التعبئة",
+      "b": "حصة اللوح المغطاة بالخلايا."
+    },
+    {
+      "f": "القدرة النوعية لمصفوفات الأقمار الصناعية الصغيرة",
+      "b": "مسح NASA: تتجمع المهمات حول ⁦30 W/kg⁩."
+    },
+    {
+      "f": "آلية تدوير المصفوفة الشمسية",
+      "b": "محرك يدير المصفوفة لتتبع الشمس."
+    },
+    {
+      "f": "الخلايا الساخنة",
+      "b": "جهد أدنى وقدرة أقل."
+    }
+  ]
+}
