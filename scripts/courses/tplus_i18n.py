@@ -418,10 +418,14 @@ def word_sums(s, a, b, stop):
         rtl = lambda c: bool(re.match('[\u0590-\u06ff]', c))  # noqa: E731
         lead = EDGE_A.match(x) if rtl(before) or before == ')' else None
         pre, x = (lead[0], x[lead.end():]) if lead else ('', x)
+        post = ''
         if rtl(before) and (k := COUNT.match(x)):
             lead, pre, x = k, a + k[1] + b + k[2], x[k.end():]
         tail = EDGE_B.search(x) if rtl(after) or after == '(' else None
-        post, x = (tail[0], x[:tail.start()]) if tail else ('', x)
+        t = tail
+        while t:   # "cos i = −(" ends with two signs
+            post, x = t[0] + post, x[:t.start()]
+            t = EDGE_B.search(x)
         parts = re.split(rf'(\s+[{ARITH}]\s+)', x) if tail else [x]
         return pre + ''.join(q if i % 2 or not q else a + q + b for i, q in enumerate(parts)) + post if lead or tail else m[0]
     return rx.sub(fix, s)
