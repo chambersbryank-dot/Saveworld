@@ -284,9 +284,12 @@ W.META = {k: dict(v, length=v.get('length') or 'None') for k, v in W.META.items(
 W.BOOKS['up1'] = dict(W.BOOKS['up1'], authors='Moebs, W., Ling, S. J., & Sanny, J.')   # the book's own author order
 
 
+import toolkit_core as TC  # noqa: E402
+
+
 def panels():
     """five approved panels as this course's own copy (no shared toolkit file is changed). The lines that name another course's topics are
-    replaced, and so are the lines TOOLKIT-001 found without their conditions, so that this new page does not repeat them."""
+    replaced, never those of the four general panels of toolkit_core."""
     import copy
     pick = {p['id']: copy.deepcopy(p) for src, ids in ((W.CH1, ('tk-sig',)), (W.P1, ('tk-prop', 'tk-antideriv')), (C3, ('tk-derivs',)), (W.C2, ('tk-explog',)))
             for p in src if p['id'] in ids}
@@ -300,27 +303,10 @@ def panels():
         else:
             pick[pid][where] = new
 
-    def item(pid, kind, i, j, old, new):
-        row = list(pick[pid][kind][i])
-        assert row[j]['en'] == old, (pid, kind, i, j, row[j]['en'])
-        row[j] = SAME(new); pick[pid][kind][i] = tuple(row) if isinstance(pick[pid][kind][i], tuple) else row
-    put('tk-prop', 'explain', 1, 'Examples: wind power', 'Each proportion holds only while everything else stays fixed. Wind power ∝ v³ for a fixed air density and rotor area; gravity ∝ 1/r² outside a planet of fixed mass; a pendulum’s period ∝ √L for small swings; a spring’s period ∝ √m for an ideal spring. In this course, the standard error of a mean ∝ 1/√n for independent values: take four times the data and it falls to half.')
-    item('tk-prop', 'practice', 0, 0, 'A pendulum is made four times longer. What happens to its period?', 'A pendulum making small swings is made four times longer. What happens to its period?')
-    item('tk-prop', 'practice', 2, 0, 'A turbine’s radius doubles. What happens to the wind power it can capture?', 'A turbine’s radius doubles in the same wind, at the same power coefficient. What happens to the wind power it can capture?')
-    item('tk-prop', 'practice', 3, 0, 'The mass on a spring is made four times larger. What happens to the period?', 'The mass on an ideal spring is made four times larger. What happens to the period?')
     put('tk-derivs', 'explain', 0, 'A partial derivative', 'The derivative f′(x) is the slope of the tangent line. In this course a density is the derivative of its cumulative distribution function, f(x) = F′(x), and the least-squares line comes from setting two derivatives to zero.')
-    put('tk-antideriv', 'explain', 0, 'Going the other way', 'Going the other way, v(t) = v₀ + ∫a dt and x(t) = x₀ + ∫v dt, both from time 0 to t; the starting values fix the constant of integration. The area under a velocity–time graph is the displacement.')
-    put('tk-antideriv', 'explain', 1, 'Work is the integral', 'For motion along a line, the work of a force is W = ∫Fₓ dx, with Fₓ the part of the force along the line. Unit 5 uses the same idea for probability: the chance of a range of values is the integral of the density over it. An outside force that slowly stretches an ideal spring from 0 to x is F = kx, so its work is ½kx².')
-    pick['tk-antideriv']['explain'].append(SAME('The power rule ∫tⁿ dt = tⁿ⁺¹/(n + 1) + C holds for every power except n = −1. The integral of 1/t is ln|t| + C, so a rate like 1/t leads to a logarithm.'))
-    put('tk-antideriv', 'tex', None, 'v=v_0', 'v=v_0+\\int_0^t a\\,dt,\\quad x=x_0+\\int_0^t v\\,dt,\\quad \\int t^n\\,dt=\\frac{t^{n+1}}{n+1}+C\\;(n\\neq -1),\\quad W=\\int F_x\\,dx')
-    put('tk-antideriv', 'textx', None, 'v = v₀', 'v = v₀ + ∫a dt, x = x₀ + ∫v dt, ∫tⁿ dt = tⁿ⁺¹/(n + 1) + C (n ≠ −1), W = ∫Fₓ dx')
-    item('tk-antideriv', 'practice', 2, 0, 'Find the work to stretch a spring (k = 50 N/m) from 0 to 0.20 m.', 'Find the work done by an outside force that slowly stretches an ideal spring (k = 50 N/m) from 0 to 0.20 m.')
-    pick['tk-explog']['explain'] = [
-        SAME('eˣ and ln x undo each other. For positive numbers, logarithms turn products into sums and powers into multiples, and ln(a/b) = ln a − ln b. This course uses them to turn a 30-year probability into a yearly rate and to find how many trials are enough.'),
-        SAME('To solve for a quantity raised to a power, take the matching root of both sides: t³ = 8 gives t = 8^(1/3) = 2. To solve for an exponent, take logarithms: 0.98ⁿ = 0.05 gives n = ln 0.05/ln 0.98 = 148.3.')]
-    item('tk-explog', 'practice', 1, 0, 'Write ln(x²√y) as a sum.', 'Write ln(x²√y) as a sum, for x > 0 and y > 0.')
     pick['tk-sig']['read'] = '1.6'   # University Physics Volume 1, Significant figures
-    return [pick[k] for k in ('tk-sig', 'tk-prop', 'tk-derivs', 'tk-antideriv', 'tk-explog')]
+    # the general science of tk-prop, tk-explog and tk-antideriv is the shared text, word for word; this course's own paragraph comes from toolkit_core/extras.json
+    return [TC.with_extra(pick[k], PAGE[:-5]) if k in TC.IDS else pick[k] for k in ('tk-sig', 'tk-prop', 'tk-derivs', 'tk-antideriv', 'tk-explog')]
 
 
 LONG = re.compile(r'([A-Za-zστρΔεκ])_(xx|yy|xy)(?![A-Za-z0-9])')

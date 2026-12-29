@@ -236,7 +236,6 @@ def sync(s):
     return s.replace('with six labs', 'with seven labs')
 
 
-
 def one(pat, rep, s, n=1, flags=re.S):
     s, k = re.subn(pat, rep, s, flags=flags)
     assert k == n, (k, pat[:80])
@@ -298,18 +297,18 @@ W.BASE, W.PAGE = BASE, PAGE
 W.BOOKS['up1'] = dict(W.BOOKS['up1'], authors='Moebs, W., Ling, S. J., & Sanny, J.')   # the book's own author order
 
 
+import toolkit_core as TC  # noqa: E402
+
+
 def panels():
     """six approved panels, English wording unchanged except the lines that named another course's topics"""
     import copy
     pick = {p['id']: copy.deepcopy(p) for src, ids in ((W.P1, ('tk-units', 'tk-prop', 'tk-vec', 'tk-antideriv')), (C3, ('tk-derivs',)), (W.C2, ('tk-explog',)))
             for p in src if p['id'] in ids}
     pick['tk-derivs']['explain'][0] = SAME('A partial derivative is an ordinary derivative taken while the other variables are held fixed. This course uses it for velocity fields, continuity, the velocity potential and the stream function, so the power, product, quotient and chain rules must be automatic.')
-    pick['tk-explog']['explain'] = [
-        SAME('eˣ and ln x undo each other. For positive numbers, logarithms turn products into sums and powers into multiples, and ln(a/b) = ln a − ln b. This course uses ln(W_i/W_f) in the Breguet equations.'),
-        SAME('To solve for a quantity raised to a power, take the matching root of both sides: p₀/p = r^3.5 gives r = (p₀/p)^(1/3.5). Fractional powers such as T^(3/2) in hover power and Re^0.2 in skin friction follow the same rules.')]
     pick['tk-vec']['explain'][1] = SAME('The dot product A · B = AₓBₓ + A_yB_y = AB cos θ is a single number. Here it gives the flow through a surface, V · n times the area, and circulation, which adds up V · ds around a curve.')
-    pick['tk-antideriv']['explain'].append(SAME('The power rule ∫tⁿ dt = tⁿ⁺¹/(n + 1) + C holds for every power except n = −1; the integral of 1/t is ln t, for positive t.'))
-    return [pick[k] for k in ('tk-units', 'tk-prop', 'tk-vec', 'tk-derivs', 'tk-antideriv', 'tk-explog')]
+    # the general science of tk-prop, tk-explog and tk-antideriv is the shared text, word for word; this course's own paragraph comes from toolkit_core/extras.json
+    return [TC.with_extra(pick[k], PAGE[:-5]) if k in TC.IDS else pick[k] for k in ('tk-units', 'tk-prop', 'tk-vec', 'tk-derivs', 'tk-antideriv', 'tk-explog')]
 
 
 LONG = re.compile(r'(?<![A-Za-z])([A-Za-zαρ])_(m,c/4|m,LE|L,max|p,min|p,l|p,u|L=0|SL|true|stall|ideal|n1|n2)(?![A-Za-z0-9])')

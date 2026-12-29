@@ -118,6 +118,9 @@ def sub(t):
     return re.sub(r'(?<=[\u1e41\u0307)])_(corr|fan|core|[a-z0])(?![a-z0-9])', r'<sub>\1</sub>', O.sub(t))
 
 
+import toolkit_core as TC  # noqa: E402
+
+
 def panels():
     """five approved panels as this course's own copy, minus the calculus one; lines about orbits are replaced"""
     pick = {p['id']: copy.deepcopy(p) for p in O.panels() if p['id'] != 'tk-derivs'}
@@ -125,12 +128,9 @@ def panels():
     def put(pid, i, starts, new):
         assert pick[pid]['explain'][i]['en'].startswith(starts), (pid, i, pick[pid]['explain'][i]['en'])
         pick[pid]['explain'][i] = SAME(new)
-    put('tk-prop', 1, 'Each proportion holds', 'Each proportion holds only while everything else stays fixed. Wind power ∝ v³ for a fixed air density and rotor area; a spring’s period ∝ √m for an ideal spring. In this course, thrust ∝ ṁ at fixed speeds, ideal exhaust speed ∝ √(T₀/M), with M the molar mass, for the same γ and pressure ratio, and jet noise power ∝ V⁸ for the same jet.')
     put('tk-vec', 1, 'The dot product', 'The dot product A · B = AₓBₓ + A_yB_y = AB cos θ is a single number. In this course, a thrust F turned by a small angle δ keeps F cos δ along the rocket and gains F sin δ sideways.')
-    pick['tk-explog']['explain'] = [
-        SAME('eˣ and ln x undo each other. For positive numbers, logarithms turn products into sums and powers into multiples, and ln(a/b) = ln a − ln b. This course uses them in the rocket equation, the Breguet range equation and decibels, which use log₁₀.'),
-        SAME('To solve ln(m₀/m_f) = x, use m₀/m_f = e^x. Gas formulas raise a pressure ratio to a power that is not a whole number: for γ = 1.4, 10^((γ − 1)/γ) = 10^0.2857 = 1.93. To undo a power, use its reciprocal: if T₀/T = 1.8, then p₀/p = 1.8^3.5 = 7.82.')]
-    return [pick[k] for k in ('tk-units', 'tk-prop', 'tk-vec', 'tk-explog')]
+    # the general science of tk-prop, tk-explog and tk-antideriv is the shared text, word for word; this course's own paragraph comes from toolkit_core/extras.json
+    return [TC.with_extra(TC.canon()[k], PAGE[:-5]) if k in TC.IDS else pick[k] for k in ('tk-units', 'tk-prop', 'tk-vec', 'tk-explog')]
 
 
 def bank(n, label):

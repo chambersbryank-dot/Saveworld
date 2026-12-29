@@ -296,17 +296,18 @@ W.BASE, W.PAGE = BASE, PAGE
 W.BOOKS['up1'] = dict(W.BOOKS['up1'], authors='Moebs, W., Ling, S. J., & Sanny, J.')   # the book's own author order
 
 
+import toolkit_core as TC  # noqa: E402
+
+
 def panels():
     """six approved panels, English wording unchanged except three lines that named another course's topics"""
     import copy
     pick = {p['id']: copy.deepcopy(p) for src, ids in ((W.P1, ('tk-units', 'tk-prop', 'tk-vec', 'tk-antideriv')), (C3, ('tk-derivs',)), (W.C2, ('tk-explog',)))
             for p in src if p['id'] in ids}
     pick['tk-derivs']['explain'][0] = SAME('A partial derivative is an ordinary derivative taken while the other variables are held fixed. This course uses it for velocity fields, continuity and the Navier–Stokes equations, so the power, product, quotient and chain rules must be automatic.')
-    pick['tk-explog']['explain'] = [
-        SAME('eˣ and ln x undo each other. Logarithms turn products into sums and powers into multiples. That is how the friction-factor formulas in Unit 7, which hold log₁₀, are worked out.'),
-        SAME('To solve for a quantity raised to a power, take the matching root of both sides: y³ = q²/g gives y = (q²/g)^(1/3). Fractional powers such as R^(2/3) in Manning’s equation follow the same rules.')]
     pick['tk-vec']['explain'][1] = SAME('The dot product A · B = AₓBₓ + A_yB_y = AB cos θ is a single number. Here it gives work, W = F · d, and the flow through a surface, V · n times the area.')
-    return [pick[k] for k in ('tk-units', 'tk-prop', 'tk-vec', 'tk-derivs', 'tk-antideriv', 'tk-explog')]
+    # the general science of tk-prop, tk-explog and tk-antideriv is the shared text, word for word; this course's own paragraph comes from toolkit_core/extras.json
+    return [TC.with_extra(pick[k], PAGE[:-5]) if k in TC.IDS else pick[k] for k in ('tk-units', 'tk-prop', 'tk-vec', 'tk-derivs', 'tk-antideriv', 'tk-explog')]
 
 
 def overlay(pages):

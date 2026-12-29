@@ -316,12 +316,11 @@ def web_entry(lang, url):
     return f'{B.bib(a, y, t, url)} <span class="crs-srcnote">{note}</span>'
 
 
-# ---------------------------------------------------------------- toolkit panels: approved translations, four lines reworded as in English
+# ---------------------------------------------------------------- toolkit panels: approved translations, two lines reworded as in English (the general panels come from toolkit_core)
 def panels():
     raw = {p['id']: p for p in B.panels()}
     T6 = lambda old, k: dict(en=old['en'], **TR.PANEL[k])  # noqa: E731
     raw['tk-derivs']['explain'][0] = T6(raw['tk-derivs']['explain'][0], 'derivs')
-    raw['tk-explog']['explain'] = [T6(raw['tk-explog']['explain'][0], 'explog1'), T6(raw['tk-explog']['explain'][1], 'explog2')]
     raw['tk-vec']['explain'][1] = T6(raw['tk-vec']['explain'][1], 'vec')
 
     glue = lambda x: re.sub(r'(?<=\d) (?=\d{3}(?!\d))', '\u00a0', x)  # noqa: E731  "3 600" must not break over two lines
