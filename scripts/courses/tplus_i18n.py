@@ -297,6 +297,10 @@ def build(lang, PAN, en_old, en_new):
     extra = {}
     s = sync(W.git(f'{lang}/{PAGE}'), en_old, en_new, lang)
     calc = W.rd(f'{lang}/Calculus_I.html')
+    # the text comes from BASE, the site around it does not: today's top menu (as on Calculus I) and today's footer of this page
+    nav, foot = r'<nav\b[^>]*id="topnav".*?</nav>', r'<footer\b.*?</footer>'
+    s = one(nav, lambda m: re.search(nav, calc, re.S)[0].replace('Calculus_I', PAGE[:-5]), s)
+    s = one(foot, lambda m: re.search(foot, W.rd(f'{lang}/{PAGE}'), re.S)[0], s)
     for name in ('courses.css', 'mobile-fix.css', 'courses.js', 'course-ux.css', 'course-ux.js', 'print-unit.css', 'print-unit.js'):
         m = re.search(r'/' + re.escape(name) + r'\?v=([\w.-]+)', calc)
         if m:
