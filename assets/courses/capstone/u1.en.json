@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "Which sentence states a need and not a solution?",
+      "opts": [
+        "Managers must know how much sand a beach lost",
+        "The satellite should carry two cameras",
+        "We must buy a drone with a long wing",
+        "The team wants to use a new battery type"
+      ],
+      "ok": 0,
+      "why": "It says what someone has to know. The other three already chose the answer.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "In NASA’s handbook, which word marks a requirement?",
+      "opts": [
+        "Might",
+        "Should",
+        "Shall",
+        "Will"
+      ],
+      "ok": 2,
+      "why": "“Should” marks a goal, and “will” states a fact.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "What does a mission statement say?",
+      "opts": [
+        "How much each part weighs",
+        "Who needs what, and why",
+        "Which parts the vehicle has",
+        "Which company builds it"
+      ],
+      "ok": 1,
+      "why": "It stays true even if the design changes.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "A requirement has no goal, person or rule above it. What does that suggest?",
+      "opts": [
+        "It is the most important one",
+        "It belongs in the budget",
+        "It may not be needed",
+        "It needs a larger number"
+      ],
+      "ok": 2,
+      "why": "Every requirement should trace to a source.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "Which of these requirements can be checked as it is written?",
+      "opts": [
+        "The drone shall be as light as possible",
+        "The drone shall have a takeoff mass of 5.0 kg or less",
+        "The drone shall have a suitable mass",
+        "The drone shall be easy to carry"
+      ],
+      "ok": 1,
+      "why": "Only the first gives a limit that a scale can test.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "What does TBR next to a number mean?",
+      "opts": [
+        "The value may be ignored",
+        "The value is too big to reach",
+        "The value still has to be confirmed",
+        "The value was tested by a robot"
+      ],
+      "ok": 2,
+      "why": "It stands for “to be resolved”.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "An allocation is 6.0 kg and the estimate is 5.0 kg. The margin, (A − E)/E, is…",
+      "opts": [
+        "83%",
+        "16.7%",
+        "1.0%",
+        "20%"
+      ],
+      "ok": 3,
+      "why": "(6.0 − 5.0)/5.0 = 0.20.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "A part has a margin of 10% on an estimate of 3.0 kg. Its allocation is…",
+      "opts": [
+        "4.0 kg",
+        "3.3 kg",
+        "2.7 kg",
+        "3.1 kg"
+      ],
+      "ok": 1,
+      "why": "3.0 × 1.10 = 3.3.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "A camera flies twice as high with the same lens and pixels. The ground that one pixel covers…",
+      "opts": [
+        "doubles",
+        "halves",
+        "stays the same",
+        "becomes four times as wide"
+      ],
+      "ok": 0,
+      "why": "Ground sample distance is Hp/f, so it grows with the height H.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "A camera 100 m up has 4.0 µm pixels and a 20 mm lens. Its ground sample distance is…",
+      "opts": [
+        "2.0 cm",
+        "20 cm",
+        "5.0 cm",
+        "0.8 cm"
+      ],
+      "ok": 0,
+      "why": "100 × 4.0 × 10⁻⁶/0.020 = 0.020 m.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "A flight takes 30 minutes and 25% of the battery must be left at the end. The full battery must last at least…",
+      "opts": [
+        "55 minutes",
+        "37.5 minutes",
+        "30 minutes",
+        "40 minutes"
+      ],
+      "ok": 3,
+      "why": "30/(1 − 0.25) = 40.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "A survey site is 400 m wide and the flight lines are 50 m apart. With a line on both edges, how many lines are needed?",
+      "opts": [
+        "10",
+        "7",
+        "9",
+        "8"
+      ],
+      "ok": 2,
+      "why": "400/50 = 8 gaps, and 8 gaps have 9 lines.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "Under the U.S. rules for small drones (14 CFR Part 107), the usual height limit above the ground is…",
+      "opts": [
+        "4,000 feet",
+        "400 feet",
+        "100 feet",
+        "1,000 feet"
+      ],
+      "ok": 1,
+      "why": "That is about 122 m. The rule has an exception near tall structures.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "How do you verify that a finished satellite weighs 5.0 kg or less?",
+      "opts": [
+        "Inspection: put it on a scale",
+        "Demonstration: fly it once",
+        "Analysis: ask three experts",
+        "No check is needed for mass"
+      ],
+      "ok": 0,
+      "why": "Weighing is a direct look at a property.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "What belongs in a concept of operations?",
+      "opts": [
+        "The marketing plan",
+        "The wages of the team members",
+        "The list of every bolt",
+        "The steps of the mission from start to end"
+      ],
+      "ok": 3,
+      "why": "It is the story of how the system will be used.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "Why should a mission story include a bad day?",
+      "opts": [
+        "It proves that the mission will fail",
+        "It makes the report longer",
+        "It replaces the safety work",
+        "It shows requirements that a good day hides"
+      ],
+      "ok": 3,
+      "why": "For example, losing the control link leads to a return-home requirement.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "A CubeSat waits 45 minutes after release before it transmits. Where does this requirement come from?",
+      "opts": [
+        "The color of the solar panels",
+        "The CubeSat Design Specification",
+        "The size of the camera",
+        "The users of the pictures"
+      ],
+      "ok": 1,
+      "why": "The specification sets rules that protect the launch and the other satellites.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "Two requirements pull against each other. What should you do first?",
+      "opts": [
+        "Delete the newer requirement",
+        "Hide it until the final review",
+        "Write the conflict down and compare ways out",
+        "Give both a larger margin"
+      ],
+      "ok": 2,
+      "why": "A conflict that everyone can see can be solved early, when changes are cheap.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "Who counts as a stakeholder of a beach-survey drone?",
+      "opts": [
+        "Anyone who uses it or is affected by it",
+        "Only the pilot",
+        "Only the person who pays",
+        "Only the engineers"
+      ],
+      "ok": 0,
+      "why": "Neighbors and wildlife officers count too.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, Stakeholders and Requirements",
+      "q": "Which is a measure of effectiveness for a mission that maps wildfire scars?",
+      "opts": [
+        "The length of the project report",
+        "The color of the scar maps",
+        "The number of screws in the camera",
+        "The smallest scar that the maps can show"
+      ],
+      "ok": 3,
+      "why": "It tells the users whether the mission does its job.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    }
+  ],
+  "cards": [
+    {
+      "f": "How does a need differ from a solution?",
+      "b": "A need says what someone must know or do. A solution says how. Write the need first."
+    },
+    {
+      "f": "“Shall”",
+      "b": "Marks a requirement that must be checked."
+    },
+    {
+      "f": "“Should” and “will”",
+      "b": "In NASA’s handbook, “should” is a goal and “will” is a fact."
+    },
+    {
+      "f": "Stakeholder",
+      "b": "Anyone who uses the system, pays for it, regulates it or is affected by it."
+    },
+    {
+      "f": "Mission statement",
+      "b": "Who needs what, and why, in one sentence."
+    },
+    {
+      "f": "Concept of operations",
+      "b": "The mission told step by step, from its start to its end."
+    },
+    {
+      "f": "Measure of effectiveness",
+      "b": "A number that shows the users whether the mission succeeds."
+    },
+    {
+      "f": "Four ways to verify",
+      "b": "Test, analysis, inspection and demonstration."
+    },
+    {
+      "f": "Parts of a good requirement",
+      "b": "One thought, “shall”, a number or a named standard, a source and a way to check it."
+    },
+    {
+      "f": "Words that cannot be checked",
+      "b": "For example: easy, fast, robust, sufficient, user-friendly."
+    },
+    {
+      "f": "Margin",
+      "b": "(A − E)/E: the allocation minus the estimate, divided by the estimate."
+    },
+    {
+      "f": "Why margin comes early",
+      "b": "Estimates usually grow as a design becomes real."
+    },
+    {
+      "f": "Ground sample distance",
+      "b": "GSD = Hp/f: height times pixel size, divided by focal length."
+    },
+    {
+      "f": "Effect of a longer lens",
+      "b": "Finer pixels on the ground, but a narrower picture."
+    },
+    {
+      "f": "Battery with a reserve r",
+      "b": "Full battery time = flight time/(1 − r)."
+    },
+    {
+      "f": "Traceability",
+      "b": "Each requirement links up to its source and down to its proof."
+    },
+    {
+      "f": "TBR",
+      "b": "To be resolved: a value written down but not yet confirmed."
+    },
+    {
+      "f": "U.S. weight limit for a small drone",
+      "b": "It must weigh less than 55 pounds, about 25 kg."
+    },
+    {
+      "f": "Mass limit of a 3U CubeSat",
+      "b": "6.00 kg in the CubeSat Design Specification, Rev. 14.1."
+    },
+    {
+      "f": "Clearing an orbit in the United States",
+      "b": "A satellite below 2,000 km must leave orbit within five years after its mission ends."
+    }
+  ]
+}
