@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "¿Cuál de estas es una función?",
+      "opts": [
+        "Un cargador con dos puertos",
+        "Almacenar energía para el vuelo",
+        "Una batería de litio de 1.3 kg",
+        "El color de la caja de la batería"
+      ],
+      "ok": 1,
+      "why": "Una función dice qué tiene que pasar. La batería es una manera de hacerlo.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "¿Por qué enumerar las funciones antes que las piezas?",
+      "opts": [
+        "Elimina la necesidad de ensayos",
+        "Hace más larga la lista de piezas",
+        "Fija el precio pronto",
+        "Deja espacio para más de una solución"
+      ],
+      "ok": 3,
+      "why": "Una pieza ya es una respuesta. Una función sigue siendo una pregunta.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "¿Qué es una interfaz?",
+      "opts": [
+        "La pantalla que mira el piloto durante un vuelo",
+        "La carcasa exterior de un satélite",
+        "El lugar donde se encuentran dos partes, y lo que lo cruza",
+        "El contrato con la empresa de lanzamiento"
+      ],
+      "ok": 2,
+      "why": "Fuerza, potencia, datos y calor pueden cruzar una interfaz.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "Un concepto no puede cumplir un límite legal de peso, pero tiene la mejor puntuación en todo lo demás. ¿Qué pasa con él?",
+      "opts": [
+        "Gana, porque tiene la mejor puntuación",
+        "Se guarda como segunda opción",
+        "Recibe un peso menor",
+        "Queda fuera, porque el límite es un requisito eliminatorio"
+      ],
+      "ok": 3,
+      "why": "Ninguna puntuación compensa un requisito que no se puede cumplir.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "Un concepto obtiene 8 con peso 0.6 y 5 con peso 0.4. Su puntuación ponderada es…",
+      "opts": [
+        "6.8",
+        "5.2",
+        "13",
+        "6.5"
+      ],
+      "ok": 0,
+      "why": "0.6 × 8 + 0.4 × 5 = 4.8 + 2.0.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "Los pesos de una tabla de decisión deben sumar…",
+      "opts": [
+        "5",
+        "10",
+        "el número de conceptos",
+        "1"
+      ],
+      "ok": 3,
+      "why": "Así el resultado queda en la misma escala que las puntuaciones.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "Subir un peso de 0.20 a 0.22 cambia el ganador. ¿Qué muestra eso?",
+      "opts": [
+        "Hay demasiados criterios",
+        "Los dos conceptos están casi empatados",
+        "El ganador es seguro",
+        "El cálculo tiene que estar mal"
+      ],
+      "ok": 1,
+      "why": "Una elección firme resiste pequeños cambios en los pesos.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "¿Por qué un multirrotor usa más potencia que un avión del mismo peso en vuelo nivelado?",
+      "opts": [
+        "Su cámara apunta hacia abajo",
+        "Lleva a más personas",
+        "Tiene que empujar aire hacia abajo para sostenerse",
+        "Su batería tiene un voltaje menor"
+      ],
+      "ok": 2,
+      "why": "Un ala en vuelo de avance sostiene el mismo peso con mucha menos potencia.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "Un multirrotor recibe hélices con un área de disco cuatro veces mayor. Con el mismo peso, su potencia ideal de vuelo estacionario…",
+      "opts": [
+        "se duplica",
+        "baja a un cuarto",
+        "sigue igual",
+        "se reduce a la mitad"
+      ],
+      "ok": 3,
+      "why": "La potencia va como 1/√A, y 1/√4 es un medio.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "Una radio envía 10 000 bit/s durante 500 segundos. ¿Cuántos datos son?",
+      "opts": [
+        "50 Mbit",
+        "0.5 Mbit",
+        "5 Mbit",
+        "20 Mbit"
+      ],
+      "ok": 2,
+      "why": "10 000 × 500 = 5 000 000 bits.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "Un diseño tiene 4 opciones de ala, 3 motores y 2 baterías. ¿Cuántas combinaciones son posibles?",
+      "opts": [
+        "9",
+        "24",
+        "12",
+        "14"
+      ],
+      "ok": 1,
+      "why": "4 × 3 × 2 = 24.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "¿Cuál debe ser la primera línea de una lista de conceptos?",
+      "opts": [
+        "El diseño nuevo más barato",
+        "Lo que ya existe",
+        "El más pesado",
+        "El que más le gusta al equipo"
+      ],
+      "ok": 1,
+      "why": "Si un servicio existente hace el trabajo, no hay que construir nada nuevo.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "Juntos, Landsat 8 y Landsat 9 cubren la tierra firme del planeta cada…",
+      "opts": [
+        "8 días",
+        "16 semanas",
+        "30 días",
+        "1 día"
+      ],
+      "ok": 0,
+      "why": "Cada uno tiene un ciclo de 16 días, y los dos van separados 8 días.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "¿Qué hace que una puntuación de 7 sobre 10 sea útil para un lector?",
+      "opts": [
+        "El motivo escrito al lado",
+        "Un segundo decimal",
+        "El nombre de quien la escribió",
+        "Una letra más grande"
+      ],
+      "ok": 0,
+      "why": "Sin un motivo, nadie puede comprobarla ni discutirla.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "Dos piezas las diseñaron dos personas que nunca acordaron un voltaje. ¿Dónde aparecerá el problema?",
+      "opts": [
+        "En las medidas de éxito",
+        "En la interfaz",
+        "En la declaración de misión",
+        "En la fecha de lanzamiento"
+      ],
+      "ok": 1,
+      "why": "Cada pieza puede funcionar sola y aun así fallar cuando se unen.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "Según las normas de EE. UU., un observador visual participa en un vuelo de dron pequeño. ¿Quién debe poder ver el dron?",
+      "opts": [
+        "Solo el dueño",
+        "Nadie, si el dron tiene cámara",
+        "Solo el observador",
+        "El piloto y el observador, cada uno de ellos"
+      ],
+      "ok": 3,
+      "why": "Un observador ayuda, pero no hace legal volar fuera de la vista del piloto.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "¿Cuál es el mejor resultado de una revisión de requisitos?",
+      "opts": [
+        "Una lista de puntos abiertos con responsables y fechas",
+        "La promesa de que nada cambiará",
+        "La decisión de saltarse la próxima revisión",
+        "Una lista de características más larga"
+      ],
+      "ok": 0,
+      "why": "Los puntos abiertos que tienen responsable se resuelven.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "Un equipo está en el centro de una zona de 800 m de largo y 600 m de ancho. ¿A qué distancia está una esquina?",
+      "opts": [
+        "500 m",
+        "400 m",
+        "700 m",
+        "1 000 m"
+      ],
+      "ok": 0,
+      "why": "√(400² + 300²) = 500.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "¿Cuándo es demasiado pronto para puntuar conceptos?",
+      "opts": [
+        "Después de preguntar a los usuarios",
+        "Después de anotar los pesos",
+        "Antes de comprobar los requisitos eliminatorios",
+        "Después de escribir los motivos"
+      ],
+      "ok": 2,
+      "why": "Puntuar un concepto que no puede funcionar hace perder tiempo y puede engañar.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Conceptos y selección",
+      "q": "Una integrante del equipo trabaja sola. ¿Cómo puede hacer una revisión de todos modos?",
+      "opts": [
+        "Saltársela, porque las revisiones necesitan diez personas",
+        "Esperar a que el diseño esté terminado",
+        "Pedir a alguien nuevo que lo lea, o leerlo ella misma tras un descanso",
+        "Ponerse la nota máxima"
+      ],
+      "ok": 2,
+      "why": "Lo que cuenta es una mirada fresca.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "¿Función o pieza?",
+      "b": "Una función es un verbo: almacenar energía. Una pieza es una respuesta: una batería."
+    },
+    {
+      "f": "Qué puede cruzar una interfaz",
+      "b": "Fuerza, potencia, datos, calor, fluido o manos de personas."
+    },
+    {
+      "f": "Concepto cero",
+      "b": "Lo que ya existe. Compara con ello cada idea nueva."
+    },
+    {
+      "f": "Requisito eliminatorio",
+      "b": "Algo imprescindible. Si el concepto no lo cumple, queda fuera."
+    },
+    {
+      "f": "Criterio",
+      "b": "Una cualidad que puntúas, después de los requisitos eliminatorios."
+    },
+    {
+      "f": "Puntuación ponderada",
+      "b": "S = Σ wᵢsᵢ, con pesos que suman 1."
+    },
+    {
+      "f": "Peso de equilibrio",
+      "b": "El peso con el que cambia el ganador."
+    },
+    {
+      "f": "Cuando las puntuaciones están cerca",
+      "b": "Trátalo como un empate y busca un dato nuevo."
+    },
+    {
+      "f": "Potencia de vuelo estacionario",
+      "b": "P = W^(3/2)/(η √(2ρA)). Las hélices grandes ayudan."
+    },
+    {
+      "f": "Potencia de vuelo estacionario y peso",
+      "b": "El doble de peso necesita 2.83 veces la potencia."
+    },
+    {
+      "f": "Datos en un día",
+      "b": "Velocidad de datos × segundos por pasada × pasadas."
+    },
+    {
+      "f": "Número de combinaciones",
+      "b": "Multiplica el número de opciones de cada función."
+    },
+    {
+      "f": "Cuatro preguntas de una revisión de requisitos",
+      "b": "¿Trazados? ¿Comprobables? ¿En conflicto? ¿Por qué este concepto?"
+    },
+    {
+      "f": "Punto abierto",
+      "b": "Una pregunta de una revisión, con un responsable y una fecha."
+    },
+    {
+      "f": "Ver el dron",
+      "b": "Según las normas de EE. UU., el piloto y el observador deben poder verlo cada uno."
+    },
+    {
+      "f": "Landsat 8 y 9",
+      "b": "Toda la tierra firme cada 8 días, píxeles de 30 m en la mayoría de las bandas, datos gratuitos."
+    },
+    {
+      "f": "Por qué dar un motivo con cada puntuación",
+      "b": "Para que otros puedan comprobarla y discutirla."
+    },
+    {
+      "f": "Una revisión útil",
+      "b": "Cambia algo en el diseño."
+    },
+    {
+      "f": "N opciones: 3, 2 y 2",
+      "b": "12 combinaciones."
+    },
+    {
+      "f": "Mejor momento para acordar una interfaz",
+      "b": "Antes de que cada lado construya su parte."
+    }
+  ]
+}

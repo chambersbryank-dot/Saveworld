@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Que demande la vérification ?",
+      "opts": [
+        "A-t-il coûté moins que prévu ?",
+        "Qui le vendra ?",
+        "Le produit a-t-il été construit selon ses exigences ?",
+        "Sa couleur plaît-elle aux utilisateurs ?"
+      ],
+      "ok": 2,
+      "why": "Savoir si c’est le bon produit, c’est la question de la validation.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Que demande la validation ?",
+      "opts": [
+        "Fait-il ce dont les utilisateurs ont besoin ?",
+        "Pèse-t-il ce que dit le plan ?",
+        "Toutes les vis sont-elles serrées ?",
+        "Le rapport est-il assez long ?"
+      ],
+      "ok": 0,
+      "why": "Un produit peut respecter toutes ses exigences et manquer quand même le besoin.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Quand faut-il écrire le critère de réussite d’un essai ?",
+      "opts": [
+        "Après l’essai",
+        "Avant l’essai",
+        "Seulement si l’essai échoue",
+        "À la revue finale"
+      ],
+      "ok": 1,
+      "why": "Plus tard, le résultat vous tente de le déplacer.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Cinq mesures donnent 8, 9, 10, 11 et 12. Leur moyenne est de…",
+      "opts": [
+        "11",
+        "50",
+        "10",
+        "9"
+      ],
+      "ok": 2,
+      "why": "50/5 = 10.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Trois mesures donnent 4, 6 et 8. Leur écart-type d’échantillon est de…",
+      "opts": [
+        "1.6",
+        "4",
+        "6",
+        "2"
+      ],
+      "ok": 3,
+      "why": "√((4 + 0 + 4)/2) = 2.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "On fait quatre fois plus de mesures, avec la même dispersion. L’intervalle pour la vraie moyenne devient environ…",
+      "opts": [
+        "quatre fois plus large",
+        "deux fois plus étroit",
+        "deux fois plus large",
+        "pas plus étroit"
+      ],
+      "ok": 1,
+      "why": "La largeur varie comme 1/√n.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Une limite est de 40 minutes au minimum. Un essai donne 41 ± 2 minutes. Quel est le verdict ?",
+      "opts": [
+        "Prouvé, car 41 est supérieur à 40",
+        "Ouvert : l’intervalle descend en dessous de 40",
+        "Il faut effacer l’essai",
+        "Réfuté, car 39 est inférieur à 40"
+      ],
+      "ok": 1,
+      "why": "La vraie valeur pourrait descendre jusqu’à 39.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Une limite est de 5.0 kg au maximum. Un essai donne 4.4 ± 0.1 kg. Quel est le verdict ?",
+      "opts": [
+        "Réfuté",
+        "Prouvée",
+        "Impossible à dire",
+        "Ouvert"
+      ],
+      "ok": 1,
+      "why": "Même l’extrémité supérieure, 4.5 kg, est en dessous de la limite.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Un verrou s’ouvre dans 20 essais sur 20. Que peut-on dire avec une confiance de 95 % ?",
+      "opts": [
+        "Il fonctionne dans au moins 86 % des cas",
+        "Il fonctionne dans 100 % des cas",
+        "Rien du tout",
+        "Il fonctionne dans exactement 95 % des cas"
+      ],
+      "ok": 0,
+      "why": "0.05^(1/20) = 0.861.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Une valeur a a une erreur de 3 %, et b une erreur indépendante de 4 %. L’erreur de a/b est d’environ…",
+      "opts": [
+        "5 %",
+        "12 %",
+        "7 %",
+        "1 %"
+      ],
+      "ok": 0,
+      "why": "√(3² + 4²) = 5.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Quel moyen de vérification convient le mieux à « entre dans le déployeur 3U » ?",
+      "opts": [
+        "Inspection avec un gabarit",
+        "Un vol dans l’espace",
+        "Analyse d’anciennes orbites",
+        "Une question aux utilisateurs"
+      ],
+      "ok": 0,
+      "why": "Une dimension se voit et se mesure directement.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Quel moyen de vérification convient le mieux à « reste en orbite au moins 2 ans » ?",
+      "opts": [
+        "Démonstration à l’atelier",
+        "Une balance",
+        "Inspection",
+        "Analyse"
+      ],
+      "ok": 3,
+      "why": "On ne peut pas l’essayer au sol.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Un essai échoue. Que faire d’abord ?",
+      "opts": [
+        "Accuser le plus jeune membre",
+        "S’arrêter et noter ce qui s’est passé",
+        "Le refaire jusqu’à ce qu’il réussisse",
+        "Relever la limite"
+      ],
+      "ok": 1,
+      "why": "Les traces sont fraîches, et il les faudra pour trouver la cause.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Une vis se desserre lors d’un essai de vibration parce que quelqu’un a oublié une étape. Que faut-il changer ?",
+      "opts": [
+        "L’orbite",
+        "La mission en une phrase",
+        "Le nom de l’essai",
+        "L’instruction de travail"
+      ],
+      "ok": 3,
+      "why": "La conception était bonne, mais pas la façon de la construire.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Un modèle prédisait 100 W, et l’essai montre 108 W. Quel est le meilleur usage de cet écart ?",
+      "opts": [
+        "Indiquer 100 W, car c’est plus proche du plan",
+        "Refaire le modèle avec plus de décimales",
+        "Indiquer la moyenne, 104 W",
+        "Corriger le modèle et vérifier chaque résultat qui en dépend"
+      ],
+      "ok": 3,
+      "why": "Les données vous apprennent où le modèle se trompait.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Pourquoi « ouvert » est-il un verdict utile ?",
+      "opts": [
+        "Il dit honnêtement que les données ne tranchent pas encore",
+        "Il donne l’impression d’un tableau plein",
+        "Il cache un échec",
+        "Il met fin au projet"
+      ],
+      "ok": 0,
+      "why": "Il indique aussi quel essai manque encore.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Les 13 exigences figurent dans la liste, et 10 sont prouvées. La part des exigences prouvées est de…",
+      "opts": [
+        "10 %",
+        "23 %",
+        "130 %",
+        "77 %"
+      ],
+      "ok": 3,
+      "why": "10/13 = 0.769.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Des utilisateurs regardent une carte parfaite et demandent : « Par où commencer ? » Qu’a appris l’équipe ?",
+      "opts": [
+        "Que les utilisateurs ne sont jamais contents",
+        "Que la carte est fausse",
+        "Un besoin qu’aucune exigence n’avait nommé",
+        "Que les essais sont inutiles"
+      ],
+      "ok": 2,
+      "why": "C’est à cela que sert la validation.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Une exigence ne peut pas être respectée. Quelle est une issue honnête ?",
+      "opts": [
+        "Ne faire les essais que les bons jours",
+        "Laisser l’exigence hors du tableau",
+        "Convenir d’un changement avec les utilisateurs, par écrit",
+        "Arrondir le résultat"
+      ],
+      "ok": 2,
+      "why": "Une exigence modifiée ne pose pas de problème si tout le monde le sait.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Essais et preuves",
+      "q": "Dix points de contrôle donnent une dispersion de 6 cm, et la limite est de 7 cm. Pourquoi n’est-ce pas encore une preuve ?",
+      "opts": [
+        "La dispersion ne se mesure pas",
+        "La limite a été écrite avant l’essai",
+        "Dix points en disent peu sur la vraie dispersion",
+        "6 est plus grand que 7"
+      ],
+      "ok": 2,
+      "why": "Avec peu de points, la vraie dispersion peut être bien plus grande.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Vérification",
+      "b": "L’avons-nous bien construit ?"
+    },
+    {
+      "f": "Validation",
+      "b": "Avons-nous construit la bonne chose ?"
+    },
+    {
+      "f": "Quatre moyens de vérifier, le moins cher en dernier",
+      "b": "Essai, analyse, démonstration, inspection."
+    },
+    {
+      "f": "Critère de réussite",
+      "b": "Écrivez-le avant l’essai."
+    },
+    {
+      "f": "Écart-type d’échantillon",
+      "b": "s = √(Σ(xᵢ − x̄)²/(n − 1))."
+    },
+    {
+      "f": "Intervalle pour la vraie moyenne",
+      "b": "x̄ ± t s/√n."
+    },
+    {
+      "f": "t pour cinq mesures",
+      "b": "2.78 pour une confiance de 95 %."
+    },
+    {
+      "f": "Un intervalle deux fois plus étroit",
+      "b": "Demande quatre fois plus de mesures."
+    },
+    {
+      "f": "Trois verdicts",
+      "b": "Prouvé, réfuté, ouvert."
+    },
+    {
+      "f": "Quand le respect d’une limite est-il prouvé ?",
+      "b": "Quand tout l’intervalle se trouve du bon côté."
+    },
+    {
+      "f": "n essais sur n réussissent",
+      "b": "Le taux est d’au moins 0.05^(1/n), avec une confiance de 95 %."
+    },
+    {
+      "f": "40 sur 40",
+      "b": "Au moins 92.8 %, pas 100 %."
+    },
+    {
+      "f": "Erreurs relatives d’un quotient",
+      "b": "Additionnez les carrés et prenez la racine."
+    },
+    {
+      "f": "Après un essai manqué",
+      "b": "S’arrêter, noter, trouver la cause, changer quelque chose, recommencer."
+    },
+    {
+      "f": "Une panne qui disparaît d’elle-même",
+      "b": "Revient d’elle-même."
+    },
+    {
+      "f": "Tableau des preuves",
+      "b": "Une ligne par exigence : preuve et résultat."
+    },
+    {
+      "f": "Le modèle et l’essai ne concordent pas",
+      "b": "Corrigez le modèle et tout ce qui en dépend."
+    },
+    {
+      "f": "Peu de données",
+      "b": "Intervalle large. Dites « ouvert » et prévoyez un essai plus grand."
+    },
+    {
+      "f": "Modifier une exigence",
+      "b": "Permis avec les utilisateurs, par écrit."
+    },
+    {
+      "f": "Essayez avec les utilisateurs",
+      "b": "Observez ce qu’ils font. Ils trouvent ce qu’aucune exigence ne nommait."
+    }
+  ]
+}

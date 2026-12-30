@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Quelle phrase énonce un besoin et non une solution ?",
+      "opts": [
+        "Les gestionnaires doivent savoir combien de sable une plage a perdu",
+        "Le satellite devrait emporter deux caméras",
+        "Nous devons acheter un drone à longue aile",
+        "L’équipe veut utiliser un nouveau type de batterie"
+      ],
+      "ok": 0,
+      "why": "Elle dit ce que quelqu’un doit savoir. Les trois autres ont déjà choisi la réponse.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Dans le manuel de la NASA, quel mot signale une exigence ?",
+      "opts": [
+        "« Might »",
+        "« Should »",
+        "« Shall »",
+        "« Will »"
+      ],
+      "ok": 2,
+      "why": "« Should » signale un objectif, et « will » énonce un fait.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Que dit une mission en une phrase ?",
+      "opts": [
+        "Combien pèse chaque pièce",
+        "Qui a besoin de quoi, et pourquoi",
+        "Quelles pièces composent l’engin",
+        "Quelle entreprise le construit"
+      ],
+      "ok": 1,
+      "why": "Elle reste vraie même si la conception change.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Une exigence ne se rattache à aucun objectif, aucune personne ni aucune règle. Qu’est-ce que cela suggère ?",
+      "opts": [
+        "C’est la plus importante de toutes",
+        "Elle a sa place dans le budget",
+        "Elle n’est peut-être pas nécessaire",
+        "Il lui faut un nombre plus grand"
+      ],
+      "ok": 2,
+      "why": "Chaque exigence doit remonter à une source.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Laquelle de ces exigences peut être vérifiée telle qu’elle est écrite ?",
+      "opts": [
+        "Le drone doit être aussi léger que possible",
+        "Le drone doit avoir une masse au décollage de 5.0 kg ou moins",
+        "Le drone doit avoir une masse convenable",
+        "Le drone doit être facile à porter"
+      ],
+      "ok": 1,
+      "why": "L’exigence d’une masse au décollage de 5.0 kg ou moins donne une limite qu’une balance peut vérifier.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Que signifie TBR à côté d’un nombre ?",
+      "opts": [
+        "On peut ignorer la valeur",
+        "La valeur est trop grande pour être atteinte",
+        "La valeur doit encore être confirmée",
+        "La valeur a été vérifiée par un robot"
+      ],
+      "ok": 2,
+      "why": "Le sigle vient de « to be resolved » (à résoudre).",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Une limite allouée est de 6.0 kg et l’estimation de 5.0 kg. La marge, (A − E)/E, est de…",
+      "opts": [
+        "83 %",
+        "16.7 %",
+        "1.0 %",
+        "20 %"
+      ],
+      "ok": 3,
+      "why": "(6.0 − 5.0)/5.0 = 0.20.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Une pièce a une marge de 10 % sur une estimation de 3.0 kg. Sa limite allouée est de…",
+      "opts": [
+        "4.0 kg",
+        "3.3 kg",
+        "2.7 kg",
+        "3.1 kg"
+      ],
+      "ok": 1,
+      "why": "3.0 × 1.10 = 3.3.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Une caméra vole deux fois plus haut avec le même objectif et les mêmes pixels. La portion de sol couverte par un pixel…",
+      "opts": [
+        "double",
+        "est divisée par deux",
+        "reste la même",
+        "devient quatre fois plus large"
+      ],
+      "ok": 0,
+      "why": "La taille du pixel au sol vaut Hp/f ; elle augmente donc avec la hauteur H.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Une caméra à 100 m de haut a des pixels de 4.0 µm et un objectif de 20 mm. La taille de son pixel au sol est de…",
+      "opts": [
+        "2.0 cm",
+        "20 cm",
+        "5.0 cm",
+        "0.8 cm"
+      ],
+      "ok": 0,
+      "why": "100 × 4.0 × 10⁻⁶/0.020 = 0.020 m.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Un vol dure 30 minutes et il doit rester 25 % de la batterie à la fin. La batterie pleine doit durer au moins…",
+      "opts": [
+        "55 minutes",
+        "37.5 minutes",
+        "30 minutes",
+        "40 minutes"
+      ],
+      "ok": 3,
+      "why": "30/(1 − 0.25) = 40.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Un site de relevé a 400 m de large et les lignes de vol sont espacées de 50 m. Avec une ligne sur chaque bord, combien en faut-il ?",
+      "opts": [
+        "10",
+        "7",
+        "9",
+        "8"
+      ],
+      "ok": 2,
+      "why": "400/50 = 8 intervalles, et 8 intervalles ont 9 lignes.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Selon les règles américaines pour petits drones (14 CFR Part 107), la limite habituelle de hauteur au-dessus du sol est de…",
+      "opts": [
+        "4 000 pieds",
+        "400 pieds",
+        "100 pieds",
+        "1 000 pieds"
+      ],
+      "ok": 1,
+      "why": "Cela fait environ 122 m. La règle prévoit une exception près des hautes structures.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Comment vérifier qu’un satellite terminé pèse 5.0 kg ou moins ?",
+      "opts": [
+        "Inspection : le poser sur une balance",
+        "Démonstration : le faire voler une fois",
+        "Analyse : interroger trois experts",
+        "La masse n’a pas besoin d’être vérifiée"
+      ],
+      "ok": 0,
+      "why": "Peser, c’est regarder directement une propriété.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Que contient un concept d’opérations ?",
+      "opts": [
+        "Le plan de marketing",
+        "Les salaires des membres de l’équipe",
+        "La liste de tous les boulons",
+        "Les étapes de la mission, du début à la fin"
+      ],
+      "ok": 3,
+      "why": "C’est le récit de la façon dont le système sera utilisé.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Pourquoi un récit de mission doit-il inclure un mauvais jour ?",
+      "opts": [
+        "Cela prouve que la mission échouera",
+        "Cela allonge le rapport",
+        "Cela remplace le travail de sécurité",
+        "Il révèle des exigences qu’un bon jour cache"
+      ],
+      "ok": 3,
+      "why": "Par exemple, la perte de la liaison de commande conduit à une exigence de retour au point de départ.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Un CubeSat attend 45 minutes après sa libération avant d’émettre. D’où vient cette exigence ?",
+      "opts": [
+        "De la couleur des panneaux solaires",
+        "De la CubeSat Design Specification",
+        "De la taille de la caméra",
+        "Des utilisateurs des images"
+      ],
+      "ok": 1,
+      "why": "La spécification fixe des règles qui protègent le lancement et les autres satellites.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Deux exigences s’opposent. Que devez-vous faire d’abord ?",
+      "opts": [
+        "Supprimer l’exigence la plus récente",
+        "Le cacher jusqu’à la revue finale",
+        "Noter le conflit et comparer les issues possibles",
+        "Donner aux deux une marge plus grande"
+      ],
+      "ok": 2,
+      "why": "Un conflit visible par tous peut être résolu tôt, quand les changements coûtent peu.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Qui compte parmi les parties prenantes d’un drone de relevé de plage ?",
+      "opts": [
+        "Toute personne qui l’utilise ou qu’il concerne",
+        "Seulement le pilote",
+        "Seulement la personne qui paie",
+        "Seulement les ingénieurs"
+      ],
+      "ok": 0,
+      "why": "Les voisins et les agents de protection de la faune comptent aussi.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Mission, parties prenantes et exigences",
+      "q": "Laquelle est une mesure d’efficacité pour une mission qui cartographie les cicatrices des feux ?",
+      "opts": [
+        "La longueur du rapport de projet",
+        "La couleur des cartes de cicatrices",
+        "Le nombre de vis dans la caméra",
+        "La plus petite cicatrice que les cartes peuvent montrer"
+      ],
+      "ok": 3,
+      "why": "Elle dit aux utilisateurs si la mission remplit son rôle.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    }
+  ],
+  "cards": [
+    {
+      "f": "En quoi un besoin diffère-t-il d’une solution ?",
+      "b": "Un besoin dit ce que quelqu’un doit savoir ou faire. Une solution dit comment. Écrivez d’abord le besoin."
+    },
+    {
+      "f": "« Shall » (doit)",
+      "b": "Signale une exigence qui doit être vérifiée."
+    },
+    {
+      "f": "« Should » et « will »",
+      "b": "Dans le manuel de la NASA, « should » est un objectif et « will » un fait."
+    },
+    {
+      "f": "Partie prenante",
+      "b": "Toute personne qui utilise le système, le paie, le réglemente ou est concernée par lui."
+    },
+    {
+      "f": "Mission en une phrase",
+      "b": "Qui a besoin de quoi, et pourquoi, en une phrase."
+    },
+    {
+      "f": "Concept d’opérations",
+      "b": "La mission racontée pas à pas, du début à la fin."
+    },
+    {
+      "f": "Mesure d’efficacité",
+      "b": "Un nombre qui montre aux utilisateurs si la mission réussit."
+    },
+    {
+      "f": "Quatre moyens de vérifier",
+      "b": "Essai, analyse, inspection et démonstration."
+    },
+    {
+      "f": "Éléments d’une bonne exigence",
+      "b": "Une seule idée, « shall », un nombre ou une norme nommée, une source et un moyen de la vérifier."
+    },
+    {
+      "f": "Mots impossibles à vérifier",
+      "b": "Par exemple : facile, rapide, robuste, suffisant, convivial."
+    },
+    {
+      "f": "Marge",
+      "b": "(A − E)/E : la limite allouée moins l’estimation, divisée par l’estimation."
+    },
+    {
+      "f": "Pourquoi la marge se prévoit tôt",
+      "b": "Les estimations augmentent en général à mesure qu’une conception devient réelle."
+    },
+    {
+      "f": "Résolution au sol (GSD)",
+      "b": "GSD = Hp/f : hauteur fois taille du pixel, divisée par la distance focale."
+    },
+    {
+      "f": "Effet d’un objectif plus long",
+      "b": "Des pixels au sol plus fins, mais une image plus étroite."
+    },
+    {
+      "f": "Batterie avec une réserve r",
+      "b": "Durée de la batterie pleine = durée de vol/(1 − r)."
+    },
+    {
+      "f": "Traçabilité",
+      "b": "Chaque exigence se rattache vers le haut à sa source et vers le bas à sa preuve."
+    },
+    {
+      "f": "TBR",
+      "b": "À résoudre : une valeur notée mais pas encore confirmée."
+    },
+    {
+      "f": "Limite de poids américaine pour un petit drone",
+      "b": "Il doit peser moins de 55 livres, environ 25 kg."
+    },
+    {
+      "f": "Limite de masse d’un CubeSat 3U",
+      "b": "6.00 kg dans la CubeSat Design Specification, Rev. 14.1."
+    },
+    {
+      "f": "Libérer une orbite aux États-Unis",
+      "b": "Un satellite en dessous de 2 000 km doit quitter son orbite dans les cinq ans après la fin de sa mission."
+    }
+  ]
+}

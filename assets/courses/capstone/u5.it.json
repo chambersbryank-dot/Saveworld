@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "Come si trova l’energia di una fase di volo?",
+      "opts": [
+        "Si sommano la sua velocità e la sua quota",
+        "Si moltiplica la sua massa per la sua velocità",
+        "Si moltiplica la sua potenza per il suo tempo",
+        "Si divide la sua potenza per il suo tempo"
+      ],
+      "ok": 2,
+      "why": "Watt per ore dà wattora.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "Un volo usa 90 Wh, e deve restare il 25% della batteria. La batteria deve dare almeno…",
+      "opts": [
+        "115 Wh",
+        "120 Wh",
+        "112.5 Wh",
+        "360 Wh"
+      ],
+      "ok": 1,
+      "why": "90/0.75 = 120.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "A che cosa serve una regola di decisione prima del volo?",
+      "opts": [
+        "A decidere prima del volo, a mente lucida",
+        "A sostituire il bilancio di energia",
+        "Ad allungare il volo",
+        "A scegliere il colore del drone"
+      ],
+      "ok": 0,
+      "why": "Un limite fissato in anticipo è più difficile da piegare sotto pressione.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "Una batteria da 25 Wh dà 5 Wh a ogni ombra. La sua profondità di scarica è…",
+      "opts": [
+        "80%",
+        "20%",
+        "125%",
+        "5%"
+      ],
+      "ok": 1,
+      "why": "5/25 = 0.20.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "Perché a ogni ombra si usa solo una piccola parte della batteria di un satellite?",
+      "opts": [
+        "Così dura migliaia di cicli",
+        "I pannelli hanno bisogno del resto",
+        "Lo chiedono le regole radio",
+        "Così pesa meno"
+      ],
+      "ok": 0,
+      "why": "Le scariche profonde consumano in fretta una batteria.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "Le foto coprono 100 m lungo la linea e si sovrappongono dell’80%. La fotocamera scatta ogni…",
+      "opts": [
+        "100 m",
+        "8 m",
+        "80 m",
+        "20 m"
+      ],
+      "ok": 3,
+      "why": "100 × (1 − 0.80) = 20.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "Un drone a 20 m/s scatta una foto con un’esposizione di 1/2000 s. Di quanto si sposta nel frattempo?",
+      "opts": [
+        "4 cm",
+        "1 mm",
+        "1 cm",
+        "10 cm"
+      ],
+      "ok": 2,
+      "why": "20/2000 = 0.01 m.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "Un satellite invia 400 000 bit/s in due passaggi di 5 minuti. Quanto fa in un giorno?",
+      "opts": [
+        "400 Mbit",
+        "120 Mbit",
+        "240 Mbit",
+        "4 Mbit"
+      ],
+      "ok": 2,
+      "why": "400 000 × 600 s = 240 milioni di bit.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "Si raddoppia la velocità di trasmissione di un collegamento, senza cambiare altro. Il margine del collegamento…",
+      "opts": [
+        "cala di circa 3 dB",
+        "scende a zero",
+        "sale di circa 3 dB",
+        "resta uguale"
+      ],
+      "ok": 0,
+      "why": "Ogni bit riceve metà dell’energia, e un fattore 2 vale 3 dB.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "Un segnale perde 20 dB. Di quale fattore cala la sua potenza?",
+      "opts": [
+        "20",
+        "10",
+        "100",
+        "2"
+      ],
+      "ok": 2,
+      "why": "10^(20/10) = 100.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "Quando è più debole il collegamento tra un satellite e la sua stazione di terra?",
+      "opts": [
+        "Quando è alla luce del Sole",
+        "Quando il satellite è basso sull’orizzonte",
+        "Quando è proprio sopra la testa",
+        "A mezzogiorno, ora locale"
+      ],
+      "ok": 1,
+      "why": "Allora la distanza è massima.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "Una mappa delle altezze ha un errore di 5 cm. L’errore della differenza tra due mappe così è di circa…",
+      "opts": [
+        "2.5 cm",
+        "10 cm",
+        "7 cm",
+        "5 cm"
+      ],
+      "ok": 2,
+      "why": "√2 × 5 = 7.1, se gli errori sono indipendenti.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "Un satellite passa su un sito ogni 6 giorni, e metà dei passaggi è senza nuvole. L’attesa media di un’immagine limpida è di…",
+      "opts": [
+        "6 giorni",
+        "12 giorni",
+        "9 giorni",
+        "3 giorni"
+      ],
+      "ok": 1,
+      "why": "6/0.5 = 12.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "Un sito ha 3 occasioni, ciascuna con il 50% di probabilità di cielo sereno. Quanto è probabile almeno un’immagine limpida?",
+      "opts": [
+        "50%",
+        "12.5%",
+        "150%",
+        "87.5%"
+      ],
+      "ok": 3,
+      "why": "1 − 0.5³ = 0.875.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "Un satellite produce ogni giorno più dati di quanti ne possa inviare. Che cosa succede col tempo?",
+      "opts": [
+        "La sua memoria si riempie, e si perdono dati",
+        "Il margine del collegamento cresce",
+        "La sua batteria si carica più in fretta",
+        "La sua orbita si alza"
+      ],
+      "ok": 0,
+      "why": "Un piccolo divario quotidiano si accumula.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "Quale modifica migliora un collegamento radio senza usare potenza sul satellite?",
+      "opts": [
+        "Una velocità di trasmissione più alta",
+        "Un trasmettitore più potente a bordo",
+        "Un passaggio più lungo",
+        "Un’antenna più grande a terra"
+      ],
+      "ok": 3,
+      "why": "La stazione di terra ha tutta la potenza e lo spazio che le servono.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "Perché aggiungere il 30% alla dimensione delle immagini in un bilancio dei dati?",
+      "opts": [
+        "Perché la fotocamera è del 30% troppo grande",
+        "Per indirizzi, controlli degli errori e ripetizioni",
+        "Perché le immagini crescono nello spazio",
+        "Per consumare la batteria"
+      ],
+      "ok": 1,
+      "why": "Questo extra si chiama sovraccarico (overhead).",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "Un progetto funziona in una giornata calma. Quale prova viene dopo?",
+      "opts": [
+        "Vento e batteria debole nello stesso giorno",
+        "Un volo sulla Luna",
+        "Un giorno senza alcuna immagine",
+        "Di nuovo la stessa giornata calma"
+      ],
+      "ok": 0,
+      "why": "I piccoli problemi spesso arrivano insieme.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "L’attesa di un’immagine limpida risulta più lunga di quanto promette la missione. Che cosa deve fare la squadra?",
+      "opts": [
+        "Togliere le nuvole dal modello",
+        "Cambiare la data delle immagini",
+        "Lasciarlo fuori dal rapporto",
+        "Dirlo subito agli utenti e cercare insieme vie d’uscita"
+      ],
+      "ok": 3,
+      "why": "Limiti onesti permettono agli utenti di organizzarsi.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Energia, dati e copertura",
+      "q": "Il limite di errore della mappa finale si divide tra fotocamera, posizione ed elaborazione. Come si chiama?",
+      "opts": [
+        "Un margine di collegamento",
+        "Un punteggio ponderato",
+        "Un bilancio di massa",
+        "Un bilancio degli errori"
+      ],
+      "ok": 3,
+      "why": "Ogni passo riceve la propria quota dell’errore ammesso.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Energia di una fase",
+      "b": "Potenza × tempo. In wattora, dividi i minuti per 60."
+    },
+    {
+      "f": "Bilancio che torna",
+      "b": "Ne resta abbastanza nel momento peggiore."
+    },
+    {
+      "f": "Giornata storta",
+      "b": "Due o tre problemi probabili allo stesso tempo."
+    },
+    {
+      "f": "Regola di decisione (go / no-go)",
+      "b": "Un limite fissato prima del giorno, non il giorno stesso."
+    },
+    {
+      "f": "Dimensione della batteria con una riserva",
+      "b": "Energia usata/(1 − riserva)."
+    },
+    {
+      "f": "Profondità di scarica",
+      "b": "Energia usata in un’ombra/capacità della batteria."
+    },
+    {
+      "f": "Ombre in 2 anni a 520 km",
+      "b": "Circa 11 000."
+    },
+    {
+      "f": "Distanza tra le foto",
+      "b": "Lunghezza di una foto × (1 − sovrapposizione)."
+    },
+    {
+      "f": "Mosso",
+      "b": "Velocità × tempo di esposizione. Tienilo sotto un pixel."
+    },
+    {
+      "f": "Errore di una differenza",
+      "b": "√2 volte l’errore di una mappa, se gli errori sono indipendenti."
+    },
+    {
+      "f": "Confidenza del 95%",
+      "b": "Il cambiamento deve essere 1.96 volte il suo errore."
+    },
+    {
+      "f": "10 dB e 3 dB",
+      "b": "Un fattore 10, e circa un fattore 2."
+    },
+    {
+      "f": "Distanza doppia",
+      "b": "6 dB in più di perdita di percorso."
+    },
+    {
+      "f": "Velocità di trasmissione doppia",
+      "b": "3 dB in meno di margine del collegamento."
+    },
+    {
+      "f": "Un buon margine di collegamento",
+      "b": "Almeno 3 dB nel nostro progetto."
+    },
+    {
+      "f": "Attesa di un’immagine limpida",
+      "b": "Tempo tra le occasioni/quota di cielo sereno."
+    },
+    {
+      "f": "Almeno un successo in n tentativi",
+      "b": "1 − (1 − p)ⁿ."
+    },
+    {
+      "f": "Sovraccarico dei dati",
+      "b": "Bit aggiuntivi per indirizzi, controlli e ripetizioni."
+    },
+    {
+      "f": "Compromesso del satellite",
+      "b": "Più dati richiedono più potenza."
+    },
+    {
+      "f": "Un limite che non puoi rispettare",
+      "b": "Dillo presto agli utenti, con il numero."
+    }
+  ]
+}

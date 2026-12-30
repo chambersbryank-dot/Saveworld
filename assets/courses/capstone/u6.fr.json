@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "Que faut-il trouver d’abord quand on dimensionne une pièce de structure ?",
+      "opts": [
+        "La date de la revue",
+        "La charge la plus forte qu’elle subira jamais",
+        "La couleur de son revêtement",
+        "Le matériau le moins cher"
+      ],
+      "ok": 1,
+      "why": "C’est la charge qui décide. Le matériau vient après.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "Un drone de 5.0 kg fait une ressource avec un facteur de charge de 3. L’aile doit porter environ…",
+      "opts": [
+        "49 N",
+        "15 N",
+        "147 N",
+        "1 470 N"
+      ],
+      "ok": 2,
+      "why": "3 × 5.0 × 9.81 = 147.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "La résistance est de 300 MPa, la contrainte de 100 MPa et le coefficient de sécurité de 1.5. La marge de sécurité est de…",
+      "opts": [
+        "1.0",
+        "2.0",
+        "0.5",
+        "3.0"
+      ],
+      "ok": 0,
+      "why": "300/150 − 1 = 1.0.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "Une marge de sécurité vaut −0.1. Que cela signifie-t-il ?",
+      "opts": [
+        "La pièce est 10 % trop résistante",
+        "La pièce ne respecte pas la norme",
+        "La charge a été oubliée",
+        "La pièce est exactement comme il faut"
+      ],
+      "ok": 1,
+      "why": "En dessous de zéro, la résistance ne couvre pas la charge avec son coefficient.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "D’où doit venir un coefficient de sécurité ?",
+      "opts": [
+        "D’une norme citée par son nom",
+        "Du code couleur de la pièce",
+        "De l’offre la moins chère",
+        "De la dernière page du rapport"
+      ],
+      "ok": 0,
+      "why": "D’autres peuvent alors vérifier qu’il convient au cas.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "Quelle partie d’une aile d’avion subit en général le plus grand moment de flexion ?",
+      "opts": [
+        "Le bord de fuite",
+        "Il est le même partout",
+        "L’extrémité",
+        "Le milieu, là où les moitiés se rejoignent"
+      ],
+      "ok": 3,
+      "why": "Toute la portance située plus loin agit sur le milieu.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "On réduit de moitié l’épaisseur d’une équerre plate. Sa contrainte de flexion devient…",
+      "opts": [
+        "4 fois plus grande",
+        "deux fois plus petite",
+        "8 fois plus grande",
+        "2 fois plus grande"
+      ],
+      "ok": 0,
+      "why": "La contrainte varie comme 1/t².",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "Pourquoi le trajet en fusée est-il souvent le moment le plus dur pour un satellite ?",
+      "opts": [
+        "De fortes vibrations secouent chaque pièce",
+        "Le Soleil y est plus brillant",
+        "La radio est allumée",
+        "La batterie est vide"
+      ],
+      "ok": 0,
+      "why": "Une fois en orbite, la structure ne porte presque aucune charge.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "Une vibration a une valeur efficace de 10 g rms. La valeur de crête couramment utilisée en conception est de…",
+      "opts": [
+        "10 g",
+        "100 g",
+        "20 g",
+        "30 g"
+      ],
+      "ok": 3,
+      "why": "Trois fois la valeur efficace.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "Comment un satellite perd-il de la chaleur vers l’espace vide ?",
+      "opts": [
+        "Par le vent",
+        "Par contact avec de l’air froid",
+        "Par rayonnement",
+        "En faisant bouillir de l’eau"
+      ],
+      "ok": 2,
+      "why": "Il n’y a pas d’air pour emporter la chaleur.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "Un satellite reçoit autant de chaleur qu’il en cède. Sa température…",
+      "opts": [
+        "varie à chaque seconde",
+        "monte sans fin",
+        "tombe à zéro",
+        "reste constante"
+      ],
+      "ok": 3,
+      "why": "Un équilibre thermique signifie une température stable.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "Une surface à forte émissivité…",
+      "opts": [
+        "n’absorbe pas la lumière du Soleil",
+        "ne peut pas être peinte",
+        "cède bien la chaleur",
+        "est toujours noire"
+      ],
+      "ok": 2,
+      "why": "L’émissivité décrit sa capacité à rayonner.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "Une batterie s’échauffe de 8 °C en vol, part de 30 °C et a une limite de 60 °C. Quelle marge reste-t-il ?",
+      "opts": [
+        "52 °C",
+        "8 °C",
+        "30 °C",
+        "22 °C"
+      ],
+      "ok": 3,
+      "why": "60 − 38 = 22.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "Qu’est-ce qui décide si une revue de conception préliminaire est réussie ?",
+      "opts": [
+        "Toutes les pièces ont été achetées",
+        "Le rapport compte 100 pages",
+        "Le concept respecte ses exigences avec une marge",
+        "Personne n’a posé de question"
+      ],
+      "ok": 2,
+      "why": "Les détails viennent plus tard.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "Quelles marges méritent le plus de temps lors d’une revue ?",
+      "opts": [
+        "Les plus minces",
+        "Celles dont les chiffres sont ronds",
+        "Toutes autant",
+        "Les plus grandes"
+      ],
+      "ok": 0,
+      "why": "C’est là que la conception risque le plus d’échouer.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "Une extrémité d’aile se relève de 10 cm lors d’une ressource brutale, et la marge de sécurité est de 0.3. Qu’en concluez-vous ?",
+      "opts": [
+        "L’aile est sur le point de casser",
+        "L’aile plie mais tient",
+        "La charge n’a pas été appliquée",
+        "Le longeron est en acier"
+      ],
+      "ok": 1,
+      "why": "Plier et casser sont deux questions différentes.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "Un satellite passe de 18 °C à 1 °C à chaque ombre. Sa batterie doit rester au-dessus de 0 °C. Que faire ?",
+      "opts": [
+        "Retirer la batterie",
+        "Ajouter un chauffage et une isolation",
+        "Le lancer en été",
+        "Ne rien faire, car 1 est au-dessus de 0"
+      ],
+      "ok": 1,
+      "why": "L’estimation est grossière, et un degré n’est pas une marge.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "On donne à un tube un diamètre un peu plus grand, à paroi égale. Que devient sa résistance à la flexion ?",
+      "opts": [
+        "Cela double la masse",
+        "Elle augmente, pour peu de masse en plus",
+        "Il ne change pas",
+        "Elle diminue"
+      ],
+      "ok": 1,
+      "why": "C’est la matière loin de l’axe qui travaille le plus.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "Pour les pièces de vol métalliques elles-mêmes essayées, la norme de la NASA demande un coefficient à la rupture de…",
+      "opts": [
+        "4.0",
+        "1.0",
+        "1.4",
+        "10"
+      ],
+      "ok": 2,
+      "why": "La NASA-STD-5001B indique 1.4 pour la résistance à la rupture.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure et chaleur",
+      "q": "On vous interroge en revue sur un nombre que vous ne savez pas expliquer. Quelle est la meilleure réponse ?",
+      "opts": [
+        "« C’est ce que dit l’ordinateur. »",
+        "« Ce n’est pas important. »",
+        "« Posez une autre question, s’il vous plaît. »",
+        "« Je ne sais pas encore. Je le saurai d’ici vendredi. »"
+      ],
+      "ok": 3,
+      "why": "Un point ouvert avec une date vaut mieux qu’une supposition.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Première question pour une structure",
+      "b": "Quel est le moment le plus dur ?"
+    },
+    {
+      "f": "Facteur de charge",
+      "b": "La charge exprimée en multiple du poids."
+    },
+    {
+      "f": "Moment au milieu d’une aile",
+      "b": "(n W/2) × 4/(3π) × demi-envergure, pour une portance elliptique."
+    },
+    {
+      "f": "Contrainte de flexion",
+      "b": "σ = M c/I."
+    },
+    {
+      "f": "Marge de sécurité",
+      "b": "σallow/(FS × σ) − 1. Pas en dessous de zéro."
+    },
+    {
+      "f": "Coefficient de sécurité pour les avions",
+      "b": "1.5 sur la résistance à la rupture."
+    },
+    {
+      "f": "Coefficients de la NASA pour les pièces de vol métalliques essayées",
+      "b": "1.25 à la limite d’élasticité et 1.4 à la rupture."
+    },
+    {
+      "f": "Équerre mince",
+      "b": "Épaisseur moitié, contrainte quadruple."
+    },
+    {
+      "f": "Valeur de crête des vibrations",
+      "b": "Trois fois la valeur efficace."
+    },
+    {
+      "f": "Fréquence propre",
+      "b": "Secouée à ce rythme, une pièce oscille le plus fort."
+    },
+    {
+      "f": "Chaleur dans l’espace",
+      "b": "Ne s’échappe que par rayonnement."
+    },
+    {
+      "f": "Température stable",
+      "b": "Chaleur reçue = chaleur cédée : T = (Q/(ε σSB A))^(1/4)."
+    },
+    {
+      "f": "Émissivité et absorptivité",
+      "b": "La capacité d’une surface à céder de la chaleur, et la part de lumière solaire qu’elle absorbe."
+    },
+    {
+      "f": "Pièce la plus sensible",
+      "b": "Souvent la batterie."
+    },
+    {
+      "f": "Chaleur dans une batterie",
+      "b": "Courant² × résistance."
+    },
+    {
+      "f": "Page des marges",
+      "b": "Besoin, valeur et marge pour chaque exigence principale."
+    },
+    {
+      "f": "Revue de conception préliminaire",
+      "b": "Ce concept peut-il respecter ses exigences avec une marge ?"
+    },
+    {
+      "f": "Marges les plus minces",
+      "b": "Nommez-en deux, et apportez un plan pour chacune."
+    },
+    {
+      "f": "« Continuer, sous conditions »",
+      "b": "Un résultat normal de revue. Chaque condition reçoit un responsable et une date."
+    },
+    {
+      "f": "Une aile qui plie",
+      "b": "N’est pas une aile qui casse. Vérifiez la contrainte."
+    }
+  ]
+}

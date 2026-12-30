@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "¿Qué pregunta la verificación?",
+      "opts": [
+        "¿Fue más barato de lo previsto?",
+        "¿Quién lo venderá?",
+        "¿Se construyó el producto según sus requisitos?",
+        "¿Les gusta su color a los usuarios?"
+      ],
+      "ok": 2,
+      "why": "Si es el producto correcto es la pregunta de la validación.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "¿Qué pregunta la validación?",
+      "opts": [
+        "¿Hace lo que necesitan los usuarios?",
+        "¿Pesa lo que dice el plan?",
+        "¿Están apretados todos los tornillos?",
+        "¿Es lo bastante largo el informe?"
+      ],
+      "ok": 0,
+      "why": "Un producto puede cumplir todos los requisitos y aun así no cubrir la necesidad.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "¿Cuándo hay que escribir el criterio de aprobación de un ensayo?",
+      "opts": [
+        "Después del ensayo",
+        "Antes del ensayo",
+        "Solo si el ensayo falla",
+        "En la revisión final"
+      ],
+      "ok": 1,
+      "why": "Más tarde, el resultado te tienta a moverlo.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "Cinco mediciones son 8, 9, 10, 11 y 12. Su media es…",
+      "opts": [
+        "11",
+        "50",
+        "10",
+        "9"
+      ],
+      "ok": 2,
+      "why": "50/5 = 10.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "Tres mediciones son 4, 6 y 8. Su desviación estándar muestral es…",
+      "opts": [
+        "1.6",
+        "4",
+        "6",
+        "2"
+      ],
+      "ok": 3,
+      "why": "√((4 + 0 + 4)/2) = 2.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "Se hacen cuatro veces más mediciones, con la misma dispersión. El rango para la media verdadera se hace aproximadamente…",
+      "opts": [
+        "cuatro veces más ancho",
+        "la mitad de ancho",
+        "el doble de ancho",
+        "no más estrecho"
+      ],
+      "ok": 1,
+      "why": "El ancho va como 1/√n.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "Un límite es de 40 minutos como mínimo. Un ensayo da 41 ± 2 minutos. ¿Cuál es el veredicto?",
+      "opts": [
+        "Demostrado, porque 41 es más que 40",
+        "Abierto: el rango baja de 40",
+        "Hay que borrar el ensayo",
+        "Refutado, porque 39 es menos que 40"
+      ],
+      "ok": 1,
+      "why": "El valor verdadero podría bajar hasta 39.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "Un límite es de 5.0 kg como máximo. Un ensayo da 4.4 ± 0.1 kg. ¿Cuál es el veredicto?",
+      "opts": [
+        "Refutado",
+        "Demostrado",
+        "Imposible saberlo",
+        "Abierto"
+      ],
+      "ok": 1,
+      "why": "Incluso el extremo superior, 4.5 kg, está por debajo del límite.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "Un cierre se abre en 20 de 20 intentos. ¿Qué puedes decir con una confianza del 95 %?",
+      "opts": [
+        "Funciona en al menos el 86 % de los casos",
+        "Funciona en el 100 % de los casos",
+        "Nada en absoluto",
+        "Funciona en exactamente el 95 % de los casos"
+      ],
+      "ok": 0,
+      "why": "0.05^(1/20) = 0.861.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "Un valor a tiene un error del 3 %, y b un error independiente del 4 %. El error de a/b es de aproximadamente…",
+      "opts": [
+        "5 %",
+        "12 %",
+        "7 %",
+        "1 %"
+      ],
+      "ok": 0,
+      "why": "√(3² + 4²) = 5.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "¿Qué manera de comprobar es mejor para «cabe en el dispensador 3U»?",
+      "opts": [
+        "Inspección con una plantilla",
+        "Un vuelo al espacio",
+        "Análisis de órbitas antiguas",
+        "Una pregunta a los usuarios"
+      ],
+      "ok": 0,
+      "why": "Un tamaño se puede ver y medir directamente.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "¿Qué manera de comprobar es mejor para «permanece en órbita al menos 2 años»?",
+      "opts": [
+        "Demostración en el taller",
+        "Una báscula",
+        "Inspección",
+        "Análisis"
+      ],
+      "ok": 3,
+      "why": "No se puede ensayar en tierra.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "Un ensayo falla. ¿Qué va primero?",
+      "opts": [
+        "Culpar a la persona más joven del equipo",
+        "Parar y anotar lo que pasó",
+        "Repetirlo hasta que salga bien",
+        "Subir el límite"
+      ],
+      "ok": 1,
+      "why": "Las huellas están frescas, y las necesitarás para encontrar la causa.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "Un tornillo se afloja en un ensayo de vibración porque alguien olvidó un paso. ¿Qué tiene que cambiar?",
+      "opts": [
+        "La órbita",
+        "La declaración de misión",
+        "El nombre del ensayo",
+        "La instrucción de trabajo"
+      ],
+      "ok": 3,
+      "why": "El diseño estaba bien, pero la manera de construirlo no.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "Un modelo predijo 100 W y el ensayo muestra 108 W. ¿Cuál es el mejor uso de esta diferencia?",
+      "opts": [
+        "Informar de 100 W, porque está más cerca del plan",
+        "Repetir el modelo con más decimales",
+        "Informar de la media, 104 W",
+        "Corregir el modelo y comprobar cada resultado que se apoya en él"
+      ],
+      "ok": 3,
+      "why": "Los datos te enseñan dónde se equivocaba el modelo.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "¿Por qué es útil el veredicto «abierto»?",
+      "opts": [
+        "Dice con honestidad que los datos aún no deciden",
+        "Hace que la tabla parezca llena",
+        "Oculta un fallo",
+        "Termina el proyecto"
+      ],
+      "ok": 0,
+      "why": "También te dice qué ensayo falta aún.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "Los 13 requisitos están en la lista, y 10 están demostrados. La proporción de requisitos demostrados es…",
+      "opts": [
+        "10 %",
+        "23 %",
+        "130 %",
+        "77 %"
+      ],
+      "ok": 3,
+      "why": "10/13 = 0.769.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "Unos usuarios miran un mapa perfecto y preguntan: «¿Por dónde empezamos?». ¿Qué ha aprendido el equipo?",
+      "opts": [
+        "Que los usuarios nunca están contentos",
+        "Que el mapa está mal",
+        "Una necesidad que ningún requisito había nombrado",
+        "Que los ensayos no sirven"
+      ],
+      "ok": 2,
+      "why": "Para esto sirve la validación.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "Un requisito no se puede cumplir. ¿Cuál es una salida honesta?",
+      "opts": [
+        "Ensayar solo en días buenos",
+        "Dejar el requisito fuera de la tabla",
+        "Acordar un cambio con los usuarios, por escrito",
+        "Redondear el resultado"
+      ],
+      "ok": 2,
+      "why": "Un requisito cambiado está bien si todos lo saben.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Ensayos y pruebas",
+      "q": "Diez puntos de comprobación dan una dispersión de 6 cm, y el límite es de 7 cm. ¿Por qué aún no es una prueba?",
+      "opts": [
+        "La dispersión no se puede medir",
+        "El límite se escribió antes del ensayo",
+        "Diez puntos dicen poco sobre la dispersión verdadera",
+        "6 es mayor que 7"
+      ],
+      "ok": 2,
+      "why": "Con pocos puntos, la dispersión verdadera puede ser mucho mayor.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Verificación",
+      "b": "¿Lo construimos bien?"
+    },
+    {
+      "f": "Validación",
+      "b": "¿Construimos lo correcto?"
+    },
+    {
+      "f": "Cuatro maneras de comprobar, la más barata al final",
+      "b": "Ensayo, análisis, demostración, inspección."
+    },
+    {
+      "f": "Criterio de aprobación",
+      "b": "Escríbelo antes del ensayo."
+    },
+    {
+      "f": "Desviación estándar muestral",
+      "b": "s = √(Σ(xᵢ − x̄)²/(n − 1))."
+    },
+    {
+      "f": "Rango para la media verdadera",
+      "b": "x̄ ± t s/√n."
+    },
+    {
+      "f": "t para cinco mediciones",
+      "b": "2.78 con una confianza del 95 %."
+    },
+    {
+      "f": "Un rango la mitad de ancho",
+      "b": "Requiere cuatro veces más mediciones."
+    },
+    {
+      "f": "Tres veredictos",
+      "b": "Demostrado, refutado, abierto."
+    },
+    {
+      "f": "¿Cuándo está demostrado un límite?",
+      "b": "Cuando todo el rango queda en el lado correcto."
+    },
+    {
+      "f": "n de n intentos funcionan",
+      "b": "La tasa es de al menos 0.05^(1/n), con una confianza del 95 %."
+    },
+    {
+      "f": "40 de 40",
+      "b": "Al menos el 92.8 %, no el 100 %."
+    },
+    {
+      "f": "Errores relativos de un cociente",
+      "b": "Suma los cuadrados y saca la raíz."
+    },
+    {
+      "f": "Después de un ensayo fallido",
+      "b": "Parar, anotarlo, encontrar la causa, cambiar algo, repetir."
+    },
+    {
+      "f": "Un fallo que se va solo",
+      "b": "Vuelve solo."
+    },
+    {
+      "f": "Tabla de pruebas",
+      "b": "Una línea para cada requisito: prueba y resultado."
+    },
+    {
+      "f": "El modelo y el ensayo no coinciden",
+      "b": "Corrige el modelo y todo lo que se apoya en él."
+    },
+    {
+      "f": "Pocos datos",
+      "b": "Rango ancho. Di «abierto» y planifica un ensayo mayor."
+    },
+    {
+      "f": "Cambiar un requisito",
+      "b": "Permitido con los usuarios, por escrito."
+    },
+    {
+      "f": "Pruébalo con los usuarios",
+      "b": "Mira lo que hacen. Encuentran lo que ningún requisito nombraba."
+    }
+  ]
+}
