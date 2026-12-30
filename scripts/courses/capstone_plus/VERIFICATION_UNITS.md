@@ -277,13 +277,11 @@ Run `python3 scripts/courses/capstone_plus/checks_units.py`. It reads the publis
 | Unit 9 | 145.8 to 152.2 Wh (Example 9.1) | 152.2 | 152.2 | Pass | None |
 | Unit 9 | The model had said 200 W | 200 | 200 | Pass | None |
 | Unit 9 | 149/210 h = 42.6 minutes | 42.6 | 42.6 | Pass | None |
-| Unit 9 | a mean battery time of 40.9 to 44.3 | 40.9 | 40.9 | Pass | None |
-| Unit 9 | 40.9 to 44.3 minutes | 44.3 | 44.3 | Pass | None |
 | Unit 9 | 145.8/214 = 0.681 h | 0.681 | 0.681 | Pass | None |
-| Unit 9 | 152.2/206 = 0.739 h | 0.739 | 0.739 | Pass | None |
-| Unit 9 | mean of 40.9 to 44.3 min | 44.3 | 44.3 | Pass | None |
+| Unit 9 | 0.681 h = 40.9 min | 40.9 | 40.9 | Pass | None |
+| Unit 9 | 42.6/40 − 1 = 6.4% | 6.4 | 6.4 | Pass | None |
 | Unit 9 | Here it is −0.1 cm | −0.1 | -0.1 | Pass | None |
-| Unit 9 | The margin is 6.4% | 6.4 | 6.4 | Pass | None |
+| Unit 9 | and it is 6.4% above | 6.4 | 6.4 | Pass | None |
 | Unit 9 | instead of 17.3% | 17.3 | 17.3 | Pass | None |
 | Unit 9 | Mean 27.4% | 27.4 | 27.4 | Pass | None |
 | Unit 9 | spread 0.23, | 0.23 | 0.23 | Pass | None |
@@ -305,7 +303,7 @@ Run `python3 scripts/courses/capstone_plus/checks_units.py`. It reads the publis
 | Unit 9 | 781 s = 13.0 min | 13.0 | 13.0 | Pass | None |
 | Unit 9 | test at 5 m/s: 52% left | 52 | 52 | Pass | None |
 | Unit 9 | from 571 to 556 N | 556 | 556 | Pass | None |
-| Unit 9 | or 85% | 85 | 85 | Pass | None |
+| Unit 9 | or 77% | 77 | 77 | Pass | None |
 | Unit 9 | or 93% | 93 | 93 | Pass | None |
 | Unit 9 | 0.05^(1/10) = 0.74 | 0.74 | 0.74 | Pass | None |
 | Unit 9 | about 300 trials | 300 | 300 | Pass | None |
@@ -315,7 +313,7 @@ Run `python3 scripts/courses/capstone_plus/checks_units.py`. It reads the publis
 | Unit 10 | Growth: 0.11/4.30 = 2.6% | 2.6 | 2.6 | Pass | None |
 | Unit 10 | and 13.4% margin is left | 13.4 | 13.4 | Pass | None |
 | Unit 10 | Answer: 33 minutes | 33 | 33 | Pass | None |
-| Unit 10 | Answer: 85% | 85 | 85 | Pass | None |
+| Unit 10 | Answer: 77% | 77 | 77 | Pass | None |
 | Unit 10 | every 5.5 days | 5.5 | 5.5 | Pass | None |
 | Unit 10 | to about 14 days | 14 | 14 | Pass | None |
 | Unit 10 | (One pixel covers 2.4 cm.) | 2.4 | 2.4 | Pass | None |
@@ -356,7 +354,7 @@ Run `python3 scripts/courses/capstone_plus/checks_units.py`. It reads the publis
 | Drone workbook | Tests: Lower end | 145.8 | 145.8 | Pass | None |
 | Drone workbook | Tests: Largest likely spread (95%) | 10.24 | 10.24 | Pass | None |
 | Drone workbook | Tests: Works at least in | 0.905 | 0.905 | Pass | None |
-| Drone workbook | Proof: Coverage | 0.8462 | 0.8462 | Pass | None |
+| Drone workbook | Proof: Coverage | 0.7692 | 0.7692 | Pass | None |
 | Drone workbook | Final: Forecast after the last report (Lab F), $k | 50.14 | 50.14 | Pass | None |
 | Satellite workbook | Sizing: Time in orbit, average air | 4.354 | 4.354 | Pass | None |
 | Satellite workbook | Sizing: Time after the mission, thin air, panels turned | 3.801 | 3.801 | Pass | None |
