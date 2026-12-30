@@ -273,12 +273,12 @@ Run `python3 scripts/courses/capstone_plus/checks_units.py`. It reads the publis
 | Unit 9 | Mean 149 Wh | 149 | 149 | Pass | None |
 | Unit 9 | spread 2.55 Wh | 2.55 | 2.55 | Pass | None |
 | Unit 9 | s = √(26/4) = 2.55 Wh | 2.55 | 2.55 | Pass | None |
-| Unit 9 | lies between 145.8 and | 145.8 | 145.8 | Pass | None |
-| Unit 9 | and 152.2 Wh | 152.2 | 152.2 | Pass | None |
+| Unit 9 | true mean energy is 145.8 to | 145.8 | 145.8 | Pass | None |
+| Unit 9 | 145.8 to 152.2 Wh (Example 9.1) | 152.2 | 152.2 | Pass | None |
 | Unit 9 | The model had said 200 W | 200 | 200 | Pass | None |
 | Unit 9 | 149/210 h = 42.6 minutes | 42.6 | 42.6 | Pass | None |
-| Unit 9 | lies between 40.9 and 44.3 | 40.9 | 40.9 | Pass | None |
-| Unit 9 | 40.9 and 44.3 minutes | 44.3 | 44.3 | Pass | None |
+| Unit 9 | a mean battery time of 40.9 to 44.3 | 40.9 | 40.9 | Pass | None |
+| Unit 9 | 40.9 to 44.3 minutes | 44.3 | 44.3 | Pass | None |
 | Unit 9 | 145.8/214 = 0.681 h | 0.681 | 0.681 | Pass | None |
 | Unit 9 | 152.2/206 = 0.739 h | 0.739 | 0.739 | Pass | None |
 | Unit 9 | mean of 40.9 to 44.3 min | 44.3 | 44.3 | Pass | None |
@@ -287,8 +287,8 @@ Run `python3 scripts/courses/capstone_plus/checks_units.py`. It reads the publis
 | Unit 9 | instead of 17.3% | 17.3 | 17.3 | Pass | None |
 | Unit 9 | Mean 27.4% | 27.4 | 27.4 | Pass | None |
 | Unit 9 | spread 0.23, | 0.23 | 0.23 | Pass | None |
-| Unit 9 | lies between 27.1% | 27.1 | 27.1 | Pass | None |
-| Unit 9 | and 27.7% | 27.7 | 27.7 | Pass | None |
+| Unit 9 | true mean is 27.1% to | 27.1 | 27.1 | Pass | None |
+| Unit 9 | 27.1% to 27.7% | 27.7 | 27.7 | Pass | None |
 | Unit 9 | falls from 26.6% to 23.9% | 23.9 | 23.9 | Pass | None |
 | Unit 9 | and to 22.6% at the lower | 22.6 | 22.6 | Pass | None |
 | Unit 9 | open in at least 92.8% | 92.8 | 92.8 | Pass | None |
