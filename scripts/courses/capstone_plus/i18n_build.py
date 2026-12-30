@@ -116,6 +116,9 @@ def build(lang, en, old, src):
     head, tail = tr[:t0], tr[t1:]
     main = body[0] + glossary_dl(pairs) + body[1]
     main = re.sub(r'<!--FILM(\d+)-->', lambda m: films(lang, int(m[1]), src), main)
+    main = re.sub(r'(<li><strong>[^<]*<bdi dir="ltr">[\d.]+</bdi>\.</strong> )(Session \d+: [^<]*)', r'\1<span lang="en" dir="ltr">\2</span>', main)
+    if lang == 'ar':
+        main = main.replace('</a>, <a href=', '</a>، <a href=')
     main = re.sub(r'="assets/', '="../assets/', main)
     main = re.sub(r'(/capstone/u\d+)\.en\.json', rf'\1.{lang}.json', main)
     main = re.sub(r'(Capstone_Workbook_\w+?)\.xlsx', rf'\1_{lang}.xlsx', main)
