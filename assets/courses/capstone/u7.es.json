@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "¿Cuál es la diferencia entre un peligro y un riesgo?",
+      "opts": [
+        "Un riesgo también dice lo probable y lo grave que es el daño",
+        "No hay diferencia",
+        "Un peligro siempre es peor que un riesgo",
+        "Un riesgo solo ocurre en el espacio"
+      ],
+      "ok": 0,
+      "why": "Una hélice afilada es un peligro. Lo probable que es que corte a alguien la convierte en un riesgo.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "¿Cuál es la protección más fuerte?",
+      "opts": [
+        "Un curso de formación",
+        "Un cartel de aviso",
+        "Eliminar el peligro",
+        "Una nota en el manual"
+      ],
+      "ok": 2,
+      "why": "Lo que no está no puede hacer daño a nadie.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "¿Por qué una norma para las personas es la protección más débil?",
+      "opts": [
+        "Las normas cuestan demasiado dinero",
+        "Las normas se escriben con tinta",
+        "La gente se cansa y olvida",
+        "La gente siempre incumple las normas"
+      ],
+      "ok": 2,
+      "why": "Una protección que funciona sola no depende de la atención.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "Un peligro tiene probabilidad 4 y consecuencia 3. Su puntuación es…",
+      "opts": [
+        "12",
+        "43",
+        "7",
+        "1"
+      ],
+      "ok": 0,
+      "why": "4 × 3 = 12.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "Un dron a 16 m/s espera 5 s después de perder su enlace antes de girar. ¿Cuánto vuela en línea recta?",
+      "opts": [
+        "21 m",
+        "160 m",
+        "3 m",
+        "80 m"
+      ],
+      "ok": 3,
+      "why": "16 × 5 = 80.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "Un dron se inclina más en un giro a la misma velocidad. Su radio de giro…",
+      "opts": [
+        "se hace infinito",
+        "se hace menor",
+        "se hace mayor",
+        "sigue igual"
+      ],
+      "ok": 1,
+      "why": "R = V²/(g tan φ), y tan φ crece con el alabeo.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "Un dron vuela el doble de rápido con el mismo alabeo. Su radio de giro pasa a ser…",
+      "opts": [
+        "igual",
+        "2 veces mayor",
+        "la mitad",
+        "4 veces mayor"
+      ],
+      "ok": 3,
+      "why": "El radio va con el cuadrado de la velocidad.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "¿Qué debe haber junto a cada norma en una tabla de normas?",
+      "opts": [
+        "Su fuente y el día en que la leíste",
+        "Una foto del dron",
+        "El importe de la multa",
+        "El nombre de tu abogado favorito"
+      ],
+      "ok": 0,
+      "why": "Así otros pueden comprobar si sigue siendo cierta.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "Según las normas de EE. UU., un dron que se debe registrar también tiene que…",
+      "opts": [
+        "estar pintado de naranja",
+        "llevar un paracaídas",
+        "tener dos pilotos",
+        "emitir Remote ID, con pocas excepciones"
+      ],
+      "ok": 3,
+      "why": "Difunde su identidad y su posición.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "Un equipo de EE. UU. construye un satélite privado que toma imágenes de la Tierra. Además de la licencia de radio, debe preguntar por…",
+      "opts": [
+        "un pasaporte para el satélite",
+        "una licencia de pesca",
+        "una licencia de teledetección",
+        "un permiso de obra para el espacio"
+      ],
+      "ok": 2,
+      "why": "La NOAA concede licencias a los sistemas privados que pueden fotografiar la superficie de la Tierra.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "¿Cuánto tiempo después de su misión puede permanecer en órbita baja un satélite nuevo con licencia de EE. UU.?",
+      "opts": [
+        "5 años",
+        "50 años",
+        "todo el que quiera",
+        "25 meses"
+      ],
+      "ok": 0,
+      "why": "La FCC fijó este límite para órbitas por debajo de 2 000 km.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "Una caja sin huecos que da vueltas tiene una superficie de 0.40 m². De media presenta al flujo…",
+      "opts": [
+        "0.20 m²",
+        "0.10 m²",
+        "0.40 m²",
+        "0.04 m²"
+      ],
+      "ok": 1,
+      "why": "Una cuarta parte de su superficie.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "Un satélite falla justo después del lanzamiento. ¿Por qué merece este caso su propia comprobación?",
+      "opts": [
+        "Usa más potencia",
+        "Se vuelve invisible",
+        "Vuela más rápido de lo previsto",
+        "No puede girar ni abrir nada para descender antes"
+      ],
+      "ok": 3,
+      "why": "Un plan que necesita un satélite que funcione no ayuda a uno muerto.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "¿Cuál de estos es un diseño a prueba de fallos (fail-safe)?",
+      "opts": [
+        "Una válvula con una etiqueta de repuesto",
+        "Una válvula que se cierra cuando se va la corriente",
+        "Una válvula con una palanca más larga",
+        "Una válvula pintada de rojo"
+      ],
+      "ok": 1,
+      "why": "El propio fallo lleva al estado seguro.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "Un cartel avisa de una hélice que gira. ¿Qué número de la puntuación de riesgo puede cambiar?",
+      "opts": [
+        "Ninguno, nunca",
+        "Los dos, hasta cero",
+        "La consecuencia",
+        "La probabilidad"
+      ],
+      "ok": 3,
+      "why": "Un corte es igual de profundo con un cartel al lado.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "Tus gestores te presionan para volar aunque tu límite escrito dice que no. ¿Qué haces?",
+      "opts": [
+        "No volar, decir por qué y ofrecer otra manera de ayudar",
+        "Dejar que decida la persona más joven del equipo",
+        "Cambiar primero el límite en el documento",
+        "Volar, pero no decírselo a nadie"
+      ],
+      "ok": 0,
+      "why": "Los límites se escriben en días tranquilos para días como este.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "¿Qué va primero en el código ético de los ingenieros aeroespaciales de la AIAA?",
+      "opts": [
+        "El peso del vehículo",
+        "La seguridad, la salud y el bienestar del público",
+        "El beneficio de la empresa",
+        "La fecha de lanzamiento"
+      ],
+      "ok": 1,
+      "why": "Todo lo demás viene después.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "Un ensayo falló una vez de 20, y nadie sabe por qué. ¿Cuál es el siguiente paso honesto?",
+      "opts": [
+        "Dejarlo para el próximo equipo",
+        "Informar de ello y buscar la causa",
+        "Repetirlo hasta que funcione y parar",
+        "Contar solo los 19 intentos buenos"
+      ],
+      "ok": 1,
+      "why": "Un fallo sin explicar puede ser el primero de muchos.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "Una distancia de planificación de 300 m protege un límite de 100 m alrededor de los nidos. ¿Por qué los 200 m extra?",
+      "opts": [
+        "Hace el mapa más grande",
+        "La cámara necesita un zum",
+        "El dron podría desviarse antes de dar la vuelta",
+        "Las aves no saben contar"
+      ],
+      "ok": 2,
+      "why": "El límite debe cumplirse incluso después de un fallo.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Seguridad, normas y responsabilidad",
+      "q": "¿Qué pregunta pone a prueba una decisión que afecta a otros?",
+      "opts": [
+        "¿Se enterará alguien?",
+        "¿Es la más rápida?",
+        "¿La explicaría abiertamente a las personas a quienes afecta?",
+        "¿Es la más barata?"
+      ],
+      "ok": 2,
+      "why": "Si la respuesta es no, piénsalo otra vez.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Peligro y riesgo",
+      "b": "Un peligro puede causar daño. Un riesgo dice lo probable y lo grave que es."
+    },
+    {
+      "f": "Orden de las protecciones",
+      "b": "Eliminar, alejar, proteger con la máquina y luego confiar en las personas."
+    },
+    {
+      "f": "Puntuación de riesgo",
+      "b": "Probabilidad × consecuencia, cada una de 1 a 5."
+    },
+    {
+      "f": "Cuándo debe bajar una puntuación",
+      "b": "En nuestro curso, a partir de 10."
+    },
+    {
+      "f": "Hasta dónde se desvía un dron",
+      "b": "Velocidad × tiempo de espera + radio de giro, más la deriva con el viento."
+    },
+    {
+      "f": "Radio de giro",
+      "b": "V²/(g tan φ)."
+    },
+    {
+      "f": "Distancia de planificación",
+      "b": "El límite más lo más lejos que puede llevarte un fallo."
+    },
+    {
+      "f": "Remote ID",
+      "b": "La identidad y la posición de un dron, enviadas por radio."
+    },
+    {
+      "f": "Volar sobre personas",
+      "b": "En Estados Unidos no se permite sobre personas ajenas al vuelo, salvo en condiciones especiales."
+    },
+    {
+      "f": "Dos licencias de EE. UU. para un satélite privado con cámara",
+      "b": "Radio (FCC) e imágenes de la Tierra (NOAA)."
+    },
+    {
+      "f": "Norma de los 5 años",
+      "b": "Por debajo de 2 000 km, un satélite debe dejar la órbita en los 5 años siguientes a su misión."
+    },
+    {
+      "f": "Área media de una caja que da vueltas",
+      "b": "La cuarta parte de su superficie."
+    },
+    {
+      "f": "Muerto al llegar",
+      "b": "Comprueba cuánto permanece arriba un satélite si nunca funciona."
+    },
+    {
+      "f": "A prueba de fallos (fail-safe)",
+      "b": "Un fallo lleva a un estado seguro."
+    },
+    {
+      "f": "Una fecha junto a una norma",
+      "b": "Muestra cuándo la leíste. Las normas cambian."
+    },
+    {
+      "f": "Consejos voluntarios sobre privacidad y drones",
+      "b": "Avisar a la gente, recoger solo lo necesario, guardarlo de forma segura."
+    },
+    {
+      "f": "Primer deber de un ingeniero",
+      "b": "La seguridad, la salud y el bienestar del público."
+    },
+    {
+      "f": "¿Quién soporta el peligro?",
+      "b": "Muchas veces no la persona que recibe el beneficio."
+    },
+    {
+      "f": "Un caso difícil en media página",
+      "b": "Hechos, opciones, quién soporta el peligro, decisión, a quién avisas."
+    },
+    {
+      "f": "Un fallo de ensayo sin explicar",
+      "b": "Informa de ello y encuentra la causa."
+    }
+  ]
+}
