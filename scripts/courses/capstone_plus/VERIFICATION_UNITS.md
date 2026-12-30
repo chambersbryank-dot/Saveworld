@@ -271,14 +271,19 @@ Run `python3 scripts/courses/capstone_plus/checks_units.py`. It reads the publis
 | Unit 8 | 26.6% to 18.1% | 18.1 | 18.1 | Pass | None |
 | Unit 8 | Answer: $2.2k | 2.2 | 2.2 | Pass | None |
 | Unit 9 | Mean 149 Wh | 149 | 149 | Pass | None |
-| Unit 9 | spread 2.5 Wh | 2.5 | 2.5 | Pass | None |
+| Unit 9 | spread 2.55 Wh | 2.55 | 2.55 | Pass | None |
+| Unit 9 | s = √(26/4) = 2.55 Wh | 2.55 | 2.55 | Pass | None |
 | Unit 9 | lies between 145.8 and | 145.8 | 145.8 | Pass | None |
 | Unit 9 | and 152.2 Wh | 152.2 | 152.2 | Pass | None |
 | Unit 9 | The model had said 200 W | 200 | 200 | Pass | None |
 | Unit 9 | 149/210 h = 42.6 minutes | 42.6 | 42.6 | Pass | None |
-| Unit 9 | a range of 41.4 to | 41.4 | 41.4 | Pass | None |
-| Unit 9 | to 43.8 minutes | 43.8 | 43.8 | Pass | None |
-| Unit 9 | a margin of 6.4% | 6.4 | 6.4 | Pass | None |
+| Unit 9 | lies between 40.9 and 44.3 | 40.9 | 40.9 | Pass | None |
+| Unit 9 | 40.9 and 44.3 minutes | 44.3 | 44.3 | Pass | None |
+| Unit 9 | 145.8/214 = 0.681 h | 0.681 | 0.681 | Pass | None |
+| Unit 9 | 152.2/206 = 0.739 h | 0.739 | 0.739 | Pass | None |
+| Unit 9 | mean of 40.9 to 44.3 min | 44.3 | 44.3 | Pass | None |
+| Unit 9 | Here it is −0.1 cm | −0.1 | -0.1 | Pass | None |
+| Unit 9 | The margin is 6.4% | 6.4 | 6.4 | Pass | None |
 | Unit 9 | instead of 17.3% | 17.3 | 17.3 | Pass | None |
 | Unit 9 | Mean 27.4% | 27.4 | 27.4 | Pass | None |
 | Unit 9 | spread 0.23, | 0.23 | 0.23 | Pass | None |
@@ -290,7 +295,7 @@ Run `python3 scripts/courses/capstone_plus/checks_units.py`. It reads the publis
 | Unit 9 | The spread is 6.2 cm | 6.2 | 6.2 | Pass | None |
 | Unit 9 | could be as large as 10.2 cm | 10.2 | 10.2 | Pass | None |
 | Unit 9 | changes of about 17 cm | 17 | 17 | Pass | None |
-| Unit 9 | changes below 28 cm | 28 | 28 | Pass | None |
+| Unit 9 | changes below about 28.4 cm | 28.4 | 28.4 | Pass | None |
 | Unit 9 | it takes 7.8 years | 7.8 | 7.8 | Pass | None |
 | Unit 9 | The farthest point is then 480 m | 480 | 480 | Pass | None |
 | Unit 9 | One flight now takes 19.0 minutes | 19.0 | 19.0 | Pass | None |
@@ -305,10 +310,6 @@ Run `python3 scripts/courses/capstone_plus/checks_units.py`. It reads the publis
 | Unit 9 | 0.05^(1/10) = 0.74 | 0.74 | 0.74 | Pass | None |
 | Unit 9 | about 300 trials | 300 | 300 | Pass | None |
 | Unit 9 | 0.05^(1/30) = 90.5% | 90.5 | 90.5 | Pass | None |
-| Unit 9 | 3.2/149 = 2.1% | 2.1 | 2.1 | Pass | None |
-| Unit 9 | 4/210 = 1.9% | 1.9 | 1.9 | Pass | None |
-| Unit 9 | 1.9²) = 2.9% | 2.9 | 2.9 | Pass | None |
-| Unit 9 | or 1.2 min | 1.2 | 1.2 | Pass | None |
 | Unit 9 | about 59 times | 59 | 59 | Pass | None |
 | Unit 9 | Distance to the limit: 0.59 kg | 0.59 | 0.59 | Pass | None |
 | Unit 10 | Growth: 0.11/4.30 = 2.6% | 2.6 | 2.6 | Pass | None |
@@ -356,6 +357,7 @@ Run `python3 scripts/courses/capstone_plus/checks_units.py`. It reads the publis
 | Drone workbook | Tests: Largest likely spread (95%) | 10.24 | 10.24 | Pass | None |
 | Drone workbook | Tests: Works at least in | 0.905 | 0.905 | Pass | None |
 | Drone workbook | Proof: Coverage | 0.8462 | 0.8462 | Pass | None |
+| Drone workbook | Final: Forecast after the last report (Lab F), $k | 50.14 | 50.14 | Pass | None |
 | Satellite workbook | Sizing: Time in orbit, average air | 4.354 | 4.354 | Pass | None |
 | Satellite workbook | Sizing: Time after the mission, thin air, panels turned | 3.801 | 3.801 | Pass | None |
 | Satellite workbook | Performance: Power margin | 0.2658 | 0.2658 | Pass | None |

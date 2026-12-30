@@ -94,7 +94,7 @@ SAT = [
   ('tq', 'Cooling in one shadow, quick estimate', '=({qh}-{qc})*{te}*60/{heatc}', '°C', 'A little too much', '0'), ('tcold', 'At the end of the shadow', '={th}-{tq}*0.838', '°C', 'The quick estimate times 0.84, from a step-by-step run of the sample design', '0')]),
 ]
 MARG_S = [('Mass (S-6)', '={limit}', '={mass}', 'kg', '=({limit}-{mass})/{mass}', '0.00', '0.0%'), ('Pixel (S-2)', '={need_gsd}', '={gsd2}', 'm', '={mg}', '0.0', '0.0%'), ('Time in orbit, dense air (S-12)', '={life}', '={L2}', 'years', '={m12}', '0.0', '0.0%'), ('Time after the mission, thin air (S-10)', '={after}', '={end}', 'years', '={m10}', '0.0', '0.0%'),
-          ('Power after the mission', '={Pl}', '={Pe}', 'W', '={mp}', '0.0', '0.0%'), ('Battery use in a shadow', '={dodl}', '={dod}', '', '={dodl}-{dod}', '0%', '0%'), ('Radio link', 3, '={lm}', 'dB', '={lm}-3', '0.0', '0.0'), ('Data each day (S-5)', '={dneed}', '={dhave}', 'Mbit', '={md}', '0', '0.0%'),
+          ('Power after the mission', '={Pl}', '={Pe}', 'W', '={mp}', '0.0', '0.0%'), ('Battery use in a shadow', '={dodl}', '={dod}', '', '={dodl}-{dod}', '0%', '0%'), ('Radio link', 3, '={lm}', 'dB', '={lm}-3', '0.0', '0.0'), ('Data each day (S-5), at least', '={dneed}', '={dhave}', 'Mbit', '={md}', '0', '0.0%'),
           ('Margin of safety, bracket', 0, '={MS}', '', '={MS}', '0.00', '0.00'), ('Coldest battery temperature, before insulation', '={tmin}', '={tcold}', '°C', '={tcold}-{tmin}', '0', '0')]
 
 CONCEPT = {'drone': (('A. Fixed wing', 'C. Hybrid'), [('Flight time to spare', .30, 9, 6, 'The lift motors of C are dead weight in cruise'), ('Works from a beach', .20, 5, 9, 'A needs about 40 m of flat sand'), ('Simple to build and repair', .20, 8, 5, 'C has five motors'), ('Safe near people and birds', .20, 7, 7, 'A is quieter, C lands on a smaller spot'), ('Cost', .10, 8, 5, 'More motors, more parts')]),
@@ -143,7 +143,7 @@ def add(wb, p, at, sheet, put, row, height, grey):
         ws.conditional_formatting.add(f'B5:B{r}', FormulaRule(formula=['AND(LEFT($A5,6)="Margin",ISNUMBER(B5),B5<0)'], font=RED))
 
     ws = sheet(wb, 'Margins', 'Margins', 'One page for your preliminary design review. Everything comes from the other sheets. Red means that a limit is broken.', (44, 14, 14, 10, 14, 44))
-    row(ws, 4, ('What', 'Limit', 'We have', 'Unit', 'Margin', 'What we do about it'), head=True)
+    row(ws, 4, ('What', 'Limit or target', 'We have', 'Unit', 'Margin', 'What we do about it'), head=True)
     M = MARG_D if p is V.DRONE else MARG_S
     for r, (what, need, have, unit, mar, f1, f2) in enumerate(M, 5):
         put(ws, f'A{r}', what); put(ws, f'B{r}', fill(need) if isinstance(need, str) else need, fmt=f1); put(ws, f'C{r}', fill(have), fmt=f1); put(ws, f'D{r}', unit); put(ws, f'E{r}', fill(mar), bold=True, fmt=f2); put(ws, f'F{r}', None, edit=True)
@@ -165,10 +165,10 @@ RISKS = {'drone': [('The battery gives less than planned', 3, 4, 'Below 145 Wh')
          'satellite': [('The timer for the panels fails', 3, 5, 'One failure'), ('A license comes late', 3, 4, 'No answer in week 12'), ('Parts come late', 4, 3, 'Two weeks late'), ('The Sun is very active', 3, 4, 'Orbit falls faster than planned'), ('The pixel is larger than planned', 3, 4, 'More than 60 m'), ('The battery gets too cold', 3, 4, 'Below 5 °C'), ('The software is late', 3, 3, 'Two weeks late'), ('The radio link is weaker', 2, 4, 'Less than 3 dB'), ('The launch moves', 4, 2, 'New date'), ('A key person leaves', 2, 4, 'Any notice')]}
 TEST = {'drone': ('Energy of the battery at 5 °C, Wh', [149, 152, 147, 151, 146], 145, 'at least', 'Error of the map at check points, cm', [4, -6, 9, -3, 7, -8, 2, 5, -7, -4], 7.2, 'Drone seen at 480 m', 30),
         'satellite': ('Efficiency of the solar cells, %', [27.6, 27.2, 27.5, 27.1, 27.6], 26, 'at least', 'Error of the pointing system, 0.1° (made up)', [2, -3, 1, 4, -2, -1, 3, -4, 0, 2], 5, 'Panels opened', 40)}
-PROOF = {'drone': [('D-1', 'Two flights, whole site', 'proven'), ('D-2', '2.5 cm on a printed target', 'proven'), ('D-3', 'From D-13', 'open'), ('D-4', '41.4 to 43.8 min', 'proven'), ('D-5', '52% left after each flight at 5 m/s', 'proven'), ('D-6', 'Flight log: at most 104 m', 'proven'), ('D-7', 'Scale: 4.42 kg', 'proven'), ('D-8', '30 of 30 at 480 m', 'proven'), ('D-9', 'Came home 10 of 10', 'proven'), ('D-10', 'Closest line 310 m', 'proven'), ('D-11', 'Rehearsal: 19 hours', 'proven'), ('D-12', 'Deletion list', 'proven'), ('D-13', '6.2 cm with 10 points', 'open')],
+PROOF = {'drone': [('D-1', 'Two flights, whole site', 'proven'), ('D-2', '2.5 cm on a printed target', 'proven'), ('D-3', 'From D-13', 'open'), ('D-4', 'Mean of 40.9 to 44.3 min', 'proven'), ('D-5', '52% left after each flight at 5 m/s', 'proven'), ('D-6', 'Flight log: at most 104 m', 'proven'), ('D-7', 'Scale: 4.42 kg', 'proven'), ('D-8', '30 of 30 at 480 m', 'proven'), ('D-9', 'Came home 10 of 10', 'proven'), ('D-10', 'Closest line 310 m', 'proven'), ('D-11', 'Rehearsal: 19 hours', 'proven'), ('D-12', 'Deletion list', 'proven'), ('D-13', '6.2 cm with 10 points', 'open')],
          'satellite': [('S-1', '644 pixels on 200 ha', 'proven'), ('S-2', '56 m from 520 km', 'proven'), ('S-3', 'Test with known light', 'proven'), ('S-4', '5.5 days', 'proven'), ('S-5', '24 pictures', 'proven'), ('S-6', 'Scale: 4.41 kg', 'proven'), ('S-7', 'Gauge', 'proven'), ('S-8', '31 min', 'proven'), ('S-9', '46 min', 'proven'), ('S-10', 'Waits for the debris report', 'open'), ('S-11', '12 s', 'proven'), ('S-12', '2.2 years in dense air', 'proven'), ('S-13', '27° on average', 'proven'), ('S-14', '40 of 40', 'proven')]}
 FINAL = {'drone': [('Mass, kg', 4.35, '={mass}', 4.42, 5.0, '0.00'), ('Battery time, min', None, '={t}', 42.6, 40, '0.0'), ('One pixel, cm', 2.44, '={gsd}', 2.5, 3.0, '0.00'), ('Error of one map, cm', None, '={sig}', 6.2, 7.2, '0.0'), ('Battery left at landing, windy', None, '={leftw}', 0.52, 0.20, '0%')],
-         'satellite': [('Mass, kg', 4.30, '={mass}', 4.41, 5.0, '0.00'), ('One pixel, m', 55.6, '={gsd2}', 56, 60, '0.0'), ('Power margin after the mission', None, '={mp}', 0.239, 0, '0.0%'), ('Data each day, Mbit', 197, '={dhave}', None, '={dneed}', '0'), ('Wait for a clear picture, days', 10, '={wait}', None, 10, '0.0')]}
+         'satellite': [('Mass, kg', 4.30, '={mass}', 4.41, 5.0, '0.00'), ('One pixel, m', 55.6, '={gsd2}', 56, 60, '0.0'), ('Power margin after the mission', None, '={mp}', 0.239, 0, '0.0%'), ('Data each day, Mbit (target: at least the data to send)', 197, '={dhave}', None, '={dneed}', '0'), ('Wait for a clear picture, days', 10, '={wait}', None, 10, '0.0')]}
 
 
 def later(wb, p, names, sheet, put, row, height, grey):
@@ -253,8 +253,11 @@ def later(wb, p, names, sheet, put, row, height, grey):
     ws.conditional_formatting.add('C5:C24', FormulaRule(formula=['OR(C5="open",C5="disproven")'], font=RED))
 
     ws = sheet(wb, 'Final', 'Final', 'Unit 10. The way from the first guess to the tested value. “Now” comes from the other sheets. If you accept the changes from Unit 8, enter them there first.', (44, 14, 14, 14, 14))
-    row(ws, 4, ('What', 'First guess', 'Now', 'Tested', 'Limit'), head=True)
+    row(ws, 4, ('What', 'First guess', 'Now', 'Tested', 'Limit or target'), head=True)
     for r, (label, first, now, test, lim, fmt) in enumerate(FINAL[key], 5):
         put(ws, f'A{r}', label); put(ws, f'B{r}', first, edit=True, fmt=fmt); put(ws, f'C{r}', fill(now), fmt=fmt); put(ws, f'D{r}', test, edit=True, fmt=fmt); put(ws, f'E{r}', fill(lim), fmt=fmt)
     r = 6 + len(FINAL[key])
-    put(ws, f'A{r}', 'Requirements proven', bold=True); put(ws, f'C{r}', "='Proof'!$C$28", bold=True, fmt='0%'); put(ws, f'A{r + 1}', 'Forecast of the cost, $k', bold=True); put(ws, f'C{r + 1}', "='Plan'!$C$43", bold=True, fmt='0.0')
+    put(ws, f'A{r}', 'Requirements proven', bold=True); put(ws, f'C{r}', "='Proof'!$C$28", bold=True, fmt='0%'); put(ws, f'A{r + 1}', 'Forecast of the cost, $k', bold=True); put(ws, f'C{r + 1}', "='Plan'!$C$43", bold=True, fmt='0.0'); put(ws, f'E{r + 1}', "='Plan'!$C$17", fmt='0.0')
+    if key == 'drone':   # Lab F: the last report, planned 36, earned 35, spent 39
+        put(ws, f'A{r + 2}', 'Forecast after the last report (Lab F), $k', bold=True); put(ws, f'C{r + 2}', "='Plan'!$C$15*39/35", bold=True, fmt='0.0'); put(ws, f'E{r + 2}', "='Plan'!$C$17", fmt='0.0')
+        put(ws, f'A{r + 3}', 'The first forecast uses the report on the sheet “Plan” (week 11).')
