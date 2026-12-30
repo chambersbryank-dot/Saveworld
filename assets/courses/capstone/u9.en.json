@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "What does verification ask?",
+      "opts": [
+        "Was it cheaper than planned?",
+        "Who will sell it?",
+        "Was the product built to its requirements?",
+        "Do the users like its color?"
+      ],
+      "ok": 2,
+      "why": "Whether it is the right product is the question of validation.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "What does validation ask?",
+      "opts": [
+        "Does it do what the users need?",
+        "Does it weigh what the plan says?",
+        "Are all screws tight?",
+        "Is the report long enough?"
+      ],
+      "ok": 0,
+      "why": "A product can meet every requirement and still miss the need.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "When should the pass mark of a test be written down?",
+      "opts": [
+        "After the test",
+        "Before the test",
+        "Only if the test fails",
+        "At the final review"
+      ],
+      "ok": 1,
+      "why": "Later, the result tempts you to move it.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "Five measurements are 8, 9, 10, 11 and 12. Their mean is…",
+      "opts": [
+        "11",
+        "50",
+        "10",
+        "9"
+      ],
+      "ok": 2,
+      "why": "50/5 = 10.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "Three measurements are 4, 6 and 8. Their sample standard deviation is…",
+      "opts": [
+        "1.6",
+        "4",
+        "6",
+        "2"
+      ],
+      "ok": 3,
+      "why": "√((4 + 0 + 4)/2) = 2.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "Four times as many measurements are made, with the same spread. The range for the true mean gets about…",
+      "opts": [
+        "four times as wide",
+        "half as wide",
+        "twice as wide",
+        "no narrower"
+      ],
+      "ok": 1,
+      "why": "The width goes with 1/√n.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "A limit is 40 minutes at least. A test gives 41 ± 2 minutes. What is the verdict?",
+      "opts": [
+        "Proven, because 41 is more than 40",
+        "Open: the range reaches below 40",
+        "The test must be deleted",
+        "Disproven, because 39 is less than 40"
+      ],
+      "ok": 1,
+      "why": "The true value could be as low as 39.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "A limit is 5.0 kg at most. A test gives 4.4 ± 0.1 kg. What is the verdict?",
+      "opts": [
+        "Disproven",
+        "Proven",
+        "Impossible to say",
+        "Open"
+      ],
+      "ok": 1,
+      "why": "Even the upper end, 4.5 kg, is below the limit.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "A latch opens in 20 of 20 trials. What can you say with 95% confidence?",
+      "opts": [
+        "It works in at least 86% of cases",
+        "It works in 100% of cases",
+        "Nothing at all",
+        "It works in exactly 95% of cases"
+      ],
+      "ok": 0,
+      "why": "0.05^(1/20) = 0.861.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "A value a has an error of 3%, and b has an independent error of 4%. The error of a/b is about…",
+      "opts": [
+        "5%",
+        "12%",
+        "7%",
+        "1%"
+      ],
+      "ok": 0,
+      "why": "√(3² + 4²) = 5.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "Which way of checking is best for “fits the 3U dispenser”?",
+      "opts": [
+        "Inspection with a gauge",
+        "A flight to space",
+        "Analysis of old orbits",
+        "A question to the users"
+      ],
+      "ok": 0,
+      "why": "A size can be seen and measured directly.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "Which way of checking is best for “stays in orbit for at least 2 years”?",
+      "opts": [
+        "Demonstration in the workshop",
+        "A scale",
+        "Inspection",
+        "Analysis"
+      ],
+      "ok": 3,
+      "why": "It cannot be tested on the ground.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "A test fails. What comes first?",
+      "opts": [
+        "Blame the youngest member",
+        "Stop and write down what happened",
+        "Repeat it until it passes",
+        "Raise the limit"
+      ],
+      "ok": 1,
+      "why": "The traces are fresh, and you will need them to find the cause.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "A screw comes loose in a shaking test because someone forgot a step. What has to change?",
+      "opts": [
+        "The orbit",
+        "The mission statement",
+        "The name of the test",
+        "The work instruction"
+      ],
+      "ok": 3,
+      "why": "The design was fine, but the way of building it was not.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "A model predicted 100 W, and the test shows 108 W. What is the best use of this difference?",
+      "opts": [
+        "Report 100 W, because it is closer to the plan",
+        "Repeat the model with more decimals",
+        "Report the average, 104 W",
+        "Correct the model and check every result that rests on it"
+      ],
+      "ok": 3,
+      "why": "Data teach you where the model was wrong.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "Why is “open” a useful verdict?",
+      "opts": [
+        "It says honestly that the data do not decide yet",
+        "It makes the table look full",
+        "It hides a failure",
+        "It ends the project"
+      ],
+      "ok": 0,
+      "why": "It also tells you which test is still missing.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "All 13 requirements are listed, and 11 are proven. The share of proven requirements is…",
+      "opts": [
+        "11%",
+        "15%",
+        "118%",
+        "85%"
+      ],
+      "ok": 3,
+      "why": "11/13 = 0.846.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "Users look at a perfect map and ask, “Where should we start?” What has the team learned?",
+      "opts": [
+        "That users are never happy",
+        "That the map is wrong",
+        "A need that no requirement had named",
+        "That tests are useless"
+      ],
+      "ok": 2,
+      "why": "This is what validation is for.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "A requirement cannot be met. What is an honest way out?",
+      "opts": [
+        "Test only on good days",
+        "Leave the requirement out of the table",
+        "Agree on a change with the users, in writing",
+        "Round the result"
+      ],
+      "ok": 2,
+      "why": "A changed requirement is fine if everybody knows.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Test and Proof",
+      "q": "Ten check points give a spread of 6 cm, and the limit is 7 cm. Why is this not yet proof?",
+      "opts": [
+        "Spread cannot be measured",
+        "The limit was written before the test",
+        "Ten points say little about the true spread",
+        "6 is larger than 7"
+      ],
+      "ok": 2,
+      "why": "With few points, the true spread may be much larger.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Verification",
+      "b": "Did we build it right?"
+    },
+    {
+      "f": "Validation",
+      "b": "Did we build the right thing?"
+    },
+    {
+      "f": "Four ways to check, cheapest last",
+      "b": "Test, analysis, demonstration, inspection."
+    },
+    {
+      "f": "Pass mark",
+      "b": "Write it down before the test."
+    },
+    {
+      "f": "Sample standard deviation",
+      "b": "s = √(Σ(xᵢ − x̄)²/(n − 1))."
+    },
+    {
+      "f": "Range for the true mean",
+      "b": "x̄ ± t s/√n."
+    },
+    {
+      "f": "t for five measurements",
+      "b": "2.78 at 95% confidence."
+    },
+    {
+      "f": "Half the width of a range",
+      "b": "Takes four times as many measurements."
+    },
+    {
+      "f": "Three verdicts",
+      "b": "Proven, disproven, open."
+    },
+    {
+      "f": "When is a limit proven?",
+      "b": "When the whole range lies on the right side of it."
+    },
+    {
+      "f": "n of n trials work",
+      "b": "The rate is at least 0.05^(1/n), with 95% confidence."
+    },
+    {
+      "f": "40 of 40",
+      "b": "At least 92.8%, not 100%."
+    },
+    {
+      "f": "Relative errors of a quotient",
+      "b": "Add the squares and take the root."
+    },
+    {
+      "f": "After a failed test",
+      "b": "Stop, write it down, find the cause, change something, repeat."
+    },
+    {
+      "f": "A failure that goes away by itself",
+      "b": "Comes back by itself."
+    },
+    {
+      "f": "Proof table",
+      "b": "One line for each requirement: proof and result."
+    },
+    {
+      "f": "Model and test disagree",
+      "b": "Correct the model and everything that rests on it."
+    },
+    {
+      "f": "Few data",
+      "b": "Wide range. Say “open” and plan a larger test."
+    },
+    {
+      "f": "Changing a requirement",
+      "b": "Allowed with the users, in writing."
+    },
+    {
+      "f": "Try it with the users",
+      "b": "Watch what they do. They find what no requirement named."
+    }
+  ]
+}
