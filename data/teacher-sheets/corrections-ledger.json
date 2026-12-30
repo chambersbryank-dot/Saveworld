@@ -2314,17 +2314,17 @@
     {
      "path": "data/teacher-sheets/en/Mote_Marine_Laboratory.json",
      "edition": "English site source (v2.1 -> v2.2)",
-     "status": "fixed in this PR (pending merge and deploy)"
+     "status": "fixed: merged in PR #995 (merge e96cf2f7448280ae9ce057ae4830aa6d3a857f2e, Dec 29, 2026, 3:54 PM HST)"
     },
     {
      "path": "Mote_Marine_Laboratory.html",
      "edition": "English site page, For Teachers block",
-     "status": "fixed in this PR (pending merge and deploy)"
+     "status": "verified live Dec 29, 2026, about 3:58 PM HST: https://www.savingplanets.com/Mote_Marine_Laboratory.html#teachers shows Version 2.2 and the corrected wording; live HTML identical to main"
     },
     {
      "path": "assets/teacher-sheets/Mote_Marine_Laboratory-teacher-sheet.pdf",
      "edition": "English site PDF",
-     "status": "fixed in this PR (pending merge and deploy)"
+     "status": "verified live Dec 29, 2026, about 3:58 PM HST: live PDF sha256 2c784ea8ea64501890d3af7c79cd59fcc3bd5eb8ef129a2a84113f1343c06265 matches main; pdftotext shows the corrected wording"
     },
     {
      "path": "docs/tes/",
@@ -2343,8 +2343,8 @@
     }
    ],
    "hosts": {
-    "source": "fixed in this PR (pending merge and deploy)",
-    "site": "fixed in this PR (pending merge, deploy and live check of the English page and PDF)",
+    "source": "fixed: merged in PR #995 (merge e96cf2f7448280ae9ce057ae4830aa6d3a857f2e)",
+    "site": "verified live Dec 29, 2026, about 3:58 PM HST, after merge e96cf2f7448280ae9ce057ae4830aa6d3a857f2e and deploy: English page and PDF show v2.2 wording; no stale claims",
     "OER Commons": "not listed in TRACKER_MIRROR.md",
     "MERLOT": "not listed in TRACKER_MIRROR.md",
     "Zenodo": "not listed in TRACKER_MIRROR.md",
@@ -2354,10 +2354,10 @@
     "Tes": "not listed in TRACKER_MIRROR.md"
    },
    "review_line": "founder_review keeps {who: Founder, date: December 29, 2026}; its notes now read 'Version 2.1. No changes requested. Later corrections were checked by SI.', following the Sargassum Watch, Coral Reef Watch and Webb 2024 YR4 pattern, so the December 29, 2026 Founder review stays an accurate record of the uncorrected v2.1 sheet and does not read as a review of the corrected v2.2.",
-   "status": "open",
+   "status": "closed",
    "caught": true,
    "fixed": true,
-   "replaced": false
+   "replaced": true
   }
  ]
 }
