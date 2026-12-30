@@ -60,6 +60,20 @@ def math(x, lang):
     return WORD.sub(lambda m: m[1] + (m[2] if m[2] == 'GSD' else T.look(m[2], lang).replace(' ', '\u00a0')) + m[3], x)
 
 
+RUN = re.compile(r'(?:<bdi dir="ltr">[^<]*</bdi>|[A-Za-z0-9/²³]+|<sub>[^<]*</sub>)(?:\s*(?:<bdi dir="ltr">[^<]*</bdi>|[A-Za-z0-9/²³]+|<sub>[^<]*</sub>))*')
+
+
+def subs_whole(x):
+    """C_D0 = 0.050 between right-to-left words: the letter, its subscript and the rest are one left-to-right piece"""
+    parts = re.split(r'(<(?:script|style|template|svg|math)\b.*?</(?:script|style|template|svg|math)>|<p class="crs-eqtext".*?</p>|<span class="katex-html".*?</div>|<(?!/?bdi|/?sub)[^>]*>)', x, flags=re.S)
+
+    def one(m):
+        if '<sub>' not in m[0]:
+            return m[0]
+        return '<bdi dir="ltr">' + re.sub(r'</?bdi[^>]*>', '', m[0]) + '</bdi>'
+    return ''.join(p if i % 2 or '<sub>' not in p else RUN.sub(one, p) for i, p in enumerate(parts))
+
+
 def numbers(s, lang):
     """the last pass over the page text: isolates in ar and he, a space in thousands elsewhere (as tplus_i18n.finish)"""
     a, b = s.index('<main'), s.index('id="sources"')
@@ -70,7 +84,7 @@ def numbers(s, lang):
         x = re.sub(r'(?<=\d)</bdi>([″′])', r'\1</bdi>', x)
         x = re.sub(r'(?<=[\u0590-\u06ff]) <bdi dir="ltr">([=≈]) ', r' \1 <bdi dir="ltr">', x)
         x = re.sub(r'(?<=\d)\.</bdi>(?= \()', '</bdi>.', x)
-        return s[:a] + T.primes(T.word_sums(x, '<bdi dir="ltr">', '</bdi>', '<>'), '<bdi dir="ltr">', '</bdi>') + s[b:]
+        return s[:a] + subs_whole(T.primes(T.word_sums(x, '<bdi dir="ltr">', '</bdi>', '<>'), '<bdi dir="ltr">', '</bdi>')) + s[b:]
     parts = re.split(r'(<(?:script|style|template|p class="crs-eqtext"|svg|math)\b.*?</(?:script|style|template|p|svg|math)>|<[^>]*>)', s[a:b], flags=re.S)
     return s[:a] + ''.join(p if i % 2 else re.sub(r'(?<=\d),(?=\d{3}(?!\d))', '&nbsp;', p) for i, p in enumerate(parts)) + s[b:]
 
