@@ -115,6 +115,39 @@ class PlantedStaleValueFails(unittest.TestCase):
         finally:
             shutil.rmtree(td)
 
+    def test_planted_stale_mote_value_fails_strict_gate(self):
+        """Plant MOTE-001's old four-draw and per-mile claims and prove the strict gate fails."""
+        td = self._checkout()
+        try:
+            src = td / "data/teacher-sheets/en/Mote_Marine_Laboratory.json"
+
+            def source_flagged(output):
+                section, hit = None, False
+                for l in output.splitlines():
+                    if l.startswith("[") and "MOTE-001" in l:
+                        section = "MOTE-001"
+                    elif l.startswith("["):
+                        section = None
+                    if section == "MOTE-001" and l.strip().startswith("WRONG") and "data/teacher-sheets/en/Mote_Marine_Laboratory.json" in l:
+                        hit = True
+                return hit
+
+            before = self.run_gate(td, "--sheet", "Mote_Marine_Laboratory")
+            self.assertFalse(source_flagged(before.stdout), before.stdout[-2000:])
+
+            data = json.loads(src.read_text(encoding="utf-8"))
+            data["answers"].append([
+                "Planted stale value",
+                "The spawned set shows variation. 216,000 ÷ 350 ≈ 617 corals per mile (at least, since it is more than 216,000)."
+            ])
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Mote_Marine_Laboratory")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertTrue(source_flagged(after.stdout), after.stdout[-2000:])
+            self.assertIn("MOTE-001", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
     def test_sheet_filter_runs_one_sheet(self):
         td = self._checkout()
         try:

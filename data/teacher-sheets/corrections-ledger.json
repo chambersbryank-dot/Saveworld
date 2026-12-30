@@ -2265,6 +2265,99 @@
    "caught": true,
    "fixed": false,
    "replaced": false
+  },
+  {
+   "id": "MOTE-001",
+   "sheet": "Mote_Marine_Laboratory",
+   "title": "Four spawned draws need not show variation, and 617 corals per mile is an even-spread classroom average, not a minimum",
+   "type": "calculation",
+   "wrong_value": "Task 1 asks which set shows variation and the key says the spawned set shows variation, although four independent draws can all be identical. Task 3 treats 216,000 ÷ 350 ≈ 617 as at least 617 corals per mile, although 350 miles is approximate.",
+   "correct_value": "Any valid set of four spawned draws is accepted, mixed or all alike. Spawning can produce variation; four draws do not have to show it. The card model is simplified. Using 216,000 and 350 as simplified classroom inputs, 216,000 ÷ 350 = 617.142857… ≈ 617 corals per mile if spread evenly. That figure is an even-spread average for those rounded inputs.",
+   "derivation": {
+    "inputs": {
+     "classroom_corals": 216000,
+     "classroom_miles": 350,
+     "p_spawned_Rr": 0.5,
+     "four_draw_outcomes": 16,
+     "all_alike_outcomes": 2,
+     "extension_draws": 20,
+     "extension_p_rr": 0.25
+    },
+    "formula": "classroom_corals / classroom_miles; all_alike_outcomes / four_draw_outcomes; extension_draws * extension_p_rr",
+    "result": [
+     617.1428571428571,
+     0.125,
+     5
+    ],
+    "rounded": [
+     "617 corals per mile",
+     "12.5 percent all-alike four-draw samples",
+     "about 5 of 20"
+    ],
+    "published_wrong": "spawned set shows variation; 617 as a minimum because the count is more than 216,000",
+    "note": "Parent A is Rr and Parent B is rr, cards replaced after each draw, so each spawned offspring is Rr or rr with equal chance. P(all four alike) = 2/16 = 0.125. Clone results stay 4/4 for Parent A and 0/4 for Parent B under the practice rule. 216001/351 ≈ 615.4, so 617 is not a lower bound."
+   },
+   "wrong_patterns": [
+    "The spawned set shows variation",
+    "at least, since it is more than 216,000",
+    "Which set shows variation\\?",
+    "why spawned offspring differ"
+   ],
+   "fixed_patterns": [
+    "four draws do not have to show it",
+    "216,000 ÷ 350 = 617\\.14",
+    "simplified classroom inputs"
+   ],
+   "first_reported": "Issue #871 comment 8203733285, ChatGPT handoff to Chief of Staff, Dec 29, 2026, about 1:44 PM HST; live https://www.savingplanets.com/Mote_Marine_Laboratory.html#teachers",
+   "owner": "Chief of Staff applies; ChatGPT audit; Claude independent check",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Mote_Marine_Laboratory.json",
+     "edition": "English site source (v2.1 -> v2.2)",
+     "status": "fixed in this PR (pending merge and deploy)"
+    },
+    {
+     "path": "Mote_Marine_Laboratory.html",
+     "edition": "English site page, For Teachers block",
+     "status": "fixed in this PR (pending merge and deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Mote_Marine_Laboratory-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "fixed in this PR (pending merge and deploy)"
+    },
+    {
+     "path": "docs/tes/",
+     "edition": "Tes PDF/DOCX (en, ar, es, it, fr, he)",
+     "status": "no copy exists: no Tes edition or overlay for this sheet"
+    },
+    {
+     "path": "data/teacher-sheets/{ar,es,it,fr,he}/Mote_Marine_Laboratory.json",
+     "edition": "teacher-sheet translations",
+     "status": "no copy exists: the teacher sheet has no translation files"
+    },
+    {
+     "path": "{ar,es,it,fr,he}/Mote_Marine_Laboratory.html",
+     "edition": "translated topic pages",
+     "status": "carry no v2 teacher-sheet text; the short discussion-question teacher blocks do not include Task 1, Task 3 or the answer key, and were not changed"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in this PR (pending merge and deploy)",
+    "site": "fixed in this PR (pending merge, deploy and live check of the English page and PDF)",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "review_line": "founder_review keeps {who: Founder, date: December 29, 2026}; its notes now read 'Version 2.1. No changes requested. Later corrections were checked by SI.', following the Sargassum Watch, Coral Reef Watch and Webb 2024 YR4 pattern, so the December 29, 2026 Founder review stays an accurate record of the uncorrected v2.1 sheet and does not read as a review of the corrected v2.2.",
+   "status": "open",
+   "caught": true,
+   "fixed": true,
+   "replaced": false
   }
  ]
 }
