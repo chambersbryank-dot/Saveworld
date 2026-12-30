@@ -105,20 +105,20 @@
     [
       "Explore",
       "16",
-      "Run the card model (Task 1). Fragmenting: copy a parent card. Spawning: draw one card from each of two parents.",
-      "Pairs build 4 clone offspring and 4 spawned offspring. Evidence: labeled card sets."
+      "Run the card model (Task 1). Fragmenting: copy a parent card. Spawning: draw one card from each of two parents, write the pair, and put both cards back before the next offspring.",
+      "Pairs build 4 clone offspring and 4 spawned offspring. Accept any valid set of four draws, including four identical spawned offspring. Evidence: labeled card sets."
     ],
     [
       "Explain",
       "12",
       "Teach the words. Link the model to Mote's two methods [1][2].",
-      "Students write one sentence each on why clones match and why spawned offspring differ."
+      "Students write one sentence each on why clones match and why spawning can produce offspring that differ. If a group's four spawned draws look alike, they still explain that spawning can produce variation."
     ],
     [
       "Elaborate",
       "13",
       "Run the disease scenario (Task 2, practice rule).",
-      "Students count survivors in each set and explain the difference."
+      "Students count survivors in each set. A spawned set of four draws may or may not differ from the clone set; they explain what the model shows about clones and about possible variation."
     ],
     [
       "Evaluate",
@@ -132,7 +132,7 @@
     "Read source [1] once."
   ],
   "short": "For a 30-minute version, do Task 1 and the exit task. To stretch to two lessons, add a day researching coral spawning timing [2] and designing a nursery plan that keeps genetic variety.",
-  "tasks_intro": "Mote's figures are real [1]. The gene cards and disease rule in Task 2 are a practice model, not real coral genetics.",
+  "tasks_intro": "Mote's figures are real [1]. The gene cards and disease rule in Task 2 are a simplified practice model, not real coral genetics.",
   "data_table": {
     "head": [
       "Fact",
@@ -173,8 +173,8 @@
       [
         "Parent A has cards R and r for a made-up disease-resistance trait. Parent B has r and r.",
         "Fragmenting: make 4 offspring from Parent A by copying its two cards exactly. Write their cards.",
-        "Spawning: make 4 offspring by drawing one card from Parent A and one from Parent B each time. Write their cards.",
-        "Which set shows variation? Which set is identical to its parent?"
+        "Spawning: make 4 offspring. For each offspring, draw one card at random from Parent A and one from Parent B, write the pair, then put both cards back before the next offspring. Write all four pairs.",
+        "The clone set is identical to its parent. Can spawning produce more than one kind of offspring? Did your four draws actually show more than one kind? A set of four draws may be mixed or all alike; both are valid. Compare with another group."
       ]
     ],
     [
@@ -189,7 +189,7 @@
     [
       "Task 3: scale",
       [
-        "Using more than 216,000 corals and about 350 miles of reef, about how many corals per mile is that if spread evenly? Round to the nearest whole number.",
+        "Using 216,000 and 350 as simplified classroom inputs, about how many corals per mile is that if spread evenly? Round to the nearest whole number.",
         "Why is \"spread evenly\" an unrealistic assumption?"
       ]
     ],
@@ -203,7 +203,7 @@
   "answers": [
     [
       "Task 1",
-      "Clones: all 4 are Rr, identical to Parent A. Spawned: each is Rr or rr (for example Rr, rr, Rr, rr; results vary by draw). The spawned set shows variation; the clone set is identical to its parent."
+      "Clones: all 4 are Rr, identical to Parent A. Spawned: each offspring is Rr or rr, because Parent B always gives r and Parent A gives R or r. A set of four draws may show both kinds or only one kind (for example Rr, rr, Rr, rr, or four identical pairs). Both outcomes are valid. Spawning can produce variation; four draws do not have to show it. The card model is simplified: real coral resilience is not a single R/r trait. The clone set is identical to its parent."
     ],
     [
       "Task 2",
@@ -211,11 +211,11 @@
     ],
     [
       "Task 3",
-      "216,000 ÷ 350 ≈ 617 corals per mile (at least, since it is more than 216,000). Corals are planted at chosen restoration sites, not evenly along the whole reef."
+      "216,000 ÷ 350 = 617.14, which rounds to about 617 corals per mile. The inputs 216,000 and 350 are simplified classroom numbers taken from Mote's figures of more than 216,000 restored corals and about 350 miles of reef. The result is an even-spread average for those rounded inputs. Corals are planted at chosen restoration sites, not evenly along the whole reef."
     ],
     [
       "Exit task (strong answer)",
-      "A restoration lab needs both. Fragmenting makes many corals quickly, but they are clones [1][2]. Spawning makes offspring with genetic variation, which helps a population survive threats like SCTLD [1]. In my model, all clones of one parent died together, but some spawned offspring survived. Mote has restored more than 216,000 corals, and in 2020 restored mountainous star corals spawned [1]."
+      "A restoration lab needs both. Fragmenting makes many corals quickly, but they are clones [1][2]. Spawning can produce offspring with genetic variation, which helps a population survive threats like SCTLD [1]. In my model, clones of one parent all had the same cards. Spawned offspring can differ, so some might survive a disease that kills a clone, although four draws may all look alike. Accept a mixed sample or an all-alike sample. Mote has restored more than 216,000 corals, and in 2020 restored mountainous star corals spawned [1]."
     ]
   ],
   "support": [
@@ -225,7 +225,7 @@
     ],
     [
       "Ready for more challenge",
-      "Make Parent B Rr too. Predict what share of spawned offspring would be rr over many draws, then test with 20 draws (links to 6.SP.B.5, summarizing data)."
+      "Make Parent B Rr too. Predict what share of spawned offspring would be rr over many draws, then test with 20 draws. About 5 of 20 is expected, not guaranteed (links to 6.SP.B.5, summarizing data)."
     ],
     [
       "Multilingual learners",
@@ -246,7 +246,7 @@
     "rows": [
       [
         "Model",
-        "Both sets correct and labeled identical or varied.",
+        "Both sets follow the model. The clone set is labeled identical to its parent. The spawned set is a valid set of four draws, mixed or all alike, and the student notes that spawning can produce variation.",
         "One set correct.",
         "Sets incorrect."
       ],
@@ -334,7 +334,7 @@
     ]
   ],
   "further": "For teachers: the NOAA Corals tutorial [2] has short, clear pages on coral biology for background reading.",
-  "version": "2.1",
+  "version": "2.2",
   "sources_checked": "December 6, 2026",
   "plan_minutes": 60,
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -362,5 +362,5 @@
       "notes": "No changes requested."
     }
   },
-  "released_pdf_sha256": "d02f10ed816a390ae787e10a4e49bb6aa2a52f12e21f358a4b6227640c926b27"
+  "released_pdf_sha256": "097359447935e752eae81dd304db98017f9dc8fdd8f45d899b64d45b55157d18"
 }
