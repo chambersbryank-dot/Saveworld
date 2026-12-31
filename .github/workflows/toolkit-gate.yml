@@ -1,0 +1,22 @@
+name: Toolkit gate
+# Blocking check on every pull request for the four shared toolkit panels (TOOLKIT-001): recalculates the science,
+# compares every published panel with its one source, reads the claims on each page, checks the fingerprints of all
+# reviewed texts and catches its own planted errors. It never changes a file. A changed text is recorded only after
+# a scientific reading: scripts/courses/toolkit_core/gate.py --accept NAME (see the top of that file).
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  toolkit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v7
+        with: { node-version: 20 }
+      - name: KaTeX, the version in package-lock.json
+        run: npm ci --no-audit --no-fund --ignore-scripts
+      - name: Science, pages, claims, fingerprints, planted errors
+        run: NODE_PATH="$PWD/node_modules" python3 scripts/courses/toolkit_core/gate.py
