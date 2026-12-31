@@ -90,11 +90,32 @@ FILTER_JS = ("(function(){var f=document.querySelector('.lfilter');if(!f)return;
              "[].forEach.call(f.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});"
              "[].forEach.call(document.querySelectorAll('section[data-lv]'),function(s){s.hidden=v!=='all'&&s.dataset.lv.split(' ').indexOf(v)<0});"
              "[].forEach.call(document.querySelectorAll('.ltoc li[data-lv]'),function(s){s.hidden=v!=='all'&&s.dataset.lv.split(' ').indexOf(v)<0})})})();")
+def _own_keywords(title, desc, lang):
+    """Keywords from this page's title and description. The Kids Map shell's tag must not stay."""
+    fn = getattr(_own_keywords, 'fn', None)
+    if fn is None:
+        p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'seo-keywords.py')
+        spec = importlib.util.spec_from_file_location('seo_keywords_learn', p)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        fn = _own_keywords.fn = mod.keywords_from
+    return fn(title + ' | Saving Planets', title, desc, lang)
+
 def shell(l, page, title, desc, main, extra_head='', ld_type='LearningResource', tail=''):
     s = rd(d(l) + 'Kids_Map.html'); head = s[:s.index('</head>')]; pre = '' if l == 'en' else '../'
     head = re.sub(r'<title>.*?</title>', f'<title>{esc(title)} | Saving Planets</title>', head, flags=re.S)
     head = re.sub(r'(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*"', lambda m: m.group(1) + esc(desc) + '"', head)
     head = re.sub(r'(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*"', lambda m: m.group(1) + esc(title) + ' | Saving Planets"', head)
+    kw = _own_keywords(title, desc, l)
+    if kw:
+        head = re.sub(r'<meta\b[^>]*\bname=["\']keywords["\'][^>]*>', '', head, flags=re.I)
+        head = re.sub(r'<meta\b[^>]*\bcontent=["\'][^"\']*["\'][^>]*\bname=["\']keywords["\'][^>]*>', '', head, flags=re.I)
+        tag = f'<meta name="keywords" content="{esc(kw)}">'
+        dm = re.search(r'<meta\b[^>]*\bname=["\']description["\'][^>]*>', head, re.I)
+        if dm:
+            head = head[:dm.end()] + tag + head[dm.end():]
+        else:
+            head = head.replace('</title>', '</title>' + tag, 1)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', '', head, flags=re.S)
     head = re.sub(r'\n?<link rel="alternate" hreflang="[^"]+" href="[^"]+">', '', head)
     head = head.replace('assets/og/' + l + '/Kids_Map.jpg', 'assets/og/' + l + '/' + page[:-5] + '.jpg').replace('Kids_Map.html', page)
