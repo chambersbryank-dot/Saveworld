@@ -279,35 +279,19 @@ W.META = {k: dict(v, length=v.get('length') or 'None') for k, v in W.META.items(
 W.BOOKS['up1'] = dict(W.BOOKS['up1'], authors='Moebs, W., Ling, S. J., & Sanny, J.')   # the book's own author order
 
 
+import toolkit_core as TC  # noqa: E402
+
+
 def panels():
     """three approved panels as this course's own copy (no shared toolkit file is changed). The lines that name another course's topics are
-    replaced, and so are the lines TOOLKIT-001 found without their conditions, so that this new page does not repeat them."""
+    replaced, never those of the four general panels of toolkit_core."""
     import copy
     pick = {p['id']: copy.deepcopy(p) for src, ids in ((W.P1, ('tk-units', 'tk-prop')), (W.C2, ('tk-explog',)))
             for p in src if p['id'] in ids}
 
-    def put(pid, where, i, old, new):
-        """replace one English line, which must still read as expected"""
-        box = pick[pid][where]
-        assert (box[i]['en'] if where == 'explain' else box).startswith(old), (pid, where, i)
-        if where == 'explain':
-            box[i] = SAME(new)
-        else:
-            pick[pid][where] = new
 
-    def item(pid, kind, i, j, old, new):
-        row = list(pick[pid][kind][i])
-        assert row[j]['en'] == old, (pid, kind, i, j, row[j]['en'])
-        row[j] = SAME(new); pick[pid][kind][i] = tuple(row) if isinstance(pick[pid][kind][i], tuple) else row
-    put('tk-prop', 'explain', 1, 'Examples: wind power', 'Each proportion holds only while everything else stays fixed. Wind power ∝ v³ for a fixed air density and rotor area; gravity ∝ 1/r² outside a planet of fixed mass; a pendulum’s period ∝ √L for small swings; a spring’s period ∝ √m for an ideal spring. In this course, CO₂ ∝ fuel burned, and induced drag ∝ 1/AR at a fixed lift coefficient and span efficiency: twice the aspect ratio means half the induced drag.')
-    item('tk-prop', 'practice', 0, 0, 'A pendulum is made four times longer. What happens to its period?', 'A pendulum making small swings is made four times longer. What happens to its period?')
-    item('tk-prop', 'practice', 2, 0, 'A turbine’s radius doubles. What happens to the wind power it can capture?', 'A turbine’s radius doubles in the same wind, at the same power coefficient. What happens to the wind power it can capture?')
-    item('tk-prop', 'practice', 3, 0, 'The mass on a spring is made four times larger. What happens to the period?', 'The mass on an ideal spring is made four times larger. What happens to the period?')
-    pick['tk-explog']['explain'] = [
-        SAME('eˣ and ln x undo each other. For positive numbers, logarithms turn products into sums and powers into multiples, and ln(a/b) = ln a − ln b. This course uses them for fuel burn, for doubling times and, with base 10, for decibels.'),
-        SAME('To solve for a quantity raised to a power, take the matching root of both sides: r³ = 8 gives r = 8^(1/3) = 2. To solve for an unknown power, take logarithms: 1.03ⁿ = 2 gives n = ln 2/ln 1.03 = 0.69315/0.029559 = 23.4. In base 10, 10 log₁₀ 2 = 3.01, so doubling the sound power adds about 3 dB.')]
-    item('tk-explog', 'practice', 1, 0, 'Write ln(x²√y) as a sum.', 'Write ln(x²√y) as a sum, for x > 0 and y > 0.')
-    return [pick[k] for k in ('tk-units', 'tk-prop', 'tk-explog')]
+    # the general science of tk-prop, tk-explog and tk-antideriv is the shared text, word for word; this course's own paragraph comes from toolkit_core/extras.json
+    return [TC.with_extra(pick[k], PAGE[:-5]) if k in TC.IDS else pick[k] for k in ('tk-units', 'tk-prop', 'tk-explog')]
 
 
 LONG = re.compile(r'([A-Za-zηρΔṁ]|m\u0307)_(CO₂|H₂O|H₂|fuel|pax|seats|batt|jet|saved|core|bypass|Di|D0|th|L|D|f)(?![A-Za-z0-9₀-₉])')

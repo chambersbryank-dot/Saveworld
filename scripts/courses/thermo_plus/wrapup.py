@@ -45,6 +45,7 @@ from glossary_dl import regroup  # noqa: E402
 from kx_external import externalize  # noqa: E402
 from phys1_plus.course import CFG as PHYS, FILM_META  # noqa: E402
 from phys1_plus.toolkit import PANELS as P1  # noqa: E402
+import toolkit_core as TC  # noqa: E402
 
 PAGE = 'Thermodynamics.html'
 BASE = '9a98e55dade0339baaf943cf07369047dfbb869a'   # origin/main, Dec 24 2026 06:15 HST (#851)
@@ -192,56 +193,17 @@ WORDS = {
     'a = 0.8, then T = 8 + 2 × 0.8 = 9.6': T('a = 0.8, then T = 8 + 2 × 0.8 = 9.6', 'a = 0.8, puis T = 8 + 2 × 0.8 = 9.6', 'a = 0.8, luego T = 8 + 2 × 0.8 = 9.6', 'a = 0.8، ثم T = 8 + 2 × 0.8 = 9.6', 'a = 0.8, poi T = 8 + 2 × 0.8 = 9.6', 'a = 0.8, ואז T = 8 + 2 × 0.8 = 9.6'),
     '(x − 2)(x − 3) = 0, so x = 2 or x = 3': T('(x − 2)(x − 3) = 0, so x = 2 or x = 3', '(x − 2)(x − 3) = 0, donc x = 2 ou x = 3', '(x − 2)(x − 3) = 0, así que x = 2 o x = 3', '(x − 2)(x − 3) = 0، إذن x = 2 أو x = 3', '(x − 2)(x − 3) = 0, quindi x = 2 oppure x = 3', '(x − 2)(x − 3) = 0, ולכן x = 2 או x = 3'),
     '3x = 9, so x = 3 and y = 1': T('3x = 9, so x = 3 and y = 1', '3x = 9, donc x = 3 et y = 1', '3x = 9, así que x = 3 e y = 1', '3x = 9، إذن x = 3 و y = 1', '3x = 9, quindi x = 3 e y = 1', '3x = 9, ולכן x = 3 וגם y = 1'),
-    'v(0) = 2 gives C = 2': T('v(0) = 2 gives C = 2', 'v(0) = 2 donne C = 2', 'v(0) = 2 da C = 2', 'v(0) = 2 يعطي C = 2', 'v(0) = 2 dà C = 2', 'v(0) = 2 נותן C = 2'),
-    '1/4 = (R/r)², so r/R = 2': T('1/4 = (R/r)², so r/R = 2', '1/4 = (R/r)², donc r/R = 2', '1/4 = (R/r)², así que r/R = 2', '1/4 = (R/r)²، إذن r/R = 2', '1/4 = (R/r)², quindi r/R = 2', '1/4 = (R/r)², ולכן r/R = 2'),
-    'P ∝ area ∝ r²': T('P ∝ A ∝ r²', 'P ∝ A ∝ r²', 'P ∝ A ∝ r²', 'P ∝ A ∝ r²', 'P ∝ A ∝ r²', 'P ∝ A ∝ r²'),
-    # q_water, q_metal: language-free indices, w for the water and m for the metal
-    'q_water = 100.0 × 4.184 × 2.0 = 836.8 J': 'q_w = 100.0 × 4.184 × 2.0 = 836.8 J',
-    'q_metal = −836.8 J = 25.0 × c × (24.0 − 100.0)': 'q_m = −q_w = −836.8 J = 25.0 × c × (24.0 − 100.0)',
 }
 
 
 def panels():
     """the six approved panels, with these changes for this course (everything else is word for word):
-      explog: the two lines about growth and decay in Calculus II now say what Thermodynamics uses logarithms for
-      heat: ΔT is written T₂ − T₁ in the formula and the text (worded subscripts broke in French, Arabic and Hebrew), same meaning
+      explog, heat, prop, antideriv: the shared text of toolkit_core, word for word, plus this course's own paragraph from its extras.json
       all: numbers written as on this course's pages (decimal point), and the few English words left in worked steps translated"""
     pick = {p['id']: copy.deepcopy(p) for src, ids in ((P1, ('tk-units', 'tk-prop', 'tk-quad', 'tk-antideriv')), (C2, ('tk-explog',)), (CH1, ('tk-heat',)))
             for p in src if p['id'] in ids}
-    x = pick['tk-explog']
-    x['explain'] = [
-        T('eˣ and ln x undo each other. Logarithms turn products into sums and powers into multiples, and ln(a/b) = ln a − ln b. That is how you handle terms such as ln(V₂/V₁) and ln(T₂/T₁) in this course.',
-          'eˣ et ln x se défont mutuellement. Les logarithmes changent les produits en sommes et les puissances en multiples, et ln(a/b) = ln a − ln b. C’est ainsi que l’on traite les termes comme ln(V₂/V₁) et ln(T₂/T₁) dans ce cours.',
-          'eˣ y ln x se deshacen mutuamente. Los logaritmos convierten productos en sumas y potencias en múltiplos, y ln(a/b) = ln a − ln b. Así se trabajan términos como ln(V₂/V₁) y ln(T₂/T₁) en este curso.',
-          'eˣ وln x دالتان عكسيتان. تحوّل اللوغاريتمات الضرب إلى جمع والقوى إلى مضاعفات، وتكون ln(a/b) = ln a − ln b. وبهذا تتعامل مع حدود مثل ln(V₂/V₁) وln(T₂/T₁) في هذا المقرر.',
-          'eˣ e ln x si annullano a vicenda. I logaritmi trasformano prodotti in somme e potenze in multipli, e ln(a/b) = ln a − ln b. Così si trattano termini come ln(V₂/V₁) e ln(T₂/T₁) in questo corso.',
-          'eˣ ו־ln x מבטלות זו את זו. לוגריתמים הופכים מכפלות לסכומים וחזקות לכפולות, ומתקיים ln(a/b) = ln a − ln b. כך מטפלים בקורס הזה באיברים כמו ln(V₂/V₁) ו־ln(T₂/T₁).'),
-        T('To solve for a quantity inside a logarithm, exponentiate both sides: ln y = c gives y = eᶜ. To solve for a quantity raised to a power, take the logarithm or the matching root of both sides.',
-          'Pour isoler une grandeur placée dans un logarithme, passez à l’exponentielle des deux côtés : ln y = c donne y = eᶜ. Pour isoler une grandeur élevée à une puissance, prenez le logarithme ou la racine correspondante des deux côtés.',
-          'Para despejar una cantidad dentro de un logaritmo, aplica la exponencial a ambos lados: ln y = c da y = eᶜ. Para despejar una cantidad elevada a una potencia, toma el logaritmo o la raíz correspondiente en ambos lados.',
-          'لإيجاد كمية داخل لوغاريتم، خذ الأسية للطرفين: ln y = c يعطي y = eᶜ. ولإيجاد كمية مرفوعة إلى قوة، خذ لوغاريتم الطرفين أو الجذر المناسب لهما.',
-          'Per ricavare una grandezza dentro un logaritmo, prendi l’esponenziale di entrambi i membri: ln y = c dà y = eᶜ. Per ricavare una grandezza elevata a una potenza, prendi il logaritmo o la radice corrispondente di entrambi i membri.',
-          'כדי לבודד גודל שנמצא בתוך לוגריתם, העלו את שני האגפים כחזקה של e: ‏ln y = c נותן y = eᶜ. כדי לבודד גודל שמועלה בחזקה, הפעילו על שני האגפים לוגריתם או את השורש המתאים.')]
-    h = pick['tk-heat']
-    h['tex'], h['textx'] = r'q=mc\,\Delta T,\qquad \Delta T=T_2-T_1', 'q = mcΔT, ΔT = T₂ − T₁'
-    h['read'] = ('ch2e', h['read'])
-    h['explain'] = [
-        T('The heat needed to change a temperature is q = mcΔT, with ΔT = T₂ − T₁ (final minus initial). The specific heat c of liquid water is 4.184 J/(g·°C). A positive q means the sample absorbed heat; a negative q means it released heat.',
-          'La chaleur nécessaire pour changer une température est q = mcΔT, avec ΔT = T₂ − T₁ (finale moins initiale). La chaleur massique c de l’eau liquide est 4.184 J/(g·°C). Un q positif signifie que l’échantillon a absorbé de la chaleur ; un q négatif, qu’il en a cédé.',
-          'El calor necesario para cambiar una temperatura es q = mcΔT, con ΔT = T₂ − T₁ (final menos inicial). El calor específico c del agua líquida es 4.184 J/(g·°C). Un q positivo significa que la muestra absorbió calor; uno negativo, que lo cedió.',
-          'الحرارة اللازمة لتغيير درجة الحرارة هي q = mcΔT حيث ΔT = T₂ − T₁ (النهائية ناقص الابتدائية). والحرارة النوعية c للماء السائل هي 4.184 J/(g·°C). تعني q الموجبة أن العيّنة امتصت حرارة، وتعني السالبة أنها فقدت حرارة.',
-          'Il calore necessario per cambiare una temperatura è q = mcΔT, con ΔT = T₂ − T₁ (finale meno iniziale). Il calore specifico c dell’acqua liquida è 4.184 J/(g·°C). Un q positivo significa che il campione ha assorbito calore; uno negativo, che ne ha ceduto.',
-          'החום הדרוש לשינוי טמפרטורה הוא q = mcΔT, כאשר ΔT = T₂ − T₁ (סופית פחות התחלתית). החום הסגולי c של מים נוזליים הוא 4.184 J/(g·°C). ערך q חיובי פירושו שהדגימה קלטה חום; ערך שלילי פירושו שהיא פלטה חום.'),
-        T('In an insulated cup, the heat lost by the hot object equals the heat gained by the water, so the two values of q add up to zero. Keep every ΔT as final minus initial, and solve for the unknown.',
-          'Dans un gobelet isolé, la chaleur cédée par l’objet chaud est égale à la chaleur reçue par l’eau : la somme des deux valeurs de q est donc nulle. Gardez chaque ΔT comme final moins initial, puis isolez l’inconnue.',
-          'En un vaso aislado, el calor cedido por el objeto caliente es igual al calor ganado por el agua, así que los dos valores de q suman cero. Mantén cada ΔT como final menos inicial y despeja la incógnita.',
-          'في كأس معزول، الحرارة التي يفقدها الجسم الساخن تساوي الحرارة التي يكسبها الماء، ولذلك يكون مجموع قيمتي q صفرًا. أبقِ كل ΔT على صورة النهائية ناقص الابتدائية، ثم اعزل المجهول.',
-          'In un bicchiere isolato, il calore ceduto dall’oggetto caldo è uguale al calore ricevuto dall’acqua, quindi la somma dei due valori di q è zero. Tieni ogni ΔT come finale meno iniziale e ricava l’incognita.',
-          'בכוס מבודדת, החום שהגוף החם מאבד שווה לחום שהמים קולטים, ולכן סכום שני ערכי q הוא אפס. שמרו כל ΔT כסופי פחות התחלתי, ובודדו את הנעלם.')]
-    h['mistake'] = (
-        T('Computing ΔT as T₁ − T₂, so a warming sample gets a negative q.', 'Calculer ΔT comme T₁ − T₂, si bien qu’un échantillon qui chauffe reçoit un q négatif.',
-          'Calcular ΔT como T₁ − T₂, de modo que una muestra que se calienta recibe un q negativo.', 'حساب ΔT على صورة T₁ − T₂، فتصبح q سالبة لعيّنة تسخن.',
-          'Calcolare ΔT come T₁ − T₂, così un campione che si scalda riceve un q negativo.', 'לחשב את ΔT כ־T₁ − T₂, כך שדגימה שמתחממת מקבלת q שלילי.'), h['mistake'][1])
+    pick['tk-heat']['read'] = ('ch2e', pick['tk-heat']['read'])
+    pick = {k: TC.with_extra(v, 'Thermodynamics') if k in TC.IDS else v for k, v in pick.items()}
     seen = set()
 
     def fix(v):

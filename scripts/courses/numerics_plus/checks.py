@@ -302,7 +302,7 @@ CARD = {(1, 'Machine epsilon, double precision'): (EPS, '2.22 × 10⁻¹⁶'), (
         (9, '13 km to 9 km: columns'): (col(9) / col(13), '2.09'), (9, '13 km to 9 km: work'): (col(9) * 13 / 9 / col(13), '3.01'), (9, 'GFS columns on a 9 km grid'): (col(9) / 1e6, 'About 6.3'), (10, 'Golden-section factor'): ((sqrt(5) - 1) / 2, '0.618'), (10, 'Golden-section shrink in 10 steps'): (shrink(par, 0, 3, 10), '0.0081'),
         (10, 'Rated speed of Dogwood and Cactus'): (29, '29'), (10, 'NOAA’s total capacity in August 2023'): (49, '49')}
 KXTK = {'\\text{density}': 'density = 12.50 g / 4.2 mL = 3.0 g/mL (2 significant figures)', 'y\\propto': 'y ∝ xⁿ ⇒ y₂/y₁ = (x₂/x₁)ⁿ', '\\frac{d}{dx}': 'd/dx f(g(x)) = f′(g(x)) g′(x)', '\\begin{vmatrix}': '|a b; c d| = ad − bc',
-        'v=v_0': 'v = v₀ + ∫a dt, x = x₀ + ∫v dt, ∫tⁿ dt = tⁿ⁺¹/(n + 1) + C (n ≠ −1), W = ∫Fₓ dx', '\\ln(ab)': 'ln(ab) = ln a + ln b, ln aʳ = r ln a, e^(ln x) = x'}   # toolkit formulas and the text line under each
+        '\\begin{gathered}v(t)=v_0': 'v(t) = v₀ + ∫₀ᵗ a(s) ds, x(t) = x₀ + ∫₀ᵗ v(s) ds, ∫tⁿ dt = tⁿ⁺¹/(n + 1) + C (n ≠ −1), ∫dt/t = ln|t| + C, W = ∫Fₓ dx (x₁ → x₂)', '\\begin{gathered}\\ln(ab)': 'ln(ab) = ln a + ln b, ln aʳ = r ln a (a > 0, b > 0), e^(ln x) = x (x > 0)'}   # toolkit formulas and the text line under each
 TOOLKIT = {'9.97': log(1000) / log(2), '2.976': 12.5 / 4.2, '14.037': 12.11 + .3 + 1.627, '9 m': 18 - 9, '4.905': 9.81 / 2, '1.0 J': .5 * 50 * .04, '13.86': 20 * log(2), '0.536': log(5) / 3}
 
 # ---------------------------------------------------------------- lab tables and sample calculations, every cell

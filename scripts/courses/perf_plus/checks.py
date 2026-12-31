@@ -171,7 +171,7 @@ CARD = {(1, 'Pressure exponent in the troposphere'): (g / lam / R, '5.26'), (1, 
         (7, 'Sample airliner ground roll at sea level'): (s0, '801'), (8, '10% too fast'): (21, '21%'), (8, 'Sample airliner approach speed'): (Va, '69.5'), (8, 'Sample airliner touchdown energy'): (30000 * Va ** 2 / 1e6, '145'), (9, 'Load factor at 60° bank'): (n_(60), '2'), (9, 'Load factor at 30° bank'): (n_(30), '1.155'),
         (10, 'Sample battery specific energy'): (.9, 'or 0.9'), (10, 'Raw energy gap, fuel to battery'): (43e6 / 9e5, 'About 48')}
 KXTK = {'v=27': '27 km/h × (1000 m / 1 km) × (1 h / 3600 s) = 7.5 m/s', 'y\\propto': 'y ∝ xⁿ ⇒ y₂/y₁ = (x₂/x₁)ⁿ', '\\vec A': 'A + B = (Aₓ + Bₓ, A_y + B_y), A · B = AₓBₓ + A_yB_y = AB cos θ', '\\frac{d}{dx}': 'd/dx f(g(x)) = f′(g(x)) g′(x)',
-        'v=v_0': 'v = v₀ + ∫a dt, x = x₀ + ∫v dt, ∫tⁿ dt = tⁿ⁺¹/(n + 1) + C (n ≠ −1), W = ∫Fₓ dx', '\\ln(ab)': 'ln(ab) = ln a + ln b, ln aʳ = r ln a, e^(ln x) = x'}   # toolkit formulas and the text line under each
+        '\\begin{gathered}v(t)=v_0': 'v(t) = v₀ + ∫₀ᵗ a(s) ds, x(t) = x₀ + ∫₀ᵗ v(s) ds, ∫tⁿ dt = tⁿ⁺¹/(n + 1) + C (n ≠ −1), ∫dt/t = ln|t| + C, W = ∫Fₓ dx (x₁ → x₂)', '\\begin{gathered}\\ln(ab)': 'ln(ab) = ln a + ln b, ln aʳ = r ln a (a > 0, b > 0), e^(ln x) = x (x > 0)'}   # toolkit formulas and the text line under each
 TOOLKIT = {'7.5 m/s': 27 / 3.6, '25 m/s': 90 / 3.6, '3.0 m²': 2.5 * 1.2, '28,080': 7.8 * 3600, '6.3 m': sqrt(40), '45°': degrees(acos(1 / sqrt(2))), '5.7 m/s': sqrt(32), '9 m': 18 - 9, '4.905': g / 2, '1.0 J': .5 * 50 * .04, '13.86': 20 * log(2), '0.536': log(5) / 3}
 
 # ---------------------------------------------------------------- lab tables and sample calculations, every cell

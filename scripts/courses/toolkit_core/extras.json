@@ -1,0 +1,249 @@
+{
+ "Aerodynamics_I": {
+  "tk-explog": {
+   "en": "This course uses ln(W<sub>i</sub>/W<sub>f</sub>) in the Breguet equations. To solve for a quantity raised to a power, take the matching root of both sides: p₀/p = r^3.5 gives r = (p₀/p)^(1/3.5). Fractional powers such as T^(3/2) in hover power and Re^0.2 in skin friction follow the same rules."
+  }
+ },
+ "Aerospace_Structures": {
+  "tk-explog": {
+   "en": "This course uses them to solve the Breguet range equation for fuel. To solve for a quantity raised to a power, take the matching root of both sides: t³ = 8 mm³ gives t = 8^(1/3) = 2 mm. To solve ln(m<sub>i</sub>/m<sub>f</sub>) = x, use m<sub>i</sub>/m<sub>f</sub> = e^x.",
+   "fr": "Ce cours s’en sert pour tirer le carburant de l’équation de Breguet. Pour isoler une grandeur élevée à une puissance, prenez la racine correspondante des deux côtés : t³ = 8 mm³ donne t = 8^(1/3) = 2 mm. Pour résoudre ln(m<sub>i</sub>/m<sub>f</sub>) = x, utilisez m<sub>i</sub>/m<sub>f</sub> = e^x.",
+   "es": "Este curso los usa para despejar el combustible en la ecuación de alcance de Breguet. Para despejar una magnitud elevada a una potencia, toma la raíz correspondiente en ambos lados: t³ = 8 mm³ da t = 8^(1/3) = 2 mm. Para resolver ln(m<sub>i</sub>/m<sub>f</sub>) = x, usa m<sub>i</sub>/m<sub>f</sub> = e^x.",
+   "ar": "ويستخدمها هذا المقرر لإيجاد الوقود من معادلة بريغيه للمدى. لإيجاد كمية مرفوعة إلى قوة، خذ الجذر المقابل للطرفين: <bdi dir=\"ltr\">t³ = 8 mm³</bdi> تعطي <bdi dir=\"ltr\">t = 8^(1/3) = 2 mm</bdi>. ولحل <bdi dir=\"ltr\">ln(m<sub>i</sub>/m<sub>f</sub>) = x</bdi> استخدم <bdi dir=\"ltr\">m<sub>i</sub>/m<sub>f</sub> = e^x</bdi>.",
+   "it": "Questo corso li usa per ricavare il carburante dall’equazione di autonomia di Breguet. Per ricavare una grandezza elevata a potenza, prendi la radice corrispondente di entrambi i membri: t³ = 8 mm³ dà t = 8^(1/3) = 2 mm. Per risolvere ln(m<sub>i</sub>/m<sub>f</sub>) = x, usa m<sub>i</sub>/m<sub>f</sub> = e^x.",
+   "he": "הקורס הזה משתמש בהם כדי לחלץ את הדלק ממשוואת הטווח של ברגה. כדי לחלץ גודל המועלה בחזקה, הוציאו את השורש המתאים משני האגפים: <bdi dir=\"ltr\">t³ = 8 mm³</bdi> נותן <bdi dir=\"ltr\">t = 8^(1/3) = 2 mm</bdi>. כדי לפתור <bdi dir=\"ltr\">ln(m<sub>i</sub>/m<sub>f</sub>) = x</bdi>, השתמשו ב־<bdi dir=\"ltr\">m<sub>i</sub>/m<sub>f</sub> = e^x</bdi>."
+  },
+  "tk-prop": {
+   "en": "In this course, a slender column’s elastic buckling load ∝ 1/L² only at a fixed E, I and end condition.",
+   "fr": "Dans ce cours, la charge de flambement élastique d’une colonne élancée ∝ 1/L² seulement à E, I et conditions d’extrémité fixes.",
+   "es": "En este curso, la carga de pandeo elástico de una columna esbelta ∝ 1/L² solo con E, I y condición de extremos fijos.",
+   "ar": "في هذا المقرر، حمل الانبعاج المرن للعمود النحيف ∝ <bdi dir=\"ltr\">1/L²</bdi> فقط عند ثبات E وI وتثبيت الأطراف.",
+   "it": "In questo corso, il carico critico elastico di una colonna snella ∝ 1/L² solo con E, I e vincoli alle estremità fissi.",
+   "he": "בקורס הזה, עומס הקריסה האלסטית של עמוד תמיר ∝ <bdi dir=\"ltr\">1/L²</bdi> רק כאשר E, I ותנאי הקצה קבועים."
+  },
+  "tk-antideriv": {
+   "en": "Integrating the shear along a wing, starting at its free tip, gives its bending moment. The logarithm in the Breguet range equation comes from ∫dt/t.",
+   "fr": "En intégrant l’effort tranchant le long d’une aile à partir de son extrémité libre, on obtient son moment fléchissant. Le logarithme de l’équation de Breguet vient de ∫dt/t.",
+   "es": "Al integrar el cortante a lo largo de un ala desde su extremo libre se obtiene su momento flector. El logaritmo de la ecuación de Breguet viene de ∫dt/t.",
+   "ar": "ويعطي تكامل قوة القص على امتداد الجناح بدءًا من طرفه الحر عزم الانحناء. يأتي اللوغاريتم في معادلة بريغيه من <bdi dir=\"ltr\">∫dt/t</bdi>.",
+   "it": "Integrando il taglio lungo un’ala a partire dall’estremità libera si ottiene il suo momento flettente. Il logaritmo nell’equazione di Breguet viene da ∫dt/t.",
+   "he": "אינטגרציה של כוח הגזירה לאורך כנף, החל מהקצה החופשי שלה, נותנת את מומנט הכפיפה שלה. הלוגריתם במשוואת ברגה מגיע מ־<bdi dir=\"ltr\">∫dt/t</bdi>."
+  }
+ },
+ "Aircraft_Performance": {
+  "tk-explog": {
+   "en": "This course uses ln(W<sub>i</sub>/W<sub>f</sub>) in the Breguet equations. To solve for a quantity raised to a power, take the matching root of both sides: (T/T₀)^4.26 = σ gives T/T₀ = σ^(1/4.26). To solve ln(W<sub>i</sub>/W<sub>f</sub>) = x, use W<sub>f</sub>/W<sub>i</sub> = e^(−x).",
+   "fr": "Ce cours se sert de ln(W<sub>i</sub>/W<sub>f</sub>) dans les équations de Breguet. Pour isoler une grandeur élevée à une puissance, prenez la racine correspondante des deux côtés : (T/T₀)^4.26 = σ donne T/T₀ = σ^(1/4.26). Pour résoudre ln(W<sub>i</sub>/W<sub>f</sub>) = x, utilisez W<sub>f</sub>/W<sub>i</sub> = e^(−x).",
+   "es": "Este curso usa ln(W<sub>i</sub>/W<sub>f</sub>) en las ecuaciones de Breguet. Para despejar una cantidad elevada a una potencia, toma la raíz correspondiente en ambos lados: (T/T₀)^4.26 = σ da T/T₀ = σ^(1/4.26). Para resolver ln(W<sub>i</sub>/W<sub>f</sub>) = x, usa W<sub>f</sub>/W<sub>i</sub> = e^(−x).",
+   "ar": "ويستخدم هذا المقرر <bdi dir=\"ltr\">ln(W<sub>i</sub>/W<sub>f</sub>)</bdi> في معادلات بريغيه. لإيجاد كمية مرفوعة إلى قوة، خذ الجذر المناسب للطرفين: <bdi dir=\"ltr\">(T/T₀)^4.26 = σ</bdi> يعطي <bdi dir=\"ltr\">T/T₀ = σ^(1/4.26)</bdi>. ولحل <bdi dir=\"ltr\">ln(W<sub>i</sub>/W<sub>f</sub>) = x</bdi> استخدم <bdi dir=\"ltr\">W<sub>f</sub>/W<sub>i</sub> = e^(−x)</bdi>.",
+   "it": "Questo corso usa ln(W<sub>i</sub>/W<sub>f</sub>) nelle equazioni di Breguet. Per ricavare una grandezza elevata a una potenza, prendi la radice corrispondente di entrambi i membri: (T/T₀)^4.26 = σ dà T/T₀ = σ^(1/4.26). Per risolvere ln(W<sub>i</sub>/W<sub>f</sub>) = x, usa W<sub>f</sub>/W<sub>i</sub> = e^(−x).",
+   "he": "הקורס הזה משתמש ב־<bdi dir=\"ltr\">ln(W<sub>i</sub>/W<sub>f</sub>)</bdi> במשוואות ברגה. כדי לבודד גודל שמועלה בחזקה, הוציאו משני האגפים את השורש המתאים: <bdi dir=\"ltr\">(T/T₀)^4.26 = σ</bdi> נותן <bdi dir=\"ltr\">T/T₀ = σ^(1/4.26)</bdi>. כדי לפתור <bdi dir=\"ltr\">ln(W<sub>i</sub>/W<sub>f</sub>) = x</bdi>, השתמשו ב־<bdi dir=\"ltr\">W<sub>f</sub>/W<sub>i</sub> = e^(−x)</bdi>."
+  },
+  "tk-prop": {
+   "en": "In this course, drag ∝ V² only at a fixed C<sub>D</sub>, density and wing area.",
+   "fr": "Dans ce cours, la traînée ∝ V² seulement à C<sub>D</sub>, masse volumique et surface alaire fixes.",
+   "es": "En este curso, la resistencia ∝ V² solo con C<sub>D</sub>, densidad y superficie alar fijos.",
+   "ar": "وفي هذا المقرر، السحب ∝ V² فقط عند ثبات C<sub>D</sub> والكثافة ومساحة الجناح.",
+   "it": "In questo corso, la resistenza ∝ V² solo con C<sub>D</sub>, densità e superficie alare fissi.",
+   "he": "בקורס הזה, הגרר ∝ V² רק כאשר C<sub>D</sub>, הצפיפות ושטח הכנף קבועים."
+  },
+  "tk-antideriv": {
+   "en": "The logarithm in the Breguet range equation comes from ∫dt/t.",
+   "fr": "Le logarithme de l’équation de Breguet vient de ∫dt/t.",
+   "es": "El logaritmo de la ecuación de Breguet viene de ∫dt/t.",
+   "ar": "يأتي اللوغاريتم في معادلة بريغيه من <bdi dir=\"ltr\">∫dt/t</bdi>.",
+   "it": "Il logaritmo nell’equazione di Breguet viene da ∫dt/t.",
+   "he": "הלוגריתם במשוואת ברגה מגיע מ־<bdi dir=\"ltr\">∫dt/t</bdi>."
+  }
+ },
+ "Avionics_Systems_Engineering": {
+  "tk-explog": {
+   "en": "This course uses them for reliability and, with base 10, for decibels. To solve for a quantity raised to a power, take the matching root of both sides: r³ = 8 gives r = 8^(1/3) = 2. To solve ln(R) = −x, use R = e^(−x): when x = 1, R = 1/2.718 = 0.368. In base 10, 10 log₁₀ 100 = 20, so a power ratio of 100 is 20 dB.",
+   "fr": "Ce cours les utilise en fiabilité et, en base 10, pour les décibels. Pour trouver une grandeur élevée à une puissance, prenez la racine correspondante des deux côtés : r³ = 8 donne r = 8^(1/3) = 2. Pour résoudre ln(R) = −x, utilisez R = e^(−x) : avec x = 1, R = 1/2.718 = 0.368. En base 10, 10 log₁₀ 100 = 20 : un rapport de puissance de 100 vaut donc 20 dB.",
+   "es": "Este curso los usa en la fiabilidad y, en base 10, en los decibelios. Para despejar una magnitud elevada a una potencia, toma la raíz correspondiente en ambos lados: r³ = 8 da r = 8^(1/3) = 2. Para resolver ln(R) = −x, usa R = e^(−x): con x = 1, R = 1/2.718 = 0.368. En base 10, 10 log₁₀ 100 = 20, así que una razón de potencias de 100 son 20 dB.",
+   "ar": "يستخدمها هذا المقرر في الموثوقية، وبالأساس 10 في الديسيبل. لإيجاد كمية مرفوعة إلى قوة، خذ الجذر الموافق للطرفين: <bdi dir=\"ltr\">r³ = 8</bdi> تعطي <bdi dir=\"ltr\">r = 8^(1/3) = 2</bdi>. ولحل <bdi dir=\"ltr\">ln(R) = −x</bdi> استخدم <bdi dir=\"ltr\">R = e^(−x)</bdi>: عندما <bdi dir=\"ltr\">x = 1</bdi>، <bdi dir=\"ltr\">R = 1/2.718 = 0.368</bdi>. وبالأساس 10، <bdi dir=\"ltr\">10 log₁₀ 100 = 20</bdi>، إذن نسبة قدرة 100 هي <bdi dir=\"ltr\">20 dB</bdi>.",
+   "it": "Questo corso li usa nell’affidabilità e, in base 10, nei decibel. Per ricavare una grandezza elevata a potenza, prendi la radice corrispondente di entrambi i lati: r³ = 8 dà r = 8^(1/3) = 2. Per risolvere ln(R) = −x, usa R = e^(−x): con x = 1, R = 1/2.718 = 0.368. In base 10, 10 log₁₀ 100 = 20, quindi un rapporto di potenza di 100 è 20 dB.",
+   "he": "הקורס הזה משתמש בהם באמינות, ובבסיס 10 גם בדציבלים. כדי לחלץ גודל שמועלה בחזקה, קחו את השורש המתאים משני הצדדים: <bdi dir=\"ltr\">r³ = 8</bdi> נותן <bdi dir=\"ltr\">r = 8^(1/3) = 2</bdi>. כדי לפתור <bdi dir=\"ltr\">ln(R) = −x</bdi>, השתמשו ב־<bdi dir=\"ltr\">R = e^(−x)</bdi>: כאשר <bdi dir=\"ltr\">x = 1, R = 1/2.718 = 0.368</bdi>. בבסיס <bdi dir=\"ltr\">10, 10 log₁₀ 100 = 20</bdi>, ולכן יחס הספקים של 100 הוא <bdi dir=\"ltr\">20 dB</bdi>."
+  },
+  "tk-prop": {
+   "en": "In this course, a constant accelerometer bias b, with no starting error and over a short time t, gives a position error of ½bt²: at a fixed b, ten times the time means 100 times the error. Among n parts there are n(n − 1)/2 potential two-way interfaces, which is roughly ∝ n² when n is large.",
+   "fr": "Dans ce cours, un biais constant b d’accéléromètre, sans erreur initiale et sur une courte durée t, donne une erreur de position de ½bt² : à b fixe, dix fois plus de temps donne 100 fois l’erreur. Entre n éléments, il y a n(n − 1)/2 interfaces bidirectionnelles potentielles, à peu près ∝ n² quand n est grand.",
+   "es": "En este curso, un sesgo constante b del acelerómetro, sin error inicial y durante un tiempo t corto, da un error de posición de ½bt²: con b fijo, diez veces más tiempo da 100 veces el error. Entre n partes hay n(n − 1)/2 interfaces bidireccionales potenciales, más o menos ∝ n² cuando n es grande.",
+   "ar": "في هذا المقرر، انحياز ثابت b في مقياس التسارع، من دون خطأ ابتدائي وخلال زمن قصير t، يعطي خطأ في الموقع قدره <bdi dir=\"ltr\">½bt²</bdi>: عند ثبات b تعني عشرة أمثال الزمن 100 مثل من الخطأ. وبين n من الأجزاء يوجد <bdi dir=\"ltr\">n(n − 1)/2</bdi> من الواجهات ثنائية الاتجاه المحتملة، وهو تقريبًا ∝ n² عندما تكون n كبيرة.",
+   "it": "In questo corso, un bias costante b dell’accelerometro, senza errore iniziale e per un tempo t breve, dà un errore di posizione di ½bt²: con b fisso, dieci volte il tempo dà 100 volte l’errore. Tra n parti ci sono n(n − 1)/2 interfacce bidirezionali potenziali, all’incirca ∝ n² quando n è grande.",
+   "he": "בקורס הזה, הטיה קבועה b של מד תאוצה, בלי שגיאה התחלתית ולאורך זמן קצר t, נותנת שגיאת מיקום של <bdi dir=\"ltr\">½bt²</bdi>: כאשר b קבועה, פי עשרה זמן פירושו פי 100 שגיאה. בין n חלקים יש <bdi dir=\"ltr\">n(n − 1)/2</bdi> ממשקים דו־כיווניים אפשריים, בערך ∝ n² כאשר n גדול."
+  }
+ },
+ "Fluid_Mechanics": {
+  "tk-explog": {
+   "en": "That is how the friction-factor formulas in Unit 7, which hold log₁₀, are worked out. To solve for a quantity raised to a power, take the matching root of both sides: y³ = q²/g gives y = (q²/g)^(1/3). Fractional powers such as R^(2/3) in Manning’s equation follow the same rules.",
+   "fr": "C’est ainsi que l’on traite les formules du coefficient de frottement de l’unité 7, qui contiennent log₁₀. Pour isoler une grandeur élevée à une puissance, prenez la racine correspondante des deux côtés : y³ = q²/g donne y = (q²/g)^(1/3). Les puissances fractionnaires comme R^(2/3) dans l’équation de Manning suivent les mêmes règles.",
+   "es": "Así se resuelven las fórmulas del factor de fricción de la unidad 7, que contienen log₁₀. Para despejar una cantidad elevada a una potencia, toma la raíz correspondiente en ambos lados: y³ = q²/g da y = (q²/g)^(1/3). Las potencias fraccionarias como R^(2/3) en la ecuación de Manning siguen las mismas reglas.",
+   "ar": "وبهذه الطريقة تُحسب صيغ معامل الاحتكاك في الوحدة 7 التي تحتوي على <bdi dir=\"ltr\">log₁₀</bdi>. لإيجاد كمية مرفوعة إلى قوة، خذ الجذر المناسب للطرفين: <bdi dir=\"ltr\">y³ = q²/g</bdi> يعطي <bdi dir=\"ltr\">y = (q²/g)^(1/3)</bdi>. وتتبع القوى الكسرية مثل <bdi dir=\"ltr\">R^(2/3)</bdi> في معادلة مانينغ القواعد نفسها.",
+   "it": "Così si svolgono le formule del fattore d’attrito dell’unità 7, che contengono log₁₀. Per ricavare una grandezza elevata a una potenza, prendi la radice corrispondente di entrambi i membri: y³ = q²/g dà y = (q²/g)^(1/3). Le potenze frazionarie come R^(2/3) nell’equazione di Manning seguono le stesse regole.",
+   "he": "כך מחשבים את נוסחאות מקדם החיכוך ביחידה 7, שמכילות <bdi dir=\"ltr\">log₁₀</bdi>. כדי לבודד גודל שמועלה בחזקה, הוציאו משני האגפים את השורש המתאים: <bdi dir=\"ltr\">y³ = q²/g</bdi> נותן <bdi dir=\"ltr\">y = (q²/g)^(1/3)</bdi>. חזקות שבריות כמו <bdi dir=\"ltr\">R^(2/3)</bdi> במשוואת מאנינג פועלות לפי אותם כללים."
+  }
+ },
+ "Heat_Transfer": {
+  "tk-explog": {
+   "en": "This course uses them for pipe walls, cooling times and heat exchangers. To solve for a quantity raised to a power, take the matching root of both sides: r³ = 8 gives r = 8^(1/3) = 2. To solve ln(θ₁/θ₂) = x, use θ₁/θ₂ = e^x: when x = 1, the ratio is e = 2.718.",
+   "fr": "Ce cours s’en sert pour les parois de tuyaux, les temps de refroidissement et les échangeurs de chaleur. Pour isoler une grandeur élevée à une puissance, prenez la racine correspondante des deux côtés : r³ = 8 donne r = 8^(1/3) = 2. Pour résoudre ln(θ₁/θ₂) = x, utilisez θ₁/θ₂ = e^x : quand x = 1, le rapport est e = 2.718.",
+   "es": "Este curso los usa en paredes de tuberías, tiempos de enfriamiento e intercambiadores de calor. Para despejar una magnitud elevada a una potencia, toma la raíz correspondiente en ambos lados: r³ = 8 da r = 8^(1/3) = 2. Para resolver ln(θ₁/θ₂) = x, usa θ₁/θ₂ = e^x: cuando x = 1, la razón es e = 2.718.",
+   "ar": "ويستخدمها هذا المقرر في جدران الأنابيب وأزمنة التبريد والمبادلات الحرارية. لإيجاد كمية مرفوعة إلى قوة، خذ الجذر المقابل للطرفين: <bdi dir=\"ltr\">r³ = 8</bdi> تعطي <bdi dir=\"ltr\">r = 8^(1/3) = 2</bdi>. ولحل <bdi dir=\"ltr\">ln(θ₁/θ₂) = x</bdi> استخدم <bdi dir=\"ltr\">θ₁/θ₂ = e^x</bdi>: عندما <bdi dir=\"ltr\">x = 1</bdi> تكون النسبة <bdi dir=\"ltr\">e = 2.718</bdi>.",
+   "it": "Questo corso li usa per pareti di tubi, tempi di raffreddamento e scambiatori di calore. Per ricavare una grandezza elevata a potenza, prendi la radice corrispondente di entrambi i membri: r³ = 8 dà r = 8^(1/3) = 2. Per risolvere ln(θ₁/θ₂) = x, usa θ₁/θ₂ = e^x: quando x = 1, il rapporto è e = 2.718.",
+   "he": "הקורס הזה משתמש בהם לדפנות צינורות, לזמני קירור ולמחליפי חום. כדי לחלץ גודל המועלה בחזקה, הוציאו את השורש המתאים משני האגפים: <bdi dir=\"ltr\">r³ = 8</bdi> נותן <bdi dir=\"ltr\">r = 8^(1/3) = 2</bdi>. כדי לפתור <bdi dir=\"ltr\">ln(θ₁/θ₂) = x</bdi>, השתמשו ב־<bdi dir=\"ltr\">θ₁/θ₂ = e^x</bdi>: כאשר <bdi dir=\"ltr\">x = 1</bdi>, היחס הוא <bdi dir=\"ltr\">e = 2.718</bdi>."
+  },
+  "tk-prop": {
+   "en": "In this course, steady conduction through one plane wall is q = kAΔT/L: at fixed k, A and ΔT, a wall twice as thick passes half the heat flow. A surface at absolute temperature T, in kelvins, emits the power εσAT⁴: at fixed ε and A, twice the absolute temperature means 16 times the emitted power. The net exchange, emission minus absorption, does not follow this factor.",
+   "fr": "Dans ce cours, la conduction permanente à travers une seule paroi plane est q = kAΔT/L : à k, A et ΔT fixes, une paroi deux fois plus épaisse laisse passer la moitié du flux de chaleur. Une surface à la température absolue T, en kelvins, émet la puissance εσAT⁴ : à ε et A fixes, une température absolue deux fois plus élevée donne 16 fois la puissance émise. L’échange net, émission moins absorption, ne suit pas ce facteur.",
+   "es": "En este curso, la conducción estacionaria a través de una sola pared plana es q = kAΔT/L: con k, A y ΔT fijos, una pared el doble de gruesa deja pasar la mitad del flujo de calor. Una superficie a temperatura absoluta T, en kelvin, emite la potencia εσAT⁴: con ε y A fijos, el doble de temperatura absoluta da 16 veces la potencia emitida. El intercambio neto, emisión menos absorción, no sigue este factor.",
+   "ar": "في هذا المقرر، التوصيل المستقر عبر جدار مستوٍ واحد هو <bdi dir=\"ltr\">q = kAΔT/L</bdi>: عند ثبات k وA وΔT يمرّر جدار سُمكه الضعف نصف تدفق الحرارة. والسطح الذي درجة حرارته المطلقة T، بالكلفن، تنبعث منه القدرة <bdi dir=\"ltr\">εσAT⁴</bdi>: عند ثبات ε وA يعني ضعف درجة الحرارة المطلقة 16 مثلًا من القدرة المنبعثة. أما التبادل الصافي، أي الانبعاث ناقص الامتصاص، فلا يتبع هذا العامل.",
+   "it": "In questo corso, la conduzione stazionaria attraverso una sola parete piana è q = kAΔT/L: con k, A e ΔT fissi, una parete spessa il doppio lascia passare metà del flusso di calore. Una superficie a temperatura assoluta T, in kelvin, emette la potenza εσAT⁴: con ε e A fissi, il doppio della temperatura assoluta dà 16 volte la potenza emessa. Lo scambio netto, emissione meno assorbimento, non segue questo fattore.",
+   "he": "בקורס הזה, הולכה במצב מתמיד דרך קיר מישורי יחיד היא <bdi dir=\"ltr\">q = kAΔT/L</bdi>: כאשר k, A ו־ΔT קבועים, קיר עבה פי שניים מעביר חצי מזרימת החום. משטח בטמפרטורה מוחלטת T, בקלווין, פולט הספק <bdi dir=\"ltr\">εσAT⁴</bdi>: כאשר ε ו־A קבועים, טמפרטורה מוחלטת כפולה פירושה פי 16 הספק נפלט. החילוף נטו, פליטה פחות בליעה, אינו עוקב אחר הגורם הזה."
+  }
+ },
+ "Numerical_Methods": {
+  "tk-explog": {
+   "en": "This course uses them to count iterations and to fit exponential data with a straight line. To solve for a quantity raised to a power, take the matching root of both sides: t³ = 8 gives t = 8^(1/3) = 2. To solve for an exponent, take logarithms: 0.5ⁿ = 0.001 gives n = ln 0.001/ln 0.5 = 9.97.",
+   "fr": "Ce cours s’en sert pour compter les itérations et pour ajuster des données exponentielles avec une droite. Pour trouver une quantité élevée à une puissance, prenez la racine correspondante des deux côtés : t³ = 8 donne t = 8^(1/3) = 2. Pour trouver un exposant, prenez les logarithmes : 0.5ⁿ = 0.001 donne n = ln 0.001/ln 0.5 = 9.97.",
+   "es": "Este curso los usa para contar iteraciones y para ajustar datos exponenciales con una recta. Para despejar una cantidad elevada a una potencia, toma la raíz correspondiente de ambos lados: t³ = 8 da t = 8^(1/3) = 2. Para despejar un exponente, toma logaritmos: 0.5ⁿ = 0.001 da n = ln 0.001/ln 0.5 = 9.97.",
+   "ar": "يستخدمها هذا المقرر لعدّ التكرارات ولملاءمة بيانات أسية بخط مستقيم. لإيجاد كمية مرفوعة إلى قوة، خذ الجذر المقابل للطرفين: <bdi dir=\"ltr\">t³ = 8</bdi> تعطي <bdi dir=\"ltr\">t = 8^(1/3) = 2</bdi>. ولإيجاد الأس، خذ اللوغاريتمات: <bdi dir=\"ltr\">0.5ⁿ = 0.001</bdi> تعطي <bdi dir=\"ltr\">n = ln 0.001/ln 0.5 = 9.97</bdi>.",
+   "it": "Questo corso li usa per contare le iterazioni e per adattare dati esponenziali con una retta. Per ricavare una quantità elevata a potenza, prendi la radice corrispondente di entrambi i membri: t³ = 8 dà t = 8^(1/3) = 2. Per ricavare un esponente, prendi i logaritmi: 0.5ⁿ = 0.001 dà n = ln 0.001/ln 0.5 = 9.97.",
+   "he": "הקורס הזה משתמש בהם לספירת איטרציות ולהתאמת נתונים מעריכיים בקו ישר. כדי לחלץ גודל שמועלה בחזקה, הוציאו את השורש המתאים משני הצדדים: <bdi dir=\"ltr\">t³ = 8</bdi> נותן <bdi dir=\"ltr\">t = 8^(1/3) = 2</bdi>. כדי לחלץ מעריך, קחו לוגריתמים: <bdi dir=\"ltr\">0.5ⁿ = 0.001</bdi> נותן <bdi dir=\"ltr\">n = ln 0.001/ln 0.5 = 9.97</bdi>."
+  },
+  "tk-prop": {
+   "en": "In this course, for a smooth problem the error of a second-order method ∝ h² while h is small and rounding errors are negligible: halve h and the error falls to about 1/4.",
+   "fr": "Dans ce cours, pour un problème régulier, l’erreur d’une méthode du second ordre ∝ h² tant que h est petit et que les erreurs d’arrondi sont négligeables : divisez h par deux et l’erreur tombe à environ 1/4.",
+   "es": "En este curso, para un problema suave, el error de un método de segundo orden ∝ h² mientras h sea pequeño y los errores de redondeo sean despreciables: reduce h a la mitad y el error baja a cerca de 1/4.",
+   "ar": "في هذا المقرر، في مسألة ملساء يكون خطأ طريقة من الرتبة الثانية ∝ h² ما دام h صغيرًا وأخطاء التقريب مهملة: نصّف h فينخفض الخطأ إلى نحو <bdi dir=\"ltr\">1/4</bdi>.",
+   "it": "In questo corso, per un problema regolare, l’errore di un metodo del secondo ordine ∝ h² finché h è piccolo e gli errori di arrotondamento sono trascurabili: dimezza h e l’errore scende a circa 1/4.",
+   "he": "בקורס הזה, בבעיה חלקה השגיאה של שיטה מסדר שני ∝ h² כל עוד h קטן ושגיאות העיגול זניחות: חצו את h והשגיאה יורדת לכ־<bdi dir=\"ltr\">1/4</bdi>."
+  },
+  "tk-antideriv": {
+   "en": "The integration rules in Unit 7 estimate integrals like this one from separate values. The logarithm in exponential decay comes from ∫dt/t.",
+   "fr": "Les règles d’intégration de l’unité 7 estiment des intégrales comme celle-ci à partir de valeurs séparées. Le logarithme de la décroissance exponentielle vient de ∫dt/t.",
+   "es": "Las reglas de integración de la Unidad 7 estiman integrales como esta a partir de valores separados. El logaritmo del decaimiento exponencial viene de ∫dt/t.",
+   "ar": "وتقدّر قواعد التكامل في الوحدة 7 تكاملات كهذا من قيم منفصلة. يأتي اللوغاريتم في الاضمحلال الأسي من <bdi dir=\"ltr\">∫dt/t</bdi>.",
+   "it": "Le regole di integrazione dell’Unità 7 stimano integrali come questo a partire da valori separati. Il logaritmo nel decadimento esponenziale viene da ∫dt/t.",
+   "he": "כללי האינטגרציה ביחידה 7 מעריכים אינטגרלים כאלה מתוך ערכים נפרדים. הלוגריתם בדעיכה מעריכית מגיע מ־<bdi dir=\"ltr\">∫dt/t</bdi>."
+  }
+ },
+ "Orbital_Mechanics": {
+  "tk-explog": {
+   "en": "This course uses them in the rocket equation. To solve for a quantity raised to a power, take the matching root of both sides: r³ = 8 gives r = 8^(1/3) = 2. To solve ln(m<sub>i</sub>/m<sub>f</sub>) = x, use m<sub>i</sub>/m<sub>f</sub> = e^x.",
+   "fr": "Ce cours s’en sert dans l’équation de la fusée. Pour isoler une grandeur élevée à une puissance, prenez la racine correspondante des deux côtés : r³ = 8 donne r = 8^(1/3) = 2. Pour résoudre ln(m<sub>i</sub>/m<sub>f</sub>) = x, utilisez m<sub>i</sub>/m<sub>f</sub> = e^x.",
+   "es": "Este curso los usa en la ecuación del cohete. Para despejar una magnitud elevada a una potencia, toma la raíz correspondiente en ambos lados: r³ = 8 da r = 8^(1/3) = 2. Para resolver ln(m<sub>i</sub>/m<sub>f</sub>) = x, usa m<sub>i</sub>/m<sub>f</sub> = e^x.",
+   "ar": "ويستخدمها هذا المقرر في معادلة الصاروخ. لإيجاد كمية مرفوعة إلى قوة، خذ الجذر المقابل للطرفين: <bdi dir=\"ltr\">r³ = 8</bdi> تعطي <bdi dir=\"ltr\">r = 8^(1/3) = 2</bdi>. ولحل <bdi dir=\"ltr\">ln(m<sub>i</sub>/m<sub>f</sub>) = x</bdi> استخدم <bdi dir=\"ltr\">m<sub>i</sub>/m<sub>f</sub> = e^x</bdi>.",
+   "it": "Questo corso li usa nell’equazione del razzo. Per ricavare una grandezza elevata a potenza, prendi la radice corrispondente di entrambi i membri: r³ = 8 dà r = 8^(1/3) = 2. Per risolvere ln(m<sub>i</sub>/m<sub>f</sub>) = x, usa m<sub>i</sub>/m<sub>f</sub> = e^x.",
+   "he": "הקורס הזה משתמש בהם במשוואת הרקטה. כדי לחלץ גודל המועלה בחזקה, הוציאו את השורש המתאים משני האגפים: <bdi dir=\"ltr\">r³ = 8</bdi> נותן <bdi dir=\"ltr\">r = 8^(1/3) = 2</bdi>. כדי לפתור <bdi dir=\"ltr\">ln(m<sub>i</sub>/m<sub>f</sub>) = x</bdi>, השתמשו ב־<bdi dir=\"ltr\">m<sub>i</sub>/m<sub>f</sub> = e^x</bdi>."
+  },
+  "tk-prop": {
+   "en": "In this course, the period T of a small satellite on a two-body orbit ∝ a^1.5 around the same central body: make a four times larger and T is eight times longer.",
+   "fr": "Dans ce cours, la période T d’un petit satellite sur une orbite à deux corps ∝ a^1.5 autour du même corps central : avec a quatre fois plus grand, T est huit fois plus longue.",
+   "es": "En este curso, el periodo T de un satélite pequeño en una órbita de dos cuerpos ∝ a^1.5 alrededor del mismo cuerpo central: si a es cuatro veces mayor, T es ocho veces más largo.",
+   "ar": "في هذا المقرر، الدور T لقمر صناعي صغير على مدار جسمين ∝ <bdi dir=\"ltr\">a^1.5</bdi> حول الجسم المركزي نفسه: اجعل a أكبر أربع مرات فيصبح T أطول ثماني مرات.",
+   "it": "In questo corso, il periodo T di un piccolo satellite su un’orbita a due corpi ∝ a^1.5 intorno allo stesso corpo centrale: con a quattro volte maggiore, T è otto volte più lungo.",
+   "he": "בקורס הזה, זמן המחזור T של לוויין קטן במסלול של שני גופים ∝ <bdi dir=\"ltr\">a^1.5</bdi> סביב אותו גוף מרכזי: הגדילו את a פי ארבעה ו־T יהיה ארוך פי שמונה."
+  }
+ },
+ "Probability_Statistics": {
+  "tk-explog": {
+   "en": "This course uses them to turn a 30-year probability into a yearly rate and to find how many trials are enough. To solve for a quantity raised to a power, take the matching root of both sides: t³ = 8 gives t = 8^(1/3) = 2. To solve for an exponent, take logarithms: 0.98ⁿ = 0.05 gives n = ln 0.05/ln 0.98 = 148.3.",
+   "fr": "Ce cours s’en sert pour changer une probabilité sur 30 ans en taux annuel et pour trouver combien d’essais suffisent. Pour isoler une grandeur élevée à une puissance, prenez la racine correspondante des deux côtés : t³ = 8 donne t = 8^(1/3) = 2. Pour isoler un exposant, prenez les logarithmes : 0.98ⁿ = 0.05 donne n = ln 0.05/ln 0.98 = 148.3.",
+   "es": "Este curso los usa para convertir una probabilidad a 30 años en una tasa anual y para hallar cuántos ensayos bastan. Para despejar una cantidad elevada a una potencia, toma la raíz correspondiente en ambos lados: t³ = 8 da t = 8^(1/3) = 2. Para despejar un exponente, toma logaritmos: 0.98ⁿ = 0.05 da n = ln 0.05/ln 0.98 = 148.3.",
+   "ar": "ويستخدمها هذا المقرر لتحويل احتمال على 30 سنة إلى معدل سنوي ولإيجاد عدد المحاولات الكافي. لإيجاد كمية مرفوعة إلى قوة، خذ الجذر الموافق للطرفين: <bdi dir=\"ltr\">t³ = 8</bdi> تعطي <bdi dir=\"ltr\">t = 8^(1/3) = 2</bdi>. ولإيجاد أس، خذ اللوغاريتمات: <bdi dir=\"ltr\">0.98ⁿ = 0.05</bdi> تعطي <bdi dir=\"ltr\">n = ln 0.05/ln 0.98 = 148.3</bdi>.",
+   "it": "Questo corso li usa per trasformare una probabilità a 30 anni in un tasso annuo e per trovare quante prove bastano. Per ricavare una grandezza elevata a una potenza, prendi la radice corrispondente di entrambi i membri: t³ = 8 dà t = 8^(1/3) = 2. Per ricavare un esponente, prendi i logaritmi: 0.98ⁿ = 0.05 dà n = ln 0.05/ln 0.98 = 148.3.",
+   "he": "הקורס משתמש בהם כדי להפוך הסתברות ל־30 שנה לקצב שנתי וכדי למצוא כמה ניסויים מספיקים. כדי לחלץ גודל שמועלה בחזקה, הוציאו את השורש המתאים משני האגפים: <bdi dir=\"ltr\">t³ = 8</bdi> נותן <bdi dir=\"ltr\">t = 8^(1/3) = 2</bdi>. כדי לחלץ מעריך, השתמשו בלוגריתמים: <bdi dir=\"ltr\">0.98ⁿ = 0.05</bdi> נותן <bdi dir=\"ltr\">n = ln 0.05/ln 0.98 = 148.3</bdi>."
+  },
+  "tk-prop": {
+   "en": "In this course, the standard error of a mean is σ/√n for independent observations from one population with a finite variance σ²: at a fixed σ, four times as many observations means half the standard error.",
+   "fr": "Dans ce cours, l’erreur type d’une moyenne est σ/√n pour des observations indépendantes d’une même population de variance finie σ² : à σ fixe, quatre fois plus d’observations donne la moitié de l’erreur type.",
+   "es": "En este curso, el error estándar de una media es σ/√n para observaciones independientes de una misma población con varianza finita σ²: con σ fija, cuatro veces más observaciones da la mitad del error estándar.",
+   "ar": "في هذا المقرر، الخطأ المعياري للمتوسط هو <bdi dir=\"ltr\">σ/√n</bdi> لمشاهدات مستقلة من مجتمع إحصائي واحد ذي تباين منتهٍ σ²: عند ثبات σ تعني أربعة أمثال المشاهدات نصف الخطأ المعياري.",
+   "it": "In questo corso, l’errore standard di una media è σ/√n per osservazioni indipendenti da una stessa popolazione con varianza finita σ²: con σ fissa, quattro volte le osservazioni dà metà dell’errore standard.",
+   "he": "בקורס הזה, שגיאת התקן של ממוצע היא <bdi dir=\"ltr\">σ/√n</bdi> לתצפיות בלתי תלויות מאוכלוסייה אחת בעלת שונות סופית σ²: כאשר σ קבועה, פי ארבעה תצפיות פירושן חצי משגיאת התקן."
+  },
+  "tk-antideriv": {
+   "en": "Unit 5 uses the same idea for probability: the chance of a range of values is the integral of the density over it. A rate like 1/t leads to a logarithm.",
+   "fr": "L’unité 5 applique la même idée aux probabilités : la probabilité d’une plage de valeurs est l’intégrale de la densité sur cette plage. Un taux comme 1/t mène à un logarithme.",
+   "es": "La unidad 5 usa la misma idea para la probabilidad: la probabilidad de un rango de valores es la integral de la densidad en ese rango. Una tasa como 1/t lleva a un logaritmo.",
+   "ar": "وتستخدم الوحدة 5 الفكرة نفسها للاحتمال: احتمال مدى من القيم هو تكامل الكثافة عليه. ويؤدي معدل مثل <bdi dir=\"ltr\">1/t</bdi> إلى لوغاريتم.",
+   "it": "L’unità 5 usa la stessa idea per la probabilità: la probabilità di un intervallo di valori è l’integrale della densità su di esso. Un tasso come 1/t porta a un logaritmo.",
+   "he": "יחידה 5 משתמשת באותו רעיון להסתברות: ההסתברות לטווח ערכים היא האינטגרל של הצפיפות עליו. קצב כמו <bdi dir=\"ltr\">1/t</bdi> מוביל ללוגריתם."
+  }
+ },
+ "Propulsion": {
+  "tk-explog": {
+   "en": "This course uses them in the rocket equation, the Breguet range equation and decibels, which use log₁₀. To solve ln(m₀/m<sub>f</sub>) = x, use m₀/m<sub>f</sub> = e^x. Gas formulas raise a pressure ratio to a power that is not a whole number: for γ = 1.4, 10^((γ − 1)/γ) = 10^0.2857 = 1.93. To undo a power, use its reciprocal: in isentropic flow with the same γ, if T₀/T = 1.8, then p₀/p = 1.8^3.5 = 7.82.",
+   "fr": "Ce cours les utilise dans l’équation de la fusée, l’équation de Breguet et les décibels, qui emploient log₁₀. Pour résoudre ln(m₀/m<sub>f</sub>) = x, utilisez m₀/m<sub>f</sub> = e^x. Les formules des gaz élèvent un rapport de pressions à une puissance non entière : pour γ = 1.4, 10^((γ − 1)/γ) = 10^0.2857 = 1.93. Pour annuler une puissance, utilisez son inverse : en écoulement isentropique au même γ, si T₀/T = 1.8, alors p₀/p = 1.8^3.5 = 7.82.",
+   "es": "Este curso los usa en la ecuación del cohete, la ecuación de alcance de Breguet y los decibelios, que usan log₁₀. Para resolver ln(m₀/m<sub>f</sub>) = x, usa m₀/m<sub>f</sub> = e^x. Las fórmulas de gases elevan una relación de presiones a una potencia no entera: para γ = 1.4, 10^((γ − 1)/γ) = 10^0.2857 = 1.93. Para deshacer una potencia, usa su recíproco: en flujo isentrópico con el mismo γ, si T₀/T = 1.8, entonces p₀/p = 1.8^3.5 = 7.82.",
+   "ar": "يستخدمها هذا المقرر في معادلة الصاروخ ومعادلة بريجيه للمدى والديسيبل الذي يستخدم <bdi dir=\"ltr\">log₁₀</bdi>. لحل <bdi dir=\"ltr\">ln(m₀/m<sub>f</sub>) = x</bdi>، استخدم <bdi dir=\"ltr\">m₀/m<sub>f</sub> = e^x</bdi>. ترفع صيغ الغازات نسبة الضغط إلى أس غير صحيح: عند <bdi dir=\"ltr\">γ = 1.4</bdi>، <bdi dir=\"ltr\">10^((γ − 1)/γ) = 10^0.2857 = 1.93</bdi>. لإلغاء أس، استخدم مقلوبه: في جريان أيزنتروبي عند γ نفسها، إذا كانت <bdi dir=\"ltr\">T₀/T = 1.8</bdi>، فإن <bdi dir=\"ltr\">p₀/p = 1.8^3.5 = 7.82</bdi>.",
+   "it": "Questo corso li usa nell’equazione del razzo, nell’equazione di autonomia di Breguet e nei decibel, che usano log₁₀. Per risolvere ln(m₀/m<sub>f</sub>) = x, usa m₀/m<sub>f</sub> = e^x. Le formule dei gas elevano un rapporto di pressioni a una potenza non intera: per γ = 1.4, 10^((γ − 1)/γ) = 10^0.2857 = 1.93. Per annullare una potenza, usa il suo reciproco: in un flusso isentropico con lo stesso γ, se T₀/T = 1.8, allora p₀/p = 1.8^3.5 = 7.82.",
+   "he": "הקורס הזה משתמש בהם במשוואת הרקטה, במשוואת הטווח של ברגה ובדציבלים, שמשתמשים ב־<bdi dir=\"ltr\">log₁₀</bdi>. כדי לפתור את <bdi dir=\"ltr\">ln(m₀/m<sub>f</sub>) = x</bdi>, השתמשו ב־<bdi dir=\"ltr\">m₀/m<sub>f</sub> = e^x</bdi>. נוסחאות גזים מעלות יחס לחצים בחזקה שאינה מספר שלם: עבור <bdi dir=\"ltr\">γ = 1.4, 10^((γ − 1)/γ) = 10^0.2857 = 1.93</bdi>. כדי לבטל חזקה, השתמשו בהופכי שלה: בזרימה איזנטרופית באותו γ, אם <bdi dir=\"ltr\">T₀/T = 1.8</bdi>, אז <bdi dir=\"ltr\">p₀/p = 1.8^3.5 = 7.82</bdi>."
+  },
+  "tk-prop": {
+   "en": "In this course, with the small fuel flow neglected, thrust is F = ṁ(V<sub>e</sub> − V₀) + (p<sub>e</sub> − p₀)A<sub>e</sub>, where V₀ is the flight speed and p₀ the outside pressure: at fixed V<sub>e</sub> and V₀, F ∝ ṁ only when the pressure term is zero (p<sub>e</sub> = p₀, a matched nozzle). For a perfect gas, ideal exhaust speed ∝ √(T₀/M), with T₀ the total temperature and M the molar mass, for the same γ and pressure ratio. For subsonic jets of the same size and density in the same surrounding air, jet noise power ∝ V⁸.",
+   "fr": "Dans ce cours, en négligeant le faible débit de carburant, la poussée est F = ṁ(V<sub>e</sub> − V₀) + (p<sub>e</sub> − p₀)A<sub>e</sub>, où V₀ est la vitesse de vol et p₀ la pression extérieure : à V<sub>e</sub> et V₀ fixes, F ∝ ṁ seulement si le terme de pression est nul (p<sub>e</sub> = p₀, tuyère adaptée). Pour un gaz parfait, la vitesse d’éjection idéale ∝ √(T₀/M), avec T₀ la température totale et M la masse molaire, pour les mêmes γ et rapport de pressions. Pour des jets subsoniques de mêmes taille et masse volumique dans le même air ambiant, la puissance du bruit de jet ∝ V⁸.",
+   "es": "En este curso, sin contar el pequeño flujo de combustible, el empuje es F = ṁ(V<sub>e</sub> − V₀) + (p<sub>e</sub> − p₀)A<sub>e</sub>, donde V₀ es la velocidad de vuelo y p₀ la presión exterior: con V<sub>e</sub> y V₀ fijas, F ∝ ṁ solo cuando el término de presión es cero (p<sub>e</sub> = p₀, tobera adaptada). Para un gas perfecto, la velocidad ideal de escape ∝ √(T₀/M), con T₀ la temperatura total y M la masa molar, para el mismo γ y la misma relación de presiones. Para chorros subsónicos del mismo tamaño y densidad en el mismo aire circundante, la potencia del ruido del chorro ∝ V⁸.",
+   "ar": "في هذا المقرر، مع إهمال تدفق الوقود الصغير، الدفع هو <bdi dir=\"ltr\">F = ṁ(V<sub>e</sub> − V₀) + (p<sub>e</sub> − p₀)A<sub>e</sub></bdi>، حيث V₀ سرعة الطيران وp₀ الضغط الخارجي: عند ثبات V<sub>e</sub> وV₀ يكون F ∝ ṁ فقط عندما يكون حدّ الضغط صفرًا (<bdi dir=\"ltr\">p<sub>e</sub> = p₀</bdi>، فوهة متوافقة). وللغاز المثالي، سرعة العادم المثالية ∝ <bdi dir=\"ltr\">√(T₀/M)</bdi>، حيث T₀ درجة الحرارة الكلية وM الكتلة المولية، عند γ ونسبة الضغط نفسيهما. وللنفاثات دون الصوتية ذات الحجم والكثافة نفسيهما في الهواء المحيط نفسه، قدرة ضجيج النفث ∝ V⁸.",
+   "it": "In questo corso, trascurando la piccola portata di combustibile, la spinta è F = ṁ(V<sub>e</sub> − V₀) + (p<sub>e</sub> − p₀)A<sub>e</sub>, dove V₀ è la velocità di volo e p₀ la pressione esterna: con V<sub>e</sub> e V₀ fisse, F ∝ ṁ solo quando il termine di pressione è nullo (p<sub>e</sub> = p₀, ugello adattato). Per un gas perfetto, la velocità ideale di scarico ∝ √(T₀/M), con T₀ la temperatura totale e M la massa molare, per lo stesso γ e lo stesso rapporto di pressioni. Per getti subsonici della stessa dimensione e densità nella stessa aria circostante, la potenza del rumore del getto ∝ V⁸.",
+   "he": "בקורס הזה, בהזנחת ספיקת הדלק הקטנה, הדחף הוא <bdi dir=\"ltr\">F = ṁ(V<sub>e</sub> − V₀) + (p<sub>e</sub> − p₀)A<sub>e</sub></bdi>, כאשר V₀ היא מהירות הטיסה ו־p₀ הלחץ החיצוני: כאשר V<sub>e</sub> ו־V₀ קבועות, F ∝ ṁ רק כשאיבר הלחץ הוא אפס (<bdi dir=\"ltr\">p<sub>e</sub> = p₀</bdi>, נחיר מותאם). בגז אידיאלי, מהירות הפליטה האידיאלית ∝ <bdi dir=\"ltr\">√(T₀/M)</bdi>, כאשר T₀ היא הטמפרטורה הכוללת ו־M המסה המולרית, באותו γ ובאותו יחס לחצים. בסילונים תת־קוליים בעלי אותו גודל ואותה צפיפות באותו אוויר סביבתי, הספק רעש הסילון ∝ V⁸."
+  }
+ },
+ "Spacecraft_Design": {
+  "tk-explog": {
+   "en": "This course uses them in the rocket equation, in reliability and, with base 10, in decibels. To solve for a quantity raised to a power, take the matching root of both sides: r³ = 8 gives r = 8^(1/3) = 2. To solve ln(m₀/m<sub>f</sub>) = x, use m₀/m<sub>f</sub> = e^x. In base 10, 10 log₁₀ 100 = 20, so a power ratio of 100 is 20 dB.",
+   "fr": "Ce cours les utilise dans l’équation de la fusée, en fiabilité et, en base 10, dans les décibels. Pour isoler une quantité élevée à une puissance, prenez la racine correspondante des deux côtés : r³ = 8 donne r = 8^(1/3) = 2. Pour résoudre ln(m₀/m<sub>f</sub>) = x, utilisez m₀/m<sub>f</sub> = e^x. En base 10, 10 log₁₀ 100 = 20 : un rapport de puissance de 100 vaut donc 20 dB.",
+   "es": "Este curso los usa en la ecuación del cohete, en la fiabilidad y, en base 10, en los decibelios. Para despejar una cantidad elevada a una potencia, toma la raíz correspondiente en ambos lados: r³ = 8 da r = 8^(1/3) = 2. Para resolver ln(m₀/m<sub>f</sub>) = x, usa m₀/m<sub>f</sub> = e^x. En base 10, 10 log₁₀ 100 = 20, así que una razón de potencias de 100 son 20 dB.",
+   "ar": "يستخدمها هذا المقرر في معادلة الصاروخ وفي الموثوقية، وبالأساس 10 في الديسيبل. لإيجاد مقدار مرفوع إلى قوة، خذ الجذر المناسب للطرفين: <bdi dir=\"ltr\">r³ = 8</bdi> تعطي <bdi dir=\"ltr\">r = 8^(1/3) = 2</bdi>. ولحل <bdi dir=\"ltr\">ln(m₀/m<sub>f</sub>) = x</bdi>، استخدم <bdi dir=\"ltr\">m₀/m<sub>f</sub> = e^x</bdi>. وبالأساس 10، <bdi dir=\"ltr\">10 log₁₀ 100 = 20</bdi>، لذا فإن نسبة قدرة 100 تساوي <bdi dir=\"ltr\">20 dB</bdi>.",
+   "it": "Questo corso li usa nell’equazione del razzo, nell’affidabilità e, in base 10, nei decibel. Per ricavare una quantità elevata a potenza, estrai la radice corrispondente da entrambi i lati: r³ = 8 dà r = 8^(1/3) = 2. Per risolvere ln(m₀/m<sub>f</sub>) = x, usa m₀/m<sub>f</sub> = e^x. In base 10, 10 log₁₀ 100 = 20, quindi un rapporto di potenza di 100 vale 20 dB.",
+   "he": "הקורס הזה משתמש בהם במשוואת הטיל, באמינות, ובבסיס 10 גם בדציבלים. כדי לחלץ גודל שמועלה בחזקה, מוציאים את השורש המתאים משני הצדדים: <bdi dir=\"ltr\">r³ = 8</bdi> נותן <bdi dir=\"ltr\">r = 8^(1/3) = 2</bdi>. כדי לפתור <bdi dir=\"ltr\">ln(m₀/m<sub>f</sub>) = x</bdi>, משתמשים ב־<bdi dir=\"ltr\">m₀/m<sub>f</sub> = e^x</bdi>. בבסיס <bdi dir=\"ltr\">10, 10 log₁₀ 100 = 20</bdi>, ולכן יחס הספקים של 100 הוא <bdi dir=\"ltr\">20 dB</bdi>."
+  },
+  "tk-prop": {
+   "en": "In this course, the solar flux S, the Sun’s power per unit area facing it, ∝ 1/r²: at a fixed solar output, twice the distance r from the Sun means a quarter of the flux. A surface at absolute temperature T, in kelvins, emits the power εσAT⁴: at fixed ε and A, twice the absolute temperature means 16 times the emitted power. The net exchange, emission minus absorption, does not follow this factor.",
+   "fr": "Dans ce cours, le flux solaire S, la puissance du Soleil par unité de surface qui lui fait face, ∝ 1/r² : à puissance solaire émise fixe, une distance r au Soleil deux fois plus grande laisse un quart du flux. Une surface à la température absolue T, en kelvins, émet la puissance εσAT⁴ : à ε et A fixes, une température absolue deux fois plus élevée donne 16 fois la puissance émise. L’échange net, émission moins absorption, ne suit pas ce facteur.",
+   "es": "En este curso, el flujo solar S, la potencia del Sol por unidad de área orientada hacia él, ∝ 1/r²: con una emisión solar fija, el doble de distancia r al Sol deja un cuarto del flujo. Una superficie a temperatura absoluta T, en kelvin, emite la potencia εσAT⁴: con ε y A fijos, el doble de temperatura absoluta da 16 veces la potencia emitida. El intercambio neto, emisión menos absorción, no sigue este factor.",
+   "ar": "في هذا المقرر، التدفق الشمسي S، أي قدرة الشمس لكل وحدة مساحة مواجهة لها، ∝ <bdi dir=\"ltr\">1/r²</bdi>: عند ثبات القدرة التي تشعها الشمس يعني ضعف البعد r عن الشمس ربع التدفق. والسطح الذي درجة حرارته المطلقة T، بالكلفن، تنبعث منه القدرة <bdi dir=\"ltr\">εσAT⁴</bdi>: عند ثبات ε وA يعني ضعف درجة الحرارة المطلقة 16 مثلًا من القدرة المنبعثة. أما التبادل الصافي، أي الانبعاث ناقص الامتصاص، فلا يتبع هذا العامل.",
+   "it": "In questo corso, il flusso solare S, la potenza del Sole per unità di area rivolta verso di esso, ∝ 1/r²: con un’emissione solare fissa, il doppio della distanza r dal Sole lascia un quarto del flusso. Una superficie a temperatura assoluta T, in kelvin, emette la potenza εσAT⁴: con ε e A fissi, il doppio della temperatura assoluta dà 16 volte la potenza emessa. Lo scambio netto, emissione meno assorbimento, non segue questo fattore.",
+   "he": "בקורס הזה, שטף השמש S, הספק השמש ליחידת שטח הפונה אליה, ∝ <bdi dir=\"ltr\">1/r²</bdi>: כאשר תפוקת השמש קבועה, מרחק כפול r מהשמש פירושו רבע מהשטף. משטח בטמפרטורה מוחלטת T, בקלווין, פולט הספק <bdi dir=\"ltr\">εσAT⁴</bdi>: כאשר ε ו־A קבועים, טמפרטורה מוחלטת כפולה פירושה פי 16 הספק נפלט. החילוף נטו, פליטה פחות בליעה, אינו עוקב אחר הגורם הזה."
+  }
+ },
+ "Sustainable_Aviation": {
+  "tk-explog": {
+   "en": "This course uses them for fuel burn, for doubling times and, with base 10, for decibels. To solve for a quantity raised to a power, take the matching root of both sides: r³ = 8 gives r = 8^(1/3) = 2. To solve for an unknown power, take logarithms: 1.03ⁿ = 2 gives n = ln 2/ln 1.03 = 0.69315/0.029559 = 23.4. In base 10, 10 log₁₀ 2 = 3.01, so doubling the sound power adds about 3 dB.",
+   "fr": "Ce cours les utilise pour la consommation de carburant, les temps de doublement et, en base 10, les décibels. Pour trouver une grandeur élevée à une puissance, prenez la racine correspondante des deux côtés : r³ = 8 donne r = 8^(1/3) = 2. Pour trouver un exposant inconnu, prenez les logarithmes : 1.03ⁿ = 2 donne n = ln 2/ln 1.03 = 0.69315/0.029559 = 23.4. En base 10, 10 log₁₀ 2 = 3.01 : doubler la puissance sonore ajoute donc environ 3 dB.",
+   "es": "Este curso los usa en el consumo de combustible, en los tiempos de duplicación y, en base 10, en los decibelios. Para despejar una magnitud elevada a una potencia, toma la raíz correspondiente en ambos lados: r³ = 8 da r = 8^(1/3) = 2. Para despejar un exponente desconocido, toma logaritmos: 1.03ⁿ = 2 da n = ln 2/ln 1.03 = 0.69315/0.029559 = 23.4. En base 10, 10 log₁₀ 2 = 3.01, así que duplicar la potencia sonora añade unos 3 dB.",
+   "ar": "يستخدمها هذا المقرر في استهلاك الوقود وأزمنة التضاعف، وبالأساس 10 في الديسيبل. لإيجاد كمية مرفوعة إلى قوة، خذ الجذر الموافق للطرفين: <bdi dir=\"ltr\">r³ = 8</bdi> تعطي <bdi dir=\"ltr\">r = 8^(1/3) = 2</bdi>. ولإيجاد أس مجهول، خذ اللوغاريتمات: <bdi dir=\"ltr\">1.03ⁿ = 2</bdi> تعطي <bdi dir=\"ltr\">n = ln 2/ln 1.03 = 0.69315/0.029559 = 23.4</bdi>. وبالأساس 10، <bdi dir=\"ltr\">10 log₁₀ 2 = 3.01</bdi>، إذن مضاعفة القدرة الصوتية تضيف نحو <bdi dir=\"ltr\">3 dB</bdi>.",
+   "it": "Questo corso li usa nel consumo di carburante, nei tempi di raddoppio e, in base 10, nei decibel. Per ricavare una grandezza elevata a potenza, prendi la radice corrispondente di entrambi i lati: r³ = 8 dà r = 8^(1/3) = 2. Per ricavare un esponente incognito, usa i logaritmi: 1.03ⁿ = 2 dà n = ln 2/ln 1.03 = 0.69315/0.029559 = 23.4. In base 10, 10 log₁₀ 2 = 3.01, quindi raddoppiare la potenza sonora aggiunge circa 3 dB.",
+   "he": "הקורס הזה משתמש בהם בצריכת דלק, בזמני הכפלה, ובבסיס 10 גם בדציבלים. כדי לחלץ גודל שמועלה בחזקה, קחו את השורש המתאים משני הצדדים: <bdi dir=\"ltr\">r³ = 8</bdi> נותן <bdi dir=\"ltr\">r = 8^(1/3) = 2</bdi>. כדי לחלץ מעריך לא ידוע, השתמשו בלוגריתמים: <bdi dir=\"ltr\">1.03ⁿ = 2</bdi> נותן <bdi dir=\"ltr\">n = ln 2/ln 1.03 = 0.69315/0.029559 = 23.4</bdi>. בבסיס <bdi dir=\"ltr\">10, 10 log₁₀ 2 = 3.01</bdi>, ולכן הכפלת ההספק הקולי מוסיפה כ־<bdi dir=\"ltr\">3 dB</bdi>."
+  },
+  "tk-prop": {
+   "en": "In this course, the CO₂ from burning one type of fuel ∝ the mass of fuel burned; making the fuel is not counted. The induced drag coefficient is C<sub>Di</sub> = C<sub>L</sub>²/(πeAR): at fixed C<sub>L</sub> and e, twice the aspect ratio means half the coefficient. The induced drag force is halved too only if air density, speed and wing area also stay fixed.",
+   "fr": "Dans ce cours, le CO₂ de la combustion d’un même type de carburant ∝ la masse de carburant brûlée ; la production du carburant n’est pas comptée. Le coefficient de traînée induite est C<sub>Di</sub> = C<sub>L</sub>²/(πeAR) : à C<sub>L</sub> et e fixes, un allongement deux fois plus grand donne la moitié du coefficient. La force de traînée induite n’est divisée par deux elle aussi que si la masse volumique de l’air, la vitesse et la surface alaire restent également fixes.",
+   "es": "En este curso, el CO₂ de quemar un mismo tipo de combustible ∝ la masa de combustible quemada; no se cuenta la producción del combustible. El coeficiente de resistencia inducida es C<sub>Di</sub> = C<sub>L</sub>²/(πeAR): con C<sub>L</sub> y e fijos, el doble de alargamiento da la mitad del coeficiente. La fuerza de resistencia inducida también se reduce a la mitad solo si la densidad del aire, la velocidad y la superficie alar siguen fijas.",
+   "ar": "في هذا المقرر، <bdi dir=\"ltr\">CO₂</bdi> الناتج من حرق نوع واحد من الوقود ∝ كتلة الوقود المحروقة، ولا يُحسب إنتاج الوقود. ومعامل السحب المستحث هو <bdi dir=\"ltr\">C<sub>Di</sub> = C<sub>L</sub>²/(πeAR)</bdi>: عند ثبات C<sub>L</sub> وe يعني ضعف نسبة الباع نصف المعامل. ولا تنخفض قوة السحب المستحث إلى النصف أيضًا إلا إذا ثبتت كذلك كثافة الهواء والسرعة ومساحة الجناح.",
+   "it": "In questo corso, la CO₂ della combustione di uno stesso tipo di carburante ∝ la massa di carburante bruciata; la produzione del carburante non è contata. Il coefficiente di resistenza indotta è C<sub>Di</sub> = C<sub>L</sub>²/(πeAR): con C<sub>L</sub> ed e fissi, il doppio dell’allungamento dà metà del coefficiente. Anche la forza di resistenza indotta si dimezza solo se densità dell’aria, velocità e superficie alare restano fisse.",
+   "he": "בקורס הזה, ה־<bdi dir=\"ltr\">CO₂</bdi> משריפת סוג אחד של דלק ∝ מסת הדלק שנשרף; ייצור הדלק אינו נספר. מקדם הגרר המושרה הוא <bdi dir=\"ltr\">C<sub>Di</sub> = C<sub>L</sub>²/(πeAR)</bdi>: כאשר C<sub>L</sub> ו־e קבועים, יחס ממדים כפול פירושו חצי מהמקדם. גם כוח הגרר המושרה יורד לחצי רק אם צפיפות האוויר, המהירות ושטח הכנף נשארים קבועים."
+  }
+ },
+ "Thermodynamics": {
+  "tk-explog": {
+   "en": "That is how you handle terms such as ln(V₂/V₁) and ln(T₂/T₁) in this course. To solve for a quantity inside a logarithm, exponentiate both sides: ln y = c gives y = eᶜ. To solve for a quantity raised to a power, take the logarithm or the matching root of both sides.",
+   "fr": "C’est ainsi que l’on traite les termes comme ln(V₂/V₁) et ln(T₂/T₁) dans ce cours. Pour isoler une grandeur placée dans un logarithme, passez à l’exponentielle des deux côtés : ln y = c donne y = eᶜ. Pour isoler une grandeur élevée à une puissance, prenez le logarithme ou la racine correspondante des deux côtés.",
+   "es": "Así se trabajan términos como ln(V₂/V₁) y ln(T₂/T₁) en este curso. Para despejar una cantidad dentro de un logaritmo, aplica la exponencial a ambos lados: ln y = c da y = eᶜ. Para despejar una cantidad elevada a una potencia, toma el logaritmo o la raíz correspondiente en ambos lados.",
+   "ar": "وبهذا تتعامل مع حدود مثل <bdi dir=\"ltr\">ln(V₂/V₁)</bdi> و<bdi dir=\"ltr\">ln(T₂/T₁)</bdi> في هذا المقرر. لإيجاد كمية داخل لوغاريتم، خذ الأسية للطرفين: <bdi dir=\"ltr\">ln y = c</bdi> يعطي <bdi dir=\"ltr\">y = eᶜ</bdi>. ولإيجاد كمية مرفوعة إلى قوة، خذ لوغاريتم الطرفين أو الجذر المناسب لهما.",
+   "it": "Così si trattano termini come ln(V₂/V₁) e ln(T₂/T₁) in questo corso. Per ricavare una grandezza dentro un logaritmo, prendi l’esponenziale di entrambi i membri: ln y = c dà y = eᶜ. Per ricavare una grandezza elevata a una potenza, prendi il logaritmo o la radice corrispondente di entrambi i membri.",
+   "he": "כך מטפלים בקורס הזה באיברים כמו <bdi dir=\"ltr\">ln(V₂/V₁)</bdi> ו־<bdi dir=\"ltr\">ln(T₂/T₁)</bdi>. כדי לבודד גודל שנמצא בתוך לוגריתם, העלו את שני האגפים כחזקה של e: ‏<bdi dir=\"ltr\">ln y = c</bdi> נותן <bdi dir=\"ltr\">y = eᶜ</bdi>. כדי לבודד גודל שמועלה בחזקה, הפעילו על שני האגפים לוגריתם או את השורש המתאים."
+  }
+ },
+ "Flight_Dynamics_Controls": {
+  "tk-explog": {
+   "en": "This is how you find the time to half amplitude in Unit 5 and a damping ratio from an overshoot in Unit 7.",
+   "fr": "C’est ainsi que l’on trouve le temps de demi-amplitude dans l’unité 5 et un taux d’amortissement à partir d’un dépassement dans l’unité 7.",
+   "es": "Así se halla el tiempo hasta media amplitud en la Unidad 5 y una razón de amortiguamiento a partir de un sobreimpulso en la Unidad 7.",
+   "ar": "وبهذا تجد زمن نصف المطال في الوحدة 5 ونسبة التخميد من التجاوز في الوحدة 7.",
+   "it": "Così si trova il tempo di dimezzamento nell’Unità 5 e un rapporto di smorzamento da una sovraelongazione nell’Unità 7.",
+   "he": "כך מוצאים את הזמן עד חצי משרעת ביחידה 5 ואת יחס הריסון מתוך חריגת יתר ביחידה 7."
+  }
+ }
+}

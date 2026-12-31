@@ -4,6 +4,7 @@ Every new answer was worked by hand and checked by substituting back."""
 from phys1_plus.toolkit import PANELS as _P1
 from calc2_plus.toolkit import PANELS as _C2
 from calc3_plus.toolkit import PANELS as _C3
+from toolkit_core import with_extra
 from .common import T
 
 
@@ -89,6 +90,6 @@ PANELS = [
     COMPLEX,
     _get(_C3, 'tk-det'),
     PFRAC,
-    _get(_C2, 'tk-explog'),
+    with_extra(_get(_C2, 'tk-explog'), 'Flight_Dynamics_Controls'),   # general text shared, this course's paragraph from extras.json
     _get(_P1, 'tk-derivs'),
 ]

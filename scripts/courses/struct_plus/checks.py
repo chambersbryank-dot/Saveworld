@@ -153,7 +153,7 @@ CARD = {(1, 'E/ρ of common airframe metals'): (stl[0] / stl[2] / 1e6, 'About 26
         (8, 'Sample carbon ply E₁'): (E1(.6), '139.4'), (8, 'Sample carbon ply E₂'): (E2(.6), '8.55'), (9, 'Sample critical half-length'): (AC(37, 100) * 1e3, '43.6')}
 del CARD[2, 'Moment halfway out, uniform lift']   # a number in words, checked as text
 KXTK = {'v=27': '27 km/h × (1000 m / 1 km) × (1 h / 3600 s) = 7.5 m/s', 'y\\propto': 'y ∝ xⁿ ⇒ y₂/y₁ = (x₂/x₁)ⁿ', '\\vec A': 'A + B = (Aₓ + Bₓ, A_y + B_y), A · B = AₓBₓ + A_yB_y = AB cos θ', '\\frac{d}{dx}': 'd/dx f(g(x)) = f′(g(x)) g′(x)',
-        'v=v_0': 'v = v₀ + ∫a dt, x = x₀ + ∫v dt, ∫tⁿ dt = tⁿ⁺¹/(n + 1) + C (n ≠ −1), W = ∫Fₓ dx', '\\ln(ab)': 'ln(ab) = ln a + ln b, ln aʳ = r ln a, e^(ln x) = x'}   # toolkit formulas and the text line under each
+        '\\begin{gathered}v(t)=v_0': 'v(t) = v₀ + ∫₀ᵗ a(s) ds, x(t) = x₀ + ∫₀ᵗ v(s) ds, ∫tⁿ dt = tⁿ⁺¹/(n + 1) + C (n ≠ −1), ∫dt/t = ln|t| + C, W = ∫Fₓ dx (x₁ → x₂)', '\\begin{gathered}\\ln(ab)': 'ln(ab) = ln a + ln b, ln aʳ = r ln a (a > 0, b > 0), e^(ln x) = x (x > 0)'}   # toolkit formulas and the text line under each
 TOOLKIT = {'7.5 m/s': 27 / 3.6, '25 m/s': 90 / 3.6, '3.0 m²': 2.5 * 1.2, '28,080': 7.8 * 3600, '6.3 m': sqrt(40), '45°': degrees(acos(1 / sqrt(2))), '5.7 m/s': sqrt(32), '9 m': 18 - 9, '4.905': g / 2, '1.0 J': .5 * 50 * .04, '13.86': 20 * log(2), '0.536': log(5) / 3}
 
 # ---------------------------------------------------------------- lab tables and sample calculations, every cell
